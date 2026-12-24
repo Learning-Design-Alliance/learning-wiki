@@ -46,5 +46,4 @@ Multigroup analyses of the mathematics tutoring model across three subgroups (be
 
 ## Related Claims
 - [The instructional quality of private tutoring can be described by three correlated but separable dimensions — structure, challenge, and support — in mathematics, German, and English](three-dimensions-tutoring-quality-fit.md) — related
-- Measurement invariance across studies was met, and cross-lagged betas were invariant across studies (ΔCFI < .001, ΔRMSEA = .001) — related
 - [Measurement invariance across gender is supported, but full structural equivalence is rejected, with differences localized to transformational-leadership paths](measurement-invariance-gender-structural-equivalence-rejected.md) — related

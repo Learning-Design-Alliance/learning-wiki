@@ -9,6 +9,7 @@ generated:
   at: 2026-09-27
 evidence_strength: weak
 newest_evidence: 2016
+source_checked: 2026-12-23
 sources:
   - id: chen-2016
     resource: "https://doi.org/10.7575/aiac.alls.v.7n.3p.168"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · theoretical `r2` · `q1`
-> **Currency** · newest study 2016 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2016 · checked against its sources 2026-12-23 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q1 i?` The CoP model's oldtimer/newcomer binary limits available identities, and learners who may not, cannot, or choose not to progress toward the centre have their learner identities invalidated and negatively interpreted. [→ Chen 2016](#chen-2016)
@@ -45,8 +46,6 @@ Analytical critique of Lave and Wenger's (1991) Community of Practice model as a
 
 ## Related Claims
 
-- Reported PLC outcomes frequently do not correspond with the stated object; complete object–outcome correspondence appeared in only three studies — the general claim this finding bears on, with the studies behind it
 - [Sociocultural SLA literature portrays learners who resist mainstream social interaction negatively, as 'nonparticipating' or having 'negative attitude'](sociocultural-sla-demonizes-socially-resistant-learners.md) — related
 - [The Good Language Learner metanarrative persists in sociocultural accounts by equating success with access to community conversations](gll-metanarrative-persists-sociocultural-theory.md) — related
-- Mainstream motivation theories have extended toward identity and culture but keep explanatory constructs within individuals — related
 - [The Physics Can be Awesome afterschool program can be characterized as a community of practice with identifiable domain, community, and practice](pca-afterschool-program-functions-as-cop.md) — related

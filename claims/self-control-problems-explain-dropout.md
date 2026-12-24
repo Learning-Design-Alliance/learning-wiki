@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Self-control problems are a major explanation of dropout decisions despite high returns to schooling
-description: Self-control problems are a major explanation of dropout decisions despite high returns to schooling
+title: "One analysis cited in a review suggests that adolescents' self-control problems are a major explanation of dropout decisions despite high returns to schooling"
+description: "One analysis cited in a review suggests that adolescents' self-control problems are a major explanation of dropout decisions despite high returns to schooling"
 id: self-control-problems-explain-dropout
 status: review
 generated:
@@ -21,14 +21,14 @@ sources:
     rigour: 2
 ---
 
-# Self-control problems are a major explanation of dropout decisions despite high returns to schooling
+# One analysis cited in a review suggests that adolescents' self-control problems are a major explanation of dropout decisions despite high returns to schooling
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · review `r2` · `q2`
 > **Currency** · newest study 2015 · not yet checked against its sources · not reviewed by a person · **overdue for a recheck since 2020**: baselines and conditions change
 
 ## Subclaims
-`q2 i?` Dropout appears suboptimal given large returns, and the review attributes it largely to adolescent self-control problems. [→ Alexander Koch 2015](#alexander-koch-2015)
+`q2 i?` Dropout appears suboptimal given large returns, and the review cites Oreopoulos (2007), who suggests adolescent self-control problems are a major explanation. [→ Alexander Koch 2015](#alexander-koch-2015)
 
 ## Evidence
 
@@ -43,7 +43,7 @@ The review reports Oreopoulos' (2007) analysis of compulsory schooling laws in t
 > "Oreopoulos (2007) discusses that it is unlikely that "high-school aversion" is able to explain drop out decisions and he suggests that a major explanation of drop-out decisions are self-control problems faced by adolescents."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: abstract only
 
 ## Related Claims
 - [Adolescents classified as impatient are more likely to drop out of high school even when they state an intention to finish](adolescent-impatience-predicts-high-school-dropout.md) — a narrower finding that bears on this claim

@@ -61,7 +61,7 @@ Same perceived-effectiveness survey in the 60-intern randomized study. The two n
 > "no statistically significant differences were identified between the two groups regarding professional literacy or patient communication skills (χ² = 0.79 and 0.68, respectively; P > 0.05; Cramér’s V = 0.057 and 0.053, respectively)"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Table 1's final-exam t = 2.271, P = 0.027 and d = 0.586 cannot follow from the printed 90.01 ± 5.74 and 87.53 ± 4.57 with 30 per group, which give t of about 1.85 (P about 0.07) and d of about 0.48.
 
 ## Related Claims
 - [SBL interns scored significantly higher than LBL interns in six Mini-CEX technical and professional domains](sbl-higher-minicex-technical-domains.md) — related

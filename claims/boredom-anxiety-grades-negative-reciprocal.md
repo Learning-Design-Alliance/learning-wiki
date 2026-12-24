@@ -58,3 +58,4 @@ Reciprocal effects models for learning-related boredom and anxiety with grades s
 - [Boredom relates negatively to students' academic performance, including perceived current progress and subsequent course grades](boredom-negatively-related-academic-performance.md) — a narrower finding that bears on this claim
 - [Prior perceived control in math positively predicts subsequent enjoyment and negatively predicts subsequent anger and boredom, with no significant reverse effects](control-appraisals-predict-subsequent-math-emotions.md) — related
 - [Modeling appraisals, emotions, and achievement simultaneously attenuates some bivariate reciprocal effects](four-variate-models-attenuate-bivariate-effects.md) — related
+- [Achievement emotions and academic achievement are reciprocally linked within individual students over time](emotion-achievement-links-reciprocal-within-person.md) — a broader claim this one bears on

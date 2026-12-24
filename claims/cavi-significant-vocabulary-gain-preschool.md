@@ -50,15 +50,10 @@ Paired-samples t-test on the CAVI experimental group (n=16) in a quasi-experimen
 
 ## Related Claims
 - [Traditional vocabulary instruction also produces a statistically significant vocabulary gain in preschool EFL children](tvi-significant-vocabulary-gain-preschool.md) — related
-- Iranian intermediate EFL learners taught reading with CALL software scored significantly higher on reading comprehension than learners taught the same texts from printed pages — related
 - [World of Words produced a statistically significant medium-to-large effect on a researcher-developed vocabulary inductive reasoning test (effect size 0.66)](world-of-words-inductive-reasoning-significant.md) — related
 - [World of Words produced a large, statistically significant effect on taught-word sorting performance (effect size 0.94) in a two-site Head Start study](world-of-words-sorting-task-large-effect.md) — related
-- CAVI and TVI groups were equivalent in target vocabulary knowledge before the experiment — related
 - [No significant difference in preschool vocabulary gain between computer assisted and traditional vocabulary instruction](no-difference-cavi-tvi-preschool-vocabulary.md) — related
-- CAVI using Vocaboly produced significantly higher post-test vocabulary scores than teacher-led instruction for intermediate Iranian EFL learners — related
-- CAVI using Vocaboly produced significantly higher post-test vocabulary scores than teacher-led instruction for pre-intermediate Iranian EFL learners — related
-- The study's findings are limited to pre-intermediate and intermediate learners tested on paper, with abstract words, over eight sessions — related
 - [The experimental group improved its vocabulary scores significantly from pre-test to post-test under CALL instruction](experimental-group-significant-pre-post-vocabulary-gain.md) — related
-- The animation group showed a statistically significant gain from pre-test to post-test in vocabulary achievement — a narrower finding that bears on this claim
 - [Direct vocabulary learning strategies (Structured Reviewing and Using Mechanical Techniques) significantly improve vocabulary acquisition of pre-intermediate EFL learners](direct-strategies-improve-vocabulary-acquisition-pre-intermediate.md) — related
 - [The pre-test to post-test difference in listening comprehension showed a large effect size by Eta squared](vodcasting-listening-large-eta-squared.md) — related
+- [Preschoolers taught vocabulary through structured, educator-led role-play scored higher on a vocabulary posttest than peers taught the same words with flashcards, repetition and worksheets](structured-role-play-vs-flashcards-preschool-vocabulary-scores.md) — related

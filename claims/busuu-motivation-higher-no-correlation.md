@@ -49,8 +49,6 @@ Motivation questionnaire administered at pre- and post-measurement alongside the
 
 ## Related Claims
 - [Students using the busuu mobile app alongside lessons improved language test performance (+2.2%) while the control group declined (-3.1%), a statistically significant post-measurement difference (p=.013)](busuu-experimental-group-gains-control-declines.md) — related
-- Experimental-group students reported high positive motivation toward the AR-developed Ottoman vocabulary material across the ARCS sub-dimensions — related
-- ARPS scores are positively and significantly correlated with all four RIMMS motivation dimensions — related
 - [AI-featured methods significantly increased motivation across all four ARCS categories for computational problem-solving activities](ai-scaffolding-computational-problems-increases-all-arcs-motivation.md) — related
 - [Students' conceptual understanding and motivation correlate moderately (score correlation 0.46) when learning the Solar System with PhET simulation](phet-understanding-motivation-correlation.md) — related
 - [Gains in conceptual understanding and learning motivation were strongly positively correlated in the VR group](understanding-motivation-positive-correlation-vr.md) — reports the opposite

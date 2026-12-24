@@ -17,7 +17,7 @@ sources:
 # Use Instagram captions as vocabulary-learning material in junior secondary EFL lessons
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 3 claims (3 for) · 2 studies (2 causal), `q2` · 1 of 2 report an effect size · 3 claims rest on one study
+> **Evidence** · 2 claims (2 for) · 2 studies (2 causal), `q2` · 1 of 2 report an effect size · 2 claims rest on one study
 
 ## Description
 A concrete classroom strategy: bring Instagram captions into English lessons as reading material for vocabulary development. The article's stated aim was "to determine the effectiveness of using Instagram captions in improving vocabulary mastery", and its conclusion is that "using Instagram captions can improve vocabulary mastery of grade eight students", making caption-based activities an implementable recipe for vocabulary lessons.
@@ -39,8 +39,7 @@ A concrete classroom strategy: bring Instagram captions into English lessons as 
 
 ## Claims
 
-- [Using Instagram captions significantly improves vocabulary mastery of grade eight EFL students at SMPN 4 Tanantovea Donggala](../claims/instagram-captions-improve-grade-eight-vocabulary-mastery.md) [+W]
-- [Vocabulary mastery of the grade eight students differed significantly before and after the Instagram-caption intervention](../claims/significant-pre-post-vocabulary-difference-instagram-captions.md) [+W]
+- [Eighth graders taught vocabulary with printed Instagram captions gained more on a vocabulary test than a traditionally taught group](../claims/instagram-captions-improve-grade-eight-vocabulary-mastery.md) [+W]
 - [Instagram feed-based activities improved English vocabulary posttest performance of intermediate EFL learners relative to webinar-only instruction](../claims/instagram-feed-vocabulary-ev-gain.md) [+M]
 
 ## Related Strategies

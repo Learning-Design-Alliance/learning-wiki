@@ -63,4 +63,3 @@ Kruskal–Wallis comparisons across grades 4–6 on four dimensions (N = 105). O
 - [No significant gender differences appeared in students' initial perceptions of history teaching effectiveness and transfer](no-gender-differences-initial-perception.md) — related
 - [No significant differences in VR triage timeliness or correctness by age, gender, educational background, or previous VR experience](no-group-differences-vr-triage-outcome.md) — related
 - [No significant differences in evaluation were observed by participants' previous VR experience](no-differences-by-prior-vr-experience.md) — related
-- [Students evaluated the VR heritage experience very positively on enjoyment, usefulness, and willingness to repeat](positive-student-perceptions-vr-heritage.md) — related

@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "A simulation workshop with a pork-based model improved anaesthesiology residents' self-perceived competency and confidence in ultrasound-guided central venous catheterization"
-description: "A simulation workshop with a pork-based model improved anaesthesiology residents' self-perceived competency and confidence in ultrasound-guided central venous catheterization"
+title: "After a simulation workshop with a pork-based model, anaesthesiology residents rated their competency and confidence in ultrasound-guided central venous catheterization higher than before"
+description: "After a simulation workshop with a pork-based model, anaesthesiology residents rated their competency and confidence in ultrasound-guided central venous catheterization higher than before"
 id: ultrasound-cvc-workshop-confidence-competency-gains
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 1
 ---
 
-# A simulation workshop with a pork-based model improved anaesthesiology residents' self-perceived competency and confidence in ultrasound-guided central venous catheterization
+# After a simulation workshop with a pork-based model, anaesthesiology residents rated their competency and confidence in ultrasound-guided central venous catheterization higher than before
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
@@ -42,10 +42,9 @@ Pretest and posttest questionnaire responses in a quasi-experimental single-sess
 > ""Can you perform ultrasound-guided central venous catheterization now?" and "How much self-confidence do you have in performing ultrasound-guided central venous catheterization?", the difference was significant (p < 0.001; Table 5)."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Printed percentage cannot be right: 3 of 33 is 9.09%, not the printed 4.52% (the claim quoting it is marked for removal).
 
 ## Related Claims
 - [Residents' self-rated understanding of central venous catheterization theory did not change significantly after the workshop](cvc-theory-knowledge-no-significant-gain.md) — related
-- [Anaesthesiology residents accepted the pork-based CVC model as adequate for training, though a minority reported it did not mimic catheter insertion](pork-cvc-model-acceptability-residents.md) — related
 - [Objective scores on the core steps of ultrasound-guided CVC placement rose from 5.79 to 7.64 after the simulation workshop](ultrasound-cvc-objective-skill-score-gain.md) — related
 - [Pork belly simulation training improves ultrasound image quality and needle visualization scores versus traditional training](pork-belly-sim-better-image-quality-needle-visualization.md) — related

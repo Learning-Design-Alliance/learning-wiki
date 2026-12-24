@@ -67,4 +67,4 @@ FCI (30 items) summary statistics as printed in Table 2: U1 mean 14.8 (49.5%), C
 - [Chinese freshmen score far higher than US freshmen on the BEMA E&M test, with an even larger effect size (2.89 between C1 and U1)](chinese-us-freshmen-bema-large-effect.md) — related
 - [US and Chinese freshmen score almost identically on the Lawson scientific reasoning test (effect size 0.10, p = 0.201), despite large differences in physics content training](lawson-test-no-us-china-difference.md) — related
 - [Lawson scores correlate weakly with FCI and BEMA scores, while FCI and BEMA scores correlate strongly (r = 0.70 in the Chinese class)](lawson-content-score-correlations-small-fci-bema-large.md) — related
-- [Students in a technology-enhanced modeling physics class learned significantly more than students in an otherwise identical no-technology class](real-time-data-collection-increases-modeling-physics-learning.md) — related
+- [Students in a technology-enhanced modeling physics class scored higher on the FCI than the previous year’s no-technology class](real-time-data-collection-increases-modeling-physics-learning.md) — related

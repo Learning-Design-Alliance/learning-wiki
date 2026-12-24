@@ -66,6 +66,5 @@ The authors' conclusion states the model "is more effective in increasing enviro
 
 
 ## Related Claims
-- Before the intervention, only 12.46% of Aceh senior high students mastered conceptual knowledge and only 23.2% mastered environmental literacy, both in the low category — related
 - [Problem-based learning with local wisdom oriented to socio-scientific issues significantly improves both conceptual knowledge and environmental literacy compared with traditional learning (Manova)](manova-pbl-local-wisdom-ssi-significant-multivariate-effect.md) — possibly the same claim (merge candidate)
 - [PBSL based on the local wisdom of gugur gunung produced significantly higher environmental concern scores than conventional learning](pbsl-gugur-gunung-environmental-concern-effect.md) — related

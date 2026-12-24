@@ -71,8 +71,6 @@ Enrollment and usage counts from Table I: of 571 Phys 140 and 531 Phys 240 enrol
 - [In examination weeks, students revisited prior topics and used exercises, whose deadlines had passed, as formative practice for the exams](exam-weeks-exercises-as-formative-practice.md) — related
 - [PeerWise activity spikes before examinations and students report using it to reinforce knowledge close to exams](peerwise-activity-spikes-before-exams.md) — related
 - [Students accessed laboratory videos most just before lab due dates, but showed little spike around homework due dates and rarely revisited old videos before exams](video-access-timing-tied-to-assignments.md) — related
-- Students graduating in 2016 from the IFAL secondary technical course received less than 200 of the scheduled 267 hours of physics over 3 years — related
-- In Singapore, MOOCs form 12% of all SkillsFuture Credit-eligible courses and about 6% of Singaporeans have used their credits on MOOCs, mostly aged 25 to 39 — related
 - [Student chatbot usage in the Modern Physics course was highly event-driven, spiking on exam days and dense modules](chatbot-usage-event-driven-exam-spikes.md) — related
 - [A large proportion of monitored formative-material use occurred after the surgical attachment, apparently for end-of-year examination preparation](formative-use-peaks-before-summative-exam.md) — related
 - [Learning analytics revealed last-minute usage, limited repeated self-assessment, and learning paths that diverged substantially from the given instructions](learning-analytics-heterogeneous-divergent-learning-paths.md) — related

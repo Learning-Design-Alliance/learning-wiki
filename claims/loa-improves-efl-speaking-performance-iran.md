@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Learning-oriented assessment significantly improves Iranian EFL learners' speaking performance compared with traditional assessment (d = 1.49)"
-description: "Learning-oriented assessment significantly improves Iranian EFL learners' speaking performance compared with traditional assessment (d = 1.49)"
+title: "An intact class of Iranian EFL learners taught with learning-oriented assessment scored higher on a speaking test than a class given traditional assessment (d = 1.49)"
+description: "An intact class of Iranian EFL learners taught with learning-oriented assessment scored higher on a speaking test than a class given traditional assessment (d = 1.49)"
 id: loa-improves-efl-speaking-performance-iran
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 1
 ---
 
-# Learning-oriented assessment significantly improves Iranian EFL learners' speaking performance compared with traditional assessment (d = 1.49)
+# An intact class of Iranian EFL learners taught with learning-oriented assessment scored higher on a speaking test than a class given traditional assessment (d = 1.49)
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q3` · `i3` large
@@ -45,6 +45,5 @@ Independent-samples t-test on IELTS-style speaking posttest scores (rated on the
 
 
 ## Related Claims
-- [Learning-oriented assessment significantly improves Iranian EFL learners' reading comprehension compared with traditional assessment (d = 1.26)](loa-improves-efl-reading-comprehension-iran.md) — related
-- [LOA and control groups were equivalent in reading comprehension and speaking before the intervention](loa-groups-equivalent-at-pretest.md) — a narrower finding that bears on this claim
+- [An intact class of Iranian EFL learners taught with learning-oriented assessment scored higher on reading comprehension than a class given traditional assessment (d = 1.26)](loa-improves-efl-reading-comprehension-iran.md) — related
 - [Group dynamics-oriented instruction significantly improves Iranian EFL learners' speaking ability](gdoi-improves-speaking-ability-iranian-efl.md) — related

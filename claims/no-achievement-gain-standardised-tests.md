@@ -52,7 +52,7 @@ Random-effects meta-analysis of 6 studies using national standardised tests as t
 - [Physically active classrooms produce a small improvement in academic performance compared with traditional sedentary classrooms](active-classrooms-small-academic-gain.md)
 - [In-classroom physical activity breaks show no significant effect on primary school children's mathematics performance](icpab-no-effect-mathematics.md)
 - [Effects of active classrooms on academic subjects vary, with language showing a clear increase and math and reading showing small imprecise effects](active-classrooms-subject-subgroups.md) — related
-- [Classroom-based physical activity interventions did not affect children's overall physical activity levels in meta-analysis (SMD = 0.40, CI crossing zero)](classroom-physical-activity-no-effect-overall-pa.md) — related
+- [Classroom-based physical activity interventions showed no statistically significant pooled effect on children's physical activity levels (SMD = 0.40, CI crossing zero)](classroom-physical-activity-no-effect-overall-pa.md) — related
 - [Pooled association between physical activity and academic performance in university students is small and non-significant (r = 0.07)](pa-ap-pooled-null-university-students.md) — related
 - [Physical activity interventions significantly improve composite academic scores (pooled ES 0.26)](pa-interventions-improve-composite-scores.md) — related
 - [Physical activity interventions do not significantly improve language-related skills (pooled ES 0.16, CI crossing zero)](pa-interventions-language-skills-null.md) — related

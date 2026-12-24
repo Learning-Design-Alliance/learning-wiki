@@ -9,7 +9,7 @@ generated:
   at: 2026-10-18
 evidence_strength: moderate
 newest_evidence: 2026
-source_checked: 2026-12-22
+source_checked: 2026-12-23
 sources:
   - id: polly-k-lai-2026
     resource: "https://doi.org/10.1007/s11251-025-09776-x"
@@ -41,7 +41,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (3 entries) · causal `r1`–`r2` · `q3`
-> **Currency** · newest study 2026 · checked against its sources 2026-12-22 (automated, 3 of 3 entries) · not reviewed by a person
+> **Currency** · newest study 2026 · checked against its sources 2026-12-23 (automated, 3 of 3 entries) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` On declarative tasks, ABM students more often shifted from a first- to a third-person perspective while video students maintained a third-person perspective (exact p =.000). [→ Polly K. Lai 2026](#polly-k-lai-2026)
@@ -81,7 +81,7 @@ Chi-square tests on reasoning strategies during post-test transfer tasks found a
 > "In the ABM group, 85% of students spontaneously used gestures to facilitate their mental simulations, while only 8% did so in the video group."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Printed statistics do not fit each other: F(1, 24) = 83.841 is given with p = .007 and partial eta squared = .269, which imply F of about 8.8 (a likely misplaced decimal point); several chi-square values for a 2 x 2 table with n = 27 are about 29.6, above the maximum of 27, and phi = 1 is given where the text says "a few" video students also made causal inferences.
 
 ## Learner Variables
 - [Inferencing](../learner-variables/inferencing.md) — outcome: instruction changes it

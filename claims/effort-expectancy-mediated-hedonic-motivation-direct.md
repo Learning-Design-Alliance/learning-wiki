@@ -64,13 +64,12 @@ Discussion of the SEM results for the same sample. The discussion reports hedoni
 
 
 ## Related Claims
-- Habit shows the strongest direct and competence-mediated associations with teachers' AI use — related
 - [AI-related fear shows a differentiated pattern: positive direct association with AI use but negative association with pedagogical AI competence and negative indirect effect](ai-fear-differentiated-direct-indirect-pattern.md) — related
 - [Openness and need for relatedness are associated with teachers' AI use indirectly through pedagogical AI competence, with relatedness negatively associated with competence](openness-relatedness-indirect-via-competence.md) — related
 - [Pedagogical AI competence is positively associated with teachers' AI use](pedagogical-ai-competence-associated-with-ai-use.md) — related
 - [Personal innovativeness did not significantly influence behavioral intention to use ChatGPT](personal-innovativeness-null-intention.md) — related
 - [Hedonic motivation and habit were the strongest predictors of behavioral intention, and habit also substantially predicted use behavior](hedonic-motivation-habit-strongest-intention-predictors.md) — related
-- Prior research identifies motivational, cognitive, affective, contextual, and ethical factors influencing GenAI adoption among instructors and students — related
 - [Perceived interactivity of DeepSeek indirectly promotes medical students' willingness to use it through performance expectancy and effort expectancy](deepseek-perceived-interactivity-promotes-intention-via-expectancies.md) — related
 - [Hedonic motivation was the strongest predictor of both habit and behavioral intention in computer science students' GenAI adoption](hedonic-motivation-dominates-genai-adoption.md) — related
 - [Performance expectancy and effort expectancy showed non-significant effects on behavioral intention, consistent with a hygiene-factor account of GenAI utility](utility-expectancy-hygiene-factor-genai.md) — related
+- [Digital teaching assessment is the only external factor directly associated with teachers' self-reported digital competence; hardware, training, regulations and platforms are related to it only indirectly, through intention and confidence](digital-teaching-assessment-only-direct-external-factor.md) — related

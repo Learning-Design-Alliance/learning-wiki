@@ -47,5 +47,4 @@ Interaction analysis of the 45-procedure platform comparison (Kruskal–Wallis w
 ## Related Claims
 - [Flex requires significantly longer task times than laparoscopy and dVRK, and Masters complete tasks faster across platforms](flex-slower-masters-faster-duration.md) — related
 - [Flex receives lower usability ratings and higher frustration and mental demand than dVRK and laparoscopy](flex-lower-usability-higher-workload.md) — related
-- Operator experience level is not associated with suture burst pressure differences — related
 - [Simulator-based assessment instruments distinguish beginners from experts but not intermediate-level trainees](bstat-bset-assessment-distinguish-levels.md) — related

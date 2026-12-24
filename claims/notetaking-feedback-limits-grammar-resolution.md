@@ -48,8 +48,6 @@ Authors' interpretive conclusion from the single-participant case study; it offe
 
 - [Review-reported experiment found output performed noticing and hypothesis-testing functions but no apparent metalinguistic function in L2 writing](zhao-ping-output-functions-writing-experiment.md) — the general claim this finding bears on, with the studies behind it
 - [Lexical LREs dominate grammar-related LREs in young learners' L2 writing noticing](lexical-lres-dominate-grammar-lres-l2-writing.md) — related
-- Conversational interaction may facilitate acquisition of some grammatical structures but not others — related
 - [Rewriting after noticing gaps and comparing to models produced modified output that solved more lexical gaps than grammatical problems](rewriting-solves-more-lexical-gaps.md) — related
 - [While producing L2 paragraphs, an EFL learner's self-noticed problems were overwhelmingly lexical (about 79%) rather than grammatical (about 21%)](output-noticing-predominantly-lexical.md) — related
 - [Comparing original texts to model paragraphs prompted noticing that was again focused on lexical features](model-comparison-noticing-lexical.md) — related
-- Rubric use liberated students from the narrow grammar-based perception of writing but not from the teacher's authority — related

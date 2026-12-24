@@ -50,4 +50,5 @@ Multilevel regression on self-monitoring accuracy (Table 4c) in the same 308-chi
 - [Child-centered instruction positively predicts children's self-monitoring accuracy and, for second graders, restudy effectiveness](child-centered-instruction-predicts-metacognition.md) — related
 - [Teacher-directed instruction is negatively related to children's restudy effectiveness and self-monitoring accuracy](teacher-directed-instruction-negative-metacognition.md) — related
 - [Pre-monitoring does not significantly improve children's relative monitoring accuracy (discrimination between correct and incorrect answers)](pre-monitoring-no-discrimination-improvement.md) — related
-- [Metacognitive instruction improved monitoring accuracy (discrimination) on a conceptual physics test](metacognitive-instruction-monitoring-discrimination.md) — related
+- [Metacognitive instruction reduced students' tendency to be more confident in wrong than in right answers on a conceptual physics test, but did not improve two other measures of monitoring accuracy](metacognitive-instruction-monitoring-discrimination.md) — related
+- [Children in Grades 3 to 6 judge accurately which of their general knowledge answers are correct](grade-3-6-children-confidence-tracks-answer-correctness.md) — related

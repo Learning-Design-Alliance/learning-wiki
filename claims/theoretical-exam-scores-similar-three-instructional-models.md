@@ -51,9 +51,9 @@ ANOVA on the 20-item multiple-choice theoretical exam in the three-arm randomize
 - [Improvement in overall scores did not differ significantly between digital and conventional training groups](no-group-session-interaction-overall-scores.md) — related
 - [The hybrid CBL-SST-simulator model shows no significant difference from lecture-based learning in theoretical knowledge scores](hybrid-cbl-sst-no-difference-theoretical-knowledge.md) — related
 - [In the same RCT, no significant between-group differences were observed in baseline theoretical knowledge or clinical skills scores before teaching](pbl-virtual-simulation-no-baseline-differences-trauma-orthopedics.md) — related
-- No statistically significant differences among the three sections on mid-term exam, online journal entries, or combined totals — related
 - [Three of the 20 theoretical-learning questionnaire items showed no significant difference between groups, and observation and feedback times did not differ](null-items-and-equal-observation-time-cdio-pbl-study.md) — related
 - [No conclusive difference in theoretical knowledge between face-to-face and remote students in a hybrid chest physiotherapy seminar](hybrid-no-conclusive-difference-theoretical-knowledge.md) — related
 - [Student satisfaction with a hybrid chest physiotherapy seminar was similar across face-to-face and remote groups, with 80% satisfied overall](hybrid-seminar-student-satisfaction-similar-80-percent.md) — related
 - [Hybrid-group learners reported significantly higher satisfaction with the module than conventional-group learners, while confidence to pass the final test did not differ](hybridlab-satisfaction-higher-confidence-similar.md) — related
 - [All three groups report significant self-assessed gains in theoretical knowledge and practical skills after the seminar, with no differences between groups](self-assessed-gains-similar-across-groups.md) — related
+- [Remote MDT teaching shows no significant difference in practical skills compared with conventional teaching](remote-mdt-no-practical-skills-gain.md) — related

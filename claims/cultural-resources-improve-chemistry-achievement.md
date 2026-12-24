@@ -62,7 +62,7 @@ Analysis of covariance of post-test Chemistry Achievement Test scores in the sam
 > "Table 7 shows the F-value for treatment was F (1,87) = 20.979, p-value was <0.05 for treatment (use of cultural practices resources and control classroom)."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Printed statistics are inconsistent: a ten-question test has group means of 13.71 and 10.81; in Table 7 the F values for self-concept (23.072) and the interaction (4.805) do not follow from their mean squares and the error mean square (118.865/6.443 = 18.4; 24.390/6.443 = 3.8), and model plus error sums of squares exceed the corrected total; self-concept rises from 23.37 to 66.37 on a 20-80 scale with n = 43 in a group of 42.
 
 ## Related Claims
 - [Treatment and academic self-concept interacted significantly in influencing chemistry achievement when taught with and without cultural resources](treatment-self-concept-interaction-achievement.md) — related

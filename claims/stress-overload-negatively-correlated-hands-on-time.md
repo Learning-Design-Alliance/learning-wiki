@@ -43,13 +43,13 @@ Correlational analysis within the simulation trial relating participants' self-r
 > "There was a significant negative correlation between the overall perceived stress/overload and hands-on time (r=−0.18, p<0.05) indicating that more stress/overload was associated with less hands-on time"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Table 2 prints a 95% CI of -2.1 to -0.1 with p=0.08 for baseline stress, which cannot both be right (probably a sign error in the upper limit); the main -0.6 (-1.3, -0.1), p=0.04 may have the same rounding or sign problem.
 
 ## Learner Variables
 - [Affect Regulation](../learner-variables/affect-regulation.md) — predictor: learners who differ on it differ in outcomes
 
 ## Related Claims
 - [Task-focusing stress-coping instruction did not significantly improve CPR performance measures](task-focusing-instruction-no-significant-performance-gain.md) — related
-- [A brief task-focusing stress-coping instruction significantly reduces perceived stress/overload during simulated CPR](task-focusing-instruction-reduces-cpr-stress.md) — related
+- [A brief task-focusing stress-coping instruction slightly lowers self-reported stress/overload averaged across a simulated CPR scenario, but not at the resuscitation itself](task-focusing-instruction-reduces-cpr-stress.md) — related
 - [More leadership statements are associated with earlier CPR start and more hands-on time, but the stress-coping instruction did not increase leadership statements](leadership-statements-associated-cpr-performance.md) — related
 - [Perceived stress/overload rises significantly during the resuscitation period compared with periods before and after](stress-overload-peaks-during-resuscitation.md) — related

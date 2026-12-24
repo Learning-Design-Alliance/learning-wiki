@@ -45,10 +45,7 @@ Regression on overall leadership competency in the same cross-sectional survey o
 
 
 ## Related Claims
-- A 22-predictor multiple regression model significantly explained overall leadership competency among nurse managers in Riyadh — related
 - [Role confidence as a nurse manager was significantly associated with overall leadership competency](role-confidence-associated-overall-leadership-competency.md) — related
-- Nurse managers employed in Hospital E reported significantly higher overall leadership competency than those working in Hospital A — related
 - [Prior leadership and management training was associated with higher overall leadership competency and higher The Art dimension scores](prior-leadership-training-higher-competency.md) — related
 - [Length of employment, resuscitation experience, and participation in public health emergency drills are significantly associated with emergency response competence](experience-resuscitation-drills-predict-emergency-competence.md) — related
-- Nationality was significantly associated with The Science dimension and monthly income with The Art dimension, but not with overall competency — related
 - [Nurse managers reported moderate overall leadership competency, with relational skills strongest and financial management weakest](saudi-nurse-manager-competency-profile.md) — related

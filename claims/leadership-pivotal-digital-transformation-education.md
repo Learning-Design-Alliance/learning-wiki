@@ -48,7 +48,6 @@ The review's synthesis of the literature identifies leadership as central to dig
 
 - [Leaders at city, central office, and school levels are perceived to play a key role in promoting cross-sector collaboration](leaders-key-to-cross-sector-collaboration.md) — related
 - [Intensive training and residency programs for school leaders helped facilitate sharing of best practices, but some schools had not progressed to implementing the shared practices](leader-training-residency-facilitated-practice-sharing-but-implementation-lagged.md) — related
-- Improving schools secured external resources aligned with a development agenda and employed them strategically, and cultivated strong distributive leadership with a make-or-break principal role — related
 - [Principals in improving schools actively reach out to teachers, parents, and community leaders and coordinate programs strategically](improving-school-principals-reach-out-coordinate-programs.md) — related
 - [Eight enabling factors support relationship-centered school transformation in comprehensive high school settings](enabling-factors-relationship-centered-transformation.md) — related
 - [District leaders must take an active role in removing barriers and fostering a supportive culture for coaching programs to succeed](district-leaders-active-role-coaching-success.md) — related
@@ -61,5 +60,4 @@ The review's synthesis of the literature identifies leadership as central to dig
 - [Digital instructional leadership is positively associated with comprehensive AI integration in schools](digital-instructional-leadership-ai-integration.md) — a narrower finding that bears on this claim
 - [Transformational leadership is positively associated with comprehensive AI integration in schools](transformational-leadership-ai-integration-schools.md) — a narrower finding that bears on this claim
 - [In a postgraduate PBL course the teacher functions as a positive enabler through facilitation, emotional support, and professional role modeling](pbl-teacher-as-positive-enabler.md) — a narrower finding that bears on this claim
-- Proactive leader problem-solving plays a central, previously under-examined role in reinforcing PSC in school settings — related
 - [Exemplary leadership, navigating complexity, and multiskilled leadership are pivotal competencies that enable PSC implementation in a school setting](three-leader-competencies-enable-school-psc.md) — related

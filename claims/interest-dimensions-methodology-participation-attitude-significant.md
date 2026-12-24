@@ -103,6 +103,5 @@ Content interest and course relevance rose descriptively but 'this increase was 
 
 ## Related Claims
 - [Qualitative analysis found students attributed increased motivation, interest and teaching self-confidence to the gamified course](qualitative-gamification-motivation-confidence.md) — related
-- [Experimental-group participants regarded the gamified activity as fun, peer-interactive, hands-on, and supportive of content learning](gamified-activity-fun-peer-interactive-feedback.md) — related
 - [Students rated the game positively, most often citing fun/interactive features, visuals, and new information learned](losing-the-lake-positive-student-feedback.md) — related
 - [Using the low-cost STEM tool significantly increased rural high school students’ interest in physics, while traditional instruction did not](low-cost-stem-tool-interest-gain-rural.md) — a broader claim this one bears on

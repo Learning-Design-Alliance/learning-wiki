@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Service-learning significantly improved the SECS features ability to take risks and ability to learn and evolve
-description: Service-learning significantly improved the SECS features ability to take risks and ability to learn and evolve
+title: "After a service-learning programme with no control group, pre-service teachers rated their ability to take risks and ability to learn and evolve higher than before"
+description: "After a service-learning programme with no control group, pre-service teachers rated their ability to take risks and ability to learn and evolve higher than before"
 id: sl-improves-risk-taking-learn-evolve-features
 status: review
 generated:
@@ -28,7 +28,7 @@ sources:
     rigour: 1
 ---
 
-# Service-learning significantly improved the SECS features ability to take risks and ability to learn and evolve
+# After a service-learning programme with no control group, pre-service teachers rated their ability to take risks and ability to learn and evolve higher than before
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r1` · `q2`
@@ -36,7 +36,7 @@ sources:
 
 ## Subclaims
 `q2 i?` Of the seventeen SECS features, only ability to take risks and ability to learn and evolve showed statistically significant pre-test to post-test differences. [→ María Maravé-Vivas 2021](#maria-marave-vivas-2021)
-`q2 i?` The printed test statistics were t (2) = −6.928, p = 0.020 for ability to take risks and t (1) = −35.000, p = 0.018 for ability to learn and evolve. [→ María Maravé-Vivas 2021 (2)](#maria-marave-vivas-2021-2)
+`q2 i?` The printed test statistics were t (2) = −6.928, p = 0.020 for ability to take risks and t (1) = −35.000, p = 0.018 for ability to learn and evolve; with 98 participants, these degrees of freedom show the tests were not run on participants' scores. [→ María Maravé-Vivas 2021 (2)](#maria-marave-vivas-2021-2)
 
 ## Evidence
 
@@ -61,11 +61,10 @@ The same analysis printed the test statistics, "t (2) = −6.928, p = 0.020" for
 > "The results for these features after applying the paired samples t-test were t (2) = −6.928, p = 0.020 and t (1) = −35.000, p = 0.018, respectively."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Feature-level paired t-tests are printed as t(2) = -6.928 and t(1) = -35.000 for a sample of 98, so they cannot be tests on participants; Results also say the non-significant factors "influence the results of the scale", contradicting the discussion.
 
 ## Related Claims
-- Fifteen of seventeen social entrepreneurship features improved descriptively from pre-test to post-test, with creativity unchanged and opportunity identification the exception — related
-- [Category-level pre-test to post-test SEC gains were significant only in EGI, which also recorded superior post-test results in all three categories and 16 of 17 features](sl-sec-category-gains-significant-only-egi.md) — related
+- [Self-rated SEC category scores rose significantly from pre-test to post-test only in the longer service-learning group (EGI), whose higher post-test scores did not differ significantly from EGII's](sl-sec-category-gains-significant-only-egi.md) — related
 - [In one uncontrolled one-group pre-test/post-test study, pre-service teachers' self-reported social entrepreneurship competence, overall and in all three feature categories, was significantly higher after a physical education service-learning programme](sl-programme-improves-sec-pst.md) — a broader claim this one bears on
-- [Significant social entrepreneurship competency gains from pre-test to post-test in both intervention groups of PETE students, in a pre-post study without a comparison group](sl-sec-significant-prepost-gains-both-groups.md) — related
+- [Social entrepreneurship competency scale scores of PETE students rose significantly from pre-test to post-test in both service-learning groups, in a pre-post study without an untreated comparison group](sl-sec-significant-prepost-gains-both-groups.md) — related
 - [The service-learning experience positively influenced collaboration among fellow students for 82.6% of respondents](sl-positive-collaboration-fellow-students.md) — related

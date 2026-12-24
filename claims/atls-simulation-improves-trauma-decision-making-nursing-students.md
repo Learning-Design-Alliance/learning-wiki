@@ -77,3 +77,4 @@ Results section of the same repeated measures ANOVA: "both time and group had si
 - [A significant time-by-group interaction in repeated-measures ANOVA indicated the AI group improved more substantially than the control group](ai-grammar-anova-time-group-interaction.md) — related
 - [Test performance developed more favorably over time in the IVR group (significant time × group interaction)](time-group-interaction-favors-ivr.md) — related
 - [The time × group interaction was statistically significant: knowledge gains over time were substantially greater for teachers in the DilDav experimental group than for control group teachers](dildav-pilot-time-group-interaction-knowledge-gain.md) — a narrower finding that bears on this claim
+- [Self-rated careful decision-making rose over time overall, with no significant difference in gain between table tennis and control students](table-tennis-decision-making-time-effect-no-interaction.md) — related

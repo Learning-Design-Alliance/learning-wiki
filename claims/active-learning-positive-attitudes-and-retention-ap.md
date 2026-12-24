@@ -47,14 +47,8 @@ Anonymous Likert-scale attitude survey administered to the treatment group and a
 ## Related Claims
 - [Learners reported mostly positive attitudes toward flipped learning in the learner-generated-materials pronunciation course](positive-attitudes-flipped-pronunciation.md) — related
 - [The constructivist approach produces more positive attitudes towards lessons than traditional teaching, with an overall effect size of 0.728 across 43 Turkish studies](constructivist-approach-positive-attitudes-meta-analysis.md) — related
-- [In an initial feedback survey, students strongly agreed the embodied activities were memorable, helped learning beyond lecture alone, and were recommendable to future groups](initial-student-feedback-memorability-and-recommendation.md) — related
-- Iraqi EFL learners held predominantly positive attitudes toward flipped classroom instruction — related
-- Students strongly prefer flipped courses, with high approval ratios on preference items including technology ease and in-class activity effectiveness. — related
-- Students preferred the book-free, activity-based teaching and recommended the method for other courses — related
 - [Learning gains in flipped classrooms are most likely attributable to active learning rather than the order of instructor facilitation](active-learning-not-flipping-drives-gains.md) — related
-- Students in the first transformed year reported favorable attitudes, indicating they saw the value of the learning activities — related
 - [Students' attitudes, willingness to refer the course, and likelihood of taking a similar course were considerably lower in the simulation condition than in flipped or regular classrooms](simulation-condition-lower-attitudes-referral.md) — related
 - [Students approved the flipped classroom and lecture-based learning to a similar extent](equal-student-approval-flipped-lbl.md) — related
 - [Female English majors in both flipped courses reported positive attitudes and satisfaction toward the flipped learning model](positive-student-attitudes-toward-flipped-learning.md) — a narrower finding that bears on this claim
 - [Flipped classroom instruction had a medium effect on higher-education students' attitudes towards the English course compared with traditional instruction](flipped-classroom-medium-effect-attitudes-english-course.md) — related
-- [Students reported strongly positive attitudes toward QR-code-supported cooperative learning across cognitive, affective, and behavioral dimensions](positive-attitudes-qr-cooperative-learning.md) — related

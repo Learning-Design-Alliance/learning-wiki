@@ -47,6 +47,5 @@ Paired pre/post written responses from the Electron Sink group in the light bulb
 ## Related Claims
 - [Electron Sink group students showed large significant gains in macro-micro complementary explanations of electric current](electron-sink-model-gains-macro-micro-complementary-explanations.md) — related
 - [After interacting with the NIELS Electron Sink model, the percentage of 5th and 7th graders giving the incorrect 'current decays' (Type A) explanation dropped significantly](electron-sink-model-reduces-current-decay-explanations.md) — related
-- Before instruction, Pilot and Electron Sink groups showed no statistically significant difference in mean performance in either grade — related
 - [Enem 2011 item 70 (simple electric circuits) reveals lack of familiarity with conducting materials: only about 35% correct, 40% chose options connecting the wire to the bulb's glass, and the item has low discrimination](enem-2011-item70-circuits-practical-activities.md) — related
 - [Fifth and 7th graders using the Electron Sink model developed mental models relating electron speed to accumulation time, including number-speed compensation](students-develop-number-speed-compensation-mental-models.md) — related

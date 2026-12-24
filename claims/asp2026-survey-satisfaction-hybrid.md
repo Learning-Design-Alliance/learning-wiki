@@ -66,4 +66,3 @@ Section 6.2, hybrid-format feedback: "Figures 5 shows that participants apprecia
 ## Related Claims
 - [Participant feedback on ASP2022 was generally positive, with most participants satisfied and willing to recommend ASP to colleagues](asp2022-feedback-generally-positive.md) — related
 - [In a survey of 110 ASP2024 participants, attendees appreciated the hybrid arrangement but online participants were less satisfied and mostly desired in-person participation](asp2024-hybrid-format-feedback.md) — related
-- ASP2026 received 436 student applications from 45 countries, the largest number received across all ASP editions at the time of writing — related

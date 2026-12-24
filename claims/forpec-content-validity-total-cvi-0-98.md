@@ -9,6 +9,7 @@ generated:
   at: 2026-11-07
 evidence_strength: moderate
 newest_evidence: 2022
+source_checked: 2026-12-23
 sources:
   - id: kaneko-regina-mayumi-utiyama-2022
     resource: "https://doi.org/10.1371/journal.pone.0274239"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r2` · `q3`
-> **Currency** · newest study 2022 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2022 · checked against its sources 2026-12-23 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` After two validation rounds with eight experts, both the ForPEC form and its Operational Manual reached a total content validity index of 0.98, and every item reached or exceeded the 0.80 adequacy threshold. [→ Kaneko Regina Mayumi Utiyama 2022](#kaneko-regina-mayumi-utiyama-2022)
@@ -58,4 +59,3 @@ Content validation by eight Brazilian simulation experts using the Content Valid
 - [Expert-constructed competence frameworks for nurse airway training achieved a Content Validation Index of at least 0.85 on all items after Delphi revision](competence-frameworks-cvi-085-all-items.md) — related
 - [Experts rated the humanized childbirth simulation scenario adequate on all evaluated aspects, with agreement above 80%](expert-validation-above-80-percent-all-aspects.md) — a narrower finding that bears on this claim
 - [All items in the final version of the ABC competency frameworks reached a Content Validation Index of at least 85% after revision of below-threshold items.](cvi-at-least-85-percent-final-items.md) — related
-- [Expert validation converged from low initial agreement to full agreement on the design principles](expert-validation-raised-cvi-ira-to-1-00.md) — related

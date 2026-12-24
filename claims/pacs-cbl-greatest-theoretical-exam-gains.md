@@ -46,7 +46,7 @@ Network meta-analysis of theoretical knowledge exam scores from 50 studies, repo
 
 ## Related Claims
 - [3D-PBL showed the greatest improvement in communication skills versus lecture-based learning, rated high-quality evidence](3d-pbl-greatest-communication-skills-gains.md) — related
-- [3D-PBL is the most effective orthopedic teaching method across all measured outcomes in Chinese undergraduate and postgraduate education](3d-pbl-most-effective-orthopedic-teaching-china.md) — related
+- [3D-PBL outperformed lecture-based learning on all six measured outcomes in Chinese orthopedic education with high-quality evidence, but ranked first on only two of them](3d-pbl-most-effective-orthopedic-teaching-china.md) — related
 - [CBL shows the largest effect on theoretical exam scores versus LBL (MD = 13.12) and ranks first among the seven methods](cbl-largest-theoretical-exam-effect-neurology-nma.md) — related
 - [MDT-CBL produced the greatest increase in learning interest versus lecture-based learning, but 3D-PBL was the only top-ranked option with high-quality evidence](mdt-cbl-greatest-learning-interest-gains.md) — related
 - [Compared to lecture-based learning, PACS-CBL produced the greatest improvement in practical skills exam scores, with 3D-PBL and PBL-CBL next at high evidence quality](pacs-cbl-greatest-skills-exam-gains.md) — related

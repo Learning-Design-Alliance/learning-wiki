@@ -46,6 +46,7 @@ The authors propose that serious-game self-training should be preceded by explic
 - [Identify which suggested actions are beneficial at what time to inform scaffold design, and deliver scaffolds at natural breakpoints preceded by a notification.](identify-beneficial-actions-and-timing-for-scaffolds.md)
 - [Use RCDP with immediate directive feedback at scene interruptions, reserving debriefing for consolidation](rcdp-immediate-feedback-with-consolidation-debriefing.md)
 - [Learning Games](learning-games.md)
+- [Deploy the serious video game as a scalable, preventive first step in a stepped-care approach for the general population aged 45 and older](stepped-care-video-game-first-step-strategy.md)
 
 ## Examples
 -

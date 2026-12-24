@@ -54,7 +54,6 @@ The claim rests on one narrative review read from its abstract, and the abstract
 
 ## Related Claims
 
-- Children acquiring a second language through immersion begin with formulaic utterances used as wholes, which are gradually analyzed into component words — related
 - [Tasks with higher involvement load, involving search and evaluation, are conducive to better word retention, with marginal glosses efficient for incidental learning](involvement-load-tasks-improve-word-retention.md) — related
 - [Mere exposure to the target language does not automatically lead to native-like communicative competence in adult learners](mere-exposure-insufficient-advanced-l2-communicative-competence.md) — related
 - [Vocabulary-focused programs are probably insufficient to accelerate vocabulary development and close the vocabulary gap](vocabulary-programs-insufficient-to-close-vocabulary-gap.md) — related
@@ -62,4 +61,4 @@ The claim rests on one narrative review read from its abstract, and the abstract
 - [Noticing formulaic sequences without production practice does not yield spontaneous use, per the reviewed literature](noticing-fs-without-practice-insufficient.md) — a narrower finding that bears on this claim
 - [Weaving TBLA into vocabulary classes may help learners notice gaps in their developing foreign-language vocabulary](tbla-helps-notice-vocabulary-gaps.md) — related
 - [Connected speech is a natural feature of native-speaker English that contributes to speech naturalness and intelligibility](connected-speech-naturalness-importance.md) — related
-- A practice sequence prior to dynamic speaking assessments produces more native-speaker-like interaction with less repetition — related
+- [Ethiopian learners use past simple habitual expressions less frequently than native speakers, with particularly limited interrogative use of used to and overuse of would in negative contexts](ethiopian-learner-corpus-frequency-patterns.md) — related

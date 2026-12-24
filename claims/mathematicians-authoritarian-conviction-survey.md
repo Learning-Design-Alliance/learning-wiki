@@ -46,7 +46,6 @@ A survey of 118 research-active mathematicians (Mejia-Ramos & Weber) asked agree
 
 
 ## Related Claims
-- Most interviewed mathematicians said the author of a deductive argument influences how they read it, and surveyed referees were split on trusting authoritative sources — related
 - [Mathematicians accept published proofs as correct without personally verifying them, and often read proofs to increase understanding rather than to check correctness](mathematicians-accept-published-proofs-unchecked.md) — possibly the same claim (merge candidate)
 - [An argument's named authoritative author increased mathematicians' persuasiveness ratings, but the authority effect vanished for deductive proofs](author-reputation-persuasiveness-rating.md) — related
 - [Authority figures do not increase persuasion for formal proofs, regardless of proof complexity or author eminence](no-authority-effect-formal-proofs.md) — reports the opposite

@@ -42,11 +42,11 @@ Student-response evaluation in the same quasi-experimental comparison (third-yea
 > "The majority of the students had a positive response toward DPBL teaching approach. ࢞ൌ4.80(.42) students had a positive response to DPBL teaching approach. Whereas, ࢞ൌ2.04(.72) students had low response toward direct instruction method."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Table 1's age counts for the DPBL group (210 and 67) exceed the group's 136 students, so that row cannot be right.
 
 ## Related Claims
 - [Students reported lower difficulty in the DPBL approach than in the direct instruction approach](dpbl-lower-student-difficulty-than-direct-instruction.md) — related
-- [DPBL students scored higher than direct instruction students on knowledge, creative thinking, and teamwork in a Computer Networks course](dpbl-outperformed-direct-instruction-outcomes.md) — related
+- [DPBL students scored higher than direct instruction students on questionnaire measures of knowledge, creative thinking, and teamwork in a Computer Networks course](dpbl-outperformed-direct-instruction-outcomes.md) — related
 - [Medical students' satisfaction scores with DPBL exhibit marked variability ranging from 50 to 100%](dpbl-satisfaction-scores-marked-variability.md) — related
 - [Students perceive DPBL tasks as providing ownership, autonomy, and flexibility](dpbl-tasks-ownership-autonomy-flexibility.md) — related
 - [Students report that feedback in DPBL is occasionally lacking despite general contentment with tasks](dpbl-feedback-occasionally-lacking.md) — related

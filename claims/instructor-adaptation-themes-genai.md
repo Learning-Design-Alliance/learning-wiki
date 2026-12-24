@@ -35,7 +35,7 @@ sources:
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q1 i?` All three experimental-group lecturers reported moving from information providers to facilitators who use AI for knowledge development, devoting time to higher-order tasks such as analyzing AI reasoning fallacies. [→ Haifang Liu 2026](#haifang-liu-2026)
+`q1 i?` All three experimental-group lecturers reported moving from information providers to facilitators who use AI for knowledge development; one described having more time for higher-order tasks such as analyzing AI reasoning fallacies. [→ Haifang Liu 2026](#haifang-liu-2026)
 `q1 i?` Lecturers shifted toward performance tasks assessing higher-order thinking that GenAI cannot substitute, including oral defenses, timed in-class problem-solving, and moot court with process portfolios. [→ Haifang Liu 2026 (2)](#haifang-liu-2026-2)
 
 ## Evidence
@@ -69,4 +69,4 @@ Instructor-reported assessment redesign summarized in Table 7, contrasting tradi
 - [AI integration shifted staff roles from direct instruction to facilitation and increased workload](ai-integration-shifted-staff-roles-facilitation.md) — related
 - [In web-based high-school distance education, e-teachers widened the object of their teaching activity toward more independent and engaged forms of learning](e-teachers-widen-object-toward-independent-learning.md) — related
 - [In mobile-3G classrooms the lecturer's role shifted from presenter of knowledge to facilitator of learning, requiring altered planning and class structure](mobile-use-shifts-lecturer-to-facilitator.md) — related
-- Nursing instructors most need instructor development, while students most need instructional facilitating factors — related
+- [No assessment format is inherently AI-proof; process-rich methods each introduce new risks](no-assessment-format-inherently-ai-proof.md) — related

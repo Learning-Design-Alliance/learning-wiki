@@ -41,7 +41,7 @@ The ASK framework classifies statements about collaborative learning into three 
 - [Pbl Attitudes Valuing Interdependence Self](../claims/pbl-attitudes-valuing-interdependence-self.md) [+M]
 - [Pbl Skills Interpersonal Problem Solving Group](../claims/pbl-skills-interpersonal-problem-solving-group.md) [+M]
 - [Pbl Knowledge Generation Application Dissemination](../claims/pbl-knowledge-generation-application-dissemination.md) [+M]
-- [Approximately half of students' analysed texts showed collaborative learning meeting co-regulation and co-construction descriptors](../claims/half-of-texts-showed-collaborative-learning.md) [+W]
+- [About half of students' analysed assignment texts on problem-based learning showed collaborative learning, but only a quarter of their final journal reflections did](../claims/half-of-texts-showed-collaborative-learning.md) [+W]
 - [Students made minimal reference to higher-level cognitive or metacognitive processing benefits of group work, departing from prior PBL research](../claims/minimal-reference-higher-level-processing-benefits.md) [+W]
 
 ## Related Theories

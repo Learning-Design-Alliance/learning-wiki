@@ -68,7 +68,6 @@ A second fMRI study reviewed by the article (Fig. 1A) compared encoding in socia
 
 ## Related Claims
 - [Live direct social interaction during sign-language syntax learning produces native-like left inferior frontal gyrus activation that video viewing does not](live-interaction-native-like-lifg-sign-syntax.md) — related
-- In Chinese children aged 10-12, oral word reading efficiency is positively correlated with cortical thickness in the LSTG, LITG, LSMG and RSTG — related
 - [Long-term FISL increases informational connectivity between the MNS/IFG and social-cognition and reward regions during positive face perception](fisl-increased-mns-informational-connectivity.md) — related
 - [The mere presence of a social partner facilitates L2 word learning, with right SMG and IFG activity tracking learning outcomes and partner coordination](partner-presence-facilitates-l2-word-learning.md) — related
 - [Encoding L2 words through simulated social interaction activates bilateral posterior STS and right IPL, with delayed-test performance correlating with right TPJ, hippocampus, and motor activity](social-encoding-fmri-sts-tpj-hippocampus.md) — related

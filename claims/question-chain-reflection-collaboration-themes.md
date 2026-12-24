@@ -62,13 +62,14 @@ The authors state reflection findings "should be interpreted with caution" becau
 > "Because the reflection prompts differed by condition, these differences may partly reflect the wording of the prompts rather than differences in students’ experiences alone and should be interpreted with caution."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The printed achievement ANOVA (F = 3.807, p = .035) does not fit 83 students (df 2, 80 gives p = .026); it fits about 30 graded units (df 2, 27), so grades were probably analysed per film group. The SDs printed for regulation of cognition (0.07-0.10) cannot be SDs given F = 3.323 and are probably standard errors.
 
 ## Related Claims
-- [Both progressive and divergent question-chain groups showed significantly more learning-strategy and learning-monitoring behaviors in GenAI logs than a free-form questioning control group](question-chain-increases-srl-behaviors-genai-logs.md) — related
+- [GenAI logs of both question-chain groups contained more learning-strategy and learning-monitoring behaviors than a free-form questioning group's, and the mix of the two differed significantly across groups](question-chain-increases-srl-behaviors-genai-logs.md) — related
 - [Student reflections identify speed and scaffolding as the dominant theme, with verification burden, overreliance worries, and prompt precision also prevalent](reflection-themes-copilot-comment-workflow.md) — related
 - [Post-interaction reflections reveal four preference themes: AI as formative learning aid, preference for human authority, conditional acceptance, and skepticism about educational impact](four-themes-post-evaluation-ai-reflections.md) — related
 - [Students perceived the teacher’s modeling with contrasting cases as a turning point that repositioned them as active gatekeepers of AI-generated content](contrasting-cases-gatekeeper-repositioning.md) — related
 - [Reflective journals show experimental-group students integrated AI routinely into study habits and used it as a metacognitive scaffold](reflective-journals-ai-routine-metacognitive-scaffold.md) — related
 - [Students experienced ethically scaffolded AI tools as cognitive partners, metacognitive mirrors, and equity tools in EFL writing](ai-cognitive-partner-metacognitive-mirror-equity-roles.md) — related
 - [Students recognised both the benefits and limitations of GenAI, demonstrating ethical awareness and critical evaluation of its role in academic work](students-recognise-genai-benefits-and-limitations.md) — related
+- [Concept-map scaffolding produced deeper GenAI interaction: longer question chains, longer questions, and longer sessions after GPA adjustment](concept-map-deeper-genai-interaction.md) — related

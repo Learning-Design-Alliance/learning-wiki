@@ -9,6 +9,7 @@ generated:
   at: 2026-11-01
 evidence_strength: moderate
 newest_evidence: 2018
+source_checked: 2026-12-23
 sources:
   - id: irfan-ullah-2018
     resource: "https://doi.org/10.3390/educsci8030112"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
-> **Currency** · newest study 2018 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2018 · checked against its sources 2026-12-23 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` The experimental group scored significantly higher than the control group on application-level posttest items. [→ Irfan Ullah 2018](#irfan-ullah-2018)
@@ -48,5 +49,4 @@ Application-level subscale of the posttest in the equivalent-group experiment; t
 - [Peer tutoring significantly improved achievement at the knowledge level of the cognitive domain](peer-tutoring-knowledge-level-achievement.md) — related
 - [Peer tutoring significantly improved achievement at the comprehension level of the cognitive domain](peer-tutoring-comprehension-level-achievement.md) — related
 - [Peer tutoring produced significantly higher overall biology posttest achievement than lecture demonstration at secondary level](peer-tutoring-biology-posttest-achievement.md) — a broader claim this one bears on
-- Cooperative learning produced significantly higher gain scores than lecture teaching for each of the knowledge, understanding and application objectives — related
 - [Video podcast advantage appears on knowledge and understanding objectives but not application objectives](video-podcast-knowledge-understanding-not-application.md) — related

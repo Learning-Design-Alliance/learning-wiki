@@ -65,7 +65,7 @@ Second‐hand result charted in Table 2, attributed to Costich et al. (2021), ta
 
 ## Related Claims
 - [In the Albright RCT, knowledge, skills, and likelihood to screen increased significantly from pre- to post-test and versus control](albright-rct-significant-gains.md) — related
-- [Telemedicine and in-person disaster preparedness courses both increased knowledge, with no significant difference in posttest scores between modalities](telemedicine-in-person-disaster-course-equivalent-posttest.md) — related
+- [Knowledge scores rose from pretest to posttest in both telemedicine and in-person disaster preparedness courses; posttest scores did not differ significantly, but the in-person cohort gained more](telemedicine-in-person-disaster-course-equivalent-posttest.md) — related
 - [An 8-hour online educational program significantly improved emergency nurses' knowledge, skills, and personal preparedness, though scores remained moderate](online-program-improved-knowledge-skills-preparedness.md) — related
 - [In an RCT of ICU nurses summarised by a scoping review, the simulation-based education group improved within-group in knowledge, confidence and competence but did not differ from the video-only control at 6 weeks](sbe-icu-within-group-gains-no-between-group.md) — related
 - [The review catalogued 34 diverse educational elements used in virtual consultation training programmes](thirty-four-educational-elements-virtual-consultation-training.md) — related

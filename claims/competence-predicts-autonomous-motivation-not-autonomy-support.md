@@ -58,3 +58,4 @@ Same PLS-SEM structural model of 297 students. The hypothesis-testing results sh
 - [Competence is the strongest independent psychological predictor of AI literacy performance, followed by autonomy; relatedness has no significant independent effect](competence-strongest-predictor-relatedness-null.md) — related
 - [Perceived competence predicts isomorphic test performance and perceived autonomy predicts transfer performance](perceived-competence-autonomy-predict-test-performance.md) — related
 - [Satisfaction of basic psychological needs is positively associated with autonomous motivation, with competence the strongest predictor](basic-needs-satisfaction-autonomous-motivation.md) — a broader claim this one bears on
+- [Basic psychological need satisfaction predicted intrinsic motivation in AI-mediated vocabulary learning, with competence the strongest predictor](sdt-needs-predict-intrinsic-motivation-ai-vocabulary.md) — related

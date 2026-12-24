@@ -46,4 +46,3 @@ Descriptive item-domain analysis in the n = 35 simulation sample (Table 2), whic
 
 
 ## Related Claims
-- Healthcare professionals perceive AR smart glasses with real-time remote guidance as generally usable and acceptable in simulated pediatric bladder catheterization — a broader claim this one bears on

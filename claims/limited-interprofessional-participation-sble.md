@@ -49,4 +49,3 @@ The review's Discussion section reports the interprofessional composition of the
 
 - [Assessed collaborative behaviors in ISBTT rarely cover all four IPEC domains, with values and ethics almost never assessed](isbtt-outcomes-rarely-cover-all-ipec-domains.md)
 - [Debriefing was a central element of nearly all reviewed palliative/EOL communication SBLEs, but methods varied widely](debriefing-central-sble-palliative-communication.md) — related
-- Intervention reasoning requires collaborative and interprofessional activities in addition to cognitive processes — related

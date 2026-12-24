@@ -46,5 +46,4 @@ Findings from student comments on the S (Share) stage: weekly sharing of 10-12 p
 
 ## Related Claims
 - [Play rehearsal and performance were perceived as the most exciting and enjoyable RSA stages, building confidence in speaking English](rsa-acting-confidence-enjoyment.md) — related
-- Teachers and pupils reported that P4C benefited wider outcomes such as confidence to speak, listening, and self-esteem — related
 - [TEPBLL promotes eight language skills and knowledge areas: speaking, listening, reading, writing, vocabulary, creative and critical thinking, intercultural awareness, and content knowledge](tepbll-eight-skills-knowledge-promoted.md) — related

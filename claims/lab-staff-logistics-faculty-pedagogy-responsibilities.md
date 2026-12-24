@@ -64,7 +64,4 @@ In the same survey responsibility item, pedagogical tasks were more often primar
 
 
 ## Related Claims
-- Lab instructor job descriptions are often vague or unclear and become disconnected from the actual work instructors do — related
-- Physics instructional lab personnel split roughly evenly between faculty and staff roles, with staff showing more varied education levels — related
-- Lab instructors wear many hats with broad overlapping expertise, occupying a liminal space between canonical roles in physics departments — related
 - [Faculty and staff lab instructors show no significant difference in perceived value of instructional labs on a 10-item scale](no-role-difference-perceived-lab-value-scale.md) — related

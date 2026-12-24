@@ -50,3 +50,4 @@ Quasi-experimental pre/post comparison in each group (control and experimental) 
 - [Both instructional conditions produced statistically significant pre-test to post-test gains in NOS and SK views, with larger effect sizes in the experimental group](both-conditions-significant-prepost-gains-larger-experimental-effect-sizes.md) — related
 - [Within-group knowledge gains from pre-test to post-test are statistically significant in both the intervention and control groups](within-group-knowledge-gains-both-groups-immunohematology.md) — related
 - [Content knowledge increased significantly across the semester in both classroom types, with the Traditional section showing greater gains](content-knowledge-gains-both-sections.md) — related
+- [Self-reported general course engagement rose over the semester in both sections, with no significant difference in gain between aligned and traditional framing](general-course-engagement-increased-over-time.md) — related

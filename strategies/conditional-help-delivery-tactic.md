@@ -39,7 +39,7 @@ Skip help when the student requests it in excess or when the tutor has already i
 ## Claims
 
 - [In MORE's motivational planner, raising confidence takes priority over raising independence](../claims/confidence-priority-over-independence-more.md) [+W]
-- [Motivational planning deliberately avoids advancing to a harder topic for low-confidence students who succeed, disagreeing with the domain-based planner](../claims/motivational-planner-overrides-domain-traversal-low-confidence.md) [+W]
+- [MORE's motivational planner avoids advancing to a harder topic when a low-confidence student succeeds only with considerable effort, disagreeing with the domain-based planner](../claims/motivational-planner-overrides-domain-traversal-low-confidence.md) [+W]
 
 ## Related Strategies
 
@@ -50,4 +50,4 @@ Skip help when the student requests it in excess or when the tutor has already i
 -
 
 ## Key Sources
-- TERESA DEL SOLDATO and BENEDICT DU BOULAY. (1994). Implementation of motivational tactics in tutoring systems. https://scholar.google.com/scholar?q=Implementation+of+motivational+tactics+in+tutoring+systems
+- TERESA DEL SOLDATO and BENEDICT DU BOULAY. (1995). Implementation of motivational tactics in tutoring systems. https://eric.ed.gov/?id=EJ523171

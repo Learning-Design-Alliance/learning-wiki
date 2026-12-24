@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Instruction before exploration yields immediate MVC-strategy advantages in the first exploration task, driven by shorter exploration time
-description: Instruction before exploration yields immediate MVC-strategy advantages in the first exploration task, driven by shorter exploration time
+title: "Instruction before exploration shortened time spent in the first exploration task, but did not significantly improve the quantity, quality or efficiency of students' multivariable causality strategy"
+description: "Instruction before exploration shortened time spent in the first exploration task, but did not significantly improve the quantity, quality or efficiency of students' multivariable causality strategy"
 id: instruction-first-immediate-mvc-strategy-task1
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 2
 ---
 
-# Instruction before exploration yields immediate MVC-strategy advantages in the first exploration task, driven by shorter exploration time
+# Instruction before exploration shortened time spent in the first exploration task, but did not significantly improve the quantity, quality or efficiency of students' multivariable causality strategy
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3` · `i3` large
 > **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i3` In Task 1, the two conditions differed significantly on the four MVC-strategy components, with a large effect size, driven by Instruction-first students spending significantly less time exploring. [→ Saba 2025](#saba-2025)
+`q3 i3` In Task 1, the two conditions differed significantly on the four MVC-strategy components taken together (ηp2 = 0.236), but the only component that differed was time: Instruction-first students explored for 9.5 minutes against 13.3 (ηp2 = 0.115). [→ Saba 2025](#saba-2025)
 
 ## Evidence
 
@@ -37,7 +37,7 @@ Saba, J., Kapur, M., & Roll, I. (2025). Learning about multivariable causality w
 
 `q3 · i3` · `causal · r2`
 
-MANCOVA on Task 1 log files comparing Exploration-first (n = 35) and Instruction-first (n = 36), with virus-spread pretest as covariate, showed "a significant difference between conditions" with ηp2 = 0.236; the covariate effect was not significant.
+MANCOVA on Task 1 log files comparing Exploration-first (n = 35) and Instruction-first (n = 36), with virus-spread pretest as covariate, showed "a significant difference between conditions" with ηp2 = 0.236; the covariate effect was not significant. Instruction-first scores on quantity, quality and efficiency were higher, but the differences did not reach significance, and neither did the difference in MVC reasoning (p = 0.237).
 
 > "There was a significant difference between conditions: F(1,69) = 5.03, p = 0.001, ηp2 = 0.236 with a large effect size. There was no significant effect of the covariate F(1,69) = 0.279, p = 0.890, ηp2 = 0.017."
 

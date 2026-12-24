@@ -45,10 +45,9 @@ Paired-samples t-test comparing pre-test and post-test questionnaire scores of t
 
 
 ## Related Claims
-- Flipped and traditional groups showed no significant pre-test differences in self-regulated learning or social connectedness before the intervention — related
 - [Self-efficacy and knowledge rose from pre-test to post-test within the full sample, with the knowledge change significant and self-efficacy change also significant overall](full-sample-pre-post-increases-haematology.md) — related
 - [In a 10-week haematology course, the flipped learning group showed a significantly greater increase in self-efficacy than the traditional lecture group](flipped-learning-self-efficacy-increase-haematology.md) — related
-- [Personalized SRL email interventions increased post-course self-regulation scores relative to control in a MOOC, while the general intervention did not](personalized-srl-interventions-raised-srl-scores-mooc.md) — related
+- [Personalized SRL email interventions produced higher self-reported self-regulation after a MOOC than control, while the general intervention did not](personalized-srl-interventions-raised-srl-scores-mooc.md) — related
 - [Students in a MOOC-based flipped classroom achieved significantly higher post-test scores than students in a traditional classroom in an undergraduate inorganic chemistry course](mbfl-higher-posttest-than-traditional-classroom.md) — related
 - [In a 16-week college basketball course, MOOC+flipped classroom teaching improved students' self-regulated learning ability more than traditional classroom teaching.](mooc-flipped-self-regulated-learning.md) — related
 - [In a 16-week college basketball course, MOOC+flipped classroom teaching improved students' study engagement more than traditional classroom teaching.](mooc-flipped-study-engagement.md) — related
@@ -56,3 +55,5 @@ Paired-samples t-test comparing pre-test and post-test questionnaire scores of t
 - [A hybrid flipped-classroom and technology integration intervention in PE increased engagement and motivation qualitatively while paired-samples t-tests showed no significant changes](flipped-classroom-pe-qualitative-gains-null-quantitative.md) — related
 - [Primary teachers' self-reported information literacy competence rose from pretest (2.68) to posttest (3.59) after a MOOC based on flipped classroom methodology, in one group with no comparison group](mooc-flipped-classroom-improved-teacher-information-literacy.md) — related
 - [Across the full sample, students showed significant pre- to post-test growth only in ECI-A directed communication, with no growth in active engagement](asap-limited-prepost-skill-growth.md) — related
+- [Primary teachers in all three UGELs of Lambayeque rated their information and digital literacy higher after Flipped Classroom MOOC training than before it (no control group)](flipped-classroom-mooc-improved-teacher-information-literacy.md) — related
+- [Visual literacy and infographic interpretation scores were much higher at the end of a 14-week educational technology course than at the start, in a sample where half the students also used a learning assistant](pre-post-gains-visual-literacy-infographic-interpretation.md) — related

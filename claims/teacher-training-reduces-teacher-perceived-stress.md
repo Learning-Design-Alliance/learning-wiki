@@ -58,4 +58,4 @@ Multivariate interaction tests in the randomized two-group pretest-posttest stud
 - [CBCS produced a significant posttest reduction in PSS scores versus waitlist control](cbcs-significant-posttest-pss-reduction-vs-waitlist.md) — related
 - [OWC participation was associated with a marginally significant greater reduction in perceived stress than the control condition](owc-reduced-perceived-stress-marginal.md) — related
 - [IBSR's greater improvement in perceived stress did not reach statistical significance](ibsr-perceived-stress-improvement-not-significant.md) — related
-- [Perceived stress decreased significantly within the MOC-trained group from pretest to post-test while it increased significantly within the control group](moc-training-within-group-stress-change.md) — related
+- [Self-reported stress fell from high to low among nursing students in an exam-preparation and stress-management program, while it rose slightly among students who continued the standard curriculum](moc-training-within-group-stress-change.md) — related

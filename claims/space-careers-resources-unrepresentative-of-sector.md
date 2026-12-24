@@ -46,7 +46,6 @@ Fisher's method combined the per-resource chi-squared test p-values (computed vi
 
 
 ## Related Claims
-- The newly compiled 36-role set is statistically consistent with an even split across job categories and better represents the sector's diversity — related
 - [All five existing UK space careers resources over-represent scientific careers relative to the Space Census](space-careers-resources-over-represent-scientific.md) — a narrower finding that bears on this claim
 - [Existing UK space careers resources target upper-secondary and university students, leaving primary and lower-secondary ages underserved](space-careers-resources-target-older-students.md) — related
 - [None of the five existing UK space careers resources has a near-even split of roles across the 11 Space Census categories](uk-space-careers-resources-uneven-role-split.md) — a narrower finding that bears on this claim

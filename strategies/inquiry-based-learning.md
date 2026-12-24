@@ -12,7 +12,7 @@ generated:
 # Inquiry Based Learning
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 9 claims (7 for, 2 mixed) · 30 studies (13 causal, 7 quant-synthesis, 5 review, 3 theoretical, 1 associational, 1 qualitative), `q1`–`q4` · 9 of 30 report an effect size
+> **Evidence** · 9 claims (7 for, 2 mixed) · 30 studies (13 causal, 7 quant-synthesis, 5 review, 3 theoretical, 1 associational, 1 qualitative), `q1`–`q4` · 8 of 30 report an effect size
 
 ## Description
 Inquiry based learning positions learners as investigators: they pose or explore questions, collect and evaluate evidence, and construct explanations, with the instructor acting as guide rather than transmitter. It spans a continuum from structured inquiry (the question and procedure are given; learners generate the explanation) to open inquiry (learners generate questions and design investigations themselves) [Banchi & Bell's four-level framework](https://www.nsta.org/science-and-children) [~M].
@@ -70,6 +70,8 @@ Inquiry can produce strong conceptual learning, but only when it is scaffolded �
 - [Differentiate by guiding higher-ability students to build models that validate their analysis, and support self-directed and collaborative learning goals](osp-differentiation-and-sdl-goals.md)
 - [Investigate the cognitive needs of students in CoSIL and integrate content, CoSIL, and guidance tools to advance personalization](investigate-cognitive-needs-integrate-content-cosil-guidance.md)
 - [Implement four-phase scientific inquiry with conceptual change in physics lessons](four-phase-scientific-inquiry-conceptual-change-strategy.md)
+- [Explicit and reflective inquiry with progressive scaffolding from structured toward open investigative activities](explicit-reflective-scaffolded-inquiry-historical-experiment.md)
+- [Five-stage inquiry sequence around a modeling tool: problem posing, variable setup, data generation, analysis and interpretation, reflection](five-stage-ibl-modeling-sequence.md)
 
 ## Examples
 - **[BSCS 5E Instructional Model](https://bscs.org/bscs-5e-instructional-model/)** — Engage, Explore, Explain, Elaborate, Evaluate; a widely adopted structured-inquiry sequence for science classrooms that pairs exploration with explicit explanation.

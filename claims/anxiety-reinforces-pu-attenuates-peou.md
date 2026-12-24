@@ -64,6 +64,5 @@ Same Table 5 decomposition. The article states the PEOU-ATT direct and total eff
 
 
 ## Related Claims
-- 72% of surveyed Chinese college students reported a certain level of general anxiety during first-wave COVID-19 e-learning — related
 - [Students with general anxiety reported lower perceived usefulness, ease of use, attitude, and continuance intention toward e-learning than non-anxious students](anxiety-group-lower-tam-perceptions.md) — related
 - [The TAM model explains e-learning continuance intention among students with general anxiety, with all hypotheses supported](tam-applicable-anxiety-group.md) — related

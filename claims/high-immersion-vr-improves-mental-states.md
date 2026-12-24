@@ -51,3 +51,5 @@ Study 1 (N = 73), students aged 19 to 26 at Moscow State University of Psycholog
 - [Immersive VR tracheostomy training reduced anxiety more than regular training at follow-up](vr-tracheostomy-training-reduced-anxiety.md) — related
 - [Immersive VR simulation increased self-efficacy and intrinsic motivation more than a conventional safety manual in laboratory safety training](immersive-vr-boosted-self-efficacy-intrinsic-motivation.md) — related
 - [Higher immersiveness of even short didactic VR programs promotes greater changes in creativity than less immersive presentation](higher-immersiveness-greater-creativity-change.md) — related
+- [University students reported higher activation, tone and wellbeing immediately after working in didactic VR programs than before](didactic-vr-shifts-activation-tone-wellbeing.md) — possibly the same claim (merge candidate)
+- [Self-rated mental-state changes after didactic VR were smaller in separate groups using monitors than in the group using Vive headsets](vr-immersion-dose-mental-state-change.md) — related

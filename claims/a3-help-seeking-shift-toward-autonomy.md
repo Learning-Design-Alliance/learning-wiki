@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "The AI upgrade shifted top-ranked help-seeking from classmates (2024) to experimenting on one's own (2025), with online-resource and AI consultation rising and instructor help falling to last place"
-description: "The AI upgrade shifted top-ranked help-seeking from classmates (2024) to experimenting on one's own (2025), with online-resource and AI consultation rising and instructor help falling to last place"
+title: "The cohort with upgraded AI tools (2025) ranked experimenting on one's own first for help-seeking, where the 2024 cohort ranked classmates first; online resources and AI ranked higher and the instructor last"
+description: "The cohort with upgraded AI tools (2025) ranked experimenting on one's own first for help-seeking, where the 2024 cohort ranked classmates first; online resources and AI ranked higher and the instructor last"
 id: a3-help-seeking-shift-toward-autonomy
 status: review
 generated:
@@ -24,7 +24,7 @@ sources:
     rigour: 1
 ---
 
-# The AI upgrade shifted top-ranked help-seeking from classmates (2024) to experimenting on one's own (2025), with online-resource and AI consultation rising and instructor help falling to last place
+# The cohort with upgraded AI tools (2025) ranked experimenting on one's own first for help-seeking, where the 2024 cohort ranked classmates first; online resources and AI ranked higher and the instructor last
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 2 studies · 2 causal `r1` · `q2`
@@ -60,9 +60,9 @@ Year-over-year change in mean help-seeking ranks (2025-2024) computed descriptiv
 
 
 ## Related Claims
-- [An AI upgrade from a GPT-3.5-era to a GPT-4o-era toolset yielded significant gains in authentic ill-structured project performance with no loss of AI-free foundational exam performance](a3-authentic-gains-without-exam-loss.md) — related
-- [Office hours attendance and Piazza posting declined over prior semesters and rose in Fall 2025 when LLMs and retakes were allowed](help-seeking-decline-then-rise-dura-semester.md) — related
-- [The AI upgrade shifted the course's affective climate from mixed and objective sentiment (2024) to predominantly positive and subjective sentiment (2025)](a3-sentiment-critique-to-endorsement.md) — related
+- [A small course cohort with GPT-4o-era tools scored higher on an AI-assisted ill-structured project than the previous year's cohort with GPT-3.5-era tools, with no significant difference on an AI-free exam](a3-authentic-gains-without-exam-loss.md) — related
+- [In one CS2 course, office hours visits fell over prior semesters and partly recovered in Fall 2025, when LLMs and test retakes were allowed, while Piazza posting stayed near its low](help-seeking-decline-then-rise-dura-semester.md) — related
+- [Course comments about AI were more often positive and subjective in the 2025 cohort with upgraded tools than in the 2024 cohort](a3-sentiment-critique-to-endorsement.md) — related
 - [Students reported significantly higher perception of instructor Caring on the MUSIC Inventory in Fall 2025 after DURA course updates](dura-updates-higher-music-caring-perception.md) — related
 - [Regardless of resource-use profile, students reported more frequent use of near-peer social resources (e.g., classmates) than non-peer supports such as instructors or tutoring centers.](near-peer-social-resource-preference.md) — related
-- [Student reliance on AI increased with the upgraded tools while perceived difficulty applying knowledge decreased](a3-reliance-up-difficulty-down.md) — related
+- [A course cohort with upgraded AI tools reported heavier reliance on AI and less difficulty applying knowledge than the previous year's cohort](a3-reliance-up-difficulty-down.md) — related

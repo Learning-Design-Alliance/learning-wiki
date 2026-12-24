@@ -50,6 +50,7 @@ The article's constraint methodology combines three mechanisms: system prompts w
 - [Calibrate LMM danmaku generation with explicit length, frequency, count, and highlight constraints derived from prior danmaku research](calibrated-danmaku-generation-constraints.md)
 - [Prompt misconception generation with positive examples and verbose anti-examples plus explicit length constraints](examples-and-anti-examples-prompt-strategy.md)
 - [Measure-diagnose-fix loop: drive scripted personas through the live system, record each rejection's stated reason, and fix failures by cause](measure-diagnose-fix-loop-recipe.md)
+- [Constrain GenAI storytelling with a structured four-block prompt protocol and staged quality screening to keep adaptive narrative support within an approved cultural knowledge boundary](bounded-genai-storytelling-prompt-protocol-strategy.md)
 
 ## Examples
 -

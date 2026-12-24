@@ -43,12 +43,12 @@ Paired-sample t tests within each group in the quasi-experimental study showed t
 > "The result showed the significant difference to be found in the EG (t = −6.256, p = 0.000) but not in the CG (t = −0.284, p = 0.778)."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Printed statistics disagree: Cohen's d = 0.372 is given for t = −5.861 with n = 35 and 40 (implies d of about 1.4), and the gender tests give p = 0.302 for t = −2.832 and p = 0.265 for t = −1.703, which are not the p values of those t statistics.
 
 ## Related Claims
-- [Both lower-achieving and higher-achieving students in the gamified group improved their News English performance significantly](gamification-benefits-lower-and-higher-achievers.md) — related
+- [Both lower-achieving and higher-achieving students in the gamified class scored significantly higher on a newspaper-terms test after the activity than before](gamification-benefits-lower-and-higher-achievers.md) — related
 - [Intensive exposure to EFL classes alone produced no statistically significant literacy gains in adult learners lacking basic literacy](intensive-exposure-alone-no-literacy-gain.md) — a broader claim this one bears on
-- [A CSLS-based gamified bingo activity improved university students' News English learning performance more than lecture-based instruction](csls-gamified-bingo-improves-news-english-performance.md) — reports the opposite
+- [University students who played a gamified bingo activity after a lecture scored higher on a newspaper-terms test than a class given the lecture only](csls-gamified-bingo-improves-news-english-performance.md) — reports the opposite
 - [Within the high-fidelity simulation group, cardiac auscultation knowledge, skill, and overall scores improved significantly from pretest to post-test, while the traditional-instruction control group's gains were not statistically significant](hfs-within-group-gains-control-null.md) — related
 - [Both the experimental and control classes improved significantly from pre-test to post-test in listening](otil-both-classes-significant-pre-post-gains.md) — reports the opposite
 - [Pre-test and post-test scores both influence learning outcomes, with the post-test showing the more pronounced positive influence](posttest-score-stronger-influence-than-pretest.md) — related

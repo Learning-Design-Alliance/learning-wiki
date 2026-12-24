@@ -66,7 +66,7 @@ Descriptive risk analysis by ethnicity and EOP status with chi-square tests (p <
 
 
 ## Related Claims
-- [Prescribed active-learning course designs significantly lowered the failure rate in introductory biology compared with a modified Socratic version of the same course](prescribed-active-learning-lower-failure-rate-biology.md) — related
+- [The failure rate in introductory biology was lower in the first term of prescribed active learning than in an earlier version of the course (10.9% vs. 15.6%), but the difference was not significant in the repeat term](prescribed-active-learning-lower-failure-rate-biology.md) — related
 - [Demographic gaps in physics 1 final exam scores become insignificant once math SAT/ACT and CI pre-scores are controlled for in multivariable regression](demographic-gaps-explained-by-incoming-preparation.md) — related
 - [Active learning narrows achievement gaps for disadvantaged and underrepresented students](active-learning-narrows-achievement-gaps.md) — related
 - [Ninth grade GPAs are the single most predictive indicator of high school graduation, college enrollment, and degree completion for all English Learner groups](gpa-most-predictive-attainment-english-learners.md) — related

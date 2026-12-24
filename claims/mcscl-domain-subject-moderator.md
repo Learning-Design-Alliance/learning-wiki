@@ -50,4 +50,4 @@ Random-effects moderator analysis of domain subjects. Table 4 reports mathematic
 - [mCSCL effects do not differ significantly by group size, though tetrads show the largest subgroup effect and dyads alone are not significant](mcscl-group-size-moderator.md) — related
 - [mCSCL outperforms individual learning and non-mobile collaborative learning, but shows no significant advantage over desktop CSCL](mcscl-vs-control-group-types.md) — related
 - [Structured and ill-structured mCSCL teaching methods show similar effects; competitive methods (TGT, STAD) were not significant](mcscl-teaching-method-moderator.md) — related
-- [Individual rewards yield significant mCSCL effects while group reward methods do not](mcscl-individual-rewards-significant.md) — related
+- [mCSCL effects were significant in studies using individual rewards but not in the few using group rewards, and the difference between reward methods was not significant](mcscl-individual-rewards-significant.md) — related

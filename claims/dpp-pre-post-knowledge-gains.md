@@ -55,3 +55,5 @@ Paired-samples tests of pre- and post-test Java scores in the 48-student evaluat
 - [Both e-lecturing and eHistoLab instruction significantly improved histology knowledge from pre-test to post-test](both-methods-improved-histology-knowledge.md) — related
 - [Physics learning increased significantly within both the control and experimental groups, but normalized learning gains did not differ significantly between groups](learning-gains-both-groups-no-between-group-difference.md) — related
 - [In the LLM-chatbot cohort, both experimental and control groups improved significantly over time, but post-test outcomes did not differ between groups](llm-chatbot-no-posttest-difference-both-groups-improved.md) — related
+- [In the 2024 LLM-chatbot phase, both groups improved significantly over time but showed no statistically significant post-test difference (Cohen's d = 0)](llm-chatbot-no-significant-posttest-difference-2024.md) — related
+- [Phased collaboration instructions conferred no advantage over role assignment only for improving task-oriented reading](phasing-no-advantage-over-role-assignment.md) — related

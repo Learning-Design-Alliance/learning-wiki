@@ -46,6 +46,5 @@ Cross-sectional survey of 144 third-year students in a neuroanatomy course at a 
 
 ## Related Claims
 - [63.9% of students reported increased confidence in neuroanatomy over time despite low baseline confidence](pre-class-tests-confidence-growth-over-time.md) — related
-- [Half of students spent over two hours preparing for each pre-class test](pre-class-tests-preparation-time-investment.md) — related
-- [84.0% of students preferred to maintain or increase pre-class test frequency](pre-class-tests-high-acceptance-frequency-preference.md) — related
-- [63.9% of students experienced increased stress or anxiety from pre-class tests](pre-class-tests-increase-stress-anxiety.md) — related
+- [Half of surveyed neuroanatomy students reported spending over two hours preparing for each pre-class test](pre-class-tests-preparation-time-investment.md) — related
+- [63.9% of surveyed neuroanatomy students reported increased stress or anxiety from pre-class tests](pre-class-tests-increase-stress-anxiety.md) — related

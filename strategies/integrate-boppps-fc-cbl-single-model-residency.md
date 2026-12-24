@@ -68,6 +68,7 @@ The authors recommend that "medical education policymakers consider the strategi
 - [Incorporate the BOPPPS-CBL method into clinical clerkships with faculty training to ensure effective execution](adopt-boppps-cbl-clerkship-faculty-training.md)
 - [Four implementation recommendations for applying BOPPPS in Chinese medical education](boppps-implementation-recommendations-chinese-medical-education.md)
 - [Extend the integrated \"W + flipped classroom\" and \"B + BOPPPS\" model to other engineering courses while continuously optimizing design and teacher skills](wfc-boppps-application-to-engineering-courses.md)
+- [Integrate the BOPPPS model into clinical nursing residency teaching settings to enhance knowledge acquisition and practical readiness](boppps-integration-clinical-nursing-residency-strategy.md)
 
 ## Examples
 -

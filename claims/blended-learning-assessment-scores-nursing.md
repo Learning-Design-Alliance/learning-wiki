@@ -83,7 +83,7 @@ Composite total score from the same RCT, weighted as [(theoretical × 0.6 + prac
 
 
 ## Related Claims
-- [I3E intervention improves comprehensive clinical assessment and theoretical examination scores](i3e-intervention-improves-clinical-performance-and-theoretical-scores.md) — related
+- [Nursing interns taught with the I3E program scored higher on comprehensive clinical assessment and theoretical examinations than an earlier cohort taught conventionally](i3e-intervention-improves-clinical-performance-and-theoretical-scores.md) — related
 - [Medical imaging interns receiving the SPOC-based blended package achieve higher department-specific end-of-rotation examination scores than controls, with a more modest absolute difference](spoc-blended-package-higher-end-of-rotation-exam.md) — related
 - [Nursing undergraduates in the smart-classroom blended group scored significantly higher on theoretical assessment, experimental assessment, and subjective questions than the lecture-based control group](smart-classroom-blended-higher-theory-and-practical-scores.md) — related
 - [Blended BOPPPS teaching is associated with higher total scores than lecture-based learning in Chinese medical undergraduates](blended-boppps-higher-total-scores.md) — a broader claim this one bears on

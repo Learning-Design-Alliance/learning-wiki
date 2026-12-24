@@ -43,7 +43,7 @@ Closed-book final theory examination comparing two intact classes (micro-course/
 > "The mean score for the experimental group was significantly higher at 77.64 ± 7.56 than that of the control group, 72.70 ± 8.45 (t = 3.122, P = .002, Fig. 1)."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The printed t for the theory examination (3.122) does not follow from the printed means, SDs and group sizes (77.64 ± 7.56, n = 102, against 72.70 ± 8.45, n = 104), which give t of about 4.4.
 
 ## Related Claims
 - [Micro-course plus flipped classroom students reported significantly higher satisfaction than traditionally taught controls on learning interest, theoretical understanding, and communication skills](micro-course-fc-higher-satisfaction-interest-understanding-communication.md) — related

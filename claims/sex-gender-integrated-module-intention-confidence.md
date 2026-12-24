@@ -42,7 +42,7 @@ Non-randomized mixed-methods feasibility study by Tardif et al., reported by the
 > "participants exposed to the sex/gender-integrated module reported stronger intention and confidence to apply these concepts in clinical practice compared with controls"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The review gives 74% vs. 42% as implementation rates in Table 3 but as intentions in its text; the claim follows the table.
 
 ## Related Claims
 - [Post-course intention was significantly higher among physicians who reported adopting the targeted behavior six months later](post-course-intention-associated-with-six-month-behavior-adoption.md) — related

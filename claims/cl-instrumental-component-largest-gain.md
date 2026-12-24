@@ -9,6 +9,7 @@ generated:
   at: 2026-12-12
 evidence_strength: moderate
 newest_evidence: 2026
+source_checked: 2026-12-23
 sources:
   - id: bitemirova-s-2026
     resource: "https://doi.org/10.3389/feduc.2026.1721205"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
-> **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2026 · checked against its sources 2026-12-23 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` The most pronounced pre–post gains in the experimental group occurred in the instrumental component (M = 1.98 → 2.47, p < 0.001). [→ Bitemirova S 2026](#bitemirova-s-2026)
@@ -45,4 +46,4 @@ Within-group pre–post analysis of the instrumental component in the experiment
 
 
 ## Related Claims
--
+- The largest within-cohort gains occurred in educational technologies and interactive methods, described as consistent with a practice-oriented module design — related

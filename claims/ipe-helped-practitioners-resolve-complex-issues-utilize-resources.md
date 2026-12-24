@@ -46,5 +46,4 @@ The review reports, citing its reference [33], that IPE has helped primary healt
 
 ## Related Claims
 - [The review reports that a Japanese interview study of 10 physicians underscored the family physician's role in coordinating multidisciplinary teams, transforming fragmented care into more integrated models](family-physician-team-coordination-japan-interviews.md) — related
-- Non-urban general practitioners are characterized by providing a broad scope of care and effective utilization of limited medical resources, in contrast to urban practitioners — related
 - [The study newly clarified the abilities to integrate divided care and to coordinate and collaborate with various medical care and welfare professionals as urban general practitioner competencies](new-urban-competencies-integration-coordination.md) — related

@@ -50,6 +50,6 @@ Group comparison via independent t-test among 66 medical interns (36 male, 30 fe
 - [GPA shows a significant positive correlation with oral disease diagnostic performance (p < 0.001) while age shows no significant association](gpa-positive-correlation-diagnostic-performance.md) — related
 - [Performance differences remained significant after controlling for age and GPA, and no gender effects were observed](gjump-effects-robust-to-gpa-age-gender.md) — reports the opposite
 - [Female physiotherapy students achieve higher GPAs than male students](female-students-higher-gpa-physiotherapy.md) — related
-- Male residents reported significantly higher interest in oral and maxillofacial surgery and higher self-assessed clinical abilities than female residents, with no gender difference in self-assessed theoretical knowledge — related
 - [Female residents showed a better post-course performance, a secondary outcome reported cautiously due to reduced subgroup power](female-residents-better-post-course-performance.md) — reports the opposite
 - [Male students report more confidence in clinical situations than female students, with no gender difference in demonstrated knowledge](gender-confidence-knowledge-gap.md) — reports the opposite
+- [Female medical students initially self-assess dermatological knowledge and diagnostic skills significantly lower than male students despite comparable objective performance](female-students-initially-lower-dermatology-self-assessment.md) — related

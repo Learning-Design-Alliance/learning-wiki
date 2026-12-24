@@ -49,5 +49,4 @@ Discussion of the mixed ANOVA results: the authors had intended cues to modulate
 
 ## Related Claims
 - [Visual recognition of the sequence benefits from intentional instruction only when anticipatory cues are given, and from cues only under incidental instruction](recognition-cues-instruction-interactions.md) — related
-- The increase in dual-task costs for the practiced sequence correlates positively with sequence learning and explicit sequence knowledge measures — related
 - [Dual-task costs decrease for the unpracticed control sequence but increase for the practiced sequence after ten sessions of practice](dual-task-costs-increase-practiced-sequence.md) — related

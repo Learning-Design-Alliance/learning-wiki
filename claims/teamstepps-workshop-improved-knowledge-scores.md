@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Communication-related knowledge test scores improved after the workshop (Cohen's d_z = 0.39)"
-description: "Communication-related knowledge test scores improved after the workshop (Cohen's d_z = 0.39)"
+title: "Communication-related knowledge test scores rose from pre-test to post-test after a 4-h TeamSTEPPS-based workshop, in a single-group pre-post study (Cohen's d_z = 0.39)"
+description: "Communication-related knowledge test scores rose from pre-test to post-test after a 4-h TeamSTEPPS-based workshop, in a single-group pre-post study (Cohen's d_z = 0.39)"
 id: teamstepps-workshop-improved-knowledge-scores
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 1
 ---
 
-# Communication-related knowledge test scores improved after the workshop (Cohen's d_z = 0.39)
+# Communication-related knowledge test scores rose from pre-test to post-test after a 4-h TeamSTEPPS-based workshop, in a single-group pre-post study (Cohen's d_z = 0.39)
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2` · `i1` small

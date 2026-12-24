@@ -51,4 +51,4 @@ The authors propose follow-up work building on the three case studies: studies w
 -
 
 ## Key Sources
-- Alexia Katrimpouza, Nikolaos Tselios and Maria-Christina Kasimati. (2015). Twitter adoption, students' perceptions, Big Five personality traits and learning outcome: Lessons learned from 3 case studies. https://scholar.google.com/scholar?q=Twitter+adoption+students+perceptions+Big+Five+personality+traits+and+learning+outcome
+- Alexia Katrimpouza, Nikolaos Tselios and Maria-Christina Kasimati. (2015). Twitter adoption, students' perceptions, Big Five personality traits and learning outcome: Lessons learned from 3 case studies. [doi:10.48550/arXiv.1703.04047](https://doi.org/10.48550/arXiv.1703.04047)

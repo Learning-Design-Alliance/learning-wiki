@@ -9,7 +9,7 @@ generated:
   at: 2026-10-18
 evidence_strength: moderate
 newest_evidence: 2023
-source_checked: 2026-12-22
+source_checked: 2026-12-23
 sources:
   - id: leonardo-silva-2023
     resource: "https://doi.org/10.1007/s11412-023-09388-y"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3` · `i2` medium
-> **Currency** · newest study 2023 · checked against its sources 2026-12-22 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2023 · checked against its sources 2026-12-23 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q3 i2` A random-effects meta-analysis of seven intervention studies yielded an average effect of 0.59 (C.I. [0.28, 0.89]). [→ Leonardo Silva 2023](#leonardo-silva-2023)
@@ -43,8 +43,8 @@ Random-effects meta-analysis of studies from three systematic reviews of regulat
 > "The findings point to an average effect of 0.59 with a confidence interval (C.I) of [0.28, 0.89], which is consistent with the effect size of SRL interventions in other domains"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Described as a randomised controlled trial of students, but the method says each whole course was one condition; the sample is given as 71 while Table 3's group sizes sum to 72.
 
 ## Related Claims
-- [Self-regulated learning interventions have a moderate effect (0.65) on learning outcomes in online and blended environments](srl-interventions-moderate-effect-online-blended.md) — related
+- [In a meta-analysis of 15 intervention and association studies, self-regulated learning had a moderate pooled effect size (0.65) on learning outcomes in online and blended environments](srl-interventions-moderate-effect-online-blended.md) — related
 - [Publication bias is unlikely to explain the consistency of SRL intervention effect sizes](srl-meta-analysis-no-publication-bias.md) — related

@@ -45,4 +45,3 @@ Descriptive distribution of three-level ordinal competency-performance categorie
 
 ## Related Claims
 - [At the mean prior GPA, BIM-based digital scaffolding was associated with higher odds of attaining a higher sustainability competency-performance category (OR = 5.20) in a five-cohort quasi-experiment](bim-scaffolding-higher-competency-odds-or-5-20.md) — related
-- Relative inequality in competency outcomes declined (Gini from 0.665 to a 2024 minimum of 0.333) while absolute dispersion rose modestly (SD from 0.60 to 0.80–0.82) — related

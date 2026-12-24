@@ -45,7 +45,6 @@ Descriptive cross-sectional survey of 112 ICU and emergency department nurses at
 
 
 ## Related Claims
-- Nurses' pain management knowledge and attitude scores showed no association with most demographic variables except current ICU position (p=0.043) — related
 - [Nurses in higher ICU positions demonstrated better pain management knowledge and attitudes (p=0.043)](higher-position-nurses-better-pain-knowledge.md) — related
 - [Pain management knowledge did not differ significantly by working place, ICU type, or workshop attendance in the survey](pain-knowledge-null-demographic-contrasts.md) — related
 - [Most emergency-department nurses show low knowledge of pain management and control, with no participant reaching a high knowledge level](emergency-nurses-low-pain-management-knowledge.md) — related

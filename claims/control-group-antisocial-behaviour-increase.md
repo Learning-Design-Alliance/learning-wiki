@@ -54,3 +54,4 @@ Estimated marginal means from the repeated-measures MANOVA of the TISS antisocia
 - [Observed-violence perceptions differed in favour of the TPSR experimental group at post-test](tpsr-observed-violence-posttest-advantage.md) — related
 - [EI training improved social skills on the MESSY aggressiveness/antisocial behaviour, social skills/assertiveness, and full scale](messy-social-skills-gains.md) — related
 - [In a hybrid Active Breaks + TPSR programme, the experimental teacher's behaviour evolved toward suggestion, autonomy transfer and positive evaluation, while the control teacher's imposing style produced reproductive and maladjusted student responses](hybrid-ab-tpsr-teacher-behaviour-evolution.md) — related
+- [Young athletes who report more exposure to violence in sport also report more aggressive behaviour and more favourable attitudes toward violence](exposure-to-violence-in-sport-associated-with-youth-athlete-aggression.md) — related

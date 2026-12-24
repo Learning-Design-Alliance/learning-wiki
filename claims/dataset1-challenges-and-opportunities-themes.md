@@ -72,7 +72,6 @@ Within the opportunities theme of Dataset 1, teachers described using VR to "dem
 - [Respondents identified algorithmic bias (31.9%), data privacy (27.5%), and technical reliability (27.5%) as the primary risks of AI in education](rfi-ai-risks-bias-privacy-reliability.md) — related
 - [Teachers' digital competence is a critical factor influencing both AI tool adoption and its pedagogical effectiveness](teacher-digital-competence-critical-ai-adoption.md) — related
 - [AI integration is associated with improvements in teaching, learning, and administrative efficiency in higher education when supported by adequate infrastructure](ai-integration-improves-teaching-learning-admin-efficiency.md) — related
-- Educators' ideas on AI and VR in teaching were classified into three main categories: AI acting as a character, emerging technology to assist students' learning, and emerging technology to help the teacher — related
 - [Domain-expert testing indicated the two GAI characters fulfilled 9 of the 12 educator needs identified in the needs analysis](domain-expert-evaluation-9-of-12-needs.md)
 - [Teachers identified cost, bulky headsets, Wi-Fi connectivity, and technical issues as key challenges to integrating VR into ML2 teaching](vr-challenges-cost-headsets-wifi.md) — related
 - [Academics reconstructed teacher identities by integrating accessible digital tools such as WhatsApp and Google Earth into teaching](accessible-digital-tools-identity-reconstruction.md) — related

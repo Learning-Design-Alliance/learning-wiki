@@ -50,5 +50,4 @@ Behavior-level evaluation of the seven physiotherapists who went on to implement
 - [Physiotherapists' self-rated confidence in delivering every SOLAS intervention component, and their knowledge of some components, rose after E-SOLAS e-learning training in a single-group study](e-solas-increased-confidence-knowledge-solas-components.md) — related
 - [Physiotherapists were highly satisfied and fully engaged with the E-SOLAS e-learning training program](e-solas-high-satisfaction-engagement.md) — related
 - [Two of 15 self-determination theory-based communication strategies were delivered below the competence level during implementation](two-sdt-strategies-below-competence-delivery.md) — related
-- Implementation fidelity and global instructional quality were high across the intervention's instructional components — related
 - [Both interventions were delivered with high fidelity to their respective Linear and Nonlinear pedagogical principles](high-pedagogic-fidelity-interventions.md) — related

@@ -51,7 +51,6 @@ Cross-case findings from interviews and classroom observations at four sites. Du
 - [Teachers commonly attribute increased student engagement to ILC-influenced instruction](ilc-attributed-student-engagement-gains.md) — possibly the same claim (merge candidate)
 - Large majorities of ILC workshop participants report their ILC experiences influenced curriculum, instruction, assessment, engagement, and learning to a great extent — related
 - [Students with a stronger sense of belonging tend to show more academic self-confidence, motivation, engagement and achievement (review reports Pedler et al.)](stronger-belonging-linked-engagement-achievement.md) — related
-- Over four years, more than 250 ILC leaders provided multi-session professional learning to more than 32,000 California educators across more than 2,000 schools and at least 495 districts — related
 - [VSDR helped students reflect on alternative problem-solving approaches to tasks and suggest improvements to their own](vsdr-alternative-problem-solving-reflection.md) — related
 - [Teachers reported providing deep-engagement opportunities at levels similar to or greater than student reports, and about 8 in 10 attributed instruction changes to the network](teacher-reported-engagement-opportunities-increased.md) — related
 - [Teachers' written reflections attribute fraction-knowledge gains to solving and discussing tasks, studying curriculum and research, and observing students during research lessons](lesson-study-processes-teachers-report-knowledge-growth.md) — related
@@ -60,6 +59,6 @@ Cross-case findings from interviews and classroom observations at four sites. Du
 - [The four-step worked-example approach was implemented across multiple theoretical physics courses with active student participation and most students solving the final problem](four-step-worked-examples-feasible-upper-division-physics.md) — related
 - [Guided inquiry in chemistry actively involves students, increases learning independence, and is associated with higher learning achievement](guided-inquiry-advantages-achievement.md) — related
 - [Nearly all students reported increased disciplinary self-efficacy, describing greater confidence, curiosity and motivation to engage with advanced physics](disciplinary-self-efficacy-gain-quantum-course.md) — related
-- [The working-with-real-problems stage with guidance, networking, and gradation principles supported multiple correct solution paths](working-problems-stage-flexibility-finding.md) — related
+- [In the working-with-real-problems stage of a Treffinger-RME unit, students solved problems correctly in more than one way, which the authors read as flexibility](working-problems-stage-flexibility-finding.md) — related
 - [Restorative conversations empower students to solve their own problems constructively and provide a safe place for communication](restorative-conversations-empower-problem-solving.md) — related
-- [Experimental-group teachers evaluated number talks as beneficial, engaging, and supportive of students' strategies and achievement](teachers-view-number-talks-beneficial.md) — related
+- [Interviewed graduate nursing students attribute gains in active learning and thinking to group tasks, discussion and evidence-based case work in an ARCS-designed course](nursing-students-credit-arcs-course-participation-and-case-tasks.md) — related

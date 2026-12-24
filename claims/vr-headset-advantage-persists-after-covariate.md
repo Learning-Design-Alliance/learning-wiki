@@ -47,9 +47,10 @@ Supplementary ANCOVA with post-test score as dependent variable, device type as 
 ## Related Claims
 - [Media students' recalling of cultural content was significantly higher at post-test than pre-test after a metaverse-based learning experience, in a pre-test/post-test comparison](metaverse-recall-pre-post-improvement.md) — related
 - [Media students' understanding of cultural content rose significantly from pre-test to post-test after a metaverse-based learning experience, in one uncontrolled pre-post study](metaverse-understanding-pre-post-improvement.md) — related
-- [After adjusting for pre-test performance, VR-based instruction produced higher immediate post-test performance in FIDIC contract administration than traditional instruction](vr-immediate-posttest-advantage-fidic.md) — related
+- [After adjusting for pre-test performance, students in VR-based sections scored higher on an immediate FIDIC contract administration test than students in non-randomized traditional sections](vr-immediate-posttest-advantage-fidic.md) — related
 - [The VR group's four-week retention advantage over traditional instruction was smaller but statistically significant after baseline adjustment](vr-four-week-retention-advantage-fidic.md) — related
 - [No significant effect of learning activity type on quiz performance remains after adjusting for device used and previous neuroscience experience](ancova-no-effect-learning-activity-on-quiz-scores.md) — reports the opposite
 - [Gain scores in recalling, understanding and total achievement were significantly higher in the VR-headset group than the mobile-phone group](vr-headset-gain-scores-exceed-mobile.md) — related
 - [The VR-headset group achieved higher post-test recalling of cultural content than the mobile-phone group](vr-headset-recall-beats-mobile-posttest.md) — related
 - [The VR-headset group achieved higher post-test understanding of cultural content than the mobile-phone group](vr-headset-understanding-beats-mobile-posttest.md) — related
+- [After ANCOVA adjustment for pre-test scores, metaverse participation remained associated with a higher post-test score (adjusted difference 0.77, partial η² = 0.102)](ancova-adjusted-posttest-difference-metaverse.md) — related

@@ -42,7 +42,7 @@ Box-plot visualization of pretest and posttest scores by group (Figure 3): "the 
 > "In the Posttest, both groups show improvement, but the Experimental group experiences a more pronounced gain, increasing its median score from 60 to 68. The Control group’s improvement is more modest, with the median rising from 46 to 48."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Printed statistics cannot all be right: Table 1 sums of squares give a partial eta squared of 0.62 for group, not the printed 0.514; box-plot medians rise 8 points (60 to 68) in the brainstorming class while the discussion reports mean gains of 40.18 and 37.66; the gender ANCOVA has 37 students although the class had 73.
 
 ## Related Claims
 - [Brainstorming-taught students significantly outperformed conventionally taught controls on geometry posttest scores](brainstorming-outperforms-conventional-geometry-posttest.md) — related

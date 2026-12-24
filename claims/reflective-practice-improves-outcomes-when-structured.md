@@ -125,7 +125,6 @@ Review article (not itself a meta-analysis) presenting the self-regulation view 
 - [Chunking reduces working memory load](../claims/chunking-reduces-working-memory-load.md) — structured prompts manage the working-memory demands that unstructured reflection can impose.
 - [Cognitive overload degrades learning](../claims/cognitive-overload-degrades-learning.md) — reflection layered onto overloaded learners is a key failure condition for this claim.
 - [3-2-1 reflection](../strategies/3-2-1_reflection.md) — a concrete structured-reflection strategy operationalizing this claim.
-- Mastery-approach goals predict metacognitive strategies while fear of failure is negatively associated with metacognitive self-regulation — related
 - [Metacognitive prompts improve learning](metacognitive-prompts-improve-learning.md) — related
 - [Questioning Strategies Improve Learning](questioning-strategies-improve-learning.md) — related
 - [Reflection interventions in higher education have a medium positive average effect on learning that varies with duration, peer interaction and the reflective activity used](reflective-practice-evidence-mixed-in-professional-education.md) — related
@@ -151,7 +150,6 @@ Review article (not itself a meta-analysis) presenting the self-regulation view 
 - [Teacher-guided classroom discussion before reflection prompts yields higher learning gains than all other support conditions, especially on application-level items](classroom-discussion-before-prompts-higher-concept-map-learning-gains.md) — a narrower finding that bears on this claim
 - [Strategy prompts strongly increase learners' use of the prompted strategies, and the effect on comprehension is mediated by strategy use](strategy-prompts-increase-strategy-use-mediated-outcomes.md) — a narrower finding that bears on this claim
 - [Strategy Instruction Improves Writing Quality](strategy-instruction-improves-writing-quality.md) — related
-- [The article's supporting evidence is anecdotal and qualitative; empirical studies of impact on persistence, self-efficacy, and course climate are needed](micro-intervention-evidence-anecdotal-empirical-studies-needed.md) — related
 - [Negative knowledge supports three functions in professional work: certainty, efficiency, and reflection](negative-knowledge-three-functions.md) — related
 - [Providing worked examples of journal entries early (rather than delayed) yields better early journal quality and more conceptual knowledge](early-worked-examples-better-journal-quality.md) — related
 - [Self-explanation prompting is potentially effective across a range of instructional conditions](self-explanation-effective-across-instructional-conditions.md) — related
@@ -161,17 +159,14 @@ Review article (not itself a meta-analysis) presenting the self-regulation view 
 - [Learning journals can enhance metacognition and achievement, but benefits depend on reflection type and quality of instructions](learning-journals-reflection-type-moderates-benefit.md) — related
 - [Direct metacognitive instruction improves learning strategies and achievement, with largest effects when strategy instruction is combined with strategy knowledge, longer duration, and in mathematics](metacognitive-instruction-effects-meta-analyses.md) — related
 - [Combining reading comprehension and writing strategy instruction in an ITS is significantly more effective than either strategy alone](combined-reading-writing-strategy-instruction-its.md) — related
-- [Teaching more text structures and including writing each increase the effect of text structure instruction](tsi-moderators-structures-and-writing.md) — related
+- [Text structure instruction shows larger effects in studies that teach more text structures and in studies that include writing](tsi-moderators-structures-and-writing.md) — related
 - [Instructor feedback using a structured HAPA form outperformed unstructured feedback on write-up scores](structured-hapa-feedback-form-outperforms-unstructured.md) — related
 - [Interventions combining core simulation with in-situ refreshers, visual prompts, and structured micro-debriefs more often reported larger or more durable behavioural improvements.](workflow-reinforcement-durable-behavioural-change.md) — related
-- Reflective journal writing significantly improved the learning strategies subscale of self-regulation — a narrower finding that bears on this claim
-- Tenth-grade students who wrote structured reflective science journals significantly outperformed control students on overall self-regulation strategies — a narrower finding that bears on this claim
-- Students' reflection writing improved after guidance, and cloud-platform students showed greater progress in discussions, feedback, and analysis of Chinese readings — a narrower finding that bears on this claim
 - [Portfolios do not work by themselves; they only work if conditions such as mentoring, open structure, a supporting learning environment and direct learning gain are fulfilled](portfolio-conditions-for-success-mentoring-open-structure.md) — related
 - [Writing-containing active-learning treatments (writing-only and discussion+writing) yield higher exam essay performance than discussion-only treatment](writing-treatments-higher-exam-essay-than-discussion-only.md) — a narrower finding that bears on this claim
-- Students who wrote about the GRF in their unguided final reflections described favorable experiences with reflection — related
 - [CS novices' pedagogical prompt writing improved significantly on all six prompt components from pre-test to post-test after a scenario-based pedagogical prompting intervention (single group, no control)](pedagogical-prompting-intervention-improves-prompt-writing.md) — related
 - [Students wanted a clear explanation of the portfolio's purpose plus written guidance and support](students-want-clear-portfolio-information-and-support.md) — related
 - [In Study 2, scaffolded prompts before error-based self-explanation improved self-explanation quality and monitoring accuracy relative to comparisons, with no comprehension differences across prompt conditions](scaffolded-prompts-error-based-self-explanation-study2.md) — related
 - [Guided LLM use produced significantly higher academic writing quality than both unguided LLM use and no-LLM control in a randomized undergraduate experiment](guided-llm-use-writing-quality-advantage.md) — related
 - [AI benefits higher-order learning only within metacognitively scaffolded pedagogy; without scaffolds students use AI passively](ai-benefits-require-metacognitive-scaffolding.md) — a narrower finding that bears on this claim
+- [Metacognitively trained AI users generated a substantially larger proportion of higher-order prompts than placebo-trained AI users](metacognitive-training-higher-order-prompts-logs.md) — a narrower finding that bears on this claim

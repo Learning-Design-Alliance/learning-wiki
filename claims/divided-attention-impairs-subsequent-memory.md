@@ -56,3 +56,4 @@ Review reports a series of divided-attention experiments (Craik et al., 2018) wi
 - [Model-derived prediction error at encoding interacts with prediction outcome in determining subsequent recognition memory](pe-outcome-interaction-episodic-memory.md) — related
 - [Desirable difficulty: harder-to-learn conditions yield enhanced long-term retention](desirable-difficulty-enhances-long-term-retention.md) — related
 - [Older adults show performance decrements in divided-attention visual localization tasks, exacerbated by distractors and greater eccentricity, despite intact central-task performance](older-adults-divided-attention-distractor-decrements.md) — related
+- [In the pilot, scaffolded sensory withdrawal episodes were associated with stronger short-term retention (indicative non-causal d = 0.68)](scaffolded-sensory-withdrawal-retention-pilot.md) — related

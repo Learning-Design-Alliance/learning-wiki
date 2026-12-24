@@ -50,7 +50,6 @@ Cognitive walkthroughs with 12 undergraduates in Education and Society at U1, an
 - [Dialogic competence is a prerequisite for meaningful engagement with LLM-based chatbots](dialogic-competence-prerequisite-meaningful-ai-engagement.md) — related
 - [Downloading large compressed video and animation files took students one to two hours, prompting growing requests for CD and DVD copies as the course progressed](oms-download-time-barrier.md) — related
 - [Pilot engagement was strong with month-over-month user retention, and teachers used the AI primarily for consumption rather than creation](cics-pilot-engagement-consumption-over-creation.md) — reports the opposite
-- In a voluntary pilot of a GenAI practice platform, 34 of 95 registrants attempted at least one question, generating 230 submissions with highly uneven engagement — related
 - [Student chatbot queries were overwhelmingly task-oriented initial inquiries, dominated by definition requests and pasted assignment questions rather than iterative critique](initial-inquiry-dominates-chatbot-question-types.md) — related
 - [Voluntary StatBot use was highly uneven and deadline-driven, with about 27% of students never using the chatbot](uneven-zero-inflated-statbot-usage-patterns.md) — related
 - [Primary metrics improved during US holidays, attributed to more motivated voluntary users](holiday-usage-motivation-metric-improvements.md) — related
@@ -59,4 +58,4 @@ Cognitive walkthroughs with 12 undergraduates in Education and Society at U1, an
 - [There is a considerable drop in course participation during the second week of the language-learning MOOC, indicating content diversity alone is insufficient to ensure user engagement.](second-week-participation-drop-in-language-mooc.md) — related
 - [Use of the voluntary e-learning cases tended to decline over the course of the semester](casetrain-usage-declines-over-semester.md) — related
 - [Student interest in a language-learning chatbot significantly declined over an 8-week longitudinal study](chatbot-interest-declined-eight-weeks.md) — related
-- [The effect of gamification decreased after four weeks for all behavioral measures, with the decline ending sooner for attempts than for system access and IDE usage, supporting the novelty effect](gamification-novelty-effect-decrease-after-four-weeks.md) — related
+- [Gamified cohorts' lead over an earlier non-gamified cohort shrank after four weeks on all behavioral measures, for less time on attempts than on system access and IDE usage, which the authors read as a novelty effect](gamification-novelty-effect-decrease-after-four-weeks.md) — related

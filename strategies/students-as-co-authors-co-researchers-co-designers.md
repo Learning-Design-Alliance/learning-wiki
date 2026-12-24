@@ -17,7 +17,7 @@ sources:
 # Engage students as co-authors, co-researchers, and co-designers of educational praxis with staff
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 review), `q3` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · no claims cited
 
 ## Description
 A forward-looking recommendation from the review: the JUTLP community is "urged to engage with students as co-authors, co-researchers, and co-designers" to report on educational praxis with staff and to open up new avenues for student contributions to knowledge and the mission of JUTLP over the next 20 years.
@@ -39,7 +39,6 @@ A forward-looking recommendation from the review: the JUTLP community is "urged 
 
 ## Claims
 
-- [JUTLP scholarship shifted from studying students as passive objects of research toward students as active, agentic participants, partners and leaders](../claims/jutlp-shift-passive-objects-to-agentic-partners.md) [+W]
 
 ## Related Strategies
 

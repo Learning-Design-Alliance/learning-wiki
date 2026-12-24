@@ -46,4 +46,4 @@ The review reports the Learning Disabilities Summit consensus group's three iden
 
 ## Related Claims
 - [RtI studies use three identification methods for struggling readers with no consensus on criteria](rti-identification-methods-no-consensus.md) — related
-- [Different responsiveness-determination approaches (status vs. slope, criteria, domains, cut points) identify different students as adequate and inadequate responders, with little or no overlap](rti-responsiveness-criteria-disagree.md) — related
+- [Different ways of determining response to intervention (status vs. slope, criteria, domains, cut points) are likely to identify different students as adequate and inadequate responders, and there may be little or no overlap](rti-responsiveness-criteria-disagree.md) — related

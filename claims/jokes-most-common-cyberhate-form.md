@@ -46,6 +46,5 @@ Descriptive analysis of the cross-national sample's frequency rates found that "
 
 
 ## Related Claims
-- The RAT model explains more variance in religious-related than ethnic-related cyberhate victimization — related
 - [Witnessing cyberhate is positively associated with cyberhate victimization among adolescents](witnessing-cyberhate-predicts-victimization.md) — related
 - [Instructive parental mediation is negatively associated with cyberhate victimization, while restrictive mediation is positively associated](parental-mediation-form-matters-cyberhate.md) — related

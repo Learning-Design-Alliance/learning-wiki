@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Multimodal teaching produced a significant within-group receptive vocabulary gain for Thai primary EFL students (effect size 0.56) but no significant between-group advantage over regular teaching
-description: Multimodal teaching produced a significant within-group receptive vocabulary gain for Thai primary EFL students (effect size 0.56) but no significant between-group advantage over regular teaching
+title: "Receptive vocabulary rose from pretest to posttest in a Thai grade 5 class taught multimodally (effect size 0.56), but the class did not score significantly higher than a regularly taught grade 6 class"
+description: "Receptive vocabulary rose from pretest to posttest in a Thai grade 5 class taught multimodally (effect size 0.56), but the class did not score significantly higher than a regularly taught grade 6 class"
 id: multimodal-receptive-vocabulary-gains-thai-primary
 status: review
 generated:
@@ -9,7 +9,6 @@ generated:
   at: 2026-12-11
 evidence_strength: mixed
 newest_evidence: 2023
-source_checked: 2026-12-11
 sources:
   - id: bansong-2023
     resource: "https://doi.org/10.5539/jel.v12n6p46"
@@ -37,11 +36,11 @@ sources:
     rigour: 1
 ---
 
-# Multimodal teaching produced a significant within-group receptive vocabulary gain for Thai primary EFL students (effect size 0.56) but no significant between-group advantage over regular teaching
+# Receptive vocabulary rose from pretest to posttest in a Thai grade 5 class taught multimodally (effect size 0.56), but the class did not score significantly higher than a regularly taught grade 6 class
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (3 entries) · causal `r1` · `q2` · `i2` medium
-> **Currency** · newest study 2023 · checked against its sources 2026-12-11 (automated, 3 of 3 entries) · not reviewed by a person
+> **Currency** · newest study 2023 · not yet checked against its sources · not reviewed by a person
 > **Design limits** · Bansong 2023 (2): groups were assigned but students were analysed as independent · Bansong 2023 (3): groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-11)
 
 ## Subclaims
@@ -90,3 +89,6 @@ Between-group comparison in the receptive-test results of the quasi-experiment. 
 ## Related Claims
 - [Both the experimental and control groups improved significantly from pretest to posttest on the study's second vocabulary measure, and the experimental group scored significantly higher at posttest](multimodal-vocabulary-posttest-advantage-thai-primary.md) — related
 - [Receptive vocabulary scores rose significantly from pre-test to post-test within both paper-flashcard and digital-flashcard groups over 12 weeks](pf-df-significant-rv-gains.md) — related
+- [The self-learning website produced no significant learning-outcome advantage over regular instruction in a Grade 7 TLE-ICT quasi-experiment](no-significant-difference-website-vs-control.md) — related
+- [Both experimental and control groups of Grade 7 TLE-ICT students showed significant learning improvements from pre-test to post-test](both-groups-significant-learning-improvements-tle-ict.md) — related
+- [Thai first and second graders' English vocabulary scores rise from pre-test to post-test over 16 hours of multimodal lessons, in one group with no comparison group](multimodal-vocabulary-lessons-thai-grade-1-2-prepost.md) — related

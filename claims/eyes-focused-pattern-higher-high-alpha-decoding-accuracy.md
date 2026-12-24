@@ -48,6 +48,4 @@ Individual-level correlation analysis among 84 participants performing an old-ne
 ## Related Claims
 - [Higher eye movement consistency is associated with higher ERP decoding accuracy and faster face recognition responses](consistency-erp-decoding-accuracy-faster-responses.md) — related
 - [Decoding results are not confounded by oculomotor artifacts: raw eye movement, fixation, and EOG data fail to decode old vs new faces](decoding-not-oculomotor-confound.md) — related
-- ERP and alpha-band EEG signals decode old vs new faces above chance, with the high-alpha band more discriminative than the low-alpha band — related
 - [Higher eye movement consistency is associated with shorter peak latency of high-alpha decoding accuracy, reflecting more efficient neural representation development](eye-movement-consistency-shorter-decoding-latency.md) — related
-- SVM weight topography shows central and parietal electrodes contribute most to decoding, with eyes-focused participants showing more right-central contribution — related

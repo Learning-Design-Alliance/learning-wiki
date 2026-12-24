@@ -47,7 +47,6 @@ Within-group comparison of mid-term and final CE APP scores in the randomized tr
 
 ## Related Claims
 - [Overestimating students in the intervention group showed the highest ∆S in CE-assessed scores during the second half of training](ig-overestimators-largest-gain.md) — a narrower finding that bears on this claim
-- Individual growth curves demonstrated continuous improvement for most students over the training period. — related
 - [Both groups improved over the internship period, but the experimental group showed gains earlier](simroid-robot-both-groups-improved-over-time.md) — related
 - [Student self-assessment and CE assessment showed a moderately strong positive association at the end of training in both groups](end-training-self-ce-agreement-moderate.md) — related
 - [Mid-term self-assessment did not significantly improve final CE-assessed APP total scores compared with control](self-assessment-no-final-app-score-difference.md) — related

@@ -45,15 +45,12 @@ A response piece assessing the Zacharia et al. (2015) literature review from a v
 
 
 ## Related Claims
-- The body of literature on guidance for inquiry with virtual and remote labs has weaknesses exposed by the 2015 review — related
 - [Guidance in computer-supported inquiry learning is unevenly distributed across the five inquiry phases](guidance-uneven-across-inquiry-phases.md) — related
 - [Inquiry learning in a virtual laboratory on Archimedes' principle produces significant conceptual knowledge gains in all three guidance conditions](significant-learning-gains-all-inquiry-conditions-archimedes.md) — related
 - [Combining a video experiment with a virtual experiment does not foster conceptual understanding more than a virtual experiment alone during remote schooling](video-virtual-combination-no-advantage-over-virtual-only.md) — related
-- [Guided inquiry learning with virtual and video experiments during Covid-19 remote schooling significantly improves seventh-graders' conceptual understanding in physics](remote-inquiry-virtual-video-experiments-improve-conceptual-understanding.md) — related
+- [Seventh-graders' conceptual understanding scores in physics rose from pre-test to post-test across a guided remote lesson with virtual and video experiments](remote-inquiry-virtual-video-experiments-improve-conceptual-understanding.md) — related
 - [STEM faculty implemented the five inquiry phases online during COVID-19 emergency remote teaching](faculty-implemented-inquiry-phases-online-covid.md) — related
-- [Some students found the guided-inquiry worksheet activities insufficiently thought-provoking and the data exchange troublesome](students-criticize-inquiry-worksheets-low-thinking.md) — related
-- [Students reported that the virtual-lab lesson made learning fun, helped them figure out concepts themselves, and supported thinking like real scientists](students-report-simulation-lesson-fun-and-concept-figuring.md) — related
-- The virtual and remote labs literature to 2015 can be characterized by its most influential publications, most researched topics, and evolving topic interest — related
+- [In feedback on a guided-inquiry simulation lesson, one student comment called the worksheet insufficiently thought-provoking and another called the data exchange troublesome](students-criticize-inquiry-worksheets-low-thinking.md) — related
 - [Virtual and remote labs reduce the costs associated with conventional hands-on labs](virtual-remote-labs-reduce-hands-on-lab-costs.md) — related
 - [Virtual laboratories match physical laboratories on conceptual mastery, with domain-specific advantages and disadvantages](virtual-matches-physical-conceptual-mastery.md) — related
 - [Students reported that pairing hands-on real tools with virtual tools helped them verify and understand both instruments](students-report-real-and-virtual-tools-mutually-supporting.md) — related

@@ -52,3 +52,4 @@ Bootstrapped mediation analysis (5,000 iterations, Process Model 4) in the N = 2
 - [Cooperative games increase students' feeling of social relatedness in physical education class](cooperative-games-increase-social-relatedness.md) — related
 - [The relationship of perceived social relatedness to agentic engagement is fully mediated by both mastery-approach and performance-approach goals](social-relatedness-fully-mediated-agentic-engagement.md) — related
 - [Instructional approach operates indirectly through autonomy and competence, while task type operates primarily through autonomy](differentiated-mediation-autonomy-competence.md) — related
+- [Within the board-game group, an exploratory mediation analysis was consistent with anxiety reduction relating to grammar gains through increased motivation, with modest evidence](mediation-anxiety-to-grammar-gains-via-motivation.md) — related

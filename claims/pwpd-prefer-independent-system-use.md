@@ -42,7 +42,7 @@ Semi-structured interviews with twelve PwPD and two relatives explored system ut
 > "As result of the interviews, ten PwPD said that they prefer to use this kind of system by them- selves rather than under clinical supervision."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: the text says 61% of participants had difficulty recovering from mistakes, but Table 5 shows 39% agree, 36% neutral, 25% disagree: neutral answers were counted as difficulty
 
 ## Related Claims
 -

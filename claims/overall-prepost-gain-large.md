@@ -48,3 +48,4 @@ Pre-post comparison across all study groups in the randomized trial: combined ra
 ## Related Claims
 - [First-year medical students' quiz scores on decision-making biases and decision science concepts rose from pre-test to post-test after an outdoor experiential learning workshop, in one uncontrolled pre-post study](outdoor-experiential-workshop-improved-decision-making-quiz-scores.md) — related
 - [A pilot study of SAFMEDS for ECG interpretation found percentage-correct scores rose from baseline to post-test in one uncontrolled pre-post study (Cohen's d = 2.05)](safmeds-pilot-large-effect-ecg.md) — related
+- Students in all three conditions made large pre-to-post gains (overall d = 0.95), with no floor or ceiling effects and no class declining — related

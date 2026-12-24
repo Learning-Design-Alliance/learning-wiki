@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Allowing learners to drop flashcards they deem learned impairs later recall, and dropped items receive low judgments of learning
-description: Allowing learners to drop flashcards they deem learned impairs later recall, and dropped items receive low judgments of learning
+title: "Allowing learners to drop flashcards they deem learned slightly lowered later recall (59% vs. 63%), and learners rated dropped items only about 50% likely to be recalled"
+description: "Allowing learners to drop flashcards they deem learned slightly lowered later recall (59% vs. 63%), and learners rated dropped items only about 50% likely to be recalled"
 id: dropping-flashcards-hurts-recall
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 2
 ---
 
-# Allowing learners to drop flashcards they deem learned impairs later recall, and dropped items receive low judgments of learning
+# Allowing learners to drop flashcards they deem learned slightly lowered later recall (59% vs. 63%), and learners rated dropped items only about 50% likely to be recalled
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · review `r2` · `q2`
@@ -37,7 +37,7 @@ Nate Kornell and Robert A. Bjork. (2007). The promise and perils of self-regulat
 
 `q2 · i?` · `review · r2`
 
-The review reports the authors' computerized flashcard experiments with two 20-item English-Swahili lists studied for 10 min each. "Performance was better when people could not drop items (63% accuracy vs. 59%)", contrary to the hypothesis that dropping would help.
+The review reports the authors' computerized flashcard experiments with two 20-item English-Swahili lists studied for 10 min each. "Performance was better when people could not drop items (63% accuracy vs. 59%)", contrary to the hypothesis that dropping would help. When participants who dropped every item early were excluded, the difference (61% vs. 59%) was not significant. The average judgment of learning for dropped items was 51%.
 
 > "In fact, the opposite happened: Performance was better when people could not drop items (63% accuracy vs. 59%)."
 

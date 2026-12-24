@@ -66,6 +66,5 @@ Group simple effects analysis found the measured dimension "significantly higher
 ## Related Claims
 - [Attention was significantly higher in the STEAM instruction group at mid-test and post-test](steam-shaolin-attention-higher.md) — related
 - [Intervention type and measurement time interacted for all five learning engagement dimensions](steam-shaolin-engagement-interaction.md) — related
-- Interviewed STEAM-group students reported positive perceptions of the integrated curriculum — related
 - [Learning motivation was significantly higher in the STEAM teaching group at mid-test and post-test](steam-shaolin-motivation-higher.md) — related
 - [Satisfaction was significantly higher in the STEAM teaching group at post-test](steam-shaolin-satisfaction-posttest.md) — related

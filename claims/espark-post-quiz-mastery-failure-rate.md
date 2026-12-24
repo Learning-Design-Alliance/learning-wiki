@@ -47,7 +47,7 @@ Analysis of eSpark log data on 2078 completed quests from September 10 to May 6.
 
 ## Related Claims
 
-- [Mastery learning implementation did not reduce material covered or instructional pace, contradicting the Robin Hood contention](mastery-learning-did-not-slow-pace-or-scope.md) — the general claim this finding bears on, with the studies behind it
+- [Teachers trained in mastery learning reported covering as much material as in prior years, contradicting the Robin Hood contention](mastery-learning-did-not-slow-pace-or-scope.md) — the general claim this finding bears on, with the studies behind it
 - [Using the ePSRL Management System shows no significant difference in mean assessment results or mean attempts per quiz between users and non-users](epsrl-no-difference-assessment-results-quiz-attempts.md) — related
 - [In CPS ninth-grade math sections using mastery-based or weekly grading, those categories determined nearly all of the final grade; otherwise assessments carried the highest weight, with a median of 60 percent exceeding the CPS/CTU 50 percent recommendation](cps-gradebook-category-weights-assessments-dominate.md) — related
 - [Retrieval Failure Reduces Benefit](retrieval-failure-reduces-benefit.md) — related
@@ -62,3 +62,4 @@ Analysis of eSpark log data on 2078 completed quests from September 10 to May 6.
 - [Mastery Learning students' formative assessment scores improved on second attempts in the Understand, Analyze, and Evaluate modules](fa-retakes-improve-pcp-module-scores.md) — related
 - [Mastery learning strategy raised the proportion of students earning A from 20 percent to 80 then 90 percent in a test theory course](mastery-strategy-cognitive-outcomes-test-theory.md) — related
 - [In a 10-day classroom mastery experiment, achievement reached mastery levels but learning-time trends did not decrease as mastery theory predicts](study1-achievement-mastery-without-time-variability-reduction.md) — related
+- [AI Cosmos learners' programs reached criterion-level algorithmic mastery more often than LLM-as-Teacher learners' did; the difference from a vanilla LLM, which had a similar passing rate, was not significant](ai-cosmos-criterion-mastery-vs-passing-score.md) — related

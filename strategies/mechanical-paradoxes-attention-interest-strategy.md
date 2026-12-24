@@ -17,7 +17,7 @@ sources:
 # Use mechanical paradoxes and scientific games to capture student attention and increase interest in studying physics
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 2 claims (2 for) · 2 studies (1 causal, 1 design), `q1` · 0 of 2 report an effect size · 2 claims rest on one study
+> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q1` · 0 of 1 report an effect size · 1 claim rests on one study
 
 ## Description
 The article recommends using paradoxes — instruments with surprising properties that seem not to follow the laws of physics — together with scientific games during lessons. Careful observation of the experiments shows the phenomena are fully consistent with the laws of physics, overcoming the initial sense of wonder, and students beginning mechanics are attracted by paradoxes and helped by the teacher to explain them with Newton's laws.
@@ -42,7 +42,6 @@ The article recommends using paradoxes — instruments with surprising propertie
 ## Claims
 
 - [Experimental-group students reported enjoying learning Newton's Laws through game-based projects and wanted the method used in other lessons](../claims/pbl-game-student-enjoyment-interviews.md) [+W]
-- [Students reported that the virtual-lab lesson made learning fun, helped them figure out concepts themselves, and supported thinking like real scientists](../claims/students-report-simulation-lesson-fun-and-concept-figuring.md) [+W]
 
 ## Related Strategies
 - 

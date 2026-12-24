@@ -45,8 +45,6 @@ Complementary process evaluation survey data from intervention schools: "92 perc
 
 
 ## Related Claims
-- Pupils and school staff held generally positive views of the chess intervention despite the null impact result — possibly the same claim (merge candidate)
-- Chess lessons were less effective when the class teacher did not actively take part in the intervention — related
 - [The Chess in Primary Schools programme showed no evidence of a positive impact on Key Stage 2 mathematics attainment one year after the intervention ended](chess-primary-schools-no-impact-ks2-maths.md) — related
 - [The chess intervention showed no evidence of positive impact on Key Stage 2 reading and science scores](chess-no-impact-reading-science.md) — related
 - [Prior large-scale studies of chess in schools reported positive attainment effects, in contrast to this trial's null result](chess-attainment-prior-positive-studies-contrast.md) — related

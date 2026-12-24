@@ -48,6 +48,7 @@ The article describes a five-step instructional sequence: information about the 
 ## Related Strategies
 
 - [Implement classroom videogame interventions with teacher training, curriculum alignment, extended schedules, and administrative support](videogame-classroom-implementation-recommendations.md)
+- [Five-stage chatbot-design activity sequence with intercultural content choices](five-stage-didactic-chatbot-design-strategy.md)
 
 ## Examples
 -

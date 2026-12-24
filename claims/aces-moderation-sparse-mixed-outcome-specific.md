@@ -50,4 +50,3 @@ Review synthesis of five studies assessing moderators. The review reports school
 ## Related Claims
 - [Moderation by race/ethnicity: White children show significantly greater flourishing decrements as ACEs increase, while Black and Hispanic children show steeper declines in family resilience](race-moderation-white-steeper-flourishing-decline.md) — related
 - [As cumulative ACEs increase, children's probability of flourishing (learning interest, task completion, self-regulation) and family resilience decrease across race/ethnicity and income groups](aces-decrease-flourishing-and-family-resilience-all-groups.md) — related
-- The moderated-mediation effect of family resilience on the ACEs-curiosity-in-learning relationship is significantly greater for Black than for White children — related

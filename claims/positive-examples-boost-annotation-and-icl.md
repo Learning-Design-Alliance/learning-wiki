@@ -64,7 +64,4 @@ RQ2 in-context learning experiment on the same 50 instances as annotation round 
 
 
 ## Related Claims
-- Reviews rewritten with lazy thinking annotations outperform original reviews on constructiveness, justification, and adherence — related
-- Zero-shot LLMs struggle to identify lazy thinking classes, and target-segment-only input generally outperforms review-plus-target input — related
-- Instruction-based fine-tuning on LAZY REVIEW significantly improves LLM lazy-thinking detection over zero-shot and few-shot baselines — related
 - [Static random exemplar selection outperforms similarity-based selection, and adding more exemplars does not enhance performance](static-random-exemplars-beat-similarity-selection.md) — related

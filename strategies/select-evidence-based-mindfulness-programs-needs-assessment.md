@@ -46,6 +46,7 @@ The brief advises selecting specific programs or strategies based on a needs ass
 - [Examine literacy screening data for intersectional differences not apparent from simple disaggregation and consider student and school characteristics together when targeting supports](intersectional-screening-data-analysis-strategy.md)
 - [Needs and Wants Assessment with Likert Scales](needs_and_wants_assessment_with_likert_scales.md)
 - [Use achievement and contextual data at school, classroom, and student levels to target instruction](three-level-data-use-instructional-targeting.md)
+- [Match the format of a school stress programme to local need and capacity](match-school-stress-program-format-to-local-need.md)
 
 ## Examples
 -

@@ -59,10 +59,10 @@ Discussion-section finding from an interview study of 10 Jordanian secondary-sch
 - [Self-regulated learning improves achievement](self-regulated-learning-improves-achievement.md) — a broader claim this one bears on
 - [In the performance phase, AI tools helped learners organize tasks and supported metacognitive monitoring, but sometimes inaccurately reflected tasks and lacked in-depth responses](ai-performance-phase-benefits-and-drawbacks.md) — related
 - [Successful discoverers regulate learning more systematically, planning experiments and monitoring progress, while unsuccessful learners work unsystematically](regulation-distinguishes-successful-discoverers.md) — related
-- Korean EFL middle school students desire extra help with writing to achieve balanced English competence — related
 - [Reflection deepens over time as students move from describing observations to intuitive evaluation](reflection-deepens-over-time-schmidt-brown.md) — related
 - [E-learning fosters learner autonomy and self-directed learning by enabling students to control pace, time, and content](elearning-fosters-learner-autonomy-self-direction.md) — related
 - [Pair's self-evaluation performed every four sessions may make students more aware of their reading level and progress, enabling strategies for improvement crucial for modification of the self-concept](pair-self-evaluation-metacognitive-awareness.md) — related
 - [Embedded reflective writing in e-learning fostered metacognitive engagement and transformative learning beyond formal objectives](reflective-writing-elearning-metacognitive-transformative.md) — related
 - [After deep explanation of recoil, 18 students reported learning something new and benefiting from the discussion](post-instruction-students-receptive-recoil-discussion.md) — related
 - [Interviewed teachers reported no increase in DI implementation but greater conscious, intentional use of existing differentiated practices and stronger collaboration orientation](pdp-qualitative-awareness-collaboration.md) — related
+- [Qualitative data from interviews and observations indicated learners developed increased agency, goal setting, self-monitoring and independent learning during the TSCL intervention](tscl-qualitative-agency-emergence.md) — related

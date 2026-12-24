@@ -71,7 +71,3 @@ Study 1 easy-part correlation between state boredom and the easy-part test score
 ## Related Claims
 - [Test boredom correlates negatively with math grades but not with the math test score in Study 1](test-boredom-negative-grades-not-test-score.md) — related
 - [Test boredom relates positively to over- and underchallenge and negatively to intrinsic and extrinsic value](test-boredom-antecedents-control-value.md) — related
-- The experimental manipulation succeeded: most participants reported overchallenge during difficult tasks and underchallenge during easy tasks — related
-- The number of manipulation trials showed little variation across participants and was deliberately not statistically controlled — related
-- A single boredom item correlated strongly with the full TBS-S scale in both the easy and difficult test parts — related
-- Residual covariances were specified between specific item pairs in the Study 1 measurement-invariance test of the TBS-S across difficult and easy test parts — related

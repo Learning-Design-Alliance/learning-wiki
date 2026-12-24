@@ -46,7 +46,6 @@ The review's analysis of implementation gaps reports "profound inequalities" bet
 
 
 ## Related Claims
-- [Metaverse adoption in education and finance faces challenges including cybersecurity, legislation needs, and digital divide issues](metaverse-challenges-cybersecurity-digital-divide.md) — related
 - [Scalability and accessibility gaps persist: software systems struggle to reach under-resourced regions while robot systems face high hardware costs](tutoring-systems-scalability-gaps.md) — a broader claim this one bears on
 - [Infrastructure inequities — chronic bandwidth limitations, power outages, and device incompatibility — severely disrupt proctored assessments and exacerbate educational disadvantages in low-resource settings](infrastructure-inequities-disrupt-proctored-assessments.md) — a narrower finding that bears on this claim
 - [Tertiary institutions face substantial ICT infrastructure constraints, with 54.2% of colleges lacking well-equipped computer laboratories and only 46% ICT usage reported](ict-infrastructure-constraints-tertiary-colleges.md) — a narrower finding that bears on this claim

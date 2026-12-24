@@ -1,7 +1,7 @@
 ---
 type: claim
-title: All six oral-language dimensions improved significantly, with the largest gains in verbal fluency, phonological development, pragmatic skills, and receptive and expressive vocabulary
-description: All six oral-language dimensions improved significantly, with the largest gains in verbal fluency, phonological development, pragmatic skills, and receptive and expressive vocabulary
+title: "In one uncontrolled pre-post study, scores on all six oral-language dimensions were significantly higher after a rhymes, chants, and tongue twisters intervention, with the largest rises in verbal fluency, phonological development, pragmatic skills, and vocabulary"
+description: "In one uncontrolled pre-post study, scores on all six oral-language dimensions were significantly higher after a rhymes, chants, and tongue twisters intervention, with the largest rises in verbal fluency, phonological development, pragmatic skills, and vocabulary"
 id: oral-language-dimension-gains-significant
 status: review
 generated:
@@ -9,7 +9,6 @@ generated:
   at: 2026-12-23
 evidence_strength: weak
 newest_evidence: 2026
-source_checked: 2026-12-23
 sources:
   - id: acosta-ortiz-np-2026
     title: Acosta-Ortiz NP 2026
@@ -25,11 +24,11 @@ sources:
     rigour: 1
 ---
 
-# All six oral-language dimensions improved significantly, with the largest gains in verbal fluency, phonological development, pragmatic skills, and receptive and expressive vocabulary
+# In one uncontrolled pre-post study, scores on all six oral-language dimensions were significantly higher after a rhymes, chants, and tongue twisters intervention, with the largest rises in verbal fluency, phonological development, pragmatic skills, and vocabulary
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 2 studies · 2 causal `r1` · `q2`
-> **Currency** · newest study 2026 · checked against its sources 2026-12-23 (automated, 2 of 2 entries) · not reviewed by a person
+> **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Each of the six dimensions showed a statistically significant paired increase, with verbal fluency rising from 6.26 to 7.21 (t(340) = −6.259) and phonological development from 6.69 to 7.62 (t(340) = −7.008). [→ Acosta-Ortiz NP 2026](#acosta-ortiz-np-2026)
@@ -58,7 +57,7 @@ Same paired-samples t-test analysis; listening comprehension showed the smallest
 > "In listening comprehension, the mean increased from 7.55 to 7.94, with a significant difference, t(340) = −2.749; p = 0.006. This was the most modest change, possibly because this dimension already had a relatively high initial score."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The printed SDs of the paired differences (e.g. 13.819 for the global score, against 10.263 and 9.251 at the two tests) are what two uncorrelated samples would give, so the same 341 children's pre and post scores appear unrelated; pre and post records may not have been matched. Table 5's percentages are also divided by 682, not 341.
 
 ## Learner Variables
 - [Communication Skills](../learner-variables/communication-skills.md) — outcome: measured as an outcome of the instruction studied

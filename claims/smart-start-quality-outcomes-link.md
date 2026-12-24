@@ -11,8 +11,8 @@ evidence_strength: weak
 newest_evidence: 2016
 sources:
   - id: wechsler-2016
-    resource: "http://creativecommons.org/licenses/by-nc/4.0/"
-    title: "Wechsler, M., Kirp, D., Tinubu Ali, T., Gardner, M., Maier, A., Melnick, H., & Shields, P. (2016). The road to high-quality early learning: Lessons from the states. Palo Alto: Learning Policy Institute. http://creativecommons.org/licenses/by-nc/4.0/"
+    resource: "https://eric.ed.gov/?id=ED606328"
+    title: "Wechsler, M., Kirp, D., Tinubu Ali, T., Gardner, M., Maier, A., Melnick, H., & Shields, P. (2016). The road to high-quality early learning: Lessons from the states. Palo Alto: Learning Policy Institute. https://eric.ed.gov/?id=ED606328"
     author: "Wechsler, M., Kirp, D., Tinubu Ali, T., Gardner, M., Maier, A., Melnick, H., & Shields, P."
     q: 2
     i: "?"
@@ -33,7 +33,7 @@ sources:
 
 ### Wechsler 2016
 
-Wechsler, M., Kirp, D., Tinubu Ali, T., Gardner, M., Maier, A., Melnick, H., & Shields, P. (2016). The road to high-quality early learning: Lessons from the states. Palo Alto: Learning Policy Institute. http://creativecommons.org/licenses/by-nc/4.0/
+Wechsler, M., Kirp, D., Tinubu Ali, T., Gardner, M., Maier, A., Melnick, H., & Shields, P. (2016). The road to high-quality early learning: Lessons from the states. Palo Alto: Learning Policy Institute. https://eric.ed.gov/?id=ED606328
 
 `q2 · i?` · `associational · r?`
 
@@ -46,3 +46,4 @@ The report's North Carolina case study summary attributes this correlational fin
 
 ## Related Claims
 - [Only about half of eligible children attend NC Pre-K, leaving almost 33,000 eligible children per year unserved](nc-pre-k-half-of-eligible-children-unserved.md) — related
+- [Educator professional development improved educator engagement in movement activities, which was positively associated with children's physical activity (ACTNOW trial)](actnow-pd-engagement-associated-child-physical-activity.md) — related

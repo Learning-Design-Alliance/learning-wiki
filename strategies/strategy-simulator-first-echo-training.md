@@ -55,6 +55,7 @@ NPE and TNE guidelines recommend that learners first acquire basic echocardiogra
 
 - [Use virtual simulations to enhance cognitive learning while prioritizing in-person laboratory sessions for psychomotor and technical skills](virtual-simulations-cognitive-in-person-psychomotor.md)
 - [Use simulation-mannequin training for the initial stages of TEE training](simulation-first-initial-tee-training-strategy.md)
+- [Teach echocardiography in monthly stages with heart models, 4D images and student mind maps](echocardiography-monthly-stages-heart-models-student-mind-maps.md)
 
 ## Examples
 -

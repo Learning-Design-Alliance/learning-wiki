@@ -46,4 +46,3 @@ This is the editorial's second stated takeaway from the seven responses, an auth
 
 ## Related Claims
 - [The paper reports that culturally responsive pedagogies are associated with more student engagement, agency, and responsibility for seeking information](crse-pedagogies-engagement-agency-claim.md) — a narrower finding that bears on this claim
-- Sustainable AI adoption depends on the interaction of three interdependent conditions: normative friction, governance-based equity, and epistemic integrity — related

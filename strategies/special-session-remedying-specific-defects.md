@@ -48,4 +48,4 @@ The article recommends that a special instructional session, independent of regu
 -
 
 ## Key Sources
-- Buford Johnson. (1918). The Use of Tests in the Evaluation of Methods of Instruction. The Journal of Educational Psychology. https://www.google.com/search?q=The+Use+of+Tests+in+the+Evaluation+of+Methods+of+Instruction+Johnson+1918
+- Johnson, B. (1920). The use of tests in the evaluation of methods of instruction. *Journal of Educational Psychology, 11*(2), 78-88. [doi:10.1037/h0072681](https://doi.org/10.1037/h0072681)

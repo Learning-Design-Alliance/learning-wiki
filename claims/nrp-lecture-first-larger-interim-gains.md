@@ -46,5 +46,5 @@ Prospective cohort study of 33 neonatal staff randomly assigned to Group A (n = 
 
 ## Related Claims
 - [Final NRP test scores did not differ significantly between lecture-then-simulation and simulation-then-lecture training orders](nrp-final-scores-no-order-difference.md) — related
-- [Among trainees with under 24 months of experience, lecture-then-simulation produced larger early gains while simulation-then-lecture produced larger gains after the lecture turn](nrp-junior-trainees-sequence-dependent-gains.md) — related
+- [Among trainees with under 24 months of experience, those taught lecture-first gained more by the interim test and those taught simulation-first gained more after their lecture, with no difference in final scores](nrp-junior-trainees-sequence-dependent-gains.md) — related
 - [Simulation-then-lecture trainees showed a significantly larger score increase after the second (lecture) turn than lecture-then-simulation trainees](nrp-simulation-first-larger-second-turn-gain.md) — related

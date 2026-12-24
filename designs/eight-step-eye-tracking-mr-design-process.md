@@ -64,4 +64,4 @@ A design framework in which MR applications for hands-on STEM experiments are de
 -
 
 ## Key Sources
-- D. Sonntag, O. Bodensiek. (2021). EYE-TRACKING-BASED DESIGN OF MIXED REALITY LEARNING ENVIRONMENTS IN STEM. Technische Universität Braunschweig. https://scholar.google.com/scholar?q=Eye-Tracking-Based+Design+of+Mixed+Reality+Learning+Environments+in+STEM
+- D. Sonntag, O. Bodensiek. (2021). EYE-TRACKING-BASED DESIGN OF MIXED REALITY LEARNING ENVIRONMENTS IN STEM. Technische Universität Braunschweig. [doi:10.21125/inted.2021.1990](https://doi.org/10.21125/inted.2021.1990)

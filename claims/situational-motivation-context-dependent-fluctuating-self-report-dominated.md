@@ -47,7 +47,6 @@ The commentary summarizes Törmänen et al.'s (2025) systematic review of 80 emp
 
 
 ## Related Claims
-- Mainstream motivation theories have extended toward identity and culture but keep explanatory constructs within individuals — related
 - [Most variance in students' epistemic emotions was situational (within-person) fluctuation, with 18–37% due to between-person variability.](within-person-fluctuation-dominates-epistemic-emotions.md) — related
 - [Affective experience during situated collaborative problem solving is organized around a stable epistemic core linking curiosity, optimism, and confusion with short-range persistence](stable-epistemic-core-curiosity-optimism-confusion-cps.md) — related
 - [Elementary school children show substantial day-to-day within-person fluctuations in sleep quality, time in bed, daytime tiredness, and working memory performance](children-daily-fluctuations-sleep-and-working-memory.md) — related
@@ -55,8 +54,5 @@ The commentary summarizes Törmänen et al.'s (2025) systematic review of 80 emp
 - [A small a priori set of motivational constructs risks three failures in explaining situated motivated action](a-priori-construct-sets-risk-three-failures.md) — related
 - [Interconnections between motivational constructs and learning are complex and temporal, evidenced by 78% (n = 14) of momentary-wave studies](complex-temporal-interconnections-motivation-learning.md) — related
 - [Situational motivation is influenced by the learning context, with evidence mainly from situation-specific studies (65%) rather than momentary studies (28%)](situational-motivation-influenced-by-learning-context.md) — a narrower finding that bears on this claim
-- Situational motivation research splits into two waves: situation-specific offline measurement (n = 62) dominates, while momentary online measurement (n = 18) remains scarce — possibly the same claim (merge candidate)
 - [Optimal task design determined in laboratory studies may depend on learners' level of effort-by-allocation](task-design-depends-on-effort-allocation.md) — related
-- Most theorized individual difference constructs have been examined in sourcing research, but several motivation and personality constructs remain unstudied — related
-- Expectancy-value theory research previously neglected value-facet differentiation, long time spans with multiple waves, and domain-specific patterns — related
 - [State belonging fluctuates frequently while trait belonging is relatively stable, and the two require different measurement](state-versus-trait-belonging-distinction.md) — related

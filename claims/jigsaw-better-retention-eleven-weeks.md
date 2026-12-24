@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Jigsaw cooperative learning produced better retention of knowledge after 11 weeks than traditional teaching
-description: Jigsaw cooperative learning produced better retention of knowledge after 11 weeks than traditional teaching
+title: "Seventh graders taught with jigsaw scored higher on a retention test after 11 weeks than a traditionally taught class"
+description: "Seventh graders taught with jigsaw scored higher on a retention test after 11 weeks than a traditionally taught class"
 id: jigsaw-better-retention-eleven-weeks
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 1
 ---
 
-# Jigsaw cooperative learning produced better retention of knowledge after 11 weeks than traditional teaching
+# Seventh graders taught with jigsaw scored higher on a retention test after 11 weeks than a traditionally taught class
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
@@ -42,11 +42,10 @@ The same quasi-experiment administered swtAT as a retention test after 11 weeks 
 > "there is a significant difference between the experimental and control groups in terms of retention of knowledge after 11 weeks (t (51)= 9,74; p<0,05)"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The article contradicts itself on assignment (the abstract says students were picked at random from both classes; the method says one of two classes was selected). Table 1 gives maximum scores of 15 and 25, yet the means run from 44 to 74.
 
 ## Related Claims
-- [Jigsaw cooperative learning produced higher achievement than traditional teaching in the 7th-grade unit \"Science within Time\"](jigsaw-higher-achievement-science-within-time.md) — related
-- Before instruction, the jigsaw and traditional groups were equivalent on prior knowledge, unit pre-test, and prior grades — related
+- [Seventh graders taught the unit "Science within Time" with jigsaw scored higher on achievement tests than traditionally taught students](jigsaw-higher-achievement-science-within-time.md) — related
 - [Jigsaw cooperative learning produces higher posttest achievement than traditional teaching for preschool sense-organs instruction](jigsaw-outperforms-traditional-preschool-sense-organs.md) — related
 - [Jigsaw cooperative learning produced higher laboratory material recognition post-test scores than traditional instruction in General Physics Laboratory-I](jigsaw-higher-material-recognition-posttest.md) — related
 - [All three GPA-based groups retained significantly more science knowledge than the control group six months after instruction](gpa-science-retention-six-months-advantage.md) — related
@@ -58,4 +57,4 @@ The same quasi-experiment administered swtAT as a retention test after 11 weeks 
 - [Group discussion (case-oriented small group discussion and Jigsaw) improves perceptions and retention versus lectures in dental materials science](group-discussion-jigsaw-dental-materials.md) — possibly the same claim (merge candidate)
 - [Undergraduates using an exploratory wave simulation outperformed a traditional-laboratory control group on retention of the medium-speed relationship eleven weeks later](exploratory-simulation-retention-outperforms-traditional-lab.md) — related
 - [Jigsaw cooperative learning produces greater knowledge retention than lecture-based teaching in delayed testing](jigsaw-greater-retention-vietnam-mae.md) — possibly the same claim (merge candidate)
-- [Prior reviews report that Jigsaw learning improves academic achievement, communication skills, motivation, self-confidence and clinical skills in nursing and health-professions education](review-reports-jigsaw-broad-outcome-gains.md) — related
+- [One review of eleven studies, as cited in a nursing-education trial, reported that Jigsaw learning improved achievement, communication, motivation, self-confidence and clinical skills](review-reports-jigsaw-broad-outcome-gains.md) — related

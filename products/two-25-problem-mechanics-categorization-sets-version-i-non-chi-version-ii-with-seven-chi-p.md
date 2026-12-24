@@ -27,4 +27,4 @@ An assessment instrument developed by Andrew Mason and colleagues that asks phys
 -
 
 ## Key Sources
-- Andrew Mason and Chandralekha Singh. (1974). Assessing Expertise in Introductory Physics Using Categorization Task. https://www.google.com/search?q=Assessing+Expertise+in+Introductory+Physics+Using+Categorization+Task
+- Andrew Mason and Chandralekha Singh. (1974). Assessing Expertise in Introductory Physics Using Categorization Task. [doi:10.48550/arxiv.1602.08781](https://doi.org/10.48550/arxiv.1602.08781)

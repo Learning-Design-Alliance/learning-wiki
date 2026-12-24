@@ -48,3 +48,4 @@ Pearson correlation analysis of TA subscales in the experimental group at end-of
 - [Nursing students showed high acceptance of Google Classroom, with perceived ease of use, intention to use, and overall technology acceptance increasing significantly from mid- to end-of-semester](gc-high-acceptance-increased-over-semester.md) — related
 - [Perceived playfulness and perceived usefulness predicted nursing students' intention to use Google Classroom, explaining 63.5% of the variance](playfulness-usefulness-predict-gc-intention.md) — related
 - [Attitude, facilitating conditions, and social influence correlate most strongly with behavioral intention, while perceived ease of use correlates weakest](at-fc-si-strongest-bi-correlates-peou-weakest.md) — related
+- [Higher immersion significantly increases university students' perceived ease of use, usefulness, and playfulness in VR-based recycling education](immersion-increases-tam-acceptance-recycling-vr.md) — related

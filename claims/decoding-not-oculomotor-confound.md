@@ -46,5 +46,4 @@ Additional control analyses (Supplementary Notes 1–5) addressed potential ocul
 
 ## Related Claims
 - [A more eye-focused eye movement pattern is associated with higher EEG decoding accuracy for old vs new faces in the high-alpha band](eyes-focused-pattern-higher-high-alpha-decoding-accuracy.md) — related
-- ERP and alpha-band EEG signals decode old vs new faces above chance, with the high-alpha band more discriminative than the low-alpha band — related
 - [Higher eye movement consistency is associated with higher ERP decoding accuracy and faster face recognition responses](consistency-erp-decoding-accuracy-faster-responses.md) — related

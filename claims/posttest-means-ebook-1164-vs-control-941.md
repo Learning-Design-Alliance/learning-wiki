@@ -54,11 +54,9 @@ Descriptive statistics from Table 2 of the quasi-experiment (experimental n = 30
 - [PBLCCS yields greater gains in mathematical critical thinking skill than Explicit Direct Instruction in a Number Theory course](pblccs-improves-mct-more-than-edi.md) — related
 - [The experimental group's performance scores improved significantly from pretest to posttest over the application year](experimental-group-prepost-gain.md) — related
 - [Experimental and control groups were similar on pretests but differed vastly on posttests, with experimental posttest means near triple control means](pp-pretest-posttest-means-contrast.md) — related
-- Pupils taught with the learning technologies reached a higher complex assessment of educational skills than control pupils (63.4% vs 50.4% of maximum) — related
 - [Both groups gained in thinking ability pre-to-post, but CoBl and traditional instruction did not differ in thinking ability (p = .501)](cobl-thinking-ability-no-group-difference.md) — related
 - [The cooperative learning group improved significantly from pretest to posttest](cooperative-group-pretest-posttest-gain.md) — related
 - [Students taught with the ILSC model show greater enhancement of mathematical critical thinking ability than students taught conventionally](ilsc-model-enhances-mathematical-critical-thinking.md) — related
-- Control group taught with conventional TLM showed no significant pretest-to-posttest difference in vocabulary achievement — related
 - [Fifth-year hospital pharmacy students reported higher critical thinking and presentation skill gains than 3rd-year cardiovascular pharmacology students](journal-club-gains-vary-by-academic-year.md) — related
 - [The eBook and PowerPoint groups did not differ in pre-test cell identification scores](no-pretest-difference-ime-tpp.md) — related
 - [DSI alone improves critical thinking skills more than conventional instruction](dsi-beats-conventional-critical-thinking.md) — related
@@ -72,5 +70,6 @@ Descriptive statistics from Table 2 of the quasi-experiment (experimental n = 30
 - [Within-group improvement effect sizes (Cohen's d) from pre- to post-test were larger for the Think Bright group than the control group on every outcome measure](think-bright-larger-within-group-gains.md) — related
 - [STAD-type cooperative learning with an electronic learning tool significantly improved fifth-graders' critical thinking posttest scores relative to lecture-based instruction](stad-elt-raises-critical-thinking-posttest.md) — related
 - [Control-group students following the standard textbook curriculum showed no significant pretest-to-posttest change in self-rated critical thinking](control-group-no-ctss-gain.md) — reports the opposite
-- The size of the e-book condition's advantage did not differ significantly between the two universities (group-by-campus interaction not significant) — related
 - [Undergraduate students taught research proposal writing with a project-based interactive e-book scored higher on the posttest than students taught conventionally, with a large standardized difference (d = 1.49)](pjbl-interactive-ebook-posttest-proposal-writing.md) — related
+- [Eleventh graders who learned with AI chatbots under Socratic prompting rules scored higher on a mathematical critical thinking test than a conventionally taught class (posttest M=82.67 vs 68.90)](ai-chatbots-increase-math-critical-thinking-grade-11.md) — related
+- [Within the two participating classes, first-year vocational students receiving CBL-AI had higher posttest digital literacy scores than students receiving traditional teaching](cbl-ai-higher-posttest-digital-literacy-vocational.md) — related

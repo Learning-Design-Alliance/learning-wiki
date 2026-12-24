@@ -71,3 +71,4 @@ Critical participant perspective (P09) in the same interview study, indicating s
 - [The EAP Talk intervention produced a significant but smaller reduction in social isolation than for language insufficiency, operating indirectly through willingness to communicate](eap-talk-reduces-social-isolation-indirect.md) — related
 - [Students experience a perceived sense of support and connectedness through conversational ChatGPT interaction, though this is not genuine human relatedness](chatgpt-perceived-relatedness-support.md) — related
 - [The EAP Talk intervention significantly reduced academic pressure only in its communication-related component, with the smallest effect of the three outcomes](eap-talk-reduces-academic-pressure-communication-component.md) — related
+- [Reduced speaking anxiety did not significantly mediate ChatGPT practice effects on oral proficiency](anxiety-did-not-mediate-chatgpt-gains.md) — related

@@ -48,7 +48,6 @@ Null moderator results from three-way interaction Bayesian models (SI Appendix, 
 - [Active Learning Improves Exam Performance](active-learning-improves-exam-performance.md) — related
 - [Gender differences in assessment points earned remained small but statistically significant after controlling for math course type and level](gender-gap-persists-controlling-course-enrollment.md) — related
 - [Active learning narrows achievement gaps for disadvantaged and underrepresented students](active-learning-narrows-achievement-gaps.md) — related
-- Subgroup (moderator) analyses in education impact evaluations can be based on participant characteristics measured before the intervention is implemented — related
 - [Type of achievement measure moderates the correlation only when laboratory measures are excluded; course-exam correlation drops to r = .04](achievement-measure-moderator-lab-exclusion.md) — related
 - [Active learning's performance benefits hold across all STEM disciplines](active-learning-benefits-hold-across-stem-disciplines.md) — related
 - [Practice points from active-learning exercises did not inflate final grades; exam points remained the primary determinant of course grade](practice-points-did-not-inflate-grades.md) — related
@@ -57,10 +56,7 @@ Null moderator results from three-way interaction Bayesian models (SI Appendix, 
 - [Active learning benefits students in all class sizes, with the greatest effects in classes of 50 or fewer students](active-learning-strongest-small-classes.md) — related
 - [LEA's course-agnostic architecture was operationalised across three courses with no changes to the orchestrator, mastery tracker, or scaffolding engine](orchestration-layer-generalises-knowledge-layer-adapts.md) — related
 - [Active learning and inclusive practices are associated with better outcomes and reduced equity gaps, though evidence is contested and uptake remains low](active-learning-reduces-equity-gaps-contested.md) — a broader claim this one bears on
-- No coded study characteristics moderated the emotion–political learning associations in Bayesian regularized meta-analysis — related
-- No moderator variable (intervention type, group size, grade level, implementer, hours of intervention) significantly explained variance in intervention effects, though moderator analyses were underpowered. — related
 - [Class size, course level, and discipline did not explain significant variation in how achievement gaps changed, while active-learning type showed significant heterogeneity the authors urge caution in interpreting](moderators-class-size-level-discipline-null-ipd.md) — possibly the same claim (merge candidate)
-- Absolute score changes did not differ significantly by most participant characteristics or e-learning use parameters, though two subgroup differences were significant. — related
 - [Accommodation effects are moderated by accommodation type but not by grade level, test domain, or assessment source](accommodation-effects-moderated-by-type-not-grade-domain.md) — related
 - [Grade level, instrument type, intervention length, and country did not significantly moderate mathematics game-based learning effects](gbl-math-null-moderators-grade-instrument-length-country.md) — related
 - [The online-in-person exam score correlation did not vary significantly by question type, field of study, course level, exam duration, or enrollment, and score inflation did not reduce it](online-exam-correlation-moderators-null.md) — related

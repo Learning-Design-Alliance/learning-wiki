@@ -17,7 +17,7 @@ sources:
 # Use a questionnaire-based survey of actual student users to gather educational-website usability data
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 theoretical), `q1` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · no claims cited
 
 ## Description
 A concrete, implementable evaluation recipe drawn from the study: develop a questionnaire targeting usability aspects, then administer it to the website's actual student users. The article reports that "A questionnaire was developed to accumulate the data" and that the survey was conducted "by providing this questionnaire to different undergraduate students in one of the universities in Saudi Arabia." This pairs the user-based evaluation approach with direct input from learners.
@@ -39,7 +39,6 @@ A concrete, implementable evaluation recipe drawn from the study: develop a ques
 
 ## Claims
 
-- [The authors report that the user-based heuristic evaluation method is an easier and more cost-effective way to evaluate the usability of educational websites](../claims/heuristic-evaluation-cost-effective-educational-websites.md) [+W]
 
 ## Related Strategies
 
@@ -51,6 +50,7 @@ A concrete, implementable evaluation recipe drawn from the study: develop a ques
 - [Five-step iterative co-design process for developing edtech evaluation criteria with learners and vendors](five-step-codesign-badge-development-process.md)
 - [Use a designed checklist to compare multiple language learning websites qualitatively and quantitatively before adopting them for autonomous learning](checklist-comparison-of-language-websites-strategy.md)
 - [Evaluate children's mobile learning applications by observing children of different age groups as they respond to, comprehend, and independently use the applications.](observe-children-age-groups-independent-app-use.md)
+- [Evaluate chatbot-supported language learning with pretest–posttest scores plus engagement questionnaires and behavioral observation](evaluate-chatbot-with-pretest-posttest-and-engagement.md)
 
 ## Examples
 -

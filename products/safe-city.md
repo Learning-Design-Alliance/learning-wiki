@@ -35,4 +35,4 @@ Safe City is a mobile roleplaying serious game for iOS and Android that teaches 
 -
 
 ## Key Sources
-- de Azevedo Cardoso Taiane, Baranowski Tom, Chen Yanbing, Wong Rosa S, Tung Keith T S, Ho Frederick K W, Wong Wilfred H S, Chow Chun Bong, Chan Ko Ling, Fu King Wa, Ip Patrick. (2024). Effect of a Mobile Game–Based Intervention to Enhance Child Safety: Randomized Controlled Trial. Journal of Medical Internet Research. https://doi.org/10.2196/51908
+- Wong, R. S., Tung, K. T. S., Ho, F. K. W., Wong, W. H. S., Chow, C. B., Chan, K. L., Fu, K. W., & Ip, P. (2024). Effect of a Mobile Game–Based Intervention to Enhance Child Safety: Randomized Controlled Trial. Journal of Medical Internet Research. https://doi.org/10.2196/51908

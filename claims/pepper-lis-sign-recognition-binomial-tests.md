@@ -68,3 +68,4 @@ Same binomial-test analysis: Insegnare reached 33.3% (p = 0.4110) and Libro 50.0
 - [A MATLAB inverse-kinematics pipeline automated generation of 38 of 52 LIS signs on Pepper and cut authoring time from 45–60 to under 10 minutes per sign](ik-pipeline-automates-pepper-lis-sign-generation.md) — related
 - [Empirical research on the Pepper robot in formal education is recent, concentrated in primary education, and dominated by qualitative designs with small samples](pepper-formal-education-evidence-small-qualitative.md) — related
 - [LIS users recognize Pepper's isolated signs far better than its full signed sentences in an exploratory evaluation](pepper-isolated-signs-recognized-better-than-sentences.md) — related
+- [A DCRNN-plus-attention model recognized all 160 test samples of eight Korean Sign Language gestures, against 94.38% for an LSTM baseline](dcrnn-outperforms-lstm-sign-recognition.md) — related

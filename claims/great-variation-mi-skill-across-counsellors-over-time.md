@@ -46,7 +46,6 @@ MITI Evocation scores from the repeated coding of three counsellors' sessions ac
 
 
 ## Related Claims
-- All three counsellors scored below Beginning Proficiency on every MITI variable at baseline — related
 - [Mean MI skill of quitline counsellors improved in most MITI variables over two-and-a-half years of training and supervision](mi-skill-improved-most-miti-variables.md) — related
 - [Newly graduated registered nurses' self-assessed overall competence fluctuates over the first 5 months, dipping after 15 days and rising by 3 and 5 months](ngrn-competence-fluctuates-first-5-months.md) — related
 - [Elementary school children show substantial day-to-day within-person fluctuations in sleep quality, time in bed, daytime tiredness, and working memory performance](children-daily-fluctuations-sleep-and-working-memory.md) — a broader claim this one bears on

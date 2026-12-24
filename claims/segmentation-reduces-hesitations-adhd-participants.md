@@ -43,6 +43,7 @@ Negative Binomial GLMM of hesitation counts for the ADHD subgroup (n=68 observat
 > "By exponentiating the coefficient, we calculated an Incident Rate Ratio (IRR) of0 .214, indicating that participants in the segmented condition exhibited approximately 79% fewer hesitations than those in the non-segmented condition."
 
 ## Discussion
+Problems in the article itself, found on checking this page against it: Printed effect sizes are internally inconsistent: the paper sets rate ratios of 3.47 and 6.71 as the medium and large thresholds, yet Table 8 labels a hesitation ratio of 4.70 as d=1.14 (Large) and gives d=0.85 for the bigger error ratio of 7.75. The Medium/Hard dataset is given as N=104, but 27 participants x 4 tasks is 108.
 
 ## Learner Variables
 - [Attention](../learner-variables/attention.md) — outcome: instruction changes it

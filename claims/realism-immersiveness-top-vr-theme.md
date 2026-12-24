@@ -56,3 +56,4 @@ Qualitative content analysis of 138 focus-group comments from the five student g
 - [Focus-group comments portrayed the VR version as enjoyable while the PC version was described as tedious and frustrating](vr-enjoyment-pc-tedium-theme.md) — related
 - [Students overwhelmingly preferred the VR condition as their favorite learning method regardless of which condition they studied in](students-overwhelmingly-prefer-vr-moon-phases.md) — related
 - [Most participants prefer VR for investigative interview training, with 76% rating it the most realistic environment](participants-prefer-vr-most-realistic.md) — related
+- [Medical students say they would prefer realistic over green virtual hands in future VR scenarios and rate realistic hands as more natural and likeable](medical-students-prefer-realistic-virtual-hands-over-green-hands.md) — related

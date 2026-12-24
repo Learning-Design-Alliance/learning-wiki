@@ -1,7 +1,7 @@
 ---
 type: claim
-title: In the experimental group, control-skill scores kept rising slightly after the intervention ended, while in the control group they slightly declined, with neither change statistically significant
-description: In the experimental group, control-skill scores kept rising slightly after the intervention ended, while in the control group they slightly declined, with neither change statistically significant
+title: "Children with DCD held their control-skill gains at the 16-week test after both constraints-based and conventional ball games, with no significant change in either group once the intervention ended"
+description: "Children with DCD held their control-skill gains at the 16-week test after both constraints-based and conventional ball games, with no significant change in either group once the intervention ended"
 id: constraints-gains-maintained-control-declined-dcd
 status: review
 generated:
@@ -28,14 +28,14 @@ sources:
     rigour: 1
 ---
 
-# In the experimental group, control-skill scores kept rising slightly after the intervention ended, while in the control group they slightly declined, with neither change statistically significant
+# Children with DCD held their control-skill gains at the 16-week test after both constraints-based and conventional ball games, with no significant change in either group once the intervention ended
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r1` · `q2`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` In the experimental group, scores rose significantly from pre- to post-intervention and again to 16 weeks, but the post-intervention-to-16-weeks rise itself was not significant. [→ Zimeng Guo & Wenguang Cheng 2026](#zimeng-guo-wenguang-cheng-2026)
+`q2 i?` In the experimental group, scores were significantly higher than pre-test at both later points, and the small further rise from post-intervention to 16 weeks was not significant. [→ Zimeng Guo & Wenguang Cheng 2026](#zimeng-guo-wenguang-cheng-2026)
 `q2 i?` In the control group, scores were significantly higher than pre-test at both later points, but the 16-week score was slightly lower than post-intervention without significant difference. [→ Zimeng Guo & Wenguang Cheng 2026 (2)](#zimeng-guo-wenguang-cheng-2026-2)
 
 ## Evidence
@@ -64,8 +64,8 @@ Multiple comparisons for time in the control group of DCD children. Both post-in
 
 
 ## Related Claims
-- [Both constraints-based and conventional ball games produced highly significant control-skill improvement over time in children with DCD](both-ball-game-types-improve-control-skills-dcd.md) — a broader claim this one bears on
-- [The effect of ball-game type on control skills of children with DCD depended on time, with a highly significant group × time interaction favouring the constraints-based games](constraints-ball-games-group-time-interaction-dcd.md) — related
+- [Control skills of children with DCD rose significantly over time in both a constraints-based and a conventional ball-game group, with no untreated group for comparison](both-ball-game-types-improve-control-skills-dcd.md) — a broader claim this one bears on
+- [Children with DCD in a constraints-based ball-game group gained more in control skills over time than those in a conventional ball-game group, in groups not reported as randomised (partial η² = 0.454)](constraints-ball-games-group-time-interaction-dcd.md) — related
 - [Children with DCD playing constraints-based ball games showed superior control-skill development to the conventional-games group after the intervention and at 16 weeks](constraints-ball-games-superior-control-skills-dcd.md) — related
 - [Gains were maintained at the three-week follow-up, with the experimental group higher than the control group on all criteria, though some effect sizes decreased slightly](ds-followup-maintenance-partial-decline.md) — related
 - [Knowledge and self-efficacy scores remained stable, while attitude scores slightly decreased from post-test to two-month follow-up among medical interns in one uncontrolled pre-post study](knowledge-self-efficacy-attitude-retention.md) — related

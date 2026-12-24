@@ -46,5 +46,4 @@ Qualitative finding from phenomenography-inspired analysis of semi-structured in
 
 ## Related Claims
 - [Residents attributed their lack of laparoscopic skill mainly to lack of training outside the operating room](residents-attribute-skill-gap-to-lack-of-training-outside-or.md) — related
-- Cognitive experiences of online teaching were mixed: 53% of statements reported workload and stimulus overload while 47% expressed a sense of self-efficacy. — related
 - [Large IQ differences in this sample were mostly attributable to identifiable causes such as failures of previously passed tests, chance success, effort fluctuation, or lack of experience](iq-differences-attributable-to-specific-causes.md) — related

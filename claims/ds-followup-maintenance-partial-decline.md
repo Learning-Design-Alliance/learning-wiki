@@ -65,7 +65,6 @@ Same follow-up analysis of checklist and TEMA-3 effect sizes. The author notes t
 
 
 ## Related Claims
-- [Within the treatment group, perceived stress dropped significantly from pre-test to post-test, with no significant further change from post-test to follow-up](ree-within-group-stress-change-sustained.md) — related
 - [Within the experimental group, self-efficacy rose significantly from pretest to posttest and follow-up, with no significant drop from posttest to follow-up](experimental-group-within-group-self-efficacy-gain.md) — related
 - [Small post-test to follow-up declines in knowledge, skills, and overall competence are not statistically significant in either group](post-to-retention-declines-not-significant.md) — related
 - [ICU nurses' MDRO infection control knowledge scores rose from baseline to 2 weeks and remained elevated at 3 months in a one-group pre-post study of repeated education](repeated-education-increased-mdro-knowledge-icu-nurses.md) — related
@@ -77,9 +76,15 @@ Same follow-up analysis of checklist and TEMA-3 effect sizes. The author notes t
 - [An 8-week digital story intervention produced significantly higher post-test TEMA-3 scores than direct instruction control in kindergarten children with mild intellectual disabilities](ds-posttest-tema3-higher-control.md) — related
 - [Cognitive achievement gains were maintained at one-month follow-up, with no significant difference between post-test and follow-up scores](qr-cooperative-learning-retention-one-month.md) — related
 - [Chemical kinetics learning gains persisted to the final exam but diminished in magnitude, with a 28.4% decrease in experimental-group mean scores](kinetics-concept-retention-diminished-final-exam.md) — related
-- [The intervention produced a statistically significant but small increase in overall disability awareness (r = .19)](awareness-intervention-small-overall-gain.md) — related
-- [In the experimental group, control-skill scores kept rising slightly after the intervention ended, while in the control group they slightly declined, with neither change statistically significant](constraints-gains-maintained-control-declined-dcd.md) — related
-- [The experimental group's spelling scores showed no statistically significant change from post-test to the two-month follow-up](spelling-gains-maintained-followup.md) — related
+- [Primary pupils' overall self-rated disability awareness was slightly but significantly higher after a 10-hour awareness programme than before it (r = .19; no control group)](awareness-intervention-small-overall-gain.md) — related
+- [Children with DCD held their control-skill gains at the 16-week test after both constraints-based and conventional ball games, with no significant change in either group once the intervention ended](constraints-gains-maintained-control-declined-dcd.md) — related
+- [The experimental group's teacher-rated spelling scores showed no statistically significant change from post-test to the two-month follow-up](spelling-gains-maintained-followup.md) — related
 - [Declarative knowledge of pre- and post-earthquake actions rose from 0–10% at pretest to 100% at posttest and was maintained at 100% at all follow-ups, reported descriptively](declarative-knowledge-gain-earthquake-actions-descriptive.md) — a narrower finding that bears on this claim
-- [The intervention produced a large increase in digital literacy itself, confirming successful manipulation](digital-literacy-training-manipulation-check.md) — related
+- [Students given a 10-week digital literacy training program rated their own digital literacy higher at post-test than a waitlist control group (d = 1.34)](digital-literacy-training-manipulation-check.md) — related
 - [Self-rated self-achievement scores did not differ significantly between post-test and two-week follow-up in the experimental group](self-achievement-sustained-two-week-follow-up.md) — related
+- [Gains from the basic skills program on quantitative reasoning and mathematical performance are maintained five weeks after the final session](basic-skills-program-gains-maintained-five-week-follow-up.md) — related
+- [The advantage of BL-BOPPPS training over traditional training in electric operating bed skill and self-efficacy was still present three months later, slightly smaller](bl-boppps-gains-retained-three-months.md) — related
+- [Self-reported pro-environmental behavior increased more substantially in the intervention group and was sustained at follow-up](catalytic-communication-proenvironmental-behavior.md) — related
+- [Vocational students' self-rated employability stayed above its pre-test level 4 months after a social and emotional competence programme, without rising further (no control group at follow-up)](employability-gains-maintained-follow-up.md) — a narrower finding that bears on this claim
+- [Within the experimental group, life skills and TechCheck-K scores did not change significantly between posttest and a three-week follow-up; the article states this does not constitute evidence of sustained effects](seep-three-week-follow-up-null.md) — related
+- [BL-BOPPPS-based training produced significantly higher EOB operation self-efficacy than traditional training, sustained at three-month follow-up](bl-boppps-improves-eob-self-efficacy.md) — related

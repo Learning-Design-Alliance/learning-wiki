@@ -46,6 +46,7 @@ An implementable preparation step the author recommends for instructors adopting
 - [Support gamified learning implementation with teacher training, technical preparedness, and regular tool evaluation](gamification-implementation-support-strategy.md)
 - [Adopt the flipped classroom gradually: start small, front-load video preparation, gather student feedback, and scale up as comfort grows](gradual-flipped-classroom-adoption-strategy.md)
 - [CEO Forum recommendations: prepare and certify teachers for technology integration across pre-service, licensure, and in-service career stages](ceoforum-teacher-tech-integration-recommendations.md)
+- [Strengthen technological tool training, guide internet resource use, and optimize course difficulty based on student feedback](technology-integration-support-recommendations-writing.md)
 
 ## Examples
 -

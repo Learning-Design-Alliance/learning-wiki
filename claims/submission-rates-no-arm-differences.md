@@ -70,4 +70,4 @@ Descriptive comparison of submission percentages across study arms in the trial,
 - [Extended coaching duration did not significantly improve faculty award outcomes after covariate adjustment, despite positive unadjusted associations](extended-coaching-duration-null-after-adjustment.md) — related
 - [Structured scientific advisor engagement, but not extended coaching dose, doubled faculty success odds among submitters of national proposals](structured-sa-engagement-faculty-success-rates.md) — related
 - [Extended coaching dose benefited faculty with prior research grant submissions but not those without](extended-dose-prior-submission-moderator.md) — related
-- Faculty success rates in the coaching program exceeded national NIH benchmarks for R01-equivalent and K awards — related
+- [Thesis proposal submission at 6 months did not differ between the blended and traditional course arms](thesis-proposal-submission-no-difference.md) — related

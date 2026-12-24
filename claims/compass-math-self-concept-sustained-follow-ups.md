@@ -56,3 +56,4 @@ Baseline change model for Group A (n = 219) with four measurement points over si
 - [The self-efficacy advantage of TPACK-based applications persists three months after the course ends](tpack-self-efficacy-gain-persists-three-months.md) — related
 - [The effects on math self-efficacy, math utility value and STEM vocational interest do not persist at the 6-month follow-up](srl-intervention-followup-nonpersistence-utility-interest.md) — reports the opposite
 - [The course significantly increases curiosity state (d = 0.46) and shows a small, non-significant increase in self-concept (d = 0.26)](cosmology-course-curiosity-self-concept-gains.md) — related
+- [Mathematics interest increased significantly after the first month of AI-supported learning but was not sustained through the end of the semester](ai-math-interest-early-gain-not-sustained.md) — related

@@ -45,6 +45,6 @@ Far-transfer analysis (RQ2c) of eight studies using aggregated effect sizes, sin
 
 
 ## Related Claims
-- [Near-transfer to untaught text structures is non-significant with wide uncertainty (g = 0.62, CI crossing near zero)](tsi-near-transfer-untaught-structure-nonsignificant.md) — related
+- [Near-transfer of text structure instruction to untaught text structures is uncertain (g = 0.62, 95% CI 0.01 to 1.23), and only four of seven studies were positive](tsi-near-transfer-untaught-structure-nonsignificant.md) — related
 - [Text structure instruction improves students' expository reading comprehension on proximal measures (average weighted g = 0.57)](tsi-improves-proximal-expository-comprehension.md) — related
 - [Text structure instruction has a large effect for students with or at-risk for learning disabilities (g = 0.96)](tsi-large-effect-students-disabilities.md) — related

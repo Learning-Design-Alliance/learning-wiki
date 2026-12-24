@@ -118,6 +118,7 @@ Pre-teaching reduces the extraneous cognitive load of decoding unfamiliar words 
 - [Frayer Model](frayer-model.md) — a graphic organizer often used for the active-processing step
 - [Morphological Analysis](morphological-analysis-instruction.md) — extends pre-teaching coverage by teaching recurring word parts
 - [Concrete actions for mathematics educators: focus on ideas over words, engage students in defining early, connect multiple representations, extend to formal definitions, and nurture the genre of definition](educator-actions-for-defining-with-english-learners.md)
+- [Teach focal words before, during and after a read-aloud, then map how they connect](teach-focal-words-before-during-after-read-aloud-concept-map.md)
 
 ## Examples
 - **[Bringing Words to Life](https://www.guilford.com/books/Bringing-Words-to-Life/Beck-McKeown-Kucan/9781462508167)** — Beck, McKeown, and Kucan's robust-vocabulary instruction framework, the standard reference for selecting Tier Two words and designing engaging introductions.

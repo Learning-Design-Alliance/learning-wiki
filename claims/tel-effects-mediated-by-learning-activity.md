@@ -48,5 +48,4 @@ The review's own synthesis statement across its systematic review and second-ord
 - [Augmentations that add cognitive support through digital technology show significant positive effects on cognitive learning outcomes in higher education](tel-augmentations-cognitive-support-significant.md) — a narrower finding that bears on this claim
 - [Digital technology used as a substitution without additional cognitive support shows no significant effect on cognitive learning outcomes in higher education](tel-substitutions-nonsignificant-effects.md) — a narrower finding that bears on this claim
 - [Constructive learning beats active and passive learning](constructive-learning-beats-active-passive.md) — related
-- Empirical evidence surrounding innovative technology-enhanced-learning practices in K-12 education is at best patchy — related
 - [Multiple cognitive mechanisms support MoL effectiveness, all of which align with the levels of processing framework](mol-mechanisms-levels-of-processing.md) — related

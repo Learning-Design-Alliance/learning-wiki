@@ -54,6 +54,5 @@ Meta-analysis using random effects model of six CCTST datasets from five studies
 - [CCTDI subscale improvements favour non-traditional methods on six of seven dispositions, with maturity not reaching significance](cctdi-subscales-favour-non-traditional-methods.md) — related
 - [TPS students scored significantly higher than Non-TPS students on posttest CT subscale scores](tps-posttest-subscale-significant.md) — a narrower finding that bears on this claim
 - [Students reported their thinking had improved after induction to the critical thinking module](students-perceived-thinking-improvement-after-module.md) — a narrower finding that bears on this claim
-- Experimental-group students reported that the discourse analysis method improved their thinking skills, including analysis, synthesis, inference and critical thinking — related
 - [Overall critical thinking scores did not significantly change from pre-test to post-test in either group](integrated-training-no-critical-thinking-gain.md) — reports the opposite
 - [PBL activities improve EFL learners' critical thinking skills compared with traditional teaching methods, according to studies the review narrates](pbl-enhances-cts-versus-traditional-teaching-song-2024.md) — related

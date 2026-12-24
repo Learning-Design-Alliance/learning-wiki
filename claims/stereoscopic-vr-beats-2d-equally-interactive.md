@@ -51,3 +51,5 @@ Quantitative study (Spring 2020) in which 61 adults were randomly assigned to HM
 - [Students using stereoscopic VR did not significantly outperform students using WebGL simulations or static 2D images on 3D magnetostatics items](vr-no-outperform-webgl-images-magnetostatics.md) — related
 - [Immersive VR conditions outperform 2D video on knowledge retention, and Game-VR yields the highest overall preparedness](game-vr-highest-preparedness.md) — related
 - [VR immersion did not improve poem memorization; the control group scored significantly higher overall](vr-no-memorization-advantage.md) — related
+- [Patients awaiting coronary angiography who watched an educational video in VR reported lower anxiety afterwards than patients who watched it in 2D on a tablet](vr-video-reduces-pre-cag-anxiety-more-than-2d-video.md) — related
+- [Participants reported lower mental effort in the VR condition than with static images and videos](vr-geoscience-lower-mental-effort.md) — related

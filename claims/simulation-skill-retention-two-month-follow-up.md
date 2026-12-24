@@ -50,12 +50,11 @@ RCT of 120 medical and nursing students comparing VR with live simulation, asses
 ## Related Claims
 
 - [Immersive VR simulation is noninferior to live simulation for developing teamwork and communication skills](vr-noninferior-to-live-simulation-teamwork-communication.md) — related
-- Only 16 of 36 studies assessed BLS knowledge retention over time, with follow-ups generally between 1 and 6 months and only two exceeding 1 year — a broader claim this one bears on
 - [Exploratory 3-month follow-up suggested a sleeper effect on parent-rated empathy, but no maintained gains in other outcomes](zirkus-empathico-followup-sleeper-empathy.md) — related
 - [Cognitive training gains are maintained or further enhanced at two-month follow-up](act-cognitive-gains-sustained-follow-up.md) — related
 - [Onsite training skill effects are larger at immediate post‐intervention than at follow‐up, while hybrid skill effects do not differ by assessment point](onsite-skill-effects-larger-immediate-post-intervention.md) — related
 - [Simulation increases participants' empathy, communication and interpersonal skills and decreases anxiety](simulation-increases-empathy-communication-skills.md) — related
-- [VR-based nurse-physician communication team training produced communication performance and interprofessional-attitude gains similar to live simulation](vr-noninferior-live-simulation-team-communication.md) — related
+- [VR-based nurse-physician team training led to communication performance similar to live simulation, with similar gains in interprofessional attitudes](vr-noninferior-live-simulation-team-communication.md) — related
 - [Interprofessional training in a psychiatric ward improved all three subscales of the Assessment of Interprofessional Team Collaboration Scale](ipe-psychiatric-ward-improved-aitcs-subscale.md) — related
 - [Immersive VR tracheostomy training reduced anxiety more than regular training at follow-up](vr-tracheostomy-training-reduced-anxiety.md) — related
 - [Most ISBTT studies report improvement in collaborative behaviors immediately after training, but longer-term and clinical-setting outcomes are rarely measured](isbtt-behavior-improvements-mostly-immediate.md) — related
@@ -65,8 +64,6 @@ RCT of 120 medical and nursing students comparing VR with live simulation, asses
 - [Effects of high-fidelity simulation on teamwork performance are mixed: one RCT found improved teamwork behaviors while three found no significant difference](hf-simulation-teamwork-mixed.md)
 - [Long-term retention of high-fidelity simulation benefits is controversial: one RCT found no difference at 3 months while another found improvement after a median of 107 days](hf-simulation-retention-controversial.md) — related
 - [High-fidelity simulation training produced knowledge and skill gains in nursing students that persisted at three months](high-fidelity-simulation-cpr-gains-retained-3-months.md) — related
-- Non-verbal communication gains persisted at a two-month follow-up, with no statistically significant decline from post-test — related
-- Synectics workshops significantly increase perceived teamwork skills immediately after training, with gains retained three months later — related
 - [Knowledge retention after simulation varies by item type: cellular and genetic concepts are less retained than procedural or physiological ones.](simulation-retention-varies-by-concept-type.md) — related
 - [VR-trained and small-group-trained fellows show no significant difference in post-training checklist scores for tracheostomy emergencies](vr-noninferior-tracheostomy-emergency-checklist.md) — related
 - [Learning advantages of AI-assisted peer teaching persist at 3-month follow-up](ai-assisted-peer-teaching-retention-3-month.md) — related
@@ -90,6 +87,9 @@ RCT of 120 medical and nursing students comparing VR with live simulation, asses
 - [Skills and knowledge acquired through either simulation fidelity were retained at 3 months with no significant between-group difference](three-month-retention-similar-both-groups.md) — related
 - [Socially engaged imitation gains generalized to unfamiliar contexts and were maintained through the six-month follow-up, with no significant skill loss in the IS group](sei-gains-maintained-follow-up.md) — related
 - [VR training produces significantly larger self-assessed gains in empathy, active listening, and conflict handling than traditional training](vr-training-self-assessed-soft-skill-gains.md) — related
-- [Recent representative primary studies report mixed VR learning outcomes: gains on some measures and non-significant results on others](recent-vr-studies-mixed-outcomes.md) — related
-- [Affective gains from VR-based emergency nursing training attenuate at follow-up, from three weeks to six months post-intervention](vr-affective-gain-attenuation-follow-up.md) — related
+- [Recent representative publications report mixed VR learning outcomes: gains on some measures and non-significant results on others](recent-vr-studies-mixed-outcomes.md) — related
+- [Self-efficacy gains from VR-based emergency nursing training were no longer significant at three weeks in one quasi-experimental study](vr-affective-gain-attenuation-follow-up.md) — related
 - [Emergency nurses trained with VR simulation reported larger gains in air-to-ground patient handoff preparedness than nurses trained with a traditional drill, still larger at 8 weeks](vr-simulation-air-to-ground-handoff-preparedness.md) — related
+- [Post-intervention outcomes were sustained at the six-month follow-up within the intervention group, except co-regulation teaching.](ror-gains-sustained-six-month-followup.md) — related
+- [A three-day UDL professional development program was associated with a statistically significant decrease in educators' concerns about inclusive education from pre-measurement to six-month follow-up](udl-pdp-significant-decrease-concerns-follow-up.md) — related
+- [Of five social dimensions, teamwork and collaboration rose most and peer interaction least across an immersive VR module, in one group with no comparison group](teamwork-largest-self-reported-gain-immersive-vr-module-one-group.md) — related

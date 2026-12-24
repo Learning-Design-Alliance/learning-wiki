@@ -15,7 +15,7 @@ sources:
     title: "Wang, X., & Messner, J. I. (2026). Enhancing safety-critical procedural training for battery energy storage systems using immersive virtual reality. Journal of Information Technology in Construction (ITcon), 31, 507–537. https://doi.org/10.36680/j.itcon.2026.023"
     author: "Wang, X., & Messner, J. I."
     q: 3
-    i: "?"
+    i: 3
     kind: causal
     rigour: 2
 ---
@@ -23,12 +23,12 @@ sources:
 # VR-trained participants completed the unguided BESS shutdown procedure with more productive time efficiency than video-trained participants
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r2` · `q3`
+> **Evidence** · 1 study · causal `r2` · `q3` · `i3` large
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 > **Design limits** · Wang 2026: the intervention came bundled with another change (read from the study by two models, 2026-12-23)
 
 ## Subclaims
-`q3 i?` VR participants completed productive tasks 45% faster on average than video participants in the unguided VR performance test. [→ Wang 2026](#wang-2026)
+`q3 i3` VR participants completed productive tasks 45% faster on average than video participants in the unguided VR performance test (Hedges' g = 1.38). [→ Wang 2026](#wang-2026)
 
 ## Evidence
 
@@ -36,9 +36,9 @@ sources:
 
 Wang, X., & Messner, J. I. (2026). Enhancing safety-critical procedural training for battery energy storage systems using immersive virtual reality. Journal of Information Technology in Construction (ITcon), 31, 507–537. https://doi.org/10.36680/j.itcon.2026.023
 
-`q3 · i?` · `causal · r2`
+`q3 · i3` · `causal · r2`
 
-Unguided simulated-execution performance test in a common VR testbed, video-coded by two condition-blinded coders (Cohen's κ = 0.847). "VR participants completed productive tasks 45% faster on average" per the abstract; H1d interpreted as near transfer to an unguided simulation.
+Unguided simulated-execution performance test in a common VR testbed, video-coded by two condition-blinded coders (Cohen's κ = 0.847). "VR participants completed productive tasks 45% faster on average" per the abstract; Table 7 prints 65.24 against 118.66 seconds, Hedges' g = -1.38, p < .001 (n = 58), while accuracy (p = .053) and unproductive time (p = .137) did not differ significantly. H1d interpreted as near transfer to an unguided simulation; the test was itself in VR, which the authors say likely favoured the VR group.
 
 > "VR participants completed productive tasks 45% faster on average"
 

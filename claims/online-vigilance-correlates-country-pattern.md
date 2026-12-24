@@ -65,10 +65,7 @@ Correlational analysis of the three Online Vigilance Scale subscales against aca
 
 ## Related Claims
 
-- Country differences in media use, multitasking, vigilance and academic performance are statistically significant but small in magnitude — related
 - [General media use behaviours predict 8% of variance in academic performance among Southern African university students, with media multitasking the strongest negative predictor](general-media-use-predicts-academic-performance-southern-africa.md) — related
-- Media use behaviours predict 19% of variance in online vigilance, with media multitasking the strongest predictor — related
 - [Media use and online vigilance predict substantially more variance in academic performance among Namibian (27%) than South African (4%) students](namibia-south-africa-variance-difference.md) — related
-- Adding online vigilance to the media use model increases explained variance in academic performance only from 8% to 9% for the full sample — related
 - [Instant messaging is a positive predictor of academic performance in the full-sample regression models](instant-messaging-positive-predictor-academic-performance.md)
 - [All six BSMAS subscales (salience, tolerance, mood modification, withdrawal, relapse, conflict) correlate negatively and significantly with GPA](bsmas-subscales-negative-gpa-correlations.md) — related

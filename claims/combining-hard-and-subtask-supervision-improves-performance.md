@@ -64,8 +64,5 @@ Table 2b compares the (50%,10%) combination against a doubled-epochs baseline (4
 
 
 ## Related Claims
-- Models trained on augmented data converge to the best model in fewer epochs than models trained on original data — related
 - [In combined hard-plus-subtask supervision, the teacher model's step-wise error rate determines the gain: lower step-wise error rates yield higher combined-supervision accuracy.](step-wise-error-rate-governs-combined-supervision-gains.md) — related
-- Hard full task supervision consistently outperforms easier subtask supervision on hard math benchmarks, even when its outcome error rate is much higher (90% vs 10%). — related
-- Under similar outcome error rates, teacher models with lower step-wise error rates produce supervision that yields higher downstream accuracy, with gaps up to roughly 12% on MATH. — related
 - [Step-wise error rate, the average ratio of erroneous steps to total steps in supervision, correlates strongly with downstream performance: lower rates correspond to higher accuracy.](step-wise-error-rate-correlates-with-performance.md) — related

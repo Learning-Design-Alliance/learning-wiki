@@ -47,7 +47,7 @@ Before-after study of 152 second-year family medicine residents in Catalonia Pri
 ## Related Claims
 - [The Spanish Fresno test shows large responsiveness indices (ES 1.77, SRM 1.65) to EBP educational change](fresno-test-responsiveness-es-1-77.md) — related
 - [The EBP course significantly improved Fresno Test scores in the intervention group, with a 24.2% gain](ebp-course-improves-fresno-scores.md) — related
-- [A longitudinal multifaceted EBM curriculum for medical students significantly increased Berlin questionnaire and Fresno test knowledge scores over two and three years](west-longitudinal-ebm-curriculum-knowledge-gains.md) — related
+- [Medical students' Berlin questionnaire and Fresno test scores rose significantly over two and three years of a longitudinal multifaceted EBM curriculum](west-longitudinal-ebm-curriculum-knowledge-gains.md) — related
 - [The type of EBM knowledge test used substantially changes the estimated level of EBM knowledge in the same medical students](ebm-test-choice-affects-knowledge-estimation.md) — related
 - [Online EBP learning modules significantly improved health professions students' EBP competence as measured by the adapted Fresno test](online-ebp-modules-improve-aft-scores.md) — related
 - [The group-by-time interaction was significant for general EBP knowledge and Fresno Test scores but not for the ACE test](group-time-interaction-ebp-outcomes.md) — related

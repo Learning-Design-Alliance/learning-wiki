@@ -42,7 +42,7 @@ Planned secondary analysis of examination results graded according to the Britis
 > "In the intention-to-treat population, students assigned to receive MSS were slightly more likely to get the highest (first-class) or lowest (third-class) grades than were those assigned to receive support as usual (no differences in the few fails; appendix p 15)."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The abstract prints the exam-period adjusted mean difference as -0.14 (p=0.001); Table 3 and the Results give -0.25 for that outcome and -0.14 for post-intervention. The wiki claims use neither figure.
 
 ## Related Claims
 - [MSS participants were a third less likely to be in the clinical range of distress during the examination period, with a number needed to treat of about six](mss-reduces-clinical-range-distress-nnt-six.md) — related

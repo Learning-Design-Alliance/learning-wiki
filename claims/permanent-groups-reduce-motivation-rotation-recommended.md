@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Permanent group membership over a six-week course may cause students to lose motivation, and rotating group members is recommended.
-description: Permanent group membership over a six-week course may cause students to lose motivation, and rotating group members is recommended.
+title: "A few students in a six-week jigsaw course disliked staying in the same group, and the authors suggest rotating group membership"
+description: "A few students in a six-week jigsaw course disliked staying in the same group, and the authors suggest rotating group membership"
 id: permanent-groups-reduce-motivation-rotation-recommended
 status: review
 generated:
@@ -9,7 +9,6 @@ generated:
   at: 2026-11-03
 evidence_strength: weak
 newest_evidence: 2012
-source_checked: 2026-12-10
 sources:
   - id: tran-2012
     resource: "https://doi.org/10.5430/ijhe.v1n2p9"
@@ -21,14 +20,14 @@ sources:
     rigour: 2
 ---
 
-# Permanent group membership over a six-week course may cause students to lose motivation, and rotating group members is recommended.
+# A few students in a six-week jigsaw course disliked staying in the same group, and the authors suggest rotating group membership
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2`
-> **Currency** · newest study 2012 · checked against its sources 2026-12-10 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2012 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Some students disliked pre-assigned permanent groups and reported losing motivation, with the most common suggested change being to rotate group members. [→ Tran 2012](#tran-2012)
+`q2 i?` Of 40 students, 7.5% disliked pre-assigned permanent groups, one of them saying it cost motivation; rotating group members was the most common suggested change, made by three students. [→ Tran 2012](#tran-2012)
 
 ## Evidence
 
@@ -48,6 +47,5 @@ A student quote (Subject 32) from the open-ended survey illustrating the 7.5% of
 ## Related Claims
 - [Asian students in a Confucian-heritage learning culture can adapt to cooperative learning within six weeks of instruction.](asian-students-adapt-cooperative-learning-six-weeks.md) — related
 - [Role rotation created opportunities for perspective-taking and collaborative accountability, but also produced difficulty adapting to unfamiliar roles and uneven participation](role-rotation-perspective-taking-and-challenges.md) — related
-- Field notes documented implementation difficulties: initial group membership, mother-tongue use, and group-composition complaints — related
 - [Systematic role rotation structured pre-service educational psychologists' engagement in AI-supported case-based learning by distributing problem-framing, analytical, intervention-oriented, and reflective responsibilities](role-rotation-distributes-professional-engagement-ai-cases.md) — related
 - [Vietnamese university students hold overwhelmingly positive attitudes toward jigsaw learning, with a minority citing group-composition problems](jigsaw-positive-attitudes-vietnam.md) — a broader claim this one bears on

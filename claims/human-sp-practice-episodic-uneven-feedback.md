@@ -27,7 +27,7 @@ sources:
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Formative participants treated human SPs as valuable but mostly tied to formal examinations, limiting repeated self-directed practice and individualized review. [→ Zhiqi Gao 2026](#zhiqi-gao-2026)
+`q2 i?` Formative participants treated human SPs as valuable but often met through formal teaching arrangements such as OSCEs, tutorials or organized training, so not always available for repeated self-directed practice, with uneven individualized review. [→ Zhiqi Gao 2026](#zhiqi-gao-2026)
 
 ## Evidence
 
@@ -37,7 +37,7 @@ Zhiqi Gao, Huarui Luo, Guo Zhu, Bingquan Zhang, Dongyijie Primo Pan, Yizhan Feng
 
 `q2 · i?` · `qualitative · r3`
 
-Formative interview finding: a participant reported that SP access was mostly tied to examinations, stating "we can only really encounter SPs during exams, so in daily practice we mainly rely on models." Participants also described feedback in exam settings as mostly indirect.
+Formative interview finding: one participant reported that SP access at their school was mostly tied to examinations, stating "we can only really encounter SPs during exams, so in daily practice we mainly rely on models." Another participant described feedback in an exam setting as mostly indirect; some sessions did include comments from SPs, senior students or teachers.
 
 > "At our school, we can only really encounter SPs during exams, so in daily practice we mainly rely on models."
 
@@ -45,8 +45,8 @@ Formative interview finding: a participant reported that SP access was mostly ti
 
 
 ## Related Claims
-- [A formative study with 12 clinical-year medical students produced four design-oriented themes for AI-SP consultation practice](formative-study-four-design-themes-ai-sp.md) — related
+- [Medical students in a formative study wanted AI standardized-patient practice to extend beyond dialogue, connect activities across the encounter and support post-session review](formative-study-four-design-themes-ai-sp.md) — related
 - [Learners valued repeatable practice and recorded review in MedEasy while questioning missing actions and feedback criteria](learners-value-repeatable-practice-question-gaps.md) — related
 - [In an evaluative study, medical learners interpreted MedEasy as a connected consultation environment and used its components together to judge case coherence](learners-interpret-medeasy-connected-environment.md) — related
-- [Formative participants preferred post-session debriefing over in-session interruption, with timing treated as contingent on error severity](feedback-timing-post-session-debrief-preference.md) — related
+- [Several medical students preferred a debrief after an AI patient consultation over in-session interruption, except where an error is severe or safety-critical](feedback-timing-post-session-debrief-preference.md) — related
 - [Students reported the group setting limited individual practice time with the MASK-ED™ character, preferring one-on-one encounters](masked-ed-group-setting-limited-individual-practice.md) — related

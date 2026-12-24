@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Flipped classroom instruction produced higher instructional material motivation scores than traditional instruction
-description: Flipped classroom instruction produced higher instructional material motivation scores than traditional instruction
+title: "Students in a flipped classroom group rated their instructional material motivation higher than a traditionally taught group, in a quasi-experiment"
+description: "Students in a flipped classroom group rated their instructional material motivation higher than a traditionally taught group, in a quasi-experiment"
 id: flipped-classroom-higher-motivation-imms
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 2
 ---
 
-# Flipped classroom instruction produced higher instructional material motivation scores than traditional instruction
+# Students in a flipped classroom group rated their instructional material motivation higher than a traditionally taught group, in a quasi-experiment
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2`
@@ -45,7 +45,7 @@ IMMS administered at the end of the eight-week application to both groups (25 pe
 
 
 ## Related Claims
-- [Flipped classroom instruction produced higher achievement posttest scores than traditional instruction in an instructional technologies course for pre-service mathematics teachers](flipped-classroom-higher-achievement-preservice-math.md) — related
+- [Pre-service mathematics teachers in a flipped instructional technologies course scored higher on the achievement posttest than a traditionally taught group, in a quasi-experiment](flipped-classroom-higher-achievement-preservice-math.md) — related
 - [Evidence on flipped-classroom effectiveness is inconsistent across disciplines, with some studies showing no gains in satisfaction, motivation, or exam results](flipped-classroom-evidence-inconsistent.md) — a broader claim this one bears on
 - [Learning with a ChatGPT-based flipped learning guiding approach significantly improves students’ performance, self-efficacy, learning attitudes, intrinsic motivation and creative thinking in a courseware project](chatgpt-flga-improves-performance-and-perceptions.md) — related
 - [SRL support modules (progress dashboard and reflection prompts) in a flipped unit produced higher SRL skills, engagement, and learning performance than control](yoon-2021-srl-modules-fc-benefits.md) — related

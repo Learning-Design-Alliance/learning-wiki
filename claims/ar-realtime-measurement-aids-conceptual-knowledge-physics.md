@@ -45,9 +45,9 @@ The review reports, citing Altmeyer and colleagues (2020), a study teaching volt
 
 
 ## Related Claims
-- [Students in a technology-enhanced modeling physics class learned significantly more than students in an otherwise identical no-technology class](real-time-data-collection-increases-modeling-physics-learning.md) — related
+- [Students in a technology-enhanced modeling physics class scored higher on the FCI than the previous year’s no-technology class](real-time-data-collection-increases-modeling-physics-learning.md) — related
 - [Material choice shapes conceptual learning and who feels invited to learn](material-choice-shapes-conceptual-learning-and-participation.md) — related
-- [Real-time data collection made the momentum lab substantially more efficient, cutting lab duration from two hours to one](real-time-data-collection-increases-lab-efficiency.md) — related
+- [An observer recorded a momentum lab with real-time data collection lasting one hour, against two hours for the no-technology lab a year earlier](real-time-data-collection-increases-lab-efficiency.md) — related
 - [Multimedia motivational introductory messages produce better immediate knowledge-test outcomes than traditional teaching aids in elementary Nature and Society lessons](multimedia-introductory-message-better-immediate-tests.md) — related
 - [Personalized ChatGPT-supported feedback in an augmented-reality quantum physics laboratory improved learning outcomes and directed visual attention](chatgpt-ar-lab-feedback-improves-outcomes.md) — related
 - [Misinterpretations of multimeter displays after building real circuits confused students and negatively affected performance, leading the author to reject the assumption that experimental skills need no explicit training](multimeter-misreading-hurts-real-experiment-performance.md) — related

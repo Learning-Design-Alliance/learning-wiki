@@ -46,5 +46,3 @@ Whole-brain fMRI contrast of stimulus type across both N-back conditions (0-back
 
 ## Related Claims
 - [N-back behavioral performance differs by condition and stimulus type: 2-back is harder than 0-back, shapes are hardest, and numbers slightly outperform letters at 2-back](nback-accuracy-rt-stimulus-type-differences.md) — related
-- Older age is associated with greater left lateral prefrontal activation for the symbolic contrast across the entire N-back task, but not for the 2>0-back contrast — related
-- Higher math achievement is associated with greater middle frontal activation during the N-back 2>0-back contrast across all stimulus types — related

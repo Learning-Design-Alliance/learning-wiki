@@ -47,5 +47,4 @@ Second-hand statistic reported in the article's discussion of assistive technolo
 
 ## Related Claims
 - [Learning deficits are appreciably larger in middle-income countries than in high-income countries, with no evidence available from low-income countries](covid-deficits-larger-middle-income-countries.md) — related
-- Global inclusion gaps persist despite large EdTech investment — related
 - [Concept-mapping effects are larger in low- and middle-income countries (g = 1.053) than high-income countries (g = 0.626)](concept-map-effects-larger-low-middle-income-countries.md) — related

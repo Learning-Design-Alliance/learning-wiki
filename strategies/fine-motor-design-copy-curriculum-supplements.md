@@ -47,6 +47,7 @@ Based on findings that design copy predicts entry achievement and fall-spring li
 ## Related Strategies
 
 - [Drawing and Writing Developmental Stages](drawing_and_writing_developmental_stages.md)
+- [School-based strategies providing regular motor stimulation and physical activity opportunities in early childhood](school-based-regular-motor-stimulation-strategy.md)
 
 ## Examples
 -

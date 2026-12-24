@@ -68,6 +68,7 @@ Genre study works because genre knowledge functions as a schema: knowing a text 
 - [Concept Attainment](../patterns/concept-attainment.md) — genre study is concept attainment with texts as exemplars and non-exemplars
 - [Teach students that different genres of writing serve different purposes and let them practice genre selection](genres-serve-purposes-genre-selection-practice.md)
 - [Immersive navigation inside musical rooms for active genre listening](immersive-musical-rooms-navigation.md)
+- [Use FTAAP rhetorical analysis (Form, Topic, Audience, Author, Purpose) to support critical reading, note-taking, and genre identification](ftaap-rhetorical-analysis-reading-writing-strategy.md)
 
 ## Related Elements
 - [Assigned Readings](../elements/assigned-readings.md) — the text set that makes induction possible

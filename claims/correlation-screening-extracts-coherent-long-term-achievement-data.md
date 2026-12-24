@@ -47,4 +47,3 @@ Correlation analysis of correct-answer ratios in national language tests for gro
 ## Related Claims
 - [Skipping the data screening step yields scattered, uninterpretable clustering results when long-term data contain different evaluation criteria](skipping-data-screening-yields-uninterpretable-clusters.md) — related
 - [Time series clustering of screened mathematics achievement data groups students into the same four interpretable trend clusters in two independent cohorts](time-series-clustering-four-interpretable-math-trend-clusters.md) — related
-- [Correlations between VH evaluation forms are weaker across milder-versus-stricter criteria than within the same criterion type](vh-criteria-correlations-stricter-criterion-impact.md) — related

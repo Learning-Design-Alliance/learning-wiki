@@ -66,9 +66,9 @@ Same section: students suggest options like a journalism English course fulfilli
 
 ## Related Claims
 - [Learners invest more effort in tasks they perceive as interesting, personally important, or useful to their future goals.](task-value-increases-motivation-and-engagement.md) — related
-- Qualitative interviews identify prior coding interest, time resources, course pacing, and financial constraints as key experiential factors shaping LC101 persistence — related
 - [Students value knowing class routines and report that rushed pacing, especially in Advanced Placement courses, is a barrier to mastering content](students-report-routines-help-and-rushed-pacing-hurts.md) — related
 - [Students with busy schedules are wary of mandatory services such as orientation and student success courses, but want high quality if services are mandatory](students-wary-of-mandatory-services.md) — related
 - [Knowledge decay can be compensated with a thoughtful sequence of courses](decay-compensated-by-sequencing.md) — related
 - [Students’ decisions to take or not take a recommended prerequisite were driven largely by factors unrelated to learning, such as scheduling and program rules](prerequisite-enrollment-reasons-mostly-non-learning.md) — related
 - [Physics Ph.D. students found required core coursework generally not relevant to their research](physics-phd-core-coursework-not-relevant-to-research.md) — related
+- [Interviewed students put an optional wellbeing programme behind compulsory coursework even when they found it relevant](optional-wellbeing-programme-deprioritised-against-compulsory-work.md) — related

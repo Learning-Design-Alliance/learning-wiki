@@ -66,4 +66,4 @@ Sidak-adjusted pairwise comparisons at follow-up: the "primary difference lies b
 ## Related Claims
 - [In-game productive responses to negativity predicted misconception resolution in the GBL group alone, with no relationship in the SIM group and none at one-year follow-up](cl-pn-quality-predicts-change-gbl.md) — related
 - [The effect of the interventions on misconception resolution interacted with native English-speaking status: SIM-NNES and GBL-NES participants resolved significantly more misconceptions than baseline-NES participants](cl-stimulus-native-language-interaction.md) — related
-- [Game-based learning resolved more misconceptions than baseline while the interactive simulation showed only a trending improvement, with no difference between the two interventions](cl-gbl-immediate-misconception-resolution.md) — related
+- [Students who played a learning game resolved more misconceptions than a non-randomised baseline group, simulation users only tended to, and the randomised game and simulation groups did not differ](cl-gbl-immediate-misconception-resolution.md) — related

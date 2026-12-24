@@ -47,6 +47,6 @@ Randomized controlled trial with 120 undergraduate medical and nursing students 
 
 ## Related Claims
 - [Teamwork attitudes rose from baseline to immediately after virtual reality or live simulation team training, in within-group pre-post comparisons](team-training-increases-teamwork-attitudes-both-modalities.md) — related
-- [VR-based nurse-physician communication team training produced communication performance and interprofessional-attitude gains similar to live simulation](vr-noninferior-live-simulation-team-communication.md) — related
+- [VR-based nurse-physician team training led to communication performance similar to live simulation, with similar gains in interprofessional attitudes](vr-noninferior-live-simulation-team-communication.md) — related
 - [Immersive VR simulation is noninferior to live simulation for developing teamwork and communication skills](vr-noninferior-to-live-simulation-teamwork-communication.md) — a broader claim this one bears on
 - [VR simulation shows signals of benefit for communication training in undergraduate nursing students, especially for self-reported knowledge, self-efficacy, attitudes and confidence](vr-communication-training-nursing-benefit-signals.md) — related

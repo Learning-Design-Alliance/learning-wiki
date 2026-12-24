@@ -46,7 +46,7 @@ Thematic analysis of interviews and field notes from the quasi-experimental stud
 
 ## Related Claims
 - [Experimental students gained more in poetry writing quality than control students (means rising from 64.20 to 86.50 versus 63.80 to 72.10)](nbi-poetry-writing-gain-exceeds-control.md) — related
-- [The NBI model produced a statistically significant multivariate effect on poetry writing quality and 21st-century skills compared with conventional inquiry-based instruction](nbi-significant-multivariate-effect-poetry-4c.md) — related
-- [All four 4C dimensions showed statistically significant differences favoring NBI, with the largest gains in Collaboration and Critical Thinking](nbi-4c-largest-collaboration-critical-thinking.md) — related
-- [Rasch analysis showed consistent positive shifts in person ability logits across all four 4C dimensions, strongest for information synthesis and peer-feedback responsiveness](rasch-logit-gains-across-4c.md) — related
+- [Poetry writing scores and self-rated 21st-century skills, taken together, differed significantly between students taught with Networked-Based Inquiry and students taught with conventional inquiry-based instruction](nbi-significant-multivariate-effect-poetry-4c.md) — related
+- [Undergraduates taught poetry with Networked-Based Inquiry rated themselves significantly higher than a comparison group on all four 4C skills, with the largest differences in Collaboration and Critical Thinking](nbi-4c-largest-collaboration-critical-thinking.md) — related
+- [Students' self-rated 4C skills shifted upward from before to after a Networked-Based Inquiry poetry course (Rasch person logits), most for information synthesis and responsiveness to peer feedback](rasch-logit-gains-across-4c.md) — related
 - [Despite a student's claims of purely human authorial agency, posthumanist analysis of his AI-mediated revision shows meaning co-produced through human-AI entanglement](zhimo-revision-meaning-negotiation.md) — related

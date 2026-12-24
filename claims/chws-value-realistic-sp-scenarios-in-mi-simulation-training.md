@@ -43,16 +43,16 @@ Inductive grounded-theory coding of open-ended survey responses from CHW trainee
 > "Trainees consistently highlighted the value of the real-world encounters reflected in the MI simulations. SPs were MI-trained actors who provided feedback and embodied the role of clients in the community. The authenticity of the SPs and their interactions with the CHWs helped build confidence, reduce anxiety, and make the simulation feel real, applicable, and meaningful to the CHWs' roles."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The interval printed for d = 0.50 is [0.47, 0.62], which is not centred on 0.50; with n = 277 the lower limit should be about 0.37, so it is probably a misprint.
 
 ## Related Claims
 - [CHW trainees value structured preparation, pre-briefing, and immediate SP feedback in simulation-based MI training](chws-value-structure-preparation-and-feedback-in-mi-simulation-training.md) — related
 - [CHW trainees value real-time SP feedback and debriefing for refining MI techniques and deepening learning](chws-value-sp-feedback-and-debriefing-in-mi-simulation-training.md) — related
 - [Studies of simulated patient-based CST report positive effects on trainee confidence and communication performance](sp-cst-positive-effects-confidence-performance.md) — related
 - [Role play in CST is reported to increase empathy and provide safe practice, but students note artificiality and poor acting authenticity](role-play-benefits-and-artificiality-cst.md) — related
-- [Simulation-based MI training significantly improves CHW trainees' confidence in applying MI skills to promote health behavior change](simulation-mi-training-increases-chw-confidence-applying-mi-skills.md) — related
-- [Simulation-based MI training significantly improves CHW trainees' confidence in using culturally appropriate resources to combat health misinformation](simulation-mi-training-increases-chw-confidence-combatting-misinformation.md) — related
-- [Simulation-based MI training significantly improves CHW trainees' confidence in engaging in conversations with individuals holding differing opinions](simulation-mi-training-increases-chw-confidence-engaging-differing-opinions.md) — related
+- [CHW trainees rated their confidence in applying MI skills higher after a one-day MI lecture and simulation training than before it (single group, no comparison)](simulation-mi-training-increases-chw-confidence-applying-mi-skills.md) — related
+- [CHW trainees rated their confidence in using culturally appropriate resources against health misinformation higher after a one-day MI lecture and simulation training than before it (single group, no comparison)](simulation-mi-training-increases-chw-confidence-combatting-misinformation.md) — related
+- [CHW trainees rated their confidence in talking with people who hold differing opinions higher after a one-day MI lecture and simulation training than before it (single group, no comparison)](simulation-mi-training-increases-chw-confidence-engaging-differing-opinions.md) — related
 - [Authentic cases incorporating patient encounters, role-plays or multimedia motivate preclinical students' engagement and support knowledge gains](cbl-authentic-cases-motivate-engagement-knowledge.md) — related
 - [Feedback facilitators such as faculty coaches can increase trainee receptivity to patient feedback](feedback-facilitators-increase-receptivity.md) — related
 - [Open-ended reflections most often highlighted realism of the simulation (51.5%), the simulation patient's role (32.0%), and interprofessional collaboration (20.6%)](mcleims-open-ended-themes.md) — related
@@ -89,3 +89,5 @@ Inductive grounded-theory coding of open-ended survey responses from CHW trainee
 - [SP scenarios with video reflection improve empathy and caring behaviors, but gaps persist between students' intended and observed behaviors](sp-empathy-caring-intent-observation-gap.md) — related
 - [Engagement with authentic community health issues supported students' perceived growth in community health nursing competencies](authentic-community-issues-competency-growth.md) — related
 - [Realism and validity ratings correlated positively with self-reported learning and engagement within both scenarios](realism-correlations-learning-engagement-vp-scenarios.md) — related
+- [Students perceived OSCE-based dispute-prevention training as more realistic and confidence-building, and the single group interview precluded group-by-group attribution](osce-perceived-realism-confidence-themes.md) — related
+- [Students reported increased preparedness for real-world engineering challenges, though a small minority expressed skepticism about the narrative's value](preparedness-gains-with-minority-skepticism.md) — related

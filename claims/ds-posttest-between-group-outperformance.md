@@ -65,8 +65,4 @@ Between-group comparison of post-test writing scores. The article states "the ex
 
 
 ## Related Claims
-- Both DS-integrated and traditional writing instruction significantly improved narrative writing scores from pre-test to post-test — related
-- A 2×2 mixed ANOVA showed a significant time-by-group interaction in narrative writing scores favoring DS-integrated instruction over traditional writing instruction — related
-- Form Four students taught statistical reasoning with Fathom outperformed control-group students on posttest statistical reasoning scores after controlling for pretest — related
-- Before treatment, the Logo and control groups showed no statistically significant difference in achievement on two-dimensional shapes — related
 - [Experimental-group students outperformed control-group students on post-test feedback literacy after CEA implementation](cea-improved-feedback-literacy.md) — related

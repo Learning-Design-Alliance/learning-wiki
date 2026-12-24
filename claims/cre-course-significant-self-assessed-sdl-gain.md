@@ -52,3 +52,4 @@ Paired-samples t-test on the 89 students who completed the five-item SDL self-as
 - [PBL-FC teaching produces significantly higher total self-directed learning ability scores than traditional lecture-based teaching in ophthalmology undergraduates](pbl-fc-higher-total-self-directed-learning.md) — related
 - [First-year students' self-perceived development of transversal competences associated with entrepreneurship rose from pre-test to post-test after working with the POL methodology, in one single-group pre-post study with no comparison group](pol-increases-transversal-entrepreneurial-competences.md) — related
 - [PBL produces greater gains in self-directed learning ability than SDL in nursing students](pbl-greater-sdla-gains-than-sdl-nursing.md) — related
+- [Teachers rated their competency in assessing self-directed learning higher after a STEAM platform-and-coaching programme than before it (d = 1.02, one group)](sdl-assessment-domain-large-gain.md) — related

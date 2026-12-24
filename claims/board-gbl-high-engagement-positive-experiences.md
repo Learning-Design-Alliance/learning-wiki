@@ -51,4 +51,4 @@ Qualitative case study using observation, focus group discussions, and in-depth 
 - [Teachers implemented the GBL model by following its learning process and were satisfied with the instruction and student engagement](teachers-followed-gbl-learning-process.md) — related
 - [Experimental-group students reported enjoying learning Newton's Laws through game-based projects and wanted the method used in other lessons](pbl-game-student-enjoyment-interviews.md) — related
 - [Medical students found curriculum-aligned digital escape rooms exciting, engaging, and motivating in a pilot implementation](escape-rooms-exciting-medical-students.md) — related
-- [Students reported that the virtual-lab lesson made learning fun, helped them figure out concepts themselves, and supported thinking like real scientists](students-report-simulation-lesson-fun-and-concept-figuring.md) — related
+- [Classroom observations showed experimental-group students' tension and urgency during escape-game puzzle-solving was generally accompanied by continued task engagement and group collaboration rather than withdrawal](eeg-anxiety-with-continued-engagement-observation.md) — related

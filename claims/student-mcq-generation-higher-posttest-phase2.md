@@ -43,7 +43,7 @@ Phase 2 of the crossover trial used an independent validated MCQ set on glass io
 > "significantly higher post-test scores (approximately 74.5% ± 8.1%) were achieved by the intervention group as compared to the control group (approximately 63.9% ± 9.4%) (P < 0.001, Cohen’s d = 1.22, 95% CI: 0.67–1.77)."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Printed statistics do not fit together: knowledge d = 0.83 with P = 0.031 and comprehension d = 1.08 with P = 0.007 at 32 per group would give P near .001 and below .001; Table 4, labelled combined phases, repeats the Phase 1 domain means exactly; Table 3 prints the between-group d of 1.38 and 1.22 as pre-post effect sizes.
 
 ## Related Claims
 - [Student MCQ generation after a didactic lecture yields higher post-test scores than additional study time in dental restorative composites (Phase 1)](student-mcq-generation-higher-posttest-phase1.md) — related

@@ -68,5 +68,4 @@ Same survey-based measures of self-critique and planned changes, standardized on
 - [MQI Coaching produced large follow-up-year effects on observed instruction across three MQI dimensions](mqi-coaching-mqi-dimension-effects-followup.md) — related
 - [In a randomized trial, MQI video-based coaching improved teachers' instruction on three MQI domains relative to control](mqi-coaching-randomized-trial-improved-instruction.md) — related
 - [MQI Coaching increased the probability that lesson segments scored Mid or High on MQI items](mqi-coaching-mid-or-high-segment-probability.md) — related
-- [Teachers and coaches implemented the MQI Coaching routines with high fidelity and dosage](mqi-coaching-implementation-fidelity.md) — related
-- [Random assignment to MQI Coaching increased the likelihood that teachers taught math again in the follow-up year](mqi-coaching-increased-math-teaching-retention.md) — related
+- [Random assignment to MQI Coaching increased the likelihood that teachers taught math again in the follow-up year, an exploratory finding](mqi-coaching-increased-math-teaching-retention.md) — related

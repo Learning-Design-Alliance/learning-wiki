@@ -45,7 +45,6 @@ Emergent thematic analysis of the subset of about 220 excerpts coded as new unde
 
 
 ## Related Claims
-- [Fewer students described new understanding during the deliverables phase, and no fine-grained pattern by knowledge type could be identified](deliverables-phase-limited-knowledge-patterns.md) — related
 - [Knowledge types map onto project phases: managerial and domain knowledge during choice, domain and nature-of-science knowledge during execution, and new knowledge during deliverables](knowledge-types-map-to-project-phases.md) — a broader claim this one bears on
 - [During project execution, participants' ownership conceptions spanned all three interaction categories: contributions, new understanding, and emotional responses](execution-phase-all-three-interactions.md) — a broader claim this one bears on
 - [Students' sense of ownership can entail their own new knowledge about the nature of science](ownership-entails-nature-of-science-knowledge.md) — a broader claim this one bears on

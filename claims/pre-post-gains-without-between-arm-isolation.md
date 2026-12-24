@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Both teaching self-efficacy and student-focused orientation increased over the course, but the curriculum's contribution could not be isolated"
-description: "Both teaching self-efficacy and student-focused orientation increased over the course, but the curriculum's contribution could not be isolated"
+title: "Both self-reported teaching self-efficacy and student-focused orientation were higher after the course than before, but the curriculum's contribution could not be isolated"
+description: "Both self-reported teaching self-efficacy and student-focused orientation were higher after the course than before, but the curriculum's contribution could not be isolated"
 id: pre-post-gains-without-between-arm-isolation
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 2
 ---
 
-# Both teaching self-efficacy and student-focused orientation increased over the course, but the curriculum's contribution could not be isolated
+# Both self-reported teaching self-efficacy and student-focused orientation were higher after the course than before, but the curriculum's contribution could not be isolated
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i?` Pooled paired analyses showed pre-post gains in PTSQ overall score (0.19, p < 0.001), ATI-CCSF (0.25, p < 0.001), and the orientation index (0.26, p < 0.01), not attributable to gamification. [→ András Komócsi 2026](#andras-komocsi-2026)
+`q3 i?` Pooled paired analyses showed pre-post gains in PTSQ overall score (0.19, p < 0.001), ATI-CCSF (0.25, p < 0.001), and the orientation index (0.26, p < 0.01), but both arms took the same core curriculum, so its contribution could not be determined. [→ András Komócsi 2026](#andras-komocsi-2026)
 
 ## Evidence
 
@@ -47,3 +47,4 @@ Within-cohort paired pre-post analyses of the randomized cohort showed gains on 
 ## Related Claims
 - [Gamification favored a student-focused teaching orientation on the ATI-CCSF subscale in medical educators](gamification-favored-ati-ccsf-orientation.md) — related
 - [Adding gamification to an asynchronous faculty development course did not improve post-course teaching self-efficacy relative to a content-equivalent standard course](gamification-no-self-efficacy-gain-faculty-development.md) — related
+- [Twenty-three volunteer medical students reported higher teaching self-efficacy after training for and teaching supervised school cancer lessons than before, with no comparison group](medical-student-cancer-education-teaching-self-efficacy-gains.md) — related

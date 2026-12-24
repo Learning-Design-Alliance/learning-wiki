@@ -40,7 +40,7 @@ The article reviews six accounts of anthropomorphism, defined as "the tendency t
 - [Different humanlike design dimensions cue distinct classes of anthropomorphism inferences](../claims/design-dimensions-cue-distinct-attribution-classes.md) [+W]
 - [A conceptual framework paper reports, citing a meta-analysis (Roesler et al., 2021), that anthropomorphism benefits human-robot interaction with effects varying across task contexts and design implementations](../claims/anthropomorphism-benefits-vary-by-context.md) [+W]
 - [Students' teleologic explanations and anthropomorphic languages correlate with age and are associated with curricular undertaking](../claims/teleologic-anthropomorphic-language-related-to-age-and-curriculum.md) [+W]
-- [Classroom pedagogical interventions significantly reduce teleologic and anthropomorphic language, with curricular exposure but not age as a significant factor](../claims/interventions-reduce-teleologic-anthropomorphic-language-curriculum-not-age.md) [+W]
+- [After classroom interventions in one group of 48 physics students, teleologic and anthropomorphic language differed by secondary curriculum but not by age](../claims/interventions-reduce-teleologic-anthropomorphic-language-curriculum-not-age.md) [+W]
 - [Anthropomorphic explanations of 15 abstract physics concepts differed significantly from pre-test to post-test in one group with no comparison group](../claims/anthropomorphic-explanations-corrected-by-pedagogical-interventions.md) [+W]
 
 ## Related Theories

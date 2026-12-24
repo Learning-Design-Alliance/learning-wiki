@@ -47,6 +47,5 @@ The authors' summary sentence of their emergent thematic analysis of 15 student 
 
 ## Related Claims
 - [During the choice phase of multi-week lab projects, students describe developing domain and managerial knowledge about the project](choice-phase-domain-managerial-knowledge.md) — a narrower finding that bears on this claim
-- [Fewer students described new understanding during the deliverables phase, and no fine-grained pattern by knowledge type could be identified](deliverables-phase-limited-knowledge-patterns.md) — related
 - [During the execution phase, all interviewed students described new understanding, most often system knowledge, plus domain and nature-of-science knowledge](execution-phase-system-domain-nos-knowledge.md) — a narrower finding that bears on this claim
 - [Students' sense of ownership can entail their own new knowledge about the nature of science](ownership-entails-nature-of-science-knowledge.md) — related

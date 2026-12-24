@@ -32,7 +32,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · associational `r2` · `q2`
-> **Currency** · newest study 2020 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2020 · 1 of 2 entries checked against their sources (automated) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Error incidence in simulations performed after one, two, or three group feedback sessions was significantly lower than before the first group feedback session. [→ Abshire Martha A. 2020](#abshire-martha-a-2020)
@@ -56,7 +56,7 @@ Abshire Martha A., Li Xintong, Basyal Pragyashree Sharma, Teply Melissa L., Sing
 
 `q2 · i?` · `associational · r2`
 
-Same adjusted Poisson analysis of major errors across study periods. The article reports the adjusted incidence rate of major errors "decreased by 75% (IRR = 0.25, 95% CI = 0.14–0.42)" after the first group feedback session, the largest period effect reported; the IRR is a rate ratio, not a standardized effect size.
+Same adjusted Poisson analysis of major errors across study periods. The article reports the adjusted incidence rate of major errors "decreased by 75% (IRR = 0.25, 95% CI = 0.14–0.42)" after the first group feedback session; rates in the later periods were lower still against the same baseline (IRR 0.21 and 0.12). The IRR is a rate ratio, not a standardized effect size.
 
 > "This improvement was most evident after the first group feedback session when the adjusted incidence rate of major errors decreased by 75% (IRR = 0.25, 95% CI = 0.14–0.42)."
 

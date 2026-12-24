@@ -46,7 +46,7 @@ Theme from thematic analysis of focus groups and reflective journals with 21 pos
 
 ## Related Claims
 - [In a postgraduate PBL course the teacher functions as a positive enabler through facilitation, emotional support, and professional role modeling](pbl-teacher-as-positive-enabler.md) — related
-- [PBL group pre-service teachers report higher self-confidence, self-efficacy, and intrinsic motivation than LBCC peers](pbl-affective-attainments-motivation.md) — related
+- [In interviews, PBL pre-service teachers cited more self-confidence, self-efficacy and intrinsic motivation, while lecture-based course peers cited feeling inadequate and ineffective](pbl-affective-attainments-motivation.md) — related
 - [Intrinsically motivated students form reflective-iterative metacognitive co-occurrence networks, but overall ENA centroid positions do not differ significantly between motivational groups](ena-networks-motivational-groups.md) — related
 - [The study identifies well-structured project design, adequate teacher support, and cultivated self-directed learning awareness as core elements for effective PBL implementation](pbl-core-elements-postgraduate-implementation.md) — a broader claim this one bears on
 - [Collaborative learning in the postgraduate PBL course did not achieve deep peer collaboration, unlike the positive self-directed learning outcomes](pbl-collaborative-learning-shortfall.md) — related

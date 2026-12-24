@@ -41,6 +41,7 @@ As future work the authors recommend "incorporating new methodologies focused on
 
 - [Embed AI as a learning partner and redesign assessments for AI-rich contexts](ai-learning-partner-assessment-redesign-strategies.md)
 - [Adapt the blended online-PBL-CBL framework to other surgical disciplines and incorporate AI-assisted learning](adapt-blended-framework-other-disciplines-ai-future.md)
+- [Embed the integrated PBL–simulation–AI model in physics teacher training programmes.](teacher-training-integrated-pbl-simulation-ai-strategy.md)
 
 ## Examples
 -

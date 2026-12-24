@@ -62,7 +62,7 @@ Same FLIPPY subscale comparison; the FT control group scored higher on the out-o
 > "However, CG reported higher scores for Q 1.29 (deepening content outside class, p = 0.026; r = 0.43, according to Cohen’s conventions for r, values of 0.43 represent medium effects)"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The printed effect sizes do not fit the printed p values at n = 138: Rosenthal's r = Z/√N, so p = 0.013 gives r of about 0.21, not 0.47, and p = 0.012 about 0.21, not 0.55. The i3 codes on these claims rest on the printed r values.
 
 ## Related Claims
 - [Frontal-teaching students rated acquiring new knowledge higher than ICM students, while most other learning-experience items did not differ](ft-higher-new-knowledge-acquisition-rating.md) — related
@@ -72,4 +72,5 @@ Same FLIPPY subscale comparison; the FT control group scored higher on the out-o
 - [No significant changes in study interest or learning strategies were observed between ICM and frontal teaching over 12 weeks](icm-no-change-study-interest-learning-strategies.md) — related
 - [ICM students rated the teacher significantly higher on encouraging critical engagement, questions and student-centred learning](icm-higher-teacher-ratings-dental.md) — related
 - [PBL participants exhibited significantly higher active English learning attitudes than non-PBL participants overall and on motivation intensity, desire to learn English, and communication inside and outside the classroom](pbl-fosters-active-english-learning-attitudes.md) — related
-- [PBL participants spent significantly more weekly time reading English texts than non-PBL participants during the treatment](pbl-increases-out-of-class-reading-time.md) — related
+- [PBL participants reported spending significantly more weekly time reading English texts than non-PBL participants during the treatment](pbl-increases-out-of-class-reading-time.md) — related
+- [Students in a flipped class reported higher engagement than students in a lecture-based class on every engagement subscale, including cognitive engagement (d = 5.04) and engagement with teachers (d = 6.55)](flipped-classroom-heses-engagement-domains.md) — related

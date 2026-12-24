@@ -46,6 +46,7 @@ The review recommends forming groups "based on students' knowledge backgrounds, 
 - [Combine CTF performance data with team discussion for role assignment in team projects](combine-ctf-data-with-team-discussion-strategy.md)
 - [Use surveys of student familiarity to form mixed-ability groups and tailor topic emphasis](qc-module-survey-based-grouping.md)
 - [Assign small mixed-ability groups and manage group functioning and rotation for collaborative feedback tasks](small-mixed-ability-groups-for-cfts.md)
+- [Assign defined roles in collaborative advanced-math tasks to channel engagement productively](assign-roles-collaborative-advanced-math-tasks.md)
 
 ## Examples
 -

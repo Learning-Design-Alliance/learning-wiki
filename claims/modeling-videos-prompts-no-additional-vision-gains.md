@@ -27,7 +27,7 @@ sources:
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i?` The enriched VLE with modeling videos and prompts did not produce greater gains in multiperspective professional vision than the basic VLE at posttest or follow-up. [→ Janeczko 2026](#janeczko-2026)
+`q3 i?` The enriched VLE with modeling videos and prompts did not produce greater gains in multiperspective professional vision than the basic VLE at posttest or follow-up; at posttest the basic VLE group scored higher on interpretations and generated alternative actions. [→ Janeczko 2026](#janeczko-2026)
 
 ## Evidence
 
@@ -37,7 +37,7 @@ Janeczko, J. M., Lehmkuhl, A., Junker, R., Zucker, V., Meschede, N., & Holodynsk
 
 `q3 · i?` · `causal · r2`
 
-Hierarchical regression analyses comparing the enriched VLE group with the basic VLE group found no significant differences on most facets of multiperspective professional vision at posttest or follow-up. The authors attribute this to the additional cognitive load imposed by the support tools.
+Hierarchical regression analyses comparing the enriched VLE group with the basic VLE group found no significant differences on multiperspective professional vision at posttest or follow-up, with two exceptions that favoured the basic VLE group: posttest interpretations and generated alternative actions. The groups were cohorts from different semesters, not randomised. The authors attribute this to the additional cognitive load imposed by the support tools.
 
 > "The additional support tools in the enriched virtual learning environment did increase preservice teachers' performance even more while training professional vision but not in the post- and follow-up tests."
 
@@ -46,5 +46,5 @@ Hierarchical regression analyses comparing the enriched VLE group with the basic
 
 ## Related Claims
 - [The enriched VLE group achieved higher training efficiency but required fewer video analyses to reach expert agreement](enriched-vle-higher-training-efficiency-fewer-analyses.md) — related
-- [A video-based virtual learning environment improves preservice teachers' multiperspective professional vision of classroom management and instructional support compared to an untreated control group](vle-improves-multiperspective-professional-vision.md) — related
+- [Preservice teachers who used a video-based virtual learning environment gained more in multiperspective professional vision of classroom management and instructional support than a non-randomised, untreated control group](vle-improves-multiperspective-professional-vision.md) — related
 - [Long video-based modelling examples did not improve diagnostic strategy knowledge, skills, self-efficacy, or cognitive load relative to independently practising in a computer simulation](modelling-examples-no-effect-complex-diagnostic-strategy.md) — related

@@ -128,7 +128,6 @@ Two further open questions for the evidence base: (1) durability — most rubric
 - [Structured criteria in peer assessment are not shown to improve its effect on academic performance over freeform review](peer-assessment-structured-criteria-improve-learning.md) — related
 - [Expecting a grade for a task increases students' pretask performance-avoidance goals compared with no grade](grade-expectation-increases-performance-avoidance-goals.md) — related
 - [Worked examples combined with practice writing improved clinical note checklist scores more than worked examples alone](worked-examples-plus-practice-improve-note-scores.md) — related
-- Students reported rubric-driven gains in content awareness, paragraph organization, and vocabulary use, but mechanics received the least attention — related
-- Interviewed students reported that rubric use, though initially stressful, helped them appreciate the qualities of good writing — related
 - [Tier 2 assessment tasks are non-standardizable by design, so closing the assessment gap requires trained professional judgment applied repeatedly rather than rubrics alone](tier2-assessment-nonstandardizable.md) — related
 - [Coupling self-assessment with external feedback and explicit benchmarks improves learners' self-assessment accuracy and dialogue quality](sa-feedback-benchmarks-improve-accuracy.md) — related
+- [Medical students who engaged with exemplars and self-assessment (Condition 3) had modestly and borderline higher odds of demonstrating patient-centered communication behaviors than controls at Time 1](condition3-exemplar-self-evaluation-higher-odds-time1.md) — related

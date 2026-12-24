@@ -56,3 +56,4 @@ SEM direct-effect tests in the survey of 493 interns; both paths significant, "s
 - [Teacher self-efficacy shows positive links with personal accomplishment, job satisfaction, and commitment](tse-positive-links-well-being-factors.md) — a broader claim this one bears on
 - [Agriculture teachers' self-efficacy is positively related to career persistence indicators such as career commitment and job satisfaction](self-efficacy-positive-career-persistence-agriculture-teachers.md) — a broader claim this one bears on
 - [Physicians' teaching-related self-efficacy correlates positively with their job satisfaction (r=0.138)](teaching-self-efficacy-job-satisfaction-physicians.md) — related
+- [Teachers’ self-efficacy is positively related to commitment to teaching, more so when self-efficacy is measured as Bandura defined it](teacher-self-efficacy-commitment-synthesis.md) — related

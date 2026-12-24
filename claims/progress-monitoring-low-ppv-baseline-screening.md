@@ -50,3 +50,4 @@ Density-function simulation of screening accuracy (Results, Research question 2;
 - [Simulation evidence cited in the article indicates PSW methods have consistently low positive predictive values despite high negative predictive values](psw-methods-low-ppv-simulation-evidence.md) — possibly the same claim (merge candidate)
 - [Teachers struggle to use learning progressions with assessment data, judging students as having attained or not attained a level](teachers-struggle-learning-progressions-assessment-data.md) — related
 - [One-time brief universal screening shows unacceptably high false-positive rates, especially in the early grades](universal-screening-high-false-positives.md) — related
+- [Prioritising the highest-risk 20% of students yielded high PPV but identified on average only 27.3% of students who later experienced diagnostic non-success](top-20-percent-prioritisation-high-ppv-limited-recall.md) — related

@@ -58,11 +58,11 @@ Meta-analysis of ten randomized controlled trials (944 participants reported for
 - [TBL and PBL show no significant difference in understanding skills, with a point estimate favoring TBL](tbl-pbl-no-difference-understanding-skills.md) — related
 - [PBL significantly increases theoretical knowledge scores compared with traditional teaching in Chinese gynecology and obstetrics education (SMD 3.17)](pbl-increases-theoretical-knowledge-scores-china-obgyn.md) — related
 - [PBL and LBL show no significant difference in theoretical knowledge in surgical education](pbl-lbl-no-difference-theoretical-knowledge-surgery.md) — related
-- [PBL improves radiology skill (film reading) scores more strongly than theoretical scores (pooled SMD = 2.10)](pbl-higher-skill-scores-chinese-radiology.md) — related
-- [PBL improves theoretical knowledge scores in Chinese radiology education compared with traditional teaching (pooled SMD = 1.20)](pbl-higher-theoretical-scores-chinese-radiology.md) — related
+- [Chinese radiology students taught with PBL score higher on film-reading skill tests than traditionally taught students (pooled SMD = 2.10, non-randomised studies)](pbl-higher-skill-scores-chinese-radiology.md) — related
+- [Chinese radiology students taught with PBL score higher on theoretical knowledge tests than traditionally taught students (pooled SMD = 1.20, non-randomised studies)](pbl-higher-theoretical-scores-chinese-radiology.md) — related
 - [PBL+LBL significantly increases knowledge scores compared with LBL alone in Chinese medical education](pbl-lbl-increases-knowledge-scores-china.md) — related
-- [TBL significantly increases medical students' theoretical examination scores compared with LBL in Chinese medical education (pooled SMD = 2.46)](tbl-increases-theoretical-examination-scores-china.md) — related
+- [Medical students taught with TBL scored higher on theoretical examinations than those taught with lectures across 13 Chinese studies, 11 of them nonrandomized (pooled SMD = 2.46)](tbl-increases-theoretical-examination-scores-china.md) — related
 - [PBL-treated undergraduates produced higher-quality problem solutions than non-PBL controls](pbl-improves-solution-quality-malaysian-undergraduates.md) — related
 - [In the Iranian trial combining LBL with WebQuest, final examination scores were higher in the WebQuest group than in the TBL group](webquest-outperformed-tbl-final-scores.md) — related
 - [PBL used alone is more favorable than a mixed PBL+LBL model compared with LBL](pbl-alone-more-favorable-than-mixed-model.md) — related
-- [PBL produces significantly higher examination scores than lecture-based learning in Iranian undergraduate medical courses (pooled SMD=0.80)](pbl-outperforms-lbl-iranian-undergraduate-smd-080.md) — related
+- [Students taught with PBL score higher on examinations than students taught by lecture in Iranian undergraduate medical courses (pooled SMD=0.80)](pbl-outperforms-lbl-iranian-undergraduate-smd-080.md) — related

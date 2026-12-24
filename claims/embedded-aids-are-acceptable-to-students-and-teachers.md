@@ -47,12 +47,9 @@ Student attitude survey data reported in the article alongside the experimental 
 
 ## Related Claims
 - [Textual material treated with embedded aids produced 10-15% higher reading comprehension scores than conventional text, statistically significant at the .01 level, in a science-material study with approximately 200 tenth graders across three schools.](embedded-aids-improve-reading-comprehension.md) — related
-- Embedded aids address the content-area reading problem by helping weak readers read textual material and helping effective readers transfer training across disciplines, via a running commentary explaining key concepts, terminology, and questions. — related
-- [Learners hold positive attitudes toward glosses, but their perceptions of which gloss type works best do not match measured performance](gloss-perceptions-mismatch-performance.md) — related
+- [Learners hold positive attitudes toward glosses, but whether they can judge which gloss type works best was not established](gloss-perceptions-mismatch-performance.md) — related
 - [Optional 'What is Biology Good For?' essays achieved >75% weekly participation and >90% of students reported they made science relevance clear](good-for-essays-relevance-motivation.md) — related
 - [Children showed high engagement and enjoyment of MIXER, with nearly 90% wanting to use it again](mixer-high-engagement-enjoyment.md) — related
 - [Most students held favorable attitudes toward pictorial-aids instruction](positive-student-attitudes-pictorial-aids.md) — related
 - [Almost all participants (97%) reported they would want to use the cognitive aid during a real medical crisis](high-acceptance-of-resuscitation-cognitive-aid.md) — related
-- 100% of participants found the clinical assessment tools useful and 90% would use them again — related
-- The eBook was downloaded more than 200 times in its first months and includes reader questionnaires for ongoing evaluation — related
 - [Students report that interactive visualizations in class were motivating and aided understanding of core concepts](student-survey-interactive-visualizations-motivating.md) — related

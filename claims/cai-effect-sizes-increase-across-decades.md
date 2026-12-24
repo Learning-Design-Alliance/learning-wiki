@@ -45,5 +45,4 @@ Meta-analytic moderator analysis comparing mean effect sizes by decade; the arti
 
 
 ## Related Claims
-- Adaptive and intelligent Web-based educational systems form a new development paradigm in AI-Ed, distinct from AI-CAI and ITS — related
 - [CAI has a moderate positive effect on student achievement in postsecondary statistics education (d = 0.566)](cai-moderate-positive-effect-postsecondary-statistics.md) — related

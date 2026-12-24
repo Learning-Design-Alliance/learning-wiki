@@ -66,4 +66,3 @@ Observational report from the CosmoQuest project: the 2019 Bennu Mappers launch 
 ## Related Claims
 - [Free-text feedback was dominated by praise (71.3% of 384 comments), with improvement suggestions including more interactive cases, more algorithms, and less text-heavy content](espe-cme-free-text-feedback-themes.md) — related
 - [Iterative testing with 120 participants across about 10 versions drove major redesigns, especially of onboarding](iterative-testing-120-testers-onboarding.md) — related
-- Citizen science projects that allow participation without login constitute an unethical use of data because participants have not consented to how their data is used — related

@@ -12,8 +12,8 @@ evidence_strength: weak
 newest_evidence: 2001
 sources:
   - id: bransford-2001
-    resource: "https://scholar.google.com/scholar?q=Rethinking+Transfer+Bransford+Schwartz"
-    title: "Bransford, J. D., & Schwartz, D. L. (2001). Rethinking Transfer: A Simple Proposal With Multiple Implications. Review of Research in Education, Vol. 24, 61-100. https://scholar.google.com/scholar?q=Rethinking+Transfer+Bransford+Schwartz"
+    resource: "https://doi.org/10.3102/0091732x024001061"
+    title: "Bransford, J. D., & Schwartz, D. L. (1999). Rethinking Transfer: A Simple Proposal With Multiple Implications. Review of Research in Education, Vol. 24, 61-100. https://doi.org/10.3102/0091732x024001061"
     author: "Bransford, J. D., & Schwartz, D. L."
     q: 2
     i: "?"
@@ -32,7 +32,7 @@ sources:
 # Generating their own faulty variance formulas first helped students appreciate strengths and weaknesses of non-standard formulas, unlike directly taught students
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study (2 entries) · review `r2` · `q2`
+> **Evidence** · 2 studies · 2 review `r2` · `q2`
 > **Currency** · newest study 2001 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
@@ -47,7 +47,7 @@ sources:
 
 ### Bransford 2001
 
-Bransford, J. D., & Schwartz, D. L. (2001). Rethinking Transfer: A Simple Proposal With Multiple Implications. Review of Research in Education, Vol. 24, 61-100. https://scholar.google.com/scholar?q=Rethinking+Transfer+Bransford+Schwartz
+Bransford, J. D., & Schwartz, D. L. (1999). Rethinking Transfer: A Simple Proposal With Multiple Implications. Review of Research in Education, Vol. 24, 61-100. https://doi.org/10.3102/0091732x024001061
 
 `q2 · i?` · `review · r2`
 

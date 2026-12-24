@@ -27,8 +27,8 @@ A game-centred physical-education pedagogical model developed by Bunker and Thor
 - [After a six-month TGfU-based PE program, pupils obtain significantly higher post-test scores than pupils in traditional sports PE on all components of physical fitness, with small effect sizes for cardiorespiratory fitness, low-limb power and handgrip strength and medium-to-large effect sizes for flexibility, abdominal endurance and speed](../claims/tgfu-ancova-fitness-superiority.md) [+M]
 - [Within the experimental group, all six fitness components showed significant changes from pre- to post-test, with Cohen's d values of 0.63 or higher (medium to large)](../claims/tgfu-eg-within-group-gains.md) [+M]
 - [In elementary PE, a TGfU unit with questioning produced significant within-group pre-to-post gains on nearly all motivational variables for both boys and girls, with a significant multivariate effect](../claims/tgfu-questioning-within-group-motivational-gains.md) [+M]
-- [TGfU students outperform control students in intrinsic motivation, perceived equal treatment, decision-making, support, and game performance at post-test](../claims/tgfu-posttest-outperforms-control-psychosocial-game-performance.md) [+M]
-- [Perceived discrimination is lower in the TGfU group than the control group at post-test](../claims/tgfu-reduces-perceived-discrimination-versus-control.md) [+M]
+- [After a TGfU football unit that also taught gender equality, students reported higher intrinsic motivation and equal treatment and scored higher on decision-making, support and game performance than classes in the regular football unit](../claims/tgfu-posttest-outperforms-control-psychosocial-game-performance.md) [+M]
+- [After a TGfU football unit that also taught gender equality, students reported less discrimination than classes in the regular football unit](../claims/tgfu-reduces-perceived-discrimination-versus-control.md) [+M]
 
 ## Related Products and Programmes
 -

@@ -87,7 +87,7 @@ Exploratory correlation in Appendix A among inventing-group participants; invent
 - [Number of canonical components in students' PF solutions correlates with conceptual knowledge, but the range of distinct components does not](canonical-components-correlate-conceptual-knowledge.md) — related
 - [Worked-example preparation leads to more application of canonical criteria during future learning, which mediates higher transfer](canonical-criteria-application-mediates-transfer-advantage.md) — related
 - [Invention Tasks Prepare Future Learning](invention-tasks-prepare-future-learning.md) — related
-- [Contrary to expectation, the worked-example group applied suboptimal criteria more often, and fewer suboptimal applications mediated inventing's transfer](suboptimal-criteria-application-worked-example-contrary-hypothesis.md) — related
+- [Contrary to expectation, the worked-example group applied suboptimal criteria more often, which offset part of its transfer advantage over inventing](suboptimal-criteria-application-worked-example-contrary-hypothesis.md) — related
 - [Preparation method produced no substantial motivational differences in interest or self-efficacy in this replication](no-motivational-differences-worked-versus-inventing.md) — related
 - [Pre-service teachers preparing with a worked example outperform inventing peers on transfer of learning-strategy assessment skills](worked-example-preparation-higher-transfer-than-inventing.md) — related
 - [Success in developing the canonical solution is not a necessary condition for learning from generation, but failure is not claimed to be indispensable either](canonical-success-not-necessary-for-learning.md) — reports the opposite

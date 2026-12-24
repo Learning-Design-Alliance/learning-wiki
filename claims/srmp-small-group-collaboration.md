@@ -45,6 +45,5 @@ The director's qualitative observation from directing the program, based on his 
 
 
 ## Related Claims
-- Learning and teaching processes in networked learning are not static but have different dynamics at various stages of collaborative work — related
 - [Well-defined tasks and accessible materials support shared creative influence in group work](well-defined-tasks-and-accessible-materials-support-shared-creative-influence.md) — related
 - [Three practitioner digests report, second-hand, Johnson and Johnson's finding that cooperative learning tends to promote higher achievement than competitive and individualistic learning across ages, subjects, and types of learning](cooperative-learning-higher-achievement-than-competitive-individualistic.md) — a broader claim this one bears on

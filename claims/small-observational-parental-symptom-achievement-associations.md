@@ -47,7 +47,6 @@ Linear regression in the total MoBa sample (observational cohort analysis). The 
 ## Related Claims
 - [Positive observational associations between parental symptoms and English scores disappear in within-family analysis](positive-english-associations-disappear-within-family.md) — related
 - [Peer rejection incrementally predicts subsequent behavioral, emotional, and academic maladjustment in children with ADHD beyond ADHD status itself](peer-rejection-predicts-subsequent-maladjustment-adhd.md) — related
-- Associations between parental symptoms measured close to the test are less attenuated than those measured during pregnancy — related
 - [Exposure to parental depressive or anxiety disorders during compulsory school years was associated with lower ninth-grade school performance](parental-mental-disorders-lower-school-grades.md) — related
 - [Higher self-reported depression predicts lower NAPLAN Numeracy and Reading scores 7–8 months later](depression-predicts-lower-naplan-scores.md) — related
 - [Higher SES and lower depressive symptoms are associated with higher total A-Level scores](ses-depression-a-level-scores.md) — related
@@ -55,3 +54,4 @@ Linear regression in the total MoBa sample (observational cohort analysis). The 
 - [Higher behavioral symptoms of disordered eating are associated with lower GPA among Saudi university students, while cognitive eating concerns are not](behavioral-eating-symptoms-lower-gpa.md) — related
 - [Child functioning in fifth grade predicts adolescent academic performance](child-functioning-predicts-adolescent-academic-performance.md) — related
 - [Children of two parents with the shortest education have roughly three to four times higher risk of high ADHD symptoms, high depression symptoms, and academic problems than children of two parents with the longest education](parental-education-gradient-child-outcomes-risk.md) — related
+- [Parents' anxiety about their child's mathematics education predicts lower mathematics achievement in third graders, beyond parents' general and mathematics anxiety](parental-mathematics-education-anxiety-predicts-lower-child-achievement.md) — related

@@ -42,7 +42,7 @@ The review recommends that training programs create a non-judgmental, safe envir
 
 - [Creating a safe and supportive learning environment is crucial for clinical reasoning development](../claims/safe-learning-environment-clinical-reasoning.md) [+W]
 - [The AI's nonjudgmental conversational tone and adaptive prompting fostered risk-taking and productive struggle in a psychologically safe environment](../claims/nonjudgmental-ai-tone-risk-taking.md) [+W]
-- [Learners valued safe, repeatable, nonjudgmental AI practice environments that reduced anxiety and bridged the theory-practice gap](../claims/ai-simulation-safe-practice-environments.md) [+W]
+- [In qualitative studies, learners valued safe, repeatable, nonjudgmental AI practice environments and said they felt less anxious and better able to bridge theory and practice](../claims/ai-simulation-safe-practice-environments.md) [+W]
 
 ## Related Strategies
 

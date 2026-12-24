@@ -46,14 +46,11 @@ Secondary correlational analysis in the same 20-resident cohort; participants av
 
 ## Related Claims
 - [Higher response time, accuracy, and motivation correlate with higher post-test scores; reading time of explanations does not](correlations-post-test-behavioral-measures.md) — related
-- Test scores and studio art production scores showed moderate positive correlations at all three measurement points — related
 - [A significant positive correlation exists between OSCE performance and self-reported knowledge and skill levels](osce-correlates-self-reported-competence.md) — reports the opposite
-- Group membership showed weak negative Pearson correlations with knowledge score and perceived interest — related
 - [All 20 enrolled residents completed the full simulation-based mastery learning program for nasolacrimal duct probing](sbml-nasolacrimal-probing-feasibility-completion.md) — related
 - [No significant differences in procedural time or pre- and post-practice rubric scores between participants with and without previous probing experience](sbml-probing-no-experience-difference.md) — related
 - [Video-based learning shows a weak but statistically significant positive correlation with technical skill performance (r = 0.223, p = 0.012)](weak-significant-correlation-video-technical-skills.md) — related
 - [No statistically significant relationship was observed between video-based learning and overall procedural competency (r = 0.153, p = 0.086)](no-significant-relationship-video-overall-competency.md) — related
-- Residents' interest in the field correlated with their self-assessed practical abilities but not with self-assessed theoretical knowledge, and theoretical knowledge showed no correlation with practical abilities — related
 - [Post-CBD residents performed worse on the bHIT and MCQ than the pre-CBD cohort, with no improvement in video interpretation](bhit-performance-worse-after-cbd.md) — related
 - [MCQ scores correlated moderately with observed bHIT ability while video interpretation did not, so neither can substitute for direct observation](indirect-assessment-does-not-substitute-bhit-observation.md) — related
 - [CHWs with the lowest pre-training MCQ scores showed the largest score improvements](low-pretest-scores-largest-gains.md) — related

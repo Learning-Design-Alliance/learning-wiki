@@ -47,12 +47,13 @@ Random-effects meta-analysis of 15 studies comparing BOPPPS with traditional tea
 ## Related Claims
 - [BOPPPS teaching improves clinical thinking ability compared with traditional teaching](boppps-improves-clinical-thinking-ability.md) — related
 - [BOPPPS shows no significant improvement in problem-solving or critical thinking skills compared with traditional teaching](boppps-no-gain-problem-solving-critical-thinking.md) — related
-- [BOPPPS teaching improves student satisfaction compared with traditional teaching](boppps-improves-student-satisfaction.md) — related
-- [BOPPPS teaching improves learning initiative compared with traditional teaching](boppps-improves-learning-initiative.md) — related
+- [Student satisfaction was higher with BOPPPS than with traditional teaching in a review of mostly non-randomised studies](boppps-improves-student-satisfaction.md) — related
+- [Learning initiative was higher with BOPPPS than with traditional teaching in a review of mostly non-randomised studies](boppps-improves-learning-initiative.md) — related
 - [BOPPPS teaching improves analytical ability compared with traditional teaching](boppps-improves-analytical-ability.md) — related
-- [BOPPPS teaching improves learning retention skills compared with traditional teaching](boppps-improves-learning-retention.md) — related
-- [BOPPPS teaching improves classroom interaction on continuous measures, with a non-significant trend on dichotomous measures](boppps-improves-classroom-interaction.md) — related
+- [Learning retention skills were higher with BOPPPS than with traditional teaching in two pooled studies, in a review of mostly non-randomised studies](boppps-improves-learning-retention.md) — related
+- [Classroom interaction was higher with BOPPPS than with traditional teaching on continuous measures, with a non-significant trend on dichotomous measures, in a review of mostly non-randomised studies](boppps-improves-classroom-interaction.md) — related
 - [GAI-assisted teaching significantly improves practical examination scores in medical students compared with traditional teaching (SMD = 1.48)](gai-teaching-improves-practical-scores-medical-students.md) — related
 - [In one nonrandomised quasi-experiment, a BOPPPS-based blended teaching class scored significantly higher on final examination and process assessment than a traditional lecture-based class](boppps-higher-final-exam-process-assessment.md) — a narrower finding that bears on this claim
 - [In thoracic surgery teaching, the modified BOPPPS model produced significantly higher clinical imaging analysis ability scores than traditional BOPPPS (P = 0.021, Cohen's d = 0.79)](modified-boppps-higher-imaging-analysis-ability.md) — a narrower finding that bears on this claim
 - [BOPPPS teaching significantly improves final knowledge examination scores compared with LBL with a large effect (SMD 1.56)](boppps-improves-knowledge-examination-scores-vs-lbl.md) — related
+- [Surgical nursing students taught with “BOPPPS + PAD” blended learning scored higher on a self-report critical thinking disposition scale than the previous year's cohort under traditional blended learning](boppps-pad-critical-thinking-ability.md) — related

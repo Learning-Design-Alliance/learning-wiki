@@ -40,7 +40,7 @@ A concrete procedure for building three-item short forms from an existing full s
 ## Claims
 
 - [Three-item short forms reproduce the information of the corresponding long scales (corrected correlations .83-.88 for anxiety)](../claims/short-forms-reproduce-long-scale-information.md) [+W]
-- [Short forms reproduce the nomological network of the long scales: no correlation with external student characteristics differs significantly](../claims/short-forms-reproduce-nomological-network.md) [+W]
+- [Three-item short forms closely reproduce the nomological network of the long scales: for academic anxiety no correlation with external student characteristics differs significantly, for self-concept the differences are small](../claims/short-forms-reproduce-nomological-network.md) [+W]
 - [Three-item short forms of academic anxiety and academic self-concept scales show satisfactory reliability (omega .75-.89)](../claims/three-item-short-forms-satisfactory-reliability-motivational-affective.md) [+W]
 - [Excluding low-loading items yields an eight-item ACLS rubric with better CFA fit than the full ten-item form](../claims/cfa-eight-item-acls-rubric-fit.md) [+W]
 

@@ -49,8 +49,6 @@ Gender-stratified adjusted mixed models (Table 5) on the linked WEC–NAPLAN/PAT
 
 ## Related Claims
 - [The relationship between the WEC index and academic achievement is stable across student year levels and census years, with no meaningful interaction effects](wec-achievement-relationship-stable-year-census.md) — related
-- Gender effects on self-regulated learning are mediated by culture, discipline, and age, with mixed direction across samples — related
-- Male-to-female ratios among high achievers tend to increase from fall to spring within each school year — related
 - [The emotional well-being index has the least predictive power on academic outcomes, with effect sizes in the hundredth-of-a-SD range](well-being-index-least-predictive-academic-outcomes.md) — related
 - [After gamified security training, female students gave more positive confidence and format-preference ratings than male students (descriptive survey percentages, no inferential test)](gender-differences-gamified-security-training.md) — related
 - [The overall WEC well-being index has a weak positive association with academic outcomes, with effect sizes no larger than 0.1 SD](wec-index-weak-positive-association-academic-outcomes.md) — related

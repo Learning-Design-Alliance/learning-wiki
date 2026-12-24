@@ -45,7 +45,6 @@ The researcher's observational account of the intervention reports that "disappe
 
 
 ## Related Claims
-- Both teaching strategies are viable in the distance learning mathematics classroom — related
 - [Online attrition during Orientation Week is twice that of onground classes' first week](orientation-week-attrition-double-online.md) — related
 - [Self-reported withdrawal reasons are largely similar online and onground, led by no/other reason, transfer, and schedule conflict](withdrawal-reasons-similar-across-modalities.md) — related
 - [After instruction has begun, drop rates are essentially the same in online and onground continuing education classes](no-drop-rate-difference-after-instruction-starts.md) — related

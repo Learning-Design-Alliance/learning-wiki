@@ -1,7 +1,7 @@
 ---
 type: claim
-title: PBL produces significantly higher examination scores than lecture-based learning in Iranian undergraduate medical courses (pooled SMD=0.80)
-description: PBL produces significantly higher examination scores than lecture-based learning in Iranian undergraduate medical courses (pooled SMD=0.80)
+title: "Students taught with PBL score higher on examinations than students taught by lecture in Iranian undergraduate medical courses (pooled SMD=0.80)"
+description: "Students taught with PBL score higher on examinations than students taught by lecture in Iranian undergraduate medical courses (pooled SMD=0.80)"
 id: pbl-outperforms-lbl-iranian-undergraduate-smd-080
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 3
 ---
 
-# PBL produces significantly higher examination scores than lecture-based learning in Iranian undergraduate medical courses (pooled SMD=0.80)
+# Students taught with PBL score higher on examinations than students taught by lecture in Iranian undergraduate medical courses (pooled SMD=0.80)
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · quant-synthesis `r3` · `q3` · `i3` large
@@ -37,7 +37,7 @@ Sayyah Mehdi, Shirbandi Kiarash, Saki-Malehi Amal, Rahim Fakher. (2017). Use of 
 
 `q3 · i3` · `quant-synthesis · r3`
 
-Random-effects meta-analysis of 21 controlled studies (quasi-experimental, interventional, cross-sectional) in Iranian undergraduate courses, using standardized mean difference of examination scores. The pooled estimate "in favor of PBL" was SMD=0.80 with high heterogeneity (I2=81%).
+Random-effects meta-analysis of 21 controlled studies (quasi-experimental, interventional, cross-sectional; eight of the 21 without random allocation) in Iranian undergraduate courses, using standardized mean difference of examination scores. The pooled estimate "in favor of PBL" was SMD=0.80 with high heterogeneity (I2=81%).
 
 > "Considering the pooled effect size data, there was a significant difference in the scores (SMD=0.80, 95% CI [0.52, 1.08], P<0.000) in favor of PBL, compared with the lecture-based method"
 
@@ -46,11 +46,11 @@ Random-effects meta-analysis of 21 controlled studies (quasi-experimental, inter
 
 ## Related Claims
 - [PBL used alone is more favorable than a mixed PBL+LBL model compared with LBL](pbl-alone-more-favorable-than-mixed-model.md) — related
-- [PBL is associated with higher overall DREEM medical educational environment scores than LBL in randomized trials](pbl-higher-dreem-than-lbl.md) — related
+- [PBL is associated with higher student ratings of the medical educational environment (DREEM) than LBL across six Chinese trials, three of them not properly randomised](pbl-higher-dreem-than-lbl.md) — related
 - [PBL produces higher examination scores than LBL in undergraduate pharmacology education (SMD = 2.03)](pbl-higher-examination-scores-pharmacology.md) — related
 - [TBL produces significantly higher theoretical test scores than PBL in medical education (SMD = 0.37)](tbl-higher-theoretical-test-scores-than-pbl.md) — related
 - [PBL is associated with a significant increase in students' theoretical examination scores compared with LBL in Chinese preventive medicine education (pooled SMD = 0.62)](pbl-higher-exam-scores-preventive-medicine-china.md) — related
 - [PBL improves total cell biology examination scores compared with LBL in Chinese medical education (pooled SMD 0.89)](pbl-beats-lbl-total-exam-scores-cell-biology.md) — related
-- [TBL significantly increases medical students' theoretical examination scores compared with LBL in Chinese medical education (pooled SMD = 2.46)](tbl-increases-theoretical-examination-scores-china.md) — related
+- [Medical students taught with TBL scored higher on theoretical examinations than those taught with lectures across 13 Chinese studies, 11 of them nonrandomized (pooled SMD = 2.46)](tbl-increases-theoretical-examination-scores-china.md) — related
 - [Case review-based learning improves orthodontic examination scores compared with lecture-based learning](cbl-improves-orthodontic-exam-scores.md) — related
-- [PBL improves comprehensive question scores compared with LBL (pooled SMD 0.53)](pbl-comprehensive-question-scores-smd-053.md) — related
+- [Medical cell biology students taught with PBL scored higher on comprehensive questions than students taught with lectures (pooled SMD 0.53, 3 studies)](pbl-comprehensive-question-scores-smd-053.md) — related

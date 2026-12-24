@@ -48,10 +48,5 @@ The review's own synthesis of the three RT studies (Tsou 2011; Young & Rasinski 
 ## Related Claims
 
 - [The review reports that role-playing exercises significantly enhanced students' 21st-century skills including communication, collaboration, and critical thinking](role-play-enhances-21st-century-skills.md) — the general claim this finding bears on, with the studies behind it
-- Reader's Theater improves oral reading fluency and motivation among Thai EFL university students — reports the opposite
-- Chinese EFL learners hold positive perceptions of Reader's Theater for spoken English improvement — related
 - [Corrective Reading produced statistically significant positive effects on oral reading fluency in a randomized controlled trial of third-grade struggling readers](corrective-reading-significant-fluency-effect.md) — related
 - [Automatic word recognition frees resources for comprehension](automatic-word-recognition-frees-resources-for-comprehension.md) — related
-- Underachieving college English students taught with Readers' Theater remedial instruction achieved significantly higher oral reading fluency than control-group peers after 15 weeks — reports the opposite
-- Both RT and regular remedial instruction significantly improved underachievers' oral reading fluency over 15 weeks — related
-- RT-exposed underachievers earned significantly higher English learning achievement grades than control-group peers after remedial instruction — reports the opposite

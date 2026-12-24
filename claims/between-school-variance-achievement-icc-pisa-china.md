@@ -46,21 +46,15 @@ Unconditional two-level HLM models on the full PISA 2018 Chinese sample. The art
 
 
 ## Related Claims
-- Teacher-level intraclass correlations indicated 11.7% of pre-test and 40.6% of post-test ability variance lay at the teacher level — related
 - [More of the variance in linear growth lies at the school level for fall-to-spring than for spring-to-spring estimates, in some cases twice or three times as much](more-school-level-variance-fall-to-spring-growth.md) — related
 - [Approximately 13–14% of total variance in first-grade written composition is attributable to differences among classrooms](classroom-level-variance-written-composition-first-grade.md) — related
 - [Neighbourhood, district, and municipality variation contributes little to achievement (under 2% of variance collectively) and does not interact with student EA-PGI](residential-areas-small-effects-no-pgi-interaction.md) — related
-- Organizational-level factors account for about 3.4% of variance in faculty's behavioral intention toward online teaching — related
-- Group membership accounts for a substantial portion of variance in collaboration performance satisfaction — related
-- Persistence varies both within and between students, warranting multilevel modeling, and level-1 predictors explained 18% of variance — related
 - [Among Chinese adolescents, higher relative sense of belonging is significantly associated with higher math, reading, and science achievement](relative-belonging-predicts-achievement-chinese-adolescents.md) — related
 - [Hierarchical linear modeling shows 18% of variance in clinical practicum performance is attributable to differences between institutions (ICC = 0.18, p < 0.05)](hlm-institutional-variance-practicum.md) — related
-- About 14% of literacy and 19% of math achievement variability lies between schools in the KELS 6th-grade sample — related
 - [Between-school differences account for 23.2% of variance in academic achievement, 2.4% in psychological distress and 6.4% in aggressive behaviour](icc-school-level-variance-outcomes.md) — related
 - [Between-class variance accounts for roughly a quarter of variance in students' system-thinking performance measures](between-class-variance-system-thinking.md) — related
 - [Fourteen percent of variance in academic achievement is attributable to differences between classrooms](classroom-level-achievement-variance-14-percent.md) — related
 - [Course-level features explain 29% of variance in student physics performance, student-level features 71%](course-features-explain-29-percent-variance.md) — related
-- About 21.5% of the variance in eighth-grade mathematics achievement in Taiwan lies between schools — related
 - [Across Grades K-12 in nationally representative samples, the average unconditional intraclass correlation is about .22 in all schools, with reading and mathematics values generally quite similar.](national-average-unconditional-icc-about-22.md) — related
 - [Classroom nesting within schools shows no significant school-level effects on end-of-year achievement in this trial](mtp-s-no-school-level-effects.md) — related
 - [About 19.4% of variance in self-assessed dementia care competence lies between LTC institutions](institution-clustering-scids-icc.md) — related

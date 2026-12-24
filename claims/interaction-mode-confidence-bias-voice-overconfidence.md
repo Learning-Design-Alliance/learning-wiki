@@ -10,26 +10,26 @@ generated:
 evidence_strength: moderate
 newest_evidence: 2025
 sources:
-  - id: coristine-a-2025
+  - id: kitapcioglu-et-al-2025
     resource: "https://doi.org/10.2196/68272"
-    title: "Coristine A, Tanriover O, Cakmakkaya O, Tanriverdi M, Kitapcioglu D, Aksoy ME, Ozkan AE, Usseli T, Cabuk Colak D, Torun T. (2025). Enhancing Immersion in Virtual Reality–Based Advanced Life Support Training: Randomized Controlled Trial. JMIR Serious Games. https://doi.org/10.2196/68272"
-    author: Coristine A, Tanriover O, Cakmakkaya O, Tanriverdi M, Kitapcioglu D, Aksoy ME, Ozkan AE, Usseli T, Cabuk Colak D, Torun T.
+    title: "Kitapcioglu, D., Aksoy, M. E., Ozkan, A. E., Usseli, T., Cabuk Colak, D., & Torun, T. (2025). Enhancing Immersion in Virtual Reality–Based Advanced Life Support Training: Randomized Controlled Trial. JMIR Serious Games. https://doi.org/10.2196/68272"
+    author: "Kitapcioglu, D., Aksoy, M. E., Ozkan, A. E., Usseli, T., Cabuk Colak, D., & Torun, T."
     q: 3
     i: "?"
     kind: causal
     rigour: 2
-  - id: coristine-a-2025-2
+  - id: kitapcioglu-et-al-2025-2
     resource: "https://doi.org/10.2196/68272"
-    title: "Coristine A, Tanriover O, Cakmakkaya O, Tanriverdi M, Kitapcioglu D, Aksoy ME, Ozkan AE, Usseli T, Cabuk Colak D, Torun T. (2025). Enhancing Immersion in Virtual Reality–Based Advanced Life Support Training: Randomized Controlled Trial. JMIR Serious Games. https://doi.org/10.2196/68272"
-    author: Coristine A, Tanriover O, Cakmakkaya O, Tanriverdi M, Kitapcioglu D, Aksoy ME, Ozkan AE, Usseli T, Cabuk Colak D, Torun T.
+    title: "Kitapcioglu, D., Aksoy, M. E., Ozkan, A. E., Usseli, T., Cabuk Colak, D., & Torun, T. (2025). Enhancing Immersion in Virtual Reality–Based Advanced Life Support Training: Randomized Controlled Trial. JMIR Serious Games. https://doi.org/10.2196/68272"
+    author: "Kitapcioglu, D., Aksoy, M. E., Ozkan, A. E., Usseli, T., Cabuk Colak, D., & Torun, T."
     q: 3
     i: 3
     kind: causal
     rigour: 2
-  - id: coristine-a-2025-3
+  - id: kitapcioglu-et-al-2025-3
     resource: "https://doi.org/10.2196/68272"
-    title: "Coristine A, Tanriover O, Cakmakkaya O, Tanriverdi M, Kitapcioglu D, Aksoy ME, Ozkan AE, Usseli T, Cabuk Colak D, Torun T. (2025). Enhancing Immersion in Virtual Reality–Based Advanced Life Support Training: Randomized Controlled Trial. JMIR Serious Games. https://doi.org/10.2196/68272"
-    author: Coristine A, Tanriover O, Cakmakkaya O, Tanriverdi M, Kitapcioglu D, Aksoy ME, Ozkan AE, Usseli T, Cabuk Colak D, Torun T.
+    title: "Kitapcioglu, D., Aksoy, M. E., Ozkan, A. E., Usseli, T., Cabuk Colak, D., & Torun, T. (2025). Enhancing Immersion in Virtual Reality–Based Advanced Life Support Training: Randomized Controlled Trial. JMIR Serious Games. https://doi.org/10.2196/68272"
+    author: "Kitapcioglu, D., Aksoy, M. E., Ozkan, A. E., Usseli, T., Cabuk Colak, D., & Torun, T."
     q: 3
     i: 1
     kind: causal
@@ -43,15 +43,15 @@ sources:
 > **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i?` Confidence ratings themselves did not differ significantly between groups. [→ Coristine A 2025](#coristine-a-2025)
-`q3 i3` The voice command group showed a significantly larger positive confidence bias than the VR controller group (d=0.83 in magnitude). [→ Coristine A 2025 (2)](#coristine-a-2025-2)
-`q3 i1` Within-group tests showed overconfidence in the voice command group (d=0.39) and underconfidence in the VR controller group (d=0.47 in magnitude). [→ Coristine A 2025 (3)](#coristine-a-2025-3)
+`q3 i?` Confidence ratings themselves did not differ significantly between groups. [→ Kitapcioglu et al. 2025](#kitapcioglu-et-al-2025)
+`q3 i3` The voice command group showed a significantly larger positive confidence bias than the VR controller group (d=0.83 in magnitude). [→ Kitapcioglu et al. 2025 (2)](#kitapcioglu-et-al-2025-2)
+`q3 i1` Within-group tests showed overconfidence in the voice command group (d=0.39) and underconfidence in the VR controller group (d=0.47 in magnitude). [→ Kitapcioglu et al. 2025 (3)](#kitapcioglu-et-al-2025-3)
 
 ## Evidence
 
-### Coristine A 2025
+### Kitapcioglu et al. 2025
 
-Coristine A, Tanriover O, Cakmakkaya O, Tanriverdi M, Kitapcioglu D, Aksoy ME, Ozkan AE, Usseli T, Cabuk Colak D, Torun T. (2025). Enhancing Immersion in Virtual Reality–Based Advanced Life Support Training: Randomized Controlled Trial. JMIR Serious Games. https://doi.org/10.2196/68272
+Kitapcioglu, D., Aksoy, M. E., Ozkan, A. E., Usseli, T., Cabuk Colak, D., & Torun, T. (2025). Enhancing Immersion in Virtual Reality–Based Advanced Life Support Training: Randomized Controlled Trial. JMIR Serious Games. https://doi.org/10.2196/68272
 
 `q3 · i?` · `causal · r2`
 
@@ -59,9 +59,9 @@ Confidence was rated on a 1–5 scale before the exam module. The article report
 
 > "there was no significant difference between groups’ confidence ratings (W=392.00; P=.49, rb=.15, 95% CI –0.38 to 0.20; voice command group: mean 3.79, SD 0.77; VR controller group: mean 3.60, SD 0.72)"
 
-### Coristine A 2025 (2)
+### Kitapcioglu et al. 2025 (2)
 
-Coristine A, Tanriover O, Cakmakkaya O, Tanriverdi M, Kitapcioglu D, Aksoy ME, Ozkan AE, Usseli T, Cabuk Colak D, Torun T. (2025). Enhancing Immersion in Virtual Reality–Based Advanced Life Support Training: Randomized Controlled Trial. JMIR Serious Games. https://doi.org/10.2196/68272
+Kitapcioglu, D., Aksoy, M. E., Ozkan, A. E., Usseli, T., Cabuk Colak, D., & Torun, T. (2025). Enhancing Immersion in Virtual Reality–Based Advanced Life Support Training: Randomized Controlled Trial. JMIR Serious Games. https://doi.org/10.2196/68272
 
 `q3 · i3` · `causal · r2`
 
@@ -69,9 +69,9 @@ Confidence bias was computed by subtracting scaled performance from scaled confi
 
 > "A 2-tailed, independent-sample t test showed a significant difference, with the voice command group’s performance and confidence difference (mean 0.09, SD 0.24) being bigger than the VR controller group’s performance and confidence difference (mean –0.09, SD 0.18; t57=–3.21; P=.002; d=–0.83, 95 CI –1.37 to –0.30"
 
-### Coristine A 2025 (3)
+### Kitapcioglu et al. 2025 (3)
 
-Coristine A, Tanriover O, Cakmakkaya O, Tanriverdi M, Kitapcioglu D, Aksoy ME, Ozkan AE, Usseli T, Cabuk Colak D, Torun T. (2025). Enhancing Immersion in Virtual Reality–Based Advanced Life Support Training: Randomized Controlled Trial. JMIR Serious Games. https://doi.org/10.2196/68272
+Kitapcioglu, D., Aksoy, M. E., Ozkan, A. E., Usseli, T., Cabuk Colak, D., & Torun, T. (2025). Enhancing Immersion in Virtual Reality–Based Advanced Life Support Training: Randomized Controlled Trial. JMIR Serious Games. https://doi.org/10.2196/68272
 
 `q3 · i1` · `causal · r2`
 

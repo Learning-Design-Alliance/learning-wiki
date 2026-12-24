@@ -71,3 +71,4 @@ Item-level result from the mixed effects model with repeated measures across the
 - [Classical CPR training produces higher self-assessed CPR competence and teaching-effectiveness ratings despite worse objective performance](classical-cpr-training-overestimates-self-confidence.md) — related
 - [VR training participants reported higher subjective learning gain on the CSA for all items except the BLS treatment-sequence item](vr-bls-higher-csa-learning-gain-except-item-8.md) — related
 - [The VR group's highest subjective learning gain was for AED use, about three-fold higher than the control group's](vr-training-highest-aed-learning-gain.md) — related
+- [Students' comparative self-assessment learning gains did not differ significantly between the two serious games, with EMERGE tending toward a higher increase](csa-gain-no-significant-game-difference.md) — related

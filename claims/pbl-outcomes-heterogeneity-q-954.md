@@ -49,4 +49,4 @@ Meta-analytic synthesis of 82 studies and 201 outcomes reports a statistically r
 - [Pooled PBL-vs-LBL effects show strong heterogeneity (I2 = 89.7%) attributed to different teachers, similar or same examination papers, and student groups over 100](heterogeneity-sources-pbl-cell-biology-meta-analysis.md) — related
 - [The overall effect of PBL in the tutor-background meta-analysis is modest (g = 0.27) with large, statistically significant heterogeneity](pbl-overall-effect-modest-large-heterogeneity.md) — related
 - [Same-teacher subgroups show no heterogeneity while different-teacher subgroups are highly heterogeneous (I2 = 96.4%)](same-teacher-subgroup-homogeneous-different-teacher-heterogeneous.md) — related
-- [Study effects of STEM–PjBL in solar energy education are heterogeneous, with moderate overall I² but high residual heterogeneity](stem-pjbl-solar-studies-heterogeneity.md) — a narrower finding that bears on this claim
+- [Effects of STEM project-based learning vary widely across the 15 studies in a meta-analysis, with a prediction interval from −0.09 to 3.60](stem-pjbl-solar-studies-heterogeneity.md) — a narrower finding that bears on this claim

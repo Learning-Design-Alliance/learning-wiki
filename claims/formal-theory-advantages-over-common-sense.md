@@ -66,8 +66,3 @@ The review's own statement of an open empirical question, acknowledging critics 
 ## Related Claims
 - [Minimal guidance is less effective for novices than explicit instruction](minimal-guidance-less-effective-for-novices.md) — related
 - [Engelmann's Direct Instruction curricula improve academic outcomes across reading, mathematics, language and spelling](direct-instruction-improves-outcomes.md) — reports the opposite
-- All CSCL research is necessarily theory-laden; unreflective research adopts commonsense folk theories — related
-- [The article's supporting evidence is anecdotal and qualitative; empirical studies of impact on persistence, self-efficacy, and course climate are needed](micro-intervention-evidence-anecdotal-empirical-studies-needed.md) — related
-- Formalisation of theory offers generative models, counterfactual reasoning, and optimal-performance yardsticks unavailable to verbal accounts — related
-- DAGs differ from SEMs in that they are non-parametric and make causal assumptions explicit — related
-- DAG-based causal reasoning is useful across study planning, data analysis, and literature appraisal — related

@@ -61,5 +61,5 @@ Correlation analyses in the same full sample found metacognitive competencies "n
 
 ## Related Claims
 - [Correlates of recall diverge by condition: search performance and prior knowledge predict recall only in the thinking-before-googling group, while metacognitive and motivational correlates emerge only in the googling-only group](recall-correlates-diverge-by-condition.md) — related
-- [Prior knowledge correlates negatively with delayed ICL and ECL and positively with delayed GCL, consistent with meta-analytic findings](prior-knowledge-correlates-with-load-types.md) — related
+- [Self-rated prior knowledge correlates negatively with delayed ICL and ECL ratings and positively with delayed GCL ratings, consistent with meta-analytic findings](prior-knowledge-correlates-with-load-types.md) — related
 - [Prior knowledge of probability calculation significantly predicts retention and transfer performance in the learning task.](prior-knowledge-predicts-probability-performance.md) — related

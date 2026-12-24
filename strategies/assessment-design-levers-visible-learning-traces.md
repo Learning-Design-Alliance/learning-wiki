@@ -53,6 +53,10 @@ The article recommends concrete levers: staged submissions (proposal, outline, a
 - [Use process-tracing assessments, such as annotated portfolios of AI dialogues, to capture epistemic growth in agent-mediated learning](process-tracing-ai-dialogue-assessment-strategy.md)
 - [Design GenAI support in assessed laboratory courses with explicit boundaries, verification routines and assessment requirements that preserve epistemic responsibility](genai-lab-design-boundaries-verification.md)
 - [Trajectory-oriented assessment using prompt histories as process evidence](prompt-trajectory-assessment-rubric.md)
+- [Structure GenAI use in lesson-design courses as constrained decision support with required verification and calibration checkpoints](genai-constrained-decision-support-checkpoints.md)
+- [Process-oriented evaluation requiring documented AI-work trails (prompts, outlines, drafts) to reduce shortcutting](process-oriented-ai-work-trail-strategy.md)
+- [Studio strategies for AI-era art and design education: human problem-finding, process annotations, and blind and labelled critiques](studio-ai-strategies-problem-finding-annotations-critiques.md)
+- [Design AI-mediated language tasks as component-specific multi-stage actions with multilingual critical comparison](component-specific-ai-task-design-strategy.md)
 
 ## Examples
 -

@@ -45,10 +45,8 @@ Publication bias analysis of the 79 effect sizes. The fail-safe N of 1,255 excee
 ## Related Claims
 - [Touchscreen learning produces a significant medium-sized benefit to young children's (0-5 years) learning performance overall](touchscreen-learning-medium-overall-effect-young-children.md) — related
 - [Diagnostic analyses show the pooled effect sizes for achievement, attitude and retention are robust and not attributable to publication bias](learning-styles-meta-analysis-no-publication-bias.md) — related
-- [Publication-bias checks indicate the pooled effect is unlikely to result from publication bias](srl-meta-analysis-publication-bias-absent.md) — related
 - [Publication bias is unlikely to explain the consistency of SRL intervention effect sizes](srl-meta-analysis-no-publication-bias.md) — related
 - [The pooled effect of multiple intelligence practices is resistant to publication bias](mi-effect-resistant-publication-bias.md) — related
 - [The pooled ToM training effect is robust to publication bias by fail-safe N and trim-and-fill analyses](tom-training-effect-robust-publication-bias.md) — related
 - [No evidence of publication bias was found for the overall effect of gamification on intrinsic motivation](gamification-meta-analysis-no-publication-bias.md) — related
 - [Publication bias in the peer learning effect-size distribution is low](low-publication-bias-peer-learning-meta-analysis-turkiye.md) — related
-- The meta-analytic effect of learning stations is resistant to publication bias — related

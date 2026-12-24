@@ -54,6 +54,7 @@ The authors recommend adapting this training method "without spatiotemporal cons
 - [Use virtual patient tools to complement face-to-face teaching, especially when face-to-face opportunities are limited](vp-complement-face-to-face-teaching-strategy.md)
 - [Use screen-based 360° contextual simulation videos as a scalable supplement when supervised practice opportunities are constrained](360-video-scalable-supplement-nursing.md)
 - [Use immersive VR virtual patient scenarios to give pre-clinical and multicultural students safe, repeatable clinical communication practice](vr-safe-practice-preclinical-multilingual-strategy.md)
+- [Deploy metaverse-based clinical training where placement capacity is limited or access to high-risk units is restricted](metaverse-training-for-limited-clinical-placements.md)
 
 ## Examples
 -

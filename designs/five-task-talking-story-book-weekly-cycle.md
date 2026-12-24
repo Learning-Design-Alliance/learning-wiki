@@ -17,7 +17,7 @@ sources:
 # Weekly five-task talking-story-book cycle integrating listening, retelling, comprehension checking, phonics and story completion
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 2 claims (2 for) · 1 study (1 causal), `q2` · 1 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · 2 claims (2 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 2 claims rest on one study
 
 ## Description
 The article describes a weekly instructional cycle built around one talking story book, in which learners listen once or twice, then complete sequenced tasks across the week: "Task One Memory-Based Understanding", narrative retelling, true-false questions, phonics word completion, and a written conclusion or completion of 3-5 lines. Each task was assigned to a specific day and was designed to assess a component of reading comprehension such as auditory memory, sequencing and phonics discrimination.

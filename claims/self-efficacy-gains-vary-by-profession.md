@@ -45,7 +45,6 @@ Subgroup repeated-measures analyses within the same before-after workshop study,
 
 
 ## Related Claims
-- Most included studies sampled medical students (n=13), with few studies among nursing, pharmacy, physiotherapy, dentistry, or mixed disciplines — related
 - [Self-reported preparedness and familiarity rose by an average of 75% from before to after peer-led SMA clinical outcome assessment workshops among 79 Canadian clinical evaluators, in an uncontrolled pre-post survey](sma-coa-workshops-75-percent-preparedness-increase.md) — related
 - [Outcome evaluation of research education programs concentrated at lower levels of the modified Kirkpatrick typology, with few objective or organisational outcomes](research-education-evaluation-lower-kirkpatrick-levels.md) — related
 - [Clinicians' self-rated self-efficacy in delivering dementia diagnoses rose from pre-workshop to post-workshop and again at follow-up in one uncontrolled pre-post study](workshop-improves-clinician-self-efficacy-dementia-diagnosis.md) — a broader claim this one bears on

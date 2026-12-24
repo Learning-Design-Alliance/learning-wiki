@@ -51,7 +51,6 @@ Diary-based self-study: the author, an advanced learner with 1.5 years in Englis
 - [Comprehensible input alone is insufficient for acquisition of high levels of grammatical proficiency](comprehensible-input-insufficient-grammar-acquisition.md) — the general claim this finding bears on, with the studies behind it
 - [Adult learners generally find pronunciation more difficult than children and are unlikely to achieve native-like pronunciation, though experience and self-monitoring offset this somewhat](adults-find-pronunciation-harder-than-children.md) — related
 - [A 2010 narrative review reports that even very advanced L2 learners read more slowly than native speakers and miss subtle anaphoric interpretation distinctions](l2-skill-never-fully-native-like.md) — related
-- Spanish business professionals develop English outside work mainly through reading in English, watching original-version television and films, and speaking with native English speaking friends — related
 - [Incidental vocabulary exposure produces reliable learning, but learners pick up only a small share of the unknown words they meet](incidental-vocabulary-exposure-limited.md) — a narrower finding that bears on this claim
 - [Vocabulary Knowledge Grows Incrementally With Repeated Encounters In Varied Contexts](vocabulary-knowledge-grows-incrementally-with-repeated-encounters-in-varied-contexts.md) — a narrower finding that bears on this claim
 - [Native speakers rarely supply negative input, so learners must infer or actively seek it by pushing for comprehensible output](pushing-output-elicits-negative-input.md) — related
@@ -66,3 +65,4 @@ Diary-based self-study: the author, an advanced learner with 1.5 years in Englis
 - [Student mobility alone is insufficient for developing intercultural competence in student teachers](student-mobility-insufficient-intercultural-competence.md) — related
 - [Negative feedback combined with opportunities to modify output improved Thai learners' English question development](feedback-plus-modified-output-question-development.md) — related
 - [Retirement migrants adopt a pragmatic, goal-oriented language-learning approach focused on vocabulary for daily needs rather than fluency](pragmatic-goal-oriented-vocabulary-learning-retirement-migrants.md) — related
+- [In one EFL class, students who practised fillers, circumlocution and paraphrasing were observed managing communication breakdowns and speaking more smoothly in spontaneous situations](tbl-strategic-filler-paraphrase-gains.md) — related

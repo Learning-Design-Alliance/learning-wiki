@@ -139,7 +139,7 @@ Every claim the earlier page cited is used in the model above. These are further
 - The learner-variable page [Learning Disabilities and Developmental Differences](../learner-variables/learning-disabilities.md) gathers claims about learners with learning disabilities, the largest group placed under this rule.
 - [Person Oriented Classification Best Predicts Gpa](../claims/person-oriented-classification-best-predicts-gpa.md) [+M]
 - [Dimensional Person Oriented Beat Categorical Reading Prediction](../claims/dimensional-person-oriented-beat-categorical-reading-prediction.md) [+M]
-- [Dimensional classification was superior for predicting Opportunity Room visits and suspensions](../claims/dimensional-method-superior-behavioral-outcomes.md) [+W]
+- [Dimensional classification predicted Opportunity Room visits better than both other methods, and suspensions better than the person-oriented method only](../claims/dimensional-method-superior-behavioral-outcomes.md) [+W]
 - [No classification method was significantly superior for predicting mathematics achievement](../claims/no-method-superior-predicting-math-achievement.md) [~W]
 - [Person-oriented classification predicted days absent significantly better than categorical, with no method differences for days tardy](../claims/person-oriented-predicts-absence-better-than-categorical.md) [+W]
 
@@ -298,7 +298,7 @@ The article recommends that school psychologists gather comprehensive informatio
 
 - [Person Oriented Classification Best Predicts Gpa](../claims/person-oriented-classification-best-predicts-gpa.md) [+M]
 - [Dimensional Person Oriented Beat Categorical Reading Prediction](../claims/dimensional-person-oriented-beat-categorical-reading-prediction.md) [+M]
-- [Dimensional classification was superior for predicting Opportunity Room visits and suspensions](../claims/dimensional-method-superior-behavioral-outcomes.md) [+W]
+- [Dimensional classification predicted Opportunity Room visits better than both other methods, and suspensions better than the person-oriented method only](../claims/dimensional-method-superior-behavioral-outcomes.md) [+W]
 - [No classification method was significantly superior for predicting mathematics achievement](../claims/no-method-superior-predicting-math-achievement.md) [~W]
 - [Person-oriented classification predicted days absent significantly better than categorical, with no method differences for days tardy](../claims/person-oriented-predicts-absence-better-than-categorical.md) [+W]
 

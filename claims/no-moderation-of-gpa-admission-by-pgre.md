@@ -83,6 +83,5 @@ Bootstrapped moderation analysis for gender and race with both the physics GRE a
 
 
 ## Related Claims
-- Applicants with a high physics GRE score and low GPA are admitted at nearly the same rate as applicants with a high GPA and low physics GRE score — possibly the same claim (merge candidate)
 - [The physics GRE score mediates the relationship between undergraduate institution size and admission fully, and between selectivity and admission partially, while GPA mediates neither](pgre-mediates-institution-admission-relationship.md) — related
 - [The physics GRE partially mediates the relationships between gender and admission and between race and admission, and GPA partially mediates the race–admission relationship but not the gender–admission relationship](pgre-gpa-mediate-demographic-admission.md) — related

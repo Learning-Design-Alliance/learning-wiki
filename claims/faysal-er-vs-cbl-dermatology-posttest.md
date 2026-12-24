@@ -64,7 +64,7 @@ Post-test data in the review's study table: the Medical ER Group (Group A) reach
 
 
 ## Related Claims
-- [Educational escape rooms increase medical students' engagement, motivation, knowledge, and confidence](er-engagement-motivation-knowledge-gains.md) — a broader claim this one bears on
-- [An escape room group achieved higher declarative mental health knowledge than case-based learning, but elevated anxiety and motivation negatively correlated with knowledge acquisition](escape-room-mental-health-knowledge-anxiety-motivation-tradeoff.md) — related
+- [Reviewed studies, most of them single-group, report higher engagement, motivation, knowledge and confidence among medical students after educational escape rooms](er-engagement-motivation-knowledge-gains.md) — a broader claim this one bears on
+- [In one study cited by a review, nursing students in an escape room scored higher on declarative mental health knowledge and reported more anxiety than a case-based learning group, and their motivation and satisfaction were negatively correlated with knowledge acquisition](escape-room-mental-health-knowledge-anxiety-motivation-tradeoff.md) — related
 - [Escape room participants scored significantly higher on final exams than non-participants in a quasi-experimental human physiology study](carrasco-er-participants-higher-final-exam.md) — related
 - [Students who completed the escape room achieved higher academic performance than controls, with a small-medium effect](escape-room-academic-performance-advantage.md) — related

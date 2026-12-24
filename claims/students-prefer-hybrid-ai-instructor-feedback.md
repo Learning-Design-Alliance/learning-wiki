@@ -39,17 +39,15 @@ Reza Farzi. (2026). Human–AI Collaboration in Academic Writing Instruction: Ca
 
 Perception data from the mixed-methods study of 30 first-year EAP students, analyzed as part of the comparison of instructor and ChatGPT-3.5 feedback on their essays. In the thematic analysis of the 30 students' survey responses, "preference for combined human and AI feedback" appeared 24 times; most students "preferred receiving both types of feedback", using ChatGPT for technical corrections and the instructor for in-depth guidance. No effect size is printed for the preference finding (the study's one printed effect size, Cohen's d = 0.27, is for the non-significant difference between instructor and ChatGPT essay scores).
 
-> "Students expressed a clear preference for a hybrid feedback model that combines the immediacy of AI-generated comments with the pedagogical value of instructor feedback."
+> "Student responses indicated a clear preference for a hybrid feedback model, which combines the immediacy of AI-generated comments with the depth and pedagogical value of instructor feedback."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: abstract only
 
 ## Related Claims
 - [After PAIRR, most students prefer combined peer and AI feedback over either source alone](pairr-builds-confidence-in-ai-while-affirming-human-feedback.md) — possibly the same claim (merge candidate)
 - [Students bound their reliance on AI feedback and advocate a hybrid model assigning AI broad language concerns and instructors individualized relational guidance](bounded-reliance-hybrid-feedback-preference.md) — possibly the same claim (merge candidate)
-- EFL students perceive AI-generated writing feedback as a competent source that improves vocabulary, grammar, structure, coherence, and values its immediacy — related
 - [Business Writing students valued AI feedback for higher-order and sentence-level comments but found it sometimes too general, while appreciating peers' contextual knowledge](business-writing-students-value-ai-feedback-but-find-it-general.md) — related
-- Trustworthiness and goodwill, more than expertise, set the limits of students' reliance on AI-generated feedback — related
 - [GenAI's immediate answers reduce engineering students' teacher-student interactions for generalizable tasks, while teachers remain preferred for complex problem-solving](genai-immediacy-reduces-teacher-interactions.md) — related
 - [Students found ChatGPT responses useful but insufficient in depth and detail compared with TA responses](students-find-chatgpt-useful-but-lacking-depth.md) — related
 - [Students perceived peer group feedback as contextually rich but sometimes subjective, and ChatGPT-4o feedback as more objective and well structured but occasionally lacking contextual sensitivity](student-perceptions-human-contextual-ai-objective-structured.md) — related

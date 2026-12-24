@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Animations appear to pacify learners: static-picture groups navigated far more actively than the animation group"
-description: "Animations appear to pacify learners: static-picture groups navigated far more actively than the animation group"
+title: "Learners given static pictures made about four times as many navigation actions as learners given an animation, which the authors read as animations pacifying learners although the counts are not directly comparable"
+description: "Learners given static pictures made about four times as many navigation actions as learners given an animation, which the authors read as animations pacifying learners although the counts are not directly comparable"
 id: animations-pacify-learners-navigation-imbalance
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 1
 ---
 
-# Animations appear to pacify learners: static-picture groups navigated far more actively than the animation group
+# Learners given static pictures made about four times as many navigation actions as learners given an animation, which the authors read as animations pacifying learners although the counts are not directly comparable
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
 > **Currency** · newest study 2007 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` The animation+voice group averaged 8.54 navigation actions versus about 34 in the picture groups, suggesting animations induce a passive learning mode while static presentations encourage active model building. [→ Guttormsen Schär 2007](#guttormsen-schar-2007)
+`q2 i?` The animation+voice group averaged 8.54 navigation actions versus about 34 in the picture groups, which the authors read as animations inducing a passive learning mode; they also say a direct comparison is not possible, because the picture groups had to click to reach each new picture. [→ Guttormsen Schär 2007](#guttormsen-schar-2007)
 
 ## Evidence
 

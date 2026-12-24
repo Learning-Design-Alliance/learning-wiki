@@ -75,3 +75,4 @@ Independent-samples and paired t-tests on the three Bot-2 sub-tests found "a sig
 - [The interaction between groups and time was not significant in the repeated-measures two-way ANOVA on motor proficiency](hemsball-group-time-interaction-not-significant.md) — related
 - [A ten-week therapeutic recreational gymnastic programme is reported to produce significant developments in most gross motor skills of hearing-impaired children aged 6-9](therapeutic-gymnastics-gross-motor-gains-hearing-impaired.md) — related
 - [Blended delivery of the Reach Up program improved children's fine motor ability (effect size 0.19 SD)](blended-reach-up-improved-fine-motor.md) — related
+- [Fine motor precision, manual dexterity and body strength changed no more in girls given extra hip-hop dance classes than in girls at a comparison school](hiphop-dance-no-gain-strength-fine-motor.md) — related

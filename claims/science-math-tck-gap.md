@@ -47,4 +47,3 @@ Descriptive subgroup comparison of TCK quality ratings from the same idea-rating
 
 ## Related Claims
 - [Most participating teachers produce ML-empowered scientific discovery teaching ideas of excellent, good, or fair quality after the TaL session.](ml4stem-tck-idea-quality.md) — related
-- Teachers' post-TaL technology knowledge is not significantly associated with their technology content knowledge. — related

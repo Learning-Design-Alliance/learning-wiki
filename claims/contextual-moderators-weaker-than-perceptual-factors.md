@@ -45,5 +45,3 @@ Structural model paths from the same PLS-SEM analysis of 180 participants; the a
 
 
 ## Related Claims
-- Prior research identifies motivational, cognitive, affective, contextual, and ethical factors influencing GenAI adoption among instructors and students — a broader claim this one bears on
-- Prior comparative evidence shows small intention–norm and intention–control associations and a TPB model significant in Thailand but not South Africa — related

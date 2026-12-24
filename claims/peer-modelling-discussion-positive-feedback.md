@@ -82,5 +82,4 @@ Post-hoc pairwise comparisons found "no significant differences in positive eval
 
 
 ## Related Claims
-- Students gave highly positive feedback on rubric-based assessment, affirming improved objectivity, self-reflection, and clarity — related
 - [Critical constructive feedback is neglected at multiple, independently measurable processing stages](critical-constructive-feedback-is-neglected-at-multiple-stages.md) — related

@@ -50,4 +50,3 @@ Expert classification of both MCQ sets by Bloom's cognitive level (Table 3: AI 4
 - [Examination questions at one Pakistani agricultural university concentrated at the lower cognitive levels of Bloom's Taxonomy, dominated by comprehension and knowledge](exam-questions-concentrate-lower-bloom-levels.md) — related
 - [Bloom's taxonomy cognitive level of multiple-choice items shows no significant relationship to actual item difficulty or item discrimination](cognitive-level-no-relation-difficulty.md) — related
 - [Under 6,000-token segmentation, GPT-4.1 accuracy did not differ significantly across Bloom's taxonomy cognitive levels](no-bloom-level-accuracy-differences-under-token-splitting.md) — related
-- The weighted mean Bloom level of assessments in this national sample (1.45 ± 0.02) is lower than Zheng et al.'s (2.43 ± 0.14), a difference the authors attribute to sampling — related

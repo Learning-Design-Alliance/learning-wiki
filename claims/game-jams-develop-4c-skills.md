@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Participating in game jams develops 4C skills (critical thinking, creativity, communication, collaboration) in adolescent students, though skill gains are difficult to verify
-description: Participating in game jams develops 4C skills (critical thinking, creativity, communication, collaboration) in adolescent students, though skill gains are difficult to verify
+title: "Adolescents in three game jams reported stronger critical thinking, creativity, communication and collaboration, though the gains are difficult to verify"
+description: "Adolescents in three game jams reported stronger critical thinking, creativity, communication and collaboration, though the gains are difficult to verify"
 id: game-jams-develop-4c-skills
 status: review
 generated:
@@ -9,7 +9,6 @@ generated:
   at: 2026-10-16
 evidence_strength: weak
 newest_evidence: 2022
-source_checked: 2026-12-22
 sources:
   - id: contreras-espinosa-2022
     resource: "https://doi.org/10.3390/su14042246"
@@ -21,11 +20,11 @@ sources:
     rigour: 2
 ---
 
-# Participating in game jams develops 4C skills (critical thinking, creativity, communication, collaboration) in adolescent students, though skill gains are difficult to verify
+# Adolescents in three game jams reported stronger critical thinking, creativity, communication and collaboration, though the gains are difficult to verify
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · qualitative `r2` · `q2`
-> **Currency** · newest study 2022 · checked against its sources 2026-12-22 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2022 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Participants in three game jams reported increased creativity, collaboration, communication and critical thinking, but outcomes of skill evaluation may vary and are difficult to verify. [→ Contreras-Espinosa 2022](#contreras-espinosa-2022)
@@ -53,7 +52,6 @@ Thematic analysis (Atlas.ti, hermeneutic approach) of pre/post surveys, 40 inter
 - [Online environments build adolescent competence through pride in achievements, social confidence, and creative confidence](online-competence-pride-confidence-creativity.md) — related
 - [Students attributed competencies in teamwork, time management, quick thinking, critical thinking, communication, and confidence to team-based gamified quizzing](student-reported-competencies-gamified-quizzing.md) — related
 - [Serious games support playful learning situations for disciplinary areas and 21st century skills](serious-games-disciplinary-21st-century-skills.md) — related
-- Outreach participants report frequent use of and preparation in 21st-century career skills including communication, creativity, and networking — related
 - [Designing and creating demonstrations for outreach contributed to enhancing students' physics knowledge through constructionist creation activities (disciplinary development cluster)](outreach-demonstration-design-enhances-physics-knowledge.md) — a narrower finding that bears on this claim
 - [The article proposes expanding the 4Cs framework of 21st-century skills to include curiosity](expanding-4cs-to-include-curiosity.md) — related
 - [STEM education is the most frequently documented educational proposal for developing future-work skills, promoting critical thinking, teamwork, and creativity](stem-education-proposal-future-skills.md) — related

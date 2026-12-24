@@ -12,16 +12,16 @@ newest_evidence: 1986
 recheck_by: 1991
 sources:
   - id: kessler-and-anderson-1986
-    resource: "https://scholar.google.com/scholar?q=Learning+Flow+of+Control+Recursive+and+Iterative+Procedures"
-    title: "Claudius M. Kessler and John R. Anderson. (1986). Learning Flow of Control: Recursive and Iterative Procedures. Human-Computer Interaction, Volume 2, pp. 135-165. https://scholar.google.com/scholar?q=Learning+Flow+of+Control+Recursive+and+Iterative+Procedures"
+    resource: "https://doi.org/10.1207/s15327051hci0202_2"
+    title: "Claudius M. Kessler and John R. Anderson. (1986). Learning Flow of Control: Recursive and Iterative Procedures. Human-Computer Interaction, Volume 2, pp. 135-165. [doi:10.1207/s15327051hci0202_2](https://doi.org/10.1207/s15327051hci0202_2)"
     author: Claudius M. Kessler and John R. Anderson
     q: 3
     i: "?"
     kind: causal
     rigour: 2
   - id: kessler-and-anderson-1986-2
-    resource: "https://scholar.google.com/scholar?q=Learning+Flow+of+Control+Recursive+and+Iterative+Procedures"
-    title: "Claudius M. Kessler and John R. Anderson. (1986). Learning Flow of Control: Recursive and Iterative Procedures. Human-Computer Interaction, Volume 2, pp. 135-165. https://scholar.google.com/scholar?q=Learning+Flow+of+Control+Recursive+and+Iterative+Procedures"
+    resource: "https://doi.org/10.1207/s15327051hci0202_2"
+    title: "Claudius M. Kessler and John R. Anderson. (1986). Learning Flow of Control: Recursive and Iterative Procedures. Human-Computer Interaction, Volume 2, pp. 135-165. [doi:10.1207/s15327051hci0202_2](https://doi.org/10.1207/s15327051hci0202_2)"
     author: Claudius M. Kessler and John R. Anderson
     q: 3
     i: "?"
@@ -43,7 +43,7 @@ sources:
 
 ### Kessler and Anderson 1986
 
-Claudius M. Kessler and John R. Anderson. (1986). Learning Flow of Control: Recursive and Iterative Procedures. Human-Computer Interaction, Volume 2, pp. 135-165. https://scholar.google.com/scholar?q=Learning+Flow+of+Control+Recursive+and+Iterative+Procedures
+Claudius M. Kessler and John R. Anderson. (1986). Learning Flow of Control: Recursive and Iterative Procedures. Human-Computer Interaction, Volume 2, pp. 135-165. [doi:10.1207/s15327051hci0202_2](https://doi.org/10.1207/s15327051hci0202_2)
 
 `q3 · i?` · `causal · r2`
 
@@ -53,7 +53,7 @@ Error classification in Experiment 1: "Overall, 68% of the errors were semantic,
 
 ### Kessler and Anderson 1986 (2)
 
-Claudius M. Kessler and John R. Anderson. (1986). Learning Flow of Control: Recursive and Iterative Procedures. Human-Computer Interaction, Volume 2, pp. 135-165. https://scholar.google.com/scholar?q=Learning+Flow+of+Control+Recursive+and+Iterative+Procedures
+Claudius M. Kessler and John R. Anderson. (1986). Learning Flow of Control: Recursive and Iterative Procedures. Human-Computer Interaction, Volume 2, pp. 135-165. [doi:10.1207/s15327051hci0202_2](https://doi.org/10.1207/s15327051hci0202_2)
 
 `q3 · i?` · `causal · r2`
 
@@ -66,5 +66,5 @@ Experiment 2 replicated the error pattern: "most of the errors could be classifi
 
 ## Related Claims
 - [In Experiment 1's training phase there was no difference in solution times between the iterative and recursive groups, accounted for by a trade-off between syntactic complexity and semantic difficulty](no-training-phase-difference-recursion-iteration.md) — related
-- [The skip/eject dimension of flow of control caused novices the greatest difficulty when writing functions in Experiment 1](skip-eject-dimension-novice-difficulty.md) — related
+- [The first skip problem gave novice programmers the most difficulty in Experiment 1, where task order was fixed; with order varied in Experiment 2, no task was harder than another](skip-eject-dimension-novice-difficulty.md) — related
 - [In Experiment 2, changing the value on the skip/eject dimension between tasks slowed solution, and this change was harder than a success/failure change](skip-eject-value-change-slows-solution.md) — related

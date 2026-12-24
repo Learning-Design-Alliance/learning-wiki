@@ -58,4 +58,4 @@ Physics 180 is an upper-division elective for junior/senior physics majors and e
 -
 
 ## Key Sources
-- N. Finkelstein. (2004). Learning physics in context: a study of student learning about electricity and magnetism. https://scholar.google.com/scholar?q=Learning+physics+in+context+electricity+and+magnetism+Finkelstein
+- N. Finkelstein. (2004). Learning physics in context: a study of student learning about electricity and magnetism. [doi:10.1080/09500690500069491](https://doi.org/10.1080/09500690500069491)

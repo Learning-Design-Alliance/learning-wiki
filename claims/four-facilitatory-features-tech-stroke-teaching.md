@@ -46,11 +46,9 @@ Qualitative content analysis with an inductive approach applied to verbatim stat
 
 
 ## Related Claims
-- A scoping review identified 48 studies of technology-based teaching for health students' stroke clinical skills, most published recently and of lower methodological quality — a broader claim this one bears on
 - [Online delivery was reported to enhance geographical access, enable flexible student-led learning, and increase teaching efficiency](online-delivery-facilitators-access-flexibility.md) — a narrower finding that bears on this claim
 - [Multimedia design was a frequently reported facilitator, and one study found e-modules with more sophisticated visual and interactive features led to stronger learning outcomes](multimedia-design-facilitator-sophisticated-features.md) — a narrower finding that bears on this claim
 - [Simulation Based Education Improves Outcomes](simulation-based-education-improves-outcomes.md) — a broader claim this one bears on
 - [Lack of physical interaction between students, peers, and educators was reported as a disadvantage of digital learning, and blended approaches were identified as a possible solution](physical-interaction-loss-blended-solution.md) — related
-- Most included studies used quasi-experimental pretest/posttest designs, and online delivery was the predominant mode of instruction — related
 - [Only 2 of the 20 included studies adopted an online approach to teach EBP, and both concluded that technology to teach research skills can facilitate EBP teaching](online-ebp-teaching-in-infancy-two-studies.md) — related
 - [Students identified peer interaction and writing outlet/access as the most positive features of the e-course tools](blackboard-cmc-part-c-features.md) — related

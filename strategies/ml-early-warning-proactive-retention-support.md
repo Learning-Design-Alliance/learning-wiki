@@ -39,7 +39,7 @@ The article recommends that institutions use machine learning predictions of wit
 
 ## Claims
 
-- [Proactive tutoring produced larger relative MAP growth than reactive tutoring on average (75% marginally significant in the IK bandwidth)](../claims/proactive-tutoring-larger-relative-map-growth.md) [~W]
+- [Below-median students given proactive tutoring gained more in relative MAP growth than higher-scoring students given reactive tutoring, significantly in the full sample but only marginally near the cutoff (p = .065)](../claims/proactive-tutoring-larger-relative-map-growth.md) [~W]
 
 ## Related Strategies
 
@@ -67,4 +67,4 @@ The article recommends that institutions use machine learning predictions of wit
 -
 
 ## Key Sources
-- Gheisari, S., & Salarian, H. (2024). Analysis and Prediction of At-Risk Students using Machine Learning Algorithms. https://scholar.google.com/scholar?q=Analysis+and+Prediction+of+At-Risk+Students+using+Machine+Learning+Algorithms
+- Gheisari, S., & Salarian, H. (2024). Analysis and Prediction of At-Risk Students using Machine Learning Algorithms. [doi:10.1007/978-3-031-96096-3_7](https://doi.org/10.1007/978-3-031-96096-3_7)

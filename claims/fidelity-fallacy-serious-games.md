@@ -9,7 +9,6 @@ generated:
   at: 2026-10-10
 evidence_strength: moderate
 newest_evidence: 2026
-source_checked: 2026-12-04
 sources:
   - id: tripathi-2026
     resource: "https://doi.org/10.48550/arxiv.2605.21962"
@@ -25,7 +24,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · review `r2` · `q2`
-> **Currency** · newest study 2026 · checked against its sources 2026-12-04 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Empirical evidence shows that increased fidelity (visual realism and immersion) does not reliably improve learning or training outcomes in serious games, and in some cases increases extraneous cognitive load without proportional learning benefit. [→ Tripathi 2026](#tripathi-2026)
@@ -38,7 +37,7 @@ Tripathi, P., & Kapralos, B. (2026). AI-Enabled Serious Games: Integrating Intel
 
 `q2 · i?` · `review · r2`
 
-The chapter reports, citing prior systematic reviews, that the assumption that more realistic environments would improve training effectiveness was contradicted by empirical evidence. In some cases higher fidelity "increase[s] extraneous cognitive load... without proportional learning benefit while escalating development costs."
+The chapter reports, citing one earlier book chapter co-written by one of its authors (Kapralos et al., 2017), that the assumption that more realistic environments would improve training effectiveness was contradicted by empirical evidence. In some cases higher fidelity "increase[s] extraneous cognitive load... without proportional learning benefit while escalating development costs."
 
 > "However, empirical evidence contradicted this assumption and has shown that increased fidelity (sometimes called the fidelity fallacy) fails to reliably improve learning outcomes [42]."
 
@@ -62,18 +61,17 @@ The chapter reports, citing prior systematic reviews, that the assumption that m
 ## Related Claims
 - [Simulation Based Education Improves Outcomes](simulation-based-education-improves-outcomes.md) — related
 - [Conventional training received significantly higher ratings for perceived realism and immersion than VR-based training (r=0.774)](conventional-training-higher-realism-immersion.md) — related
-- [Qualitative analysis found radiation became perceptible in VR for all participants, while all reported operability differences favoring conventional training](qualitative-themes-visualization-versus-operability.md) — related
+- [In open-ended responses, all 20 students said radiation became perceptible in VR, and all 20 described operability differences between VR and conventional training](qualitative-themes-visualization-versus-operability.md) — related
 - [Immersive media environments enable higher visual and behavioral realism of pedagogical agents than non-immersive formats](xr-higher-agent-realism-than-non-immersive.md) — related
 - [Schematic visual realism is associated with significantly larger game learning effects than realistic visuals, which show no benefit](schematic-visuals-outperform-realistic.md) — a narrower finding that bears on this claim
 - [Review syntheses: VR/AR most often improved academic achievement and motivation, but sometimes performed no better than conventional technologies](vr-ar-advantages-achievement-motivation-with-null-contrast.md) — related
 - [Participants in the rule-based simulation game perceived it as demanding, and learning and applying its procedures and rules hindered investment in their learning goals](rule-based-sg-procedures-hindered-learning-goals.md) — related
 - [Immersive VR simulation increased self-efficacy and intrinsic motivation more than a conventional safety manual in laboratory safety training](immersive-vr-boosted-self-efficacy-intrinsic-motivation.md) — related
-- Gee justified games' pedagogical improvement via a Darwinian market process linking learning principles to sales — related
 - [Agent realism, particularly behavioral realism, should be a crucial predictor of social presence in immersive agent-centered learning environments](agent-realism-predicts-social-presence-xr.md) — related
 - [Immersive technologies are rarely adopted in robotics GBL/gamification but studies using them report heightened engagement, improved spatial reasoning, and enhanced perceived realism](immersive-tech-underused-positive-outcomes-robotics.md) — related
 - [Students reported challenges with generated-model scale fidelity, shared attention in multi-user XR, motion comfort, and control over generation](genarch-challenges-scale-shared-attention-control.md) — related
 - [VR-based training with radiation field visualization received significantly higher ratings for radiation understanding and visualization than conventional training (r=0.878)](vr-radiation-visualization-higher-understanding-ratings.md) — related
-- [Students' ratings for medical safety awareness and radiation protection rose significantly from pre-test to post-test after VR-based training in one single-group pre-post study with no comparison group (r=0.856)](vr-training-higher-safety-awareness-ratings.md) — related
+- [Students rated their medical safety awareness and radiation protection higher after VR-based training than after conventional training, which all of them completed first (r=0.856)](vr-training-higher-safety-awareness-ratings.md) — related
 - [Realistic visual detail can raise retention despite higher extraneous load ratings (the realism paradox), with benefits tied to test objectives](realism-paradox-detail-retention-load.md) — reports the opposite
 - [Immersion has a medium-sized effect on physical presence, with user tracking, stereoscopic visuals, and wider fields of view the most important features](immersion-medium-effect-physical-presence.md) — related
 - [Immersive lessons show a small effect size advantage over less immersive technology, but increased presence does not necessarily lead to more learning](immersive-lessons-small-advantage-presence-not-sufficient.md) — a narrower finding that bears on this claim
@@ -81,7 +79,6 @@ The chapter reports, citing prior systematic reviews, that the assumption that m
 - [Learners' spatial ability moderates whether realistic visualizations help or hinder learning](spatial-ability-moderates-realism-effects.md) — related
 - [Test type determines realism benefits: realistic detail aids retention as retrieval cues, schematic visuals aid transfer](test-type-moderates-realism-benefits.md) — related
 - [Measures of presence, enjoyment, entitativity, and realism increased over a 10-week networked-VR course, suggesting XRCL advantages may grow as participants adapt](xrcl-advantages-increase-with-adaptation.md) — related
-- The assumption that observing functioning systems aids understanding was tested by comparing wiring-board manipulation with trainee-drawn schematics — related
 - [Adult learners perceive immersive game-based platforms and interactive AI interfaces as effective mediums for enhancing learner-AI artifact-mediated interaction](immersive-platforms-interactive-interfaces-artifact-mediated.md) — reports the opposite
 - [In an immersive VR dual-task search-and-learning environment, both a pedagogical agent cue and a light cue produced faster search times than no cueing](vr-agent-light-cues-reduce-search-time.md) — related
 - [Neither the pedagogical agent cue nor the light cue improved learning outcomes in the immersive VR dual-task environment](vr-cueing-no-learning-outcome-effect.md) — a narrower finding that bears on this claim
@@ -133,7 +130,10 @@ The chapter reports, citing prior systematic reviews, that the assumption that m
 - [The review concludes that VR and AR captivate students' interest and facilitate deeper understanding and retention of complex material](vr-ar-interest-understanding-retention.md) — reports the opposite
 - [Meta-analysis finds a low to moderate, statistically non-significant mean effect (Hedge's g = 0.31) of high-immersion VR activities on post-compulsory students' learning performance](vr-high-immersion-post-compulsory-pooled-effect-g031.md) — related
 - [Adaptive IVR training produced no better performance or self-efficacy outcomes than fixed IVR training in a preregistered experiment](adaptive-ivr-training-no-better-than-fixed.md) — a narrower finding that bears on this claim
-- [Higher perceived presence and realism are associated with lower extraneous cognitive load, which in turn relates to more aid use and more time spent in VR training](sem-presence-realism-lower-extraneous-load.md) — reports the opposite
+- [Higher perceived presence and realism are associated with lower extraneous cognitive load in VR training, and higher extraneous load with more aid use and more time spent](sem-presence-realism-lower-extraneous-load.md) — reports the opposite
 - [Having more realistic VR control devices does not necessarily guarantee a higher level of user experience](more-realism-not-guarantee-better-ux.md) — a narrower finding that bears on this claim
 - [Motivation gains were largest in the semester with the most XR-immersive activities (Fall 2019) compared with the semester of minimal implementation (Fall 2018), though no control condition existed](more-xr-content-higher-motivation-no-control.md) — reports the opposite
-- [VR-supported physics instruction produced significantly higher learner motivation than conventional laboratory instruction](vr-instruction-higher-learner-motivation.md) — related
+- [Secondary physics students in a class using VR simulations reported higher motivation than a class doing conventional laboratory work](vr-instruction-higher-learner-motivation.md) — related
+- [A VR-based avatar video does not produce significantly better retention scores than a schematic voice-over-slides video](vra-video-retention-no-difference.md) — a narrower finding that bears on this claim
+- [A VR-based avatar video leads to significantly better transfer scores on work-process problem solving than a schematic voice-over-slides video](vra-video-better-transfer-than-vos.md) — reports the opposite
+- [Students reported cognitive overload from processing multiple simultaneous cues, HMD adaptation difficulties, and a realism gap as challenges of the IVR simulation](ivr-ctg-challenges-cognitive-overload-adaptation-realism-gap.md) — related

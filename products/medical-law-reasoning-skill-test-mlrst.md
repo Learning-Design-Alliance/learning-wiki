@@ -22,7 +22,7 @@ The Medical Law Reasoning Skill Test (MLRST) is a scenario-based continuum-ratin
 <!-- A programme's own frameworks, tools, indicators and instruments, as its sources describe them -->
 
 ### Claims
-- [IRAC-based education significantly improved residents' total scenario-based medical law reasoning skill scores versus controls](../claims/irac-training-improved-medical-law-reasoning-skill.md) [+M]
+- [Residents who took IRAC-based medical law training gained significantly more on a scenario-based medical law reasoning test than a non-randomized control group](../claims/irac-training-improved-medical-law-reasoning-skill.md) [+M]
 
 ## Related Products and Programmes
 -

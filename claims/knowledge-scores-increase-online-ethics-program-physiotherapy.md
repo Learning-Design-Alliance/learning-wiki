@@ -45,6 +45,5 @@ Repeated-measures ANOVA on complete cases (n = 98) in a single-group quasi-exper
 
 
 ## Related Claims
-- [Physiotherapy students report high engagement in the online ethics program, with positive ratings highest for teaching and teacher–student relationships (91.58% each)](high-engagement-online-ethics-program-t3.md) — related
-- [Two ethical sensitivity dimensions (working with interpersonal and group differences; identifying the consequences of actions and options) increase from baseline to post-program, while the overall ESSQ score does not change significantly](essq-dimensions-increase-overall-unchanged-online-ethics.md) — related
+- [Two self-rated ethical sensitivity dimensions (working with interpersonal and group differences; identifying the consequences of actions and options) were higher after an online ethics program than before it, while the overall ESSQ score did not change significantly](essq-dimensions-increase-overall-unchanged-online-ethics.md) — related
 - [In one single-group pretest-posttest study with no comparison group, scores were higher at post-test than pre-test on all four evaluation dimensions: usability (dz = 1.82), functionality (dz = 1.62), reliability (dz = 1.63), and educational content (dz = 1.96)](vr-haptic-dimension-paired-t-effects.md) — related

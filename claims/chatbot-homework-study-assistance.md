@@ -51,11 +51,10 @@ Narrative synthesis within the systematic review, drawing on cited studies of Ch
 - [Feedback Enhances Retrieval Practice](feedback-enhances-retrieval-practice.md) — related
 - [Usability testing with educators and developers identified chatbot strengths for independent challenge-solving but limited feedback for low-participation learners](usability-test-strengths-and-limits.md) — related
 - [AI chatbots enable flexible personalized learning by adapting teaching strategies to individual student needs](chatbot-flexible-personalized-learning.md) — related
-- Students found using a chatbot to solve a photoelectric-effect problem and evaluating its answer insightful, and the authors propose group checking as a way to verify chatbot answers — related
 - [Students received significantly higher homework scores during GenAI-evaluation periods, but this advantage did not transfer to downstream exams](genai-homework-advantage-no-transfer.md) — related
 - [Learning analytics tools can provide personalized feedback on students' academic writing by identifying mistakes and offering constructive suggestions (e.g., AcaWriter)](acawriter-personalized-writing-feedback.md) — related
 - [Andes produces learning gains by making graded homework feasible and by encouraging semantically well-formed problem solving with step-based feedback](andes-learning-gains-mechanisms.md) — related
 - [Self-diagnosis by consulting own books and notes yielded 46% better follow-up exam performance than being provided a detailed solution](self-diagnosis-books-notes-46-percent-better.md) — related
 - [JACK provides both evaluative and descriptive feedback, with descriptive feedback referring to the student's input and reusing previous values](jack-evaluative-descriptive-feedback.md) — related
 - [A review of 220 articles on personalized language learning identifies seven AI-supported benefits, including multimodal feedback, chatbot speaking practice, and real-time personalized feedback](seven-ai-benefits-personalized-language-learning.md) — related
-- [The review concludes chatbots offer benefits including teaching personalization, self-learning, and real-time feedback](chatbot-benefits-personalization-self-learning-feedback.md) — related
+- [Articles on educational chatbots commonly credit them with personalization, better assessment and real-time feedback, but their effectiveness still needs evaluation](chatbot-benefits-personalization-self-learning-feedback.md) — related

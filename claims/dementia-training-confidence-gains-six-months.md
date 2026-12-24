@@ -49,3 +49,4 @@ Pre/post cohort self-report among 29 physicians (Table 2, 1-month pre vs 6-month
 - [Most trained physicians (74%) reported making a community resource referral at least monthly in the 6 months after training](monthly-referral-frequency-post-training.md) — related
 - [Physician-initiated referrals to community dementia services rose from almost none before the project to more than 160 over about two years post-training (approximately 60 in two regions and over 100 in a third)](physician-community-referrals-increased.md) — related
 - [Self-rated knowledge, skills, and confidence improved across all domains and were sustained at 3 months](pr-training-self-rated-gains-sustained-3-months.md) — related
+- [Prior caregiving experience, prior contact with people with dementia, and recent dementia training each associated with higher self-perceived competency](prior-experience-contact-training-higher-dementia-competency.md) — related

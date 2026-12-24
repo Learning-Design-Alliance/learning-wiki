@@ -46,11 +46,9 @@ Cross-sectional regression in 106 children with overweight/obesity (1-RM subsamp
 
 ## Related Claims
 - [Muscular fitness shows no association with academic performance in primary school children](muscular-fitness-no-academic-association.md) — reports the opposite
-- Boys show greater fitness and physical activity than girls, but academic achievement does not differ by sex in this sample — related
 - [Fitness associations with academic achievement are attenuated or disappear after adjustment for BMI and cardiorespiratory fitness, indicating inter-dependence](fitness-academic-associations-interdependent-bmi-crf.md) — reports the opposite
 - [Higher muscular fitness is associated with better cognition and academic achievement in school-aged youth](muscular-fitness-associated-cognition-academic-achievement.md) — a broader claim this one bears on
 - [Higher cardiorespiratory fitness is associated with higher academic performance across subjects in children](higher-crf-higher-academic-performance-children.md) — related
-- Children with language-type and mathematics-type LD showed no significant differences in age, BMI, IQ, physical activity, fitness, or sustained attention — related
 - [Cardiorespiratory fitness is positively associated with general intelligence in adolescents on both the D48 and Raven tests, adjusting for sex and age](crf-associated-with-intelligence-adolescents.md) — related
 - [Cardiorespiratory fitness, flexibility and overall fitness are positively associated with academic achievement in all subjects, but muscular strength is not associated with Spanish language or mathematics](fitness-components-associated-with-academic-achievement.md) — reports the opposite
 - [Television and computer use associations with academic performance persisted after adjustment for emotional and behavioural problems and BMI](media-academic-associations-robust-sdq-bmi.md) — related

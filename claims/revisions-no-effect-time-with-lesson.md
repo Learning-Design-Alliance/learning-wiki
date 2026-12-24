@@ -9,6 +9,7 @@ generated:
   at: 2026-10-02
 evidence_strength: moderate
 newest_evidence: 2017
+source_checked: 2026-12-23
 sources:
   - id: clinton-2017
     resource: "https://doi.org/10.4018/978-1-5225-1005-5.ch010"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
-> **Currency** · newest study 2017 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2017 · checked against its sources 2026-12-23 (automated, 1 of 1 entry) · not reviewed by a person
 <!-- title before 2026-10-02: Revisions did not affect total time spent with the lesson (a nonsignificant F does not establish no effect) -->
 
 ## Subclaims
@@ -43,11 +44,11 @@ ANOVA on total seconds spent with the lesson. The article notes that, based on t
 > "Condition and did not affect the time spent with the lesson, F(1, 51) = .36, p = .55 and there was a marginal effect of prior knowledge group,  F(2, 51) = 2.91, p = .06, with time with the lesson generally being less with more prior knowledge."
 
 ## Discussion
+Problems in the article itself, found on checking this page against it: Several printed F and p values do not agree with the printed df, e.g. F(1, 15) = 9.74, p = .003 (gives about .007), F(1, 15) = 9.82, p = .002 and F(2, 51) = 52.41, p = .01 (gives < .001); and the sentence on the middle group's total fixation on math visuals states the opposite direction from the conclusion that follows it.
 
 ## Related Claims
 
 - [Instructional guidance that helps novices can become redundant or counterproductive as expertise grows.](expertise-reversal-effect.md) — the general claim this finding bears on, with the studies behind it
 - [Revisions to visuals had no effect on post-lesson test scores, though prior knowledge predicted performance](revised-visuals-no-learning-effect.md) — related
 - [AI access shifts learning-time composition away from writing toward reading and searching, with total learning time unchanged](genai-shifts-time-from-writing-to-research.md) — related
-- No condition differences in prior knowledge, time-on-task, interest, or amount learned, supporting the framing manipulation's isolation — related
 - [Number and type of adjunct aids affected frequency of access and time spent on adjunct aids in the Technology Management study](tm-study-adjunct-aid-number-type-effect-use.md) — related

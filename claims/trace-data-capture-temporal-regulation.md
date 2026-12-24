@@ -46,14 +46,12 @@ Narrative review of trace-methodology work following Winne's idea of trace as da
 
 
 ## Related Claims
-- Temporal process analysis reveals group- and task-related differences that the frequency accounts did not show, in the interchange of CPS elements over time — a narrower finding that bears on this claim
 - [A temporal extraction rule classified the GENERAL INSTRUCTION -> PLANNER action pattern as Planning in the first 15 minutes but as Monitoring in the last 30 minutes](temporal-rule-planning-monitoring-distinction.md) — a narrower finding that bears on this claim
 - [Epistemic network analysis provides a better account of temporal patterns between socio-cognitive events than coding-and-counting](ena-outperforms-coding-and-counting-temporality.md) — related
 - [T-pattern analysis detected temporal-structure differences between children with specific language disorder and typically developing children that frequency and sequential lag analyses did not](t-pattern-analysis-detects-group-differences-sli.md) — related
 - [Groups' progress during collaboration falls into four data-driven categories differing in sequence frequencies and the regulation phases groups return to](four-categories-group-progress-monitoring-sequences.md) — related
 - [Most PBL groups settled into stable regulatory patterns early in the course, with transitions usually between similar patterns](stable-early-regulatory-patterns-limited-change.md) — related
 - [Model-based clustering of tied durations identifies four weekly regulation patterns in PBL group discussions](four-weekly-regulation-patterns-pbl.md) — related
-- Weekly group data on PBL interactions showed substantial between-group variability (ICC 0.4), requiring multilevel growth models — related
 - [Lag sequential analysis revealed distinct choice-making trajectories: HPK students showed confidence-driven extra-task engagement and unre reflective repeated-failure sequences, while LPK students relied on preparatory worked examples](lsa-pk-choice-trajectories.md) — a narrower finding that bears on this claim
 - [Cluster analysis of MOOC trace data identifies four learning tactics: Search oriented, Content and assessment oriented, Content oriented, and Assessment oriented](four-learning-tactics-mooc-cluster-analysis.md) — related
 - [Traditional self-report methods face significant limitations in capturing the dynamic nature of SRL](self-report-srl-limitations-dynamic-nature.md) — related
@@ -61,3 +59,5 @@ Narrative review of trace-methodology work following Winne's idea of trace as da
 - [Intervening, in which the teacher interrupts and takes over the situation, could impair students' learning process and the teacher-student relationship](intervening-can-impair-learning.md) — related
 - [Time series clustering of network metrics identifies distinct developmental trajectories of visual search](time-series-clustering-distinct-gaze-trajectories.md) — related
 - [SRL transitions during gaming are disordered and misaligned with the four-stage SRL sequence, unlike non-gaming clips](disordered-srl-transitions-during-gaming.md) — a narrower finding that bears on this claim
+- [DTW-PAM clustering of COPES-grounded regulatory trajectories identified two temporal SRL profiles in AI-scaffolded multi-source writing, labeled Search-Oriented Regulators and Time-Monitoring Regulators](temporal-srl-profiles-search-time-monitoring.md) — a narrower finding that bears on this claim
+- [Aggregate-only representations of the same regulatory processes did not recover the same learner grouping as the segmented temporal representation, though aggregate features predicted profile labels above chance](temporal-versus-aggregate-srl-representation.md) — a narrower finding that bears on this claim

@@ -45,6 +45,7 @@ The authors recommend supporting history-taking from genAI-enabled virtual patie
 - [Tiered ECE implementation: virtual and case-based learning first, then simulated patient interaction, then supervised real patient contact](tiered-ece-implementation-strategy.md)
 - [Use speech-enabled GenAI standardized patients as a low-stakes practice venue for customer discovery interviews](genai-sp-low-stakes-customer-discovery-practice-strategy.md)
 - [Pair AI-supported PBL sessions with brief learner orientation and a short postsession debrief](brief-orientation-and-debrief-for-ai-pbl.md)
+- [Pair VR with brief orientation, low-stakes acclimatization, and structured debriefing for learners new to VR](orientation-acclimatization-debriefing-for-vr-naive-learners.md)
 
 ## Examples
 -

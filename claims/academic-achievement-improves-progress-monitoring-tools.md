@@ -54,7 +54,7 @@ Random-effects meta-analysis of 4 studies using progress monitoring tools as the
 - [In-classroom physical activity breaks show no significant effect on primary school children's mathematics performance](icpab-no-effect-mathematics.md) — related
 - [In-classroom physical activity breaks significantly improve primary school children's spelling performance](icpab-improve-spelling.md) — related
 - [Effects of active classrooms on academic subjects vary, with language showing a clear increase and math and reading showing small imprecise effects](active-classrooms-subject-subgroups.md) — related
-- [Classroom-based physical activity interventions did not affect children's overall physical activity levels in meta-analysis (SMD = 0.40, CI crossing zero)](classroom-physical-activity-no-effect-overall-pa.md) — related
+- [Classroom-based physical activity interventions showed no statistically significant pooled effect on children's physical activity levels (SMD = 0.40, CI crossing zero)](classroom-physical-activity-no-effect-overall-pa.md) — related
 - [A 12-week classroom-based physical activity break program significantly improves objective study-test performance (comprehension and memorization) in adolescents](active-breaks-improve-objective-study-tests.md) — a narrower finding that bears on this claim
 - [Elementary classrooms that are physically active support greater academic achievement compared to traditional sedentary elementary classrooms](active-elementary-classrooms-greater-academic-achievement.md) — a broader claim this one bears on
 - [Twenty weeks of classroom PA breaks did not improve children's spelling or reading performance in any condition](pa-breaks-no-spelling-reading-gains.md) — related

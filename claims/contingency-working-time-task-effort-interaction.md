@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Low contingent support increased task effort when independent working time was short; with long independent working time task effort decreased under both contingencies but less so with high contingency
-description: Low contingent support increased task effort when independent working time was short; with long independent working time task effort decreased under both contingencies but less so with high contingency
+title: "Students' self-reported task effort rose under low contingent support when independent working time was short; when it was long, effort fell under both, but less with high contingency"
+description: "Students' self-reported task effort rose under low contingent support when independent working time was short; when it was long, effort fell under both, but less with high contingency"
 id: contingency-working-time-task-effort-interaction
 status: review
 generated:
@@ -28,7 +28,7 @@ sources:
     rigour: 2
 ---
 
-# Low contingent support increased task effort when independent working time was short; with long independent working time task effort decreased under both contingencies but less so with high contingency
+# Students' self-reported task effort rose under low contingent support when independent working time was short; when it was long, effort fell under both, but less with high contingency
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r2` · `q3`
@@ -37,7 +37,7 @@ sources:
 
 ## Subclaims
 `q3 i?` The three-way interaction of occasion, contingency, and independent working time on students' task effort was significant (small effect size). [→ van de Pol 2015](#van-de-pol-2015)
-`q3 i?` With short independent working time, low contingency increased task effort; with long independent working time, high contingency showed a smaller decrease in task effort than low contingency. [→ van de Pol 2015 (2)](#van-de-pol-2015-2)
+`q3 i?` With short independent working time, task effort rose under low contingency; with long independent working time, high contingency showed a smaller decrease in task effort than low contingency. [→ van de Pol 2015 (2)](#van-de-pol-2015-2)
 
 ## Evidence
 
@@ -68,7 +68,7 @@ Printed direction of the interaction in Results: "When the independent working t
 - [Time and Continuity](../learner-variables/time-and-continuity.md) — moderator: an instructional effect differs with it
 
 ## Related Claims
-- [When controlling for task effort, low contingent support improved multiple-choice achievement with short independent working time whereas high contingent support improved it with long independent working time](contingency-by-working-time-interaction-achievement.md) — related
+- [With task effort controlled, multiple-choice scores rose with low contingent support when groups worked alone for short periods, and with high contingent support when they worked alone for long periods](contingency-by-working-time-interaction-achievement.md) — related
 - [Higher levels of contingent support were related to higher appreciation of support, regardless of measurement occasion or independent working time](contingency-relates-to-appreciation-of-support.md) — related
 - [A contingent AI tutor places metacognitive demand equal to a question-only tutor and higher than an answer-on-request assistant](contingent-tutor-metacognitive-demand-matches-withholding-tutor.md) — related
 - [On the knowledge assignment, neither the occasion-by-contingency interaction nor the three-way interaction with independent working time was significant](knowledge-assignment-null-contingency-effects.md) — related

@@ -42,10 +42,10 @@ Systematic review of randomized controlled trials examining simulation-based lap
 > "This systematic review of simulation-based training and laparoscopic surgery found that specific skills could be translatable to the OR."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Performance time is reported inconsistently: 'thirteen studies reported statistically significant improvement' of 13, but the same paragraph says two studies found no significant change.
 
 ## Related Claims
-- [Simulation-based training improves laparoscopic performance time in the operating room](simulation-training-improves-performance-time.md) — a narrower finding that bears on this claim
+- [Most studies in a review found that simulation-based training shortened laparoscopic performance time in the operating room or on a porcine model](simulation-training-improves-performance-time.md) — a narrower finding that bears on this claim
 - [Simulation-based training with the McGill Laparoscopic Inguinal Hernia Simulator improved operating-room GOALS-GH scores by a mean of 3.4 points in a randomised trial](mcgill-lihs-simulation-improves-goals-gh-scores.md) — a narrower finding that bears on this claim
 - [A simulation-based mastery-learning curriculum using the Guildford MATTU TEP model produced faster TEP repair, higher GOALS scores and fewer complications than standard apprenticeship training](guildford-mattu-mastery-learning-improves-tep-outcomes.md) — a narrower finding that bears on this claim
 - [Evidence for transfer of simulation training to operating-room outcomes was sparse in neuro-oncological simulation research](sparse-transfer-evidence-simulation-to-or.md) — related

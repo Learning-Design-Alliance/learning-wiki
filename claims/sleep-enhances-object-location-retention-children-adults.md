@@ -52,3 +52,4 @@ In the same within-subject home-based experiment with polysomnographic recording
 - [Retention of a single noninterfering word-pair list was high and did not differ between sleep and wake conditions, suggesting ceiling effects](single-list-retention-ceiling-sleep-wake.md) — related
 - [With weak encoding and no retroactive interference (A-B, C-D), sleep enhanced retention of both lists to a similar extent; with intense encoding, no sleep benefit appeared for either list](sleep-benefit-weak-encoding-ab-cd.md) — related
 - [Children retain significantly more learned word pairs after a retention interval containing sleep than after one containing wakefulness](sleep-interval-enhances-word-pair-retention-children.md) — related
+- [In a 10-minute adaptive VR object-location task, the share of young adults completing each level falls as the number of objects to remember rises](fewer-young-adults-complete-vr-object-location-levels-as-object-number-rises.md) — related

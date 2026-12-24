@@ -45,7 +45,9 @@ One-way repeated-measures ANOVA on physiological data from the 18 VR participant
 
 
 ## Related Claims
-- [A five-minute nature relaxation video reliably returns participants to baseline arousal after VR exposure](relaxation-video-restores-baseline-arousal.md) — related
+- [Self-rated arousal changed over each VR exposure and was back at its earlier level after a five-minute nature video, with no comparison without the video](relaxation-video-restores-baseline-arousal.md) — related
 - [Simulator sickness was low (median SSQ 1.9) with no serious adverse events](ncpr-vr-low-simulator-sickness.md) — related
 - [High-fidelity simulation raises systolic blood pressure, mean blood pressure, and heart rate immediately after the scenario, with a small effect](hfs-raises-sbp-mbp-hr-immediately-after-scenario.md) — related
 - [Desktop VR and face-to-face simulation produce no significant difference in biophysiological stress responses (systolic blood pressure and heart rate)](desktop-vr-similar-biophysiological-stress-to-face-to-face-simulation.md) — related
+- [Nursing students' mean heart rate fell and several heart rate variability measures changed during a short VR game or relaxation session, with no comparison group](ivr-ecg-hrv-relaxed-state.md) — related
+- [Immersive VR education reduces preoperative heart rate but not systolic blood pressure relative to attention-matched in-person education](vr-preop-education-physiological-stress-laminectomy.md) — related

@@ -49,9 +49,7 @@ Three-wave CLPM (T1 Week 2, T2 Week 10, T3 Week 18; N = 216) estimated with cova
 - [Longitudinal studies suggest reciprocal associations between some SECs and student engagement over time](reciprocal-sec-engagement-longitudinal.md) — related
 - [Adding cross-lagged effects significantly improves model fit over autoregressive models for every model tested](cross-lagged-improve-fit-over-autoregressive.md) — related
 - [Student-teacher closeness, conflict and dependency, students' motivation, and academic achievement inform each other across the elementary grades](transactional-relations-motivation-relationships-achievement-k6.md) — related
-- The choice of longitudinal statistical model can determine whether reciprocal motivation-achievement relations are found — related
 - [Learning outcomes and skill transfer/retention are moderately strongly correlated at each of the three measurement waves](lo-str-within-wave-correlations-moderate.md) — related
-- Autoregressive effects greatly exceed cross-lagged effects (mean OR 31.46 vs 1.05), indicating strong temporal stability of constructs — related
 - [Reciprocal emotion–achievement effects show developmental equilibrium, remaining stable across one-year intervals in elementary school](developmental-equilibrium-emotions-achievement.md) — related
 - [Academic self-efficacy and academic performance reciprocally influence each other over time in two-wave panel data](self-efficacy-performance-reciprocal-effects.md) — related
 - [Prior academic achievement has a stronger longitudinal effect on subsequent motivation (b = 0.176) than prior motivation has on subsequent achievement (b = 0.096)](achievement-motivation-reciprocity-asymmetric.md) — related

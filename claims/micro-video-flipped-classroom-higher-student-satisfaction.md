@@ -44,8 +44,7 @@ Anonymous 5-point Likert questionnaire (151 of 158 returned, 95.57% recovery) an
 
 
 ## Related Claims
-- [Flipped classroom based on micro-video class produced significantly higher pharmacology theory test scores than traditional teaching](micro-video-flipped-classroom-higher-pharmacology-test-scores.md) — related
-- [Most students in the flipped micro-video group agreed the model stimulated learning interest and developed autonomous learning, analyzing and problem-solving abilities](micro-video-flipped-classroom-perceived-ability-gains.md) — related
+- [Pharmacology students in a micro-video flipped class scored higher on theory tests than a parallel class taught traditionally](micro-video-flipped-classroom-higher-pharmacology-test-scores.md) — related
 - [FC-TBL students reported greater perceived gains in independent learning, teamwork, thinking, communication and problem-solving than LBL students](fc-tbl-perceived-competency-gains.md) — related
 - [Questionnaire surveys favor PBL over LBL for theoretical knowledge mastery, clinical diagnostic thinking, teamwork, problem solving, document consultation, learning interest, and learning efficiency](pbl-questionnaire-advantages-chinese-srt.md) — related
 - [Blended BOPPPS teaching is associated with favorable subjective outcomes including autonomous learning, teamwork, and problem-solving ability](blended-boppps-favorable-subjective-outcomes.md) — related
@@ -60,5 +59,4 @@ Anonymous 5-point Likert questionnaire (151 of 158 returned, 95.57% recovery) an
 - [Micro-course plus flipped classroom and traditional teaching showed no statistical difference in student-rated capacity for self-study or analysis and problem solving](micro-course-fc-no-gain-self-study-problem-solving.md) — reports the opposite
 - [Instructors rate the integrated CBL, micro-learning, and bedside teaching model more favorably in post-class self-evaluations than the lecture-based model](cbl-ml-bt-higher-instructor-self-evaluation.md) — related
 - [Learning satisfaction is significantly higher under ChatGPT-supported personalized adaptive learning than under traditional teaching](chatgpt-pal-learning-satisfaction-gain.md) — related
-- Most TFC students found pre-class preparation efficient and reported improved teamwork, communication, presentation, clinical problem-solving and accountability — related
 - [More flipped-classroom students self-reported improved communication skills and clinical thinking, but not knowledge acquisition, presentations, or scientific thinking](flipped-classroom-communication-clinical-thinking-selfreport.md) — related

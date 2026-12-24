@@ -69,4 +69,3 @@ Factor-analytic validity testing of the same ten-item questionnaire. It "perform
 - [The post-study survey instrument showed high internal consistency (alpha = 0.90)](cyberagents-survey-alpha-090.md) — related
 - [The SE-12 is a unidimensional, reliable, and partially valid instrument for assessing clinicians' communication self-efficacy](se-12-reliable-partially-valid-instrument.md) — related
 - [Graduate TAs' total teaching self-efficacy declined significantly after completing the pre-job TA training program at Peking University](ta-training-decline-total-self-efficacy.md) — related
-- [The five-dimension VR teaching questionnaire shows good overall reliability and construct validity](vr-questionnaire-reliability-validity.md) — related

@@ -45,6 +45,4 @@ Wilcoxon Rank Sum / unpaired t-test comparisons between junior (PGY1–3, n=36) 
 
 
 ## Related Claims
-- All surveyed residents consider OSA an important clinical disorder and consider identifying at-risk patients important — related
-- Residents report low confidence in managing OSA patients (45.5%) and CPAP therapy (15.2%) despite high knowledge — related
 - [Junior residents score lower on OSAKA knowledge than senior residents (83.3% vs 88.9%; p = 0.0219)](junior-residents-lower-osaka-knowledge-scores.md) — related

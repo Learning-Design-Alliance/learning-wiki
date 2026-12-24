@@ -54,3 +54,4 @@ NADL Informal distance estimation subtest comparing DD and control participants:
 - [Adults with DD show deficient time/duration processing but preserved length processing, with mixed findings across studies](dd-adults-time-duration-deficit-length-mixed.md) — related
 - [Adults with dyslexia without dyscalculia show no deficit in nonsymbolic numerical magnitude processing](dyslexia-without-dyscalculia-intact-magnitude-processing.md) — related
 - [Disabilities are little studied in physics education research despite affecting many students](disabilities-little-studied-per.md) — related
+- [Adults with dyscalculia are worse than controls at calculating with clock times but do not differ detectably in estimating durations or comparing times](dyscalculic-adults-time-calculation-impaired-estimation-not.md) — related

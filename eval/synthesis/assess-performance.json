@@ -17,10 +17,6 @@
         [
           "raters-differed-severity-mfrm",
           "~"
-        ],
-        [
-          "engineering-rubric-low-scoring-reliability",
-          "~"
         ]
       ]
     },

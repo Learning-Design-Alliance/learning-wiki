@@ -65,4 +65,3 @@ Paired-samples t-test within the control condition over the autumn holiday perio
 - [In exploratory random forest analyses of campers only, camp organization most predicted the altruism gain score and pre-test self-esteem most predicted the self-esteem gain score](random-forest-predictors-of-camp-gains.md) — related
 - [Hierarchical clustering of camp participants revealed four profiles distinguished by camp-participation variables and pre-test characteristics](four-profiles-cluster-variables.md) — related
 - [No change in children's self-esteem was found across the two-week summer camp or the comparison period](summer-camp-self-esteem-no-change.md) — related
-- Heckman two-step estimates found statistically insignificant Mills ratio coefficients in all three specifications in pretest–posttest gain score regressions based on camp attendance, in one group with no comparison group — related

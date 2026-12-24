@@ -118,7 +118,7 @@ A registered systematic review of single (acute) bouts of classroom movement bre
 - [Systematic implementation of Energizers improves on-task behavior during academic instruction in third- and fourth-grade students](energizers-improved-on-task-behavior.md) — a narrower finding that bears on this claim
 - [The least on-task students show the largest improvement after Energizers activities, improving on-task behavior by 20%](energizers-least-on-task-students-largest-gain.md) — a narrower finding that bears on this claim
 - [Over a three-year CB-PA intervention, the percent of time spent in MVPA was significantly associated with the percent of time on task (p < 0.01)](three-year-cbpa-mvpa-time-on-task.md) — a narrower finding that bears on this claim
-- [Classroom-based physical activity interventions improve attention and/or on-task behavior in most reviewed studies of schoolchildren aged 4–18](cbpa-improves-attention-on-task-schoolchildren.md) — related
+- [In most reviewed studies (16 of 20), attention and/or on-task behavior was significantly better after classroom-based physical activity in students aged 7–16](cbpa-improves-attention-on-task-schoolchildren.md) — related
 - [Students in Playworks schools reported better behavior and attention in class after sports, games, and play](playworks-students-reported-better-behavior-attention-after-play.md) — related
 - [In the highest-quality reviewed study, classroom MVPA was negatively associated with students being off task or inattentive (β = −0.17; p = 0.042)](mvpa-negatively-associated-off-task-carlson.md) — a narrower finding that bears on this claim
 - [In university students, walks or sitting in natural settings after cognitive fatigue improve some attention and working memory measures, with null results for others](green-exposure-university-cognitive-benefits.md) — related
@@ -137,8 +137,8 @@ A registered systematic review of single (acute) bouts of classroom movement bre
 - [ALCs increase engagement in learning across studies, with no consistent detriment to academic performance](alc-engagement-increased.md) — related
 - [Acute physical activity increases on-task classroom behavior, with off-task behavior patterns differing by time of day](acute-physical-activity-increases-on-task-behavior.md) — a narrower finding that bears on this claim
 - [Age, setting, design, number of conditions, activity type, duration, intensity and test timing showed no significant moderation of acute physical activity effects on academic outcomes](no-significant-moderators-other-than-behavior-change-techniques.md) — related
-- [Classroom movement breaks increase physical activity and reduce sedentary behaviour during university classes](cmb-increases-class-physical-activity.md) — related
-- [Classroom movement breaks increase vigour and concentration and decrease fatigue immediately after the break](cmb-vigour-concentration-fatigue.md) — related
+- [University students walk or stand more in classes with movement breaks or sit-stand desks than in classes without them](cmb-increases-class-physical-activity.md) — related
+- [University students report more vigour and concentration and less fatigue right after an active classroom movement break than with no break](cmb-vigour-concentration-fatigue.md) — related
 - [In-classroom physical activity breaks significantly improve primary school children's foreign language learning](icpab-improve-foreign-language.md) — related
 - [In-classroom physical activity breaks significantly improve primary school children's spelling performance](icpab-improve-spelling.md) — related
 - [In-classroom physical activity breaks show no significant effects on children's executive function and attention outcomes](icpab-no-effect-cognition.md) — related
@@ -169,3 +169,4 @@ A registered systematic review of single (acute) bouts of classroom movement bre
 - [In-class physical activity programs integrated with academic instruction improve children's academic performance and in-class behavior](in-class-pa-academic-integration-improves-performance.md) — a narrower finding that bears on this claim
 - [Physical fitness and physical activity are positively associated with children's cognitive functioning, with an Evidence Category rating of B](pa-fitness-positive-association-child-cognition-category-b.md) — related
 - [Time on task decreases after a standard sedentary lesson, is unchanged after a sedentary competitive game, and increases after both low-moderate and moderate-vigorous physically active academic games in elementary children](active-academic-lessons-increase-time-on-task.md) — a narrower finding that bears on this claim
+- [BalaTalk-supported lessons showed higher behavioral engagement (time-on-task) than traditional lessons](balatalk-time-on-task-higher.md) — a narrower finding that bears on this claim

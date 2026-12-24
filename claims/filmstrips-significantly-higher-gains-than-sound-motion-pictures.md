@@ -46,6 +46,4 @@ In the same rotation-design experiment, the abstract reports that "filmstrips pr
 
 
 ## Related Claims
-- Pupils of all intelligence levels learned from filmstrips and sound motion pictures, with higher-intelligence pupils achieving correspondingly higher scores. — related
-- Pupil preference for sound motion pictures (only 24 pupils preferred silent filmstrips) is not, per the recorded results, justification for their use. — related
 - [Both sound motion pictures and silent filmstrips contributed to increased learning of fifth-grade social studies.](sound-pictures-and-filmstrips-increase-social-studies-learning.md) — related

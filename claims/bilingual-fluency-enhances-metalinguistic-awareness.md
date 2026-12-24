@@ -74,7 +74,6 @@ This claim links a specific bilingual cognitive advantage to the broader constru
 - [Teaching students in a language they understand benefits both language learning and broader learning](cl-teaching-in-language-students-understand-improves-learning.md) — related
 - [Assuming conversational fluency indicates English proficiency has led to bilingual children being misdiagnosed as learning disabled or retarded and to premature exit from support programs](conversational-fluency-misleading-proficiency-indicator.md) — related
 - [Even bilingual children with limited heritage-language proficiency found creative ways to communicate different linguistic functions as needed](limited-proficiency-children-creative-communicative-workarounds.md) — related
-- Bilingual children acquire vocabulary and syntax in each language more slowly than monolingual children, yet show cognitive advantages and can match or surpass monolingual peers with support — related
 - [English learners can learn to read in English at the same rate as their monolingual peers in the primary grades](english-learners-read-same-rate-primary-grades.md) — related
 - [Design studies indicated metalinguistic information about how English spelling and pronunciation work helped adult learners remember and apply what they learned](metalinguistic-information-aids-adult-decoding-learning.md) — related
 - [Bilingual children show a general advantage in reading acquisition, especially when learning two alphabetic languages](bilingual-advantage-reading-acquisition.md) — related
@@ -82,3 +81,4 @@ This claim links a specific bilingual cognitive advantage to the broader constru
 - [DLL preschoolers may show a metalinguistic advantage over monolingual peers in grammatical awareness as their language abilities develop](dll-metalinguistic-advantage.md) — related
 - [Bilingual learners may fail to notice even obvious cross-language cognates unless explicitly trained in language similarity awareness](bilinguals-miss-cognates-without-awareness-training.md) — a narrower finding that bears on this claim
 - [The most convincing wider benefit of FL learning is enhanced metalinguistic awareness, which underpins developing literacy skills](fl-learning-metalinguistic-awareness-benefit.md) — a broader claim this one bears on
+- [In some mixed-language groups the bilingual student who interprets for others scores lowest on the test](bilingual-student-interpreting-can-cost-own-test-score.md) — related

@@ -45,7 +45,6 @@ Bivariate correlation matrix (Table 5) among the six constructs in the sample of
 
 
 ## Related Claims
-- Performance expectancy, effort expectancy, social influence and facilitating conditions predict vocational students' LMS acceptance, with performance expectancy the most influential — related
 - [The four acceptance profiles differ substantially in behavioral intention to use ChatGPT](profiles-differ-in-behavioral-intention.md) — related
 - [Perceived usefulness and perceived ease of use of GenAI tools significantly predict teachers' attitudes and behavioural intention](usefulness-ease-predict-attitude-intention-genai.md) — related
 - [ChatGPT use frequency and intention to use are strongly positively correlated](use-frequency-intention-correlated.md) — related
@@ -56,17 +55,13 @@ Bivariate correlation matrix (Table 5) among the six constructs in the sample of
 - [Perceived enjoyment of GenAI tools is positively associated with in-service teachers' attitudes, perceived ease of use and behavioural intention in a Dominican Republic survey](enjoyment-predicts-attitude-ease-intention-genai.md) — related
 - [The study examined the genAI agent's influence on team discussion and outcomes and the influence of faculty facilitators on acceptance of the agent](genai-influence-discussion-facilitator-acceptance.md) — related
 - [Perceived ease of use positively influenced attitudes toward using the AVDS tool](peou-positive-impact-attitude-avds.md) — related
-- Most proposed constructs showed high internal consistency (Cronbach's alpha above 0.70) but control variables did not and were removed — related
 - [Perceived usefulness, attitude, and behavioral intention form a significant TAM pathway predicting GenAI adoption among law students](tam-pathway-genai-adoption-law-students.md) — related
 - [Perceived ease of use is a robust predictor, positively and significantly influencing students' attitudes towards CSCL and their perceptions of usefulness](ease-of-use-predicts-attitude-and-usefulness-cscl.md) — related
 - [Usefulness, ease of use, social influence, facilitating conditions and community identity each have a significant positive influence on Facebook adoption.](five-factors-significant-positive-influence-facebook-adoption.md) — related
 - [Attitude is the most powerful predictor of behavioral intention to use MALL among higher education learners in Vietnam.](attitude-strongest-predictor-mall-intention.md) — related
 - [Perceived usefulness, rather than perceived ease of use, was the primary predictor of LLM adoption across TAM-based studies](perceived-usefulness-predicts-llm-adoption.md) — related
-- Attitude shows the strongest positive correlation with college students' intention to use GenAI (r = 0.576) — related
-- Performance expectancy is the second strongest correlate of college students' intention to use GenAI (r = 0.389) — related
 - [Perceived limitations and perceived educational impact correlate strongly and positively, while both correlate negatively with purpose of internet use, confidence, and perceived advantages](ckapq-construct-correlation-pattern.md) — related
 - [Performance expectancy, effort expectancy, facilitating condition, hedonic motivation, and computer literacy each positively predict intention to use eLearning-based CPD](utaut2-positive-predictors-elcpd.md) — related
-- TAME-ChatGPT construct scores indicated a generally positive attitude towards ChatGPT and its use in the study sample — related
 - [Students with general anxiety reported lower perceived usefulness, ease of use, attitude, and continuance intention toward e-learning than non-anxious students](anxiety-group-lower-tam-perceptions.md) — related
 - [All six technology-acceptance subscales correlated positively with intention to use, with the strongest correlation between perceived playfulness and intention to use (r = 0.76)](ta-subscales-correlate-intention.md) — related
 - [Computer self-efficacy is positively correlated with all TAM variables in students' use of Zoom for language learning](computer-self-efficacy-positive-correlation-tam-zoom.md) — related
@@ -74,9 +69,7 @@ Bivariate correlation matrix (Table 5) among the six constructs in the sample of
 - [Perceived usefulness of Zoom is strongly positively correlated with students' attitude toward it and their behavioral intention to use it in language learning](pu-strongly-correlated-attitude-behavioral-intention-zoom.md) — related
 - [Perceived ease of use strongly influences perceived usefulness and enjoyment, and exerts significant indirect effects on attitude and usage intention](peu-indirect-effects-attitude-intention.md) — reports the opposite
 - [Perceived Usefulness, Perceived Ease of Use, and Behavioral Intention toward ABCD technologies show no significant relationship among college students](pu-peou-bi-no-relationship-abcd-assessments.md) — reports the opposite
-- All six TAM/UTAUT construct scores were significantly above the neutral midpoint 3.0 with large effect sizes (r = 0.68 to 0.81) — related
 - [In Model 3 with all possible relationships, a new direct effect of facilitating conditions on behavioral intention emerges (β= .111)](fc-to-bi-new-effect-model3.md) — related
 - [Science teachers hold high acceptance and positive attitudes toward AI, correlated with self-efficacy, ease of use, and perceived reduced effort](positive-teacher-attitudes-ai-science.md) — related
 - [Ease of use, perceived importance, and interest positively predict students' intention to use ChatGPT frequently](ease-of-use-importance-interest-predict-chatgpt-intention.md) — related
-- After training, attitude correlated strongly with self-efficacy (r = 0.64) while TPACK showed no significant correlation with behavioral intention (r = 0.14) — related
 - [Interest/Enjoyment correlates strongly with Perceived Usefulness and Behavioral Intention in the 2D video groups](enjoyment-correlates-pu-bi.md) — related

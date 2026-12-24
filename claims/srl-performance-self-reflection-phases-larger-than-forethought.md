@@ -41,7 +41,7 @@ Phase moderator analysis classifying strategies per Zimmerman's cyclical model (
 > "Table 4 showed that the diﬀerences among the three phases were signiﬁcant [QB(3) = 22.025, pB = 0.000]. The eﬀect sizes of forethought phase, performance phase and self-reﬂection phase were 0.316, 0.525, and 0.465."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The pooled effect is 0.435 in the text but 0.365 with a CI of 0.392–0.401 in Table 2, which excludes its own estimate; the table row is misprinted.
 
 ## Related Claims
 - [SRL strategies show a larger association with science performance (mathematics and physics) than with language performance (Chinese and English) among Chinese students](srl-larger-effect-science-than-language.md) — related

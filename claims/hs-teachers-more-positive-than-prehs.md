@@ -45,5 +45,4 @@ Comparison of average 7-point Likert scores for the two teacher groups across 12
 
 
 ## Related Claims
-- Teachers reported little need for extra preparation time or implementation support for the quantum activities — related
 - [Approximately two-thirds of surveyed teachers conducted QuanTime activities in their classes, with the rest choosing other quantum-related activities](two-thirds-teachers-chose-quantime.md) — related

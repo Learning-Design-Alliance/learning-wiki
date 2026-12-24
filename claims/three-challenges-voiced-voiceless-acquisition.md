@@ -8,13 +8,13 @@ generated:
   by: "process:wiki-ingest"
   at: 2026-12-01
 evidence_strength: weak
-newest_evidence: 2021
-recheck_by: 2026
+newest_evidence: 2026
+recheck_by: 2031
 sources:
-  - id: aswar-abdul-rahman-r-2021
-    resource: "https://scholar.google.com/scholar?q=Teaching+Voiced+and+Voiceless+Sounds+in+EFL+Classrooms"
-    title: "Aswar & Abdul Rahman R. (2021). Teaching Voiced and Voiceless Sounds in EFL Classrooms: A Conceptual Review of Challenges and Pedagogical Strategies. https://scholar.google.com/scholar?q=Teaching+Voiced+and+Voiceless+Sounds+in+EFL+Classrooms"
-    author: "Aswar & Abdul Rahman R."
+  - id: aswar-rahman-r-2026
+    resource: "https://doi.org/10.62861/jimat.v4i2.1339"
+    title: "Aswar, A., & Rahman R., A. (2026). Teaching Voiced and Voiceless Sounds in EFL Classrooms: A Conceptual Review of Challenges and Pedagogical Strategies. *Jurnal Ilmiah Multidisiplin Amsir, 4*(2), 204-213. [doi:10.62861/jimat.v4i2.1339](https://doi.org/10.62861/jimat.v4i2.1339)"
+    author: "Aswar, A., & Rahman R., A."
     q: 2
     i: "?"
     kind: review
@@ -25,16 +25,16 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · review `r2` · `q2`
-> **Currency** · newest study 2021 · not yet checked against its sources · not reviewed by a person · recheck by 2026: baselines and conditions change
+> **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person · recheck by 2031: baselines and conditions change
 
 ## Subclaims
-`q2 i?` The review identifies L1 phonological interference, articulatory/perceptual difficulty, and limited phonological awareness as the three principal challenge categories. [→ Aswar & Abdul Rahman R 2021](#aswar-abdul-rahman-r-2021)
+`q2 i?` The review identifies L1 phonological interference, articulatory/perceptual difficulty, and limited phonological awareness as the three principal challenge categories. [→ Aswar & Rahman R. 2026](#aswar-rahman-r-2026)
 
 ## Evidence
 
-### Aswar & Abdul Rahman R 2021
+### Aswar & Rahman R. 2026
 
-Aswar & Abdul Rahman R. (2021). Teaching Voiced and Voiceless Sounds in EFL Classrooms: A Conceptual Review of Challenges and Pedagogical Strategies. https://scholar.google.com/scholar?q=Teaching+Voiced+and+Voiceless+Sounds+in+EFL+Classrooms
+Aswar, A., & Rahman R., A. (2026). Teaching Voiced and Voiceless Sounds in EFL Classrooms: A Conceptual Review of Challenges and Pedagogical Strategies. *Jurnal Ilmiah Multidisiplin Amsir, 4*(2), 204-213. [doi:10.62861/jimat.v4i2.1339](https://doi.org/10.62861/jimat.v4i2.1339)
 
 `q2 · i?` · `review · r2`
 

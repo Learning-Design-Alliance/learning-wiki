@@ -9,6 +9,7 @@ generated:
   at: 2026-10-07
 evidence_strength: moderate
 newest_evidence: 2005
+source_checked: 2026-12-23
 sources:
   - id: chwen-jen-chen-2005
     resource: "https://doi.org/10.1080/15391523.2005.10782453"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
-> **Currency** · newest study 2005 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2005 · checked against its sources 2026-12-23 (automated, 1 of 1 entry) · not reviewed by a person
 > **Design limits** · Chwen Jen Chen 2005: groups were assigned but students were analysed as independent (read from the study by two models, 2026-10-25)
 
 ## Subclaims
@@ -56,7 +57,6 @@ A 3 by 2 two-way ANCOVA of gain score by learning mode and learning style with p
 - [In the VR (guided exploration) mode, assimilator and accommodator learners did not differ significantly in gain score](guided-vr-no-learning-style-difference.md) — related
 - [VR (non-guided exploration) did not differ significantly from Non VR for either assimilator or accommodator learners](non-guided-vr-no-better-than-non-vr.md) — related
 - [The included studies did not test the learning-style-by-instructional-method interaction, so the achievement gains cannot be attributed to matching instruction to styles](learning-styles-studies-lack-style-method-interaction-test.md) — a broader claim this one bears on
-- The interactive group scored higher on categorical interactivity but lower on perceived effective score than the general group — related
 - [The interaction between learning model and learning style on emotional intelligence is not significant](model-by-learning-style-interaction-not-significant.md) — possibly the same claim (merge candidate)
 - [Significant main effect of examination topic on learning outcomes, with no significant mode × topic interaction](topic-effect-no-mode-topic-interaction-anatomy.md) — related
 - [The time × mode interaction did not significantly improve model fit for confidence or knowledge, indicating parallel trajectories across delivery modes](time-mode-interaction-null-supervision-training.md) — related

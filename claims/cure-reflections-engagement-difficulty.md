@@ -86,10 +86,10 @@ Affect scoring of reflection prompt 5 (how thinking changed about undergraduate 
 - [Most students in CURE laboratory sections met course learning objectives for experimental design and statistical reasoning on lab reports and exams](cure-lab-report-exam-proficiency.md) — related
 - [Only CURE students showed progress in views of science as creative and process based](cure-only-gains-creative-process-views-nature-of-science.md) — related
 - [Some CURE students experience the discovery nature of CUREs as a struggle that undermines their sense of scientific capability](some-cure-students-struggle-with-discovery-uncertainty.md) — related
-- Open-ended exit-survey responses show students experienced the one-semester course as an authentic research experience, dominated by thinking and working like a scientist — related
 - [The LCAS discovery and relevance scale differentiates CURE students from traditional lab students with a medium-large effect](lcas-discovery-relevance-differentiates-cures.md) — related
 - [CURE students report stronger project ownership than students in traditional lab courses or research internships](cure-project-ownership-stronger-than-lab-internship.md) — related
 - [The LCAS iteration scale differentiates CURE students from traditional lab students with a medium effect](lcas-iteration-differentiates-cures.md) — related
 - [CURE students give higher overall LCAS total ratings than traditional lab students](lcas-total-score-cures-higher.md) — related
 - [CURE students reported greater Pre-to-Post gains in research confidence across 14 skills than matched traditional students](cure-research-confidence-gains.md) — related
 - [CURE students showed significantly greater Pre-to-Post gains in statistical reasoning on the SRBCI than matched traditional students](cure-srbci-statistical-reasoning-gains.md) — related
+- [More end-of-semester reflections from muon-detector lab sections (PEPPER) than from standard-equipment sections (SALT) described understanding real research (37.9% vs. 28.4%), which accounted for most of their higher rate of authenticity statements](pepper-understanding-real-research-increase.md) — related

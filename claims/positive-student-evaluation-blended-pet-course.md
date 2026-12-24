@@ -46,5 +46,4 @@ Cross-sectional online survey of 238 randomly recruited Chinese PE students (69.
 
 ## Related Claims
 - [Over 90% of students reported satisfaction with online learning resources and completion of online assignments in the blended PET course](high-online-self-learning-satisfaction-blended-pet.md) — related
-- Majorities of students reported self-improvements in information literacy, multimedia material processing, and courseware design after the blended course — a narrower finding that bears on this claim
 - [Students' active participation in offline group-learning (60.1%) was lower than in online self-learning](offline-participation-lower-than-online.md) — related

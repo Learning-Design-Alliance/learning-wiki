@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Flipped learning students rated significantly higher than lecture-centered peers on all six learning-performance sub-dimensions across Bloom's three domains"
-description: "Flipped learning students rated significantly higher than lecture-centered peers on all six learning-performance sub-dimensions across Bloom's three domains"
+title: "Flipped learning students rated their own learning performance significantly higher than lecture-centered peers did on all six questionnaire sub-dimensions"
+description: "Flipped learning students rated their own learning performance significantly higher than lecture-centered peers did on all six questionnaire sub-dimensions"
 id: flipped-learning-significant-all-six-subdimensions
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 3
 ---
 
-# Flipped learning students rated significantly higher than lecture-centered peers on all six learning-performance sub-dimensions across Bloom's three domains
+# Flipped learning students rated their own learning performance significantly higher than lecture-centered peers did on all six questionnaire sub-dimensions
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r3` · `q3`
 > **Currency** · newest study 2021 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i?` EG students outperformed CG students on knowledge mastery, self-learning, resource utilization, collaborative learning, expression and communication, and attitude and affectivity, with the largest difference in collaborative learning. [→ Zhao L 2021](#zhao-l-2021)
+`q3 i?` On a self-report questionnaire, EG students rated themselves higher than CG students did on knowledge mastery, self-learning, resource utilization, collaborative learning, expression and communication, and attitude and affectivity, with the largest difference in collaborative learning. [→ Zhao L 2021](#zhao-l-2021)
 
 ## Evidence
 
@@ -37,7 +37,7 @@ Zhao L, He W and Su Y-S (2021). Innovative Pedagogy and Design-Based Research on
 
 `q3 · i?` · `design · r3`
 
-Questionnaire evaluation (Likert 1–5) of 160 students in the two groups; EG means exceeded CG means in every sub-dimension (e.g., KNO 4.06 vs 3.83, p = 0.042; COL 3.79 vs 3.36, p = 0.005). No effect sizes were printed for these comparisons.
+Self-report questionnaire evaluation (Likert 1–5, strongly disagree to strongly agree) of 160 students in the two groups; EG means exceeded CG means in every sub-dimension (e.g., KNO 4.06 vs 3.83, p = 0.042; COL 3.79 vs 3.36, p = 0.005). No effect sizes were printed for these comparisons.
 
 > "The t test results showed that there was a signiﬁcant diﬀerence between the two groups in each sub-dimension of learning performance, particularly in the psychomotor domain of collaborative learning."
 

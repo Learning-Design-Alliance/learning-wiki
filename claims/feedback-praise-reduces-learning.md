@@ -130,11 +130,8 @@ Small randomized experimental studies (Mueller and Dweck 1998) cited under Recom
 - [Expected tangible rewards reduce later free-choice engagement with a rewarded task, while verbal praise does not](rewards-undermine-intrinsic-motivation.md) — related
 - [Proximal goals and ability attributional feedback for early learning raise self-efficacy more than distant goals and effort feedback, by a review's report of earlier studies](proximal-goals-feedback-peer-models-build-learning-efficacy.md) — related
 - [Prolonged reading failure leads students to attribute failure to fixed low ability and define reading as a failure situation](reading-failure-fixed-ability-attribution.md) — related
-- Synthesis and Evaluation subtests measure general mental ability rather than knowledge for lower grades or unfamiliar content — related
-- Appropriately used technology can support practices that improve achievement, but inappropriate use can harm student performance — a broader claim this one bears on
 - [Students with belonging, purpose, collaboration, goal-setting, and perseverance skills alongside academic knowledge are more likely to reach their full potential](sel-skills-plus-academics-full-potential.md) — related
 - [Smaller classes related to more interactions; task-directed and praising interactions linked to more time on task and higher achievement, but organisational and personal interactions rose contrary to expectations](annevelink-personalised-instruction-path-test.md) — related
-- Collaboration scripts improve collaborative skills and domain learning, but highly prescriptive scripts can undermine learner motivation and agency — related
 - [A CCSR research review concludes that four academic mindsets (belonging, growth beliefs, self-efficacy and value) increase perseverance and improve academic behaviors](four-academic-mindsets-increase-perseverance-and-behaviors.md) — related
 - [Teachers treat resilience under challenge as a teachable skill that current routines and dashboards do little to support](resilience-teachable-skill-unsupported.md) — related
 - [Extrinsic goals are more strongly associated with cheating than intrinsic enjoyment of learning](extrinsic-goals-associated-with-cheating.md) — related
@@ -178,3 +175,4 @@ Small randomized experimental studies (Mueller and Dweck 1998) cited under Recom
 - [Children under salient task goals requested help for more unsolved puzzles than children under salient ego goals](task-goal-prompts-more-help-requests-than-ego-goal.md) — a narrower finding that bears on this claim
 - [Task-oriented students value and use deeper processing study strategies more than ego-oriented students](task-orientation-deep-processing-strategies-lepper-1988.md) — related
 - [Nudges can produce negative effects by crowding out motivation, pressurising individuals, or resting on poor mechanism understanding](nudge-negative-effects-conditions.md) — related
+- [Feedback is most effective at the task, process, and self-regulation levels and least effective as general praise](feedback-effective-task-process-self-regulation-levels.md) — related

@@ -48,4 +48,3 @@ Between-group comparisons (ANOVA and t-tests) in the Results section of the 436-
 - [Sociodemographic variables explain only 3.9% of PUM-SES total variance; the unit worked has a significant negative effect (β = −0.159, p = 0.001) while PU-related training has none](regression-clinic-negative-training-null-pum-ses.md) — related
 - [Intensive care nurses' pressure ulcer management self‐efficacy is above the moderate level, highest in assessment and lowest in planning](icu-nurses-pu-self-efficacy-above-moderate.md) — related
 - [Age, weekly pressure ulcer care volume, education participation, and self‐perceived adequacy predict ICU nurses' pressure ulcer self‐efficacy](predictors-of-nurse-pu-self-efficacy.md) — related
-- Nurses report a moderate overall level of pressure ulcer management self-efficacy (mean 58.77 ± 18.07 on a 0–100 scale) — related

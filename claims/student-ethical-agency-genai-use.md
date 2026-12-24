@@ -65,17 +65,12 @@ The review reports, citing Barus et al. (2025), that the policy and training vac
 
 ## Related Claims
 
-- Research on student voices on academic integrity in GenAI use is nascent and methodologically immature, with most instruments self-developed and all reviewed studies cross-sectional — related
-- Human guidance remains essential for ethical grounding when integrating AI with situated learning, including resisting complacency toward generative AI outputs — related
 - [In interviews with 25 engineering students at one Swedish university, students described GenAI as acceptable when it stimulates reflection and directly copying its outputs as cheating, and one used its fallibility as a prompt to double-check](genai-ethics-reflection-versus-copying-boundaries.md) — a narrower finding that bears on this claim
-- Practitioners hold near-universal commitments to human oversight and critical evaluation of AI outputs — related
-- Teachers raise big-picture concerns about GenAI including surveillance, over-reliance, reduced teacher collaboration, job replacement, and training needs — related
 - [Panelists strongly agreed human oversight must remain central in academic decisions involving GenAI, with clear accountability assignments](human-oversight-central-genai-academic-decisions.md) — related
 - [PGR students rejected GenAI generation of research ideas, original arguments, or whole papers as violating authorship norms, while accepting surface-level support](genai-authorship-boundary-rejected-substitution.md) — a narrower finding that bears on this claim
 - [Learner agency in GenAI-mediated learning is enacted through prompting, questioning, verification, comparison, revision, and disciplinary judgment](learner-agency-genai-verification-revision.md) — related
 - [AI's role in shaping interaction, epistemic agency, and shared regulation in collaborative learning remains under-theorized](ai-role-collaborative-learning-undertheorized.md) — related
 - [Students recognised both the benefits and limitations of GenAI, demonstrating ethical awareness and critical evaluation of its role in academic work](students-recognise-genai-benefits-and-limitations.md) — a narrower finding that bears on this claim
-- Human epistemic accountability operates as a boundary condition with three tests: contestability, provenance, and non-delegation of moral and intellectual credit — related
 - [In unguided GenAI collaboration, ethnic minority preparatory students’ strategy talk co-occurred with passive sharing and uncritical acceptance, forming a plan-and-paste loop](unguided-strategy-talk-plan-and-paste-loop.md) — related
 - [Students describe concrete verification behaviors for GenAI explanations, treating evaluation as an iterative filter rather than a single accept-or-reject judgment](iterative-verification-of-genai-explanations.md) — related
 - [Participants envisioned switchable AI roles — strategic advisor, cross-domain translator, and perspective challenger — whose expansion destabilized perceived neutrality and raised authority and accountability concerns](switchable-ai-roles-neutrality-authority-tension.md) — related
@@ -106,4 +101,9 @@ The review reports, citing Barus et al. (2025), that the policy and training vac
 - [AI in education should enhance rather than replace human decision-making to preserve educator and student autonomy](ai-should-enhance-not-replace-human-decision-making.md) — a broader claim this one bears on
 - [AI use interacts with self-efficacy in a self-reinforcing dependency cycle, and produces AI guilt and AI entitlement reflecting normative tension around effort and authorship](ai-emotional-harms-self-efficacy-guilt.md) — related
 - [The authors hypothesize that artifact-level GenAI guidance will increase students' sense of agency and engagement with their own learning](artifact-level-guidance-student-agency-hypothesis.md) — related
-- [AI use raised ethical dilemmas about empathy and academic integrity while fostering metacognitive reflection through fact-checking](ai-ethics-dilemmas-metacognitive-fact-checking.md) — related
+- [Undergraduates using ChatGPT worried about lost human connection and unclear academic-integrity rules, and a few said checking its output made them more critical](ai-ethics-dilemmas-metacognitive-fact-checking.md) — related
+- [Students perceived AI and non-AI work as complementary rather than opposed, valuing AI for starting and structuring tasks and human mediation for depth and ethical judgement](ai-human-complementarity-perception.md) — related
+- [In students' open-ended comments, non-AI case work was linked to autonomous ethical deliberation and AI-mediated work to critical judgement of AI proposals](ethics-framework-reanalysis-dual-ethical-deliberation.md) — a narrower finding that bears on this claim
+- [HDL students showed markedly higher rates of constructive AI critique, double-loop reflection, and negotiated learning agency than control students in interviews](hdl-qualitative-themes-differ-from-control.md) — a narrower finding that bears on this claim
+- [Non-AI collaborative case work was perceived as fostering intellectual autonomy, deeper analysis, empathy and emotional engagement](non-ai-case-work-fosters-autonomy-empathy.md) — related
+- [Students in a socio-formative educational management course describe judging management decisions by their social and ethical consequences, not efficiency alone](management-students-describe-ethical-social-view-after-socio-formative-course.md) — related

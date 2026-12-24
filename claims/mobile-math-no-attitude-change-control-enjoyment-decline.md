@@ -68,7 +68,6 @@ Within the control group, paired t-tests across the same quasi-experimental stud
 - [Interest](../learner-variables/interest.md) — outcome: instruction changes it
 
 ## Related Claims
-- [Cognitive apprenticeship students became more anxious about mathematics but reported gains in self-confidence, rapport, and enjoyment](cognitive-apprenticeship-attitude-anxiety-confidence-effects.md) — related
+- [Cognitive apprenticeship students' mathematics anxiety rose slightly while controls' fell, a difference that was not significant; interviews and teacher logs suggested they enjoyed the approach and grew in confidence](cognitive-apprenticeship-attitude-anxiety-confidence-effects.md) — related
 - [Cignition group tutoring produced slightly higher math confidence and enjoyment than control in an RCT](cignition-tutoring-confidence-enjoyment-gains.md) — related
-- Experimental-group students' attitudes to mathematics became significantly more positive after PA-driven instruction — reports the opposite
 - [Attitudes towards the teacher did not change notably in either group during the semester](teacher-attitude-no-change.md) — related

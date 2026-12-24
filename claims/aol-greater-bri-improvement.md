@@ -69,3 +69,4 @@ Follow-up repeated-measures ANOVA per group for BRI. The intervention group impr
 - [Children receiving the Art of Learning intervention showed significantly greater improvement in global executive composite scores than controls over the study period](aol-greater-gec-improvement.md) — related
 - [No gender differences were found in executive function development across the study period](aol-no-gender-differences-ef.md) — reports the opposite
 - [Teacher-rated executive functioning improved significantly more over four weeks for the Student Strengths Safari intervention group than for waitlist control peers](ef-interaction-strengths-safari-nd-young-children.md) — related
+- [Caregiver-rated executive function scores improved over time in the SEL intervention group compared to the control group in a pilot cluster-randomized trial](sel-program-caregiver-rated-ef-gains-pilot-rct.md) — related

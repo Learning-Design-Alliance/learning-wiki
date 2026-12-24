@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "The gamified entrepreneurship and business program significantly increased pharmacy students' total entrepreneurial self-efficacy"
-description: "The gamified entrepreneurship and business program significantly increased pharmacy students' total entrepreneurial self-efficacy"
+title: "Pharmacy students rated their entrepreneurial self-efficacy higher after a six-month gamified entrepreneurship program than before it, with no comparison group"
+description: "Pharmacy students rated their entrepreneurial self-efficacy higher after a six-month gamified entrepreneurship program than before it, with no comparison group"
 id: gamified-program-raised-pharmacy-self-efficacy-total
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 1
 ---
 
-# The gamified entrepreneurship and business program significantly increased pharmacy students' total entrepreneurial self-efficacy
+# Pharmacy students rated their entrepreneurial self-efficacy higher after a six-month gamified entrepreneurship program than before it, with no comparison group
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
@@ -37,13 +37,12 @@ Keshmiri F. (2025). The effect of gamification in entrepreneurship and business 
 
 `q2 · i?` · `causal · r1`
 
-Quasi-experimental pre-post study of fifth- and sixth-year pharmacy students; a paired t-test compared total De Noble self-efficacy before and after the gamified program, with scores of "46.11 ± 2.59 before and 69.58 ± 2.04 after" the training (P-value = 0.0001).
+Quasi-experimental pre-post study of fifth- and sixth-year pharmacy students; a paired t-test compared total De Noble self-efficacy before and after a program that combined gamification with lectures, group discussion and project work, with scores of "46.11 ± 2.59 before and 69.58 ± 2.04 after" the training (P-value = 0.0001).
 
 > "The scores of students’ self-efficacy areas were reported as 46.11 ± 2.59 before and 69.58 ± 2.04 after the training program. (P-value = 0.0001)."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The total self-efficacy SDs (2.59 before, 2.04 after) are smaller than those of single domains that add up to the total (up to 4.50 before, 3.15 after), which is implausible unless the domains are strongly negatively related.
 
 ## Related Claims
-- [Post-intervention self-efficacy improved significantly across the De Noble domains, with the smallest change in initiating investor relationships (p = 0.012)](self-efficacy-domain-gains-de-noble-pharmacy.md) — a narrower finding that bears on this claim
-- [Pharmacy students achieved high learning scores on the project-based business canvas examination](high-project-based-learning-scores-canvas-exam.md) — related
+- [Pharmacy students' self-ratings were higher after a gamified entrepreneurship program than before it in every De Noble self-efficacy domain, least so for initiating investor relationships (p = 0.012)](self-efficacy-domain-gains-de-noble-pharmacy.md) — a narrower finding that bears on this claim

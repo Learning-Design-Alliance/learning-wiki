@@ -28,7 +28,7 @@ sources:
 > **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person · recheck by 2030: baselines and conditions change
 
 ## Subclaims
-`q3 i?` Across the included studies, preschool educators report that home-school value misalignment, cultural diversity, administrative burdens, and lack of professional development hinder VE implementation. [→ Yingxuan Lin 2025](#yingxuan-lin-2025)
+`q3 i?` The review reports, from its included studies and from Thomas (2012), which it did not include, that home-school value misalignment, cultural diversity, administrative burdens, and lack of professional development hinder VE implementation. [→ Yingxuan Lin 2025](#yingxuan-lin-2025)
 
 ## Evidence
 
@@ -38,7 +38,7 @@ Yingxuan Lin, Mohammad Akshir Ab Kadir, and Divjyot Kaur. (2025). Preschool Educ
 
 `q3 · i?` · `review · r2`
 
-Synthesis across the eight included studies. The review concludes that "preschool educators face a range of challenges in their efforts to implement VE, including misalignment between home and preschool values, cultural diversity, administrative burdens, and a lack of professional development."
+Synthesis in a review of eight included studies; its points on cultural diversity and administrative workload cite Thomas (2012), which was not among them. The review concludes that "preschool educators face a range of challenges in their efforts to implement VE, including misalignment between home and preschool values, cultural diversity, administrative burdens, and a lack of professional development."
 
 > "preschool educators face a range of challenges in their efforts to implement VE, including misalignment between home and preschool values, cultural diversity, administrative burdens, and a lack of professional development."
 
@@ -48,6 +48,5 @@ Synthesis across the eight included studies. The review concludes that "preschoo
 ## Related Claims
 - [Lack of time and heavy workload are organizational barriers to team-based professional development in higher education](time-workload-barriers-team-pd.md) — related
 - [Barriers to soft skills integration: time constraints, systemic obstacles, learner emotional strain, and adapting to new modalities](soft-skills-curricular-barriers-medical-education.md) — related
-- Resistance to digital innovation is particularly evident in institutions with rigid administrative structures where innovation is perceived as an added burden — related
 - [Professional learning on emerging technologies is widely available but misaligned with faculty workload, time, and incentives](professional-learning-misaligned-faculty-workload.md) — related
 - [Perceived administrative workload is not significantly associated with competency integration despite being widely reported as a barrier](administrative-workload-no-association.md) — related

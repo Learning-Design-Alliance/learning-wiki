@@ -28,4 +28,4 @@ Learning decomposition modifies the standard exponential learning curve equation
 -
 
 ## Key Sources
-- Beck, J. (2006). Does learner control affect learning? https://scholar.google.com/scholar?q=%22Does+learner+control+affect+learning%22
+- Beck, J. (2007). Does learner control affect learning? https://www.cs.cmu.edu/~listen/pdfs/AIED2007_Beck_affect.pdf

@@ -9,7 +9,7 @@ generated:
   at: 2026-10-11
 evidence_strength: moderate
 newest_evidence: 2026
-source_checked: 2026-12-05
+source_checked: 2026-12-23
 sources:
   - id: ren-s-2026
     title: Ren S 2026
@@ -29,7 +29,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 2 studies · 2 causal `r2` · `q3` · `i1`–`i3`
-> **Currency** · newest study 2026 · checked against its sources 2026-12-05 (automated, 2 of 2 entries) · not reviewed by a person
+> **Currency** · newest study 2026 · checked against its sources 2026-12-23 (automated, 2 of 2 entries) · not reviewed by a person
 > **Design limits** · Ren S 2026: the intervention came bundled with another change (The reflection prompt was accompanied by increased engagement time on AI-assisted trials) (read from the study by two models, 2026-10-25)
 
 ## Subclaims
@@ -70,6 +70,7 @@ Directional signed-discrepancy analysis in the two AI-assisted conditions: "beha
 <!-- synthesis:end -->
 
 ## Discussion
+Problems in the article itself, found on checking this page against it: Printed statistics do not fit together. (1) Table 3's behavioural reliance (0.59 open, 0.47 reflection, defined as the share of all AI trials where the final answer matched ChatGPT) cannot hold with 62.4% acceptance of incorrect advice and 72.4% final accuracy when ChatGPT was right on 66.3% of trials: that accuracy needs about 90% agreement with correct advice, so reliance near 0.8. (2) Signed discrepancies are differences of z-scores standardised across the two AI groups, so equal-sized groups must average to zero, but the printed means are -0.22 and -0.02.
 
 ## Related Claims
 

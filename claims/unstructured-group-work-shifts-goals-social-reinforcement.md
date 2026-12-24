@@ -41,11 +41,11 @@ Within-group comparisons in the control group, which 'carried out group work in 
 > "Within the control group, there was a signiﬁcant decrease (p < 0.001) between the pretest and posttest scores for the learning goals and achievement goals factors, with a very small eﬀect size (d ≤ 22), and a signiﬁcant increase (p = 0.006) with a small eﬀect size (d = 0.34) for the social reinforcement goals factor."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Table 2 prints the same t (7.558) for the learning-goals change in both groups, though the mean changes (+1.51 and −1.12), group sizes and effect sizes (0.32 and 0.22) differ, so one is probably a copying error. Table 2 also has 121 control students against 187 enrolled, with no explanation.
 
 ## Related Claims
 - [No Significant Group Difference Social Reinforcement Goals](no-significant-group-difference-social-reinforcement-goals.md)
-- [Structured cooperative learning raises university students' learning goals relative to traditional group work](cooperative-learning-raises-learning-goals.md) — related
+- [University students in structured cooperative learning groups reported higher learning goals at posttest than students in non-randomised traditional group-work classes](cooperative-learning-raises-learning-goals.md) — related
 - [Within the cooperative learning group, learning goals increased significantly from pretest to posttest](cooperative-learning-within-group-learning-goals-increase.md) — related
 - [In school studies, cooperative and peer-learning methods that reward groups on every member's individual learning raised achievement more than methods without such rewards](cooperative-learning-group-rewards-and-individual-accountability.md) — related
 - [Within intervention classrooms, students were more collaboratively engaged during the interdependent phase 2 than phase 1](phase2-interdependence-raises-engagement.md) — related

@@ -46,11 +46,10 @@ HRV analysis (time-domain SDNN, RMSSD, and frequency-domain LF/HF ratio from 5-m
 
 ## Related Claims
 - [IBVR and TBVR show no significant differences in quiz knowledge gain, cognitive load, or most HRV metrics](ibvr-tbvr-no-difference-knowledge-load-hrv.md) — related
-- No significant between-group differences in heart rate, HF or LF/HF during the break phase, or in heart rate during patient assessment — related
 - [HRV time-domain metrics (SDNN, RMSSD, AVNN) decrease significantly during surgical procedures under stress](hrv-time-metrics-decrease-under-surgical-stress.md) — related
 - [Expert and beginner neurointerventionalists differ in HRV metrics during simulated cerebral angiographies, with experts showing decreased short-term HRV](experts-show-decreased-hrv-during-simulated-neuroangiography.md) — related
 - [The LF/HF heart rate variability ratio increases significantly when surgeons perform or train under stressful situations](lf-hf-ratio-increases-under-surgical-stress.md) — related
 - [Physiotherapy students show significant differences in time-domain HRV across OSCE scenarios, indicating a large anticipatory stress response maintained during the entire evaluation](osce-anticipatory-stress-response-physiotherapy-hrv.md) — related
 - [Frequency-domain HRV features differ by course: Assembly shows high VLF and HF activation while PE has the lowest HF value](frequency-domain-hrv-course-differences.md) — related
-- An elevated LF/HF ratio between the 5th and 10th minute seemed to be inversely associated with a high hedonic stimulation score after adjusting for video module — related
 - [Heart rate variability showed greater descriptive variation across simulation phases in the experimental group, treated as exploratory](hrv-phase-variation-exploratory.md) — related
+- [Civil and Systems Engineering students showed no significant changes on either intra-group or inter-group comparisons](aida-civil-systems-null-results.md) — related

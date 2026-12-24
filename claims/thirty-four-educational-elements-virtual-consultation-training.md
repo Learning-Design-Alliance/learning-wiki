@@ -47,5 +47,4 @@ The review's Impact statement summarising its mapping output. Data were charted 
 ## Related Claims
 - [A scoping review of 21 included studies identified five training modes for virtual consultation training: simulation with standardised participants, avatar simulation, peer simulation, in situ training and Objective Structured Clinical Examination](five-training-modes-virtual-consultation-training.md) — related
 - [Sixteen different terms are used to describe virtual consultations, and no consensus exists on specific elements, curriculum structure, terminology or outcome evaluation](no-consensus-terminology-virtual-consultation-training.md) — related
-- Simulated virtual consultation training received high learner satisfaction ratings, with items such as practical utility rated 100% — related
 - [Included studies reported statistically significant increases in learners' telehealth confidence and telemedicine skills from pretest to posttest](pre-post-gains-confidence-skills-virtual-consultation-training.md) — related

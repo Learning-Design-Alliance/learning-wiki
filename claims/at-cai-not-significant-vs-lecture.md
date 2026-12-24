@@ -9,7 +9,7 @@ generated:
   at: 2026-11-03
 evidence_strength: moderate
 newest_evidence: 2014
-source_checked: 2026-11-05
+source_checked: 2026-12-23
 sources:
   - id: gambari-2014
     resource: "https://eric.ed.gov/?id=EJ1105561"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
-> **Currency** · newest study 2014 · checked against its sources 2026-11-05 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2014 · checked against its sources 2026-12-23 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` The Scheffe post-hoc test found no significant difference between the AT group (mean 65.38) and the lecture group (mean 54.43). [→ Gambari 2014](#gambari-2014)
@@ -46,5 +46,3 @@ Scheffe post-hoc analysis in the same experiment compared AT with lecture; print
 
 
 ## Related Claims
-- Animation-with-narration CAI produced significantly higher solid geometry achievement than lecture method among senior secondary students — related
-- No significant difference in solid geometry achievement between animation-with-narration and animation-with-text CAI groups — related

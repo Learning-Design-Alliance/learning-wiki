@@ -50,6 +50,5 @@ Moderator analysis using Pearson's correlation coefficients across the meta-anal
 - [Combined effect sizes for internalizing behavior problems are small (<0.28) and for externalizing behavior problems negligible (<0.09) and not significant in very preterm and/or VLBW children](vpt-vlbw-internalizing-small-externalizing-negligible.md) — related
 - [Mathematics impairments are more pronounced than reading deficits for extremely preterm children, and deficits appear across all gestational age strata including late preterm](preterm-deficits-gestational-age-strata.md) — related
 - [Preterm children show deficits in all mathematics subskills, with the higher-order skill of applied problems most associated with preterm birth](preterm-mathematics-subskill-deficits.md) — related
-- Birth weights of 2.5–3.9 kg and ≥ 4.0 kg were associated with reduced odds of good academic performance compared with < 2.5 kg — reports the opposite
 - [Children born preterm score significantly lower than term-born peers on aggregate standardized mathematics measures, with a larger pooled deficit than for reading](preterm-aggregate-mathematics-deficit.md) — related
 - [More than half of very preterm children do not meet expected school readiness or attainment levels at ages 5 to 7 years](half-very-preterm-below-expected-attainment.md) — related

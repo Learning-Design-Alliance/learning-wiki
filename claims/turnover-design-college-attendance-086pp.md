@@ -46,4 +46,3 @@ Quasi-experimental design exploiting high-frequency teacher turnover within scho
 
 ## Related Claims
 - [Higher teacher VA reduces teenage childbearing and raises adult neighborhood quality and 401(k) participation](teacher-va-improves-other-adult-outcomes.md) — related
-- A 1 SD increase in teacher VA in a single grade raises annual earnings at age 28 by 1.3% — related

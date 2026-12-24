@@ -100,7 +100,7 @@ Comparison of first-week scores found "no significant difference in their scores
 > "When we compared the first week scores between providers who completed 8 weeks of the study to those who only completed the first week of the study, we found no significant difference in their scores (P=.37)."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The text gives the share finishing at least 6 rounds as '40 of 61' CME and '28 of 59' non-CME, but Table 1 has 59 CME and 61 non-CME participants, with 40 and 29.
 
 ## Related Claims
 - [Female participants significantly outperformed male participants in total scores, specimen preparation, and microscopic examination](sex-differences-competency-hainan.md) — related

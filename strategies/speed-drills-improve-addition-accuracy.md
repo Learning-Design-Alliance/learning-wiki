@@ -49,4 +49,4 @@ The article recommends speed drill in addition as an effective classroom practic
 -
 
 ## Key Sources
-- H. H. Hahn and E. L. Thorndike. (1914). Some Results of Practice in Addition Under School Conditions. The Journal of Educational Psychology, Volume V, Number 2. https://www.google.com/search?q=Hahn+Thorndike+1914+Some+Results+of+Practice+in+Addition+Under+School+Conditions
+- H. H. Hahn and E. L. Thorndike. (1914). Some Results of Practice in Addition Under School Conditions. The Journal of Educational Psychology, Volume V, Number 2. [doi:10.1037/h0071834](https://doi.org/10.1037/h0071834)

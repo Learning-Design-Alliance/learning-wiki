@@ -48,7 +48,7 @@ Questionnaire statements S5 and S6 (33 respondents): "the majority 79% believes 
 - [Students believe the experience of executing a real experiment cannot be substituted by taking measurements from a video-recorded experiment](real-experiment-experience-not-substituted-by-video.md) — related
 - [A video-executed laboratory lesson enabled discussion of more issues than traditional execution, but few students found it more beneficial](video-lesson-more-discussion-issues-less-benefit.md) — a narrower finding that bears on this claim
 - [Students overwhelmingly support VR as a supplementary anatomy learning tool but a majority do not see it fully replacing physical labs](students-support-vr-supplement-not-replacement.md) — related
-- [Virtual labs increase confidence but cannot fully replace hands-on experimental learning](virtual-labs-cannot-replace-hands-on-learning.md) — related
+- [Medical students reported familiarity and confidence after virtual labs, but the labs did not fully replace hands-on experimental learning](virtual-labs-cannot-replace-hands-on-learning.md) — related
 - [Students view AI videos as appropriate for simple, visualizable, and supplemental learning contexts but inappropriate for complex, subjective, or interactive ones](students-contextualize-ai-video-appropriateness.md) — related
 - [Students rarely prepared an experimental situation for their videos (22%) although an experiment was shown in 64% of them](experiments-shown-but-rarely-prepared.md) — related
 - [Students reported GenAI was not yet good at purely hardware-related questions and issues](genai-weak-hardware-questions.md) — related
@@ -56,3 +56,4 @@ Questionnaire statements S5 and S6 (33 respondents): "the majority 79% believes 
 - [Students judged that videos cannot replace bedside tutorials but could supplement them, citing flexible access, better audio-visual features, better organisation, and provision of theory](students-videos-supplement-not-replace-bedside.md) — related
 - [Students in ChatGPT-integrated classroom activities found ChatGPT easy to use and beneficial for learning, but did not believe it could replace instructors in addressing individual needs](chatgpt-easy-use-beneficial-not-instructor-replacement.md) — related
 - [Students rated real-time VR as more replaceable by actual clinical practice (Q12), and text mining extracted 'realistic' as the VR group's characteristic word](vr-more-realistic-clinical-experience.md) — related
+- [Students view video recordings as a useful aid to live demonstrations but not a replacement](video-useful-aid-not-replacement-live-demonstration.md) — possibly the same claim (merge candidate)

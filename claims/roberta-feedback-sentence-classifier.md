@@ -44,4 +44,4 @@ Supervised multi-class classification on 307 critique, 366 suggestion, and 155 r
 ## Related Claims
 - [A fine-tuned bert-base-cased token classification model recognizes UI component and visual element keywords in feedback sentences with 0.88 accuracy and 0.71 F1](keyword-recognition-token-classification.md) — related
 - [Only two EduBehaviors configurations reach macro-F1 comparable to the fine-tuned RoBERTa encoder (0.76) trained on expert-labelled TalkMoves data](edubehaviors-underperforms-finetuned-encoder.md) — related
-- [Mistral-7B binary comment classifiers reach at least 0.75 accuracy and 0.71 F1-score per category](conewsreader-binary-classifier-accuracy-f1.md) — related
+- [Mistral-7B classifiers of news-comment types reached at least 0.75 accuracy and 0.71 F1-score per category on the examples used to tune their prompts](conewsreader-binary-classifier-accuracy-f1.md) — related

@@ -9,6 +9,7 @@ generated:
   at: 2026-12-17
 evidence_strength: weak
 newest_evidence: 2026
+source_checked: 2026-12-23
 sources:
   - id: mosalanejad-l-2026
     resource: "https://doi.org/10.1186/s12909-026-09862-9"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · quant-synthesis `r3` · `q2`
-> **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2026 · checked against its sources 2026-12-23 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Thematic analysis of the two qualitative reviews yields five themes: embodied perspective-taking, emotional engagement requiring guided debriefing, disruption of clinical detachment, the power of narrative, and difficulty transferring empathy gains to practice. [→ Mosalanejad L 2026](#mosalanejad-l-2026)
@@ -54,3 +55,6 @@ Thematic synthesis of the two qualitative reviews (Bearman et al. 2015; Hadjipan
 - [Focus groups identify structured practice, limited emotional realism, and recommendations for case variety and curriculum integration](aisp-focus-group-three-themes.md) — related
 - [Thematic analysis of open-ended responses identified enthusiasm for learning and role-play perspective-taking as what students learned from the course](open-ended-themes-enthusiasm-role-play-perspectives.md) — related
 - [Broader reviews of immersive VR in higher education identify recurring design elements—narrative framing, embodied interaction, and structured debriefing—that distinguish effective VR instruction from novelty use](immersive-vr-higher-ed-design-elements-narrative-embodiment-debriefing.md) — related
+- [Social work students in a class using a 15-minute immersive VR home-visit scenario rated their perspective-taking higher afterwards than students in a class reading the same case as text](vr-training-greater-perspective-taking-gains.md) — a narrower finding that bears on this claim
+- [Social work students in a class using a 15-minute immersive VR home-visit scenario rated their empathic concern higher afterwards than students in a class reading the same case as text](vr-training-greater-empathic-concern-gains.md) — related
+- [Reflective journals revealed three narrative shifts: dismantling generational stereotypes, empathic awakening to caregiver burden, and translating nonviolent communication into practice](three-qualitative-narrative-shifts.md) — related

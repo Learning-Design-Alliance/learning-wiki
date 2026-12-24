@@ -66,11 +66,8 @@ From the same teacher interviews: teachers expressed they could have lack of cla
 
 ## Related Claims
 - [Kindergarten students taught English vocabulary through authentic childhood games achieve significantly higher post-test scores than students taught through traditional methods](authentic-childhood-games-improve-english-vocabulary-success.md) — related
-- Entertainment was the most frequently reported reason young children liked using computers, and it increased post-intervention — related
-- [Students reported that the virtual-lab lesson made learning fun, helped them figure out concepts themselves, and supported thinking like real scientists](students-report-simulation-lesson-fun-and-concept-figuring.md) — related
 - [The authors concluded transfer of motivational engagement from entertainment gaming to educational contexts was unlikely](gaming-engagement-transfer-to-classroom-unlikely.md) — related
 - [Entertainment value of simulation games did not moderate learning relative to comparison instruction](entertainment-value-does-not-moderate-simulation-game-learning.md) — reports the opposite
-- Experimental-group students described literature lessons using the discourse analysis method as enjoyable and confidence-building, reporting increased interest and participation — related
 - [Students showed strong interest and full participation during marble-game lessons, per the authors' observations](marble-game-student-interest-participation.md) — related
 - [Among the vocabulary-teaching methods used, students most often named computer games as the most enjoyable (57%), most beneficial (40%) and preferred (61%) option](students-prefer-computer-games-percentages.md) — related
 - [Students prefer review games over voiceovers and rate review games as enhancing knowledge, engagement, and a friendly atmosphere](review-game-student-enthusiasm.md) — related
@@ -78,3 +75,4 @@ From the same teacher interviews: teachers expressed they could have lack of cla
 - [Students were fully engaged and having fun during the robot exercise, which the authors attribute to the robot being a non-standard teaching tool](robot-exercise-engagement-fun-attributed-to-nonstandard-tool.md) — related
 - [Students most often cited fun among the flipped classroom's effects on their attitudes towards the English course](attitudes-qualitative-themes-fun-f52.md) — related
 - [Classroom observation: collaborative TPS/m-Learning lessons showed more active students, presentation courage, and a fun learning atmosphere](observed-engagement-gains-tps-mlearning.md) — related
+- [Students in history-integrated lessons report increased interest, enjoyment, engagement and confidence](history-lessons-motivational-dispositions.md) — related

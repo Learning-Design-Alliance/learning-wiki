@@ -86,7 +86,7 @@ Tušak M, Tušak M, Di Corrado D, Sgró F, Kolar E, Gričar P, Lapoša A, Porčn
 
 `q3 · i2` · `causal · r1`
 
-Baseline-adjusted ANCOVA on SRSQ self-regulated motivation; adjusted mean difference 1.616 points (95% CI [0.446, 2.786]). The article reports "partial η2 = 0.059", a moderate effect under its conventions (0.06 ≤ η2p < 0.14).
+Baseline-adjusted ANCOVA on SRSQ self-regulated motivation; adjusted mean difference 1.616 points (95% CI [0.446, 2.786]). The article reports "partial η2 = 0.059", a small effect under its Table 3 conventions (0.01 ≤ η2p < 0.06).
 
 > "After controlling for baseline self-regulated motivation, the experimental group showed significantly higher post- intervention self- regulated motivation than the control group, F(1, 120) = 7.47, p = 0.007, partial η2 = 0.059."
 

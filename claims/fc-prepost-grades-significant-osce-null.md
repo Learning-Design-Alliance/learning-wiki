@@ -90,4 +90,4 @@ Random-effects pooling of the two studies reporting OSCE outcomes, from Table 2.
 - [Flipped classroom significantly improves theoretical exam scores over lecture-based learning in Chinese undergraduate preventive medicine courses (pooled SMD 0.99)](fc-theoretical-exam-smd-099-preventive-medicine.md) — related
 - [Flipped classroom advantages appear across outcome measures, with the largest for exam scores and smaller for course grades](flipped-pharmacy-outcome-measure-subgroups.md) — reports the opposite
 - [Flipped classroom significantly improves practical exam scores over lecture-based learning (pooled SMD 0.50)](fc-practical-exam-smd-050.md) — related
-- [Flipped classroom instruction backed by digital storytelling lectures significantly improved K-12 physics post-test achievement compared with pre-test performance](dst-flipped-classroom-improved-physics-achievement.md) — related
+- [Physics scores rose significantly from pre-test to post-test in a class taught with flipped digital storytelling lectures, and also in the conventionally taught comparison class](dst-flipped-classroom-improved-physics-achievement.md) — related

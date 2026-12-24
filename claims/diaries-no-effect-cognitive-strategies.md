@@ -45,13 +45,7 @@ The pre-/post-questionnaire control group study found no significant differences
 
 
 ## Related Claims
-- Diary keeping significantly increases academic achievement of pre-service science teachers — related
-- Diary keeping significantly increases intrinsic motivation and task value of pre-service science teachers — related
-- Diary keeping significantly increases metacognition strategy use of pre-service science teachers — related
-- Diary keeping significantly increases time management strategy use of pre-service science teachers — related
 - [The combined training-plus-diary condition improved specific SRL components: SRL knowledge, metacognitive strategies, cognitive strategies (elaboration, organisation, critical thinking), and resource management strategies (time-management, effort regulation)](combined-condition-improved-specific-srl-components.md) — related
-- Reflective journal writing significantly improved the learning strategies subscale of self-regulation — related
 - [Neither diary-keeping nor diary-plus-instruction improved university students' academic performance](no-academic-performance-improvement.md) — related
 - [Students in differentiated classes grow significantly more on elaboration, critical thinking, metacognitive self-regulation and effort regulation](growth-on-learning-strategy-scales.md) — related
 - [During the experimental period, learning diaries showed master's students identifying more efficient strategies, barriers, knowledge gaps, and study timelines](learning-diaries-strategy-identification-masters.md) — related
-- Fear of failure was the most frequently reported barrier to learning among experimental-group master's students (63.26%) — related

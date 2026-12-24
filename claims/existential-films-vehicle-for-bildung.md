@@ -45,10 +45,6 @@ Theoretical argument in a philosophy-of-education article: the author reasons th
 
 
 ## Related Claims
-- Pippi's specific behaviors in the series instantiate Pragmatism, Reconstructionism, and Existentialism, including rejecting imposed learning decisions and reconstructing assessment. — related
-- Pippi Longstocking portrays a clash between contemporary educational philosophies (embodied by Pippi) and an Essentialist understanding (embodied by the other social agents). — related
-- Elementary graduate students score higher in Realism and lower in Existentialism than elementary undergraduates — related
-- Elementary undergraduates show greater belief in Existentialism than secondary undergraduates — related
 - [Four dimensions characterize students' meaning making of immersive VR experiences across all eight reflective group dialogues](four-dimensions-of-vr-meaning-making.md) — related
 - [The editorial reports that immersive VR became a resource for collaborative meaning making through 'emancipatory immersion' (Silseth et al.)](vr-collaborative-meaning-making-emancipatory-immersion.md) — related
 - [Young children's video interpretation of their own mathematical play reveals both mathematical and social-affective sensemaking](childrens-video-interpretation-of-play-reveals-mathematical-and-social-sensemaking.md) — related

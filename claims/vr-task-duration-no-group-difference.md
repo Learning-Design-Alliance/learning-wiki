@@ -65,8 +65,8 @@ Figure 4 boxplots of duration by scenario, trial and trial order; the faster sec
 
 ## Related Claims
 - [Expert firefighters made more errors than novices during the VR scenarios, an unexpected and non-significant difference the authors link to the tutoring system's proximity warnings](vr-error-rate-expert-higher-unexpected.md) — related
-- Perceived workload did not differ significantly between novice and expert firefighters, though the difference in mental demand approached significance with experts higher — related
 - [Intermediate microsurgeons complete task segments faster than novices, significantly in the first three segments](intermediates-faster-completion-time-microsurgery.md) — related
 - [Time to complete the HMD ultrasound task did not differ significantly between expertise groups](osaus-hmd-task-time-no-group-differences.md) — related
 - [Participants completed the IVR skeleton-assembly task averaging 6 min 57 s, 2.5 uses of supplementary material, and 12.5 mistakes](ivr-task-performance-metrics.md) — related
-- [Task completion time on the line-following task decreases across repeated trials regardless of avatar condition](line-following-duration-decreases-over-trials.md) — related
+- [Expert ICSI operators complete microinjection significantly faster than novices and stably from the first trial](experts-faster-stable-icsi-task-times.md) — related
+- [Firefighters' confidence in their situational awareness during VR scenarios is not significantly correlated with their actual situational awareness](firefighters-perceived-situational-awareness-unrelated-to-actual-vr.md) — related

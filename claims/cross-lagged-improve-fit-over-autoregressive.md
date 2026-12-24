@@ -46,7 +46,6 @@ Across all tested LISREL models (Models 1, 2a, 2b, 3 variants) on the 697-studen
 
 ## Related Claims
 - [Across basic and extended RI-CLPMs and CLPMs of five-wave secondary-school data, math self-concept and achievement show consistent reciprocal (bidirectional) directional ordering](rem-reciprocal-effects-ri-clpm-clpm-palma.md) — related
-- The choice of longitudinal statistical model can determine whether reciprocal motivation-achievement relations are found — related
 - [The RI-CCLPM-C indicates a positive self-concept effect on achievement even when data are generated without any direct effects between self-concept and achievement](ri-cclpm-c-positive-effect-without-causal-datagenerating-process.md) — reports the opposite
 - [Adding lag-2 paths to CLPMs substantially improves fit and provides stronger controls for preexisting differences, positioning extended CLPMs as viable alternatives to RI-CLPMs](lag-2-paths-improve-clpm-fit-and-control.md) — related
 - [RI-CLPMs control unmeasured time-invariant covariates better than CLPMs, but neither controls unmeasured time-varying covariates well](ri-clpm-unmeasured-covariate-control.md) — related
@@ -59,4 +58,3 @@ Across all tested LISREL models (Models 1, 2a, 2b, 3 variants) on the 697-studen
 - [Academic self-efficacy and academic performance reciprocally influence each other over time in two-wave panel data](self-efficacy-performance-reciprocal-effects.md) — possibly the same claim (merge candidate)
 - [Reading achievement in preschool and third grade positively predicts later behavioral engagement in first and fifth grade](reading-predicts-later-behavioral-engagement.md) — a narrower finding that bears on this claim
 - [Longitudinal studies of the anxiety–achievement direction yield mixed evidence: one bidirectional, one achievement-to-anxiety only](reading-anxiety-longitudinal-direction-mixed.md) — related
-- [Math achievement and perceived control show substantial autoregressive stability over the three waves](high-autoregressive-stability-achievement-and-control.md) — related

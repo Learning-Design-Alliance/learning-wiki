@@ -45,6 +45,7 @@ In its forward-looking recommendations the article states that "gaming elements 
 - [Iterate serious games by increasing difficulty and gameplay and extend outreach to younger demographics based on player feedback](iterate-serious-game-difficulty-gameplay-younger-outreach.md)
 - [Supplement game-based learning with reinforcement strategies such as periodic refresher sessions and adaptive difficulty to sustain patient safety competency](gbl-reinforcement-refresher-strategy.md)
 - [Vary and add game elements over time to diminish the novelty effect and maintain student interest](vary-game-elements-diminish-novelty-effect.md)
+- [Integrate extended reality into fire safety education programs for all age groups](xr-fire-safety-education-integration-strategy.md)
 
 ## Examples
 -

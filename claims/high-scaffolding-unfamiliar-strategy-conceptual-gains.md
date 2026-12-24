@@ -15,7 +15,7 @@ sources:
     title: "Borchers, C., Fleischer, H., Schanze, S., Scheiter, K., & Aleven, V. (2025). High scaffolding of an unfamiliar strategy improves conceptual learning but reduces enjoyment compared to low scaffolding and strategy freedom. Computers & Education, 236, 105364. https://doi.org/10.1016/j.compedu.2025.105364"
     author: "Borchers, C., Fleischer, H., Schanze, S., Scheiter, K., & Aleven, V."
     q: 3
-    i: 2
+    i: "?"
     kind: causal
     rigour: 2
 ---
@@ -23,11 +23,11 @@ sources:
 # Highly scaffolded tutoring with an unfamiliar strategy yields larger conceptual learning gains than lowly scaffolded tutoring with strategy freedom
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r2` · `q3` · `i2` medium
+> **Evidence** · 1 study · causal `r2` · `q3`
 > **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i2` Students gained significantly more conceptual knowledge with the highly scaffolded StoichTutor (d = 0.42) than with the lowly scaffolded ORCCA (d = 0.10). [→ Borchers 2025](#borchers-2025)
+`q3 i?` Students gained significantly more conceptual knowledge with the highly scaffolded StoichTutor (pre-to-post d = 0.42) than with the lowly scaffolded ORCCA (pre-to-post d = 0.10). [→ Borchers 2025](#borchers-2025)
 
 ## Evidence
 
@@ -35,7 +35,7 @@ sources:
 
 Borchers, C., Fleischer, H., Schanze, S., Scheiter, K., & Aleven, V. (2025). High scaffolding of an unfamiliar strategy improves conceptual learning but reduces enjoyment compared to low scaffolding and strategy freedom. Computers & Education, 236, 105364. https://doi.org/10.1016/j.compedu.2025.105364
 
-`q3 · i2` · `causal · r2`
+`q3 · i?` · `causal · r2`
 
 A crossover experiment with 61 German undergraduates in remedial chemistry preparatory courses compared learning gains from two tutoring systems. ANOVA on conceptual pre/post scores showed significantly larger gains with StoichTutor than ORCCA, "suggesting that students improved more with StoichTutor (Cohen's d = 0.42) than ORCCA".
 

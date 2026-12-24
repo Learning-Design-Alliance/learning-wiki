@@ -54,10 +54,11 @@ Univariate latent growth curve models fitted to four waves of AEQ-ES emotion dat
 - [Higher earlier interest is associated with later decreases in boredom across grades 5–8, at every wave in mathematics and all but the last in German](earlier-interest-predicts-lower-later-boredom.md) — related
 - [Mathematics anxiety remains low and does not change significantly during the first three school years](math-anxiety-low-unchanged-early-grades.md) — related
 - [Interest is substantially more stable over time than boredom, whose autoregressive paths are low and decline](differential-stability-interest-boredom.md) — related
-- Boredom and academic interest fit two separate correlated factors better than one common factor in mathematics and German at every wave — related
 - [During the course, curiosity, enjoyment, confusion and anxiety decreased over time, boredom increased, and surprise and frustration remained stationary.](time-trends-epistemic-emotions-decline-course.md) — related
 - [Only the initial level and rate of change in arithmetic fluency predict third-grade mathematics performance; achievement emotions do not](fluency-not-emotions-predict-math-performance.md) — related
 - [Students' enjoyment of mathematics classes decreased significantly but very slightly from Grade 7 to Grade 8](enjoyment-decline-grade7-8-small.md) — related
 - [Academic performance declined significantly from grade 1 to grade 7, with mathematics falling from 76.90% to 51.26% and GPA from 74.45% to 59.21%](academic-decline-grade1-to-grade7.md) — related
 - [Math boredom remained stable while learning-related anxiety decreased from Year 2 to 3, counter to hypotheses](boredom-stable-anxiety-decreased-elementary.md) — reports the opposite
 - [Adolescents' mathematics interest declines curvilinearly from grades 5 to 9, decreasing steeply through grade 7 and then plateauing](math-interest-quadratic-decline-grades-5-9.md) — related
+- [Children's self-reported mathematics boredom rose slightly across the school year, while enjoyment, anger, and anxiety did not change significantly](boredom-increased-across-school-year.md) — related
+- [Museum visitors report boredom at statistically significant but low average levels (meta-analytic M = 1.74 on a 1–5 scale)](museum-boredom-low-but-significant-levels.md) — related

@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Multimodal AI-supported simulation produced higher baseline-adjusted communication self-efficacy than conventional role-play
-description: Multimodal AI-supported simulation produced higher baseline-adjusted communication self-efficacy than conventional role-play
+title: "Nursing students in multimodal AI-supported simulation reported higher baseline-adjusted communication self-efficacy than those in conventional role-play"
+description: "Nursing students in multimodal AI-supported simulation reported higher baseline-adjusted communication self-efficacy than those in conventional role-play"
 id: ai-simulation-higher-communication-self-efficacy
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 2
 ---
 
-# Multimodal AI-supported simulation produced higher baseline-adjusted communication self-efficacy than conventional role-play
+# Nursing students in multimodal AI-supported simulation reported higher baseline-adjusted communication self-efficacy than those in conventional role-play
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2` · `i3` large
@@ -48,4 +48,4 @@ ANCOVA on the 12-item Self-Efficacy Questionnaire with the preintervention score
 - [Communication Skills](../learner-variables/communication-skills.md) — outcome: measured as an outcome of the instruction studied
 
 ## Related Claims
-- [Multimodal AI-supported simulation produced higher baseline-adjusted postintervention self-reported empathy than conventional role-play in undergraduate nursing students](ai-simulation-higher-empathy-nursing-students.md) — related
+- [Undergraduate nursing students in multimodal AI-supported simulation had higher baseline-adjusted self-reported empathy than those in conventional role-play](ai-simulation-higher-empathy-nursing-students.md) — related

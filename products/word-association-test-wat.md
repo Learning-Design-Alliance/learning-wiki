@@ -37,6 +37,6 @@ A timed psycholinguistic assessment instrument that elicits and analyzes learner
 
 ## Key Sources
 - İsmail Şan and Hanife Gülhan Orhan Karsak. (2026). Knowing its name, not its nature: word association mapping of student AI cognition and evidence-based micro-credential design in Turkish higher education. International Journal of Educational Technology in Higher Education. https://doi.org/10.1186/s41239-026-00621-w
-- Otis, M. (1915). A Study of Association in Defectives. The Journal of Educational Psychology, Vol. VI, No. 5. https://www.google.com/search?q=%22A+Study+of+Association+in+Defectives%22+Otis
+- Otis, M. (1915). A Study of Association in Defectives. The Journal of Educational Psychology, Vol. VI, No. 5. [doi:10.1037/h0071522](https://doi.org/10.1037/h0071522)
 - Mohsen Jafarpour. (2014). The Effect of Incorporating the Extensive Reading Approach into Vocabulary Instruction on Learners' Lexical Depth in an EFL Context. Advances in Language and Literary Studies, 5(3). https://doi.org/10.7575/aiac.alls.v.5n.3p.162
 - Baptista, M. and Martins, I. (2023). Effect of a STEM approach on students' cognitive structures about electrical circuits. International Journal of STEM Education 10:15. https://doi.org/10.1186/s40594-022-00393-5

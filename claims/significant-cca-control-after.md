@@ -46,5 +46,3 @@ Canonical Correlation Analysis of the control group after the experiment (Table 
 
 ## Related Claims
 - [The flipped classroom per se neither improves nor worsens students’ performance in hard or soft skills relative to a semi-traditional class with active learning techniques](fc-per-se-no-effect-hard-soft-skills.md) — related
-- Self-efficacy correlated with grades in the semi-traditional group before and after the experiment, though canonical correlations were not significant — related
-- Teamwork correlated with grades in the flipped group before the experiment but not after, and never converged in canonical analysis — related

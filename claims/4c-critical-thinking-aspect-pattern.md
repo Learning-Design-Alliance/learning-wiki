@@ -43,10 +43,10 @@ Per-aspect comparison of average critical thinking scores (Table 5) in the same 
 > "Table 5 shows that experimental group tends to be higher than control group in five aspects, namely analysis, evaluation, inference, explanation, and self-regulation. But, the control group is higher in one aspect, it is interpretation aspect."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The abstract and conclusion report a 2x3 two-way ANOVA on cognitive, psychomotor and affective outcomes and on academic capability, but the methods and results describe only a t-test on a critical thinking essay; no data for the ANOVA results are printed.
 
 ## Related Claims
-- [The 4C learning model produces higher critical thinking skill scores than lecture-and-presentation teaching in a philosophy of science course](4c-model-higher-critical-thinking-philosophy-of-science.md) — a broader claim this one bears on
+- [A university class taught with the 4C learning model scored higher on a critical thinking essay test than a class taught with lectures and presentations in a philosophy of science course](4c-model-higher-critical-thinking-philosophy-of-science.md) — a broader claim this one bears on
 - [No CCTST sub-scale (inductive, deductive, analysis and interpretation, inference, evaluation and explanation) shows a significant pre-to-post change for peer leaders, and no sub-scale differs significantly between groups](pltl-no-subscale-cctst-change.md) — related
 - [Gain score was higher in the experimental class (0.66) than the existing class (0.51), both in the medium category, with gains in every critical-thinking aspect](stim-hots-gain-score-066-vs-051-medium.md) — related
 - [POGIL instruction produces significantly higher posttest critical thinking skills than traditional lecture among preservice elementary teachers](pogil-raises-posttest-critical-thinking-preservice-elementary-teachers.md) — related
@@ -55,4 +55,5 @@ Per-aspect comparison of average critical thinking scores (Table 5) in the same 
 - [STAD-type cooperative learning with an electronic learning tool significantly improved fifth-graders' critical thinking posttest scores relative to lecture-based instruction](stad-elt-raises-critical-thinking-posttest.md) — related
 - [CCTDI scale scores improved more in the experimental group than in the control group across the scales reported in Table 2](cctdi-scale-gains-larger-experimental-group.md) — related
 - [The scientific-approach book group outscored the lecturing group on five scientific-writing aspects but the control group scored higher on the linguistics aspect](scientific-approach-book-aspect-level-writing-gains.md) — related
-- [Debating via Zoom improved secondary students' critical thinking, with the experimental group outperforming the control group in all tested dimensions after the intervention](dvz-improves-critical-thinking-post-test.md) — related
+- [After debating via Zoom, secondary students outscored non-randomised comparison classes on every tested critical thinking dimension](dvz-improves-critical-thinking-post-test.md) — related
+- [Scores on all six critical thinking indicators (analysis, interpretation, conclusion, evaluation, explanation, self-regulation) were higher after a STEM-AR/VR unit than before it, by small to medium amounts](stem-arvr-gains-all-six-ct-indicators.md) — related

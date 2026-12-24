@@ -67,18 +67,13 @@ Mann–Whitney U test on age in the same survey found "a lack of substantial age
 - [Gender](../learner-variables/gender.md) — predictor: outcomes differ by group: a gap reflecting circumstances and treatment, not a cause
 
 ## Related Claims
-- Among fourteen examined applications, Duolingo was the most widely used by Polish and Turkish EFL pre-service teachers, followed by Quizlet and Cambly — related
 - [Female participants showed higher metacognitive ability than male participants](females-higher-metacognitive-ability-than-males.md) — related
 - [Females outperform males on WISC processing speed (gS) with a medium advantage (d = -0.37), larger for Coding than Symbol search](wisc-processing-speed-female-advantage.md) — related
 - [Demographic characteristics (gender, age, race, major) showed no significant association with lower digital distraction in the rule-mining profiles](demographics-not-associated-lower-distraction.md) — related
 - [No significant differences between Polish and Turkish students in perceived importance and improvement of SRL with applications, and no differences in frequency of use](no-national-difference-use-frequency-importance.md) — related
-- Student personal and educational characteristics (gender, age, grade, GPA, courses taken, SAE type) were descriptively profiled for the 102 participants in the two groups — related
-- Male pre-service teachers provided more total feedback than females in this study, contrary to previous research — related
 - [Cluster analysis identified two student phenotypes differing in satisfaction, modality, gender and age](two-student-phenotypes-pbl-satisfaction.md) — related
 - [Gender and major differences in agentic engagement and autonomy-support perceptions among Chinese EFL students](gender-major-differences-ae-past.md) — related
 - [Female Saudi PE students report higher autonomy and competence than males during online PE learning, with no gender difference in relatedness](gender-difference-autonomy-competence-online-pe.md) — related
 - [Female students had a significantly lower error frequency than male students in cardiac examination, driven by inspection and palpation, while percussion was more error-prone in females](cardiac-exam-gender-skill-differences.md) — related
-- No apparent patterns between gender and control or agreement scores in the preliminary subset — related
 - [Blended learning outcomes did not differ by gender among Thai EFL students](blended-learning-outcomes-no-gender-difference.md) — related
-- Demographic composition of the trial sample: no significant gender difference, but significant differences in age and tribe — related
 - [Male teachers score slightly higher than female teachers in digital resources, digital pedagogy, and facilitating students' digital competence, with no differences in three other areas](sex-differences-three-dtc-areas.md) — related

@@ -48,7 +48,7 @@ The review reports that "Across all modalities, training interventions improved 
 - [Safety](../learner-variables/safety.md) — outcome: instruction changes it
 
 ## Related Claims
-- [No significant differences between VR-based and conventional training in operational understanding, technical skills, or system usability](no-difference-operational-skills-usability.md) — related
+- [Students' self-ratings of operational understanding, technical skills and system usability did not differ significantly between VR-based and conventional training](no-difference-operational-skills-usability.md) — related
 - [Corrective feedback plus either GLA significantly improved students' safety behavior in VR, with no difference between re-experiencing and self-explaining](gla-corrective-feedback-improve-safety-vr.md) — a narrower finding that bears on this claim
 - [Immersion principle: people do not necessarily learn better in 3D immersive virtual reality than with a corresponding 2D desktop presentation (d = -0.10 across 9 tests)](immersion-principle-no-vr-benefit.md) — related
 - [No significant differences in attention or working memory were found between intervention and control groups at either follow-up](no-attention-working-memory-effects-social-media-training.md) — related

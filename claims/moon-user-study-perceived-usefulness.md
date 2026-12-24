@@ -69,7 +69,5 @@ Same survey, question on whether MOON helps follow cell execution order; the aut
 - [MOON visual assistance increases students' compliance with an educational notebook's intended execution scenario](moon-increases-notebook-scenario-compliance.md) — related
 - [MOON does not hinder students' progression through the notebook (no significant completeness difference)](moon-no-completeness-hindrance.md) — related
 - [Students responded positively to the transiting-planet inquiry activity, with 90% writing positive post-activity survey responses](transiting-planets-inquiry-90-percent-positive-feedback.md) — related
-- [Students surveyed reported highly positive attitudes toward the MCQ-authoring method and perceived benefits for understanding and problem-solving](survey-positive-attitudes-mcq-authoring.md) — related
-- Despite implementation problems, teaching assistants and students rated Units of Sound positively, with 81% of surveyed students saying it helped them read better — related
 - [Most middle and high school students surveyed after classroom retrieval practice programs viewed them positively and said frequent retrieval practice helped them feel less nervous about exams](students-report-classroom-retrieval-practice-helps-learning-and-reduces-exam-nervousness.md) — related
 - [Frontline nursing home staff rate in situ fall simulation training highly, with 98.5% rating the simulation good or very good](nursing-home-staff-rate-fall-simulation-highly.md) — related

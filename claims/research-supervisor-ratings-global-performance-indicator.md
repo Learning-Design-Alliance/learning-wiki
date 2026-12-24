@@ -49,3 +49,4 @@ In regressions of 274 trainees, supervisor ratings significantly predicted exam 
 - [Case report marks correlated with academic rather than clinical performance, questioning their validity as clinical indicators](case-reports-correlate-with-academic-not-clinical-performance.md) — related
 - [Failure and dropout rates were very low, and greater pre-training clinical experience predicted worse statistics exam performance](low-failure-rates-and-clinical-experience-effects.md) — related
 - [GRE verbal and quantitative scores correlated with course average, first-year graduate GPA, and exit exam scores in a medical physics graduate cohort](gre-quantitative-verbal-correlated-coursework-outcomes.md) — related
+- [Student performance and course rating were not correlated.](performance-course-rating-not-correlated.md) — reports the opposite

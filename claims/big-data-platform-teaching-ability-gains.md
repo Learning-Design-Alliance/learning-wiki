@@ -48,5 +48,5 @@ Quasi-experimental pre-test/post-test study with 378 normal university students 
 ## Related Claims
 - [In the 12-week quasi-experiment the experimental group's learning trajectory was significantly steeper than the control group's (group × time β = 0.52, 95% CI 0.31–0.73), with comparable baseline D-scores](experimental-group-steeper-learning-trajectory.md) — related
 - [AI-supported adaptive systems are reported to enhance adult learner engagement, motivation, and outcomes when aligned with learner goals and prior knowledge](ai-adaptive-systems-enhance-adult-engagement.md) — a broader claim this one bears on
-- [A project-based flipped learning model raised translation competence test scores in a Business English Translation course over one 16-week semester](flipped-translation-competence-posttest-gain.md) — related
+- [A class taught with a project-based flipped model averaged higher on a Business English translation test than a traditionally taught class after one 16-week semester (84.4 vs 79.8)](flipped-translation-competence-posttest-gain.md) — related
 - [The authors report that the three-phase project approach produced significant learning outcomes in Big Data skills](three-phase-big-data-significant-learning-outcomes.md) — related

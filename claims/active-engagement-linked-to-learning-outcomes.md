@@ -69,3 +69,4 @@ Background-literature attribution to teacher PD research: "increased active enga
 - [Explicit teaching of problem-solving practices in a cooperative group format helped students perform better on qualitative exam questions than traditionally-taught students](cooperative-group-problem-solving-qualitative-exam-gains.md) — related
 - [Collaborative Learning Improves Outcomes](collaborative-learning-improves-outcomes.md) — related
 - [Active learning strategies increase teacher engagement, and grouping similar teachers boosts mutual interaction in mandatory PD](active-learning-and-collective-participation-engagement.md) — a narrower finding that bears on this claim
+- [Undergraduates observed to be more engaged in a context clue vocabulary course have higher post-test vocabulary scores](engagement-correlates-post-test-vocabulary-context-clue-course.md) — a narrower finding that bears on this claim

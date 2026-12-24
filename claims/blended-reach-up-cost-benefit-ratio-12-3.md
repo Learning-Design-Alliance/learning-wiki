@@ -1,7 +1,7 @@
 ---
 type: claim
-title: The blended-delivery intervention had an estimated annual cost of US $245.79 per child and a benefit-cost ratio of 12.3
-description: The blended-delivery intervention had an estimated annual cost of US $245.79 per child and a benefit-cost ratio of 12.3
+title: "Blended delivery cost US $163.86 per child for 8 months (US $245.79 a year), with a projected benefit-cost ratio of 12.3"
+description: "Blended delivery cost US $163.86 per child for 8 months (US $245.79 a year), with a projected benefit-cost ratio of 12.3"
 id: blended-reach-up-cost-benefit-ratio-12-3
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 3
 ---
 
-# The blended-delivery intervention had an estimated annual cost of US $245.79 per child and a benefit-cost ratio of 12.3
+# Blended delivery cost US $163.86 per child for 8 months (US $245.79 a year), with a projected benefit-cost ratio of 12.3
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r3` · `q2`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Benefit-cost analysis estimated a total discounted benefit of $2016 per child with a benefit-cost ratio of 12.3, based on wage returns extrapolated from the earlier Jamaican efficacy trial. [→ Chang SM 2026](#chang-sm-2026)
+`q2 i?` Benefit-cost analysis projected a total discounted benefit of $2016 per child against an 8-month cost of $163.86, a benefit-cost ratio of 12.3, based on wage returns extrapolated from the earlier Jamaican efficacy trial. [→ Chang SM 2026](#chang-sm-2026)
 
 ## Evidence
 

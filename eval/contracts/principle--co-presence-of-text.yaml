@@ -239,14 +239,6 @@ actions:
       quote: Do not count on the layout; the window effect was weaker with the harder science material. Lean on the task and
         on support for the content
     evidence:
-    - claim: science-materials-more-difficult-than-history
-      marker: ~M
-      anchor: Fitting the design to a situation
-      contrast: causal
-      scope:
-        slot: source_domain
-        in:
-        - science
     - claim: two-window-browser-instructions-history-not-science
       marker: ~M
       anchor: Fitting the design to a situation

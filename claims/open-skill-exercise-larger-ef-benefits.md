@@ -78,5 +78,4 @@ Subgroup analysis of chronic exercise effects on working memory by intervention 
 - [Motor skill interventions show medium-to-large effects versus no treatment or academic instruction and small effects versus aerobic PA, with one comparison favoring traditional PE](motor-skill-interventions-effects-by-comparator.md) — related
 - [Exercise that requires EF skills (thought, planning, WM, inhibitory control) produces EF benefits that mindless exercise does not](exercise-plus-cognitive-challenges-improves-efs.md) — related
 - [Qualitative exercise interventions provide only limited support for the mental-engagement hypothesis, and few studies isolate task complexity](limited-support-mental-engagement-hypothesis.md) — related
-- The individualised programme combined adaptive cognitive-motor tasks, aerobic exercise and mindfulness-based self-regulation in three supervised 60-minute sessions per week — related
 - [Training-group gains extended to higher-order planning as measured by the Tower of Hanoi, beyond core EF components typically examined in football-based PA research](tower-of-hanoi-planning-gains-football-program.md) — related

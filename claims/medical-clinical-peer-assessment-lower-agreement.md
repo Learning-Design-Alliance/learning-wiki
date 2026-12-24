@@ -45,10 +45,11 @@ Level-2 conditional model of the meta-analysis with other predictors controlled.
 
 
 ## Related Claims
-- [Mastery learning effects are smaller in science than in mathematics, social studies, and language arts, contrary to theory, partly due to grade-level confounding](mastery-science-smaller-effects.md) — related
+- [In one synthesis, mastery learning effects were smaller in science than in mathematics, social studies and language arts, contrary to theory, which the authors think may be due mainly to the higher grade levels of the science studies](mastery-science-smaller-effects.md) — related
 - [The relative importance of NST dimensions differs by knowledge area: involvement matters in Humanities, Social Sciences and Architecture/Engineering, autonomy support only in Humanities, and support materials only in Architecture/Engineering](nst-needs-differ-by-knowledge-area.md) — related
 - [Science-related subject areas (mathematics, science, medical science) show larger effects than programming technology and other fields](subject-area-moderates-cps-critical-thinking-effects.md) — related
 - [The effect of academic interest on academic performance varies across disciplines, largest in natural sciences and smallest in social sciences](academic-interest-effect-varies-by-discipline.md) — related
 - [The effect of computer-based teaching on academic success does not differ significantly by type of course, though social studies showed the largest effect size (1.54) and mathematics the lowest (1.06)](cbt-effect-no-difference-by-course-type.md) — related
 - [Initial FAB levels differ sharply across subject groups, with social sciences lowest and mathematics‐intensive and PE highest](initial-fab-levels-differ-by-subject-group.md) — related
 - [The flipped classroom effect on knowledge scores is larger in basic science subjects than in clinical or public health subjects.](flipped-classroom-larger-effect-basic-science-subjects.md) — related
+- [Engineering students' national school-leaving exam scores correlate with their university chemistry performance across all exam areas](saber-11-scores-correlate-with-university-chemistry-performance.md) — related

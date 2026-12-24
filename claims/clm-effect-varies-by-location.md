@@ -68,9 +68,9 @@ Authors' interpretation (type e) offered in the Discussion to explain the locati
 - [The effect of cooperative learning differs by the location of the meta-analysis studies, with single-country studies showing higher effects than mixed-country studies](cooperative-learning-location-moderator.md) — related
 - [Constructivist learning models have a medium-level overall effect (ES=.78) on K-12 student outcomes across 19 meta-analyses](clm-medium-overall-effect-second-order-meta-analysis.md) — a broader claim this one bears on
 - [Constructivist learning models show high-level effects on thinking skills (ES=.88) and academic success (ES=.81) but a medium-level effect on attitudes (ES=.51)](clm-effect-varies-by-outcome-type.md) — related
-- Effect sizes do not differ significantly by sample size, practice time, or constructivist method used. — related
 - [The meta-analysis corpus comprised 55 datasets drawn predominantly from Turkish studies and middle-school settings](pbl-meta-analysis-corpus-55-datasets-composition.md) — related
 - [Country of residence is the strongest moderator, explaining 45% of variance, with China, Indonesia and the UK differing significantly](country-moderator-45-percent.md) — related
 - [Educational level and study location do not significantly moderate the effectiveness of informal PjBL](level-and-location-no-moderating-effect.md) — related
 - [Between-school differences and covariate-explained variance vary widely across countries and educational outcomes](design-parameters-vary-widely-across-countries-outcomes.md) — related
 - [AI intervention effects vary significantly by country, with Palestine (g = 6.538), Ethiopia (g = 2.559), and the UAE (g = 2.182) showing the highest impacts](ai-effect-country-moderator-preservice-teachers.md) — related
+- [Average effects of constructivist learning models vary widely between countries, on very few studies each](constructivist-learning-effect-varies-by-country-small-sets.md) — possibly the same claim (merge candidate)

@@ -52,5 +52,4 @@ Inter-arm comparison of manikin-recorded CPR metrics in the Results: "There was 
 - [Feedback-equipped CPR training does not significantly change chest recoil or hand position, which were already near ceiling at baseline](feedback-cpr-no-change-recoil-hand-position.md) — related
 - [Time to start of chest compressions and no-flow time did not differ significantly between pre-trained and control groups](no-group-difference-time-to-compressions-no-flow.md) — related
 - [Chest compression rate adequacy and compression fraction improved from the first to the second scenario independent of iMuVi use](inter-scenario-gains-compression-rate-fraction-independent-of-imuvi.md) — related
-- [Before training, the experimental and control groups did not differ significantly on any chest compression parameter](baseline-equivalence-cpr-feedback-groups.md) — related
 - [Distributing the Microsim e-learning programme before an ALS course did not improve performance during cardiac arrest simulation testing](microsim-precourse-no-castest-improvement.md) — a broader claim this one bears on

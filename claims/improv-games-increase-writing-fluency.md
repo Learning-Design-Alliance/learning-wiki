@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "A sequence of collaborative improv games increased word and sentence usage in high school students' journal writing"
-description: "A sequence of collaborative improv games increased word and sentence usage in high school students' journal writing"
+title: "High school students' journal entries grew more in words and sentences during a sequence of collaborative improv games than in comparison writing classes or a prior baseline period"
+description: "High school students' journal entries grew more in words and sentences during a sequence of collaborative improv games than in comparison writing classes or a prior baseline period"
 id: improv-games-increase-writing-fluency
 status: review
 generated:
@@ -28,7 +28,7 @@ sources:
     rigour: 1
 ---
 
-# A sequence of collaborative improv games increased word and sentence usage in high school students' journal writing
+# High school students' journal entries grew more in words and sentences during a sequence of collaborative improv games than in comparison writing classes or a prior baseline period
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r1` · `q2`
@@ -36,7 +36,7 @@ sources:
 
 ## Subclaims
 `q2 i?` In a quasi-experimental comparison study, students who participated in a sequence of improv story-telling and story-writing games showed greater increases in word and sentence usage in journal writing than students in comparison writing classes. [→ DeMichele 2015](#demichele-2015)
-`q2 i?` In a quasi-experimental interrupted time series study, students showed increases in word and sentence usage in journal writing after an eight-day improv game sequence, following a baseline period of little or no growth. [→ DeMichele 2015 (2)](#demichele-2015-2)
+`q2 i?` In a quasi-experimental interrupted time series study, students showed increases in word and sentence usage in journal writing after an eight-day improv game sequence, of 34% and 51%, against 28% and 13% over the baseline period. [→ DeMichele 2015 (2)](#demichele-2015-2)
 
 ## Evidence
 

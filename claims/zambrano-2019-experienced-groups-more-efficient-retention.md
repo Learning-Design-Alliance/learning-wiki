@@ -15,7 +15,7 @@ sources:
     title: "Jimmy Zambrano, Femke Kirschner, John Sweller, Paul A. Kirschner. (2019). Effects of group experience and information distribution on collaborative learning. Instructional Science. https://doi.org/10.1007/s11251-019-09495-0"
     author: Jimmy Zambrano, Femke Kirschner, John Sweller, Paul A. Kirschner
     q: 3
-    i: "?"
+    i: 1
     kind: causal
     rigour: 2
 ---
@@ -23,12 +23,12 @@ sources:
 # Experienced groups show higher instructional efficiency than inexperienced groups in the delayed retention test after collaborative learning
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r2` · `q3`
+> **Evidence** · 1 study · causal `r2` · `q3` · `i1` small
 > **Currency** · newest study 2019 · not yet checked against its sources · not reviewed by a person
 > **Design limits** · Jimmy Zambrano 2019: groups were assigned but students were analysed as independent (read from the study by two models, 2026-10-25)
 
 ## Subclaims
-`q3 i?` Experienced groups were more efficient (performance combined with mental effort) than inexperienced groups in the delayed retention test. [→ Jimmy Zambrano 2019](#jimmy-zambrano-2019)
+`q3 i1` Experienced groups were more efficient (performance combined with mental effort) than inexperienced groups in the delayed retention test. [→ Jimmy Zambrano 2019](#jimmy-zambrano-2019)
 
 ## Evidence
 
@@ -36,9 +36,9 @@ sources:
 
 Jimmy Zambrano, Femke Kirschner, John Sweller, Paul A. Kirschner. (2019). Effects of group experience and information distribution on collaborative learning. Instructional Science. https://doi.org/10.1007/s11251-019-09495-0
 
-`q3 · i?` · `causal · r2`
+`q3 · i1` · `causal · r2`
 
-Delayed retention phase of the factorial experiment; efficiency combined standardized performance and mental effort. "experienced groups (M = .09, SD = .83) were more efficient than inexperienced groups (M = -.12, SD = .75)"; no effect size is printed in this sentence.
+Delayed retention phase of the factorial experiment; efficiency combined standardized performance and mental effort. "experienced groups (M = .09, SD = .83) were more efficient than inexperienced groups (M = -.12, SD = .75)"; Table 4 prints a small effect (ηp² = .02, p = .05). The advantage held for high information density tasks and not for low density ones (p = .90).
 
 > "For instructional efficiency, experienced groups (M = .09, SD = .83) were more efficient than inexperienced groups (M = -.12, SD = .75)."
 

@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Biotechnology PBL experimental groups scored significantly higher than the control group on mathematical functions assessment (p < 0.001)
-description: Biotechnology PBL experimental groups scored significantly higher than the control group on mathematical functions assessment (p < 0.001)
+title: "Biotechnology PBL groups earned higher total marks in mathematical functions than a traditionally taught group (p < 0.001), but 4 of the 10 marks came from a project for them and from a test for the control group"
+description: "Biotechnology PBL groups earned higher total marks in mathematical functions than a traditionally taught group (p < 0.001), but 4 of the 10 marks came from a project for them and from a test for the control group"
 id: pbl-biotech-math-higher-scores
 status: review
 generated:
@@ -28,7 +28,7 @@ sources:
     rigour: 2
 ---
 
-# Biotechnology PBL experimental groups scored significantly higher than the control group on mathematical functions assessment (p < 0.001)
+# Biotechnology PBL groups earned higher total marks in mathematical functions than a traditionally taught group (p < 0.001), but 4 of the 10 marks came from a project for them and from a test for the control group
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r1`–`r2` · `q3`
@@ -36,7 +36,7 @@ sources:
 > **Design limits** · Jiménez-Gaona Y and Vivanco-Galván O 2024: the intervention came bundled with another change; groups were assigned but students were analysed as independent · Jiménez-Gaona Y and Vivanco-Galván O 2024 (2): the intervention came bundled with another change; groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-11)
 
 ## Subclaims
-`q3 i?` Experimental groups A and B achieved mean final scores of 8.9/10 and 8.82/10 versus 6.66/10 for the control group in mathematical functions. [→ Jiménez-Gaona Y and Vivanco-Galván O 2024](#jimenez-gaona-y-and-vivanco-galvan-o-2024)
+`q3 i?` Experimental groups A and B achieved mean final scores of 8.9/10 and 8.82/10 versus 6.66/10 for the control group in mathematical functions, with 4 of the 10 marks from a project in the PBL groups and from a test in the control group. [→ Jiménez-Gaona Y and Vivanco-Galván O 2024](#jimenez-gaona-y-and-vivanco-galvan-o-2024)
 `q3 i?` Pairwise comparison tests showed significant differences (p < 0.001) between the experimental group (A and B) and the control group (C) for project/test, questionnaire, workshop and total score. [→ Jiménez-Gaona Y and Vivanco-Galván O 2024 (2)](#jimenez-gaona-y-and-vivanco-galvan-o-2024-2)
 
 ## Evidence
@@ -72,5 +72,3 @@ Mann–Whitney pairwise comparisons followed the Kruskal–Wallis analysis, cont
 - [A PBL-based biotechnology module with socioscientific cases produced significantly higher socioscientific decision-making skill scores than school biology textbooks in a quasi-experiment](pbl-biotech-module-higher-ssi-decision-scores.md) — related
 - [Post-test critical-thinking means differed (82.61 vs 74.66) after near-identical pretest means (50.18 vs 49.57)](stim-hots-posttest-means-8261-vs-7466.md) — related
 - [ChatGPT-guided PBL residents scored significantly higher on a nephrology theoretical exam than traditionally taught residents](chatgpt-pbl-higher-theoretical-exam-nephrology.md) — related
-- [The two PBL experimental groups (A and B) did not differ significantly in Project/Test scores](pbl-experimental-groups-no-difference.md) — related
-- [Majorities of PBL students reported learning to apply functions as models, to plan research projects, and to see mathematics' applicability in their careers](student-perceptions-pbl-biotech-math.md) — related

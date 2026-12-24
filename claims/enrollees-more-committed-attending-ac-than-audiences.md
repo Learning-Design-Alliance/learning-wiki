@@ -48,6 +48,4 @@ End-of-semester Likert-scale questionnaire of the NTHU AC elective class (10 enr
 - [Enrollees find reading papers outside their research field harder than volunteers do](enrollees-find-outside-field-papers-harder.md) — related
 - [Instructional approaches do not differ significantly in monitoring or reflecting, and omnibus differences in orienting and planning show no significant pairwise differences](no-approach-differences-monitoring-reflecting.md) — related
 - [In Experiment 2, the heuristic worked examples condition significantly affected socio-discursive MAS, with maximal worked examples descriptively best and no significant post-hoc differences](maximal-worked-examples-descriptively-best-socio-discursive-mas.md) — related
-- All learner types reported that AC objectives were met with high overall satisfaction — related
 - [The average number of papers read per week increased after attending AC for enrollees and volunteers](papers-read-increased-after-ac.md) — related
-- [Kruskal–Wallis tests revealed significant differences among the three groups (A-B-C) for each analyzed variable (p < 0.001)](kruskal-wallis-three-group-differences.md) — related

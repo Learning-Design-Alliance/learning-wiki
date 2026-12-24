@@ -17,7 +17,7 @@ sources:
 # Use video-recorded simulation sessions followed by instructor-led structured self-reflection and peer review to enable reflection-on-action
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 5 claims (5 for) · 3 studies (1 causal, 1 qualitative, 1 design), `q2`–`q3` · 0 of 3 report an effect size · 5 claims rest on one study
+> **Evidence** · 4 claims (4 for) · 2 studies (1 causal, 1 qualitative), `q2`–`q3` · 0 of 2 report an effect size · 4 claims rest on one study
 
 ## Description
 After the simulation, the entire teaching session is reviewed on video with residents. The article states this stage was "designed in a certain way to encourage Reflective Practice, specifically, the reflection-on-action", guiding residents through "instructor-led structured self-reflection and peer-review" focused on clinical judgment, communication, and teamwork from an observer's perspective to detect cognitive biases and performance gaps. The instructor then gives specific feedback reinforcing appropriate behaviors, and the simulate–feedback–refine cycle is repeated.
@@ -45,7 +45,6 @@ After the simulation, the entire teaching session is reviewed on video with resi
 - [Scenario-based simulation ward rounds combined with video feedback improve critical thinking disposition in gastroenterology residents](../claims/simulation-ward-rounds-video-feedback-improve-critical-thinking.md) [+W]
 - [Scenario-based simulation ward rounds combined with video feedback improve teaching ward round assessment scores in gastroenterology residents](../claims/simulation-ward-rounds-video-feedback-improve-ward-round-performance.md) [+W]
 - [Scenario-based simulation ward rounds combined with video feedback increase teaching satisfaction among gastroenterology residents](../claims/simulation-ward-rounds-video-feedback-increase-teaching-satisfaction.md) [+W]
-- [Structured debriefings enabled all scenario participants to reflect on and discuss their performance with constructive instructor feedback](../claims/three-phase-debriefing-reflection-feedback.md) [+W]
 - [Peer observation and structured debriefing are perceived by students as key opportunities for reflection and learning during simulation](../claims/debriefing-peer-observation-reflection.md) [+W]
 
 ## Related Patterns

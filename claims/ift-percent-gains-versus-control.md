@@ -40,10 +40,11 @@ Descriptive percentage-improvement comparison reported in text accompanying Figu
 > "the magnitude of improvement across all six health-related physical fitness components was consistently greater in the Integrated Functional Training (IFT) group compared with the control group following the 14-week intervention"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The text gives the baseline composite difference as p = 0.612, d = 0.13, but Table 2 gives p = 0.053, d = 0.503, so the groups were less comparable at baseline than the text says; the main result is adjusted for baseline.
 
 ## Related Claims
 - [A 14-week IFT program produced significantly greater improvement in the NPFS composite health-related fitness score than conventional PE in preschoolers](ift-npfs-composite-score-superior.md) — a broader claim this one bears on
 - [IFT outperformed conventional PE on all six individual health-related fitness indicators after adjustment for baseline](ift-superior-all-six-indicators.md) — possibly the same claim (merge candidate)
-- [Conventional PE produced significant improvement in only four of six fitness indicators, with no significant change in sit-and-reach or balance beam](conventional-pe-four-of-six-gains.md) — related
+- [Preschoolers in conventional PE improved from before to after 14 weeks on only four of six fitness indicators, with no significant change in sit-and-reach or balance beam](conventional-pe-four-of-six-gains.md) — related
 - [Within the IFT group, all six fitness components improved significantly from pre to post, with large to very large effect sizes](ift-within-group-all-six-gains.md) — related
+- [The experimental curriculum yielded superior fitness change scores to the conventional curriculum in most test-by-age comparisons over 12 weeks](leg-curriculum-outperforms-conventional-change-scores.md) — related

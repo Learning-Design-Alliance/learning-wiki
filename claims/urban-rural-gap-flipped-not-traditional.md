@@ -66,5 +66,5 @@ Simple-effect contrast within the traditional classroom: "no significant differe
 ## Related Claims
 - [Teaching Approach Background Interaction English Proficiency](teaching-approach-background-interaction-english-proficiency.md)
 - [Urban pre-service teachers achieved significantly higher English proficiency than rural peers overall](educational-background-main-effect-english-proficiency.md) — related
-- [Flipped classroom produced significantly higher English proficiency than traditional teacher-centered teaching in first-year Chinese pre-service teachers](flipped-classroom-main-effect-english-proficiency.md) — related
+- [First-year Chinese pre-service teachers in a flipped classroom scored significantly higher on an English proficiency post-test than those in a traditional teacher-centered classroom](flipped-classroom-main-effect-english-proficiency.md) — related
 - [Urban pre-service teachers significantly outperformed their urban peers in the traditional classroom under the flipped approach, while rural pre-service teachers showed no significant difference between approaches](urban-benefit-flipped-rural-no-difference.md) — related

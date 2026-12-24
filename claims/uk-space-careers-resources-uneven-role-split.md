@@ -45,7 +45,6 @@ Desk research identified five UK resources with at least 9 roles; jobs were clas
 
 
 ## Related Claims
-- The newly compiled 36-role set is statistically consistent with an even split across job categories and better represents the sector's diversity — related
 - [All five existing UK space careers resources over-represent scientific careers relative to the Space Census](space-careers-resources-over-represent-scientific.md) — related
 - [Existing UK space careers resources target upper-secondary and university students, leaving primary and lower-secondary ages underserved](space-careers-resources-target-older-students.md) — related
 - [Current UK space careers resources are generally unrepresentative of the UK space sector's role distribution](space-careers-resources-unrepresentative-of-sector.md) — a broader claim this one bears on

@@ -48,7 +48,8 @@ The article demonstrates a methodology combining eye-tracking data collection in
 - [SHAP-based feature selection improved LightGBM gender classification accuracy from 65.5% to 70.8% using the top 24 eye movement features.](../claims/shap-feature-selection-improves-gender-classification.md) [+W]
 
 ## Related Strategies
-- 
+
+- [Provide an accessible, affordable webcam-based alternative to expensive commercial eye-tracking devices for inclusive education](low-cost-webcam-alternative-commercial-eye-trackers.md)
 
 ## Examples
 -

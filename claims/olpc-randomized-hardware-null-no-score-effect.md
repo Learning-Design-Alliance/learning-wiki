@@ -51,8 +51,8 @@ The article reports, citing Cristia et al. (2017), a randomized evaluation of th
 - [AI in adult education risks reinforcing existing inequalities via the digital divide, particularly for rural, low-income, and marginalized learners](ai-digital-divide-reinforces-inequality.md) — related
 - [Hispanic and low-income students reported more challenges and technology problems after the shift online than non-Hispanic White and higher-income peers; rural students did not differ](equity-gaps-online-transition-challenges.md) — related
 - [Brandt et al. (2013) finds a statistically significant positive effect of eMINTS on seventh- and eighth-grade mathematics achievement](brandt-2013-significant-math-effect.md) — reports the opposite
-- eMINTS produces a statistically significant positive effect on state math measures (ES +0.15) in a 3-year rural Missouri study — reports the opposite
 - [Technology access problems during the COVID shift were more prevalent among minoritized students and students from lower-income households](covid-stem-tech-access-inequity.md) — related
 - [Mere deployment of OLPC laptops has limited relevance to children in use and outcome](mere-laptop-deployment-limited-relevance.md) — a broader claim this one bears on
 - [Accessing the course via PC/laptop versus tablet/smartphone predicted the problem solving score, but not the total medical statistics score](access-device-predicts-problem-solving-not-total-score.md) — related
 - [An 18-month programme of supplementary remedial teaching and learning materials significantly raised composite language and mathematics test scores (0.75 SD) in rural Indian primary schools](stripes-supplementary-teaching-composite-gain.md) — related
+- [Prolonged digital device exposure is reported to be associated with lower mimic-gestural and language skills in toddlers](prolonged-screen-exposure-lower-mimic-gestural-language.md) — related

@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Digital literacy training improves all three primary self-leadership strategy domains—behavior-focused, natural reward, and constructive thought pattern strategies
-description: Digital literacy training improves all three primary self-leadership strategy domains—behavior-focused, natural reward, and constructive thought pattern strategies
+title: "Digital literacy training raised students' self-ratings in all three self-leadership strategy domains: behavior-focused, natural reward and constructive thought pattern strategies"
+description: "Digital literacy training raised students' self-ratings in all three self-leadership strategy domains: behavior-focused, natural reward and constructive thought pattern strategies"
 id: digital-literacy-training-improves-three-strategy-domains
 status: review
 generated:
@@ -36,7 +36,7 @@ sources:
     rigour: 2
 ---
 
-# Digital literacy training improves all three primary self-leadership strategy domains—behavior-focused, natural reward, and constructive thought pattern strategies
+# Digital literacy training raised students' self-ratings in all three self-leadership strategy domains: behavior-focused, natural reward and constructive thought pattern strategies
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (3 entries) · causal `r2` · `q3` · `i2` medium
@@ -81,9 +81,9 @@ Repeated-measures ANOVA for constructive thought pattern strategies; experimenta
 > "For constructive thought pattern strategies, there was a significant Group × Time interaction, F(2, 312) = 18.42, p < 0.001, η2 = 0.10, 95% CI [0.04, 0.17]"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Printed statistics are inconsistent: the ANOVAs give error df of 312, which needs all 158 participants at all three waves, though 146 completed T2 and 140 completed T3 and listwise deletion was used. The TOST equivalence claim cannot hold as printed: observed effects (0.01-0.02) and 90% CIs up to 0.05 exceed the 0.01 bound.
 
 ## Related Claims
-- [Digital literacy training affects self-leadership sub-strategies differentially: six subscales improve while five show genuine null effects](differential-sub-strategy-responsiveness.md) — related
-- [Baseline digital literacy correlates positively with self-leadership and its three strategy domains](digital-literacy-self-leadership-baseline-correlation.md) — related
-- [A 10-week digital literacy training program produces significantly greater improvement in college students' overall self-leadership than a waitlist control, sustained at 1-month follow-up](digital-literacy-training-improves-self-leadership.md) — a broader claim this one bears on
+- [Digital literacy training raised students' self-ratings on six self-leadership sub-strategies but showed no significant effect on the other five](differential-sub-strategy-responsiveness.md) — related
+- [Students who rated their digital literacy higher at baseline also rated their self-leadership higher, overall and in its three strategy domains](digital-literacy-self-leadership-baseline-correlation.md) — related
+- [A 10-week digital literacy training program raised college students' self-rated self-leadership more than a waitlist control, with the gain still present at 1-month follow-up](digital-literacy-training-improves-self-leadership.md) — a broader claim this one bears on

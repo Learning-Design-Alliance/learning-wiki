@@ -58,16 +58,14 @@ Document analysis within the review: the authors note the 1998 CLT theory articl
 - [CLT can serve as a framework for teaching generalized knowledge and skills, including learning strategies](clt-framework-generalized-skills.md) — related
 - [Cognitive-motivational techniques that increase both focus support and reward are hypothesized to be most effective for learning](fore-h3-cognitive-motivational-techniques-most-effective.md) — related
 - [Study crafting is fostered by study resources via engagement and improves engagement and well-being, including in a randomized intervention](study-crafting-engagement-gain-spiral.md) — related
-- The most frequently referenced theoretical backgrounds are the 3P Model (2.69%), Cognitive Load Theory (1.84%), and Conceptual Change approaches (1.51%), and most studies are atheoretical — related
 - [Stimming and fidgeting increase under high cognitive load and sustained task effort, rather than appearing only during low engagement](stimming-increases-under-high-cognitive-load.md) — related
 - [Low environment-change beliefs lead students to allocate cognitive resources to monitoring for breakdowns, creating extraneous load](low-environment-change-beliefs-extraneous-load.md) — related
 - [Instruction based on cognitive load theory can compensate for age-related cognitive declines](clt-instruction-compensates-age-related-declines.md) — related
 - [Design guidelines from motivational and complex-skill theories (4C/ID, ARCS, CLT) contradict multimedia learning guidelines (CTML), producing seven specific design dilemmas](seven-design-dilemmas-multimedia-vs-complex-skill-guidelines.md) — related
-- Special-issue papers present theoretical frameworks for guiding online teaching practices, including framing of instruction, cognitive load in CSCL, and engagement — a broader claim this one bears on
 - [Basing educational game design on well-established learning and instructional theories is argued to reduce the risk of games failing their educational goals](theory-based-game-design-reduces-failure-risk.md) — related
 - [The tablet intervention appears to have motivated students to focus on procedural rather than theoretical homework exercises](tablet-motivates-procedural-focus.md) — related
 - [Practitioner inquiry fostered learning about how to learn from practice](practitioner-inquiry-learning-to-learn.md) — related
 - [The article attributes anxiety's inhibiting effect on e-learning adaptation to cognitive load: mental effort spent on anxiety reduces effort available for e-learning](cognitive-load-explanation-anxiety-elearning.md) — related
 - [Bringing desirable difficulties into real-world education requires addressing motivational factors, including learners' expectations, goals, and motivation to adopt the strategies](motivation-required-to-adopt-desirable-difficulties.md) — related
 - [KLI frames the desirable-difficulties versus cognitive-load opposition as resolvable by differences in kinds of knowledge components, learning events, and assessment events](kli-desirable-difficulties-cognitive-load-opposition.md) — related
-- Reading-specific anxiety is missing from current theories of reading development — related
+- [A proposed, untested theory holds that gamified motivation turns into reflective practice only when feedback requires learners to interpret their performance (P1)](p1-feedback-architecture-reflective-transformation.md) — related

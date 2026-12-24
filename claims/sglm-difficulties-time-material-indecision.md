@@ -45,5 +45,4 @@ Difficulties theme from the thematic analysis of 26 written reflections; indecis
 
 
 ## Related Claims
-- Most students were satisfied with the SGLM process and wanted it continued, but three reported dissatisfaction tied to time pressure and material difficulties — related
 - [Technical issues (login scanning, internet connectivity, projector setup, and glitches) frustrated students and created a significant barrier to playlist implementation](technical-issues-barrier-playlist-implementation.md) — related

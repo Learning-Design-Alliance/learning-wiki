@@ -60,12 +60,9 @@ The design is a single group of 21 students tested before and after, with no com
 - [Students' explanation (argument, presentation) levels improved after the intervention, though gains were smaller than in vocabulary](explanation-levels-improve-post-test.md) — related
 - [Students' Domain interest increased largely across a short introductory teaching course (Cohen's d = 2.07).](domain-interest-large-increase-short-course.md) — related
 - [Tablet use is positively associated with student satisfaction and engagement](tablet-use-satisfaction-engagement.md) — related
-- The number of game words students mastered rose significantly from week 1 to week 4 during the four-week intervention, in one uncontrolled pre-post study — related
-- Sixth-grade students in a Puerto Rican public school who played My English Coach in class showed significant pre-post growth in English receptive vocabulary, but so did a same-school control class that did not play it, while an external control group did not — related
 - [Experimental-group students' weekly listening-practice time rose significantly from before to during the experiment, measured within that group](learner-control-increases-listening-practice-time.md) — related
 - [Within the task-based group, technical vocabulary scores rose significantly from pre-test to post-test](tblt-group-prepost-vocabulary-gain.md) — related
 - [Multimedia learning delivered in an integrated text, picture, and sound mode improved third-grade Thai pupils' achievement in size of vocabulary knowledge](multimedia-improves-size-vocabulary-thai-third-grade.md) — related
-- The treatment group's vocabulary size increased significantly from pre-test to post-test, by about 17 correct answers — related
 - [Both the situated learning group and the traditional instruction group improved significantly from pre-test to post-test in vocational English vocabulary](both-groups-significant-pretest-posttest-gains-vocational-english.md) — related
 - [Students showed significant improvement in vocabulary recognition and understanding from pre-test to post-test over the seven-week module](vks-pre-post-significant-improvement.md) — related
 - [DA mediation using structured hints raises mean vocabulary scores from 16.94 to 19.26 out of 20.](da-hints-raise-mean-vocabulary-scores.md) — related
@@ -75,6 +72,9 @@ The design is a single group of 21 students tested before and after, with no com
 - [Role-play leads elementary EFL learners to the highest vocabulary gain among four post-teaching activity types (M=19.27, SD=3.70)](role-play-highest-vocabulary-gain-elementary-efl.md) — related
 - [Perceptions of gamification for enhancing learner autonomy in vocabulary learning did not significantly change](quizizz-autonomy-perceptions-no-significant-change.md) — related
 - [Students' perceptions of gamification as a facilitator of vocabulary training significantly decreased after the intervention](quizizz-training-perceptions-significant-decrease.md) — related
-- ChatGPT was leveraged to support effective English language learning among Thai students, as announced in the article's title (article retracted December 18, 2023) — related
-- [Role-play instruction improved dialogue skills from pre-administration to post-administration among advanced-level learners of Arabic as a second language](role-play-improved-dialogue-skills-prepost.md) — related
+- [Advanced learners of Arabic as a second language scored higher on a dialogue skills scale after ten weeks of role-play instruction than before it](role-play-improved-dialogue-skills-prepost.md) — related
 - [The experimental group's Business English Writing performance improved significantly from pre-test to post-test under WPP-based instruction](wpp-experimental-group-significant-writing-gain.md) — related
+- [Thai high school students' UDRU-ET English scores rose from 28.36 to 34.33 out of 60 after a 16-hour gamified CEFR-aligned program, in a single group of 33 volunteers with no comparison group](gamified-cefr-program-significant-pretest-posttest-gain.md) — related
+- [Students agreed least that multimedia lessons encouraged them to learn outside class (M = 3.36 of 5)](multimedia-did-not-produce-independent-learning-habits.md) — related
+- [Business English vocabulary scores rise from pre-test to post-test over six weeks of context clue lessons for Thai undergraduates, in one group with no comparison group](context-clue-lessons-business-english-vocabulary-rise-pre-post.md) — related
+- [English writing scores of a Pakistani undergraduate class using generative AI within active learning rose more from pre-test to post-test than those of a class in another programme taught from textbooks](genai-active-learning-efl-writing-scores-rose-more-than-textbook-class.md) — related

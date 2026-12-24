@@ -49,3 +49,5 @@ Self-assessment survey administered immediately after each session in the crosso
 - [On the UEQ-S, HFS was rated more supportive, easy, efficient, and clear than VR, while both modalities scored above 5 on all usability items](ueq-s-usability-group-differences.md) — related
 - [HFS participants reported higher overall satisfaction, tutor guidance, and authenticity than VR participants, though both groups were highly satisfied](hfs-higher-satisfaction-authenticity.md) — related
 - [Technical skill scores are significantly lower in a voice-based VR ACLS team leader refresher than in HFS](vr-acls-technical-scores-lower-than-hfs.md) — related
+- [AI-generated voice guidance was the lowest-rated part of a VR self-service simulation (M = 3.71; instruction clarity M = 3.60), and a participant comment pointed to inconsistency between voice and screen prompts](ai-voice-guidance-lowest-rated-voice-screen-inconsistency.md) — related
+- [Pre-briefing and debriefing received equally high ratings in both simulation modalities, with no significant differences](prebrief-debrief-rated-equal-sp-rs.md) — reports the opposite

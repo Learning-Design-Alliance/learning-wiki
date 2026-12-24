@@ -46,6 +46,6 @@ Quasiexperimental comparison of 120 nurses; the article reports the control grou
 
 ## Related Claims
 - [VR simulation training improves orthopaedic trainees' technical proficiency and shortens operative times](vr-simulation-improves-ortho-technical-proficiency.md) — reports the opposite
-- [No significant differences between VR-based and conventional training in operational understanding, technical skills, or system usability](no-difference-operational-skills-usability.md) — reports the opposite
+- [Students' self-ratings of operational understanding, technical skills and system usability did not differ significantly between VR-based and conventional training](no-difference-operational-skills-usability.md) — reports the opposite
 - [Virtual reality simulation training combined with skills training produces higher theoretical assessment scores than conventional emergency-response training in reserve nurses](vr-simulation-higher-theoretical-assessment-reserve-nurses.md) — related
 - [Several included studies found no significant difference between haptic VR and conventional dental training, rather than an advantage for VR](ir-dental-equivalence-mixed-findings.md) — related

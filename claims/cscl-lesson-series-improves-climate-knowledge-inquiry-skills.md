@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "A computer-supported collaborative inquiry lesson series improved secondary students' climate-change conceptual knowledge and inquiry skills across design iterations"
-description: "A computer-supported collaborative inquiry lesson series improved secondary students' climate-change conceptual knowledge and inquiry skills across design iterations"
+title: "Secondary students' climate-change knowledge and inquiry skills rose from before to after a computer-supported collaborative inquiry lesson series"
+description: "Secondary students' climate-change knowledge and inquiry skills rose from before to after a computer-supported collaborative inquiry lesson series"
 id: cscl-lesson-series-improves-climate-knowledge-inquiry-skills
 status: review
 generated:
@@ -28,7 +28,7 @@ sources:
     rigour: 3
 ---
 
-# A computer-supported collaborative inquiry lesson series improved secondary students' climate-change conceptual knowledge and inquiry skills across design iterations
+# Secondary students' climate-change knowledge and inquiry skills rose from before to after a computer-supported collaborative inquiry lesson series
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · design `r3` · `q2`
@@ -36,7 +36,7 @@ sources:
 
 ## Subclaims
 `q2 i?` In the first iteration's one-group pre-test–post-test study, students showed significant improvements in climate-change conceptual understanding and inquiry skills after the online CSCiL lessons. [→ Amber Van Hoe 2024](#amber-van-hoe-2024)
-`q2 i?` In the third iteration's quasi-experimental study, the redesigned lesson series significantly enhanced scientific-inquiry skills in both experimental conditions. [→ Amber Van Hoe 2024 (2)](#amber-van-hoe-2024-2)
+`q2 i?` In the third iteration's quasi-experimental study, students' scientific-inquiry skills rose significantly from pre-test to post-test in both conditions, both of which took the redesigned lesson series. [→ Amber Van Hoe 2024 (2)](#amber-van-hoe-2024-2)
 
 ## Evidence
 
@@ -66,4 +66,4 @@ Quasi-experimental pre-test–post-test study with 230 students in two condition
 ## Related Claims
 - [In iteration 3, inquiry-skill gains were significantly larger for drawing research conclusions than for formulating research questions and investigation, with no significant difference between the latter two](inquiry-skill-gains-largest-for-conclusions.md) — a narrower finding that bears on this claim
 - [Development of collaborative classrooms and effective CSCL curriculum is a multi-year, multi-iteration process requiring sustained institutional commitment](cscl-teacher-development-multi-year-multi-iteration.md) — a broader claim this one bears on
-- [Computer-supported collaborative learning with simulation programs fostered conceptual change for students who were cognitively engaged and prepared to reflect on and reconstruct their conceptions](cscl-simulation-conceptual-change-cognitive-engagement.md) — related
+- [In a case study of seven dyads in one class, collaborative learning with simulation programs was followed by conceptual change for students who were cognitively engaged and prepared to reflect on and reconstruct their conceptions](cscl-simulation-conceptual-change-cognitive-engagement.md) — related

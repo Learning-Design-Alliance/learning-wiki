@@ -52,7 +52,6 @@ Repeated measures analyses across the three annual waves (N = 219) of centrality
 - [Age moderates the discrimination–private regard relation: discrimination at Time 2 predicts lower private regard at Time 3 among late (17–18) but not middle adolescents](age-moderates-discrimination-private-regard.md) — related
 - [Perceived racial discrimination at Time 1 is negatively linked to public regard at Time 2 among African American adolescents](discrimination-negatively-predicts-public-regard.md) — related
 - [No cross-lag effects were observed between racial discrimination and private regard in the full sample](no-cross-lag-discrimination-private-regard.md) — related
-- U.S. public school closure rates dipped during the pandemic and rebounded to essentially pre-pandemic levels by 2024-25 — related
 - [Contrary to expectations, agent-led reflection sessions typically ended with participants sounding more certain of their plans than when they started](sessions-ended-more-certain.md) — related
 - [Perceived discrimination is negatively related to later public regard, and low public regard buffers discrimination's impact on adjustment](public-regard-discrimination-longitudinal-buffering.md) — related
 - [No cross-lag effects were observed between racial discrimination and racial centrality over three years](no-cross-lag-discrimination-centrality.md) — related

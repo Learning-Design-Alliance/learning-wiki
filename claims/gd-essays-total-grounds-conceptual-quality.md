@@ -35,7 +35,7 @@ sources:
 > **Currency** · newest study 2008 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i?` GD groups produced significantly better essays in terms of total grounds quality, total conceptual quality, and average conceptual quality. [→ Jeroen Janssen 2008](#jeroen-janssen-2008)
+`q3 i?` GD groups produced significantly better essays in terms of total grounds quality, total conceptual quality, and average conceptual quality (η² = .15, .19 and .18). [→ Jeroen Janssen 2008](#jeroen-janssen-2008)
 `q3 i?` GD groups did not cover more topics in their essays than TD groups, nor were their essays better in terms of average grounds quality. [→ Jeroen Janssen 2008 (2)](#jeroen-janssen-2008-2)
 
 ## Evidence
@@ -46,7 +46,7 @@ Jeroen Janssen, Gijsbert Erkens, Paul A. Kirschner, Gellof Kanselaar. (2008). Ef
 
 `q3 · i?` · `causal · r2`
 
-Multivariate analyses of covariance on essay-quality measures from the group products of the 39-group study; the article reports GD groups "produced signiﬁcantly better essays in terms of total grounds quality, total con-ceptual quality, and average conceptual quality."
+Multivariate analyses of covariance on essay-quality measures from the group products of the 39-group study (η² = .15 to .19); the advantage in the two total scores held for short to average-length topics and disappeared for longer ones; the article reports GD groups "produced signiﬁcantly better essays in terms of total grounds quality, total con-ceptual quality, and average conceptual quality."
 
 > "However, GD groups produced signiﬁcantly better essays in terms of total grounds quality, total con-ceptual quality, and average conceptual quality."
 
@@ -66,6 +66,5 @@ Univariate ANCOVA results from the same essay analysis; two of the five essay me
 ## Related Claims
 - [The GD advantage in total grounds and total conceptual essay quality depended on topic length: it held for short to average topics and disappeared for longer topics.](condition-length-interaction-essay-quality.md) — related
 - [Groups using the Graphical Debate-tool constructed representations of significantly higher quality than groups using the Textual Debate-tool, for both debate positions.](gd-tool-higher-quality-representations.md) — related
-- [Students in the GD and TD conditions did not differ significantly in time online or in adding, editing, or deleting elements in the Debate-tool.](no-condition-difference-tool-activity.md) — related
 - [Essay position did not affect essay scores, but essay-last students wrote essays of similar quality in less time using fewer words](essay-position-no-score-effect-less-time-fewer-words.md) — related
 - [Undergraduate students who created knowledge maps from underlined text wrote essays with significantly higher logical coherence and constructiveness than students who did not create maps](knowledge-mapping-improves-argumentative-essay-quality.md) — related

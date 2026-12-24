@@ -47,7 +47,7 @@ Longitudinal ethnographic case study of one student (participant observations, ~
 
 ## Related Claims
 - [Early classroom interactions calling for definitional knowledge prompted a student to distance herself from physics, reinforcing her incoming expectations](definitional-knowledge-calls-prompt-disengagement.md) — related
-- [Recruiting a student's relationship with biology into physics tasks engaged her in physics reasoning and increased her liking of physics](leveraging-biology-identity-engages-physics.md) — related
+- [In a case study of one biology major, physics tasks that drew on her biology knowledge were ones she engaged with more, and she reported liking physics more once she saw the connections](leveraging-biology-identity-engages-physics.md) — related
 - [A student's outgoing epistemological stance toward physics expanded toward seeing physics knowledge as meaningful and consequential for biology and chemistry](outgoing-epistemological-stance-expansion.md) — related
 - [In NEXUS/Physics test classes, biology students bring sophisticated reasoning from other courses and reconcile previously unnoticed inconsistencies in their knowledge.](nexus-physics-students-reconcile-inconsistencies.md) — related
 - [Leveraging students' outside disciplinary expertise can productively change their affective stance toward physics (Violet case study)](leveraging-outside-expertise-changes-affect-violet.md) — possibly the same claim (merge candidate)

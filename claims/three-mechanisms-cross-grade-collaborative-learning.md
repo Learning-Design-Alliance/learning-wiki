@@ -75,9 +75,10 @@ Same qualitative thematic analysis. Reciprocal role expectations converted exter
 > "Within mixed-grade learning communities, positive peer pressure emerged and was converted into sustained intrinsic motivation."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Printed t statistics do not fit the printed means, SDs and n: total score t = 2.87 with p = 0.013 (the data give t of about 2.6), and analytical score t = 2.84 (the data give about 3.1). The effect sizes d = 0.54 and 0.66 do fit.
 
 ## Related Claims
 - [Nudges can produce negative effects by crowding out motivation, pressurising individuals, or resting on poor mechanism understanding](nudge-negative-effects-conditions.md) — related
 - [Students become peer teachers for intrinsic and extrinsic reasons, with time, logistics and lack of confidence as common barriers](peer-teacher-motivators-and-barriers.md) — related
-- [Reverse mentoring promoted perspective transformation through experiential dialogue rather than simple knowledge transfer](reverse-mentoring-perspective-transformation.md) — related
+- [Across four small studies of reverse mentoring, participants described broadened perspectives, which the review attributes to experiential dialogue rather than knowledge transfer](reverse-mentoring-perspective-transformation.md) — related
+- [Instructor observation suggests that grouping undergraduate and postgraduate pharmacy students together let postgraduates mentor undergraduates through greenness-assessment games](mixed-cohort-peer-mentoring-mitigated-knowledge-gap.md) — related

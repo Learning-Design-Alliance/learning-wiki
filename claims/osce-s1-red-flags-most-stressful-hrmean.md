@@ -48,3 +48,4 @@ Bonferroni post-hoc comparisons from the repeated-measures ANOVA in the same 86-
 - [Physiotherapy students show significant differences in time-domain HRV across OSCE scenarios, indicating a large anticipatory stress response maintained during the entire evaluation](osce-anticipatory-stress-response-physiotherapy-hrv.md) — related
 - [Sympathetic modulation was maintained even during the resting break scenarios, indicating no habituation during the OSCE](osce-no-habituation-stress-maintained-in-breaks.md) — related
 - [The highest sympathetic response was not found in the scenarios with higher emotional impact; the most stressful scenarios were S1, S2 and S3](osce-stress-not-driven-by-emotional-impact.md) — related
+- [Scenario repetitiveness in later formative OSCE stations suggests performance gains may partly reflect format familiarity and rehearsal rather than deep skill acquisition](osce-scenario-repetitiveness-formulaic.md) — related

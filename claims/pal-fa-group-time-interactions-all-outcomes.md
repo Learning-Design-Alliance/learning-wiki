@@ -40,11 +40,11 @@ LMM analysis (random intercept for tutor ID) of pre–post outcomes for 122 tuto
 > "Significant group × time interaction effects were observed for all primary outcomes, indicating that the intervention group improved more over time than the control group."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The printed Cohen's d values for PES-TBL, Mini-CEX and DOPS (0.47, 0.42, 0.82) cannot come from the printed means, SDs and t(120) values, which give about 1.3, 1.7 and 2.0.
 
 ## Related Claims
-- [AI-peer integrated feedback yields significant gains on all four writing dimensions, with the group × dimension interaction showing differential improvement favoring task achievement and lexical resource over coherence and cohesion](ai-peer-feedback-writing-gains-differential.md) — related
+- [In one quasi-experiment with intact EFL classes, students given AI-peer integrated feedback scored higher on all four writing dimensions than students given peer feedback alone, with larger gains in task achievement and lexical resource than in coherence and cohesion](ai-peer-feedback-writing-gains-differential.md) — related
 - [Reflection interventions in higher education have a medium positive average effect on learning that varies with duration, peer interaction and the reflective activity used](reflective-practice-evidence-mixed-in-professional-education.md) — related
 - [Peer tutors receiving structured formative assessment reported significantly lower teaching anxiety than control tutors (η2 = 0.14)](pal-fa-tutor-teaching-anxiety-reduced.md) — a narrower finding that bears on this claim
 - [Peer tutors receiving structured formative assessment reported significantly higher teaching self-efficacy than control tutors (η2 = 0.15)](pal-fa-tutor-teaching-self-efficacy.md) — a narrower finding that bears on this claim
-- [The integrated intervention produced differential effects on the five resilience dimensions, improving Emotion Control, Goal Focus, Interpersonal Assistance, and Positive Cognition but not Family Support](sfe-differential-dimension-effects.md) — related
+- [After PE with integrated situational frustration education, one class's self-reported Emotion Control, Goal Focus, Interpersonal Assistance, and Positive Cognition rose but Family Support did not, and no dimension differed significantly from the control class at post-test](sfe-differential-dimension-effects.md) — related

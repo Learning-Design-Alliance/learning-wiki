@@ -64,7 +64,7 @@ Operation time recorded by a research assistant during the 3 sequential surgerie
 
 
 ## Related Claims
-- [Virtual reality simulation training is associated with safer cataract surgery outcomes than supervised surgical training on actual patients alone](vrs-safer-than-supervised-cataract-training.md) — reports the opposite
+- [Across separate studies, complication rates were lower after virtual reality simulation training than in supervised cataract surgery training on patients](vrs-safer-than-supervised-cataract-training.md) — reports the opposite
 - [Novice trainees who received additional proficiency-based virtual reality simulator training achieved higher operating theater phacoemulsification competency scores than trainees with wet laboratory training alone or basic wet laboratory training only](vr-plus-wetlab-higher-ico-oscar-phaco-scores.md) — related
 - [Simulation-trained and usual-training residents show similar intraoperative parameters (OR time, estimated blood loss, complications)](simulation-intraoperative-parameters-similar.md) — related
 - [Supervised surgery studies on actual patients were all observational, reported high surgical volumes, and showed higher complication rates than VRS studies](supervised-surgery-studies-observational-high-complications.md) — related

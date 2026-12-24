@@ -46,5 +46,3 @@ Linear model (lm) of posttest story memory with group as fixed effect and PPVT a
 
 ## Related Claims
 - [All three experimental groups made comparable pre-to-posttest gains on receptive and expressive target vocabulary, with no group-by-time interactions](comparable-vocabulary-gains-across-storytelling-conditions.md) — related
-- [The IES group scored marginally significantly higher than the Read-Aloud group on expressive target vocabulary (group effect, not a gain difference)](ies-marginal-expressive-vocabulary-advantage.md) — related
-- [Despite random assignment, the Read-Aloud group displayed significantly lower general receptive vocabulary than the other two groups](read-aloud-group-lower-general-vocabulary.md) — related

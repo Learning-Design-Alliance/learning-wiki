@@ -68,15 +68,8 @@ Publication bias assessment using funnel plots, Kendall's Tau, Egger's regressio
 
 - [Publication bias tests indicate the pooled flipped classroom effect is unlikely to be inflated by publication bias](flipped-classroom-meta-analysis-publication-bias-robust.md) — reports the opposite
 - [Flipped classroom interventions produce a small positive effect on continuous learning outcomes, around one fifth of a standard deviation after correcting for small-study bias](flipped-classroom-small-positive-learning-effect.md) — related
-- Publication bias is present in the Turkish flipped learning literature, and correcting it lowers the pooled effect from 0.895 to 0.713 — related
-- The meta-analysis shows signs of publication bias, with smaller studies tending to give more positive results than larger studies — possibly the same claim (merge candidate)
-- Small sample sizes and publication bias against non-significant findings may inflate meta-analytic effect size estimates in the chemistry teaching-method categories — related
 - [Funnel-plot asymmetry ran contrary to small-study effects because larger-sample studies reported larger effect sizes, likely reflecting longer training programs](funnel-asymmetry-contrary-to-small-study-effects.md) — reports the opposite
-- [Publication-bias checks indicate the pooled effect is unlikely to result from publication bias](srl-meta-analysis-publication-bias-absent.md) — related
 - [Testing student preparation is associated with slightly higher learning gains in flipped classroom implementations](test-of-preparation-moderates-flipped-learning.md) — related
-- Publication year significantly moderates flipped classroom effect sizes in meta-regression — related
-- No evidence of publication bias was found in the flipped classroom literature, though dissertations showed a larger (non-significantly different) effect size than journal articles — related
-- No evidence of publication bias in the SDL meta-analysis — related
 - [Publication bias inflates flipped classroom effect estimates for knowledge outcomes but not for baseline knowledge.](flipped-classroom-publication-bias-knowledge-outcomes.md) — related
 - [Publication bias is present in the flipped classroom meta-analysis evidence base](publication-bias-flipped-classroom-meta-analysis.md) — related
 - [A second-order meta-analysis of flipped classroom studies reports an effect size of .45 on student learning outcomes, remaining .37 after publication-bias correction](hew-second-order-fc-es-45.md) — related

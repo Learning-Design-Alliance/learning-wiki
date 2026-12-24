@@ -48,14 +48,11 @@ Descriptive analysis in the report's background section enumerates challenges of
 
 ## Related Claims
 - [Community listening sessions identified shared themes of access and affordability, market shifts, workforce development, wages, outreach, inclusion, family supports, and facilities](listening-session-shared-findings-themes.md) — related
-- The current learning ecosystem serving frontline workers is siloed and does not support the flow of data between stakeholders or workers — related
 - [Whole-person initiatives often fail to achieve desired outcomes because they operate in fragmented, uncoordinated siloes](whole-person-initiatives-fragmented-siloes-fail.md) — related
 - [Insufficient data systems, LCFF funding limits, transportation barriers, and child welfare capacity constraints impede coordinated support for students in foster care](foster-care-coordination-challenges.md) — related
-- Child care providers interviewed during COVID-19 identified four key challenge areas: accessing funding, supporting health and safety, connecting supply and demand, and retaining workers — related
 - [California's ECE data collection is fragmented and unaggregated, limiting its utility for improving the system](california-ece-fragmented-data-systems.md) — a narrower finding that bears on this claim
 - [Structural barriers — fragmented health systems, insufficient reimbursement and workforce shortages — constrain integration of psychological care in diabetes services](structural-barriers-psychological-care-integration.md) — related
 - [California's ECE system is a fragmented patchwork of programs accountable to multiple uncoordinated agencies](california-ece-fragmented-multi-agency-patchwork.md) — related
 - [Clinical and non-clinical staff reported joint training as beneficial given the siloed nature of primary care, though practical barriers exist](joint-training-beneficial-siloed-primary-care.md) — related
 - [High staff turnover and absenteeism limited the intervention, with only 20% of baseline workers still in place after two years](high-staff-turnover-limited-supervision-impact.md) — related
 - [Siloed, competitive professional environments that avoid shared decision-making produce poor communication, fragmented care and error-prone systems](siloed-teamwork-fragments-care.md) — related
-- [The review proposes the testable hypothesis that mixed-financing, open-access health system structures inhibit multi-institutional and higher-level outcome research](mixed-financing-system-structure-research-feasibility-hypothesis.md) — related

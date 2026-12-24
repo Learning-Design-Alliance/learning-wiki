@@ -49,7 +49,4 @@ Between-group analysis of a randomized controlled trial (44 undergraduates rando
 - [Experimental-group mean stress continued to decrease from post-test to follow-up, indicating a sustained CTI effect](cti-posttest-to-followup-continued-decrease.md) — related
 - [Within the experimental group, mean stress decreased significantly from pre-test to post-test and from pre-test to follow-up](cti-within-group-pre-post-stress-decrease.md) — related
 - [The CTI group's lower stress relative to controls persisted at follow-up three months after the intervention](cti-stress-reduction-persists-followup.md) — related
-- [The stress reduction achieved by the REE program was maintained at 3-month follow-up, with treatment-group scores remaining far below control-group scores](ree-stress-reduction-maintained-followup.md) — related
-- [A 10-week REE program delivered via WhatsApp significantly reduced perceived stress at post-test among religious education undergraduates compared with a control group](ree-whatsapp-reduces-stress-posttest-religious-education-undergraduates.md) — a broader claim this one bears on
-- [Religious education undergraduates showed very high baseline perceived stress with no significant difference between treatment and control groups before the intervention](ree-trial-high-baseline-stress-equivalent-groups.md) — related
 - [CBCS produced a significant posttest reduction in PSS scores versus waitlist control](cbcs-significant-posttest-pss-reduction-vs-waitlist.md) — related

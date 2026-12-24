@@ -62,7 +62,7 @@ A public-domain ERIC digest from 2000, drawn from Ellsworth's book *Surviving Ch
 ## Studies bearing on this claim
 
 <!-- synthesis:start -->
-*Does an innovation's adoption and effect depend on the rest of the system it enters, beyond the innovation itself?* This table gathers the studies behind this claim and the 20 narrower claims that bear on it: **18 distinct studies** (5 qualitative, 5 theoretical, 4 review, 2 design, 1 causal, 1 associational), `q1`–`q2`, 2 of 18 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+*Does an innovation's adoption and effect depend on the rest of the system it enters, beyond the innovation itself?* This table gathers the studies behind this claim and the 19 narrower claims that bear on it: **17 distinct studies** (5 qualitative, 5 theoretical, 4 review, 1 causal, 1 design, 1 associational), `q1`–`q2`, 2 of 17 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
 
 | Study | Design | Effect as recorded | Bears on this claim through |
 |---|---|---|---|
@@ -78,7 +78,6 @@ A public-domain ERIC digest from 2000, drawn from Ellsworth's book *Surviving Ch
 | Wiles 1986 | q1 · theoretical · r2 | i? | [A standing committee structure sustains middle school change despite personnel turnover](committee-structure-sustains-change-despite-turnover.md) (supports) |
 | [barrier-themes](https://doi.org/10.51388/20.500.12265/214) | q2 · qualitative · r2 | i? | [Core Teams identified communication challenges, school and district leadership turnover, a](inclusive-innovation-implementation-barriers.md) (qualifies) |
 | Hall 1978 | q2 · theoretical · r2 | i? | [Follow-up or post-implementation contact by change agents relates most strongly to adoptio](follow-up-contact-strongest-adoption-success-factor.md) (qualifies) |
-| [Rienties 2026](https://doi.org/10.1016/j.caeai.2026.100607) | q2 · design · r3 | i? | A pilot AIDA-supported induction course reached 354 new students and supported early-stage (qualifies) |
 | Trout 2021 | q1 · theoretical · r2 | i? | [Technical restorative practices implementation falls short when the adaptive components of](adaptive-shift-precedes-technical-restorative-success.md) (supports); [Relational elements — trust, voice and agency, and equity — are preconditions for restorat](relational-elements-precede-technical-restorative-results.md) (supports) |
 | [Roschelle 2021](https://doi.org/10.4324/9781315685779-7) | q1 · review · r3 | i? | [Inquiry environments are hard to scale because they are ambitious learning activity system](inquiry-environments-ambitious-systems-hard-to-scale.md) (supports) |
 | [Stoll 2006](https://doi.org/10.1007/s10833-006-0001-8) | q2 · review · r? | i? | [Educational reform's progress depends on teachers' individual and collective capacity and ](reform-progress-depends-on-teacher-and-school-capacity.md) (supports) |
@@ -98,12 +97,7 @@ A public-domain ERIC digest from 2000, drawn from Ellsworth's book *Surviving Ch
 - [Change is a specialized instance of the general communication model](change-as-specialized-communication-instance.md) — related
 - [Follow-up or post-implementation contact by change agents relates most strongly to adoption success; without it adoption falters](follow-up-contact-strongest-adoption-success-factor.md) — related
 - [Advanced technology's hyperinteractivity can intensify social inequality in education](hyperinteractivity-can-intensify-inequality.md) — related
-- Interactive whiteboard results showed shifts between orientation/preparation after returning to schools, raising questions about perceived versus actual use — related
-- Social media tools plugged into learning management systems are presented as \"social learning\" solutions without being designed around social learning theory — a narrower finding that bears on this claim
 - [An article on narrative inquiry asserts, without data, that teachers' internal drive rather than top-down prescriptions leads to the most successful change in educational practice](teacher-internal-drive-successful-change.md) — related
-- An intensive competency-based mastery workshop can be an effective diffusion strategy for statewide curriculum leaders to develop learning systems — related
-- An innovation and improvement space in local school communities brought forward new leaders — related
-- Coherence is theorized to assist teacher effectiveness through coordinated professional development and collaborative work on clear goals — a narrower finding that bears on this claim
 - [Better coordination, communication, and coherence across professional learning and supports are needed to sustain centering student experience](coherence-alignment-student-experience-supports.md) — a narrower finding that bears on this claim
 - [Assessment accommodations, once adopted, tend to feel transitional rather than fully equal parts of an assessment](accommodations-feel-transitional-not-fully-equal.md) — a narrower finding that bears on this claim
 - [Discontinuity: breakthrough innovations introduce new models that depart from dominant approaches](breakthrough-discontinuity-departs-dominant-approaches.md) — related
@@ -115,31 +109,24 @@ A public-domain ERIC digest from 2000, drawn from Ellsworth's book *Surviving Ch
 - [The article asserts that potential impact and social change rise with increasing stakeholder participation](participation-level-tied-to-real-world-impact.md) — related
 - [Scaling up educational innovation requires attention to breadth of use, depth of understanding, sustainability, and teachers' ability to refine the innovation](scaling-up-dimensions-breadth-depth-sustainability.md) — related
 - [Starting the FTW process in the far future (Box 4) frees participants from present technological limitations](ftw-start-far-future-box4.md) — a narrower finding that bears on this claim
-- Integrating scientific visualization into secondary education faces three named problems: basic scientific practices, classroom-format incompatibility, and infrastructure needs — related
 - [New teachers introduced to Knowledge Forum first tended to use it for teacher-directed instruction rather than collaborative knowledge building](premature-knowledge-forum-lethal-mutation.md) — a narrower finding that bears on this claim
 - [Generativity: breakthroughs enable follow-on innovations, adaptation, and scaling through recombination](breakthrough-generativity-new-opportunity-spaces.md) — related
 - [CHAT analysis identified three Type 2 secondary contradictions whose operation through psychological need frustration explained motivational decline despite growing competence](type2-contradictions-thwart-sdt-needs.md) — related
 - [In one participatory budgeting case, Latino immigrant participation lapsed under outreach with interpretation and was sustained only after the activity structure was redesigned](resolving-participation-double-bind-requires-redesigned-activity-structures.md) — a narrower finding that bears on this claim
-- Generative AI is an arrival technology that entered classrooms before any pedagogical evidence base could form — related
 - [The complexity of successful instrumental genesis translates into severe barriers to adopting CSCL technologies, pedagogies, chronotypes, and educational philosophies in established school institutions](instrumental-genesis-complexity-adoption-barriers.md) — a narrower finding that bears on this claim
 - [Lasting pedagogical change is more likely when teachers try out strategies, receive feedback, and iteratively improve across multiple workshops](iterative-follow-up-supports-lasting-change.md) — related
-- A pilot AIDA-supported induction course reached 354 new students and supported early-stage orientation, yet further development and upscaling of AIDA subsequently stalled — a narrower finding that bears on this claim
 - [A tool's effectiveness results from the whole configuration of events, activities, and contexts in which it is used](tool-effectiveness-depends-on-context-configuration.md) — a narrower finding that bears on this claim
 - [A standing committee structure sustains middle school change despite personnel turnover](committee-structure-sustains-change-despite-turnover.md) — a narrower finding that bears on this claim
 - [Teachers' adoption of online collaborative learning is associated with constructivist beliefs, facilitator/delegator roles, perceived need for innovation, and institutional conditions](teacher-and-contextual-variables-related-to-innovation-adoption.md) — related
 - [Compatibility and relative advantage strongly enhance perceived innovation attributes of AI technologies](compatibility-relative-advantage-enhance-innovation-attributes.md) — related
 - [Technical restorative practices implementation falls short when the adaptive components of values, mindsets, and beliefs have not shifted](adaptive-shift-precedes-technical-restorative-success.md) — related
 - [A 2026 case-study brief describes a practical model of a coherent instructional system for reading and science improvement that school leaders can adapt](coherent-instructional-system-reading-science-case-study.md) — related
-- Balancing the need for pilot-testing with the goal of scaled change is a common challenge to community college reform efforts — related
-- Reviewer judges Cameron's educational psychology textbook innovative for its chapters on the four main school subjects but finds its treatment of learning scanty — related
 - [Instructional technology is rejected when it mismatches the dominant pedagogy, as with the blackboard in monitorial schools](technology-pedagogy-mismatch-blackboard.md) — a narrower finding that bears on this claim
 - [Failures of education technology implementations are attributed to social, psychological, and cultural issues rather than technical shortcomings](edtech-failures-social-psychological-cultural.md) — a narrower finding that bears on this claim
-- A key factor in the slow adoption of adaptive learning environments is the inherent complexity of developing them, particularly the modeling component — a narrower finding that bears on this claim
 - [Sustained large-scale systemic change in education is rare, with few success stories such as Head Start](large-scale-systemic-change-rare.md) — related
 - [Australian case: classroom observation data collection was sustainable and scalable, but resulting changes in teachers' technology integration were not scaled](australia-observation-data-sustainable-practice-change-not-scaled.md) — related
 - [Transformation of curriculum and traditional courses is an important prerequisite for scaled implementation, requiring substantial resources and support](curriculum-redesign-prerequisite-resources.md) — a narrower finding that bears on this claim
 - [Leadership support and stakeholder connectivity support sustainability of innovations](leadership-connectivity-support-sustainability.md) — related
-- Empirical evidence surrounding innovative technology-enhanced-learning practices in K-12 education is at best patchy — related
 - [Most studies of mobile pedagogies in K-12 schools report low to medium innovation, with only a small minority showing radically innovative, disruptive practices](slr-mobile-pedagogies-low-medium-innovation-most-studies.md) — related
 - [Adoption of the four teaching methods depends on teachers' technical competence, and the DLP option was judged most feasible for Chhattisgarh schools facing low teacher motivation and competence](teacher-technical-competence-gates-ict-method-adoption.md) — related
 - [Revisions after the failed first piloting — compacting lectures to 1.5 days, making the course voluntary for all third-year nursing students, and intensified promotion — preceded successful re-implementation](curriculum-revisions-second-piloting.md) — a narrower finding that bears on this claim

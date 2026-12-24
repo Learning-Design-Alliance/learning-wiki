@@ -64,5 +64,4 @@ Authors' account of the positive side of the same episode: reworking designs to 
 
 
 ## Related Claims
-- A broad spectrum of system maturity exists across OPRA systems — related
 - [Having undergraduates fully design, integrate, and test a mission's systems in-house lets them practice skills across a wide range of engineering disciplines, including skills they would otherwise not encounter as undergraduates](in-house-student-design-broad-engineering-skills.md) — related

@@ -49,6 +49,6 @@ Quasi-experimental comparison of experimental vs. control class post-test scores
 - [Multiple representation ability scores rose from pre-test to post-test in one group, with mixed gains: medium for waves and optics (d = 0.97) and low for electromagnetism (d = 0.80)](multiple-representation-mixed-gains-by-topic.md) — related
 - [Scaffolding produced a medium-effect improvement in pre-service teachers' conceptual understanding of electromagnetism and waves and optics](scaffolding-medium-effect-conceptual-understanding.md) — related
 - [Scores for translation among modes of representation rose from pre-test to post-test, with low normalized gains and large effect sizes on both topics, in one uncontrolled pre-post study](translation-among-modes-low-gain-large-effect.md) — related
-- The control group showed no significant pre-test to post-test difference under conventional teaching — related
 - [GBSRI significantly improved Thai undergraduates' overall English paragraph writing scores after eight weeks](gbsri-improves-thai-undergraduate-writing-scores.md) — related
 - [Writing teaching materials for secondary students produced larger conceptual-mastery gains than writing a paper for the lecturer in modern physics](teaching-material-writing-larger-conceptual-gains.md) — related
+- [Pre-service teachers taught with chatbot-integrated pedagogy scored higher on a lesson planning rubric at post-test than those given conventional guidance in a quasi-experiment](chatbot-pedagogy-better-post-test-lesson-planning.md) — related

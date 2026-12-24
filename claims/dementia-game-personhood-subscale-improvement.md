@@ -48,3 +48,4 @@ Paired t-test (Table 2) of pre- and post-game ADQ scores in the same pretest-pos
 - [Dementia Game Prepost Adq Total Improvement](dementia-game-prepost-adq-total-improvement.md)
 - [Self-rated Hope subscale scores on the ADQ rose significantly from pretest to posttest after playing the digital dementia game, in one uncontrolled pre-post study](dementia-game-hope-subscale-improvement.md) — related
 - [Attitude improvements after the game occurred regardless of personal experience of dementia, working contact, or prior dementia training](dementia-game-attitude-gains-regardless-of-experience.md) — related
+- [Pretest–posttest scores rose from 66.11 to 90.56 with N-gain 0.725 after one SIRKULASIKU session (Wilcoxon p < 0.001, r = 0.85)](sirkulasiku-prepost-learning-gain.md) — related

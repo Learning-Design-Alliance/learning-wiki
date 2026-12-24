@@ -50,4 +50,3 @@ Repeated-measures t-test on the interest subscale for 56 students. Post-test mea
 - [Blog activities significantly improved students’ attitudes toward the environment](blog-activities-improve-environmental-attitude.md) — related
 - [Outdoor activities with parents are moderately associated with students’ interest in environmental problems](outdoor-activities-moderately-related-to-environmental-interest.md) — related
 - [Blogging fostered positive student engagement and interest in learning activities across most studies, though experimental evidence was mixed](blogging-positive-engagement-mixed-experimental.md) — related
-- Experimental and control groups differed systematically at pretest in budget knowledge, science interest, environmental concern, and environmental actions — related

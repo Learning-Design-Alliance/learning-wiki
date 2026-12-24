@@ -49,4 +49,3 @@ In-lab demonstration with two players; Player 2 experienced all of Player 1's fe
 - [Newly developed object-snapping features (snap-to-grid, snap-to-position, snap-to-angle) increased users' abilities to complete VR assemblage tasks](snap-features-improve-assemblage-completion.md) — related
 - [Virtual objects in shared VR environments can serve as effective media for collaborative knowledge building among in-service teachers manipulating geometric shapes](virtual-objects-shared-vr-collaborative-knowledge-building.md) — related
 - [Collaborative speech strongly co-occurs with actions on virtual objects and virtual hand gestures in shared VR geometry tasks](speech-co-occurs-with-actions-and-gestures-shared-vr.md) — related
-- [The authors report the VR media design makes learners interested and learn faster](vr-media-interest-and-faster-learning.md) — related

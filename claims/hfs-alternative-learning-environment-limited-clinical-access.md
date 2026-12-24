@@ -66,7 +66,7 @@ Theme 4 preparation sub-theme. A student recounted, "It was very helpful during 
 ## Related Claims
 - [Outdated or malfunctioning mannequins and limited hospital exposure restrict the skills male nursing students can practice in simulation](hfs-limited-by-outdated-mannequins-and-hospital-exposure.md) — related
 - [Simulation Based Education Improves Outcomes](simulation-based-education-improves-outcomes.md) — a broader claim this one bears on
-- [The closer training content is to authentic clinical scenarios, the smoother its translation into practice](contextualized-teaching-facilitates-transfer.md) — related
+- [Specialty nurses and their trainers reported that the closer training content is to authentic clinical scenarios, the smoother its translation into practice](contextualized-teaching-facilitates-transfer.md) — related
 - [Male nursing students report that mannequin-based simulation bridges the gap between theoretical knowledge and practical application in maternal-newborn nursing education](hfs-bridges-theory-practice-male-nursing-students.md) — related
 - [Male nursing students report developing proficiency in essential obstetric procedures through high-fidelity simulation](hfs-develops-essential-obstetric-skills.md) — a narrower finding that bears on this claim
 - [Improved performance in the simulation environment may not transfer to real-life clinical settings, with almost no studies assessing translated clinical performance](hf-simulation-transfer-untested.md) — reports the opposite

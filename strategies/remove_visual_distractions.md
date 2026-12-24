@@ -58,9 +58,11 @@ Attention is selective and capacity-limited; salient but irrelevant visual stimu
 5. Observe on-task behavior and adjust; some learners need more stimulation than others, so treat the level of reduction as tunable per learner
 
 ## Related Strategies
+
 - [Chunking](../principles/chunking.md) — the information-side counterpart: reduce load by structuring content, not just the environment
 - [Clear Structure Presentation](../principles/clear-structure.md) — visual simplicity works together with clear sequencing of what is shown
 - [Acoustics and Noise Management](../strategies/acoustics_and_noise_management.md) — the auditory parallel of the same extraneous-load argument
+- [Treat interior wood coverage as an evidence-based design parameter for educational environments supporting sustained visual attention](wood-coverage-evidence-based-design-parameter-strategy.md)
 
 ## Examples
 - **Fisher et al. (2014) classroom experiment** — kindergarten classrooms with a heavily decorated wall display in the teaching zone; children in the decorated classroom spent more time off-task and scored lower on the instructional unit than children in a sparse classroom (Psychological Science)

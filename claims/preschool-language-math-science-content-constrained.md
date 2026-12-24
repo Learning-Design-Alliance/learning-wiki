@@ -49,5 +49,4 @@ The synthesis panel's summary of IES-supported observational work on classroom l
 ## Related Claims
 - [Preschoolers constrain exploration after direct instruction and after overhearing instruction to another child, but not after overhearing instruction to an adult or a non-pedagogical intentional action](pedagogical-inference-extends-to-overheard-child-instruction.md) — related
 - [Data collectors reported that segregated settings differed from inclusive settings in curriculum challenge, paraeducator support style, and academic feedback/expectations](segregated-settings-lower-curriculum-support-expectations.md) — related
-- In a California survey, 92 percent of elementary teachers reported limited time for science and 81 percent said English language arts and math emphasis made finding science time difficult — related
 - [Classroom composition may influence preschool learning, with opportunities to learn from peers with advanced skills suggested as beneficial](preschool-peer-composition-advanced-skills.md) — related

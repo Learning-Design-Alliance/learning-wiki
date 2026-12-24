@@ -68,7 +68,6 @@ The authors' qualitative conclusion that acknowledgments like badges and trophie
 - [Gamification shows a double-edged dynamic: controlling rewards can undermine intrinsic interest, and leaderboards cause anxiety more pronounced in undergraduates than graduate students](gamification-leaderboard-anxiety-intrinsic-motivation-tradeoff.md) — related
 - [Leaderboards increased student motivation but demotivated some students who could not reach high ranks](leaderboards-mixed-motivation-effects.md) — related
 - [Gamification shows mixed results for learning performance, especially when based on scores and leaderboards](gamification-mixed-learning-results-leaderboards.md) — related
-- Interviewed students reported heightened motivation, an active atmosphere, essential teacher guidance, and perceived reading and soft-skill gains, alongside competitive pressure — related
 - [Leaderboard gamification produced no significant improvement in autonomous motivation or self-efficacy](leaderboard-gamification-no-autonomous-motivation-self-efficacy-effect.md) — related
 - [Students perceived the leaderboard as a source of controlled motivation and self-competition rather than autonomy](students-perceive-leaderboard-controlled-motivation-self-competition.md) — related
 - [Experimental-group students perceived Duolingo's gamified elements as significant contributors to their motivation and engagement in reading](duolingo-gamified-elements-motivation-engagement-perceived.md) — related

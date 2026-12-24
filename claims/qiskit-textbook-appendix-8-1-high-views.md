@@ -45,6 +45,4 @@ Observational analysis of page views and referrals for Section 8.1 in late 2020 
 
 
 ## Related Claims
-- Referral patterns differ by chapter: search engines drive about a quarter of Chapter 3 referrals, while most Chapter 1 referrals come from within the textbook — related
 - [Views of the textbook's linear introductory sections (1.3–2.5) decay across sections, suggesting readers follow them linearly](qiskit-textbook-linear-view-decay.md) — related
-- Chapter 1 was most viewed in the latter part of 2020, whereas Chapter 3 was most viewed during the Qiskit Global Summer School — related

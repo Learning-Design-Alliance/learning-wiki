@@ -49,5 +49,4 @@ Analysis of the 2016 final-year UNSW Medicine OSCE (N=259) compared interclass c
 - [OBM2 reclassification did not meaningfully change students' mean station scores despite statistically significant small differences](obm2-negligible-mean-score-change.md) — related
 - [Implementing OBM2 increased station failure rates two- to three-fold in eight of nine OSCE stations](obm2-increased-station-failure-rates.md) — related
 - [Prior studies report OBM pass/fail decision accuracy of about 70% on simulated data and 77% for OBM2 on real data](obm-obm2-decision-accuracy-prior-studies.md) — related
-- Borderline grades constituted 4.69% of OSCE grades and were reclassified roughly evenly to Fail and Pass — related
 - [Students whose borderline grades were reclassified to Pass had significantly higher mean scores than those reclassified to Fail](reclassified-pass-higher-mean-scores-than-reclassified-fail.md) — related

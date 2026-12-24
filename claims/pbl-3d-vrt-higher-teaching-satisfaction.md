@@ -42,7 +42,7 @@ Results section of the RCT, using a self-developed satisfaction questionnaire (C
 > "The overall teaching satisfaction score was higher in the experimental group (85.92 ± 4.34) compared to the control group (74.96 ± 5.64; mean difference = 10.96, 95% CI: 8.24–13.68,P < 0.05)."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Printed statistics are inconsistent: written exam 84.72 ± 2.39 vs 79.52 ± 2.21 gives d of about 2.3, not 1.02; critical thinking totals 361.36 ± 11.46 vs 256.96 ± 8.89 imply d of about 10 and a 95% CI of about 98.6 to 110.2, not 95.1 to 113.7; the control dimensions sum to 256.00, not 256.96.
 
 ## Related Claims
 - [PBL combined with 3D-VRT produced higher critical thinking disposition scores across all seven dimensions than traditional teaching](pbl-3d-vrt-critical-thinking-all-seven-dimensions.md) — related

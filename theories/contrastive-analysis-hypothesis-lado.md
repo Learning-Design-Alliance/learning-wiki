@@ -49,4 +49,4 @@ Developed by Robert Lado in the 1950s, the contrastive analysis hypothesis "clai
 - [Address Mother Tongue Interference](../strategies/address_mother_tongue_interference.md)
 
 ## Key Sources
-- XIE Fang, JIANG Xue-mei. (2007). Error analysis and the EFL classroom teaching. US-China Education Review. https://scholar.google.com/scholar?q=Error+analysis+and+the+EFL+classroom+teaching
+- XIE Fang, JIANG Xue-mei. (2007). Error analysis and the EFL classroom teaching. US-China Education Review. https://eric.ed.gov/?id=ED502653

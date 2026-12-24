@@ -51,4 +51,5 @@ Same linear mixed-effects analysis of the nine-lesson within-subjects interventi
 - [Low-intensity exercise during university class significantly increases students' vigour during the lesson](classroom-exercise-increases-vigour.md) — related
 - [Exercise during class does not significantly affect depression, interest, sleep frequency, or mind-wandering](classroom-exercise-no-cognitive-engagement-effect.md) — related
 - [Within a person, vigour correlates positively with interest and negatively with fatigue, depression, sleepiness, and mind-wandering](vigour-within-person-correlations-engagement.md) — related
-- [Classroom movement breaks increase vigour and concentration and decrease fatigue immediately after the break](cmb-vigour-concentration-fatigue.md) — possibly the same claim (merge candidate)
+- [University students report more vigour and concentration and less fatigue right after an active classroom movement break than with no break](cmb-vigour-concentration-fatigue.md) — possibly the same claim (merge candidate)
+- [Depression and fatigue ratings rose and vigor fell from pre- to post-session in both game formats; a rise in confusion did not survive correction for multiple tests](mood-shifts-pre-post-regardless-of-format.md) — related

@@ -75,3 +75,4 @@ One-way tests in the mild dementia group (Table 3): d2 %B F = 4.364, p = 0.047, 
 - [Both study groups progressed in training performance across sessions, with larger gains in healthy older adults in most modules except attention](both-groups-progress-in-training-healthy-larger-gains.md) — related
 - [Computerized cognitive training produces a small but statistically significant improvement in cognitive performance in healthy older adults](cct-small-significant-overall-effect-healthy-older-adults.md) — a broader claim this one bears on
 - [Age category shows significant main effects on D2 attention scores, with older groups outperforming younger on TR, TA, TR+ and TR-](age-category-main-effect-d2-scores.md) — related
+- [Cognitive and mobility test results of older adults with mild dementia improved more in exergame players than in non-players, by the authors' descriptive comparison](vr-exergame-dementia-cognitive-mobility-descriptive-gains.md) — related

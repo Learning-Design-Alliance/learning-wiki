@@ -73,12 +73,10 @@ Mixed 2 × 2 ANOVA on PPVT-IV standard scores (pretest, posttest) in the randomi
 
 - [Embedded vocabulary lessons in prerecorded storybooks produce large vocabulary learning gains relative to hearing the same stories without lessons](embedded-lessons-vocabulary-gains-story-friends.md) — related
 - [World of Words showed no statistically significant effects on the Woodcock-Johnson Picture Vocabulary Subtest or the PPVT-IV](world-of-words-null-standardized-vocabulary-measures.md) — related
-- [Educators reported high satisfaction with Story Friends, but some found repeated listens and scheduling challenging](story-friends-social-validity-teachers.md) — related
 - [Story Friends produced no significant group effect on total story comprehension, but a significant group × time interaction emerged on inferential questions](story-friends-modest-comprehension-effects.md) — related
 - [Dosage and preintervention language skills showed little moderation of vocabulary treatment effects](moderation-dosage-celf-small.md) — related
 - [SBI shows no treatment effects on the Process and Applications subtest of the GMADE](sbi-no-effect-gmade-process-applications.md) — related
 - [Tier-2 vocabulary intervention had no effect on standardized measures of overall vocabulary knowledge (posttest PPVT)](tier2-intervention-no-effect-standardized-vocabulary.md) — related
-- [Despite random assignment, the Read-Aloud group displayed significantly lower general receptive vocabulary than the other two groups](read-aloud-group-lower-general-vocabulary.md) — related
 - [No intervention-control difference in receptive vocabulary (PPVT) gains over the school year](no-group-difference-receptive-vocabulary-ppvt-gains.md) — related
 - [The intervention showed no significant effect on the canonical PPVT form B general vocabulary measure](ppvt-b-null-vocabulary-effect.md) — related
 - [The intervention significantly improved children's receptive vocabulary on a context-sensitive test, with effects persisting six months after the intervention](ppvt-c-vocabulary-gains-persistent-follow-up.md) — related

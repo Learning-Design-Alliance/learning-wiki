@@ -45,5 +45,4 @@ Comparison of familiarity assignments between G lecture slides, a G instructor, 
 
 
 ## Related Claims
-- Teaching influences which items are identified as unfair: three lecturer groups agree on items 5, 25, and 28 but differ on others — related
 - [Feedback givers agree on exact urgency tiers only about a fifth of the time, with most disagreements off by a single tier](low-urgency-rank-agreement.md) — related

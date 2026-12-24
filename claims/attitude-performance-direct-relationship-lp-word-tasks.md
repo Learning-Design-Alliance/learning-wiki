@@ -50,4 +50,3 @@ Regression analysis of post-test performance in the quasi-experimental pre-test,
 - [Motivation is the most potent stepwise predictor of achievement in mathematics word problems, while anxiety and male domain make no relative contribution](motivation-strongest-stepwise-predictor-achievement.md) — related
 - [Attitude towards LP word tasks also relates to performance indirectly, mediated by the active learning heuristic problem solving approach](attitude-performance-indirect-effect-alhps-mediation.md) — related
 - [Ugandan eleventh-grade students generally held negative attitudes towards learning linear programming word tasks](negative-attitude-lp-word-tasks-ugandan-grade11.md) — related
-- [Students' ability to process results has a small positive relationship with their attitudes toward the learning environment](results-processing-small-positive-attitude-relationship.md) — related

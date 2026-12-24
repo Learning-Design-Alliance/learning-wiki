@@ -50,5 +50,5 @@ Authors' evaluation of the CCD modeling activity taught in ETRO 102 to 24 studen
 
 ## Related Claims
 - [Nine of 30 clinical-practice learning activities in the GEPC did not reach the 80% verification standard, mostly in the 11th-week formative evaluation](nine-gepc-activities-below-80-verification.md) — related
-- [Formative participants preferred post-session debriefing over in-session interruption, with timing treated as contingent on error severity](feedback-timing-post-session-debrief-preference.md) — related
+- [Several medical students preferred a debrief after an AI patient consultation over in-session interruption, except where an error is severe or safety-critical](feedback-timing-post-session-debrief-preference.md) — related
 - [OpenSciEd curriculum design goals, especially coherence from the student perspective, come into tension during unit design](open-scied-design-tensions-coherence.md) — related

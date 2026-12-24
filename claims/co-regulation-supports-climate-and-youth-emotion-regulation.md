@@ -9,7 +9,7 @@ generated:
   at: 2026-09-25
 evidence_strength: moderate
 newest_evidence: 2023
-source_checked: 2026-11-05
+source_checked: 2026-12-23
 sources:
   - id: tingey-2023
     resource: "https://www.acf.hhs.gov/opre"
@@ -33,7 +33,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · design `r2` · `q2`
-> **Currency** · newest study 2023 · checked against its sources 2026-11-05 (automated, 2 of 2 entries) · not reviewed by a person
+> **Currency** · newest study 2023 · checked against its sources 2026-12-23 (automated, 2 of 2 entries) · not reviewed by a person
 > **Evidence quality** · No study behind this claim is a peer-reviewed article with a DOI: it rests on a source with no registered publication record (a web page, book or unpublished report). It is kept because 6 design pages cite it; treat it as a lead to check, not an established finding.
 
 ## Subclaims
@@ -74,7 +74,7 @@ Youth focus group accounts in Section II.C; one student said breath to focus hel
 
 - [The evidence base for school mindfulness interventions is promising but too variable for definitive practice recommendations](mbi-evidence-base-variability-limitation.md) — the general claim this finding bears on, with the studies behind it
 - [A narrative review asserts, citing an earlier source second-hand, that behaviorist reinforcement methods are very effective in creating positive behavior in almost any learning environment](behaviorist-reinforcement-effective-positive-behavior.md) — related
-- [Using co-regulation strategies helped facilitators and youth build warm, trusting relationships](co-regulation-builds-warm-trusting-relationships.md) — related
+- [Facilitators and youth reported that co-regulation strategies helped them build warm, trusting relationships](co-regulation-builds-warm-trusting-relationships.md) — related
 - [Implementation of co-regulation strategies was shaped by classroom context, facilitator experience and mindset, and varied in ease across strategies](co-regulation-implementation-factors-context-experience-strategy-ease.md) — related
 - [Facilitators reported that co-regulation strategies strengthened their facilitation and made their interactions with youth more intentional](co-regulation-strategies-strengthen-facilitation-intentionality.md) — related
 - [Honours community members perceive a safe and supportive environment that facilitates exploring new ideas](honours-community-safe-supportive-learning-environment.md) — related
@@ -99,14 +99,12 @@ Youth focus group accounts in Section II.C; one student said breath to focus hel
 - [Students perceive a low-stress climate—supportive teacher behavior and an undistressed social environment—as a critical condition for fun in learning](low-stress-climate-fun-element.md) — related
 - [Antecedent-focused emotion regulation strategies are linked to higher-quality teacher-student interactions and better classroom management](antecedent-emotion-regulation-better-interactions.md) — related
 - [Positive school-based relationships support secondary students' learning and well-being, especially for youth experiencing poverty, trauma, and discrimination](positive-relationships-support-secondary-learning-wellbeing.md) — related
-- Most participating youth reported positive perceptions of Project With implementation, including 85 percent feeling respected all or most of the time — related
 - [The report claims six core SoLD findings should reshape teacher preparation, including that the brain is malleable, variability is the norm, and relationships catalyze learning](sold-core-findings-reshape-teacher-preparation.md) — related
 - [Educator social-emotional competency and wellbeing contribute to warm student-teacher relationships and to trusted adults who model stress management for students](educator-wellbeing-supports-student-relationships.md) — related
 - [Utah Schools for the Deaf and Blind adapted the Resilience, Rights & Respectful Relationships curriculum for intentional, direct SEL instruction with deaf students](intentional-sel-instruction-deaf-students.md) — related
 - [Teachers promoted inclusive classroom environments by organizing time and space and fostering peer inclusion](inclusive-environment-time-space-peer-inclusion.md) — related
 - [Qualitative studies depict teachers as emotional socialisers whose modelling, warmth, and structure are perceived to foster students' SEC and classroom engagement](qualitative-teacher-emotional-socialiser-perceptions.md) — related
 - [Classroom-level teacher structure is linked with students' behavioral, cognitive and emotional engagement in language classes](classroom-structure-linked-three-engagement-components.md) — related
-- Homeschooling supports learning through one-to-one support, safe environments, and special-needs accommodation — related
 - [The near-peer structure of the track was perceived to create a psychologically safe learning environment that facilitated peer teaching.](pedagogical-internship-track-near-peer-safety.md) — related
 - [Teacher empathy reduces student stress and contributes to safe learning environments and engagement](teacher-empathy-stress-engagement-safety.md) — related
 - [Near-peers' high social congruence has ambiguous effects: it enables a safe climate but makes leading discussions and sustaining productive tension harder](ambiguous-effects-of-social-congruence-in-npt.md) — related
@@ -114,7 +112,7 @@ Youth focus group accounts in Section II.C; one student said breath to focus hel
 - [Learning in the peer assessment program was facilitated by psychological safety and the quality of feedback](psychological-safety-and-feedback-quality-facilitate-pa-learning.md) — related
 - [Positive teacher–student relationships foster teacher occupational wellbeing, while student misbehaviour and difficulty regulating emotions are associated with stress](teacher-student-relationships-wellbeing.md) — related
 - [Expert teachers create positive, supportive learning environments and build close relationships marked by mutual respect and trust](expert-teachers-positive-relationships-trust.md) — related
-- [Peer mentoring for students with disabilities facilitates transition to higher education by reducing stress and supporting academic and social engagement for mentees](mentoring-transition-benefits-mentees-disabilities.md) — related
+- [Students with disabilities who were mentored by peers described less stress adjusting to university, more awareness of how to succeed academically, and more social engagement](mentoring-transition-benefits-mentees-disabilities.md) — related
 - [Post-intervention qualitative evaluation suggested the intervention promoted social competencies and positive identity, plus anger management, family communication and assertiveness](qualitative-evaluation-sel-positive-effects.md) — related
 - [Students in grades 5-9 reported generally positive experiences with Brain Agents, citing improvements in self-awareness, focus, and emotional regulation](brain-agents-positive-student-experience.md) — related
-- [Qualitative analysis identified improvement of the classroom climate that transferred from Baskin sessions to other disciplines](baskin-climate-transfer-other-subjects.md) — related
+- [Students and teachers reported a better classroom climate during a Baskin programme, and several students said it carried over to other subjects](baskin-climate-transfer-other-subjects.md) — related

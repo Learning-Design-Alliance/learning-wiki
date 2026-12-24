@@ -70,7 +70,7 @@ Sign-test analysis of 66 Phase 1 follow-up respondents found pre-to-follow-up qu
 - [Concepts learned with the framework were retained after one week, with pass rates equal or better except a 4.2% drop on compilation](scratch-quantum-one-week-retention.md) — related
 - [Among the nine studies using objective measures, six reported significant grade improvement, two no noticeable difference, and one a slight drop](objective-measures-six-of-nine-grade-improvement.md) — related
 - [Knowledge gains from the KOP game were maintained over 4 weeks and matched the control group's performance immediately after its own game play](kop-knowledge-maintenance-4-weeks.md) — a broader claim this one bears on
-- [Executive function gains from the intervention were partially retained one month later despite significant reduction](ef-gains-partially-retained-one-month.md) — related
+- [One month after the game sessions, children's executive function scores had fallen from post-test but stayed above pre-test](ef-gains-partially-retained-one-month.md) — related
 - [Follow-up knowledge scores remained higher in the intervention groups than in the control groups 2 months after the intervention](fcnpe-followup-scores-still-higher.md) — related
 - [FC through NPE did not improve patient safety knowledge retention relative to conventional teaching over 2 months](fcnpe-no-retention-advantage.md) — related
 - [Mathematics gains largely did not persist six weeks after training; only Hands-On place value improvement remained](math-gains-not-durable-at-follow-up.md) — related
@@ -81,6 +81,10 @@ Sign-test analysis of 66 Phase 1 follow-up respondents found pre-to-follow-up qu
 - [Anatomy knowledge acquired in C-IVAL is retained over two months, with no significant drop from immediate to delayed post-test](c-ival-two-month-retention.md) — related
 - [Students who used the iLearnTech AI chatbot retained Basic Technology content better four weeks after the intervention](chatbot-improves-retention-jss.md) — related
 - [Gymnasium students retained and continued improving knowledge at one month while comprehensive school students' scores remained at pre-test levels](school-type-retention-difference-delayed-posttest.md) — related
-- [Gains from the AI-literacy intervention were 86% retained at a three-month delayed post-test, with the between-group difference remaining significant (t = 6.82, p < 0.01)](delayed-post-test-86-percent-retention.md) — related
+- [Three months after an AI-literacy course, its students still scored above the comparison classes, and the share at the high level had slipped from 34.9% to 30.1%](delayed-post-test-86-percent-retention.md) — related
 - [Video-prepared students showed no statistically significant performance decline one week later](instructional-video-skills-retained-one-week.md) — related
 - [The indicator 'instructions for medication use' showed reduced performance at delayed follow-up despite overall gains](instructions-for-medication-use-declined-at-followup.md) — a narrower finding that bears on this claim
+- [Two weeks after Merrill-based training most of the knowledge gain had faded, and the difference from conventional training was no longer statistically significant](merrill-group-two-week-retention-between-group-difference-nonsignificant.md) — related
+- [QI knowledge and attitude scores were higher one month after the workshop than before it, in one uncontrolled pre-post study](qi-workshop-gains-persist-one-month.md) — related
+- [Six learners' expert-rated skill levels rose by 1.23 levels from pre-test to post-test after mechanism-guided feedback over three sessions, with partial loss between sessions, in one single-group pre-post study](mechanism-guided-cumulative-gains-retention.md) — related
+- [Knowledge gains from the 4-week SEMc were partly retained at one-month follow-up: scores stayed above baseline (d = 0.91) but fell from the immediate post-test (d = -0.75)](semc-knowledge-one-month-retention.md) — related

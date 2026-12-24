@@ -54,7 +54,6 @@ The BTAT, a researcher-developed instrument of 25 multiple-choice objective test
 - [The study's teacher-made tests showed high reliability and criterion validity against NELSON](teacher-made-grammar-tests-reliability-validity.md) — related
 - [The 16-item CT–PCK Survey shows internal consistency reliability around .71–.72 and person separation reliability of .69](ct-pck-reliability-internal-consistency.md) — related
 - [The objective-based AI literacy assessment demonstrates psychometric stability with high reliability (KR-20 = 0.862) and approximate unidimensionality](ob-ai-literacy-assessment-psychometrically-stable.md) — related
-- The equal-group tests showed high test-retest and between-group correlations, supporting the reliability of the arithmetical-reasoning marking method. — related
 - [Students taught isometric and orthographic projection with interactive whiteboard significantly outperformed chalkboard-taught students on psychomotor skills achievement](iwb-outperforms-chalkboard-technical-drawing.md) — related
 - [The facial nerve anatomy knowledge test showed high reliability with KR20 of 0.96 after pilot removal of two questions](facial-nerve-test-kr20-reliability.md) — related
 - [GenAI-assisted item sets showed lower KR-20 internal consistency reliability, and Spearman-Brown projections implied far more items would be needed to reach KR-20=0.70](genai-mcq-lower-reliability.md) — related
@@ -62,4 +61,3 @@ The BTAT, a researcher-developed instrument of 25 multiple-choice objective test
 - [SAQ test reliability (Kr-20) stayed above 0.84 before and after the workshop](saq-kr20-reliability-unchanged-above-084.md) — related
 - [Using the iLearnTech AI chatbot significantly improves junior secondary students' Basic Technology achievement](chatbot-improves-achievement-jss.md) — related
 - [The chatbot usability questionnaire and course tests showed high reliability in this study](chatbot-study-instruments-reliability.md) — related
-- [Assessment instruments for value attitudes and achievement showed acceptable internal consistency and scoring reliability](geogebra-study-assessment-instrument-reliability.md) — related

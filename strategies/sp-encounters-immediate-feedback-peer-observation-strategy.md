@@ -55,6 +55,7 @@ Learners in small groups of 4–6 observe peers in SP encounters from outside OS
 - [Offer conversation training with simulated patients to prepare international medical students for patient encounters](conversation-training-simulated-patients-international-students.md)
 - [Use SP feedback, video review, and facilitated group debriefing after each simulated encounter to build HCW skills](sp-encounter-feedback-debriefing-cycle.md)
 - [Standardized-patient simulation sessions with demonstration, practice, self-evaluation, teacher evaluation, and reflection diaries](sp-simulation-session-structure-nursing.md)
+- [Single-station simulated-patient conversation with structured feedback for psychology undergraduates](single-station-simulated-patient-conversation-psychology.md)
 
 ## Examples
 -

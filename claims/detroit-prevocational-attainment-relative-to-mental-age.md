@@ -45,8 +45,4 @@ Summary comparison of attainment on the arithmetic, language, and silent reading
 
 
 ## Related Claims
-- Sixty-three per cent of Detroit prevocational pupils have an I.Q. below .70 — related
-- 80% of Detroit prevocational pupils lie below the normal fifth-grade level in arithmetical ability — related
 - [Grouping pupils by mental age is not a reliable means of ensuring proper educational treatment](mental-age-grouping-unreliable-for-educational-treatment.md) — a broader claim this one bears on
-- 75% of Detroit prevocational pupils rate below the normal third-grade level in language completion — related
-- 86% of Detroit prevocational pupils fall below the third-grade level in silent reading — related

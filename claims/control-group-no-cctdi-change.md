@@ -53,8 +53,6 @@ Paired samples t-test on the control group (n=21); means were 4.56 pre-test and 
 - [A three-month WISE Agent intervention did not significantly increase sixth-graders' aggregate critical thinking disposition scores](wise-agent-no-aggregate-ct-gain.md) — related
 - [Descriptive means moved in opposite directions: the treatment group's critical thinking disposition mean rose while the control group's fell](ctd-means-opposite-directions.md) — related
 - [Experiment and control groups did not differ significantly on pre-test scores before the critical thinking treatment](pretest-equivalence-nursing-critical-thinking-groups.md) — related
-- The paper-based control group showed no statistically significant gain from pre-test to post-test — related
-- No significant difference between the control group's post-test and its 21-day retention test scores — related
 - [PBL and traditional teaching do not differ significantly in their effect on pre-service teachers’ critical thinking dispositions](pbl-no-difference-critical-thinking-disposition.md) — related
 - [The iHEC cohort showed higher post-rotation critical thinking disposition than the conventional cohort (Cohen's d = 0.75)](ihec-higher-critical-thinking.md) — related
 - [Digital RPP improves critical thinking disposition more than traditional group practice](rpp-digital-platform-critical-thinking-gains.md) — related
@@ -64,3 +62,4 @@ Paired samples t-test on the control group (n=21); means were 4.56 pre-test and 
 - [A 14-week structured critical thinking course raised first-year nursing students' CTDS critical thinking disposition scores relative to a control elective group](ct-course-raises-ctds-nursing-students.md) — related
 - [The AI-assisted experimental group improved significantly from pre-test to post-test on critical thinking dispositions (Wilcoxon p < 0.001)](ai-group-significant-pre-post-gain.md) — related
 - [Within-group pre-to-post critical thinking change was significant in the structured AI feedback group but not in the instructor feedback group](within-group-critical-thinking-change-ai-significant-control-not.md) — related
+- [CT test performance improved significantly after the eight-week Socratic agent intervention](socratic-agent-ct-test-improvement.md) — related

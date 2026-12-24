@@ -47,9 +47,6 @@ Quasi-experiment with pre-test/post-test control group design; 18 prospective te
 ## Related Claims
 - [The authors report that CBPS enhanced prospective teachers' collaboration and motivation](cbps-collaboration-motivation-observation.md) — related
 - [Normalized gains in HOTS aspects were moderate for communication, reasoning and connection but low for problem solving](cbps-hots-aspect-normalized-gains.md) — related
-- Tenth-grade mathematics students taught with a problem-solving approach significantly outperformed students taught by expository strategy on a post-test — related
-- Students taught with the Target-Task Problem-Solving Model significantly outperformed lecture-method students on the Performance Test on Current Electricity — related
-- Graphical calculator instruction produces significantly higher post-test performance in linear functions than traditional lecture method among Ghanaian SHS students — related
 - [POGIL instruction produces significantly higher posttest problem solving skills than traditional lecture among preservice elementary teachers](pogil-raises-posttest-problem-solving-preservice-elementary-teachers.md) — related
 - [Across all four measured HOTS skills, the experimental group's posttest means exceeded the control group's, and pretest-posttest values were significantly linear](experiment-group-higher-means-all-skills.md) — related
 - [Problem solving performance of Grade 10 learners rose significantly from pre-test to post-test after CBPSI, in one uncontrolled pre-post study](cbpsi-improves-problem-solving-performance-grade-10.md) — related
@@ -64,6 +61,8 @@ Quasi-experiment with pre-test/post-test control group design; 18 prospective te
 - [Practical STEM workshops raise trainee primary teachers' teaching self-efficacy more than traditional expository teaching](stem-workshops-raise-trainee-teacher-self-efficacy.md) — related
 - [Undergraduate students' mathematical problem-solving ability after learning with the MEAs-cloud model significantly exceeded the 50% criterion at the .05 level](meas-cloud-problem-solving-exceeds-50-criterion.md) — related
 - [Students taught with A-5E-STEM rated their higher-order thinking (collaboration tendency, critical thinking awareness, problem-solving tendency) higher than students taught with 5E-STEM or conventional didactic methods](a5e-stem-greater-higher-order-thinking-skills.md) — related
-- [PBL students showed significantly greater post-test gains in conceptual understanding and problem-solving than lecture-based controls, with a very large effect size (Cohen's d = 1.85) versus a moderate one (d = 0.72)](pbl-physics-large-gains-conceptual-problem-solving.md) — related
+- [PBL students gained more from pre- to post-test in conceptual understanding and problem-solving than lecture-taught controls (19.9 versus 6.6 points)](pbl-physics-large-gains-conceptual-problem-solving.md) — related
 - [STEM-PBL advanced mathematics instruction produced significantly higher post-test problem-solving scores than traditional teaching in higher vocational engineering students](stem-pbl-advanced-math-improves-psa-post-test.md) — a narrower finding that bears on this claim
-- [Posttest problem-solving scores were higher in the experimental group than the control group but the difference was not statistically significant](sbl-polya-go-posttest-control-difference-not-significant.md) — reports the opposite
+- [Undergraduates taught with a scenario-based, Polya-integrated Go approach did not score significantly higher on a problem-solving posttest than those given conventional instruction](sbl-polya-go-posttest-control-difference-not-significant.md) — reports the opposite
+- [A1-level students using PBL with Microsoft Copilot show larger oral-fluency gains than students receiving expository teaching](copilot-pbl-greater-fluency-gain-than-expository-teaching.md) — related
+- [GeoGebra-supported problem-based learning leads to higher 3D geometry post-test scores than lecture-based teaching among in-service primary mathematics teachers at one Ugandan college](geogebra-pbl-inservice-primary-teachers-3d-geometry-uganda.md) — related

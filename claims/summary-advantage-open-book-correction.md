@@ -48,4 +48,4 @@ In an open-book control experiment using the same materials and questions, subje
 - [Retrieval Failure Reduces Benefit](retrieval-failure-reduces-benefit.md) — related
 - [Less skilled comprehenders' inference failures stem more from incorrect premise recall, whereas skilled comprehenders fail more at integrating recalled information](different-sources-inference-failure-groups.md) — related
 - [Less skilled comprehenders make fewer knowledge-based coherence and elaborative inferences than skilled comprehenders even when the relevant knowledge is equally available](poor-comprehenders-fewer-inferences-equal-knowledge.md) — related
-- [Study form and question type interact: direct questions are answered better after summary study, indirect questions better after text study](summary-text-question-type-interaction.md) — related
+- [The advantage of summaries over full text is larger for direct than for indirect questions](summary-text-question-type-interaction.md) — related

@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "SSIBL implementations significantly increased students' motivation for learning science in specific dimensions"
-description: "SSIBL implementations significantly increased students' motivation for learning science in specific dimensions"
+title: "Students' self-reported motivation for learning science rose in specific dimensions after the SSIBL modules"
+description: "Students' self-reported motivation for learning science rose in specific dimensions after the SSIBL modules"
 id: ssibl-motivation-gains
 status: review
 generated:
@@ -28,7 +28,7 @@ sources:
     rigour: 2
 ---
 
-# SSIBL implementations significantly increased students' motivation for learning science in specific dimensions
+# Students' self-reported motivation for learning science rose in specific dimensions after the SSIBL modules
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r2` · `q2`
@@ -63,5 +63,5 @@ Wilcoxon signed-rank analysis of SMTSL motivation in the grade 10 SSIBL interven
 
 
 ## Related Claims
-- [Redesigned SSIBL chemistry curricula produced statistically significant pre-to-post scientific literacy gains in all three learning modules](ssibl-curriculum-scientific-literacy-gains.md) — related
+- [Students' self-reported scientific literacy rose significantly from pretest to posttest in all three redesigned SSIBL chemistry modules](ssibl-curriculum-scientific-literacy-gains.md) — related
 - [SSIBL students outperformed BAU students in motivational gains across all three chemistry groups](ssibl-outperformed-bau-motivation-gains.md) — related

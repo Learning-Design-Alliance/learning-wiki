@@ -49,6 +49,6 @@ A randomized controlled trial with 70 K-3 classrooms (37 intervention, 33 contro
 - [Students in WHS classrooms are rated higher on social skills at posttest than control students](whs-student-social-skills-improvement.md) — related
 - [Teachers report high satisfaction and willingness to recommend We Have Skills!](whs-high-social-validity-satisfaction.md) — related
 - [Within the experimental group, self-efficacy rose significantly from pretest to posttest and follow-up, with no significant drop from posttest to follow-up](experimental-group-within-group-self-efficacy-gain.md) — related
-- Both Blended and Behavioral professional development training significantly increased teachers' knowledge, self-efficacy, and self-reported use of instructional methods compared with a no-training control — related
 - [Both groups gained self-efficacy, but the digital RPP group improved more and more consistently](rpp-digital-platform-self-efficacy-gains.md) — related
 - [Student ratings of self-efficacy, attitudes, and behaviors show a significant preference for the blended learning model](bl-significant-preference-self-efficacy-attitudes-behavior.md) — related
+- [The pretest–posttest changes show a very large effect size for navigational knowledge (d_z = 4.45) and a large effect size for attitude (d_z = 0.79)](onboard-training-effect-sizes-dz.md) — related

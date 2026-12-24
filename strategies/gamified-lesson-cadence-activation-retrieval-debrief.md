@@ -44,7 +44,7 @@ A lesson-orchestration recipe the review distils from EFL/ESL classroom studies:
 - [The iVR-orchestrated lesson produced significantly stronger comprehension gains (troubleshooting procedure ordering) than the control group](../claims/ivr-authentic-classroom-comprehension-gains.md) [+W]
 - [No difference in motivation between the iVR-orchestrated lesson and the student video design control group](../claims/ivr-authentic-classroom-no-motivation-difference.md) [~W]
 - [Education-wide meta-analysis finds significant positive gamification effects on cognitive, motivational, and behavioural outcomes, with cognitive effects largest](../claims/gamification-has-small-positive-effects-on-learning-outcomes.md) [+M]
-- [Leaderboard gains in completion taper over time, and repeated identical quiz formats produce wear-out and speeded guessing](../claims/leaderboard-gains-taper-repeated-use-wear-out.md) [~W]
+- [Leaderboard gains in completion taper over time, and over-repeated quiz cycles can lead to small wear-out patterns and guessing under strict timers](../claims/leaderboard-gains-taper-repeated-use-wear-out.md) [~W]
 - [Students report gamified EFL/ESL activities as enjoyable and motivating, with low-to-moderate anxiety](../claims/students-report-enjoyment-low-moderate-anxiety-gamified-efl.md) [~W]
 - [Team-based competitive–collaborative setups outperform pure competition on behavioural indicators](../claims/team-competitive-collaborative-beats-pure-competition.md) [~W]
 

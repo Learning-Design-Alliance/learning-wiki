@@ -52,3 +52,4 @@ Quasi-experimental pretest-posttest control group study of 130 eighth-grade stud
 - [NHT outperforms conventional learning on creative thinking gains at both high and medium school ranks](nht-gains-across-school-ranks.md) — a narrower finding that bears on this claim
 - [NHT learning yields a higher normalized gain in mathematical creative thinking ability than conventional learning](nht-higher-normalized-gain-than-conventional.md) — possibly the same claim (merge candidate)
 - [Students' mathematical creative thinking ability is lowest on complex tasks requiring idea extension and linking facts to mathematical models](creative-thinking-lowest-on-complex-tasks.md) — related
+- [A Bugis culture-based STEAM class with AR and GeoGebra did not score significantly higher on creative thinking than a STEAM-only class (posttest p = .149; normalized gain p = .054)](bugis-steam-posttest-gain-higher-than-control.md) — related

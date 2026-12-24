@@ -74,7 +74,6 @@ Random-effects meta-analysis using Pearson's r to correlate emotional intelligen
 ## Related Claims
 
 - [Spiritual intelligence is positively correlated with student achievement (pooled r = 0.36)](spiritual-intelligence-correlated-student-achievement.md) — related
-- No significant differences between high school and university students in spiritual intelligence, emotional intelligence, or achievement means — related
 - [Pooled mean scores: achievement 15.91, spiritual intelligence 138.27, emotional intelligence 128.94](pooled-mean-scores-si-ei-achievement.md) — related
 - [Emotional intelligence is significantly but weakly positively correlated with academic success in undergraduate MD programs (r = .13)](ei-weakly-predicts-md-academic-success.md) — a narrower finding that bears on this claim
 - [Emotional intelligence is significantly, low-to-moderately associated with academic performance in secondary education (Z = 0.26)](ei-academic-performance-meta-association-z026.md) — related

@@ -43,7 +43,7 @@ The study directs mathematics teachers to build a classroom climate in which err
 
 ## Claims
 
-- [Error analysis-based learning produced a statistically significant improvement in seventh-grade students' proportional reasoning post-test scores, with a large effect](../claims/error-analysis-proportional-reasoning-gain.md) [+M]
+- [Seventh graders in a class taught proportion through error analysis scored higher on the proportional reasoning post-test than a parallel class taught without it, a large difference](../claims/error-analysis-proportional-reasoning-gain.md) [+M]
 - [Experimental-group students reported that error analysis-based learning reduced their fear of making errors and improved their attitudes toward learning mathematics](../claims/error-analysis-reduced-error-fear.md) [+W]
 - [Interviewed experimental-group students reported that error analysis-based learning improved their understanding of proportional reasoning concepts and skills](../claims/error-analysis-interview-understanding-gains.md) [+W]
 

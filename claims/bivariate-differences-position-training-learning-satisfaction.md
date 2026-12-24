@@ -54,7 +54,6 @@ Chi-square/ANOVA comparisons across the 342-nurse sample (Table 1) found "statis
 - [Sociodemographic and job-related characteristics differ across competence profiles](sociodemographic-differences-across-profiles.md) — related
 - [Latent profile analysis identifies three palliative care core competency subgroups among ICU nurses: low (21.6%), medium (47.2%) and high (31.2%)](lpa-three-palliative-competency-profiles.md) — related
 - [NM competence shows no statistically significant differences by gender, age, department, years of work, education or title](no-nm-competence-differences-demographics.md) — related
-- Academic success shows no statistically significant association with gender, marital status, GPA, academic year, residence status, or income adequacy — related
 - [Previous experience with e-learning is the only demographic characteristic associated with nursing students' satisfaction with e-learning](previous-elearning-experience-associated-satisfaction.md) — related
 - [Job satisfaction increases significantly with seniority among core psychiatry trainees, but the cross-sectional design cannot confirm a causal trend](job-satisfaction-increases-with-seniority.md) — related
 - [Bivariate analyses link regional economic level, parental status, willingness to train, and experience to good SECD practice rates](bivariate-secd-practice-characteristics.md) — related

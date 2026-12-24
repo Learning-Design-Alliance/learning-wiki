@@ -46,6 +46,4 @@ Cross-case interview finding in this qualitative study. Instructor B observed th
 
 ## Related Claims
 - [The novice instructor's approach to paired teaching likely mediates how much they learn about teaching](novice-approach-mediate-paired-teaching-learning.md) — related
-- Human relationships are primary means of education, and knowledge of humans' unlearned tendencies is necessary to efficient planning for education in general. — a broader claim this one bears on
 - [During pair-teaching, novices taught in a manner consistent with the existing reformed course structure](novices-taught-reformed-style-while-pairing.md) — related
-- [Teacher-student compatibility dynamics may impact the efficiency of teaching: not every teacher gets along well with every student group](teacher-student-group-compatibility-dynamics.md) — related

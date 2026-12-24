@@ -45,7 +45,6 @@ Narrative background synthesis of parent-perception studies cited in the protoco
 
 
 ## Related Claims
-- The synthesis will address three research questions on stakeholder experiences, influencing factors, and required implementation strategies for classroom AAC — related
 - [Barriers to integrating AAC into daily routines and accessing AAC programs are frequently reported despite high perceived benefits](aac-access-and-integration-barriers-frequent.md) — related
 - [Parents more often report initial difficulty accepting AAC than continued difficulty after time has passed](aac-acceptance-difficulty-declines-over-time.md) — related
 - [Parental awareness of alternative AAC systems is limited, and only about one-third agree AAC systems are suitable for all children](limited-parental-awareness-of-alternative-aac-systems.md) — related
@@ -55,5 +54,4 @@ Narrative background synthesis of parent-perception studies cited in the protoco
 - [AAC users report device useability difficulties, high cognitive load when learning communication systems, and poor physical and sensory access](aac-user-barriers-cognitive-load-access.md) — related
 - [Conflated program rationales can place competing and unrealistic expectations on scholarship students](competing-rationales-burden-students.md) — related
 - [Rate limiters restrict individual learning trajectories and educators can mediate them](rate-limiters-restrict-learning-trajectories.md) — related
-- Polled MICA members who discontinued VW use most often cited lack of time, with avatar stigma and user-experience quality as additional factors — related
 - [Time was a key parental barrier to implementing physical literacy activities at home, with facilitators including simple, inclusive activities and minimal equipment](playshop-home-implementation-barriers-facilitators.md) — related

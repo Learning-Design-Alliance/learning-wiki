@@ -49,7 +49,6 @@ Literature synthesis in the processing-feedback section. The paper cites Essien 
 ## Related Claims
 
 - [Students report negative experiences with ChatGPT including inaccurate outputs, lack of emotional connection, and risk of overreliance, which constrain competence](chatgpt-negative-experiences-inaccuracy-overreliance.md) — related
-- Human guidance remains essential for ethical grounding when integrating AI with situated learning, including resisting complacency toward generative AI outputs — related
 - [The most frequent limitation of AI in instructional design is content reliability and transparency (16 of 28 studies, 57.14%)](ai-id-limitation-content-reliability-transparency.md) — a broader claim this one bears on
 - [Reviewed literature reports risks of overreliance, AI errors in complex tasks, and students' uncritical acceptance of AI-generated outputs](ai-math-risks-overreliance-errors-uncritical-trust.md) — related
 - [Students perceive LLM chatbots as useful for learning but requiring critical use, reporting hallucinations, overconfidence, and dependency risks](students-view-llms-useful-but-requiring-critical-use.md) — possibly the same claim (merge candidate)
@@ -87,8 +86,10 @@ Literature synthesis in the processing-feedback section. The paper cites Essien 
 - [Students accept GenAI output uncritically, producing work with false information and made-up sources](students-accept-genai-output-uncritically.md) — related
 - [No significant program-of-study differences emerged on the unethical-bias, transparency, or information-literacy items](no-program-differences-bias-transparency-items.md) — related
 - [Structured AI integration can promote critical thinking while biased outputs and limited transparency raise ethical concerns](structured-ai-integration-critical-thinking.md) — related
-- [AI hallucinations, digital literacy gaps, and cultural biases underscored risks of over-reliance and superficial engagement](gai-risks-over-reliance-superficial-engagement.md) — related
+- [Undergraduates using ChatGPT reported unreliable output, difficulty understanding the tool and one-sided answers, which the authors read as risks of over-reliance and superficial engagement](gai-risks-over-reliance-superficial-engagement.md) — related
 - [ChatGPT cannot produce the latest information because of a limited time frame](chatgpt-limited-time-frame-latest-information.md) — a narrower finding that bears on this claim
 - [GenAI use introduces three new metacognitive difficulties: Interruption, Mislead, and Progression](genai-new-metacognitive-difficulties.md) — related
 - [Learning analytics can reveal patterns such as repeated coursework difficulties or reduced participation, but must prompt human review rather than automatic high-risk classification](learning-analytics-prompt-human-review-support.md) — related
 - [Prompt engineering significantly improved the quality of ChatGPT-generated EFL writing feedback, per Algobaei & Alzain (2026)](prompt-engineering-improves-chatgpt-feedback-quality.md) — related
+- [Students identify over-reliance, hallucinated outputs, and cognitive dependency as key limitations of AI in medical training](ai-limitations-overreliance-hallucination-dependency.md) — related
+- [Unverified AI-generated text contains significant rates of hallucinated or inaccurate references and confidently declared errors](unverified-ai-text-hallucinated-references.md) — related

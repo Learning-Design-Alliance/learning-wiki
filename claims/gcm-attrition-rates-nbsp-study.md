@@ -45,5 +45,4 @@ Attrition analysis in the Methods: of 38 recruited participants, 10 were exclude
 
 
 ## Related Claims
-- Stakeholders rate forty of one hundred brainstormed statements as highly relevant for inclusive and effective NbSP course design for allied health professionals — related
 - [Stakeholder statements cluster into seven themes for NbSP pedagogy, with highest congruence in nature self-development and nature-connection clusters](seven-stakeholder-clusters-nbsp-pedagogy.md) — related

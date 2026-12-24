@@ -50,7 +50,6 @@ Paired t-test in the intervention group (n = 133) of the experimental study, com
 - [SBLE significantly reduces cynicism among nursing students](sble-reduces-cynicism-nursing-students.md) — related
 - [Within the traditional classroom instruction group, burnout dimensions did not change significantly from pre-test to post-test](control-group-no-burnout-changes.md) — related
 - [A simulation-based group showed stronger emotional and clinical preparedness and knowledge-to-practice conversion than a seminar-based comparison group](sble-group-stronger-than-seminar-eol-preparedness.md) — related
-- Simulation-based learning experiences are being used to teach palliative and end-of-life communication skills to nursing students and clinicians — related
 - [Emotional exhaustion and depersonalization show no significant bivariate correlation with patient safety competency](burnout-dimensions-null-bivariate-psc.md) — related
 - [Pre-post evaluations in reviewed SBLE studies report significant gains in EOL knowledge and attitudes, but not uniformly across studies](pre-post-sble-gains-mixed.md) — related
 - [Interventions to reduce burnout are effective in reducing total burnout in students (g+ = 0.90)](interventions-reduce-total-student-burnout.md) — a broader claim this one bears on
@@ -60,3 +59,4 @@ Paired t-test in the intervention group (n = 133) of the experimental study, com
 - [Burnout (exhaustion and cynicism) decreased in both the intervened group and the stressed control group, but not the healthy control group](burnout-decreased-in-intervened-and-stressed-controls.md) — related
 - [VR-based preoperative education is associated with statistically significant decreases in emotional exhaustion and increases in personal accomplishment among new nurses](vr-education-reduces-emotional-exhaustion-improves-accomplishment.md) — related
 - [VR-based preoperative education shows no statistically significant change in depersonalization](vr-education-depersonalization-unchanged.md) — related
+- [Focus group students said back-to-back tutorials close to exams left them mentally exhausted and less able to take part](back-to-back-tutorials-fatigue-reduced-efficacy.md) — related

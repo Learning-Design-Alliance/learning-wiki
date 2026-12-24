@@ -76,7 +76,6 @@ The key findings compare disability groups: "youth with emotional disturbance or
 ## Related Claims
 
 - [Youth with an IEP became more engaged in school and extracurricular activities over the past decade, with little change in grade retention, suspensions, and expulsions](iep-youth-increased-school-engagement-2003-2012.md) — related
-- Over the past decade (2003–2012), high school youth with an IEP became more engaged in school and extracurricular activities — related
 - [Among 2012 disability groups, youth with intellectual disability, autism, deaf-blindness, multiple disabilities, and orthopedic impairments were most at-risk in preparation for life after high school](five-disability-groups-most-at-risk-transition-preparation.md) — related
 - [From 2003 to 2012, youth with disabilities showed greater school engagement and support use but became less likely to participate in some key transition activities](engagement-up-transition-activities-down-2003-2012.md) — a broader claim this one bears on
 - [Grade retention, suspensions, and expulsions among youth with an IEP showed little change over the past decade](iep-youth-discipline-retention-little-change-decade.md) — a broader claim this one bears on

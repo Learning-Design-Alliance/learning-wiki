@@ -24,10 +24,10 @@ MC-Duell is an AngularJS and ExpressJS web application developed by Kirsch for r
 ### Claims
 
 - [Students invested minimal weekly time in the competitive quiz game](../claims/mc-duell-minimal-time-investment.md) [+W]
-- [Most surveyed students in one elective evidence-based-medicine course rejected competition in the gamified e-learning programme (31 of 42)](../claims/students-rejected-competition-mc-duell.md) [-W]
-- [Expectations that MC-Duell would activate students to study EbM more frequently and enjoyment declined after training](../claims/mc-duell-motivation-expectations-declined.md) [-W]
+- [Before using a competitive quiz game, most surveyed students in one elective evidence-based-medicine course said they did not enjoy competing with fellow students (31 of 42)](../claims/students-rejected-competition-mc-duell.md) [-W]
+- [Smaller shares of students rated MC-Duell as activating or enjoyable after training than had expected it to be, but the authors attribute the changes to chance](../claims/mc-duell-motivation-expectations-declined.md) [-W]
 - [MC-Duell training produced no evidence of improved e-test performance; score gains were attributable to chance](../claims/mc-duell-no-e-test-learning-effect.md) [-W]
-- [Peer competition and focus on the activity were the most highly rated engagement aspects of gamified TP ARS games, with most flow-related prompts endorsed by at least 85% of respondents.](../claims/peer-competition-focus-top-engagement-aspects.md) [+W]
+- [Medical students rated friendly peer competition and focus on the activity highest among the engagement features of gamified TurningPoint games, and focus on the prize lowest](../claims/peer-competition-focus-top-engagement-aspects.md) [+W]
 - [Competition-widget modules increase engagement: more time in the training module and more tests taken, with less self-reported outside study time](../claims/competition-widgets-increase-module-engagement.md) [+M]
 - [Internal medicine residents identified the leaderboard as the single most important motivator of participation in a gamified knowledge competition.](../claims/leaderboard-top-motivator-residents-kaizen-im.md) [+M]
 - [The multiple-choice practice advantage over true—false practice on comprehension outcomes was consistently observed across Experiments 2, 3, and 4](../claims/mc-over-tf-advantage-consistent-across-experiments.md) [+M]

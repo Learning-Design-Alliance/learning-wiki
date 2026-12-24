@@ -46,10 +46,8 @@ The brief reports that "Academic rebounding in reading and math continued in fal
 
 
 ## Related Claims
-- Student achievement remained below typical-year levels in fall 2022, with full recovery projected several years away — related
 - [Progress toward pandemic academic recovery stalled in the 2022-23 school year despite continued learning](2022-23-achievement-stalled-pandemic-recovery.md) — related
 - [Evidence of academic rebounding in 2021-22 appeared across all school-poverty levels](rebounding-across-all-school-poverty-levels.md) — related
-- Pandemic achievement gaps in math and reading continued to narrow from spring 2021 through fall 2022 — related
 - [Reading and math achievement gains in 2021-22 paralleled pre-pandemic trends in many grades, with stronger rebounding in math and among younger students](pandemic-rebound-2021-22-gains-paralleled-prepandemic.md) — related
 - [Students lost less ground over summer 2022 compared to pre-pandemic summer-loss trends](less-summer-loss-2022-than-pre-pandemic.md) — related
 - [Current third-graders showed the largest reading achievement gap and the least rebounding](third-graders-largest-reading-gap-least-rebounding.md) — a narrower finding that bears on this claim

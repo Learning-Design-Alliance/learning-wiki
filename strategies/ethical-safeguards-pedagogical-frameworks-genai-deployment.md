@@ -58,6 +58,7 @@ This strategy directs educators and policymakers to pair any GenAI assessment de
 - [Pair the scale with student-facing guidelines and multimedia on ethics, citation, limitations, and privacy](pair-aias-with-student-facing-guidelines.md)
 - [Establish ethical safeguards and debrief participants when piloting LLM tools with learners](ethical-safeguards-debrief-llm-pilots.md)
 - [Safeguard LLM feedback for students by stripping identity information, limiting interaction rounds, and forcing validated JSON output](llm-feedback-safety-safeguards-strategy.md)
+- [Use structured prompt engineering, teacher-guided contextualization, and source-verification pathways when deploying AI historical personas](structured-prompt-verification-ai-history-strategy.md)
 
 ## Examples
 -

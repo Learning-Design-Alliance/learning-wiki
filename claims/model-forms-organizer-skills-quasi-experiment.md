@@ -9,6 +9,7 @@ generated:
   at: 2026-12-01
 evidence_strength: moderate
 newest_evidence: 2026
+source_checked: 2026-12-23
 sources:
   - id: gofurova-2026
     resource: "https://doi.org/10.37547/pedagogics-crjp-07-11-02"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2`
-> **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2026 · checked against its sources 2026-12-23 (automated, 1 of 1 entry) · not reviewed by a person
 > **Design limits** · Gofurova 2026: groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-01)
 
 ## Subclaims
@@ -48,7 +49,7 @@ Quasi-experimental pretest–posttest design with non-equivalent control groups 
 ## Related Claims
 - [Uzbek teacher preparation for conceptual tables and graphic organizers is insufficient: no instructional hours in the methods course and only about 20% of textbook tasks use organizers](curricular-gaps-organizer-preparation.md) — related
 - [Using the developed CoCalc method produced statistically significant differences in professional competency formation levels between experimental and control groups of pre-service mathematics teachers after the forming stage](cocalc-method-significant-competency-gains.md) — related
-- [Flipped classroom instruction produced higher achievement posttest scores than traditional instruction in an instructional technologies course for pre-service mathematics teachers](flipped-classroom-higher-achievement-preservice-math.md) — related
+- [Pre-service mathematics teachers in a flipped instructional technologies course scored higher on the achievement posttest than a traditionally taught group, in a quasi-experiment](flipped-classroom-higher-achievement-preservice-math.md) — related
 - [Peer instruction produced significantly higher post-test conceptual comprehension scores than traditional lecture in a pre-service teacher methodology course](peer-instruction-higher-posttest-conceptual-comprehension.md) — related
 - [A CoCalc-based method increased professional competency levels of pre-service mathematics teachers relative to traditional instruction in a 2017 pedagogical experiment](cocalc-method-raises-math-teacher-competency-levels.md) — related
 - [Pre-service teachers taught with flipped learning scored significantly higher than lecture-taught peers on the first, second and final exams, but not on final grade](flipped-learning-higher-exam-scores-preservice-teachers.md) — related
@@ -57,3 +58,5 @@ Quasi-experimental pretest–posttest design with non-equivalent control groups 
 - [The graphic-organizer treatment group improved significantly from pretest to posttest while the traditional-method control group did not](go-treatment-significant-prepost-gain-fractions.md) — related
 - [In the experimental group, the share of students at a high graphic digital competence level rose to 40.9% while the low-level share declined to 9.1% after the intervention](cl-eg-level-redistribution.md) — related
 - [A modular three-component instructional framework produced a statistically significant pre–post gain in graphic digital competence in the experimental group, while the control group showed no significant change](cl-eg-prepost-gdc-gain.md) — related
+- [Students taught with a chatbot-supported system that included a new distance course showed larger gains in digital-culture levels than a traditionally taught control group](chatbot-system-effective-digital-culture.md) — related
+- An innovative teacher-training model was more effective than a traditional model in developing pre-service teachers' professional competencies — related

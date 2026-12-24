@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Flipped classroom produced significantly higher English proficiency than traditional teacher-centered teaching in first-year Chinese pre-service teachers
-description: Flipped classroom produced significantly higher English proficiency than traditional teacher-centered teaching in first-year Chinese pre-service teachers
+title: "First-year Chinese pre-service teachers in a flipped classroom scored significantly higher on an English proficiency post-test than those in a traditional teacher-centered classroom"
+description: "First-year Chinese pre-service teachers in a flipped classroom scored significantly higher on an English proficiency post-test than those in a traditional teacher-centered classroom"
 id: flipped-classroom-main-effect-english-proficiency
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 1
 ---
 
-# Flipped classroom produced significantly higher English proficiency than traditional teacher-centered teaching in first-year Chinese pre-service teachers
+# First-year Chinese pre-service teachers in a flipped classroom scored significantly higher on an English proficiency post-test than those in a traditional teacher-centered classroom
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2` · `i3` large
@@ -50,7 +50,8 @@ Two-way ANOVA of IELTS post-test scores in a 2×2 quasi-experiment with 120 firs
 - [Urban pre-service teachers significantly outperformed their urban peers in the traditional classroom under the flipped approach, while rural pre-service teachers showed no significant difference between approaches](urban-benefit-flipped-rural-no-difference.md) — related
 - [Urban pre-service teachers significantly outperformed rural classmates in the flipped classroom, but no significant urban–rural difference emerged in the traditional classroom](urban-rural-gap-flipped-not-traditional.md) — related
 - [Teaching approach interacted with educational background in affecting English proficiency](teaching-approach-background-interaction-english-proficiency.md) — related
-- [Flipped classroom instruction produced higher achievement posttest scores than traditional instruction in an instructional technologies course for pre-service mathematics teachers](flipped-classroom-higher-achievement-preservice-math.md) — related
+- [Pre-service mathematics teachers in a flipped instructional technologies course scored higher on the achievement posttest than a traditionally taught group, in a quasi-experiment](flipped-classroom-higher-achievement-preservice-math.md) — related
 - [Pre-service teachers taught with flipped learning scored significantly higher than lecture-taught peers on the first, second and final exams, but not on final grade](flipped-learning-higher-exam-scores-preservice-teachers.md) — related
 - [Second-year nursing students taught with blended learning combined with a flipped classroom design achieved significantly higher course grades than students taught by traditional teacher-centred learning](blended-flipped-learning-higher-nursing-course-grades.md) — related
 - [Flipped classroom instruction produced significantly better post-test writing scores than traditional instruction among Iraqi EFL sophomores](fci-improves-iraqi-efl-writing-posttest.md) — related
+- [PBL produced higher student feedback ratings than traditional teaching on 10 of 11 course-evaluation items among Chinese master's students](pbl-higher-student-feedback-graduate-course-china.md) — related

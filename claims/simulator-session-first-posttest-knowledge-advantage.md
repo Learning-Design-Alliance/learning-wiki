@@ -67,3 +67,4 @@ The randomization check reported "no statistical differences between the two stu
 - [Both groups improved knowledge scores from pre-test to 1st post-test, with positive progression across tests in both arms](both-groups-improved-pre-to-first-posttest.md) — related
 - [Undergraduate physiotherapy students in a guided self-study program scored significantly better on the OSCE and written exam than control-group students in an intention-to-treat analysis](gss-better-osce-mc-exam-scores.md) — related
 - [Simulation training added roughly a 12-percentage-point knowledge gain in the intervention group, from 66.7% to 79.2% mean MCQ correct](simulation-added-twelve-point-mcq-gain.md) — related
+- [Fifth-year medical students scored higher on an ultrasound knowledge post-test after three short simulation sessions than a waitlist group (3.27 versus 2.25 out of 10)](ultrasound-simulation-knowledge-gain-mandatory-curriculum.md) — related

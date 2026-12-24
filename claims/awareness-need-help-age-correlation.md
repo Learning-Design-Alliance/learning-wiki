@@ -46,4 +46,4 @@ Analysis of the 32 children who asked no questions during the test session, eval
 
 ## Related Claims
 - [High-achieving 4th-graders were the only group to achieve a significant positive correlation between self-evaluations and performances in tasks 2 and 3 of the first triad](high-achieving-fourth-graders-self-evaluation-correlation.md) — a narrower finding that bears on this claim
-- [Low-achieving 2nd-graders overestimated their abilities and did not seek help even when they objectively needed it](low-achievers-illusory-confidence-no-help-seeking.md) — related
+- [Some low-achieving 2nd-graders overestimated their abilities and did not always seek help even when they objectively needed it](low-achievers-illusory-confidence-no-help-seeking.md) — related

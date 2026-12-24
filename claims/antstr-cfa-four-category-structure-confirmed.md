@@ -76,4 +76,3 @@ First-level CFA fit indices reported after establishing covariance between the 1
 - [Confirmatory factor analysis supports the three-factor structure (Communication, Motor, Maladaptive Behavior) of the sCPEP-3 Performance Test, though RMSEA (0.16) exceeded the stated cutoff](scpep3-factorial-validity-cfa.md) — related
 - [A five-factor model of non-technical skills fits both self- and peer-assessment data in confirmatory factor analysis](trent-five-factor-cfa-fit.md) — related
 - [Confirmatory factor analysis supported the five-factor structure of the 20-item competency survey, with all factor loadings between 0.72 and 0.88](ipbl-competency-survey-cfa-validation.md) — related
-- [The LDSS two-factor model (visual and phonetic spelling) achieved acceptable fit and significant factor loadings, supporting the scale's reliability](ldss-two-factor-structure-validated.md) — a narrower finding that bears on this claim

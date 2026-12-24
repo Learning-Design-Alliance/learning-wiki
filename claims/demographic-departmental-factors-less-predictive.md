@@ -45,6 +45,5 @@ Feature-importance and distribution analysis (Fig. 4) of the less important fact
 
 
 ## Related Claims
-- Faculty at institutions offering only bachelors degrees in physics were more likely than faculty at any other institution type to have experience teaching computation — related
 - [Student characteristics such as race and gender identity were not strong predictors of resource-use profile membership; only two pairwise comparisons were significant.](few-demographic-predictors-resource-profiles.md) — related
 - [The most predictive factors of faculty having experience teaching computation are using computation in research with students, not personally using computation, and beliefs that computation brings new physics and new problems to the classroom](meaningful-factors-faculty-computation-teaching.md) — related

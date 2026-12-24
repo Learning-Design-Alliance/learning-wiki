@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Identical feedback labeled as teacher-generated is rated more favorably than when labeled AI-generated across all seven perception dimensions, though differences do not reach statistical significance
-description: Identical feedback labeled as teacher-generated is rated more favorably than when labeled AI-generated across all seven perception dimensions, though differences do not reach statistical significance
+title: "Learners' ratings of identical feedback did not differ significantly whether it was labeled teacher-generated or AI-generated, though six of seven dimensions leaned toward the teacher label"
+description: "Learners' ratings of identical feedback did not differ significantly whether it was labeled teacher-generated or AI-generated, though six of seven dimensions leaned toward the teacher label"
 id: teacher-label-favorable-perceptions-non-significant
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 2
 ---
 
-# Identical feedback labeled as teacher-generated is rated more favorably than when labeled AI-generated across all seven perception dimensions, though differences do not reach statistical significance
+# Learners' ratings of identical feedback did not differ significantly whether it was labeled teacher-generated or AI-generated, though six of seven dimensions leaned toward the teacher label
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3` · `i2` medium
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i2` Advanced CSL learners rated the same feedback more favorably when labeled teacher feedback, with a small-to-medium effect on perceived accuracy (d = 0.46) but no statistically significant group difference on any dimension. [→ Haiyan Yu 2026](#haiyan-yu-2026)
+`q3 i2` Advanced CSL learners' ratings of the same feedback showed no statistically significant difference by label on any dimension; means leaned toward the teacher label on six of seven, most for perceived accuracy (d = 0.46, p = .107), and toward the AI label on intention. [→ Haiyan Yu 2026](#haiyan-yu-2026)
 
 ## Evidence
 
@@ -45,9 +45,8 @@ Independent-samples t-test comparing perceptions of 52 randomly assigned advance
 
 
 ## Related Claims
-- [The AI-label group made significantly more textual revisions, particularly replacements, than the teacher-label group despite rating the identical feedback less favorably](ai-label-more-revisions-dissociation.md) — related
-- [Intention to receive additional feedback was the only perception dimension on which the AI-label group reported a higher mean](intention-higher-for-ai-label.md) — reports the opposite
+- [Learners told that feedback came from AI made significantly more replacements when revising than learners told the same feedback came from a teacher, though their ratings of the feedback did not differ significantly](ai-label-more-revisions-dissociation.md) — related
+- [Intention to receive more feedback was the only favorable perception on which the AI-label group's mean was higher than the teacher-label group's, and the difference was not significant](intention-higher-for-ai-label.md) — reports the opposite
 - [Non-significant revision differences consistently favored the AI-label group for deletions and additions, while re-ordering slightly favored the teacher-label group](other-revision-types-ai-favoring-trend.md) — related
 - [Under blind conditions, students rated GenAI feedback more positively than tutor-generated feedback, with a statistically significant difference only on Genuineness favouring GenAI](genai-feedback-rated-higher-genuineness-blind.md) — related
 - [Both instructor and AI-generated feedback were perceived positively, with instructor feedback rated higher descriptively on all four perception dimensions](both-feedback-types-perceived-positively.md) — related
-- [Students rated LLM-generated explanations more favorably than instructors across all evaluation dimensions](students-rate-llm-explanations-favorably-instructors-cautious.md) — related

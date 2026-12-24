@@ -38,7 +38,7 @@ Chwen Jen Chen, Seong Chong Toh, & Wan Mohd Fauzy Wan Ismail. (2005). Are Learni
 
 `q3 · i3` · `causal · r2`
 
-One-way ANCOVA (pre-test as covariate) on gain scores of assimilator learners across the three learning modes in the experimental study. The article reports η2 = 0.284, "which in Cohen's (1988) terms would be considered a large eﬀect size", with adjusted means of 31.727 (guided VR), 14.807 (Non VR) and 12.455 (non-guided VR).
+One-way ANCOVA (pre-test as covariate) on gain scores of assimilator learners across the three learning modes, in a quasi-experiment with intact classes assigned to modes. The article reports η2 = 0.284, "which in Cohen's (1988) terms would be considered a large eﬀect size", with adjusted means of 31.727 (guided VR), 14.807 (Non VR) and 12.455 (non-guided VR).
 
 > "After adjusting for the pre-test scores, there was a signiﬁcant diﬀerence between the assimilator learners of the three learning modes on the gain scores, F(2, 96) = 19.017, p = 0.000."
 

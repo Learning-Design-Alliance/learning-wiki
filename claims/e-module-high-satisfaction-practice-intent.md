@@ -64,8 +64,6 @@ Self-reported intent to change practice on the postmodule survey; 60 (87%) said 
 
 
 ## Related Claims
-- Students reported positive perceptions of the e-LbC session, with 90% agreeing it improves future clinical reasoning and 62% satisfied overall — related
-- [Participants rated SOPHIE 2.0 as engaging, easy to use, and clinically relevant in a self-service format](sophie2-high-perceived-usability-and-value.md) — related
 - [Students rate the SBE ophthalmology workshop highly on relevance, clarity, facilitation, and applicability to future clinical practice](sbe-ophthalmology-workshop-feedback-ratings.md) — related
 - [Nursing students reported high satisfaction and usability for the clinical-skills app, with all respondents satisfied and recommending it](nursing-app-high-satisfaction-usability.md) — related
 - [Trainees report high satisfaction with simulation-based training and willingness to continue using simulators](trainees-satisfied-sbt-lapsim.md) — related
@@ -75,16 +73,13 @@ Self-reported intent to change practice on the postmodule survey; 60 (87%) said 
 - [87% of surveyed pediatric cardiologists would attend a Chagas-related lecture and 64% said such education would yield practical clinical knowledge](chagas-education-demand-lecture-attendance.md) — related
 - [Text mining of positive-feedback responses found 'easy', 'clear' and 'concise' as the three most common words, while improvement responses most often said 'nothing'](text-mining-frequent-words-feedback.md) — related
 - [Trainees reported high satisfaction with the module, with all respondents agreeing the training was excellent and 91% finding the content relevant to practice](wbl-module-satisfaction-neonatal-cus.md) — related
-- Almost 100% of learners would recommend the modules to others and intended to take future UMC courses — related
 - [Staff who attended the therapist-assisted e-learning rated it positively, saying it exceeded expectations](e-learning-exceeded-staff-expectations.md) — related
 - [Most learners thought they would be able to apply the knowledge in practice, though fewer for module 5 than modules 1-4](most-learners-could-apply-knowledge-in-practice.md) — related
-- Most workshop participants planned to apply the training in clinical practice and to share it with other health professionals and students — related
 - [Staff reported universally high satisfaction with the tele-education program](high-staff-satisfaction-tele-education.md) — related
 - [Course non-completers report similar educational and professional benefits to completers](non-completers-report-similar-benefits.md) — related
 - [After the course, 92% of participants said they would recommend it and 98% reported that the course would influence their practice](teolc-high-satisfaction-practice-influence.md) — related
 - [APC participants rated the course content as relevant to their work and would recommend it](apc-survey-relevance-recommendation.md) — related
 - [Participants rated the educational materials favorably, with about a third reporting the information was confusing](participant-feedback-material-ratings.md) — related
-- Most students who completed the feedback survey rated the peri-simulation educational intervention as beneficial to their learning — related
 - [Students rated the ELPAS course as usable and were satisfied with all three modules](elpas-usability-satisfaction.md) — related
 - [Participants rate the AR childbirth simulator favorably on usability and educational value](positive-perception-ar-birth-simulator.md) — related
 - [Most South Pacific participants viewed simulation favorably as a learning modality at 6 months and two-thirds reported applying course skills in clinical practice at 6 months](south-pacific-simulation-skills-applied-clinically.md) — related

@@ -49,7 +49,6 @@ Behavioral analysis in a quasi-experimental classroom MMLA study (N=37) found no
 - [Learning-Style Preferences](../learner-variables/learning-style-preferences.md) — moderator: an effect differed by reported style in this study; matching to style is not supported overall
 
 ## Related Claims
-- Auditory learners are the highest scorers under both teaching styles but gain no significant benefit from the experiment format — related
 - [Self-reported visual and auditory learning preferences declined significantly across matriculating classes during the study](vark-preferences-declining-trend.md) — related
 - [In this Informatics sample, Kinesthetic was the predominant VARK preference (72.97%), reflecting disciplinary context](kinesthetic-predominant-vark-informatics-sample.md) — related
 - [Exploratory subgroup analyses suggest modality-matched Visual and Kinesthetic learners showed marginal, uncorrected performance improvements](modality-matched-subgroup-marginal-improvements.md) — reports the opposite
@@ -58,3 +57,4 @@ Behavioral analysis in a quasi-experimental classroom MMLA study (N=37) found no
 - [Matching instruction (audiobook vs. e-text) to learners' auditory or visual word style preference does not improve immediate comprehension](style-instruction-match-no-comprehension-benefit.md) — related
 - [Preferred VARK learning style did not affect shoulder examination scores](vark-learning-style-no-effect-shoulder-examination.md) — a narrower finding that bears on this claim
 - [CBM performance does not differ significantly across VARK learner types](cbm-no-vark-learner-type-discrimination.md) — related
+- [Learning preference did not moderate the delivery-modality effect: no interaction between modality and kinesthetic-only versus other preferences](vark-does-not-moderate-modality-effect.md) — related

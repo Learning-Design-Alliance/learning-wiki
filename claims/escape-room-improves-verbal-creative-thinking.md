@@ -55,3 +55,4 @@ One-way ANCOVA on the Chinese TTCT verbal test in a pretest–posttest control g
 - [Blended learning improves the fluency skill of verbal creative thinking](blended-learning-improves-fluency-skill.md) — related
 - [Blended learning improves the originality skill of verbal creative thinking](blended-learning-improves-originality-skill.md) — related
 - [Control group showed no significant total creativity gain, improving significantly only on fluency](control-group-no-total-creativity-gain.md) — related
+- [QR-supported PBL improved flexibility and originality sub-skills of creative thinking but not fluency, details, or overall CT](pbl-qr-codes-flexibility-originality-only.md) — related

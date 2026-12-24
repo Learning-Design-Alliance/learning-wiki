@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Jigsaw cooperative learning produced higher achievement than traditional teaching in the 7th-grade unit \"Science within Time\""
-description: "Jigsaw cooperative learning produced higher achievement than traditional teaching in the 7th-grade unit \"Science within Time\""
+title: "Seventh graders taught the unit \"Science within Time\" with jigsaw scored higher on achievement tests than traditionally taught students"
+description: "Seventh graders taught the unit \"Science within Time\" with jigsaw scored higher on achievement tests than traditionally taught students"
 id: jigsaw-higher-achievement-science-within-time
 aliases: [jigsaw-higher-posttest-achievement-than-traditional-social-studies]
 status: review
@@ -29,7 +29,7 @@ sources:
     rigour: 1
 ---
 
-# Jigsaw cooperative learning produced higher achievement than traditional teaching in the 7th-grade unit "Science within Time"
+# Seventh graders taught the unit "Science within Time" with jigsaw scored higher on achievement tests than traditionally taught students
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 2 studies · 2 causal `r1` · `q2`
@@ -64,14 +64,11 @@ Pretest-posttest control group experiment with 23 students per group in a Bartı
 > "The result of the independent t test which was administered in order to determine whether or not the data regarding the final test of the experiment and control groups were meaningful showed that the difference was meaningful in favor of the experiment gro up (t= 41.318, p(.000)<.05)."
 
 ## Discussion
-
-
+Problems in the article itself, found on checking this page against it: The article contradicts itself on assignment (the abstract says students were picked at random from both classes; the method says one of two classes was selected). Table 1 gives maximum scores of 15 and 25, yet the means run from 44 to 74.
 
 ## Related Claims
 
-- [Jigsaw cooperative learning produced better retention of knowledge after 11 weeks than traditional teaching](jigsaw-better-retention-eleven-weeks.md) — related
-- Before instruction, the jigsaw and traditional groups were equivalent on prior knowledge, unit pre-test, and prior grades — related
-- [Students taught with jigsaw reported positive views, rating it highly effective, student-centered, and achievement-enhancing](jigsaw-opinions-erzurum-7th-grade.md) — related
+- [Seventh graders taught with jigsaw scored higher on a retention test after 11 weeks than a traditionally taught class](jigsaw-better-retention-eleven-weeks.md) — related
 - [Self-regulated jigsaw IV produced significantly higher achievement gain scores than traditional teaching in a university EFL grammar unit](self-regulated-jigsaw-iv-achievement-gains.md) — related
 - [Jigsaw cooperative learning produces higher posttest achievement than traditional teaching for preschool sense-organs instruction](jigsaw-outperforms-traditional-preschool-sense-organs.md) — a narrower finding that bears on this claim
 - [Achievement declined significantly from post-test to one-month follow-up in both groups, with no significant between-group difference in the decline](jigsaw-followup-decline-no-between-group-difference.md) — related

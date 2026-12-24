@@ -53,4 +53,3 @@ Cross-sectional survey of 100 PCPs in MoH polyclinics using a pilot-tested 20-it
 - [Non-Kuwaiti PCPs were significantly less likely than Kuwaiti PCPs to report requesting stool culture when an IPI was suspected](non-kuwaiti-pcps-less-stool-culture-requests.md) — related
 - [PCPs below specialist level had significantly higher transmission-route knowledge scores than those at specialist level or above, the only predictor retaining significance after adjustment](below-specialist-level-higher-transmission-route-scores.md) — related
 - [Surveyed Turkish family physicians showed an inconsistency between high self-perceptions of asthma management and low confidence in diagnosing and treating asthma](confidence-knowledge-inconsistency-asthma-primary-care.md) — related
-- Confidence in community emergency plan participation was below 50% in both modalities — related

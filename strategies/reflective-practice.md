@@ -63,6 +63,8 @@ Reflection works when it is structured and prompted, not when it is left to chan
 - [Action Research](action-research.md) — reflective practice formalized as systematic inquiry into one's own practice
 - [Learning Journals](learning-journals.md) — the most common written vehicle for reflection
 - [Professional learning approach built on four teacher-learning themes: experience, reflection, dialogue, and context](m-plans-professional-learning-four-themes.md)
+- [Enhance future mXR co-design iterations with choose-your-own-adventure decision points, reasoning scaffolds, reflective journals and scheduled check-ins](future-mxr-codesign-enhancements-strategy.md)
+- [What, so what, now what guiding questions for clinical reflection](what-so-what-now-what-guiding-questions-clinical-reflection.md)
 
 ## Examples
 - **Simulation debriefing in health education** — after a mannequin scenario, facilitators run a structured debrief (advocacy-inquiry style) in which learners analyze their own decisions; debriefing quality is a stronger predictor of learning than scenario fidelity.

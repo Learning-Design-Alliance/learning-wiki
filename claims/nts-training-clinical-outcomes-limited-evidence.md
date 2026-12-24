@@ -47,14 +47,13 @@ The review reports that "evidence for clinical or process outcomes was limited b
 
 
 ## Related Claims
-- Included studies were limited by small participant cohorts and single-centre designs — related
 - [NTS training for emergency department professionals is associated with consistent pre- to post-training improvements in knowledge, teamwork attitudes, and self-confidence (low to moderate certainty).](nts-training-improves-ed-learning-outcomes.md) — related
 - [NTS training improves observable team behavioural performance in EDs, including more frequent closed-loop communication, clearer role allocation and prioritisation, improved situational awareness, and higher teamwork ratings (moderate certainty).](nts-training-improves-ed-team-behaviours.md) — related
 - [In one included study, simulation-based team training in a trauma bay was followed by a 16 percent reduction in total resuscitation time and faster completion of primary surveys.](steinemann-resuscitation-time-reduction.md) — a narrower finding that bears on this claim
 - [NTS training programs in ICUs are associated with improved teamwork, situational awareness, leadership and communication behaviors, with varying evidence certainty](nts-training-icu-improves-teamwork-behaviors.md) — related
 - [NTS training in ICUs is associated with reduced CPR response time and lower adjusted mortality and complication rates](nts-training-icu-process-indicator-improvements.md) — related
 - [A relatively brief four-hour simulation-based curriculum improved clinical performance of multidisciplinary trauma teams, including a 16% reduction in mean overall ED resuscitation time](brief-simulation-curriculum-improves-trauma-team-performance.md) — a narrower finding that bears on this claim
-- [Structured trauma resuscitation team training augmented by simulation improved teamwork domain ratings and reduced time to CT scanner, intubation, and operating room](simulation-augmented-team-training-improves-trauma-care-efficiency.md) — a narrower finding that bears on this claim
+- [After structured trauma resuscitation team training augmented by simulation, teamwork ratings were higher and times to CT scanner, intubation, and operating room were shorter than before](simulation-augmented-team-training-improves-trauma-care-efficiency.md) — a narrower finding that bears on this claim
 - [Adding a communication module to RTTDC training further shortened transfer-related times in rural trauma care](rttdc-communication-module-transfer-times.md) — a narrower finding that bears on this claim
 - [Trauma team training consistently shows no statistically significant improvement in patient mortality](ttt-no-patient-mortality-improvement.md) — related
 - [Simulation-trained ED trauma teams achieve faster initiation of hemostasis than traditional practice in grade I trauma patients](simulation-team-training-faster-hemostasis-trauma.md) — a narrower finding that bears on this claim

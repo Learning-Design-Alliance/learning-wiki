@@ -50,7 +50,4 @@ Sex-stratified ordinal mixed-effect models with a PGS*sex interaction term teste
 
 ## Related Claims
 - [Concordant and discordant dyslexia partitions show opposite genetic covariance patterns with cognitive and psychiatric traits](dyslexia-partition-genetic-covariance.md) — related
-- A common genetic factor captures shared genetic influences across four reading-related traits and ADHD, with ADHD loading negatively and reading traits positively — related
 - [Sex moderated the associations between specific sedentary behavior types and mathematics ability, prompting sex-stratified analyses](sex-by-sedentary-behavior-interaction-math.md) — related
-- The common factor shows significant genetic correlations with six psychiatric disorders and six behavioral traits, strongest with PTSD (rg = -0.47) and educational attainment (rg = 0.74) — related
-- For childhood outcomes (academic achievement, ADHD symptoms), genetic-nurturing designs found only direct genetic effects and no genetic nurturing — related

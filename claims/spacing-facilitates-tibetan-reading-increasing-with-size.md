@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Interword spacing facilitates Tibetan sentence reading, and the facilitative effect increases as spacing size increases
-description: Interword spacing facilitates Tibetan sentence reading, and the facilitative effect increases as spacing size increases
+title: "Full-width interword spacing gave Tibetan readers shorter fixations and longer saccades, but did not shorten total sentence reading time"
+description: "Full-width interword spacing gave Tibetan readers shorter fixations and longer saccades, but did not shorten total sentence reading time"
 id: spacing-facilitates-tibetan-reading-increasing-with-size
 status: review
 generated:
@@ -18,14 +18,14 @@ sources:
     rigour: 2
 ---
 
-# Interword spacing facilitates Tibetan sentence reading, and the facilitative effect increases as spacing size increases
+# Full-width interword spacing gave Tibetan readers shorter fixations and longer saccades, but did not shorten total sentence reading time
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i?` In the global eye-movement analysis, full-width spaced text produced shorter average fixation duration and larger average and forward saccade amplitudes than both the normal and half-width spaced conditions, indicating a facilitative effect that grows with spacing size. [→ Zhang C 2026](#zhang-c-2026)
+`q3 i?` In the global eye-movement analysis, full-width spaced text produced shorter average fixation duration and larger average and forward saccade amplitudes than both the normal and half-width spaced conditions, which the authors read as a facilitative effect that grows with spacing size; full-width spacing also slightly raised the number of fixations, and total sentence reading time did not differ. [→ Zhang C 2026](#zhang-c-2026)
 
 ## Evidence
 

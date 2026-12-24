@@ -43,7 +43,7 @@ Word-reading-task moderator analysis in the meta-analytic structural equation mo
 > "the association of RAN was stronger with word reading fluency than with accuracy, whereas a converse pattern was found for that of PA"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: abstract only
 
 ## Learner Variables
 - [Processing Speed](../learner-variables/processing-speed.md) — predictor: learners who differ on it differ in outcomes

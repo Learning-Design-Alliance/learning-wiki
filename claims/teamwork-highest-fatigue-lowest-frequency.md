@@ -47,6 +47,5 @@ Descriptive pattern across the survey results in Tables 1–2: e.g. GEMS teamwor
 
 ## Related Claims
 - [Across all groups and services, the frequency of NTS assessment is lower than the frequency of simulation-based training](assessment-lower-frequency-than-training.md) — related
-- Flight operator employees (pilots and HCMs) underwent training in and assessment of the seven NTSs statistically significantly more frequently than health trust employees — related
 - [GEMS 2015 training and assessment frequencies were statistically insignificantly different from HEMS 2011 frequencies, except for communication and coping with fatigue](gems-2015-similar-to-hems-2011.md) — related
 - [Assessment of NTS is less frequent than simulation-based training across all professional groups in Norwegian HEMS](assessment-less-frequent-than-training-hems.md) — related

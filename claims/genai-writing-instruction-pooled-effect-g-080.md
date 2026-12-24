@@ -64,8 +64,6 @@ Within the same 11-study synthesis, one graduate-level study (Ding et al., 2025,
 
 ## Related Claims
 
-- Effect sizes across GenAI studies are highly heterogeneous, requiring random-effects pooling — related
-- Effect sizes across the included studies were highly heterogeneous (I2 = 97.30%), requiring a random effects model — related
 - [Sample size category (21–40 vs. >40 participants) does not significantly moderate GenAI writing effects](sample-size-nonsignificant-moderator-genai-writing.md) — related
 - [GenAI effects on externally assessed learning are highly heterogeneous and conditional on prior knowledge, scaffolding, verification, and task design, with pooled effects unstable under publication-bias correction](genai-learning-effects-heterogeneous-conditional.md) — related
 - [Emerging technologies show a small-to-moderate positive overall effect on TEFL outcomes (g = 0.38, corrected to 0.28 for publication bias)](emerging-tech-tefl-pooled-effect-g038.md) — related
@@ -75,6 +73,6 @@ Within the same 11-study synthesis, one graduate-level study (Ding et al., 2025,
 - [ICT-supported writing interventions targeting higher-level writing processes show a large overall positive effect on students' writing quality (g = 1.264)](ict-writing-interventions-large-overall-effect.md) — related
 - [Effect sizes for gender differences in L2 achievement are highly heterogeneous across studies (I² = 89.82%)](high-heterogeneity-l2-gender-effect-sizes.md) — related
 - [Feedback produces a moderate, statistically significant positive overall effect on academic achievement (Hedges' g = .40)](feedback-moderate-positive-overall-effect-achievement.md) — related
-- Effect sizes across the 38 comparisons are highly heterogeneous, requiring a random-effects model — related
 - [School-based EdTech interventions show a moderate positive pooled effect on student attainment (d = 0.4), with high heterogeneity across studies](edtech-pooled-effect-attainment-d-0-4.md) — related
 - [Dialogue-based CALL practice has a significant medium effect on L2 proficiency development (d = 0.59)](dialogue-based-call-medium-overall-effect.md) — related
+- [ChatGPT access produced a large main effect on engineering students' writing gains (η2p = .609)](chatgpt-main-effect-writing-gains.md) — a narrower finding that bears on this claim

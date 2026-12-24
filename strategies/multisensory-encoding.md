@@ -70,6 +70,7 @@ Multisensory presentation works because separate processing channels for visual 
 - [Use multisensory audio-visual games to train transversal skills alongside curricular content](multisensory-audio-visual-games-transversal-skills.md)
 - [Use a multi-modal, multi-sensory approach combining sound, touch and visual elements when designing astronomy education and outreach resources](multimodal-astronomy-resources-strategy.md)
 - [Add narration and on-screen visual instructions to auto-generated instructional videos](add-narration-to-generated-instructional-videos.md)
+- [Pair spoken sounds with gestures and visual cues and use positive reinforcement and shaping in early phonics teaching](multisensory-phonics-implementation-strategy-thai-efl.md)
 
 ## Examples
 - **[Khan Academy](https://www.khanacademy.org)** — narrated, hand-drawn video explanations pair spoken reasoning with evolving visuals, followed by practice.

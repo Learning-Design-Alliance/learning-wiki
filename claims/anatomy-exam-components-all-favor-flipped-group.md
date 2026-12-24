@@ -47,4 +47,3 @@ Component analysis of the same 89-student two-group semester study, reported in 
 ## Related Claims
 - [Flipped classroom combined with a human anatomy web-based learning system produced higher post-quiz anatomy scores than traditional classroom teaching in medical freshmen](flipped-classroom-web-system-higher-anatomy-post-quiz.md) — related
 - [Flipped classroom instruction is associated with higher final knowledge scores than traditional instruction in medical education (SMD 0.90).](flipped-classroom-higher-knowledge-scores-medical-education.md) — a broader claim this one bears on
-- Most experimental-group students reported agreement with, interest in, and engagement from the flipped classroom plus web-based learning system — related

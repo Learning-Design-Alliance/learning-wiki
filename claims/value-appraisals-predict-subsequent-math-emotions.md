@@ -44,7 +44,7 @@ Bivariate reciprocal-effects SEM across three annual waves in the same 1,716-stu
 > "In the models for perceived positive value and emotion (Figure 2), prior value positively predicted subsequent enjoyment, and negatively predicted subsequent anger and boredom. However, the effect of value on subsequent enjoyment and boredom was only significant between the first and second measurement points."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: indirect effects of achievement on anger (.018) and boredom (.023) are printed positive with confidence intervals entirely below zero: minus signs are missing
 
 ## Learner Variables
 - [Achievement Emotions](../learner-variables/achievement-emotions.md) — outcome: measured as an outcome of the instruction studied
@@ -53,6 +53,6 @@ Bivariate reciprocal-effects SEM across three annual waves in the same 1,716-stu
 ## Related Claims
 - [Prior perceived control in math positively predicts subsequent enjoyment and negatively predicts subsequent anger and boredom, with no significant reverse effects](control-appraisals-predict-subsequent-math-emotions.md) — related
 - [Modeling appraisals, emotions, and achievement simultaneously attenuates some bivariate reciprocal effects](four-variate-models-attenuate-bivariate-effects.md) — related
-- [Enjoyment, anger, and boredom show fully reciprocal relations with math achievement across three waves](math-emotions-achievement-reciprocal.md) — related
+- [Enjoyment, anger, and boredom show reciprocal relations with math achievement across three waves in bivariate models, but emotions no longer predict achievement once perceived competence is included](math-emotions-achievement-reciprocal.md) — related
 - [Test performance predicts subsequent enjoyment, boredom, and anxiety in primary school students, but only anxiety relates reciprocally to performance](performance-predicts-subsequent-emotions.md) — related
 - [Math achievement reciprocally predicts subsequent emotions: grades positively predict positive emotions and negatively predict negative emotions](achievement-predicts-subsequent-emotions.md) — related

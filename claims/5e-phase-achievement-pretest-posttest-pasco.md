@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Achievement on every 5E phase rose from pretest to posttest in the Pasco study, for example explore from 23% to 73% and explain from 41% to 77%"
-description: "Achievement on every 5E phase rose from pretest to posttest in the Pasco study, for example explore from 23% to 73% and explain from 41% to 77%"
+title: "Achievement on every 5E phase rose from pretest to posttest in the Pasco study, for example explore from 36% to 73% and explain from 41% to 77%"
+description: "Achievement on every 5E phase rose from pretest to posttest in the Pasco study, for example explore from 36% to 73% and explain from 41% to 77%"
 id: 5e-phase-achievement-pretest-posttest-pasco
 status: review
 generated:
@@ -24,7 +24,7 @@ sources:
     rigour: 1
 ---
 
-# Achievement on every 5E phase rose from pretest to posttest in the Pasco study, for example explore from 23% to 73% and explain from 41% to 77%
+# Achievement on every 5E phase rose from pretest to posttest in the Pasco study, for example explore from 36% to 73% and explain from 41% to 77%
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 2 studies · 2 causal `r1` · `q2`
@@ -60,5 +60,5 @@ Posttest descriptive results from the same instrument, reported in the Results s
 
 
 ## Related Claims
-- [The 5E instructional model was followed by a statistically significant improvement in meaningful learning of Science and Technology (Wilcoxon p = 0.008) in a pre-experimental study of 22 Peruvian secondary students](wilcoxon-p008-5e-meaningful-learning-pasco.md) — related
+- [The 5E instructional model was followed by significantly higher scores on a six-item Likert instrument for meaningful learning of Science and Technology (Wilcoxon p = 0.008) in a pre-experimental study of 22 Peruvian secondary students](wilcoxon-p008-5e-meaningful-learning-pasco.md) — related
 - [Posttest scores exceeded pretest scores on all printed descriptive statistics (mean 15.27 to 17.36, median 15.50 to 18.00, minimum 8 to 11, maximum 19 to 20)](pretest-posttest-descriptives-5e-pasco.md) — related

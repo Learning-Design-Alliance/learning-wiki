@@ -40,13 +40,14 @@ A design recommendation the article reports for constructing cases: the ideal ca
 ## Claims
 
 - [Students prefer case-based learning to traditional didactic lecturing (review-reported)](../claims/students-prefer-cbl-over-didactic-lecturing.md) [+W]
-- [The closer training content is to authentic clinical scenarios, the smoother its translation into practice](../claims/contextualized-teaching-facilitates-transfer.md) [+W]
+- [Specialty nurses and their trainers reported that the closer training content is to authentic clinical scenarios, the smoother its translation into practice](../claims/contextualized-teaching-facilitates-transfer.md) [+W]
 
 ## Related Strategies
 
 - [Authentic Learning Tasks](authentic_learning_tasks.md)
 - [Derive simulation scenarios from real clinical events and pitch them to the learners' background at the edge of their comfort zone](real-event-scenarios-at-comfort-zone-edge.md)
 - [Select case studies aligned with practitioners' daily activities, rich in complexity and stakeholder diversity](case-study-selection-for-practitioners-strategy.md)
+- [Engage students as co-creators of real clinical scenarios within a mobile learning platform](student-co-creation-of-clinical-scenarios.md)
 
 ## Examples
 -

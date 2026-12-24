@@ -47,7 +47,6 @@ Synthesis of family-risk longitudinal studies (Gallagher, Frith & Snowling 2000;
 
 
 ## Related Claims
-- The omission of reading comprehension impairment and spelling disorder from DSM-5 is a serious gap that should be remedied — related
 - [There are two distinct, commonly occurring forms of reading disorder in children — decoding difficulty (dyslexia) and reading comprehension impairment — with different underlying language difficulties](two-forms-of-reading-disorder-decoding-and-comprehension.md) — related
 - [Individuals with dyslexia (unexpected poor readers) occur across the reading spectrum, not only at the lower tail of reading performance](dyslexia-across-reading-spectrum.md) — related
 - [Person-oriented and dimensional methods each predicted reading achievement significantly better than the categorical method](dimensional-person-oriented-beat-categorical-reading-prediction.md) — related

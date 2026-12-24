@@ -45,10 +45,10 @@ Descriptive statement from the report overview about how the four interventions 
 
 
 ## Related Claims
-- The Power4Kids evaluation used two-level random assignment: 50 schools to four interventions and struggling readers within schools to treatment or control — related
 - [The Power4Kids evaluation covered four widely used reading programs for elementary students with reading problems: Corrective Reading, Failure Free Reading, Spell Read P.A.T., and Wilson Reading](power4kids-four-reading-interventions-compared.md) — related
 - [The Power4Kids first-year report presents impacts on reading achievement at the end of the intervention year, with nearly 800 children in the study](power4kids-first-year-reading-achievement-impacts.md) — related
 - [Failure Free Reading, the only word-level-plus-comprehension program, showed impacts for third graders but no impacts for fifth graders](failure-free-reading-impacts-third-grade-only.md) — related
 - [The Mastering Math formative assessment and intervention program produced significantly higher learning gains than control programs in a field study with n = 1081 students](mastering-math-program-significant-learning-gains-n1081.md) — related
 - [The pull-out model is the most common form of support for students with special educational needs, but carries a problem of devaluation of such support](pull-out-model-common-support-devaluation.md) — related
 - [Students receiving pull-out support only earned significantly higher MAP posttest scores than students receiving both push-in and pull-out support](pull-out-only-higher-map-than-both-models.md) — related
+- [A third-grade reading intervention taught in groups of three to four raised reading scores for students near the cutoff, though group size itself was not tested](small-group-3-4-intervention-effective-third-grade.md) — related

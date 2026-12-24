@@ -56,3 +56,4 @@ ANCOVA on the flexibility subskill of the Torrance test for the same 49 students
 - [Brainstorming instruction improved each creative-thinking skill — fluency, flexibility and originality — on the posttest](brainstorming-improves-fluency-flexibility-originality.md) — related
 - [CREATE benefits transfer to a new task on all three creativity components: fluency, flexibility, and originality](create-transfer-effects-all-components.md) — related
 - [A digital–physical combined escape room significantly improved fifth graders' verbal creative thinking (overall, fluency, and flexibility) versus a control group, with no significant difference in originality](escape-room-improves-verbal-creative-thinking.md) — related
+- [QR-supported PBL improved flexibility and originality sub-skills of creative thinking but not fluency, details, or overall CT](pbl-qr-codes-flexibility-originality-only.md) — related

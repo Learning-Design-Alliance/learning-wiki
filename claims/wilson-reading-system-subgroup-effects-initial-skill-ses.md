@@ -55,11 +55,9 @@ Subgroup analyses reported in the alphabetics appendix of the Torgesen et al. (2
 - [The interventions did not consistently benefit any baseline subgroup more than another](no-consistent-subgroup-benefit-reading-interventions.md) — reports the opposite
 - [The Power4Kids evaluation covered four widely used reading programs for elementary students with reading problems: Corrective Reading, Failure Free Reading, Spell Read P.A.T., and Wilson Reading](power4kids-four-reading-interventions-compared.md) — related
 - [The initiative was associated with an overall increase in promotions to the next grade, concentrated among special education students](focus-high-schools-promotion-increase-special-education.md) — related
-- Subgroup analysis indicates notable growth for students from traditionally underserved groups, such as those eligible for free or reduced-price lunch — related
 - [Kindergarten students eligible for free or reduced-price lunch scored 16 standard points lower on receptive vocabulary than non-eligible students, regardless of LD status](frl-kindergarten-vocabulary-gap-16-points.md) — related
-- Students not receiving free/reduced lunch significantly outperformed lunch-funded students on the sixth-grade Westest reading/language arts scores, with a moderate effect size of .48 — related
 - [Initial receptive vocabulary knowledge predicted response to universal Tier-1 vocabulary instruction for students receiving only classroom instruction](initial-vocabulary-predicts-tier1-response.md) — related
 - [Socioeconomic status measures attenuate the matched-group difference by 27%](ses-attenuates-matched-group-difference-27-percent.md) — related
 - [Pretest vocabulary and alphabet knowledge did not moderate alphabet learning growth, and DLLs showed only limited differential response](no-moderation-by-vocabulary-or-dll-status.md) — related
 - [The short-term intervention did not produce significant gains on norm-referenced word reading measures, though effects were marginal with medium-to-large effect sizes](no-significant-norm-referenced-word-reading-gains.md) — related
-- [Treatment effects were moderated by site and age, with Tier 2 students in the smaller site making gains particularly when younger and with higher pretest scores](site-age-moderation-tier2-effects.md) — related
+- [Tier 2 treatment effects varied by site and age depending on the measure: Word Attack gains appeared in the smaller site for younger students with higher pretest scores, TAKS gains in the larger site](site-age-moderation-tier2-effects.md) — related

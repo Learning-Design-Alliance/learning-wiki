@@ -46,6 +46,4 @@ Numerical training result reported in the Results section: an MLP trained on 12 
 
 
 ## Related Claims
-- The MLP starts with high loss (MAE about 74.92, MSE 5840.22) and gradually reduces error across epochs to the final test values — related
-- MLP training loss decreases significantly in the first epochs and then stabilizes, which the authors read as the model learning to generalize — related
 - [The trained MLP demonstrates an estimated accuracy rate of approximately 96% in predicting lecturer performance](mlp-lecturer-prediction-accuracy-96-percent.md) — related

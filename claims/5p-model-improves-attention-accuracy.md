@@ -49,4 +49,4 @@ MANOVA multivariate test in a true experimental pre-test/post-test control group
 - [The 5P model produced significantly better working memory accuracy than the 5E model, with a large model-by-time interaction](5p-model-improves-working-memory-accuracy.md) — related
 - [The 5P model produced significantly faster working memory reaction times than the 5E model](5p-model-improves-working-memory-reaction-time.md) — related
 - [The 5P model produced significantly faster attention reaction times than the 5E model, with a large model-by-time interaction](5p-model-improves-attention-reaction-time.md) — related
-- [A-5E-STEM teaching produced greater learning attention than 5E-STEM, which exceeded conventional didactic methods](a5e-stem-greater-learning-attention.md) — related
+- [A class taught with A-5E-STEM reported greater learning attention than a 5E-STEM class, which reported more than a conventional didactic class](a5e-stem-greater-learning-attention.md) — related

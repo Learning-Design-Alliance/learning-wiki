@@ -45,14 +45,11 @@ Repeated-measures ANOVA comparing 40 experimental and 40 control Spanish B1 stud
 
 
 ## Related Claims
-- Supporting traditional instruction with WhatsApp information messages produces significantly greater achievement gains than traditional instruction alone in 10th-grade literature — related
-- Learners taught 40 figurative idioms via WhatsApp MMS messages scored significantly higher on the posttest than learners taught with traditional paper-based activities — related
-- The experimental group learning idioms via the mobile application outside classroom hours achieved significant within-group gains — related
-- Students in a blended course with weekly WhatsApp-mediated learning activities achieved significantly higher post-test scores than students in a fully in-class control group — related
-- Chinese EFL students learning vocabulary via daily SMS messages outperformed a paper-based self-regulated group on the immediate posttest after a three-week intervention — related
 - [Negotiations are the most common language-related episodes in mobile voice chat, with phonetic triggers most abundant](negotiations-most-common-lres-mobile-voice-chat.md) — related
 - [Posttest achievement scores of the mobile-application group were significantly higher than the control group (t(50) = 4.09, p < .001, d = 1.135)](mobile-vp-posttest-ttest-difference.md) — related
 - [Experimental-group participants held predominantly positive attitudes toward voice-message WhatsApp practice](positive-attitudes-whatsapp-voice-practice.md) — related
 - [EFL learners practicing via voice messages on WhatsApp significantly outperformed text-message peers on an oral post-test](whatsapp-voice-messages-outperform-text-verbal-interaction.md) — a narrower finding that bears on this claim
 - [During the formative stage the experimental group was taught grammar by the proposed chatbot-based methodology while the control group was taught traditionally](formative-stage-chatbot-versus-traditional-instruction.md) — related
-- [EFL learners using an interactive WhatsApp chatbot for three weeks outperformed control-group learners on reading comprehension post-test and delayed post-test](whatsapp-chatbot-reading-comprehension-outperformed-control.md) — related
+- [EFL learners given three weeks of extra reading practice through a WhatsApp chatbot outscored learners with regular lessons only on immediate and delayed post-tests](whatsapp-chatbot-reading-comprehension-outperformed-control.md) — related
+- [EFL students using AI-based chatbots show significantly greater improvement than control-group students, with post-test speaking scores increasing by approximately 18%](chatbot-efl-speaking-gains.md) — related
+- [English students in one listening and speaking class rated their own critical thinking higher after voice-chatbot speaking tasks than before](vbc-significant-prepost-critical-thinking-gain.md) — related

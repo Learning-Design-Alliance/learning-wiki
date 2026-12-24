@@ -64,8 +64,6 @@ Table 5 reports protective behavior use; 91.8% used safe transportation, 88.9% a
 
 
 ## Related Claims
-- Students nearly double their usual drinking on their 21st birthday, with males consuming more than females — related
-- No significant difference among cohorts in hours spent drinking or in drinking-level categories on the 21st birthday — possibly the same claim (merge candidate)
 - [Electronic social norms, risk reduction, and combined birthday-card messages produced no significant difference in 21st birthday drinks consumed among college students](electronic-birthday-card-interventions-no-drinking-difference.md) — possibly the same claim (merge candidate)
 - [Personalized Normative Feedback Corrects Misperceived Norms](personalized-normative-feedback-corrects-misperceived-norms.md) — related
 - [Most students did not redeem the alcohol-alternative coupons included in the birthday card](low-coupon-redemption-alcohol-alternatives.md) — related

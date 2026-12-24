@@ -1,7 +1,7 @@
 ---
 type: claim
-title: BOPPPS teaching improves learning retention skills compared with traditional teaching
-description: BOPPPS teaching improves learning retention skills compared with traditional teaching
+title: "Learning retention skills were higher with BOPPPS than with traditional teaching in two pooled studies, in a review of mostly non-randomised studies"
+description: "Learning retention skills were higher with BOPPPS than with traditional teaching in two pooled studies, in a review of mostly non-randomised studies"
 id: boppps-improves-learning-retention
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 1
 ---
 
-# BOPPPS teaching improves learning retention skills compared with traditional teaching
+# Learning retention skills were higher with BOPPPS than with traditional teaching in two pooled studies, in a review of mostly non-randomised studies
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · quant-synthesis `r1` · `q3` · `i2` medium
 > **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i2` Two studies with continuous measures revealed significant improvement in learning retention skills in the BOPPPS group (SMD 0.64, 95% CI 0.35–0.93, P < 0.001). [→ Zhu Jing 2025](#zhu-jing-2025)
+`q3 i2` Two studies with continuous measures found significantly higher learning retention skills in the BOPPPS group (SMD 0.64, 95% CI 0.35–0.93, P < 0.001). [→ Zhu Jing 2025](#zhu-jing-2025)
 
 ## Evidence
 
@@ -45,10 +45,10 @@ Random-effects pooling of two studies (141 participants) with continuous learnin
 
 
 ## Related Claims
-- [BOPPPS teaching improves classroom interaction on continuous measures, with a non-significant trend on dichotomous measures](boppps-improves-classroom-interaction.md) — related
+- [Classroom interaction was higher with BOPPPS than with traditional teaching on continuous measures, with a non-significant trend on dichotomous measures, in a review of mostly non-randomised studies](boppps-improves-classroom-interaction.md) — related
 - [BOPPPS teaching significantly improves final examination scores compared with traditional teaching in undergraduate clinical and health education](boppps-improves-final-examination-scores.md) — related
-- [BOPPPS teaching improves learning initiative compared with traditional teaching](boppps-improves-learning-initiative.md) — related
-- [BOPPPS teaching improves student satisfaction compared with traditional teaching](boppps-improves-student-satisfaction.md) — related
+- [Learning initiative was higher with BOPPPS than with traditional teaching in a review of mostly non-randomised studies](boppps-improves-learning-initiative.md) — related
+- [Student satisfaction was higher with BOPPPS than with traditional teaching in a review of mostly non-randomised studies](boppps-improves-student-satisfaction.md) — related
 - [BOPPPS teaching improves analytical ability compared with traditional teaching](boppps-improves-analytical-ability.md) — related
 - [BOPPPS teaching improves clinical thinking ability compared with traditional teaching](boppps-improves-clinical-thinking-ability.md) — related
 - [BOPPPS shows no significant improvement in problem-solving or critical thinking skills compared with traditional teaching](boppps-no-gain-problem-solving-critical-thinking.md) — related

@@ -45,7 +45,6 @@ Qualitative analysis of written exam responses to the ATP reconciliation essay (
 
 
 ## Related Claims
-- On the capstone essay question, nearly half of the 19 students discussed both the forming and the breaking of bonds in ATP hydrolysis — a narrower finding that bears on this claim
 - [Given appropriate supports, a substantial portion of the class reconciled the differing disciplinary perspectives on ATP bond energy, even if they might not have done so spontaneously](reconciliation-with-appropriate-supports-capstone.md) — a broader claim this one bears on
 - [An interviewed student held the pictures that bond breaking in ATP releases energy and that bond forming releases energy simultaneously, and had not fully reconciled them](wylie-holds-conflicting-bond-energy-pictures-simultaneously.md) — reports the opposite
 - [Some students resolved the ATP conflict by abandoning correct biology knowledge in favor of physics reasoning about bond breaking](ava-abandoned-biology-knowledge-overshoot.md) — reports the opposite

@@ -45,7 +45,6 @@ Author-reported outcome in the Conclusioni: testimonials collected from teachers
 
 
 ## Related Claims
-- Lab2Go was launched by Sapienza University of Roma and the INFN with the goal of spreading laboratory practice among high-school students and teachers, in response to laboratory practice being neglected at high school — a broader claim this one bears on
 - [Spontaneous responsiveness to real-world events in PBL can deepen student-directed inquiry beyond what designed curriculum achieves](spontaneous-authenticity-in-pbl-deepens-student-directed-inquiry.md) — related
 - [Discussion boards are perceived as deepening thinking, facilitating reflection, and enabling learning from multiple perspectives](discussion-boards-perceived-deepening-thinking-reflection.md) — related
 - [Qualitative observations and interviews indicated learners learned to identify and solve problems and experienced the intervention positively](qualitative-support-for-intervention-experience.md) — related

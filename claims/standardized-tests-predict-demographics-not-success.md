@@ -47,8 +47,7 @@ The article reports, citing Ripin (1996) and Miller & Stassun (2014), that stand
 
 ## Related Claims
 - [A 700 QGRE cutoff would reject nearly three quarters of Hispanic physical-sciences test takers, more for other minority groups, and filter out women at a higher rate than men](qgre-cutoff-700-diversity-filter.md) — a narrower finding that bears on this claim
-- [Women admitted to MIT with lower SAT math scores perform as well as men in freshman math classes](mit-lower-sat-math-scores-equal-performance.md) — related
-- [SAT scores underpredict the academic performance of high school girls, who average lower scores than boys despite higher grades](sat-underpredicts-girls-performance.md) — a narrower finding that bears on this claim
+- [Testimony at a 1987 congressional hearing reported that women MIT admitted with lower SAT math scores did as well as men in freshman math classes](mit-lower-sat-math-scores-equal-performance.md) — related
+- [Testimony at a 1987 congressional hearing argued that the SAT underpredicts girls' academic performance, citing averages 61 points below boys' despite higher grades](sat-underpredicts-girls-performance.md) — a narrower finding that bears on this claim
 - [After adjusting for sociodemographic covariates and medical school clustering, odds of passing MRCP Part 1 at first sitting are greater for men and graduate-entry candidates and lower with increasing age, for minority ethnic candidates and for gateway-year candidates](mrcp-part1-model1-adjusted-odds.md) — related
 - [Girls and underrepresented minorities remain far below representative participation on AP computer science exams, though new exams show gains](ap-cs-exam-participation-gaps-and-principles-gains.md) — related
-- Female gender, CAMS college, program type and earlier graduation year each predicted cumulative GPA alongside admission scores — reports the opposite

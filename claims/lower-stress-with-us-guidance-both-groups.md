@@ -50,9 +50,7 @@ Retrospective single-item self-report questionnaire administered once at program
 - [Needle passes and procedure time favoured the ultrasound-guided phase but did not reach statistical significance](needle-passes-and-time-favour-us-non-significant.md) — related
 - [A 25-minute skill-focused ultrasound training curriculum enabled all 30 participants to successfully complete US-guided cannulation on a simulation model](brief-skill-focused-us-training-100-cannulation-success.md) — related
 - [PGY residents completed US-guided cannulation significantly faster than clerks (68.5 vs. 133 s)](pgy-faster-than-clerks-cannulation-time.md) — related
-- A majority of trainees reported anxiety about performing vascular access without ultrasound, and most acknowledged the importance of landmark-based skills — related
 - [Trainees report greater confidence with ultrasound-guided than with landmark-based cannulation for both IJV and RA access](trainees-greater-confidence-ultrasound-guided-cannulation.md) — related
 - [Ultrasound-guided cannulation was associated with fewer required attempts and less frequent supervisor assistance than landmark-based technique](ultrasound-guided-fewer-attempts-less-assistance.md) — related
-- Patients reported that POCUS-assisted cannulation supported nurse competency and increased their confidence in needle placement (n = 17) — related
 - [EUS was part of the formal residency curriculum for 86% of surveyed Canadian Royal College EM senior residents, but training extent was heterogeneous](eus-formal-curriculum-86-percent-heterogeneous-extent.md) — related
 - [For EM residents on a simulated UGNB task, the hand-on-needle technique showed no statistically significant advantage over the hand-on-syringe technique on any measured performance parameter](hn-not-superior-to-hs-simulated-ugnb.md) — related

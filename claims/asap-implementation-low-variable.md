@@ -64,7 +64,7 @@ Descriptive implementation analysis across classrooms: ASAP Knowledge and Proced
 
 
 ## Related Claims
-- [ASAP-PD showed no group differences in observed classroom implementation of ASAP focused practice compared with materials-only classrooms](asap-pd-no-observed-fidelity-difference.md) — related
+- [Observed classroom implementation of ASAP focused practice did not differ significantly between ASAP-PD and materials-only classrooms, although the printed difference was large (d = 1.02) and only 12 classrooms were compared](asap-pd-no-observed-fidelity-difference.md) — related
 - [Fidelity of implementation of early language curricula varies widely across teachers and studies](wide-variability-foi-early-language-curricula.md) — a broader claim this one bears on
 - [Teachers implemented the treatment curriculum's basic structures with relatively high fidelity but its prescribed learner-centered instructional practices at relatively low levels](implementation-fidelity-structures-high-practices-low.md) — related
 - [Lead teachers in ASAP-PD professional development classrooms described more knowledge of ASAP content and more use of its procedures in interviews than those in materials-only classrooms](asap-pd-improves-educator-knowledge-procedures.md) — related

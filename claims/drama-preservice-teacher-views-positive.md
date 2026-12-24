@@ -42,9 +42,9 @@ Action research design with 60 preservice teachers selected by maximum variation
 > "The views of the preservice teachers (N=60) studying at the Education Faculties of two state universities in Turkey and selected by maximum variation sampling concerning the effect of using drama on social communication skills were collected through semi-structured interviews, then coded, analysed, modelled and illustrated in Figure 3 and 4 with related codes."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The text gives the pooled effect's z of 6.022 a p of 0.50, which cannot be right for that z; Table 2 suggests 0.50 is the p value of the homogeneity test.
 
 ## Related Claims
-- [Thematic analysis of 14 studies of student views found creative drama produced influential outcomes across cognitive, creative/critical-thinking, learning-environment, and social-affective domains, along with negative aspects](creative-drama-thematic-outcomes-domains.md) — a broader claim this one bears on
+- [In 14 studies of student views, students described benefits of creative drama for cognition, creative and critical thinking, the learning environment, and social-affective growth, along with drawbacks such as confusion and time cost](creative-drama-thematic-outcomes-domains.md) — a broader claim this one bears on
 - [Students perceive that interacting with others in experiential learning fosters empathy and a sense of community by enhancing perspective-taking (beauty)](students-interaction-empathy-perspective-taking.md) — related
 - [Preservice teachers reported that close reading improved respect for differences, critical thinking, self-awareness, and leading new ideas](close-reading-qualitative-life-skills-innovativeness-gains.md) — related

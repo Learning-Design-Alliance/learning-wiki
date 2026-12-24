@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Closed meaning-focused tasks foster more negotiation of meaning and negative feedback than open tasks in CMC
-description: Closed meaning-focused tasks foster more negotiation of meaning and negative feedback than open tasks in CMC
+title: "In one CMC course, learners negotiated meaning and gave negative feedback more often during closed meaning-focused tasks than during open ones"
+description: "In one CMC course, learners negotiated meaning and gave negative feedback more often during closed meaning-focused tasks than during open ones"
 id: closed-tasks-foster-more-negotiation-than-open-tasks
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 1
 ---
 
-# Closed meaning-focused tasks foster more negotiation of meaning and negative feedback than open tasks in CMC
+# In one CMC course, learners negotiated meaning and gave negative feedback more often during closed meaning-focused tasks than during open ones
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
 > **Currency** · newest study 2011 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Negotiation routine phases are consistently more numerous during closed tasks than open tasks, with the total of all four phases 50% higher in closed tasks; all three negative feedback types are also more numerous in closed tasks. [→ Sarré 2011](#sarre-2011)
+`q2 i?` Negotiation routine phases other than the optional reaction phase (10 in open tasks, 7 in closed) are more numerous during closed tasks than open tasks, with the total of all four phases 50% higher in closed tasks; all three negative feedback types are also more numerous in closed tasks. [→ Sarré 2011](#sarre-2011)
 
 ## Evidence
 
@@ -45,9 +45,9 @@ Distribution analysis across the six collaborative tasks (three open: CT4, CT6, 
 
 
 ## Related Claims
-- [Completing meaning-focused tasks through CMC fosters negotiated interactions in all three modes (discussion board, text chat, videoconferencing)](cmc-meaning-focused-tasks-foster-negotiated-interactions.md) — a broader claim this one bears on
-- [Unprompted self-correction dominates negative feedback in NNS-NNS CMC interaction, interpreted as a face-saving preference](self-correction-dominates-negative-feedback-face-saving.md) — related
+- [Learners completing meaning-focused tasks through CMC negotiated meaning in all three modes (discussion board, text chat, videoconferencing)](cmc-meaning-focused-tasks-foster-negotiated-interactions.md) — a broader claim this one bears on
+- [Among 48 French biology master's students working online with each other, unprompted self-correction made up almost all negative feedback, interpreted as a face-saving preference](self-correction-dominates-negative-feedback-face-saving.md) — related
 - [In one study, discussion board interactions produced no negative feedback, which the author attributes to their asynchrony](discussion-board-no-negative-feedback-synchrony-required.md) — related
 - [Unfocused tasks elicit significantly more confirmation checks and clarification requests than focused tasks](unfocused-tasks-more-confirmation-and-clarification-strategies.md) — reports the opposite
 - [Content-related problems trigger most negotiation routines, and syntactic triggers are absent from text chat where turns are short](content-triggers-dominate-syntactic-triggers-absent-text-chat.md) — related
-- [Videoconferencing was conducive to more negotiation of meaning than text chat and discussion board, measured as proportion of negotiated turns](videoconferencing-more-negotiated-turns-than-chat-and-board.md) — related
+- [Videoconferencing sessions contained a higher proportion of negotiated turns than text chat or discussion board interactions](videoconferencing-more-negotiated-turns-than-chat-and-board.md) — related

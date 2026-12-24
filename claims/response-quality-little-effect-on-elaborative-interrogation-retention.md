@@ -15,7 +15,7 @@ sources:
     title: "Woloshyn, Vera E.; Paivio, Allan; Pressley, Mike. (1992). Using Elaborative Interrogation To Help Students Overcome Their Inaccurate Science Beliefs. https://eric.ed.gov/?id=ED356949"
     author: Woloshyn, Vera E.; Paivio, Allan; Pressley, Mike
     q: 3
-    i: 1
+    i: "?"
     kind: causal
     rigour: 2
   - id: woloshyn-1992-2
@@ -23,7 +23,7 @@ sources:
     title: "Woloshyn, Vera E.; Paivio, Allan; Pressley, Mike. (1992). Using Elaborative Interrogation To Help Students Overcome Their Inaccurate Science Beliefs. https://eric.ed.gov/?id=ED356949"
     author: Woloshyn, Vera E.; Paivio, Allan; Pressley, Mike
     q: 3
-    i: 1
+    i: "?"
     kind: causal
     rigour: 2
 ---
@@ -31,7 +31,7 @@ sources:
 # The quality of elaborative-interrogation answers had little effect on retention; even failed or inadequate why-answers facilitated learning relative to reading
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study (2 entries) · causal `r2` · `q3` · `i1` small
+> **Evidence** · 1 study (2 entries) · causal `r2` · `q3`
 > **Currency** · newest study 1992 · not yet checked against its sources · not reviewed by a person
 > **Evidence quality** · No study behind this claim is a peer-reviewed article with a DOI: it rests on an ERIC document (a report, conference paper or thesis). It is kept because 2 design pages cite it; treat it as a lead to check, not an established finding.
 
@@ -45,7 +45,7 @@ sources:
 
 Woloshyn, Vera E.; Paivio, Allan; Pressley, Mike. (1992). Using Elaborative Interrogation To Help Students Overcome Their Inaccurate Science Beliefs. https://eric.ed.gov/?id=ED356949
 
-`q3 · i1` · `causal · r2`
+`q3 · i?` · `causal · r2`
 
 Experiment 1 response-quality analysis: raters scored why-answers as adequate (34.70%), inadequate (55.70%), or no response (9.60%); conditional-probability analyses found only one significant difference, adequate items retained better than response failures on immediate recognition (R = 3.87, p<.05).
 
@@ -55,7 +55,7 @@ Experiment 1 response-quality analysis: raters scored why-answers as adequate (3
 
 Woloshyn, Vera E.; Paivio, Allan; Pressley, Mike. (1992). Using Elaborative Interrogation To Help Students Overcome Their Inaccurate Science Beliefs. https://eric.ed.gov/?id=ED356949
 
-`q3 · i1` · `causal · r2`
+`q3 · i?` · `causal · r2`
 
 Experiment 2 response-quality analysis: adequate responses 46.40%, inadequate 43.60%, no responses 10.00%. Conditional-probability analyses found only one significant difference, on cued recall, where "items answered adequately were retained better than items that were not answered" (g = 3.51, p<.01).
 
@@ -72,6 +72,5 @@ Experiment 2 response-quality analysis: adequate responses 46.40%, inadequate 43
 - [Elaborative interrogation produced lower posttest accuracy than reading the lesson twice in a written lesson on posterior probability](elaborative-interrogation-lower-posttest-than-read-twice-posterior-probability.md) — reports the opposite
 - [Elaborative Interrogation Improves Learning](elaborative-interrogation-improves-learning.md) — a broader claim this one bears on
 - [Elaborative interrogation improved true/false test performance in an introductory biology course context](elaborative-interrogation-biology-course-context.md) — related
-- Generating a good question for a topic strongly predicts answering the matching test item correctly — related
 - [Elaborative-interrogation students are less confident in their incorrect recognition selections than reading controls, who express great confidence in erroneous answers](elaborative-interrogation-reduces-confidence-in-errors.md) — related
 - [Prior-knowledge activation instructions before study had little effect on retention in Experiment 2](prior-knowledge-activation-little-effect-on-retention.md) — related

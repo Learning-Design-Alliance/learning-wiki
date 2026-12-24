@@ -49,6 +49,6 @@ Quasi-experiment with 74 sixth-grade students: independent samples t test of pos
 
 ## Related Claims
 - [IVR-based 3D modeling improved the curiosity, imagination, and challenge sub-dimensions of creative thinking, but not risk-taking](ivr-3d-modeling-creative-subdimensions.md) — a narrower finding that bears on this claim
-- [CREATE meta-creative pedagogy produces a significant omnibus intervention effect on creative thinking components simultaneously in elementary students](create-omnibus-immediate-effect-creative-thinking.md) — related
+- [CREATE meta-creative pedagogy raised sixth-graders' fluency and originality on the immediate post-test, but not their flexibility](create-omnibus-immediate-effect-creative-thinking.md) — related
 - [IVR-based 3D modeling improved elementary students' problem-solving skills tendency more than CVR-based 3D modeling](ivr-3d-modeling-problem-solving-tendency.md) — related
 - [Students perceived IVR-based 3D modeling as more intuitive, natural, and immersive, and as improving spatial ability, more than CVR-based 3D modeling](ivr-3d-modeling-student-perceptions.md) — related

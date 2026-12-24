@@ -47,6 +47,5 @@ Path analysis (Model 2) of 226 low-income African American mother–child pairs 
 ## Related Claims
 - [Nonpunitive responses to inadequate grades relate to later achievement without prior-achievement control, but this association becomes nonsignificant when age-14 achievement is controlled](nonpunitive-responses-grades-achievement-signal-fades-with-prior-achievement-control.md) — related
 - [Punitive responses to lower-than-expected grades are not related to later academic achievement among low-income African American adolescents](punitive-responses-grades-not-related-adolescent-achievement.md) — related
-- Mothers of girls report higher mean levels of punitive responses to lower-than-expected grades than mothers of boys, with no gender differences in nonpunitive responses or cognitive stimulation — related
 - [Early stimulation and teaching activities are associated with better GCSE English grades at age 16 after controlling for maternal education](early-stimulation-predicts-english-grades.md) — related
 - [African American students showed more scientific reasoning with an avatar speaking African American Vernacular English than with one speaking Mainstream American English](aave-avatar-improved-scientific-reasoning.md) — related

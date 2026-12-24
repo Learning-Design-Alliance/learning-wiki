@@ -47,7 +47,7 @@ Class-based quasi-experiment: six pre-existing administrative classes (85 contro
 
 
 ## Related Claims
-- [Flipped classroom students earned significantly higher final exam scores than traditional-lecture students on total, objective and subjective question scores](fc-higher-final-exam-score-physiology.md) — related
+- [Flipped classroom students earned significantly higher final exam scores than traditional-lecture students, in total and on objective questions](fc-higher-final-exam-score-physiology.md) — related
 - [BOPPPS-flipped classroom reform is linked to significantly higher regular academic grades in pediatric dentistry than traditional instruction](boppps-flipped-higher-regular-grades-pediatric-dentistry.md) — related
 - [Preventive medicine undergraduates in a MOOC-based flipped classroom cohort achieved higher mean final examination scores than the lecture-based cohort](mooc-flipped-higher-mean-exam-score.md) — related
 - [In one nonrandomised quasi-experiment, a BOPPPS-based blended teaching class scored significantly higher on final examination and process assessment than a traditional lecture-based class](boppps-higher-final-exam-process-assessment.md) — related

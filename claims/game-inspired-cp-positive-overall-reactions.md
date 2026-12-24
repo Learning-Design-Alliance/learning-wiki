@@ -45,8 +45,8 @@ Semi-structured end-of-course interviews with 11 of 15 CP1 students, analyzed by
 
 
 ## Related Claims
-- [The points-and-rank system motivated students to complete course work](points-rank-system-increased-motivation.md) — related
+- [Five of eleven interviewed students said the points-and-rank system motivated them](points-rank-system-increased-motivation.md) — related
 - [The self-paced design prompted students to reflect on their self-discipline](self-paced-design-self-discipline-reflection.md) — related
-- [Authentic, complex level-boss tasks helped students feel prepared for real-world computational work](authentic-level-bosses-real-world-preparation.md) — related
+- [Five of eleven interviewed students linked authentic level-boss tasks with preparation for real-world work](authentic-level-bosses-real-world-preparation.md) — related
 - [Students credited infinite retries under a mastery standard with increased content learning](infinite-retries-increased-content-learning.md) — related
 - [Undergraduate physics students react highly positively to the IF-AT format](students-highly-positive-reaction-to-if-at.md) — related

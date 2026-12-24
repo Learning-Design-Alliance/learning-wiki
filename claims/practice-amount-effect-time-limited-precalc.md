@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "The retention benefit of additional retrieval practice is time-limited: it improves within-semester but not across-semester retention of precalculus knowledge"
-description: "The retention benefit of additional retrieval practice is time-limited: it improves within-semester but not across-semester retention of precalculus knowledge"
+title: "Among students who went on to calculus, extra retrieval practice improved within-semester but not across-semester retention of precalculus knowledge"
+description: "Among students who went on to calculus, extra retrieval practice improved within-semester but not across-semester retention of precalculus knowledge"
 id: practice-amount-effect-time-limited-precalc
 status: review
 generated:
@@ -28,14 +28,14 @@ sources:
     rigour: 2
 ---
 
-# The retention benefit of additional retrieval practice is time-limited: it improves within-semester but not across-semester retention of precalculus knowledge
+# Among students who went on to calculus, extra retrieval practice improved within-semester but not across-semester retention of precalculus knowledge
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r2` · `q3` · `i0`–`i2`
 > **Currency** · newest study 2020 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i2` Within-semester retention was significantly higher with increased (six-question) than baseline (three-question) practice. [→ Lyle et al. 2020](#lyle-et-al-2020)
+`q3 i2` Within-semester retention was significantly higher with increased (six-question) than baseline (three-question) practice among the 51 students who went on to calculus, but not among all 62 who completed the course (p = .053). [→ Lyle et al. 2020](#lyle-et-al-2020)
 `q3 i0` Across-semester retention showed no significant benefit of increased practice, with a miniscule effect size. [→ Lyle et al. 2020 (2)](#lyle-et-al-2020-2)
 
 ## Evidence
@@ -46,7 +46,7 @@ Keith B. Lyle, Campbell R. Bego, Robin F. Hopkins, Jeffrey L. Hieb, & Patricia A
 
 `q3 · i2` · `causal · r2`
 
-Simple effect within the same ANOVA: increased practice raised within-semester proportion correct (.69 vs. .65), F(1, 50) = 5.45, p = .024, effect size η2p = .098, though smaller than the spacing effect.
+Simple effect within the same ANOVA: increased practice raised within-semester proportion correct (.69 vs. .65), F(1, 50) = 5.45, p = .024, effect size η2p = .098, though smaller than the spacing effect; among all 62 completers the effect was not significant (.68 vs. .65, p = .053, η2p = .06).
 
 > "Within-semester retention was higher in conditions with increased practice (*M* = .69, *SD* =.15) versus baseline practice (*M* = .65, *SD* = .16). This difference was statistically significant, *F*(1, 50) = 5.45, *p* = .024, η2*p* = .098"
 
@@ -65,7 +65,7 @@ Simple effect within the same ANOVA: across-semester retention was not significa
 
 ## Related Claims
 - [Increasing the spacing of retrieval practice improves within-semester retention of precalculus knowledge on the final exam](spacing-retrieval-practice-within-semester-precalc.md) — related
-- [Increasing the spacing of retrieval practice improves across-semester retention of precalculus knowledge measured at the start of a subsequent calculus course](spacing-retrieval-practice-across-semester-precalc.md) — related
+- [Increasing the spacing of retrieval practice improves retention of precalculus knowledge across the final exam and a test at the start of a calculus course four weeks later](spacing-retrieval-practice-across-semester-precalc.md) — related
 - [Spaced quizzing increases end-of-semester retention of calculus learning objectives relative to massed quizzing](spacing-increases-calculus-retention.md) — related
 - [Weekly spaced recall quizzes on fundamental concepts significantly improve 6-month retention of those concepts in a precalculus course](spaced-recall-quizzes-improve-long-term-retention-fundamental-math-concepts.md) — related
 - [Precalculus knowledge declines substantially between the end of a precalculus course and the start of a calculus course four weeks later](precalc-knowledge-loss-across-semester-break.md) — related

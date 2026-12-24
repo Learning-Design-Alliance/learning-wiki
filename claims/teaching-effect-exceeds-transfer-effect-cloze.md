@@ -9,7 +9,7 @@ generated:
   at: 2026-12-02
 evidence_strength: moderate
 newest_evidence: 2017
-source_checked: 2026-12-22
+source_checked: 2026-12-23
 sources:
   - id: nguyen-tp-2017
     title: Nguyen TP 2017
@@ -29,7 +29,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 2 studies · 2 causal `r2` · `q3` · `i3` large
-> **Currency** · newest study 2017 · checked against its sources 2026-12-22 (automated, 2 of 2 entries) · not reviewed by a person
+> **Currency** · newest study 2017 · checked against its sources 2026-12-23 (automated, 2 of 2 entries) · not reviewed by a person
 
 ## Subclaims
 `q3 i3` The Time × Material interaction in the experimental groups' cloze data was significant (η2 = 0.68). [→ Nguyen TP 2017](#nguyen-tp-2017)
@@ -64,6 +64,6 @@ Simple-effect comparison at post-test in the same ANOVA: accuracy on Trained mat
 - [Semantic Radical Teaching Trained Inference Gain](semantic-radical-teaching-trained-inference-gain.md)
 - [Semantic Radical Strategy Transfer Untaught Radicals](semantic-radical-strategy-transfer-untaught-radicals.md)
 - [Control group showed no significant pre-to-post gain, ruling out cloze practice effects](control-group-no-cloze-practice-effect.md) — related
-- [After one year of Chinese study, CFL learners infer radical-based character meanings above chance without explicit teaching](one-year-cfl-learners-above-chance-radical-inference.md) — related
+- [After a year of Chinese study, CFL learners chose the right unfamiliar character in a sentence cloze about half the time (chance 25%) before any radical lesson, which the authors attribute to implicit radical knowledge](one-year-cfl-learners-above-chance-radical-inference.md) — related
 - [Variation-theory-based teaching significantly improves students' alternation of points of view on novel, untaught societal issues (transfer), with smaller effects than on the taught task](variation-theory-transfer-novel-issues.md) — related
 - [Variation-theory-based teaching produces significantly larger gains than control teaching in 9th-grade students' alternations of points of view on a taught societal issue](variation-theory-teaching-gains-alternating-points-of-view-taught-task.md) — related

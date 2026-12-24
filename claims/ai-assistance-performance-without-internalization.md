@@ -9,7 +9,7 @@ generated:
   at: 2026-10-11
 evidence_strength: weak
 newest_evidence: 2026
-source_checked: 2026-10-20
+source_checked: 2026-12-23
 sources:
   - id: hyunwoo-kim-2026
     resource: "https://doi.org/10.48550/arxiv.2604.14807"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · theoretical `r2` · `q1`
-> **Currency** · newest study 2026 · checked against its sources 2026-10-20 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2026 · checked against its sources 2026-12-23 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q1 i?` Across coding, hiring, and educational contexts, the article claims a recurring pattern in which the ability to produce outputs through LLM interaction is interpreted as internalized skill even when underlying understanding remains limited. [→ Hyunwoo Kim 2026](#hyunwoo-kim-2026)
@@ -52,7 +52,6 @@ Cross-contextual observational synthesis (Section 6), explicitly framed as conce
 - [AI assistance that substitutes for learning activities may improve immediate performance while impeding long-term skill development](ai-substitution-impedes-long-term-skill-development.md) — a broader claim this one bears on
 - [AI assistance reduces persistence: persistence costs concentrate among learners who used AI for direct solutions, not hints](ai-assistance-persistence-costs-direct-solutions.md) — a narrower finding that bears on this claim
 - [Among GPT-assisted students, proactive and critical engagement patterns are associated with higher exam scores while limited engagement shows little benefit relative to control](proactive-critical-ai-engagement-higher-exam-scores.md) — related
-- Engagement-index EEG metrics show no significant differences across AI modes, and a possible short-term AI carryover effect remains unconfirmed — related
 - [GenAI undermines evidence rules by making work products ambiguous between student competence and AI capability, with substitution capacity depending on task cognitive demands](genai-disrupts-evidence-rules-asymmetrically.md) — related
 - [Aggregate interaction volume did not demonstrate reduced human input; the strongest observed pattern was capacity expansion rather than proven labor substitution](capacity-expansion-not-labor-substitution.md) — related
 - [AI support can improve task performance while weakening users' metacognitive accuracy and leaving their own reasoning unimproved](ai-performance-metacognition-dissociation.md) — a narrower finding that bears on this claim
@@ -68,4 +67,3 @@ Cross-contextual observational synthesis (Section 6), explicitly framed as conce
 - [LLM use as a supplementary learning aid yields modest short-term knowledge gains (d = 0.31–0.71) that attenuate without durable retention](llm-shortterm-knowledge-gains-no-retention.md) — related
 - [The article argues that LLMs constitute promising yet underutilized academic reading companions capable of enhancing learning](llms-promising-academic-reading-companions.md) — reports the opposite
 - [Learners commonly become dependent on AI tools without developing their own metacognitive capabilities](ai-dependency-undermines-metacognition.md) — related
-- Using multiple observed patterns to guide model design produces structurally realistic models capable of independent secondary predictions — related

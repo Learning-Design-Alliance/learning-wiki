@@ -50,4 +50,3 @@ Study 2: empirical study of 766 children in kindergarten, first, and second grad
 ## Related Claims
 - [Preschool unexpected phonological awareness and unexpected print knowledge longitudinally predict unexpected decoding through second grade (Study 3)](longitudinal-unexpected-predictors-decoding.md) — related
 - [Phonological awareness strongly predicts decoding but not decoding that is unexpected based on vocabulary, and vice versa (Study 1 simulation)](pa-predicts-decoding-not-unexpected-decoding.md) — related
-- The same matching pattern holds for reading comprehension: simple predictors predict simple reading comprehension, unexpected predictors predict unexpected reading comprehension (Study 1) — a narrower finding that bears on this claim

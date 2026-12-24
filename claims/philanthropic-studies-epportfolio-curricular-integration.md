@@ -1,6 +1,6 @@
 ---
 type: claim
-title: "Philanthropic Studies case: ePortfolio moved from a capstone-only final project (2013) to four required courses (by 2017), described as the foundation for fully integrating it into the curriculum"
+title: "Philanthropic Studies case: ePortfolio moved from a capstone-only final project (2013) to four courses (by 2017), described as the foundation for fully integrating it into the curriculum"
 description: "Philanthropic Studies case: ePortfolio moved from a capstone-only final project (2013) to four required courses (by 2017), described as the foundation for fully integrating it into the curriculum"
 id: philanthropic-studies-epportfolio-curricular-integration
 status: review
@@ -9,6 +9,7 @@ generated:
   at: 2026-09-27
 evidence_strength: weak
 newest_evidence: 2021
+source_checked: 2026-12-23
 sources:
   - id: case-integration
     title: case-integration
@@ -18,11 +19,11 @@ sources:
     rigour: 2
 ---
 
-# Philanthropic Studies case: ePortfolio moved from a capstone-only final project (2013) to four required courses (by 2017), described as the foundation for fully integrating it into the curriculum
+# Philanthropic Studies case: ePortfolio moved from a capstone-only final project (2013) to four courses (by 2017), described as the foundation for fully integrating it into the curriculum
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r2` · `q1`
-> **Currency** · newest study 2021 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2021 · checked against its sources 2026-12-23 (automated, 1 of 1 entry) · not reviewed by a person
 > **Evidence quality** · No study behind this claim is a peer-reviewed article with a DOI: it rests on an ERIC document (a report, conference paper or thesis). It is kept because 2 design pages cite it; treat it as a lead to check, not an established finding.
 
 ## Subclaims
@@ -44,9 +45,8 @@ Single-program case study of the IUPUI Philanthropic Studies B.A. The authors de
 
 
 ## Related Claims
-- [Public capstone ePortfolio showcases gave students an authentic audience and renewed energy and focus for integrative work](public-capstone-epportfolio-showcase-audience-effect.md) — related
+- [In one capstone, the authors report that public ePortfolio showcases gave students an authentic audience and renewed energy and focus for integrative work](public-capstone-epportfolio-showcase-audience-effect.md) — related
 - [Compared with non-ePortfolio peers, students in courses requiring ePortfolios were generally more engaged, earned higher grades, and were more likely to complete and persist, per the 26-institution project evidence](epportfolio-courses-engagement-grades-persistence.md) — a broader claim this one bears on
-- The ePortfolio social pedagogy ecosystem appears to be an effective way for students to integrate deeper learning and document developing information literacy competencies as self-assessment — related
-- [ePortfolio produced more powerful outcomes when faculty and staff received extended intensive professional development than brief training or none](intensive-professional-development-stronger-epportfolio-outcomes.md) — related
+- [ePortfolio outcomes were reported as stronger where faculty and staff had extended intensive professional development than where they had brief training or none](intensive-professional-development-stronger-epportfolio-outcomes.md) — related
 - [Students in ePortfolio-based Personal Development Plan sections had significantly higher first-year GPAs and retention than non-ePDP peers, but gains were not sustained without intensive professional development](epdp-pilot-gpa-retention-gains-not-sustained.md) — related
 - [Corrective actions for SO F were proposed by embedding ethics in the capstone project and mandatory industrial cooperative training](so-f-remediation-capstone-coop.md) — related

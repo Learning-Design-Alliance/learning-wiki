@@ -51,10 +51,5 @@ Simple slope analysis of the latent interaction BI × LGA (b = −0.137, 95%CI [
 
 ## Related Claims
 - [Behavioral attitude, subjective norm, perceived behavioral control, and behavioral intention are each negatively associated with GenAI-assisted learning procrastination](tpb-constructs-negatively-associated-genai-procrastination.md) — related
-- TPB constructs indirectly link GenAI use to lower GenAI-assisted learning procrastination, accounting for about 30.9% of the total association — related
 - [University students' use of GenAI for learning task completion is negatively associated with GenAI-assisted learning procrastination](genai-use-negatively-associated-genai-learning-procrastination.md) — related
-- The structural model explains 71.6% of variance in GenAI-assisted learning procrastination and 58.5% in behavioral intention — related
-- GenAI use is positively associated with attitude, subjective norm, perceived behavioral control, and behavioral intention toward GenAI-assisted learning — related
-- Scovel argued anxiety is not a simple, unitary construct quantifiable into high or low amounts — related
-- Prior comparative evidence shows small intention–norm and intention–control associations and a TPB model significant in Thailand but not South Africa — related
 - [Procrastination is highly prevalent, affecting the large majority of college students and roughly 15-20% of adults chronically](procrastination-prevalence-college-students-adults.md) — related

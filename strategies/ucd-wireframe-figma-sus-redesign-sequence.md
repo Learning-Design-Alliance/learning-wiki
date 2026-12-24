@@ -17,7 +17,7 @@ sources:
 # Redesign an e-learning interface through a UCD sequence of needs identification, wireframe, high-fidelity prototype, and SUS evaluation
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 2 claims (2 for) · 2 studies (2 design), `q2` · 0 of 2 report an effect size · 2 claims rest on one study
+> **Evidence** · 2 claims (2 for) · 2 studies (2 design), `q1`–`q2` · 0 of 2 report an effect size · 2 claims rest on one study
 
 ## Description
 This strategy implements the article's full UCD workflow for improving an e-learning website: identify user needs and preferences through observation, interviews, and questionnaires; create a wireframe (low-fidelity prototype); develop a high-fidelity prototype using Figma software; and evaluate with the System Usability Scale against the old system. The article reports this sequence "successfully improved usability and user experience" at MTsN 33 Jakarta.
@@ -40,13 +40,17 @@ This strategy implements the article's full UCD workflow for improving an e-lear
 
 ## Claims
 
-- [Applying User Centered Design to the MTsN 33 Jakarta e-learning website raised the average SUS score from 48.71 (Not Acceptable, Poor) to 82.00 (Acceptable, Excellent)](../claims/ucd-redesign-sus-improvement-mtsn33-elearning.md) [+M]
-- [A UCD-driven redesign of a university academic information system's UI/UX produced a statistically significant improvement over the running system as measured by SUS questionnaires](../claims/ucd-redesign-significant-sus-improvement-ais.md) [+M]
+- [A User Centered Design redesign of the MTsN 33 Jakarta e-learning website averaged 82.00 on the SUS, against 48.71 for the old site](../claims/ucd-redesign-sus-improvement-mtsn33-elearning.md) [+M]
+- [Students rated a user-centred redesign prototype of a university information system about 6 points more usable than the current system, though still below the acceptable level](../claims/ucd-redesign-significant-sus-improvement-ais.md) [+M]
 
 ## Related Strategies
 
 - [Evaluate a UI/UX redesign with the same SUS-based method before and after development](sus-pre-post-same-method-evaluation.md)
 - [Evaluate a website's usability by observing users on the interface, then collecting and analyzing questionnaire data](observe-then-questionnaire-usability-testing-strategy.md)
+- [Produce interface redesign prototypes targeting identified usability issues in an institutional LMS](live-unpad-interface-redesign-prototype-strategy.md)
+- [Evaluate academic website UI/UX with paired SUS and UEQ instruments on a sample drawn by the Slovin formula](sus-ueq-slovin-evaluation-strategy.md)
+- [Iterative two-phase UCD evaluation cycle: evaluate usability and cognitive load, redesign the interface, then re-evaluate with new participants](two-phase-ucd-evaluate-redesign-reevaluate-strategy.md)
+- [Redesign children's educational websites through UCD artifacts (wireframes, mockups, partial prototype) based on HE and SUS findings](ucd-redesign-artifacts-strategy.md)
 
 ## Examples
 -

@@ -67,7 +67,7 @@ Survey analysis compared the prevalence of motivation as a major problem across 
 - [Staying motivated was the most pervasive challenge of learning remotely, and students missed instructor feedback, peer collaboration, and hands-on experiences](motivation-and-lost-interaction-challenges-remote.md) — related
 - [Undergraduate course satisfaction dropped sharply after courses moved fully online during COVID-19, with very satisfied students falling from 51 percent to 19 percent](satisfaction-drop-sudden-online-covid.md) — related
 - [The number of research-recommended online instructional practices used predicted student satisfaction, rising from 43 percent net satisfaction with 0–2 practices to 74 percent with 6–8](recommended-practices-count-predict-satisfaction.md) — related
-- [Learner-instructor and learner-content engagement strategies are negatively associated with digital distraction in online courses](instructor-content-engagement-associated-lower-distraction.md) — related
+- [In rule mining of an online-course survey, learner-content engagement strategies were weakly associated with lower digital distraction; the learner-instructor associations did not reach p < .05](instructor-content-engagement-associated-lower-distraction.md) — related
 - [The number of challenges a student experienced was strongly associated with post-COVID course satisfaction: 81 percent satisfaction with no challenges versus 32 percent with four or more](challenge-count-associated-satisfaction.md) — related
 - [Students experiencing more major challenges reported lower satisfaction with their post-COVID STEM course and learning](more-challenges-lower-post-covid-satisfaction.md) — related
 - [Online students' learning needs centre on course support and communication with tutors and other students](online-students-learning-needs-support-communication.md) — related
@@ -78,3 +78,4 @@ Survey analysis compared the prevalence of motivation as a major problem across 
 - [Most blended learning participants were satisfied with online materials, but few interacted with other students' online postings](bl-satisfaction-high-online-interaction-low.md) — related
 - [Making the remote class as similar to the in-person version as possible was the most common challenge instructors reported](instructor-challenges-remote-similarity.md) — related
 - [Students preferred learning by doing over observational learning and reflecting over not reflecting for satisfaction with the learning activities](satisfaction-learning-by-doing-and-reflection-preferred.md) — related
+- 87.5% of surveyed students judged the course very effective in addressing research and design challenges, and 72.5% always received timely instructor feedback — related

@@ -66,8 +66,6 @@ Informal/ad hoc support was coded 13 times (50% of n = 26); examples included te
 
 ## Related Claims
 - [IQN attrition is attributed to personal and circumstantial factors and to lack of recognition and skill underutilisation, with structured support seen as mitigating it](iqn-attrition-linked-to-underutilisation-and-circumstances.md) — related
-- Most recruiting managers (34/37; 91.9%) believe IQNs' specialty skills can be effectively transferred to the Australian healthcare context with appropriate support and time — related
 - [Uncertainty about overseas training quality and bias or mistrust of international qualifications are key barriers to IQN specialty skill transfer](uncertainty-and-bias-barriers-iqn-skill-transfer.md) — related
 - [Structured support systems, positive workplace culture, informal mentorship and contextualised training are key facilitators of IQN specialty skill transfer](support-systems-facilitate-iqn-skill-transfer.md) — related
-- Recruiting managers' perspectives on IQN specialty skill transfer resolve into three themes: right person right opportunity, barriers to skill alignment, and advancing opportunities — related
 - [Managers call for centralised support systems to assess and recognise IQN specialty skills, and for early support programmes to build success](managers-call-centralised-assessment-and-early-support.md) — related

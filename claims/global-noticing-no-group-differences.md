@@ -50,3 +50,4 @@ Same quasi-experimental eye-tracking study; global noticing was measured as aggr
 - [High-EF learners rely significantly more on the top-down tracking window than the bottom-up tracking window, regardless of visual scaffolding](high-ef-learners-prefer-top-down-strategy.md) — related
 - [Shorter total fixation duration on the low-power field main object is the sole independent predictor of high diagnostic accuracy](lpf-fixation-duration-sole-independent-predictor-accuracy.md) — related
 - [Higher noticing accuracy is positively associated with the share of fixations on students](noticing-accuracy-fixation-share-association.md) — related
+- [Extended modelling and extended coaching produced no significant differences in eye-movement metrics or joint visual attention](no-eye-movement-differences-between-training-groups.md) — related

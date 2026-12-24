@@ -45,6 +45,5 @@ Mixed-effects regression associating coded comment orientation with average quan
 
 
 ## Related Claims
-- Work ethic is the most prevalent subtheme in resident narrative comments across all training years — related
 - [Free-text feedback was dominated by praise (71.3% of 384 comments), with improvement suggestions including more interactive cases, more algorithms, and less text-heavy content](espe-cme-free-text-feedback-themes.md) — related
 - [Feedback Most Effective At Task And Process Levels](feedback-most-effective-at-task-and-process-levels.md) — related

@@ -48,8 +48,6 @@ ANCOVA validation analysis conducted "with post-test scores as dependent variabl
 ## Related Claims
 - [After baseline adjustment, the BOPPPS group scored significantly higher than controls on all three pre-anesthesia care skill subscales](boppps-skill-subscale-posttest-gains.md) — related
 - [BOPPPS-CBL instruction is associated with significantly higher adjusted post-test knowledge scores than lecture-based learning in undergraduate HAI education](boppps-cbl-higher-adjusted-posttest-hai-knowledge.md) — related
-- ANCOVA confirms the multimedia group's speaking-skill advantage after adjusting for pre-test differences. — related
-- The CBS advantage over RTM in chemistry achievement persists after adjusting post-test scores for prior attainment using KCPE as covariate — related
 - [Regression confirms robust intervention effect after covariate adjustment (B=3.924)](llm-vsp-regression-robust-effect.md) — related
 - [The context-based instructional design produced higher post-test cognitive achievement than the existing curriculum when prior readiness was controlled](context-based-ecosystem-design-higher-achievement.md) — related
 - [Nurse anesthesia students taught with the BOPPPS model outperform traditionally taught peers on post-test knowledge and clinical skills in pre-anesthesia care](boppps-posttest-knowledge-skills-superiority.md) — a broader claim this one bears on
@@ -65,3 +63,7 @@ ANCOVA validation analysis conducted "with post-test scores as dependent variabl
 - [The group effect on post-test CFS remained significant after ANCOVA adjustment for baseline scores, department, and academic year](pk-ancova-group-effect.md) — related
 - [ANCOVA adjustment for baseline imbalance left significant post-test group differences on every outcome but did not remove design concerns](ppa-ancova-adjusted-robustness.md) — related
 - [TIBLEP students achieved significantly higher adjusted post-test achievement than traditionally taught students, F(1, 180) = 133.83, p < .001, partial η2 = .426](tiblep-higher-achievement-ancova.md) — related
+- [After adjusting for pre-test scores, students in VR-supported sports training still had higher test scores and self-reported motivation and engagement than traditionally taught students (p < .001)](ancova-vr-training-significant-controlling-pretest.md) — related
+- [ANCOVA adjusting for baseline imbalance shows a large group effect favoring PhET instruction, with partial η² = 0.546](ancova-group-effect-phet-functions.md) — related
+- [After adjusting for baseline ICT differences, the blended group showed a significant adjusted post-test ICT advantage (partial η2 = 0.048), interpreted cautiously due to baseline non-equivalence](blended-learning-ict-competence-ancova-advantage.md) — related
+- [After ANCOVA adjustment for pre-test scores, metaverse participation remained associated with a higher post-test score (adjusted difference 0.77, partial η² = 0.102)](ancova-adjusted-posttest-difference-metaverse.md) — related

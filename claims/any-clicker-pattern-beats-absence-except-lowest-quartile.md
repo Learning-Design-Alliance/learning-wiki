@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Any clicker participation outperforms absence on exam questions, but the lowest quartile sees no significant benefit
-description: Any clicker participation outperforms absence on exam questions, but the lowest quartile sees no significant benefit
+title: "Overall, students with any clicker vote pattern scored higher on related exam questions than absent students, but by quartile only answering both votes correctly was significantly better, and only for the second and fourth quartiles"
+description: "Overall, students with any clicker vote pattern scored higher on related exam questions than absent students, but by quartile only answering both votes correctly was significantly better, and only for the second and fourth quartiles"
 id: any-clicker-pattern-beats-absence-except-lowest-quartile
 status: review
 generated:
@@ -9,7 +9,6 @@ generated:
   at: 2026-10-02
 evidence_strength: moderate
 newest_evidence: 2022
-source_checked: 2026-12-05
 sources:
   - id: dana-l-kirkwood-watts-2022
     resource: "https://doi.org/10.1128/jmbe.00038-22"
@@ -29,15 +28,15 @@ sources:
     rigour: 2
 ---
 
-# Any clicker participation outperforms absence on exam questions, but the lowest quartile sees no significant benefit
+# Overall, students with any clicker vote pattern scored higher on related exam questions than absent students, but by quartile only answering both votes correctly was significantly better, and only for the second and fourth quartiles
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · associational `r2` · `q3`
-> **Currency** · newest study 2022 · checked against its sources 2026-12-05 (automated, 2 of 2 entries) · not reviewed by a person
+> **Currency** · newest study 2022 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
 `q3 i?` Students with any clicker vote pattern scored significantly higher on exam questions than absent students, with correct-correct students scoring highest. [→ Dana L. Kirkwood-Watts 2022](#dana-l-kirkwood-watts-2022)
-`q3 i?` Compared to being absent, the lowest quartile saw no significant benefit of either answering correctly on both votes or having any other clicker pattern. [→ Dana L. Kirkwood-Watts 2022 (2)](#dana-l-kirkwood-watts-2022-2)
+`q3 i?` Compared to being absent, the lowest quartile saw no significant benefit of either answering correctly on both votes or having any other clicker pattern; in the other quartiles only answering both votes correctly was significantly better than absence, for Q2 and Q4. [→ Dana L. Kirkwood-Watts 2022 (2)](#dana-l-kirkwood-watts-2022-2)
 
 ## Evidence
 
@@ -57,7 +56,7 @@ Dana L. Kirkwood-Watts, Emily K. Bremers, Emily A. Robinson, Kathleen R. Brazeal
 
 `q3 · i?` · `associational · r2`
 
-Exploratory quartile analysis of the same comparison; the lowest-quartile students showed no significant exam benefit from any clicker pattern relative to absence, while the top three quartiles showed apparent correct-correct benefits reaching significance for Q2 and Q4.
+Exploratory quartile analysis of the same comparison; the lowest-quartile students showed no significant exam benefit from any clicker pattern relative to absence, while the top three quartiles showed apparent correct-correct benefits reaching significance for Q2 and Q4; in those three quartiles, any other clicker pattern was not significantly better than absence.
 
 > "Compared to being absent, the lowest quartile saw no signiﬁcant beneﬁts of either answering correctly on both votes or having any other clicker pattern."
 
@@ -79,4 +78,4 @@ Exploratory quartile analysis of the same comparison; the lowest-quartile studen
 - [Participating in peer assessment produced a statistically significant but small improvement (d = .115) in short-term achievement on unit quizzes in a college statistics course](peer-assessment-improves-unit-quiz-achievement.md) — related
 - [Descriptive patterns trend toward the Clicker Group, with higher score variability suggesting clickers may benefit some learners more than others](clicker-group-descriptive-trend-individual-differences.md) — related
 - [PeerWise answering benefits were significant only for students in the higher two Stage 3 ability quartiles](peerwise-benefit-limited-to-upper-ability-quartiles.md) — related
-- [Grading clicker questions for right/wrong answers improved performance on the clicker questions themselves but did not carry over to written exam performance](right-wrong-grading-clicker-questions-no-exam-carryover.md) — related
+- [Students whose clicker questions were graded for right/wrong answers did better on those questions than students graded for participation, but no better on written exams](right-wrong-grading-clicker-questions-no-exam-carryover.md) — related

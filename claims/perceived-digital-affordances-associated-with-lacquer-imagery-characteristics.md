@@ -53,3 +53,4 @@ Multiple regression (forced-entry, gender and education as controls) on 425 vali
 - [Language must also be subjective, emotional, inspirational, and aesthetic, so teachers should employ both the method of fact and the method of imagination](language-subjective-emotional-aesthetic.md) — related
 - [User engagement with GAI tools is filtered through imagined affordances rather than direct encounter with software functionalities](imagined-affordances-filter-gai-engagement.md) — related
 - [Technology acceptance conditions the virtual-real-imagination–behavioral-intention association, which is stronger at higher reported technology acceptance](technology-acceptance-moderates-vr-imagination-behavioral-intention.md) — related
+- [Vocational college students learning the History of Oil Painting with the pAInt-VR AI-avatar system reported higher Motivation than students learning with C-VR](paint-vr-higher-motivation-than-cvr-oil-painting.md) — related

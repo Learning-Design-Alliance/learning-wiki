@@ -69,7 +69,6 @@ Same randomized study; Table 2 shows critical thinking self-confidence d = 0.21,
 ## Related Claims
 - [AI-enabled personalized teaching produced higher theoretical examination scores than conventional teaching in cardiovascular surgery trainees](ai-personalized-teaching-higher-theoretical-exam-scores.md) — related
 - [AI-enabled personalized teaching raised overall critical thinking disposition (CTDI-CV total score) above the positive-disposition threshold](ai-teaching-ctdi-cv-total-score-higher.md) — related
-- No significant differences in critical thinking dispositions were found among PBL, B-PBL, and traditional lecture groups at pretest or posttest — related
 - [CCTDI subscale improvements favour non-traditional methods on six of seven dispositions, with maturity not reaching significance](cctdi-subscales-favour-non-traditional-methods.md) — related
 - [In the same RCT, the experimental group scored higher than the control group on all seven dimensions of critical thinking ability (all P < 0.05)](pbl-virtual-simulation-critical-thinking-all-dimensions-trauma-orthopedics.md) — related
 - [Structured PEARLS debriefing is associated with higher critical thinking disposition across all seven CTDI-CV dimensions](debriefing-higher-critical-thinking-disposition.md) — related
@@ -97,7 +96,7 @@ Same randomized study; Table 2 shows critical thinking self-confidence d = 0.21,
 - [TFC improved critical thinking disposition on the CTDI, with no significant improvement on the systematicity subscale](tfc-improves-critical-thinking-disposition.md) — related
 - [All evaluated critical-thinking disposition domains and the total score were higher in the CBL-SS group and remained significant after FDR correction](cbl-ss-critical-thinking-disposition-higher.md) — related
 - [Immediately after the program, 52.1% of students exhibited truth-seeking behaviors while only 10.5% demonstrated open-mindedness among the critical thinking disposition subdimensions](ctd-subdimension-distribution-posttest.md) — related
-- [Improvement in critical thinking disposition does not directly equate to improvement in actual critical thinking skills, per the article's own limitation](inclination-not-skills-limitation.md) — related
 - [AI-CAS-PBL students reported higher self-efficacy and higher critical-thinking disposition than conventional PBL students](ai-cas-pbl-higher-self-efficacy-critical-thinking.md) — related
 - [Blended learning is associated with a slight increase in total critical thinking tendency, with open-mindedness the only subscale remaining significant after Holm correction](blended-learning-critical-thinking-tendency-open-mindedness.md) — related
 - [Integrated model improves overall critical thinking disposition but not the higher-order subscales open-mindedness, systematicity, truth-seeking, and cognitive maturity](flipped-mini-cex-ctdi-subscale-limits.md) — related
+- [Nine students rated themselves higher on all seven productive-thinking dimensions after an AI-based program, with no comparison group](wilcoxon-significant-all-seven-dimensions.md) — related

@@ -65,4 +65,3 @@ Cross-sectional comparison of knowledge scores by IADT reading status among 118 
 
 ## Related Claims
 - [Awareness of the most recent IADT guidelines is associated with higher knowledge and confidence in TDI management](iadt-guideline-awareness-knowledge-confidence.md) — related
-- The 2022 cohort scored significantly higher in TDI knowledge than the 2023 cohort. — related

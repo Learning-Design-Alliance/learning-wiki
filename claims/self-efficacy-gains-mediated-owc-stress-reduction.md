@@ -68,5 +68,5 @@ Bootstrap mediation showed the OWC’s indirect effect on perceived stress "was 
 - [Teachers in the OWC group showed significantly greater pre-to-post gains in socio-emotional competence and self-efficacy than control teachers](owc-improved-sec-self-efficacy.md) — related
 - [OWC participation was associated with a marginally significant greater reduction in perceived stress than the control condition](owc-reduced-perceived-stress-marginal.md) — related
 - [Gains in socio-emotional competence did not uniquely predict or mediate the reduction in teachers’ perceived stress](sec-gains-did-not-mediate-stress-reduction.md) — related
-- [Within the treatment group, perceived stress dropped significantly from pre-test to post-test, with no significant further change from post-test to follow-up](ree-within-group-stress-change-sustained.md) — related
 - [Teaching experience predicted gains in socio-emotional competence but not changes in self-efficacy or perceived stress](teaching-experience-predicted-sec-gains-only.md) — related
+- [Exploratory mediation analyses are consistent with SEC gains as one plausible intermediary of the intervention's mental health effects](sec-gains-plausible-mediation-havruta.md) — related

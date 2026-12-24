@@ -46,8 +46,6 @@ Survey testing-scenario vignettes; the Results section reports around 97% correc
 
 
 ## Related Claims
-- Fewer than a third of Australian practice nurses and GPs correctly identify the age groups with highest chlamydia infection rates, with no significant difference between professions — related
-- Both professions show poor knowledge of appropriate specimens for symptomatic heterosexual males and asymptomatic men who have sex with men, with PNs less accurate overall — related
 - [In one uncontrolled pre-post study, participants' scores rose from pre-test to post-test on 5 of 11 knowledge and attitude questions after completing the e-learning program 'The STI-consultation', with statistically significant changes](sti-elearning-knowledge-attitude-increase.md) — related
 - [Most practice nurses are willing to conduct chlamydia testing and want greater involvement and further training](pn-willingness-involvement-training.md) — related
 - [Practice nurses know chlamydia retesting recommendations better than GPs, but both professions show gaps](pns-better-retesting-knowledge-than-gps.md) — related

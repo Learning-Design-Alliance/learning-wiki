@@ -46,5 +46,5 @@ Narrative synthesis of self-reported cognitive and wellbeing outcomes in two PAL
 
 ## Related Claims
 - [PAL and CMB interventions are feasible and acceptable to university students and staff](cmb-pal-feasible-acceptable-tertiary.md) — related
-- [Classroom movement breaks increase vigour and concentration and decrease fatigue immediately after the break](cmb-vigour-concentration-fatigue.md) — related
+- [University students report more vigour and concentration and less fatigue right after an active classroom movement break than with no break](cmb-vigour-concentration-fatigue.md) — related
 - [Studying on a stationary bike (PAL) has no significant effect on university students' final course grades compared to a standard desk](pal-no-effect-final-course-grades-university.md) — related

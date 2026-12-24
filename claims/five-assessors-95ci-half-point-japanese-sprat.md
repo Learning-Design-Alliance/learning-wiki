@@ -48,4 +48,3 @@ Decision study using generalisability theory on the pilot MSF survey of 86 docto
 
 ## Related Claims
 - [Averaging T-NOTECHS scores across three assessors yields excellent reliability for all five behavioral domains, whereas single-rater reliability is fair for two domains](tnotechs-three-rater-domain-reliability.md) — related
-- Nearly all assessees scored above the expected standard of 4, with an overall mean of 4.87 — related

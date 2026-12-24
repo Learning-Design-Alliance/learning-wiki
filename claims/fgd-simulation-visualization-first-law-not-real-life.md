@@ -67,4 +67,3 @@ A second theme from the same FGD excerpts, reproduced with the article's bracket
 ## Related Claims
 - [Students reported that the simulations improved visualization of invisible or unobservable gravitational concepts](ejs-simulations-improve-visualization-invisible-concepts.md) — related
 - [Students and teachers reported a need to balance student-directed inquiry with teacher-directed instruction when using the simulation](fgd-balance-student-inquiry-teacher-instruction.md) — related
-- [Students reported that the virtual-lab lesson made learning fun, helped them figure out concepts themselves, and supported thinking like real scientists](students-report-simulation-lesson-fun-and-concept-figuring.md) — related

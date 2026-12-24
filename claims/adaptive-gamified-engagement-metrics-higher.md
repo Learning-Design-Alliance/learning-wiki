@@ -80,7 +80,7 @@ Descriptive login-frequency comparison from the pilot's engagement analytics: "T
 > "Logins: The experimental group averaged 11 logins per participant, while the control group averaged 8."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Printed statistics do not agree: 185 ± 40 vs. 145 ± 30 minutes with 125 per group gives t of about 8.9, not 6.02; a rise from 62.3 (SD 7.1) to 84.5 (SD 6.5) is about three SDs, not d = 1.23; post-test means are given as 84.5/78.8 and later as 85.2/78.5.
 
 ## Related Claims
 - [Students under the LinUCB policy spent more study time on the platform in the free cohort (174 vs 109 minutes), but slightly less in the customer cohort (258 vs 265 minutes)](linucb-study-time-free-cohort-only.md) — related

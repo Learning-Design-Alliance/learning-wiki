@@ -43,7 +43,8 @@ The article presents a transferable model for course-based citizen science in wh
 - [Instrumentation Ladder Geomagnetic Monitoring](../designs/instrumentation-ladder-geomagnetic-monitoring.md)
 
 ## Related Strategies
-- 
+
+- [Embed CURE-type courses across humanities, social science, and natural science disciplines to broaden equitable access to research experiences](expand-cures-across-disciplines-strategy.md)
 
 ## Examples
 -

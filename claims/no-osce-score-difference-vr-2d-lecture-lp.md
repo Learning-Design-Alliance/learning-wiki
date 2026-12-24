@@ -52,3 +52,5 @@ In this three-arm randomized controlled trial at Grenoble Alpes University (n = 
 - [No statistically significant difference between flipped classroom and traditional classroom groups in lumbar puncture scores](lumbar-puncture-fc-tc-no-significant-difference.md) — related
 - [Technology acceptance is higher after immersive 180° video-based VR instruction than after 2D video instruction in an exploratory secondary analysis](vr-180-video-higher-technology-acceptance-exploratory.md) — related
 - [Immersive 180° VR video instruction shows no significant advantage over 2D video on quiz-based learning achievement in a single-day trial](vr-180-video-quiz-achievement-no-difference.md) — related
+- [Novices who learned an abdominal examination in collaborative 360° VR scored lower on an immediate checklist than both video groups, while reporting high engagement and willingness to use VR again](collaborative-vr-low-performance-high-engagement.md) — related
+- [Video instruction plus facilitated peer discussion outperformed collaborative 360° VR on immediate abdominal-examination checklist performance](video-discussion-outperforms-collaborative-vr-checklist.md) — related

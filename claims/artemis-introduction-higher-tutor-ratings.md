@@ -50,4 +50,3 @@ Before-after comparison of the evaluation question 'Which grade would you give y
 - [Other evaluation questions on tutor exercises, homework, and learning progress also scored higher in Artemis years](artemis-introduction-higher-scores-other-evaluation-questions.md) — related
 - [Perceived programming learning success was rated highest in the year Artemis was introduced](artemis-introduction-highest-perceived-learning-success.md) — related
 - [Tutor interaction parameters show mixed or statistically insignificant correlations with performance, and small cohesive groups with limited tutor role tended to perform better](tutor-interaction-parameters-mixed-correlation.md) — related
-- Participants rate course achievability as acceptable (between 4 and 5) and tutor support very positively, though for many the workload is perceived as very heavy — related

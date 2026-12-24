@@ -40,9 +40,9 @@ The authors propose, as future work, a design that would "combine both learning 
 
 ## Claims
 
-- [Cooperative learning via Jigsaw and Group Investigation raised critical and creative thinking skills more than lecture in Portuguese undergraduates](../claims/cooperative-methods-raise-cct-skills-over-lecture.md) [+W]
-- [Only the Jigsaw method improved critical thinking dispositions, overall and across truth-seeking, open-mindedness, systematicity, self-confidence, inquisitiveness and maturity of judgment; Group Investigation improved only inquisitiveness](../claims/jigsaw-improves-ct-dispositions-group-investigation-not.md) [+W]
-- [Skill-specific CCT gains differ by method: Jigsaw raised explanation and flexibility, Group Investigation raised evaluation, synthesis and creativity, while lecture lowered creativity](../claims/skill-specific-cct-gains-jigsaw-group-investigation.md) [+W]
+- [Critical and creative thinking scores rose from pre-test to post-test in Portuguese undergraduate classes taught with Jigsaw or Group Investigation, but not in a lecture class](../claims/cooperative-methods-raise-cct-skills-over-lecture.md) [+W]
+- [Self-reported critical thinking dispositions rose from pre-test to post-test in a Jigsaw class, overall and on six of seven subscales, while a Group Investigation class rose only on inquisitiveness](../claims/jigsaw-improves-ct-dispositions-group-investigation-not.md) [+W]
+- [From pre-test to post-test, explanation and flexibility scores rose in a Jigsaw class, evaluation, synthesis and creativity scores rose in a Group Investigation class, and flexibility and originality scores fell in a lecture class](../claims/skill-specific-cct-gains-jigsaw-group-investigation.md) [+W]
 
 ## Related Strategies
 

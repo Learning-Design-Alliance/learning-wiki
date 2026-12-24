@@ -51,7 +51,6 @@ Observational analysis of the CIVED 1999 civic education study data. The article
 ## Related Claims
 - [An open classroom climate fosters adolescents' intention to be an informed voter](open-classroom-climate-fosters-informed-voter-intention.md) — related
 - [An open classroom climate at school can partially compensate for the disadvantages of young people with low socioeconomic status](open-classroom-climate-compensates-low-ses.md) — related
-- U.S. civic engagement and civics knowledge fall short of the democratic-preparation goal of schooling — related
 - [Open, autonomous, familiar, and controlled school climate types significantly affect adolescent psychological hardiness dimensions, with gender differences favoring male students](school-climate-type-psychological-hardiness-gender.md) — related
 - [School-level democratic climate and school-mean SES predict between-school variation in sense of community, while structural school characteristics do not](school-level-climate-and-ses-predict-sense-of-community.md) — related
 - [Students learning civic education with the conflict resolution learning model outperformed students taught with the conventional model](conflict-resolution-model-beats-conventional-civic-outcomes.md) — related

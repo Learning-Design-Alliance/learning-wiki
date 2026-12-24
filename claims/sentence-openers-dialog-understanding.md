@@ -45,5 +45,4 @@ The review's design analysis of structured-interface approaches, presented as an
 
 
 ## Related Claims
-- Openness entails inherent partial understanding of learner actions in collaborative settings — related
 - [Qualitative analysis suggests CTS dialog-based interaction already provides a natural level of learner control.](cts-dialog-provides-natural-learner-control.md) — related

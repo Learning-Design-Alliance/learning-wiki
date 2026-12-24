@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Classroom movement breaks increase physical activity and reduce sedentary behaviour during university classes
-description: Classroom movement breaks increase physical activity and reduce sedentary behaviour during university classes
+title: "University students walk or stand more in classes with movement breaks or sit-stand desks than in classes without them"
+description: "University students walk or stand more in classes with movement breaks or sit-stand desks than in classes without them"
 id: cmb-increases-class-physical-activity
 status: review
 generated:
@@ -28,7 +28,7 @@ sources:
     rigour: 2
 ---
 
-# Classroom movement breaks increase physical activity and reduce sedentary behaviour during university classes
+# University students walk or stand more in classes with movement breaks or sit-stand desks than in classes without them
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · quant-synthesis `r2` · `q2`
@@ -36,7 +36,7 @@ sources:
 
 ## Subclaims
 `q2 i?` Students took more steps and spent more minutes walking in classes with movement breaks than in classes without movement breaks. [→ Lynch Julia 2022](#lynch-julia-2022)
-`q2 i?` Sit-stand desks increased classroom standing time: students with sit-stand desks stood six to eight minutes per hour versus zero to two minutes per hour for students with seated desks. [→ Lynch Julia 2022 (2)](#lynch-julia-2022-2)
+`q2 i?` Students with sit-stand desks had more classroom standing time: they stood six to eight minutes per hour versus zero to two minutes per hour for students with seated desks. [→ Lynch Julia 2022 (2)](#lynch-julia-2022-2)
 
 ## Evidence
 
@@ -66,7 +66,7 @@ Cross-over intervention (Jerome et al., n = 496) of height-adjustable sit-stand 
 ## Related Claims
 - [Classroom physical activity increases children's on-task behaviour, with no consistent gain on attention or other cognitive tests](classroom-physical-activity-improves-attention.md) — related
 - [A 10-minute run break midway through a lecture improves objectively measured visual attention in university students](cmb-run-improves-visual-attention.md) — related
-- [Classroom movement breaks increase vigour and concentration and decrease fatigue immediately after the break](cmb-vigour-concentration-fatigue.md) — related
+- [University students report more vigour and concentration and less fatigue right after an active classroom movement break than with no break](cmb-vigour-concentration-fatigue.md) — related
 - [PAL and CMB interventions are feasible and acceptable to university students and staff](cmb-pal-feasible-acceptable-tertiary.md) — related
 - [Active Learning Classrooms predominantly reduce sitting time and increase standing time in children and adolescents](alc-reduce-sitting-increase-standing.md) — related
 - [Group work, the most common physically activating method, often produces only minimal movement](group-work-minimal-physical-activation.md) — related

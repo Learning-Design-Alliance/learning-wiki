@@ -57,3 +57,4 @@ Multivariable linear regression at the individual student level (n = 1,048) with
 - [Machine learning models can predict physics students' academic performance from homework and click log data](ml-predicts-physics-student-performance.md) — related
 - [AI platform engagement was the strongest predictor of performance gain in a regression model accounting for 68% of variance](ai-engagement-strongest-predictor-opera-performance.md) — related
 - [Multisensory immersion and engagement measures predicted 62% of variance in post-test scores](immersion-engagement-predict-posttest-variance.md) — related
+- [Project performance and learning engagement predicted perceived career relevance in regression](project-performance-engagement-predict-career-relevance.md) — related

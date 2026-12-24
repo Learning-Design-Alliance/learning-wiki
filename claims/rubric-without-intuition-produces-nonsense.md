@@ -46,8 +46,6 @@ Document analysis of a published problem and solution from a popular calculus-ba
 
 ## Related Claims
 - [Experts' intuitive steps in derivations are cultural norms learned as one becomes a physicist](intuitive-recognitions-are-cultural-norms.md) — related
-- Michael's classroom talk shows a commitment to external coherence between intuitive physical explanation and mathematical/graphical representations — related
-- Math and science are well-structured domains whose formal tasks make them favorable application areas for AIED technology — reports the opposite
 - [Commonly recommended physics textbooks do not use a consistent, clear problem-solving methodology in worked examples](textbooks-lack-consistent-problem-solving-methodology.md) — related
 - [Judy's epistemological view of a real/ideal gulf was context-dependent: present when discussing conceptual problems, absent during equation-based problem-solving](context-dependent-real-ideal-gulf-view.md) — related
 - [Novice students often treat physics equations as mathematical grammar rather than integrating them with physical meaning, leading to predictable errors](novices-reason-from-mathematical-grammar.md) — related

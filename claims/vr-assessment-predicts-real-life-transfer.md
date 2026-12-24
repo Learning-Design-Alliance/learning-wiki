@@ -46,4 +46,4 @@ ANCOVA experiment with 15 marine engineering students assessed in VR and later o
 
 
 ## Related Claims
-- [VR assessment predicts training transfer regardless of expertise level, though the expertise main effect itself was not significant](assessment-predicts-transfer-regardless-expertise.md) — related
+- [HMD VR assessment predicted training transfer in a combined sample of seven students and eight experts, with no significant effect of expertise level](assessment-predicts-transfer-regardless-expertise.md) — related

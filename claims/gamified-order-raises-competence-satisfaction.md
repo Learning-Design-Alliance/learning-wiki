@@ -1,7 +1,7 @@
 ---
 type: claim
-title: The gamified ORDER anatomy program produced higher competence need satisfaction than conventional anatomy teaching
-description: The gamified ORDER anatomy program produced higher competence need satisfaction than conventional anatomy teaching
+title: "Students in a gamified ORDER (drawing-based) anatomy program reported higher competence satisfaction than students at another university taught conventionally"
+description: "Students in a gamified ORDER (drawing-based) anatomy program reported higher competence satisfaction than students at another university taught conventionally"
 id: gamified-order-raises-competence-satisfaction
 status: review
 generated:
@@ -9,6 +9,7 @@ generated:
   at: 2026-12-11
 evidence_strength: moderate
 newest_evidence: 2023
+source_checked: 2026-12-23
 sources:
   - id: latre-navarro-2023
     resource: "https://doi.org/10.1002/ase.2358"
@@ -28,11 +29,11 @@ sources:
     rigour: 1
 ---
 
-# The gamified ORDER anatomy program produced higher competence need satisfaction than conventional anatomy teaching
+# Students in a gamified ORDER (drawing-based) anatomy program reported higher competence satisfaction than students at another university taught conventionally
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r1` · `q2` · `i1` small
-> **Currency** · newest study 2023 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2023 · checked against its sources 2026-12-23 (automated, 2 of 2 entries) · not reviewed by a person
 > **Design limits** · Latre-Navarro 2023: the intervention came bundled with another change; groups were assigned but students were analysed as independent · Latre-Navarro 2023 (2): the intervention came bundled with another change; groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-11)
 
 ## Subclaims
@@ -47,7 +48,7 @@ Latre-Navarro, L., Quintas-Hijós, A., & Sáez-Bondía, M.-J. (2023). The combin
 
 `q2 · i1` · `causal · r1`
 
-Post-intervention independent-samples t-test in the same natural experiment showed higher competence need satisfaction in the gamified ORDER group, "with a small effect size (d = 0.39)".
+Post-intervention independent-samples t-test in the same non-randomised natural experiment (one university, teacher and syllabus per condition) showed higher competence need satisfaction in the gamified ORDER group, "with a small effect size (d = 0.39)".
 
 > "A post-intervention t-test for independent samples revealed a higher CNS in the experimental group than the control group (t(110) = 2.604, p = 0.011; MD = 1.08 [95% CI, 0.26–1.9]), with a small effect size (d = 0.39)."
 
@@ -65,6 +66,6 @@ The factorial repeated-measures ANOVA 2 × 2 (time × treatment) in the same stu
 
 
 ## Related Claims
-- [The gamified ORDER anatomy program produced higher autonomy need satisfaction than conventional anatomy teaching](gamified-order-raises-autonomy-satisfaction.md) — related
-- [A gamified ORDER anatomy program produced higher overall basic psychological needs satisfaction than a non-ORDER, non-gamified program among first-year sport sciences students](gamified-order-raises-bpns-sport-sciences.md) — a broader claim this one bears on
+- [Students in a gamified ORDER (drawing-based) anatomy program reported higher autonomy satisfaction than students at another university taught conventionally](gamified-order-raises-autonomy-satisfaction.md) — related
+- [First-year sport sciences students in a gamified ORDER (drawing-based) anatomy program reported higher basic psychological needs satisfaction than students at another university taught conventionally](gamified-order-raises-bpns-sport-sciences.md) — a broader claim this one bears on
 - [Gamification has small positive effects on cognitive, motivational and behavioral learning outcomes](gamification-has-small-positive-effects-on-learning-outcomes.md) — a broader claim this one bears on

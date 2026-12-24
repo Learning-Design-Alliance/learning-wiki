@@ -54,15 +54,15 @@ Model M5 (Table 4) combining student characteristics, contextual factors, famili
 - [Higher internet literacy is associated with lower test anxiety in online exams](internet-literacy-lower-test-anxiety.md) — related
 - [Female students report higher job finding anxiety, AI anxiety, and negative AI attitudes than male students](female-students-higher-ai-and-job-anxiety.md) — related
 - [Men show significantly lower autonomous regulation than women among adult learners](gender-difference-autonomous-regulation-adults.md) — related
-- Contrary to prior situational-measure findings, female students in the ESM study reported lower positive and higher negative situational feelings, including significantly higher situational anxiety with a small effect (β = .158**) the authors question for practical relevance — related
 - [Women academics mentioned fewer external motivators and more resource management strategies than men](gender-differences-in-advice-content.md) — related
 - [Female EFL students report more positive and fewer negative achievement emotions than males, and age and home resources show distinct associations](gender-age-home-resources-emotion-associations.md) — related
 - [Female students report significantly higher trait anxiety than male students](female-students-higher-trait-anxiety.md) — related
 - [Males score higher on Anxiety, Information Processing, Selecting Main Ideas, Self-Testing, and Test Strategies, while females score higher on Attitude and Using Academic Resources](males-higher-anxiety-test-strategies-females-higher-attitude-resources.md) — related
-- Women outperform men in first-year GPA, with no heterogeneous personality-trait effects by gender — related
 - [The test anxiety interventions did not change end-of-course self-declared trait anxiety](test-anxiety-intervention-no-trait-anxiety-change.md) — related
 - [Women report higher trait test anxiety than men at the start of an introductory biology course](women-report-higher-trait-test-anxiety-than-men-intro-biology.md) — related
 - [Male students reported higher self-efficacy than female students in both Studies 2 and 3, and self-efficacy mediated the gender effect on learning in Study 3](gender-self-efficacy-difference-mediation.md) — related
 - [Test anxiety was not a significant predictor of assessment scores despite women reporting higher anxiety](test-anxiety-not-significant-predictor.md) — related
 - [Women reported lower self-efficacy and higher test anxiety than men in an active-learning introductory physics course](women-lower-self-efficacy-higher-test-anxiety.md) — related
 - [Personality traits are associated with medical students' self-determined motivation](personality-traits-associated-with-self-determined-motivation.md) — related
+- [Trait test anxiety is negatively associated with final course grade and first exam performance in introductory biology and chemistry courses](trait-test-anxiety-negatively-predicts-stem-course-performance.md) — related
+- [Women report higher test anxiety than men among undergraduates taking part in a serious-game study, a group difference not tied to the game](undergraduate-women-report-higher-test-anxiety-serious-game-study.md) — a narrower finding that bears on this claim

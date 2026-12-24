@@ -42,7 +42,7 @@ Wilcoxon signed-rank comparisons within the experimental group (n = 91) on the 1
 > "No statistically significant differences were observed for P46, P48, P52, P56, P57 or P58. Therefore, the indicators relating to physical and emotional well-being (P56, P57 and P58) did not show any statistically significant differences between the pre-test and post-test."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Tables 1 and 2 print rank-biserial signs that contradict the means for some items (the article says negative means an increase, yet P43 falls from 3.73 to 3.48 with rb = -.271 and P42 rises from 3.82 to 3.91 with rb = .186), and the experimental group's overall metacognitive means (3.75, 3.91) are not the averages of its 12 items (about 3.59, 3.71).
 
 ## Learner Variables
 - [Physical Well-Being](../learner-variables/physical-wellbeing.md) — outcome: measured as an outcome of the instruction studied

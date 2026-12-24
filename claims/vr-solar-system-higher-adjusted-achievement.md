@@ -61,7 +61,7 @@ Baseline equivalence check for the same quasi-experiment: pre-test achievement d
 > "Mean pre-test scores stood at M = 27.65 (SD = 5.10) in the experimental group and M = 28.35 (SD = 4.16) in the control group. The gap was not significant on an independent-samples t-test, t(44) = −0.24, p = 0.81"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Printed statistics do not agree. Motivation: adjusted means 4.36 and 3.57 (SE 0.05 each, n = 23 each) imply F of about 125 and a group sum of squares of about 7, but the table prints F = 31.75, a group sum of squares of 1.75 and a corrected total of only 5.79. Achievement: the total and corrected total sums of squares imply a grand mean of about 73.6, while the adjusted means average 77.7. The baseline achievement t should be about -0.51, not -0.24.
 
 ## Related Claims
 - [TIBLEP students achieved significantly higher adjusted post-test achievement than traditionally taught students, F(1, 180) = 133.83, p < .001, partial η2 = .426](tiblep-higher-achievement-ancova.md) — related
@@ -69,3 +69,9 @@ Baseline equivalence check for the same quasi-experiment: pre-test achievement d
 - [Students taught the Solar System through VR reported significantly higher post-test motivation toward science learning than traditionally taught students, controlling for pre-test motivation](vr-solar-system-higher-motivation.md) — related
 - [Seventh-grade students taught social studies via IVR field trips attained significantly higher academic achievement than students taught identical content conventionally](ivr-field-trip-higher-social-studies-achievement.md) — related
 - [Seventh graders learning wetland ecology with a cardboard VR 360° panoramic system achieved significantly higher post-test scores than peers using conventional multimedia teaching materials](cardboard-vr-wetland-higher-achievement.md) — related
+- [Grade 6 classes taught science with IVR-supported lessons scored higher on the post-test than matched classes with conventional instruction, in a non-randomised comparison](ivr-post-test-achievement-advantage.md) — possibly the same claim (merge candidate)
+- [Seventh-graders taught with the virtual drone system significantly outperformed a control group taught with PowerPoint slides and maps on settlement site selection learning outcomes](virtual-drone-system-outperforms-traditional-materials-achievement.md) — related
+- [Secondary biology learners using fully immersive virtual field trips achieved larger mean ecology achievement gains than learners in conventional classroom instruction](vr-field-trips-larger-ecology-achievement-gains.md) — related
+- [Grade 11 students taught astronomy through inquiry with a VBA model scored much higher on research-skill tasks than a traditionally taught class (d = 1.35)](vba-modeling-large-effect-research-skills.md) — related
+- [Distance students taught one session on Gestalt design principles in immersive virtual reality scored higher on the post-test than students taught the same content over Zoom](immersive-vr-session-higher-post-test-zoom-indonesia-distance-students.md) — related
+- [Sixth graders taught with an immersive VR whale fall simulation score higher on declarative knowledge, environmental awareness and willingness to engage than those taught traditionally](immersive-vr-whale-fall-lesson-raises-sixth-grade-marine-knowledge-awareness-engagement-willingness.md) — related

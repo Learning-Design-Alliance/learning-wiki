@@ -46,14 +46,12 @@ Moderator (sub-group) analysis dividing the 78 studies into four grade-level cat
 
 
 ## Related Claims
-- AR-in-education studies in the meta-analysis spanned primary, secondary, high school and university levels, with university-level studies most frequent — related
 - [The effect of digital technology-assisted STEM education on academic achievement differs significantly by education level, largest at high school and smallest at primary school](stem-digital-effect-varies-by-education-level.md) — related
 - [The achievement effect of cooperative learning differs significantly across student grade levels, largest at university level (d+ = 1.33)](cooperative-learning-achievement-grade-moderator.md) — related
 - [The effect of computer-based teaching on academic success does not differ significantly by type of course, though social studies showed the largest effect size (1.54) and mathematics the lowest (1.06)](cbt-effect-no-difference-by-course-type.md) — related
 - [The effect of computer-based teaching on academic success does not differ significantly by implementation period, with the largest effect size in the nine-to-eighteen week period (ES = 1.87)](cbt-effect-no-difference-by-implementation-period.md) — related
 - [Effectiveness of educational materials does not differ significantly across educational levels (primary, secondary, university)](material-effect-no-difference-education-level.md) — related
 - [The effect of multiple intelligence practices does not differ significantly by instructional level](mi-effect-no-difference-instructional-level.md) — related
-- Effect sizes differ significantly by educational level, with the highest effect at university level (ES = 2.254) and the lowest at primary level (ES = 0.936). — related
 - [Effect of MIT-based instruction differs significantly by educational level, largest at high school (d = 1.516) and smallest at elementary (d = 0.925)](mit-effect-differs-by-educational-level.md) — related
 - [The relationship between student characteristics and academic achievement is strongest at kindergarten level and declines through elementary and secondary school](school-level-moderates-characteristics-achievement-link.md) — related
 - [SEM effectiveness is largest for secondary students, non-significant for elementary students](sem-learning-stage-moderator.md) — related
@@ -61,3 +59,4 @@ Moderator (sub-group) analysis dividing the 78 studies into four grade-level cat
 - [The dynamic-over-static advantage declines with educational level: largest for elementary school, smallest for university students](educational-level-moderates-dynamic-static-effect.md) — related
 - [Digital game-based learning benefited primary education most, with a large effect (ES = 0.835) significantly exceeding secondary and higher education](primary-education-largest-dgbl-effect.md) — reports the opposite
 - [The effect of immersive virtual reality on academic achievement was highest at secondary school (d = 0.617), university (d = 0.612) and high school (d = 0.502)](immersive-vr-effect-size-grade-level-moderator.md) — related
+- [Average effects of constructivist learning models are larger in primary school than in senior high school across 17 articles](constructivist-learning-effect-larger-primary-than-senior-high.md) — reports the opposite

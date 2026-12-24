@@ -46,7 +46,6 @@ The comment's own Table I prints shifts in percent favorable responses: Overall 
 
 ## Related Claims
 - [Pre-to-post CLASS percent favorable scores rose in every category in the blog semester, with Personal Interest the one statistically significant shift](blog-semester-class-personal-interest-significant-increase.md) — related
-- Reduced-basis factor analysis on statement subsets split the combined real-world/personal-interest category into two categories matching student interview distinctions — related
 - [The two active-learning environments differed on two of seven CLASS-Bio attitude scales, with graphic-organizer/worksheet students showing more expert-like Enjoyment and Real-World Connections shifts](attitude-shifts-differ-two-class-bio-scales.md) — related
 - [Student interest in quantum mechanics typically declines after instruction in modern physics, with negative responses increasing significantly (p < 0.001).](interest-in-quantum-mechanics-declines-after-typical-instruction.md) — related
 - [CLASS Personal Interest and Real World Connection clusters typically show negative shifts, though some instructional approaches produce positive shifts](class-relevance-clusters-typically-negative-shifts.md) — related

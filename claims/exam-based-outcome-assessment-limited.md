@@ -65,4 +65,3 @@ Narrative review discussing outcome operationalisation. The review reports MC-ba
 
 ## Related Claims
 - [Instruments show great heterogeneity in measurement quality, with validity or reliability information lacking in many cases](heterogeneous-measurement-quality-teacher-competence-instruments.md) — a broader claim this one bears on
-- Qualification program content covers organizational information, learning objectives, and didactic methods, with examiner training offered for the practical year — related

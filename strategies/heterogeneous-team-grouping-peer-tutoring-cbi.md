@@ -55,4 +55,4 @@ The article recommends organizing CBI classes into small heterogeneous teams: th
 -
 
 ## Key Sources
-- Evangelin Arulselvi. (2016). The Effectiveness of Content-Based Instruction in English Language Teaching. Excellence in Education Journal, 5(2). https://www.google.com/search?q=%22The+Effectiveness+of+Content-Based+Instruction+in+English+Language+Teaching%22
+- Evangelin Arulselvi. (2016). The Effectiveness of Content-Based Instruction in English Language Teaching. Excellence in Education Journal, 5(2). https://eric.ed.gov/?id=EJ1210158

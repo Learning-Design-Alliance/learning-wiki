@@ -39,7 +39,7 @@ The authors' recommendation for teachers using the combined model: "adjust the t
 
 ## Claims
 
-- [BOPPPS combined with a virtual simulation platform produced significantly higher experimental report total and individual experiment scores than traditional teaching in preventive medicine undergraduates](../claims/boppps-virtual-simulation-higher-experimental-report-scores.md) [+W]
+- [Preventive medicine undergraduates taught with BOPPPS plus a virtual simulation platform had higher experimental report scores than a traditionally taught class](../claims/boppps-virtual-simulation-higher-experimental-report-scores.md) [+W]
 - [Deep learning motivation and total deep learning scores were higher under the combined BOPPPS-virtual simulation model, with no significant difference in shallow learning](../claims/boppps-virtual-simulation-higher-deep-learning-motivation.md) [+W]
 - [Students taught with BOPPPS plus virtual simulation reported higher learning-method and learning-emotion engagement than traditionally taught students](../claims/boppps-virtual-simulation-higher-ses-method-emotion.md) [+W]
 

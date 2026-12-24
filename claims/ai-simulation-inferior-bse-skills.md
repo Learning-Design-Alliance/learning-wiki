@@ -49,7 +49,6 @@ Among 11 studies assessing knowledge or skills outcomes, the review reports that
 - [Physical Experience Enhances Science Learning](physical-experience-enhances-science-learning.md) — the general claim this finding bears on, with the studies behind it
 
 - [Simulation Based Education Improves Outcomes](simulation-based-education-improves-outcomes.md) — the general claim this finding bears on, with the studies behind it
-- [AI-driven case simulations in ambulatory settings support diagnostic reasoning and anticipatory thinking in nursing education](ai-ambulatory-case-simulations-diagnostic-reasoning.md) — reports the opposite
 - [AI simulation induced higher state anxiety than standardized patient simulation in one RCT, while qualitative studies reported reduced anxiety](ai-simulation-anxiety-divergent.md) — related
 - [AI-powered simulations show short-term gains in communication confidence and structured knowledge in RCTs, with limited or inferior effects for tactile psychomotor skills](ai-simulation-short-term-gains-nursing.md) — a broader claim this one bears on
 - [Controlled GenAI virtual-patient and communication studies reported short-term skill gains, but positive findings were not universal](genai-virtual-patient-short-term-gains-mixed.md) — related
@@ -66,3 +65,4 @@ Among 11 studies assessing knowledge or skills outcomes, the review reports that
 - [Literature offers no consensus on whether video demonstration or standardized patient teaching is better for psychomotor skills, motivating direct comparison](no-consensus-vd-vs-sp-psychomotor-teaching.md) — related
 - [Computer-assisted learning (virtual patients, digital lectures, video demonstration) is well received and may improve understanding, while eVoting shows no significant exam impact](computer-assisted-learning-dental-materials.md) — related
 - [Students engaging with an AI-supported virtual patient tool showed better diagnostic accuracy, reasoning, and engagement than conventional instruction](ai-virtual-patients-better-diagnostic-accuracy.md) — reports the opposite
+- [AI-assisted simulation yielded higher immediate post-intervention BSE skill scores than standardized patient simulation in first-year health students](aias-higher-immediate-bse-skill-scores.md) — reports the opposite

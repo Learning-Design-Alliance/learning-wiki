@@ -45,10 +45,10 @@ Pooled subgroup result of the article's meta-analysis: the two studies which com
 
 
 ## Related Claims
-- [Hybrid TGfU-SE improved sport enjoyment more than TGfU alone across all four enjoyment components](tgfu-se-better-sport-enjoyment-tgfu.md) — a narrower finding that bears on this claim
-- [Hybrid TGfU-SE improved learning motivation more than TGfU alone in junior high physical education](tgfu-se-better-learning-motivation-tgfu.md) — a narrower finding that bears on this claim
+- [Junior high classes taught with hybrid TGfU-SE reported higher sport enjoyment than classes taught with TGfU alone on all four enjoyment components](tgfu-se-better-sport-enjoyment-tgfu.md) — a narrower finding that bears on this claim
+- [Junior high classes taught with hybrid TGfU-SE reported higher learning motivation after 10 weeks of physical education than classes taught with TGfU alone](tgfu-se-better-learning-motivation-tgfu.md) — a narrower finding that bears on this claim
 - [In the under-18 primary network, Hybrid TGfU-SE, Nonlinear, and Functional games are the only nodes whose estimates versus Control exclude zero, led by Hybrid TGfU-SE (SMD 1.35)](tgfu-se-nonlinear-functional-games-beat-control-under18.md) — related
-- [TGfU-SE improved game performance only in decision-making, while skill execution and support showed no significant difference from TGfU](tgfu-se-game-performance-decision-making-only.md) — a narrower finding that bears on this claim
+- [Junior high classes taught with TGfU-SE made better decisions in games than classes taught with TGfU alone, but did not differ significantly in skill execution or support](tgfu-se-game-performance-decision-making-only.md) — a narrower finding that bears on this claim
 - [The Sport Education Model group scored significantly higher than the control group on all three intrinsic motivation dimensions after the intervention](sem-intrinsic-motivation-posttest-advantage.md) — related
 - [TGfU studies generally report positive results for game performance and understanding, but reveal weaknesses in the social domain relative to other models](tgfu-positive-results-with-social-domain-weakness.md) — a broader claim this one bears on
 - [The study comparing TGfU with DI obtained a weighted effect size of d = 0.301, which was not statistically significant](tgfu-vs-di-pooled-effect-size.md) — related

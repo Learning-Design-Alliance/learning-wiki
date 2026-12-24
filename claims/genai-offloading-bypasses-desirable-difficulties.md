@@ -52,7 +52,6 @@ Theoretical argument in this perspective article's section on cognitive offloadi
 - [AI-mediated SSH learning externalizes interpretive cognition as students delegate thematic identification, contextual explanation, and comparative analysis to AI systems](externalization-of-interpretive-cognition.md) — possibly the same claim (merge candidate)
 - [Generative AI makes knowledge mobilizable, converting external knowledge into immediately usable task output within seconds](generative-ai-makes-knowledge-mobilizable.md) — reports the opposite
 - [Unstructured LLM use risks cognitive offloading that displaces effortful thought and weakens argument construction](unstructured-llm-use-cognitive-offloading.md) — related
-- AIEd research is weakly connected to theoretical pedagogical perspectives — related
 - [Learners learning with generative AI risk offloading monitoring and control of learning to the AI, suppressing learner agency](generative-ai-offloading-suppresses-srl-agency.md) — related
 - [AI takeover of metacognitive monitoring may foster illusion of competence (untested conjecture)](metacognitive-displacement-illusion-of-competence.md) — related
 - [Students often adopt AI-generated solutions quickly, bypassing the effortful meaning-making that constructivist learning requires](ai-answers-bypass-effortful-meaning-making.md) — possibly the same claim (merge candidate)
@@ -63,3 +62,4 @@ Theoretical argument in this perspective article's section on cognitive offloadi
 - [Combining LLM use with self-made note-taking: LLMs aid initial understanding and reduce cognitive load, while making one's own notes requires more effort but deepens engagement and memory](llm-plus-note-taking-effort-benefits.md) — related
 - [Without scaffolding, students risk becoming overly reliant on AI explanations in ways that bypass deeper physics engagement](overreliance-risk-without-scaffolding.md) — a narrower finding that bears on this claim
 - [Outsourcing too much thinking to AI risks bypassing the cognitive processes by which deep learning and scientific reasoning develop](ai-overreliance-bypasses-deep-learning.md) — a broader claim this one bears on
+- [In immersive generative AI systems, excessive explanations may interrupt immersion, increase cognitive load or create only superficial understanding](excessive-ai-explanations-may-interrupt-immersion-and-add-load.md) — a broader claim this one bears on

@@ -46,6 +46,5 @@ In the literature-review section, the article enumerates three ways NGSS address
 
 ## Related Claims
 - [An inclusive atmosphere is reported to encourage inclusivity and improve the academic success of both students and teachers](inclusive-atmosphere-academic-success.md) — related
-- The inclusion of developing and using models in K-12 science standards creates an opportunity to examine the role of modeling in science classrooms — related
 - [Teachers taught for social cohesion through inclusive environments, culturally inclusive pedagogies, heterogeneous cooperative groupings, and developing personal and social responsibility](teaching-social-cohesion-hpe-practices.md) — related
 - [GenAI is argued to create an opportunity to move assessment away from sorting and ranking students toward recognising diverse ways of knowing](genai-opportunity-move-beyond-sorting-ranking.md) — related

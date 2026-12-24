@@ -70,4 +70,3 @@ Disaggregated analysis by years since reclassification as fully English proficie
 - [Quasi-experimental implementation of Word Generation in six Boston schools improved knowledge of taught academic words, with greater gains for language minority students but no benefit for students still classified as limited in English proficiency](word-generation-boston-quasi-experiment-gains.md) — related
 - [Both English-only and language minority students maintained and even improved knowledge of taught words over a second school year](word-generation-knowledge-retained-year-two.md) — related
 - [Information about English-language development is critical for accurately predicting the grade an EL will reclassify](english-development-information-critical-reclassification-prediction.md) — related
-- Graduation rates differed by timing of English proficiency: 60 percent for middle-grades proficiency versus 68 percent for pre-sixth-grade proficiency — related

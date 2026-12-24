@@ -68,3 +68,4 @@ Retrospective self-report of onset and progression of the most representative SS
 - [Across HMD studies, the highest pooled SSQ subscale score is disorientation, followed by oculomotor and nausea, differing from the motion-sickness symptom profile](vr-sickness-symptom-profile-disorientation-highest.md) — related
 - [Simulator sickness was low (median SSQ 1.9) with no serious adverse events](ncpr-vr-low-simulator-sickness.md) — related
 - [Mild simulator sickness occurred in 36% of medical students during 360° VR learning and was accompanied by larger VLF and total power HRV during the dynamic segment](mild-ss-36-percent-larger-vlf-tp-360vr.md) — related
+- [Each viewpoint-sharing technique produced distinct comfort complaints: disorientation for teleport, sickness for streaming video, and distance concerns for Model Movement](viewpoint-technique-complaint-profiles.md) — related

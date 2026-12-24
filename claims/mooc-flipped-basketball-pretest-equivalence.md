@@ -49,3 +49,5 @@ Independent samples t-tests of pre-test scores in the quasi-experiment (30 contr
 - [In a 16-week college basketball course, MOOC+flipped classroom teaching improved students' cooperation ability more than traditional classroom teaching.](mooc-flipped-cooperation-ability.md) — related
 - [In a 16-week college basketball course, MOOC+flipped classroom teaching produced significantly greater improvement in basketball skill level than traditional classroom teaching.](mooc-flipped-basketball-skill-level.md) — related
 - [In a 16-week college basketball course, MOOC+flipped classroom teaching improved students' study engagement more than traditional classroom teaching.](mooc-flipped-study-engagement.md) — related
+- The two groups were equivalent on environmental knowledge, affect, and behavior before the intervention — related
+- [Gender showed no significant effect on students' engagement with the flipped classroom models](gender-no-significant-effect-on-engagement.md) — related

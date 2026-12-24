@@ -52,7 +52,8 @@ The article recommends an application of quiet eye training: "quiet eye training
 - [Heart rate during pressured putting did not change significantly after quiet eye training](../claims/qe-training-no-heart-rate-change.md) [~W]
 
 ## Related Strategies
-- 
+
+- [Use an anxiety-scenario simulation with spectator observation, punishment and test stakes to elicit pre-competition anxiety for assessment or training](anxiety-scenario-simulation-strategy.md)
 
 ## Examples
 -

@@ -47,10 +47,8 @@ Randomized controlled trial of 118 Paris Descartes medical students randomized t
 ## Related Claims
 - [Student satisfaction was higher after simulator-based teaching than after traditional teaching](simulator-teaching-higher-student-satisfaction.md) — related
 - [Within the high-fidelity simulation group, cardiac auscultation knowledge, skill, and overall scores improved significantly from pretest to post-test, while the traditional-instruction control group's gains were not statistically significant](hfs-within-group-gains-control-null.md) — related
-- First-year nursing students taught with virtual simulation and interactive multimedia scored higher on the theoretical exam than the traditionally taught group — related
 - [Adding a virtual simulation teaching platform to traditional teaching improves medical undergraduates' anatomical knowledge of gastrointestinal diseases](virtual-simulation-platform-improves-anatomical-knowledge.md) — related
 - [Low-fidelity otoscopy simulation raises anatomical knowledge scores by 32% over control instruction](otoscopy-simulation-knowledge-gain.md) — related
-- Web-based multimedia virtual simulation embedded in PowerPoint teaching increases Form Four students' achievement on the Islamic Studies pilgrimage topic compared with PowerPoint teaching without simulation — related
 - [CCS training produces higher theoretical examination scores than traditional didactic training across all four classes of non-dentistry medical undergraduates](ccs-higher-theoretical-exam-scores-stomatology.md) — related
 - [A ChatGPT-supported virtual manipulative learning environment produces higher anatomy academic achievement than simulation-only and traditional teaching](chatgpt-virtual-manipulatives-higher-anatomy-achievement.md) — related
 - [Simulator-based teaching improved scores on all three evaluation parts: coronary anatomy, angiographic projections, and real-case interpretation](simulator-teaching-improved-all-three-test-parts.md) — related
@@ -59,3 +57,4 @@ Randomized controlled trial of 118 Paris Descartes medical students randomized t
 - [Experts judge the web-based simulator superior or equivalent to atlas/lecture-based otoscopy teaching across four domains](ototrain-superior-to-atlas-lecture-expert-ratings.md) — related
 - [Theoretical knowledge test scores did not differ significantly among the three training groups](theoretical-knowledge-no-group-differences.md) — reports the opposite
 - [Virtual laboratory training produced higher theoretical knowledge scores than traditional instruction in the randomized trial](virtual-lab-higher-theory-score-rct.md) — related
+- [Medical laboratory technologists using the RZX platform achieved significantly higher posttest morphology scores than those using conventional textbook- and atlas-based self-directed learning](rzx-higher-posttest-morphology-scores.md) — related

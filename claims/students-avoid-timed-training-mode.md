@@ -46,4 +46,4 @@ Active monitoring of the application's use among the 40 intervention participant
 
 ## Related Claims
 - [Medical interns randomised to a smartphone application of EUNACOM-style internal medicine vignettes improve exam-simulation scores more than interns receiving no intervention](smartphone-vignette-app-improves-exam-scores.md) — related
-- [The intervention did not increase students' SRL aptitude, yet supported higher course grades](regulatory-support-no-increase-srl-aptitude.md) — related
+- [Programming course groups given regulatory support had higher course grades than a no-support group, but showed no significant gain in self-reported SRL aptitude](regulatory-support-no-increase-srl-aptitude.md) — related

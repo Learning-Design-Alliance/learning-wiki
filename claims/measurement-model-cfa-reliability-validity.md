@@ -66,3 +66,5 @@ CFA of the PIQNS, GeNTS, and WEANS in the 842-student sample, estimated by maxim
 - [The BBKS meets convergent validity criteria (CR above .7, AVE greater than .50) and discriminant validity criteria (square root of AVE exceeding interconstruct correlations)](bbks-convergent-discriminant-validity.md) — related
 - [SAIL-10 discriminates between medical and pharmacy students and shows adequate internal consistency and stable reliability](sail-10-reliability-discriminative-validity.md) — related
 - [Internal consistency of the OCTQ five-factor solution exceeded 0.70, though Factors 4 and 5 were moderate](octq-internal-consistency-above-070.md) — related
+- CIMLQ reliability, convergent and discriminant validity were strong (Cronbach's α 0.835–0.891 by dimension, AVE 0.510–0.624, HTMT all below 0.85) — related
+- The measurement model achieved adequate composite reliability, convergent validity, and confirmatory fit indices — related

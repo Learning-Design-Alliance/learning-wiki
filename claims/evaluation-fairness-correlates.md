@@ -66,5 +66,4 @@ Spearman correlations between incentive perceptions and the composite integratio
 ## Related Claims
 - [Faculty who perceive teaching performance as relevant to promotion report higher integration of non-technical competencies](teaching-promotion-perception-competency-integration.md) — related
 - [Students who perceive teaching as good, and perceive clear goals, supportiveness and relevant courses, are more inclined towards a deep approach](perceived-teaching-quality-deep-approach.md) — related
-- Instructional staff agree teaching is valued by administrations but rate effective teaching's role in annual review, salary, and promotion/tenure processes near neutral — related
 - [Perceived research dominance shows no detected association with non-technical competency integration](research-dominance-no-integration-association.md) — related

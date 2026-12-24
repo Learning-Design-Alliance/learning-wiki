@@ -51,4 +51,3 @@ Descriptive statement from the report overview. The document states that a decad
 - [Survey data came primarily from teacher and student surveys conducted in 1994, with school counts varying by measure and wave](survey-waves-1994-primary-school-counts-vary.md) — related
 - [The 2005 CCSR survey drew over 130,000 participants and produced reports for 454 schools](2005-ccsr-survey-participation-454-schools.md) — related
 - [The 2005 Chicago survey reached nearly 130,000 students, teachers, and principals](2005-chicago-survey-nearly-130000-participants.md) — related
-- School survey reports compare each school's responses to demographically similar schools and to the system as a whole — a broader claim this one bears on

@@ -46,7 +46,6 @@ The authors' conclusion section reports overall very positive student feedback o
 
 ## Related Claims
 - [Students reported the laboratory helped them understand the scientific method, data analysis and how to carry out research](lab-improved-scientific-method-understanding.md) — related
-- [Students reported that the virtual-lab lesson made learning fun, helped them figure out concepts themselves, and supported thinking like real scientists](students-report-simulation-lesson-fun-and-concept-figuring.md) — related
 - [Hands-on QIST approaches are associated with deeper understanding and more rapid uptake of quantum concepts, based on self-reported skill gains at a 2020 remote global summer school](hands-on-qist-self-reported-skill-gains-summer-school.md) — a broader claim this one bears on
 - [The author argues that combining simulations with experiments helps students see the connection between them and understand their limitations](simulation-experiment-combination-builds-connection-awareness.md) — related
 - [A kinesthetic game in which students play qubits and scientists lets high-school students experience quantum features and discover underlying rules from experimental data first-hand](kinesthetic-qubit-game-first-hand-experience.md) — related

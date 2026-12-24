@@ -56,7 +56,6 @@ Session 4 group interview self-reports. A participant reported "an increase in o
 - [Simulation-based training is associated with communication and teamwork gains of approximately 2–3 points and NOTSS domain means of 2.8–3.5 on 4-point scales](simulation-communication-teamwork-gains-notss.md) — related
 - [Simulation increases participants' empathy, communication and interpersonal skills and decreases anxiety](simulation-increases-empathy-communication-skills.md) — related
 - [All nine studies using ISS to assess and promote system readiness and safety cultures reported improvements in readiness scores and safety attitudes](iss-improves-readiness-safety-attitudes.md) — a broader claim this one bears on
-- Participation in uniformed youth groups is associated with small improvements in self-reported self-confidence and teamwork — related
 - [The collaborative model's results on teamwork competence and transformative learning readiness are mixed: change scores did not differ, while baseline-adjusted ANCOVA favoured it on teamwork competence but not on transformative learning readiness](fsph-3d-model-no-effect-teamwork-transformative-learning.md) — related
 - [Participants reported perceived increases in confidence when approaching early clinical tasks after completing the integrated module.](integrated-module-increases-confidence-early-clinical-tasks.md) — related
 - [Providers reported increased skill, knowledge, and confidence after training interventions](provider-confidence-knowledge-skill-increased-after-training.md) — related
@@ -64,5 +63,4 @@ Session 4 group interview self-reports. A participant reported "an increase in o
 - [In-situ team simulation surfaced emergent leadership from any team member and strengthened team identity among ward colleagues](insitu-simulation-emergent-leadership-team-identity.md) — related
 - [Reported outcomes of clinical leadership interventions span personal development, leadership knowledge and skills, clinical skills, teamwork, patient care and service delivery](clinical-leadership-intervention-outcomes-range.md) — a broader claim this one bears on
 - [In-situ simulation with real teams in their standard environment introduces the social and cultural context needed for effective team training](in-situ-simulation-introduces-cultural-context.md) — related
-- Team leaders report gains in skills, confidence, and interest in astronomy among participants — related
 - [Readiness is enacted collectively through team functioning, leadership and coordination, and organisational support and logistics](readiness-enacted-collectively-teams-leadership-organisational-support.md) — related

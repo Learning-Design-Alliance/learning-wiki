@@ -46,7 +46,6 @@ Table 1 of the cluster-randomized trial reports baseline prerequisite (Human Ana
 
 
 ## Related Claims
-- The experimental and control groups differed significantly on the pre-test before the intervention — related
 - [In the same RCT, no significant between-group differences were observed in baseline theoretical knowledge or clinical skills scores before teaching](pbl-virtual-simulation-no-baseline-differences-trauma-orthopedics.md) — related
 - [In the same RCT, the experimental group showed greater score gains than the control group in both written examination (22.24 ± 5.20 vs. 10.64 ± 5.96) and practical operation (21.80 ± 4.71 vs. 12.12 ± 4.79) outcomes](pbl-virtual-simulation-greater-score-gains-trauma-orthopedics.md) — related
 - [Flipped classroom residents score higher on clinical skills assessment than traditional classroom residents (89.23 ± 2.71 vs. 86.11 ± 3.59, p = 0.001)](fc-higher-clinical-skills-scores-gastroenterology.md) — related
@@ -74,8 +73,12 @@ Table 1 of the cluster-randomized trial reports baseline prerequisite (Human Ana
 - [Final examination performance did not differ between conditions, placing a boundary at the pathway from prompting skill to achievement](final-exam-null-difference.md) — reports the opposite
 - [Flipped classroom students scored significantly higher on hepatology exam items (d = 0.3) with no difference on non-hepatology items](flipped-classroom-higher-hepatology-exam-scores.md) — related
 - [Post-treatment progress in topic development did not differ significantly between simulation and control groups](topic-development-progress-non-significant.md) — related
-- [FC physiology teaching yields higher scores in follow-up basic medical courses (pathophysiology, pathology, pharmacology) one semester later](fc-long-term-basic-courses.md) — related
+- [A class taught physiology with a flipped classroom scored higher than a lecture-taught class in follow-up basic medical courses (pathophysiology, pathology, pharmacology) one semester later](fc-long-term-basic-courses.md) — related
 - [No significant difference between DPC and traditional groups in basic knowledge mastery ratings](dpc-basic-knowledge-mastery-no-difference.md) — related
 - [Experimental-group students scored significantly higher than controls on the first (midterm) exam](srl-lms-higher-midterm-exam-score.md) — related
 - [No significant difference between groups on the second (final) exam, with the control group's median higher](srl-lms-no-final-exam-difference.md) — related
 - [Experimental-group students outperformed control-group students on midterm exam determinant tasks, with a small effect size (means 3.14 vs 2.5 out of 7, r = 0.16)](determinant-gbl-medium-term-midterm-advantage.md) — related
+- [Between-group comparisons confirmed that knowledge gains in the GBL intervention group were significantly greater than in the control group across cohorts](gbl-between-group-gains-greater.md) — related
+- [The gamified and control groups showed no significant difference on the first midterm exam in week 6](no-significant-difference-first-midterm-gamified-number-theory.md) — reports the opposite
+- [A medical student cohort taught pathology with a knowledge-graph flipped classroom scored slightly higher on the course exam than the previous lecture-taught cohort](knowledge-graph-flipped-pathology-slightly-higher-exam-scores.md) — related
+- [Pre-service teachers' scores on a smartphone inquiry project correlated moderately with their exam scores in the same physiology course](smartphone-inquiry-project-scores-correlate-with-exam-scores.md) — related

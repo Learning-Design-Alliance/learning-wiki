@@ -62,7 +62,7 @@ Wilcoxon pre-post comparison in the TA group of the same SIMS-based index in the
 > "Conversely, in the TA group, a significant decrease in the mean AMI (z = 3.33; p < 0.001) was noted, with scores declining from 4.34 ± 1.15 points to 3.03 ± 1.31 points on the same scale. This reduction was associated with a large effect size (r = 0.64)."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The interaction effect size for motor performance is printed as 0.124 and as 0.096; F(1,52) = 5.53 gives 0.096. The abstract attaches ηp² = 0.51 to the group difference in knowledge, but that is the effect of test time; the group interaction is 0.096.
 
 ## Related Claims
 - [Sport Education produced significant pre-to-post motivation gains for Kuwaiti secondary students in interest-enjoyment, perceived competence and effort/importance, and a significant pressure/tension change that the authors read as decreased tension although the reported scores rose, while the traditional class did not improve and declined significantly in effort/importance and pressure/tension](se-motivation-gains-kuwaiti-students.md) — related

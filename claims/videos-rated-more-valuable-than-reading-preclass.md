@@ -46,5 +46,4 @@ Survey in the Fall 2017 physiology course (217 consenting students) asked studen
 
 ## Related Claims
 - [Students rated pre-class assignments that included a PhET activity as more enjoyable than text-only assignments](phet-preclass-enjoyment-higher.md) — related
-- [Pre-class preparation (93.5%) and instructor debriefings (93.6%) were rated highly effective](preclass-and-debrief-ratings-pilot.md) — related
 - [Learners value classroom listening practice and prefer video or equal weighting over audio-only materials](learners-prefer-video-over-audio-materials.md) — related

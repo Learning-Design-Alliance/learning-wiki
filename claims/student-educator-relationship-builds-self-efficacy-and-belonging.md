@@ -57,6 +57,6 @@ A theoretical argument advanced in this discussion paper, not an empirical test:
 - [Formative assessment is theorized to foster motivation by supporting autonomy, competence, and relatedness](formative-assessment-fosters-motivation-autonomy-competence-relatedness.md) — related
 - [Positive teacher–student relationships relate to math outcomes through self-efficacy, intrinsic motivation, belonging, engagement, and mathematics identity](relationships-pathways-self-efficacy-motivation-identity.md) — related
 - [Secondary students mildly agreed (mean 2.61 of 4) that AI-generated responses supported their self-efficacy in solving quadratic equations, with no group comparison tested](ai-generated-responses-positive-self-efficacy.md) — related
-- Successful aging comprises six features and creative activity contributes to it — related
 - [Students' sense of belonging predicts their contributions to classroom knowledge building at both student and teacher levels](belonging-predicts-knowledge-building-contributions.md) — related
 - [The teacher-student relationship has the strongest link with students' sense of belonging at school and mediates the link between egalitarianism and SOBAS](teacher-student-relationship-strongest-sobas-link.md) — related
+- [The review reports that inclusive environments built on good student-teacher and student-student relationships can prevent early dropout and build belonging](student-teacher-relationships-prevent-early-leaving-review-reports.md) — related

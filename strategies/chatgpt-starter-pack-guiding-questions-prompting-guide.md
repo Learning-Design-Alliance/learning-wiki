@@ -40,7 +40,7 @@ An implementable recipe for pre-class ChatGPT use. Professors share a prompting 
 
 ## Claims
 
-- [The ChatGPT-enhanced flipped learning gain (52.85) exceeded the 48.38 average normalized learning gain of comparable technology-supported flipped learning studies, though contrasting results exist](../claims/chatgpt-flipped-gain-exceeds-literature-average.md) [+W]
+- [The mean normalized learning gain with ChatGPT-assisted flipped learning (52.85) was above the 48.38 average of four cited studies of traditional flipped learning, though one cited ChatGPT study found a negative gain](../claims/chatgpt-flipped-gain-exceeds-literature-average.md) [+W]
 - [In basic programming courses, students using ChatGPT-assisted flipped learning achieved a significantly greater mean normalized learning gain than students using video-based flipped learning](../claims/chatgpt-flipped-higher-normalized-learning-gain.md) [+W]
 
 ## Related Strategies

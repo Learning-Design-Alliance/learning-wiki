@@ -11,8 +11,8 @@ evidence_strength: weak
 newest_evidence: 2007
 sources:
   - id: xie-fang-2007
-    resource: "https://scholar.google.com/scholar?q=Error+analysis+and+the+EFL+classroom+teaching"
-    title: "XIE Fang, JIANG Xue-mei. (2007). Error analysis and the EFL classroom teaching. US-China Education Review. https://scholar.google.com/scholar?q=Error+analysis+and+the+EFL+classroom+teaching"
+    resource: "https://eric.ed.gov/?id=ED502653"
+    title: "XIE Fang, JIANG Xue-mei. (2007). Error analysis and the EFL classroom teaching. US-China Education Review. https://eric.ed.gov/?id=ED502653"
     author: XIE Fang, JIANG Xue-mei
     q: 1
     i: "?"
@@ -35,7 +35,7 @@ sources:
 
 ### XIE Fang 2007
 
-XIE Fang, JIANG Xue-mei. (2007). Error analysis and the EFL classroom teaching. US-China Education Review. https://scholar.google.com/scholar?q=Error+analysis+and+the+EFL+classroom+teaching
+XIE Fang, JIANG Xue-mei. (2007). Error analysis and the EFL classroom teaching. US-China Education Review. https://eric.ed.gov/?id=ED502653
 
 `q1 · i?` · `theoretical · r2`
 

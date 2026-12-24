@@ -70,12 +70,12 @@ Meta-analysis of 4 studies (248 students) on case analysis scores. The pooled es
 - [Emerging teaching methods (PBL, CBL, FC) significantly improve dental students' exam scores compared to lecture-based learning](emerging-methods-improve-dental-exam-scores.md) — related
 - [PBL-CBL produces significantly higher practical skills scores than LBL in orthopedic education](pbl-cbl-higher-practical-skills-orthopedics.md) — a broader claim this one bears on
 - [PBL-CBL produces significantly higher theoretical knowledge scores than LBL in orthopedic education](pbl-cbl-higher-theoretical-scores-orthopedics.md) — related
-- [PBL-CBL improves procedural skills: plaster immobilization, debridement proficiency, and aseptic awareness](pbl-cbl-procedural-skills-plaster-debridement-aseptic.md) — related
+- [PBL-CBL improves plaster immobilization skills, and subjective ratings of debridement proficiency and aseptic awareness, relative to LBL in orthopedic education](pbl-cbl-procedural-skills-plaster-debridement-aseptic.md) — related
 - [PBL produces higher examination scores than LBL in undergraduate pharmacology education (SMD = 2.03)](pbl-higher-examination-scores-pharmacology.md) — related
 - [CBL significantly increases comprehensive ability scores compared with LBL (SMD=2.91)](cbl-increases-comprehensive-ability-scores.md) — related
 - [Computer/internet-based learning programs improved physical examination skill performance compared to students without IT support](computer-based-learning-improves-pe-skills.md) — related
 - [The CBL group performed significantly better on the final exam than the non-CBL group](cbl-improves-final-exam-performance-biochemistry.md) — related
-- [Case-based learning prevented the increase in surface approach to learning observed across the semester in the non-CBL group](cbl-prevents-surface-approach-increase-biochemistry.md) — related
+- [Self-reported surface approach to learning rose across the semester in a non-CBL group but showed a negligible increase in a case-based learning group](cbl-prevents-surface-approach-increase-biochemistry.md) — related
 - [IWCL+CBL and LBL+CBL produce no significant overall difference in specialty physical examination proficiency in an otolaryngology clerkship](iwcl-cbl-no-difference-physical-exam-proficiency.md) — related
 - [Case review-based learning improves orthodontic examination scores compared with lecture-based learning](cbl-improves-orthodontic-exam-scores.md) — related
 - [Four technical skills—section-loss prevention, control false-negative prevention, adequate proteinase digestion, and avoiding non-specific staining—best discriminate PBL from LBL practical performance](roc-key-differentiating-ebers-ish-skills.md) — related

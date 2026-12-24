@@ -73,7 +73,6 @@ Tutee interview data in the hesitancy and emotional issues subtheme; participant
 - [Students experience anxiety and nervousness during simulation but recognize emotional regulation as central to safe patient interaction](simulation-emotional-regulation-anxiety.md) — related
 - [Students' emotions evolve positively across simulation-based experience, from initial nervousness toward calm, control, and self-confidence](positive-emotional-evolution-across-simulation.md) — related
 - [Students initially experienced hesitance and performance anxiety in role-play, which diminished over time as they gained skills](role-play-initial-hesitance-anxiety.md) — related
-- Students' lack of confidence in problem-solving skills reduces active participation in PBL — related
 - [Barriers to engaging in active learning include time constraints, exhaustion, group dynamics with unfamiliar peers, fear of negative evaluation, and poor session management](barriers-time-safety-group-dynamics.md) — related
 - [Inexperienced participants hesitate to contribute in mixed-seniority group supervision, a social-positioning challenge unique to the group format](social-positioning-junior-hesitance-group-supervision.md) — related
 - [Students reported that preparation and clear expectations before clinical sessions reduced anxiety, preferring concise, accessible resources over dense handbooks.](preparation-expectations-reduce-clinical-anxiety.md) — related
@@ -88,3 +87,5 @@ Tutee interview data in the hesitancy and emotional issues subtheme; participant
 - [Students in three courses reported generally positive reactions to oral exams after initial anxiety](oral-exam-student-feedback-positive.md) — related
 - [Focus group interviews confirm that peer tutoring reduced students' learning and evaluation anxiety](focus-groups-confirm-anxiety-reduction.md) — related
 - [Students in the peer-led group reported positive experiences with peer-led simulated teaching, citing a better atmosphere but a lack of professional authority](positive-student-experience-peer-led-debriefing.md) — related
+- [Qualitative data indicate structured peer interactions supported students' shift from speaking hesitation to confidence in group discussions](tbl-qualitative-interactional-confidence.md) — related
+- [Undergraduate nursing students who received structured peer tutoring reported significantly higher academic self-confidence than students receiving lectures only (Cohen's d = 1.05)](peer-tutoring-higher-academic-self-confidence-nursing.md) — related

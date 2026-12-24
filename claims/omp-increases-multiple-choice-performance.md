@@ -1,7 +1,7 @@
 ---
 type: claim
-title: One-minute paper completion increased multiple-choice test performance by a statistically significant 6.6 percent relative to the mean score
-description: One-minute paper completion increased multiple-choice test performance by a statistically significant 6.6 percent relative to the mean score
+title: "One-minute paper completion is associated with multiple-choice test scores 6.6 percent higher relative to the mean score"
+description: "One-minute paper completion is associated with multiple-choice test scores 6.6 percent higher relative to the mean score"
 id: omp-increases-multiple-choice-performance
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 3
 ---
 
-# One-minute paper completion increased multiple-choice test performance by a statistically significant 6.6 percent relative to the mean score
+# One-minute paper completion is associated with multiple-choice test scores 6.6 percent higher relative to the mean score
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · review `r3` · `q2`
 > **Currency** · newest study 2005 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Among 571 first-year economics students taking multiple-choice tests, the OMP's impact, ceteris paribus, was to increase performance by a statistically significant 6.6 percent relative to the mean test score. [→ Stead 2005](#stead-2005)
+`q2 i?` Among 571 first-year economics students taking multiple-choice tests, OMP completion was associated, ceteris paribus, with a statistically significant 6.6 percent higher performance relative to the mean test score. [→ Stead 2005](#stead-2005)
 `q2 i?` The increases in test scores associated with repeated OMP completion did not depend on the student's ability level and were unaffected by the instructor involved. [→ Stead 2005](#stead-2005)
 
 ## Evidence
@@ -38,7 +38,7 @@ David R. Stead. (2005). A review of the one-minute paper. Active Learning in Hig
 
 `q2 · i?` · `review · r3`
 
-The review reports Chizmar and Ostrosky's study of 571 first-year economics students, in which OMP completion raised multiple-choice performance by 'a statistically signiﬁcant 6.6 percent relative to the mean test score', controlling for other factors.
+The review reports Chizmar and Ostrosky's study of 571 first-year economics students, in which students who completed OMPs outperformed those who did not on multiple-choice tests by 'a statistically signiﬁcant 6.6 percent relative to the mean test score', controlling for other factors.
 
 > "Chizmar and Ostrosky’s (1998) data on 571 ﬁrst-year economics students taking multiple-choice tests indicated that the impact of the OMP, ceteris paribus, was to increase a student’s performance by a statistically signiﬁcant 6.6 percent relative to the mean test score."
 

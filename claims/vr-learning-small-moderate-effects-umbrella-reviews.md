@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Umbrella reviews report VR learning benefits with small to moderate effects on student motivation and academic performance, while research quality varies a great deal
-description: Umbrella reviews report VR learning benefits with small to moderate effects on student motivation and academic performance, while research quality varies a great deal
+title: "One umbrella review reports that VR can motivate students and improve academic performance with small to moderate effects, while umbrella reviews find that VR research quality varies a great deal"
+description: "One umbrella review reports that VR can motivate students and improve academic performance with small to moderate effects, while umbrella reviews find that VR research quality varies a great deal"
 id: vr-learning-small-moderate-effects-umbrella-reviews
 status: review
 generated:
@@ -28,14 +28,14 @@ sources:
     rigour: 2
 ---
 
-# Umbrella reviews report VR learning benefits with small to moderate effects on student motivation and academic performance, while research quality varies a great deal
+# One umbrella review reports that VR can motivate students and improve academic performance with small to moderate effects, while umbrella reviews find that VR research quality varies a great deal
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · review `r2` · `q2`
 > **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Learning with VR can motivate students and improve academic performance with small to moderate effects. [→ Varjosalo 2025](#varjosalo-2025)
+`q2 i?` One of the 11 umbrella reviews reports that learning with VR can motivate students and improve academic performance with small to moderate effects. [→ Varjosalo 2025](#varjosalo-2025)
 `q2 i?` The umbrella reviews concluded that the quality of VR research varied a great deal, with gaps in evidence, low methodological quality, and a lack of long-term data. [→ Varjosalo 2025 (2)](#varjosalo-2025-2)
 
 ## Evidence

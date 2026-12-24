@@ -114,13 +114,8 @@ A meta-analysis of 50 independent studies of peer-tutoring programs in mathemati
 - [Structured Peer Tutoring Outperforms Unstructured](structured-peer-tutoring-outperforms-unstructured.md) — related
 - [Peer-assisted learning interventions improve achievement for elementary students](peer-assisted-learning-improves-achievement.md) — related
 - [Cross-age peer tutoring by either bilingual or English-only tutors shows no statistically significant effect on oral language proficiency (Serrano, 1987)](cross-level-peer-tutoring-null-oral-proficiency.md) — a narrower finding that bears on this claim
-- GO Tutor Corps high-impact math tutoring produced significantly greater mathematics achievement gains than no tutoring for matched grade 6-10 students — a narrower finding that bears on this claim
 - [Math tutoring programs may improve students' math confidence and sense of belonging](tutoring-may-improve-math-confidence-and-belonging.md) — related
-- Meta-analytic studies show moderate to large effect sizes for collaborative learning on both achievement and attitudes — related
 - [High-quality tutoring produces large learning gains cost-effectively, in person and virtually](tutoring-large-cost-effective-gains.md) — a broader claim this one bears on
-- Tennessee's education department notes tutoring during the school day is more effective than before- or after-school programming — a narrower finding that bears on this claim
-- Summary research table reports tutoring impacts of roughly 90 to 222 days of additional learning across five studies — related
-- A recent meta-analysis of 14 types of educational interventions found high-impact tutoring the most effective at improving student achievement — related
 - [Interrupted time series analysis found tutor quality improved gradually over time (β=0.01, p=.022) with no immediate level change or slope change at the training intervention](its-gradual-trend-not-intervention-effect.md) — related
 - [In one single-group pretest-posttest study with no comparison group, tutors' pooled scores rose by a significant 7.4% after scenario-based tutor lessons; three lessons with established construct validity showed gains, while three newer lessons showed no significant gains](scenario-lessons-pooled-74-percent-gain.md) — a narrower finding that bears on this claim
 - [Social learning theory](../theories/social-learning-theory.md) — social accountability and modeling explain tutor-side motivation gains
@@ -139,10 +134,9 @@ A meta-analysis of 50 independent studies of peer-tutoring programs in mathemati
 - [The adaptive peer-like agent brought the most benefit to children's vocabulary learning and affective engagement compared with fixed-role agents](adaptive-peer-agent-most-benefit.md) — a narrower finding that bears on this claim
 - [Teachers perceived lower ability students benefited most from the paired reading programme, in both tutor and tutee roles](lower-ability-students-benefited-most-peer-tutoring.md) — a narrower finding that bears on this claim
 - [Teachers reported that cross-age peer tutoring improved peer relationships and social interaction between year groups](peer-tutoring-improved-cross-year-group-relationships.md) — related
-- RAP strategy instruction combined with a multicomponent motivational system produced significant reading comprehension gains with very large effect sizes in both peer-tutoring groups — a narrower finding that bears on this claim
 - [Senior tutors in a structured near-peer program enacted five major domains of tutoring practice spanning academic, behavioral, and emotional support](five-domains-peer-tutoring-practice.md) — a narrower finding that bears on this claim
 - [Peer tutoring enhanced tutees' understanding of complex subjects, exam performance and study strategies in a UAE undergraduate nursing program](peer-tutoring-tutee-academic-gains-nursing-uae.md) — a narrower finding that bears on this claim
 - [Tutees in the program reported improvements in study methods, time management, motivation, and confidence, with high satisfaction and willingness to recommend](tutee-descriptive-survey-improvements.md) — a narrower finding that bears on this claim
 - [Same-age reciprocal peer tutoring significantly improves middle school students' mathematics self-concepts, with a medium overall effect size (Hedges' g = 0.48) and an average increment of 13.4%](peer-tutoring-improves-math-self-concept.md) — a narrower finding that bears on this claim
 - [Peer contact and tutor role-model experiences constitute the dominant social learning benefits reported by international tutees](peer-exam-prep-social-learning-benefits.md) — related
-- Thirteen subordinate concepts in three categories describe the interactions among tutees, tutors and faculty in CYPT — related
+- [Structured peer-mediated interventions substantially enhance social participation of students with disabilities and improve typically developing peers' attitudes, whereas unstructured contact does not guarantee acceptance](peer-mediated-interventions-improve-social-participation.md) — related

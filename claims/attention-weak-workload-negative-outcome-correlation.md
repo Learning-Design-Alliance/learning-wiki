@@ -56,3 +56,4 @@ Correlational analysis in the N=187 study (Fig. 6m,n) relating per-participant c
 - [TutorLoop increases active engagement (slide switching) without explicit prompts, and engagement correlates positively with learning outcomes](tutorloop-implicitly-increases-active-engagement.md) — related
 - [TutorLoop significantly reduces workload relative to DRL Only, implicating LLM-based refinement in mitigating cognitive burden](tutorloop-reduces-workload-versus-drl-only.md) — related
 - [Only the integrated TutorLoop condition yields statistically significant learning-outcome gains across all four recall metrics versus Control](tutorloop-significant-learning-outcome-gains.md) — related
+- [Longer time spent looking at new words in the first learning phase had only a very weak negative link with later meaning accuracy](early-fixation-time-weakly-negatively-correlated-with-word-meaning-accuracy.md) — related

@@ -42,7 +42,7 @@ Frequency analysis of strategies coded from student reflective journals, shown i
 > "Figure 3 illustrates the distribution of cognitive load management strategies evident in student reflective journals, highlighting that simplification was most evident, followed by analogy, incremental reasoning, chunking and visualisation."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Table 4 gives 89%, 90% and 82% agreement for n = 14, which 14 respondents cannot produce, and the 12 interview groups of 6 to 8 do not fit a cohort of 14. No claim uses these figures.
 
 ## Related Claims
 - [Lower-experience students used GPTs as conceptual tutors while technically stronger students used them as professional collaborators, consistent with adaptive scaffolding](gpt-differentiated-use-by-experience.md) — related

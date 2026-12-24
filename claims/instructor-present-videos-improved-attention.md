@@ -50,5 +50,4 @@ RP-RCT experiment with n = 72 students in introductory statistics at UW-Madison,
 ## Related Claims
 - [Retention of concepts was higher among honest students randomized to instructor-absent video lectures](instructor-absent-videos-higher-retention.md) — related
 - [No significant difference between IP and IA lectures in judgement of learning or comprehension](no-ip-ia-difference-jol-comprehension.md) — related
-- The RP-RCT identifies the ATE among non-cheaters and the proportion of cheaters from privatized outcomes — a broader claim this one bears on
 - [Instructor visuals do not reduce mind wandering during video lectures](instructor-visuals-no-mind-wandering-reduction.md) — related

@@ -46,4 +46,3 @@ Numerical DFT results (vdW-DF1 in GPAW with ASE) reported in Table I and the res
 
 
 ## Related Claims
-- Even compared to the more favourable methyl edge configuration, the student calculations differ in adsorption energy by less than 6% — related

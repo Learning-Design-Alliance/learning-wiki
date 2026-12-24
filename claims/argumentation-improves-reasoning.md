@@ -97,7 +97,6 @@ Over several years, two cohorts of young adolescents argued about social issues 
 - [Inquiry Based Teaching Improves Science Achievement](inquiry-based-teaching-improves-science-achievement.md) — related
 - [A systematic review of bias-mitigation training names considering the opposite as a previously validated way to reduce judgment biases, without testing it itself](considering-the-opposite-reduces-bias.md) — related
 - [Preliminary explicit instruction in scientific reasoning patterns (e.g., IAT statement construction) produced much larger LCTSR gains (g = 0.68) than courses without such intervention (g = 0.11)](explicit-reasoning-instruction-preliminary-large-gains.md) — a narrower finding that bears on this claim
-- The online space intended to motivate production and critique was not well utilized in Year 1 — related
 - [Collaborative argumentation benefits students' motivation, content learning, domain argumentation, transferable argumentation skills, and knowledge-building practices](collaborative-argumentation-benefits-summary.md) — related
 - [Specific game features scaffold scientific thinking in ways the authors claim are non-existent in most inquiry-based learning environments](ar-game-features-scaffold-argumentation.md) — a narrower finding that bears on this claim
 - [The authors of three case studies (roughly 28 students) argue that a place-based augmented reality game, Mad City Mystery, holds potential for engaging students in scientific argumentation](mad-city-mystery-ar-argumentation-cases.md) — a narrower finding that bears on this claim
@@ -110,7 +109,6 @@ Over several years, two cohorts of young adolescents argued about social issues 
 - [Some classroom discussion approaches improve text comprehension, but gains are not uniform across approaches and more student talk alone does not produce them](structured-discussion-methods-improve-comprehension.md) — related
 - [TAIA produced higher adjusted post-test scientific achievement than worksheet-supported inquiry, controlling for pre-test and ICT competency](taia-higher-posttest-achievement-rural.md) — related
 - [Adolescents who engaged in reflective activities alongside dialogic argumentation showed greater gains in using evidence to weaken the opposing position than peers who only argued](reflection-boosts-weakening-other-argument-skill.md) — related
-- Conceptualizations of critical thinking lack precision, reduce CT to cognitive skills, and are constrained by narrow criteriological and normative perspectives — related
 - [Prompts and scaffolds for paraphrasing, criticizing, questioning, and synthesizing arguments produce significantly more domain-specific and domain-general knowledge](argumentation-prompts-scaffolds-knowledge-gains.md) — related
 - [Boundary conditions: some biases fit the two meta-biases only with argument or for some subgroups](meta-bias-boundary-conditions.md) — related
 - [Students' historical argumentation rarely includes counterarguments or weighing of arguments](students-argumentation-lacks-counterarguments.md) — related
@@ -119,7 +117,6 @@ Over several years, two cohorts of young adolescents argued about social issues 
 - [Gains in critical-thinking competences from dialogic lessons did not come at the expense of Biology subject-matter knowledge](critical-thinking-gains-not-at-expense-of-subject-knowledge.md) — related
 - [Dialogic learning produces a more positive effect on value-loaded critical-thinking competences than non-dialogic learning in pre-vocational secondary Biology](dialogic-learning-improves-value-loaded-critical-thinking.md) — related
 - [The learning environment can engage children in advanced mathematical thinking in early education](game-engages-advanced-mathematical-thinking.md) — related
-- Experimental-group students reported that the discourse analysis method improved their thinking skills, including analysis, synthesis, inference and critical thinking — related
 - [Explicit instruction in scientific reasoning appears to produce larger reasoning gains, though observations are preliminary](explicit-reasoning-instruction-larger-gains-preliminary.md) — related
 - [Conference participants concluded that central to science is argumentation, criticism, and analysis, and students need to understand this](central-to-science-argumentation-criticism-analysis.md) — related
 - [Consonant interactions are not necessarily better than dissonant interactions for group work](consonant-not-necessarily-better.md) — related
@@ -129,7 +126,6 @@ Over several years, two cohorts of young adolescents argued about social issues 
 - [Argumentative scaffolding did not provoke more disagreement or evidence provision](argumentative-scaffolding-did-not-provoke-more-debates.md) — related
 - [Argumentative scaffolding increased self-reported comprehensive understanding of the topic](argumentative-scaffolding-increased-self-reported-comprehensive-understanding.md) — a narrower finding that bears on this claim
 - [A preliminary study of 30 prospective teachers found low mathematical argumentation ability, with 40% able to express some statements but unable to argue](preliminary-study-low-argumentation-30-students.md) — related
-- [Explaining scientific argumentation criteria made experimental students use more thought experiments, more alternative ideas, and produce more qualified arguments](argument-criteria-instruction-improves-argument-quality.md) — a narrower finding that bears on this claim
 - [Digital game mechanics in a blended Edmodo setting enhanced on-topic contributions but may not improve argumentative writing skill](gamification-boosts-engagement-not-writing-skills-lam.md) — related
 - [The authors attribute effect-size variability to target audience, scientific discipline, instructional integration, and assessment method](chatbot-moderators-audience-discipline-assessment.md) — reports the opposite
-- [Worked examples outperform question prompts for improving primary students' reasoning skills in scientific argumentation](worked-examples-beat-question-prompts-reasoning-skills.md) — a narrower finding that bears on this claim
+- [Primary students taught with worked examples were reported to gain more in reasoning skills for scientific argumentation than a class taught with question prompts](worked-examples-beat-question-prompts-reasoning-skills.md) — a narrower finding that bears on this claim

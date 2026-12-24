@@ -43,21 +43,18 @@ Qualitative student comment (S1) on how students generally evaluated ChatGPT's a
 > "I find the answers given by ChatGPT useful. I believe the information he provided is correct. From what I have seen from the answers , they are short and simple. However, I think it will be insufficient when I ask for more detailed information."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Table 3 cannot be right as printed: with the same degrees of freedom, F = 4.835 is given p = .001 (Q1) and F = 4.801 p = .411 (Q4), and F = 6.025 p = .501 (Q5). Table 5 prints identical SME and learner columns although the text gives different ranges, and a Shapiro-Wilk p = .01 is read as normal. The per-question accuracy tests are unreliable.
 
 ## Related Claims
 - [SMEs rated ChatGPT's content accuracy acceptable but inconsistent across questions and significantly below human TAs' accuracy](chatgpt-lab-accuracy-acceptable-inconsistent-below-human-tas.md) — related
 - [Students rated human TA responses more favorably overall but preferred ChatGPT responses 40% of the time](students-prefer-human-ta-responses-but-40-percent-prefer-chatgpt.md) — related
-- Students wanted more detailed feedback explaining why answers were incorrect and linking to relevant course content — related
 - [Students find computer-based simulation feedback insufficient because incorrect responses are marked without explanation](simucase-feedback-insufficient.md) — related
 - [Students' main AI challenges are content reliability and depth, and most expect AI to serve as tutor, creative partner, and critical thinking partner rather than mere content generator](student-critical-ai-role-expectations.md) — a broader claim this one bears on
 - [First-year EAP students prefer a hybrid feedback model combining AI-generated comments with instructor feedback over either source alone](students-prefer-hybrid-ai-instructor-feedback.md) — related
 - [Distance students prefer an institution-embedded assistant offering 24/7 immediate, context-specific feedback over generic content such as ChatGPT](aida-preferred-24-7-context-specific-feedback.md) — related
-- Students see obtaining explanations for their doubts as ChatGPT's most useful role in learning computer science — related
-- Students reported ChatGPT limitations in Quantum Theory learning: insufficient in-depth explanations, inability to interpret graphs or graphic equations, and occasional unexplainable mathematical errors — related
 - [Students felt short-changed by classrooms over-emphasizing basic operations and withholding advanced mathematics](students-shortchanged-advanced-math.md) — related
 - [Educators see AI as having potential to increase capacity for high-quality formative assessment, which is an operational challenge at scale](ai-formative-assessment-capacity-demand.md) — related
-- [Human TAs demonstrated stronger instructor voice, understanding, and helpfulness than AI in responding to student laboratory questions](human-tas-stronger-teaching-effectiveness-than-chatgpt.md) — related
+- [SMEs and students rated human TA responses higher than ChatGPT's on instructor voice, understanding of the student and helpfulness for most laboratory questions](human-tas-stronger-teaching-effectiveness-than-chatgpt.md) — related
 - [Most students judge written corrective feedback alone insufficient and want accompanying metalinguistic explanation](wcf-alone-insufficient-need-metalinguistic-explanation.md) — related
 - [Students in the SML+AI group viewed the environment as usable and adopted ChatGPT as a study companion, but criticized its medical terminology, inconsistent answers, and the manipulatives' content depth](student-perceptions-ai-virtual-manipulative-anatomy.md) — related
 - [In a small proof-of-concept study, AI analysis of graduate students' explanations of BCI answers was rapid, informative, and provided actionable feedback on student thinking.](ai-analyzed-explanations-proof-of-concept.md) — related
@@ -68,3 +65,4 @@ Qualitative student comment (S1) on how students generally evaluated ChatGPT's a
 - [Students showed no significant overall preference between LLM and TA feedback, preferred LLM feedback on correctly answered questions, and disliked only Nvidia-70B feedback on incorrect answers](students-no-significant-preference-llm-vs-ta-feedback.md) — related
 - [ChatGPT-3.5's explanations were rated effective, detailed, and comprehensible across four studies](chatgpt-explanations-rated-effective.md) — related
 - [ChatGPT generates more in-depth and fluent feedback that coherently summarises student performance compared to human educators](chatgpt-feedback-more-in-depth-than-human-educators.md) — reports the opposite
+- [Some EFL learners found chatbot grammar explanations too complex or insufficient when confused, while human-tutored learners named limited time and access as the main constraint](chatbot-contextual-explanation-limitation-human-time-constraint.md) — related

@@ -55,7 +55,7 @@ Correlation test on questionnaire and reading-test data from the same 76 partici
 - [Metacognitive Strategies Improve Learning](metacognitive-strategies-improve-learning.md) — the general claim this finding bears on, with the studies behind it
 - [Vietnamese EFL grade-11 learners report above-average overall metacognitive strategy use in reading](efl-learners-above-average-metacognitive-strategy-use.md) — related
 - [High-proficiency EFL learners use more metacognitive strategies, effort regulation, and coping with problems than low-proficiency learners](high-proficiency-learners-use-more-strategies.md) — related
-- [Teacher modeling with worked examples helped EFL students internalize reading comprehension strategies](teacher-modeling-internalizes-reading-strategies.md) — related
+- [In questionnaire comments, some EFL students valued the teacher's worked examples of reading strategies, which the author read as supporting their internalization of the strategies](teacher-modeling-internalizes-reading-strategies.md) — related
 - [All metacognitive strategy factors and critical thinking subfactors were significantly and positively correlated with each other and with academic writing](metacognition-critical-thinking-writing-correlations.md) — related
 - [Metacognitive strategies, effort regulation, and coping with problems significantly predict Japanese EFL learners' proficiency](three-srl-strategy-factors-predict-efl-proficiency.md) — related
 - [Metacognitive strategy use correlates with comprehension non-monotonically across grades, which the model attributes to unconscious self-regulation in experienced learners](metacognitive-strategy-correlation-nonmonotonic-grades.md) — related
@@ -64,3 +64,4 @@ Correlation test on questionnaire and reading-test data from the same 76 partici
 - [Reading speed and comprehension are not significantly correlated](reading-speed-comprehension-uncorrelated.md) — related
 - [Saudi EFL learners' recognition of discourse markers correlates strongly and positively with their reading comprehension](dm-knowledge-correlates-reading-comprehension.md) — related
 - [Mathematical problem solving, communication, and self-proficiency were positively and significantly correlated](mps-mc-spr-positive-correlation.md) — related
+- [Among Nigerian SSS II students, self-reported chemistry metacognitive regulation correlates strongly with chemistry achievement (r = 0.75), though authors regard this as possibly an inflated upper-bound estimate](cmq-correlates-chemistry-achievement-nigeria.md) — related

@@ -46,5 +46,4 @@ Thematic finding across reviewed studies on the supervision process. The review 
 
 
 ## Related Claims
-- Health system factors are the most important determinants of CHW performance in malaria programs — a broader claim this one bears on
 - [Intervention designs with frequent supervision and continuous training led to better CHW performance in certain settings](frequent-supervision-continuous-training-better-chw-performance.md) — a broader claim this one bears on

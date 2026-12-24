@@ -48,4 +48,4 @@ The article's concluding interpretation of its own results, contrasting with the
 ## Related Claims
 - [Cognitive state - whether a child's rule is confident or uncertain - moderates the direction of change, with a reasoning-state interaction](cognitive-state-confident-uncertain-moderator.md) — a narrower finding that bears on this claim
 - [Peer discussion leading to individual resolving of an incorrect solution was interpreted as cognitive engagement favouring learning, co-occurring with peaking situational stress](peer-discussion-individual-resolution-engagement.md) — related
-- [Real-time correspondence between Modellus animations and model mathematics helped students resolve cognitive conflicts and difficulties in key concepts](modellus-real-time-correspondence-resolved-difficulties.md) — related
+- [Instructors judged that the real-time link between Modellus animations and model mathematics helped students resolve difficulties in key concepts](modellus-real-time-correspondence-resolved-difficulties.md) — related

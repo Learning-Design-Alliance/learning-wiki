@@ -46,7 +46,6 @@ The review's narrative synthesis across its 292 included studies. It reports tha
 
 
 ## Related Claims
-- A scoping review identified 292 studies of digital teaching of practical skills, with simulators (n = 65), blended/hybrid formats (n = 55) and VR (n = 48) the most frequent intervention types — related
 - [VR tools enhance acquisition and retention of clinical and procedural skills but face barriers including cybersickness, limited tactile feedback and variable long-term skill transfer](vr-enhances-practical-skill-acquisition-with-barriers.md) — a narrower finding that bears on this claim
 - [Virtual reality was particularly effective for procedural skill development and knowledge retention in paediatric undergraduate training](vr-effective-procedural-skills-retention.md) — a narrower finding that bears on this claim
 - [Simulation Based Education Improves Outcomes](simulation-based-education-improves-outcomes.md) — a broader claim this one bears on
@@ -58,4 +57,3 @@ The review's narrative synthesis across its 292 included studies. It reports tha
 - [Health science staff and students consistently express a desire for blended teaching of practical clinical skills in the post-pandemic era](staff-students-desire-blended-clinical-skills-teaching.md) — related
 - [Professional reasoning and procedural knowledge were the clinical skill components most integrated into digital learning in OT education](clinical-skills-procedural-knowledge-professional-reasoning-integrated.md) — a narrower finding that bears on this claim
 - [VR, AR, and ALT implementations consistently improve English vocabulary acquisition in ESL education](vr-ar-alt-improve-esl-vocabulary-acquisition.md) — related
-- [Healthcare studies show growing AR/VR applications in clinical visualization, medical education, and procedure support](arvr-healthcare-growing-applications.md) — a narrower finding that bears on this claim

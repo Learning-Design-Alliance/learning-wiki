@@ -51,5 +51,5 @@ Exploratory qualitative case study combining content analysis, thematic analysis
 - [AI-mediated dialogue was most traceable to assessed reports when students used it around concrete artefacts and local decisions, as in the V0536 Peg observing-plan case](genai-traceability-concrete-artefacts.md) — a narrower finding that bears on this claim
 - [Reviewed literature reports risks of overreliance, AI errors in complex tasks, and students' uncritical acceptance of AI-generated outputs](ai-math-risks-overreliance-errors-uncritical-trust.md) — related
 - [Students' generative AI use may function either as a scaffold supporting thinking or as a shortcut bypassing essential cognitive processes](ai-scaffold-or-shortcut-pathways.md) — related
-- GenAI consolidates multiple core pedagogical functions within a single technological interface, a scaling effect qualitatively distinct from prior educational tools — a broader claim this one bears on
 - [In TBLT, teachers perceive scaffolding collapse, a shortcut paradox, invisible inequity, and task realism corrosion](tblt-four-ethical-tensions.md) — related
+- [Thematic analysis of observations identified structured scaffolding, explicit role distribution, and a required final product as conditions supporting digital-skill development](pbl-scaffolding-roles-final-product-conditions.md) — related

@@ -9,7 +9,7 @@ generated:
   at: 2026-09-27
 evidence_strength: weak
 newest_evidence: 2016
-source_checked: 2026-11-05
+source_checked: 2026-12-23
 sources:
   - id: ebadi-2016
     resource: "https://eric.ed.gov/?id=EJ1135925"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · qualitative `r2` · `q2`
-> **Currency** · newest study 2016 · checked against its sources 2026-11-05 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2016 · checked against its sources 2026-12-23 (automated, 1 of 1 entry) · not reviewed by a person
 > **Evidence quality** · No study behind this claim is a peer-reviewed article with a DOI: it rests on a source with no registered publication record (a web page, book or unpublished report). It is kept because 4 design pages cite it; treat it as a lead to check, not an established finding.
 
 ## Subclaims
@@ -50,5 +50,4 @@ LRE analysis from DA1 shows Sarah noticed and corrected a modal error after red 
 - [Dynamic assessment reflects young children's learning potential more accurately than static tests, especially with minority and learning disabled children](da-more-accurate-than-static-tests-young-children.md) — the general claim this finding bears on, with the studies behind it
 - [Learners placed at the same CEFR level by DIALANG differ in their ZPDs, which DIALANG's non-dynamic feedback does not capture](dialang-cefr-levels-miss-zpd-differences.md) — possibly the same claim (merge candidate)
 - [Interactionist DA mediation in SCMC reveals learners' microgenetic movement through internalization levels within the ZPD](scmc-da-mediation-reveals-microgenetic-development.md) — a broader claim this one bears on
-- The ZPD is falsely equated with Krashen's i+1 and with scaffolding in second language studies — related
 - [Frequency of explicit mediational strategies decreased dramatically by the last G-DA session](explicit-mediation-decreased-last-session.md) — related

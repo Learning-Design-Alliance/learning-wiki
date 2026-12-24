@@ -54,7 +54,7 @@ User experience survey (CSQ-VR plus satisfaction items) completed by all 17 part
 - [Adverse effects of IVR simulation in nursing education are generally mild visual and vestibular symptoms](ivr-adverse-effects-mild-visual-vestibular.md) — related
 - [Most students remained open to VR use in anatomy examinations despite preferring physical specimens](students-open-to-vr-despite-preference.md) — related
 - [Mild, transient cybersickness occurs in a minority of novices using 3D VR video acclimatisation](3d-vr-mild-transient-cybersickness.md) — related
-- Participants overwhelmingly prefer VR for molecular manipulation tasks, citing depth perception, walking around the molecule, and two-handed control — related
 - [Participants preferred the VR condition over the paper condition despite the VR task being more difficult](vr-preferred-over-paper-mci-dementia.md) — reports the opposite
 - [Most participants prefer the physical simulator over VR, and post-exposure simulator sickness moves from minimal to significant symptoms in VR, driven mainly by three participants](pfs-preference-simulator-sickness-vr.md) — related
 - [Nursing category was positively associated with higher IVR ratings, while hospital physicians gave the lowest ratings to VR](nurses-higher-physicians-lowest-ivr-ratings.md) — related
+- [Participants significantly preferred the VR condition over the traditional condition overall](vr-geoscience-significant-condition-preference.md) — related

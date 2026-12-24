@@ -48,3 +48,4 @@ ANOVA on Prisoner's Dilemma transfer-willingness ratings in §3.3 showed a main 
 - [Mild discipline produced higher perceived teacher trustworthiness than both severe discipline and no discipline](mild-discipline-higher-trustworthiness.md) — related
 - [Harsh punishment of first infractions and leniency toward repeated rule-breaking both reduce perceived teacher trustworthiness](first-infraction-harsh-punishment-reduces-trustworthiness.md) — related
 - [Number of infractions moderates the mediated effect of disciplinary intensity on trust through trustworthiness, flipping sign between first and third infractions](moderated-mediation-discipline-trust-infractions.md) — related
+- [Rural Chinese parents reported more trust in a hypothetical teacher who gave a verbal reprimand than in one who did not punish, with no significant difference between mild and severe punishment](mild-punishment-raises-parental-trust-over-no-punishment.md) — reports the opposite

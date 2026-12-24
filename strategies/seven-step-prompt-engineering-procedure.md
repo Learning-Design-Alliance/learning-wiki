@@ -52,6 +52,8 @@ The review synthesises the common elements of the frameworks it examined into a 
 
 - [Provide sample keywords and prompt guidance so students ask short, simple questions to the AI tool](sample-keywords-short-simple-prompts-strategy.md)
 - [Teach students AI literacy and critical evaluation skills for productive genAI use in STEM coursework](ai-literacy-critical-evaluation-genai-strategy.md)
+- [Integrate prompt-engineering instruction into AI-supported mathematics teaching in higher education.](prompt-engineering-instruction-ai-mathematics-teaching.md)
+- [Give students prompt templates that fix the chatbot's role, language level and feedback format](chatbot-prompt-templates-fix-role-language-level-feedback-format-speaking-practice.md)
 
 ## Examples
 -

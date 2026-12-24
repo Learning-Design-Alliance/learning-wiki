@@ -9,7 +9,7 @@ id: segmenting-improves-multimedia-learning
 aliases: [segmenting-principle-improves-multimedia-learning, segmenting-effect-retention-transfer-meta-analysis]
 evidence_strength:
 newest_evidence: 2019
-source_checked: 2026-10-14
+source_checked: 2026-12-23
 sources:
   - id: rey-et-al-2019
     resource: "https://doi.org/10.1007/s10648-018-9456-4"
@@ -26,7 +26,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · quant-synthesis `r?` · `q4` · n=56 studies / 88 pairwise comparisons
-> **Currency** · newest study 2019 · checked against its sources 2026-10-14 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2019 · checked against its sources 2026-12-23 (automated, 1 of 1 entry) · not reviewed by a person
 
 Presenting continuous multimedia material (e.g., a narrated animation) in segments rather than as a continuous unit reduces cognitive load and improves retention and transfer. The segmenting effect is usually defined for learner-paced segments; the one meta-analysis recorded here reports that its effects on retention, transfer, cognitive load and learning time are confirmed for system-paced segmentation as well.
 <!-- deprecated (2026-10-14, misread "These four effects are confirmed for a system-paced segmentation" as "only"): The segmenting effect is usually defined for learner-paced segments, but in the one meta-analysis recorded here the effects on retention, transfer, cognitive load and learning time held specifically for system-paced segmentation. -->
@@ -75,7 +75,7 @@ Meta-analysis of the segmenting effect covering "56 investigations including 88 
 | [Paul Ginns & Jimmie Leppink 2019](https://doi.org/10.1007/s10648-019-09474-4) | q2 · quant-synthesis · r? | i? | [The segmenting, cognitive-load, and learning-time effects are confirmed for system-paced s](segmenting-effects-confirmed-system-paced.md) (supports) |
 | [Spanjers et al. 2011](https://doi.org/10.1016/j.chb.2010.05.011) | q3 · causal · r? | i? | [Segmentation Benefits Shrink With Expertise](segmentation-benefits-shrink-with-expertise.md) (qualifies) |
 | [Spanjers 2010](https://doi.org/10.1007/s10648-010-9135-6) | q3 · review · r2 | i? | [Segmentation Benefits Shrink With Expertise](segmentation-benefits-shrink-with-expertise.md) (qualifies); [Segmenting complex dynamic visualizations into pieces with pauses improves learning outcom](segmentation-improves-learning-dynamic-visualizations.md) (supports) |
-| [Guttormsen Schär 2007](https://doi.org/10.1080/15391523.2007.10782497) | q2 · causal · r1 | i? | [Learner flow control over animations is rarely used, and the authors report no correlation](flow-control-unused-no-learning-correlation.md) (qualifies); [Animations appear to pacify learners: static-picture groups navigated far more actively th](animations-pacify-learners-navigation-imbalance.md) (qualifies) |
+| [Guttormsen Schär 2007](https://doi.org/10.1080/15391523.2007.10782497) | q2 · causal · r1 | i? | [Learner flow control over animations is rarely used, and the authors report no correlation](flow-control-unused-no-learning-correlation.md) (qualifies); [Learners given static pictures made about four times as many navigation actions as learner](animations-pacify-learners-navigation-imbalance.md) (qualifies) |
 | [Kazuki Kawamura 2026](https://doi.org/10.48550/arxiv.2608.08990) | q2 · associational · r? | i? | [MOOC video engagement declines with video length, with median engagement under half the du](mooc-engagement-declines-with-video-length.md) (supports) |
 | [Brame Cynthia J 2016](https://doi.org/10.1187/cbe.16-03-0125) | q2 · review · r2 | i? | [Questions interpolated between video lecture segments improve subsequent test performance ](interpolated-questions-improve-video-learning.md) (supports) |
 <!-- synthesis:end -->
@@ -131,7 +131,6 @@ Meta-analysis of the segmenting effect covering "56 investigations including 88 
 - [Learner control over pace and order of an animated multimedia instruction improves transfer performance compared with system control](learner-control-improves-transfer-animated-instruction.md) — related
 - [Learner control substantially increases time-on-task in animated multimedia instruction](learner-control-increases-time-on-task.md) — related
 - [Learner control does not improve retention of the main steps in an animated multimedia instruction](learner-control-no-retention-benefit.md) — related
-- Properly segmented text facilitates decoding, encoding, and retrieval better than poorly segmented text — a narrower finding that bears on this claim
 - [Segmentation increases learning time](segmenting-increases-learning-time.md) — related
 - [Nonsegmented spoken–written presentations show a larger advantage over spoken-only presentation than segmented ones](segmentation-moderates-verbal-redundancy.md) — related
 - [Students reported that long recorded lectures impeded focus, and one student appreciated an instructor's choice to break lectures into shorter videos](long-recorded-lectures-impeded-focus.md) — a narrower finding that bears on this claim
@@ -144,7 +143,6 @@ Meta-analysis of the segmenting effect covering "56 investigations including 88 
 - [The reviewed tracing studies consistently confirm learning benefits of tracing across retention, comprehension, and transfer measures, though cognitive-load hypotheses were not confirmed in all studies](tracing-review-consistent-benefits-mixed-load.md) — related
 - [TBRS-model-derived hypotheses about presentation-pace effects were supported in two experiments, provided prior knowledge is taken into account](tbrs-hypotheses-tested-two-experiments.md) — related
 - [Segmentation improves learning from dynamic visualizations, but because studies always used pauses, whether the pause's processing time or its segment-end signal drives the effect is unclear](segmentation-effect-cause-unclear.md) — related
-- Mayer published seven pieces in Educational Psychology Review, including the Select–Organize–Integrate model of learning and a research-based analysis of animation as an aid to multimedia learning. — related
 - [The authors interpret the null movement effect as possibly due to experimenter-controlled video pacing obstructing children's memory encoding](experimenter-paced-segmentation-may-obstruct-encoding.md) — reports the opposite
 - [In complex materials, interim testing improves learning of new lecture-video segments and passage sections, including comprehension and integration](forward-testing-complex-materials.md) — related
 - [Studying dynamic phenomena as discrete time steps supports students' understanding of system behavior compared with continuous-time equation-derived processes.](discrete-time-steps-support-understanding.md) — a narrower finding that bears on this claim

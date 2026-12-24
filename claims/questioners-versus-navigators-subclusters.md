@@ -49,3 +49,4 @@ Mann-Whitney U tests on coded message proportions between subclusters of active 
 - [Cluster analysis of student-AI dialogue identifies three distinct collaboration profiles: Delegated Reasoning, Concerted Interpretation, and Delegated Elaboration](three-human-ai-cps-profiles-dr-ci-de.md) — related
 - [Two distinct group deliberation patterns emerge in response to regulation triggers: the Plan and Implementation Approach (PIA) and the Trials and Failure Approach (TFA)](pia-tfa-deliberation-patterns-ssrl.md) — related
 - [High prior knowledge students engaged more in co-regulation behaviors while low prior knowledge students relied more on question-raising and idea-confirming sequences](prior-knowledge-differentiates-co-regulation-co-construction.md) — related
+- [The control group without GenAI support showed significantly higher frequency of negotiating ideas, a more negotiation-centered CPS pattern](control-group-more-negotiation-centered-cps.md) — related

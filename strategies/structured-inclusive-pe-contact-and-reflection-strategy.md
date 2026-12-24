@@ -46,6 +46,7 @@ The article recommends incorporating learning experiences based on direct contac
 ## Related Strategies
 
 - [Structure disability awareness programs to include extensive personal contact, joint participation, equal status, and cooperative interdependence](structure-interaction-equal-status-cooperative-interdependence.md)
+- [Structured direct experience with guided discussion to train inclusive attitudes](structured-direct-experience-guided-discussion.md)
 
 ## Examples
 -

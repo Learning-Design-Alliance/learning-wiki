@@ -62,3 +62,4 @@ K-Means clustering of LIME coefficients from a Gaussian Naive Bayes model (F1 = 
 - [Latent class analysis identifies seven qualitatively different answer patterns, and most students change class between pretest and posttest](lca-seven-classes-class-shifts.md) — related
 - [Latent profile analysis of word reading across three time points identified four response profiles rather than a binary response/no response among treated at-risk first-grade readers](four-response-profiles-latent-profile-analysis.md) — related
 - [Mediation shifted children across the four clinical subgroups, with control-group impulsive children most likely to remain impulsive](sti-r-clinical-subgroup-shifts.md) — related
+- [Exploratory latent class growth analysis identifies four heterogeneous response trajectories, with improvement-related classes more frequent in the intervention group](four-heterogeneous-trajectory-classes-havruta.md) — related

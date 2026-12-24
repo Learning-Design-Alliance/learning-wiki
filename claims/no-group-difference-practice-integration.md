@@ -45,4 +45,3 @@ Practice Change Survey completed by 597 participants, enquiring whether particip
 
 
 ## Related Claims
-- Patient-related, technical and organisational challenges hindered clinical LUS integration — related

@@ -45,6 +45,4 @@ Simulation experiments on modality timing in the Fetch Block Stacking environmen
 
 
 ## Related Claims
-- Early school entry shows no intellectual advantage when comparison groups are of equal intellectual ability, per Winch's monograph — related
-- The monograph's conclusions on entry age were independent of the form of teaching adopted, across schools with different educational attitudes — related
 - [Minimal guidance is less effective for novices than explicit instruction](minimal-guidance-less-effective-for-novices.md) — related

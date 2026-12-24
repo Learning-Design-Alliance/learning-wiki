@@ -86,10 +86,8 @@ Usability study (RQ3) with N=50 Prolific participants who used the UI for 10 min
 - [Stressjam receives a high usability rating on the System Usability Scale](stressjam-high-sus-usability.md) — related
 - [VLEYE receives an average SUS score of about 85.67, corresponding to an adjective rating of about Excellent](vleye-sus-score-85-67-excellent.md) — related
 - [System usability was high overall but significantly lower with the omnidirectional treadmill than with the gamepad](vronsite-sus-lower-with-treadmill.md) — related
-- [Users showed a good level of attitude toward the e-learning environment, indicating satisfaction](positive-attitudes-e-learning-satisfaction.md) — related
 - [vIS receives a higher average SUS usability score (76) than 2D video (72) and text manual (62)](vis-sus-score-76-higher-than-comparisons.md) — related
 - [Participants rated the Metaverse Lanna Dance platform as acceptable and good in usability, with an average SUS score of 77](metaverse-lanna-sus-usability.md) — related
-- [VRADA achieved usability scores above the acceptability threshold and high acceptability in both students and older people with MCI](vrada-high-usability-acceptability.md) — related
 - [The contextual VR condition was rated far more usable than the non-contextual condition on a modified SUS-style scale](contextual-vr-usability-4-62-noncontextual-2-96.md) — related
-- [Design quality relates to user perception of products](design-quality-relates-user-perception.md) — a broader claim this one bears on
-- [Users rated the gesture-learning totem as highly usable, with a System Usability Scale median of 82.5, above the threshold of 68](sus-median-82-5-gesture-totem.md) — related
+- [A full-feature interface yields higher perceived usability than a minimal control interface in an AI-driven digital learning system](full-feature-interface-highest-sus-usability.md) — related
+- [After an interface redesign, an AI learning platform was rated more usable (SUS 62 to 80) and less cognitively demanding, though task success fell slightly from 100% to 96%](ue2-airaf-improvements-after-redesign.md) — related

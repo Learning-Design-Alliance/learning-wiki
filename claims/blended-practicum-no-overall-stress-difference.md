@@ -47,7 +47,5 @@ Post hoc comparative analysis of a prospective cohort of 396 Taiwanese third-yea
 ## Related Claims
 - [Blended practicum students reported significantly higher use of staying optimistic, problem-solving, and transference coping strategies than conventional practicum students](blended-practicum-higher-adaptive-coping.md) — related
 - [Blended practicum students reported significantly lower use of avoidance coping than conventional practicum students](blended-practicum-lower-avoidance-coping.md) — related
-- Conventional practicum students reported significantly higher stress on the item about meeting teachers' expectations (PSS_W5), the only significant Perceived Stress Scale item — related
-- Exploratory item-level competence comparisons: 17 CCS items reached significance, including seven general nursing items higher in the blended group, while no cooperation item differed — related
 - [Blended practicum students reported significantly higher self-reported clinical competence on the management, self-growth, and positiveness subscales](blended-practicum-higher-self-reported-competence.md) — related
 - [PjBL video-clip production decreased practicum-related stress more than individual reflection tasks in a NICU practicum](pjbl-video-clip-decreases-practicum-stress.md) — related

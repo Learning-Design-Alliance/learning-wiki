@@ -45,11 +45,11 @@ Spearman's correlation analysis of the 45-student questionnaire. Table 6 reports
 
 
 ## Related Claims
-- In the user trial, strong Spearman correlations (rs > 0.7) linked career exploration with identifying learning opportunities, and perceived career value with personal development value — related
 - [Platform satisfaction is strongly positively correlated with willingness to recommend](cataract-vsim-satisfaction-recommend-correlation.md) — related
-- Perceptions of structure, clarity, and tutor preparedness were strongly positively correlated within each teaching group — related
 - [LLM-annotated empathy dimensions correlate positively with intention to follow, self-efficacy, and chatbot usefulness despite participants not preferring empathetic chatbots](empathy-dimensions-correlate-with-outcomes.md) — related
 - [Knowledge, attitude, and practice scores for ANE management are positively intercorrelated, with attitude most strongly linked to practice](kap-domain-correlations-ane.md) — related
 - [User trial participants rated the C3-IoC system positively for usability, with the Job roles map and Job roles overview the highest-rated components](c3-ioc-user-trial-usability-positive.md) — related
 - [Student satisfaction and preference ratings did not correlate significantly with post-test scores](satisfaction-posttest-correlation-null-dental-pilot.md) — related
 - [Outcome measures validated via learning curves and correlations with expert ratings and end-user satisfaction](intent-quality-measures-validated.md) — related
+- [Students' positive perception of chatbot visual features correlated positively with their posttest learning outcomes (r = 0.69)](perception-posttest-correlation-069-visual-chatbot.md) — related
+- [Exploratory analysis found no significant link between usability and learning gain (Spearman's ρ = 0.22, p = 0.37)](sirkulasiku-usability-gain-no-significant-link.md) — reports the opposite

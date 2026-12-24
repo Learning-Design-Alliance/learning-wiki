@@ -64,8 +64,8 @@ Paired-samples t-test within the control group (n = 21) receiving conventional t
 
 
 ## Related Claims
-- [Animation-supported instruction significantly improved pre-service teachers' overall mathematical connection skills compared with conventional teaching (ANCOVA η² = .360).](animation-instruction-improves-mathematical-connection-skills.md) — related
-- [Animation-supported instruction's effect was most pronounced on internal connections, especially connection among concepts (d = 1.70) and connection among representations (d = 1.45).](animation-largest-gains-concepts-representations.md) — related
+- [Pre-service teachers taught with animation-supported instruction scored higher on mathematical connection skills than those taught conventionally, after adjusting for pretest (η² = .360)](animation-instruction-improves-mathematical-connection-skills.md) — related
+- [In the animation-supported group, pretest-to-posttest gains were largest for internal connections (d = 1.89), including connections among concepts (d = 1.70) and among representations (d = 1.45)](animation-largest-gains-concepts-representations.md) — related
 - [The experimental group improved significantly from pre-test to post-test (p<0.001) while the control group showed no statistically significant change](history-informed-group-pretest-posttest-improvement.md) — related
-- [All ten multimedia treatment conditions produced significant pre-to-post achievement gains with medium or high effect sizes](all-treatments-produced-significant-gains.md) — related
-- [Conventional teaching produced smaller and less consistent improvements than animation-supported instruction across most connection dimensions.](control-group-smaller-inconsistent-gains.md) — related
+- [In all ten multimedia conditions, post-test electricity scores were higher than pre-test scores (d = .34 to .86); no untaught comparison group was included](all-treatments-produced-significant-gains.md) — related
+- [Students taught conventionally showed smaller and less consistent pretest-to-posttest gains than students taught with animation-supported instruction across most connection dimensions](control-group-smaller-inconsistent-gains.md) — related

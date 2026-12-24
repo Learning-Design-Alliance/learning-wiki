@@ -48,7 +48,5 @@ PLS-SEM path analysis among the 898 teachers tested the direct paths among the t
 - [AI-TPACK dimensions are significantly and positively associated with college teachers' professional identity and AI literacy](ai-tpack-dimensions-associated-with-identity-and-ai-literacy.md) — related
 - [Professional identity and AI literacy partially mediate AI-TPACK associations with innovation behavior, while AI-TK and AI-TPACK show indirect-only mediation and TSE mediation is only partially supported](mediation-of-ai-tpack-effects-on-innovation-behavior.md) — related
 - [The model explains 62.50% of variance in AI teaching innovation behavior, with moderate predictive relevance and good fit](model-explains-variance-in-ai-teaching-innovation-behavior.md) — related
-- The relationship between professional identity and innovative behavior is stronger among teachers with lower reported frequencies of GenAI tool use — related
 - [In SEM, all three self-efficacy dimensions are positively associated with AI use, with Excellence strongest (β = .47), followed by Communication (β = .31) and Attention (β = .22); the model explains 43% of variance](sem-self-efficacy-dimensions-ai-use-associations.md) — related
-- Teachers' self-innovativeness has a significant positive effect on their accountability among Israeli teachers during COVID-19 distance teaching — related
 - [General self-efficacy mediates the relationship between professional identity and academic achievement in nursing students](self-efficacy-mediate-professional-identity-academic-achievement.md) — related

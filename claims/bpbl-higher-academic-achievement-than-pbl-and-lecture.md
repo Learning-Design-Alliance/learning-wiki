@@ -66,7 +66,6 @@ Post hoc Tukey HSD multiple comparisons at posttest showed "a significant differ
 
 ## Related Claims
 - [Both blended learning and problem-based learning produced significantly higher algebra achievement than traditional lecture method, while BL and PBL did not differ significantly](bl-pbl-outperform-tlm-algebra.md) — related
-- Bonferroni-corrected posttest means favored the blended group (16.45 vs 12.90) after controlling for pretest performance — related
 - [AI-powered PBL/CBL outperforms traditional lectures for knowledge acquisition, but shows no significant advantage over AI-free PBL/CBL](ai-pbl-cbl-knowledge-subgroups.md) — related
 - [Blended teaching produces higher academic achievement than traditional teaching in a psychological diseases course](blended-teaching-higher-academic-achievement-medical-students.md) — related
 - [The AI-enhanced teaching model produced significantly higher final comprehensive scores than blended and traditional teaching in the RCT](ai-enhanced-higher-final-comprehensive-scores.md) — related
@@ -76,3 +75,5 @@ Post hoc Tukey HSD multiple comparisons at posttest showed "a significant differ
 - [Blended PBL produces greater knowledge gain between pre-test and post-test than original PBL in Japanese medical students](bpbl-greater-knowledge-gain.md) — related
 - [Blended PBL raises medical students' self-efficacy and motivation triggered by group discussions more than original PBL](bpbl-higher-self-efficacy-motivation.md) — related
 - [Post-hoc comparisons show the PBL-with-simulation group outperformed both the PBL-only and conventional groups on posttest scores](pbl-simulation-posthoc-outperformed-both-groups.md) — related
+- [The chatbot group scored significantly higher than both the traditional group and the control group, while the traditional group did not differ significantly from the control group](chatbot-beats-traditional-and-control-tukey.md) — related
+- [Thai Grade 9 students learning IoT with online lessons achieved significantly higher post-test scores than students learning with PjBL or conventional teaching](online-lessons-outperform-pjbl-conventional-iot-achievement.md) — related

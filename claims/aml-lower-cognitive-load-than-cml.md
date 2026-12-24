@@ -44,10 +44,9 @@ ANCOVA on post-training cognitive load, controlling for pre-test prior knowledge
 > "The results of ANCOVA revealed a significant difference in CL between the AML and CML groups when controlling for pre-test [F(1, 107) = 18.103, p < 0.05]. The AML group demonstrated lower cognitive load (M = 24.43, SD = 4.921)"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Printed ANCOVA statistics cannot be right: a 20-point cognitive-load difference with SDs 4.9 and 6.3 (n = 56, 55) implies F of about 350, not 18.1; a 40.7-point adaptability difference with SDs 11.1 and 14.3 implies about 280, not 15.5. Error df should be 108, not 107.
 
 ## Related Claims
-- [In-service personnel using an adaptive microlearning system showed significantly greater learning adaptability than those using a conventional microlearning system](aml-greater-learning-adaptability-than-cml.md) — related
-- Prior knowledge did not differ significantly between the AML and CML groups before the intervention — related
+- [In-service personnel using an adaptive microlearning system reported significantly greater learning adaptability than those using a conventional microlearning system](aml-greater-learning-adaptability-than-cml.md) — related
 - [ADA use shows a modest non-significant tendency toward increased intrinsic and extrinsic cognitive load, contrary to prior chatbot research](ada-cognitive-load-slightly-increased-non-significant.md) — related
 - [Learning with AI-generated explanations lowers both intrinsic and extrinsic cognitive load compared with textbook materials](ai-explanations-lower-cognitive-load.md) — related

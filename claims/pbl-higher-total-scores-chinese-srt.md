@@ -51,7 +51,7 @@ Meta-analysis of 27 publications involving 1542 residents (intervention 770, LBL
 - [In Chinese neurology training, CBL, PBL, TBL, FCM and EBM each significantly improve theoretical exam scores compared with lecture-based learning](nma-modern-methods-beat-lbl-theoretical-neurology.md) — related
 - [PBL combined with WeChat outperforms LBL in theoretical test scores and reduces dissatisfaction among Chinese internal medicine residents](pbl-wechat-outperforms-lbl-theoretical-scores-residents.md) — related
 - [PBL teaching yields higher total scores than traditional teaching in orthopaedics education](pbl-higher-total-scores-orthopaedics.md) — related
-- [PBL is associated with higher overall DREEM medical educational environment scores than LBL in randomized trials](pbl-higher-dreem-than-lbl.md) — related
+- [PBL is associated with higher student ratings of the medical educational environment (DREEM) than LBL across six Chinese trials, three of them not properly randomised](pbl-higher-dreem-than-lbl.md) — related
 - [Integrated online-PBL-CBL teaching yields higher total theoretical examination scores than traditional lecture-based teaching in breast surgery education](online-pbl-cbl-higher-theoretical-exam-scores-breast-surgery.md) — a narrower finding that bears on this claim
 - [OBE-PBL teaching improves total practical assessment scores, with no difference at the neurological examination station](obe-pbl-practical-assessment-station-pattern.md) — a narrower finding that bears on this claim
 - [PBL combined with SP yields higher practical exam and overall scores than LBL combined with SP in orthopedic resident training](pbl-sp-higher-practical-overall-exam-scores-orthopedic-residents.md) — a narrower finding that bears on this claim

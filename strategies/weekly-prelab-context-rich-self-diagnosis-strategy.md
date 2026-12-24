@@ -57,4 +57,4 @@ In place of recitations, the instructor used the first 50-60 minutes of lab for 
 -
 
 ## Key Sources
-- Andrew J. Mason. (2020). Perceived irrelevance and mastery vs. performance achievement goals: Two mindset variables within attitudinal experiences of life science majors in introductory physics. https://scholar.google.com/scholar?q=Perceived+irrelevance+and+mastery+vs.+performance+achievement+goals+Mason
+- Andrew J. Mason. (2020). Perceived irrelevance and mastery vs. performance achievement goals: Two mindset variables within attitudinal experiences of life science majors in introductory physics. [doi:10.48550/arXiv.2012.09900](https://doi.org/10.48550/arXiv.2012.09900)

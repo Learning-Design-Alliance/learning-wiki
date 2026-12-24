@@ -46,6 +46,4 @@ Whole-brain and executive-mask control analyses in the same 126-youth fMRI sampl
 
 
 ## Related Claims
-- Higher math achievement is associated with greater middle frontal activation during the N-back 2>0-back contrast across all stimulus types — related
-- Older age is associated with greater left lateral prefrontal activation for the symbolic contrast across the entire N-back task, but not for the 2>0-back contrast — related
 - [No univariate activation-level differences between adults with dyscalculia and controls during symbolic or non-symbolic number processing](dyscalculia-no-univariate-activation-differences.md) — related

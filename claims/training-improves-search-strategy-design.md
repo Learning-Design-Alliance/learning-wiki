@@ -46,8 +46,8 @@ Pre-post skill assessment of the 90-student cohort showed search strategy compet
 
 ## Related Claims
 - [Students' ability to apply search and meta-search engines rose from pre-test to post-test after training, in one uncontrolled pre-post study](training-improves-search-engine-application.md) — related
-- [An online EBM course integrated with clinical clerkships significantly improved question development, sources of evidence, and search strategies scores among medical students](online-ebm-course-domain-gains.md) — a broader claim this one bears on
-- [A multifaceted information-skills elective produced pre-post gains across search-related tasks among medical students, including assessing reliability/validity of web information (2.59 to 3.77)](information-skills-elective-task-gains.md) — a broader claim this one bears on
+- [Medical students scored higher on question development, sources of evidence, and search strategies after an online EBM course run alongside clinical clerkships than before it](online-ebm-course-domain-gains.md) — a broader claim this one bears on
+- [Medical students scored higher on search-related tasks after a multifaceted information-skills course than before it, including assessing reliability/validity of web information (2.59 to 3.77)](information-skills-elective-task-gains.md) — a broader claim this one bears on
 - [A multifaceted EBM course for pharmacy students significantly improved overall EBM test scores (11.4 vs. 12.6, P<0.0001)](pharmacy-ebm-workshop-test-score-gain.md) — related
 - [The IPS evidence base predominantly addresses information search and selection, with library and ecological-validity biases limiting generalizability to broader IPS competence](ips-evidence-base-search-selection-bias.md) — related
 - [A newly developed 19-item EBM competence test had student scores that rose from 4.8 (SD 1.2) before to 13.5 (SD 3.7) after a comparable EBM course in one uncontrolled pre-post study, and had high interrater reliability](ebm-competence-test-validated.md) — related

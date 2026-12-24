@@ -45,3 +45,4 @@ Pre-post analysis of the 17-item attitude instrument's three a priori domains (7
 ## Related Claims
 - [Some attitudinal positions resisted change: use of the term \"cancer\" remained stable at about 60%, and attitudes toward resuscitation of cancer patients improved less](resistant-attitude-items-cancer-term-and-resuscitation.md) — related
 - [Medical residents' basic oncology knowledge scores rose from pre-test to post-test after a psychoeducational intervention, in one uncontrolled pre-post study (small effect size ES = 0.38)](psychoeducation-increased-resident-oncology-knowledge.md) — related
+- [Mean self-reported confidence rose from 1.86 to 3.18 (effect size = 2.48) in the intervention group while remaining largely unchanged (2.35 to 2.38, effect size = 0.10) in the control group](jigsaw-workshop-confidence-gains.md) — related

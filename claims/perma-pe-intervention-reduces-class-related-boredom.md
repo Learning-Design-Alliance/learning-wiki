@@ -54,4 +54,3 @@ Same quasi-experimental study (86 experimental, 87 control). The univariate test
 - [The PERMA-based positive education intervention produced a significant multivariate difference across learning-related boredom, class-related boredom, and intrinsic motivation combined](perma-pe-intervention-omnibus-manova-effect.md) — related
 - [A 13-week PERMA-based positive education intervention significantly reduced learning-related academic boredom among Chinese college students relative to a control group](perma-pe-intervention-reduces-learning-related-boredom.md) — related
 - [AI-equipped writing instruction increases positive academic emotions relative to non-equipped instruction at post-intervention](grammarly-ai-increases-positive-emotions.md) — related
-- [Post-test academic boredom scores are reported as lower in the experimental group than the control group across all dimensions](engagement-program-lower-posttest-academic-boredom.md) — a broader claim this one bears on

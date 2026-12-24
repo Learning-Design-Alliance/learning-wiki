@@ -54,3 +54,4 @@ Within-time covariation results (Table 4) showed closeness related to engagement
 - [Student-teacher closeness, conflict and dependency, students' motivation, and academic achievement inform each other across the elementary grades](transactional-relations-motivation-relationships-achievement-k6.md) — related
 - [All three student–teacher relationship dimensions at age 5 are positively associated with educational performance at ages 6–8](strs-dimensions-predict-educational-performance.md) — related
 - [Conflict with teachers after the transition directly undermines subsequent academic achievement, and low achievement predicts increased later conflict with teachers](teacher-conflict-undermines-achievement.md) — related
+- [Teachers delivering Papilio-6to9 report closer relationships with pupils than waiting-control teachers, but no less conflict](papilio-6to9-teachers-report-closer-relationships-with-pupils.md) — related

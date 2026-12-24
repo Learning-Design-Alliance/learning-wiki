@@ -43,7 +43,7 @@ Between-group delta-score contrasts at summative assessment in the pilot. A sign
 > "intergroup comparisons of the ST–PT delta scores (Δ) observed a significant increase in feeling scale for CVSMPM group (p < 0.001, d = 1.54 large, mean difference 95% CI = [1.20 to 2.09]) and PM (p < 0.001, d = 2.02 large, mean difference 95% CI= [1.60 to 3.09]) compared with the control condition, during ST."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The subgroup correlations do not fit the stated n of about 20: r = 0.505 with p = 0.048 implies n of about 16, and r = 0.570 with p = 0.006 implies about 22.
 
 ## Related Claims
 - [Situational motivation improved in the combined and music-only conditions versus control, with no motivational change in the control group](warm-up-strategies-situational-motivation-gains.md) — related

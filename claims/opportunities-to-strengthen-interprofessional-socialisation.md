@@ -43,13 +43,10 @@ Interpretive description analysis of the same 17 interviews. Educators suggested
 
 ## Related Claims
 - [Barriers to interprofessional socialisation among healthcare educators include resource limitations, lack of awareness, institutional influences, professional tensions, COVID-19 burnout and limited exposure](barriers-to-interprofessional-socialisation.md) — related
-- Qualitative interviews revealed benefits gained through interprofessional socialisation among healthcare educators — related
 - [Facilitators to interprofessional socialisation among healthcare educators include educator role, individual personalities, institutional encouragement, pre-existing relationships and interprofessional work settings](facilitators-to-interprofessional-socialisation.md) — related
 - [Healthcare educators' attitudes toward interprofessional socialisation increased significantly after an interprofessional simulation facilitator training programme](simulation-facilitator-training-increases-attitudes-toward-interprofessional-socialisation.md) — related
 - [Faculty and facilitators in IPE have difficulty identifying interprofessional learning opportunities in practice settings, requiring experienced agents to support them](ipe-faculty-difficulty-identifying-learning-opportunities.md) — related
-- Work environment contexts strongly influenced whether healthcare educators identified as interprofessional, uniprofessional or dual in their educator role — related
 - [Faculty reluctance and limited expertise are common challenges in implementing IPE, which can harm interprofessional relationships if poorly planned](faculty-reluctance-ipe-challenge.md) — related
 - [Structural and institutional constraints — time limitations, large class sizes, and dense curricular content — restrict implementation of active learning in nursing education](structural-institutional-constraints-active-learning-nursing.md) — related
 - [Departmental and individual faculty support facilitates Sim-IPE, but the absence of formal administrative policies hinders it](sim-ipe-support-and-policy-gap.md) — related
 - [Professional hierarchization, work overload, and absent pedagogical methodologies hinder the consolidation of interprofessional work](barriers-hinder-interprofessional-work.md) — related
-- Structural barriers persist despite recognition of interprofessional collaboration's value in special education: only 42% of programs have formal collaborative frameworks — related

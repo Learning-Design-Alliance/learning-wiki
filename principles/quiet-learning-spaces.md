@@ -144,8 +144,8 @@ Claims this page cited before it was rewritten, and neighbouring claims found wh
 - [Coherence Principle Irrelevant Material Hurts Learning](../claims/coherence-principle-irrelevant-material-hurts-learning.md) [~M] — experiments and a meta-analysis on cutting interesting but irrelevant material from lessons, including background music in a multimedia lesson; materials, not the learning space.
 - [Cognitive Overload Degrades Learning](../claims/cognitive-overload-degrades-learning.md) [~M] — the general working-memory mechanism behind removing avoidable processing; tests design of materials, not surroundings.
 - [Physical environment elements — sunlight, nature views, temperature, and lighting — affect learning](../claims/physical-environment-affects-learning.md) [+W] — a practitioner synthesis on light and nature views; neighbouring environment features, not quiet.
-- [Learner-instructor and learner-content engagement strategies are negatively associated with digital distraction in online courses](../claims/instructor-content-engagement-associated-lower-distraction.md) [+W] — same survey as the self-regulation claim above; associational.
-- [Technical confidence using digital learning tools is positively associated with lower distraction levels among online learners](../claims/technical-competency-associated-lower-distraction.md) [+W] — same survey; associational, weak association.
+- [In rule mining of an online-course survey, learner-content engagement strategies were weakly associated with lower digital distraction; the learner-instructor associations did not reach p < .05](../claims/instructor-content-engagement-associated-lower-distraction.md) [+W] — same survey as the self-regulation claim above; associational.
+- [Technical confidence using digital learning tools co-occurred with lower distraction among online learners, but the association was very weak and not significant (phi = −0.072, p = .098)](../claims/technical-competency-associated-lower-distraction.md) [+W] — same survey; associational, weak association.
 - [Demographic characteristics (gender, age, race, major) showed no significant association with lower digital distraction in the rule-mining profiles](../claims/demographics-not-associated-lower-distraction.md) [~W] — same survey; a non-significant result that does not establish equivalence.
 - [Interruptions during reading disrupt reading comprehension when questions require connecting and synthesizing information across the passage](../claims/interruptions-disrupt-reading-comprehension.md) [+M] — attached 2026-11-26 from Foroughi et al. (2015), which proposed "Limit external sources of interruption when reading important documents"; tests this page's relationship.
 
@@ -174,6 +174,7 @@ Claims this page cited before it was rewritten, and neighbouring claims found wh
 - Learner variable: [Attention](../learner-variables/attention.md) — the learner characteristic this page's claims link into.
 - [Add explicit study-skills instruction and dedicated quiet study spaces to prison college programs](../strategies/study-skills-and-study-space-support-prison-programs.md)
 - [Implement a multi-faceted approach to mitigating digital distraction rather than relying on device bans alone](../strategies/multi-faceted-digital-distraction-mitigation.md)
+- [Joint planning-and-building task for talk in pairs](../strategies/pirate-ship-joint-construction-task-for-pair-talk.md)
 
 ## Key Sources
 - Cunningham, H. V., & Tabur, S. (2012). Learning space attributes: Reflections on academic library design and its use. *Journal of Learning Spaces, 1*(2). [https://libjournal.uncg.edu/jls/article/view/280](https://libjournal.uncg.edu/jls/article/view/280)

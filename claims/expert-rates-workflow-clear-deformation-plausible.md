@@ -48,7 +48,5 @@ Qualitative evaluation of the tool by one neurosurgeon with four years of experi
 ## Related Claims
 - [On a monoscopic desktop display, distance visualisations are required for proper clip navigation, as the expert could not estimate depth without them](distance-visualisations-required-monoscopic-navigation.md) — related
 - [The mixed-reality aneurysm clipping simulator achieved robust face and content validity, with mean questionnaire scores between 3.13 and 4.25 among 40 neurosurgeons](medusa-simulator-face-content-validity.md) — related
-- Participants perceived the haptic interaction between instrument and artificial anatomy as realistic, with mean scores between 3.13 and 3.93, and rated the surgical trajectory as important (3.95) — related
 - [In an online survey, the colour map achieved the highest statement scores and rankings among force visualisation concepts for aneurysm clipping simulation](colour-map-best-force-visualisation-clipping-survey.md) — related
 - [Semi-transparent distance rays were the only distance visualisation concept that supported clip navigation appropriately](distance-rays-only-concept-supporting-navigation.md) — related
-- A pilot qualitative trial with 4 medical students and 6 neurosurgeons reports general satisfaction with the aneurysm simulator — related

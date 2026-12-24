@@ -46,10 +46,7 @@ Component-level independent-sample t tests in the same 12-session pretest/postte
 
 ## Related Claims
 - [Collaborative writing instruction improves overall writing performance of low-intermediate EFL students more than individual writing instruction](collaborative-writing-improves-efl-overall-writing.md) — related
-- Drama-based instruction produced statistically significant gains on all five writing aspects: thesis statement, unity, completeness and coherence, wording and cohesion, and organization — related
 - [More than 70% of participants reported peer review improved multiple aspects of their writing, and the vast majority approved of the method](peer-review-overall-approval-efl.md) — related
-- Online-instruction group fails to improve content-building skill despite gains in other writing components — related
-- The writing scoring rubric weighted content most heavily, with five components adapted from Reid (1993) and Brown (2006) — related
 - [The vocabulary wiki failed to enhance collaborative learning, with the collaboration axis significantly below standard](wiki-vocabulary-collaboration-low.md) — related
 - [Within the experimental group, organization, vocabulary, and language-use scores rose significantly from pre-test to post-test, while content and mechanics scores did not significantly change](blended-writing-components-improved-except-mechanics.md) — related
 - [Between-group post-test differences were significant for content, marginal for vocabulary, and not significant for organization, language use, or mechanics](posttest-component-comparisons-mixed-significance.md) — reports the opposite

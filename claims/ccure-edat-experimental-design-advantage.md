@@ -67,3 +67,4 @@ Same ANCOVA analysis of experimental design ability across the three conditions;
 - [Students in externally collaborative CUREs (ec-CUREs) show greater gains in experimental design ability than students in single-institution CUREs or no-CURE courses](ec-cure-edat-experimental-design-gains.md) — related
 - [E-EDAT experimental design improvements were significantly greater for CURE students in Fall 2017 and the combined semesters but not in Spring 2018](cure-eedat-experimental-design-gains.md) — related
 - [Freshmen in the CREATE Cornerstone course had significantly higher experimental design ability scores on the EDAT post-test than pre-test in one uncontrolled pre-post study, with a large reported effect size (0.91)](create-cornerstone-edat-gains.md) — related
+- [Research design ability scores on the EDAT/E-EDAT rose from pre-test to post-test in one group with no comparison group](cure-edat-research-design-gains.md) — related

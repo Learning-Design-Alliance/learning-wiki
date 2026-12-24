@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Structured AI-supported writing instruction produced a large posttest writing proficiency advantage over traditional instruction in Saudi EFL undergraduates
-description: Structured AI-supported writing instruction produced a large posttest writing proficiency advantage over traditional instruction in Saudi EFL undergraduates
+title: "Saudi EFL undergraduates in a section taught with a structured AI-supported writing workflow scored much higher on posttest writing than those in a traditionally taught section"
+description: "Saudi EFL undergraduates in a section taught with a structured AI-supported writing workflow scored much higher on posttest writing than those in a traditionally taught section"
 id: structured-ai-workflow-writing-gains-efl
 status: review
 generated:
@@ -28,7 +28,7 @@ sources:
     rigour: 2
 ---
 
-# Structured AI-supported writing instruction produced a large posttest writing proficiency advantage over traditional instruction in Saudi EFL undergraduates
+# Saudi EFL undergraduates in a section taught with a structured AI-supported writing workflow scored much higher on posttest writing than those in a traditionally taught section
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r2` · `q2` · `i3` large
@@ -62,7 +62,7 @@ Baseline equivalence analysis using independent-samples t-tests on pretest score
 > "Baseline equivalence analyses showed no statistically significant pre-test differences between the experimental and control groups for writing proficiency, t(51) = 0.03, p = 0.977, or DCTS total, t(51) = 0.33, p = 0.741."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Printed statistics are implausible, though not impossible: control-group self-ratings changed by M = 0.05 (SD 0.21) on a 20-100 scale over 11 weeks, alpha = 0.99, r = 0.94 between self-rated critical thinking and essay scores; the methods say raters were blind while the limitations say scoring was not blinded.
 
 ## Related Claims
 - [Students taught with a structured AI-supported writing workflow rated their own digital critical thinking and AI literacy much higher at posttest than traditionally taught students](structured-ai-workflow-dcts-gains-efl.md) — related
@@ -85,8 +85,6 @@ Baseline equivalence analysis using independent-samples t-tests on pretest score
 - [Constructive feedback through an error analysis system improves EFL students' writing more than traditional feedback methods](cfb-eas-beats-traditional-feedback-writing.md) — related
 - [A sixteen-week process-based writing intervention produced significantly higher writing performance than product-based instruction in Vietnamese grade-10 EFL classes](process-approach-improves-efl-writing-vietnamese-secondary.md) — related
 - [EFL students trained to use a rubric as an instructional tool outperformed control students on compare-and-contrast essay writing](rubric-instruction-improves-efl-writing-performance.md) — related
-- Both DS-integrated and traditional writing instruction significantly improved narrative writing scores from pre-test to post-test — related
-- Online-based writing instruction produces equivalent overall essay performance gains compared to classroom-based instruction for ESL students — related
 - [Scaffolding instruction produces significantly higher learning achievement than traditional instruction in undergraduate emergency language courses.](scaffolding-higher-achievement-emergency-language.md) — related
 - [AI-mediated active learning produces significantly larger EFL writing gains than traditional teacher-centered instruction in a 15-week quasi-experiment](ai-mediated-active-learning-writing-gains.md) — related
 - [AI-mediated active learning advantages in EFL writing emerge after roughly 6-8 weeks of partnership development](cognitive-partnership-6-8-week-maturation.md) — related
@@ -103,6 +101,26 @@ Baseline equivalence analysis using independent-samples t-tests on pretest score
 - [Students taught through traditional lecture-based instruction achieved significantly higher post-test achievement than students taught with an AI assistant](traditional-lectures-outperform-ai-assistants-achievement-test.md) — related
 - [A cited EFL case study found learners were more satisfied with teacher-mediated than ChatGPT-assisted writing tasks, valuing ChatGPT mainly for ease of use and grammar corrections](efl-learners-prefer-teacher-over-chatgpt-writing-tasks.md) — related
 - [ChatBot-assisted instruction improved EFL students' writing proficiency more than traditional writing instruction, with post-test scores rising from 55.84 to 88.92](chatbot-assisted-instruction-improves-efl-writing-proficiency.md) — possibly the same claim (merge candidate)
-- [The AI-integrated LMS pedagogical model produced greater pre-post improvement in overall independently assessed communicative performance than conventional LMS-supported instruction](ai-lms-model-greater-overall-communicative-gains.md) — related
+- [Pre-service language teachers taught with an AI-integrated LMS model showed greater pre-post gains in communicative performance, assessed without AI help, than groups given conventional LMS-supported instruction](ai-lms-model-greater-overall-communicative-gains.md) — related
 - [A statistically significant rise in overall writing scores was observed from pre-test to post-test after a 16-week scaffolded corpus-based high-frequency word intervention, in one group of Grade 11 EFL learners with no comparison group](corpus-high-frequency-scaffolding-overall-writing-gain.md) — related
 - [The 8-week WETA intervention is associated with significantly higher posttest IELTS Writing Task 2 total scores than traditional instruction, with a large adjusted effect](weta-improves-ielts-writing-task-2-total-scores.md) — related
+- [Essays that students wrote with AI chatbot assistance scored significantly higher than essays by students writing without it](ai-assisted-students-higher-posttest-than-unassisted.md) — related
+- [Students who wrote a timed essay with an AI chatbot scored well above students writing without one, after adjusting for pretest scores (partial η² = .435)](ai-chatbot-assistance-large-ancova-effect-writing.md) — related
+- [In a Vietnamese quasi-experimental study, first- and second-year undergraduates taught mathematics with AI-chatbot-supported prompt-engineering training achieved higher post-test problem-solving scores than the control group (Cohen’s d = 1.36).](ai-chatbot-prompt-training-higher-problem-solving-scores.md) — related
+- [University students using the AI-CreWLi writing app rose from 73.91 to 85.59 in creative writing over eight weeks, and a conventionally taught group from 66.09 to 75.13](aicrewli-greater-creative-writing-gains.md) — related
+- [Chatbot-assisted groups showed larger descriptive score gains and more consistent posttest performance than conventional-instruction groups](chatbot-group-descriptive-gains-consistency.md) — related
+- [Nigerian secondary students taught with GenAI-chatbot-supported differentiated instruction scored higher on an adjusted English post-test than students given conventional differentiated instruction, in a quasi-experiment](genai-chatbot-support-raises-english-achievement.md) — related
+- [Vocational students using a WhatsApp-integrated Meta AI chatbot scored significantly higher on critical thinking than students receiving conventional instruction](whatsapp-meta-ai-chatbot-raises-vocational-critical-thinking.md) — related
+- [Early childhood learners using AI chatbots showed significantly higher English learning engagement and achievement than control groups in a quasi-experiment at RA Labschool IIQ Jakarta](ai-chatbot-higher-engagement-outcomes-early-childhood.md) — related
+- [Fourth-graders taught narrative writing with a deep learning-based chatbot scored higher on narrative writing literacy than peers taught conventionally](chatbot-improves-narrative-writing-literacy-elementary.md) — related
+- [University students given chatbot-assisted support did moderately better on academic writing quality, organization and argument logic than a control group](chatbot-support-improves-academic-writing-quality.md) — related
+- [Low-achieving Grade 6 students' English writing scores rose more over one semester in a class taught with technology integration than in a class taught traditionally](technology-integrated-teaching-improves-grade6-writing-achievement.md) — related
+- [Total scores were more spread out in the AI-supported class (SD = 8.09) than in the conventionally taught class (SD = 5.70), but the difference in variance was not significant](ai-supported-teaching-increased-score-variance.md) — related
+- [Students in groups using structured ChatGPT tasks rated their linguistic creativity higher after a semester than students in traditionally taught groups (d = 1.10), with intact groups compared](chatgpt-mediated-tasks-stronger-linguistic-creativity-gains.md) — related
+- [Iranian EFL learners who practised speaking with ChatGPT for 8 weeks gained more oral proficiency than a non-randomised human pair-work group](chatgpt-practice-greater-opi-gains-than-pair-work.md) — a narrower finding that bears on this claim
+- [The combined ChatGPT-plus-telecollaboration condition had the largest writing gain of four conditions (11.90 points, 18% over baseline)](full-treatment-largest-gain-11-90-points.md) — related
+- [AI-enhanced EFL instruction showed no significant advantage over conventional instruction in undergraduates' self-reported social competence](no-social-competence-gain-ai-efl.md) — related
+- [Undergraduates in AI-enhanced EFL classes scored higher on an EFL proficiency test after 12 weeks than before (74.2 to 85.6)](ai-efl-academic-gain-significant.md) — related
+- [A corpus-based TALL intervention produced significantly higher post-test medical English writing scores than traditional instruction after controlling for pre-test scores](corpus-tall-raises-medical-english-writing-scores.md) — related
+- [Blended interactive AI tools produced significantly higher English achievement than traditional online instruction in a 10-week randomized experiment](blended-ai-tools-higher-english-achievement-randomized.md) — related
+- [English writing scores of a Pakistani undergraduate class using generative AI within active learning rose more from pre-test to post-test than those of a class in another programme taught from textbooks](genai-active-learning-efl-writing-scores-rose-more-than-textbook-class.md) — related

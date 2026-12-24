@@ -48,7 +48,6 @@ Table 6 models using a PCA summary score of SES in the combined sample. The like
 - [Socioeconomic Status](../learner-variables/socioeconomic-status.md) — moderator: an instructional effect differs by group
 
 ## Related Claims
-- Children in higher SES families have higher average polygenic scores for educational attainment — related
 - [Education and cognitive-ability polygenic scores significantly predict verbal ability, with the education PGS far more robust](pgs-predict-verbal-ability.md) — related
 - [Incremental R2s for offspring genome, genomic component in parental SES, and environmental SES are about 1.5%, 1.5%, and 7.8%, yielding total genomic R2 of 3% and environmental R2 of 7.8%](incremental-r2-genome-versus-ses.md) — related
 - [Including SES and offspring genome in the same model reduces the education PGS effect by more than 20% and SES effects by about 10–15%, implying 20–30% of parental SES effects are genomic](joint-model-corrects-upward-bias.md) — related

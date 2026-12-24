@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "PBL-CBL improves procedural skills: plaster immobilization, debridement proficiency, and aseptic awareness"
-description: "PBL-CBL improves procedural skills: plaster immobilization, debridement proficiency, and aseptic awareness"
+title: "PBL-CBL improves plaster immobilization skills, and subjective ratings of debridement proficiency and aseptic awareness, relative to LBL in orthopedic education"
+description: "PBL-CBL improves plaster immobilization skills, and subjective ratings of debridement proficiency and aseptic awareness, relative to LBL in orthopedic education"
 id: pbl-cbl-procedural-skills-plaster-debridement-aseptic
 status: review
 generated:
@@ -36,7 +36,7 @@ sources:
     rigour: 2
 ---
 
-# PBL-CBL improves procedural skills: plaster immobilization, debridement proficiency, and aseptic awareness
+# PBL-CBL improves plaster immobilization skills, and subjective ratings of debridement proficiency and aseptic awareness, relative to LBL in orthopedic education
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (3 entries) · quant-synthesis `r2` · `q3` · `i3` large
@@ -44,8 +44,8 @@ sources:
 
 ## Subclaims
 `q3 i3` PBL-CBL students demonstrated significantly better mastery of plaster immobilization skills than LBL students (SMD = 2.42). [→ Xiong Xianghua 2025](#xiong-xianghua-2025)
-`q3 i?` PBL-CBL students demonstrated better debridement technique proficiency than LBL students (RR = 1.44); no standardized effect size was printed for this finding. [→ Xiong Xianghua 2025 (2)](#xiong-xianghua-2025-2)
-`q3 i3` PBL-CBL students demonstrated significantly better aseptic awareness than LBL students (SMD = 1.58). [→ Xiong Xianghua 2025 (3)](#xiong-xianghua-2025-3)
+`q3 i?` PBL-CBL students were rated better on debridement technique proficiency, a subjective indicator, than LBL students (RR = 1.44); no standardized effect size was printed for this finding. [→ Xiong Xianghua 2025 (2)](#xiong-xianghua-2025-2)
+`q3 i3` PBL-CBL students were rated significantly better on aseptic awareness, a subjective indicator, than LBL students (SMD = 1.58). [→ Xiong Xianghua 2025 (3)](#xiong-xianghua-2025-3)
 
 ## Evidence
 
@@ -65,7 +65,7 @@ Xiong Xianghua, Xu Jiongnan, Luo Mingyan, Niu Dongsheng, Bi Qing, Wang Zhaofu, Z
 
 `q3 · i?` · `quant-synthesis · r2`
 
-Meta-analysis of 2 studies (100 students) on debridement technique proficiency, a dichotomous outcome. Pooled risk ratio favored PBL-CBL: "RR = 1.44, 95% CI: 1.15–1.80, P = 0.001" with no heterogeneity (I2 = 0%); no standardized effect size was printed, so no magnitude is coded.
+Meta-analysis of 2 studies (100 students) on debridement technique proficiency, a dichotomous outcome the review classes as subjective. Pooled risk ratio favored PBL-CBL: "RR = 1.44, 95% CI: 1.15–1.80, P = 0.001" with no heterogeneity (I2 = 0%); no standardized effect size was printed, so no magnitude is coded.
 
 > "The PBL-CBL group demonstrated better debridement technique proficiency than the LBL group (RR = 1.44, 95% CI: 1.15–1.80, P = 0.001, I2 = 0%)"
 
@@ -75,7 +75,7 @@ Xiong Xianghua, Xu Jiongnan, Luo Mingyan, Niu Dongsheng, Bi Qing, Wang Zhaofu, Z
 
 `q3 · i3` · `quant-synthesis · r2`
 
-Meta-analysis of 2 studies (100 students) on aseptic awareness. The pooled estimate favored PBL-CBL: "SMD = 1.58, 95% CI: 1.17–2.12, P = 0.003" with no heterogeneity (I2 = 0%).
+Meta-analysis of 2 studies (100 students) on aseptic awareness, which the review classes as a subjective indicator. The pooled estimate favored PBL-CBL: "SMD = 1.58, 95% CI: 1.17–2.12, P = 0.003" with no heterogeneity (I2 = 0%).
 
 > "The PBL-CBL group demonstrated significantly better aseptic awareness than the LBL group (SMD = 1.58, 95% CI: 1.17–2.12, P = 0.003, I2 = 0%)"
 

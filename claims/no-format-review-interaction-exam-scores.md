@@ -46,6 +46,6 @@ Interaction analysis of the randomized trial (review type × class section, adju
 
 ## Related Claims
 - [Flipped and lecture sections with equivalent review questions had similar exam averages in a randomized trial](rct-equivalent-review-flipped-lecture-similar-exam-averages.md) — possibly the same claim (merge candidate)
-- [Repeated review raised exam scores by about a letter grade, with an exception on the first exam](repeated-review-raises-exam-scores-letter-grade.md) — related
+- [Students scored about a letter grade higher on exam questions linked to review or quiz questions than on unreviewed questions, except on the first exam](repeated-review-raises-exam-scores-letter-grade.md) — related
 - [No significant interaction between section type (hybrid vs. traditional) and ethnicity or class standing on final scores](no-interaction-section-type-ethnicity-standing.md) — related
-- [Additional review questions raised exam scores within the same class format](additional-review-questions-raise-scores-within-format.md) — related
+- [Cohorts given more review questions scored higher on exams than earlier cohorts taught in the same class format](additional-review-questions-raise-scores-within-format.md) — related

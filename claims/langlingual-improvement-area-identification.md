@@ -47,4 +47,4 @@ System-design description of the improvement-area identification module in Secti
 ## Related Claims
 - [The top six models are statistically indistinguishable on overall ELBench score yet differ substantially at the module level, so module profiles are more informative than a single aggregate](top-six-indistinguishable-overall-module-profile.md) — related
 - [Survey evaluation of LangLingual with 7 learners reports positive perceived usefulness, engagement and motivation](langlingual-survey-evaluation-positive-outcomes.md) — related
-- [Heuristic evaluation identifies interactive learning, assessment and feedback, and quality of learning content as areas needing improvement in the e-learning system](nigerian-elearning-weaknesses-interactive-assessment-feedback.md) — related
+- [Evaluators rated a Nigerian university's Moodle-based e-learning system lowest on interactive learning, assessment and feedback, and flexibility of use](nigerian-elearning-weaknesses-interactive-assessment-feedback.md) — related

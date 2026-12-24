@@ -46,7 +46,7 @@ Sensitivity analysis of the randomized crossover trial excluding participants wi
 
 ## Related Claims
 - [Training sequence did not significantly affect force exerted on tissue during the second robotic hepaticojejunostomy exam](no-force-difference-between-sequences-second-exam.md) — related
-- [In a non-randomized trial, surgeons trained to proficiency on the da Vinci Skills Simulator outperformed controls in operative time and estimated blood loss, with no significant difference in GOALS scores](culligan-simulator-training-outperformed-controls-time-ebl.md) — related
+- [In a non-randomized trial, robot-naive surgeons trained on the da Vinci Skills Simulator and in a pig laboratory outperformed four robot-credentialed surgeons in operative time and estimated blood loss, with no significant difference in GOALS scores](culligan-simulator-training-outperformed-controls-time-ebl.md) — related
 - [Regression confirms robust intervention effect after covariate adjustment (B=3.924)](llm-vsp-regression-robust-effect.md) — related
 - [After both training sessions, robotic novices who started with robotic simulation scored higher on the modified OSATS for robotic hepaticojejunostomy than novices who started with suture-pads](simulation-first-higher-osats-after-both-trainings.md) — reports the opposite
 - [After a single training session, robotic suturing performance did not differ between novices trained with SimNow simulation alone versus suture-pad alone](single-training-no-osats-difference-first-exam.md) — related

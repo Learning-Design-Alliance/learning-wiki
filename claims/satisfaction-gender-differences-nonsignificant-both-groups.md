@@ -47,8 +47,7 @@ Gender-stratified comparison of overall satisfaction (Table 3; intervention male
 ## Related Claims
 - [A blended, peer-led, AI-integrated research methods curriculum produced significantly higher overall student satisfaction than traditional lecture-based instruction in postgraduate dental students](blended-ai-curriculum-higher-satisfaction-postgraduate-dental.md) — related
 - [Female and male students' histology post-test scores did not differ significantly](no-gender-difference-histology-posttest.md) — related
-- No statistically significant difference in mathematics achievement between male and female students taught with computerized packages — related
 - [Female gifted students slightly outperformed males on creative thinking posttests in both groups, with no group-by-gender interaction](six-hats-gender-difference-females-creative-thinking.md) — related
 - [Student satisfaction was moderately and positively correlated with academic performance in both curriculum groups](satisfaction-performance-moderate-correlation-both-groups.md) — related
-- Gender differences in anxiety and satisfaction: female students scored higher on satisfaction (significant only in the intervention group) and male students higher on state anxiety — reports the opposite
 - [Analytic rubric scores for all-ceramic crown preparation show no significant gender difference in overall performance](no-gender-difference-overall-rubric-score-crown-preparation.md) — related
+- [Women postgraduates' scores on a chatbot-development knowledge test were slightly higher after an AI-based training programme, with no comparison group](ai-training-system-cognitive-achievement-chatbot-ethics.md) — related

@@ -41,9 +41,9 @@ ANCOVA with baseline covariates in the same sample. The same section reports sig
 > "No statistically signiﬁcant between-group diﬀerences were observed after adjustment for Self-kindness (mean diﬀerence = 0.01, 95% CI [−1.47, 1.49], p = 0.991), Self-judgment (mean diﬀerence = 0.63, 95% CI [−0.51, 1.77], p = 0.264), isolation (mean diﬀerence = 0.30, 95% CI [−0.54, 1.14], p = 0.468), or Over-identiﬁcation(meandiﬀerence=0.03,95%CI[−0.68,0.74], p =0.932)."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Printed statistics are inconsistent: F(1,30) = 7.24 gives p of about .012 and partial eta squared of .19, not p = 0.049 and 0.12, and F(1,30) = 4.12 gives p of about .051, not 0.012. The ANCOVA reports confusion-perplexity higher in the experimental group and no difference in anxiety-tension, self-kindness or self-judgment, but Table 3 post-test means show the experimental group lower on confusion (18.31 vs 21.63) and anxiety (25.00 vs 30.80) and clearly better on self-kindness and self-judgment from near-equal baselines.
 
 ## Related Claims
-- [Cognitive mental skills improved more in the mindfulness group than controls after baseline-adjusted analysis, but controls also improved substantially](mindfulness-cognitive-skills-ancova-swimmers.md) — related
+- [Self-rated cognitive mental skills were higher in the mindfulness group than in controls after adjusting for a large baseline difference, but controls' ratings also rose substantially](mindfulness-cognitive-skills-ancova-swimmers.md) — related
 - [ANCOVA adjustment for baseline imbalance left significant post-test group differences on every outcome but did not remove design concerns](ppa-ancova-adjusted-robustness.md) — related
-- [An 8-week self-compassion-based mental preparation program improved mood states in cadet cross-country runners more than regular training alone](self-compassion-program-improves-mood-cadet-runners.md) — related
+- [Cadet cross-country runners in an 8-week self-compassion-based mental preparation program reported greater mood improvements than runners in regular training alone, in a non-randomised comparison](self-compassion-program-improves-mood-cadet-runners.md) — related

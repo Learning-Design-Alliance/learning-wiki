@@ -46,12 +46,9 @@ Univariate twin model-fitting (OpenMx) in the TEDS twin sample estimated ACE var
 
 
 ## Related Claims
-- Educational achievement is highly heritable, and the common environmental variance is attributable to SES effects — related
 - [The best-fitting NTFD model estimates heritability of educational attainment at 51% and total shared environmental influence at 26%, disaggregated into twin-specific (16%) and sibling-shared (10%) components](ntfd-best-fit-aste-51-26.md) — related
-- Adjusting published twin-study ACE estimates for assortative mating raises mean heritability by about 17 points and lowers shared environmental estimates by about 16 points — related
 - [A Classical Twin Design model of educational attainment in the TwinLife sample estimates shared environmental influence at 43% and additive genetic influence at 34%](ctd-ea-ace-twinlife-43-c.md) — related
 - [Word decoding is significantly more heritable (.84) than mathematics (.60) and reading comprehension (.64) at age 12](word-decoding-more-heritable-than-math-and-comprehension.md) — related
-- Twin and adoption studies suggest that 50–80% of IQ variation is due to genetic differences, with the range reflecting population heritability — related
 - [Twin-specific shared environments account for a substantial portion of CTD shared-environment estimates for educational attainment and cannot be interpreted as between-family environmental differences](twin-specific-environments-not-between-family.md) — related
 - [The general Spatial Ability factor is 84% heritable, with shared genetic variance underlying clustering across all sixteen tests and no meaningful shared environmental contribution](spatial-ability-factor-84-percent-heritable-shared-genetic-variance.md) — related
 - [Educational achievement is highly stable from age 7 to 16, with age-to-age phenotypic correlations ranging from 0.66 to 0.85](achievement-stability-age-7-16-correlations-066-085.md) — related
@@ -61,7 +58,6 @@ Univariate twin model-fitting (OpenMx) in the TEDS twin sample estimated ACE var
 - [Age-to-age change in achievement is largely explained by non-shared environmental factors, while genetic and shared environmental influences are stable](genetic-stability-environmental-change-achievement.md) — reports the opposite
 - [Genetic stability of educational achievement persists after controlling for general cognitive ability (g), with genetic factors explaining about 60% of stability](genetic-stability-persists-controlling-for-g.md) — related
 - [Heritability estimates are population-specific parameters, and the heritability of cognitive skills rises gradually through childhood and adolescence](heritability-population-specific-rises-through-childhood.md) — related
-- High heritability does not imply that environmental interventions to modify a trait are doomed to failure — related
 - [A Fisherian model including relatives-in-law fits Norwegian national-test correlations with R² = 0.873, estimating heritability of 0.503 and genotypic partner correlation of 0.430, but underestimates monozygotic twins](fisherian-model-with-in-laws-underestimates-mz-twins-school-performance.md) — related
 - [Latent non-cognitive skill factors show high heritability (70–93%), varying by rater and developmental stage](latent-ncs-heritability-70-93-percent.md) — related
 - [Twin analyses show the genetic contribution of non-cognitive skills to academic achievement independent of cognitive genetics increases over development, from 1% of achievement variance at age 9 to 12% at age 16](twin-ncs-genetic-contribution-increases.md) — related

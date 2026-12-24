@@ -49,4 +49,3 @@ Multilevel modeling of nested data from 250 undergraduate engineering students, 
 - [Effect of prior VR experience on learning outcomes is mixed: positive bivariate association but a negative fixed effect in the MLM model](prior-vr-experience-mixed-effect-learning-outcomes.md) — related
 - [Positive sustainability attitudes are associated with higher learning outcomes and post-test scores in VR-based engineering education](sustainability-attitudes-associated-learning-outcomes.md) — related
 - [Roughly 45% of variance in Chinese adolescents' achievement lies between schools, supporting multilevel modeling](between-school-variance-achievement-icc-pisa-china.md) — related
-- Multilevel variance decomposition shows both group and student level variance are significantly different from zero, with most variance at the student level — related

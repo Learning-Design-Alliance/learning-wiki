@@ -360,23 +360,7 @@ actions:
     source:
       anchor: Fitting the design to a situation
       quote: include a follow-up measure some weeks after it ends
-    evidence:
-    - claim: ree-whatsapp-reduces-stress-posttest-religious-education-undergraduates
-      marker: +M
-      anchor: Fitting the design to a situation
-      contrast: causal
-      scope:
-        slot: setting
-        in:
-        - online-instructor-led
-    - claim: ree-stress-reduction-maintained-followup
-      marker: +M
-      anchor: Fitting the design to a situation
-      contrast: causal
-      scope:
-        slot: outcome_timing
-        in:
-        - delayed
+    evidence: []
     next_observation: Collect the follow-up measure some weeks after the program ends.
   short-session-introduction:
     status: evidence-supported
@@ -553,7 +537,7 @@ briefs:
     guided-coping-rehearsal: untested-default
     graded-application-and-follow-through: untested-default
     space-online-program: excluded
-    multiweek-followup-program: evidence-supported-in-scope
+    multiweek-followup-program: extrapolated
     short-session-introduction: excluded
     separate-misaligned-measures: excluded
 - id: brief-session-opposing

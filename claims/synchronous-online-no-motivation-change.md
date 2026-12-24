@@ -46,5 +46,5 @@ Within-group paired t-test results for the synchronous online arm (40 students a
 
 ## Related Claims
 - [After the intervention, academic motivation and its intrinsic and extrinsic dimensions were significantly higher in the flipped-jigsaw group than in the synchronous online group (ANCOVA p = 0.007, 0.038, 0.010)](ancova-flipped-jigsaw-higher-than-synchronous-online.md) — related
-- [The flipped-jigsaw method significantly increased nursing students' total academic motivation scores after nine online sessions (p = 0.002)](flipped-jigsaw-increased-total-academic-motivation.md) — related
+- [Nursing students' self-reported academic motivation was significantly higher after nine online flipped-jigsaw sessions than before (p = 0.002)](flipped-jigsaw-increased-total-academic-motivation.md) — related
 - [Both intrinsic and extrinsic dimensions of academic motivation increased significantly in the flipped-jigsaw group (p = 0.003 and p = 0.031)](flipped-jigsaw-intrinsic-extrinsic-dimensions-increased.md) — related

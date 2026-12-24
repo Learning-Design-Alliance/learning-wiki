@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Simulation-based education improves medical students' biomedical science skills and shortens the learning curve"
-description: "Simulation-based education improves medical students' biomedical science skills and shortens the learning curve"
+title: "Simulation-based education is reported to improve medical students' skills and shorten the learning curve"
+description: "Simulation-based education is reported to improve medical students' skills and shorten the learning curve"
 id: simulation-improves-biomedical-skills-learning-curve
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 2
 ---
 
-# Simulation-based education improves medical students' biomedical science skills and shortens the learning curve
+# Simulation-based education is reported to improve medical students' skills and shorten the learning curve
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · review `r2` · `q2`
@@ -47,6 +47,6 @@ The review reports, citing a systematic review of 41 studies on SBME, that "incl
 ## Related Claims
 - [Pre-training educational video review improved simulator scores and shortened the learning curve but temporarily increased completion time](video-review-improves-scores-plateau-earlier.md) — related
 - [VR simulation training improves orthopaedic trainees' technical proficiency and shortens operative times](vr-simulation-improves-ortho-technical-proficiency.md) — related
-- [PBL combined with virtual simulation improved theoretical knowledge and practical skills in clinical biochemistry](pbl-virtual-simulation-improves-theory-and-skills.md) — related
+- [Students taught with PBL plus virtual simulation scored higher in clinical biochemistry theory and practical skills than a non-randomised group taught by lectures and traditional labs](pbl-virtual-simulation-improves-theory-and-skills.md) — related
 - [High-fidelity simulation improved pharmacology learning and retention compared to low-fidelity and sham groups](high-fidelity-simulation-improves-pharmacology-retention.md) — a narrower finding that bears on this claim
 - [Simulation-based training can significantly shorten learning curves for technical skills compared to traditional clinical training alone](simulation-shortens-learning-curves.md) — related

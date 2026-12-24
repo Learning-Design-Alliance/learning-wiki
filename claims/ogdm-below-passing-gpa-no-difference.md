@@ -46,7 +46,3 @@ Secondary-outcome logistic regression (GEE) in the same register cohort: 128/377
 
 ## Related Claims
 - [O-GDM have a lower probability of obtaining a high GPA (≥ 10) than O-BP (aOR 0.68)](ogdm-lower-odds-high-gpa.md) — related
-- O-GDM have a higher risk of not having a GPA registered at compulsory school graduation (aOR 1.38) — related
-- Offspring exposed to gestational diabetes have a marginally lower GPA at compulsory school graduation than background-population offspring (adjusted mean difference –0.36, Cohen's D 0.14) — related
-- Adding potential mediators (hypertensive disorders, mode of delivery, birth weight, gestational age) does not change the adjusted GPA difference between O-GDM and O-BP — related
-- Low birth weight (< 2500 g) modifies the adverse effect of gestational diabetes exposure on offspring GPA — related

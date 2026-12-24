@@ -42,7 +42,7 @@ Descriptive statistics for the 85-student quantitative sample show CLASSIC perce
 > "On average, five percent of the 50 intervention sessions focused on the engaged reader processes of predicting and purpose setting (see Table 4). Moreover, the instruction on the engaged reader processes was not always of high fidelity, with an average of only 45.4%."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The text says eight case-study students, but the coding tables and figures list six.
 
 ## Related Claims
 
@@ -50,5 +50,3 @@ Descriptive statistics for the 85-student quantitative sample show CLASSIC perce
 - [Homogeneous comprehension-needs groups spent less time on engaged reader processes but received better-aligned instruction than heterogeneous groups](homogeneous-groups-less-time-better-fidelity-alignment.md) — related
 - [Typical-gain teacher's students received the most inappropriate directions and prompts for setting a purpose and were seldom reminded to return to the purpose with evidence](inappropriate-directions-prompts-typical-teacher.md) — related
 - [Tutoring sessions were implemented with high procedural fidelity (mean 93.4%)](treatment-fidelity-peer-tutoring-sessions.md)
-- Implementation fidelity and global instructional quality were high across the intervention's instructional components — reports the opposite
-- Intervention fidelity was high, with 100% adherence to allocated topic time and 78% of students attending all five lectures — related

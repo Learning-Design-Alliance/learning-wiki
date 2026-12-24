@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Differentiated instruction produced significantly better application exercise performance than traditional instruction among second-year students, with the study's largest effect size"
-description: "Differentiated instruction produced significantly better application exercise performance than traditional instruction among second-year students, with the study's largest effect size"
+title: "Second-year vocational pharmacy students scored higher on application exercises after a differentiated session than after the traditional session that preceded it (r = 0.52)"
+description: "Second-year vocational pharmacy students scored higher on application exercises after a differentiated session than after the traditional session that preceded it (r = 0.52)"
 id: di-application-exercises-second-year-largest-effect
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 1
 ---
 
-# Differentiated instruction produced significantly better application exercise performance than traditional instruction among second-year students, with the study's largest effect size
+# Second-year vocational pharmacy students scored higher on application exercises after a differentiated session than after the traditional session that preceded it (r = 0.52)
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2` · `i3` large
@@ -38,7 +38,7 @@ Anna Apostolidi, Sotirios P. Fortis, Sofia Liossi, Effie G. Papageorgiou, Anasta
 
 `q2 · i3` · `causal · r1`
 
-Between-class comparison of application exercises (toxic-dose calculations and antidote management, three-level rubric, maximum 6 points) administered only in second-year classes after each session. The article reports "application exercise performance ( p _adj = 0.001, r = 0.52)" favoring differentiated instruction, its largest effect size.
+Comparison, within the same two classes but tested as independent samples, of application exercises (toxic-dose calculations and antidote management, three-level rubric, maximum 6 points) administered only in second-year classes after each session, the differentiated session always coming second. The article reports "application exercise performance ( p _adj = 0.001, r = 0.52)" favoring differentiated instruction, its largest effect size.
 
 > "differentiated instruction resulted in significantly higher quiz scores ( p _adj = 0.008, r = 0.42) and application exercise performance ( p _adj = 0.001, r = 0.52)"
 
@@ -46,7 +46,7 @@ Between-class comparison of application exercises (toxic-dose calculations and a
 
 
 ## Related Claims
-- [Differentiated instruction produced significantly higher knowledge quiz scores than traditional instruction among second-year vocational pharmacy students](di-higher-quiz-scores-second-year-vocational-pharmacy.md) — related
+- [Second-year vocational pharmacy students scored higher on knowledge quizzes after a differentiated session than after the traditional session that preceded it (r = 0.42)](di-higher-quiz-scores-second-year-vocational-pharmacy.md) — related
 - [Second-year students reported significantly higher learning engagement following differentiated instruction than following traditional instruction](di-higher-engagement-second-year.md) — related
 - [First-year students showed no statistically significant differences between differentiated and traditional instruction in quiz performance](di-quiz-no-significant-first-year.md) — related
 - [Perceived cognitive load was not significantly lower under differentiated instruction after correction in either grade level](di-lower-cognitive-load-not-significant-after-correction.md) — related

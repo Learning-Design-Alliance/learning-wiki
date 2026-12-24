@@ -61,6 +61,5 @@ Preference ratings in the same within-subjects study showed Kinetiq (M=7.3) pref
 
 ## Related Claims
 - [Embodied movement-based data literacy practice yields learning gains comparable to conventional click-based platforms, with a trend favoring Kinetiq](kinetiq-comparable-learning-gains.md) — related
-- Happiness scores rose from before to after Kinetiq use in one group with no comparison group — related
 - [Embodied micro-movement interaction (Kinetiq) produces significantly higher affective valence during data literacy practice than conventional click-based platforms IXL and Khan Academy](kinetiq-higher-affective-valence-than-click-platforms.md) — related
 - [A majority of Feynman Bot users reported feeling comfortable enough with the material to teach it to new learners, and over 80% preferred the bot over rewatching or rereading](feynman-bot-comfort-and-preference.md) — related

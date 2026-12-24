@@ -9,7 +9,6 @@ generated:
   at: 2026-09-24
 evidence_strength: mixed
 newest_evidence: 2017
-source_checked: 2026-11-05
 sources:
   - id: karpicke-2017
     resource: "https://doi.org/10.1016/B978-0-12-809324-5.21055-9"
@@ -33,7 +32,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · review `r2`–`r3` · `q2`
-> **Currency** · newest study 2017 · checked against its sources 2026-11-05 (automated, 2 of 2 entries) · not reviewed by a person
+> **Currency** · newest study 2017 · 1 of 2 entries checked against their sources (automated) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` The chapter reports, citing Tse and Pu (2012) and Mok and Chan (2016), benefits regardless of anxiety scores, but smaller testing effects for higher trait anxiety. [→ Karpicke 2017](#karpicke-2017)
@@ -62,6 +61,7 @@ The chapter reports Hinze and Rapp (2014), who "found that inducing test anxiety
 > "In related work, Hinze and Rapp (2014) induced performance anxiety (Beilock et al., 2004 ) within a testing effect experiment and found that inducing test anxiety reduced the size of the testing effect."
 
 ## Discussion
+Problems in the article itself, found on checking this page against it: src_001.txt is cut off at about 120,000 characters, partway through section 2.27.6.2, so the sections behind classroom-quizzing-improves-exam-performance-across-grades-and-content, students-report-classroom-retrieval-practice-helps-learning-and-reduces-exam-nervousness, whether-element-interactivity-limits-retrieval-practice-effects-is-contested and two entries of retrieval-practice-benefits-extend-to-nonverbal-spatial-and-differently-structured-text-materials could not be read; those were checked only against the sentences the pages quote.
 
 ## Learner Variables
 - [Affect Regulation](../learner-variables/affect-regulation.md) — moderator: an instructional effect differs with it
@@ -78,7 +78,5 @@ The chapter reports Hinze and Rapp (2014), who "found that inducing test anxiety
 - [Studies disagree on whether low or high working memory learners benefit more from retrieval practice, and several find no relationship](relation-between-working-memory-and-retrieval-practice-benefit-is-inconsistent.md) — related
 - [Oral assessments can induce more anxiety than written ones, yet many students still prefer them](oral-assessments-anxiety-but-preferred.md) — related
 - [AI simulation induced higher state anxiety than standardized patient simulation in one RCT, while qualitative studies reported reduced anxiety](ai-simulation-anxiety-divergent.md) — related
-- Anxiety is a multifaceted construct with several differentiated types — related
 - [Survey data cited by the author indicate frequent retrieval practice reduced test anxiety for nearly 75% of students](students-report-classroom-retrieval-practice-helps-learning-and-reduces-exam-nervousness.md) — related
-- [Retrieval-based learning research emphasizes both direct and indirect effects of retrieval on learning](retrieval-based-learning-direct-indirect-effects.md) — related
 - [Classroom retrieval practice benefits occur regardless of whether final test performance counted toward grades](grades-moderator-benefits-regardless.md) — related

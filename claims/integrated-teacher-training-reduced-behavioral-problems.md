@@ -43,10 +43,10 @@ Quasi-experimental pretest–posttest study of 480 children aged 3–9 assessed 
 > "In contrast, scores for internalizing and externalizing behavioral problems were signiﬁcantly lower in the intervention group than in the control group (all P < 0.001)"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Table 3's t values cannot be right: the printed means, SDs and n = 60 per group give about 13.9, 16.1, 14.6 and 18.9, not 18.260, 23.052, 20.415 and 27.183. Table 2's baseline t values fit n = 240 per group even for the preservice teachers, although the text says teachers (n = 60 per group) were the unit of analysis.
 
 ## Related Claims
-- [Children taught by preservice teachers receiving integrated training showed higher social-emotional competence, classroom emotional experience, and teacher–student relationship quality than children taught by control-group teachers after 16 weeks](integrated-teacher-training-children-positive-classroom-outcomes.md) — related
+- [Children taught by preservice teachers receiving integrated training scored higher on questionnaire scales of social-emotional competence, classroom emotional experience, and teacher–student relationship quality than children taught by control-group teachers after 16 weeks](integrated-teacher-training-children-positive-classroom-outcomes.md) — related
 - [The intervention group showed significantly greater improvement than the control group on externalizing problems at posttest](play-program-greater-externalizing-improvement.md) — related
 - [Swimming training reduces parent-rated externalizing behavior problems in children with ADHD](swimming-reduces-externalizing-behavior-adhd.md) — related
 - [FSS-PSV significantly decreased externalized problem behaviors of experimental-group children, its basic aim](fss-psv-decreases-externalized-problem-behaviors.md) — related

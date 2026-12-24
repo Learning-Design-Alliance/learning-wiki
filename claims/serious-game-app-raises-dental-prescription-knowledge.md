@@ -45,7 +45,5 @@ Quasi-experimental pre/post study of 21 dental students who used the software fo
 
 
 ## Related Claims
-- [Pre-application testing showed dental students' prescribing knowledge was at a low level (mean 41 out of 100)](dental-students-baseline-prescribing-knowledge-low.md) — related
 - [Students' Scrum knowledge scores rose significantly from pre-test to post-test, with a large effect size, after playing the ScrumVR virtual reality serious game](vr-serious-game-large-gain-scrum.md) — related
-- Participants used the prescription application an average of 4.24 hours over the three-week period — related
 - [Public symptom awareness scores rose from pre-test to post-test after playing a co-designed pancreatic cancer awareness serious game, in one single-group pre-post study with no comparison group; statistically significant, with a large effect size (d = 1.43).](serious-game-increased-pancreatic-symptom-awareness.md) — related

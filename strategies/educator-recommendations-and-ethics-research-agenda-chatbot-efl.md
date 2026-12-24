@@ -17,7 +17,7 @@ sources:
 # Educators follow the review's practical recommendations and pursue research on long-term impact and ethical safeguards
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 2 claims (1 for, 1 mixed) · 1 study (1 quant-synthesis), `q2` · 0 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · 2 claims (1 for, 1 mixed) · 1 study (1 review), `q3` · 0 of 1 report an effect size · 2 claims rest on one study
 
 ## Description
 The review closes with an action agenda for educators and researchers. It states that the study "offers practical recommendations for educators and proposes future research directions to address current gaps in evidence, particularly regarding long-term impact and ethical safeguards." Educators can adopt the recommendations for classroom chatbot integration, while researchers should target the identified evidence gaps, especially the lack of long-term data and safeguards for privacy, bias, and equity.
@@ -38,8 +38,8 @@ The review closes with an action agenda for educators and researchers. It states
 
 ## Claims
 
-- [Included EFL chatbot studies raise ethical concerns about data privacy, algorithmic bias, and digital equity](../claims/ai-chatbot-efl-ethical-concerns-privacy-bias-equity.md) [+W]
-- [Some included studies caution against over-reliance on AI chatbots in EFL learning](../claims/studies-caution-against-chatbot-over-reliance-efl.md) [~W]
+- [Eight of 43 reviewed EFL chatbot studies raise ethical concerns about data privacy, algorithmic bias, and digital equity](../claims/ai-chatbot-efl-ethical-concerns-privacy-bias-equity.md) [+W]
+- [Some reviewed EFL studies warn that heavy reliance on AI chatbots might hold back interpersonal communication and pragmatic language use](../claims/studies-caution-against-chatbot-over-reliance-efl.md) [~W]
 
 ## Related Strategies
 

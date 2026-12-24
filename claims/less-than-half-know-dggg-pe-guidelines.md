@@ -46,7 +46,4 @@ Descriptive survey result from the same 212-physician Lower Saxony sample. Respo
 
 
 ## Related Claims
-- Obstetrician-gynecologists who know the preeclampsia guidelines counsel and follow up patients more often than those who do not — related
 - [Nearly all surveyed obstetrician-gynecologists express interest in further training on long-term preeclampsia care](gynecologists-interest-further-training.md) — related
-- Most surveyed obstetrician-gynecologists are aware that preeclampsia is associated with elevated long-term risks of hypertension, stroke and kidney disease — related
-- Knowledge of shorter life expectancy after preeclampsia does not differ significantly by guideline knowledge — related

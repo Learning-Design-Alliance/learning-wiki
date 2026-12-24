@@ -49,5 +49,4 @@ Counts of indirectly learned words collected via the third part of the achieveme
 - [Synectics-based vocabulary teaching produces significantly higher learning of targeted vocabulary than the direct method in English preparatory classes](synectics-improves-targeted-vocabulary-learning.md) — related
 - [Synectics-based vocabulary teaching produces significantly higher retention of targeted vocabulary than the direct method five weeks after instruction](synectics-improves-targeted-vocabulary-retention.md) — related
 - [Words learned indirectly under Synectics instruction cluster into themes such as politics, jobs, death and adjectives for people, varying between groups](synectics-indirect-words-thematic-diversity.md) — related
-- Words learned indirectly under Synectics instruction are predominantly negative in connotation in both experimental groups — related
 - [Differences between the paired experimental groups and between the paired control groups are not statistically significant on achievement or retention tests](synectics-groups-homogeneous-no-within-condition-differences.md) — related

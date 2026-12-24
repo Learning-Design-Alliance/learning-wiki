@@ -62,9 +62,9 @@ LSD post hoc comparison of the two chain groups' grades (Table 6): mean differen
 > "The difference between Experimental Group 1 and Experimental Group 2 was not significant (mean difference = 0.375, p = .808)."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The printed achievement ANOVA (F = 3.807, p = .035) does not fit 83 students (df 2, 80 gives p = .026); it fits about 30 graded units (df 2, 27), so grades were probably analysed per film group. The SDs printed for regulation of cognition (0.07-0.10) cannot be SDs given F = 3.323 and are probably standard errors.
 
 ## Related Claims
-- [Both progressive and divergent question-chain groups showed significantly more learning-strategy and learning-monitoring behaviors in GenAI logs than a free-form questioning control group](question-chain-increases-srl-behaviors-genai-logs.md) — related
-- [Question-chain groups scored significantly higher than the control group on knowledge of cognition, with no difference between the two chain forms](question-chain-knowledge-of-cognition.md) — related
-- [Question-chain groups scored significantly higher than the control group on regulation of cognition, with no difference between the two chain forms](question-chain-regulation-of-cognition.md) — related
+- [GenAI logs of both question-chain groups contained more learning-strategy and learning-monitoring behaviors than a free-form questioning group's, and the mix of the two differed significantly across groups](question-chain-increases-srl-behaviors-genai-logs.md) — related
+- [Question-chain groups rated their own knowledge of cognition significantly higher than the control group did, with no significant difference between the two chain forms](question-chain-knowledge-of-cognition.md) — related
+- [Question-chain groups rated their own regulation of cognition significantly higher than the control group did, with no significant difference between the two chain forms](question-chain-regulation-of-cognition.md) — related

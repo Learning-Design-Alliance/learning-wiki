@@ -51,10 +51,9 @@ Scheffe post-hoc pairwise comparisons on gain scores of the four gender-by-condi
 ## Related Claims
 - [Collaborative joint reading through a teacher's blog produces significantly larger reading comprehension gains than individual reading of the same stories on paper](blog-joint-reading-improves-reading-comprehension-gains.md) — related
 - [Female students in the blog-based collaborative reading group showed the largest reading comprehension gains, and the gender null hypothesis was rejected](female-blog-readers-largest-comprehension-gains.md) — related
-- Male and female experimental and control students were homogeneous in reading comprehension before the treatment — related
-- Posttest scores differed significantly across the four gender-by-instruction subgroups in a one-way ANOVA — related
 - [Experimental-group females significantly outperformed both control-group subgroups in post-hoc comparisons](experimental-females-outperformed-control-subgroups.md) — related
 - [No significant gender difference in mastering thanking under explicit instruction: the second null hypothesis was retained](no-gender-difference-explicit-thanking-instruction.md) — related
 - [Reading comprehension gains differed across course-gender groups, with flipped-course females outperforming all other groups](cl-rc-gender-course-interaction.md) — a broader claim this one bears on
 - [Vocabulary gains differed across course-gender groups, with flipped-course males improving most while within-group gender differences were not significant](cl-voc-gender-course-interaction.md) — related
 - [Gender moderates quasi-experimental effects, with male-only samples showing larger effects than female-only and mixed samples](gender-moderates-video-game-effects.md) — related
+- [In a quasi-experiment, female learners practising with ChatGPT gained slightly more oral proficiency than male learners (2.50 vs. 2.20 points), with a reported gender interaction](gender-moderates-chatgpt-speaking-gains.md) — related

@@ -51,4 +51,3 @@ Null result from the same quasi-experimental teacher-rating study. The authors e
 ## Related Claims
 - [After CIEA implementation the experimental group scored significantly higher than the control group on Social Competence, Internalising Problems and General Adaptation composite scales](ciea-composite-scale-gains.md) — related
 - [Five-month implementation of the CIEA produced significant group-by-time interactions favouring the experimental group on five of eight basic social-behaviour scales](ciea-improved-five-basic-social-behaviour-scales.md) — related
-- Before implementation the experimental and control groups were equivalent on nearly all social-behaviour scales, differing only on Secure-Anxious — related

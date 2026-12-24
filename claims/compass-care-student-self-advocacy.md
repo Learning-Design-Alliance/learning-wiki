@@ -45,13 +45,8 @@ Qualitative self-report from students, caregivers, and school staff interviewed 
 
 
 ## Related Claims
-- Participants and school staff described noticeable improvements in grades and achievement among Compass Care students — related
-- Compass Care participants reported trusting relationships with staff that improved students' comfort, safety, and emotional expression at school — related
-- Participants and school staff reported improved attendance and reduced tardiness among Compass Care students — related
-- Students most valued the caring, accountable relationship with their coach, reporting motivation, confidence, and accountability gains — related
-- [Using co-regulation strategies helped facilitators and youth build warm, trusting relationships](co-regulation-builds-warm-trusting-relationships.md) — related
+- [Facilitators and youth reported that co-regulation strategies helped them build warm, trusting relationships](co-regulation-builds-warm-trusting-relationships.md) — related
 - [Interpersonal agency in instructional design centers on collegial engagement, learner advocacy and trust building with faculty clients](interpersonal-agency-instructional-design.md) — related
-- Students reported coaching improved six academic skills, including self-advocacy, grades and GPA, writing, persistence, study skills, and on-time assignment submission — related
 - [Most participants who implemented their training reported increased self-value, empowerment and self-confidence](rvt-implementers-empowerment-confidence.md) — related
 - [Two of three high-attendance, medium-achievement students would not ask the tutor for help because they were shy](hm-group-shyness-avoided-tutor-help.md) — related
 - [Students reported coping strategies including self-calming, asking for help, and perseverance, and the authors report game-taught techniques were applied in real life](brain-agents-coping-strategies-real-life.md) — related

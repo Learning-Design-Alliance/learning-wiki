@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Randomization, education classification, and gender diversity partially explain the heterogeneity of TBL effects
-description: Randomization, education classification, and gender diversity partially explain the heterogeneity of TBL effects
+title: "In a meta-analysis of team-based learning in China, randomization and students' program level significantly explained part of the variation in effects, with smaller effects in randomized studies; gender was only a potential source"
+description: "In a meta-analysis of team-based learning in China, randomization and students' program level significantly explained part of the variation in effects, with smaller effects in randomized studies; gender was only a potential source"
 id: heterogeneity-sources-tbl-meta-regression
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 2
 ---
 
-# Randomization, education classification, and gender diversity partially explain the heterogeneity of TBL effects
+# In a meta-analysis of team-based learning in China, randomization and students' program level significantly explained part of the variation in effects, with smaller effects in randomized studies; gender was only a potential source
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · quant-synthesis `r2` · `q3`
 > **Currency** · newest study 2018 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i?` Meta-regression identified randomization (P = 0.021) and source of participants (P = 0.041) as significant contributors to heterogeneity, with education classification (P = 0.073) and gender (P = 0.059) contributing within subgroups. [→ Chen Minjian 2018](#chen-minjian-2018)
+`q3 i?` Meta-regression identified randomization (P = 0.021) and source of participants (P = 0.041) as significant contributors to heterogeneity, while education classification among the nonrandomized studies (P = 0.073) and gender among the medical-college studies (P = 0.059) did not reach significance. [→ Chen Minjian 2018](#chen-minjian-2018)
 
 ## Evidence
 

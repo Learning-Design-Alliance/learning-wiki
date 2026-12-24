@@ -66,4 +66,3 @@ Matched comparison in Table 1 reports Brief COPE substance use mean 2.37 (2019) 
 ## Related Claims
 - [University freshmen recruited after the COVID-19 pandemic report lower psychological distress on the GHQ-12 than propensity-matched freshmen recruited before the pandemic, though both remain above the distress cut-off](post-pandemic-freshmen-lower-ghq12-distress.md) — related
 - [Avoiding tobacco, alcohol, and khat use during university is associated with better academic performance](substance-avoidance-associated-better-performance.md) — related
-- Lower academic performance in medical students is associated with previous use of tobacco, marijuana, amphetamines or ecstasy, and hypnotics or sedatives — related

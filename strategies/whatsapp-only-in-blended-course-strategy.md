@@ -45,6 +45,7 @@ The article's concluding recommendation directs teachers to embed WhatsApp activ
 - [Adopt mobile messaging applications, especially WhatsApp, across English-language teaching](adopt-whatsapp-mobile-apps-elt-strategy.md)
 - [Integrate mobile messaging applications such as WhatsApp into the L2 curriculum to promote regular-participation learning communities](integrate-whatsapp-into-l2-curriculum-strategy.md)
 - [Integrate social media channels to build community and provide timely feedback in virtual physics courses](social-media-community-feedback-physics-elearning.md)
+- [Combine AI interventions with traditional pedagogical approaches to balance cognitive benefits against over-reliance](balance-ai-integration-with-traditional-pedagogy.md)
 
 ## Examples
 -

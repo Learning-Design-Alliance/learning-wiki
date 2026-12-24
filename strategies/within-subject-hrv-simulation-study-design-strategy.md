@@ -43,7 +43,7 @@ The authors recommend that future work move beyond between-cohort comparisons: "
 - [HRV–performance association direction differs between cohorts measured pre-task versus at resting baseline, but this is hypothesis-generating only](../claims/hrv-performance-direction-differs-by-measurement-context.md) [~W]
 - [In the pre-task cohort, lower HRV recorded immediately before airway simulation is associated with higher supervisor-rated performance](../claims/pre-task-hrv-negative-performance-association.md) [+W]
 - [Self-reported stress shows no association with either HRV or simulation performance in either cohort](../claims/no-stress-association-hrv-or-performance.md) [~W]
-- [Brief didactic BTSF mental skills training did not change EM residents' objective stress measures (HRV, heart rate) during a simulated resuscitation](../claims/hrv-hr-no-difference-btsf-em-residents.md) [-W]
+- [No significant difference in EM residents' heart rate variability or heart rate during a simulated resuscitation after brief didactic BTSF mental skills training](../claims/hrv-hr-no-difference-btsf-em-residents.md) [-W]
 
 ## Related Strategies
 

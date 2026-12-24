@@ -47,9 +47,7 @@ Which factors the review counts as spatial, and so which can be separated at all
 
 
 ## Related Claims
-- Dynamic spatial ability is distinguishable from static spatial ability as independent factors — related
 - [Effects of two-dimensional mental rotation training on children's mathematics performance are mixed, with significant correlations between rotation and mathematics measures](2d-rotation-training-math-effects-mixed.md) — related
-- A confirmatory factor analysis supported a two-factor Gf–Gc representation of the cognitive measures, with a significant .33 correlation between the factors — related
 - [Imagery and perceptual illusions each comprise multiple factors rather than the single CHC factors](multiple-imagery-and-illusion-factors.md) — related
 - [Structural equation models of RIF platform data support mental rotation and visualisation task groups as two discrete factors](rif-two-factor-discriminant-validity.md) — related
 - [Aggregating versus separating mental rotation and non-rotational spatial visualization factors can yield conflicting interpretations of their relevance to mathematics](factor-aggregation-changes-interpretations-schenck-2022.md) — related
@@ -59,6 +57,5 @@ Which factors the review counts as spatial, and so which can be separated at all
 - [Twin and factor-analytic studies support a unitary single-factor model of spatial ability, as the review reports](unitary-single-factor-spatial-ability-evidence.md) — reports the opposite
 - [Across sixteen spatial tests, a three-factor hierarchical model (Navigation, Object Manipulation, Visualization) fit best, with factors correlated r = 0.73–0.95 loading on a general Spatial Ability factor](hierarchical-three-factor-spatial-structure.md) — related
 - [Connection-understanding and connection-perception are independent visual skills, both predictive but independent of content knowledge](connection-understanding-and-perception-independent-skills.md) — related
-- Experimental-group participants who practiced with BlindAid were more successful in 73% of real-space orientation tasks, especially perspective-taking and reverse tasks — related
 - [Exploratory factor analysis of the gamified test yields a 2-factor solution matching the cognitive-abilities versus personality-characteristics distinction, with conformity loading on neither factor](gba-two-factor-structure-cognitive-personality.md) — related
 - [Experimental-class mean scores were higher than control-class means on each of the five types of spatial ability](van-hiele-five-spatial-types-higher.md) — related

@@ -45,7 +45,6 @@ Quasi-experimental single-group pre/post study with 36 university students; pair
 
 
 ## Related Claims
-- Qualitative feedback indicated high cultural appreciation, with 77% of participants reporting better understanding of Lanna Dance's cultural context — related
 - [In one single-group pre-post study, self-reported intrinsic motivation scores rose from pre-test to post-test across perceived competence, interest, and effort after Metaverse-based Lanna Dance learning](metaverse-lanna-intrinsic-motivation.md) — related
 - [Zone-level usage data showed the Interactive Game Zone drew the most engagement time and the Knowledge Exhibition Zone the least](metaverse-lanna-zone-engagement.md) — related
 - [Participants rated the Metaverse Lanna Dance platform as acceptable and good in usability, with an average SUS score of 77](metaverse-lanna-sus-usability.md) — related
@@ -54,5 +53,5 @@ Quasi-experimental single-group pre/post study with 36 university students; pair
 - [Written knowledge scores rose from 19.04 (SD 3.77) to 22.32 (SD 3.23) among 94 paired participants in one uncontrolled pre-post study of the BEST 3N1 workshop (mean change 3.28 points on a 30-item test, Cohen dz=0.60)](best-3n1-knowledge-test-improvement.md) — related
 - [Knowledge of bronchoscopy rose among non-physician critical care staff from pre-test to post-test after a one-day simulation-based workshop in one uncontrolled pre-post study](one-day-bronchoscopy-workshop-nonmd-knowledge-gains.md) — related
 - [Collaborative learning improves knowledge gain and retention of concise cultural heritage content in an immersive VR Edu-Metaverse](collaboration-improves-concise-content-knowledge-in-edu-metaverse.md) — related
-- [Usability testing showed 80% knowledge accuracy, 100% module completion, and about 11.5 minutes mean lesson completion time](epst-knowledge-completion-efficiency.md) — related
 - [Media students' recalling of cultural content was significantly higher at post-test than pre-test after a metaverse-based learning experience, in a pre-test/post-test comparison](metaverse-recall-pre-post-improvement.md) — related
+- [Unadjusted post-test scores were higher in the metaverse group (d = 0.59) while pre-test scores did not differ between the self-selected groups](unadjusted-posttest-difference-pretest-equivalence.md) — related

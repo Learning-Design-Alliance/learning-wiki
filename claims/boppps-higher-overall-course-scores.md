@@ -1,7 +1,7 @@
 ---
 type: claim
-title: BOPPPS-based blended teaching produces significantly higher overall course scores than traditional lecture-based teaching
-description: BOPPPS-based blended teaching produces significantly higher overall course scores than traditional lecture-based teaching
+title: "In one nonrandomised study, students in a BOPPPS-based blended class had significantly higher overall course scores than students in a traditional lecture-based class"
+description: "In one nonrandomised study, students in a BOPPPS-based blended class had significantly higher overall course scores than students in a traditional lecture-based class"
 id: boppps-higher-overall-course-scores
 status: review
 generated:
@@ -9,32 +9,31 @@ generated:
   at: 2026-11-04
 evidence_strength: moderate
 newest_evidence: 2026
-source_checked: 2026-12-04
 sources:
-  - id: li-p-2026
+  - id: pei-et-al-2026
     resource: "https://doi.org/10.2196/77728"
-    title: "Li P, Taoyu J, Yaxin L, Xiao-li P, Muzi L, Haoying D. (2026). Evaluation of the Bridge-in, Objective, Preassessment, Participatory Learning, Postassessment, and Summary–Based Instructional Model in Disaster Nursing: Quasi-Experimental Study. JMIR Medical Education. https://doi.org/10.2196/77728"
-    author: Li P, Taoyu J, Yaxin L, Xiao-li P, Muzi L, Haoying D.
+    title: "Pei, L., Jia, T., Liu, Y., Pang, X.-l., Li, M., & Dou, H. (2026). Evaluation of the Bridge-in, Objective, Preassessment, Participatory Learning, Postassessment, and Summary–Based Instructional Model in Disaster Nursing: Quasi-Experimental Study. JMIR Medical Education. https://doi.org/10.2196/77728"
+    author: "Pei, L., Jia, T., Liu, Y., Pang, X.-l., Li, M., & Dou, H."
     q: 2
     i: "?"
     kind: causal
     rigour: 1
 ---
 
-# BOPPPS-based blended teaching produces significantly higher overall course scores than traditional lecture-based teaching
+# In one nonrandomised study, students in a BOPPPS-based blended class had significantly higher overall course scores than students in a traditional lecture-based class
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
-> **Currency** · newest study 2026 · checked against its sources 2026-12-04 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` The experimental group achieved a significantly higher overall course score than the control group (mean 86.93, SD 5.08 vs mean 81.60, SD 6.90; t50=−3.186, P=.002). [→ Li P 2026](#li-p-2026)
+`q2 i?` The experimental group achieved a significantly higher overall course score than the control group (mean 86.93, SD 5.08 vs mean 81.60, SD 6.90; t50=−3.186, P=.002). [→ Pei et al. 2026](#pei-et-al-2026)
 
 ## Evidence
 
-### Li P 2026
+### Pei et al. 2026
 
-Li P, Taoyu J, Yaxin L, Xiao-li P, Muzi L, Haoying D. (2026). Evaluation of the Bridge-in, Objective, Preassessment, Participatory Learning, Postassessment, and Summary–Based Instructional Model in Disaster Nursing: Quasi-Experimental Study. JMIR Medical Education. https://doi.org/10.2196/77728
+Pei, L., Jia, T., Liu, Y., Pang, X.-l., Li, M., & Dou, H. (2026). Evaluation of the Bridge-in, Objective, Preassessment, Participatory Learning, Postassessment, and Summary–Based Instructional Model in Disaster Nursing: Quasi-Experimental Study. JMIR Medical Education. https://doi.org/10.2196/77728
 
 `q2 · i?` · `causal · r1`
 
@@ -66,4 +65,8 @@ Independent-samples t test comparing overall course scores between the BOPPPS bl
 - [The Smart Class teaching module and the Traditional Class teaching module produced no statistically significant difference in medical English exam scores among first-year physiotherapy students](smart-class-traditional-class-similar-medical-english-exam-scores.md) — related
 - [Postassessment theoretical knowledge, clinical skill and total scores were significantly higher in the hybrid BOPPPS group than in the traditional-teaching control group](boppps-gyn-postassessment-scores-higher.md) — related
 - [Theoretical knowledge did not differ significantly between blended-learning and conventional ultrasound course groups](blended-ultrasound-knowledge-no-difference.md) — related
-- [BOPPPS-based blended teaching yields higher learning engagement than conventional lecture-based teaching across vigor, dedication, and concentration](boppps-blended-higher-learning-engagement.md) — related
+- [Nursing students in BOPPPS-based blended classes reported higher learning engagement than those in lecture-based classes, across vigor, dedication and concentration](boppps-blended-higher-learning-engagement.md) — related
+- [Nursing students taught with BOPPPS scored higher on the final theoretical examination than an earlier cohort taught with traditional lectures in a blood purification nursing course](boppps-improves-theoretical-exam-scores-blood-purification-nursing.md) — related
+- [Nursing students taught with BOPPPS reported higher overall learning engagement than an earlier cohort taught with traditional lectures, though vigor did not differ significantly](boppps-raises-learning-engagement-blood-purification-nursing.md) — related
+- [Surgical nursing students taught with “BOPPPS + PAD” blended learning rated their self-directed learning ability higher than the previous year's cohort under traditional blended learning](boppps-pad-self-directed-learning-ability.md) — related
+- [Students taught with the “BOPPPS + PAD” blended learning model report higher course satisfaction than students under traditional blended learning](boppps-pad-course-satisfaction.md) — related

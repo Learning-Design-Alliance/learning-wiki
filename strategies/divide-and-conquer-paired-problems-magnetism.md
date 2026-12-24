@@ -52,4 +52,4 @@ The article recommends that "students should be explicitly taught the divide and
 -
 
 ## Key Sources
-- Chandralekha Singh. (2007). Improving Students' Understanding of Magnetism. https://scholar.google.com/scholar?q=Improving+Students%E2%80%99+Understanding+of+Magnetism
+- Singh, C. (2008). Improving Students' Understanding Of Magnetism. *2008 Annual Conference & Exposition Proceedings*, 13.718.1-13.718.16. [doi:10.18260/1-2--3117](https://doi.org/10.18260/1-2--3117)

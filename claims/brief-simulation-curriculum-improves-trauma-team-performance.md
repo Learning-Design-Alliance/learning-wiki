@@ -46,7 +46,7 @@ Uncontrolled before-and-after study of 137 trauma team members (staff surgeons, 
 
 ## Related Claims
 - [In one included study, simulation-based team training in a trauma bay was followed by a 16 percent reduction in total resuscitation time and faster completion of primary surveys.](steinemann-resuscitation-time-reduction.md) — possibly the same claim (merge candidate)
-- [Structured trauma resuscitation team training augmented by simulation improved teamwork domain ratings and reduced time to CT scanner, intubation, and operating room](simulation-augmented-team-training-improves-trauma-care-efficiency.md) — related
+- [After structured trauma resuscitation team training augmented by simulation, teamwork ratings were higher and times to CT scanner, intubation, and operating room were shorter than before](simulation-augmented-team-training-improves-trauma-care-efficiency.md) — related
 - [Evidence that NTS training improves clinical or process outcomes in EDs is limited but generally favourable in single-centre studies, including shorter resuscitation times and improved protocol adherence (low to very low certainty).](nts-training-clinical-outcomes-limited-evidence.md) — a broader claim this one bears on
 - [NTS training improves observable team behavioural performance in EDs, including more frequent closed-loop communication, clearer role allocation and prioritisation, improved situational awareness, and higher teamwork ratings (moderate certainty).](nts-training-improves-ed-team-behaviours.md) — related
 - [Trauma-informed training before simulation does not increase time to scenario completion relative to control](tic-training-no-simulation-time-penalty.md) — related

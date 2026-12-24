@@ -71,3 +71,4 @@ Authors' discussion of the regression feature importance results (Fig. 4), where
 - [Engineered practice-balance features outperform raw activity counts: the Intensity Ratio ranks third among Codeforces predictors, and upsolving habit dominates the survey model](intensity-ratio-and-upsolving-habit-top-feature-importance.md) — related
 - [Biology and Introduction to Health Sciences midterm scores are the strongest predictors of at-risk classification, with SHAP analyses showing the largest case-level impact](biology-intro-midterms-strongest-predictors.md) — related
 - [Students' CT performance correlates with their overall GPA, suggesting CT as a predictor of academic success](ct-performance-correlates-with-gpa.md) — related
+- [Students' AI literacy was reported as an important predictor of academic outcomes in a study of chatbot-assisted writing](ai-literacy-predicts-academic-outcomes.md) — related

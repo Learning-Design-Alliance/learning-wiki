@@ -9,6 +9,7 @@ generated:
   at: 2026-10-21
 evidence_strength: weak
 newest_evidence: 2021
+source_checked: 2026-12-23
 sources:
   - id: juliene-madureira-ferreira-2021
     resource: "https://doi.org/10.1007/s10648-021-09607-8"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · review `r2` · `q2`
-> **Currency** · newest study 2021 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2021 · checked against its sources 2026-12-23 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Bodily actions such as gestures act as material scaffolding that affords distribution of cognition across modalities, lightens cognitive load, and allows collaborative extension of mathematical ideas over multiple bodies. [→ Juliene Madureira Ferreira 2021](#juliene-madureira-ferreira-2021)
@@ -63,8 +64,7 @@ The review attributes, citing Goldin-Meadow and colleagues and Roth's review, th
 - [Chan et al. found physical-controller VR examination has higher ease of use and lower cognitive load than hand-tracking gestures](physical-controller-vr-higher-ease-of-use-lower-cognitive-load.md) — related
 - [AR technologies may facilitate physics learning by providing complementary visualizations, optimizing cognitive load, allowing haptic learning, reducing task completion time and promoting collaborative inquiry](ar-facilitates-physics-learning-five-mechanisms.md) — related
 - [Teachers describe energy losing usefulness as it disperses into a larger physical space, often accompanied by spreading gestures](teachers-energy-loses-usefulness-dispersal.md) — a narrower finding that bears on this claim
-- Gestural and metaphorical elements accompany the pulling out resource, evidencing its procedural status — a narrower finding that bears on this claim
-- [Bodily activation with gestures and poses deepened students' and a teacher's understanding of physics concepts conveyed in a digitized dance-physics performance, in a science-teaching seminar](bodily-activation-deepened-physics-understanding-digital-performance.md) — related
+- [The authors report that acting out a dance-physics video with gestures and poses helped three students and their teacher understand its physics concepts](bodily-activation-deepened-physics-understanding-digital-performance.md) — related
 - [The diverse perspectives of others profoundly enrich the problem-solving process, while collaboration poses its own challenges](diverse-perspectives-enrich-problem-solving.md) — related
 - [Cognitive offloading via gesture can exceed manipulatives but carries long-term skill costs](cognitive-offloading-gesture-vs-manipulatives.md) — related
 - [Gesturing during explanation reduces cognitive load, freeing resources for a concurrent memory task](gesturing-reduces-cognitive-load-dual-task.md) — related

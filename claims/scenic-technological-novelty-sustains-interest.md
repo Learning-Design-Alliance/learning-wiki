@@ -75,3 +75,4 @@ Thematic analysis found enjoyment tied to the tours' scenery, "supported by 23 i
 - [Meta-thematic analysis identified affective effects of immersive VR: sense of presence, motivation, excitement, satisfaction, interest, and increased self-confidence](immersive-vr-meta-thematic-affective-effects.md) — related
 - [VR is enjoyable and motivating for language learners, especially those initially uninterested or unconfident, though novelty effects are a caveat](vr-enjoyable-motivating-language-learners.md) — related
 - [Observed gains may partly reflect a novelty effect and cannot be assumed to persist over time](novelty-effect-short-term-technology-impact.md) — reports the opposite
+- [Interest in VR correlates with self-reported engagement more in a VR lesson than in a traditional lesson, while general openness to technology correlates with engagement in both](technology-dispositions-correlate-more-in-vr-condition.md) — related

@@ -65,6 +65,6 @@ Confirmatory factor analysis of the OSLQ. Items 21–24 in the self-evaluation s
 
 ## Related Claims
 - [Students in higher SRL profiles perceive significantly higher teaching, social, and cognitive presence than students in lower SRL profiles](higher-srl-profiles-higher-coi-perceptions.md) — related
-- [Co-regulation shows stronger relationships with the three CoI presences than self-regulation in an online case-based course](co-regulation-stronger-presence-relationships-than-self-regulation.md) — related
+- [Co-regulation correlated more strongly than self-regulation with social and cognitive presence in an online case-based course; neither correlated significantly with teaching presence](co-regulation-stronger-presence-relationships-than-self-regulation.md) — related
 - [Social presence shows the strongest association with metacognition in an online case-based course, while teaching presence shows no significant relationship](social-presence-strongest-metacognition-association-cbi.md) — reports the opposite
 - [Self-regulation and co-regulation are significantly and highly correlated in an online case-based course](self-co-regulation-highly-correlated-online-cbi.md) — related

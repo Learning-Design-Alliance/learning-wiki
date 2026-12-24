@@ -47,4 +47,3 @@ Content analysis of the 22 included websites using the oral cancer content revie
 
 ## Related Claims
 - [Coverage and correctness of information on visual examination in oral cancer screening websites is rated between fair and good](visual-examination-content-fair-good.md) — related
-- Included oral cancer screening websites are mostly government or nonprofit affiliated, with low specialization: only 5 (22.7%) exclusively about oral cancer screening — related

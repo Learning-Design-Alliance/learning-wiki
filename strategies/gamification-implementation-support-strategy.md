@@ -64,6 +64,7 @@ The review's challenges section recommends that institutions implementing gamifi
 - [Use interactive, adaptive, and collaborative smart technology tools in the elementary EFL classroom](st-elementary-efl-suggestions-interactive-adaptive-collaborative.md)
 - [Implement gamified digital assessment with orientation, facilitator preparation, and experience monitoring](educaplay-implementation-recommendations.md)
 - [Evaluate newly introduced Braille-learning tools against five usability criteria before implementation in developing countries](evaluate-new-braille-tools-five-usability-criteria.md)
+- [Integrate gamified interactive language tasks into EFL lesson plans](integrate-gamified-language-tasks-into-lessons.md)
 
 ## Examples
 -

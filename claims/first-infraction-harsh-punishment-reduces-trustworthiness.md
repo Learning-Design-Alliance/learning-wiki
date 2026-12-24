@@ -51,3 +51,4 @@ discipline (3.13 ± 0.05)"
 - [Number of infractions moderates the mediated effect of disciplinary intensity on trust through trustworthiness, flipping sign between first and third infractions](moderated-mediation-discipline-trust-infractions.md) — a broader claim this one bears on
 - [Perceived trustworthiness shows a nonlinear, inverted U-shaped relationship with escalating disciplinary intensity, per the authors' interpretation](inverted-u-trustworthiness-discipline-intensity.md) — related
 - [Severe discipline elicited higher bystander trust intention than mild discipline, contradicting the authors' Hypothesis 1](severe-discipline-higher-trust-intention.md) — related
+- [In hypothetical scenarios, student violation severity moderated how punishment affected perceived teacher trustworthiness, with the advantage of punishing over not punishing larger for high-severity violations](violation-severity-moderates-punishment-trustworthiness.md) — related

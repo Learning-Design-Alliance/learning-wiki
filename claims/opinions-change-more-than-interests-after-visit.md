@@ -47,4 +47,3 @@ Quantitative pre-post analysis (paired-samples sign tests) of sections A and B o
 ## Related Claims
 - [After the visit, students describe learning quantum physics as more useful, interesting or important, and almost none become more negative](learning-quantum-valued-more-positively-after-visit.md) — related
 - [A Quantum Rules! outreach visit increases upper-secondary students' agreement that quantum science is important for society](quantum-rules-visit-increases-perceived-societal-importance.md) — a narrower finding that bears on this claim
-- Pre-service teachers' opinions of how interesting and important physics and astronomy are, and how much is left to discover, rise non-significantly from a high baseline — related

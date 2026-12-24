@@ -47,6 +47,5 @@ Result from the thematic coding of the 81 curricular-guideline documents: "most 
 
 ## Related Claims
 - [Nearly all of fifty-two countries' early childhood curricula mention diverse spatial skills](spatial-skills-nearly-all-52-country-curricula.md) — related
-- Spatial-skills representation in early childhood curricula is widespread in both Global North and Global South — a broader claim this one bears on
 - [Extent of spatial-skills representation does not vary by curricular age level](spatial-skills-representation-no-age-level-variation.md) — related
 - [Curricula recognize development and malleability of spatial skills but not sociodemographic diversity](curricula-recognize-malleability-not-sociodemographic-diversity.md) — related

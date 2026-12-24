@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Participants respond faster on trials where they report using a rule rather than an example, and reported strategy shifts over days
-description: Participants respond faster on trials where they report using a rule rather than an example, and reported strategy shifts over days
+title: "Participants who reported using both methods responded faster on trials where they reported using a rule rather than an example, and the size of that difference changed over days"
+description: "Participants who reported using both methods responded faster on trials where they reported using a rule rather than an example, and the size of that difference changed over days"
 id: strategy-reports-rule-faster-than-example
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 2
 ---
 
-# Participants respond faster on trials where they report using a rule rather than an example, and reported strategy shifts over days
+# Participants who reported using both methods responded faster on trials where they reported using a rule rather than an example, and the size of that difference changed over days
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2`

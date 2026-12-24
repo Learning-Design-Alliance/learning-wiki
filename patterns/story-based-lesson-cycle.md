@@ -14,7 +14,7 @@ grain_size: lesson
 # Story-Based Lesson Cycle
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 30 claims (16 for, 12 mixed, 2 against) · 17 studies (15 causal, 1 quant-synthesis, 1 design), `q1`–`q3` · 5 of 17 report an effect size · 29 claims rest on one study
+> **Evidence** · 28 claims (17 for, 9 mixed, 2 against) · 18 studies (16 causal, 1 quant-synthesis, 1 design), `q1`–`q3` · 4 of 18 report an effect size · 27 claims rest on one study
 
 ## Description and scope
 
@@ -49,7 +49,7 @@ A request to "use stories in the lesson" does not specify these inputs. Ask for 
 | Attention drops in the later story sessions of a cycle | Observe restlessness and note which phase it appears in; ask a few learners what they found tedious | Shorten the read-aloud, vary the learner roles or change the story. The only observation on offer is a session-by-session rating from one preschool study; the fix is an untested proposal. |
 | The extension is a long writing task and vocabulary or spelling gains are small | Test the target words after the task and compare with the earlier probe | Replace or supplement the writing task with a shorter, targeted activity. One study found story writing the least effective of the post-teaching activities it compared, though gains were still slightly positive. |
 | The group retell is rich, but individual retells are thin | Ask each learner for a short individual retell, orally or in a drawing | Treat the group retell as an observation of its speakers and add a brief individual check. The cause (copying, shyness, language) is not distinguishable without another probe. |
-| Adults find repeated listens or scheduling hard | Ask the adults delivering it what they cut or skipped | Reduce repeats, or simplify scheduling and the listening set-up. Teachers in one program reported satisfaction and some difficulty with exactly this; the right trade-off is unknown here. |
+| Adults find repeated listens or scheduling hard | Ask the adults delivering it what they cut or skipped | Reduce repeats, or simplify scheduling and the listening set-up. The right trade-off is unknown here. |
 
 ## Choosing configurations from evidence
 
@@ -75,7 +75,7 @@ Ask for three facts when the brief omits them: **what the target skill is** (voc
 | An EFL course for first-semester students built on local content | Choose familiar local topics, include pictures and keep passages to a length learners said they prefer; the claim describes first-semester EFL students' stated preferences, not learning outcomes | [Needs analysis of local content and pictured texts](../claims/efl-needs-analysis-local-pictured-text-preferences.md) [+M] |
 | The aim is vocabulary and the follow-up is story writing | Put a shorter, targeted vocabulary activity before or beside the writing | [Story writing was least effective for vocabulary](../claims/story-writing-least-effective-vocabulary-activity.md) [-M] |
 | `online-self-paced`, with recorded or digital stories | Use a recording or digital story for the read-aloud, place pause questions inside it, and add a retell and a check that the learner answers alone | untested proposal |
-| Adults delivering the cycle report scheduling pressure or difficulty with repeated listening | Reduce repeats and fix a stable listening slot | [Teachers satisfied but found repeats and scheduling hard](../claims/story-friends-social-validity-teachers.md) [~M] |
+| Adults delivering the cycle report scheduling pressure or difficulty with repeated listening | Reduce repeats and fix a stable listening slot | untested proposal |
 | Class is large, or the lesson is under 30 minutes, or the stakes are high | Run the retell as pairs with individual spot checks, compress the prepare phase to key words and pictures, and add a separate individual check before any consequential decision | untested proposal |
 
 ## Elements and limits
@@ -92,14 +92,14 @@ This pattern is scoped to a lesson built around one story. It is not a substitut
 4. **Extend** (apply): [Application](../elements/application.md). Follow-up tasks connect the story to target skills such as phonics, writing, drama, or discussion.
 
 ## Further evidence, not yet read against this model
+
 Claims that bear on this pattern and that the model above does not yet use. Each marker's direction is the writer's reading and its strength is capped by the claim's recorded evidence.
-- [Despite random assignment, the Read-Aloud group displayed significantly lower general receptive vocabulary than the other two groups](../claims/read-aloud-group-lower-general-vocabulary.md) [~M]
 - [Experimental-group students taught through short stories made statistically significant gains in both speaking and writing achievement from pretest to posttest](../claims/short-stories-improve-speaking-writing-within-group.md) [+M]
-- [The IES group scored marginally significantly higher than the Read-Aloud group on expressive target vocabulary (group effect, not a gain difference)](../claims/ies-marginal-expressive-vocabulary-advantage.md) [~M]
 - [LLM-generated stories improve comprehension accuracy for non-native English speakers on prediction and limitation questions compared to definitions alone](../claims/llm-stories-improve-non-native-comprehension.md) [~M]
 - [Interviewed ODST students attributed improved comprehension and persistence to multimodal scaffolds and narrative features, while control students described audio-only tasks as fast, monotonous, and discouraging](../claims/odst-interview-perception-themes.md) [~M]
 - [Reading the story produced greater transportation into the discourse than reading the textbook excerpt](../claims/story-greater-transportation-than-textbook.md) [~M]
 - [Reading experts, English practitioners, and students rated the local-content sensitizing reading textbook in the 'good' category](../claims/local-sensitizing-textbook-good-validation-ratings.md) [+M]
+- [Preschoolers receiving picture-book read-alouds with visual design and story grammar instruction scored significantly higher on the Story Grammar Composite than BAU peers](../claims/visual-narrative-intervention-sgc-gains.md) [+W] — attached 2026-12-23 from FitzPatrick et al. (2026), which proposed "Three-part before/during/after-reading lesson structure with illustration-focused discussion and student illustration creation"; tests this page's relationship.
 
 ## Related Patterns
 - [Gagné's 9 Events of Instruction](../patterns/gagnes-9-events-of-instruction.md) is a general sequence of instructional events for any content; this cycle is narrower, with a story as the shared object of every phase.
@@ -115,6 +115,7 @@ Claims that bear on this pattern and that the model above does not yet use. Each
 - [Three-round repeated read-aloud with vocabulary teaching in round one and strategy-specific activities in rounds two and three](../designs/three-round-embedded-read-aloud-pattern.md)
 - [Three-stage storytelling lesson plan: preteaching, while-teaching, and postteaching stages](../designs/three-stage-storytelling-lesson-plan.md)
 - [Blended text-processing intervention pattern: knowledge building, inference practice, summarization with oral feedback, and cross-text integration scaffolded by listening comprehension](../designs/blended-listening-comprehension-text-processing-pattern.md)
+- [30-week preschool language-comprehension program combining dialogical reading and explicit language training](../designs/dialogical-reading-explicit-language-training-program.md)
 
 ## Key Sources
 - Chien HY (2020). Effects of Two Teaching Strategies on Preschoolers' Oral Language Skills: Repeated Read-Aloud With Question and Answer Teaching Embedded and Repeated Read-Aloud With Executive Function Activities Embedded. Front. Psychol. 10:2932. https://doi.org/10.3389/fpsyg.2019.02932

@@ -65,7 +65,6 @@ Reported satisfaction outcomes include a student questionnaire on bedside format
 
 ## Related Claims
 - [No reviewed game study measured behavioural change or patient/health-care outcomes; most measured knowledge and skills](no-behaviour-or-patient-outcomes-game-studies.md) — related
-- Attitude and satisfaction outcomes were mostly measured by item-by-item survey comparisons and showed generally positive but mixed results — related
 - [Blinded raters scored higher in Communication and Examination skills at post-test than pre-test in standardized patient encounters, in one uncontrolled pre-post study](sp-encounter-skills-significant-improvement.md) — related
 - [Reviewed peer-tutoring simulation studies mostly reached only Kirkpatrick Level 2, with no assessment of behavior change or clinical-practice results](kirkpatrick-level2-ceiling-peer-tutoring-sbe.md) — related
 - [Feasibility of single-encounter work-based assessment instruments is generally judged good, but with no preset criteria and widely varying results](work-based-assessment-feasibility-good-but-variable.md) — related

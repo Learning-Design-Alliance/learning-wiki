@@ -45,6 +45,4 @@ Empirical diagnostics over 50 PRAXIS iterations in three domains (Fig. 1 and acc
 
 
 ## Related Claims
-- Symbolic archive weights concentrate and non-elite programs are suppressed across domains (RQ3) — possibly the same claim (merge candidate)
 - [Learner training cross-entropy decreases rather than destabilizing under the moving training distribution in all three domains (RQ2)](learner-loss-decreases-under-nonstationarity.md) — related
-- Component ablations show the empirical value of adaptive selection and archive regularization is domain dependent — related

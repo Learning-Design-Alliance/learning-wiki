@@ -115,7 +115,6 @@ The review reports Spanjers et al.'s (2010) experiment on probability calculatio
 - [Segmentation reduces overall cognitive load during multimedia learning](segmenting-reduces-cognitive-load.md) — related
 - [Design principle effects are larger in system-paced and in complex media, and learner prior knowledge was not a significant moderator (p = 0.14)](design-principle-effects-moderated-by-pacing-and-complexity.md) — reports the opposite
 - [In one meta-regression, the PS-I fidelity benefit tended to shrink for interventions spanning only a few hours, a marginal interaction (p = .055)](psi-fidelity-time-span-interaction.md) — related
-- Experiment 5 showed superior performance for learners who had previously studied isolated elements followed by interacting elements instruction, supporting expertise as the key factor in the technique's benefits — related
 - [Segmenting complex dynamic visualizations into pieces with pauses improves learning outcomes, especially transfer performance, at least for novices, compared with non-segmented presentations](segmentation-improves-learning-dynamic-visualizations.md) — related
 - [Video benefits learning only when its interactivity matches or exceeds the comparison condition](video-benefit-depends-on-relative-interactivity.md) — related
 - [The expertise reversal effect relies on changes in relative levels of element interactivity due to changes in relative levels of expertise](expertise-reversal-changes-from-expertise-levels.md) — a broader claim this one bears on
@@ -123,7 +122,7 @@ The review reports Spanjers et al.'s (2010) experiment on probability calculatio
 - [Cognitive load when studying depended on instructional method (highest in the worked-out examples condition), but no prior knowledge or test-phase effects emerged](cognitive-load-method-effect-studying.md) — related
 - [Instructional method and prior knowledge interact on conceptual understanding of statistics (expertise reversal effect)](expertise-reversal-conceptual-understanding-statistics.md) — a broader claim this one bears on
 - [Model progression benefits learning only in sufficiently complex simulations; in a simple domain it was less efficient than full complexity from the start](model-progression-complexity-boundary.md) — related
-- [Prior knowledge moderates scaffolding effectiveness: reflection phases were more effective for higher education levels, examples for lower levels](prior-knowledge-moderates-scaffolding-effectiveness.md) — related
+- [In one meta-analysis of simulations, reflection phases went with larger effects at higher education levels (g = 1.10 vs 0.52), while examples had nearly the same effect at both levels](prior-knowledge-moderates-scaffolding-effectiveness.md) — related
 - [The efficiency advantage of prior collaborative experience emerges under high information density but not under low information density](zambrano-2019-efficiency-advantage-only-high-density.md) — related
 - [No differences were found on mental effort during instruction or on transfer across illusion-of-control and instruction-method conditions](no-mental-effort-differences.md) — related
 - [Prior knowledge, but not interest or estimated prior knowledge, predicts use of learner control options](prior-knowledge-predicts-interactive-behavior.md) — related
@@ -147,4 +146,4 @@ The review reports Spanjers et al.'s (2010) experiment on probability calculatio
 - [Isolated-interacting elements instruction yielded higher instructional efficiency for novices (Experiment 1)](exp1-instructional-efficiency-advantage.md) — related
 - [No performance benefit of isolated-interacting elements instruction for expert learners with conceptual material (Experiment 4)](exp4-no-benefit-expert-learners.md) — related
 - [Continuous presentation produced significantly higher Objective Knowledge than segmented presentation, contradicting the segmenting principle](continuous-beats-segmented-objective-knowledge.md) — related
-- [Worked examples benefit low-prior-knowledge primary students more, supporting the expertise reversal effect](worked-examples-advantage-low-prior-knowledge-students.md) — related
+- [With worked examples, primary students with low prior knowledge gained more in evidence skills than those with high prior knowledge, but not in claim or reasoning skills](worked-examples-advantage-low-prior-knowledge-students.md) — related

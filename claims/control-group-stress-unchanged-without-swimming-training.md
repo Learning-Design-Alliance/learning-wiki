@@ -46,4 +46,3 @@ Same quasi-experimental study; control-group students "continued their normal da
 
 ## Related Claims
 - [At posttest, the swimming-training group scored significantly lower on stress than the control group](posttest-stress-lower-swimming-than-control.md) — related
-- [Religious education undergraduates showed very high baseline perceived stress with no significant difference between treatment and control groups before the intervention](ree-trial-high-baseline-stress-equivalent-groups.md) — related

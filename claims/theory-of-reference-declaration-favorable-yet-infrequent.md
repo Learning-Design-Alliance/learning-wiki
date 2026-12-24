@@ -45,5 +45,4 @@ Synthesis by the realist review team from the assessed articles. The review repo
 
 
 ## Related Claims
-- Included studies rarely articulated learning theories explicitly, yet their CAI activities aligned with contemporary theories of learning — related
 - [The closer the overall curricular context is to the topic of PC, the more effective and successful the online module is](curricular-contextualization-closeness-effectiveness.md) — related

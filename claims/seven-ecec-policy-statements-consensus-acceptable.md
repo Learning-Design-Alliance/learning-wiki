@@ -45,7 +45,5 @@ Round two of the Delphi survey (123 complete responses) asked experts to rate th
 
 
 ## Related Claims
-- Experts endorsed all 25 ECEC physical activity policy implementation strategies as acceptable, and all but two family-communication strategies as having strong influence — related
-- Experts rated websites and electronic media, ECEC launch events, direct mail outs and professional associations as the most effective methods for disseminating a physical activity policy to ECEC providers — related
 - [Experts reached consensus that ECEC services are responsible for having a physical activity policy and on the components such a policy should include](ecec-policy-responsibility-and-components-consensus.md) — related
 - [Prior studies report that the mere presence of an ECEC physical activity policy shows little effect on children's physical activity, attributed to poor implementation](policy-presence-alone-little-effect.md) — related

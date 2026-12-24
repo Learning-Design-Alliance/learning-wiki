@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Statistical adjustment for prompt choice and rater severity raised 8th-grade fail rates but lowered 10th-grade fail rates
-description: Statistical adjustment for prompt choice and rater severity raised 8th-grade fail rates but lowered 10th-grade fail rates
+title: "Statistical adjustment for prompt choice and rater severity moved fail rates in opposite directions in grades 8 and 10"
+description: "Statistical adjustment for prompt choice and rater severity moved fail rates in opposite directions in grades 8 and 10"
 id: score-adjustment-grade-divergent-fail-rates
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 1
 ---
 
-# Statistical adjustment for prompt choice and rater severity raised 8th-grade fail rates but lowered 10th-grade fail rates
+# Statistical adjustment for prompt choice and rater severity moved fail rates in opposite directions in grades 8 and 10
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
 > **Currency** · newest study 1999 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Adjusting compensatory scores for prompt choice and rater severity increased fail rates among 8th graders but reduced fail rates among 10th graders. [→ Haladyna and Hess 1999](#haladyna-and-hess-1999)
+`q2 i?` Adjusting compensatory scores for prompt choice and rater severity changed fail rates by 6 to 10 percentage points, in opposite directions in the two grades; the article's text and tables disagree on which grade rose. [→ Haladyna and Hess 1999](#haladyna-and-hess-1999)
 
 ## Evidence
 
@@ -37,12 +37,12 @@ Thomas Haladyna and Robert Hess (1999). An Evaluation of Conjunctive and Compens
 
 `q2 · i?` · `causal · r1`
 
-Pass-fail decisions were compared for raw-score versus adjusted compensatory scoring after many-faceted Rasch equating removed prompt and rater effects. The adjustment 'increases fail rates among 8th graders but reduces fail rates among 10th graders', attributed to many students at the 4.0 passing standard and prompt-difficulty choices.
+Pass-fail decisions were compared for raw-score versus adjusted compensatory scoring after many-faceted Rasch equating removed prompt and rater effects. The text says the adjustment 'increases fail rates among 8th graders but reduces fail rates among 10th graders', but Table 9 prints the reverse (grade 8 fail rate 52.2% raw and 42.6% adjusted; grade 10 44.5% raw and 50.5% adjusted) and Table 10 agrees with Table 9. The authors attribute the shift to many students at the 4.0 passing standard and prompt-difficulty choices.
 
 > "That the statistical adjustment increases fail rates among 8th graders but reduces fail rates among 10th graders was interesting."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The text says adjustment raised grade 8 and lowered grade 10 fail rates, but Tables 9 and 10 show the reverse (grade 8 52.2% to 42.6%, grade 10 44.5% to 50.5%); the text's conjunctive agreement figures (.699, .702, .706, .547) also do not match Table 10's proportions.
 
 ## Related Claims
 - [The conjunctive strategy produced higher fail rates and lower decision agreement than either compensatory strategy](conjunctive-strategy-higher-fail-rates.md) — related

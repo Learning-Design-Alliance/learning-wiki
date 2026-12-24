@@ -47,7 +47,7 @@ Repeated-measures ANOVA (Treatment × Grade × Time × Dimension) on CSTM scores
 
 ## Related Claims
 - [Mediated seriation intervention transfers to math readiness more than unmediated practice](seriation-intervention-transfers-to-math-readiness.md) — related
-- [Mediation gains transfer to seriation items with novel, unmediated dimensions (Cylinders and Cones problems)](mediation-transfers-to-novel-dimension-items.md) — a narrower finding that bears on this claim
+- [Mediation gains extend to seriation items whose dimensions were not introduced in the preliminary stage (Cylinders and Cones problems)](mediation-transfers-to-novel-dimension-items.md) — a narrower finding that bears on this claim
 - [Seriational modifiability predicts post-teaching math readiness beyond prior math scores and demographics](seriational-modifiability-predicts-math-modifiability.md) — related
 - [Seriation accuracy is highest for quantity, and mediation modifies size and darkness dimensions more than quantity](seriation-dimension-differential-modifiability.md) — related
 - [Self-regulation moderated math gains — only low-self-regulation children improved after mediation — and insertion count significantly predicted math scores while measurements did not](nins-predicts-math-low-sr-gains.md) — related

@@ -45,6 +45,5 @@ Descriptive analysis of annual training-participation records collected by the e
 
 
 ## Related Claims
-- Nearly half of Kansas public schools and two-thirds of districts have participated in formal MTSS training — possibly the same claim (merge candidate)
 - [Kansas schools moved from exploration to initial implementation of MTSS between 2012 and 2014, while full implementation stayed near 8%](kansas-mtss-schools-advance-implementation-stages.md) — related
 - [Kansas schools are progressing from exploration to more advanced MTSS implementation stages over time](kansas-mtss-implementation-stages-advancing.md) — related

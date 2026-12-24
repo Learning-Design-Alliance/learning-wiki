@@ -56,7 +56,6 @@ Descriptive demographic comparison of 68 respondents reported in Table 1: grade 
 - [The two teaching modes showed no significant difference in shaping physicians' sense of professionalism after the cardiac surgery internship](pbl-online-no-professionalism-difference.md) — related
 - [PBL-plus-Tencent-Conference teaching produced higher post-internship mastery of cardiac surgical history taking and ancillary tests than traditional teaching, with no differences on overall satisfaction items](pbl-online-post-internship-skills.md) — related
 - [Students' final comprehensive evaluation grade averaged 78.38 ± 7.12 under the O-AMAS blended course](oamas-final-comprehensive-grade-78.md) — related
-- The online and offline groups showed no significant difference in prior third-year examination marks — related
 - [The two cohorts were of equivalent academic standard before the module, with a non-significant mean prior-grade difference of 0.24](cohorts-equivalent-prior-achievement.md) — related
 - [Block cohort exam scores were higher than traditional cohort scores (69.49 vs. 65.32 on a hundred-mark system)](block-cohort-higher-exam-scores.md) — related
 - [Online and classroom PBL statistics students achieved similar examination results, with no meaningful difference between groups](online-pbl-statistics-similar-exam-outcomes.md) — related
@@ -67,3 +66,5 @@ Descriptive demographic comparison of 68 respondents reported in Table 1: grade 
 - [The virtual and traditional groups did not differ significantly in GPA, age or sex at baseline](groups-matched-gpa-age-sex-baseline.md) — related
 - [During a 4-week colorectal surgery internship, interns taught with a faculty-supervised ChatGPT-supported blended model scored about 10 points higher on the overall course assessment than conventionally taught interns in the student-level analysis](chatgpt-blended-teaching-higher-overall-course-score.md) — related
 - [GPA was significantly higher in the video lectures cohort, a baseline difference limiting causal interpretation](gpa-higher-video-lectures-cohort.md) — related
+- [Overall course scores, which include process components, were higher in the reformed cohort](smart-reform-higher-overall-course-score.md) — related
+- [Graduate dental students in an online-supported oral biomaterials course receive higher course scores than a small earlier cohort taught in person, though the two were graded differently](online-oral-biomaterials-course-grades-vs-earlier-cohort.md) — related

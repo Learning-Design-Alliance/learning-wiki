@@ -45,6 +45,3 @@ Teacher survey pre/post data (Table 4) show large pre-to-post increases in both 
 
 
 ## Related Claims
-- Children in the PBS KIDS Transmedia Math Supplement condition scored significantly higher on the Supplement-based Assessment than children in the Technology & Media condition — related
-- Effects of the Math Supplement on the standardized REMA assessment were marginally significant against both comparison conditions — related
-- Children in the PBS KIDS Transmedia Math Supplement condition scored significantly higher on the Supplement-based Assessment than children in the Business as Usual condition — related

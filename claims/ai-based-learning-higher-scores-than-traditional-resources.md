@@ -1,7 +1,7 @@
 ---
 type: claim
-title: AI-based learning produced higher assessment scores than traditional-resource-based learning among undergraduate medical students
-description: AI-based learning produced higher assessment scores than traditional-resource-based learning among undergraduate medical students
+title: "Medical students scored higher on short assessments after preparing with AI tools than after preparing with traditional resources (68.70% vs 62.84%)"
+description: "Medical students scored higher on short assessments after preparing with AI tools than after preparing with traditional resources (68.70% vs 62.84%)"
 id: ai-based-learning-higher-scores-than-traditional-resources
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 2
 ---
 
-# AI-based learning produced higher assessment scores than traditional-resource-based learning among undergraduate medical students
+# Medical students scored higher on short assessments after preparing with AI tools than after preparing with traditional resources (68.70% vs 62.84%)
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
@@ -42,7 +42,7 @@ Abdul Sami, Munazza Asad, Hira Moin, Hania Syed and Muhammad Ahsan Javed. (2026)
 > "AI-based learning (68.70%±12.40) significantly improved academic outcomes among students compared to traditional-book based learning (62.84% ±17) (p-value: <0.001)"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The overall AI-group score is printed as 68.70% in the text and abstract but 70.60% in Table 3.
 
 ## Related Claims
 - [In the same RCT, PBL combined with virtual simulation produced significantly higher total critical thinking scores than lecture-based teaching (314.12 ± 10.68 vs. 270.28 ± 19.76, p < 0.05)](pbl-virtual-simulation-higher-critical-thinking-trauma-orthopedics.md) — related
@@ -53,3 +53,6 @@ Abdul Sami, Munazza Asad, Hira Moin, Hania Syed and Muhammad Ahsan Javed. (2026)
 - [BOPPPS with virtual simulation yields significantly higher total internship performance scores than traditional teaching (d = 3.12)](boppps-virtual-simulation-higher-internship-performance.md) — related
 - [Adding a virtual simulation teaching platform to traditional teaching improves medical undergraduates' anatomical knowledge of gastrointestinal diseases](virtual-simulation-platform-improves-anatomical-knowledge.md) — related
 - [The scenario-based group's overall experience score was substantially higher than the traditional group's](overall-experience-higher-simulation-group.md) — related
+- [In a 12-week RCT, students using an AI-powered remote learning platform achieved substantially higher academic performance than peers receiving traditional face-to-face instruction](ai-platform-higher-academic-performance-rct.md) — related
+- [DeepSeek-assisted teaching was associated with significantly higher technical scores than traditional teaching in an 8-week college sports dance experiment](deepseek-higher-technical-scores-sports-dance.md) — related
+- [Intervention students showed higher diagnostic accuracy (89.2% vs 72.5%), better antibiotic selection (91.6% vs 68.3%), and shorter decision time (8.2 vs 12.7 min) on simulated skills assessment](kg-cap-clinical-skills-performance.md) — related

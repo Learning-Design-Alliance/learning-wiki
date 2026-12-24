@@ -67,7 +67,6 @@ Survey evidence the review cites for persistence in grading practice: instructor
 
 ## Related Claims
 - [Independent evaluation found commercial AI-text detectors neither sufficiently accurate nor sufficiently reliable for high-stakes use](detectors-insufficient-accuracy-high-stakes.md) — a broader claim this one bears on
-- GPT detectors frequently misclassify non-native English writing as AI-generated, raising fairness concerns for AI policy — related
 - [AI-detection tools produce inequitable outcomes, disadvantaging non-native English speakers through false positives](ai-detection-tools-inequitable-false-positives.md) — related
 - [Academic integrity and professional-development concerns about AI spanned all surveyed units, though interpreted differently, and several respondents raised equity concerns](integrity-equity-concerns-span-all-units.md) — related
 - [AI-text detectors misclassify authentic TOEFL essays by non-native English speakers at a mean false-positive rate of 61.3% across seven detectors, far more often than native-speaker essays](detector-61-3-percent-false-positives-non-native-toefl.md) — related
@@ -78,7 +77,6 @@ Survey evidence the review cites for persistence in grading practice: instructor
 - [AI text detectors can return high AI-detection scores for human-written academic text, raising fairness concerns about authenticity evaluation](ai-detectors-misscore-human-written-text.md) — related
 - [AI-content detection tools achieve only marginally higher success than human reviewers, around 80% versus 78.4%](ai-detection-only-marginally-better-than-humans.md) — related
 - [AI detectors are reported as linguistically biased, unreliable, and psychologically damaging in student discourse](ai-detectors-reported-unreliable-biased.md) — related
-- Humanizer sites frame AI humanization as a rational, ethically defensible response to flawed surveillance and false positives — related
 - [All four detection tools classified 100% of fully human-written papers as true negatives, with false positives nearly absent](all-tools-accurate-on-human-written-papers.md) — related
 - [In a single-institution study, the joint system of Turnitin detection plus faculty judgement formally reported only 54.5 per cent of AI-generated submissions](turnitin-joint-system-54-5-percent-reporting.md) — related
 - [Detection-centered academic integrity regimes are unreliable and potentially biased, making sole reliance on AI detectors unsuitable for high-stakes decisions](ai-detection-unreliable-biased-high-stakes.md) — related
@@ -88,4 +86,6 @@ Survey evidence the review cites for persistence in grading practice: instructor
 - [Educators run more proctored AI-free assessments conditionally on compromised outcomes, and reject AI detectors based on classroom experience of false positives](conditional-ai-free-assessment-detector-false-positives.md) — related
 - [AI in accountability-oriented policy risks automated decision-making replacing human judgment and poor-quality data driving high-stakes decisions](aied-policy-automated-accountability-risks.md) — a broader claim this one bears on
 - [The author argues false negatives are potentially more damaging than false positives in promotion decisions](false-negatives-more-damaging-promotion.md) — related
-- [Nearly all tested tools misclassify unmodified AI-generated text as human-written, and none detects all obfuscated AI-generated text](ai-detector-false-negatives-undetected-cases.md) — related
+- [Nearly all tested tools misclassify at least some unmodified AI-generated text as human-written, and none detects all obfuscated AI-generated text](ai-detector-false-negatives-undetected-cases.md) — related
+- [Video-based authentication of written assignments assesses ownership of thinking more equitably than detector-led judgment, per the author's practice](video-authentication-assesses-ownership-not-conformity.md) — related
+- [Automated integrity indicators require corroboration, competent human review, reasons, and appeal; a detector score alone cannot establish authorship or intent](automated-indicators-require-corroboration-and-review.md) — related

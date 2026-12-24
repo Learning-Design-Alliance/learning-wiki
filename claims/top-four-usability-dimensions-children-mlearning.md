@@ -45,12 +45,11 @@ Systematic literature review assessing past research on usability dimensions and
 
 
 ## Related Claims
-- [mBRAILLE met the five usability criteria of learnability, memorability, efficiency, error, and satisfaction in a first-stage evaluation with VI children and teachers](mbraille-meets-five-usability-criteria.md) — a narrower finding that bears on this claim
 - [Preschool children needed guidance to create and understand user profiles in the serious-game app](preschool-children-profile-concept-not-assimilated.md) — related
 - [System learnability and visual design rank third and fourth in Saudi students' e-learning usability priorities, with marginal differences among the top four](learnability-visual-design-third-fourth-usability-importance.md) — related
-- [mBRAILLE's teaching ability was evaluated positively by five real users in the second evaluation stage](mbraille-teaching-ability-positive.md) — related
+- [Five blind first-graders wrote more Braille letters correctly in the mBRAILLE app after an hour of training and two follow-up sessions than at first use, with no comparison group](mbraille-teaching-ability-positive.md) — related
 - [Interns and trainees rated the disease-teaching application positively, with overall scores above 4 of 5 across satisfaction, efficiency, learning, usability and scientific-educational domains](positive-student-evaluation-med-app-five-domains.md) — related
 - [Usability evaluation of children's m-learning apps is prominent only during the implementation phase of development](usability-evaluation-implementation-phase-only.md) — related
 - [The PediAppRREST app received positive usability evaluations across all six UEQ scales in a simulation pilot with pediatric residents](pediaprrrest-positive-usability-ueq-pilot.md) — related
 - [Pilot participants rated the CAI highly usable and effective for nutritional assessment learning](cai-pilot-high-usability-effectiveness-ratings.md) — related
-- [The study evaluates how easily children of different age groups respond to applications, how effectively they understand core features, and how easily they use the applications by themselves.](three-foci-child-usability-evaluation.md) — related
+- [Primary-education student-teachers were less satisfied with the app than both Sport Science groups, and rated its usability and playfulness lower than one of them](primary-teachers-lower-app-usability-playfulness.md) — a narrower finding that bears on this claim

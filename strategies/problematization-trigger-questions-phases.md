@@ -52,4 +52,4 @@ The strategy is to implement "perguntas 'disparadoras' que convidem os alunos a 
 -
 
 ## Key Sources
-- Alejandro Gangui; Esteban Dicovskiy; Maria C. Iglesias. (2013). A dimensão espacial das fases da Lua: contribuições para uma proposta de ensino. https://scholar.google.com
+- Alejandro Gangui; Esteban Dicovskiy; Maria C. Iglesias. (2013). A dimensão espacial das fases da Lua: contribuições para uma proposta de ensino. [doi:10.48550/arXiv.1505.03186](https://doi.org/10.48550/arXiv.1505.03186)

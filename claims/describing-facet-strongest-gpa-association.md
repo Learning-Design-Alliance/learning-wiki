@@ -48,4 +48,3 @@ Unadjusted regression (Model 1) on the same 276-student cross-sectional sample; 
 - [Non-reactive and non-judging mindfulness facets show no association with GPA among Saudi nursing students](nonreactive-nonjudging-facets-no-gpa-association.md) — related
 - [Higher total mindfulness scores are positively associated with higher GPA among Saudi nursing students, remaining significant after demographic adjustment](mindfulness-total-score-associated-gpa-nursing-students.md) — a broader claim this one bears on
 - [High-GPA nursing students score significantly higher on total mindfulness and on observing, awareness, and describing facets than average/low-GPA students](high-gpa-students-higher-mindfulness-scores.md) — related
-- Mindfulness facet scores differ by gender among Saudi nursing students, with small-to-medium effect sizes — related

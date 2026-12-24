@@ -46,10 +46,8 @@ Classroom experiment at a secondary school in Tokyo with 252 seventh-grade stude
 
 
 ## Related Claims
-- Hint takers spend less time on a question than learners who attempt it, regardless of attempt outcome — related
 - [Not requesting any hints in at least one problem is related to greater wheel-spinning, consistent with help avoidance](hint-avoidance-related-greater-wheel-spinning.md) — related
 - [The AI-fallibility warning did not significantly change error rate or time spent per problem-solving step](ai-fallibility-warning-no-performance-effect.md) — related
-- Adaptive students request significantly fewer on-demand hints and spend longer on a step before requesting help than Control students — related
 - [In Study 2, both general and specific warnings at least marginally reduce attitude change, with no significant difference between them](study2-general-specific-warnings-reduce-change.md) — related
 - [Undergraduate computing students report help-seeking avoidance and anxiety, with 62.5% sometimes avoiding asking for help even when needed and 75% reporting anxiety when not understanding a topic](students-avoid-help-seeking-despite-need.md) — related
 - [Most students (87.6%) prefer attempting to solve problems independently before seeking support, managing uncertainty privately before engaging formal support](students-prefer-independent-problem-solving-first.md) — related
@@ -69,4 +67,7 @@ Classroom experiment at a secondary school in Tokyo with 252 seventh-grade stude
 - [Sixth graders request more process-related hints and fewer answers or vague expressions of non-understanding than third graders during tutored problem solving](grade-differences-adaptive-help-seeking.md) — related
 - [Infants strategically ask for help to avoid making mistakes in a nonverbal memory-monitoring paradigm](infants-strategically-ask-for-help-to-avoid-mistakes.md) — related
 - [Student model changes can modify a tutoring system beyond problem selection, driving the creation of new problems and hint messages](student-model-changes-drive-tutor-content.md) — related
-- [Children who requested help for early unsolved puzzles solved more later puzzles on their own, especially under task goals](early-help-seeking-predicts-later-independent-solving.md) — related
+- [Children who requested help for early unsolved puzzles solved more later puzzles on their own](early-help-seeking-predicts-later-independent-solving.md) — related
+- [No recorded behavioral-log measure differed significantly among three agent conditions and a no-agent control](behavioral-logs-nonsignificant-across-conditions.md) — related
+- [Errors by an AI tutor make some eighth graders anxious and unsure whether the mistake is theirs or the tool's](ai-tutor-errors-student-anxiety-algebra-interviews.md) — related
+- [Some eighth graders say private practice with an AI tutor lets them admit confusion they would hide from teacher and classmates](private-ai-tutor-practice-less-shyness-algebra-interviews.md) — related

@@ -45,10 +45,11 @@ Interaction engagement quantified by counting conversational turns in chat logs 
 
 
 ## Related Claims
-- [Interactive dialogue with the AI tool, available only in some sites, promoted deeper engagement and student agency during revision](interactive-genai-dialogue-promotes-engagement.md) — related
+- [Some students and teachers described an interactive AI dialogue feature, available at three of five schools, as supporting engagement and agency during revision](interactive-genai-dialogue-promotes-engagement.md) — related
 - [Learning-oriented engagement is recurrent but selective in everyday human–LLM conversations, with cognitive engagement in 31.9% and constructive engagement in 4.9% of user turns](everyday-llm-use-engagement-prevalence.md) — related
 - [Learner-side gains from curiosity modulation persist even when tutor-side instructional quality remains unchanged or degrades, suggesting curiosity operates as a partially independent interaction-level mechanism](learner-gains-persist-despite-tutor-quality-degradation.md) — related
 - [Curiosity-modulated tutoring produces roughly 2.4× more conversational turns than baseline under fixed time budgets](curiosity-modulation-increases-conversational-turns.md) — related
 - [Interactive engagement requires both partners' utterances to be primarily constructive and a sufficient degree of turn taking](interactive-requires-constructive-turn-taking.md) — related
 - [Self-study students produced more substantive comments, a higher proportion of substantive comments, and more co-constructive turns during discussion than lecture students, though interaction-episode counts did not differ](self-study-discussion-substantive-dialogue-quality.md) — related
 - [Scaffolded assistant support marks richer constructive participation at the conversation level across all six task settings](scaffolded-support-constructive-participation.md) — related
+- [Concept-map scaffolding produced longer sustained question chains in student–GenAI course-selection conversations while basic engagement metrics remained comparable](concept-map-longer-question-chains-genai.md) — related

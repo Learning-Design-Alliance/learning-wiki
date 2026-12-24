@@ -48,7 +48,5 @@ Qualitative semi-structured interviews with 49 ASHAs and 49 family members in Me
 - [Social Supports](../learner-variables/social-supports.md) — predictor: learners who differ on it differ in outcomes
 
 ## Related Claims
-- ASHAs' own internal cultural, gender, and religious beliefs, including son preference and avoidance of Muslim households, hindered their service delivery and marginalized-population coverage — related
-- ASHAs used interpersonal relationship-building, involvement of influential actors, out-of-scope services, and practical facility demonstrations as strategies, some of which were perceived to improve service utilization — related
 - [Incentives adapted to local context trigger a sense of being fairly treated and perceived organisational support in community health volunteers](chv-incentives-fair-treatment-retention.md) — related
 - [Training positively influenced CHW motivation, job satisfaction and performance, though effects varied across studies](training-positive-influence-chw-motivation-performance.md) — a broader claim this one bears on

@@ -48,4 +48,4 @@ Prevalence analysis across the 251 abstracted articles, with instructional desig
 ## Related Claims
 - [Design principle effects are larger in system-paced and in complex media, and learner prior knowledge was not a significant moderator (p = 0.14)](design-principle-effects-moderated-by-pacing-and-complexity.md) — related
 - [DHH students' feedback suggests the coherence principle is important to reduce visual distraction](dhh-coherence-principle-visual-distraction.md) — related
-- [Animations appear to pacify learners: static-picture groups navigated far more actively than the animation group](animations-pacify-learners-navigation-imbalance.md) — related
+- [Learners given static pictures made about four times as many navigation actions as learners given an animation, which the authors read as animations pacifying learners although the counts are not directly comparable](animations-pacify-learners-navigation-imbalance.md) — related

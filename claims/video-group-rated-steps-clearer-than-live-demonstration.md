@@ -50,3 +50,5 @@ Questionnaire completed by 42 of 49 students (response rate 85.7%); Table 4 show
 - [Student perceptions of the two demonstration methods do not differ significantly, though the video group tended to prefer its assigned method](no-perception-differences-ld-vd-survey.md) — reports the opposite
 - [Physical therapist students taught ankle skills with multimedia reported significantly less group study time than live-demonstration students](ankle-multimedia-less-group-study-time.md) — related
 - [Dental students' feedback reveals distinct preferences: video demonstrations commended for repeatability and clarity, live demonstrations valued for real-time interaction and guidance](student-feedback-split-preferences-video-live-demonstrations.md) — related
+- [Perceptions show no significant differences between the hybrid group and either the video or live-demonstration groups](hybrid-perceptions-no-significant-differences.md) — related
+- [Exercise (crown preparation performance) scores show no significant variation among video, live-demonstration, and hybrid training groups](crown-prep-exercise-scores-no-group-differences.md) — related

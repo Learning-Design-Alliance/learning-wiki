@@ -49,5 +49,5 @@ Descriptive TAM results (Davis-based questionnaire; α = .90, .90, .81) from the
 - [Adult ESL learners report above-neutral perceptions of ASR as a writing tool on usefulness, ease of use, and intention to use](esl-learners-positive-perceptions-asr-writing.md) — a broader claim this one bears on
 - [Learners rate the AI-Mentor cognitive core highly on technology acceptance](ai-mentor-high-tam-acceptance.md) — a broader claim this one bears on
 - [Participants rated AHlam Na 2.0 positively on all Technology Acceptance Model constructs, with perceived usefulness the highest and intention to use the lowest](ahlam-na-tam-satisfaction-ratings.md) — related
-- Gamification-group students reported positive technology acceptance, with Perceived Usefulness, Concentration, and Attitude towards Using the highest-rated TAM domains — related
 - [Students in secondary mathematics report high acceptance of the domain-specific AI chatbot ADA across all Technology Acceptance Model dimensions](ada-high-tam-acceptance-secondary-math.md) — related
+- [University students who used phone-based virtual reality at home and students who only watched a demonstration showed no significant difference in rated usefulness, ease of use, or habit and intention to use it](phone-vr-use-vs-demonstration-no-difference-usefulness-ease-habit.md) — related

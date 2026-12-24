@@ -43,8 +43,7 @@ Paired retrospective ratings among the 88 intervention-group respondents, analyz
 > "Wilcoxon signed-rank testing showed that students rated the new model significantly higher than the traditional model (p < 0.001) (Table 4; Fig. 5)."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The post-test is described as five one-point items, yet the article prints half-point scores (subgroup F, n = 31, median 4.5; quartiles of 3.5 and 4.5), which that scoring cannot give.
 
 ## Related Claims
 - [In the same RCT, PBL combined with virtual simulation received significantly higher student evaluations of teaching effectiveness (17.72 ± 1.24 vs. 12.72 ± 1.02, p < 0.01) and teaching satisfaction (86.96 ± 6.46 vs. 70.24 ± 8.71, p < 0.05)](pbl-virtual-simulation-higher-satisfaction-trauma-orthopedics.md) — related
-- [Intervention-group students reported favorable perceptions: 90.9% found the blended model useful, 86.4% reported better engagement, and 78.4% preferred the question-based model](perceptions-favor-blended-dental-model.md) — related

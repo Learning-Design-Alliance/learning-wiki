@@ -12,7 +12,7 @@ newest_evidence: 2015
 sources:
   - id: ramsburg-2015
     resource: "https://doi.org/10.1037/edu0000050"
-    title: "Ramsburg, J. T., & Ohlsson, S. (2015). Category Change in the Absence of Cognitive Conflict. https://www.google.com/search?q=%22Category+Change+in+the+Absence+of+Cognitive+Conflict%22 [doi:10.1037/edu0000050](https://doi.org/10.1037/edu0000050)"
+    title: "Ramsburg, J. T., & Ohlsson, S. (2015). Category Change in the Absence of Cognitive Conflict. [doi:10.1037/edu0000050](https://doi.org/10.1037/edu0000050)"
     author: "Ramsburg, J. T., & Ohlsson, S."
     q: 2
     i: "?"
@@ -20,7 +20,7 @@ sources:
     rigour: 1
   - id: ramsburg-2015-2
     resource: "https://doi.org/10.1037/edu0000050"
-    title: "Ramsburg, J. T., & Ohlsson, S. (2015). Category Change in the Absence of Cognitive Conflict. https://www.google.com/search?q=%22Category+Change+in+the+Absence+of+Cognitive+Conflict%22. [doi:10.1037/edu0000050](https://doi.org/10.1037/edu0000050)"
+    title: "Ramsburg, J. T., & Ohlsson, S. (2015). Category Change in the Absence of Cognitive Conflict. [doi:10.1037/edu0000050](https://doi.org/10.1037/edu0000050)"
     author: "Ramsburg, J. T., & Ohlsson, S."
     q: 2
     i: "?"
@@ -42,7 +42,7 @@ sources:
 
 ### Ramsburg 2015
 
-Ramsburg, J. T., & Ohlsson, S. (2015). Category Change in the Absence of Cognitive Conflict. https://www.google.com/search?q=%22Category+Change+in+the+Absence+of+Cognitive+Conflict%22 [doi:10.1037/edu0000050](https://doi.org/10.1037/edu0000050)
+Ramsburg, J. T., & Ohlsson, S. (2015). Category Change in the Absence of Cognitive Conflict. [doi:10.1037/edu0000050](https://doi.org/10.1037/edu0000050)
 
 `q2 · i?` · `causal · r1`
 
@@ -52,7 +52,7 @@ Experiment 2 replicated Experiment 1 with 61 introductory psychology students (2
 
 ### Ramsburg 2015 (2)
 
-Ramsburg, J. T., & Ohlsson, S. (2015). Category Change in the Absence of Cognitive Conflict. https://www.google.com/search?q=%22Category+Change+in+the+Absence+of+Cognitive+Conflict%22. [doi:10.1037/edu0000050](https://doi.org/10.1037/edu0000050)
+Ramsburg, J. T., & Ohlsson, S. (2015). Category Change in the Absence of Cognitive Conflict. [doi:10.1037/edu0000050](https://doi.org/10.1037/edu0000050)
 
 `q2 · i?` · `causal · r1`
 

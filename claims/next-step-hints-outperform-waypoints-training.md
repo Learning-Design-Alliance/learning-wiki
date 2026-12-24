@@ -42,7 +42,7 @@ ANCOVA controlling for pretest across 114 students found significant training di
 > "During training, the NS group signiﬁcantly outperformed the WP group with fewer steps, less time, better accuracy and overall score (Total Time F (2, 111) = 17 .33, p<0.01, Total Steps F (2, 111) = 3 .73, p = 0 .02, Accuracy F (2, 111) = 3 .93, p = 0 .01)."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Printed statistics do not agree: posttest accuracy F(2, 111) = 2.38 gives p of about .10, not the printed .05, and a two-group contrast should have 1 numerator degree of freedom, not 2.
 
 ## Related Claims
 - [Next-Step hints outperform Waypoint hints on posttest total steps and accuracy](next-step-hints-outperform-waypoints-posttest.md) — related

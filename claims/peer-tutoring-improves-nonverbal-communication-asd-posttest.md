@@ -45,4 +45,3 @@ Quasi-experiment with 10 children with ASD (5 per group) at a qualification cent
 
 
 ## Related Claims
-- Non-verbal communication gains persisted at a two-month follow-up, with no statistically significant decline from post-test — a narrower finding that bears on this claim

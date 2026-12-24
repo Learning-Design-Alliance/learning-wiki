@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Virtual labs increase confidence but cannot fully replace hands-on experimental learning
-description: Virtual labs increase confidence but cannot fully replace hands-on experimental learning
+title: "Medical students reported familiarity and confidence after virtual labs, but the labs did not fully replace hands-on experimental learning"
+description: "Medical students reported familiarity and confidence after virtual labs, but the labs did not fully replace hands-on experimental learning"
 id: virtual-labs-cannot-replace-hands-on-learning
 status: review
 generated:
@@ -9,7 +9,6 @@ generated:
   at: 2026-10-31
 evidence_strength: moderate
 newest_evidence: 2025
-source_checked: 2026-12-05
 sources:
   - id: owolabi-joshua-o-2025
     resource: "https://doi.org/10.1186/s12909-025-07819-y"
@@ -21,14 +20,14 @@ sources:
     rigour: 2
 ---
 
-# Virtual labs increase confidence but cannot fully replace hands-on experimental learning
+# Medical students reported familiarity and confidence after virtual labs, but the labs did not fully replace hands-on experimental learning
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · review `r2` · `q2`
-> **Currency** · newest study 2025 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` While virtual labs contribute to increased familiarity and confidence, they did not satisfactorily replace hands-on experimental learning. [→ Owolabi Joshua O. 2025](#owolabi-joshua-o-2025)
+`q2 i?` In one included study of first-year medical students in China, virtual labs reportedly contributed to familiarity and confidence but did not satisfactorily replace hands-on experimental learning. [→ Owolabi Joshua O. 2025](#owolabi-joshua-o-2025)
 
 ## Evidence
 
@@ -50,7 +49,6 @@ The review reports, from a Chinese study of first-year medical students in an ex
 - [Large group size (4-5 members) limited individual participation and may have inflated self-assessed confidence](large-group-size-limited-participation-confidence.md) — related
 - [In one qualitative study of interviews and open-ended questionnaires, science teachers report that AI tools let students experience risky or inaccessible phenomena and practise virtually before real lab work](ai-enables-authentic-contextualized-science-experiences.md) — related
 - [Physical Experience Enhances Science Learning](physical-experience-enhances-science-learning.md) — related
-- [Students reported that the virtual-lab lesson made learning fun, helped them figure out concepts themselves, and supported thinking like real scientists](students-report-simulation-lesson-fun-and-concept-figuring.md) — related
 - [Students overwhelmingly support VR as a supplementary anatomy learning tool but a majority do not see it fully replacing physical labs](students-support-vr-supplement-not-replacement.md) — related
 - [Despite generational familiarity with technology, students uniformly requested more familiarization with VR hardware and free exploration before managing a virtual patient](students-requested-vr-hardware-familiarization.md) — related
 - [Table-top VSRT interferometer labs give undergraduates hands-on, intuitive understanding of aperture synthesis without Fourier-transform mathematics](vsrt-labs-intuitive-aperture-synthesis-undergraduates.md) — related

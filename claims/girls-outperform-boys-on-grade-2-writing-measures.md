@@ -54,5 +54,5 @@ Student-level covariate results from the three-level regression models (Table 3)
 - [Gender and socioeconomic differences in handwriting are concentrated in kinematic components](gender-ses-effects-kinematic-components.md) — related
 - [Girls outperform boys in overall handwriting total score among second graders](girls-outperform-boys-handwriting-total-score.md) — related
 - [Self-regulation in writing, self-efficacy, attitude toward writing, prior achievement, and gender were each significantly related to writing quality in the growth model](covariates-of-writing-quality-growth-model.md) — related
-- [Girls showed weak-to-moderate advantages over boys on some story retelling quality measures at follow-up](gender-differences-story-retelling-quality.md) — related
+- [Girls and boys did not differ significantly in story retelling at one-year follow-up, though girls' total story quality was higher at a marginal level (g = 0.47)](gender-differences-story-retelling-quality.md) — related
 - [Girls were more motivated to write than boys overall, with no study showing a clear advantage for boys](girls-more-motivated-to-write-than-boys.md) — related

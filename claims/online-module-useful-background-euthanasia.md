@@ -45,6 +45,5 @@ Group-interview findings from the qualitative study of 17 nursing students. Stud
 
 
 ## Related Claims
-- The online seminar with preparatory case processing was rated positively for deepening understanding and enabling active participation — related
 - [CLT-aligned e-learning modules improved cognitive load profiles and OSCE performance in simulation-based medical training (review-attributed to Gutierrez et al., 2023)](clt-aligned-e-learning-modules-improve-osce-performance.md) — a broader claim this one bears on
 - [Students perceived the euthanasia simulation module as a substantial added value to their nursing education and future practice](simulation-module-added-value-nursing-education.md) — related

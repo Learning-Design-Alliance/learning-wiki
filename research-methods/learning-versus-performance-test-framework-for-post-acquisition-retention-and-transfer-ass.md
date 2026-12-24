@@ -26,7 +26,7 @@ The review organises outcome measurement for procedural skill learning into thre
 ### Claims
 - [Whole practice versus part practice shows no statistically significant difference on procedural performance tests](../claims/whole-vs-part-practice-no-significant-difference.md) [+M]
 - [Terminal feedback improves procedural skill performance on transfer tests more than concurrent feedback (SMD 0.94), but only one study supports this](../claims/terminal-feedback-transfer-test-advantage.md) [+M]
-- [VR training produced negative or partial transfer to physical performance, including disrupted putting in experts, lower dart accuracy, and only partial transfer and retention of obstacle avoidance](../claims/vr-negative-partial-transfer.md) [+M]
+- [In three of the reviewed studies VR practice gave negative or only partial transfer to physical performance: temporarily disrupted putting in experts, lower dart accuracy, and partial transfer and retention of obstacle avoidance](../claims/vr-negative-partial-transfer.md) [+M]
 
 ## Related Research Methods
 -

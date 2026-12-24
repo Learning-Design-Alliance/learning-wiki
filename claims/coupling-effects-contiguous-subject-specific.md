@@ -66,5 +66,4 @@ Cross-subject analysis using Chinese-class TI to predict math performance and vi
 ## Related Claims
 - [Within-student increases in high-beta student-teacher inter-brain coupling predict subsequent improvement in both Chinese and math scores](high-beta-coupling-increase-predicts-score-improvement.md) — reports the opposite
 - [Static same-wave student-teacher inter-brain coupling is negatively associated with concurrent math performance](static-coupling-negative-math-association.md) — related
-- Peer-based inter-brain coupling predicts math improvement only via class-average coupling and shows subject-specific static patterns — related
 - [The coupling-performance relationship differs across baseline achievement groups](coupling-effects-vary-by-achievement-group.md) — related

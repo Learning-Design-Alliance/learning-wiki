@@ -47,4 +47,4 @@ Comparison of assessment outcomes between the TBL cohort (n = 433) and two previ
 ## Related Claims
 - [The TBL cohort performed significantly better in having CCA stations marked as 'excellent' compared with PBL cohorts, with similar performance in passing CCA stations.](tbl-cohort-better-cca-excellent-stations.md) — related
 - [TBL students achieve significantly higher post-test final scores than LBL students in medical education](tbl-higher-post-test-scores-than-lbl.md) — a broader claim this one bears on
-- [The TBL cohort performed significantly worse than PBL cohorts on semester tests, with mixed results by assessment type.](tbl-cohort-worse-semester-tests-than-pbl.md) — related
+- [The TBL cohort scored significantly lower than both previous PBL cohorts on the Semester 2 test, while on the Semester 1 test it scored higher than one PBL cohort and lower than the other](tbl-cohort-worse-semester-tests-than-pbl.md) — related

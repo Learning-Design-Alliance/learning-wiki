@@ -46,5 +46,5 @@ The authors' assessment of the APS Local Physics Alliance program, based on surv
 
 ## Related Claims
 - [Realizing the full potential of the Nacu et al. heuristic requires repositioning online learning as a knowledge-building environment](online-learning-as-knowledge-building-environment.md) — related
-- [Most ITS applications augment existing mathematics teaching practices rather than transform instruction, indicating technological sophistication does not independently determine pedagogical value](its-applications-augment-not-transform.md) — related
+- [Many ITS applications augment existing mathematics teaching practices and fewer transform instruction, suggesting technological sophistication does not independently determine pedagogical value](its-applications-augment-not-transform.md) — related
 - [Physics teachers have not sufficiently realized ICT introduction, lack suitable electronic resources, and face a psychological barrier](physics-teachers-ict-barriers.md) — related

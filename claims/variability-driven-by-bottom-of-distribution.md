@@ -46,9 +46,7 @@ Comparative analysis of pre-pandemic and spring 2022 MAP Growth samples found th
 
 
 ## Related Claims
-- Observed COVID-19 achievement declines were more substantial than declines during other recent disruptions such as natural disasters — related
 - [Post-COVID classrooms show increased academic diversity in the composition and spread of student achievement levels](post-covid-classrooms-academically-diverse-achievement-spread.md) — a broader claim this one bears on
 - [Post-pandemic classrooms present teachers with students in the same grade who differ more in learning needs than before the pandemic](same-grade-students-differ-more-in-needs.md) — a broader claim this one bears on
 - [Multiple-choice state tests are prone to ceiling and floor effects and do not measure higher-order skills well](multiple-choice-state-tests-limits-high-low-performers.md) — related
 - [Publicly reported school accountability statistics are not useful for measuring achievement trends over time](publicly-reported-statistics-not-useful-for-trends.md) — related
-- Students showed a wider range of achievement levels in spring 2022 than would be expected in a typical school year — related

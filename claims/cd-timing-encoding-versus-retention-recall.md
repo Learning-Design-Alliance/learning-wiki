@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "The timing of contextual-diversity benefits on meaning recall differs: LCD yields slightly larger immediate gains while HCD yields greater delayed gains"
-description: "The timing of contextual-diversity benefits on meaning recall differs: LCD yields slightly larger immediate gains while HCD yields greater delayed gains"
+title: "High and low contextual diversity did not differ significantly on meaning recall at either posttest, although raw gains slightly favoured low diversity immediately and high diversity a week later"
+description: "High and low contextual diversity did not differ significantly on meaning recall at either posttest, although raw gains slightly favoured low diversity immediately and high diversity a week later"
 id: cd-timing-encoding-versus-retention-recall
 status: review
 generated:
@@ -28,15 +28,15 @@ sources:
     rigour: "?"
 ---
 
-# The timing of contextual-diversity benefits on meaning recall differs: LCD yields slightly larger immediate gains while HCD yields greater delayed gains
+# High and low contextual diversity did not differ significantly on meaning recall at either posttest, although raw gains slightly favoured low diversity immediately and high diversity a week later
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r2` · `q3`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i?` LCD yielded slightly larger relative gains than HCD on meaning recall at the immediate posttest (15.5% vs. 14.4%). [→ Oikawa 2026](#oikawa-2026)
-`q3 i?` HCD showed greater relative gains than LCD on meaning recall at the delayed posttest (26.0% vs. 21.0%). [→ Oikawa 2026 (2)](#oikawa-2026-2)
+`q3 i?` LCD yielded slightly larger relative gains than HCD on meaning recall at the immediate posttest (15.5% vs. 14.4%), a difference that was not statistically significant. [→ Oikawa 2026](#oikawa-2026)
+`q3 i?` HCD showed greater relative gains than LCD on meaning recall at the delayed posttest (26.0% vs. 21.0%), a difference that was not statistically significant. [→ Oikawa 2026 (2)](#oikawa-2026-2)
 
 ## Evidence
 
@@ -68,5 +68,3 @@ Delayed-posttest relative-gain comparison on the meaning recall test in the Resu
 
 ## Related Claims
 - [Both experimental groups outperformed the test-only control group on meaning recall at immediate and delayed posttests](experimental-groups-outperform-control-recall.md) — related
-- [No significant main effect of Group on meaning recall: neither HCD nor LCD differed overall from the control group](no-group-main-effect-recall-vs-control.md) — related
-- [The Group × Time interaction on meaning recall was significant for each combination except LCD × Delayed posttest](group-time-interaction-recall.md) — related

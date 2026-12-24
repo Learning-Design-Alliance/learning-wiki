@@ -47,5 +47,4 @@ Descriptive analysis of teacher-recorded grades (scale 1–10) and subject satis
 
 ## Related Claims
 - [Initial FAB levels differ sharply across subject groups, with social sciences lowest and mathematics‐intensive and PE highest](initial-fab-levels-differ-by-subject-group.md) — related
-- Subject satisfaction correlates positively with school satisfaction in all subjects, highest for mathematics, and with grades for all subjects except PE — related
 - [Mean course grades differ significantly across the six general education courses, with the lowest means in History and Statistics and the highest in Biology, Humanities, and Physical Science](gen-ed-course-mean-grades-differ-six-courses.md) — related

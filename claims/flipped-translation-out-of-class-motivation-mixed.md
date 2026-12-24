@@ -45,9 +45,10 @@ Questionnaire motivation domain from the post-experiment survey; the article rep
 
 
 ## Related Claims
-- [A project-based flipped learning model raised translation competence test scores in a Business English Translation course over one 16-week semester](flipped-translation-competence-posttest-gain.md) — related
+- [A class taught with a project-based flipped model averaged higher on a Business English translation test than a traditionally taught class after one 16-week semester (84.4 vs 79.8)](flipped-translation-competence-posttest-gain.md) — related
 - [Interviewed students in the flipped class reported strong interest and greater initiative, crediting checklists, role division and translation logs](flipped-translation-interview-engagement.md) — related
 - [Self-rated mastery of translation skills differed little between the flipped and traditional classes](flipped-translation-skills-mastery-small-difference.md) — related
 - [Students in the flipped project-based class rated their translation competence self-evaluation higher than control-class students](flipped-translation-self-evaluation-higher.md) — related
 - [Mastery learning effects are larger for lower-aptitude students, narrowing the spread of achievement in a class](mastery-learning-effects-larger-for-lower-aptitude-students.md) — related
 - [Cloud-based group shows higher, less variable commitment indicator scores in a density-plot analysis](cloud-group-higher-commitment-density.md) — related
+- [Total scores were more spread out in the AI-supported class (SD = 8.09) than in the conventionally taught class (SD = 5.70), but the difference in variance was not significant](ai-supported-teaching-increased-score-variance.md) — related

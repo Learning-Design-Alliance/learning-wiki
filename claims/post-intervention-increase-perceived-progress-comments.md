@@ -43,7 +43,6 @@ Comparison of coded data segments across the two interview rounds within the con
 
 
 ## Related Claims
-- IPA of ten pre-service physics teachers' interviews identifies four themes of their online PBL experience, including self-efficacy and self-reflection — related
 - [The formative assessment intervention raised students' self-efficacy regarding a forthcoming test](fa-intervention-raises-self-efficacy.md) — related
 - [A formative assessment intervention made students perceive their teacher's feedback as more useful than in the control condition](fa-intervention-increases-perceived-usefulness-of-feedback.md) — related
 - [Students valued teacher monitoring of project progress, which some said curbed plagiarism, though public commenting embarrassed one participant](teacher-progress-monitoring-mixed-perceptions.md) — related

@@ -80,7 +80,7 @@ Comparing the two per-protocol regression lines, the article reports 'a signific
 > "There is a significant difference in the slope of these two regression lines, comparing intervention and control groups (p = 0.03)"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The adjusted difference is printed as +0.6 (95% CI -0.2 to +2.4), which is not symmetric about the estimate; the lower limit is probably a misprint of -1.2.
 
 ## Related Claims
 - [First-year medical students voluntarily completed a mean of 59 ECG rhythm strip practice cases when a mandatory module and summative exam were in place, yielding 18,466 feedback instances across 314 students](mean-59-ecg-rhythm-strips-practiced-18466-feedback-instances.md) — related
@@ -88,3 +88,5 @@ Comparing the two per-protocol regression lines, the article reports 'a signific
 - [Number of BESE quizzes completed is not associated with ABP CE failure rates or scores](quiz-completion-count-not-associated-outcomes.md) — related
 - [Alerts encouraging spaced education produced no significant improvement in clinical knowledge among Family Medicine residents](spaced-education-alerts-no-significant-clinical-knowledge-gain.md) — related
 - [The association between final exam and pre-exam performance was the same for both teaching modes, and students performed better in coursework than in the final exam](equal-final-exam-pre-exam-association-across-modes.md) — related
+- [Capstone Business Plan scores rise with the number of completed Vantage practice tasks among treatment students](vantage-dosage-associated-with-higher-scores.md) — related
+- [Within the cloud laboratory group, the number of cases completed (r = 0.632) and reports written (r = 0.587) were positively correlated with final examination scores](platform-engagement-correlated-final-exam.md) — related

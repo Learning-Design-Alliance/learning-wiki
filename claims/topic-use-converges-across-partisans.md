@@ -69,5 +69,3 @@ Topic-level estimates from the Saving Schools 30-topic model show genuine diverg
 - [Forum comments show little evidence of ideology-based sorting, indicating engagement across political difference](little-ideological-sorting-in-comments.md) — related
 - [Politically-themed MOOCs attract U.S. students representing a diverse range of political beliefs across the ideological spectrum](moocs-attract-ideologically-diverse-students.md) — related
 - [Course-created forum threads in these MOOCs showed balanced ideological contribution, with only small conservative-leaning exceptions](threads-ideologically-balanced.md) — related
-- Partisan language is only weakly predictive of ideology in MOOC forum posts, suggesting linguistic convergence — related
-- Upvote assortativity by ideology appeared in American Government but not Saving Schools, with sorting stronger among conservatives — related

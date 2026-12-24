@@ -52,6 +52,4 @@ Quasi-experimental study of 143 Slovenian pupils (73 experimental, 70 control) i
 - [Comics use showed significant interaction effects with class and gender on interest in reading, with gains among fourth-grade boys and fifth-grade pupils of both genders](comics-subgroup-interest-gains.md) — related
 - [Comics use showed significant interaction effects with class, and with gender and class, on attitude towards reading, with better results for older girls](comics-subgroup-attitude-effects.md) — related
 - [The comics programme did not reduce gender differences in reading literacy or reading motivation](comics-no-gender-gap-reduction.md) — related
-- The Vocabulary Enrichment Full Programme showed no statistically significant impact on Year 7 pupils' reading ability in a pupil-randomised controlled trial — a broader claim this one bears on
-- The TextNow Transition Programme did not significantly improve reading comprehension at the primary-secondary transition; participating pupils made slightly less progress than controls — a broader claim this one bears on
 - [Comic reading materials improve EFL reading comprehension more than general texts and pictures](comic-materials-improve-efl-reading-comprehension.md) — related

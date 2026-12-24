@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Current UI/UX understanding gaps exist among IT students, indicating a need for structured education and specialized training
-description: Current UI/UX understanding gaps exist among IT students, indicating a need for structured education and specialized training
+title: "One small study cited in a review found that most IT students had only average or insufficient understanding of UI/UX design, weaker in production than in theory"
+description: "One small study cited in a review found that most IT students had only average or insufficient understanding of UI/UX design, weaker in production than in theory"
 id: uiux-understanding-gaps-it-students
 status: review
 generated:
@@ -21,14 +21,14 @@ sources:
     rigour: "?"
 ---
 
-# Current UI/UX understanding gaps exist among IT students, indicating a need for structured education and specialized training
+# One small study cited in a review found that most IT students had only average or insufficient understanding of UI/UX design, weaker in production than in theory
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · review `r?` · `q2`
 > **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person · recheck by 2030: baselines and conditions change
 
 ## Subclaims
-`q2 i?` IT students currently show gaps in UI/UX understanding, and the review emphasizes the need for structured education and specialized training programs to address them. [→ Pushparani MK 2025](#pushparani-mk-2025)
+`q2 i?` In a cited study of 29 students, 19.35% showed excellent understanding of UI/UX concepts and over 80% were average or insufficient, with design production below theory; the review calls for a structured, hands-on curriculum. [→ Pushparani MK 2025](#pushparani-mk-2025)
 
 ## Evidence
 
@@ -38,13 +38,11 @@ Pushparani MK, Katagi, B., Nithya Jain GS, Sudeep PM, & Varun S. (2025). A Revie
 
 `q2 · i?` · `review · r?`
 
-The review reports, from its synthesis of existing literature, "current gaps in UI/UX understanding among IT students" and the associated need for structured education and specialized training. No measurement of student understanding is printed in the framing.
+A short narrative review with no stated search method. It reports "current gaps in UI/UX understanding among IT students" and the associated need for structured education and specialized training. The gap rests on one referenced study of 29 students; the review does not say how understanding was measured.
 
 > "Additionally, the paper addresses the current gaps in UI/UX understanding among IT students, emphasizing the need for structured education and specialized training programs."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The cited 19.35% of 29 students is not a possible share of 29 (it is 6 of 31).
 
 ## Related Claims
-- Design approaches must adapt to the diverse needs of users and systems — related
-- [Design quality relates to user perception of products](design-quality-relates-user-perception.md) — related

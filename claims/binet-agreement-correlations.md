@@ -13,16 +13,16 @@ source_checked: 2026-10-24
 recheck_by: 1923
 sources:
   - id: pintner-1920
-    resource: "https://www.google.com/search?q=A+Combined+Mental-Educational+Survey+Pintner+Marshall"
-    title: "Pintner, R., and Marshall, H. (1920). A Combined Mental-Educational Survey. The Journal of Educational Psychology. https://www.google.com/search?q=A+Combined+Mental-Educational+Survey+Pintner+Marshall"
+    resource: "https://doi.org/10.1037/h0072103"
+    title: "Pintner, R., and Marshall, H. (1920). A Combined Mental-Educational Survey. The Journal of Educational Psychology. [doi:10.1037/h0072103](https://doi.org/10.1037/h0072103)"
     author: Pintner, R., and Marshall, H.
     q: 2
     i: 3
     kind: associational
     rigour: 2
   - id: pintner-1920-2
-    resource: "https://www.google.com/search?q=A+Combined+Mental-Educational+Survey+Pintner+Marshall"
-    title: "Pintner, R., and Marshall, H. (1920). A Combined Mental-Educational Survey. The Journal of Educational Psychology. https://www.google.com/search?q=A+Combined+Mental-Educational+Survey+Pintner+Marshall"
+    resource: "https://doi.org/10.1037/h0072103"
+    title: "Pintner, R., and Marshall, H. (1920). A Combined Mental-Educational Survey. The Journal of Educational Psychology. [doi:10.1037/h0072103](https://doi.org/10.1037/h0072103)"
     author: Pintner, R., and Marshall, H.
     q: 2
     i: 1
@@ -44,7 +44,7 @@ sources:
 
 ### Pintner 1920
 
-Pintner, R., and Marshall, H. (1920). A Combined Mental-Educational Survey. The Journal of Educational Psychology. https://www.google.com/search?q=A+Combined+Mental-Educational+Survey+Pintner+Marshall
+Pintner, R., and Marshall, H. (1920). A Combined Mental-Educational Survey. The Journal of Educational Psychology. [doi:10.1037/h0072103](https://doi.org/10.1037/h0072103)
 
 `q2 · i3` · `associational · r2`
 
@@ -54,7 +54,7 @@ Agreement study: 300 children from 3rd to 6th grade were tested during the same 
 
 ### Pintner 1920 (2)
 
-Pintner, R., and Marshall, H. (1920). A Combined Mental-Educational Survey. The Journal of Educational Psychology. https://www.google.com/search?q=A+Combined+Mental-Educational+Survey+Pintner+Marshall
+Pintner, R., and Marshall, H. (1920). A Combined Mental-Educational Survey. The Journal of Educational Psychology. [doi:10.1037/h0072103](https://doi.org/10.1037/h0072103)
 
 `q2 · i1` · `associational · r2`
 
@@ -69,7 +69,6 @@ In the same 300-case group, the mental-educational index correlation was .62 and
 - [The Binet-Simon scale accurately graded fairly minute individual differences in mental ability within same-age groups, as validated against teacher and principal judgments](binet-simon-grades-individual-differences.md) — related
 - [Teachers' estimates show the highest single-measure correlation with the Stanford Revision (.72, 60 cases)](teachers-estimates-highest-correlation-stanford-revision.md) — related
 - [Group scales allow examining fifty or a hundred children in an hour, whereas individual Binet testing restricts use to special cases](group-scale-throughput-versus-binet-individual.md) — related
-- Mental index ratings on the group test showed close correspondence over a two-year interval (r = .72, rank correlation .77) among 46 retested children — related
 - [The Myers Mental Measure requires only 20 minutes and is said to correlate .80 with the Standard Revision of the Binet Scale](myers-mental-measure-20-minutes-80-binet.md) — related
 - [Percentile-difference scales are crude and embody a fundamental fallacy because percentile units are not equal intervals](percentile-scales-crude-fallacy.md) — related
 - [Thorndike found correlations between Binet age and language tests higher than those between Binet age and a construction test, and therefore judged the Binet scale inadequate.](thorndike-binet-age-correlates-higher-with-language-than-construction-tests.md) — related

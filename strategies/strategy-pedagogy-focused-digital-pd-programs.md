@@ -65,9 +65,12 @@ The article's practice recommendation is structured training programs that exten
 - [Implement gamified digital assessment with orientation, facilitator preparation, and experience monitoring](educaplay-implementation-recommendations.md)
 - [Implementation recommendations: teacher training in prompt design, syllabus use rules, gradual topic-by-topic rollout, and combined traditional controls](gradual-chatbot-implementation-recommendations.md)
 - [Formally integrate and sustain digital-age teaching modules in pre-service teacher education with monitoring, capacity building, and tool provision](formal-integration-digital-age-teacher-education-strategy.md)
+- [Adopt systematic AI-chatbot practice sessions combined with guided pedagogical practices and adequate minimum technological conditions](systematic-chatbot-sessions-oral-expression-strategy.md)
+- [Build a sustained peer learning community and mentorship network to support professional development beyond the formal program](peer-learning-community-sustains-cpd.md)
+- [Pair teacher workshops with ongoing in-school mentoring during implementation of the embodied–digital module](teacher-workshops-in-school-mentoring.md)
 
 ## Examples
 -
 
 ## Key Sources
-- Ning Yulin and Danso Solomon Danquah (2023). Assessing Pedagogical Readiness for Digital Innovation: A Mixed-Methods Study. https://scholar.google.com/scholar?q=Assessing+Pedagogical+Readiness+for+Digital+Innovation
+- Ning Yulin and Danso Solomon Danquah (2023). Assessing Pedagogical Readiness for Digital Innovation: A Mixed-Methods Study. [doi:10.48550/arXiv.2502.15781](https://doi.org/10.48550/arXiv.2502.15781)

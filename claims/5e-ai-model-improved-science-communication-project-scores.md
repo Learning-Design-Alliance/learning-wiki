@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "The 5E+AI teaching model significantly improved medical students' science communication project scores compared with lecture-based instruction"
-description: "The 5E+AI teaching model significantly improved medical students' science communication project scores compared with lecture-based instruction"
+title: "Medical students taught with the 5E+AI model scored significantly higher on science communication projects than the previous semester's lecture-taught cohort"
+description: "Medical students taught with the 5E+AI model scored significantly higher on science communication projects than the previous semester's lecture-taught cohort"
 id: 5e-ai-model-improved-science-communication-project-scores
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 1
 ---
 
-# The 5E+AI teaching model significantly improved medical students' science communication project scores compared with lecture-based instruction
+# Medical students taught with the 5E+AI model scored significantly higher on science communication projects than the previous semester's lecture-taught cohort
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
@@ -45,7 +45,7 @@ Faculty-graded science communication projects in the quasi-experiment showed "si
 
 
 ## Related Claims
-- [The 5E+AI teaching model significantly improved medical students' medical knowledge test scores compared with lecture-based instruction](5e-ai-model-improved-medical-knowledge-test-scores.md) — related
-- [The 5E+AI teaching model significantly improved medical students' classroom participation scores compared with lecture-based instruction](5e-ai-model-improved-participation-scores-medical-students.md) — related
+- [Medical students taught with the 5E+AI model scored significantly higher on a medical knowledge test than the previous semester's lecture-taught cohort](5e-ai-model-improved-medical-knowledge-test-scores.md) — related
+- [Medical students taught with the 5E+AI model had significantly higher classroom participation scores than the previous semester's lecture-taught cohort](5e-ai-model-improved-participation-scores-medical-students.md) — related
 - [Students taught with the 5E+AI model reported significantly higher learning interest, self-perceived communication competence, and course satisfaction](5e-ai-model-improved-self-report-questionnaire-dimensions.md) — related
 - [The 5E intervention produced no significant differences on any of the three attitude-scale subfactors](5e-attitude-scale-no-significant-differences.md) — related

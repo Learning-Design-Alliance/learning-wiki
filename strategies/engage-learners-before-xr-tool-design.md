@@ -39,7 +39,7 @@ The review criticizes the included studies for not engaging nurses and midwives 
 
 ## Claims
 
-- [Learners valued safe, repeatable, nonjudgmental AI practice environments that reduced anxiety and bridged the theory-practice gap](../claims/ai-simulation-safe-practice-environments.md) [+M]
+- [In qualitative studies, learners valued safe, repeatable, nonjudgmental AI practice environments and said they felt less anxious and better able to bridge theory and practice](../claims/ai-simulation-safe-practice-environments.md) [+M]
 
 ## Related Strategies
 

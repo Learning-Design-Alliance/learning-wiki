@@ -17,7 +17,7 @@ sources:
 # Deliver DST-based video lectures through a flipped classroom sequence of pre-test, self-paced video viewing, and post-test
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 4 claims (3 for, 1 against) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 4 claims rest on one study
+> **Evidence** · 3 claims (2 for, 1 against) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 3 claims rest on one study
 
 ## Description
 The article's implementable recipe: students receive a YouTube and Google Drive link to a short DST video before class and "can watch the video wherever they are comfortable and available to watch"; the instructor gathers pre-test data one week before post-test collection, delivers the lesson in the flipped model, then assesses retention with a multiple-choice post-test. This sequence operationalizes the flipped classroom for contexts with limited technology.
@@ -38,8 +38,7 @@ The article's implementable recipe: students receive a YouTube and Google Drive 
 
 ## Claims
 
-- [DST-based instruction was reported to facilitate a conducive flipped-classroom learning environment in which student academic performance was enhanced](../claims/dst-facilitated-flipped-environment-performance.md) [+W]
-- [Flipped classroom instruction backed by digital storytelling lectures significantly improved K-12 physics post-test achievement compared with pre-test performance](../claims/dst-flipped-classroom-improved-physics-achievement.md) [+W]
+- [Physics scores rose significantly from pre-test to post-test in a class taught with flipped digital storytelling lectures, and also in the conventionally taught comparison class](../claims/dst-flipped-classroom-improved-physics-achievement.md) [+W]
 - [Students found the flipped classroom and DST technique difficult due to non-availability of tech gadgets and limited understanding of technology, and group work proved difficult](../claims/dst-flipped-implementation-difficulties.md) [-W]
 - [The experimental group's post-test mean (6.41) exceeded its pre-test mean (2.28), while the control group moved only from 2.22 to 3.47](../claims/dst-flipped-posttest-mean-gain-descriptive.md) [+W]
 

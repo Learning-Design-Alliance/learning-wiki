@@ -64,4 +64,3 @@ Same conference report section on predictive value of tests; recommendation-lett
 
 
 ## Related Claims
-- IQ is only approximately constant across successive examinations, with first-to-fifth IQ correlation of +0.82 and prediction error of 4 to 7 points — related

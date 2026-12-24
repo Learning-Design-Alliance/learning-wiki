@@ -47,5 +47,5 @@ Randomized experiment in a third-year PharmD course; midpoint peer feedback comm
 
 ## Related Claims
 - [AI-assisted comments far more often met all three TGAP criteria simultaneously than self-generated comments](ai-comments-more-often-meet-all-tgap-criteria.md) — related
-- [A significantly larger proportion of AI-assisted feedback provided specific comments on strengths, areas for improvement, and gaps than self-generated feedback](ai-feedback-larger-proportion-specific-comments.md) — related
+- [AI-assisted peer feedback more often gave specific comments on strengths and next steps, and more often mentioned a gap at all, than self-generated feedback](ai-feedback-larger-proportion-specific-comments.md) — related
 - [Business Writing students valued AI feedback for higher-order and sentence-level comments but found it sometimes too general, while appreciating peers' contextual knowledge](business-writing-students-value-ai-feedback-but-find-it-general.md) — related

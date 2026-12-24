@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Two case groups showed difficulties in the generating-alternatives step, producing fewer solution proposals in the last grand design challenge than in earlier ones
-description: Two case groups showed difficulties in the generating-alternatives step, producing fewer solution proposals in the last grand design challenge than in earlier ones
+title: "Two case groups produced fewer solution proposals in the last grand design challenge than in earlier ones, which the authors read as difficulty for one group and left open for the other"
+description: "Two case groups produced fewer solution proposals in the last grand design challenge than in earlier ones, which the authors read as difficulty for one group and left open for the other"
 id: dbl-case-generating-alternatives-difficulties
 status: review
 generated:
@@ -28,7 +28,7 @@ sources:
     rigour: 1
 ---
 
-# Two case groups showed difficulties in the generating-alternatives step, producing fewer solution proposals in the last grand design challenge than in earlier ones
+# Two case groups produced fewer solution proposals in the last grand design challenge than in earlier ones, which the authors read as difficulty for one group and left open for the other
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r1` · `q1`
@@ -36,7 +36,7 @@ sources:
 
 ## Subclaims
 `q1 i?` The Sun group generated three suggestions in the second grand design challenge, two in the third, and one in the last, which the authors read as difficulty generating alternatives. [→ Esra Bozkurt Altan 2018](#esra-bozkurt-altan-2018)
-`q1 i?` The Rock group proposed 2, then 3, then 3, and finally a single solution suggestion across the four activities. [→ Esra Bozkurt Altan 2018 (2)](#esra-bozkurt-altan-2018-2)
+`q1 i?` The Rock group proposed 2, then 3, then 3, and finally a single solution suggestion across the four activities; the authors say this may mean no development in the step, or that the one solution was found strong enough. [→ Esra Bozkurt Altan 2018 (2)](#esra-bozkurt-altan-2018-2)
 
 ## Evidence
 

@@ -47,7 +47,6 @@ Scoring analysis in the validation study: two raters independently coded 20% of 
 
 ## Related Claims
 - [Inter-rater reliability was high for both Team OSCE (Kappa 0.80 pre, 0.76 post) and TPOT (ICC 0.94 pre, 0.93 post)](ipstar-interrater-reliability.md) — related
-- Blinded independent radiographic assessment of implant alignment showed good or excellent interrater agreement, with ICC ranging from 0.77 to 0.96 — related
 - [Most variables of the START-Play fidelity measure show good to excellent interrater reliability, with ICCs ranging from 0.77 to 0.95](start-play-fidelity-icc-077-095.md) — related
 - [In Study 2, inter-rater agreement for rating creative problem solving ideas was good to excellent across indicators](cps-idea-ratings-good-excellent-interrater-agreement.md) — related
 - [Inter-assessor agreement on OSCE scores is substantial, with a pooled intraclass correlation coefficient of 0.77](pt-osce-icc-assessors-substantial.md) — related
@@ -56,3 +55,4 @@ Scoring analysis in the validation study: two raters independently coded 20% of 
 - [Rater reliability was good for the adapted checklist, and objective and subjective scores correlated strongly](adapted-checklist-irr-and-score-coherence.md) — related
 - [A 10-item virtual case-based decision-making assessment tool shows good inter-rater agreement between two independent assessors (ICC 0.742)](virtual-case-tool-icc-0742.md) — related
 - [Assessment of simulated endoscopy performance shows high inter-rater reliability for success classifications and time measures](high-inter-rater-reliability-endoscopy-assessment.md) — related
+- [Inter-rater agreement across the four practical v-OSCE stations is good to excellent (ICC 0.83–0.93)](vosce-inter-rater-agreement-practical-stations.md) — related

@@ -65,7 +65,6 @@ Bivariate comparisons (chi-square and Kruskal-Wallis tests) between the poor aca
 - [Persistent sleep problems (DIMS at both ages 7–9 and 11–13) are associated with higher odds of poor academic performance even after adjusting for mental health, gender, pubertal status and SES (observational; cannot show cause)](persistent-dims-poor-academic-performance.md) — related
 - [The association between sleep problems and poor school performance is partly mediated by children's internalizing and externalizing mental health problems, with a direct effect remaining only for persistent DIMS](dims-mediated-by-mental-health.md) — related
 - [Concurrent sleep problems at age 11–13 do not increase the risk of poor academic performance after controlling for mental health problems](concurrent-dims-no-adjusted-risk.md) — related
-- Pubertal timing shows no association with accelerated biological age in children, but more advanced pubertal development relates to a faster pace of aging and higher inflammation — related
 - [Improving parental mental health in general may not in itself improve children's educational outcomes](improving-parental-mental-health-may-not-improve-achievement.md) — related
 - [Early marriage is associated with poorer academic performance and higher chronic absenteeism among female Haor students](early-marriage-poorer-performance-absenteeism-female-students.md) — related
 - [A higher share of study hours missed because of mental health problems was associated with lower academic performance](absenteeism-mental-health-academic-decrease.md) — related

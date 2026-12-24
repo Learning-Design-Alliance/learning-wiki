@@ -69,6 +69,7 @@ Social interaction around text is a core driver of reading engagement and volume
 - [Include illustrated comic books in self-directed reading schemes](comic-books-self-directed-reading.md)
 - [Integrate discussion-based methods into a mandatory basal curriculum when it cannot be changed](integrate-discussion-into-basal-curriculum.md)
 - [Use short reading passages from supplementary books as springboards for integrated skills practice (retelling, summarizing, role play)](supplementary-passages-integrated-skills-practice.md)
+- [Recommendations: target weak CRSE dimensions (difficulty, research) and low reading-culture habits through clubs, research activities, group/project work and post-reading questioning](reading-culture-crse-support-recommendations.md)
 
 ## Related Elements
 - [Class Discussion](../elements/class-discussion.md) — the core interaction format for the sharing phase

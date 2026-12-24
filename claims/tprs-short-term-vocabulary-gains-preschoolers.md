@@ -50,3 +50,4 @@ Pretest-treatment-immediate posttest study with 19 four-year-olds in a Turkish k
 ## Related Claims
 - [Four-year-olds taught L2 vocabulary with TPRS largely retained it on delayed posttests two weeks later, in a single-group study with no control group](tprs-long-term-vocabulary-retention-preschoolers.md) — related
 - [Receptive test means were higher than productive test means on immediate and delayed administrations during TPRS instruction among very young learners, in a single-group pre-post study with no comparison group](tprs-receptive-outperforms-productive-preschoolers.md) — related
+- [A four-week intervention yielded gains in receptive but not overall expressive vocabulary, consistent with receptive knowledge responding faster to short-term instruction](receptive-responds-faster-than-expressive-short-interventions.md) — related

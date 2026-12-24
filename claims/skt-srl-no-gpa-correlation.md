@@ -1,7 +1,7 @@
 ---
 type: claim
-title: SKT-SRL scores did not correlate significantly with high school GPA in the pilot and validation studies
-description: SKT-SRL scores did not correlate significantly with high school GPA in the pilot and validation studies
+title: "SKT-SRL scores did not correlate significantly with high school GPA in the pilot and first validation study, and correlated only weakly in the larger second one (r = -.19, higher scores with better grades)"
+description: "SKT-SRL scores did not correlate significantly with high school GPA in the pilot and first validation study, and correlated only weakly in the larger second one (r = -.19, higher scores with better grades)"
 id: skt-srl-no-gpa-correlation
 status: review
 generated:
@@ -30,7 +30,7 @@ sources:
     rigour: 3
 ---
 
-# SKT-SRL scores did not correlate significantly with high school GPA in the pilot and validation studies
+# SKT-SRL scores did not correlate significantly with high school GPA in the pilot and first validation study, and correlated only weakly in the larger second one (r = -.19, higher scores with better grades)
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · design `r3` · `q2`
@@ -58,7 +58,7 @@ Laura Dörrenbächer-Ulrich, Jörn R. Sparfeldt, Franziska Perels. (2024). Knowi
 
 `q2 · i?` · `design · r3`
 
-Validation Study 1 (N = 99) replicated the null relationship between SKT-SRL scores and GPA, contrary to the hypothesis of low-to-moderate correlations.
+Validation Study 1 (N = 99) replicated the null relationship between SKT-SRL scores and GPA, contrary to the hypothesis of low-to-moderate correlations. In Validation Study 2 (N = 207) the total score did correlate with GPA (r = -.19, p < .01; 1 is the best grade), as did the metacognitive subscale (r = -.18).
 
 > "Furthermore, the SKT-SRL scores did not correlate significantly with high school GPA."
 

@@ -1,7 +1,7 @@
 ---
 type: claim
-title: The NBI model produced a statistically significant multivariate effect on poetry writing quality and 21st-century skills compared with conventional inquiry-based instruction
-description: The NBI model produced a statistically significant multivariate effect on poetry writing quality and 21st-century skills compared with conventional inquiry-based instruction
+title: "Poetry writing scores and self-rated 21st-century skills, taken together, differed significantly between students taught with Networked-Based Inquiry and students taught with conventional inquiry-based instruction"
+description: "Poetry writing scores and self-rated 21st-century skills, taken together, differed significantly between students taught with Networked-Based Inquiry and students taught with conventional inquiry-based instruction"
 id: nbi-significant-multivariate-effect-poetry-4c
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 2
 ---
 
-# The NBI model produced a statistically significant multivariate effect on poetry writing quality and 21st-century skills compared with conventional inquiry-based instruction
+# Poetry writing scores and self-rated 21st-century skills, taken together, differed significantly between students taught with Networked-Based Inquiry and students taught with conventional inquiry-based instruction
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
@@ -28,7 +28,7 @@ sources:
 > **Design limits** · Kurniawan P 2026: groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-23)
 
 ## Subclaims
-`q3 i?` MANOVA indicated a statistically significant multivariate intervention effect (p < 0.05) across poetry quality and 4C outcomes. [→ Kurniawan P 2026](#kurniawan-p-2026)
+`q3 i?` MANOVA indicated a statistically significant multivariate difference between the two groups (p < 0.05) across rubric-scored poetry quality and self-rated 4C skills. [→ Kurniawan P 2026](#kurniawan-p-2026)
 
 ## Evidence
 
@@ -46,9 +46,9 @@ Quasi-experimental pretest-posttest study with 120 undergraduates (n=60 experime
 
 
 ## Related Claims
-- [All four 4C dimensions showed statistically significant differences favoring NBI, with the largest gains in Collaboration and Critical Thinking](nbi-4c-largest-collaboration-critical-thinking.md) — a narrower finding that bears on this claim
+- [Undergraduates taught poetry with Networked-Based Inquiry rated themselves significantly higher than a comparison group on all four 4C skills, with the largest differences in Collaboration and Critical Thinking](nbi-4c-largest-collaboration-critical-thinking.md) — a narrower finding that bears on this claim
 - [Qualitative findings indicate NBI fostered ecological agency, peer negotiation of meaning, and iterative draft refinement in networked poetry learning](nbi-ecological-agency-qualitative.md) — related
 - [Experimental students gained more in poetry writing quality than control students (means rising from 64.20 to 86.50 versus 63.80 to 72.10)](nbi-poetry-writing-gain-exceeds-control.md) — a narrower finding that bears on this claim
-- [Rasch analysis showed consistent positive shifts in person ability logits across all four 4C dimensions, strongest for information synthesis and peer-feedback responsiveness](rasch-logit-gains-across-4c.md) — related
-- [Networked-based Inquiry produces significantly higher 21st-century skills than inquiry-based learning in senior high school physics](networked-based-inquiry-higher-21st-century-skills-than-inquiry.md) — related
+- [Students' self-rated 4C skills shifted upward from before to after a Networked-Based Inquiry poetry course (Rasch person logits), most for information synthesis and responsiveness to peer feedback](rasch-logit-gains-across-4c.md) — related
+- [Senior high school physics students taught with Networked-based Inquiry were rated higher on 21st-century skills than comparison classes taught with inquiry-based learning](networked-based-inquiry-higher-21st-century-skills-than-inquiry.md) — related
 - [21st-century skills under Networked-based Inquiry do not differ significantly across high, moderate, and low school categories](networked-inquiry-no-school-category-difference.md) — related

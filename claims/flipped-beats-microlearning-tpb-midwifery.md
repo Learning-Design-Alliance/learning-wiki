@@ -1,7 +1,7 @@
 ---
 type: claim
-title: The flipped classroom produced significantly higher post-intervention scores than microlearning for attitude, perceived behavioral control, and behavioral intention regarding sexual counseling
-description: The flipped classroom produced significantly higher post-intervention scores than microlearning for attitude, perceived behavioral control, and behavioral intention regarding sexual counseling
+title: "Midwifery students at a flipped-classroom campus reported higher post-intervention attitude, perceived behavioral control and behavioral intention toward sexual counseling than students at a microlearning campus"
+description: "Midwifery students at a flipped-classroom campus reported higher post-intervention attitude, perceived behavioral control and behavioral intention toward sexual counseling than students at a microlearning campus"
 id: flipped-beats-microlearning-tpb-midwifery
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 1
 ---
 
-# The flipped classroom produced significantly higher post-intervention scores than microlearning for attitude, perceived behavioral control, and behavioral intention regarding sexual counseling
+# Midwifery students at a flipped-classroom campus reported higher post-intervention attitude, perceived behavioral control and behavioral intention toward sexual counseling than students at a microlearning campus
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`

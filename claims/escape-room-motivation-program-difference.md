@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Residents at Prisma reported higher motivation for the escape room than the lecture, while UCI residents rated the formats equivalently
-description: Residents at Prisma reported higher motivation for the escape room than the lecture, while UCI residents rated the formats equivalently
+title: "Residents at Prisma reported higher enjoyment of the escape room than the lecture, while UCI residents' enjoyment ratings did not differ significantly"
+description: "Residents at Prisma reported higher enjoyment of the escape room than the lecture, while UCI residents' enjoyment ratings did not differ significantly"
 id: escape-room-motivation-program-difference
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 1
 ---
 
-# Residents at Prisma reported higher motivation for the escape room than the lecture, while UCI residents rated the formats equivalently
+# Residents at Prisma reported higher enjoyment of the escape room than the lecture, while UCI residents' enjoyment ratings did not differ significantly
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
@@ -37,7 +37,7 @@ Dimeo SP, Astemborksi C, Smart J, Jones EL. (2022). A Virtual Escape Room versus
 
 `q2 · i?` · `causal · r1`
 
-IMI interest/enjoyment subscale administered after both activities to 30 residents. The article reports Prisma's "significant difference in the median score of 6 for the escape room format vs 3.5 for the lecture format"; only medians and p-values were printed, no effect size.
+IMI interest/enjoyment subscale administered after both activities to 30 residents. The article reports Prisma's "significant difference in the median score of 6 for the escape room format vs 3.5 for the lecture format"; only medians and p-values were printed, no effect size. In Table 2, UCI residents did rate the escape room as more fun to do (median 5 vs 4, p = 0.02).
 
 > "Learners at UCI responded to the question “I enjoyed the activity very much” with a median score of 5 for both the escape room and lecture formats (p = 0.1434), whereas Prisma reported a significant difference in the median score of 6 for the escape room format vs 3.5 for the lecture format (p = 0.0145)."
 
@@ -46,5 +46,5 @@ IMI interest/enjoyment subscale administered after both activities to 30 residen
 
 ## Related Claims
 - [Prisma residents rated the escape room as significantly more attention-holding than the lecture, while UCI ratings did not differ](escape-room-attention-holding-prisma-only.md) — related
-- [A virtual escape room improved EM residents' knowledge more than a lecture, but motivation advantages varied by site](virtual-escape-room-versus-lecture-resident-knowledge.md) — possibly the same claim (merge candidate)
+- [EM residents' knowledge rose after a virtual escape room but not significantly after a lecture on the same topics, and motivation favoured the escape room at only one of two sites](virtual-escape-room-versus-lecture-resident-knowledge.md) — possibly the same claim (merge candidate)
 - [Emergency medicine residents showed significant pre-to-post quiz gains on escape-room content but not on lecture content at both programs](virtual-escape-room-knowledge-gains-over-lecture.md) — related

@@ -55,3 +55,4 @@ Analysis of students' end-of-term reflective essays (written by choice of a quan
 - [Instructors most often named quantum information, entanglement, the EPR paradox and Bell inequality as contemporary topics, but reported limited course time](qm-contemporary-topics-limited-course-time.md) — related
 - [Students selected open-inquiry experiments more frequently than other experiments when choosing a culminating report topic](students-prefer-open-inquiry-experiments.md) — related
 - [Pilot reflections showed GTAs preferred practical, directly applicable topics over theoretical or career-irrelevant ones](gtas-prefer-practical-preparation-topics.md) — related
+- [The two-state context chosen to teach quantum measurement (single photon, polarization or double-well potential) influences secondary students' conceptual development](experimental-context-choice-influences-quantum-conceptual-development.md) — related

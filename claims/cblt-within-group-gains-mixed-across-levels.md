@@ -77,3 +77,5 @@ Paired-samples t-test on overall comprehension (composite of the three subscales
 - [Reading strategies training also improves inferential reading comprehension of elementary-proficiency EFL vocational students](strategies-training-improves-inferential-comprehension-efl.md) — related
 - [Saudi young EFL learners taught reading with talking story books significantly outperformed control-group peers on the combined reading comprehension measures](talking-story-books-manova-omnibus-significant.md) — related
 - [The formative-assessment group improved significantly from pre-test to post-test while the control group did not](formative-group-pre-post-gain-significant-control-not.md) — related
+- [A Voscreen-taught EFL section outscored a traditionally taught section on literal, inferential and critical reading, with the largest differences at the inferential and critical levels](voscreen-reading-subskills-effects.md) — related
+- [Indonesian ninth-grade EFL students' reading comprehension scores rose slightly over three weeks of lessons using multimedia with local cultural content (84.0 to 86.8)](multimedia-local-culture-reading-comprehension-gain.md) — related

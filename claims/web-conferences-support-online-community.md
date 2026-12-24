@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Fortnightly web conferences with open-ended discussion supported students' academic and social engagement and community formation"
-description: "Fortnightly web conferences with open-ended discussion supported students' academic and social engagement and community formation"
+title: "Teachers of one redesigned online unit judged that fortnightly web conferences with open-ended discussion engaged students in the content and helped form their learning community"
+description: "Teachers of one redesigned online unit judged that fortnightly web conferences with open-ended discussion engaged students in the content and helped form their learning community"
 id: web-conferences-support-online-community
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 2
 ---
 
-# Fortnightly web conferences with open-ended discussion supported students' academic and social engagement and community formation
+# Teachers of one redesigned online unit judged that fortnightly web conferences with open-ended discussion engaged students in the content and helped form their learning community
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r2` · `q2`
 > **Currency** · newest study 2014 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Fortnightly web conferences, refocused from assessment talk to open-ended conversation, were highly successful in engaging students in content and forming their learning community. [→ Pittaway 2014](#pittaway-2014)
+`q2 i?` Fortnightly web conferences, refocused from assessment talk to open-ended conversation, were judged by the authors to be highly successful in engaging students in content and forming their learning community. [→ Pittaway 2014](#pittaway-2014)
 
 ## Evidence
 
@@ -51,7 +51,7 @@ Qualitative finding from student comments in web conference sessions collected a
 
 - [Productive collaboration norms in mathematics PLC fall into three categories, with trust norms acting as prerequisites for critical inquiry, and develop over time](plc-norms-three-categories-trust-prerequisite.md) — the general claim this finding bears on, with the studies behind it
 - [In web-based high-school distance education, e-teachers widened the object of their teaching activity toward more independent and engaged forms of learning](e-teachers-widen-object-toward-independent-learning.md) — related
-- [The redesigned unit promoted engagement across all five elements of the Engagement Framework, including professional relevance rated 4.86 on SETL](redesigned-unit-engaged-all-framework-elements.md) — a broader claim this one bears on
+- [Students in one redesigned online unit showed or reported engagement across all five elements of the Engagement Framework, including professional relevance rated 4.86 out of 5](redesigned-unit-engaged-all-framework-elements.md) — a broader claim this one bears on
 - [Participants identified assessment redesign approaches for helping all students feel successful, centering relevance, lowered stakes, choice, emotional support, and preparation](assessment-redesign-insights-tlc-convening.md) — related
 - [Some classroom discussion approaches improve text comprehension, but gains are not uniform across approaches and more student talk alone does not produce them](structured-discussion-methods-improve-comprehension.md) — related
 - [Human embodiment in video: perceived social presence benefits learning ratings, but instructor-face inclusion shows no significant learning-performance difference, and learners prefer human over robot presenters with mixed recall](human-embodiment-video-presence-effects.md) — related

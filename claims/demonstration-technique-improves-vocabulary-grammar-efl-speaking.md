@@ -53,8 +53,6 @@ True-experimental study with 32 experimental (class IIA) and 32 control (class I
 - [After demonstration-technique treatment, students were more active and more confident expressing their ideas than at pre-test](demonstration-treatment-increased-activity-confidence.md) — related
 - [WSDC debate instruction significantly improved tenth-grade EFL students' speaking skill achievement within the experimental group](wsdc-debate-improves-efl-speaking-skill.md) — related
 - [The experimental group's speaking scores improved significantly from pretest to posttest after metadiscourse instruction](experimental-group-speaking-prepost-gain.md) — related
-- The experimental group shows significant within-group gains from pre-test to post-test in speaking skill. — related
-- The treatment group's vocabulary size increased significantly from pre-test to post-test, by about 17 correct answers — related
 - [Experimental group showed significant pre-to-post gains on vocabulary test score](experimental-group-pre-post-vocabulary-gains.md) — related
 - [Direct vocabulary learning strategies (Structured Reviewing and Using Mechanical Techniques) significantly improve vocabulary acquisition of pre-intermediate EFL learners](direct-strategies-improve-vocabulary-acquisition-pre-intermediate.md) — related
 - [Flipped instruction is most effective for writing outcomes and least conclusively effective for vocabulary/grammar outcomes](flipped-instruction-writing-speaking-strongest.md) — related

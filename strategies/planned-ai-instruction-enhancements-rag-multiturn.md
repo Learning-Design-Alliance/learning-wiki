@@ -47,6 +47,7 @@ The authors outline future iterations of the instructional assistant: interactiv
 - [Refine AI multimodal feedback by enhancing explanation clarity, building trust mechanisms, adding adaptive scaffolding, and extending feedback channels](refine-ai-multimodal-feedback-clarity-trust-scaffolding.md)
 - [Future course evolution: multimodal integration, agent-based systems, responsible AI, and industry partnerships](future-directions-multimodal-agents-responsible-ai.md)
 - [Use POP cycles (prompt–output–prompt) with retrieval-augmented generation as the vehicle for exercising human core competencies in the GAI medium](pop-cycle-rag-human-core-vehicle.md)
+- [Deliver videography content through chatbot conversations, guided exercises, and real-world simulations](chatbot-conversation-exercise-simulation-strategy.md)
 
 ## Examples
 -

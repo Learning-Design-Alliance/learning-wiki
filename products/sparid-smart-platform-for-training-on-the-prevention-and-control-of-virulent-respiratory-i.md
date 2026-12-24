@@ -13,7 +13,7 @@ generated:
 # SPARID (Smart Platform for Training on the Prevention and Control of Virulent Respiratory Infectious Diseases) virtual training platform
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 2 claims (2 for) · 1 study (1 causal), `q3` · 0 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q3` · 0 of 1 report an effect size · 1 claim rests on one study
 
 ## Description
 A virtual simulation platform developed for self-directed training of medical staff in correct personal protective equipment donning and doffing and respiratory-infection prevention and control.
@@ -24,7 +24,6 @@ A virtual simulation platform developed for self-directed training of medical st
 
 ### Claims
 - [Medical staff trained with the SPARID virtual hybrid format scored significantly higher on PPE donning and doffing skills than staff trained with passive video self-learning, both groups sharing the same face-to-face practice](../claims/sparid-hybrid-higher-ppe-skills.md) [+M]
-- [Training satisfaction was significantly higher among medical staff in the SPARID virtual hybrid group than in the passive-video control group](../claims/sparid-hybrid-higher-satisfaction.md) [+M]
 
 ## Related Products and Programmes
 -

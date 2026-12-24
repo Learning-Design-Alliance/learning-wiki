@@ -45,7 +45,4 @@ Linear mixed effects models on residualized connectivity change in the ABCD samp
 
 
 ## Related Claims
-- Income-to-needs shows no significant association with changes in within-network connectivity when parental education and neighborhood disadvantage are accounted for — related
-- Greater neighborhood disadvantage is associated with lower increases in cingulo-opercular, default mode, and visual network connectivity and greater decreases in retrosplenial temporal connectivity — related
 - [Greater increases in within-sensorimotor-hand connectivity mediate the association between lower parental educational attainment and lower school grades three years later](smh-connectivity-change-mediates-education-grades.md) — related
-- Within-network functional connectivity increases in most brain networks from age 10 to 12 but decreases in the retrosplenial temporal, salience, and ventral attention networks — a broader claim this one bears on

@@ -65,10 +65,8 @@ Tukey multiple-comparison post-hoc test on the same post-test data. Mean differe
 
 
 ## Related Claims
-- Both ABSL and traditionally taught groups showed statistically significant pre-test to post-test achievement gains in probability — related
-- Pre-service teachers taught probability with the ABSL approach achieved significantly higher post-test scores than those taught with traditional methods — related
 - [Summative academic performance in the AI-supported Reproduction module does not significantly differ from traditionally taught modules](no-significant-summative-performance-difference-ai-module.md) — related
 - [Seventh-grade social studies students using an interactive e-book achieved significantly higher post-test knowledge scores than students using printed textbooks](interactive-ebook-higher-posttest-social-studies.md) — related
 - [Fifteen of 19 studies showed statistically significant posttest differences favoring AI groups, with effect sizes ranging from g = –0.244 to g = 6.470](ai-effect-sizes-favor-experimental-groups-forest-plot.md) — a broader claim this one bears on
-- [Experimental-group students achieve significantly higher academic performance than controls, with a large effect size](ei-integration-does-not-harm-academic-performance.md) — related
+- [Trainee teachers whose course included an emotional intelligence programme scored higher on the course content test than those without it (d = 1.30)](ei-integration-does-not-harm-academic-performance.md) — related
 - [Seventh-grade students taught social studies via IVR field trips attained significantly higher academic achievement than students taught identical content conventionally](ivr-field-trip-higher-social-studies-achievement.md) — related

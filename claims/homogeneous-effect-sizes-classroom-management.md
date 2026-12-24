@@ -42,7 +42,7 @@ Homogeneity testing within the same random-effects meta-analysis of 12 effect si
 > "The test for homogeneity was not statistically significant for ICC=.05 (Q= 13.72, df = 11, p = .25) or for ICC=.10 (Q= 10.67, df = 11, p = .47) and therefore failed to reject the hypothesis that the sample of effect sizes are homogeneous"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The conclusion that all 12 studies favoured treatment contradicts the printed effect-size range (-0.05 to 1.74). Qbetween = .07 (df 1) is printed with p = .54, the same p as for Q = .38; it would be about .79. In Table 2 the 'Other' SE (.29) does not match its z (6.36).
 
 ## Related Claims
 - [Manualized COMP programs and other classroom management approaches do not differ significantly in effectiveness](comp-no-different-from-other-classroom-management.md) — related

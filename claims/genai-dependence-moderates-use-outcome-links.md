@@ -68,3 +68,4 @@ Simple-slopes analysis at −1 SD, mean, and +1 SD of dependence (Figure 3). For
 - [GenAI use is positively associated with self-reported critical-thinking disposition among business students only in the adjusted structural model, with a near-zero zero-order correlation](genai-use-adjusted-positive-ct-disposition.md) — related
 - [Self-reported critical-thinking disposition is positively associated with self-perceived employability among business students](ct-disposition-positive-employability.md) — related
 - [Higher learned dependency weakens sensitivity to information accuracy (negative accuracy × dependency interaction)](dependency-weakens-trust-calibration.md) — related
+- [Critical-thinking and emotional-education scores predict ethical judgment less strongly among students who rely more on emotional information (interaction βs −0.13 and −0.16)](eip-negative-moderation-intervention.md) — related

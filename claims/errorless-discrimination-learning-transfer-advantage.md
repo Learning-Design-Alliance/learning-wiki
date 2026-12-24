@@ -9,7 +9,7 @@ generated:
   at: 2026-09-27
 evidence_strength: weak
 newest_evidence: 1966
-source_checked: 2026-11-05
+source_checked: 2026-12-23
 sources:
   - id: glaser-1966
     resource: "https://eric.ed.gov/?id=ED010518"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · theoretical `r3` · `q2`
-> **Currency** · newest study 1966 · checked against its sources 2026-11-05 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 1966 · checked against its sources 2026-12-23 (automated, 1 of 1 entry) · not reviewed by a person
 > **Evidence quality** · No study behind this claim is a peer-reviewed article with a DOI: it rests on an ERIC document (a report, conference paper or thesis). It is kept because 3 design pages cite it; treat it as a lead to check, not an established finding.
 
 ## Subclaims
@@ -55,5 +55,4 @@ The paper reports Terrace's errorless-learning demonstrations with pigeons on re
 - [Knowing what not to do does not suffice for knowing what to do: spot-explain-fix improved design critique and error anticipation but produced weaker near and far transfer than deliberate erring and no far-transfer advantage over errorless practice](negative-knowledge-insufficient-for-far-transfer.md) — related
 - [Both errorful learning methods improve design critique (understanding the indeterminacy of invalid experiments) equally, outperforming errorless practice](errorful-learning-improves-design-critique.md) — related
 - [Experimental studies report transfer of training across diverse operations, from sensory discrimination to memorizing](transfer-of-training-diverse-operations-review.md) — a broader claim this one bears on
-- Prolonged practice yields no evidence of improvement in discrimination for the intensity of sound — reports the opposite
 - [Near-errorless learning: participants acquiring procedural knowledge under accuracy instructions learned despite minimizing response errors](response-errors-not-needed-procedural-learning.md) — related

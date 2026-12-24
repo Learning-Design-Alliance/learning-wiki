@@ -78,6 +78,8 @@ Parent workshops work when they change what parents *do*, not just what they kno
 - [Teach-model-coach-review parent training cycle delivered via weekly telepractice](teach-model-coach-review-telepractice-parent-training.md)
 - [Support home math game interventions with in-person training, materials binders, incentives, and customized weekly text reminders](home-math-intervention-implementation-supports.md)
 - [Deliver structured, play-based math activities at home with guided parental involvement](structured-home-based-math-with-parent-involvement.md)
+- [Deliver combined motor interventions through a kindergarten training plus home extension model with parental coaching](kindergarten-home-extension-combined-motor-intervention.md)
+- [Daily positive suggestion by parents during mathematics homework](daily-parental-positive-suggestion-math-tutoring.md)
 
 ## Examples
 - **Dialogic reading workshops** based on Whitehurst's shared-reading research: parents learn to ask expansion questions ("What happened next? Why?") during read-alouds; randomized trials show gains in children's expressive language when parents are trained with modeling and feedback.

@@ -47,7 +47,6 @@ Qualitative content analysis of semi-structured interviews with six experimental
 ## Related Claims
 - [Argumentation-based learning activities did not produce a statistically significant difference in 7th graders' conceptual understanding of Force and Motion compared with regular instruction](argumentation-no-significant-conceptual-understanding-gain-force-motion.md) — related
 - [Students in computer-based inquiry environments still held misconceptions about force and energy after instruction](persistent-misconceptions-computer-based-ibl.md) — related
-- [Students reported that the virtual-lab lesson made learning fun, helped them figure out concepts themselves, and supported thinking like real scientists](students-report-simulation-lesson-fun-and-concept-figuring.md) — related
 - [Neither group showed a statistically significant pre-to-post change in Force and Motion misconceptions over the five-week unit](no-significant-prepost-fmct-change-either-group.md) — related
 - [Middle school students in inquiry-based computer-based learning environments gain more conceptual understanding of force and energy than peers in regular inquiry-based classrooms](computer-based-ibl-greater-conceptual-understanding-gains.md) — related
 - [Natural-monument misconceptions (e.g., \"It is the name used for mausoleums\") were largely eliminated post-test, with 18 experimental and 12 control students reaching complete understanding](natural-monument-misconceptions-eliminated-posttest.md) — related

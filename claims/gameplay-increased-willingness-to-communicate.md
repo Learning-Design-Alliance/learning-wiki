@@ -49,7 +49,7 @@ Interview-based study of five students' willingness to communicate (WTC) in Engl
 - [Studies directly measuring WTC consistently report positive effects of AI on EFL learners' WTC across tool types, contexts, and age groups](ai-directly-enhances-efl-wtc.md) — the general claim this finding bears on, with the studies behind it
 - [Gameplay changed students' perceptions of themselves as learners and their learning practice](gameplay-changed-learner-self-perceptions.md) — related
 - [Gameplay lowered participants' affective barriers to learning English in a fifteen-week game-based program](gameplay-lowered-affective-barriers-learning.md) — related
-- Individual WTC variables (confidence, motivation, perceived performance, anxiety) correlate positively with overall WTC throughout interpersonal audio discussion activities — related
 - [Participation in interpersonal audio discussions produced no statistically significant changes in overall willingness to communicate, though most students reported unchanged or increased WTC](audio-discussions-no-significant-wtc-change.md) — reports the opposite
 - [Lower communication anxiety combined with higher perceived communicative competence is positively correlated with L2 willingness to communicate](anxiety-competence-wtc-correlation.md) — related
 - [A digital board game for genuine communication improved EFL students' learning performance](digital-board-game-efl-performance.md) — related
+- [A strategy-embedded collaborative board game produced larger short-term grammar gains and more favourable motivation and anxiety changes than individual textbook self-study among international L2 English students](strategy-embedded-board-game-beats-textbook-grammar-self-study.md) — related

@@ -37,7 +37,7 @@ Singh DB, Dangi Y, Pandey B, Sapkota B, Gyanwali P. (2026). Assessing the compar
 
 `q3 · i?` · `causal · r1`
 
-Wilcoxon signed-rank analysis of the B.Pharm control cohort (n = 17) within the same quasi-experimental design. The article reports "B.Pharm students showed no significant change" with medians 41.7 to 42.6 and p = 0.352; no effect size is printed for this null finding, so equivalence was not tested.
+Wilcoxon signed-rank analysis of the B.Pharm control cohort (n = 17) within the same quasi-experimental design. The article reports "B.Pharm students showed no significant change" with medians 41.7 to 42.6 and p = 0.352; Table 4 prints r = 0.226 for this non-significant change, and equivalence was not tested.
 
 > "B.Pharm students showed no significant change (median T1:41.7, T2:42.6; p = 0.352, ns)."
 

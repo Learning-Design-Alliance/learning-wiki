@@ -46,8 +46,5 @@ Behavioral clustering of activity sequences from 822 models created by 315 learn
 
 ## Related Claims
 - [Behavioral patterns evolve over time: Construction dominates learners' first models while Exploration becomes more frequent in later models](modeling-behavior-patterns-evolve-over-time.md) — related
-- Markov chain analysis yields nine finer-grained behavioral clusters that map predominantly onto the three broader behavior types — a narrower finding that bears on this claim
 - [Observation behavior is predominantly associated with copied rather than original models, while Construction and Exploration draw more on original models](observation-pattern-predominantly-copied-models.md) — a narrower finding that bears on this claim
-- Markov transition analysis shows the three clusters differ in workflow dynamics: iterative optimization loops, rapid prototyping flows, and browsing-anchored exploration — a narrower finding that bears on this claim
 - [Exploration behavior is associated with the most complex and most varied conceptual models, with statistically significant differences across behavior types](exploration-associated-with-model-complexity-variety.md) — a narrower finding that bears on this claim
-- Cluster mean Complexity scores divide the ten clusters into three over-arching groups (A, B, C) differing in complexity — related

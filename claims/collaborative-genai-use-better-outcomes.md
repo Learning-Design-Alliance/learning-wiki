@@ -45,7 +45,7 @@ The review reports, citing Nguyen et al., that doctoral students using iterative
 
 
 ## Related Claims
-- [Case analysis assistance and Socratic dialogue simulation dominated GenAI usage, and dialogue-based interaction patterns were associated with better outcomes than passive use](genai-usage-patterns-dialogue-effective.md) — a narrower finding that bears on this claim
+- [Case analysis assistance and Socratic dialogue simulation were the most common GenAI uses in a property law course, and the author judged dialogue-based use more effective than passive use without testing it](genai-usage-patterns-dialogue-effective.md) — a narrower finding that bears on this claim
 - [In unguided GenAI collaboration, ethnic minority preparatory students’ strategy talk co-occurred with passive sharing and uncritical acceptance, forming a plan-and-paste loop](unguided-strategy-talk-plan-and-paste-loop.md) — related
 - [Students report that GenAI's immediate feedback enabled iterative learning and low-stakes practice, the dominant qualitative themes of the intervention](iterative-feedback-low-stakes-practice-themes.md) — related
 - [Without explicit scaffolding, the two lower-agency paths (Passive Review and Direct Question) accounted for 64% of student-AI interactions in the primary sample](paths-1-2-default-64-percent.md) — related

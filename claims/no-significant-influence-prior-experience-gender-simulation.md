@@ -88,3 +88,4 @@ Mann–Whitney-U-test at α = 0.05 comparing male and female participants on the
 - [Baseline skill differences by prior helicopter boarding experience largely disappear after the course, except impact-protection positioning](metra-course-experience-subgroup-differences.md) — related
 - [Being female independently lowers OBGYN residents' confidence in performing standard obstetric interventions](female-gender-lowers-obstetric-procedure-confidence.md) — related
 - [Simulation and control groups were comparable on prior learning experiences and motivation before the intervention](pre-survey-groups-equivalent-baseline.md) — related
+- [Gender was associated with residents' scores in pharmacokinetics and principles of ultrasound](gender-associated-with-scores-pharmacokinetics-ultrasound.md) — related

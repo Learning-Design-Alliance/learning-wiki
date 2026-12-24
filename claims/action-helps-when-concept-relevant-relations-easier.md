@@ -9,7 +9,7 @@ generated:
   at: 2026-10-22
 evidence_strength: weak
 newest_evidence: 2026
-source_checked: 2026-12-22
+source_checked: 2026-12-23
 sources:
   - id: fred-paas-2026
     resource: "https://doi.org/10.1080/00461520.2026.2717080"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · theoretical `r2` · `q1`
-> **Currency** · newest study 2026 · checked against its sources 2026-12-22 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2026 · checked against its sources 2026-12-23 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q1 i?` Embodied action benefits learning when it makes concept-relevant relations easier to process, as when tracing a graph helps novices coordinate slope, variables, and change. [→ Fred Paas 2026](#fred-paas-2026)
@@ -58,7 +58,7 @@ Theoretical argument in a commentary: the authors argue that action helps when i
 - [Current evidence does not establish that embodied representations are necessary for semantic understanding](embodiment-necessity-not-established.md) — related
 - [Deictic gestures had stronger connections to other features in the high-learning group, suggesting a more effective use of embodied representations to ground abstract concepts and direct attention.](deictic-gestures-stronger-connections-high-learning.md) — related
 - [Students transferred abstract area concepts to concrete app examples, cultivating mathematical thinking](abstract-area-to-concrete-app-examples.md) — related
-- [Modelling with Modellus helped students distinguish and correctly interpret multiple representations such as trajectories versus coordinate graphs](modellus-multiple-representations-interpretation.md) — a narrower finding that bears on this claim
+- [Students reported that modelling with Modellus helped them distinguish and interpret multiple representations such as trajectories and coordinate graphs](modellus-multiple-representations-interpretation.md) — a narrower finding that bears on this claim
 - [Transforming quantum-mechanics concepts into concrete computer representations is proposed as a route to deeper understanding than abstract representations allow](computer-representations-deeper-quantum-understanding.md) — related
 - [Using graphs effectively in physics requires four general skills](four-skills-graphs-physics.md) — related
 - [In a 7-student narrative-to-graph study, conceptual actions 4–7 were not achieved and only two students moderately achieved the central action 5](narrative-graphic-actions-not-achieved.md) — related

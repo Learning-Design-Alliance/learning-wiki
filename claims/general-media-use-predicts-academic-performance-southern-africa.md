@@ -45,12 +45,9 @@ Cross-sectional survey regression of the full sample of undergraduates from thre
 
 
 ## Related Claims
-- Media use behaviours predict 19% of variance in online vigilance, with media multitasking the strongest predictor — related
 - [Media use and online vigilance predict substantially more variance in academic performance among Namibian (27%) than South African (4%) students](namibia-south-africa-variance-difference.md) — related
-- Adding online vigilance to the media use model increases explained variance in academic performance only from 8% to 9% for the full sample — related
 - [Online vigilance correlates negatively with academic performance in the full sample and strongly in Namibia, but not in the South African or Botswana samples](online-vigilance-correlates-country-pattern.md) — related
 - [Instant messaging is a positive predictor of academic performance in the full-sample regression models](instant-messaging-positive-predictor-academic-performance.md) — related
-- Country differences in media use, multitasking, vigilance and academic performance are statistically significant but small in magnitude — related
 - [Grit is negatively associated with media multitasking during lectures](grit-negative-media-multitasking.md) — related
 - [Media multitasking, but not mind wandering, is negatively associated with quiz performance](media-multitasking-negative-quiz-performance.md) — related
 - [Media multitasking shows small-to-moderate negative effects on attention, with stronger impairments when tasks are unrelated, complex, or span different sensory channels](media-multitasking-small-moderate-attention-impairments.md) — related

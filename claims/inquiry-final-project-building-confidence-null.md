@@ -51,4 +51,6 @@ Chi-square test of the building-ability interview item in the 176-child comparis
 - [An inquiry-based final project does not produce a statistically reliable increase in first graders' future interest in robotics or STEM](inquiry-final-project-future-stem-interest-null.md) — related
 - [First graders who complete an inquiry-based final robotics project report significantly higher problem-solving self-efficacy than controls](inquiry-final-project-problem-solving-self-efficacy.md) — related
 - [Participation in an inquiry-based final robotics project is associated with more positive attitudes toward peer collaboration among first graders](inquiry-final-project-peer-collaboration-attitudes.md) — related
-- [An inquiry-based final project strengthens first graders' self-efficacy for real-world problem solving and their inquiry-oriented learning mindset](inquiry-final-project-real-world-inquiry-mindset.md) — related
+- [First graders in classes with an inquiry-based final project reported higher self-efficacy for real-world problem solving and a more inquiry-oriented view of learning than control classes](inquiry-final-project-real-world-inquiry-mindset.md) — related
+- [Kindergarten robotics participants report higher confidence in building objects than control-group peers (marginally significant)](robotics-kindergarten-building-confidence.md) — related
+- [Kindergarten robotics participants report higher confidence in following picture instructions than control-group peers](robotics-kindergarten-picture-instruction-confidence.md) — related

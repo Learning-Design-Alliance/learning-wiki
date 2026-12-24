@@ -45,7 +45,4 @@ Comparison of sampling strategies and Random/Length baselines across SST-2, SST-
 
 
 ## Related Claims
-- Dataset difficulty moderates the benefit of difficulty-based sampling: performance differences are more pronounced on challenging datasets like SST-5 and XNLI than on easier ones — related
-- Early in fine-tuning, strategies exposing difficult examples (D2E, PME, PMD, SMD) show a clear accuracy advantage at the first checkpoint on SST-2 — related
-- In few-shot fine-tuning with 64 instances, most proposed sampling strategies outperform both baselines on SST-2 and SST-5 except E2D, indicating hard examples are particularly important in few-shot learning — related
 - [On the imbalanced HSOL dataset, proposed sampling strategies such as PME and SME consistently achieve higher F1 scores than baselines](sampling-strategies-f1-advantage-imbalanced-hsol.md) — related

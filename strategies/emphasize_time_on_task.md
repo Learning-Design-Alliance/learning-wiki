@@ -73,7 +73,7 @@ Time on task is a core variable in classic models of school learning — Carroll
 
 ## Key Sources
 - Chickering, A. W., & Gamson, Z. F. (1987). Seven principles for good practice in undergraduate education. *AAHE Bulletin, 39*(7), 3–7.
-- Carroll, J. B. (1963). A model of school learning. *Teachers College Record, 64*(8), 723–733.
+- Carroll, J. B. (1963). A model of school learning. *Teachers College Record, 64*(8), 723–733. [doi:10.1177/016146816306400801](https://doi.org/10.1177/016146816306400801)
 - Fredricks, J. A., Blumenfeld, P. C., & Paris, A. H. (2004). School engagement: Potential of the concept, state of the evidence. *Review of Educational Research, 74*(1), 59–109. [doi:10.3102/00346543074001059](https://doi.org/10.3102/00346543074001059)
 - Gettinger, M., & Seibert, J. K. (2002). Best practices in increasing academic learning time. In A. Thomas & J. Grimes (Eds.), *Best practices in school psychology IV* (pp. 773–787). NASP.
 - Dunlosky, J., Rawson, K. A., Marsh, E. J., Nathan, M. J., & Willingham, D. T. (2013). Improving students' learning with effective learning techniques. *Psychological Science in the Public Interest, 14*(1), 4–58. [doi:10.1177/1529100612453266](https://doi.org/10.1177/1529100612453266)

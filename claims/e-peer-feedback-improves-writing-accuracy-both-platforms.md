@@ -65,7 +65,6 @@ Paired-sample t-test on the Facebook group's pre- and post-test paragraph scores
 
 
 ## Related Claims
-- The Moodle and Facebook groups were statistically comparable in writing accuracy and fluency before the intervention — related
 - [The Facebook group's post-test writing accuracy was significantly higher than the Moodle group's](facebook-post-test-accuracy-exceeds-moodle.md) — related
 - [Moodle e-peer feedback did not significantly improve students' writing fluency](moodle-peer-feedback-no-fluency-gain.md) — related
 - [Facebook-based peer comment activities significantly improve students' writing quality over a semester](facebook-peer-comments-improve-writing-quality.md) — related

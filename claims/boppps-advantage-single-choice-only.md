@@ -1,7 +1,7 @@
 ---
 type: claim
-title: BOPPPS teaching advantage concentrates in single-choice questions with no significant differences in true/false or case-based essay sections
-description: BOPPPS teaching advantage concentrates in single-choice questions with no significant differences in true/false or case-based essay sections
+title: "In one nonrandomised study, a BOPPPS-based blended class outscored a lecture class on single-choice examination questions but not significantly on true/false or case-based essay questions"
+description: "In one nonrandomised study, a BOPPPS-based blended class outscored a lecture class on single-choice examination questions but not significantly on true/false or case-based essay questions"
 id: boppps-advantage-single-choice-only
 status: review
 generated:
@@ -10,30 +10,30 @@ generated:
 evidence_strength: moderate
 newest_evidence: 2026
 sources:
-  - id: li-p-2026
+  - id: pei-et-al-2026
     resource: "https://doi.org/10.2196/77728"
-    title: "Li P, Taoyu J, Yaxin L, Xiao-li P, Muzi L, Haoying D. (2026). Evaluation of the Bridge-in, Objective, Preassessment, Participatory Learning, Postassessment, and Summary–Based Instructional Model in Disaster Nursing: Quasi-Experimental Study. JMIR Medical Education. https://doi.org/10.2196/77728"
-    author: Li P, Taoyu J, Yaxin L, Xiao-li P, Muzi L, Haoying D.
+    title: "Pei, L., Jia, T., Liu, Y., Pang, X.-l., Li, M., & Dou, H. (2026). Evaluation of the Bridge-in, Objective, Preassessment, Participatory Learning, Postassessment, and Summary–Based Instructional Model in Disaster Nursing: Quasi-Experimental Study. JMIR Medical Education. https://doi.org/10.2196/77728"
+    author: "Pei, L., Jia, T., Liu, Y., Pang, X.-l., Li, M., & Dou, H."
     q: 2
     i: "?"
     kind: causal
     rigour: 1
 ---
 
-# BOPPPS teaching advantage concentrates in single-choice questions with no significant differences in true/false or case-based essay sections
+# In one nonrandomised study, a BOPPPS-based blended class outscored a lecture class on single-choice examination questions but not significantly on true/false or case-based essay questions
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` The experimental group scored significantly higher on single-choice questions (42.00 vs 40.00, z=2.101, P=.04) but showed no significant differences on true/false (z=1.235, P=.22) or case-based essay (z=0.739, P=.46) sections. [→ Li P 2026](#li-p-2026)
+`q2 i?` The experimental group scored significantly higher on single-choice questions (42.00 vs 40.00, z=2.101, P=.04) but showed no significant differences on true/false (z=1.235, P=.22) or case-based essay (z=0.739, P=.46) sections. [→ Pei et al. 2026](#pei-et-al-2026)
 
 ## Evidence
 
-### Li P 2026
+### Pei et al. 2026
 
-Li P, Taoyu J, Yaxin L, Xiao-li P, Muzi L, Haoying D. (2026). Evaluation of the Bridge-in, Objective, Preassessment, Participatory Learning, Postassessment, and Summary–Based Instructional Model in Disaster Nursing: Quasi-Experimental Study. JMIR Medical Education. https://doi.org/10.2196/77728
+Pei, L., Jia, T., Liu, Y., Pang, X.-l., Li, M., & Dou, H. (2026). Evaluation of the Bridge-in, Objective, Preassessment, Participatory Learning, Postassessment, and Summary–Based Instructional Model in Disaster Nursing: Quasi-Experimental Study. JMIR Medical Education. https://doi.org/10.2196/77728
 
 `q2 · i?` · `causal · r1`
 
@@ -46,7 +46,7 @@ Mann-Whitney U tests comparing final examination submodules between experimental
 
 ## Related Claims
 - [In one nonrandomised quasi-experiment, a BOPPPS-based blended teaching class scored significantly higher on final examination and process assessment than a traditional lecture-based class](boppps-higher-final-exam-process-assessment.md) — related
-- [Talking story books significantly improved Saudi young EFL learners' understanding of talking-story-book content relative to the control group](talking-story-books-understanding-true-false.md) — related
+- [Saudi young EFL learners taught with talking story books scored higher on true-false questions about the stories than a control group taught traditionally](talking-story-books-understanding-true-false.md) — related
 - [No statistically significant difference between the BOPPPS and traditional teaching groups on multiple-choice (theoretical) question scores](boppps-his-no-difference-multiple-choice.md) — related
 - [Single-choice and short-answer examination scores did not differ significantly between the experimental and control groups](boppps-no-difference-single-choice-short-answer.md) — reports the opposite
 - [Exam gains under the integrated model concentrated in essay, calculation, case-study, and innovative/creative questions, while multiple-choice and fill-in-the-blank performance was significantly inferior](wfc-boppps-exam-question-type-mixed-effects.md) — related
@@ -54,3 +54,5 @@ Mann-Whitney U tests comparing final examination submodules between experimental
 - [No significant difference between groups on the second (final) exam, with the control group's median higher](srl-lms-no-final-exam-difference.md) — related
 - [BOPPPS-PBL advantages concentrated in comprehension, application and engagement measures, not basic factual recall](boppps-pbl-higher-order-score-advantages.md) — reports the opposite
 - [The jigsaw post-test advantage held for fill-in-the-blank and short-answer items but not for multiple-choice items](jigsaw-advantage-constructed-response-not-mcqs.md) — related
+- [Literature students' lower-order outcomes such as factual recall rose from pre-test to post-test, while higher-order analytical skills showed minimal growth, in the control group receiving traditional lectures](lecture-gains-limited-lower-order-outcomes.md) — related
+- [Teaching with a pop culture case was not associated with better in-class essay scores than teaching with a traditional case](pop-culture-case-no-difference-in-class-essay-scores.md) — related

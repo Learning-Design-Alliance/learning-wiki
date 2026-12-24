@@ -54,4 +54,4 @@ Network meta-analysis of communication and expression ability from 8 studies, co
 - [3D + PBL improves orthopedic skills in orthopedic education](3d-pbl-improves-orthopedic-skills.md) — related
 - [In Chinese neurology education, TBL alone or combined with other methods is associated with improved self-study ability, communication skills, and teamwork ability versus LBL](tbl-improves-self-study-communication-teamwork.md) — related
 - [3D + PBL improves communication ability in orthopedic education](3d-pbl-improves-communication-ability-orthopedics.md) — related
-- [3D-PBL is the most effective orthopedic teaching method across all measured outcomes in Chinese undergraduate and postgraduate education](3d-pbl-most-effective-orthopedic-teaching-china.md) — a broader claim this one bears on
+- [3D-PBL outperformed lecture-based learning on all six measured outcomes in Chinese orthopedic education with high-quality evidence, but ranked first on only two of them](3d-pbl-most-effective-orthopedic-teaching-china.md) — a broader claim this one bears on

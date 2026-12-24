@@ -27,7 +27,7 @@ sources:
 > **Currency** · newest study 2022 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` In ERGMs of the full first-quarter network, the odds of a friendship were 1.1–1.3 times greater for LC participants vs. non-participants, who were 8–11 times more likely to befriend LC students. [→ Jeffrey 2022](#jeffrey-2022)
+`q2 i?` In ERGMs of the full first-quarter network, the odds of a friendship were 1.1–1.3 times greater for LC participants vs. non-participants, and LC participants were 8–11 times more likely than non-participants to be friends with LC students. [→ Jeffrey 2022](#jeffrey-2022)
 
 ## Evidence
 

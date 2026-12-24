@@ -41,7 +41,7 @@ Because the BOPPPS-based blended teaching model and traditional lecture-based te
 
 - [Self-reported disaster nursing competency rose more in a BOPPPS-based blended disaster-nursing elective than with no disaster-nursing instruction, but not significantly more than in the same elective taught by lecture](../claims/boppps-blended-teaching-disaster-nursing-competency-gains.md) [+W]
 - [In one nonrandomised quasi-experiment, a BOPPPS-based blended teaching class scored significantly higher on final examination and process assessment than a traditional lecture-based class](../claims/boppps-higher-final-exam-process-assessment.md) [+W]
-- [BOPPPS-based blended teaching produces significantly higher overall course scores than traditional lecture-based teaching](../claims/boppps-higher-overall-course-scores.md) [+W]
+- [In one nonrandomised study, students in a BOPPPS-based blended class had significantly higher overall course scores than students in a traditional lecture-based class](../claims/boppps-higher-overall-course-scores.md) [+W]
 - [Blended BOPPPS teaching is associated with higher total scores than lecture-based learning in Chinese medical undergraduates](../claims/blended-boppps-higher-total-scores.md) [+W]
 
 ## Related Strategies
@@ -52,4 +52,4 @@ Because the BOPPPS-based blended teaching model and traditional lecture-based te
 -
 
 ## Key Sources
-- Li P, Taoyu J, Yaxin L, Xiao-li P, Muzi L, Haoying D. (2026). Evaluation of the Bridge-in, Objective, Preassessment, Participatory Learning, Postassessment, and Summary–Based Instructional Model in Disaster Nursing: Quasi-Experimental Study. JMIR Medical Education. https://doi.org/10.2196/77728
+- Pei, L., Jia, T., Liu, Y., Pang, X.-l., Li, M., & Dou, H. (2026). Evaluation of the Bridge-in, Objective, Preassessment, Participatory Learning, Postassessment, and Summary–Based Instructional Model in Disaster Nursing: Quasi-Experimental Study. JMIR Medical Education. https://doi.org/10.2196/77728

@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Several feedback-quality aspects, including feedback on the registrar's general behaviour, alignment with learning outcomes, less hearsay-based feedback and acknowledgement of feedback, were significantly better in the e-portfolio than the paper portfolio."
-description: "Several feedback-quality aspects, including feedback on the registrar's general behaviour, alignment with learning outcomes, less hearsay-based feedback and acknowledgement of feedback, were significantly better in th..."
+title: "Feedback in the same 28 registrars' e-portfolios was rated better than in their paper portfolios a year earlier on general behaviour, alignment with learning outcomes, less hearsay and acknowledgement, with no comparison group"
+description: "Feedback in the same 28 registrars' e-portfolios was rated better than in their paper portfolios a year earlier on general behaviour, alignment with learning outcomes, less hearsay and acknowledgement, with no comparison group"
 id: eportfolio-feedback-quality-better-than-paper
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 1
 ---
 
-# Several feedback-quality aspects, including feedback on the registrar's general behaviour, alignment with learning outcomes, less hearsay-based feedback and acknowledgement of feedback, were significantly better in the e-portfolio than the paper portfolio.
+# Feedback in the same 28 registrars' e-portfolios was rated better than in their paper portfolios a year earlier on general behaviour, alignment with learning outcomes, less hearsay and acknowledgement, with no comparison group
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
 > **Currency** · newest study 2019 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Feedback on the registrar's general behaviour was significantly better in the e-portfolio (p = 0.040). [→ De Swardt M 2019](#de-swardt-m-2019)
+`q2 i?` Feedback on the registrar's general behaviour was rated significantly better in the 2016 e-portfolio than in the same registrars' 2015 paper portfolio (p = 0.040). [→ De Swardt M 2019](#de-swardt-m-2019)
 `q2 i?` Feedback aligned to learning outcomes (p = 0.001), feedback based on hearsay (p = 0.028, reduced) and acknowledgement of feedback by the registrar (p = 0.009) were significantly better in the e-portfolio. [→ De Swardt M 2019](#de-swardt-m-2019)
 
 ## Evidence

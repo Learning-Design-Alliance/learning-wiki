@@ -53,6 +53,8 @@ The article recommends that universities adopt adaptive curricula integrating AI
 - [Embed subject-specific web credibility modules into existing courses rather than creating standalone courses](embed-subject-specific-credibility-modules.md)
 - [Integrate AI literacy and critical appraisal skills into dental curricula alongside discipline-specific AI validation](ai-literacy-critical-appraisal-dental-curricula-strategy.md)
 - [Embed project-based AI modules targeting both techno-mathematical literacy and AI self-efficacy in engineering curricula](project-based-ai-modules-tml-ai-self-efficacy.md)
+- [Add targeted instructional modules focused on AI responsibility and accountability frameworks](targeted-ai-accountability-training-modules-strategy.md)
+- [Embed a four-week information ethics module with structured dilemma discussion, authorship practice, and privacy content into existing university courses](four-week-information-ethics-module-strategy.md)
 
 ## Examples
 -

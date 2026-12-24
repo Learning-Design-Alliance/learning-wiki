@@ -45,6 +45,3 @@ Process evaluation using observations of training and four summer events, a volu
 
 
 ## Related Claims
-- Pupils who attended the Saturday school showed positive engagement, improved behaviour, confidence, and social skills per the process evaluation — related
-- Pupils, teachers and parents held very positive views about the uniformed youth group intervention — related
-- Intervention and control parents did not differ on baseline at-school involvement measured by parent night attendance — related

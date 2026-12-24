@@ -47,4 +47,4 @@ The article's abstract-level statement of the paired outcome pattern; the suppor
 ## Related Claims
 - [Drama-based instruction with modern English drama texts increased EFL students' speaking fluency scores compared with a control group](drama-texts-increase-speaking-fluency.md) — related
 - [Drama-based instruction did not significantly change students' speaking accuracy](drama-texts-no-accuracy-gain.md) — reports the opposite
-- [Short improv exposure (under 10 hours) produced gains consistent with meta-analytic findings that moderate drama instruction durations are most effective](short-exposure-sufficient-gains.md) — related
+- [Gains in writing length were seen with short improv exposure (under 10 hours), which the author finds consistent with meta-analytic findings on moderate drama instruction durations](short-exposure-sufficient-gains.md) — related

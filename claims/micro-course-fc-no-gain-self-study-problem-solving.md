@@ -62,12 +62,11 @@ Questionnaire item on improvement of analysis and problem solving: "76.47 (78/10
 > "Q5 Improvement of analysis and problem solving 76.47 (78/102) 9.80 (10/102) 13.73 (14/102) 63.46 (66/104) 9.62 (10/104) 25.00 (26/104) 3.069 0.216"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The printed t for the theory examination (3.122) does not follow from the printed means, SDs and group sizes (77.64 ± 7.56, n = 102, against 72.70 ± 8.45, n = 104), which give t of about 4.4.
 
 ## Related Claims
 - [Students in the micro-video flipped classroom reported significantly higher satisfaction, learning interest, efficiency, and autonomous learning and problem-solving abilities than traditional-class students](micro-video-flipped-classroom-higher-student-satisfaction.md) — reports the opposite
 - [Flipped classroom residents report higher perceived teaching effectiveness in clinical skills, learning interest, self-learning, problem-solving, and team collaboration, but not theoretical knowledge](fc-higher-perceived-effectiveness-domains.md) — reports the opposite
-- [Most students in the flipped micro-video group agreed the model stimulated learning interest and developed autonomous learning, analyzing and problem-solving abilities](micro-video-flipped-classroom-perceived-ability-gains.md) — reports the opposite
 - [More flipped classroom residents self-reported improved communication, problem-solving, information-retrieval and teamwork abilities than lecture-based residents](fc-residents-self-reported-learning-ability-gains.md) — related
 - [FC-TBL students reported greater perceived gains in independent learning, teamwork, thinking, communication and problem-solving than LBL students](fc-tbl-perceived-competency-gains.md) — related
 - [Students in the combined PBL-CBL group reported higher satisfaction and self-perceived learning abilities across seven questionnaire measures than the traditional group](pbl-cbl-higher-student-satisfaction-questionnaire.md) — related

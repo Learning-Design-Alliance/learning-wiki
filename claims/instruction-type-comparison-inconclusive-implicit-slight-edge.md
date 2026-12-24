@@ -11,8 +11,8 @@ evidence_strength: weak
 newest_evidence: 2015
 sources:
   - id: ebadi-and-pourzandi-2015
-    resource: "https://scholar.google.com/scholar?q=The+Effects+of+Explicit+and+Implicit+Pragmatic+Instruction+on+the+Development+of+Compliments+and+Compliment+Responses"
-    title: "Saman Ebadi, Mahsa Pourzandi. (2015). The Effects of Explicit and Implicit Pragmatic Instruction on the Development of Compliments and Compliment Responses. li-manager's Journal of English Language Teaching, Vol. 5, No. 4, October - December. https://scholar.google.com/scholar?q=The+Effects+of+Explicit+and+Implicit+Pragmatic+Instruction+on+the+Development+of+Compliments+and+Compliment+Responses"
+    resource: "https://eric.ed.gov/?id=EJ1097389"
+    title: "Saman Ebadi, Mahsa Pourzandi. (2015). The Effects of Explicit and Implicit Pragmatic Instruction on the Development of Compliments and Compliment Responses. li-manager's Journal of English Language Teaching, Vol. 5, No. 4, October - December. https://eric.ed.gov/?id=EJ1097389"
     author: Saman Ebadi, Mahsa Pourzandi
     q: 2
     i: "?"
@@ -33,7 +33,7 @@ sources:
 
 ### Ebadi and Pourzandi 2015
 
-Saman Ebadi, Mahsa Pourzandi. (2015). The Effects of Explicit and Implicit Pragmatic Instruction on the Development of Compliments and Compliment Responses. li-manager's Journal of English Language Teaching, Vol. 5, No. 4, October - December. https://scholar.google.com/scholar?q=The+Effects+of+Explicit+and+Implicit+Pragmatic+Instruction+on+the+Development+of+Compliments+and+Compliment+Responses
+Saman Ebadi, Mahsa Pourzandi. (2015). The Effects of Explicit and Implicit Pragmatic Instruction on the Development of Compliments and Compliment Responses. li-manager's Journal of English Language Teaching, Vol. 5, No. 4, October - December. https://eric.ed.gov/?id=EJ1097389
 
 `q2 · i?` · `causal · r1`
 
@@ -42,9 +42,8 @@ Authors' comparison of post-test ratings between the implicit instruction group 
 > "It is not clear which instructional type is better since the results are very close in terms of ratings. Based on the results presented in Figure 2, the implicit instruction group slightly outperformed the explicit group by a small margin."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The printed 79.93% of the explicit group cannot be a share of its 19 students (15/19 is 78.95%, 16/19 is 84.21%), and the article says both that the explicit group did better on Figure 2 and that the implicit group did.
 
 ## Related Claims
-- Both explicit and implicit pragmatic instruction significantly improved EFL learners' use of compliments and compliment responses while the uninstructed control group's patterns did not change — related
 - [Direct CT instruction combined with modeling, coaching, and discussion yields more consistent CT improvement than implicit teaching strategies](direct-ct-instruction-outperforms-implicit-strategies.md) — reports the opposite
 - [Explicit grammar teaching outperforms implicit teaching; one review found the advantage only for complex rules, but a meta-analysis found it for simple rules too](explicit-teaching-complex-rules-only-advantage.md) — reports the opposite

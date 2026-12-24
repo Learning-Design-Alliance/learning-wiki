@@ -12,7 +12,7 @@ newest_evidence: 2016
 sources:
   - id: barbieri-2016
     resource: "https://doi.org/10.1016/j.lindif.2016.04.001"
-    title: "Barbieri, C. & Booth, J.L. (2016). Support for struggling students in algebra: Contributions of incorrect worked examples. Learning and Individual Differences, 48, 36–44. https://www.google.com/search?q=%22Support+for+struggling+students+in+algebra%22+Barbieri+Booth+incorrect+worked+examples. [doi:10.1016/j.lindif.2016.04.001](https://doi.org/10.1016/j.lindif.2016.04.001)"
+    title: "Barbieri, C. & Booth, J.L. (2016). Support for struggling students in algebra: Contributions of incorrect worked examples. Learning and Individual Differences, 48, 36–44. [doi:10.1016/j.lindif.2016.04.001](https://doi.org/10.1016/j.lindif.2016.04.001)"
     author: "Barbieri, C. & Booth, J.L."
     q: 3
     i: "?"
@@ -33,7 +33,7 @@ sources:
 
 ### Barbieri 2016
 
-Barbieri, C. & Booth, J.L. (2016). Support for struggling students in algebra: Contributions of incorrect worked examples. Learning and Individual Differences, 48, 36–44. https://www.google.com/search?q=%22Support+for+struggling+students+in+algebra%22+Barbieri+Booth+incorrect+worked+examples. [doi:10.1016/j.lindif.2016.04.001](https://doi.org/10.1016/j.lindif.2016.04.001)
+Barbieri, C. & Booth, J.L. (2016). Support for struggling students in algebra: Contributions of incorrect worked examples. Learning and Individual Differences, 48, 36–44. [doi:10.1016/j.lindif.2016.04.001](https://doi.org/10.1016/j.lindif.2016.04.001)
 
 `q3 · i?` · `causal · r2`
 
@@ -51,4 +51,3 @@ Classroom experiment: 125 middle-school students randomly assigned within classr
 - [Sense of belonging to math declined only in the problem-solving control condition, with no condition main effect on belonging](belonging-declined-only-in-control.md) — related
 - [Prior knowledge moderated the effect of incorrect worked examples: students with low prior knowledge benefited most, and prior knowledge no longer predicted post-test scores in the incorrect examples group](prior-knowledge-moderates-incorrect-examples.md) — related
 - [Studying worked examples improves novices' algebra performance on problems with the same structure as the examples](worked-examples-improve-math-performance.md) — related
-- Providing correct and incorrect worked examples can improve learning, perhaps especially for disadvantaged students — related

@@ -47,5 +47,4 @@ The experimental group received online access to videos via the university virtu
 
 ## Related Claims
 - [Video-enhanced analytic rubrics did not significantly outperform text-based analytic rubrics on oral presentation performance, though a marginal trend favored video-enhanced rubrics](video-enhanced-no-significant-advantage-over-text-rubrics.md) — related
-- [No significant pre-test difference existed between the two groups' entry listening knowledge](no-pretest-listening-difference-groups.md) — a broader claim this one bears on
 - [Instructional video clips improved macroeconomics test scores relative to control](instructional-video-clips-improve-macroeconomics-test-scores.md) — related

@@ -43,8 +43,8 @@ Regression/SEM path from the quasi-experimental study (n = 103): flipped learnin
 > "Flipped learning also had a significant positive impact on expository essay writing ability, accounting for 35.9% of the variance in essay performance (β = .539, SE = .067, 95% BCI [.39, .66], p = .001)"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Printed statistics conflict: R2 = .612 for flipped learning on writing autonomy cannot come from a single predictor with standardised β = .533 (β2 = .28), which is what d = 1.27 implies; the within-group tests for the experimental group (n = 51) carry df = 102. The groups are called both 'intact' and randomly assigned.
 
 ## Related Claims
 - [Writing autonomy predicts expository essay writing ability (R2 = .516)](writing-autonomy-predicts-expository-writing-ability.md) — related
-- [Writing autonomy partially mediates the effect of flipped learning on expository essay writing ability](writing-autonomy-partially-mediates-flipped-learning-effect.md) — related
+- [Results were consistent with flipped learning working partly through self-rated writing autonomy to raise essay scores, though no indirect effect was reported](writing-autonomy-partially-mediates-flipped-learning-effect.md) — related

@@ -66,9 +66,9 @@ Classroom vignettes and a teacher focus group (four teachers, one hour, audio-ta
 ## Related Claims
 - [Audio narration with finger-tracking animation directs bilingual preschoolers' attention to the target-language print in dual-language e-books, including the nondominant language](enhancing-features-direct-attention-dual-language-e-books.md) — related
 - [Bilingual preschoolers silently reading dual-language e-books attend more to their dominant language (English) than the nondominant language (Mandarin)](dominant-language-attention-bias-dual-language-e-books.md) — related
-- [The attention-guiding effect of narration-plus-animation is phase-dependent: target-language attention drops significantly after the animation ends](animation-phase-dependent-attention-to-print.md) — related
+- [The attention-guiding effect of narration-plus-animation is phase-dependent: children look more at the other language's text once the animation ends, though the target text still draws more looking](animation-phase-dependent-attention-to-print.md) — related
 - [Without a competing language, bilingual preschoolers show no preference between English-only and Mandarin-only books during silent reading](no-language-preference-single-language-silent-reading.md) — related
-- [Multimedia enhancing features increase attention to print in single-language e-books in both English and Mandarin](enhancing-features-increase-attention-single-language-e-books.md) — related
-- [Multimedia features improved story comprehension in dual-language e-books (marginal trend) but not in single-language e-books](comprehension-benefit-dual-language-only.md) — related
+- [Preschoolers looked longer at pages of single-language e-books with narration and finger-tracking animation than at silent ones, in both English and Mandarin](enhancing-features-increase-attention-single-language-e-books.md) — related
+- [Multimedia features did not significantly change story comprehension: a marginal upward trend in dual-language e-books (p = .060) and no effect in single-language e-books](comprehension-benefit-dual-language-only.md) — related
 - [Students most enjoyed oral-language-based reading activities — teacher read aloud, reading plays, short stories, silent reading, and student read aloud — each enjoyed by roughly 50% of students.](oral-language-activities-most-enjoyed.md) — related
 - [Dialogic reading with a conversational agent replicates adult dialogic reading benefits in typically developing children aged 3 to 6](agent-dialogic-reading-replicates-adult-benefits.md) — related

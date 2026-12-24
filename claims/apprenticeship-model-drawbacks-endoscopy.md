@@ -46,5 +46,5 @@ The review cites an observational study reporting that "the number of complicati
 
 ## Related Claims
 - [A simulation-based mastery-learning curriculum using the Guildford MATTU TEP model produced faster TEP repair, higher GOALS scores and fewer complications than standard apprenticeship training](guildford-mattu-mastery-learning-improves-tep-outcomes.md) — a broader claim this one bears on
-- [Virtual reality simulation training is associated with safer cataract surgery outcomes than supervised surgical training on actual patients alone](vrs-safer-than-supervised-cataract-training.md) — a broader claim this one bears on
+- [Across separate studies, complication rates were lower after virtual reality simulation training than in supervised cataract surgery training on patients](vrs-safer-than-supervised-cataract-training.md) — a broader claim this one bears on
 - [Complication rates did not differ significantly between pre- and post-training periods](no-significant-complication-change-after-porcine-training.md) — related

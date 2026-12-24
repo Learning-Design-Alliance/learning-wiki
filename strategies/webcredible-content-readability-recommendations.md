@@ -17,7 +17,7 @@ sources:
 # Apply Webcredible content-writing recommendations (clear language, one idea per paragraph, front-loaded content, descriptive sub-headings and links, lists, left-aligned text) to improve website readability
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 2 claims (2 for) · 1 study (1 design), `q2` · 0 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · 1 claim (1 for) · 1 study (1 design), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
 
 ## Description
 For the Navigation & Information Architecture category, the usability review recommended employing advice from Webcredible.co.uk: "1) Use clear and simple language, 2) Limit each paragraph to one idea, 3) Front-load important content, 4) Use descriptive sub-headings, 5) Bold important words, 6) Use descriptive link text, 7) Use lists, and 8) Left-align text." Following these recommendations, every page was revised to make content easier to read and follow web standards, including removal of excessive capitalization, reorganization of materials, standardized hyperlink colors, and consistent use of icons.
@@ -39,7 +39,6 @@ For the Navigation & Information Architecture category, the usability review rec
 ## Claims
 
 - [Prioritized redesign based on an expert usability review raised the website's overall Travis-guideline usability score from 63% to 73%](../claims/usability-score-improved-63-to-73.md) [+W]
-- [The initial website scored 63% overall on the Travis checklist, with the lowest category scores for Home Page, Task Orientation & Site Functionality, Page Layout & Visual Design, and Help, Feedback & Error Tolerance](../claims/initial-review-63-percent-lowest-categories.md) [+W]
 
 ## Related Strategies
 

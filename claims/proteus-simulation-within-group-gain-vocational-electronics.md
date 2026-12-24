@@ -45,3 +45,4 @@ Within-group Wilcoxon signed-rank test in the experimental group (n = 31) of a n
 ## Related Claims
 - [The Proteus-plus-differentiation group scored significantly higher than the conventional-instruction control group on the posttest](proteus-differentiation-outperforms-conventional-posttest.md) — related
 - [Normalized learning gain (N-Gain) was significantly larger for the Proteus-plus-differentiation group (0.93, high) than for the control group (0.38, moderate)](proteus-ngain-high-vs-control-moderate.md) — related
+- [Vocational students scored higher on a programming and robotics test after using an AI question-answering assistant than before, in a study with no comparison group](nlp-assistant-significant-posttest-gain-vocational.md) — related

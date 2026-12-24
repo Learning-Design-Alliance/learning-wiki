@@ -9,6 +9,7 @@ generated:
   at: 2026-11-01
 evidence_strength: moderate
 newest_evidence: 2018
+source_checked: 2026-12-23
 sources:
   - id: lindo-2018
     resource: "https://doi.org/10.1080/10573569.2017.1357156"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q3` · `i3` large
-> **Currency** · newest study 2018 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2018 · checked against its sources 2026-12-23 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q3 i3` Treatment students' gain scores exceeded control students' on all three WLPB–R subtests, with effect sizes of 0.99 (Letter-Word Identification), 1.02 (Word Attack), and 0.78 (Passage Comprehension). [→ Lindo 2018](#lindo-2018)
@@ -46,12 +47,10 @@ Small randomized controlled trial: 19 treatment and 15 control students screened
 
 
 ## Related Claims
-- Struggling adult readers made significant reading gains across all instructional groups, but all improvements were associated with small effect sizes — related
 - [Struggling English learners in TRI classrooms significantly outperformed control struggling ELs on spring Letter-Word Identification (g = .43)](tri-struggling-els-letter-word-identification-gain.md) — related
 - [TRI treatment did not significantly improve spring Passage Comprehension for struggling English learners](tri-no-passage-comprehension-effect.md) — related
 - [Struggling English learners in TRI classrooms significantly outperformed control struggling ELs on spring Word Attack (g = .45)](tri-struggling-els-word-attack-gain.md) — related
 - [The MSDS curriculum showed no statistically significant effects on word recognition, spelling, fluency, or comprehension outcomes](msds-no-effects-other-reading-measures.md) — related
-- The SMT intervention did not produce statistically significant post-test differences on Letter-Word Identification or Passage Comprehension — reports the opposite
 - [Weekly gain scores favored the treatment group throughout the course, rising from the low 40s to the low 60s while control stayed near 30 points](equity-pedagogy-weekly-gain-scores-higher.md) — related
 - [Anticipatory reading guides significantly improve reading comprehension scores for third-grade struggling readers compared to traditional instruction.](anticipatory-reading-guides-improve-third-grade-comprehension.md) — related
 - [No statistically significant group differences on untimed word reading, word attack, or passage comprehension measures, though a small effect favored treatment on passage comprehension](no-significant-untimed-reading-measure-differences.md) — reports the opposite

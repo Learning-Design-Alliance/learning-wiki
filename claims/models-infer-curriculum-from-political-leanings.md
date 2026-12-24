@@ -47,4 +47,3 @@ Steering evaluation for GPT-4 (Figure 8 context) showing its only notable alignm
 
 ## Related Claims
 - [Baseline LLM chatbots align more closely with some states' history standards (e.g., Florida) than others (e.g., Texas, New York, Georgia), and no single model consistently aligns best across all states](baseline-llm-state-alignment-varies-by-state.md) — related
-- State curriculum standards are not strongly associated with state political orientation; model alignment does not systematically favor left- or right-leaning states — related

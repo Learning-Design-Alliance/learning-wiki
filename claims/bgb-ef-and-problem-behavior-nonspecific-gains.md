@@ -65,10 +65,10 @@ Repeated measures MANOVA on ODD/CD scales, PedsQL Psychosocial Health, and HSQ s
 
 ## Related Claims
 - [ADHD symptoms decreased significantly over time in all treatment conditions, with no Treatment condition x Time interaction](bgb-adhd-symptom-decrease-nonspecific.md) — related
-- Parent and teacher ratings of externalizing problem behaviour decreased from pre to post in both intervention and control groups, with no other significant effects — related
 - [Behavioral functioning improves significantly across all intervention groups in similar magnitude](behavioral-improvement-equivalent-across-groups.md) — a broader claim this one bears on
 - [Inhibitory performance improved more in the partially-active condition than in the placebo condition, but this difference was not significant after Bonferroni correction](bgb-partially-active-stoptask-gain-mixed.md) — related
 - [Across the seven EF performance tasks, the omnibus MANOVA showed a large main effect of Time but no main effect of Treatment condition and only a non-significant trend toward a Treatment x Time interaction](bgb-performance-omnibus-time-effect.md) — related
 - [Teacher-rated executive functioning improved across both groups over the four weeks, a trend the authors attribute to the schoolwide social skills curriculum](ef-main-effect-time-both-groups.md) — related
 - [Parent and teacher ratings of attention problems improved over time in both groups, with no significant group or interaction effects](behavior-problem-ratings-time-effects-no-group-effect.md) — related
 - [OST was superior to the performance-based intervention PATHKO only on parent-rated organizational functioning, with the treatments largely comparable on other outcomes](ost-pathko-differ-only-parent-coss.md) — related
+- [Caregiver-rated executive function scores improved over time in the SEL intervention group compared to the control group in a pilot cluster-randomized trial](sel-program-caregiver-rated-ef-gains-pilot-rct.md) — reports the opposite

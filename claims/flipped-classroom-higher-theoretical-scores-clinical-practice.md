@@ -49,8 +49,7 @@ Meta-analysis of 18 RCTs (1,460 participants) using random effect models due to 
 - [Flipped classrooms yield higher skill scores than traditional lectures in Chinese clinical practice students (pooled SMD = 7.91)](flipped-classroom-higher-skill-scores-clinical-practice.md) — related
 - [Flipped classrooms are associated with higher theoretical knowledge scores than lecture-based teaching in medical education (pooled SMD = 1.26), with very high heterogeneity](flipped-classroom-theoretical-knowledge-medical-education.md) — a broader claim this one bears on
 - [Flipped classroom significantly improves theoretical exam scores over lecture-based learning in Chinese undergraduate preventive medicine courses (pooled SMD 0.99)](fc-theoretical-exam-smd-099-preventive-medicine.md) — related
-- Included RCTs of flipped classrooms in Chinese clinical practice show high risk of methodological bias — related
 - [PBL teaching yields higher knowledge scores than traditional teaching in orthopaedics education](pbl-higher-knowledge-scores-orthopaedics.md) — related
-- [Flipped classroom combined with active-learning activities yields higher pooled exam scores than flipped classroom with minimal discussion in introductory A&P](flipped-active-learning-higher-pooled-exam-scores-ap.md) — related
+- [In introductory A&P, a flipped section with active-learning activities had higher pooled exam scores than a flipped section with minimal discussion](flipped-active-learning-higher-pooled-exam-scores-ap.md) — related
 - [Flipped classroom significantly improves Chinese nursing students' theoretical knowledge scores compared to lecture-based learning](fc-improves-theoretical-knowledge-scores-china.md) — related
 - [Flipped classroom learning is associated with significantly higher examination scores than lecture-based learning in higher education (pooled SMD 0.468)](fc-better-examination-scores-than-lb.md) — related

@@ -1,7 +1,7 @@
 ---
 type: claim
-title: An escape room group achieved higher declarative mental health knowledge than case-based learning, but elevated anxiety and motivation negatively correlated with knowledge acquisition
-description: An escape room group achieved higher declarative mental health knowledge than case-based learning, but elevated anxiety and motivation negatively correlated with knowledge acquisition
+title: "In one study cited by a review, nursing students in an escape room scored higher on declarative mental health knowledge and reported more anxiety than a case-based learning group, and their motivation and satisfaction were negatively correlated with knowledge acquisition"
+description: "In one study cited by a review, nursing students in an escape room scored higher on declarative mental health knowledge and reported more anxiety than a case-based learning group, and their motivation and satisfaction were negatively correlated with knowledge acquisition"
 id: escape-room-mental-health-knowledge-anxiety-motivation-tradeoff
 status: review
 generated:
@@ -28,7 +28,7 @@ sources:
     rigour: 2
 ---
 
-# An escape room group achieved higher declarative mental health knowledge than case-based learning, but elevated anxiety and motivation negatively correlated with knowledge acquisition
+# In one study cited by a review, nursing students in an escape room scored higher on declarative mental health knowledge and reported more anxiety than a case-based learning group, and their motivation and satisfaction were negatively correlated with knowledge acquisition
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · review `r2` · `q2`
@@ -64,15 +64,14 @@ The same study found "high motivation and satisfaction were noted among escape r
 
 
 ## Related Claims
-- [A virtual escape room improved EM residents' knowledge more than a lecture, but motivation advantages varied by site](virtual-escape-room-versus-lecture-resident-knowledge.md) — related
+- [EM residents' knowledge rose after a virtual escape room but not significantly after a lecture on the same topics, and motivation favoured the escape room at only one of two sites](virtual-escape-room-versus-lecture-resident-knowledge.md) — related
 - [Higher pre-test scores were associated with lower knowledge gain from pre-test to post-test after an escape room, in one single-group pre-post study](escape-room-lower-prior-knowledge-greater-gain.md) — related
-- A narrative review identifies four main outcome areas of VR, gamification, and escape rooms in medical and nursing education from 25 reviewed studies — a broader claim this one bears on
 - [Statistically significant pre-to-post knowledge score gains were observed in both the escape room and traditional lecture groups](both-interventions-significant-learning-gains.md) — related
 - [Prior escape room research lacks robust effectiveness evidence, with very few controlled or pre-post designs](escape-room-evidence-gap-few-controlled-studies.md) — related
 - [Students learning software modeling through an educational escape room outperform students taught by traditional lecture in knowledge acquisition (ANCOVA-adjusted post-test, r = 0.25)](escape-room-outperforms-lecture-software-modeling.md) — related
 - [No negative outcomes of gamification were reported in any included health professions education study](gamification-no-negative-outcomes-reported.md) — reports the opposite
 - [Students who completed the escape room achieved higher academic performance than controls, with a small-medium effect](escape-room-academic-performance-advantage.md) — related
-- [A digital escape room on severe mental illness reduces nursing students' stigmatizing attitudes more than transmissive lecture, with large effect sizes](escape-room-reduces-stigma-nursing-students.md) — related
+- [Nursing students who played a digital escape room on severe mental illness reported less stigmatizing attitudes afterwards than classes taught by lecture, with large effect sizes](escape-room-reduces-stigma-nursing-students.md) — related
 - [In the review's included dermatology study, the medical escape room was equally effective as case-based learning, with a significant post-test increase in the ER group](faysal-er-vs-cbl-dermatology-posttest.md) — related
 - [Escape room participants scored significantly higher on final exams than non-participants in a quasi-experimental human physiology study](carrasco-er-participants-higher-final-exam.md) — related
-- [Educational escape rooms increase medical students' engagement, motivation, knowledge, and confidence](er-engagement-motivation-knowledge-gains.md) — a broader claim this one bears on
+- [Reviewed studies, most of them single-group, report higher engagement, motivation, knowledge and confidence among medical students after educational escape rooms](er-engagement-motivation-knowledge-gains.md) — a broader claim this one bears on

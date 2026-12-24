@@ -66,7 +66,6 @@ Interactions between gender and each ACE operationalisation were tested in the m
 - [Subgroup analyses by mode of ACS, age, and sex show no significant differences in pooled effect sizes for academic outcomes](acs-subgroup-analyses-no-significant-differences.md) — related
 - [Sex does not moderate sleep–outcome associations](sex-no-moderation-sleep.md) — related
 - [The ITEI–outcomes model does not differ between gender groups](no-gender-moderation-itei-outcomes.md) — related
-- Subgroup analysis finds no interaction between intervention and subgroup, though benefit appears uneven across sex and handedness — related
 - [Covariates: girls show higher reading and behavioral engagement; poverty, child abuse, and neglect are associated with lower reading outcomes](covariates-sex-poverty-maltreatment-school-outcomes.md) — related
 - [Child sex does not moderate the associations of aggressive behavior, emotional, or attention problems with academic attainment](no-sex-interaction-problems-attainment.md) — related
 - [Intervention effects on academic performance were larger for boys than girls, with the only significant sex-stratified reading effect among DWBH boys](scim-sex-moderates-academic-effects.md) — reports the opposite
@@ -75,3 +74,5 @@ Interactions between gender and each ACE operationalisation were tested in the m
 - [Patient characteristics (gender, IQ, anxiety/depression comorbidity) did not moderate between-group RT variability differences](patient-characteristics-do-not-moderate-rt-variability.md) — related
 - [Included studies did not provide evidence for a consistent moderating role of age and sex in the motor competence–cognitive/social-emotional relationship](age-sex-moderation-not-consistent.md) — related
 - [No program characteristics significantly moderated gender differences in behavior and mental health impacts, including an explicit behavior-improvement goal](no-moderators-of-gender-differences-behavior-outcomes.md) — related
+- No significant sex-based differences in subjective or objective outcomes within either group — related
+- [Main and moderating effects are robust across gender, major, and grade subgroups, though subgroup power for interaction tests is limited](subsample-robustness-dual-dimensional-effects.md) — related

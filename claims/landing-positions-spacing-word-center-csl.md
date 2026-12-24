@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Initial landing positions fell further into the word for spaced than unspaced text, native speakers fixated closer to word center than L2 learners, and L2 learners targeted word beginnings in unspaced text but word centers in spaced text
-description: Initial landing positions fell further into the word for spaced than unspaced text, native speakers fixated closer to word center than L2 learners, and L2 learners targeted word beginnings in unspaced text but word ce...
+title: "When reading Chinese, native speakers' eyes landed closer to word centers than L2 learners' did, and word spacing shifted landing positions only slightly toward the center"
+description: "When reading Chinese, native speakers' eyes landed closer to word centers than L2 learners' did, and word spacing shifted landing positions only slightly toward the center"
 id: landing-positions-spacing-word-center-csl
 status: review
 generated:
@@ -44,14 +44,14 @@ sources:
     rigour: 2
 ---
 
-# Initial landing positions fell further into the word for spaced than unspaced text, native speakers fixated closer to word center than L2 learners, and L2 learners targeted word beginnings in unspaced text but word centers in spaced text
+# When reading Chinese, native speakers' eyes landed closer to word centers than L2 learners' did, and word spacing shifted landing positions only slightly toward the center
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (4 entries) · causal `r2` · `q3`
 > **Currency** · newest study 2023 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i?` Initial landing positions were closer to the center of the word in spaced than in unspaced conditions. [→ Cui Y 2023](#cui-y-2023)
+`q3 i?` Initial landing positions were slightly closer to the center of the word in spaced than in unspaced conditions (0.89 against 0.86 characters into the word). [→ Cui Y 2023](#cui-y-2023)
 `q3 i?` Native speakers fixated closer to the center of the word than L2 learners. [→ Cui Y 2023 (2)](#cui-y-2023-2)
 `q3 i?` L2 learners tended to direct their saccades to the beginning of a word, with more saccades targeted to the word beginning for unspaced than spaced text. [→ Cui Y 2023 (3)](#cui-y-2023-3)
 `q3 i?` Spacing did not affect initial saccade targeting when readers made only one fixation on a word. [→ Cui Y 2023 (4)](#cui-y-2023-4)
@@ -64,7 +64,7 @@ Cui Y. (2023). Eye movements of second language learners when reading spaced and
 
 `q3 · i?` · `causal · r2`
 
-Landing-position ANOVAs on two-character words in the unspaced and word-spaced conditions showed initial fixations landed further into the word in spaced text ("M = 0.89, SD = 0.18") than in unspaced text; the article reports this spacing effect as significant.
+Landing-position ANOVAs on two-character words in the unspaced and word-spaced conditions showed initial fixations landed further into the word in spaced text ("M = 0.89, SD = 0.18") than in unspaced text; the article calls this spacing effect significant at p = 0.042, although it set its adjusted alpha for landing analyses at .0125.
 
 > "The landing positions were further into a word for word spaced text (M = 0.89, SD = 0.18) than for normal unspaced text (M = 0.86, SD = 0.19)."
 

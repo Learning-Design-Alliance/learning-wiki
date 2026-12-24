@@ -47,5 +47,5 @@ Results-section comparison of baseline and final declarative knowledge tests (sc
 ## Related Claims
 - [The distance-education group outperformed the face-to-face group on the Module II clinical-cases assessment](de-group-higher-module-ii-performance.md) — related
 - [Health professionals in face-to-face and distance-education modalities of the same Family Health course completed it with similar academic performance](similar-academic-performance-ftf-de-family-health-course.md) — possibly the same claim (merge candidate)
-- [Telemedicine and in-person disaster preparedness courses both increased knowledge, with no significant difference in posttest scores between modalities](telemedicine-in-person-disaster-course-equivalent-posttest.md) — related
+- [Knowledge scores rose from pretest to posttest in both telemedicine and in-person disaster preparedness courses; posttest scores did not differ significantly, but the in-person cohort gained more](telemedicine-in-person-disaster-course-equivalent-posttest.md) — related
 - [Self-efficacy in social interaction differed between modalities, with small descriptive advantages for the face-to-face group](self-efficacy-social-interaction-modality-differences.md) — related

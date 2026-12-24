@@ -46,4 +46,3 @@ The authors' summary of the Rejilla 1.0 hit and error results across the three a
 
 ## Related Claims
 - [In the experimental group, total hits on Rejilla 1.0 exercises differed across initial, midterm and final assessments, with differences at every pairwise comparison](rejilla-total-hits-increased-across-assessments.md) — possibly the same claim (merge candidate)
-- D2 total hits increased significantly from pre-test to post-test in both the control group (d = 0.21) and the experimental group (d = 0.44) — related

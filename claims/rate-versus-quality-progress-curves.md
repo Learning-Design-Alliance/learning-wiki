@@ -49,6 +49,4 @@ Curves of progress from the Gray Silent Reading Tests shown in Figs. 2 and 3 for
 - [Reading Fluency](../learner-variables/reading-fluency.md) — outcome: instruction changes it
 
 ## Related Claims
-- Median scores on the Kansas Silent Reading Tests are available for more than 100,000 pupils across 160 cities, organized by grade and region. — related
 - [Daily speed drills produced an 18.7% relative gain in silent reading speed among grade 4-6 pupils without injuriously affecting quality of reproduction](speed-drills-raise-reading-speed-without-quality-loss.md) — related
-- Comprehension (ideas recalled) shows very little difference across slow, normal, and rapid silent reading rates — related

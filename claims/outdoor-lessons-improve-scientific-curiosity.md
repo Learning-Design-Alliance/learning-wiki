@@ -67,7 +67,5 @@ Paired-samples t-tests within groups on scientific curiosity: eco-hunt t(62) = -
 - [Scientific curiosity gains in the eco-hunt group were confined to the novelty and complexity-of-stimuli dimensions, with no improvement in lack of clarity or surprise/bafflement](curiosity-dimension-gains-novelty-complexity-only.md) — related
 - [Outdoor school ground lessons produce significantly higher post-test science process skills than conventional classroom teaching in Year Five students](outdoor-lessons-improve-science-process-skills.md) — related
 - [Within the eco-hunt group, all six science process skill dimensions improved significantly, with classifying improving most (39.3%) and predicting least (9.2%)](sps-dimension-gains-classifying-most-predicting-least.md) — related
-- Groups were equivalent at pre-test but differed significantly at post-test — related
-- Curiosity was stimulated by both outdoor and indoor experiential programmes but not by traditional teaching methods, with the outdoor programme more effective — related
 - [Curiosity was the only self-concept domain to change: control-group children showed a pre-to-post increase and scored higher than the tablet-game group at post-test](control-group-curiosity-increase.md) — related
 - [The intervention increased children's epistemic curiosity relative to the control group](science-intervention-increases-epistemic-curiosity.md) — related

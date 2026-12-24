@@ -17,7 +17,7 @@ sources:
 # Deliberate practice framework
 
 > **Theory** · [All theories](index.md)
-> **Evidence** · 2 claims (2 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
 
 ## Description
 The deliberate practice framework, drawn from Ericsson and Pool, holds that expertise is built through "meticulously structured and purposefully engaged practice" rather than innate talent or favorable environment alone. It is characterized by "specific, repeated exercises aimed at particular aspects of performance," with expert feedback and repeated performance assessments. The dissertation applies this framework to real estate licensing exam preparation, extending it into vocational education.
@@ -39,7 +39,6 @@ The deliberate practice framework, drawn from Ericsson and Pool, holds that expe
 
 ### Claims
 - [Deliberate Practice Raises Licensing Pass Rate](../claims/deliberate-practice-raises-licensing-pass-rate.md) [+M]
-- [Deliberate Practice Increases Student Satisfaction](../claims/deliberate-practice-increases-student-satisfaction.md) [+M]
 
 ## Related Theories
 
@@ -49,4 +48,4 @@ The deliberate practice framework, drawn from Ericsson and Pool, holds that expe
 -
 
 ## Key Sources
-- Do, P. D. (2024). Deliberate practice: An effective way to raise the real estate licensing passing rate. Bradley University. https://scholar.google.com/scholar?q=Deliberate+Practice+Real+Estate+Licensing+Passing+Rate
+- Do, P. D. (2024). Deliberate practice: An effective way to raise the real estate licensing passing rate. Bradley University. https://eric.ed.gov/?id=ED661883

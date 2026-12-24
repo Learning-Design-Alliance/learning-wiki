@@ -62,7 +62,6 @@ Semistructured interviews with all 54 experimental-group participants, analyzed 
 - [Active learning is perceived by nursing students and educators to enhance confidence, engagement, knowledge retention, and clinical reasoning](active-learning-enhances-nursing-outcomes-perceptions.md) — related
 - [Focus groups identify structured practice, limited emotional realism, and recommendations for case variety and curriculum integration](aisp-focus-group-three-themes.md) — related
 - [Augmented reality tabletop exercises enhanced immersion and engagement but showed limited usability](ar-tabletop-exercises-enhanced-engagement-limited-usability.md) — related
-- Qualitative interviews identify five themes: learning interest, self-directed learning, communication and humanistic care, clinical thinking, and improvement suggestions — related
 - [Open-ended reflections most often highlighted realism of the simulation (51.5%), the simulation patient's role (32.0%), and interprofessional collaboration (20.6%)](mcleims-open-ended-themes.md) — related
 - [Participants perceived the AI-simulated patient interaction as authentic and potentially useful for shared decision-making training](perceived-authenticity-ai-sdm-chatbot.md) — related
 - [Structured debriefing is reported to enhance clinical skills and affect patient care outcomes](structured-debriefing-enhances-clinical-skills.md) — related
@@ -85,7 +84,6 @@ Semistructured interviews with all 54 experimental-group participants, analyzed 
 - [VR-trained radiographers report higher confidence, faster adaptation, valued immediate feedback and advanced scenarios, and needed less initial supervision](qualitative-themes-vr-preparedness-benefits.md) — related
 - [Learners perceive the multimodal SimBIE curriculum as positively affecting satisfaction, engagement, knowledge, skills, attitudes, and confidence across Kirkpatrick levels 1-3](simbie-focus-group-kirkpatrick-positive-perceptions.md) — related
 - [A VR ECMO simulation raised nursing students' learning immersion and satisfaction without improving knowledge, confidence, or clinical reasoning](vr-ecmo-immersion-without-knowledge-gain.md) — related
-- A narrative review identifies four main outcome areas of VR, gamification, and escape rooms in medical and nursing education from 25 reviewed studies — a broader claim this one bears on
 - [Satisfaction gains concentrate in theoretical understanding, difficult airway management confidence and clinical decision-making](apnea-duration-satisfaction-domain-gains.md) — related
 - [Immersive LAST simulation showed no change in residents' perceived comfort with diagnosing and managing uncommon conditions generally or with interdisciplinary teamwork](last-simulation-no-change-uncommon-conditions-teamwork.md) — related
 - [Qualitative feedback indicated NSTIS students acquired HIS operational skills and experienced clinical immersion rather than role immersion](nstis-qualitative-his-skills-and-clinical-immersion.md) — related
@@ -99,7 +97,6 @@ Semistructured interviews with all 54 experimental-group participants, analyzed 
 - [Talk-aloud interviews with 28 junior residents and expert physicians identified 5 thematic sources of cognitive load in trauma resuscitation videos](cinevr-talk-aloud-five-cognitive-load-sources.md) — related
 - [Interactive learning activities yield significantly higher professional-factor scores (theoretical knowledge, critical thinking, clinical competence) than traditional learning](interactive-learning-higher-professional-factors.md) — related
 - [Problem-based learning with a virtual patient was the section rated most attractive and interesting by participants](virtual-patient-section-most-attractive.md) — related
-- Users predominantly accepted the VI positively, with 79% reporting enhanced knowledge and themes of entertaining, engaging, and fun, though some reported technical loading issues — related
 - [Participants experienced the virtual patient as supporting learner-centered education, with emotional engagement (eustress) and divided reactions to game-like elements](vp-mooc-learner-centered-eustress-game.md) — related
 - [Students receiving feedback report greater concentration and anxiety, while control students report more enjoyment](feedback-concentration-anxiety-tradeoff.md) — related
 - [Triage training improved staff knowledge, and live-victim and written-scenario formats showed no significant difference in learning outcomes](triage-training-improves-knowledge-format-comparison.md) — related
@@ -116,20 +113,19 @@ Semistructured interviews with all 54 experimental-group participants, analyzed 
 - [Adaptability and resilience are identified as defining attributes enabling graduates to function beyond the structured academic environment](adaptability-resilience-preparedness-attribute.md) — related
 - [Existing delirium instruments assess isolated components rather than the integrated capability of comprehensive delirium management](existing-instruments-assess-isolated-delirium-components.md) — related
 - [Qualitative analysis identified four implementation themes for simulation-based interprofessional learning: realism in action, increased complexity, non-error-less learning, and feedback and re-run](four-ipe-simulation-implementation-themes.md) — related
-- [VR technologies can intensify students' learning experiences toward more immersive and engaging involvement in the learning process in higher education](vr-intensifies-immersive-engaging-learning.md) — a broader claim this one bears on
 - [Focus group participants reported the virtual tour felt game-like and immersive and helped them understand the manufacturing process](vt-focus-group-motivation-immersion-comprehension.md) — related
 - [Immersive environments such as virtual and augmented reality enhance knowledge retention in practical disciplines, particularly through surgical simulations and 3D prototyping](immersive-vr-ar-enhance-retention-practical-disciplines.md) — related
 - [Interactive VR teaching yields higher course concentration and knowledge mastery than non-interactive VR and traditional video](interactive-vr-higher-concentration-knowledge-mastery.md) — related
-- [Most VR-group students reported the tour as immersive, confidence-building, and helpful for visualising abstract concepts](vr-tour-qualitative-feedback-themes.md) — related
 - [Qualitative student reflections indicate that perceptions of attention, relevance, confidence, and satisfaction were enhanced by XR-immersive labs](xr-labs-reflections-arcs-enhanced.md) — related
 - [Recent systematic reviews suggest positive potential for learning, engagement, competence development, and skill training in AR/VR-based learning](arvr-systematic-reviews-positive-learning-potential.md) — a broader claim this one bears on
 - [Lack of immersion is the most frequently reported system-centric factor limiting VR quality in nursing education, reported in 12 studies](limited-immersion-system-centric-vr-quality.md) — related
-- [Affective outcomes are the most consistently reported benefit of VR-based learning, appearing in 48.6% of primary studies](vr-affective-outcomes-most-consistently-reported.md) — related
+- [In a review of VR-based learning, 18 of 37 primary studies (48.6%) reported affective benefits such as motivation and engagement, fewer than reported cognitive benefits (24, 64.9%)](vr-affective-outcomes-most-consistently-reported.md) — related
 - [Participants cited immersion, interactivity, and accessibility as engagement factors in post-test qualitative feedback](immersion-interactivity-accessibility-drivers.md) — related
 - [Participant feedback favors the VR format for engagement and realism while noting discomfort, and favors 2D video for familiarity](participant-feedback-immersive-video-themes.md) — related
 - [Qualitative interviews attribute VR knowledge retention to embodied participation](qualitative-embodied-participation-retention.md) — related
 - [Participants rated immersive VR training as more engaging and confidence-building than video training](vr-bess-higher-engagement-confidence.md) — related
-- [Interview evidence suggests VR instruction enhanced curiosity, collaborative inquiry, and perceived knowledge retention](vr-interview-curiosity-collaboration-retention.md) — related
 - [VR-group students qualitatively perceived greater understanding, motivation, immersion, and reduced anticipatory anxiety for LP OSCE preparation](vr-positive-perceived-educational-value-qualitative.md) — related
-- Qualitative focus-group themes on immersion, interaction, and conceptual clarity converged with the quantitative gains — related
-- VR-group participants reported enhanced realism, professional confidence, reflective thinking, and decision-making in qualitative findings — related
+- [Playing a VR barrier game on a headset rather than a laptop did not significantly change special education students' self-rated enjoyment, so the authors do not see immersion as key to engagement](immersion-not-key-factor-engagement-vr-barrier-game.md) — reports the opposite
+- [Thematic analysis showed olfactory-enhanced IVR was reported far more often as delivering an authentic immersive experience, while knowledge-processing comments were mixed and similar between groups](thematic-immersion-experience-olfactory-ivr.md) — related
+- [Adolescents' risk perception was higher after an immersive VR drive through extreme rainfall than before it, and willingness to modify behaviors (p=0.004) and reflection on safe decision-making (p=0.042) differed by gender](vr-driving-experience-increased-adolescent-risk-perception.md) — related
+- [Three interviewed students credited 3D visualization, interactivity and structured guidance in STEM-AR/VR learning with helping them think critically](tap-themes-visualization-interactivity-gains.md) — related

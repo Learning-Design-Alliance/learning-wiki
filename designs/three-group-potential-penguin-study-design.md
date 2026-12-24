@@ -48,4 +48,4 @@ The article proposes a controlled experiment with three groups: two playing Pote
 -
 
 ## Key Sources
-- Mads Kock Pedersen, Camilla Clement Borre, Andreas Lieberoth, and Jacob Sherson. (2016). Knowledge Formation and Inter-Game Transfer With Classical and Quantum Physics. https://scholar.google.com/scholar?q=Knowledge+Formation+and+Inter-Game+Transfer+With+Classical+and+Quantum+Physics
+- Mads Kock Pedersen, Camilla Clement Borre, Andreas Lieberoth, and Jacob Sherson. (2016). Knowledge Formation and Inter-Game Transfer With Classical and Quantum Physics. [doi:10.48550/arXiv.1608.07391](https://doi.org/10.48550/arXiv.1608.07391)

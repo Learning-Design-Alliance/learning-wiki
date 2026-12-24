@@ -56,6 +56,7 @@ The article recommends that future implementations focus on "dynamically refinin
 - [Four implementation recommendations for applying BOPPPS in Chinese medical education](boppps-implementation-recommendations-chinese-medical-education.md)
 - [Extend the integrated \"W + flipped classroom\" and \"B + BOPPPS\" model to other engineering courses while continuously optimizing design and teacher skills](wfc-boppps-application-to-engineering-courses.md)
 - [Refine the combined model with instructor-guided grouping, rotating roles, adjusted task difficulty, and platform training](pad-grouping-rotation-platform-guidance-refinements.md)
+- [Strengthen technological tool training, guide internet resource use, and optimize course difficulty based on student feedback](technology-integration-support-recommendations-writing.md)
 
 ## Examples
 -

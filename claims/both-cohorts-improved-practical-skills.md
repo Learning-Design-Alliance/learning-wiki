@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Both cohorts had significantly higher practical microsurgical skill scores at post-training than at baseline
-description: Both cohorts had significantly higher practical microsurgical skill scores at post-training than at baseline
+title: "Both cohorts had significantly better (lower) practical microsurgical skill scores at post-training than at baseline"
+description: "Both cohorts had significantly better (lower) practical microsurgical skill scores at post-training than at baseline"
 id: both-cohorts-improved-practical-skills
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 1
 ---
 
-# Both cohorts had significantly higher practical microsurgical skill scores at post-training than at baseline
+# Both cohorts had significantly better (lower) practical microsurgical skill scores at post-training than at baseline
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Within-group Wilcoxon tests showed that total practical skill scores were significantly higher post-training than pre-training in both the conventional and integrated groups (r = 0.877 each). [→ Guangfu Di 2026](#guangfu-di-2026)
+`q2 i?` Within-group Wilcoxon tests showed that total practical skill scores were significantly lower, which is better on this checklist, post-training than pre-training in both the conventional and integrated groups (r = 0.877 each). [→ Guangfu Di 2026](#guangfu-di-2026)
 
 ## Evidence
 

@@ -54,7 +54,6 @@ Reliability analysis of two independent raters scoring the oral-practical exam i
 - [Task-specific metrics show excellent inter-rater reliability for simulated laparoscopic crural repair assessment](tsm-excellent-inter-rater-reliability-crural-repair.md) — related
 - [Two independent observers showed excellent interrater agreement when assessing nursing students' VAP prevention skill performance in simulation](excellent-interrater-agreement-vap-checklist.md) — related
 - [Three independent expert instructors reached exceptionally high inter-rater reliability when grading 1200 bash exam responses, establishing a reliable human reference standard](expert-triad-high-inter-rater-reliability-bash-grading.md) — related
-- Blinded independent radiographic assessment of implant alignment showed good or excellent interrater agreement, with ICC ranging from 0.77 to 0.96 — related
 - [R-OSAT scoring showed excellent inter-rater reliability between the two independent expert assessors](r-osat-excellent-inter-rater-reliability.md) — related
 - [OSATS shows very good inter-observer reliability for assessing technical proficiency on an inanimate PJ model](osats-interobserver-reliability-inanimate-pj-model.md) — related
 - [Interrater correlation between the two OSATS evaluators was moderate (r = 0.58) for total score](osats-interrater-moderate-total-score.md) — related
@@ -64,3 +63,5 @@ Reliability analysis of two independent raters scoring the oral-practical exam i
 - [A 10-item virtual case-based decision-making assessment tool shows good inter-rater agreement between two independent assessors (ICC 0.742)](virtual-case-tool-icc-0742.md) — related
 - [Two blinded independent assessors showed satisfactory agreement when scoring suturing performances](suturing-assessment-interrater-agreement.md) — related
 - [The 17-item pharmacopuncture OSCE checklist shows excellent inter-rater reliability within each rater pair (ICC = 0.972 and 0.986)](pharmacopuncture-osce-checklist-excellent-icc.md) — related
+- [Inter-rater agreement across the four practical v-OSCE stations is good to excellent (ICC 0.83–0.93)](vosce-inter-rater-agreement-practical-stations.md) — related
+- Independent expert appraisal of capstone projects rated all four criteria 4.46–4.83 out of 5, with strong inter-rater agreement (Kendall's W = 0.84) — related

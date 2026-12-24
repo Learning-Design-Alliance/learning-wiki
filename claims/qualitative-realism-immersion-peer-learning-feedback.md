@@ -55,7 +55,6 @@ Qualitative arm: written responses to open questions after training were coded a
 - [First-year residents describe VR simulation as a safe and flexible learning tool for training in emergency care](residents-perceive-vr-safe-flexible-emergency-care.md) — related
 - [Medical students experienced strong immersion in VR simulation due to realistic environments, but reduced interactivity constrained authenticity](vr-immersion-strong-but-interactivity-limited.md) — related
 - [Perceived realism of virtual patient scenarios and comfort interacting in VR rose substantially from pre to post (realism 2.9 to 4.4; VR comfort 3.0 to 4.6)](vr-pilot-realism-comfort-gains.md) — related
-- All 37 respondents affirmed that OSCEai filled a gap in their medical training — related
 - [Participants perceived the VR camera navigation test as realistic and reflective of their true clinical operational level](participants-perceive-vr-test-realistic-reflective.md) — a narrower finding that bears on this claim
 - [Male undergraduate nursing students in the UAE perceive maternity simulation as practice that mirrors realistic clinical situations and improves their knowledge and skills](male-nursing-students-perceive-simulation-realistic-knowledge-skills.md) — related
 - [Scenario realism and interaction with standardized patients, rather than mannequins, generate immersion and emotional involvement in novice nursing students](sp-realism-drives-immersion-and-involvement.md) — related
@@ -91,3 +90,7 @@ Qualitative arm: written responses to open questions after training were coded a
 - [AR/VR hand hygiene training triggers the learning mechanisms of repeated practice, task realism, feedback and reminding, and interactivity](ar-vr-learning-mechanisms-hand-hygiene.md) — related
 - [Most participants prefer VR for investigative interview training, with 76% rating it the most realistic environment](participants-prefer-vr-most-realistic.md) — related
 - [Qualitative interviews attribute VR knowledge retention to embodied participation](qualitative-embodied-participation-retention.md) — related
+- [Learners in the peer-questioning VR condition reported higher engagement and perceived the presence of other students as making the classroom feel more realistic](vr-peer-questioning-engagement-realism.md) — related
+- [Students perceived OSCE-based dispute-prevention training as more realistic and confidence-building, and the single group interview precluded group-by-group attribution](osce-perceived-realism-confidence-themes.md) — related
+- [Master's students who presented to a disruptive simulated audience in VR rate the role-play as having helped them train communication skills](students-rate-vr-hostile-audience-role-play-helpful-for-communication-skills.md) — related
+- [Trainees who see VR leadership scenarios as more relevant also tend to see the training as more useful](vr-leadership-training-perceived-usefulness-correlates-with-scenario-relevance.md) — related

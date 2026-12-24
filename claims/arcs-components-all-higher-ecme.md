@@ -48,10 +48,8 @@ satisfaction 40.86±2.71 50.17±7.34 6.51 0.001"
 
 
 ## Related Claims
-- The e-learning group reported significantly higher motivation to learn than the lecture-based group — related
 - [AI-featured methods significantly increased motivation across all four ARCS categories for computational problem-solving activities](ai-scaffolding-computational-problems-increases-all-arcs-motivation.md) — related
 - [Lack of active involvement in problem-solving decreased participants' satisfaction with AI-generated essays](ai-essay-scaffolding-reduced-satisfaction-from-lack-involvement.md) — related
-- Experimental-group students reported high positive motivation toward the AR-developed Ottoman vocabulary material across the ARCS sub-dimensions — related
 - [OER-based blended learning with Quipper School raised relevance and confidence motivation significantly higher than face-to-face classroom learning](oer-blended-quipper-relevance-confidence.md) — related
 - [After using the game-based learning system, students report positive motivation, with about 80% satisfaction and 83% confidence](arcs-questionnaire-positive-motivation-satisfaction-confidence.md) — related
 - [Gamified educational robots increase all four learning-motivation dimensions (attention, relevance, self-confidence, satisfaction) in a STEM curriculum](gamified-robots-increase-stem-motivation.md) — a narrower finding that bears on this claim
@@ -76,9 +74,14 @@ satisfaction 40.86±2.71 50.17±7.34 6.51 0.001"
 - [Learning motivation increased significantly more for students taught reading with EBMA than for control students](ebma-increases-learning-motivation.md) — related
 - [Satisfaction is the one IMMS dimension without a statistically significant difference between video and paper case formats](satisfaction-not-significantly-different-case-format.md) — related
 - [HMD-based VR does not improve total learning motivation but raises the attention and relevance sub-domains versus handout self-learning](hmd-vrp-motivation-attention-relevance.md) — related
-- [Satisfaction and confidence in using PPE were significantly higher after blended learning](blended-higher-satisfaction-confidence-ppe.md) — related
+- [Satisfaction and confidence in using PPE differed significantly between blended and e-learning-only groups, with more blended-learning students feeling "very confident"](blended-higher-satisfaction-confidence-ppe.md) — related
 - [Intervention type and measurement time interacted for all five learning engagement dimensions](steam-shaolin-engagement-interaction.md) — related
 - [New nurses report statistically higher satisfaction after giving VR-based preoperative education than after traditional verbal education](vr-preoperative-education-higher-nurse-satisfaction.md) — related
 - [Student motivation to learn kinesiology, measured by the IMMS, improved across semesters of increasing XR-immersive lab content, with significant gains in confidence, relevance, and satisfaction](xr-labs-imms-motivation-improved-across-semesters.md) — related
-- [Worked examples raise learning satisfaction while question prompts do not; both scaffolds raise relevance comparably](satisfaction-gain-only-for-worked-examples.md) — related
+- [Primary students' self-rated learning satisfaction rose with worked examples but not significantly with question prompts, while self-rated relevance rose with both](satisfaction-gain-only-for-worked-examples.md) — related
 - [Kahoot-based formative assessment was associated with nominally significant post-intervention differences in motivation, satisfaction, and self-reported perceived knowledge retention](kahoot-motivation-satisfaction-perceived-retention.md) — related
+- [Vocational college students learning the History of Oil Painting with the pAInt-VR AI-avatar system reported higher Motivation than students learning with C-VR](paint-vr-higher-motivation-than-cvr-oil-painting.md) — related
+- [Eighth graders taught with simulation-integrated lessons reported higher motivation to learn science than traditionally taught classes](simulations-increase-science-motivation.md) — related
+- [Art students taught with VirtuArt reported higher motivation than conventionally taught students in all four IMMS domains (confidence, attention, satisfaction, relevance)](virtuart-significant-all-four-imms-domains.md) — reports the opposite
+- [Patients receiving immersive VR preoperative education report higher satisfaction with the educational experience than those receiving attention-matched in-person education](vr-preop-education-higher-satisfaction.md) — related
+- [Undergraduate art students taught with the VirtuArt VR platform reported higher overall learning motivation at post-test than students taught with conventional instruction](virtuart-higher-overall-learning-motivation.md) — related

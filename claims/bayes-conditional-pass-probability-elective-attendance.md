@@ -46,6 +46,6 @@ A secondary statistical analysis applying Bayes' theorem of conditional probabil
 
 ## Related Claims
 - [Pass rates on the course test were far higher among elective participants (96% in Course I, 100% in Course II) than among mandatory-curriculum-only controls (4% and 71%)](pbl-elective-higher-pass-rates-osteoporosis-test.md) — related
-- [Probability of failing is higher under traditional methodology](traditional-methodology-higher-failure-probability.md) — related
+- [Failing is more common under traditional teaching than under the flipped classroom](traditional-methodology-higher-failure-probability.md) — related
 - [Fourth-year medical students who completed the PBL-based Elective Osteoporosis Course I scored on average 6.7 points higher on a multiple-choice test than fifth-year students who completed only the mandatory curriculum](pbl-elective-osteoporosis-course-i-higher-test-scores.md) — related
 - [Students who completed the fracture-focused Elective Osteoporosis Course II scored on average 3.5 points higher than sixth-year controls who completed only the mandatory curriculum](pbl-elective-osteoporosis-course-ii-higher-test-scores.md) — related

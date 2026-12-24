@@ -79,3 +79,4 @@ Final-trial comparisons in the same experiment: the ATV group was descriptively 
 - [VR users complete the autonomous assembly assignment significantly faster and with fewer errors than desktop users](vr-faster-fewer-errors-assignment.md) — related
 - [Mean completion times in a VR fire drill simulator were 14.18% to 32.72% lower after a redesign that added visual navigation cues and task feedback](visual-cues-reduce-vr-fire-drill-completion-times.md) — related
 - [Prior video gaming experience predicted faster task completion in the VR fire drill simulator, with non-experienced gamers taking roughly double the time of experienced gamers](gaming-experience-predicts-vr-drill-speed.md) — related
+- [The full-feature interface speeds task completion and lowers navigation entropy compared with the minimal control interface](interface-features-speed-completion-lower-entropy.md) — related

@@ -61,11 +61,11 @@ Scheffe post hoc comparison on application-type questions: "the sitting reading 
 > "Based on the results of the Scheffe test, the sitting reading position has a superior effect on the ability to read comprehension of the type of application compared to the standing reading position."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Printed statistics cannot all be right: Table 1 gives a static total mean of 52.70 below all three of its cell means (60.09, 62.50, 56.53) and a standing total of 50.56 against cells of 62.50, 61.36 and 50.68; position and display have 3 df for three levels; F(3, 247) = 4.40 is printed with p = .052.
 
 ## Related Claims
 - [Text display type, but not reading position, significantly affects cognitive load in mobile reading, with mixed text highest](mixed-text-highest-cognitive-load-mobile-reading.md) — related
-- [Mixed text display with sitting position yields the best comprehension-question performance in mobile reading](mixed-text-sitting-best-comprehension-questions.md) — related
+- [With mixed text display, comprehension-question scores were lowest when students read while walking, compared with sitting or standing, in mobile reading](mixed-text-sitting-best-comprehension-questions.md) — related
 - [Neither reading position nor text display type significantly affects overall reading comprehension in mobile reading](no-effect-display-position-overall-reading-comprehension.md) — related
-- [Walking position and static display improve memory-question comprehension in mobile reading](walking-position-static-display-memory-questions.md) — related
-- [Sitting reading position yields higher sustained attention than standing and walking positions in mobile reading](sitting-position-highest-sustained-attention-mobile-reading.md) — related
+- [On memory questions, students scored higher when walking than when sitting, and with static than with mixed text, in mobile reading](walking-position-static-display-memory-questions.md) — related
+- [A reported ANOVA found higher sustained attention when sitting than when standing or walking in mobile reading, but the printed cell means do not show sitting above standing](sitting-position-highest-sustained-attention-mobile-reading.md) — related

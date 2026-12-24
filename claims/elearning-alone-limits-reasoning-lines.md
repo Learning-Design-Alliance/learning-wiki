@@ -47,7 +47,7 @@ Result of thematic analysis across the three themes from focus groups and expert
 ## Related Claims
 - [Manual handling and hospital-equipment training during the simulation placement prepared students for neurological practice placements](sbl-generic-skills-manual-handling.md) — related
 - [Clinical educators identify specific clinical skills—documentation, basic safety, manual handling, subjective assessment, and understanding the multidisciplinary team's role—as appropriate for instruction through simulation before placement.](sbe-suited-prerequisite-clinical-skills.md) — related
-- [The closer training content is to authentic clinical scenarios, the smoother its translation into practice](contextualized-teaching-facilitates-transfer.md) — related
+- [Specialty nurses and their trainers reported that the closer training content is to authentic clinical scenarios, the smoother its translation into practice](contextualized-teaching-facilitates-transfer.md) — related
 - [An evidence-based e-learning module is perceived as feasible and valuable for achieving recognition, interpretation, understanding and simple-application learning objectives before ICU rotations](elearning-icu-feasible-preparation.md) — related
 - [Students perceived the e-learning module as helpful in preparing for their ICU rotation and as decreasing anxiety](elearning-icu-reduced-anxiety.md) — related
 - [Substantial variety in clinical practice requirements across international ICUs challenges undergraduate curricula preparing mobile health professionals](international-variety-icu-practice-challenge.md) — related

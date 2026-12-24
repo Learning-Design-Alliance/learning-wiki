@@ -17,7 +17,7 @@ sources:
 # Nitobe School trans-graduate-school PBL program with team-based learning across 18 graduate schools
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 2 claims (2 for) · 1 study (1 design), `q2` · 0 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · 1 claim (1 for) · 1 study (1 design), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
 
 ## Description
 The Nitobe School is a trans-graduate-school program at Hokkaido University launched in 2015 under the MEXT Top Global University Project, with a one-year basic program and a one-year advanced program. Its teaching style is "primarily PBL and Team-Based Learning (TBL) system where students from diﬀerent graduate schools are mixed to form a team of 5-7 students with multiple tutors in classroom". The basic program runs four sequential courses (Basics of Team-Based Learning, Practice of Team-based Learning, Problem Solving, Problem Finding), awards 2 credits per course with 8 credits required, is taught in English, and is supported by e-portfolios to monitor progress.
@@ -43,7 +43,6 @@ The Nitobe School is a trans-graduate-school program at Hokkaido University laun
 
 ### Claims
 
-- [Pf Course Creativity And Team Discussion Ratings](../claims/pf-course-creativity-and-team-discussion-ratings.md) [+M]
 - [Graduate students rate the Problem Finding course as relevant, worthwhile and useful for their future and career (M = 4.58)](../claims/pf-course-rated-relevant-worthwhile-useful.md) [+W]
 
 ## Sequence

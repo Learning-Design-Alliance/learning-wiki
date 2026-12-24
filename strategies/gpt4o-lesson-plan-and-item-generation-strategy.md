@@ -49,6 +49,7 @@ The article reports that prompt engineering enables ChatGPT to support instructi
 - [Validate ChatGPT-generated learning content through instructor review before giving it to residents](instructor-validation-of-chatgpt-content.md)
 - [Radical constructivist MARSGs require mindful development and instructor oversight to ensure learning](radical-constructivist-marsg-oversight.md)
 - [Expert-supervised AI-assisted virtual patient authoring via constrained prompting and iterative follow-up prompting](expert-supervised-iterative-prompting-vp-authoring.md)
+- [Use LLMs with detailed, structured prompts as assistive drafting tools for high-acuity low-occurrence (HALO) simulation scenarios, with iterative expert feedback](llm-assistive-drafting-halo-scenarios.md)
 
 ## Examples
 -

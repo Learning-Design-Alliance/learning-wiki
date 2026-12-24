@@ -43,7 +43,7 @@ The review recommends that implementation supports be built into reverse mentori
 
 - [Across included studies, reverse mentoring disrupted conventional educational hierarchies by positioning junior individuals as knowledge holders and senior participants as learners](../claims/reverse-mentoring-disrupts-hierarchies.md) [+W]
 - [In an NHS feasibility study, junior doctors' confidence in mentoring and providing feedback to consultants rose from pre-test to post-test, and mentor–mentee relationships did not deteriorate](../claims/reverse-mentoring-nhs-junior-doctor-confidence.md) [+W]
-- [Reverse mentoring promoted perspective transformation through experiential dialogue rather than simple knowledge transfer](../claims/reverse-mentoring-perspective-transformation.md) [+W]
+- [Across four small studies of reverse mentoring, participants described broadened perspectives, which the review attributes to experiential dialogue rather than knowledge transfer](../claims/reverse-mentoring-perspective-transformation.md) [+W]
 - [All four included studies demonstrated reciprocal learning for both mentors and mentees, extending beyond knowledge acquisition to leadership and professional identity development](../claims/reverse-mentoring-reciprocal-learning-both-parties.md) [+W]
 - [Reverse mentorship in health professions education is supported by a very small empirical base: only four studies published between 2020 and 2025 met eligibility criteria](../claims/reverse-mentorship-hpe-only-four-studies.md) [~W]
 

@@ -52,4 +52,4 @@ Authors' interpretive argument in the Discussion, not a separately tested result
 - [Semistructured interviews with student navigators identified three themes: increased empathy and understanding of patients' lives, improved clinical skills, and interpersonal enrichment](flip-interview-three-themes-empathy-skills-enrichment.md) — related
 - [Role play in CST is reported to increase empathy and provide safe practice, but students note artificiality and poor acting authenticity](role-play-benefits-and-artificiality-cst.md) — related
 - [The authors report role reversal cultivates flexible problem-solving compared with one-way traditional teaching](role-reversal-flexible-problem-solving-claim.md) — related
-- [Role-play training fostered empathy toward patients, with more favourable feedback on patient-perspective items than mannequin training](role-play-fostered-empathy-patient-perspective.md) — related
+- [More role-play than mannequin students agreed that they attended to patients' emotions and perspectives, which the authors read as greater empathy](role-play-fostered-empathy-patient-perspective.md) — related

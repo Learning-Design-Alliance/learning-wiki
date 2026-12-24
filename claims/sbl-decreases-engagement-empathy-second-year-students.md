@@ -48,9 +48,10 @@ Stratified analysis of second-year students (n = 161 pre, n = 158 post) using Ma
 - [Social Awareness and Relationship Skills](../learner-variables/social-awareness-and-relationship-skills.md) — outcome: measured as an outcome of the instruction studied
 
 ## Related Claims
-- A total of 1,441 students completed the four-year SBEP and 80% of physiotherapy faculty were trained in simulation methodology — related
 - [Third- and fourth-year physiotherapy students showed consistent significant improvements across most self-efficacy, engagement, and empathy dimensions after simulation-based learning, with effect sizes approaching medium magnitude in fourth-year students](sbl-improves-outcomes-advanced-year-students.md) — reports the opposite
 - [Simulation-based learning is associated with statistically significant improvements in self-efficacy, engagement (vigor, absorption, total), and empathy (compassionate care, total) among undergraduate physiotherapy students, with small effect sizes](sbl-improves-self-efficacy-engagement-empathy-pt-students.md) — reports the opposite
 - [Post-simulation satisfaction, self-confidence, and perceptions of educational practices differ significantly by academic year, with higher values among students in more advanced years and large effect sizes](sbl-satisfaction-confidence-increase-with-academic-year.md) — related
 - [Innovative andragogical strategies — simulation, narrative medicine, reflective writing — enhance empathy, compassion, and communication skills in medical students](innovative-teaching-practices-soft-skills-medical-students.md) — a broader claim this one bears on
 - [Empathy is unrelated to medical students' academic performance](empathy-unrelated-academic-performance-medical-students.md) — related
+- [Perspective-taking outcomes diverged between the two completers: a statistically reliable increase for Steve and a statistically reliable decrease for Aron.](street-temptations-perspective-taking-divergent-routes.md) — related
+- [Differences in self-perceived competency before and after the programme varied by academic year: mainly physiotherapy-specific in first and second year, broader and including transversal competencies in third year](physiotherapy-olympic-games-year-level-pattern.md) — related

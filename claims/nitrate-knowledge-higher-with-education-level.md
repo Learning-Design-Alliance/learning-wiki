@@ -45,7 +45,4 @@ Kruskal-Wallis comparison of Nitrate Knowledge Index scores across three educati
 
 
 ## Related Claims
-- Participants with masters or PhD qualifications were more likely than undergraduate-level participants to have heard of inorganic nitrate and to perceive it as primarily beneficial — related
 - [Most surveyed UK nutrition professionals had heard of inorganic nitrate and perceived it as primarily beneficial, but were unsure about several of its physiological effects](nutrition-professionals-mixed-nitrate-knowledge-beliefs.md) — a broader claim this one bears on
-- Some surveyed nutrition professionals held beliefs about nitrate benefits that exceed current evidence, including over a quarter believing nitrate improves cognitive function — related
-- Knowledge of current and recommended nitrate intake values was poor among surveyed nutrition professionals, with most unsure of average population intake and the acceptable daily intake — related

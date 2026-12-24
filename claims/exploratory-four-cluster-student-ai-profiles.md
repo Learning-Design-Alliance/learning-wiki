@@ -55,10 +55,8 @@ Exploratory K-means clustering among students only (n = 961, nine features, fixe
 - [Clustering yields a small number of behaviorally distinct team clusters that instructors can use for cluster-differentiated feedback](clustering-cluster-differentiated-feedback-ttx.md) — related
 - [Gaussian Mixture Modeling identifies two latent clusters of delayed start behavior, outperforming three-cluster and unimodal models](gmm-two-clusters-delayed-start.md) — related
 - [Cluster analysis of instructors identifies three user groups that differ in several AI literacy dimensions, with the ethics scale providing a clear distinction](three-instructor-user-groups-ethics-distinction.md) — related
-- Learners' generative-AI use profiles are heterogeneous, with extractive delegation more common than potentially collaborative use — a narrower finding that bears on this claim
 - [Cluster analysis identifies three stable learner profiles: Engaged and Literate, Uncritical Reliant, and Skeptical Minimal users](three-genai-learner-profiles.md) — related
 - [K-Means++ clustering of self-reported behavioral proxies yields six distinct, stable learner profiles (k = 6, Silhouette = 0.62)](six-behavioral-learner-profiles-kmeans-plus.md) — related
-- Cluster analysis of self-reported GenAI use identifies five profiles, including a strategic high-usage profile low on code generation but high on debugging and explanations — a narrower finding that bears on this claim
 - [A four-cluster solution is optimal for segmenting higher education users' GenAI chatbot adoption perceptions](four-cluster-solution-genai-personas.md) — related
 - [Four distinct GenAI chatbot adoption personas emerge: Cautious Achievers, Skeptical Utilitarians, Disengaged Doubters, and Engaged Enthusiasts](four-genai-adoption-personas.md) — related
 - [Cluster analysis identifies four tentative moral response profiles: Comfortable Adopters, Guilty Non-Users, Cautious Users, and Morally Distressed Avoiders](four-ai-moral-response-profiles.md) — related
@@ -72,7 +70,6 @@ Exploratory K-means clustering among students only (n = 961, nine features, fixe
 - [Three learning profiles emerge among university students: organized-deep, unorganized-deep, and dissonant](three-learning-profiles-kmeans.md) — related
 - [Cluster analysis across both studies identifies three meta-attention knowledge profiles, including an overconfident group with a self-knowledge/strategy mismatch](makq-three-meta-attention-profiles.md) — related
 - [Affinity propagation clustering of gameplay attempts yielded an interpretable six-cluster solution (part.6)](affinity-propagation-six-cluster-solution.md)
-- Latent class analysis of 641 higher education students' survey responses identifies four distinct classes of feedback experience — related
 - [Secondary students in AI learning fall into three distinct SDT-based motivational profiles — Disengaged, Developing, and Self-Determined — at both pre- and post-test](three-sdt-motivational-profiles-ai-learning.md) — related
 - [K-means clustering of standardized prior knowledge and final grades yields four performance profiles: Consistent Achievers, Growing Achievers, Declining Performers, and Struggling Performers](four-kmeans-achievement-trajectory-profiles.md) — related
 - [Post-training GenAI use patterns were unevenly distributed: efficient collaborators were the largest profile (47.5%), followed by over-revisers (26.2%) and mixed users (21.2%)](uneven-post-training-genai-use-patterns.md) — related
@@ -101,5 +98,4 @@ Exploratory K-means clustering among students only (n = 961, nine features, fixe
 - [K-means clustering of rubric scores identified six learner profiles, with Rubric 5 weakness common across multiple clusters](kmeans-six-learner-profiles-rubric-scores.md) — related
 - [University students report heterogeneous retrospectively perceived GenAI skill-development trajectories, with rapid-early-improvement-then-plateau the most frequent pattern](heterogeneous-perceived-genai-skill-trajectories.md) — related
 - [Two types of effective learners can be identified: anticipative reasoners and principle-based explorers](two-types-effective-learners.md) — related
-- [K-means clustering of platform-recorded learning behavior data classified students into comprehensive, interactive, and passive types with distinct behavior profiles](kmeans-three-learning-behavior-types.md) — related
 - [Log-derived clustering of AMTES users identifies low- and high-intensity practice patterns differing in practice quantity and quality](amtes-two-practice-intensity-clusters.md) — related

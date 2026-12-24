@@ -51,5 +51,4 @@ Thematic analysis of focus-group interviews and questionnaire responses from 22 
 - [Teaching the Bohr model does not prevent students from learning the Schrödinger model of the atom](bohr-model-not-obstacle-to-schrodinger-learning.md) — reports the opposite
 - [Secondary and lower undergraduate students have difficulty letting go of Bohr's planetary atomic model](difficulty-letting-go-bohr-planetary-model.md) — a broader claim this one bears on
 - [Comparing and contrasting different atomic models is a key curriculum feature for helping students move beyond the Bohr model](comparing-contrasting-models-key-feature.md) — related
-- Instructors were divided on the Bohr model, with two-thirds viewing it as misleading for students learning QM — related
 - [Indian early-undergraduate students score about 28% lower on a questionnaire about the dual nature of matter and radiation than on the structure of the atom](domr-mean-score-lower-than-soa.md) — related

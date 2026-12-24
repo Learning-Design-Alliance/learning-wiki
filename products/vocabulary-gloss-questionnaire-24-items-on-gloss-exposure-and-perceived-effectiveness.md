@@ -28,7 +28,7 @@ A Chinese-language 24-item questionnaire developed by Cheng et al. (2009) to mea
 <!-- A programme's own frameworks, tools, indicators and instruments, as its sources describe them -->
 
 ### Claims
-- [Learners hold positive attitudes toward glosses, but their perceptions of which gloss type works best do not match measured performance](../claims/gloss-perceptions-mismatch-performance.md) [+W]
+- [Learners hold positive attitudes toward glosses, but whether they can judge which gloss type works best was not established](../claims/gloss-perceptions-mismatch-performance.md) [+W]
 
 ## Related Products and Programmes
 -
@@ -62,7 +62,7 @@ A Chinese-language questionnaire developed for this study, administered to all 1
 
 ## Claims
 
-- [Learners hold positive attitudes toward glosses, but their perceptions of which gloss type works best do not match measured performance](../claims/gloss-perceptions-mismatch-performance.md) [+W]
+- [Learners hold positive attitudes toward glosses, but whether they can judge which gloss type works best was not established](../claims/gloss-perceptions-mismatch-performance.md) [+W]
 
 ## Related Elements
 - 

@@ -46,16 +46,16 @@ Participatory design study in which two K-12 interns gave daily and weekly feedb
 ## Related Claims
 - [Human oversight remained necessary alongside AI-based tutoring, especially for misconceptions and advanced topics](human-oversight-necessary-alongside-ai-tutoring.md) — related
 - [Dialogic competence is a prerequisite for meaningful engagement with LLM-based chatbots](dialogic-competence-prerequisite-meaningful-ai-engagement.md) — related
-- [Learner engagement was strengthened when the AI tutor adapted to learners' pace and prior knowledge](ai-tutor-pace-adaptation-strengthened-engagement.md) — related
+- [Two K-12 beginners said an AI programming tutor kept them engaged because it adapted to their pace and prior knowledge](ai-tutor-pace-adaptation-strengthened-engagement.md) — related
 - [Repeated negative alerts for one student prompted the teacher to revisit her and shift from explanation to inquiry, and reorganization of her engagement occurred only after this second intervention](repeated-alerts-prompt-iterative-instructional-revision.md) — related
 - [SPED-adaptive prompting shifts tutor behavior toward We-Do scaffolding, naturalistic language support, and participation-affirming feedback across three codebooks](sped-adaptive-shifts-tutor-behavior-codebooks.md) — related
 - [Qualitatively, Socratic prompts supported reflective monitoring while directive feedback was associated with overload and resistance](socratic-prompts-reflection-directive-overload-qualitative.md) — related
 - [Student participation in validating and iteratively refining AI-generated simulations promotes physics understanding and problem-solving skills](student-validation-of-ai-simulations-promotes-understanding.md) — related
 - [GRPO alignment collapses Mathematical-Knowledge-for-Teaching utterances and surges Socratic-style Exploratory questions in tutor output](alignment-shifts-mkt-collapse-exploratory-surge.md) — related
 - [Wizard prompts that waited for delivery and a growing lexicon improved the robot's responsiveness over iterations](wizard-prompt-waiting-improved-responsiveness.md) — related
-- Most ITS participants (95.3%) continued tutorial support after the intervention, and the authors observed improved attitudes toward learning — related
-- [Iterative refinement across ten academic cycles targeted scenario fidelity, debriefing structure, and CR alignment, without an evaluation of outcomes](iterative-refinement-ten-academic-cycles.md) — related
 - [Moderator engagement evolved from structured, formal guidance toward informal, personalized, and more complex dialogue over the cycles](moderator-engagement-progression-informal-complex.md) — related
 - [In the roller coaster loop dialogue, ChatGPT excelled at providing clear explanations, addressing misconceptions, and promoting active learning through Socratic questioning.](chatgpt-socratic-roller-coaster-active-learning.md) — related
 - [Worked ChatGPT prompt-and-response examples are presented as accelerating cybersecurity learning outcomes toward higher Bloom's Taxonomy levels, with ChatGPT acting as a tutorial or personalized tutor](chatgpt-examples-accelerate-cybersec-los-bloom-levels.md) — related
 - [The article asserts ChatGPT can act as an intelligent tutor within problem-based learning while patient-based learning remains the cornerstone](chatgpt-intelligent-tutor-pbl-assertion.md) — related
+- [Socratic LLM tutoring improved learning on practice-aligned transfer questions by 0.24 SD relative to explanation-only feedback conditions](socratic-tutoring-practice-aligned-transfer-benefit.md) — related
+- [In a one-week pilot with 12 students, an 'extremely critical' AI tutor prompt gave overly aggressive rebuttals and was softened to 'Socratic doubt'](pilot-prompt-tone-and-fidelity-protocol-adherence.md) — related

@@ -45,7 +45,6 @@ Closed-question Likert questionnaire on usability applied voluntarily to 42 stud
 
 
 ## Related Claims
-- [Elementary students reported a positive learning experience with the remixed energy simulation](elementary-positive-learning-experience-energy-simulation.md) — related
 - [Learners rate the AI-Mentor cognitive core highly on technology acceptance](ai-mentor-high-tam-acceptance.md) — related
 - [Students and faculty reported favorable perceptions of RTS, including ease of use, real-time feedback, and reduced instructor preparation time](rts-favorable-user-perceptions.md) — related
 - [Participants rate the vENC app positively, with ease of navigation lower and some VR-mode discomfort reported](venc-participant-feedback-acceptable.md) — related

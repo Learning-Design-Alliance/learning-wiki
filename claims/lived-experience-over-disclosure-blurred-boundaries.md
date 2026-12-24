@@ -50,3 +50,4 @@ Theme 2 interview accounts: educators described "a blurring of roles, with educa
 - [Nurses' role boundaries become blurred under human-machine collaboration due to absent norms and responsibility divisions](blurred-nurse-role-boundaries-under-hmc.md) — related
 - [SP simulations evoked perceived ambiguity among nursing students about the psychiatric-mental health nurse's role, blurring therapeutic communication and psychotherapy](sp-simulation-role-ambiguity-psychiatric-nurses.md) — related
 - [Mental health nurses commonly feel physical care is outside their remit, creating role ambiguity that master's level competencies should reduce](nurse-role-ambiguity-physical-care-outside-remit.md) — related
+- [Raters scored version 3 of a CBT practice chatbot higher than version 2 on handling clinical risk (by 1.47 points) and redirection (by 1.03), with challenge and support ratings closer together](boundary-management-improved-version-3.md) — related

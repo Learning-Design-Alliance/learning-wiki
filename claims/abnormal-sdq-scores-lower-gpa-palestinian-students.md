@@ -49,5 +49,3 @@ Fully adjusted regression model among the 220 students; mental health was screen
 - [Mental health difficulties are associated with poorer academic performance across multiple school subjects in 7–8-year-old European schoolchildren](mental-health-difficulties-worse-academic-performance-children.md) — a broader claim this one bears on
 - [Low physical activity is independently associated with lower GPA among Palestinian university medical students](low-physical-activity-lower-gpa-palestinian-students.md) — related
 - [Daily sweet consumption is associated with lower GPA among Palestinian university medical students, remaining significant after full covariate adjustment](daily-sweet-consumption-lower-gpa-palestinian-students.md) — related
-- Unhealthy behaviors cluster: students with lower physical activity, irregular breakfast, and abnormal SDQ scores were more prone to frequent sweet eating — related
-- The inverse sweet–GPA association contrasts with a reported positive association among Mongolian schoolchildren, possibly due to socioeconomic confounding differences — related

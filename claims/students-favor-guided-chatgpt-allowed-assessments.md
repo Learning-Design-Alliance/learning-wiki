@@ -49,8 +49,6 @@ Descriptive result from Question 9 on how educators should create assessments to
 - [Students' main AI challenges are content reliability and depth, and most expect AI to serve as tutor, creative partner, and critical thinking partner rather than mere content generator](student-critical-ai-role-expectations.md) — related
 - [Institutional GenAI guidance is more pro-use than computing course syllabus policies, where 92% of syllabi set explicit permissions and half prohibit use outright](institutional-pro-use-course-guarded-genai-policies.md) — related
 - [A majority of surveyed MSc computer science students had never used ChatGPT for academic purposes](msc-cs-students-rarely-use-chatgpt-academically.md) — related
-- Students regard reduced critical thinking and originality as the biggest threat of ChatGPT use in academia — related
 - [Students strongly oppose allowing AI chatbots to complete entire assignments, with 82.73% saying it should never be allowed, while supporting AI for concept explanation and brainstorming](students-oppose-ai-complete-entire-assignments.md) — related
 - [Work on assessing computational thinking is in its infancy and built-for-purpose assessment tools may be required](ct-assessment-in-infancy-review-2017.md) — related
 - [In most reviewed studies, students were not instructed on how to use generative AI](most-studies-lacked-guidance-on-genai-use.md) — related
-- University students largely oppose whole-essay ChatGPT use and demand institutional AI policies — related

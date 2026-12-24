@@ -47,7 +47,6 @@ Quasi-experimental crossover study of 30 EM residents (14 UCI, 16 Prisma) comple
 
 
 ## Related Claims
-- [Residents at Prisma reported higher motivation for the escape room than the lecture, while UCI residents rated the formats equivalently](escape-room-motivation-program-difference.md) — related
+- [Residents at Prisma reported higher enjoyment of the escape room than the lecture, while UCI residents' enjoyment ratings did not differ significantly](escape-room-motivation-program-difference.md) — related
 - [Prisma residents rated the escape room as significantly more attention-holding than the lecture, while UCI ratings did not differ](escape-room-attention-holding-prisma-only.md) — related
-- [Knowledge retention from escape rooms versus lectures remains untested, and the study's design carries stated limitations](escape-room-retention-untested-limitations.md) — related
-- [A virtual escape room improved EM residents' knowledge more than a lecture, but motivation advantages varied by site](virtual-escape-room-versus-lecture-resident-knowledge.md) — possibly the same claim (merge candidate)
+- [EM residents' knowledge rose after a virtual escape room but not significantly after a lecture on the same topics, and motivation favoured the escape room at only one of two sites](virtual-escape-room-versus-lecture-resident-knowledge.md) — possibly the same claim (merge candidate)

@@ -22,7 +22,7 @@ PharmaQuest is a Farsi-localized Android and iOS mobile learning game for cardio
 <!-- A programme's own frameworks, tools, indicators and instruments, as its sources describe them -->
 
 ### Claims
-- [PharmaQuest plus lectures improved immediate cardiovascular pharmacology recall among Iranian health professions students versus lecture-only controls (d = 1.02)](../claims/pharmaquest-mcq-recall-gain.md) [+M]
+- [Iranian health professions students using PharmaQuest plus lectures scored higher on immediate cardiovascular pharmacology recall than the previous year's lecture-only cohort (d = 1.02)](../claims/pharmaquest-mcq-recall-gain.md) [+M]
 
 ## Related Products and Programmes
 -

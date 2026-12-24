@@ -47,6 +47,3 @@ Cross-cultural K–S comparison of infant response lag distributions (Figure 7):
 
 
 ## Related Claims
-- Infant vocal responsivity patterns hold across the first and second year, with the same observed-versus-randomized pattern before and after 10 months — a broader claim this one bears on
-- Mothers in both cultures respond more quickly and consistently in the first half-second after infant utterance offset than infants do after maternal offset — related
-- Maternal vocal response timing does not differ across Lebanese and American cultures — related

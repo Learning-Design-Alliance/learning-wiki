@@ -51,7 +51,6 @@ Bootstrapped specific indirect effects (5,000 samples) in the PLS-SEM model of 5
 - [SDT need satisfaction predicted post-intervention willingness beyond baseline capacity, while post-intervention TPACK showed only a weak, non-significant association with willingness](need-satisfaction-predicts-willingness-beyond-capacity.md) — related
 - [Self-efficacy and learning motivation serially mediate the link from AIGC affordance to self-regulated learning](serial-mediation-affordance-efficacy-motivation-srl.md) — related
 - [Metacognitive self-regulation mediates the relationships between all three AI interaction mechanisms and both higher-order outcomes](msr-mediation-ai-interaction-outcomes.md) — related
-- The study's findings are context-specific and do not demonstrate AI literacy or learning gains because no baseline measure was collected — related
 - [Learning agency and challenge emotions serially mediate the association between GenAI literacy and GenAI-assisted self-regulated learning behaviors](serial-mediation-agency-challenge-emotions-srlb.md) — related
 - [Trust in AI and academic self-efficacy serially mediate the literacy-to-continued-use association (literacy → trust → self-efficacy → use)](serial-mediation-literacy-trust-efficacy-use.md) — related
 - [Social and organizational support relate to AI well-being indirectly through AI literacy and technological self-efficacy](dual-mediation-support-to-ai-well-being.md) — related
@@ -67,3 +66,5 @@ Bootstrapped specific indirect effects (5,000 samples) in the PLS-SEM model of 5
 - [Personalized Learning, Academic Integrity, Trust in Evaluation, Collaborative Learning, and Learning Analytics do not significantly predict Behavioral Intention toward ABCD assessments](clt-factors-not-predictors-of-behavioral-intention.md) — related
 - [Post-training AI literacy exerted a positive significant effect on pre-service physics teachers' intention to utilize AI-integrated solutions](ai-literacy-predicts-intention-utilize-ai-solutions.md) — related
 - [Perceived usefulness partially mediated the relationship between AI literacy and behavioral intention toward AI](perceived-usefulness-partially-mediates-literacy-intention.md) — related
+- [In a statistical model, self-reported motivation and engagement partially mediated the link between VR-supported sports training and learning outcomes](motivation-engagement-partial-mediation-vr-outcomes.md) — a narrower finding that bears on this claim
+- [Immersive involvement relates to perceived retention indirectly through gamified motivation and through the serial engagement-to-motivation pathway](serial-mediation-motivation-retention-ai-vr.md) — related

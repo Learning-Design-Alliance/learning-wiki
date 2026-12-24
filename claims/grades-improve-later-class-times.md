@@ -53,3 +53,4 @@ N-way ANOVA of class grades by chronotype and class start time on raw (z-scored)
 - [No significant differences in ACT scores were found between larks, finches, and owls, suggesting the owl deficit is not present in high school performance measures](no-act-differences-chronotype.md) — related
 - [Owls disproportionately enroll in morning classes, taking the highest percentage of morning classes among the three chronotype categories](owls-overrepresented-morning-classes.md) — related
 - [Students with a morning chronotype achieve better academic results than evening-chronotype students, with a small effect size](morning-chronotype-better-academic-results.md) — related
+- [Residents were most satisfied with training during patient visits and least satisfied with morning training](visit-training-highest-morning-lowest-satisfaction.md) — related

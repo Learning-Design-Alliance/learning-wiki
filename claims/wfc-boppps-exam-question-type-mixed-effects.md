@@ -65,10 +65,12 @@ The Results section states there "was a large effect size for the intervention o
 
 
 ## Related Claims
-- [BOPPPS teaching advantage concentrates in single-choice questions with no significant differences in true/false or case-based essay sections](boppps-advantage-single-choice-only.md) — related
+- [In one nonrandomised study, a BOPPPS-based blended class outscored a lecture class on single-choice examination questions but not significantly on true/false or case-based essay questions](boppps-advantage-single-choice-only.md) — related
 - [No statistically significant difference between the BOPPPS and traditional teaching groups on multiple-choice (theoretical) question scores](boppps-his-no-difference-multiple-choice.md) — related
 - [Medical students prefer multiple choice questions over fill-in-the-blank questions on anatomy practical exams](students-prefer-mcq-over-fill-in-blank-anatomy-practicals.md) — related
 - [The numerical problem format correlated more weakly with final exam score (r = 0.430) than the fill-in-the-blank format (r = 0.830)](numerical-problem-weakest-final-exam-correlation.md) — related
 - [In one nonrandomised quasi-experiment, a BOPPPS-based blended teaching class scored significantly higher on final examination and process assessment than a traditional lecture-based class](boppps-higher-final-exam-process-assessment.md) — a broader claim this one bears on
 - [The integrated group outperformed the conventional group on case-based problem-solving and transfer tasks but not on multiple-choice questions](integrated-better-transfer-not-mcq.md) — related
 - [The jigsaw post-test advantage held for fill-in-the-blank and short-answer items but not for multiple-choice items](jigsaw-advantage-constructed-response-not-mcqs.md) — related
+- [No statistically significant group differences on multiple-choice and calculation test items, while terminology translation, case analysis and documentation questions showed significant advantages for the experimental group](clil-reform-gains-higher-order-not-foundational-items.md) — reports the opposite
+- [Teaching with a pop culture case was not associated with better in-class essay scores than teaching with a traditional case](pop-culture-case-no-difference-in-class-essay-scores.md) — related

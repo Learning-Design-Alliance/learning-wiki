@@ -46,5 +46,4 @@ An author interpretation in the discussion, connecting their mediation findings 
 
 ## Related Claims
 - [Positive teacher–student relationships are associated with greater student engagement and, more weakly, with achievement](teacher-student-relationships-improve-engagement.md) — related
-- [Increased student engagement is proposed as the mechanism for guided notes' achievement effect, but remains untested](guided-notes-engagement-mechanism-untested.md) — possibly the same claim (merge candidate)
 - [Principal effects on student achievement are largely indirect, mediated through school organizational processes](principal-effects-indirect-through-organizational-processes.md) — related

@@ -48,8 +48,12 @@ Quasi-experimental comparison of two intact Grade 11 classes (n=16 each), same t
 
 ## Related Claims
 - [All 16 students in the STEM PjBL group improved from pre-test to post-test (median gain 27 points), whereas in the control group 14 of 16 improved (median gain 4.5 points)](pjbl-optics-individual-gain-distribution.md) — related
-- [No statistically significant between-group difference in pre-test optics scores was detected between the STEM PjBL and control classes](pjbl-optics-no-pretest-group-difference.md) — related
 - [Grade 11 students taught with STEM–PBL achieved significantly higher mathematical literacy outcomes than students receiving conventional instruction](stem-pbl-higher-mathematical-literacy-grade-11.md) — related
 - [At post-test the STEM PjBL group scored significantly higher in all three test sections after Holm correction, with the largest difference in quantitative problem solving (Section B)](pjbl-optics-section-level-posttest-differences.md) — a narrower finding that bears on this claim
 - [In a quasi-experiment with 40 fifth-grade girls in Kermanshah, Iran, those taught science through inquiry-based instruction supported by the 5E learning cycle achieved significantly higher post-test scores than those taught by traditional methods](5e-inquiry-higher-achievement-than-traditional.md) — related
 - [Controlled experiment: STEM–PjBL and control groups did not differ at pre-test but did at post-test, with a large effect (d = 1.27)](stem-pjbl-solar-experiment-post-test-difference.md) — related
+- [Students taught bio-inspired optics with the LENS activity scored significantly higher on the post-test than students taught with traditional methods](lens-activity-significant-posttest-difference.md) — related
+- [Thai Grade 9 students learning IoT with online lessons achieved significantly higher post-test scores than students learning with PjBL or conventional teaching](online-lessons-outperform-pjbl-conventional-iot-achievement.md) — related
+- [Thai Grade 9 students learning IoT with project-based learning significantly outperformed students in conventional teaching](pjbl-outperforms-conventional-teaching-iot-achievement.md) — related
+- [IT students in a project-based course averaged 83.4% on the course post-test, up from 67.0%, against 69.6%, up from 65.9%, for traditionally taught students](pjbl-academic-performance-gain-it-students.md) — related
+- [Students in classes taught with an integrated STEM-PjBL intervention scored higher on physics achievement, self-reported interest in physics, and research skills than conventionally taught students](integrated-intervention-higher-achievement-interest-research-skills.md) — related

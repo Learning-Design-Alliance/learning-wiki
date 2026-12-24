@@ -49,5 +49,5 @@ SEM analysis across the three conceptually replicated simulation studies also fo
 - [Content knowledge is positively related to the quality of evidence elicitation and evidence sharing, but not to hypotheses sharing](content-knowledge-relates-evidence-elicitation-sharing.md) — related
 - [Hypotheses sharing relates positively to diagnostic justification and diagnostic efficiency](hypotheses-sharing-relates-justification-efficiency.md) — related
 - [Evidence sharing relates positively to diagnostic justification quality](evidence-sharing-relates-diagnostic-justification.md) — related
-- [The Diagnostic Review class scored higher on diagnostic accuracy, actionability, comprehension, revision quality, and self-assessment accuracy across all three cycles](diagnostic-review-higher-process-indicators.md) — related
+- [The Diagnostic Review class had higher AI-teacher diagnostic agreement, feedback actionability, feedback comprehension and revision quality than the Control class in all three cycles, and higher self-assessment accuracy in cycles 2 and 3 only](diagnostic-review-higher-process-indicators.md) — related
 - [In BioWorld, confidence was tied to final diagnostic accuracy but not to the first hypothesis](bioworld-confidence-tied-to-final-accuracy.md) — related

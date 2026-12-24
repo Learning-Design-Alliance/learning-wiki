@@ -47,9 +47,7 @@ The review's synthesis found that "Long‐term follow‐up studies provided inco
 ## Related Claims
 - [Evidence on long-term retention and transfer of clinical communication skills to clinical practice remained inconsistent or lacking across included reviews](vp-communication-long-term-retention-transfer-inconsistent.md) — related
 - [Short-term, non-longitudinal training programmes pose challenges for estimating long-term skill retention](short-term-training-challenges-long-term-skill-retention.md) — possibly the same claim (merge candidate)
-- Five research gaps were identified: lack of explicit empathy definitions, limited scenario diversity, absence of repeated interventions, self-report limitations, and insufficient long-term outcome evidence — related
 - [Empathy and communication interventions show short-term gains but evidence on persistence over time is inconsistent](soft-skills-intervention-gains-not-sustained.md) — related
-- PBL is the most investigated active teaching methodology in undergraduate dentistry, followed by flipped classroom and gamification — related
 - [Evidence on clinical reasoning teaching strategies is inconclusive, so no specific teaching strategy can currently be recommended](no-clinical-reasoning-strategy-recommendable-inconclusive-evidence.md) — a narrower finding that bears on this claim
 - [No included flipped classroom study assessed long-term learning retention](no-long-term-retention-evidence-flipped-classroom.md) — a narrower finding that bears on this claim
 - [Systematic review evidence indicates SBE supports skills and knowledge acquisition, with short-term retention holding up but long-term retention unresolved](sbe-supports-knowledge-skills-acquisition.md) — a narrower finding that bears on this claim

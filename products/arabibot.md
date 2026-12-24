@@ -23,10 +23,11 @@ ArabiBot is a rule-based, speech-based Arabic language-learning chatbot develope
 
 ### Claims
 - [Supplementary practice with a speech-based chatbot was associated with significantly greater pretest-to-posttest gains in lexical complexity (MTLD, HD-D, and lexical density) than classroom instruction alone in beginner Arabic L2 learners](../claims/chatbot-supplementary-practice-lexical-complexity-gains.md) [+M]
-- [Experimental-group learners reported generally positive perceptions of the chatbot across usability, learning, and pedagogy, with speech recognition identified as the main weakness](../claims/arabibot-positive-perceptions-speech-recognition-weakness.md) [+M]
+- [Arabic learners who added three practice sessions with a speech-based chatbot gained more in lexical complexity (MTLD, HD-D, lexical density) than classmates with regular instruction only, in a small non-randomised comparison](../claims/arabibot-lexical-complexity-gains.md) [+M]
 
 ## Related Products and Programmes
 -
 
 ## Key Sources
 - Elsayed Issa. (2026). Enhancing Arabic L2 Learners' Speaking Skills with Pedagogically Designed Speech-Based Chatbot. Educ. Sci. 2026, 16(12), 2014. https://doi.org/10.3390/educsci16122014
+- Elsayed Issa. (2026). Enhancing Arabic L2 Learners’ Speaking Skills with Pedagogically Designed Speech-Based Chatbot. Educ. Sci. 16(12), 2014. https://doi.org/10.3390/educsci16122014

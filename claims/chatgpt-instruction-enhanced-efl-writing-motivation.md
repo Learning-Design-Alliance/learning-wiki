@@ -53,7 +53,6 @@ Independent-samples t-test comparing the ChatGPT-integrated experimental group w
 - [Teaching a ChatGPT agent improves students' self-regulated learning, specifically self-efficacy and use of cognitive strategies](chatgpt-teaching-self-efficacy-cognitive-strategies.md) — related
 - [Post-test mean learning outcomes were 81.81 in the ChatGPT class versus 70.45 in the conventional class](chatgpt-experimental-mean-81-81-vs-control-70-45.md) — related
 - [Using ChatGPT during technology learning produces significantly higher post-test learning outcomes than conventional learning in a quasi-experiment of two classes of 31 students](chatgpt-technology-learning-higher-outcomes.md) — related
-- Conversational AI shows moderate effectiveness in elementary STEM (d=0.45-0.70 where reported), but only 34% of studies report standardized effect sizes — related
 - [Automated NLP-based patient note feedback improved retrospective pre-post self-efficacy in note writing among third-year medical students](automated-note-feedback-improves-self-efficacy.md) — related
 - [ChatGPT-assisted learners report higher posttest learning motivation and self-efficacy than video-only learners](chatgpt-assisted-learning-raises-motivation-self-efficacy.md) — related
 - [AI assistance significantly affected EFL learners' writing motivation, self-efficacy, engagement, and collaborative writing tendency](chatgpt-affects-motivation-self-efficacy-engagement.md) — a broader claim this one bears on
@@ -67,3 +66,8 @@ Independent-samples t-test comparing the ChatGPT-integrated experimental group w
 - [AI-equipped writing instruction improves behavioral engagement more than the same instruction without the AI tool at post-intervention](grammarly-ai-improves-behavioral-engagement.md) — related
 - [AI-equipped writing instruction improves cognitive engagement relative to non-equipped instruction at post-intervention](grammarly-ai-improves-cognitive-engagement.md) — related
 - [AI-equipped writing instruction improves self-efficacy for writing relative to non-equipped instruction at post-intervention](grammarly-ai-improves-writing-self-efficacy.md) — related
+- [Chatbot-assisted groups showed larger descriptive score gains and more consistent posttest performance than conventional-instruction groups](chatbot-group-descriptive-gains-consistency.md) — related
+- [Vocational students whose humanities course added ChatGPT scored higher on behavioral, cognitive and affective engagement than a traditionally taught group in a 10-week quasi-experiment](chatbot-raises-three-engagement-dimensions-vocational-humanities.md) — related
+- [EFL learners in a game-based class reported stronger directed motivational currents after 8 weeks than a traditionally taught class did](gbl-raises-dmc-levels.md) — related
+- [AI-enhanced EFL instruction showed no significant advantage over conventional instruction in undergraduates' self-reported social competence](no-social-competence-gain-ai-efl.md) — related
+- [AI-enhanced instruction raised learners' self-reported motivation with a large effect](ai-instruction-raises-motivation.md) — related

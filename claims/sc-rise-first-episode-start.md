@@ -46,4 +46,3 @@ Event-boundary adjacent-window comparison (W3–W4, 4–6 to 6–8 min) in linea
 ## Related Claims
 - [At the end of the second personalized-learning episode, the SC pattern reversed: SC decreased in the experimental class while increasing in the control class](sc-reversal-second-episode-end.md) — related
 - [An autonomy-supportive teaching intervention decreased students' autonomy dissatisfaction and frustration and increased autonomy satisfaction, while control-group dissatisfaction rose over the semester](asip-changed-three-need-states.md) — related
-- A U-shaped EDA curve was found during physics tasks: arousal increased at the start, dropped during the first part, and increased again at the end. — related

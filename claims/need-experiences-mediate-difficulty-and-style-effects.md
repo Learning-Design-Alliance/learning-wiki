@@ -51,3 +51,4 @@ Latent SEM (lavaan, bootstrapping with 1000 iterations) testing need experiences
 - [Task performance mediated the reward contrast's effect on task interest but failed to mediate its effect on continuing motivation for the task](task-performance-mediation-task-interest-not-continuing.md) — a narrower finding that bears on this claim
 - [Affective, motivational, and cognitive mediators predict both learning outcomes and skill transfer/retention](psychological-mediators-predict-lo-and-str.md) — related
 - [Autonomy-supportive teaching partially mediates the relationships of mindfulness with need satisfaction and need frustration](autonomy-support-teaching-partial-mediator-mindfulness-needs.md) — related
+- [Self-rated competence satisfaction statistically accounted for the difference in learning performance between positive and negative social-comparison feedback](competence-satisfaction-mediation-feedback-performance.md) — related

@@ -69,11 +69,8 @@ Descriptive group-specific coefficients from Table 9; the authors present these 
 - [Perceived AI threat is negatively associated with university students' trust in AI and their dependence on GenAI](perceived-ai-threat-negatively-associated-trust-genai-dependence.md) — related
 - [Trust in AI partially mediates the associations of both perceived AI empowerment and perceived AI threat with GenAI dependence](trust-in-ai-partially-mediates-appraisals-genai-dependence.md) — related
 - [Trust in AI is positively associated with university students' dependence on GenAI](trust-in-ai-positively-associated-genai-dependence.md) — related
-- The relationship between professional identity and innovative behavior is stronger among teachers with lower reported frequencies of GenAI tool use — reports the opposite
 - [ASR usage frequency moderately predicts reflective behavior but does not significantly predict learning motivation](asr-usage-frequency-reflection-not-motivation.md) — related
 - [Perceived gains in creativity, independent thinking and motivation rise sharply among students with more than three years of GenAI experience, though the comparison is cross-sectional](genai-duration-related-cognitive-gains.md) — related
-- Higher GenAI usage clusters report greater perceived difficulty, lower self-assessed understanding, and different trust in AI-generated code — reports the opposite
-- Main structural paths remain substantively unchanged after controlling for gender, major, and AI tool use frequency — related
 - [Midterm self-efficacy (comfort and confidence) did not differ between conditions after three assignments, though both varied significantly across algorithmic topics](genai-condition-no-self-efficacy-difference.md) — related
 - [Exploratory multi-group analyses suggest competence-related paths differ by educational level and gender, with heterogeneity concentrated downstream of intention](mg-sem-competence-paths-subgroups.md) — related
 - [An exploratory path model suggests perceived responsible behavior mediates the association between KBD and both learner motivation and acceptance](kbd-path-model-responsible-behavior-predicts-motivation-acceptance.md) — related
@@ -84,7 +81,6 @@ Descriptive group-specific coefficients from Table 9; the authors present these 
 - [High-frequency LLM users show higher minimum course outcomes and reduced score variability, though interaction level is not a dominant outcome predictor](high-usage-lower-variance-higher-minimum.md) — related
 - [Across the student body as a whole, no clear statistical trend was confirmed between AI usage levels and code comprehension](no-statistical-trend-ai-usage-comprehension.md) — related
 - [GenAI learning outcomes depend more on use quality (capability, reflective engagement, retained agency) than on frequency of use](genai-use-quality-over-frequency.md) — related
-- Perceived GAI advocacy–practice inconsistency is positively associated with both hindrance and challenge appraisal in students' actual experiences — related
 - [CVT structural relations are largely stable across gender and prior-education groupings, supporting relative universalism under variable-centered tests](cvt-invariant-across-demographic-groupings.md) — related
 - [No significant subgroup difference was found in the magnitude of the direct effect of MA on reading comprehension for any moderator (except lower elementary non-significance)](no-subgroup-difference-direct-effect.md) — related
 - [Attitudinal outcomes did not differ significantly between roles across most studies, with isolated exceptions in self-efficacy and 3-month perceived learning transfer](attitudinal-outcomes-mostly-null-exceptions.md) — related
@@ -94,6 +90,7 @@ Descriptive group-specific coefficients from Table 9; the authors present these 
 - [The path from psychological quality to professional recognition is stronger in applied disciplines (Social Sciences, Engineering) than in theoretical disciplines (Humanities, Natural Sciences)](discipline-moderates-quality-to-recognition-path.md) — related
 - [The motivation–self-efficacy–innovation model holds invariantly across gender, career stage, and academic discipline](sem-model-invariant-across-demographics.md) — related
 - [Specific VISAR interaction behaviors show differentiated associations with argumentative writing quality in classroom regression analyses](visar-interaction-behaviors-differentiated-argument-quality.md) — related
-- SEM regression pathways did not differ based on race in multigroup moderation analysis — related
 - [Greater communication skills improvement was associated with decreased confidence in AI use within the AI group (exploratory)](confidence-decline-associated-skill-gain.md) — related
 - [Frame rate moderates the interaction-to-flow path: high frame rate (≥60FPS) yields a significantly higher path coefficient than low frame rate](frame-rate-moderates-interaction-flow-path.md) — related
+- [Main and moderating effects are robust across gender, major, and grade subgroups, though subgroup power for interaction tests is limited](subsample-robustness-dual-dimensional-effects.md) — related
+- [Perceived Human-Mediated Reliability is a significant positive predictor of PAC, Academic Integrity, and Behavioral Intention within both conditions, with stronger predictive power under endorsement](phmr-predicts-trust-outcomes-both-conditions.md) — related

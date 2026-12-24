@@ -50,4 +50,4 @@ The article advances arbitrary (non-figurative), redundant and multi-modal senso
 -
 
 ## Key Sources
-- Varano, S., and Zanella, A. (2022). Design and evaluation of a multi-sensory representation of scientific data. Frontiers. https://www.google.com/search?q=%22Design+and+evaluation+of+a+multi-sensory+representation+of+scientific+data%22
+- Varano, S., and Zanella, A. (2022). Design and evaluation of a multi-sensory representation of scientific data. Frontiers. [doi:10.3389/feduc.2023.1082249](https://doi.org/10.3389/feduc.2023.1082249)

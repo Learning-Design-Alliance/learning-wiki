@@ -17,7 +17,7 @@ sources:
 # Lesson structure distributing at least 15 minutes of physical activity across each 45-minute math lesson with sedentary periods capped at 20 minutes
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 design), `q1` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · no claims cited
 
 ## Description
 A lesson-level instructional pattern from the active math intervention: each 45-minute math lesson had 'at least 15 min of PA spread over the lesson', while 'Sedentary activities were limited to periods of maximum 20 min', because the authors cite evidence that most students cannot sustain attention on one thing for more than about 20 minutes. Lessons could also be held in corridors and outdoor areas.
@@ -37,7 +37,6 @@ A lesson-level instructional pattern from the active math intervention: each 45-
 - sustained attention and math learning during lessons
 
 ### Claims
-- [Bodily Experience Math Comprehension Rationale](../claims/bodily-experience-math-comprehension-rationale.md) [+W]
 
 ## Patterns Used
 - [Physically Active Lessons](../patterns/physically-active-lessons.md): structuring each 45-minute math lesson as short seated segments alternating with whole-class movement bouts so at least 15 minutes of activity are spread across the lesson and no sedentary stretch exceeds 20 minutes

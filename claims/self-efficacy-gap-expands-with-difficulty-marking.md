@@ -1,7 +1,7 @@
 ---
 type: claim
-title: The self-efficacy gap between marked and unmarked versions of the same tasks expands with increasing difficulty markings
-description: The self-efficacy gap between marked and unmarked versions of the same tasks expands with increasing difficulty markings
+title: "Level marking lowered students' self-efficacy most when tasks were marked difficult; the easy and medium markings did not differ significantly from each other"
+description: "Level marking lowered students' self-efficacy most when tasks were marked difficult; the easy and medium markings did not differ significantly from each other"
 id: self-efficacy-gap-expands-with-difficulty-marking
 status: review
 generated:
@@ -28,7 +28,7 @@ sources:
     rigour: 2
 ---
 
-# The self-efficacy gap between marked and unmarked versions of the same tasks expands with increasing difficulty markings
+# Level marking lowered students' self-efficacy most when tasks were marked difficult; the easy and medium markings did not differ significantly from each other
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r2` · `q3`
@@ -36,7 +36,7 @@ sources:
 
 ## Subclaims
 `q3 i?` A Friedman test showed a significant effect of level marking on students’ self-efficacy across easy-, medium- and difficult-marked versions of the same tasks. [→ Herset M 2023](#herset-m-2023)
-`q3 i?` The effect of difficult-level marking on self-efficacy was the largest of the three level markings. [→ Herset M 2023 (2)](#herset-m-2023-2)
+`q3 i?` The effect of difficult-level marking on self-efficacy was the largest of the three level markings; the easy and medium markings did not differ significantly (p = 0.455). [→ Herset M 2023 (2)](#herset-m-2023-2)
 
 ## Evidence
 
@@ -66,5 +66,4 @@ Descriptive comparison of mean differences between Set 2 and Set 1 across the th
 ## Related Claims
 - [Difficult Marking Pairwise Self Efficacy Comparisons](difficult-marking-pairwise-self-efficacy-comparisons.md)
 - [Marking mathematics tasks as difficult lowers lower secondary students’ self-efficacy for the same tasks](difficult-marking-lowers-math-self-efficacy.md) — a narrower finding that bears on this claim
-- [Re-presenting the same unmarked tasks did not significantly change students’ self-efficacy, supporting the design’s reliability](no-change-self-efficacy-unmarked-repeated-tasks.md) — related
 - [Easy- and medium-level marking of the same mathematics tasks did not significantly change students’ self-efficacy](no-effect-easy-medium-marking-math-self-efficacy.md) — related

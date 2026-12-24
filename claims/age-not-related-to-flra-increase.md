@@ -46,7 +46,6 @@ Mann-Whitney U test on post-test FLRAS scores by age group in the experiment gro
 
 ## Related Claims
 - [Gender did not significantly affect post-training FLRA scores in the experiment group](gender-not-related-to-flra-increase.md) — related
-- Parents' educational level was not significantly related to post-training FLRA scores in the experiment group — related
 - [Cognitive benefits of balance training do not differ by age in adults aged 19–65](balance-training-benefits-age-invariant.md) — related
 - [High school type was significantly related to post-training FLRA scores, with Anatolian high school graduates most anxious and vocational graduates least anxious](high-school-type-related-to-flra.md) — related
 - [Reading strategy training was followed by a statistically significant increase in FLRA levels in the experiment group, while the control group's change was not significant](strategy-training-increased-flra-experiment-group.md) — related

@@ -48,7 +48,6 @@ Experiment 2 (100 undergraduates, Hi vs Lo Massers, 1- or 4-week RI) showed "the
 - [Spacers and Massers show no reliable difference on a mathematics test one week after learning](no-spacing-effect-one-week-retention-math.md) — related
 - [Increasing single-session practice from 3 to 9 problems (overlearning) has virtually no effect on one- or four-week retention of a mathematics procedure](overlearning-null-effect-math-retention.md) — related
 - [For incoherent text presented as a list of facts, testing slows the rate of forgetting compared to restudy](incoherent-material-testing-slows-forgetting.md) — related
-- [The retention-interval main effect shows forgetting occurred over one week in both experiments](one-week-forgetting-main-effect-both-experiments.md) — related
 - [Retention declined from 1 to 7 days and was significantly better after wider spacing of practice on delayed tests](retention-interval-and-spacing-main-effects.md) — related
 - [Retention declines with interval (time-dependent forgetting) across images, details, and details-per-image measures](time-dependent-forgetting-across-intervals.md) — related
 - [Skills taught with hands-on simulator practice are retained better at 4 weeks, and lecture-only teaching shows the greatest learning decay](simulator-practice-better-four-week-retention.md) — related

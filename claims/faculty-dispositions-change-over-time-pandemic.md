@@ -49,9 +49,4 @@ The preface summarizes two worldwide surveys of higher education faculty adminis
 - [Chilean teachers teaching online during COVID-19 deepened course design understanding and developed empathetic dispositions toward students](chilean-teachers-online-teaching-lessons.md) — a narrower finding that bears on this claim
 - [COVID-19 accelerated professional knowledge exchange (CK and PCK) in the L-PLC WhatsApp discourse, with tags significantly higher in pandemic cohorts](covid-accelerated-ck-pck-whatsapp-exchange.md) — related
 - [Teachers of lower-SES students were less likely to have previous online teaching experience and reported the transition to remote instruction as more challenging](ses-gap-teacher-online-experience-transition.md) — related
-- The Covid-19 pandemic increased the design workload of university teachers as they migrated teaching online — related
-- Faculty enthusiasm for online teaching declined from the acceleration phase to the stasis phase across all profiles — a narrower finding that bears on this claim
-- During the pandemic acceleration phase, higher education faculty fell into four distinct online-teaching profiles (Cautious, Open, Optimistic, Enthusiastic) differing in enthusiasm, resolutions, and perceived support — a narrower finding that bears on this claim
-- The factors underpinning faculty online-teaching profiles shifted over the pandemic: internal dispositions dominated at Snapshot 1, while perceived institutional support and enthusiasm dominated at Snapshot 2 — a narrower finding that bears on this claim
 - [Student and teacher perceptions of pandemic online learning shifted toward student-centered learning, and a two-week reorganization period supported the remote transition at São Paulo University](perceptions-shift-student-centered-transition-period.md) — related
-- The Covid-19 pandemic acted as a catalyst for a paradigm shift in curriculum development toward online learning in higher education — related

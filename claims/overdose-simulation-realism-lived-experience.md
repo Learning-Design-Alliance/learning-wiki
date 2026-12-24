@@ -55,4 +55,4 @@ Qualitative content analysis of debriefings and interviews from the SOONER simul
 - [Overdose simulation stimulated introspective reflection and gave participants a new perspective, including the responder's vantage point](simulation-new-perspective-reflection-overdose.md) — related
 - [Stakeholders desire open-skills simulators with high fidelity, haptic feedback, realistic tissue behaviour and complex inbuilt scenarios](desired-open-skills-simulator-features-fidelity-haptics.md) — related
 - [Participants identified fidelity limitations of the simulation: the prompted pain experience lacked credibility and interns' prior medical knowledge may have colored the experience](simulation-fidelity-limitations-pain-prior-knowledge.md) — related
-- The study's findings characterise attitudinal acceptance of the possibility of simulated death, not the lived reaction to an experienced death — related
+- [Participants in the JaiAlive iVR pilot reported strong presence and nostalgia and shared stories, especially those with lived experience of the Jai-Alai](jaialive-ivr-presence-nostalgia-lived-experience.md) — related

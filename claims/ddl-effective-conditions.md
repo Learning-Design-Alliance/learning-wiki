@@ -45,14 +45,13 @@ The article reports Boulton & Cobb's (2017) meta-analytic conclusions on the con
 
 
 ## Related Claims
-- Corpus-based collocation findings align with prior concordancing and data-driven learning studies — related
 - [Corpus-based DDL activities outperformed traditional activities for learning verb-adverb collocations in a Macedonian university study](ddl-collocations-daskalovska.md) — related
 - [Corpus-based instruction using COCA concordance lines improved EFL students' verb-noun collocation recognition more than traditional instruction](corpus-based-activities-improve-verb-noun-collocation-learning.md) — related
 - [Corpus-tool instruction produces no statistically significant advantage over traditional instruction on EFL student teachers' verb-noun collocation knowledge](corpus-tools-no-significant-collocation-knowledge-gain.md) — reports the opposite
-- The experimental group's collocation scores improved significantly from pretest to posttest after corpus-based instruction — related
 - [EFL student teachers hold positive views of concordancing for collocation learning and most intend future use](student-teachers-positive-views-concordancing.md) — related
 - [Corpus-tool instruction significantly improves EFL student teachers' production of verb-noun collocations in writing, with a medium-to-large effect](corpus-tools-improve-collocation-production-writing.md) — related
 - [The corpus-tool production advantage is bounded: findings are limited to verb-noun collocations in one Turkish ELT setting](corpus-tool-collocation-findings-scope-limits.md) — related
 - [Corpus-based DDL shows large effects on L2 learning outcomes in meta-analytic evidence](ddl-meta-analysis-large-effects.md) — a broader claim this one bears on
 - [Sufficient training time led to better vocabulary acquisition results in DDL programs for secondary students](ddl-secondary-training-time.md) — related
 - [Teaching semantic prosody of English verbs through the DDL approach significantly improves EFL learners' vocabulary choice appropriateness compared with traditional instruction](ddl-semantic-prosody-improves-vocabulary-choice.md) — a narrower finding that bears on this claim
+- [Ethiopian learners use past simple habitual expressions less frequently than native speakers, with particularly limited interrogative use of used to and overuse of would in negative contexts](ethiopian-learner-corpus-frequency-patterns.md) — related

@@ -40,8 +40,8 @@ The article recommends intervening with adolescents, whose advertising literacy 
 ## Claims
 
 - [An advertising literacy intervention increases adolescents' perceived dispositional advertising literacy and, through it, their motivation to critically reflect on advertising compared to no intervention](../claims/ad-literacy-intervention-raises-dispositional-literacy-and-critical-reflection.md) [+M]
-- [The serious mini-game platform increased adolescents' flow experience more than an informational booklet, which in turn raised enjoyment and perceived learning](../claims/mini-game-platform-raises-flow-enjoyment-perceived-learning.md) [+M]
-- [Perceived learning from the mini-game platform increased adolescents' motivation to critically reflect on advertising and to interact with the learning materials](../claims/perceived-learning-raises-motivations.md) [+M]
+- [The serious mini-game platform increased adolescents' flow more than an informational booklet, but did not significantly raise enjoyment or perceived learning except indirectly through flow](../claims/mini-game-platform-raises-flow-enjoyment-perceived-learning.md) [+M]
+- [Adolescents who felt they had learned more from an advertising literacy intervention reported more motivation to critically reflect on advertising and to interact with the learning materials](../claims/perceived-learning-raises-motivations.md) [+M]
 - [A four-session media literacy intervention improved eleventh-graders’ conceptual, attitudinal, and critical media literacy about weight-control product digital marketing](../claims/media-literacy-intervention-improves-adolescent-advertising-literacy.md) [+M]
 
 ## Related Strategies

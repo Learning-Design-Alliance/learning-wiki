@@ -57,7 +57,7 @@ Pre-correction CEQ36 items: BL students more often had "a clear idea of what was
 > "Specifically, students felt that they had a clear idea of what was going on and what was expected from them (Q8, p = 0.006) and that the aims and objectives of the course were made very clear (Q24, p = 0.027)."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: On the Good Teaching scale the text says only Q33 survived Bonferroni correction, but Table 3 prints corrected p values of 0.004 for Q4 and 0.019 for Q20 as well as 0.033 for Q33.
 
 ## Related Claims
 - [No evidence of a difference between blended learning and online flipped classroom students in perceptions of workload, syllabus coverage or time given to learn](appropriate-workload-no-difference-blended-vs-ofc.md) — related

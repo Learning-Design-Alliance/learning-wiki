@@ -9,6 +9,7 @@ generated:
   at: 2026-12-23
 evidence_strength: moderate
 newest_evidence: 2026
+source_checked: 2026-12-23
 sources:
   - id: nguyen-huu-hau-2026
     resource: "https://doi.org/10.3390/educsci16040588"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q3` · `i3` large
-> **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2026 · checked against its sources 2026-12-23 (automated, 1 of 1 entry) · not reviewed by a person
 > **Design limits** · Nguyen Huu Hau 2026: groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-23)
 
 ## Subclaims
@@ -44,9 +45,9 @@ Quasi-experimental pretest–posttest control group study of two intact Grade 5 
 > "Posttest scores showed a statistically significant improvement for the experimental group (M exp = 8.13, SD = 1.19) compared to the control group (M ctrl = 6.47, SD = 1.60; t(28) = 4.56, p < 0.001, d = 1.18)."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Printed statistics do not agree with one another: posttest means 8.13 (1.19) vs 6.47 (1.60) with n = 15 per group give t = 3.2, not the printed 4.56 (d = 1.18 is consistent with the means); 12/15 vs 9/15 gives chi-square 1.4, not 2.14; and an SEM with 165 df on N = 30 with chi-square/df = 1.89 implies RMSEA of about 0.17, not the printed 0.038, so the SEM claim's fit cannot be right.
 
 ## Related Claims
-- [AI-enhanced storytelling produced significantly higher scores than traditional instruction across all five affective/engagement constructs, with the largest effect on Cultural Preservation Awareness (d = 3.17)](ai-sbl-five-constructs-large-effects.md) — related
+- [Grade 5 students taught circle geometry with AI-enhanced cultural storytelling rated themselves significantly higher than a traditionally taught class on all five affective and engagement constructs, most of all Cultural Preservation Awareness (d = 3.17)](ai-sbl-five-constructs-large-effects.md) — related
 - [Mastery learning approach significantly improves senior school students' achievement in circle geometry compared with conventional teaching](mastery-learning-improves-circle-geometry-achievement.md) — related
 - [Geometry achievement and retention showed no significant gender differences in either the GSP or the traditional teaching group](no-gender-difference-geometry-achievement-retention.md) — related

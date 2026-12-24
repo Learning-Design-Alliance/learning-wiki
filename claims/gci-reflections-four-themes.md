@@ -70,3 +70,4 @@ Authors' cross-source observation contrasting the quantitative preference result
 - [Reviewed literature reports risks of overreliance, AI errors in complex tasks, and students' uncritical acceptance of AI-generated outputs](ai-math-risks-overreliance-errors-uncritical-trust.md) — related
 - [Student reflections identify speed and scaffolding as the dominant theme, with verification burden, overreliance worries, and prompt precision also prevalent](reflection-themes-copilot-comment-workflow.md) — related
 - [Without AI assistance many students failed to identify any mistakes, and exposure to AI hints introduced over-reliance and negative influences on revised hints](baseline-failures-and-gpt-hint-negative-influence.md) — related
+- [Reflective writing showed stronger cognitive depth than human-AI synergy or transfer, consistent with critical rather than destructive trust](socratic-agent-reflection-cognitive-depth-pattern.md) — related

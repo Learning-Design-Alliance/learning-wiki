@@ -51,6 +51,7 @@ The article's recommendation for district leaders rolling out new tools: "pair n
 - [Use in-class demonstrations and targeted guides to support adoption of new tools](in-class-demos-targeted-guides-tool-adoption.md)
 - [Roll out PBP training and skill verification organization-wide and evaluate impact on real-world safety events](pbp-organization-wide-rollout-strategy.md)
 - [Implementation recommendations: teacher training in prompt design, syllabus use rules, gradual topic-by-topic rollout, and combined traditional controls](gradual-chatbot-implementation-recommendations.md)
+- [Replication recommendations: document baseline access conditions, specify minimum technological requirements per module, train facilitators in scaffolding, and embed safety routines in every module](pbl-digital-skills-replication-recommendations.md)
 
 ## Examples
 -

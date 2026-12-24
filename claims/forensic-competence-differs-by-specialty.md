@@ -65,10 +65,7 @@ Interspecialty descriptive comparison of pre-training concern and reporting-pref
 
 
 ## Related Claims
-- Before forensic training, residents report low perceived medicolegal competence, with only a small proportion rating their knowledge of physicians’ legal responsibilities and malpractice as sufficient — related
 - [Japan-trained residents scored higher in the Surgery (p = 0.007) and Obstetrics and Gynecology (p = 0.002) fields, an exploratory finding](gm-ite-surgery-obgyn-japan-higher.md) — related
 - [In one uncontrolled pre-post study, residents’ self-rated medicolegal competence rose significantly from pre-test to post-test after a short structured forensic medicine course, across all measured propositions](forensic-course-increases-perceived-competence.md) — related
-- Residents report anxiety about legal repercussions and malpractice pressure, and only a small minority prefer issuing final rather than provisional forensic reports — related
 - [Residents’ preference for final forensic reports rose from pre-test to post-test after forensic medicine training (large effect size), while concerns about legal authorities and malpractice pressure fell from pre-test to post-test (small effect sizes), in one uncontrolled pre-post study](forensic-course-shifts-reporting-preference-and-concerns.md) — related
 - [The vast majority of residents perceive their undergraduate forensic medicine education as insufficient and call for more training](residents-perceive-undergraduate-forensic-education-insufficient.md) — related
-- Only three of the reviewed studies were specific to Emergency Medicine, suggesting further research in that specialty is warranted — related

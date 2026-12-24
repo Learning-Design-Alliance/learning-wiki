@@ -83,7 +83,7 @@ Crossover RCT (n=60 laparoscopic novices) using iSurgeon AR telestration versus 
 - [Perceived task load (NASA-TLX) was significantly lower with 3D than 4K for all experience levels](3d-display-lower-nasa-tlx-task-load.md) — related
 - [Debriefing after a surgical crisis reduces cognitive workload and improves performance before the next case](debriefing-reduces-cognitive-workload-surgical-crisis.md) — related
 - [VR-trained students reported mixed workload profiles: less temporal demand but more mental demand, physical demand, and effort than controls, none statistically significant](vr-mixed-nasa-tlx-workload-profile.md) — related
-- [D-Illustrate shows the most consistent impact, significantly reducing multiple types of cognitive demand and enhancing satisfaction](d-illustrate-most-consistent-tlx-gains.md) — related
+- [Deaf and hard-of-hearing learners rated D-Illustrate clips as less demanding and more satisfying than the originals, the most consistent rating gains of four design ideas](d-illustrate-most-consistent-tlx-gains.md) — related
 - [Mental workload in FlowTrainer (SystemB) significantly decreased with increasing task complexity, while physical workload rose with complexity in the baseline (SystemA) but not in SystemB](flowtrainer-mental-workload-decreases-complexity.md) — related
 - [MetaRoundWorm reduced subjective mental, temporal and frustration workload relative to interactive slides](vr-condition-lower-mental-temporal-frustration-workload.md) — related
 - [Applying a learning theory is associated with validated instruments and statistically significant primary outcomes](learning-theory-associated-with-validated-instruments-and-significant-outcomes.md) — related
@@ -91,3 +91,4 @@ Crossover RCT (n=60 laparoscopic novices) using iSurgeon AR telestration versus 
 - [AR telestration reduces subjective workload and stress during laparoscopic training (NASA-TLX)](ar-telestration-reduces-subjective-workload.md) — possibly the same claim (merge candidate)
 - [Specialized physiotherapists reported lower mental demand and higher perceived skill than the other groups under ultrasound guidance](specialists-lower-mental-demand-ultrasound-needling.md) — related
 - [VR-based instruction lowered NASA-TLX mental demand relative to traditional lecture among senior technical university students](vr-lower-mental-demand-nasa-tlx.md) — related
+- [Adapting VR task difficulty using both performance and self-reported mental workload lowers participants' self-rated mental workload compared with performance-only adaptation](mw-adaptive-vr-reduces-mental-workload.md) — related

@@ -43,11 +43,11 @@ Questionnaire domain from the 15-minute in-class questionnaire on both classes a
 > "the majority of the students in the experimental class rated high on their self-evaluation on translation competence with a mean of 4.40 (5 in total) and a standard deviation of only 0.29"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Table 2 prints t = -3.456 with p = .011 for 84.4 (SD 8.716, n = 32) against 79.8 (SD 12.364, n = 33); those figures give t of about 1.7 (p about .09), and a t of 3.456 would give p of about .001.
 
 ## Related Claims
-- [Classroom participation was rated significantly higher in the flipped project-based class than in the control class](flipped-translation-classroom-participation-higher.md) — related
-- [A project-based flipped learning model raised translation competence test scores in a Business English Translation course over one 16-week semester](flipped-translation-competence-posttest-gain.md) — related
+- [Students in the flipped project-based class rated their classroom participation higher than students in the control class did](flipped-translation-classroom-participation-higher.md) — related
+- [A class taught with a project-based flipped model averaged higher on a Business English translation test than a traditionally taught class after one 16-week semester (84.4 vs 79.8)](flipped-translation-competence-posttest-gain.md) — related
 - [Interviewed students in the flipped class reported strong interest and greater initiative, crediting checklists, role division and translation logs](flipped-translation-interview-engagement.md) — related
 - [Out-of-class motivation showed a smaller group difference but greater within-class spread in the flipped class, attributed to client versus translator roles](flipped-translation-out-of-class-motivation-mixed.md) — related
 - [Self-rated mastery of translation skills differed little between the flipped and traditional classes](flipped-translation-skills-mastery-small-difference.md) — related

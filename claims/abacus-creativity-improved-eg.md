@@ -50,3 +50,4 @@ Repeated-measures analysis of the CREA creativity score in the trial, which show
 - [Difference perception improved after abacus training while the control group worsened](abacus-difference-perception-improved.md) — related
 - [Eight weeks of soroban abacus training improved concentration but not selective attention in primary school children](abacus-concentration-improved-attention-not.md) — related
 - [Post-intervention correlation patterns among cognitive scores differed between the abacus and control groups](abacus-post-correlation-patterns-differ.md) — related
+- [Primary school children with four months of abacus training gained slightly more on a combined working memory score than children at schools without the training](abacus-training-children-slightly-larger-working-memory-gains.md) — related

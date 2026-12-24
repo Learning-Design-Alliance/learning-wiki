@@ -42,6 +42,7 @@ As a forward-looking design recommendation, the authors propose extending immers
 - [Expand the VSP case library, stratify difficulty, and add richer interactivity and non-verbal cue capture](expand-vsp-case-library-and-nonverbal-cues.md)
 - [Design and implement VS teaching with simplified interfaces, multimodal feedback, multilingual diverse case libraries, pre-training, and controlled VR session lengths](vs-design-recommendations-strategy.md)
 - [Design virtual simulations with ease-of-use features, haptic technology, moderate immersion, and postscenario feedback](vs-design-features-strategy.md)
+- [Improvement set for immersive evacuation-training systems: simpler interactions, navigation support, onboarding, and reduced simulation effects](immersive-evacuation-improvement-set.md)
 
 ## Examples
 -

@@ -49,5 +49,4 @@ Przegląd relacji studium Haavisto (2002), które prześledziło, nagrało i prz
 
 - [Wprowadzenie nowego narzędzia może pełnić podwójną funkcję w sąsiadujących cyklach ekspansywnych](dual-function-tool-across-cycles.md) — related
 - [Transformacja obiektu w ekspansywnym uczeniu się przebiega przez punkty zwrotne dyskursywne i rozwija się na dwóch poziomach](karkkainen-object-turning-points-teachers.md) — related
-- Rozbudowane cykle ekspansywne składają się z miniaturowych cykli innowacyjnego uczenia się, które są potencjalnie, ale nie automatycznie, ekspansywne — a broader claim this one bears on
 - [W Change Laboratory nauczycieli gimnazjum pozytywne wypowiedzi o uczniach rozszerzyły repertuar nauczycieli bez zastępowania negatywnych](change-lab-teacher-discourse-expansion.md)

@@ -64,6 +64,5 @@ Theoretical conclusion of the MOT (Section IV.C): because communication about in
 
 
 ## Related Claims
-- The kinematical concept of effective teaching omits internal events that are important for the course and outcome of teaching — related
 - [Effective teaching requires the teacher to first establish how the student's frame of reference and dictionary relate to the teacher's](effective-teaching-requires-frame-of-reference-alignment.md) — related
 - [Spontaneous responsiveness to real-world events in PBL can deepen student-directed inquiry beyond what designed curriculum achieves](spontaneous-authenticity-in-pbl-deepens-student-directed-inquiry.md) — related

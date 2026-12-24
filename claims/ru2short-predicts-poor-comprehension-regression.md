@@ -46,6 +46,5 @@ Multinomial logistic regression predicting comprehension group membership (UPC r
 
 ## Related Claims
 - [RU2Short READ1 genotype proportions differ significantly across comprehension groups, highest in UPC](ru2short-genotype-proportions-vary-comprehension-groups.md) — related
-- Functional connectivity between right insula/IFG and right SMG is stronger in children with RU2Short alleles — related
 - [Children with unexpected poor comprehension show a profound vocabulary deficit despite average-to-above-average word reading](upc-profound-vocabulary-deficit-adequate-decoding.md) — related
 - [Phonological awareness statistically mediates the association between the DCDC2-READ1 RU2-Short allele and word reading accuracy, word reading fluency, and reading comprehension](phonological-awareness-mediate-read1-reading-outcomes.md) — related

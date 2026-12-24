@@ -202,7 +202,6 @@ Open questions include how the effect interacts with learner control over pacing
 - [APA presentations tend to overload the visual channel, especially with high element interactivity content](apa-visual-channel-overload.md) — a narrower finding that bears on this claim
 - [No difference in intrinsic cognitive load between visual-only and audio-visual text conditions in VR](vr-modality-no-intrinsic-load-difference.md) — related
 - [Oral non-interactive teaching can enhance learning more than written teaching for complex materials](oral-written-modality-boundary-noninteractive-teaching.md) — a narrower finding that bears on this claim
-- Reading text and presenting graphics on handheld screens are more difficult than on paper, and interactivity may be compromised — related
 - [In an immersive VR learning environment, visual-only text yields higher recall than audio-visual text (reverse modality effect)](vr-reverse-modality-effect-recall.md) — reports the opposite
 - [Symbolic training transfers to the auditory modality, improving spoken number-word magnitude comparison](symbolic-training-transfers-verbal-comparison.md) — related
 - [Combining voiced auditory descriptions with tactile graphics increased braille readers' likelihood of answering assessment items correctly](auditory-descriptions-plus-tactile-graphics-improve-bvi-assessment.md) — a narrower finding that bears on this claim
@@ -223,12 +222,10 @@ Open questions include how the effect interacts with learner control over pacing
 - [Animation outperforms static pictures for learning about a biological process with spoken narration](animation-outperforms-static-pictures-photosynthesis.md) — related
 - [System-paced multimedia learning environments with spoken narration yield higher learning outcomes than self-paced ones](system-pacing-beats-self-pacing-with-narration.md) — related
 - [Learner pacing is a proposed moderator that may explain the absence of a split-attention effect in visually-based mobile learning](self-pacing-may-moderate-split-attention-in-mobile-learning.md) — related
-- Screen reading is slower than reading from printed out material according to prior literature reviewed — related
 - [Pupils using the audio-and-image (AI) mode significantly outperformed pupils using the audio-image-text (AIT) mode on the music theory post-test](ai-mode-outperformed-ait-mode-music-theory.md) — a narrower finding that bears on this claim
 - [Text-graphic composite modality yields the highest knowledge acquisition efficiency despite moderate cognitive load](text-graphic-composite-optimal-learning-efficiency.md) — related
 - [The modality effect: complex visual displays are better understood when explanatory words are presented auditorily rather than visually](modality-effect-audiovisual-superiority.md) — a narrower finding that bears on this claim
 - [Redundancy effect: auditory content redundant to visual material deteriorates learning performance, especially with high complexity](redundancy-effect-two-modalities.md) — related
-- Network analysis showed the strongest correlation among preparatory resources was between auditory and dynamic visual information (r=0.74) — related
 - [HCPs prefer e-learning content presented as written information combined with graphic presentations over spoken formats](written-graphic-presentation-preferred-pro-course.md) — reports the opposite
 - [Two contextual differences — case format (serial cue vs. whole cases) and dual-channel information processing — are proposed explanations for why reflection phases are effective with text-based cases but not in simulation-based learning](case-format-and-channel-explanations-reflection-effectiveness.md) — related
 - [After the intervention, students rated visual stimuli higher than audio stimuli for DRM factual learning and knowledge retention (PS +1.05 to +1.27 versus +0.77 to +0.83), in one pre-post study with no comparison group](visual-over-audio-stimuli-video-learning.md) — related
@@ -245,3 +242,9 @@ Open questions include how the effect interacts with learner control over pacing
 - [Students learning from an animation with concurrent narration outperform students learning with concurrent on-screen text on retention, transfer, and matching (Experiment 1)](narration-beats-on-screen-text-exp1.md) — a narrower finding that bears on this claim
 - [Presentation order of sequential verbal and visual materials does not affect learning (Experiment 2)](no-order-effect-sequential-exp2.md) — a narrower finding that bears on this claim
 - [Communication channel does not moderate tailored intervention effects: print, computer, and automated phone delivery do not differ significantly](communication-channel-no-difference-tailored-effects.md) — related
+- [Text and graphic cue-based action observation improve novices' working-memory accuracy for badminton tactical decisions more than plain action observation or control](cued-action-observation-improves-working-memory-accuracy-novices.md) — related
+- [The advantage of spoken text with pictures cannot be derived from the Penney or Baddeley theories of memory usually cited for it](modality-effect-not-derivable-from-penney-or-baddeley-theories.md) — related
+- [The advantage of spoken text is smaller when pictures already contain written labels](modality-effect-smaller-with-written-picture-labels.md) — a narrower finding that bears on this claim
+- [Spoken text with pictures beats printed text when the system sets the pace but not significantly when learners do](modality-effect-system-paced-not-self-paced-70-comparisons.md) — a narrower finding that bears on this claim
+- [Adding redundant on-screen printed text to a tutor's spoken dialog does not significantly change learning gains](redundant-onscreen-text-spoken-tutoring-dialog-nonsignificant.md) — related
+- [Across 86 comparisons, spoken text with pictures has a small advantage over printed text with pictures, which falls further after correction for publication bias](spoken-over-printed-text-with-pictures-small-effect-86-comparisons.md) — possibly the same claim (merge candidate)

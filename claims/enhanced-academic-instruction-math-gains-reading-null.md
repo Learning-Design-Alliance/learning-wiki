@@ -65,12 +65,9 @@ The same evaluation's reading contrast found no differences versus a regular aft
 
 ## Related Claims
 - [In a meta-analysis of 73 after-school programs, the presence of an academic component was the largest predictor of a program producing significant academic improvements](academic-component-largest-predictor-after-school-gains.md) — related
-- Enhanced Core Reading Instruction improves word-level reading outcomes for first graders compared to control (average effect size +0.24) — related
-- Reading Go! tutoring produced significantly positive decoding and word-reading outcomes for low-performing first graders compared to students who did not receive the program — related
 - [SMART® tutoring produced a statistically significant positive effect on first-graders' word identification after two years of intervention](smart-significant-word-identification-effect.md) — related
 - [Fast Track produced a positive, statistically significant effect on reading achievement/literacy after one year, significant on the Spache DRS but not on the Woodcock-Johnson Letter-Word Identification subtest](fast-track-positive-reading-achievement-mixed-measures.md) — related
 - [UBMS provides intensive academic instruction in math and science](ubms-intensive-academic-instruction.md) — related
 - [Adaptive learning showed a statistically significant effect on learning skills but not on building factual knowledge in a meta-analysis of 21 Health & Welfare studies](adaptive-learning-effect-learning-skills-not-factual-knowledge.md) — related
 - [Among students receiving at least 24 hours of Air Tutors tutoring, no statistically significant long-term effect on statewide math assessments was detected](air-tutors-24-hour-dosage-no-long-term-impact.md) — related
 - [Intensity of SES services and other provider characteristics are not significantly related to estimated impacts](ses-provider-characteristics-not-related-to-impacts.md) — related
-- A tutoring-based psychological and pedagogical support program produced a statistically significant improvement in first-year students' adaptation level in the experimental group but not in the control group — related

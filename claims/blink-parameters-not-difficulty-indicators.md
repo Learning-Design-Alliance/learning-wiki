@@ -70,3 +70,4 @@ Blink-frequency ANOVA (F(7,322)=2.114, p=0.042) in the 48-student experiment, wi
 - [Cognitive workload measures (SURG-TLX, heart rate, pupil size, fixation, blink frequency) are similar between virtual and face-to-face MIS training groups](similar-cognitive-workload-virtual-f2f.md) — related
 - [Fixation duration average significantly differentiated the tasks, with the highest value for task MATH1](fixation-duration-differentiates-tasks.md) — related
 - [Eye-tracking metrics respond differentially to time pressure versus task complexity in maritime tasks](eye-metrics-sensitive-time-pressure-versus-task-complexity.md) — related
+- [Eye-tracking loss, putatively reflecting spontaneous blinking, increases significantly under high cognitive load in IVR](eye-tracking-loss-elevated-under-mental-high.md) — reports the opposite

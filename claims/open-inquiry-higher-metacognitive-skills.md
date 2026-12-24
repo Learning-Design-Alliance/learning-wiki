@@ -54,5 +54,7 @@ Quasi-experimental equivalent post-test only control group study of 60 eleventh-
 - [Free inquiry improves students' creating competence more than conventional teaching](free-inquiry-improves-creating-competence.md) — related
 - [A Generative Learning-based biology module improves students' analytical thinking skills more than a conventional module](generative-learning-module-improves-analytical-thinking.md) — related
 - [Structured inquiry improves students' analyzing competence more than conventional teaching](structured-inquiry-improves-analyzing-competence.md) — related
-- [Metacognitive questioning produces higher post-intervention biology test scores than conventional classroom instruction in eighth-grade biology](metacognitive-questioning-biology-comprehension-gains.md) — related
-- [The INSPIRE learning model produced higher posttest problem-solving skills than discovery learning and guided inquiry among Grade 10 biology students (p < 0.05)](inspire-higher-problem-solving-posttest.md) — related
+- [Eighth-graders in classes using metacognitive questioning scored higher on a post-intervention biology test than those in conventional classes](metacognitive-questioning-biology-comprehension-gains.md) — related
+- [Grade 10 biology students taught with the INSPIRE learning model had higher posttest problem-solving scores than students taught with discovery learning or guided inquiry (p < 0.05)](inspire-higher-problem-solving-posttest.md) — related
+- [GIEB students rated their own metacognitive self-regulation significantly higher after instruction than the traditional-lecture group, adjusting for pretest](gieb-greater-msr-gains.md) — related
+- [GIEB students showed significantly greater improvement in physics achievement than traditional-lecture students receiving oral metacognitive strategy instruction](gieb-greater-physics-achievement-gains.md) — related

@@ -57,6 +57,7 @@ The article proposes a "Collaborative Human-AI Revision Design" that systematica
 - [Sequence course quests and gamified GamiChallenges through the planning, composition, and revision phases of scientific writing](quest-gamichallenge-writing-sequence.md)
 - [Draft-first hybrid feedback protocol: unassisted initial draft, guided Copilot interaction, then teacher evaluation](draft-first-copilot-feedback-protocol.md)
 - [Four-phase AI-integrated programming curriculum moving from novelty trigger to collaborative co-creation](four-phase-ai-integrated-programming-curriculum.md)
+- [Constrain GenAI storytelling with a structured four-block prompt protocol and staged quality screening to keep adaptive narrative support within an approved cultural knowledge boundary](bounded-genai-storytelling-prompt-protocol-strategy.md)
 
 ## Examples
 -

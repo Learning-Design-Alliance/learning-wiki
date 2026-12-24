@@ -52,6 +52,7 @@ The article implements information gap activities, digital or paper-based, in wh
 - Pan Digital Information Gap Game
 - [Offer interactive digital games like PàN as one option in teachers' pedagogical toolboxes for L2 vocabulary and engagement](interactive-games-as-pedagogical-toolbox-option.md)
 - [Promote task-based peer interaction in primary EFL classes and scaffold L2 meaning negotiation through formulaic language and explicit training in negotiation strategies](promote-peer-interaction-scaffold-l2-nom.md)
+- [Use a VR barrier game in which players cannot see each other's actions to force exchange of information while practicing conversational skills](vr-barrier-game-forced-eoi-strategy.md)
 
 ## Examples
 -

@@ -65,9 +65,6 @@ Learning-goal coding (Table 7) of the analysed papers: 90% of 2014 empirical pap
 
 ## Related Claims
 - [Empirical ILE papers show a strong increase in breadth of content and time of use](aied-breadth-increase-topics-time.md) — related
-- The proportion of empirical papers in IJAIED rose sharply between 1994 and 2014 — related
 - [Scaffolding research and frameworks have shifted from motivational-plus-cognitive support toward mostly cognitive support](scaffolding-became-cognitively-skewed.md) — related
-- [Design features of the CSCL environment — procedural-only educational inscriptions on the website and the storyline of the 3D model — pulled interactions toward procedural problem solving](website-inscriptions-procedural-only.md) — related
-- Special issues of IJAIED in 1997–2001 played a significant part in developing AIED sub-fields such as collaborative learning and modelling teaching — related
-- Roll and Wylie's review of 47 IJAIED papers recommends evolutionary and revolutionary research strands — related
+- [In one group's work in a CSCL environment, procedural-only website texts and the 3D model's storyline partly explained a focus on procedural problem solving, though the authors give the school's task focus as the main reason](website-inscriptions-procedural-only.md) — related
 - [Ontic and discursive relations progressively weaken from first year to Honours and postgraduate assessment](progressive-weakening-ontic-discursive-relations.md) — related

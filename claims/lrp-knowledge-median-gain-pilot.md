@@ -45,6 +45,5 @@ Single-group pre–post pilot of 24 ANMs and staff nurses using parallel-form mu
 
 
 ## Related Claims
-- Pilot participants universally confirmed the curriculum's relevance and acceptability, and participants (n=18) endorsed the simulation-rich approach — related
 - [All four OSCE clinical domains showed statistically significant pre–post improvements (p<0.001) after LRP training](lrp-osce-four-domain-gains.md) — related
 - [Participants reported heavy clinical workloads, supply chain deficiencies and difficulty following English-only materials when applying and sustaining new skills](lrp-sustainability-barriers-nepal.md) — related

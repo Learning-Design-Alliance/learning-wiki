@@ -74,3 +74,4 @@ Paired-samples t-test within the control class (N=53): pretest mean 58.68, postt
 - [Paired t-tests show a statistically significant pretest-to-posttest increase in analytical thinking skills in all four classes at α = 0.05](cbl-analytical-thinking-significant-paired-t-test.md) — a narrower finding that bears on this claim
 - [Only the experimental group showed a significant pretest-to-posttest change in difference scores](gda-difference-scores-only-experimental-changed.md) — related
 - [Conventional media produced no significant pretest-post-test learning outcome gain in the control class](control-class-no-significant-outcome-gain-conventional-media.md) — related
+- [Control-group students taught by traditional methods showed no statistically significant gain in research skills](traditional-instruction-no-significant-gain.md) — related

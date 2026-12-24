@@ -63,3 +63,5 @@ Same RCT; clinical thinking exam worth 100 points using a novel case not previou
 - [CBL-PBL training yields substantially higher professional knowledge test scores than LBL](cbl-pbl-higher-professional-knowledge-test-scores.md) — related
 - [BOPPPS effect on knowledge examination scores is larger for undergraduates (SMD 1.75) than for university graduates (SMD 0.80)](boppps-kes-larger-effect-undergraduates-than-graduates.md) — related
 - [BOPPPS-PBL students earned significantly higher total course scores than LBL students in clinical pharmacotherapeutics](boppps-pbl-higher-total-course-scores.md) — related
+- [FC-CBL does not significantly improve several theoretical and skill subdomains, including clinical application, safety awareness, and dynamic parameter adjustment](fc-cbl-null-subdomains.md) — related
+- [BOPPPS + flipped classroom training yields higher clinical practice competency scores than lecture-based teaching across admission interview, clinical reasoning, and procedural skills in gastroenterology residents](boppps-flipped-clinical-competency-gastroenterology-rct.md) — related

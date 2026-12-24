@@ -45,8 +45,8 @@ Randomized controlled trial summarized in the review's Table 2, in which partici
 
 
 ## Related Claims
-- [Two randomized trials of dVSS or dV-Trainer training to proficiency found no significant differences between trained and control groups on operative performance](rcts-no-significant-difference-vr-trained-versus-controls.md) — reports the opposite
-- [In a non-randomized trial, surgeons trained to proficiency on the da Vinci Skills Simulator outperformed controls in operative time and estimated blood loss, with no significant difference in GOALS scores](culligan-simulator-training-outperformed-controls-time-ebl.md) — related
+- [Two randomized trials found no significant difference in operative performance between surgeons or students trained on a robotic VR simulator and controls, who had no further training in one trial and trained on the real robot in the other](rcts-no-significant-difference-vr-trained-versus-controls.md) — reports the opposite
+- [In a non-randomized trial, robot-naive surgeons trained on the da Vinci Skills Simulator and in a pig laboratory outperformed four robot-credentialed surgeons in operative time and estimated blood loss, with no significant difference in GOALS scores](culligan-simulator-training-outperformed-controls-time-ebl.md) — related
 - [VR-training group outperforms controls on dVSS simulator objective scores for most tasks](dvss-objective-scores-training-group-outperforms.md) — related
 - [In a randomized trial of robotic mitral annuloplasty training, wet-laboratory, dry-laboratory and control groups improved on time-based scores while the virtual reality group did not](valdis-robotic-sbt-group-differences.md) — related
 - [Randomized controlled trials show improved trainee performance with iVR relative to control in analogous operating room assessments, but skill-translation evidence was previously limited to surrogate operating rooms](ivr-rct-evidence-improved-trainee-performance.md) — a broader claim this one bears on

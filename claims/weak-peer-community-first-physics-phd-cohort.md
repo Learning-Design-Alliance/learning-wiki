@@ -48,8 +48,6 @@ Focus group theme from the first-year Physics Ph.D. cohort. A participant noted 
 - [Belonging](../learner-variables/belonging.md) — outcome: measured as an outcome of the instruction studied
 
 ## Related Claims
-- Astrophysics graduate students described a welcoming atmosphere with strong social connections and a non-competitive community — related
-- First-year Physics Ph.D. students described the overall physics department culture as supportive and cooperative — reports the opposite
 - [Peer mentorship helps women in physics engage with their physics community and fosters a sense of belonging](peer-mentorship-belonging-physics-community.md) — related
 - [Peer interaction and sense of belonging reach a minimum in year 2, when majors adjust to classes consisting primarily of physics majors](year-2-dip-peer-interaction-belonging.md) — related
 - [Perceived condescension from male professors activated stereotype threat for a woman physics major, reducing her sense of belonging and discouraging her from asking questions](condescension-stereotype-threat-disengagement.md) — related

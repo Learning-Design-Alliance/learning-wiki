@@ -47,4 +47,3 @@ Quantitative comparison in a mixed-methods study of 18 English Literature freshm
 ## Related Claims
 - [Learners perceived face-to-face speaking tasks as more useful than asynchronous online tasks, citing lack of interaction and naturalness](learners-prefer-face-to-face-over-asynchronous-vt-tasks.md) — related
 - [Learners perceived instructor corrective feedback delivered through Voice Thread as helpful for improving grammar accuracy](online-instructor-feedback-perceived-helpful.md) — related
-- Supplemental blended learning with the Memrise app produced significantly higher post-test vocabulary scores than face-to-face instruction in Iranian EFL learners — reports the opposite

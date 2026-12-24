@@ -51,3 +51,4 @@ Graphical and tabular analysis (Graphs 1 to 8 and tables of averages of percenti
 - [Mental and physical test ranks correlate positively but weakly, allowing rough sorting into five ability groups](weak-mental-physical-correlation-five-groups.md) — related
 - [Exceptional mismatches between test rank and school grade are explicable by social circumstances](test-grade-mismatches-explained-by-home-conditions.md) — related
 - [Against Stanford Binet criteria for 300 grade 3–6 children, the mental index correlated .47, the educational index .52, crude score with mental age .80, mental with educational index .62, and Difference with I.Q. .21](binet-agreement-correlations.md) — related
+- [Scientific thinking and critical thinking skills correlate positively with each other and with school grades in fifth-grade primary students](sct-crt-positive-correlation-school-grades.md) — related

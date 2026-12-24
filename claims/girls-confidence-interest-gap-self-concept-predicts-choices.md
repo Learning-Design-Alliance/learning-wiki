@@ -91,7 +91,6 @@ Correlational evidence cited in the overview (Simpkins and Davis-Kean 2005; Upde
 ## Related Claims
 
 - [Learners' task-specific self-efficacy beliefs predict whether they initiate, persist through, and recover from difficulty on academic tasks.](self-efficacy-predicts-academic-persistence.md) — the general claim this finding bears on, with the studies behind it
-- Gender effects on self-regulated learning are mediated by culture, discipline, and age, with mixed direction across samples — related
 - [Learners invest more effort in tasks they perceive as interesting, personally important, or useful to their future goals.](task-value-increases-motivation-and-engagement.md) — a broader claim this one bears on
 - [Math anxiety levels do not differ significantly by gender among third graders](math-anxiety-no-gender-difference-third-graders.md) — related
 - [Task value was higher for mathematics than for English and social studies for both genders, with gender differences only in the English–social studies comparison](task-value-higher-mathematics-both-genders.md) — related
@@ -193,5 +192,7 @@ Correlational evidence cited in the overview (Simpkins and Davis-Kean 2005; Upde
 - [Relative cognitive strengths predict STEM career choice better than absolute ability, with women more likely to hold balanced math-verbal profiles](relative-cognitive-strengths-predict-stem-career-choice.md) — related
 - [Single-sex schooling shows mixed academic benefits for girls and no demonstrated advantage in STEM enrollment, advanced course placement, or STEM career choice](single-sex-schooling-mixed-stem-outcomes.md) — related
 - [Boys report higher mathematics interest than girls across grades 5-9, with a steeper decline for girls around grade 7 but no gender difference in trajectory curvature](gender-gap-math-interest-levels-similar-trajectories.md) — a narrower finding that bears on this claim
-- [Gender, culture and religion affected children's experience with new technological devices, with three girls reluctant to use the tablet for cultural and religious reasons](gender-culture-religion-affect-children-device-experience.md) — related
+- [Two or three of 26 girls in a Palestinian school study hesitated to use a classroom tablet for religious and cultural reasons](gender-culture-religion-affect-children-device-experience.md) — related
 - [Students tended to choose same-gender role models, an effect larger among female students](same-gender-role-model-selection.md) — related
+- [Girls had slightly higher predicted mathematics anxiety than boys; self-efficacy and persistence predicted lower anxiety about equally for both, while bullying predicted higher anxiety more steeply for girls](gender-differentiated-math-anxiety-mena.md) — related
+- [By year end, girls holding traditional gender beliefs had lower math achievement the more math-anxious their female teacher was, the review reports](teacher-math-anxiety-girls-stereotype-achievement.md) — related

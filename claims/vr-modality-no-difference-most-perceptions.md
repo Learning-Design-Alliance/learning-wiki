@@ -52,4 +52,3 @@ Mann–Whitney U comparisons of 46 undergraduates in two Palestinian universitie
 - [Presentation and assessment tools were perceived as the most necessary practical tools for future instruction](presentation-assessment-tools-most-necessary.md) — related
 - [Perceptions of necessity about practical content development tools slightly but significantly decreased after the course, remaining high](necessity-perception-slight-decrease-after-course.md) — related
 - [Qualitative analysis identifies realism, usability, technical performance, social presence, and engagement as key experience themes with the VP system](qualitative-vp-experience-themes.md) — related
-- The most common positive perceptions of online CBL concerned accessibility to advanced multimedia content with interactive activities and developing analytical and critical thinking — related

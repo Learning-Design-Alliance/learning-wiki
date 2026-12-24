@@ -70,7 +70,6 @@ Randomized experiment with 48 first-year medical students (27 experimental, 21 c
 
 ## Related Claims
 
-- [The PBL assumption that student-generated learning issues guide self-directed learning had never been empirically tested before this study](pbl-learning-issues-assumption-untested.md) — related
 - [The recall benefit of prior problem-based discussion applies to both explanatory and descriptive propositions, with no interaction between treatment and proposition type](pbl-recall-benefit-general-not-explanation-specific.md) — related
 - [Prior problem-based discussion does not change the number of inaccurate propositions recalled](pbl-discussion-no-change-in-inaccurate-recall.md) — related
 - [Problem-based discussion prior to studying a text did not significantly increase the number of inferences during immediate free recall](pbl-discussion-no-increase-in-immediate-inferences.md) — related

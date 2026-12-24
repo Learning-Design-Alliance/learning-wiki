@@ -47,7 +47,6 @@ Structural model assessment in PLS-SEM evaluated explanatory power and predictiv
 - [Teaching self-efficacy, professional identity, and AI literacy are each significantly associated with AI teaching innovation behavior, with additional links among the mediators](mediators-associated-with-ai-teaching-innovation-behavior.md) — related
 - [Professional identity and AI literacy partially mediate AI-TPACK associations with innovation behavior, while AI-TK and AI-TPACK show indirect-only mediation and TSE mediation is only partially supported](mediation-of-ai-tpack-effects-on-innovation-behavior.md) — related
 - [The serial mediation model explains 32.5–37.0% of variance in AI-TPACK, self-efficacy, and AI integration intention](model-explained-variance-ai-integration-outcomes.md) — related
-- The integrated model explains substantial variance in student engagement (R² = 0.700) in GenAI-supported learning — related
 - [The four-predictor model explains approximately 55.4% of variance in teachers' AI integration ability](plssem-model-explains-55-percent-variance-ai-integration.md) — related
 - [The modified UTAUT model accounts for 62% of variance in behavioral intention and 19% of variance in use behavior.](modified-utaut-variance-explained-mall.md) — related
 - [Social support explains 14% of variance in self-efficacy and, with self-efficacy, 26% in learning engagement; the full model explains 47% of variance in academic performance](variance-explained-structural-model-social-support.md) — related

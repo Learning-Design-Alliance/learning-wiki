@@ -60,4 +60,4 @@ Authors' report on the uncertainty-about-the-future factor of the university tra
 
 
 ## Related Claims
-- [Participation in service-learning significantly improves students' perception of the connection between the studied subject and real life](sl-eg-improved-subject-real-life-connection.md) — related
+- [Service-learning students rated the connection between the studied subject and real life slightly higher after their projects than before, but no higher than conventional-methodology peers at posttest](sl-eg-improved-subject-real-life-connection.md) — related

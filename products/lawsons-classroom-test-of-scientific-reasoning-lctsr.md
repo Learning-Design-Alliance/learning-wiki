@@ -38,4 +38,4 @@ A classroom assessment instrument developed by Anton E. Lawson for measuring sci
 -
 
 ## Key Sources
-- J. Christopher Moore and Louis J. Rubbo. (2009). Are we teaching students to think like scientists? https://scholar.google.com/scholar?q=Are+we+teaching+students+to+think+like+scientists
+- J. Christopher Moore and Louis J. Rubbo. (2009). Are we teaching students to think like scientists? [doi:10.48550/arxiv.1101.1090](https://doi.org/10.48550/arxiv.1101.1090)

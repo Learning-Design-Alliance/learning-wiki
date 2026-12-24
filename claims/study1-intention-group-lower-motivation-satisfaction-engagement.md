@@ -63,4 +63,3 @@ The Study 1 results section states there were "statistically significant differe
 - [Autonomous motivation, academic satisfaction, academic engagement and first-semester dropout intention can be used as indicators of future first-year dropout](cognitive-motivational-variables-early-dropout-indicators.md) — related
 - [Dedication shows the largest Study 1 difference between students with and without dropout intention, d = 1.22](dedication-largest-dropout-intention-effect.md) — related
 - [Students who dropped out by the third semester had shown lower autonomous motivation, academic satisfaction and academic engagement in the first semester than students who remained](study2-dropouts-lower-engagement-motivation-satisfaction.md) — related
-- Controlled motivation did not differ significantly between students who dropped out and those who remained (p = 0.09) — related

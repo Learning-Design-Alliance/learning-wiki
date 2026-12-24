@@ -45,8 +45,8 @@ sources:
 
 ## Subclaims
 
-`q3 i2` In Experiment 1, each additional successful retrieval attempt increased the probability of correct final recall. [→ Ariel 2018](#ariel-2018)
-`q3 i1` The effect persisted in both sessions of Experiment 2, though with smaller coefficients. [→ Ariel 2018 (2)](#ariel-2018-2)
+`q3 i2` In Experiment 1, each additional successful retrieval attempt was associated with a higher probability of correct final recall. [→ Ariel 2018](#ariel-2018)
+`q3 i1` The association held in both sessions of Experiment 2, though with smaller coefficients. [→ Ariel 2018 (2)](#ariel-2018-2)
 
 `q3 i?` In the aggregate sample, the probability of correctly answering an item in the retention test was 27.7% after three failed retrievals versus 87.5% after three correct retrievals. [→ Ludwig Sascha 2018](#ludwig-sascha-2018)
 
@@ -83,8 +83,7 @@ Descriptive analysis of retention-test performance as a function of number of co
 > "the probability of correctly answering an item in the retention test following three failed retrievals in preceding e-seminars and the exit exam was 27.7%; the corresponding percentage for one, two and three correct retrievals were 51.3%, 70.2% and 87.5%, respectively"
 
 ## Discussion
-
-
+Problems in the article itself, found on checking this page against it: Experiment 2 cumulative recall contradicts itself: the text says the instructed group recalled more unique items during learning (significant in the transfer session, d = 0.61), but Table 2 prints lower final values for it than for control (.73 vs .81; .92 vs .94).
 
 ## Related Claims
 
@@ -94,13 +93,13 @@ Descriptive analysis of retention-test performance as a function of number of co
 - [Retrieval Practice Improves Long Term Retention](retrieval-practice-improves-retention.md) — related
 - [Students given retrieval practice instructions spontaneously used a repeated retrieval strategy on new materials one week later without further instructions](spontaneous-strategy-transfer-one-week-delay.md) — related
 - [Retrieval practice instructions improved final recall of translations in Experiment 1](retrieval-instructions-improve-final-recall-exp1.md) — related
-- Successful retrieval practice of more difficult items (short answer, applied) yields greater future predicted success than successful retrieval of easier items (multiple choice, factual) — related
 - [Map B was self-scored as easier to learn than Map A during the test/study phase](map-b-easier-than-map-a-self-scored.md) — related
-- [When total learning time is fixed, permitting learners to skip feedback after retrieval improves delayed final recall compared with mandatory feedback](skipping-feedback-fixed-time-improves-recall.md) — related
+- [When total learning time is fixed, allowing feedback after retrieval to be skipped, by the learner or by a computer, improves delayed final recall compared with mandatory feedback](skipping-feedback-fixed-time-improves-recall.md) — related
 - [Permitting feedback skipping increases the number of retrieval attempts completed within a fixed learning time](skipping-permits-more-retrieval-attempts.md) — related
 - [Effects of instructions on some measures were inconsistent across experiments, and instructed students did not recall all items to criterion](mixed-effects-across-experiments-criterion-failures.md) — related
 - [Completing more skill levels is associated with higher Checkpoint Quiz post-test accuracy, with positive coefficients for Levels 1, 2, and 4](leveling-up-associated-checkpoint-quiz-accuracy.md) — related
-- Number of correctly retrieved and acquired Word Engine items each correlated moderately with VST score gains — related
 - [Errors of commission on the first test predicted better final-test recall than errors of omission](commission-errors-better-final-recall-than-omission.md) — related
 - [The number of reflection questions a student answered correctly predicted posttest performance and recall of the examples](question-answering-quality-predicts-learning.md) — related
 - [Exploratory: across conditions, students' number of (correct) recall attempts in the transfer session positively correlated with final course grade](recall-attempts-correlate-final-grade.md) — related
+- [Within the Socratic condition, each resolved error was associated with better learning and motivation, though its association with learning was smaller than that of a first-attempt success](resolved-errors-associate-better-outcomes-socratic.md) — a narrower finding that bears on this claim
+- [Dropping a word pair from practice after one correct recall following a delay leaves it often forgotten: such pairs were recalled 57% of the time at the final session](dropping-items-after-one-delayed-recall-57-percent-later-recall.md) — a narrower finding that bears on this claim

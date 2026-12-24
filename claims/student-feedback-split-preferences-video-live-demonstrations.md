@@ -50,3 +50,5 @@ Narrative synthesis of questionnaire feedback across the ten included studies of
 - [Students tended to prefer the teaching method they received, with live-demonstration students more likely to prefer their method](students-prefer-method-they-received-live-demo-leaning.md) — related
 - [Live-demonstration and video groups did not differ on perceived stress, ease, satisfaction, helpfulness, adequacy, preference, or need for improvement](no-group-differences-other-questionnaire-statements.md) — related
 - [Students perceived flipped learning as having a distinct set of affordances (flexible video access, preparation, interaction) and constraints (video length, lack of guidance while watching)](flipped-learning-affordances-constraints-perceptions.md) — related
+- [Fewer than a quarter of students prefer watching video recordings over live demonstrations](minority-prefer-video-over-live-demonstration.md) — related
+- [Students who watched video demonstrations rate video more favorably than live-group peers](video-group-rates-video-more-favorably.md) — related

@@ -66,7 +66,6 @@ Linear regression on postcourse knowledge from the same two-section study found 
 - [Content knowledge increased significantly across the semester in both classroom types, with the Traditional section showing greater gains](content-knowledge-gains-both-sections.md) — possibly the same claim (merge candidate)
 - [Individual and group effort did not differ between students in the SCALE-UP–type and Traditional classrooms](effort-comparable-across-classroom-types.md) — related
 - [Prior knowledge and individual effort, not classroom type, predict postcourse content knowledge](prior-knowledge-effort-predict-post-knowledge.md) — possibly the same claim (merge candidate)
-- Active learning instruction produced significantly higher overall final exam scores than traditional lecture instruction in a preparatory-year writing and research course — related
 - [Pre-service teachers taught with flipped learning scored significantly higher than lecture-taught peers on the first, second and final exams, but not on final grade](flipped-learning-higher-exam-scores-preservice-teachers.md) — related
 - [First-year nursing students taught with a flipped classroom scored significantly higher on knowledge post-test and persistence tests than students taught by traditional lecture](fcm-higher-knowledge-posttest-persistence-nursing.md) — related
 - [Students in the flipped classroom group scored higher on the final theory exam than lecture-group students (8.2 ± 0.7 vs 7.0 ± 0.8)](flipped-classroom-higher-theory-exam-scores-endodontics.md) — related
@@ -78,3 +77,4 @@ Linear regression on postcourse knowledge from the same two-section study found 
 - [Students in the Physics in Films course scored higher on nearly identical exams than students in a traditional section of the same course taught by the same instructor](physics-in-films-higher-exam-averages.md) — related
 - [Students in both PALS and control environments attributed their learning more to instructor effectiveness than to classroom format](instructor-effectiveness-over-classroom-format.md) — related
 - [Flipped and traditional groups do not differ in educational material development scores](flipped-classroom-no-material-development-difference.md) — related
+- [Final-paper scores on an identical rubric did not differ between the lecture-based and reformed cohorts](smart-reform-final-paper-no-difference.md) — related

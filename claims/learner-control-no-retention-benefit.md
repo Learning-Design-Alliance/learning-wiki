@@ -49,5 +49,4 @@ In the same randomized experiment, retention of the eight lightning-formation st
 - [Learner control over pace and order of an animated multimedia instruction improves transfer performance compared with system control](learner-control-improves-transfer-animated-instruction.md) — related
 - [Learner flow control over animations is rarely used, and the authors report no correlation between its use and knowledge-test results although the printed Spearman r is 0.464](flow-control-unused-no-learning-correlation.md) — related
 - [Segmenting Improves Multimedia Learning](segmenting-improves-multimedia-learning.md) — related
-- [Animations appear to pacify learners: static-picture groups navigated far more actively than the animation group](animations-pacify-learners-navigation-imbalance.md) — related
-- The article reports that students taught with animated instructional material showed retention ability beyond those taught without it — related
+- [Learners given static pictures made about four times as many navigation actions as learners given an animation, which the authors read as animations pacifying learners although the counts are not directly comparable](animations-pacify-learners-navigation-imbalance.md) — related

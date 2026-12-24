@@ -50,8 +50,9 @@ Subgroup paired t-tests reported in Table 3: males (n = 66) improved significant
 ## Related Claims
 - [Attitudinal changes after service-learning did not differ significantly by sex or prior community service experience](attitude-change-no-sex-or-experience-differences.md) — reports the opposite
 - [Seven of ten self-reported CSAS subscale scores showed no significant pre–post change after service-learning in one group with no comparison group](seven-csas-subscales-no-change-ceiling.md) — related
-- [Service-learning participation is associated with a large increase in dental students' empathy toward community service](service-learning-empathy-increase-dental-students.md) — related
+- [Dental students' self-rated empathy on a community service attitudes scale rose by a large amount from pre-test to post-test after service-learning participation, in one single-group study](service-learning-empathy-increase-dental-students.md) — related
 - [Male physics students show significant anxiety–tripartite-network connectivity correlations at pre- and post-instruction, while female students show none](male-specific-anxiety-network-connectivity.md) — related
 - [Communication skills attitudes improved after an SRL-based curriculum](csas-improvement-after-srl-communication-curriculum.md) — related
 - [No statistically significant gender difference in students' attitudes towards physics at pre- or post-test](no-gender-difference-physics-attitude.md) — related
 - [Landscape design students’ CSES-Feelings empathy scores increased significantly from pre-test to post-test for both female and male participants](landscape-students-significant-empathy-increase-interdisciplinary-refuge-project.md) — related
+- [Female students reported more favorable attitudes toward people with disabilities than male students after watching a short video (p = 0.033), a gap that was not significant beforehand (p = 0.059); gender did not change the effect of the video type](gender-posttest-attitude-difference.md) — reports the opposite

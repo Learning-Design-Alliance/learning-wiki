@@ -66,4 +66,3 @@ Reanalysis of the independently published Fernbach dataset (1559 participants, F
 ## Related Claims
 - [Calibration error is consistently lower for the least knowledgeable, contradicting the Dunning-Kruger effect](calibration-error-lower-for-least-knowledgeable.md) — possibly the same claim (merge candidate)
 - [Simulations of guessing strategies cannot explain the low confidence at low knowledge levels; best fits use approximately 25% guessers](guessing-simulations-cannot-explain-effect.md) — related
-- The least positive attitudes towards science appear at intermediate knowledge levels, which also show the highest confidence-to-knowledge ratios — related

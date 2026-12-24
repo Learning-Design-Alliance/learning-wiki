@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "After the decline, gamification's effect shifted back to an increasing trend without any intervention, following to some extent a U-curve, which the authors call the familiarization effect"
-description: "After the decline, gamification's effect shifted back to an increasing trend without any intervention, following to some extent a U-curve, which the authors call the familiarization effect"
+title: "After the decline, the gamified cohorts' lead over a non-gamified cohort grew again with no change to the gamification, roughly a U-curve in an exploratory analysis, which the authors call the familiarization effect"
+description: "After the decline, the gamified cohorts' lead over a non-gamified cohort grew again with no change to the gamification, roughly a U-curve in an exploratory analysis, which the authors call the familiarization effect"
 id: gamification-familiarization-effect-u-curve-recovery
 status: review
 generated:
@@ -36,16 +36,16 @@ sources:
     rigour: 1
 ---
 
-# After the decline, gamification's effect shifted back to an increasing trend without any intervention, following to some extent a U-curve, which the authors call the familiarization effect
+# After the decline, the gamified cohorts' lead over a non-gamified cohort grew again with no change to the gamification, roughly a U-curve in an exploratory analysis, which the authors call the familiarization effect
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (3 entries) · causal `r1`–`r2` · `q2`
 > **Currency** · newest study 2022 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` After the end of the decline, gamification impact increased for all measures, either continuing to increase (attempts) or achieving a rough plateau (IDE usage and system access). [→ Rodrigues 2022](#rodrigues-2022)
+`q2 i?` After the end of the decline, the gamified cohorts' lead increased for all measures, either continuing to increase (attempts) or achieving a rough plateau (IDE usage and system access). [→ Rodrigues 2022](#rodrigues-2022)
 `q2 i?` The authors interpret this recovery as the familiarization effect, occurring without any intervention. [→ Rodrigues 2022 (2)](#rodrigues-2022-2)
-`q2 i?` Overall, the effect of gamification on behavioral learning outcomes changed over time following, to some extent, a U-curve, a conclusion the authors state is exploratory. [→ Rodrigues 2022 (3)](#rodrigues-2022-3)
+`q2 i?` Overall, the gamified cohorts' lead on behavioral outcomes changed over time following, to some extent, a U-curve, a conclusion the authors state is exploratory. [→ Rodrigues 2022 (3)](#rodrigues-2022-3)
 
 ## Evidence
 
@@ -83,4 +83,4 @@ Exploratory visual analysis of post-hoc effect sizes with confidence intervals i
 
 
 ## Related Claims
-- [The effect of gamification decreased after four weeks for all behavioral measures, with the decline ending sooner for attempts than for system access and IDE usage, supporting the novelty effect](gamification-novelty-effect-decrease-after-four-weeks.md) — reports the opposite
+- [Gamified cohorts' lead over an earlier non-gamified cohort shrank after four weeks on all behavioral measures, for less time on attempts than on system access and IDE usage, which the authors read as a novelty effect](gamification-novelty-effect-decrease-after-four-weeks.md) — reports the opposite

@@ -1,7 +1,7 @@
 ---
 type: claim
-title: SL placements shift PSTs away from deficit-model thinking about ELLs
-description: SL placements shift PSTs away from deficit-model thinking about ELLs
+title: "In several qualitative studies, many preservice teachers moved away from deficit thinking about ELLs during service-learning placements, though one study found it reinforced"
+description: "In several qualitative studies, many preservice teachers moved away from deficit thinking about ELLs during service-learning placements, though one study found it reinforced"
 id: sl-shifts-psts-away-from-deficit-thinking
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 2
 ---
 
-# SL placements shift PSTs away from deficit-model thinking about ELLs
+# In several qualitative studies, many preservice teachers moved away from deficit thinking about ELLs during service-learning placements, though one study found it reinforced
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · review `r2` · `q2`
@@ -46,10 +46,9 @@ Synthesis of Wu and Guerra's (2017) and Wall's (2016) studies within the meta-sy
 
 
 ## Related Claims
-- Authentic real-life SL placements build PSTs' pedagogical methods, relationship-building skills, and confidence with ELLs — related
-- [SL placement duration and mentor preparation moderate the effectiveness of SL experiences](sl-duration-and-mentor-moderators.md) — related
+- [A meta-synthesis names short placements and mentors unprepared for linguistically relevant teaching as limits on service-learning with ELLs](sl-duration-and-mentor-moderators.md) — related
 - [SL experiences enable PSTs to recognize ELLs' cultural capital as an educational resource](sl-recognition-of-cultural-capital.md) — related
-- [Service-learning placements with ELLs heighten preservice teachers' awareness of diverse learners](sl-with-ells-heightens-pst-awareness.md) — related
+- [In 11 of 12 studies synthesised, preservice teachers showed greater awareness of diverse learners after service-learning placements with ELLs](sl-with-ells-heightens-pst-awareness.md) — related
 - [Post-course survey respondents reported the most growth on rethinking ideas about disability, with 27 of 33 noting definite growth and 17 describing a shift away from deficit thinking](survey-definite-growth-rethinking-disability.md) — related
 - [An initial PD design that did not distinguish equity conceptions reified deficit perspectives of multilingual learners](initial-pd-reified-deficit-perspectives-of-mls.md) — related
 - [Half of the preservice teachers reported that service learning changed their perceptions of stereotypes and personal values](sl-changed-stereotype-perceptions-half.md) — related

@@ -47,4 +47,4 @@ The article prescribes four practical uses of the 100-word lists: giving them as
 -
 
 ## Key Sources
-- V. A. C. Henmon. (1917). The Measurement of Ability in Latin. Part I. Vocabulary. The Journal of Educational Psychology. https://www.google.com/search?q=%22The+Measurement+of+Ability+in+Latin%22+Henmon
+- V. A. C. Henmon. (1917). The Measurement of Ability in Latin. Part I. Vocabulary. The Journal of Educational Psychology. [doi:10.1037/h0075900](https://doi.org/10.1037/h0075900)

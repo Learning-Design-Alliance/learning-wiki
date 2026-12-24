@@ -64,7 +64,7 @@ ANCOVA on post-intervention isomorphic declarative CK quiz scores, controlling f
 
 
 ## Related Claims
-- [Both learning activities individually significantly improved declarative clinical knowledge, with no significant difference between groups](both-activities-improve-declarative-ck.md) — related
+- [Declarative clinical knowledge scores rose after either a virtual-patient problem-solving activity or a video lecture, with no significant difference between the two groups](both-activities-improve-declarative-ck.md) — related
 - [Conceptual clinical knowledge showed no significant pre-post or between-group differences after the first learning activity](conceptual-ck-no-significant-effects.md) — related
 - [In the intermediate testing scenario, the CVE-I group significantly outperformed the I-CVE group on averaged clinical reasoning skills scores](cvei-outperforms-icve-intermediate-crs.md) — related
 - [In the problem-solving scenario, the I-CVE group significantly outperformed the CVE-I group on averaged clinical reasoning skills scores](icve-outperforms-cvei-problem-solving-crs.md) — related

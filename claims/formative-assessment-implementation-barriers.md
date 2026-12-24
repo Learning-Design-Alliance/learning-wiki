@@ -9,7 +9,7 @@ generated:
   at: 2026-10-07
 evidence_strength: weak
 newest_evidence: 2021
-source_checked: 2026-12-05
+source_checked: 2026-12-23
 sources:
   - id: marks-2021
     resource: "https://doi.org/10.29333/iejme/11198"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · review `r2` · `q2`
-> **Currency** · newest study 2021 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2021 · checked against its sources 2026-12-23 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Using assessment information to adjust subsequent learning to meet student needs is extremely difficult, and summative-assessment focus and failed early attempts further hinder formative assessment implementation. [→ Marks 2021](#marks-2021)
@@ -71,6 +71,5 @@ Conceptual, framework-development article on differentiated instruction in secon
 - [Automated formative assessment and feedback with AI agents ranks second-highest in impact with moderate perceived challenge](automated-ai-assessment-high-impact-moderate-challenge.md) — related
 - [Teachers use Microsoft Forms for real-time formative assessment to make in-the-moment instructional adjustments](forms-realtime-formative-assessment-uses.md) — related
 - [Assessment pressure acts as a second-order barrier discouraging teachers from changing methodology](assessment-second-order-barrier-methodology.md) — related
-- Teacher educators implemented the e-assessments formatively and reported new procedures, materials and tools as outcomes of the interventions — related
 - [Early self-assessment research sought mark equivalence but foundered because student marks were insufficiently accurate and summative use incentivised inaccurate reporting](summative-self-assessment-mark-equivalence-founded.md) — related
 - [School-based assessment included insufficient formative assessment to adequately inform learning outcomes for disadvantaged students](insufficient-formative-assessment-disadvantaged-outcomes.md) — related

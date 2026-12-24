@@ -65,8 +65,6 @@ Comparison of confidence levels by academic qualification in the national survey
 
 ## Related Claims
 - [Graduates and less experienced optometrists report greater training needs than Masters/PhDs and more experienced peers](graduates-less-experienced-greater-training-needs.md) — reports the opposite
-- Optometrists with more years of professional practice perform Basic Binocular Vision procedures more frequently — related
 - [Higher educational qualification and longer nursing experience predict self‐reported skills, but demographic factors do not predict perceived knowledge](qualification-experience-predict-skills-not-knowledge.md) — a broader claim this one bears on
 - [Procedural experience correlated with procedural confidence but not with confidence in applying instructional design, providing feedback, or understanding deliberate practice](procedural-experience-not-correlated-teaching-confidence.md) — a broader claim this one bears on
 - [Optometrists with Masters/PhD qualifications more frequently perform advanced procedures than Graduates](masters-phd-qualifications-more-frequent-advanced-procedures.md) — related
-- Portuguese optometrists' most frequently performed procedures are a reductive view of the internationally stipulated scope of practice — related

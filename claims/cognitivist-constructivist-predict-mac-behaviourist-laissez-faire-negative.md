@@ -46,5 +46,4 @@ Stepwise multiple linear regression on survey responses of 607 aquatic educators
 
 ## Related Claims
 - [Cognitive, behavioural and MAC methodologies positively predict teaching self-efficacy in aquatic educators](cognitive-behavioural-mac-predict-teaching-self-efficacy.md) — related
-- Cognitive methodologies were the most valued by aquatic educators, followed by behavioural, constructivist and laissez-faire — related
 - [MAC dimensions correlate positively with active methodologies and self-efficacy dimensions, but the MAC game dimension correlates negatively with the behaviourist methodology](mac-dimension-correlations-aquatic-educators.md) — related

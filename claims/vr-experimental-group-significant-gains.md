@@ -43,8 +43,7 @@ Within-group comparison for the VR-taught experimental group (table headed N = 8
 > "It is found that in the post-test score have better virtual reality in biology and online learning environment in the experimental group students than the pre-test score, it is evident in the gain score also it is noted that it is significant at 1% level."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Printed control-group statistics cannot be right: a gain of 0.78 with SD 0.577 in 40 students is reported as t = 0.246, not significant (it gives t of about 8.5), the gain does not equal 12.78 minus 12.10, and online learning environment has the same problem (gain 1.10, SD 0.810, t = 0.079). The post-test comparison (t = 7.590) does fit its means and SDs.
 
 ## Related Claims
 - [Ninth-standard students taught the circulatory and skeletal systems through virtual reality scored significantly higher on the post-test than control-group peers](vr-biology-posttest-beats-control-ninth-standard.md) — related
-- [The control group showed no significant gain from pre-test to post-test on either biology measure](control-group-no-significant-gain-biology.md) — related

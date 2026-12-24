@@ -43,12 +43,11 @@ Thematic analysis of logs, journals, artefacts and focus groups from 14 pre-serv
 > "From the combined dataset, four typologies of GPT use emerged, summarised in Table 2 and 3. These represent distinct cognitive partnership modes observable across participants."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Table 4 gives 89%, 90% and 82% agreement for n = 14, which 14 respondents cannot produce, and the 12 interview groups of 6 to 8 do not fit a cohort of 14. No claim uses these figures.
 
 ## Related Claims
 - [Students' main AI challenges are content reliability and depth, and most expect AI to serve as tutor, creative partner, and critical thinking partner rather than mere content generator](student-critical-ai-role-expectations.md) — related
 - [Students showed increasing metacognitive regulation across the semester, moving from copying GPT suggestions to predicting and challenging its responses](gpt-metacognitive-regulation-growth.md) — related
 - [Client interviews suggest a recurring shift from treating AI as a passive answer machine (\"Oracle\") to engaging it as a collaborative tool under human direction (\"Process Partner\")](oracle-to-process-partner-shift.md) — related
 - [Lower-experience students used GPTs as conceptual tutors while technically stronger students used them as professional collaborators, consistent with adaptive scaffolding](gpt-differentiated-use-by-experience.md) — related
-- Students perceived high learning impact from the personalised GPT agents, with improved conceptual understanding rated highest (mean 4.6, SD 0.5) — related
 - [Students experienced ethically scaffolded AI tools as cognitive partners, metacognitive mirrors, and equity tools in EFL writing](ai-cognitive-partner-metacognitive-mirror-equity-roles.md) — a broader claim this one bears on

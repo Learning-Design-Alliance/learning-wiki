@@ -47,9 +47,7 @@ Inductive thematic analysis of open-ended survey responses from 163 students. Ap
 
 - [Guo et al. found engagement depends on video production style: short videos, talking heads on slides, Khan-style drawing more engaging than slides or coding, classroom recording weak online](guo-video-style-engagement-findings.md) — the general claim this finding bears on, with the studies behind it
 - [Only half of students could clearly tell the AI-generated videos were AI-generated, the item with the highest variance](half-students-could-not-detect-ai-videos.md) — related
-- Students' primary concerns about AI videos are inaccurate information, reduced interaction with educators, and diminished educational value — related
 - [Most U.S. colleges had adopted written generative AI policies by late 2024, with 69% defining appropriate versus inappropriate AI use in coursework](review-69-percent-colleges-genai-policies.md) — related
-- Most surveyed college leaders report written GenAI responsible-use policies, but decision-making is largely left to educators — related
 - [Letting learners pace instruction helped on complex material in one experiment, while learner control in general showed almost no effect across 18 studies](learner-paced-beats-system-paced-complex-material.md) — related
 - [Qualitative themes: efficiency and peer influence drive AI use, while confidence and rule ambiguity shape students' perceptions of dependence](qualitative-themes-ai-writing-motivation-dependence.md) — related
 - [AI-mediated SSH learning externalizes interpretive cognition as students delegate thematic identification, contextual explanation, and comparative analysis to AI systems](externalization-of-interpretive-cognition.md) — related
@@ -62,3 +60,4 @@ Inductive thematic analysis of open-ended survey responses from 163 students. Ap
 - [Students favour video-recorded experiments as a supplementary tool for pre-lab preparation rather than as a replacement for the real exercise](video-favoured-for-prelab-preparation-not-replacement.md) — related
 - [Participants viewed AI assistance as helpful for struggling students but doubted the understandability and correctness of AI-generated code and were neutral about recommending it with proper acknowledgment](student-perspectives-ai-assistance-likert.md) — related
 - [Students reported GenAI was not yet good at purely hardware-related questions and issues](genai-weak-hardware-questions.md) — a narrower finding that bears on this claim
+- [Students view video recordings as a useful aid to live demonstrations but not a replacement](video-useful-aid-not-replacement-live-demonstration.md) — related

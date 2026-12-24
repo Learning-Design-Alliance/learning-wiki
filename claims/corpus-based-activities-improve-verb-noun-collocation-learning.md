@@ -46,8 +46,6 @@ A two-group pre-test/post-test comparison of 30 pre-intermediate preparatory-cla
 
 
 ## Related Claims
-- The experimental group's collocation scores improved significantly from pretest to posttest after corpus-based instruction — related
-- Corpus-based collocation findings align with prior concordancing and data-driven learning studies — related
 - [The corpus-tool production advantage is bounded: findings are limited to verb-noun collocations in one Turkish ELT setting](corpus-tool-collocation-findings-scope-limits.md) — related
 - [Corpus-tool instruction significantly improves EFL student teachers' production of verb-noun collocations in writing, with a medium-to-large effect](corpus-tools-improve-collocation-production-writing.md) — related
 - [Corpus-tool instruction produces no statistically significant advantage over traditional instruction on EFL student teachers' verb-noun collocation knowledge](corpus-tools-no-significant-collocation-knowledge-gain.md) — reports the opposite
@@ -59,3 +57,4 @@ A two-group pre-test/post-test comparison of 30 pre-intermediate preparatory-cla
 - [Corpus-based DDL shows large effects on L2 learning outcomes in meta-analytic evidence](ddl-meta-analysis-large-effects.md) — related
 - [Teaching semantic prosody of English verbs through the DDL approach significantly improves EFL learners' vocabulary choice appropriateness compared with traditional instruction](ddl-semantic-prosody-improves-vocabulary-choice.md) — related
 - [Chatbot-assisted self-regulated learning improves EFL learners' receptive knowledge of collocations more than traditional instruction](chatbot-srl-improves-collocation-knowledge.md) — related
+- [Business English students used content-word collocates of 'price' more often in essays after a semester of corpus-informed mediated instruction than before, in one group with no comparison group](business-english-disciplinary-collocates-more-frequent-after-corpus-course.md) — related

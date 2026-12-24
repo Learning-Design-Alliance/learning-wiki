@@ -57,7 +57,7 @@ The authors' interpretation of cognitive science research as applied in the bump
 - [Multiple representations improve learning](multiple-representations-improve-learning.md) — related
 - [Multimedia Principle Improves Learning](multimedia-principle-improves-learning.md) — related
 - [A systematic review argues that concrete materials aid mathematics and science learning when they are explicitly and gradually connected to the abstract symbols they represent](manipulatives-require-connection-to-concept.md) — related
-- [Multiple representations and explanations of math concepts aid student understanding, but faculty lack time to source or develop them](multiple-representations-aid-understanding-faculty-time.md) — related
+- [In a study of faculty and student perspectives on gateway math, multiple representations and explanations were seen as aiding understanding, but faculty lack time to source or develop them](multiple-representations-aid-understanding-faculty-time.md) — related
 - [Retrieval context has a sweet spot at Top-K = 10: raising it to 15 did not improve recall but significantly worsened context precision via the distraction issue](rag-top-k-10-sweet-spot-context-precision.md) — related
 - [Interactive visual grounding helped children interpret word problems by making hidden relational constraints manipulable and visible](interactive-visual-grounding-relational-interpretation.md) — related
 - [Sketching and viewing animations produced the best understanding of a geoscience text, while the photograph condition produced the worst](sketching-animation-best-understanding-photograph-worst.md) — related
@@ -67,7 +67,6 @@ The authors' interpretation of cognitive science research as applied in the bump
 - [Related decorative pictures do not increase triggered or maintained situational interest; in Experiment 2 they reduced maintained interest](related-pictures-no-interest-increase.md) — related
 - [Unfamiliar problem contexts and vocabulary distract students from the mathematics and reasoning a problem requires](unfamiliar-contexts-distract-from-mathematics.md) — related
 - [Decorating curriculum diagrams with pictorial elements may engender 'graph-as-picture' misconceptions in students](diagram-decoration-graph-as-picture-risk.md) — related
-- Research on pictures and graphs as aids to learning from print has focused on which aids are chosen or liked, leaving retention, learner, and material questions largely unaddressed — related
 - [Pilot data drove iterative revisions: photograph-based lessons clarified word meanings and pre-story questions were replaced with embedded inferential questions](story-friends-iterative-revision-findings.md) — related
 - [Manual graph production is time-consuming, error-prone, and does not significantly contribute to understanding the studied problem](manual-graphing-time-consuming-error-prone.md) — related
 - [Explicit, separately numbered comparison questions in activities increased students' detailed engagement with connections between mathematical and simulation representations](explicit-comparison-questions-link-representations.md) — related

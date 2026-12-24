@@ -64,7 +64,6 @@ Same logistic regression model of formal IE training (Results, Table 2): believi
 
 
 ## Related Claims
-- Nephrologists' provision of exercise guidance for CKD patients was associated with their perception of the benefit of exercise — related
 - [The longer the time since nephrology training, the less likely nephrologists were to have received information about intradialytic exercise](training-recency-inverse-ie-information.md) — related
 - [Most Brazilian nephrologists reported receiving no information about the importance of intradialytic exercise during their formal training](nephrologists-lack-formal-ie-training.md) — related
 - [Most nephrologists reported no intradialytic exercise program in their service despite widespread recognition that IE should be performed under qualified supervision](ie-program-availability-gap-services.md) — related

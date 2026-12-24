@@ -69,4 +69,4 @@ Self-reflection data from 38 of the 49 students. Many cited improved understandi
 - [Reviewed literature reports risks of overreliance, AI errors in complex tasks, and students' uncritical acceptance of AI-generated outputs](ai-math-risks-overreliance-errors-uncritical-trust.md) — related
 - [Using GenAI as a dialogic agent in secondary school poetry tasks engendered critical thinking and creativity, with students verifying ChatGPT responses through follow-up research](dialogic-genai-engenders-critical-thinking.md) — related
 - [Qualitative themes credited P-A.I.R. with conceptual clarification, structured problem decomposition, metacognitive prompt-crafting, and autonomous practice generation](pair-qualitative-benefit-themes.md) — related
-- Experts credit ChatGPT and DeepSeek with explaining complex concepts and personalizing assistance — related
+- [Interviews with 20 students suggested that structured prompting helped students improve confidence, clarify mathematical concepts, and recognize the need to critically evaluate chatbot-generated responses.](structured-prompting-interview-confidence-critical-evaluation.md) — related

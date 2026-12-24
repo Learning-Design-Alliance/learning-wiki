@@ -42,8 +42,8 @@ The article prescribes a four-phase session structure for multi-sensory VR histo
 
 ## Claims
 
-- [Students in the multi-sensory VR condition reported higher engagement than traditionally instructed students, without excessive cognitive load](../claims/vr-multisensory-engagement-cognitive-load.md) [+W]
-- [Multi-sensory VR simulation improved spatial understanding and reconstruction accuracy substantially more than traditional instruction (Cohen's d = 0.91)](../claims/vr-multisensory-spatial-understanding-gains.md) [+W]
+- [Students in the multi-sensory VR condition had higher engagement scores than traditionally instructed students, without excessive perceived cognitive load](../claims/vr-multisensory-engagement-cognitive-load.md) [+W]
+- [Students taught with multi-sensory VR simulation gained more in spatial understanding and reconstruction accuracy than traditionally instructed students (Cohen's d = 0.91)](../claims/vr-multisensory-spatial-understanding-gains.md) [+W]
 
 ## Related Strategies
 

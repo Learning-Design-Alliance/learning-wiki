@@ -45,9 +45,8 @@ This is the author's own recommendation in a commentary article, offered as an i
 
 
 ## Related Claims
-- Pedagogical challenges inherent in distance and online learning must be considered in instructional design and software development — related
 - [A meta-analysis quantitatively verified the importance of three types of interaction in distance and online learning: among students, between instructor and students, and between students and content](three-interaction-types-verified-meta-analysis-distance-learning.md) — a broader claim this one bears on
 - [Online students value learner-to-instructor engagement strategies most among the three interaction categories](learner-to-instructor-strategies-most-valued-online.md) — related
 - [In a survey of 236 blended-learning students, learners readily ranked teacher, student and content interaction, which the authors read as supporting both theses of the Interaction Equivalency Theorem](theorem-theses-confirmed-by-survey.md) — related
-- [Learner-instructor and learner-content engagement strategies are negatively associated with digital distraction in online courses](instructor-content-engagement-associated-lower-distraction.md) — related
+- [In rule mining of an online-course survey, learner-content engagement strategies were weakly associated with lower digital distraction; the learner-instructor associations did not reach p < .05](instructor-content-engagement-associated-lower-distraction.md) — related
 - [Types of interaction correlated with African American students' success in an undergraduate online course, per Kuo and Belland's exploratory study as revisited here](interaction-types-correlated-african-american-student-success-online.md) — a narrower finding that bears on this claim

@@ -50,6 +50,8 @@ To address technological access disparities, the review recommends that "Educato
 - [Deliver spaced digital education via newer, more interactive and gamified platforms rather than email alone](newer-interactive-platforms-for-spaced-digital-education.md)
 - [Implement gamified digital assessment with orientation, facilitator preparation, and experience monitoring](educaplay-implementation-recommendations.md)
 - [Deploy offline, self-paced technology-enhanced inquiry packages in low-connectivity school contexts](offline-self-paced-inquiry-package-strategy.md)
+- [Add a Newcomer Guidance Module and offline technical training to mitigate the digital divide in platform-based nurse training](necp-newcomer-guidance-module-strategy.md)
+- [Deploy low-cost and offline-adaptive AI learning models to maintain equitable access in low-connectivity rural classrooms](offline-adaptive-ai-models-rural-access-strategy.md)
 
 ## Examples
 -

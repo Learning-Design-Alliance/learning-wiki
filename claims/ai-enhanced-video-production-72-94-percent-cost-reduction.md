@@ -42,9 +42,9 @@ Economic analysis comparing per-video production costs (studio rental, equipment
 > "Total per-video cost was $371–533 without illustrations or $396–583 with illustrations, representing 72–94% cost reduction. Break-even was reached after 1–2 videos."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The clarity comparison prints t = 11.37, but its means, SDs and group sizes give about 9.5; the CI and d fit the lower value.
 
 ## Related Claims
-- [Locally deployed AI-enhanced lecture videos produced significantly higher perceived educational clarity than standard faculty-recorded videos in pediatric surgery teaching (d = 1.24)](ai-enhanced-videos-higher-educational-clarity.md) — related
+- [Trainees shown AI-enhanced lecture videos rated educational clarity higher than trainees shown standard faculty-recorded videos in pediatric surgery teaching (d = 1.24)](ai-enhanced-videos-higher-educational-clarity.md) — related
 - [The emotional stimulus video costs substantially less to produce than the announced practical assessment it replaces](emotional-stimulus-video-lower-cost-than-assessment.md) — related
 - [The riAniMO approach was cost-saving, training 322 more HCPs and saving €61.7 per participant versus standard BLSD retraining](rianimo-cost-savings-per-participant.md) — related

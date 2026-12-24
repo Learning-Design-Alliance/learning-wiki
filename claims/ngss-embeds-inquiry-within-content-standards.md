@@ -45,8 +45,4 @@ Interpretive analysis of the NGSS life-science standards: the authors argue inqu
 
 
 ## Related Claims
-- The NGSS excludes the Tennessee standard on comparing prokaryotic and eukaryotic organelles, reflecting a shift to molecular three-domain classification of life — related
 - [Relocating abstract science standards such as cell division from middle grades to high school aligns curriculum with students' developmental readiness, because middle grade learning of abstract material is limited to memorization](ngss-relocates-abstract-standards-to-high-school-cognitive-readiness.md) — related
-- The NGSS adds ecology, evolution, and biodiversity standards on group behavior, climate-change simulation modeling, and four-factor evidence-based evolution explanations, while dropping the evolutionary basis of classification — related
-- Concrete physical science topics on minerals and on elements, compounds, and mixtures move into the NGSS fifth-grade DCIs, reflecting the view that early adolescent minds learn best through concrete examples — related
-- The NGSS middle grades additions introduce Earth and space science standards on geologic history, natural hazards, and uneven resource distribution, and physical science standards on synthetic materials and thermal energy — related

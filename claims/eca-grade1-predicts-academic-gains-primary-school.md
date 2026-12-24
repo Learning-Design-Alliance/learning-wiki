@@ -67,4 +67,3 @@ The same latent change score model tested ECA effects on within-child change in 
 - [Supplementary domain-specific analyses indicated sports participation was more strongly related to numeracy, whereas library and music/dance participation were more strongly related to literacy](domain-specific-eca-literacy-numeracy-links.md) — a narrower finding that bears on this claim
 - [Music/dance and library activities significantly mediated the association between family SES and Grade 5 achievement, whereas the indirect effect of sports was not significant](library-music-mediate-ses-achievement.md) — related
 - [Sports and music/dance activities showed stronger effects on academic change than library activities](sports-music-stronger-than-library-academic-change.md) — related
-- Family SES showed positive correlations with Grade 1 participation in music/dance, library and sports — related

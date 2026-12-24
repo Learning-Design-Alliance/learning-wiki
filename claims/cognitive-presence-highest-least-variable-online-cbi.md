@@ -44,19 +44,15 @@ Descriptive statistics (means and SDs) from the study's survey of 47 graduate st
 > "students' perceived cognitive presence was the highest (M = 4.509, SD = .428) among the three types of online presences and two dimensions of metacognition, followed by self-regulation (M = 4.417, SD = .444)"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Table 3 is headed Pearson with n = 17, while the text says Spearman with n = 47; the printed significance levels fit n = 47.
 
 ## Related Claims
-- [Co-regulation shows stronger relationships with the three CoI presences than self-regulation in an online case-based course](co-regulation-stronger-presence-relationships-than-self-regulation.md) — related
-- Cognitive engagement is the least well-defined engagement perspective and conflates with motivational constructs — related
+- [Co-regulation correlated more strongly than self-regulation with social and cognitive presence in an online case-based course; neither correlated significantly with teaching presence](co-regulation-stronger-presence-relationships-than-self-regulation.md) — related
 - [Students in an accelerated online MBA program experience their courses as a community of inquiry, with all three CoI presences rated above 4.0 on a 5-point scale](mba-students-experience-courses-as-coi.md) — related
 - [CoI survey ratings reveal uneven presence profiles: course organization and exploration rated highest while most facilitation items and three cognitive-presence items (curiosity, reflection, testing and applying knowledge) rated below 4.0](coi-presence-uneven-profile-mba.md) — related
 - [Social presence shows the strongest association with metacognition in an online case-based course, while teaching presence shows no significant relationship](social-presence-strongest-metacognition-association-cbi.md) — related
 - [Self-regulation and co-regulation are significantly and highly correlated in an online case-based course](self-co-regulation-highly-correlated-online-cbi.md) — related
 - [Faculty members rate equality, inclusiveness, and justice highest and institutional support lowest, with adequacy of institutional guidelines the lowest-rated item](faculty-survey-ethical-ai-profile-institutional-support-lowest.md) — related
 - [GAI is rated highly effective for supporting cognitive presence by 85.71% of surveyed marketing educators](gai-rated-highly-effective-cognitive-presence.md) — related
-- In an online course, student performance can be examined in relationship to measures of student interaction and sense of presence using multiple independent and dependent variables. — related
 - [Students in higher SRL profiles perceive significantly higher teaching, social, and cognitive presence than students in lower SRL profiles](higher-srl-profiles-higher-coi-perceptions.md) — related
-- Across all eight cases, the Integration dimension achieved the highest grand mean (4.61) while the Interest dimension received the lowest rating (4.15) with the smallest standard deviation. — related
 - [No differences in community of inquiry perceptions between higher- and lower-performing students in pre- or post-course surveys](no-achiever-group-differences-coi-perceptions.md) — related
-- [Students report high perceptions of the online program's instructional design, with teaching presence highest (mean 4.31) and social presence lowest (mean 3.68) on the community of inquiry survey](coi-presence-perceptions-online-ethics-program.md) — reports the opposite

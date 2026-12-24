@@ -47,15 +47,11 @@ Sentiment analysis component of the mixed-methods study of 112 student reflectio
 ## Related Claims
 - [Student experiences with GenAI in design thinking fall into four themes: perceived benefits, ethical concerns, hesitance and acceptance, and critical validation](genai-design-thinking-four-themes.md) — related
 - [Public sentiment toward AI in education on Twitter was predominantly positive (81.65% of tweets) across 2019–2024](twitter-aied-discourse-predominantly-positive-sentiment.md) — related
-- 90% of open-ended survey responses about the ChatGPT activity were neutral in sentiment, with 2% positive and 8% negative — related
-- Negative sentiment peaks were tied to specific events: AI governance failures in 2019 and 2021 and diffuse academic-integrity anxiety after ChatGPT in 2023 — related
 - [Sentiment toward AI in education shifted from negative to positive, with negative descriptors falling from 30% of participants to 0% after the intervention](sentiment-shift-negative-to-positive-ai-education.md) — related
-- GPT4-coded sentiment of students' open-ended general feedback about the intervention was overwhelmingly positive — related
 - [Both writing-based and AI-based alternative-ending activities motivated students, though with distinct concerns in each group](alternative-ending-tasks-motivated-both-groups.md) — related
 - [Open feedback on Ethics Quarter content is overwhelmingly positive (99% of 71 responses)](ethics-quarter-open-feedback-99-percent-positive.md) — related
 - [Sentiment analysis of open-ended SALG responses showed positive sentiments more abundant than negative in all years, with a higher positive proportion in the latter two years](ibis-sentiment-positive-trigrams-increased.md) — related
 - [STEM and non-STEM students did not differ in sentiment toward using ChatGPT in collaborative interdisciplinary learning](chatgpt-sentiment-no-discipline-difference.md) — related
-- Most surveyed students reported a positive or neutral impact of ChatGPT use on their motivation and active participation in the physics course — related
 - [First-year computing students were overwhelmingly positive about generating recursion analogies with ChatGPT, with only 5.3% of coded reflections purely or partly negative](students-positive-sentiment-llm-analogy-activity.md) — related
 - [A systematic literature review of 71 studies found that the majority reported positive findings for GenAI use in computing education](slr-71-genai-studies-majority-positive.md) — related
 - [Students trained with formative assessment reported positive course experiences, with 81.4% of open-ended responses expressing positive sentiment](positive-student-satisfaction-formative-assessment-course.md) — related

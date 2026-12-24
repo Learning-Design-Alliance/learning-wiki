@@ -45,6 +45,5 @@ Cross-sectional ANOVAs on the sums of z-scores per factor in comparable Level 2 
 
 
 ## Related Claims
-- The higher semantic-writing correlations in older examinees are not explained by overall ability level: high and low Kanken scorers show similar or reversed correlation patterns — related
 - [The age pattern of kanji writing accuracy differs between cohorts: writing peaked in early adulthood in 2006 but continued increasing into middle adulthood in 2016](writing-accuracy-age-pattern-cohort-difference.md) — reports the opposite
 - [The age pattern of the writing-semantic correlation differs between cohorts: it rose into middle adulthood in 2006 but stagnated after university age in 2016](orthography-semantics-correlation-cohort-stagnation.md) — related

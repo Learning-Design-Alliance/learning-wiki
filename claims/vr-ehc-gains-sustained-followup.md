@@ -49,5 +49,5 @@ Bonferroni post-hoc within-group comparisons across the three measurement points
 - [Eight days of immersive Beat Saber VR training significantly improves eye–hand coordination and its accuracy (TPED) in amateur e-athletes](vr-beat-saber-training-improves-ehc-tped-esports.md) — related
 - [Short-term Beat Saber VR training produced no significant changes in reaction time or motor time in amateur e-athletes](vr-beat-saber-training-no-rt-mt-gains.md) — related
 - [Cognitive training gains are maintained or further enhanced at two-month follow-up](act-cognitive-gains-sustained-follow-up.md) — related
-- The review reports that immersive VR studies included trials of VR exergaming, reaction training, e-athlete attention training, and VR in cardiovascular rehabilitation affecting adherence, motivation and engagement — a broader claim this one bears on
 - [The broader visual scanning four novices acquired through VR eye-tracking feedback was sustained one month later on the trained video, without further feedback](one-month-retention-vr-scanning-skills.md) — related
+- [Spatiotemporal coordination follows a non-monotonic acquire–refine pattern across proficiency levels](acquire-refine-spatiotemporal-coordination.md) — related

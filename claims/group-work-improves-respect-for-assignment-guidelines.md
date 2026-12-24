@@ -48,6 +48,6 @@ Semester comparison of personalized introductory physics classes: Spring 23 used
 - [Collaboration](../learner-variables/collaboration.md) — outcome: measured as an outcome of the instruction studied
 
 ## Related Claims
-- [Knowledge acquisition in RCR training benefits from individualized learning and application of ethical guidelines, and is hindered by mandatory status and purely theoretical emphasis](rcr-knowledge-moderators-individual-guidelines.md) — related
+- [Knowledge gains in RCR training were larger in courses with individual learning and applied ethical guidelines, and smaller in mandatory and purely theoretical courses](rcr-knowledge-moderators-individual-guidelines.md) — related
 - [In a course that had removed examinations, most student groups designing a fair grading policy reinvented proctored or handwritten assessment](students-reinvented-exams-in-ai-course-grading-design.md) — related
 - [Group-based CSQ learning activities build spiritual character values such as respecting others, responsibility, honesty, caring and fairness](csq-group-activities-build-character-values.md) — related

@@ -45,11 +45,12 @@ MANOVA between-subjects test reported in the Results section of the quasi-experi
 
 
 ## Related Claims
-- EFL learners held favorable views towards Instagram feed-based tasks for learning vocabulary — related
 - [Instagram feed-based vocabulary activities raised informal digital learning of English among intermediate EFL learners relative to control](instagram-feed-idle-increase.md) — related
 - [The omnibus MANOVA showed a statistically significant overall difference between the Instagram and control groups across all four posttests](instagram-feed-manova-omnibus-group-difference.md) — a broader claim this one bears on
 - [Instagram feed-based vocabulary activities increased on-line engagement of intermediate EFL learners relative to control](instagram-feed-online-engagement-increase.md) — related
 - [Instagram feed-based tasks improved EFL learners' grammar post-test performance relative to webinar-based online instruction](instagram-feed-based-tasks-improve-efl-grammar.md) — related
 - [Instagram feed-based vocabulary activities reduced technostress among intermediate EFL learners relative to control](instagram-feed-technostress-reduction.md) — related
 - [EFL learners held positive attitudes toward using social media, including Instagram, to support learning](positive-attitudes-social-media-efl-learning.md) — related
-- [Using Instagram captions significantly improves vocabulary mastery of grade eight EFL students at SMPN 4 Tanantovea Donggala](instagram-captions-improve-grade-eight-vocabulary-mastery.md) — related
+- [Eighth graders taught vocabulary with printed Instagram captions gained more on a vocabulary test than a traditionally taught group](instagram-captions-improve-grade-eight-vocabulary-mastery.md) — related
+- [Eighth graders who practised vocabulary with Instagram captions gained more on a vocabulary test than a class that did not](instagram-caption-improves-eighth-grade-vocabulary-mastery.md) — related
+- [After the treatment, the Instagram-caption group's vocabulary post-test mean (79.96) exceeded the control group's (68.92)](instagram-caption-posttest-mean-difference.md) — related

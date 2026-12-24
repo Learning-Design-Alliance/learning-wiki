@@ -46,7 +46,6 @@ Preliminary showcase analysis of individual interview transcripts from six 11th-
 
 
 ## Related Claims
-- Sentiment analysis shows interviewees overwhelmingly used positive emotions when describing their SRL strategies and the ALT feedback — related
 - [The system's generated practice trajectories align with learner skill levels at a peak cosine similarity of 0.962 ± 0.014 at the primary difficulty level](cmt-alignment-cosine-similarity-0962.md) — related
 - [Cosine similarity has opposing effects on LLM coding accuracy: lower similarity within codebooks helps, higher similarity within excerpts helps](claim-opposing-cosine-similarity-codebook-excerpt.md) — related
 - [POS tagging of interviews links the term strategy with words suggesting the digital tool promotes SRL](pos-network-strategy-learning-link.md) — related

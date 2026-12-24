@@ -54,6 +54,7 @@ The article recommends future work applying "digital technology in streamlining 
 
 - [Gamification](gamification.md)
 - [Incorporate game elements such as rewards, adaptive difficulty, immersive environments, and clear feedback into digital interventions for ADHD](game-elements-strategy-adhd-digital-interventions.md)
+- [Streamline gamified interventions by identifying core game elements and delegating tasks to digital platforms](streamline-gamification-core-elements-workload-reduction.md)
 
 ## Examples
 -

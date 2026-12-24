@@ -63,3 +63,4 @@ Same reflection analysis, 'I felt' theme; some participants resolved to manage t
 - [Simulation training initially triggered fear and anxiety in caregivers of children with special health needs, after which they felt relieved and self-confident (study A2)](caregiver-fear-to-confidence-simulation-a2.md) — related
 - [Physical restraint practices and inadequate communication during delirium care trigger ethical and moral discomfort in nursing students](restraint-triggers-ethical-discomfort.md) — related
 - [Sensory experiences during experiential learning opportunities enhanced second-year nursing students' learning about death and dying](sensory-experiences-enhanced-eol-learning.md) — related
+- [Some children became upset during Passport discussions of grief and loss, and how teachers managed that upset shaped children's experience of the content](passport-grief-content-upset-teacher-management.md) — related

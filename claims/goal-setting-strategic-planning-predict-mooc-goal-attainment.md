@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Goal setting and strategic planning positively predict attainment of personal course goals in MOOCs
-description: Goal setting and strategic planning positively predict attainment of personal course goals in MOOCs
+title: "Goal setting positively predicts attainment of personal course goals in MOOCs, and strategic planning does so when goal setting is left out of the model"
+description: "Goal setting positively predicts attainment of personal course goals in MOOCs, and strategic planning does so when goal setting is left out of the model"
 id: goal-setting-strategic-planning-predict-mooc-goal-attainment
 status: review
 generated:
@@ -9,7 +9,6 @@ generated:
   at: 2026-10-16
 evidence_strength: moderate
 newest_evidence: 2017
-source_checked: 2026-12-17
 sources:
   - id: kizilcec-2017
     resource: "https://doi.org/10.1016/j.compedu.2016.10.001"
@@ -21,14 +20,14 @@ sources:
     rigour: 3
 ---
 
-# Goal setting and strategic planning positively predict attainment of personal course goals in MOOCs
+# Goal setting positively predicts attainment of personal course goals in MOOCs, and strategic planning does so when goal setting is left out of the model
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · associational `r3` · `q3`
-> **Currency** · newest study 2017 · checked against its sources 2026-12-17 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2017 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i?` Learners reporting 1 SD higher goal setting had 54% higher odds of earning a course certificate, and strategic planning was also a strong positive predictor of goal attainment. [→ Kizilcec 2017](#kizilcec-2017)
+`q3 i?` Learners reporting 1 SD higher goal setting had 54% higher odds of earning a course certificate, and strategic planning was also a strong positive predictor when goal setting was left out of the model. [→ Kizilcec 2017](#kizilcec-2017)
 
 ## Evidence
 
@@ -38,7 +37,7 @@ Kizilcec, R. F., Pérez-Sanagustín, M., & Maldonado, J. J. (2017). Self-regulat
 
 `q3 · i?` · `associational · r3`
 
-Logistic regression on survey and platform data from 4,831 learners across six MOOCs evaluated all six SRL strategies simultaneously. "learners who indicated 1 SD higher levels of goal setting had 54% higher odds of achieving their goal of earning a certi ﬁcate ( z ¼ 2.68, p ¼ 0.007)". Results were robust to covariate adjustment.
+Logistic regression on survey and platform data from 4,831 learners across six MOOCs evaluated all six SRL strategies simultaneously. "learners who indicated 1 SD higher levels of goal setting had 54% higher odds of achieving their goal of earning a certi ﬁcate ( z ¼ 2.68, p ¼ 0.007)". Results were robust to covariate adjustment. Strategic planning was a strong positive predictor only in a model that excluded goal setting, because the strategies are highly correlated.
 
 > "learners who indicated 1 SD higher levels of goal setting had 54% higher odds of achieving their goal of earning a certi ﬁcate ( z ¼ 2.68, p ¼ 0.007)"
 
@@ -56,6 +55,5 @@ Logistic regression on survey and platform data from 4,831 learners across six M
 - [Forming implementation intentions (if-then plans) improves goal attainment](implementation-intentions-improve-goal-attainment.md) — related
 - [Elaboration, Intrinsic Goals, and Task Value significantly predict Educational Platform Use](elaboration-intrinsic-goals-task-value-predict-epu.md) — related
 - [Learning plans helped students as a framework and focus for learning, but effects were limited to setting a wide range of learning objectives and increased focus](learning-plans-effects-limited-goal-setting.md) — related
-- Certificate-earning MOOC students reported learning-goal rather than performance-goal motivation, with 98% saying the absence of a real degree posed no problem — related
 - [A pre/post self-efficacy shift is a stronger predictor of earning at least a B on individual assessments than pronoun identification](self-efficacy-shift-predicts-individual-assessment-success.md) — related
 - [Korbit (full) showed higher course completion rates than both Korbit (no feedback) and the MOOC platform](korbit-full-higher-completion-rates.md) — related

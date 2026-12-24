@@ -48,6 +48,5 @@ Cross-sectional SEM analysis of 3451 secondary students; the cybervictimization 
 - [Emotional Intelligence](../learner-variables/emotional-intelligence.md) — predictor: learners who differ on it differ in outcomes
 
 ## Related Claims
-- Correlations: EI correlates negatively with cybervictimization (r = −0.45) and positively with academic performance (r = 0.42); cybervictimization correlates negatively with grades (r = −0.28) — related
 - [Cybervictimization negatively predicts emotional intelligence (β = −0.61, p < 0.001) and academic performance (β = −0.31, p < 0.01)](cybervictimization-negatively-predicts-ei-and-grades.md) — reports the opposite
 - [Emotional intelligence positively predicts academic performance among secondary students (β = 0.42, p < 0.001)](ei-positively-predicts-academic-performance-adolescents.md) — related

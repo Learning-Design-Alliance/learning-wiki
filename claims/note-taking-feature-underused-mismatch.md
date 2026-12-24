@@ -48,4 +48,3 @@ Log-data analysis during the 12-week deployment found the note-taking feature, r
 - [Student narratives complicated the educator assumption that copied AI answers imply no learning, revealing invisible post-AI learning activities](invisible-learning-beyond-ai-answers.md) — related
 - [Students' stated beliefs about AI use diverge from their actual practice, including hidden or unrecognized policy-violating use](ai-belief-behavior-mismatch-writing.md) — related
 - [Ethiopian university EFL instructors show a mismatch between their reported practice and the actual implementation of integral teaching of listening and speaking](efl-mismatch-reported-practice-integral-listening-speaking.md) — related
-- [During a 12-week deployment, 40% of enrolled students accessed MOVIEBROWSER2 and 72% of respondents said they would use it in the future](moviebrowser2-deployment-usage-adoption.md) — related

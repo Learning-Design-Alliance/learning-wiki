@@ -45,6 +45,4 @@ Descriptive account of a classroom problem used in a preparatory chemistry class
 
 
 ## Related Claims
-- A class histogram of plantable cloves per bulb supported probabilistic predictions, with 14-17 cloves accounting for 80% of outcomes — a narrower finding that bears on this claim
-- Class measurement of 15 garlic bulbs yielded an average of 15.5 plantable cloves per bulb, with 91% of bulb mass usable as seed — a narrower finding that bears on this claim
 - [An assessment question asking students to predict the next bulb's clove count pushed students beyond using the class average toward specifying a range](garlic-assessment-prediction-range-reasoning.md) — a narrower finding that bears on this claim

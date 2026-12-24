@@ -48,23 +48,15 @@ Baseline equivalency test of grade 6 EOG math scores between randomized groups. 
 
 ## Related Claims
 
-- Propensity score matching produced comparison groups equivalent at baseline (within +/- 0.25 standard deviations) on all pretest achievement measures across the three QEDs — related
-- A virtual comparison group matched on pretest, locale, FRL, and test dates achieved baseline equivalence with the treatment group (effect size = -0.03) — related
 - [In the full-sample analysis, baseline demographic and prior-achievement differences between treatment and matched comparison groups were minimal, with effect sizes below the WWC threshold](air-tutors-full-sample-baseline-equivalence.md) — related
 - [Propensity score matching produced baseline-equivalent treatment and comparison groups on all measured variables](psm-baseline-equivalence-mtss-study.md) — related
-- Baseline pre-assessment scores showed no statistical differences between treatment and control groups in either the matched or baseline sample. — related
-- Matched treatment and comparison grade-level clusters were balanced on observable baseline characteristics, with differences below a quarter of a standard deviation — related
 - [Across the full sample, students receiving the ASSISTments intervention performed comparably to their virtual comparison peers on end-of-year MAP Growth](assistments-full-sample-no-significant-effect.md) — related
 - [ASSISTments use in seventh grade produces a statistically significant long-term math achievement effect of 0.10 SD one year after implementation ends](assistments-long-term-eog-effect-0-10.md) — related
 - [ASSISTments use in grade 7 math homework produces a statistically significant long-term positive effect on grade 8 state test scores one year after the intervention ends](assistments-long-term-math-impact-grade-8.md) — related
-- Random assignment produced treatment and control groups balanced in mathematical preparedness before the intervention — related
-- Before implementation, treatment students performed significantly below control students on the standardized reading test — related
-- Students' initial ability influenced their statistics learning outcomes in both the experimental and control classes — related
-- Students in SWH treatment schools gained about one-tenth of a standard deviation in Mathematics scores per quarter of exposure, erasing an initial disadvantage of roughly 0.4 SD after four semesters — related
 - [Standardized reading and math test scores showed no treatment effect](ssstp-no-test-score-effect.md) — related
 - [Randomization checks showed no imbalance between treatment and control conditions on student characteristics](randomization-balance-no-imbalance-set-experiment.md) — related
 - [Baseline equivalence checks show treatment and control groups did not differ in prior grades or gender distribution](baseline-equivalence-checks-fa-experiment.md) — related
 - [Baseline demographic balance held except computer gaming history, where the control group had a significantly greater proportion with a gaming history](baseline-balance-gaming-history-imbalance.md) — related
 - [Hedges' g thresholds classify ak parameter comparisons: g < 0.5 means responses are equally correct, g ≥ 1.3 means they represent different levels of understanding, and values between are inconclusive](hedges-g-thresholds-ak-comparisons.md) — related
-- Treatment and control groups were statistically equivalent at baseline on math scores, gender, and age — related
 - [Intervention schools started with lower perceived collective efficacy than control schools (Hedges g = −0.67 overall; −1.19 in primary, −0.08 in secondary)](baseline-collective-efficacy-gap-intervention-schools.md) — reports the opposite
+- Baseline equivalence held across the two intact classes on all pretest measures — related

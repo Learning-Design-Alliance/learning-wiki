@@ -46,7 +46,5 @@ Narrative review of international training frameworks from North America, Europe
 
 ## Related Claims
 - [AATS certification requires substantial prior cardiac surgery experience and at least 50 supervised robotic cases](aats-certification-prerequisites-supervised-cases.md) — a narrower finding that bears on this claim
-- Brazilian regulations lack specialty-specific criteria for robotic cardiac surgery training — related
 - [The vast majority of academic global surgery programs are based in the Region of the Americas (North America), particularly in high-income countries](ags-programs-concentrated-in-north-america.md) — related
-- Current US endoscopic credentialing lacks national standards, exposing the process to conflicts of interest, and the authors argue for national consensus standards and independent proctoring — related
 - [PBL has spread widely across health professions education, supported by global accreditation and quality standards](pbl-global-spread-accreditation-support.md) — related

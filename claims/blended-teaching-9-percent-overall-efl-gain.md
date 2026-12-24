@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Blended teaching significantly enhances college students’ overall English proficiency by 9.2% relative to traditional teaching"
-description: "Blended teaching significantly enhances college students’ overall English proficiency by 9.2% relative to traditional teaching"
+title: "College students in a blended English course scored about 9.2% higher on overall English proficiency (CET6) than students taught traditionally, after controls for prior scores"
+description: "College students in a blended English course scored about 9.2% higher on overall English proficiency (CET6) than students taught traditionally, after controls for prior scores"
 id: blended-teaching-9-percent-overall-efl-gain
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 2
 ---
 
-# Blended teaching significantly enhances college students’ overall English proficiency by 9.2% relative to traditional teaching
+# College students in a blended English course scored about 9.2% higher on overall English proficiency (CET6) than students taught traditionally, after controls for prior scores
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2`
 > **Currency** · newest study 2024 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` After controlling for prior academic performance and demographic variables, blended teaching raised overall English proficiency by 9.2%, significant at the 0.01 level. [→ Tao Y 2024](#tao-y-2024)
+`q2 i?` After controlling for prior academic performance and demographic variables, students in blended teaching scored 9.2% higher on overall English proficiency than students taught traditionally, significant at the 0.01 level. [→ Tao Y 2024](#tao-y-2024)
 
 ## Evidence
 
@@ -45,11 +45,10 @@ Multiple linear regression (Equation 1) on 676 learners’ CET6 scores, controll
 
 
 ## Related Claims
-- Before the intervention, the blended and traditional groups showed no statistically significant difference in CET4 scores — related
 - [Blended Blackboard CMC instruction using discussion boards, blogs and wikis significantly improves integrated reading/writing performance in EFL college students](blackboard-cmc-improves-integrated-reading-writing.md) — a narrower finding that bears on this claim
 - [In a graduate public health course, shifting to a blended learning format significantly raised the overall course point total (d = 0.57) relative to a traditional format, controlling for prior GPA](blended-learning-raises-course-point-total-d-0-57.md) — related
 - [Blog-integrated writing instruction produced greater writing-score gains than traditional in-class process-oriented instruction in Chinese tertiary EFL classes](blog-integrated-writing-instruction-better-performance.md) — a narrower finding that bears on this claim
 - [Blackboard-based blended teaching produced significantly higher academic achievement than traditional teaching, with η² = 0.75](blackboard-blended-teaching-achievement-eta-075.md) — related
 - [EFL students taught paragraph writing with Edmodo as a blended follow-up tool outperformed traditionally taught peers on post-test paragraph writing](edmodo-blended-improves-efl-paragraph-writing.md) — a narrower finding that bears on this claim
 - [Blog-based writing instruction significantly enhances L2 writing motivation of Chinese EFL learners relative to traditional instruction after pre-test adjustment](blog-instruction-boosts-l2-writing-motivation-chinese-efl.md) — related
-- [Blended teaching raised overall nursing core competence (CINS) relative to usual teaching](blended-teaching-raises-cins-core-competence.md) — related
+- [Blended teaching raised nursing students' self-rated core competence (CINS) relative to usual teaching](blended-teaching-raises-cins-core-competence.md) — related

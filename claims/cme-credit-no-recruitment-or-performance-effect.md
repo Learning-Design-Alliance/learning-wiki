@@ -62,7 +62,7 @@ Multivariate regression of total QualityIQ scores found providers "randomized in
 > "However, providers who were randomized into the CME arm of the study did not perform better than those in the non-CME arm (+0.5%, P=.84)."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The text gives the share finishing at least 6 rounds as '40 of 61' CME and '28 of 59' non-CME, but Table 1 has 59 CME and 61 non-CME participants, with 40 and 29.
 
 ## Related Claims
 - [Intensive evidence-based recruitment including incentives and repeated contact yielded under one quarter GP enrolment, suggesting intensive contact may be needed but is costly](evidence-based-recruitment-insufficient-online-cme.md) — related

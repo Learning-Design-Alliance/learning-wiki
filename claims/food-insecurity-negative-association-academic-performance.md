@@ -48,6 +48,5 @@ Systematic review of 47 studies using a vote-counting synthesis after JBI qualit
 - [Food insecurity is linked to broader academic disruptions beyond grades, including poor concentration, absenteeism, lost credit hours, and delayed degree completion](food-insecurity-academic-disruption-broader-outcomes.md) — a narrower finding that bears on this claim
 - [Food insecurity prevalence among higher education students averages 44.03% and consistently exceeds national estimates](food-insecurity-prevalence-44-percent-students.md) — related
 - [A single longitudinal study shows a consistent negative association between food insecurity and GPA across multiple time points](longitudinal-food-insecurity-gpa-consistent.md) — a narrower finding that bears on this claim
-- Four studies found no significant association between food insecurity and academic performance, plausibly explained by non-standard measurement tools and restricted sampling — related
 - [Food insecurity prevalence estimates vary by USDA instrument version, with the 6-item scale yielding higher weighted prevalence than the 10-item scale](usda-scale-version-prevalence-variation.md) — related
 - [Food insecurity is significantly associated with academic performance (pooled effect size 2.810)](food-insecurity-academic-performance-ethiopia.md) — reports the opposite

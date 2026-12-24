@@ -42,10 +42,9 @@ Hint metrics during training for 114 students showed Next-Step hints justified a
 > "The Next-Step group justiﬁed a signiﬁcantly ( F (2, 111) = 12 .96, p < 0.01) higher percentage of hints, as shown by the Justiﬁcation Rate. Additionally, of the justiﬁed hints, we also saw a signiﬁcantly ( F (2, 111) = 5 .49, p = 0 .01) lower Adoption Rate of the WP hints in students’ ﬁnal proofs"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Printed statistics do not agree: posttest accuracy F(2, 111) = 2.38 gives p of about .10, not the printed .05, and a two-group contrast should have 1 numerator degree of freedom, not 2.
 
 ## Related Claims
 - [Next-Step hints outperform Waypoint hints on posttest total steps and accuracy](next-step-hints-outperform-waypoints-posttest.md) — related
 - [Next-Step hints outperform Waypoint hints during training on time, steps, accuracy, and score](next-step-hints-outperform-waypoints-training.md) — related
 - [Assertions significantly increase unsolicited hint usage (justification and needed rates) over Messages for students regardless of prior proficiency](assertions-increase-unsolicited-hint-usage.md) — related
-- Reviews rewritten with lazy thinking annotations outperform original reviews on constructiveness, justification, and adherence — related

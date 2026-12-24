@@ -46,12 +46,8 @@ Descriptive analysis of fourth-quarter course grades for grades 4-8 students in 
 
 
 ## Related Claims
-- High school course grades improved in spring 2020 and remained higher than pre-pandemic levels through spring 2021, with a slight rise in Fs — related
-- Students in grades 4-8 were much more likely to receive no-credit grades during remote learning, with 41 percent receiving at least one Incomplete in spring 2020 — related
-- No-credit rates during the pandemic varied considerably across elementary schools, including among schools serving similar student populations — related
 - [Remote learning exacerbated pre-pandemic disparities in no-credit grades for low-income students and students of color in grades 4-8, but within-school differences were small](cps-nocredit-disparities-exacerbated-remote-learning.md) — related
 - [Post-pandemic course grades rose while test scores and attendance fell, raising questions about what grades signal](grades-rose-tests-attendance-fell.md) — reports the opposite
-- Local leaders supported student learning in similar and different ways across in-person, hybrid, and remote instructional modalities — related
 - [Attendance and online platform participation remained predictive of students' course grades during remote learning, with relationships as large or larger than pre-pandemic](attendance-predictive-of-grades-remote-learning.md) — related
 - [Overall academic performance declined after the pandemic, with significantly lower final course grades despite better university access scores](postpandemic-academic-performance-decline.md) — related
 - [Pandemic remote learning had a relatively small overall impact on students' ability to keep up with the pace of instruction, with on-time and early submission identical across settings and slightly higher engagement during remote learning.](remote-learning-small-overall-impact-on-pace.md) — reports the opposite

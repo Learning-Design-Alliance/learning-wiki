@@ -41,7 +41,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 2 studies (3 entries) · 1 causal `r2`, 1 quant-synthesis `r2` · `q2`–`q3` · `i2` medium · n=15 studies (38 effect sizes)
-> **Currency** · newest study 2024 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2024 · 2 of 3 entries checked against their sources (automated) · not reviewed by a person
 
 ## Subclaims
 `q2 i2` The treatment group showed a significant reduction in segmental error rate with a moderate effect size (d = 0.52), while the control group showed a slight non-significant increase. [→ Dillon 2023](#dillon-2023)
@@ -81,6 +81,7 @@ A meta-analysis of 15 studies (2008–2021, 38 effect sizes) comparing ESL/EFL l
 > "The pooled effect size was medium (g = 0.69), and the confidence interval was not across zero (95% CI = [0.31, 1.08])."
 
 ## Discussion
+Problems in the article itself, found on checking this page against it: Table 4 prints a partial eta squared of 0.83 for F(1,57) = 5.176, which gives about 0.08; the wiki entry already says so and codes it i?.
 
 Ngo et al. (2024) support the general claim that ASR practice improves pronunciation more than a non-ASR condition. Their duration moderator qualifies it: the three studies lasting one to four weeks pooled to a negligible effect, and the Dillon & Wells (2023) programme reported here lasted four weeks, so its gain is larger than the synthesis would predict for a programme that short.
 
@@ -88,7 +89,7 @@ Ngo et al. (2024) support the general claim that ASR practice improves pronuncia
 
 - [CAPT software shows promising results for segmental pronunciation, while prosodic features and fluency still require further research and development](capt-strong-segmentals-weak-prosody.md) — the general claim this finding bears on, with the studies behind it
 - [Guided ASR practice did not produce statistically significant improvement in any specific pronunciation error type, with some errors unimproved or regressed](asr-specific-error-types-no-significant-gains.md) — related
-- [ASR transcription serves as a diagnostic tool identifying individual learners' pronunciation errors, with function words most commonly mispronounced](asr-diagnostic-identification-pronunciation-errors.md) — related
+- [ASR transcripts flagged individual Korean learners' pronunciation errors, which the authors suggest could make ASR a diagnostic tool; errors with function words were most common](asr-diagnostic-identification-pronunciation-errors.md) — related
 - [Amount of ASR practice (days per week, session length) showed no observable difference in pronunciation improvement](no-dose-response-asr-practice-time.md) — related
 - [Students responded positively to ASR pronunciation training and the Rainbow passage, but were mixed on technical aspects of recording and voice typing](positive-student-response-asr-pronunciation-training.md) — related
 - [An online word error rate checker correlates strongly with the study's segmental error rate measure, offering a quick pronunciation accuracy score](wer-tool-correlates-with-ser.md) — related
@@ -100,10 +101,8 @@ Ngo et al. (2024) support the general claim that ASR practice improves pronuncia
 - [Against no-treatment controls, ITS produce a large statistically significant effect (g = 1.23) under a random-effects model](its-versus-no-treatment-controls-g-1-23.md) — related
 - [Students reported significantly less difficulty with comprehensibility and accuracy of pronunciation between the first and final audio discussion activity](decreased-perceived-pronunciation-difficulty.md) — related
 - [Teachers attribute students' lack of pronunciation progress mainly to instruction and practice factors rather than learner factors](teachers-blame-instruction-over-learners-for-progress.md) — related
-- The Korean meta-analysis's overall effect (.80) differs from Flower et al.'s (2007) near-zero finding, attributed to age, combined formats, and longer duration — related
-- The trial group improved a shortened FCE-style interview overall (p = 0.024), with significant gains in pronunciation, discourse and lexis but not grammar — related
 - [The control group showed no significant improvement in pronunciation accuracy without instruction or monitor training](control-group-no-pronunciation-improvement.md) — related
-- Third-grade EFL students taught pronunciation with ASR software significantly outperformed peers taught with regular instruction — related
 - [One month of playing the digital information gap game PàN produced no statistically significant improvement in FSL learners' comprehensibility, fluency, or overall pronunciation](pan-game-no-significant-pronunciation-gains.md) — related
 - [Combined teacher-plus-software instruction significantly outperformed software alone on pronunciation performance](combined-instruction-beats-software-alone.md) — related
 - [Instructional software alone significantly improved general pronunciation quality over two weeks for young Chinese EFL learners](software-alone-improves-pronunciation-young-efl.md) — related
+- [Teacher-directed pronunciation instruction outperforms technology-assisted instruction on listening posttest on the Google Meet CMC platform](teacher-directed-outperforms-technology-assisted-pronunciation-cmc.md) — related

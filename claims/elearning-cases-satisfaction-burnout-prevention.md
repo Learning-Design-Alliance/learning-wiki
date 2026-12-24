@@ -46,6 +46,6 @@ Second-hand assertions in the article's 'Beyond teaching' section, attributed to
 
 ## Related Claims
 - [Residents in case-based learning programs showed higher baseline knowledge in their field (second-hand report)](cbl-residents-higher-baseline-knowledge.md) — related
-- [Case-based learning prevented the increase in surface approach to learning observed across the semester in the non-CBL group](cbl-prevents-surface-approach-increase-biochemistry.md) — related
+- [Self-reported surface approach to learning rose across the semester in a non-CBL group but showed a negligible increase in a case-based learning group](cbl-prevents-surface-approach-increase-biochemistry.md) — related
 - [Meta-analyses of several active-learning methods (flipped classroom, team-based learning, simulation-based medical education with deliberate practice, problem-based learning) suggest improvement over traditional teaching](active-learning-meta-analyses-improvement.md) — related
 - [Three practitioner digests report, second-hand, Johnson and Johnson's finding that cooperative learning tends to promote higher achievement than competitive and individualistic learning across ages, subjects, and types of learning](cooperative-learning-higher-achievement-than-competitive-individualistic.md) — related

@@ -47,7 +47,6 @@ Focus group interview category on efficacy: although "the figures and illustrati
 
 ## Related Claims
 - [Surface readability measures are weak predictors of question difficulty, per reviewed studies](readability-weak-difficulty-predictors.md) — related
-- Comic passages may be more readable than general texts due to linguistically suitable words and sentences — related
 - [Four themes of difficulty in textbook listening activities emerge for both groups: speech rate, speaker's accent, word meaning, and time pressure](four-difficulty-themes-textbook-listening.md) — related
 - [Students judged the module's time scope appropriate and prior knowledge sufficient, but rated content difficulty as slightly too high](time-difficulty-ratings-radiotherapy-module.md) — related
 - [In usability testing, 76% of 25 laypersons were interested or very interested in the EBM e-learning material, 88% found it easy to follow, and 72% found it useful in daily life](ebm-elearning-usability-questionnaire-interest-easy-useful.md) — related
@@ -61,3 +60,4 @@ Focus group interview category on efficacy: although "the figures and illustrati
 - [Focus group participants found the game useful in education and everyday life but judged its academic level slightly too low](focus-group-found-game-useful-but-academic-level-too-low.md) — related
 - [Teachers found quiz creation difficult while other Moodle tasks were easy](teachers-quiz-creation-difficult.md) — related
 - [In cognitive walkthroughs, most SEP-CyLE tasks were easy for students, but tasks 4, 8, 11 and 12 (counting content pages, tutorials, tutorial videos and external links) were relatively difficult](cognitive-walkthrough-task-difficulty-pattern.md) — related
+- [After static tutorial text was shortened and replaced with interactive training and reminders, all 12 beta testers found the PrepMaster instructions easy to understand](experiential-training-improved-simulation-instruction-clarity.md) — related

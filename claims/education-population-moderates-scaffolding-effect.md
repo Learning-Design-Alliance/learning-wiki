@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Scaffolding effects varied by education population, with traditional learners significantly outperforming underperforming learners
-description: Scaffolding effects varied by education population, with traditional learners significantly outperforming underperforming learners
+title: "Scaffolding effects varied by education population, with a significantly larger effect for traditional than for underperforming learners"
+description: "Scaffolding effects varied by education population, with a significantly larger effect for traditional than for underperforming learners"
 id: education-population-moderates-scaffolding-effect
 status: review
 generated:
@@ -21,7 +21,7 @@ sources:
     rigour: "?"
 ---
 
-# Scaffolding effects varied by education population, with traditional learners significantly outperforming underperforming learners
+# Scaffolding effects varied by education population, with a significantly larger effect for traditional than for underperforming learners
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · quant-synthesis `r?` · `q3`

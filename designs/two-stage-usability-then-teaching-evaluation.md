@@ -17,7 +17,7 @@ sources:
 # Two-stage evaluation pattern: usability satisfaction first, then teaching-ability assessment with real users
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 design), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · 1 claim (1 for) · 1 study (1 design), `q1` · 0 of 1 report an effect size · 1 claim rests on one study
 
 ## Description
 The article structures its evaluation of a learning tool in two stages: a first stage determining user satisfaction while interacting with the application, and a second stage evaluating the application's teaching ability with real users. This separates whether users can interact with the tool satisfactorily from whether it actually teaches, allowing implementation decisions to rest on both "a desired level of satisfaction" and a positive teaching result.

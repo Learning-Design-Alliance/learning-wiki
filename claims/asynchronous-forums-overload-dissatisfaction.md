@@ -48,7 +48,7 @@ Narrative review statement attributed to cited works [2, 18]; the article offers
 - [Working Memory](../learner-variables/working-memory.md) — outcome: measured as an outcome of the instruction studied
 
 ## Related Claims
-- [A student-led small-group discussion assessment sustained online participation and produced denser peer interaction than a standard teacher-led discussion board](student-led-discussion-task-sustains-online-participation.md) — related
+- [In one online unit, participation in an assessed student-led small-group discussion was generally sustained across the semester, and its interaction maps were denser than that of a teacher-led whole-class board](student-led-discussion-task-sustains-online-participation.md) — related
 - [Learners perceived face-to-face speaking tasks as more useful than asynchronous online tasks, citing lack of interaction and naturalness](learners-prefer-face-to-face-over-asynchronous-vt-tasks.md) — related
 - [Time zone differences affected international students' timely participation in asynchronous forums, and a balance of synchronous and asynchronous communication was regarded as beneficial](time-zone-differences-asynchronous-participation-balance.md) — related
 - [Scaffolding must be balanced: too little led to confusion and overload, while too much reduced opportunities for critical thinking](scaffolding-balance-confusion-versus-critical-thinking.md) — related

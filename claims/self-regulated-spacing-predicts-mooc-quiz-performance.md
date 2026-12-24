@@ -9,7 +9,7 @@ generated:
   at: 2026-10-26
 evidence_strength: moderate
 newest_evidence: 2020
-source_checked: 2026-12-10
+source_checked: 2026-12-23
 sources:
   - id: paulo-f-carvalho-2020
     resource: "https://doi.org/10.1038/s41539-020-0061-1"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · associational `r2` · `q2` · `i1` small
-> **Currency** · newest study 2020 · checked against its sources 2026-12-10 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2020 · checked against its sources 2026-12-23 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i1` Greater self-regulated spacing (more sessions per unit) is a significant positive predictor of unit quiz grades, controlling for pretest, study time, retention interval, student and unit random factors. [→ Paulo F. Carvalho 2020](#paulo-f-carvalho-2020)
@@ -48,5 +48,5 @@ Regression analysis of MOOC log data from 747 course completers, with student an
 ## Related Claims
 - [Higher-ability students are more likely to space their study in a self-regulated online course](higher-ability-students-space-more.md) — related
 - [Students who spaced their study more also performed better on the MOOC final exam](spacing-predicts-final-exam-mooc.md) — related
-- [Shorter retention intervals predict higher quiz grades, and the spacing benefit holds even at short retention intervals](retention-interval-no-spacing-interaction.md) — related
+- [Shorter retention intervals predict higher quiz grades, and the positive association between spacing and quiz grades did not vary significantly with retention interval](retention-interval-no-spacing-interaction.md) — related
 - [The positive relationship between spacing and quiz performance is greater for students who complete fewer activities](spacing-buffers-passive-learning.md) — related

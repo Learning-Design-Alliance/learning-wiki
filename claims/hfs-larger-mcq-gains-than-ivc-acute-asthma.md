@@ -53,6 +53,5 @@ Randomized controlled study of 69 final-year medical students randomized to HFS 
 - [Knowledge of asthma diagnosis and treatment improves after simulation training in both groups, with no between-group difference](knowledge-improves-after-asthma-simulation.md) — related
 - [HF and LF simulation training produce equivalent gains in theoretical ALS knowledge in fourth-year medical students](hf-lf-simulation-equivalent-knowledge-gains.md) — related
 - [Nursing student groups whose education included vSim showed larger knowledge gains than the HFS-only group in pediatric asthma care](vsim-groups-larger-knowledge-gains-than-hfs-only-asthma.md) — related
-- [No significant performance differences between the asthma and COPD scenarios, and no within-scenario change across the two encounters](asthma-copd-scenario-null-differences.md) — related
 - [Pre-session MCQ knowledge scores did not differ significantly between the VR and conventional groups](vr360-pre-mcqs-no-difference.md) — related
-- [Both simulation modules significantly improved final-year medical students' MCQ scores from pre-test to post-test](both-modules-improved-mcq-pre-to-post-neck-stabilization.md) — related
+- [Final-year medical students' MCQ scores rose from pre-test to post-test in both the mannequin and the role-play group](both-modules-improved-mcq-pre-to-post-neck-stabilization.md) — related

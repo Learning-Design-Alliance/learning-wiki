@@ -65,5 +65,4 @@ The review attributes risk findings to Pitt et al. (2018), noting 80% of partici
 
 ## Related Claims
 - [Program appeal rested on flexibility and financial savings, with some modules completable in under 10 minutes](microcredential-appeal-flexibility-financial-savings.md) — related
-- Districts and universities increasingly attach concrete incentives to earning Digital Promise micro-credentials — related
 - [State certification directors are cautious yet hopeful about micro-credentials, citing quality control and compensation-system fit as concerns](state-directors-micro-credential-concerns.md) — related

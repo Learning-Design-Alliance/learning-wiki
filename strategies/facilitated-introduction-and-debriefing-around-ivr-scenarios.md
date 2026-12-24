@@ -62,6 +62,8 @@ A concrete design recipe drawn from the simulation training framework and the tr
 - [Design remote and virtual experiments for situational awareness and facilitated in-person social interaction](remote-lab-situational-awareness-recommendations.md)
 - [Enabling practices for remote facilitation: pre-briefing technical checks, technology orientation, rehearsal, and on-site support](remote-facilitation-enabling-practices.md)
 - [Embed iVR safety training as an add-on of four weather-visibility train scenarios built around a calculated evacuation-time and minimum-visibility checklist task](four-scenario-visibility-evacuation-ivr-add-on-strategy.md)
+- [Small-group turn-taking IVR session structure with post-activity worksheet discussion](small-group-turn-taking-ivr-session-strategy.md)
+- [AI rehearsal of interviews limited to bounded tasks and fictional scenarios with structured debriefing](ai-rehearsal-limited-task-fictional-scenario.md)
 
 ## Examples
 -

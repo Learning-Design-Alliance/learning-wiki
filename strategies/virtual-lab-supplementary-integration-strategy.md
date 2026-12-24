@@ -39,7 +39,7 @@ The article recommends adopting curriculum-aligned virtual laboratories alongsid
 
 ## Claims
 
-- [Virtual-laboratory-supported Grade 7 biology instruction produced higher post-test achievement than instruction without the platform in all six schools (Cohen's d = 0.80–1.80)](../claims/virtual-lab-grade7-biology-higher-posttest.md) [+W]
+- [In six Uzbek schools, Grade 7 classes taught biology with a virtual laboratory platform scored higher on the post-test than classes taught without it (Cohen's d = 0.80–1.80)](../claims/virtual-lab-grade7-biology-higher-posttest.md) [+W]
 - [Observed gains may partly reflect a novelty effect and cannot be assumed to persist over time](../claims/novelty-effect-short-term-technology-impact.md) [~W]
 
 ## Related Strategies

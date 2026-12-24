@@ -83,13 +83,12 @@ The review's single physical activity intervention (Abós et al., 2021, quantita
 
 
 ## Related Claims
-- Gratitude PPIs were subcategorised into letters, lists, induction, and action variants during toolbox selection — related
 - [Cognitive reappraisal protects teachers from emotional exhaustion and burnout, while expressive suppression and surface acting are negatively linked to teaching effectiveness](reappraisal-protective-suppression-harmful-teachers.md) — related
 - [Studies of emotional training of aspiring and practicing teachers report positive outcomes for dealing with emotions and reducing stress and burnout](teacher-emotional-training-studies-positive-outcomes.md) — related
 - [Teacher well-being intervention content falls into seven activity themes, with professional development (n=20) and mindfulness/meditation (n=12) most common](seven-content-themes-teacher-wellbeing-interventions.md) — a broader claim this one bears on
 - [Most reviewed teacher well-being interventions (37 of 46) were categorised supportive, while 9 showed no significant impacts](most-teacher-wellbeing-interventions-supportive.md) — a broader claim this one bears on
-- A scoping review identified 46 peer-reviewed teacher well-being and burnout intervention studies covering 7369 participants in 15 countries, mostly quantitative — related
 - [Intervention contents align with PERMA-H mainly through engagement (25), relationships (17), positive emotions (14) and health (8), with no content matching meaning or accomplishment](perma-h-alignment-intervention-contents.md) — related
 - [Most teacher well-being interventions target individual actions rather than community well-being](teacher-wellbeing-interventions-individual-focused.md) — related
 - [Professional development interventions showed mixed outcomes, with 14 of 20 studies supportive and 6 non-supportive](professional-development-interventions-mixed-outcomes.md) — related
 - [Rational emotive behavior therapy shows larger total-burnout effects than mindfulness, psychoeducation, and exercise](rebt-larger-burnout-effects-than-other-types.md) — related
+- [Professional development training was linked to lower emotional exhaustion among Syrian teachers, according to a narrative review](cpd-training-lowered-emotional-exhaustion-syria.md) — related

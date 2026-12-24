@@ -50,7 +50,7 @@ ANCOVA on the untimed grammaticality judgment test (a measure of explicit knowle
 - [Explicit metalinguistic feedback outperforms recasts on the delayed oral imitation posttest measuring implicit knowledge](metalinguistic-feedback-beats-recasts-delayed-oral-imitation.md) — related
 - [Metalinguistic feedback's gains on wh-question performance decline over a ten-day delay while recast gains hold, leaving the two no different](recasts-more-enduring-than-metalinguistic-feedback.md) — related
 - [Metalinguistic feedback produced system learning, generalizing to verbs not included in the treatment](metalinguistic-feedback-generalizes-new-items.md) — related
-- [Metalinguistic feedback outperforms recasts on the immediate post-test, but the two do not differ significantly on the delayed post-test](metalinguistic-beats-recasts-immediate-not-delayed.md) — reports the opposite
+- [In a study of four intact EFL classes, the class given metalinguistic feedback outscored the class given recasts on an immediate wh-question grammaticality test, but not significantly on the delayed test](metalinguistic-beats-recasts-immediate-not-delayed.md) — reports the opposite
 - [No group differences on immediate posttests for either feedback type on either measure](no-immediate-posttest-feedback-group-differences.md) — related
 - [Prompts were overall more effective than recasts as corrective feedback for L2 grammar learning](prompts-more-effective-than-recasts-overall.md) — related
 - [Intensive recasts and delayed explicit/metalinguistic feedback are equally effective: no significant difference between the two feedback types on oral accuracy](recasts-equal-explicit-feedback-oral-accuracy.md) — related

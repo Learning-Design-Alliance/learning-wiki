@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Learning outcome and retention differ significantly across academic semesters, with 7th-semester students scoring higher
-description: Learning outcome and retention differ significantly across academic semesters, with 7th-semester students scoring higher
+title: "Knowledge after an anesthesia lecture differed by academic semester, with 3rd-semester students scoring lowest"
+description: "Knowledge after an anesthesia lecture differed by academic semester, with 3rd-semester students scoring lowest"
 id: semester-effect-knowledge-anesthesia-lecture
 status: review
 generated:
@@ -15,7 +15,7 @@ sources:
     title: "Khalafi A, Fallah Z, Sharif-Nia H. (2024). The effect of spaced learning on the learning outcome and retention of nurse anesthesia students: a randomized-controlled study. BMC Medical Education. https://doi.org/10.1186/s12909-024-05290-9"
     author: Khalafi A, Fallah Z, Sharif-Nia H.
     q: 3
-    i: 3
+    i: "?"
     kind: causal
     rigour: 2
   - id: khalafi-a-2024-2
@@ -28,14 +28,14 @@ sources:
     rigour: 2
 ---
 
-# Learning outcome and retention differ significantly across academic semesters, with 7th-semester students scoring higher
+# Knowledge after an anesthesia lecture differed by academic semester, with 3rd-semester students scoring lowest
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study (2 entries) · causal `r2` · `q1`–`q3` · `i3` large
+> **Evidence** · 1 study (2 entries) · causal `r2` · `q1`–`q3`
 > **Currency** · newest study 2024 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i3` Learning outcome and retention differed significantly across the three academic semesters between the two lecture methods (p < 0.001, eta = 0.604). [→ Khalafi A 2024](#khalafi-a-2024)
+`q3 i?` Learning outcome and retention differed significantly across the three academic semesters in the two lecture methods (p < 0.001). [→ Khalafi A 2024](#khalafi-a-2024)
 `q1 i?` The authors interpret that 7th-semester students in both groups scored higher because they had already received education on the topic one year earlier. [→ Khalafi A 2024 (2)](#khalafi-a-2024-2)
 
 ## Evidence
@@ -44,9 +44,9 @@ sources:
 
 Khalafi A, Fallah Z, Sharif-Nia H. (2024). The effect of spaced learning on the learning outcome and retention of nurse anesthesia students: a randomized-controlled study. BMC Medical Education. https://doi.org/10.1186/s12909-024-05290-9
 
-`q3 · i3` · `causal · r2`
+`q3 · i?` · `causal · r2`
 
-Semester-by-group analysis within the same randomized repeated measures ANOVA of 64 nurse anesthesia students. The semester effect was significant with printed effect size η = 0.604: "learning outcomes and reten- tion across the three academic semesters in the two edu- cational methods are significantly different".
+Semester-by-group analysis within the same randomized repeated measures ANOVA of 64 nurse anesthesia students. The text reports the difference with eta = 0.604, which Table 1 lists under time-by-group rather than semester: "learning outcomes and reten- tion across the three academic semesters in the two edu- cational methods are significantly different".
 
 > "The results showed that learning outcomes and reten- tion across the three academic semesters in the two edu- cational methods are significantly different (p < 0.001, eta = 0.604)."
 
@@ -56,7 +56,7 @@ Khalafi A, Fallah Z, Sharif-Nia H. (2024). The effect of spaced learning on the 
 
 `q1 · i?` · `causal · r2`
 
-Authors' interpretation offered in the Discussion of their randomized lecture experiment: the 7th-semester students' scores "were higher compared with the 3rd and 5th-semester students", which they attribute to prior instruction on the topic one year before the study.
+Authors' interpretation offered in the Discussion of their randomized lecture experiment: the 7th-semester students' scores "were higher compared with the 3rd and 5th-semester students", which they attribute to prior instruction on the topic one year before the study. Table 1 does not show this throughout: in the spaced group the 5th semester scored higher than the 7th at two weeks (17.75 versus 17.60) and four weeks (17.25 versus 16.60).
 
 > "the mean scores of the 7th-semester students in both groups were higher compared with the 3rd and 5th-semester students"
 

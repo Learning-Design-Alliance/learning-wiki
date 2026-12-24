@@ -46,4 +46,3 @@ Among the two exceptions to pervasive neuropsychological impairment (Table 5), "
 
 ## Related Claims
 - [The comorbid RD+MD group is more impaired than groups with RD only or MD only on seven of ten neuropsychological composites](rd-md-comorbid-more-impaired-neuropsych.md) — related
-- Adults with DD show a reduced Number Stroop effect during physical comparison, suggesting weaker automatic activation of number magnitude — related

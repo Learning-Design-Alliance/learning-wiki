@@ -45,6 +45,5 @@ Descriptive synthesis of 16 influencing-factor studies tabulated in the review, 
 
 
 ## Related Claims
-- Internal and external factors influence clinical reasoning facilitation in clinical settings — related
 - [Medical students and residents use diverse SRL strategies in the clinical environment, shaped by individual, contextual and social factors](srl-clinical-strategies-diverse-multifactor.md) — related
 - [The most cited barriers to adult learning are situational, but adults also face internal barriers such as low confidence in their ability to learn](adult-learner-barriers-situational-and-internal.md) — related

@@ -62,7 +62,6 @@ Meta-analysis of questionnaire surveys (yes/no items, pooled as odds ratios) fro
 - [More PBL than LBL students report satisfaction with improved comprehension of knowledge (RR = 1.84)](pbl-satisfaction-comprehension-knowledge.md) — a narrower finding that bears on this claim
 - [Questionnaire surveys in most included studies indicate positive PBL effects on learning interest, scope of knowledge, team spirit, and oral expression](pbl-questionnaire-positive-outcomes-radiology.md) — related
 - [Questionnaire results show PBL superior to conventional teaching for learning interest, independent analysis skills, scope of knowledge, self-study, team spirit, and oral expression](pbl-questionnaire-superiority-six-outcomes.md) — related
-- In the PBL class all students reached the minimum standard score on statistics outcomes, while fewer than half did in the conventional class — related
 - [PBL-CBL teaching increases residents' learning interest, initiative, and critical thinking compared with traditional teaching](pbl-cbl-increases-interest-initiative-thinking.md) — a narrower finding that bears on this claim
 - [No significant difference between PBL-CBL and traditional groups in post-class basic knowledge or skills scores](pbl-cbl-no-difference-basic-knowledge-skills-scores.md) — related
 - [A CBCL session on spinal infection was feasible and well accepted in a Brazilian radiology residency program](cbcl-feasible-accepted-brazilian-radiology-residency.md) — related
@@ -123,8 +122,6 @@ Meta-analysis of questionnaire surveys (yes/no items, pooled as odds ratios) fro
 - [Satisfied and unsatisfied students did not differ significantly in self-perceived skill ratings in either teaching group](no-satisfaction-skill-rating-difference-satisfied-unsatisfied.md) — related
 - [Students rated learning motivation, understanding, interaction, and clinical skills significantly higher in the PBL–CBL group than in the traditional group](pbl-cbl-higher-survey-ratings-than-lecture.md) — related
 - [AI-enabled supervised case-based teaching is associated with higher theory, technical-skill and clinical-reasoning domain scores than lecture-based learning](ai-supervised-case-teaching-higher-domain-scores.md) — related
-- Teachers express support for improved PBL, with over 83.3% reporting improved clinical teaching quality and student autonomous learning — related
-- Residents report generally positive perceptions of improved PBL, especially theoretical understanding and clinical skills — a narrower finding that bears on this claim
 - [Mastery-based instruction and a multimodal problem-oriented teaching strategy outperformed standard formats](cognitive-enrichment-pocus-formats-superior.md) — related
 - [Combined holography-CBL teaching outperformed CBL-only teaching on teaching satisfaction, self-directed learning ability, and seven further post-training competency ratings](holography-cbl-higher-satisfaction-self-directed-learning.md) — related
 - [Instructor-rated learning performance differed among the three groups in course engagement, teamwork collaboration, problem-solving ability, and overall performance](mdtbl-instructor-rated-engagement-teamwork-problem-solving-differences.md) — related
@@ -132,4 +129,5 @@ Meta-analysis of questionnaire surveys (yes/no items, pooled as odds ratios) fro
 - [Intervention students reported higher scores than controls across all four questionnaire domains, though unblinded self-report limits interpretation](boppps-peer-instruction-more-positive-learning-experience.md) — related
 - [Students in the DMG-STEM PBL group report higher overall learning motivation than students in conventional STEM PBL](dmg-stem-pbl-higher-learning-motivation.md) — related
 - [Teaching satisfaction was significantly higher under the PBL-CBL-RISE model across all seven evaluated aspects](pbl-cbl-rise-higher-teaching-satisfaction.md) — related
-- Undergraduates in the intervention group self-reported prominent improvements in literature retrieval (88.1%) and problem-solving (85.7%), as single-group descriptive outcomes — related
+- [Cadets rated contextualized PBL slightly above conventional learning for understanding, motivation, self-direction and collaboration, but slightly below it for problem-solving (descriptive, untested)](pbl-perception-four-positive-one-decline.md) — related
+- [Self-rated course comprehension and professional literacy do not differ significantly between well-being-oriented problem-based learning and traditional teaching at mid-course](perma-pbl-vs-traditional-course-comprehension-no-difference.md) — related

@@ -42,10 +42,9 @@ Randomized controlled trial with 46 emergency-medicine trainees (23 per group) c
 > "However, after the training, the VR-based Training Group demonstrated significantly higher post-test scores (83.96 ± 13.11) compared to the Lecture-based Training Group (72.17 ± 20.89), with a p-value of 0.03."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The OSCE effect size of d = 0.6 in the power analysis does not fit the printed OSCE totals (66.70 SD 2.45 vs 58.61 SD 3.73), which give a d above 2.
 
 ## Related Claims
 - [Learning gain from pre- to post-test is significantly greater for VR-trained trainees than for lecture-trained trainees in mass casualty management](vr-training-greater-learning-gain-mci.md) — related
 - [VR-trained trainees outperform lecture-trained trainees on all three post-training OSCE stations and on total OSCE score in mass casualty management](vr-training-higher-osce-all-stations.md) — related
 - [VR-trained trainees report greater confidence and perceived competence in mass casualty tasks, but not higher ratings of session structure or overall management understanding](vr-training-questionnaire-confidence-mixed.md) — related
-- [Pre-training OSCE and knowledge-test performance did not differ significantly between the VR and lecture groups](vr-lecture-baseline-comparable-mci.md) — related

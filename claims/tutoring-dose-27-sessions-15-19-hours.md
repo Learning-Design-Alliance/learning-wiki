@@ -52,3 +52,4 @@ Dosage reporting from the Results section of the randomized trial: sessions last
 - [Dosage of SM interventions varied extensively, with median session length 45 minutes, six sessions, across twelve weeks](sm-intervention-dosage-variability.md) — related
 - [Both training approaches can be delivered in similar, roughly 45-minute sessions in a single training encounter](pit-crew-standard-similar-training-duration.md) — related
 - [VR intervention dosage varied enormously across CRC studies, reflecting the absence of an evidence-based dose-recommendation system](vr-dosing-heterogeneity-no-dose-recommendation.md) — related
+- [A yearlong, high-dose (five days per week, 45-minute sessions, September-to-April) intervention may have been optimal for fostering meaningful reading growth in struggling third graders](high-dose-yearlong-dosage-reading-growth.md) — related

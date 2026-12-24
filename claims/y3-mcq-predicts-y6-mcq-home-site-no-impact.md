@@ -47,4 +47,3 @@ Univariate ANOVA of Y6 MCQ results (Table 2) found 'home site in either Y3 or Y6
 ## Related Claims
 - [Once prior results, home sites and parallel results are controlled, examination site had no significant impact on Year 6 OSCE, Management Viva or MCQ results](exam-site-no-significant-impact-y6-assessments.md) — a broader claim this one bears on
 - [In regression models of Year 6 OSCE and Management Viva results, only prior and parallel assessment results were significant predictors; home site and whether the examination site matched the home site were not](regression-prior-results-predict-y6-osce-viva.md) — related
-- In Year 3 OSCE results, examination site had the largest effect among the variables considered yet was not statistically significant, while Year 3 MCQ results had a small significant impact — related

@@ -45,6 +45,7 @@ Based on their findings that live-lecture preference aligned with offline choice
 - [Blend flipped and traditional models, and supplement with online materials like videos and podcasts to address individual needs](blend-flipped-traditional-and-supplementary-media.md)
 - [Recommend individualised eLearning educational plans matched to students’ demands and needs](individualised-elearning-plans-student-needs.md)
 - [Match varied teaching strategies and methods to learners' preferred learning styles so all students can grasp the subject matter](match-strategies-to-learning-styles.md)
+- [Multi-pronged institutional strategy for optimizing LMS integration in postgraduate medical training](multi-pronged-lms-optimization-strategy-fellowship.md)
 
 ## Examples
 -

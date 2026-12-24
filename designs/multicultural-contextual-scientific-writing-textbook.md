@@ -17,7 +17,7 @@ sources:
 # Multicultural and contextual understanding-based textbook for scientific writing
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 2 claims (2 for) · 1 study (1 causal), `q3` · 0 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q3` · 0 of 1 report an effect size · 1 claim rests on one study
 
 ## Description
 The textbook is "scientific writing learning material that presents multicultural and contextual-based language materials for Buddhist college students." A lecturer respondent reported that "Indonesian language learning materials have been completely covered in this textbook" and that "The assessment matrix has also been listed in the textbook, and complex exercises cover the materials." In the study it served as the treatment material for the experimental group learning scientific writing.
@@ -38,7 +38,6 @@ The textbook is "scientific writing learning material that presents multicultura
 
 ### Claims
 - [Anova Significant Difference Multicultural Textbook Scientific Writing](../claims/anova-significant-difference-multicultural-textbook-scientific-writing.md) [+M]
-- [Positive Stakeholder Responses Multicultural Writing Textbook](../claims/positive-stakeholder-responses-multicultural-writing-textbook.md) [+W]
 
 ## Related Designs
 - 

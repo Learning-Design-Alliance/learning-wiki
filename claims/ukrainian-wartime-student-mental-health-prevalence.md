@@ -56,11 +56,10 @@ Cross-sectional online survey of Ukrainian university students conducted Septemb
 - [Female Ukrainian medical students reported significantly higher anxiety, stress, and PTSD symptoms than male students during the war](gender-disparity-war-mental-health-medical-students.md) — related
 - [44.2% of surveyed Ukrainian medical students reported significant PTSD symptoms, with the highest subscale score on hyperarousal](ptsd-significant-symptoms-medical-students-war.md) — related
 - [After 18 months of war, a majority of Ukrainian medical students in rear areas self-reported signs of stress, anxiety, and depression on the DASS-21](war-stress-anxiety-depression-prevalence-ukrainian-medical-students.md) — a narrower finding that bears on this claim
-- 72% of surveyed Chinese college students reported a certain level of general anxiety during first-wave COVID-19 e-learning — related
 - [During the COVID-19 pandemic, most surveyed Chinese medical postgraduates had no or mild anxiety or depression symptoms and none had severe depression](covid19-medical-postgraduates-mild-mental-health-symptoms.md) — related
 - [Over a third of Emirati university students screen positive for possible major depressive disorder and about a fifth for possible generalized anxiety disorder](emirati-students-prevalence-possible-mdd-gad.md) — related
 - [In the post-COVID-19 context, prevalence of depression, anxiety, and stress among university students is high, with severe anxiety the most prevalent severe level (42.6%)](post-covid-high-prevalence-negative-affectivity-university-students.md) — related
-- Moderate-to-severe stress and depression are highly prevalent among the sampled medical students — related
 - [Preexisting PTSD, perceived stress, and depression did not moderate physiological stress responses to AR simulation](preexisting-traits-no-moderation-ar.md) — related
 - [University students experienced elevated depression and anxiety symptoms during the COVID-19 pandemic, with elevated rates persisting at least 12 months beyond the acute phase](pandemic-elevated-depression-anxiety-university-students.md) — related
 - [Medical students show substantially higher anxiety prevalence than the general population across screening instruments](medical-student-anxiety-higher-than-general-population.md) — related
+- [Female teachers in conflict-affected settings show high prevalence of PTSD (22–35%), burnout (40–70%) and severe stress (over 70% in Ukraine)](female-teachers-conflict-ptsd-burnout-prevalence.md) — related

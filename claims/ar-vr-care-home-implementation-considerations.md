@@ -52,3 +52,4 @@ Qualitative analysis of interviews (n=41) and approximately 36.5 hours of observ
 - [Students experienced technical challenges, internet issues and navigation issues during engagement with online simulation approaches](students-experienced-technical-internet-navigation-issues.md) — related
 - [Students perceived that HoloLens increased engagement, but immersion was fragile and contingent on technical reliability and physical comfort](hololens-engagement-fragile-immersion.md) — related
 - [Feasibility results motivate three practical safeguards for community VR deployment: motion-sensitivity prescreening, gradual exposure, and on-site support](three-safeguards-community-vr-deployment-older-adults.md) — related
+- [MR group participants reported usability challenges during CPR compressions, including headset slippage, calibration difficulties, and limited visibility](mr-cpr-usability-challenges-during-compressions.md) — related

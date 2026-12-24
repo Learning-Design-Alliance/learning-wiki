@@ -46,8 +46,6 @@ Qualitative thematic analysis of open-ended post-study survey responses from the
 
 ## Related Claims
 - [Undergraduate learners rated CyberAGENTS positively, with scenario authenticity highest and challenge difficulty alignment lowest](cyberagents-positive-learner-perceptions.md) — related
-- Topic modeling of open-ended responses revealed five themes centered on ChatGPT's simplicity, speed, and role as a support tool — related
-- 90% of open-ended survey responses about the ChatGPT activity were neutral in sentiment, with 2% positive and 8% negative — related
 - [Qualitative themes: efficiency and peer influence drive AI use, while confidence and rule ambiguity shape students' perceptions of dependence](qualitative-themes-ai-writing-motivation-dependence.md) — related
 - [Thematic analysis of open responses surfaced four themes: immediacy as core value, calibrated trust, pinpointing the mistake, and progress and control](four-qualitative-themes-genai-practice-feedback.md) — related
 - [AI multimodal feedback is rated higher than educator feedback on specificity, clarity, simplicity, motivation, satisfaction, and lower mental effort, with comparable correctness, trust, and acceptance](ai-feedback-higher-perceived-quality-value.md) — related
@@ -58,7 +56,6 @@ Qualitative thematic analysis of open-ended post-study survey responses from the
 - [Adult learners prefer scenario-based, unobtrusive gamified, and competency-based assessment in AI-powered learning](adult-learners-ai-assessment-preferences.md) — a broader claim this one bears on
 - [Students preferred online simulation approaches that provide clear instruction, correction and caring feedback](students-prefer-clear-instruction-correction-caring-feedback.md) — related
 - [Treatment students perceived OAV as useful and effective, with algorithmic thinking the most frequent contribution theme (28%)](oav-perceived-contributions-seven-themes.md) — related
-- Open-ended student feedback yielded four themes: PBL is acceptable, challenging but beneficial, improves soft skills, and suits only students with basic accounting knowledge — related
 - [Thematic analysis identified exam-aligned structured practice as the core perceived value of AIVP](aivp-thematic-exam-aligned-practice.md) — related
 - [Senior residents report engagement with simulation declines unless activities are highly realistic and tailored to advanced learning needs](senior-resident-engagement-declines-without-realism-yield.md) — related
 - [Participant feedback themes were adaptation to simulation-based learning and recognition of its reflective, skills-based potential](vital-coms-feedback-content-analysis-themes.md) — related
@@ -67,4 +64,4 @@ Qualitative thematic analysis of open-ended post-study survey responses from the
 - [Human feedback was rated most clear and most trusted, while AI feedback received the lowest trust rating (50.00%)](slideitright-human-feedback-highest-clarity-trust.md) — related
 - [Qualitative student feedback attributed increased motivation, sustained attention, and easier comprehension to the immersive 3D presentation and interactive AI support](qualitative-feedback-motivation-immersive-3d-ai-support.md) — related
 - [Students valued the balance, clarity, specificity, and immediacy of AI feedback, but reported mixed emotions, context-recognition failures, and technical problems](student-perceptions-of-ai-feedback-mixed.md) — related
-- [Student reflections indicated high motivation (80%), engagement (92%), and grammar difficulty (48%) after the interactive video session](student-reflections-motivation-engagement-grammar-challenge.md) — related
+- [Students reported positive perceptions of the interactive materials and AI-generated feedback alongside usability concerns about navigation, icon clarity, and unclear assessment expectations](focus-group-usability-benefits-concerns.md) — related

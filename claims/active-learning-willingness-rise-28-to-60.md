@@ -42,10 +42,10 @@ Behavioral-intention measure comparing pre-test and post-test survey responses i
 > "Active Learning: 60% expressed a "strong willingness" to actively seek more ways to learn about Chinese culture, a significant jump from the pre-test figure of 28%."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The abstract and the body disagree on the main results: interest 3.57 to 4.53 in the abstract against 3.08 to 4.04 in the results, and item naming 64% against 84%.
 
 ## Related Claims
 - [Participation in interpersonal audio discussions produced no statistically significant changes in overall willingness to communicate, though most students reported unchanged or increased WTC](audio-discussions-no-significant-wtc-change.md) — related
 - [Most nurses (91.19%) are willing to undertake further infectious disease emergency training, and willingness is associated with competence scores](willingness-further-training-competence.md) — related
 - [BLS and ALS knowledge scores rose significantly from pre-test to post-test after KSS training in one uncontrolled pre-post study, with BLS rising 15 points](kss-training-improves-bls-als-scores.md) — related
-- [VR experience significantly increases foreign university students' interest in Chinese intangible cultural heritage (M=3.08 to M=4.04, p<0.05)](vr-increases-foreign-student-interest-in-chinese-ich.md) — related
+- [Foreign university students' self-rated interest in Chinese intangible cultural heritage was higher after a VR experience than before it, in one group with no comparison (M=3.08 to M=4.04, p<0.05)](vr-increases-foreign-student-interest-in-chinese-ich.md) — related

@@ -42,8 +42,7 @@ In the pre-post experiment, an experimenter presented as an external teacher car
 > "dealing with pupils’ errors using a constructive and encouraging strategy that supports them in learning from their errors (positive error handling) increased, compared with a neutral error handling, their perception of being in a trustful and supportive learning climate"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: abstract only
 
 ## Related Claims
-- This study is the first experimental attempt in which error-related teaching strategies have been directly manipulated to identify their causal impact on primary school pupils' perceived error climate — related
 - [Trained teachers appeared more error friendly and used more error handling strategies in plenary feedback discussions after the training](trained-teachers-more-error-friendly.md) — related

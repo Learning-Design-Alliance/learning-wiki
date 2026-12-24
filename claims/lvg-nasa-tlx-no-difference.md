@@ -47,9 +47,9 @@ Exploratory outcome: participants completed the NASA-TLX after the second TABLT 
 ## Related Claims
 - [Perceived mental workload does not differ between 3D VR and 2D video acclimatisation groups](nasa-tlx-no-difference-3d-vr.md) — related
 - [Teacher perceived workload did not differ significantly across conditions on any NASA-TLX subscale, though the experimental condition was descriptively lower on most subscales](aied-u-no-significant-workload-difference.md) — related
-- Under NASA TLX, AR-group students felt more frustrated but believed they performed relatively better, with nearly equal overall workload scores — related
 - [Laser visual guidance shows no significant improvement over 2D vision in laparoscopic motor skill parameters among surgical novices](lvg-no-significant-motor-skill-improvement.md) — related
 - [Using the system reduces learners' mental workload on Temporal Demand and Effort dimensions but not on Performance](system-reduces-workload-temporal-effort.md) — related
 - [Specialized physiotherapists reported lower mental demand and higher perceived skill than the other groups under ultrasound guidance](specialists-lower-mental-demand-ultrasound-needling.md) — related
 - [Volumetric playback significantly reduced mental workload, effort, and frustration compared with the avatar cue, but not compared with non-embodied cues](volumetric-reduced-workload-versus-avatar.md) — related
 - [VR-based instruction lowered NASA-TLX mental demand relative to traditional lecture among senior technical university students](vr-lower-mental-demand-nasa-tlx.md) — related
+- [Perceived task workload does not differ significantly between a VR protective-equipment game and an instructional video](no-significant-difference-perceived-workload-vr-ppe-game-vs-video.md) — related

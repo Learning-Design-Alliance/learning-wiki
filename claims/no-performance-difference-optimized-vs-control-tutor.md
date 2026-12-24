@@ -70,3 +70,4 @@ Two-week-delayed retention test compared between the optimized and control condi
 - [Order of exploration and instruction did not affect procedural knowledge](procedural-knowledge-unaffected-by-order.md) — related
 - [Neither group showed a significant decline from post-test to retention test on NOS or SK measures](no-significant-posttest-retention-decline-either-group.md) — related
 - [Neither self-concept nor personal assessment of the tutor differed between the treatment and control groups](met-video-analysis-no-self-concept-tutor-difference.md) — related
+- [The naive individual-level ANCOVA of posttest rubric scores did not yield a statistically significant Condition term](ancova-condition-term-not-significant.md) — related

@@ -64,10 +64,10 @@ RCT (Sagsoz et al., 50 third-year undergraduate students per Table 2) comparing 
 
 
 ## Related Claims
-- [Jigsaw cooperative learning produced better retention of knowledge after 11 weeks than traditional teaching](jigsaw-better-retention-eleven-weeks.md) — possibly the same claim (merge candidate)
+- [Seventh graders taught with jigsaw scored higher on a retention test after 11 weeks than a traditionally taught class](jigsaw-better-retention-eleven-weeks.md) — possibly the same claim (merge candidate)
 - [Problem-based learning shows a small but significant pooled advantage over lecture-based learning in dental education (SMD = 0.33)](pbl-small-significant-advantage-dental.md) — related
 - [Flipped classroom in dental materials science yields student satisfaction but no significant knowledge advantage over traditional lectures](flipped-classroom-dental-materials-satisfaction-no-knowledge-difference.md) — reports the opposite
 - [Flipped classroom and lecture-based teaching showed no significant difference in learning scores](fc-vs-lbt-no-learning-difference.md) — related
 - [Cooperation compared with individualistic efforts typically results in higher achievement, greater retention, and greater social competence and self-esteem](cooperation-versus-individualistic-effort-outcomes.md) — a broader claim this one bears on
 - [Students generally show positive perceptions toward innovative, active-learning pedagogical strategies in dental materials science, based on a review of 12 primary studies](positive-perceptions-innovative-pedagogy-dental-materials.md) — a broader claim this one bears on
-- [Prior reviews report that Jigsaw learning improves academic achievement, communication skills, motivation, self-confidence and clinical skills in nursing and health-professions education](review-reports-jigsaw-broad-outcome-gains.md) — related
+- [One review of eleven studies, as cited in a nursing-education trial, reported that Jigsaw learning improved achievement, communication, motivation, self-confidence and clinical skills](review-reports-jigsaw-broad-outcome-gains.md) — related

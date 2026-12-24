@@ -64,6 +64,5 @@ Fisher's exact tests comparing universities in the same survey sample found sign
 
 
 ## Related Claims
-- Most interns desired more ultrasound training (93.8% in medical school), expected to use ultrasound in future work (71.0%) and considered it a core intern competence (73.0%) — related
 - [Perceived ultrasound competence was significantly associated with practical (RR: 4.08) or combined theoretical-and-practical education (RR: 4.34) in medical school and with being tested in ultrasound (adjusted RR: 1.55)](perceived-ultrasound-competence-associated-with-practical-education-and-tests.md) — related
 - [Formal ultrasound training is less integrated during internship: 44.2% received formal training while 68.5% had to pursue it independently](internship-ultrasound-training-less-integrated-44-2-percent.md) — related

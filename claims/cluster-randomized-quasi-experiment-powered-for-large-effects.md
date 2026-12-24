@@ -66,16 +66,6 @@ Sensitivity analysis reported in §4.2 using G*Power 3.1 (two-tailed independent
 
 ## Related Claims
 - [Clustering effects in education random-assignment trials vary by design but are typically large, requiring large school samples](clustering-effects-large-school-samples-education-trials.md) — a broader claim this one bears on
-- Large school samples are required to achieve appropriate precision standards in clustered education experiments — a broader claim this one bears on
-- Many education evaluations have sufficient power to detect precise impacts only for relatively large subgroups of sites — related
-- Most education impact studies can rigorously address only broad questions due to power constraints — related
-- Required numbers of schools differ across school, classroom, and student random-assignment designs — related
-- The qualifying InsideTrack© study was an RCT across 17 lotteries in eight universities, with only seven 50/50 lotteries meeting WWC standards — related
-- Sample size formulas for clustered designs with school- or teacher-level random assignment are derived using generalized estimating equation methods — related
 - [Edpuzzle qualifies for a Promising evidence rating based on one school-level randomized study](edpuzzle-promising-evidence-rating.md) — related
-- Randomization does not ensure baseline equivalence in small-sample motor learning studies, so unbalanced pre-tests can overstate random-practice benefits — related
-- The study was adequately powered only for medium-to-large effects on the critical three-way interaction — related
-- The study was powered to detect effect sizes from d = 0.34 to 0.65 across the five tasks, so smaller effects would not have been reliably detected — related
 - [Simulation-based power analysis shows DCF detection achieves adequate power (> 0.8) for group sizes above roughly 250-350 students depending on effect size](dcf-power-analysis-simulation.md) — related
 - [Cohen's generic small, medium, and large conventions mislead for education outcomes; by appropriate norms an effect size of .25 on standardized achievement tests is large and .50 is huge](cohen-benchmarks-misleading-education-effects.md) — related
-- [The study was powered only to detect a medium-to-large effect, so smaller educationally meaningful differences between modalities cannot be ruled out](underpowered-to-detect-medium-to-large-only.md) — related

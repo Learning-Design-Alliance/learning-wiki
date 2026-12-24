@@ -57,6 +57,7 @@ Because performance gains from game-based learning diminished by two months, the
 - [Future fire safety games should add difficulty levels and multi-touch interaction for young learners](future-fire-games-difficulty-levels-multi-touch.md)
 - [Provide long-term post-training support mechanisms such as online forums or booster sessions to maintain parents' mediation skills](post-training-booster-support-for-parents.md)
 - [Use the dengue board game as a supplementary workplace education strategy, with refresher sessions or repeated gameplay to sustain knowledge](board-game-supplementary-refresher-strategy-dengue.md)
+- [Extend follow-up and add parental involvement and environmental reinforcement to sustain physical activity gains from health game interventions](parental-support-extended-followup-for-pa-games.md)
 
 ## Examples
 -

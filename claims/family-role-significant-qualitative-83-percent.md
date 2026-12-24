@@ -47,5 +47,3 @@ Qualitative interview findings in the discussion section of the mixed-methods st
 
 ## Related Claims
 - [Post-test home visits found the majority of families disagreed with brawling and proposed supervision, agreed rules and positive activities](home-visit-parent-expectations-against-brawls.md) — related
-- Stricter family parenting is negatively correlated with adolescent brawl behavior (r = -0.616, p = .00000) in Indonesian senior high school students — related
-- Peer influence is identified as the main factor encouraging adolescents to fight — related

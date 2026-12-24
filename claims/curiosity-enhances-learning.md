@@ -65,9 +65,7 @@ The review reports the Gruber et al. (2014) fMRI study in which subjects answere
 
 ## Related Claims
 - [High-curiosity states did not enhance recognition memory for incidental face images in children or adolescents](no-curiosity-spillover-incidental-faces-children.md) — reports the opposite
-- Children with greater curiosity-related trivia memory benefits also show greater curiosity-related incidental face memory benefits — related
 - [Curiosity about trivia answers is a U-shaped function of confidence, supporting information-gap theory](curiosity-u-shaped-function-of-confidence.md) — related
-- Dopamine neurons treat informational reward like primary reward, and OFC encodes information value separately from reward size — related
 - [Without feedback, people are more curious about high-confidence errors than about equally high-confidence correct answers, replicated across experiments](no-feedback-high-confidence-errors-more-curiosity.md) — related
 - [Studying one's highest-curiosity items produced better recall than studying lowest-curiosity items](studying-high-curiosity-items-improves-recall.md) — a narrower finding that bears on this claim
 - [In over 60% of inquiry threads of low-achieving students, curiosity was followed by confusion, and joy or confusion by curiosity (sequential patterns, not shown causes)](sequential-patterns-curiosity-confusion-joy.md) — related

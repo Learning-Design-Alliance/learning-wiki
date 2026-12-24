@@ -46,8 +46,10 @@ Paired pre-post comparison for the 83-pupil control group following the traditio
 
 ## Related Claims
 - [Students high-fit in muscular endurance in both years outperformed other endurance-change groups, but the H-N and N-N groups did not differ](muscular-endurance-hh-outperforms-exam.md) — related
-- Control group children's communicative signs decreased from pre-test to post-test, contradicting the hypothesis of no change — related
 - [After a six-month TGfU-based PE program, pupils obtain significantly higher post-test scores than pupils in traditional sports PE on all components of physical fitness, with small effect sizes for cardiorespiratory fitness, low-limb power and handgrip strength and medium-to-large effect sizes for flexibility, abdominal endurance and speed](tgfu-ancova-fitness-superiority.md) — related
 - [Strength, speed, endurance, balance and coordination scores were statistically significantly higher at post-test than at pre-test after a 12-week adapted Kin-Ball program, in one single-group pre-post study of individuals with intellectual disabilities](kin-ball-program-improves-physical-fitness-intellectual-disabilities.md) — related
 - [The experimental group showed greater pre-post improvements than the control group in 400-m run time, abdominal and lumbar force, and skinfold decrease](experimental-group-greater-fitness-gains.md) — related
 - [From pre-test to post-test, the experimental group improved significantly in all physical fitness variables, afterschool physical activity and sedentary time](eg-prepost-gains-fitness-pa-sedentary.md) — related
+- [After a campus sports peer-model trial, primary-school migrant children scored higher than junior-high children on self-esteem, muscular endurance and peer acceptance; gains by grade were not compared](grade-stratification-primary-better-gains.md) — related
+- [Campus sports peer model improves health promotion outcomes (BMI compliance, cardiopulmonary and muscular endurance, regular exercise habit rate) versus routine PE](peer-sports-model-improves-health-promotion.md) — related
+- [Campus sports peer model improves urban belonging and peer acceptance and reduces perceived discrimination versus routine PE](peer-sports-model-improves-social-integration.md) — related

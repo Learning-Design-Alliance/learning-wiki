@@ -56,8 +56,6 @@ Signs restored: the PDF's extracted text had lost its minus signs.
 - [SI-PASS participation showed no significant effect on socio-affective dimensions including well-being and academic adjustment](si-pass-no-socio-affective-effect.md) — related
 - [Implementation intentions did not affect final exam performance, whereas prior performance strongly predicted exam grade](implementation-intentions-no-exam-performance-effect.md) — related
 - [Choice-based personalization did not affect final exam performance in the MOOC](choice-personalization-no-final-exam-effect.md) — related
-- Study design moderates reported effects: RCTs gave more conservative or mixed results while non-randomized and uncontrolled designs more consistently reported positive effects — a broader claim this one bears on
 - [Daily assessments improved final exam performance on five of eight topics](daily-assessments-improved-final-exam-topics.md) — related
 - [The CBL group performed significantly better on the final exam than the non-CBL group](cbl-improves-final-exam-performance-biochemistry.md) — reports the opposite
-- Students volunteering to participate had higher prior study results than non-participants, limiting generalizability — reports the opposite
 - [POGIL-style and lecture-based instruction produced comparable Bayes' theorem final-exam performance in an introductory statistics quasi-experiment](pogil-lecture-comparable-bayes-exam-performance.md) — related

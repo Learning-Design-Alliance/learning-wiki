@@ -49,5 +49,4 @@ Review-narrated study (Table 1, Other): the review reports, citing Feinberg et a
 - [USMLE Step scores predict internal medicine in-training examination (IM-ITE) performance](step2-ck-predicts-im-ite-scores.md) — related
 - [Predictive value of Step 1 and Step 2 CK is mixed and depends on the outcome measure](step-score-predictive-value-depends-on-outcome-measure.md) — related
 - [MCAT BS, PS and VR components together explain 17.7% of variance in USMLE Step 1 scores, with BS most predictive](mcat-components-regression-step1.md) — related
-- Institutional GPA added incremental validity over MCAT alone for predicting institutional USMLE scores (ΔR² 2% for Step 1, 4% for Step 2 CK) — related
 - [Institutional mean GPA and MCAT strongly predict institutional mean USMLE Step 1 (adjusted R² 72%) and Step 2 CK (adjusted R² 41%) scores](gpa-mcat-predict-institutional-usmse-performance.md) — related

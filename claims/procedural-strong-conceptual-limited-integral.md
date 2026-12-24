@@ -9,7 +9,6 @@ generated:
   at: 2026-09-26
 evidence_strength: weak
 newest_evidence: 2021
-source_checked: 2026-12-04
 recheck_by: 2026
 sources:
   - id: burgos-2021
@@ -26,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · theoretical `r2` · `q1`
-> **Currency** · newest study 2021 · checked against its sources 2026-12-04 (automated, 1 of 1 entry) · not reviewed by a person · recheck by 2026: baselines and conditions change
+> **Currency** · newest study 2021 · not yet checked against its sources · not reviewed by a person · recheck by 2026: baselines and conditions change
 
 ## Subclaims
 `q1 i?` As reported in the background of a theoretical analysis of the definite integral, Serhan's (2015) study of students' conceptual and procedural knowledge of the definite integral found, coinciding with Orton (1983), that procedural skill coexists with limited conceptual understanding. [→ Burgos 2021](#burgos-2021)
@@ -52,10 +51,8 @@ Burgos et al. is an onto-semiotic analysis of the definite-integral concept and 
 - [Understanding Stewart's formal definition of the definite integral demands mobilizing a system of prior knowledge across a network of semiotic functions](stewart-definition-prior-knowledge-demands.md) — related
 - [Onto-semiotic analysis of Starbird's intuitive integral presentation identifies five epistemic configurations of practices, objects and processes](starbird-intuitive-integral-five-configurations.md) — related
 - [Abusive generalization processes in the intuitive presentation are a source of potential semiotic conflicts](abusive-generalization-semiotic-conflicts.md)
-- Declarative knowledge dominates students' GenAI concept maps; only 9 of 64 maps integrate declarative, procedural, and conditional knowledge — related
 - [A clinical interviewing study investigated students' understanding of elementary calculus through tasks on integration and limits](orton-clinical-interviews-elementary-calculus.md) — related
 - [ID learners' initial theoretical understanding is basic, perfunctory, and reliant on expert sources](initial-theoretical-understanding-basic-perfunctory.md) — related
-- Weak foundational mathematics knowledge limited students' responsiveness to heuristic instruction, per the researcher's observation — related
 - [Students often possess relevant mathematical knowledge but fail to apply or interpret it in physics problem contexts](math-knowledge-fails-to-transfer-to-physics.md) — related
 - [The author attributes students' multivariable-calculus errors to weak grasp of the function definition, domain and codomain, rather than only to conception level](function-definition-gaps-explain-multivariable-errors.md) — related
 - [Students execute formal Taylor series definitions correctly but rarely use optimized expansion-template mapping](taylor-execution-template-mapping-rare.md) — a narrower finding that bears on this claim

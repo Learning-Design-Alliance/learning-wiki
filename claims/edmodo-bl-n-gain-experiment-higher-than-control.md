@@ -64,5 +64,5 @@ Printed learning-outcome N-gain values: "72% and in school B is 77% (high catego
 
 
 ## Related Claims
-- [Blended learning with an Edmodo-assisted scientific approach has a significant effect on grade VIII students' independence and science learning outcomes, better than conventional learning](bl-edmodo-scientific-approach-significant-effect-independence-outcomes.md) — possibly the same claim (merge candidate)
+- [Grade VIII students taught with Edmodo-assisted blended learning and a scientific approach ended with higher self-rated independence and science test scores than conventionally taught classes](bl-edmodo-scientific-approach-significant-effect-independence-outcomes.md) — possibly the same claim (merge candidate)
 - [Students' learning independence correlates positively with science learning outcomes (r = 0.563 school A; r = 0.717 school B)](independence-outcomes-positive-correlation-grade-viii-medan.md) — related

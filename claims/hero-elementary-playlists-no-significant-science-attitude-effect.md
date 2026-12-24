@@ -49,8 +49,7 @@ Quasi-experimental pilot measuring attitudes with the 14-item Learning Activatio
 - [The Hero Elementary playlist intervention showed no statistically significant effect on K-2 students' science knowledge (effect size 0.10, p ~ 0.38)](hero-elementary-playlists-no-significant-science-knowledge-effect.md) — related
 - [Item-level analysis found significant post-intervention improvement on five ScienceQuest items corresponding to the Changing Motion and Classifying Matter playlists](sciencequest-item-level-gains-changing-motion-classifying-matter.md) — related
 - [Science-classroom studies of cooperative learning show mixed results, with several null or negative comparisons](cooperative-learning-science-studies-mixed.md) — related
-- Baseline pre-assessment scores showed no statistical differences between treatment and control groups in either the matched or baseline sample. — related
-- In a cluster-randomized trial of the virtual Hero Elementary program, treatment students scored higher than control students on a science post-assessment, but the difference was not statistically significant (effect size 0.15) — related
 - [No statistically significant difference in children's post-assessment ocean science scores between intervention and comparison groups](app-no-child-science-knowledge-difference.md) — related
 - [Several attitudes toward science improved in a general education astronomy course, with normalized gains of about 50% on the top items](astronomy-course-attitude-gains-50-percent.md) — related
 - [Participants' attitudes toward computer science did not significantly change over the 2019 BPDM workshop](bpdm-2019-attitudes-no-change.md) — related
+- [Global self-reported STEM attitudes of elementary students remained essentially stable after classroom reading of a digital science fiction story, with no statistically significant change](digital-scifi-story-stable-global-stem-attitudes.md) — related

@@ -32,11 +32,11 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r2` · `q3`
-> **Currency** · newest study 2021 · 1 of 2 entries checked against their sources (automated) · not reviewed by a person
+> **Currency** · newest study 2021 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
 `q3 i?` In the practice-based group, OSATS scores and cup-application accuracy remained comparable from first to second post-training test, whereas in the theory-based group they deteriorated significantly over time. [→ Marschalek Julian 2021](#marschalek-julian-2021)
-`q3 i?` The relative deterioration between first and second post-training tests was significantly greater in the theory-based group than in the practice-based group. [→ Marschalek Julian 2021 (2)](#marschalek-julian-2021-2)
+`q3 i?` The relative deterioration between first and second post-training tests was significantly greater in the theory-based group than in the practice-based group for cup distance (p = 0.028) and global OSATS score (p = 0.039), but not for the procedure-specific score (p = 0.082). [→ Marschalek Julian 2021 (2)](#marschalek-julian-2021-2)
 
 ## Evidence
 
@@ -46,7 +46,7 @@ Marschalek Julian, Kuessel Lorenz, Stammler-Safar Maria, Kiss Herbert, Ott Johan
 
 `q3 · i?` · `causal · r2`
 
-RCT comparing first and second post-training tests 4–8 weeks apart in 62 randomized maternity staff. Table 2's first-versus-second post-training p-values show significant deterioration in the theory group (distance to flexion point p 0.004, global score p 0.001, specific score p 0.001) and none in the practice group (p 0.197, 0.403, 0.703).
+RCT comparing first and second post-training tests 4–8 weeks apart in 62 randomized maternity staff. Both groups had the same 30-minute presentation, then 15 minutes of hands-on practice, self-guided in the theory-based group and instructed one-to-one in the practice-based group. Table 2's first-versus-second post-training p-values show significant deterioration in the theory group (distance to flexion point p 0.004, global score p 0.001, specific score p 0.001) and none in the practice group (p 0.197, 0.403, 0.703).
 
 > "In the practice-based training group, global and specific OSATS scores, as well as distance of cup application to the flexion point remained comparable over time (Table 2). In contrast, in the theory-based practice group, global and specific OSATS scores, as well as distance of cup application to the flexion all deteriorated significantly over time (Table 2)."
 

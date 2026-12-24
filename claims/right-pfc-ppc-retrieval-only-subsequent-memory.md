@@ -50,4 +50,3 @@ ROI analysis of initial-study activation for pairs later correct versus incorrec
 - [Initial study trials show subsequent memory effects in left-hemisphere ROIs, but restudy trials after initial study show none](restudy-trials-no-subsequent-memory-effects.md) — related
 - [After repeated correct recall, higher left PFC activation during testing predicts subsequent failure rather than success](left-pfc-subsequent-failure-effect-overlearning.md) — related
 - [The left PFC subsequent memory effect is larger for long-delay than short-delay testing, suggesting re-encoding matters more for long-term retention](left-pfc-effect-larger-long-delay.md) — related
-- fMRI subsequent memory analyses show testing engages encoding-like and retrieval-unique neural processes — possibly the same claim (merge candidate)

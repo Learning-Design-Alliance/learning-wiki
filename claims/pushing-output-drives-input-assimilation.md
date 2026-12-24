@@ -65,7 +65,6 @@ Diary self-study: although "take somebody's call" had been heard and seen on a d
 ## Related Claims
 
 - [Producing modified output involving developmentally advanced question forms in response to negative feedback is the only significant predictor of ESL question development](modified-output-advanced-forms-predicts-question-development.md) — the general claim this finding bears on, with the studies behind it
-- There is no direct evidence that comprehensible input is necessary for L2 acquisition; the input hypothesis remains untested — related
 - [Native speakers rarely supply negative input, so learners must infer or actively seek it by pushing for comprehensible output](pushing-output-elicits-negative-input.md) — related
 - [Syntactic rather than semantic processing of input is essential for correcting incomprehensible output](syntactic-processing-corrects-incomprehensible-output.md) — related
 - [Dialogue journals inherently meet conditions deemed necessary for second language acquisition](dialogue-journals-meet-sla-conditions.md) — related
@@ -73,4 +72,3 @@ Diary self-study: although "take somebody's call" had been heard and seen on a d
 - [The authors attribute the dictogloss advantage to depth of processing, discovery learning, pushed output, noticing, awareness raising, negotiation, and collaboration](dictogloss-advantage-processing-noticing-negotiation-account.md) — related
 - [Negative feedback combined with opportunities to modify output improved Thai learners' English question development](feedback-plus-modified-output-question-development.md) — a narrower finding that bears on this claim
 - [Input-based and output-based instruction yielded the same results for beginning learners, but output opportunities favored more proficient learners](input-vs-output-instruction-proficiency-moderation.md) — related
-- Listening input is prioritized over speaking output: comprehension is deemed more vital than production in L2 acquisition — reports the opposite

@@ -48,3 +48,4 @@ Between-subjects Mann-Whitney U test on appearance realism ratings (Q4) from the
 - [Virtual human rendering style does not significantly affect interpersonal communication behaviors (time spent interacting, number of questions asked)](rendering-style-no-effect-communication-behaviors.md) — related
 - [Confidence in managing a blood transfusion reaction increases significantly after the virtual human interaction in both rendering conditions, with no difference between conditions](confidence-increases-both-rendering-conditions.md) — related
 - [With a frame of reference, users rate the severity of a photorealistic virtual human's symptoms significantly higher than a 3D virtual human's symptoms](frame-of-reference-photorealistic-symptom-severity.md) — related
+- [Visual style and voice type show no significant main effects or interactions on user engagement](no-engagement-effects-visual-style-voice-type.md) — related

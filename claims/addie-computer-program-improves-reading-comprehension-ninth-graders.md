@@ -48,9 +48,9 @@ One-way ANCOVA on the 40-item reading comprehension test with pre-test as covari
 ## Related Claims
 - [A computer program based on the ADDIE model produced significantly higher listening comprehension post-test scores than traditional teaching among Jordanian ninth graders](addie-computer-program-improves-listening-comprehension-ninth-graders.md) — related
 - [Teaching ninth-grade English reading texts with electronic mind maps (IMindMap) produced significantly higher reading comprehension posttest scores than the traditional method](emindmap-improves-reading-comprehension-jordan-grade9.md) — related
-- Computer-assisted teaching of the passive voice produced significantly higher post-test achievement than traditional instruction among Jordanian first-secondary EFL pupils — related
 - [Explicit instruction of metacognitive reading strategies produced significantly higher post-test reading comprehension scores than traditional instruction among low-proficiency Jordanian EFL university students](metacognitive-strategy-instruction-raises-efl-reading-posttest.md) — related
 - [Instructional design using the MIND model produced significantly higher post-test learning outcomes than design using the ADDIE model](mind-model-outperforms-addie-learning-outcomes.md) — related
 - [ADDIE-designed e-learning improves accuracy in EFL creative writing more than traditional instruction](addie-elearning-accuracy-efl.md) — related
 - [ADDIE-designed e-learning improves flexibility in EFL creative writing more than traditional instruction](addie-elearning-flexibility-efl.md) — related
 - [ADDIE-designed e-learning improves originality in EFL creative writing more than traditional instruction](addie-elearning-originality-efl.md) — related
+- [Jordanian EFL university students in a section taught with Voscreen scored higher on a reading comprehension post-test than a section taught traditionally](voscreen-improves-reading-jordanian-efl.md) — related

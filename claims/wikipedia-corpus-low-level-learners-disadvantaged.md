@@ -50,3 +50,4 @@ In the same quasi-experiment of 48 Chinese English majors, the author reports th
 - [Overall, the experimental group's posttest average was significantly higher than the control group's despite both groups declining from pretest to posttest.](wikipedia-corpus-overall-posttest-significant-advantage.md) — related
 - [Corpus-tool instruction significantly improves EFL student teachers' production of verb-noun collocations in writing, with a medium-to-large effect](corpus-tools-improve-collocation-production-writing.md) — related
 - [Corpus-based collocation instruction on lexical collocations improved collocational knowledge more than learning individual words](collocation-chunks-beat-individual-words.md) — related
+- [Successful learners of lexical collocations employed varied cognitive and metacognitive strategies, with notable emphasis on metacognitive strategies](successful-collocation-learners-use-metacognitive-strategies.md) — related

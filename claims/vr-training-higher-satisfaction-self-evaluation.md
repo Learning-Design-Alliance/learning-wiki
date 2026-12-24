@@ -1,7 +1,7 @@
 ---
 type: claim
-title: In one group measured before and after, learning satisfaction and self-evaluation ratings were significantly higher after VR-based training than after conventional training
-description: In one group measured before and after, learning satisfaction and self-evaluation ratings were significantly higher after VR-based training than after conventional training
+title: "Students rated learning satisfaction and self-evaluation significantly higher after VR-based training than after conventional training, which all of them completed first"
+description: "Students rated learning satisfaction and self-evaluation significantly higher after VR-based training than after conventional training, which all of them completed first"
 id: vr-training-higher-satisfaction-self-evaluation
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 1
 ---
 
-# In one group measured before and after, learning satisfaction and self-evaluation ratings were significantly higher after VR-based training than after conventional training
+# Students rated learning satisfaction and self-evaluation significantly higher after VR-based training than after conventional training, which all of them completed first
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
@@ -47,13 +47,12 @@ Primary outcome domains F and G in the within-participants comparison of 20 stud
 ## Related Claims
 - [Conventional training received significantly higher ratings for perceived realism and immersion than VR-based training (r=0.774)](conventional-training-higher-realism-immersion.md) — related
 - [VR-based training with radiation field visualization received significantly higher ratings for radiation understanding and visualization than conventional training (r=0.878)](vr-radiation-visualization-higher-understanding-ratings.md) — related
-- [Students' ratings for medical safety awareness and radiation protection rose significantly from pre-test to post-test after VR-based training in one single-group pre-post study with no comparison group (r=0.856)](vr-training-higher-safety-awareness-ratings.md) — related
-- [No significant differences between VR-based and conventional training in operational understanding, technical skills, or system usability](no-difference-operational-skills-usability.md) — related
+- [Students rated their medical safety awareness and radiation protection higher after VR-based training than after conventional training, which all of them completed first (r=0.856)](vr-training-higher-safety-awareness-ratings.md) — related
+- [Students' self-ratings of operational understanding, technical skills and system usability did not differ significantly between VR-based and conventional training](no-difference-operational-skills-usability.md) — related
 - [AIfred users report higher perceived learning support, innovation, satisfaction, and cognitive demand, with no difference in perceived productivity](aifred-user-experience-ratings.md) — related
 - [VR sickness in the system is minimal overall (SSQ total 12.88), with nausea lowest and oculomotor symptoms most significant](photon-fusion-minimal-vr-sickness-ssq.md) — related
 - [Students trained with MPathic-VR report significantly more positive attitudes toward their learning experience than computer-based learning students](mpathic-vr-more-positive-attitudes.md) — related
-- [Second-year medical students improve their intercultural and interprofessional communication performance between first and second run-throughs of MPathic-VR scenarios](mpathic-vr-repeat-runthrough-improvement.md) — related
-- Learners self-reported high satisfaction (4.4/5) and perceived educational value (4.9/5) for the curriculum — related
+- [Second-year medical students scored better on their second run-through of each MPathic-VR communication scenario than on their first, after personalised feedback, with no comparison group repeating the scenarios](mpathic-vr-repeat-runthrough-improvement.md) — related
 - [The inCarne VR prototype received descriptively positive user experience ratings across all AttrakDiff dimensions, with attractivity scoring highest (M = 1.71, SD = 0.59)](incarne-vr-positive-user-experience-attractivity-highest.md) — related
 - [Nursing students reported high satisfaction with community care simulation, with all SDS domain means around 4.5 and support rated lowest](ccs-high-satisfaction-sds-domain-scores.md) — related
 - [VR-based acupuncture training was associated with higher theoretical knowledge posttest scores than conventional instruction](vr-acupuncture-higher-theoretical-knowledge.md) — related
@@ -67,4 +66,5 @@ Primary outcome domains F and G in the within-participants comparison of 20 stud
 - [Immersive VR-based teaching significantly improved immediate cognitive learning outcomes for identifying computer hardware components in a single-group study of 12 students](vr-immersive-teaching-improved-hardware-cognition-immediate.md) — related
 - [The VR sample group's scores were significantly higher at post-test than pre-test (mean 5.88 to 9.25), based on a within-group pre-test/post-test comparison](vr-sample-significant-prepost-gain.md) — related
 - [Students rated the immersive VR flight-simulation experience higher than the desktop experience on realism, immersion/usability, satisfaction/value, and overall training quality](vr-flight-sim-favorable-experience.md) — related
-- [Learner satisfaction with VR teaching media on the human body organ system is at a high level](vr-media-high-satisfaction-fifth-grade.md) — related
+- [Farmers trained with VR reported higher satisfaction with the training experience than farmers trained with conventional methods](vr-training-higher-satisfaction-farmers.md) — possibly the same claim (merge candidate)
+- [Swiss farmers receiving VR-based agricultural training scored higher on an agricultural skills test than farmers receiving conventional training](vr-training-higher-skills-test-swiss-farmers.md) — related

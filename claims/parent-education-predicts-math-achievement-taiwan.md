@@ -46,14 +46,8 @@ Level-1 analysis (Model 1) of the TIMSS 2011 Taiwan sample with grand-mean cente
 
 ## Related Claims
 - [Home educational possessions significantly predict eighth-grade mathematics achievement in Taiwan](home-possessions-predict-math-achievement-taiwan.md) — related
-- About 21.5% of the variance in eighth-grade mathematics achievement in Taiwan lies between schools — related
-- Slopes of the student-level predictors do not vary significantly between schools in Taiwan — related
 - [Both mothers' and fathers' tested math skills significantly predict children's arithmetic fluency in Grade 1, and fathers' skills remain a significant predictor of Grade 2 arithmetic fluency](parental-math-skills-predict-child-arithmetic-fluency.md) — related
-- Mothers' education predicts spelling and fathers' education predicts reading, but not math, in the fully adjusted model — reports the opposite
-- Family variables relate to academic achievement, with parents' attitudes and behaviors (ES = .873) and parental expectations (ES = .865) showing large effects, and father's education level relating more strongly than mother's — related
 - [Parents' socio-educational level predicts adolescent achievement, with maternal education a direct predictor and paternal education indirect](parental-education-predicts-adolescent-achievement.md) — related
 - [School computer resources predict only a very small amount of math achievement in Taiwan, inconsistent with previous findings](school-computers-small-coefficient-taiwan-math.md) — related
-- Parental educational level was strongly associated with children's school test scores in the adjusted models — possibly the same claim (merge candidate)
-- Mother's master-level education, self-reported exercise, television and computer use, hand strength, and Stroop performance predicted academic performance in adjusted models — related
 - [Mother's educational background modestly predicted post-vacation arithmetic achievement, while gender and a stimulating vacation predicted reading achievement](mothers-education-predicts-arithmetic-summer-loss.md) — related
 - [Prior achievement was the only measured predictor of achievement nine weeks after the re-start of school](prior-achievement-only-t3-predictor.md) — related

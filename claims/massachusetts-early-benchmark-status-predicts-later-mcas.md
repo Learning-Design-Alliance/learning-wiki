@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Early screening benchmark status predicts later performance: most beginning-of-year at-risk students stay at risk, and meeting benchmarks by end of grade 1 is associated with much higher grade 3 MCAS odds"
-description: "Early screening benchmark status predicts later performance: most beginning-of-year at-risk students stay at risk, and meeting benchmarks by end of grade 1 is associated with much higher grade 3 MCAS odds"
+title: "Early screening status predicts later performance: more than half of students at risk at the beginning of the year stay at risk, and among students at risk at the start of grade 1, those who meet benchmarks by the end of grade 1 are at least 1.3 times as likely to meet grade 3 MCAS expectations as those who meet them later"
+description: "Early screening status predicts later performance: more than half of students at risk at the beginning of the year stay at risk, and among students at risk at the start of grade 1, those who meet benchmarks by the end of grade 1 are at least 1.3 times as likely to meet grade 3 MCAS expectations as those who meet them later"
 id: massachusetts-early-benchmark-status-predicts-later-mcas
 status: review
 generated:
@@ -9,7 +9,6 @@ generated:
   at: 2026-10-09
 evidence_strength: moderate
 newest_evidence: 2025
-source_checked: 2026-11-05
 sources:
   - id: lemke-2025
     resource: "https://eric.ed.gov/?id=ED677571"
@@ -37,15 +36,15 @@ sources:
     rigour: 2
 ---
 
-# Early screening benchmark status predicts later performance: most beginning-of-year at-risk students stay at risk, and meeting benchmarks by end of grade 1 is associated with much higher grade 3 MCAS odds
+# Early screening status predicts later performance: more than half of students at risk at the beginning of the year stay at risk, and among students at risk at the start of grade 1, those who meet benchmarks by the end of grade 1 are at least 1.3 times as likely to meet grade 3 MCAS expectations as those who meet them later
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (3 entries) · associational `r2` · `q2`
-> **Currency** · newest study 2025 · checked against its sources 2026-11-05 (automated, 3 of 3 entries) · not reviewed by a person
+> **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
 `q2 i?` More than half of students identified as at significant risk at the beginning of the year were still at that level at the end of the year, and students who improved beyond the threshold typically maintained higher scores on screeners and grade 3 MCAS. [→ Lemke 2025](#lemke-2025)
-`q2 i?` Students who met reading benchmarks by the end of grade 1 were at least 1.3 times as likely to meet expectations on grade 3 MCAS ELA as students who met benchmarks later, and at least 5 times as likely as students who never met benchmarks. [→ Lemke 2025 (2)](#lemke-2025-2)
+`q2 i?` Among students at significant risk at the beginning of grade 1, those who met reading benchmarks by the end of grade 1 were at least 1.3 times as likely to meet expectations on grade 3 MCAS ELA as those who met benchmarks later, and at least 5 times as likely as students who never met benchmarks. [→ Lemke 2025 (2)](#lemke-2025-2)
 `q2 i?` Meeting screening benchmarks was not always sufficient for meeting MCAS expectations: many students who met screener benchmarks did not meet expectations on MCAS. [→ Lemke 2025 (3)](#lemke-2025-3)
 
 ## Evidence
@@ -66,7 +65,7 @@ Lemke, M., Faulkner-Bond, M., LeBeau, B., Soo Ping Chow, A., & Quesen, S. (2025)
 
 `q2 · i?` · `associational · r2`
 
-This year's longitudinal follow-up of students identified as at significant risk at the beginning of grade 1 through grade 3, linking screener status to grade 3 MCAS ELA. The report prints odds ratios of "at least 1.3 times" and "at least 5 times" but no standardized effect size.
+This year's longitudinal follow-up of students identified as at significant risk at the beginning of grade 1 through grade 3, linking screener status to grade 3 MCAS ELA. The report prints relative likelihoods of "at least 1.3 times" and "at least 5 times" but no standardized effect size.
 
 > "Students who met reading benchmarks by the end of grade 1 were at least 1.3 times as likely to meet expectations on the MCAS English language arts (ELA) assessment in grade 3 as were students who met benchmarks later, and they were at least 5 times as likely to meet expectations as students who never met benchmarks."
 

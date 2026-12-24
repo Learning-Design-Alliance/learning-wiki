@@ -40,6 +40,7 @@ The article recommends combining profession-role exchange with an existing IPE s
 
 - [Promote interprofessional cooperation during undergraduate medical studies through combined courses with trainees and students of other medical care professions](combined-interprofessional-courses-undergraduate-medical.md)
 - [Prioritize equal participation and role balance across health professions in future virtual simulation IPE](st-equal-role-balance-virtual-simulation-ipe.md)
+- [Adopt three low-resource moves from ENGR128: explicit team roles, sequenced fictional-to-real clients, and narrative layered onto existing project-based and community-based structures](narrative-pedagogy-practitioner-recommendations.md)
 
 ## Examples
 -

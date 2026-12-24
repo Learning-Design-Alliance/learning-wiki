@@ -17,7 +17,7 @@ sources:
 # The card games, slides, and learning sheets (CSLS) gamification teaching model
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q2` · 1 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
 
 ## Description
 The card games, slides, and learning sheets (CSLS) teaching model is a gamification instructional framework "developed on the basis of game mechanisms and cognitive theory". Card games raise motivation, peer interaction and cognitive scaffolding; slides gain attention and provide context and essential information; learning sheets enable scaffolding and serve as formative evaluation criteria. This study applied it in a university News English course.

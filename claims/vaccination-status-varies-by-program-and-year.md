@@ -46,6 +46,5 @@ Vaccination-status analysis in the 358-student cross-sectional survey: 66.8% vac
 
 ## Related Claims
 - [Knowledge of hepatitis B among trainee nurses was significantly associated with age group and year of study, with third-year students showing the best knowledge](hepatitis-b-knowledge-age-level-study-association.md) — related
-- Knowledge level showed a non-significant association with vaccination status among trainee nurses — related
 - [Trainee nurses in Ho, Ghana showed satisfactory overall knowledge of hepatitis B (mean score 29.6) but with specific gaps in transmission and curability knowledge](ho-trainee-nurses-hepatitis-b-knowledge-satisfactory.md) — related
 - [Despite satisfactory knowledge, trainee nurses showed poor attitudes and unsafe practices toward hepatitis B, including needle recapping](trainee-nurses-poor-attitude-unsafe-practices-hepatitis-b.md) — related

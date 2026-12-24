@@ -66,8 +66,6 @@ Between-group ANOVA on post-questionnaire scores; the article reports significan
 ## Related Claims
 - [Students' perceptions toward the writing process were not correlated with their writing performance in either condition](no-correlation-perceptions-writing-performance.md) — related
 - [A sixteen-week process-based writing intervention produced significantly higher writing performance than product-based instruction in Vietnamese grade-10 EFL classes](process-approach-improves-efl-writing-vietnamese-secondary.md) — related
-- Within the experimental group, achievement rose significantly from pre-test to post-test, while the control group's gain was not statistically significant — related
-- Implementing the structural-functional model with a teacher training program produced relevant experimental-group outcomes while control-group outcomes remained unchanged — related
 - [Writing attitude changed negatively in the control group but remained unchanged in the Facebook experimental group](writing-attitude-control-negative-experimental-unchanged.md) — related
 - [The experimental group showed increased motivation and improved communication skills after citation-based lessons, while the control group remained virtually unchanged](citation-lessons-motivation-communication-gains.md) — related
 - [Both peer-assisted mediation and tutor-intervention significantly improved learners' attitudes toward writing, with no significant difference between the two conditions.](both-conditions-improve-writing-attitude.md) — related

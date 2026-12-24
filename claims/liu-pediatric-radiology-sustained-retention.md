@@ -45,5 +45,5 @@ The review reports, citing Liu et al. (2020), a paediatric radiology ER with a s
 
 
 ## Related Claims
-- [A sepsis-themed educational escape room improved residents' knowledge scores with retention at three months](sepsis-escape-room-resident-knowledge-retention.md) — related
-- [Educational escape rooms increase medical students' engagement, motivation, knowledge, and confidence](er-engagement-motivation-knowledge-gains.md) — a broader claim this one bears on
+- [Pediatric nursing and medical residents' knowledge scores were higher after a sepsis-themed escape room than before it, and stayed higher three months later, in one group with no comparison group reported](sepsis-escape-room-resident-knowledge-retention.md) — related
+- [Reviewed studies, most of them single-group, report higher engagement, motivation, knowledge and confidence among medical students after educational escape rooms](er-engagement-motivation-knowledge-gains.md) — a broader claim this one bears on

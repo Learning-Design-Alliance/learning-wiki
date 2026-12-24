@@ -9,11 +9,12 @@ generated:
   at: 2026-10-10
 evidence_strength: weak
 newest_evidence: 2026
+source_checked: 2026-12-23
 sources:
-  - id: ciğercci-fm-and-uygun-n-2026
+  - id: ciğerci-fm-and-uygun-n-2026
     resource: "https://doi.org/10.3389/fpsyg.2026.1741116"
-    title: "Ciğercci FM and Uygun N (2026). Evaluation of primary school teachers' use and perceptions of artificial intelligence in primary school mathematics instruction: a mixed-methods study. Front. Psychol. 17:1741116. https://doi.org/10.3389/fpsyg.2026.1741116"
-    author: Ciğercci FM and Uygun N
+    title: "Ciğerci FM and Uygun N (2026). Evaluation of primary school teachers' use and perceptions of artificial intelligence in primary school mathematics instruction: a mixed-methods study. Front. Psychol. 17:1741116. https://doi.org/10.3389/fpsyg.2026.1741116"
+    author: Ciğerci FM and Uygun N
     q: 2
     i: "?"
     kind: qualitative
@@ -24,16 +25,16 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · qualitative `r2` · `q2`
-> **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2026 · checked against its sources 2026-12-23 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Teachers expressed reservations about accuracy and reliability of AI applications, infrastructure and accessibility barriers, age appropriateness for primary students, insufficient teacher competencies, and students' possible over-reliance on ready-made responses. [→ Ciğercci FM and Uygun N 2026](#cigercci-fm-and-uygun-n-2026)
+`q2 i?` Teachers expressed reservations about accuracy and reliability of AI applications, infrastructure and accessibility barriers, age appropriateness for primary students, insufficient teacher competencies, and students' possible over-reliance on ready-made responses. [→ Ciğerci FM and Uygun N 2026](#cigerci-fm-and-uygun-n-2026)
 
 ## Evidence
 
-### Ciğercci FM and Uygun N 2026
+### Ciğerci FM and Uygun N 2026
 
-Ciğercci FM and Uygun N (2026). Evaluation of primary school teachers' use and perceptions of artificial intelligence in primary school mathematics instruction: a mixed-methods study. Front. Psychol. 17:1741116. https://doi.org/10.3389/fpsyg.2026.1741116
+Ciğerci FM and Uygun N (2026). Evaluation of primary school teachers' use and perceptions of artificial intelligence in primary school mathematics instruction: a mixed-methods study. Front. Psychol. 17:1741116. https://doi.org/10.3389/fpsyg.2026.1741116
 
 `q2 · i?` · `qualitative · r2`
 
@@ -45,7 +46,6 @@ Negative-perceptions sub-theme from thematic analysis of interviews with 10 trai
 
 
 ## Related Claims
-- Teachers raise big-picture concerns about GenAI including surveillance, over-reliance, reduced teacher collaboration, job replacement, and training needs — related
 - [College leaders identify educator unfamiliarity with GenAI, lack of training infrastructure, and institutional unpreparedness as key challenges](educator-ai-literacy-professional-learning-gaps.md) — related
 - [Student-facing AI raises serious wellbeing, equity, and safety concerns, and some educators express more confidence in teacher-facing tools](student-facing-ai-wellbeing-equity-safety-concerns.md) — related
 - [Nursing students and faculty report concerns that AI use may weaken critical thinking, enable plagiarism and misinformation, and create unequal access](ai-concerns-critical-thinking-plagiarism-nursing.md) — related
@@ -53,12 +53,9 @@ Negative-perceptions sub-theme from thematic analysis of interviews with 10 trai
 - [Academic integrity and professional-development concerns about AI spanned all surveyed units, though interpreted differently, and several respondents raised equity concerns](integrity-equity-concerns-span-all-units.md) — related
 - [Nursing academics fear GenAI overreliance undermines critical thinking, knowledge translation and graduates' readiness for safe clinical practice](genai-overreliance-threatens-clinical-readiness.md) — related
 - [Infrastructure, connectivity or limited access is the most frequent barrier (45.2%) to digitally supported teacher education](infrastructure-access-main-barrier-digitally-supported-teacher-education.md) — related
-- Teachers are more concerned about students' use of GenAI than about their own use — related
 - [Limited output accuracy and over-reliance are the most pressing challenges Chinese HSS students report in GenAI use, alongside strong ethical concern](genai-accuracy-overreliance-challenges-hss.md) — related
-- Persistent research gaps in AI-integrated business education concern curriculum coherence, educator readiness, and assessment validity — related
 - [Staff highlight equity concerns about student access to and proficiency with GenAI tools and digital literacy, and are uncertain about staff responsibilities in training students.](staff-equity-concerns-genai-access-uncertain-responsibilities.md) — related
 - [Critical AI literacy emerged as both a learning-design goal and a condition of teachers' professional mediation](critical-ai-literacy-dimension.md) — related
-- The primary learning challenge shifts from navigating networks to evaluating and integrating AI-generated output whose sources are not visible — related
 - [Viewers of learning-oriented content describe ChatGPT as a tutor or thinking partner, while viewers of output-oriented content raise over-reliance and cognitive-offloading concerns](viewer-comments-diverge-by-framing.md) — related
 - [Persistent technical limitations constitute an authenticity gap in AI-powered nursing simulations](ai-simulation-authenticity-gap.md) — related
 - [Educator open-ended responses yield four themes: ChatGPT dominance, need for methodological guidance, ethical concerns, and infrastructure barriers](educator-ai-barriers-four-themes.md) — related
@@ -73,7 +70,6 @@ Negative-perceptions sub-theme from thematic analysis of interviews with 10 trai
 - [Four current challenges impede AI literacy implementation: inconsistent policies, uneven knowledge, resistance, and cost barriers](four-challenges-ai-literacy-implementation.md) — related
 - [Institutional guidance cautions instructors about privacy (60% of institutions) while syllabi more often flag veracity of GenAI output and hindering learning](concerns-privacy-institutional-veracity-syllabi.md) — related
 - [Barriers to seamless GenAI integration include limited accessibility, insufficient bias mitigation, and tool availability prioritized over curriculum alignment](genai-integration-barriers-accessibility-bias-alignment.md) — related
-- AIED criticism is largely application-specific rather than opposition to all AI in education — related
 - [ITS adoption is limited by instructors' lack of programming skills and high outsourcing costs](its-barriers-programming-skills-and-cost.md) — related
 - [Teachers identified cost, bulky headsets, Wi-Fi connectivity, and technical issues as key challenges to integrating VR into ML2 teaching](vr-challenges-cost-headsets-wifi.md) — related
 - [Instructional designers' main challenges with ChatGPT are output quality (53.8%), tool limitations (42.3%), and faculty unpreparedness (3.8%)](id-chatgpt-challenges-output-quality-tool-limits.md) — related
@@ -104,10 +100,14 @@ Negative-perceptions sub-theme from thematic analysis of interviews with 10 trai
 - [Integrating AIGC instruction surfaced challenges of inconsistent content quality, limited emotional depth, technical adaptability and overreliance on technology](aigc-implementation-challenges-content-emotion-dependence.md) — related
 - [DST implementation faced technological barriers, digital literacy issues, feasibility concerns, and needs for culturally tailored interventions](dst-implementation-challenges-immigrant-groups.md) — related
 - [Adoption barriers for ChatGPT and DeepSeek are structural, institutional, and cultural rather than inherent to the tools](ai-adoption-barriers-structural-institutional-cultural.md) — related
-- Teachers face nine challenges in AI use, led by limited reliability of AI algorithms (f = 6) and limited technical capacity of AI (f = 3) — related
 - [The article identifies inconsistent, potentially inaccurate ChatGPT answers and overreliance as challenges that may hinder critical thinking and communication skills](chatgpt-inconsistent-answers-overreliance-challenges.md) — related
 - [Nursing students' top reported generative AI barriers are information accuracy, variable output quality, and medical terminology misunderstanding](ai-barriers-accuracy-terminology-nursing.md) — related
 - [Assessment across five prespecified AI-concern domains identifies no major concerns except student-reported preparation time burden](custom-gpt-concern-domains-time-burden.md) — related
-- [Metaverse adoption in education and finance faces challenges including cybersecurity, legislation needs, and digital divide issues](metaverse-challenges-cybersecurity-digital-divide.md) — related
-- Respondents treat chatbot malfunctions as a technological issue, defining the technology discourse negatively — a narrower finding that bears on this claim
-- [Some included studies caution against over-reliance on AI chatbots in EFL learning](studies-caution-against-chatbot-over-reliance-efl.md) — a broader claim this one bears on
+- [Some reviewed EFL studies warn that heavy reliance on AI chatbots might hold back interpersonal communication and pragmatic language use](studies-caution-against-chatbot-over-reliance-efl.md) — a broader claim this one bears on
+- [Teacher guidance remained essential to ensure the accuracy and appropriate use of AI-generated content](teacher-guidance-essential-ai-chatbot-content.md) — related
+- [Teachers saw pedagogical potential in chatbots but reported limited technical preparedness and infrastructure barriers](teacher-readiness-barriers-chatbot-integration.md) — possibly the same claim (merge candidate)
+- [Students reported difficulties with ChatGPT output accuracy, comprehension of dense content, and technology access when using GPT-mediated mind mapping](chatgpt-mind-mapping-perceived-difficulties.md) — related
+- [A systematic review identifies cultural misconceptions about play, limited infrastructure, and insufficient teacher training as the primary barriers to gamification integration in developing countries](gamification-barriers-developing-countries-review.md) — related
+- [Pedagogical supervision of GenAI requires multidimensional teacher competence, and technological knowledge alone does not guarantee appropriate integration](multidimensional-teacher-competence-genai-latam.md) — related
+- [Cost, unequal access, scarce local-language content and limited teacher training hinder AI and assistive technology in special needs schools, a review reports](barriers-ai-assistive-technology-special-schools-review.md) — related
+- [Adopting chatbots often increases rather than reduces educators' workload at first, a review reports](chatbots-can-increase-educator-workload-early-review.md) — related

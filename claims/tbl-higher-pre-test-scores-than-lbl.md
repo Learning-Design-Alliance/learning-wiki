@@ -15,7 +15,7 @@ sources:
     title: "Xie Zhi-Bo, Cheng Xin-Yu, Li Xiao-Yan, Zhang Yi-Fan. (2025). Team based learning pedagogy enhances the education quality: a systematic review and meta-analysis. BMC Medical Education. https://doi.org/10.1186/s12909-025-07175-x"
     author: Xie Zhi-Bo, Cheng Xin-Yu, Li Xiao-Yan, Zhang Yi-Fan
     q: 3
-    i: 1
+    i: 2
     kind: quant-synthesis
     rigour: 2
 ---
@@ -23,11 +23,11 @@ sources:
 # TBL students achieve significantly higher pre-test scores than LBL students after team-based preparation
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · quant-synthesis `r2` · `q3` · `i1` small
+> **Evidence** · 1 study · quant-synthesis `r2` · `q3` · `i2` medium
 > **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i1` Students with TBL demonstrated significantly higher pre-test scores compared to those using LBL after team-based preparing lessons (SMD = 0.51). [→ Xie Zhi-Bo 2025](#xie-zhi-bo-2025)
+`q3 i2` Students with TBL demonstrated significantly higher pre-test scores compared to those using LBL after team-based preparing lessons (SMD = 0.51). [→ Xie Zhi-Bo 2025](#xie-zhi-bo-2025)
 
 ## Evidence
 
@@ -35,7 +35,7 @@ sources:
 
 Xie Zhi-Bo, Cheng Xin-Yu, Li Xiao-Yan, Zhang Yi-Fan. (2025). Team based learning pedagogy enhances the education quality: a systematic review and meta-analysis. BMC Medical Education. https://doi.org/10.1186/s12909-025-07175-x
 
-`q3 · i1` · `quant-synthesis · r2`
+`q3 · i2` · `quant-synthesis · r2`
 
 Meta-analysis of 13 studies reporting pre-test scores after team-based preparation. The authors interpret this as indicating students using TBL "could gain more knowledge and had better performance after long-term team-based preparation".
 

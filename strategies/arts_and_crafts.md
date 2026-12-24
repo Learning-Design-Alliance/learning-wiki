@@ -69,6 +69,7 @@ Hands-on making converts abstract content into a tangible product, which support
 - [Split project work into hands-on and digital subgroups so participants follow their own interests](hands-on-digital-subgroup-split.md)
 - [Interdisciplinary hands-on art-science-culture workshops (carving, clay, art-making)](nsw-interdisciplinary-art-science-workshops.md)
 - [Integrate visual slide materials with hands-on activities to support concept retention](visual-slides-paired-with-hands-on-robotics.md)
+- [Practice implications: hands-on material engagement, productive difficulty, and affect as instructional content in the 4-8 window](crt-practice-implications-working-hypotheses.md)
 
 ## Examples
 - **Reggio Emilia approach** — preschool programs where artifact-making ("the hundred languages of children") is a primary mode of concept exploration and documentation (https://www.reggiochildren.it)

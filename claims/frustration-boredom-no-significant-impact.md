@@ -9,7 +9,7 @@ generated:
   at: 2026-10-02
 evidence_strength: weak
 newest_evidence: 2016
-source_checked: 2026-11-05
+source_checked: 2026-12-23
 sources:
   - id: maass-2016
     resource: "https://eric.ed.gov/?id=ED592715"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2`
-> **Currency** · newest study 2016 · checked against its sources 2026-11-05 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2016 · checked against its sources 2026-12-23 (automated, 1 of 1 entry) · not reviewed by a person
 > **Evidence quality** · No study behind this claim is a peer-reviewed article with a DOI: it rests on an ERIC document (a report, conference paper or thesis). It is kept because 2 design pages cite it; treat it as a lead to check, not an established finding.
 
 ## Subclaims
@@ -55,7 +55,6 @@ Exploratory affect modeling in the PFA-based regression: six affects were rated 
 - [Neither cognitive ability, curiosity, nor epistemic behavior significantly predicts tertiary academic performance in the heterogeneous sample](no-significant-predictors-tertiary-gpa.md) — related
 - [Emotion Labeling Improves Regulation](emotion-labeling-improves-regulation.md) — related
 - [Generalizable detectors of students' affective states in DLPs remain an unsolved problem](no-generalizable-affective-detectors.md) — related
-- EDM methods have enabled real-time inference of a broader range of student attributes, including gaming the system, self-efficacy, off-task behavior, boredom, and frustration — related
 - [Pursuing unrealistic goals can lead to discouragement and frustration, so goals should balance rigor with realism](unrealistic-goals-lead-discouragement.md) — reports the opposite
 - [Student disengagement in adaptive learning platforms is linked to technical problems, boredom with long or irrelevant content, insufficient challenge and feedback, and declining engagement over time](disengagement-factors-adaptive-platforms.md) — related
 - [Frustration at not understanding a concept is perceived to motivate exploration and persistence, while frustration attributed to teachers or curriculum impairs motivation](frustration-epistemic-motivates-external-impairs.md) — related
@@ -64,7 +63,6 @@ Exploratory affect modeling in the PFA-based regression: six affects were rated 
 - [Teachers link low motivation and buy-in to middle-school developmental constraints, peer norms, and prior negative experiences with math or i-Ready](motivation-buy-in-theme-persistence.md) — related
 - [Frustration was marginally significantly negatively correlated with learning outcomes, while boredom was unexpectedly positively correlated](frustration-negative-boredom-positive-learning-correlation.md) — reports the opposite
 - [D'Mello's meta-analysis of 24 studies found negative correlations between learning outcomes and negative basic emotions and a positive correlation with flow](dmello-meta-analysis-basic-emotions-learning.md) — related
-- Learner disengagement is widespread in developed countries' school systems — related
 - [Boredom is the most persistent cognitive-affective state across all three learning environments](boredom-most-persistent-cognitive-affective-state.md) — related
 - [Boredom is negatively correlated with standardized state test scores in the Reasoning Mind platform](boredom-negative-correlation-staar.md) — related
 - [Frustration and boredom sequences show unexpectedly similar relationships with student activity, contradicting the claim that frustration is better for learning than boredom](frustration-boredom-similar-implications.md) — related

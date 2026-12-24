@@ -9,6 +9,7 @@ generated:
   at: 2026-09-26
 evidence_strength: weak
 newest_evidence: 2011
+source_checked: 2026-12-23
 sources:
   - id: sempowicz-2011
     resource: "https://doi.org/10.14221/ajte.2011v36n8.4"
@@ -32,7 +33,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · qualitative `r3` · `q2`
-> **Currency** · newest study 2011 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2011 · checked against its sources 2026-12-23 (automated, 2 of 2 entries) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` The mentor established a structure for reflection and feedback comprising open-ended questions, listening to responses, and providing suggestions and encouragement for future action. [→ Sempowicz 2011](#sempowicz-2011)
@@ -68,9 +69,6 @@ Analysis of the mentee's 15 written reflections showed she internalised a three-
 - [Mentored inquiry with staged mechanistic sensemaking supports the transition from intuitive to formal equation reasoning](mentored-inquiry-supports-transition-from-intuitive-to-formal-equation-reasoning.md) — related
 - [Mentee participation in a school-wide positive behaviour support program (Program Achieve) enabled confident implementation of learned strategies in other lessons](program-achieve-participation-builds-mentee-behaviour-management-confidence.md) — related
 - [Repeating one short lesson six times with small groups gave the mentee repeated opportunities to review and modify her classroom management strategies and build confidence](repeated-short-lessons-scaffold-mentee-behaviour-management.md) — a narrower finding that bears on this claim
-- [Talk-time analysis showed the mentor spoke more than the mentee in video-recorded dialogues, with classroom management talk ranging from 3% to 39% of total talk time](mentor-mentee-talk-time-classroom-management-dialogues.md) — related
-- Contextual factors including time for reflection, evaluatory atmosphere, and peer and mentor dialogue influence preservice teachers' demonstration of reflective judgment — related
-- Continuous guided reflection and dialogue about ill-defined dilemmas contributed to increased reflective judgment sophistication in several preservice teachers — related
 - [Literacy coaching responsibilities fall into two major areas: teacher mentoring and literacy program advocacy](coaching-responsibilities-mentoring-and-advocacy.md) — related
 - [LO assessment supported by CA tools prompted faculty toward more authentic, participatory, and reflective teaching practices](ca-assessment-prompts-authentic-reflective-teaching.md) — related
 - [Hattie's synthesis identifies lesson study, formative evaluation of teaching, discussion of learning, and feedback as instructional factors with high effect sizes on student learning](hattie-high-effect-size-instructional-factors.md) — related
@@ -81,7 +79,6 @@ Analysis of the mentee's 15 written reflections showed she internalised a three-
 - [Late-career teachers prefer socially embedded and collaborative learning opportunities such as mentoring, dialogue and reflective practice](late-career-teachers-prefer-socially-embedded-learning.md) — related
 - [A continuous cycle of authentic experiences and feedback supports preservice teachers to build their digital practice](authentic-experience-feedback-cycle-digital-practice.md) — a broader claim this one bears on
 - [Nurses' competence in effective implementation of evidence comprises evaluating and reflecting on outcomes, contextual understanding and analysis, and facilitating and managing change in practice](nurses-ebhc-competence-evidence-implementation-sf4.md) — related
-- Student journal reflections surfaced comprehension difficulties that the teacher then addressed in instruction — related
 - [Students reported that analysing authentic TED talks was motivating and that self/peer evaluation of their video-recorded speaking tasks helped them overcome anxiety and track their progress](task-cycle-activities-reported-benefits.md) — related
 - [Immediate feedback and self-reflection-driven engagement shifted novice nurses from passive to active participation in learning](mini-cex-dops-self-reflection-active-engagement.md) — related
 - [Students describe structured reflection and journaling as supporting self-awareness, recognition of behavioral patterns, and reoriented future actions](structured-reflection-self-awareness-growth.md) — related
@@ -94,3 +91,5 @@ Analysis of the mentee's 15 written reflections showed she internalised a three-
 - [A participant reported that teacher evaluation sessions asking about preferred learning forms increased her motivation to learn](teacher-evaluation-of-strategy-motivation.md) — related
 - [Faculty coaching, mentoring, and feedback practices are positively related to student performance and to students' judgments of faculty instruction](faculty-coaching-feedback-student-outcomes.md) — related
 - [Mentor contributions (additional perspectives, critical analysis, facilitatory style) and mentee contributions (motivation, openness, reflection) enable mentored clinical practice](mentor-mentee-contributions-enable-mcp.md) — related
+- [Developers of a kindergarten STEM project programme report that children stayed more engaged once open-ended project phases were reorganized into clear sequential stages](sequential-stages-improved-engagement-pilot.md) — related
+- [Master's students in teacher education developed mentoring, analytical, and project-based research competencies through observing and supporting the school projects](masters-student-mentoring-competencies.md) — related

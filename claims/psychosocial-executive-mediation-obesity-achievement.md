@@ -66,7 +66,6 @@ Review of six studies performing mediation analysis. "Psychosocial distress in t
 - [Boys who became affected by overweight between preschool and primary school had lower spelling and total achievement at age 9](boys-became-overweight-lower-spelling-total.md) — related
 - [Girls who remained affected by overweight from preschool to primary school had lower numeracy, spelling, language and total achievement at age 9](girls-persistent-overweight-lower-naplan.md) — related
 - [No evidence that depressive symptoms, bullying or school enjoyment individually mediate the BMI–attainment association](no-individual-mediation-depression-bullying-enjoyment.md) — reports the opposite
-- Unfit boys with obesity and unfit overweight girls have significantly lower odds of high academic achievement than fit, normal-weight peers — related
 - [Associations between overweight/obesity and poorer academic achievement were more pronounced in girls than boys](weight-achievement-associations-stronger-in-girls.md) — related
 - [Overweight, obesity, and increased cardiometabolic risk are associated with poorer cognition and academic achievement in children, but longitudinal evidence is inconsistent and causality is unestablished](adiposity-cardiometabolic-risk-cognition-children.md) — related
 - [Executive functions act as moderators or mediators between variables such as physical fitness, motor skills, and academic performance](ef-moderate-physical-fitness-performance.md) — a broader claim this one bears on

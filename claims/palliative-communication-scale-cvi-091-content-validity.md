@@ -67,4 +67,3 @@ Content validity evaluation from the expert consultation stage, in which 20 expe
 - [Expert panels rated the questionnaire's content validity as good, with S-CVI of 0.98 (knowledge) and 0.93 (attitude)](content-validity-s-cvi-knowledge-attitude.md) — related
 - [Expert Delphi assessment yields favorable aggregated Aiken's V coefficients (0.92–0.95) for the adapted instrument, but complete item-level verification was not possible](aiken-v-content-validity-adapted-sl-instrument.md) — related
 - [A two-round modified Delphi consultation with nine experts reduced the 55-item preliminary CEI-HAIPCPs to 44 items while raising the S-CVI/Ave from 0.87 to 0.89](delphi-reduced-cei-haipcps-55-to-44-items.md) — related
-- [The study's performance and engagement instruments showed high reliability and content validity](vr-study-instrument-reliability-validity.md) — related

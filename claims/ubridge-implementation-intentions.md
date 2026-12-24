@@ -45,13 +45,9 @@ Post-institute survey of the ten participants (Table 13) reporting implementatio
 
 
 ## Related Claims
-- Over three-quarters of international medical students used AI tools at least weekly and reported strong intentions to continue, valuing teacher-AI collaboration — related
 - [In a recent survey, 100 percent of polled Academy graduates said they would recommend participation to a colleague](academy-graduates-recommend-survey.md) — related
-- Behavioural intention to use GenAI tools significantly predicts in-service teachers' self-reported pedagogical digital competence for curriculum planning — related
 - [EAP educators showed significant pre-to-post gains in ethical awareness (d = 0.93) and digital andragogical competence in a single-group pre-post study with no comparison group after a GenAI-integrated professional development program](genai-pd-significant-ethical-awareness-gains.md) — related
 - [Participants report strong future engagement intentions and high enjoyment of the e-textile STEAM PD program](e-textile-pd-future-engagement-satisfaction.md) — related
 - [Some midwives began incorporating oral health promotion into their practice after completing the MIOH program](midwives-intentions-change-practice.md) — related
 - [Most student participants are extremely willing to use pedagogical prompts in future learning, though a minority express reluctance](student-willingness-to-use-pedagogical-prompts.md) — related
 - [Most TAs reported strong enthusiasm for collaborative learning, with 71% planning to regularly incorporate it in future teaching and 23% occasionally](tas-intend-collaborative-learning-future-teaching.md) — related
-- Most respondents intended to keep using P-A.I.R. and would recommend it to peers, and the two intentions were positively associated — related
-- One year after the conference, respondents reported new collaborations and career gains: 58% discussed project ideas with intent to collaborate, 16% had started a joint project, and 100% reported new ideas, contacts and CV listing — related

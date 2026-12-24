@@ -44,7 +44,6 @@ Questionnaire survey of both cohorts with 200 questionnaires distributed and ret
 
 
 ## Related Claims
-- [Most experimental-group students judged the combined virtual-and-real teaching method effective for understanding microbiological testing and clinical thinking](combined-method-perceived-effective-clinical-thinking.md) — related
 - [Experimental-group residents report significantly higher satisfaction than control-group residents across the seven measured teaching dimensions](boppps-flipped-higher-teaching-satisfaction.md) — related
 - [The experimental group expressed higher satisfaction than the control group across five learning outcomes, with statistically significant differences](experimental-group-higher-satisfaction-five-outcomes.md) — related
 - [Case-based learning combined with multidisciplinary team teaching yields significantly higher satisfaction rates across learning interest, clinical thinking, team collaboration, and communication skills dimensions.](cbl-mdt-higher-satisfaction-rates-competency-domains.md) — related

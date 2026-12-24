@@ -48,16 +48,4 @@ ANCOVA on post-test scores of male and female students within the concept mappin
 - [Gender](../learner-variables/gender.md) — predictor: outcomes differ by group: a gap reflecting circumstances and treatment, not a cause
 
 ## Related Claims
-- No significant difference in achievement between male and female students taught basic science with concept mapping — related
-- Among students taught with portfolio assessment, post-test geography performance did not differ significantly by gender — related
-- No significant gender difference in mathematics achievement within the performance-assessment experimental group — related
-- No significant difference in organic chemistry post-test achievement between male and female students irrespective of instructional method — related
-- Male and female students taught Igbo language reading comprehension with the cloze approach do not differ significantly in achievement — related
 - [Male and female experimental groups did not differ significantly in reading comprehension at post-test after Telegram instruction](no-gender-difference-telegram-reading-posttest.md) — related
-- No significant gender difference in performance among undergraduates exposed to e-learning — related
-- Within the group learning treatment, female students achieved significantly higher mathematics post-test scores than male students — reports the opposite
-- No significant difference in achievement between male and female students taught with the demonstration method — related
-- No significant difference in listening performance between male and female students taught with suggestopedia — related
-- No significant performance difference between male and female students taught with the Polya Problem-Solving Model — related
-- Female biology education students' academic achievement in DNA replication increased significantly more than male students' — related
-- No significant gender difference in biology performance among students taught with individualised CAI — related

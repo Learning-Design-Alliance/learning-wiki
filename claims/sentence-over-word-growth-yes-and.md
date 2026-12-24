@@ -46,4 +46,4 @@ Cross-study pattern reported in the Key Findings section, drawing on Tables 1-5 
 
 ## Related Claims
 - [Students with special needs and lower-performing students showed the largest gains in writing fluency after the improv sequence](improv-gains-special-needs-students.md) — related
-- [A sequence of collaborative improv games increased word and sentence usage in high school students' journal writing](improv-games-increase-writing-fluency.md) — a broader claim this one bears on
+- [High school students' journal entries grew more in words and sentences during a sequence of collaborative improv games than in comparison writing classes or a prior baseline period](improv-games-increase-writing-fluency.md) — a broader claim this one bears on

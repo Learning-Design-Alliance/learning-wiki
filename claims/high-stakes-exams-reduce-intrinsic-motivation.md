@@ -50,7 +50,7 @@ The review reports, citing Harlen and Deakin Crick (2003), that "high-stakes exa
 ## Related Claims
 - [Frequent generative AI use for essay writing can foster metacognitive laziness, reducing intrinsic motivation and learning autonomy](genai-metacognitive-laziness-and-autonomy.md) — related
 - [Pre-tests reduced adult learners' persistence in a MOOC, though they improved post-test scores among those who completed it](pretesting-can-harm-motivation.md) — related
-- [Grading practices can diminish interest, encourage easier paths, and reduce quality of thinking in maker education](grading-harms-maker-education-outcomes.md) — a broader claim this one bears on
+- [A paper on assessing maker education argues, citing Kohn, that grading can diminish interest, encourage easier paths and reduce quality of thinking](grading-harms-maker-education-outcomes.md) — a broader claim this one bears on
 - [Autonomous and intrinsic forms of motivation are positively associated with time management, while controlled motivation and amotivation show negative or null associations](autonomous-motivation-time-management.md) — related
 - [Autonomous regulation correlates positively with self-efficacy, learning strategies, and behavioral engagement, while controlled regulation shows no significant linear relations with these outcomes](autonomous-regulation-correlations-outcomes.md) — related
 - [Financial incentives do not decrease intrinsic motivation, though point estimates are too imprecise to detect any effect](incentives-no-intrinsic-motivation-harm.md) — related

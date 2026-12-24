@@ -46,7 +46,7 @@ The review's discussion attributes this association to multiple included studies
 
 
 ## Related Claims
-- [The closer training content is to authentic clinical scenarios, the smoother its translation into practice](contextualized-teaching-facilitates-transfer.md) — related
+- [Specialty nurses and their trainers reported that the closer training content is to authentic clinical scenarios, the smoother its translation into practice](contextualized-teaching-facilitates-transfer.md) — related
 - [Team training delivered in the anticipated operational context with realistic scenario-based experiences is more likely to transfer to operational performance](team-training-operational-context-transfer.md) — a broader claim this one bears on
 - [Simulation-based training is associated with improved patient safety-related skills and knowledge in undergraduate nursing students](simulation-improves-nursing-patient-safety-skills.md) — related
 - [NTS training improves observable team behavioural performance in EDs, including more frequent closed-loop communication, clearer role allocation and prioritisation, improved situational awareness, and higher teamwork ratings (moderate certainty).](nts-training-improves-ed-team-behaviours.md) — related
@@ -55,8 +55,8 @@ The review's discussion attributes this association to multiple included studies
 - [The evidence base on SBAR-based simulation for nursing students comprises 12 studies with 886 participants, most rated weak in methodological quality](sbar-simulation-evidence-base-weak-quality.md) — related
 - [SBAR-based simulation programs produce significant improvements in communication clarity for nursing students in six of twelve reviewed studies](sbar-simulation-improves-communication-clarity-nursing-students.md) — related
 - [Improvement in communication clarity after ISBAR simulation teaching was broad, with the greatest gains in the situation domain](isbar-clarity-gains-broad-situation-domain-largest.md) — a narrower finding that bears on this claim
-- [Nursing students' communication clarity rose significantly from before to after ISBAR-structured handover simulation teaching, in an uncontrolled pre-post study](isbar-simulation-improves-communication-clarity.md) — a narrower finding that bears on this claim
-- [Role-playing simulation with SBAR-based observation improves nurse-patient communication behaviors among nursing students](role-play-sbar-improves-nurse-patient-communication.md) — a narrower finding that bears on this claim
+- [Nursing students' self-rated communication clarity rose significantly from before to after ISBAR-structured handover simulation teaching, in an uncontrolled pre-post study](isbar-simulation-improves-communication-clarity.md) — a narrower finding that bears on this claim
+- [Among nursing students, observed nurse-patient communication behaviors improved between the first and second role-playing simulations, in one uncontrolled pre-post study](role-play-sbar-improves-nurse-patient-communication.md) — a narrower finding that bears on this claim
 - [Simulation-based handoff training with a structured communication tool enhanced nurse anesthesia students' perceived confidence in team communication and patient safety interventions.](sim-handoff-training-increased-perceived-team-communication-safety-confidence.md) — a narrower finding that bears on this claim
 - [SBAR and handover capabilities did not change significantly from pre-test to post-test in one single-group study with no comparison group](sccdp-sbar-handover-no-significant-change.md) — related
 - [Communication feedback in adult nursing assessment is perfunctory unless tied to functional safety tasks such as SBAR handover and escalation of concerns](communication-feedback-perfunctory-except-functional-contexts.md) — related
@@ -64,4 +64,3 @@ The review's discussion attributes this association to multiple included studies
 - [In post-scenario self-assessments, ABCDE primary survey was performed in 18 of 21 scenarios but history-taking and handover schemes were applied only partly and communication aids mostly unused](abcde-used-history-schemes-incomplete.md) — a narrower finding that bears on this claim
 - [First-year doctors report transferring the ABCDE, ACCEPT and SBAR algorithms from simulation training to clinical practice, with SBAR followed less rigorously by staff](algorithms-transferred-to-clinical-praxis.md) — related
 - [The observed performance benefit corresponds to approximately a 10% increase in TEAM score, consistent with prior simulation studies of positive communication, cognitive aids, and structured role allocation](named-caps-ten-percent-team-score-increase.md) — related
-- The authors attribute significantly increased utterance duration among core team members to more detailed information sharing and verification — related

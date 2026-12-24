@@ -42,7 +42,7 @@ Theme from deductive thematic analysis (Braun and Clarke six-phase framework) of
 > "PSTs described that the FCM fostered a supportive environment in in-class sessions, characterized by the establishment of robust teacher and peer support networks."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Printed Mann-Whitney results cannot be right with n = 17 and 22: the pre-test U = 388 exceeds the maximum possible U (374), and U = 145 for the achievement post-test gives p of about .23, not < 0.001 (the means, 144.5 vs 93.5, do differ widely). PSTE U = 127 gives a two-sided p of about .09; the printed 0.044 matches a one-sided test.
 
 ## Learner Variables
 - [Social Supports](../learner-variables/social-supports.md) — outcome: measured as an outcome of the instruction studied

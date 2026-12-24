@@ -67,6 +67,4 @@ Follow-up pairwise χ2 comparisons with Bonferroni correction "( p <0.0125)" att
 ## Related Claims
 - [URM students underperformed relative to non-URM students on introductory biology exams at inclusive and selective 4-year institutions, but not at community colleges](urm-performance-gaps-vary-by-institution-type.md) — related
 - [Current institutional access to ultrasound equipment is associated with higher confidence, with access rates varying by institution type, while residency institution type shows no association with confidence](ultrasound-equipment-access-confidence.md) — related
-- A majority of physics departments have faculty reporting experience teaching computation to undergraduates — related
-- Faculty at institutions offering only bachelors degrees in physics were more likely than faculty at any other institution type to have experience teaching computation — related
 - [Webpage accessibility varied by institution sector and degree type: public four-year and graduate research webpages had the fewest errors, public two-year and associate's webpages the most](accessibility-varies-sector-degree-type.md) — related

@@ -50,6 +50,5 @@ Qualitative interview finding from the study's semi-structured interviews with s
 
 - [An IES practice-guide presentation recommends personalized problem contexts, asserting without cited studies that students engage more actively and perform better in them](personalized-problem-contexts-boost-engagement-grades-4-8.md) — the general claim this finding bears on, with the studies behind it
 - [Students report teacher feedback on writing is insufficient, and they value scores over feedback](insufficient-writing-feedback-scores-over-feedback.md) — related
-- English-major seniors report writing classes receive inadequate attention and are tied to test preparation — related
 - [Students want curriculum connected to real life, careers, and life skills, and report that the majority of the high school curriculum lacks real-world application](students-want-curricular-relevance-and-life-skills.md) — a broader claim this one bears on
 - [College English writing instruction for non-English majors in China faces reduced class hours, no dedicated writing course, and test-driven assessment](college-english-writing-instruction-problems-china.md) — related

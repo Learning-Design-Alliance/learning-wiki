@@ -37,7 +37,7 @@ Ehlert K, Kunene N. (2026). Exploring the use of immersive virtual reality for h
 
 `q2 · i?` · `review · r2`
 
-Synthesis statement of the scoping review regarding its included randomised controlled trials. The review reports outcomes "comparable to or superior to those of traditional teaching"; no pooled effect size, test statistics or study-level detail are printed in the abstract.
+Synthesis statement of the scoping review regarding its included randomised controlled trials. The review reports outcomes "comparable to or superior to those of traditional teaching"; RCTs or pilot RCTs were 30.8% of the 39 studies, and 23.1% of all the studies reported outcomes merely comparable to conventional teaching. The review prints no pooled effect size and did not appraise the quality of the trials.
 
 > "while randomised controlled trials demonstrated outcomes comparable to or superior to those of traditional teaching"
 
@@ -45,7 +45,6 @@ Synthesis statement of the scoping review regarding its included randomised cont
 
 
 ## Related Claims
-- Undergraduate health sciences students report high satisfaction, motivation and confidence with IVR learning — related
 - [Three of four procedural-skill studies showed I-VR superior to less immersive methods for task performance](ivr-procedural-skill-advantage.md) — related
 - [Prior evidence suggests IVR training can outperform video demonstration for surgical skill acquisition, though in a different procedural domain](ivr-outperforms-video-for-skill-acquisition-background.md) — related
 - [Undergraduate physiotherapy students who used iVR alongside traditional teaching scored higher on overall manual therapy performance one week later](ivr-complement-improves-manual-therapy-performance-score.md) — related

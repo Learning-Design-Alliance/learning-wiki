@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Participation in an interdisciplinary science-and-technology course produces significant short-term and long-term content knowledge gains, while a non-participating baseline group shows no significant change
-description: Participation in an interdisciplinary science-and-technology course produces significant short-term and long-term content knowledge gains, while a non-participating baseline group shows no significant change
+title: "Pre-service primary teachers who took an interdisciplinary science-and-technology course showed significant short- and long-term content knowledge gains, while a non-randomised group that did not take it showed no significant change"
+description: "Pre-service primary teachers who took an interdisciplinary science-and-technology course showed significant short- and long-term content knowledge gains, while a non-randomised group that did not take it showed no significant change"
 id: interdisciplinary-course-significant-ck-gains
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: "?"
 ---
 
-# Participation in an interdisciplinary science-and-technology course produces significant short-term and long-term content knowledge gains, while a non-participating baseline group shows no significant change
+# Pre-service primary teachers who took an interdisciplinary science-and-technology course showed significant short- and long-term content knowledge gains, while a non-randomised group that did not take it showed no significant change
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r?` · `q2`
@@ -45,7 +45,7 @@ Quasi-experimental pre-post-follow-up study with an experimental group attending
 
 
 ## Related Claims
-- [Course participation significantly increases biology-, chemistry-, physics- and technology-related academic self-concepts of pre-service primary teachers](interdisciplinary-course-asc-increases-four-domains.md) — related
+- [Pre-service primary teachers who took an interdisciplinary course showed larger rises in biology-, chemistry-, physics- and technology-related academic self-concept than a non-participating group](interdisciplinary-course-asc-increases-four-domains.md) — related
 - [Among participating physicians, mean scores on identical multiple-choice tests rose from 43.9% before to 62.6% after a team-based, case-based CPD course on diabetes care; this was a short-term pre-test-to-post-test measurement within the participating group](tbl-cpd-knowledge-gain-43-9-to-62-6-percent.md) — related
 - [Retention was subtopic-dependent: participants retained minimum competency only in indications/contraindications short- and long-term, and in adverse events long-term](highflow-retention-varied-by-subtopic.md) — related
-- [Course format and major field of study can have an impact on the development of pre-service teachers' professional knowledge](course-format-and-major-impact-ck-development.md) — related
+- [Pre-service primary teachers in a four-day block version of a science-and-technology course gained more content knowledge in the short term than those in the weekly version, and gains differed by major only within the block version](course-format-and-major-impact-ck-development.md) — related

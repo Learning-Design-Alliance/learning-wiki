@@ -49,7 +49,5 @@ Observational reflection (SF1 section) on the conditions of teacher support from
 - [ERT teachers recognised the impact of emotion, increased workload, and stretched goodwill on digital learning design and delivery](ert-emotion-workload-goodwill-impact.md) — related
 - [Schools that had previously invested in technology and professional development for digital learning responded more quickly to the shift to online teaching during COVID-19 closures](prior-digital-investment-greater-ert-capacity.md) — related
 - [Level of preparedness was not a direct indicator of a simple transition to ERT](preparedness-not-direct-indicator-ert-transition.md) — related
-- The Covid-19 pandemic increased the design workload of university teachers as they migrated teaching online — related
-- Five themes characterized K-12 teachers' perspectives of the post-COVID 'new normal', including more online or blended learning and uncertainty about what it would look like — related
 - [The shift to e-learning substantially increased instructors' workload and caused psychological stress for a minority of teachers](e-learning-increased-instructor-workload-stress.md) — related
-- The pandemic sharply increased ICT experts' workload, who had to procure, update, and support e-learning platforms and train instructors — related
+- [MEP teacher training was irrelevant for connectivity-poor scenarios 3 and 4, so teachers self-directed their professional development](training-mismatch-rural-scenarios-teacher-self-development.md) — related

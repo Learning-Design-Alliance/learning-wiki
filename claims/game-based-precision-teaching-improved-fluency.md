@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Game-based training with precision teaching improved disaster knowledge and behavioral fluency more than case-based training, with no significant fluency decline at one month
-description: Game-based training with precision teaching improved disaster knowledge and behavioral fluency more than case-based training, with no significant fluency decline at one month
+title: "In a quasi-experimental study reported in a review, nursing students given game-based training with precision teaching scored higher on disaster knowledge and behavioral fluency than students given case-based training, with no significant fluency decline at one month"
+description: "In a quasi-experimental study reported in a review, nursing students given game-based training with precision teaching scored higher on disaster knowledge and behavioral fluency than students given case-based training, with no significant fluency decline at one month"
 id: game-based-precision-teaching-improved-fluency
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 2
 ---
 
-# Game-based training with precision teaching improved disaster knowledge and behavioral fluency more than case-based training, with no significant fluency decline at one month
+# In a quasi-experimental study reported in a review, nursing students given game-based training with precision teaching scored higher on disaster knowledge and behavioral fluency than students given case-based training, with no significant fluency decline at one month
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · review `r2` · `q3`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i?` Game-based training significantly improved knowledge and behavioral fluency compared with case-based training, and the game-based group showed no significant decline between one week and one month while the case-based group declined significantly. [→ Delbene Lara 2026](#delbene-lara-2026)
+`q3 i?` In one quasi-experimental study, the game-based training group scored significantly higher on knowledge and behavioral fluency than the case-based training group, and the game-based group showed no significant decline between one week and one month while the case-based group declined significantly. [→ Delbene Lara 2026](#delbene-lara-2026)
 
 ## Evidence
 
@@ -42,7 +42,7 @@ Quasi-experimental study (Masoumian Hosseini et al. 2022, Iran) of 60 third-year
 > "GBT significantly improved knowledge scores compared with CBT (p < 0.001). Behavioral fluency significantly higher in GBT at 1 week and 1 month post‐intervention (p < 0.001). No significant decline in GBT between 1 week and 1 month (p = 0.056). The CBT group showed a significant performance decline at 1 month (p < 0.0001)."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The review prints telemedicine posttest 8.20 ± 1.34 (n = 44) and in-person 8.69 ± 1.22 (n = 914) with p = 1.0 for the difference; those figures give p of about .02, so the p value looks wrong.
 
 ## Related Claims
 - [Both intervention groups showed significant performance decline from one week to one month post-intervention](both-groups-decline-one-month.md) — related

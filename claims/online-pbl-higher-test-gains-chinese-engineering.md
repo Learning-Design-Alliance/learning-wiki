@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Online PBL produced larger pre-to-post test-score gains than traditional online teaching in a practical Chinese course for engineering students
-description: Online PBL produced larger pre-to-post test-score gains than traditional online teaching in a practical Chinese course for engineering students
+title: "In a practical Chinese course for engineering students, test scores rose significantly from pre-test to post-test with online PBL (+8.27) but not with traditional online teaching (+2.775); the difference in gains was not tested"
+description: "In a practical Chinese course for engineering students, test scores rose significantly from pre-test to post-test with online PBL (+8.27) but not with traditional online teaching (+2.775); the difference in gains was not tested"
 id: online-pbl-higher-test-gains-chinese-engineering
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 2
 ---
 
-# Online PBL produced larger pre-to-post test-score gains than traditional online teaching in a practical Chinese course for engineering students
+# In a practical Chinese course for engineering students, test scores rose significantly from pre-test to post-test with online PBL (+8.27) but not with traditional online teaching (+2.775); the difference in gains was not tested
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2`
@@ -54,3 +54,4 @@ Paired-samples t-tests on a 25-item pre/post achievement test in a one-semester 
 - [The experimental group's post-test mean (6.41) exceeded its pre-test mean (2.28), while the control group moved only from 2.22 to 3.47](dst-flipped-posttest-mean-gain-descriptive.md) — related
 - [The PBL–CBL group's quiz-score improvement from pre- to post-class was significantly larger than the traditional group's in a thyroid nodule course](pbl-cbl-larger-quiz-improvement-than-lecture.md) — a narrower finding that bears on this claim
 - [VR-based simulation of sustainable manufacturing scenarios yields a larger post-test improvement (25%) than traditional instruction (10%) in undergraduate engineering education](vr-treatment-25-percent-posttest-improvement-vs-control.md) — related
+- [PBL produced higher student feedback ratings than traditional teaching on 10 of 11 course-evaluation items among Chinese master's students](pbl-higher-student-feedback-graduate-course-china.md) — related

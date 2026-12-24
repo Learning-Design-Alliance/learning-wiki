@@ -66,6 +66,7 @@ Drawing is a generative activity: constructing an external visual representation
 - [Draw on diagnosed errors and misconceptions to inform the teaching of integration and limits](teach-integration-limits-from-diagnosed-misconceptions.md)
 - [Begin teaching sequences with activities that draw out students' ideas and provide opportunities for expression](draw-out-student-ideas-sequence-start.md)
 - [Charcoal and putty-rubber drawing exercise as an analogy for particle-detector interaction making the invisible visible](charcoal-putty-rubber-detector-analogy.md)
+- [Integrate artistic expression tools in entrepreneurship teaching alongside interdisciplinary activities, flexible tools, active methodologies and constant feedback](artistic-tools-in-entrepreneurship-teaching-strategy.md)
 
 ## Related Elements
 - [Assessment](../elements/assessment.md) — the drawings function as formative assessment evidence

@@ -51,7 +51,6 @@ Five-point Likert scale survey of simulator utility and realism stratified by gr
 - [Experienced participants scored significantly higher than novices on both OSATS and TSMs in simulated crural repair](experienced-outperform-novices-osats-tsm.md) — related
 - [Posttest attitude differences between experimental and control groups did not vary by gender](mesnevi-values-education-no-gender-difference.md) — related
 - [Mann-Whitney U tests found no significant difference between human SP and AI chatbot groups on any survey question](no-significant-difference-human-vs-ai-sp-acceptability.md) — related
-- Experimental and control groups did not differ significantly in TQM perceptions before the training — related
 - [Student perceived-gain responses did not differ significantly between the community-engaged course and the simulated incubator capstone course](no-significant-difference-between-two-el-courses.md) — related
 - [Simulator-trained students rate realism and overall learning experience worse, and both groups accept simulators as a supplement but not a replacement for human training](fatesim-realism-supplement-not-replacement-attitudes.md) — reports the opposite
 - [Assigned leadership did not enhance learning perception: no significant LEQ rating differences except one ownership item](assigned-leadership-no-perception-benefit.md) — related

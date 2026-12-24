@@ -61,7 +61,7 @@ Null findings from the same satisfaction meta-analysis: the ordinary-rating cont
 > "the proportion of students evaluating teaching as ordinary demonstrated no statistically significant difference between 2 groups (RR = 0.72, 95% CI: 0.47∼1.10, P = .13)"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The pooled score outcomes are printed as relative risks (4.84, 1.60, 3.44, 9.13), which test scores cannot give; their intervals are symmetric on the raw scale, so they are almost certainly mean differences mislabelled as RR.
 
 ## Related Claims
 
@@ -70,4 +70,3 @@ Null findings from the same satisfaction meta-analysis: the ordinary-rating cont
 - [Hybrid PBL+LBL pedagogy yields significantly higher comprehensive ability scores than LBL alone](pbl-lbl-hybrid-better-comprehensive-ability.md) — related
 - [Hybrid PBL+LBL pedagogy yields significantly better medical record writing assessment scores than LBL alone](pbl-lbl-hybrid-better-record-writing-scores.md) — related
 - [Hybrid PBL+LBL pedagogy yields significantly better clinical theoretical knowledge assessment scores than LBL alone in Chinese medical students](pbl-lbl-hybrid-better-theory-scores-china.md) — related
-- Students reported significantly higher satisfaction with clinical educator teaching than with peer teaching despite equivalent outcome scores — related

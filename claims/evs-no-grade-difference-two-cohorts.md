@@ -46,7 +46,6 @@ Quasi-experimental comparison of mean grades for two cohorts on the same module 
 
 ## Related Claims
 - [After one year, reading and mathematics software products did not increase or decrease test scores by amounts statistically different from zero](edtech-software-null-average-test-score-effects-year-one.md) — a broader claim this one bears on
-- 88% of engineering students consider EVS appropriate for teaching Mathematics despite the difficulty of writing suitable questions — related
 - [Around 80% of engineering students found EVS handsets useful or very useful for their Mathematics learning](evs-students-rate-handsets-useful.md) — related
 - [Software product effects changed between the first and second year of the study, warranting cohort-level comparison of effectiveness](software-effects-changed-between-cohorts.md) — related
 - [As students' experience with EVS increases across academic years, learning benefits and classroom benefits increase while challenges decrease](evs-experience-trend-over-years.md) — related

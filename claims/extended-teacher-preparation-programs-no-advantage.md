@@ -65,6 +65,5 @@ The same surveys of extended versus traditional programs also measured teacher p
 
 ## Related Claims
 - [Professional learning experiences shift teachers' beliefs away from traditional views toward practice-based science and increase implementation confidence, with gains leveling off after initial workshops](openscied-pd-shifts-teacher-beliefs-confidence.md) — related
-- Educational background relates only to the personal-experiences dimension of AI perception, with master's degree holders scoring higher than bachelor's degree holders — related
 - [Affective characteristics — attitudes and beliefs, emotional responses, and sensitivity to technology gaps — should be taken into account when preparing preservice teachers for digital technology use](affective-dimension-preservice-technology-preparation.md) — related
 - [Review reports that teachers' beliefs, attitudes and TPACK—not AI knowledge alone—mediate AI integration](teacher-beliefs-mediate-ai-integration.md) — related

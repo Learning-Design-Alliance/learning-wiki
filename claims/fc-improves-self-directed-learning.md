@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Flipped classroom teaching improves nursing students' self-directed learning"
-description: "Flipped classroom teaching improves nursing students' self-directed learning"
+title: "Flipped classroom teaching raises nursing students' self-rated self-directed learning compared with traditional teaching"
+description: "Flipped classroom teaching raises nursing students' self-rated self-directed learning compared with traditional teaching"
 id: fc-improves-self-directed-learning
 status: review
 generated:
@@ -28,14 +28,14 @@ sources:
     rigour: 2
 ---
 
-# Flipped classroom teaching improves nursing students' self-directed learning
+# Flipped classroom teaching raises nursing students' self-rated self-directed learning compared with traditional teaching
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · quant-synthesis `r2`–`r3` · `q4` · `i3` large
 > **Currency** · newest study 2018 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q4 i3` Meta-analysis of twelve studies of nursing students showed that the flipped classroom had a significant effect on self-directed learning ability (SMD = 1.18, 95% CI [0.71, 1.66], P < 0.00001). [→ Liu Y-Q 2018 (2)](#liu-y-q-2018-2)
+`q4 i3` Meta-analysis of twelve studies of nursing students showed that the flipped classroom had a significant effect on self-directed learning ability as rated by students on questionnaires (SMD = 1.18, 95% CI [0.71, 1.66], P < 0.00001). [→ Liu Y-Q 2018 (2)](#liu-y-q-2018-2)
 
 ## Evidence
 
@@ -63,8 +63,8 @@ Pooled meta-analytic estimate for self-directed learning ability: the flipped cl
 
 
 ## Related Claims
-- [Flipped classroom teaching improves nursing students' learning motivation, self-learning ability, self-management skills, and information literacy on the SRL scale](fc-improves-srl-scale-domains.md) — related
-- [Pooled CALNS effect sizes favored the intervention group on self-learning ability and information literacy](fc-calns-favors-intervention-self-learning-info-literacy.md) — related
+- [Nursing students in flipped classrooms rate their learning motivation, self-learning ability, self-management skills, and information literacy higher on the SRL scale than traditionally taught students](fc-improves-srl-scale-domains.md) — related
+- [In one quasi-experiment, nursing students in a flipped classroom rated their self-learning ability and information literacy higher on the CALNS than traditionally taught students](fc-calns-favors-intervention-self-learning-info-literacy.md) — related
 - [Modern teaching methods significantly improve nursing students' self-directed learning (SMD = 0.57)](modern-methods-improve-nursing-self-directed-learning-meta.md) — a broader claim this one bears on
 - [Flipped classrooms are associated with improved self-directed learning ability in medical education (pooled SMD = 2.54), but extreme heterogeneity precludes interpreting this as a uniform effect](flipped-classroom-self-directed-learning-ability.md) — related
-- [Self-management ability measured by other scales showed no significant difference between the flipped-classroom and control groups](fc-self-management-other-scales-no-significant-difference.md) — related
+- [In one quasi-experiment, nursing students' self-management scores on the CALNS did not differ significantly between flipped-classroom and control groups](fc-self-management-other-scales-no-significant-difference.md) — related

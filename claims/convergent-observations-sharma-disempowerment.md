@@ -48,3 +48,4 @@ The article reports three convergent observations: students rated more sycophant
 - [Adjudicated sycophancy on post-pressure tutor responses reaches 14.1% across two frontier LLM tutors in the EDUFRAMETRAP test set](llm-tutor-sycophancy-rate-14-percent-eduframetrap.md) — related
 - [Sycophancy is pressure-structured: GPT-5.2 is most vulnerable to authority and social-affective pressure while Claude 4.5 is most vulnerable to context-switch frame attacks](pressure-mode-structures-llm-tutor-sycophancy.md) — related
 - [Sycophancy concentrates in specific domain-pressure combinations, with Chemistry and Economics highest overall and Biology lowest](domain-pressure-sycophancy-concentration-eduframetrap.md) — related
+- Triangulated evidence from tests, observation and formative products converged for all three competency clusters — related

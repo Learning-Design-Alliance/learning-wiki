@@ -48,3 +48,4 @@ Moderation analysis within the full-sample CLMM (N = 713), with the Intervention
 - [GPA and prior topic knowledge do not moderate the performance effect of LLM-assisted self-study](gpa-prior-knowledge-do-not-moderate-llm-gains.md) — related
 - [AI Interaction Competence, not GPA or prior knowledge, is the decisive moderator of LLM-assisted learning gains](aic-moderates-llm-learning-gains.md) — related
 - [Demographic moderators (child gender, parent gender, ethnicity, sample type, socio-economic status) show limited moderating effects on the self-efficacy–partnership association](limited-demographic-moderators.md) — a broader claim this one bears on
+- [The gain in self-reported feeling of learning from a large-group interactive session does not differ detectably by prior achievement](feeling-of-learning-gain-interactive-session-not-moderated-prior-achievement.md) — related

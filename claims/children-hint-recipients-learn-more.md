@@ -49,3 +49,4 @@ Study 1 (N = 253, ages 6–9, science museum) compared children's inferences to 
 - [Older children (around 7–9) infer hint recipients are smarter, whereas younger children (~6) see both groups as equally smart](age-moderates-smartness-inference-help-type.md) — related
 - [Children aged 7–9 give more empowerment help (hints) to competent peers and more non-empowerment help (answers) to incompetent peers](children-differentiate-help-by-peer-competence.md) — related
 - [Children give more disempowering help (right answers) to peers portrayed as incompetent and more empowering help (hints) to competent peers](children-disempowering-help-incompetent-peers.md) — related
+- [Strictly true, ostensibly helpful hints can significantly worsen learning, as when a patch foraging hint about first picks reliably increased regret](true-hints-can-harm-experiential-learning.md) — related

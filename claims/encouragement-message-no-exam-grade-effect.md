@@ -71,3 +71,4 @@ Same crossover field experiment. The article reports “no carry-over effect (β
 - [Encouragement messages produce a small increase in students’ exam motivation (Cohen’s d = 0.066)](encouragement-small-motivation-increase.md) — related
 - [Self-efficacy, but not self-reported strategy use, predicts subsequent exam grades in the university course](self-efficacy-predicts-exam-grades-strategy-use-does-not.md) — related
 - [In the baseline-survey subsample, encouragement raised self-efficacy more for anxious students and for students with low baseline self-confidence](encouragement-self-efficacy-anxious-low-confidence.md) — related
+- [Nursing cohorts given short anatomy videos gained more from the first to the second exam than earlier cohorts without them](exam-gain-greater-intervention-than-control.md) — related

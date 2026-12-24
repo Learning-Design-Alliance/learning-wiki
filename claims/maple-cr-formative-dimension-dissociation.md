@@ -48,5 +48,4 @@ Transcript-based formative assessment summarized across the 26 MAPLE-CR interven
 ## Related Claims
 - [In the voluntary follow-up, within-session gains were positive across all 5 attempts, with CR and aggregate formative scores rising from attempt 1 to 2 but statistically uncertain later trajectories](maple-cr-followup-repeated-use-patterns.md) — related
 - [Automated formative scores showed strong rank-order agreement with blinded expert ratings for participation, reflection, and reasoning dimensions](maple-cr-formative-expert-convergence.md) — related
-- [Learners reported high acceptability of MAPLE-CR, with questionnaire means of 4.19-4.62 on positively worded items but salient cognitive-load concerns](maple-cr-high-acceptability-cognitive-load.md) — related
 - [MAPLE-CR produced greater pretest-to-posttest score gains than case-matched self-study, while the control group also improved significantly](maple-cr-greater-gain-control-also-improved.md) — related

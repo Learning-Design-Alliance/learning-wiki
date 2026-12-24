@@ -53,3 +53,4 @@ Independent-samples t-test comparing composite OSCE scores of male and female gr
 - [Sex, prior training in healthcare and place of study showed no significant influence on OSCE performance](no-sex-prior-training-study-place-effect-osce.md) — reports the opposite
 - [Female students significantly outperform male students on practical skills at 4 months and on communication ratings regardless of group](gender-differences-osce-scores.md) — related
 - [Female participants significantly outperformed male participants in total scores, specimen preparation, and microscopic examination](sex-differences-competency-hainan.md) — related
+- [OSCE gender differences: males scored higher on theory, females scored higher on Medical History Collection, Basic Operational Skills and total OSCE score](osbc-osce-gender-differences.md) — related

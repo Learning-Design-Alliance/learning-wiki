@@ -38,7 +38,7 @@ The article recommends using learners' baseline cognitive characteristics to tai
 
 ## Claims
 
-- [Baseline CTDI-CV total score and five subscales were negatively correlated with CTDI-CV score changes from pre-test to post-test after AIT, in one group with no comparison group, while profession, gender, and open-mindedness showed no correlation.](../claims/baseline-ctdi-subscales-negatively-correlated-ait-gains.md) [+W]
+- [Baseline CTDI-CV total score and six subscales were negatively correlated with CTDI-CV score changes from pre-test to post-test after AIT, in one group with no comparison group, while profession, gender, and open-mindedness showed no correlation.](../claims/baseline-ctdi-subscales-negatively-correlated-ait-gains.md) [+W]
 - [A Random Forest model trained on baseline cognitive profiles classified AIT improvers with validation AUC 0.889 and was selected as the optimal model.](../claims/random-forest-classified-ait-improvers-auc-0889.md) [+W]
 - [Lower baseline truth-seeking was associated with greater CTDI-CV score increases, and higher baseline cognitive maturity was associated with greater CTDI-CV score increases, from pre-test to post-test after AIT in multiple linear regression, in one uncontrolled pre-post study.](../claims/truth-seeking-cognitive-maturity-regression-predictors.md) [+W]
 

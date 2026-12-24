@@ -53,3 +53,4 @@ The review reports a US randomized controlled trial (cited as reference 34, Medi
 - [Burnout affects up to 70% of residents and negatively affects clinical performance and decision-making](resident-burnout-up-to-70-percent-impairs-performance.md) — related
 - [In Study 2, attending a reflection-oriented seminar accompanying an internship was related to a decrease in perceived emotional exhaustion at the end of the semester](reflective-seminar-lowered-emotional-exhaustion.md) — related
 - [The training program decreases emotional exhaustion and depersonalization and increases personal accomplishment on the MBI](teacher-training-decreases-burnout-mbi.md) — related
+- [How much pre-service teachers used a voluntary self-care workbook during an internship did not predict their self-reported well-being, self-care or coping](voluntary-self-care-workbook-use-no-effect-preservice-wellbeing-coping.md) — related

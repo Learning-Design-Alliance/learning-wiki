@@ -45,7 +45,6 @@ Video analysis of a Basic Circuits discussion section shows Adam accepting that 
 
 
 ## Related Claims
-- Michael's classroom talk shows a commitment to external coherence between intuitive physical explanation and mathematical/graphical representations — related
 - [A high-performing engineering student who prioritizes sense-making experiences himself as a marginalized \"fringe\" member of his program because of his epistemological stance](sense-maker-fringe-identity-case.md) — possibly the same claim (merge candidate)
 - [Warrants used in students' math arguments provide explicit evidence of epistemological framing](warrants-evidence-of-epistemological-framing.md) — a broader claim this one bears on
 - [A student's unspoken warrant that mathematics should fit the physical system signals a Physical Mapping framing of math use](physical-mapping-warrant-episode.md) — related

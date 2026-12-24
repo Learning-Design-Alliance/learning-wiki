@@ -46,4 +46,5 @@ Question-type measure from the same controlled CEBLE study involving 30 particip
 
 ## Related Claims
 - [A five-step structured video-based reflection cycle led teachers to produce substantially more new and more specific solutions than a vicarious-reflection control condition](ceble-structured-reflection-more-specific-solutions.md) — possibly the same claim (merge candidate)
-- [Strategy-reflection questions asking why the expert acted produced better learning than case-reflection questions asking what the expert did, especially for low-knowledge students](why-questions-beat-what-questions.md) — related
+- [When students got feedback on their answers, strategy-reflection questions asking why the expert acted produced better learning than case-reflection questions asking what the expert did, especially for low-knowledge students](why-questions-beat-what-questions.md) — related
+- [Nursing students described structured debriefing prompts as steps from what they did to why they did it and how to do better](structured-debriefing-prompt-card-nursing-students-deeper-reflection.md) — related

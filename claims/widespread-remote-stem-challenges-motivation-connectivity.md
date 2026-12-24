@@ -67,16 +67,12 @@ Same survey's technology-access items; 96% of students used home internet access
 ## Related Claims
 - [Maintaining motivation was the most prevalent non-technology challenge students faced learning at a distance](motivation-most-prevalent-remote-challenge.md) — possibly the same claim (merge candidate)
 - [During spring 2020 remote instruction, internet connectivity and hardware/software problems interfered with course participation for large shares of undergraduates](remote-covid-technology-access-problems-widespread.md) — possibly the same claim (merge candidate)
-- Staying motivated was the most prevalent non-technology challenge to completing STEM courses at a distance, reported as a major problem by 45% of students — possibly the same claim (merge candidate)
-- Nearly half of STEM students experienced internet connectivity problems that interfered with course participation after the COVID shift to remote instruction — possibly the same claim (merge candidate)
 - [Staying motivated was the most pervasive challenge of learning remotely, and students missed instructor feedback, peer collaboration, and hands-on experiences](motivation-and-lost-interaction-challenges-remote.md) — possibly the same claim (merge candidate)
 - [The number of challenges a student experienced was strongly associated with post-COVID course satisfaction: 81 percent satisfaction with no challenges versus 32 percent with four or more](challenge-count-associated-satisfaction.md) — related
 - [Hispanic and low-income students reported more challenges and technology problems after the shift online than non-Hispanic White and higher-income peers; rural students did not differ](equity-gaps-online-transition-challenges.md) — related
 - [Technology access problems during the COVID shift were more prevalent among minoritized students and students from lower-income households](covid-stem-tech-access-inequity.md) — related
-- Students attributed online-course problems more to the unplanned move online (45%) than to inherent limitations of online learning (37%) — related
 - [Technical issues (login scanning, internet connectivity, projector setup, and glitches) frustrated students and created a significant barrier to playlist implementation](technical-issues-barrier-playlist-implementation.md) — related
 - [Students identified weaknesses in the AI feedback model: lack of real-time feedback, software/economic access barriers, and occasional incorrect or inconsistent outputs](genai-feedback-weaknesses-realtime-and-errors.md) — related
-- Pedagogical challenges inherent in distance and online learning must be considered in instructional design and software development — a broader claim this one bears on
 - [Most Digital Café participants had home Internet but no one to help with everyday computer learning needs](cafe-participants-home-internet-no-help.md) — related
 - [The COVID-19 pandemic pushed institutions globally to abruptly shift instruction digital](covid-19-abrupt-digital-shift-instruction.md) — related
 - [STEM faculty implemented the five inquiry phases online during COVID-19 emergency remote teaching](faculty-implemented-inquiry-phases-online-covid.md) — related
@@ -95,3 +91,4 @@ Same survey's technology-access items; 96% of students used home internet access
 - [Distance learners report similar satisfaction to face-to-face learners but nearly half cite visuospatial and connectivity difficulties](dl-suturing-satisfaction-visuospatial-difficulties.md) — related
 - [Technical issues were among the most common barriers to remote facilitation, and technical problems declined after the first session](technical-issues-barrier-remote-facilitation.md) — related
 - [Digital NCD education faces implementation challenges including time constraints, outdated hardware, connectivity limits and low uptake](digital-hpe-implementation-challenges.md) — related
+- [TSCL implementation faced connectivity barriers, data access problems and uneven online participation, though most learners wanted continued exposure](tscl-connectivity-barriers.md) — related

@@ -17,7 +17,7 @@ sources:
 # Blended BOPPPS–SPOC training program for ultrasound-guided spinal anesthesia
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 3 claims (3 for) · 1 study (1 causal), `q3` · 0 of 1 report an effect size · 3 claims rest on one study
+> **Evidence** · 2 claims (2 for) · 1 study (1 causal), `q3` · 0 of 1 report an effect size · 2 claims rest on one study
 
 ## Description
 A blended continuing-education program for ultrasound-guided spinal anesthesia combining online components with BOPPPS-structured offline sessions. 'A private online WeChat group was created to provide online learning support monitored by 2 tutors and for peer discussion'; trainees completed pre-assessment, studied shared PPT materials and operation videos, joined online discussion, then attended offline sessions with clinical scenarios, tutor-led theory, 3D anatomy software, and simulated skills training.
@@ -40,7 +40,6 @@ A blended continuing-education program for ultrasound-guided spinal anesthesia c
 ### Claims
 - [Blended Boppps Spoc Higher Theoretical Scores](../claims/blended-boppps-spoc-higher-theoretical-scores.md) [+M]
 - [Blended Boppps Spoc Shorter Operation Time](../claims/blended-boppps-spoc-shorter-operation-time.md) [+M]
-- [High Satisfaction Blended Boppps Spoc Training](../claims/high-satisfaction-blended-boppps-spoc-training.md) [+M]
 
 ## Patterns Used
 - [BOPPPS (Bridge-In, Objectives, Pre-Assessment, Participatory Learning, Post-Assessment, Summary)](../patterns/boppps.md): structures its offline sessions as a BOPPPS loop — pre-assessment of entering knowledge, tutor-led theory, participatory work on clinical scenarios with 3D anatomy and simulated skills practice, then post-assessment and summary — to teach ultrasound-guided spinal anesthesia

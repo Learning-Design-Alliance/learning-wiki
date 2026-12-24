@@ -60,7 +60,6 @@ PLS-SEM structural model with the three psychological needs, measured after the 
 - [CHAT analysis identified three Type 2 secondary contradictions whose operation through psychological need frustration explained motivational decline despite growing competence](type2-contradictions-thwart-sdt-needs.md) — related
 - [Competence need satisfaction is the strongest psychological-need predictor of students' self-determined motivation types](competence-strongest-need-predictor-student-motivation.md) — related
 - [In EERs, autonomy, competence, and relatedness are each supported by specific design features per self-determination theory](eer-sdt-needs-design-features.md) — related
-- Self-determination theory grew incrementally by adding mini-theories as evidence accumulated — related
 - [Competence is the only SDT need that ChatGPT learning activities satisfy across all three SRL phases; relatedness and autonomy are not adequately satisfied at every phase.](competence-only-need-satisfied-all-srl-phases.md) — related
 - [A three-round Delphi process with 36 Hong Kong school teachers reached consensus on 20 ChatGPT-based learning activities that satisfy SDT needs and foster SRL phases.](delphi-consensus-20-chatgpt-learning-activities.md) — related
 - [Basic psychological needs positively predict college students' academic self-efficacy](bpn-predict-academic-self-efficacy.md) — related
@@ -70,3 +69,4 @@ PLS-SEM structural model with the three psychological needs, measured after the 
 - [The P4C intervention showed no significant effect on competence, relatedness, or total need satisfaction](p4c-no-effect-competence-relatedness-need-satisfaction.md) — related
 - [Satisfaction of the need for competence does not incrementally predict work engagement beyond autonomy and relatedness](competence-no-incremental-engagement.md) — related
 - [Basic psychological need effects appeared in 46.6% of reviewed interventions, spanning satisfaction, thwarting, and support of competence, autonomy, and relatedness](bpn-effects-school-pa-interventions.md) — related
+- [Basic psychological need satisfaction predicted intrinsic motivation in AI-mediated vocabulary learning, with competence the strongest predictor](sdt-needs-predict-intrinsic-motivation-ai-vocabulary.md) — related

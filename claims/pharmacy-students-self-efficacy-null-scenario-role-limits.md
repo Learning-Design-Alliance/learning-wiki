@@ -46,7 +46,6 @@ The review reports this second-hand from Jung et al. (2020), a pre- and post-pro
 
 ## Related Claims
 - [Quasi-experimental Korean simulation-based IPE studies show mixed effectiveness: positive effects in Jeon (2022), environment-dependent effects in Jung et al. (2020), and null changes in Park and Park (2021)](korean-sim-ipe-quasi-experimental-mixed-effectiveness.md) — a broader claim this one bears on
-- Simulation-based IPE research in South Korea consists of ten studies concentrated on undergraduate nursing and medical students, with interventions lasting 2 hours to 2 weeks — related
 - [Engagement and satisfaction with active learning vary by professional group, with nursing and pharmacy learners reporting more positive experiences than medical learners](population-by-method-interaction-engagement.md) — related
 - [Team-based interprofessional simulation sessions were associated with 92% of respondents reporting increased interprofessional understanding and an average 18% rise in team performance scores](interprofessional-team-simulation-gains.md) — related
 - [Active learning is reported to increase students' self-efficacy (review-attributed)](active-learning-increases-math-self-efficacy-indonesia.md) — related

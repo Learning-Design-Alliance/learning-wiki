@@ -66,4 +66,3 @@ Structural equation models for Study 2 controlling for latent SES, with good-to-
 ## Related Claims
 - [Psychological well-being of accelerated high-potential participants was above national probability-sample averages at age 50](accelerated-youth-wellbeing-above-norms.md) — related
 - [Academic acceleration does not covary with age-50 psychological well-being in intellectually precocious youth followed over 35 years](acceleration-no-age50-wellbeing-decrement-study1.md) — related
-- The null acceleration–well-being relationship in Study 1 holds when SES is controlled in a latent structural equation model — related

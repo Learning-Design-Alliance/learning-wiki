@@ -46,6 +46,5 @@ Narrative review synthesis of the selection literature comparing strategy effect
 
 ## Related Claims
 - [SJT reductions in subgroup differences depend on the subgroup of interest: Asians score lower than Whites on SJTs but higher on cognitive ability](sjt-differences-depend-on-subgroup.md) — related
-- Assessing the full range of KSAOs is the only effective strategy that does not also reduce validity — related
 - [Constructed response formats sharply reduce White–Black subgroup differences on cognitive ability tests relative to multiple choice](constructed-response-reduces-white-black-differences.md) — a narrower finding that bears on this claim
 - [Subgroup analyses show the largest SJT ethnicity gap is White–Asian whereas the largest cognitive-test gap is White–Black](sjt-cognitive-ethnicity-subgroup-patterns-differ.md) — a narrower finding that bears on this claim

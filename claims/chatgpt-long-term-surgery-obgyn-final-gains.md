@@ -10,10 +10,10 @@ generated:
 evidence_strength: moderate
 newest_evidence: 2024
 sources:
-  - id: de-azevedo-cardoso-taiane-2024
+  - id: gan-et-al-2024
     resource: "https://doi.org/10.2196/57037"
-    title: "de Azevedo Cardoso Taiane, Eysenbach Gunther, Liao Zhifeng, Tang Fu, Gan Wenyi, Ouyang Jianfeng, Li Hua, Xue Zhaowen, Zhang Yiming, Dong Qiu, Huang Jiadong, Zheng Xiaofei, Zhang Yiyi. (2024). Integrating ChatGPT in Orthopedic Education for Medical Undergraduates: Randomized Controlled Trial. Journal of Medical Internet Research. https://doi.org/10.2196/57037"
-    author: de Azevedo Cardoso Taiane, Eysenbach Gunther, Liao Zhifeng, Tang Fu, Gan Wenyi, Ouyang Jianfeng, Li Hua, Xue Zhaowen, Zhang Yiming, Dong Qiu, Huang Jiadong, Zheng Xiaofei, Zhang Yiyi
+    title: "Gan, W., Ouyang, J., Li, H., Xue, Z., Zhang, Y., Dong, Q., Huang, J., Zheng, X., & Zhang, Y. (2024). Integrating ChatGPT in Orthopedic Education for Medical Undergraduates: Randomized Controlled Trial. Journal of Medical Internet Research. https://doi.org/10.2196/57037"
+    author: "Gan, W., Ouyang, J., Li, H., Xue, Z., Zhang, Y., Dong, Q., Huang, J., Zheng, X., & Zhang, Y."
     q: 3
     i: "?"
     kind: causal
@@ -27,13 +27,13 @@ sources:
 > **Currency** · newest study 2024 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i?` The ChatGPT group scored significantly higher than the control group on final examinations in surgery (mean 4.00, SD 1.72; P=.02) and obstetrics and gynecology (mean 3.45, SD 1.68; P=.04). [→ de Azevedo Cardoso Taiane 2024](#de-azevedo-cardoso-taiane-2024)
+`q3 i?` The ChatGPT group scored significantly higher than the control group on final examinations in surgery (mean 4.00, SD 1.72; P=.02) and obstetrics and gynecology (mean 3.45, SD 1.68; P=.04). [→ Gan et al. 2024](#gan-et-al-2024)
 
 ## Evidence
 
-### de Azevedo Cardoso Taiane 2024
+### Gan et al. 2024
 
-de Azevedo Cardoso Taiane, Eysenbach Gunther, Liao Zhifeng, Tang Fu, Gan Wenyi, Ouyang Jianfeng, Li Hua, Xue Zhaowen, Zhang Yiming, Dong Qiu, Huang Jiadong, Zheng Xiaofei, Zhang Yiyi. (2024). Integrating ChatGPT in Orthopedic Education for Medical Undergraduates: Randomized Controlled Trial. Journal of Medical Internet Research. https://doi.org/10.2196/57037
+Gan, W., Ouyang, J., Li, H., Xue, Z., Zhang, Y., Dong, Q., Huang, J., Zheng, X., & Zhang, Y. (2024). Integrating ChatGPT in Orthopedic Education for Medical Undergraduates: Randomized Controlled Trial. Journal of Medical Internet Research. https://doi.org/10.2196/57037
 
 `q3 · i?` · `causal · r2`
 
@@ -42,9 +42,9 @@ Long-term follow-up: final examination scores for internal medicine, surgery, pe
 > "the ChatGPT-assisted participants scored higher on the final examinations in surgery (mean 4.00, SD 1.72; P=.02), internal medicine (mean 0.23, SD 1.58; P=.88), obstetrics and gynecology (mean 3.45, SD 1.68; P=.04), and infectious diseases (mean 1.60, SD 1.75; P=.36) than the control group"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The ChatGPT group's orthopedics mean is 141.20 (SD 26.68) in the abstract but 138.46 (SD 26.97) in the results; the printed difference of 10.40 fits only the abstract's figure.
 
 ## Related Claims
 - [Differences in internal medicine, infectious diseases, pediatrics, and total final examination scores are not statistically significant](chatgpt-final-exams-null-subjects.md) — related
-- [ChatGPT-assisted students score higher than controls on the orthopedics examination after a 2-week intervention](chatgpt-group-higher-orthopedics-test-score.md) — related
+- [Medical students who reviewed with ChatGPT for a week scored higher on an orthopedics examination than students who reviewed with the internet](chatgpt-group-higher-orthopedics-test-score.md) — related
 - [Japan-trained residents scored higher in the Surgery (p = 0.007) and Obstetrics and Gynecology (p = 0.002) fields, an exploratory finding](gm-ite-surgery-obgyn-japan-higher.md) — related

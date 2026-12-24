@@ -46,10 +46,7 @@ Thematic finding from nine studies in the review indicating the importance of tr
 
 
 ## Related Claims
-- Health system factors are the most important determinants of CHW performance in malaria programs — a broader claim this one bears on
-- Large population coverage and multiple tasks are associated with poor CHW performance, though integrated multitasking can be sustained with support — related
 - [Community health workers trained for half a day with a job-aid maintained or improved correct performance of critical malaria RDT steps over 12 months of community practice](chws-retain-rdt-critical-step-skills-12-months.md) — related
 - [Community health workers trained to conduct malaria RDTs maintain overall competency over 12 months, with accuracy-step error rates halved and no significant decline in total or safety step performance](chw-rdt-competency-maintained-12-months.md) — related
 - [Time since training and CHW age were significantly associated with perfect performance on critical RDT steps in GEE regression](time-and-age-predict-critical-step-perfection.md) — related
 - [One-day RDT training produced sustained practical competence in lower-level health workers six weeks post-training](one-day-rdt-training-competence-six-weeks.md) — related
-- Continuous supplies, adequate funding, and remuneration are cardinal for CHW motivation and success — related

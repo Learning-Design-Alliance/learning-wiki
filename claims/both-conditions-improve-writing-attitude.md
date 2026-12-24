@@ -46,5 +46,4 @@ MANOVA on the five-section attitude questionnaire posttest for both groups (n = 
 
 ## Related Claims
 - [The process-based intervention significantly improved students' perceptions toward the writing process, while control-group perceptions stayed unchanged](process-approach-improves-perceptions-writing-process.md) — related
-- [Peer-assisted mediation within dynamic assessment produced significantly greater writing development than tutor-intervention for intermediate EFL learners.](peer-mediation-beats-tutor-intervention-writing.md) — related
-- [The peer-assisted mediation group outperformed the tutor-intervention group across the ten treatment-session writing assignments.](peer-mediation-outperformed-across-sessions.md) — related
+- [A peer-assisted mediation class scored higher than a tutor-intervention class on a writing posttest, but it had also started higher](peer-mediation-beats-tutor-intervention-writing.md) — related

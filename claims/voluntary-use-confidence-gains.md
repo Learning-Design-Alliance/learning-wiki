@@ -65,3 +65,5 @@ Secondary outcome analysis in the RCT. Confidence gains were largest in instruct
 
 ## Related Claims
 - [Learning-oriented prompting gains scaled monotonically with the designed ICAP engagement level of the instruction](prompting-gains-scale-icap-engagement.md) — related
+- [Confidence gains were larger in the instructed conditions and correlated with prompting skill gains, but did not spill over into final examination performance](prompting-confidence-gains-track-skill-not-exam.md) — related
+- [Students in every condition reported using pedagogical prompting more than once per week over six weeks, with the brief-reminder group reporting more use than the component-selection group](voluntary-pedagogical-prompting-use-sustained.md) — possibly the same claim (merge candidate)

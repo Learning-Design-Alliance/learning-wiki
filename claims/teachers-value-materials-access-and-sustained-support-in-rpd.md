@@ -50,3 +50,5 @@ Phenomenological interview study with 13 high school physics teachers from the f
 - [Micro-credentials incorporate prominent features of effective professional development: they are content-focused, job-embedded, and incorporate active learning](micro-credentials-features-of-effective-professional-development.md) — related
 - [Coaching is more effective when it is job-embedded with frequent face-to-face interaction between coach and teacher](job-embedded-coaching-active-learning.md) — related
 - [Flexibility in uptake and implementation of university materials was a responsive feature that gave teachers agency to adopt resources at their own pace](flexibility-in-uptake-gives-teachers-agency.md) — related
+- [Interviews highlighted the value of tangible materials, repeatable instructions, and teacher guidance in the SSB](ssb-interviews-tangible-repeatable-guidance.md) — related
+- [Students valued organizational features consistently, with the calendar universally recognized as the most useful feature](calendar-most-useful-feature-tiria.md) — related

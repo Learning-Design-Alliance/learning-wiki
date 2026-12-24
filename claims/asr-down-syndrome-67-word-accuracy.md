@@ -46,5 +46,5 @@ The white paper attributes this evaluation to Cibrian et al. (2025), reported as
 
 
 ## Related Claims
-- [Interaction relying only on children's speech remains out of reach for current speech recognition engines under realistic interaction conditions](child-speech-recognition-out-of-reach.md) — related
+- [A 2017 evaluation concluded that interaction relying only on children's speech was out of reach for speech recognition engines under realistic interaction conditions](child-speech-recognition-out-of-reach.md) — related
 - [There are more AI tools for Down syndrome than evidence of their effectiveness: several adaptive platforms stop at usability without measuring learning](tools-outweigh-effectiveness-evidence.md) — related

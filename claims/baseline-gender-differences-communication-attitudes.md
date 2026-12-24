@@ -64,7 +64,6 @@ Baseline t-tests on EHC-PS dimensions; Table 3 prints Cohen's d = 0.22 for infor
 
 
 ## Related Claims
-- Female dentists show higher MID skills and attitudes scores than male dentists — related
 - [Gender differences in AI perception scores appear only in the overall score and attitudes dimension, with males scoring higher](gender-differences-ai-perceptions-limited-dimensions.md) — related
 - [Female students report higher job finding anxiety, AI anxiety, and negative AI attitudes than male students](female-students-higher-ai-and-job-anxiety.md) — related
 - [Nursing students' communication self-efficacy rose significantly from pre-test to post-test after a standardised patient simulation programme for chronicity and end-of-life scenarios, in one uncontrolled pre-post study](sp-simulation-improves-communication-self-efficacy-nursing.md) — related

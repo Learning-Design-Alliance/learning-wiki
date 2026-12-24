@@ -42,7 +42,7 @@ Random-effects meta-analysis of 17 randomized controlled trials in undergraduate
 > "A meta-analysis of 17 studies comprising 1,505 students was conducted to examine the effects of gamified clinical skill learning on knowledge acquisition. The random-effects model revealed a pooled standardized mean difference of 0.81 (95% CI [0.55, 1.07], p<.001)"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The flipped-classroom subgroup prints SMD = 1.62, 95% CI [0.18, 3.43] but the text says the interval crosses zero; 1.62 is the midpoint of [-0.18, 3.43], so a minus sign was probably dropped.
 
 ## Related Claims
 - [Gamified clinical skill learning produces the largest effects on skill performance, with very high between-study heterogeneity](gamified-learning-skill-performance-largest-effect.md) — related
@@ -52,5 +52,4 @@ Random-effects meta-analysis of 17 randomized controlled trials in undergraduate
 - [Gamified flipped classroom/animation knowledge effects are inconclusive due to few studies and extreme heterogeneity](gamified-flipped-classroom-inconclusive-knowledge.md) — a narrower finding that bears on this claim
 - [Gamified web and mobile learning show moderate knowledge effects with greater variability than serious games](gamified-web-mobile-moderate-knowledge-effects.md) — a narrower finding that bears on this claim
 - [E‐learning produces a pooled normalized knowledge gain of 26.8% in undergraduate ENT education, classified as low gain](elearning-ent-pooled-normalized-gain-26-8.md) — related
-- Knowledge acquisition is the most frequently examined outcome of asynchronous e-learning for clinical nurses — related
 - [Gamified flipped classroom significantly improved nursing students' fundamental skills knowledge across all timepoints](gamified-fc-improves-skills-knowledge.md) — a narrower finding that bears on this claim

@@ -45,11 +45,7 @@ Correlational analysis (Spearman's rho, Table 3) of motivation dimensions agains
 
 
 ## Related Claims
-- Stepwise regressions: demotivation is explained by fat mass, academic performance and category, and external regulation by academic performance — related
 - [Higher health-related quality of life correlates strongly negatively with academic burnout, and motivation dimensions correlate positively with academic success](hrqol-burnout-motivation-correlations-nursing.md) — reports the opposite
 - [Autonomous or intrinsic motivation is positively associated with academic performance, while controlled or extrinsic motivation shows minimal or negative associations](autonomous-motivation-positive-controlled-motivation-not.md) — reports the opposite
-- Intrinsic motivation to achievement correlates positively with weight and height, and demotivation correlates positively with fat mass — related
 - [U16 soccer players show significantly lower intrinsic motivation and higher demotivation in the precompetitive context than at baseline training](precompetition-lowers-intrinsic-motivation-u16-soccer.md) — related
 - [An education-themed movie significantly improves teacher candidates' extrinsic motivation external regulation dimension of academic motivation](edu-themed-movie-extrinsic-external-regulation-significant.md) — reports the opposite
-- External regulation and amotivation toward PE are strongly positively correlated with each other after the Service-Learning intervention — related
-- [Higher overall motivation was related to lower social justice awareness, and externally regulated motivation was negatively related to attitudes toward Mathematics](higher-motivation-lower-social-justice-awareness.md) — related

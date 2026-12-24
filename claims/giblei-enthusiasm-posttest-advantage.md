@@ -1,7 +1,7 @@
 ---
 type: claim
-title: GIBLEI increased enthusiasm toward biology more than traditional laboratory instruction
-description: GIBLEI increased enthusiasm toward biology more than traditional laboratory instruction
+title: "GIBLEI students reported higher enthusiasm toward biology at posttest than students in traditional laboratory instruction"
+description: "GIBLEI students reported higher enthusiasm toward biology at posttest than students in traditional laboratory instruction"
 id: giblei-enthusiasm-posttest-advantage
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 1
 ---
 
-# GIBLEI increased enthusiasm toward biology more than traditional laboratory instruction
+# GIBLEI students reported higher enthusiasm toward biology at posttest than students in traditional laboratory instruction
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2` · `i3` large
@@ -42,11 +42,13 @@ Welch's t-test on posttest enthusiasm dimension scores in the quasi-experiment f
 > "the EG reported a significantly higher mean score (M = 4.88, SD = 0.14) compared to the CG (M = 4.30, SD = 0.52). The difference was statistically significant (t = 5.842, p = 0.000002), with a very large effect size (d = 1.69)"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Table 2 cannot be right: the GIBLEI group's biology-as-a-process pretest mean is 3.82, but its male and female means are 2.70 and 3.75. The text on Table 4 (correlations stronger in the GIBLEI group) also disagrees with the table.
 
 ## Related Claims
-- [GIBLEI produced its largest effect on understanding biology as a process](giblei-biology-as-process-posttest-advantage.md) — related
+- [GIBLEI students' largest attitude advantage over traditionally taught students was on viewing biology as a process](giblei-biology-as-process-posttest-advantage.md) — related
 - [GIBLEI did not significantly change students' views of biology as a career](giblei-career-attitude-non-significant.md) — related
-- [Guided inquiry-based laboratory instruction (GIBLEI) produced significantly higher overall attitudes toward biology than traditional laboratory instruction among Ethiopian grade 10 students](giblei-overall-attitude-posttest-advantage.md) — related
+- [Ethiopian grade 10 students taught with guided inquiry-based laboratory instruction (GIBLEI) reported significantly more positive overall attitudes toward biology than those in traditional laboratory instruction](giblei-overall-attitude-posttest-advantage.md) — related
 - [Overall attitudes improved significantly within the GIBLEI group from pretest to posttest but remained unchanged within the traditional-instruction group](giblei-prepost-attitude-gain-control-stagnation.md) — related
-- [GIBLEI promoted gender equity in biology attitudes while gender gaps persisted under traditional instruction](giblei-gender-equity-in-attitudes.md) — related
+- [Male and female students held similar overall biology attitudes both before and after GIBLEI, while the female advantage already present in the traditional group persisted](giblei-gender-equity-in-attitudes.md) — related
+- [Students using the inquiry laboratory manual showed a significantly more positive attitude toward biology after the intervention than the control group](inquiry-manual-improves-biology-attitude.md) — related
+- [Students using the inquiry laboratory manual showed significantly higher interest in biology after the intervention than the control group](inquiry-manual-improves-biology-interest.md) — related

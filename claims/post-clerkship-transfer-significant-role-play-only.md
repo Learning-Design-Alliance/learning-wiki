@@ -47,4 +47,4 @@ Post-clerkship mini-OSCE used a new scenario differing in the SP's motivational 
 ## Related Claims
 - [Post-intervention OSCE scores and smoking-knowledge scores do not differ significantly between the SP module and the peer role-play module](no-difference-between-sp-and-role-play-osce-knowledge.md) — related
 - [Fourth-year medical students' OSCE tobacco-cessation counseling scores rose significantly from baseline to post-intervention within both the SP and peer role-play groups](sp-and-role-play-modules-increase-osce-counseling-scores.md) — related
-- [Student self-confidence is higher after the SP module than after the peer role-play module (d = 0.37)](sp-module-higher-self-confidence-than-role-play.md) — related
+- [Students' self-rated counseling confidence was higher in the SP group than in the peer role-play group after the modules (d = 0.37), but it had also been higher before them](sp-module-higher-self-confidence-than-role-play.md) — related

@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "VR instruction raises cultural cognition scores about Nanjing brocade to 87.4 points, 1.84 times the control group's 47.6"
-description: "VR instruction raises cultural cognition scores about Nanjing brocade to 87.4 points, 1.84 times the control group's 47.6"
+title: "Learners taught weaving in VR scored 87.4 of 100 on a questionnaire about Nanjing brocade culture and technique, against 47.6 for orally taught learners"
+description: "Learners taught weaving in VR scored 87.4 of 100 on a questionnaire about Nanjing brocade culture and technique, against 47.6 for orally taught learners"
 id: vr-weaving-cultural-cognition-gain
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 1
 ---
 
-# VR instruction raises cultural cognition scores about Nanjing brocade to 87.4 points, 1.84 times the control group's 47.6
+# Learners taught weaving in VR scored 87.4 of 100 on a questionnaire about Nanjing brocade culture and technique, against 47.6 for orally taught learners
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q3`
@@ -43,9 +43,9 @@ Cultural awareness was measured with a self-administered 25-question questionnai
 > "The cultural cognition score of 87.4 was 1.84 times that of the control groups 47.6."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Table 3 does not reproduce the printed totals: 1,103 of 1,200 is 91.9%, not 91.5%, and the five units' recommendation rates average about 94%, not 96.2%.
 
 ## Related Claims
-- [VR-based training reduces Nanjing brocade weaving skill mastery time by 64.9% compared with oral master-apprentice instruction](vr-weaving-training-shortens-mastery-time.md) — related
-- [Normalized gain for the VR class was 0.5 (medium category) versus 0.2 (low category) for the conventional class](vr-medium-n-gain-medium-vs-control-low.md) — related
+- [VR-taught learners mastered basic Nanjing brocade weaving skills in 64.9% less time than learners taught orally by a master](vr-weaving-training-shortens-mastery-time.md) — related
+- [Normalized gain for the VR class was 0.5 (medium category) and was low for the conventional class, printed as 0.2 in the text and 0.02 in the table](vr-medium-n-gain-medium-vs-control-low.md) — related
 - [VR-trained learners reach a 92.3% operational accuracy rate in weaving tasks, 13.7 percentage points above orally taught controls](vr-weaving-higher-operational-accuracy.md) — related

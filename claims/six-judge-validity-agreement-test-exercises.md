@@ -46,7 +46,6 @@ Validity study of the second edition's forty exercises: six judges (philosophy, 
 
 
 ## Related Claims
-- Five judges classifying 63 test units reached average inter-judge correlation of 0.542 ± 0.019 on the two scales — related
 - [Judging learning-objective alignment of generated MCQs is more subjective than answering them, with only moderate human agreement](lo-alignment-judgment-more-subjective-than-answering.md) — related
 - [LLM-as-judge automated evaluation can achieve human-level agreement when carefully validated](llm-as-judge-human-level-agreement-with-validation.md) — a broader claim this one bears on
 - [The second edition was tried with 140 grade and 141 high school pupils; seven exercises were discarded, and about 1800 grade pupils took the final test in May 1917](test-administration-140-141-pupils-1800-may-1917.md) — related

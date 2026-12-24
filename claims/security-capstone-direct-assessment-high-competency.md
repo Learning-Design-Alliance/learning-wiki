@@ -64,4 +64,3 @@ Following the direct assessment deliberation, the committee identified an action
 
 
 ## Related Claims
-- Pre/post survey assessment of the MS CIS IT Project Management program was followed by curriculum changes including a new Agile Software Development course — related

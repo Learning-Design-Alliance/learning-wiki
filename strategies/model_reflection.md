@@ -86,6 +86,7 @@ Reflection is a skill that must be demonstrated before it can be internalized; o
 - [Include self and collaborative reflection in future PBL research and practice to evaluate students’ own learning and progress](pbl-self-collaborative-reflection-emphasis.md)
 - [Weekly Thinking Science lesson routine for pre-service teachers: work the lesson as students, then metacognitive discussion, activity design, and written reflection](thinking-science-preservice-weekly-routine.md)
 - [Share stepwise performance visualizations with students to support self-directed learning and reflection](student-facing-provenance-visualizations-self-directed-learning.md)
+- [Model metacognitive thinking explicitly in chemistry teaching through think-aloud modelling, reflective journals, self-questioning, concept mapping, and retrieval practice](explicit-metacognition-strategies-chemistry.md)
 
 ## Examples
 - A teacher educator reflects on a workshop session and shares journal excerpts with teacher candidates, annotating where she noticed a missed question or revised an assumption.

@@ -17,7 +17,7 @@ sources:
 # Incorporate cooperative tactical volleyball training into school physical education as a psychosocial development activity
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 3 claims (3 for) · 1 study (1 causal), `q3` · 1 of 1 report an effect size · 3 claims rest on one study
+> **Evidence** · 2 claims (2 for) · 1 study (1 causal), `q3` · 1 of 1 report an effect size · 2 claims rest on one study
 
 ## Description
 The authors recommend incorporating team-based cooperative volleyball activities into school PE programs as a natural, non-stigmatized way to develop children's interpersonal skills, noting that volleyball "has minimal equipment requirements, and allows for adaptation to both physical and cognitive characteristics of children". The strategy rests on the program's demonstrated 12-week effects and its safety record under professional supervision.
@@ -42,7 +42,6 @@ The authors recommend incorporating team-based cooperative volleyball activities
 
 - [Cooperative tactical volleyball training reduces both fear of negative evaluation and social avoidance and distress more than standard physical education](../claims/cvc-training-reduces-fne-and-sad.md) [+M]
 - [A 12-week collective volleyball cooperative tactical training program reduces total social anxiety in school-aged children more than standard physical education](../claims/cvc-training-reduces-total-social-anxiety.md) [+M]
-- [Collective volleyball cooperative tactical training was safely delivered with no major side effects and no attrition over 12 weeks](../claims/cvc-training-safety-and-acceptability.md) [+M]
 
 ## Related Strategies
 - 

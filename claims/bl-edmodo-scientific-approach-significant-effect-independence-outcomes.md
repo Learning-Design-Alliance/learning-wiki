@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Blended learning with an Edmodo-assisted scientific approach has a significant effect on grade VIII students' independence and science learning outcomes, better than conventional learning"
-description: "Blended learning with an Edmodo-assisted scientific approach has a significant effect on grade VIII students' independence and science learning outcomes, better than conventional learning"
+title: "Grade VIII students taught with Edmodo-assisted blended learning and a scientific approach ended with higher self-rated independence and science test scores than conventionally taught classes"
+description: "Grade VIII students taught with Edmodo-assisted blended learning and a scientific approach ended with higher self-rated independence and science test scores than conventionally taught classes"
 id: bl-edmodo-scientific-approach-significant-effect-independence-outcomes
 status: review
 generated:
@@ -36,7 +36,7 @@ sources:
     rigour: 2
 ---
 
-# Blended learning with an Edmodo-assisted scientific approach has a significant effect on grade VIII students' independence and science learning outcomes, better than conventional learning
+# Grade VIII students taught with Edmodo-assisted blended learning and a scientific approach ended with higher self-rated independence and science test scores than conventionally taught classes
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (3 entries) · causal `r2` · `q2`
@@ -44,8 +44,8 @@ sources:
 > **Design limits** · Simanjuntak 2023: the intervention came bundled with another change; groups were assigned but students were analysed as independent · Simanjuntak 2023 (2): groups were assigned but students were analysed as independent · Simanjuntak 2023 (3): groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-11)
 
 ## Subclaims
-`q2 i?` Posttest MANOVA in both schools showed a significant effect of the blended learning application on independence and learning outcomes, with all four multivariate tests at Sig. .000. [→ Simanjuntak 2023](#simanjuntak-2023)
-`q2 i?` The experimental class was better than the conventional class on independence and learning outcomes. [→ Simanjuntak 2023 (3)](#simanjuntak-2023-3)
+`q2 i?` Posttest MANOVA in both schools showed a significant difference between the blended learning and conventional classes on self-rated independence and learning outcomes, with all four multivariate tests at Sig. .000. [→ Simanjuntak 2023](#simanjuntak-2023)
+`q2 i?` The blended learning class scored higher than the conventional class on self-rated independence and on the science test. [→ Simanjuntak 2023 (3)](#simanjuntak-2023-3)
 
 ## Evidence
 
@@ -85,5 +85,5 @@ Findings-section contrast naming both conditions: BL with the Edmodo-assisted sc
 ## Related Claims
 - [Students' learning independence correlates positively with science learning outcomes (r = 0.563 school A; r = 0.717 school B)](independence-outcomes-positive-correlation-grade-viii-medan.md) — related
 - [Normalized gains in independence and learning outcomes are higher in the Edmodo blended-learning experiment class than the control class in both schools](edmodo-bl-n-gain-experiment-higher-than-control.md) — possibly the same claim (merge candidate)
-- [Conventional-learning outcome gains were better on formula application (C3) and very low on analysis, evaluation and creation (C4-C6)](conventional-learning-n-gain-best-c3-low-c4-c6.md) — related
+- [Under conventional teaching, science gains were smallest on the evaluating and creating items (normalized gains of 23-36%)](conventional-learning-n-gain-best-c3-low-c4-c6.md) — related
 - [EFL students taught paragraph writing with Edmodo as a blended follow-up tool outperformed traditionally taught peers on post-test paragraph writing](edmodo-blended-improves-efl-paragraph-writing.md) — related

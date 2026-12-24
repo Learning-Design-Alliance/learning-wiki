@@ -9,7 +9,7 @@ generated:
   at: 2026-10-11
 evidence_strength: moderate
 newest_evidence: 2026
-source_checked: 2026-11-05
+source_checked: 2026-12-23
 sources:
   - id: elaheh-sanoubari-2026
     resource: "https://doi.org/10.48550/arxiv.2604.00300"
@@ -33,7 +33,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · design `r2` · `q2`
-> **Currency** · newest study 2026 · checked against its sources 2026-11-05 (automated, 2 of 2 entries) · not reviewed by a person
+> **Currency** · newest study 2026 · checked against its sources 2026-12-23 (automated, 2 of 2 entries) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` 94% of participants (17 of 18) felt sad for the victim robot JITTER after watching the bullying scene. [→ Elaheh Sanoubari 2026](#elaheh-sanoubari-2026)
@@ -70,7 +70,6 @@ Thematic analysis of Phase 2 reflection prompts on why the avatar did nothing: "
 ## Related Claims
 - [After REMind, children's expectations that confronting a bully would stop the bullying shifted toward a calibrated midpoint](remind-calibrated-bully-outcome-expectations.md) — related
 - [REMind did not significantly change children's expectations that defending would help the victim feel better](remind-victim-outcome-expectations-not-significant.md) — related
-- [Playing REMind significantly increased children's perceived self-efficacy for defending peers](remind-increased-self-efficacy-for-defending.md) — related
-- [Children who chose to comfort the victim reported higher self-efficacy and victim-help expectations than those who chose to confront the bully (descriptive, imbalanced groups)](remind-strategy-choice-descriptive-differences.md) — related
+- [Children's perceived self-efficacy for defending peers was higher after playing REMind than before, in one group of 18 without a comparison](remind-increased-self-efficacy-for-defending.md) — related
 - [REMind did not significantly increase measured empathy, but baseline human-directed empathy correlated positively with robot-directed empathy](remind-empathy-null-and-robot-empathy-correlation.md) — related
 - [At the end of the study all learner focus groups said they understood bullying as repeated aggression and reported being confident defenders](learners-learned-definition-and-defending.md) — related

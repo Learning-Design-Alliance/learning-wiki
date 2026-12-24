@@ -44,4 +44,4 @@ The authors recommend for future implementations hardware devices to reinforce p
 -
 
 ## Key Sources
-- Eng. Fernanda Zapata Bascuñán, Msc. Eng. Marcelo Aráoz, Eng. Daniel Colón (2021). Developing signal processing skills: A proposal for the teaching of filters. https://www.google.com/search?q=%22Developing+signal+processing+skills%22+%22teaching+of+filters%22
+- Eng. Fernanda Zapata Bascuñán, Msc. Eng. Marcelo Aráoz, Eng. Daniel Colón (2021). Developing signal processing skills: A proposal for the teaching of filters. [doi:10.48550/arXiv.2509.25355](https://doi.org/10.48550/arXiv.2509.25355)

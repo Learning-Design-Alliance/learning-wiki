@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Coherence among graph, agent, and object perspectives enabled a student to computationally distinguish moving forward at constant speed from speeding up
-description: Coherence among graph, agent, and object perspectives enabled a student to computationally distinguish moving forward at constant speed from speeding up
+title: "In a case study, a student first distinguished moving at constant speed from speeding up in a computer model while coordinating graph, agent and object perspectives"
+description: "In a case study, a student first distinguished moving at constant speed from speeding up in a computer model while coordinating graph, agent and object perspectives"
 id: perspective-coherence-speed-distance-time-coordination
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 2
 ---
 
-# Coherence among graph, agent, and object perspectives enabled a student to computationally distinguish moving forward at constant speed from speeding up
+# In a case study, a student first distinguished moving at constant speed from speeding up in a computer model while coordinating graph, agent and object perspectives
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · qualitative `r2` · `q2`

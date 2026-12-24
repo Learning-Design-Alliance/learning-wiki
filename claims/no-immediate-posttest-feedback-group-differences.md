@@ -54,6 +54,5 @@ ANCOVA on the oral imitation test immediate posttest for the three groups (n = 3
 - [Learners in all three corrective-feedback groups improve irregular past tense performance on both GJT and EIT from pretest to posttests, a within-group gain that does not separate the feedback types](cf-treatment-improves-irregular-past-tense-gjt-eit.md) — related
 - [Declarative memory predicts immediate UGJT posttest gains for irregular past tense only under recasts](declarative-memory-predicts-irregular-past-ugjt-recasts.md) — related
 - [Pretest scores significantly predict posttest scores across CF types and outcome measures](pretest-scores-predict-posttest-scores.md) — related
-- [Metalinguistic feedback outperforms recasts on the immediate post-test, but the two do not differ significantly on the delayed post-test](metalinguistic-beats-recasts-immediate-not-delayed.md) — reports the opposite
-- Acting as a Language Teacher Assistant did not significantly change successful students' English achievement in either direction — related
+- [In a study of four intact EFL classes, the class given metalinguistic feedback outscored the class given recasts on an immediate wh-question grammaticality test, but not significantly on the delayed test](metalinguistic-beats-recasts-immediate-not-delayed.md) — reports the opposite
 - [Both prompt and control groups showed significant pretest-to-posttest gains in declarative and procedural knowledge, with no between-group posttest differences](no-posttest-difference-proximity-prompts-vr.md) — related

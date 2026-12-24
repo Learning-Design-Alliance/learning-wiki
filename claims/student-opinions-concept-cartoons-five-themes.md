@@ -45,5 +45,4 @@ Content analysis of semi-structured interviews with experimental-group students 
 
 
 ## Related Claims
-- Students' written opinions indicated they enjoyed concept-cartoon lessons, attended more, and came to believe they could understand mathematics — related
 - [Adolescent EFL learners perceive cartoon-based pictorial elucidation as helpful for accurate vocabulary use and engagement](students-perceive-cartoons-helpful-vocabulary-accuracy.md) — related

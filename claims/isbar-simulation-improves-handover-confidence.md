@@ -46,7 +46,7 @@ A single-group pretest-posttest study of 57 nursing students. Paired-samples t-t
 
 ## Related Claims
 - [Students report that ISBAR provides a cognitive scaffold for organized handover expression](isbar-cognitive-scaffold-organized-expression.md) — related
-- [Nursing students' communication clarity rose significantly from before to after ISBAR-structured handover simulation teaching, in an uncontrolled pre-post study](isbar-simulation-improves-communication-clarity.md) — related
+- [Nursing students' self-rated communication clarity rose significantly from before to after ISBAR-structured handover simulation teaching, in an uncontrolled pre-post study](isbar-simulation-improves-communication-clarity.md) — related
 - [Students report that progressive simulation practice builds handover confidence by reducing anxiety](progressive-simulation-practice-builds-confidence.md) — related
 - [Simulation-based CARE handover training produces a large increase in nurses' perceived handover competency from pretest to posttest](simulation-care-training-increases-perceived-handover-competency.md) — related
 - [Total self-reported ICCAS scores rose significantly from pre-test to post-test after the simulation intervention in one uncontrolled pre-post study](sbl-total-iccas-significant-increase.md) — related
@@ -60,4 +60,4 @@ A single-group pretest-posttest study of 57 nursing students. Paired-samples t-t
 - [Tutors' self-reported confidence in responding to students experiencing potential inequities increased significantly from pretest to posttest](tutor-confidence-increase-equity-training.md) — related
 - [Educators' self-rated confidence in simulation, scenario teaching, and peer teaching and support rose from pre-test to post-test after the workshop, in one uncontrolled pre-post study](workshop-increased-confidence-participatory-pedagogies.md) — related
 - [OFC+CBL students' self-reported confidence in conducting a neurotrauma primary survey increased significantly after the intervention](ofc-cbl-confidence-increase-self-reported.md) — related
-- Participants' confidence increased after VR training with a large paired effect size (Cohen's d = −1.220) — related
+- [Enjoyment, self-confidence and resilience also increased from pre-test to post-test after the parkour-based Adventure Education program](ae-program-enjoyment-confidence-resilience-increase.md) — related

@@ -47,12 +47,9 @@ The review reports, citing Peng and Nagao (2021), a tool using commercial sensor
 
 
 ## Related Claims
-- Microphones are the most widely used sensor in MMCA studies — related
-- Most MMCA studies combine two or three modalities rather than four — related
 - [Spoken text modality does not significantly differ from signaled written text modality, or from signaled written plus spoken text, for either abstract or concrete animation](spoken-versus-signaled-written-null.md) — related
 - [Certain multimodal data combinations improve predictive model performance, with audio plus eye-tracking data most effective in one K–8 study](mmla-k8-modality-combinations-prediction.md) — related
 - [Chest-worn ECG provides the strongest cardiac-sensing performance for attention-difficulty prediction, and fusing all cardiac streams does not improve upon chest ECG alone](chest-ecg-strongest-cardiac-engagement-signal.md) — a narrower finding that bears on this claim
 - [Predictive performance of sensor configurations does not change monotonically with the number of sensing streams; preferred configuration depends on target metric and sensing cost](sensor-stream-performance-non-monotonic.md) — a narrower finding that bears on this claim
 - [Machine learning affect detection identified student emotional states in a school computer lab up to 98% of the time](affect-detection-computer-lab-98-percent.md) — related
-- Multimodal sensor fusion outperforms single sensors for detecting learner states, yet few studies integrate continuous biometric monitoring with elementary learning outcomes — a narrower finding that bears on this claim
 - [Boredom, confusion, frustration, and engagement are the most detected emotions in sensor-free affect detection, appearing in more than 84% of reviewed works](sensor-free-most-detected-emotions-four.md) — related

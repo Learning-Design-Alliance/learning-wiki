@@ -64,7 +64,6 @@ Table 2 subgroup comparison of median (IQR) checklist scores on the same 37 part
 
 
 ## Related Claims
-- [Many senior surgeons lacked prior cricothyrotomy training and experience before the SBML curriculum](cricothyrotomy-prior-training-gap.md) — related
-- [SBML reduced mean simulated cricothyrotomy completion time from 4:25 minutes at pretest to 3:10 minutes at posttest](sbml-cricothyrotomy-time-reduction.md) — related
+- [In one group with no comparison group, mean simulated cricothyrotomy completion time was 4:25 minutes before SBML and 3:10 minutes after](sbml-cricothyrotomy-time-reduction.md) — related
 - [All 37 surgeons reached the minimum passing standard at posttest after SBML, compared with one at pretest, in one group with no comparison group](sbml-cricothyrotomy-mastery-standard-attainment.md) — related
 - [Median procedural performance rubric scores improved from 16 to 26.5 after simulation-based mastery learning training (p < 0.001)](sbml-probing-rubric-score-improvement.md) — related

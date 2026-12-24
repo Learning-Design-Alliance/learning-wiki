@@ -46,7 +46,6 @@ Network analysis of the combined Physics and Mathematics curriculum network (90 
 
 ## Related Claims
 - [Eight centrality measures yield highly consistent rankings across the Physics, Mathematics, and integrated networks, so degree centrality alone suffices to rank content importance](centrality-measures-consistent-degree-suffices.md) — related
-- The final-year Physics curriculum concept network is dense, connected, and highly clustered (density 0.29, diameter 2, clustering 0.65) — related
 - [Different question types exhibit distinct KPN structures and difficulty levels](question-type-network-differences.md) — related
 - [Infomap community structure matches the curriculum's block organization exactly for Mathematics and partially for Physics and the integrated network](infomap-communities-match-curriculum-blocks.md) — related
 - [Middle school Science serves as a core component connecting elementary school Science to high school physics subjects](middle-school-science-core-connector.md) — related

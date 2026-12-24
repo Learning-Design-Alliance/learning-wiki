@@ -13,7 +13,7 @@ generated:
 # ToddMed® digital escape room
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 2 claims (2 for) · 1 study (1 causal), `q2` · 1 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q2` · 1 of 1 report an effect size · 1 claim rests on one study
 
 ## Description
 ToddMed® is a Genially-based digital escape-room curriculum package developed for pediatric medication-administration learning in nursing education.
@@ -23,7 +23,6 @@ ToddMed® is a Genially-based digital escape-room curriculum package developed f
 
 ### Claims
 - [Knowledge scores of nursing students increased significantly after the ToddMed® digital escape room, with a large effect size but only a one-point median change on a low-reliability 10-item test](../claims/toddmed-escape-room-knowledge-increase.md) [+M]
-- [Students reported high post-intervention learning satisfaction and self-confidence after the digital escape room](../claims/toddmed-high-satisfaction-self-confidence.md) [+M]
 
 ## Related Products and Programmes
 -

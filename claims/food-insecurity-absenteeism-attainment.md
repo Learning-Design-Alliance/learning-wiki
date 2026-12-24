@@ -47,4 +47,3 @@ The review reports, citing Belachew et al., a stratified random sample of 2009 a
 ## Related Claims
 - [Adolescents from food-insecure households in Hargeisa had significantly higher rates of poor academic performance than adolescents from food-secure households](food-insecurity-associated-poor-academic-performance-hargeisa.md) — related
 - [Household food security during gestation is independently associated with higher odds of achieving University Entrance in Pacific youth](gestational-food-security-university-entrance-odds.md) — related
-- Four studies found no significant association between food insecurity and academic performance, plausibly explained by non-standard measurement tools and restricted sampling — related

@@ -52,7 +52,6 @@ Cross-sectional subgroup comparison by GenAI use duration (Figure 2c). The artic
 - [Perceived GenAI gains differ by discipline: arts and economics/management students report stronger cognitive and motivational gains than education and law students](genai-disciplinary-differences-hss.md) — related
 - [Among students, longer AI-use experience is monotonically associated with higher perceived usefulness (Spearman's r = 0.327), though self-selection may explain part of the pattern](experience-usefulness-association-students.md) — related
 - [Structural paths did not differ significantly across AI usage-frequency groups, though exploratory coefficients varied numerically](no-significant-path-differences-across-usage-frequency-groups.md) — related
-- Chinese HSS students report near-consensus perceived learning-efficiency gains from GenAI, largely independent of use duration and discipline — related
 - [Perceived effects of GenAI on independent thinking and creativity are polarized among Chinese HSS students, with substantial minorities reporting declines](genai-mixed-independent-thinking-creativity.md) — related
 - [Efficiency trap: human critical thinking may decline when AI performs most of the cognitive work](efficiency-trap-critical-thinking-decline.md) — reports the opposite
 - [Gen AI usage duration longer than one year is associated with higher perceived academic assistance, skill development, psychological and emotional support, and daily life benefits](usage-duration-higher-perceived-benefits.md) — related

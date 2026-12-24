@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Learning by creation shifts learners from consumers to creators of learning content and increases their awareness of taking learning ownership
-description: Learning by creation shifts learners from consumers to creators of learning content and increases their awareness of taking learning ownership
+title: "An editorial argues that learning by creation shifts learners from consumers to creators of content and so raises their awareness of learning ownership"
+description: "An editorial argues that learning by creation shifts learners from consumers to creators of content and so raises their awareness of learning ownership"
 id: learning-by-creation-increases-ownership-awareness
 status: review
 generated:
@@ -9,6 +9,7 @@ generated:
   at: 2026-10-29
 evidence_strength: weak
 newest_evidence: 2018
+source_checked: 2026-12-23
 sources:
   - id: yu-ju-lan-2018
     resource: "https://doi.org/10.1007/s11423-018-9608-8"
@@ -20,14 +21,14 @@ sources:
     rigour: 2
 ---
 
-# Learning by creation shifts learners from consumers to creators of learning content and increases their awareness of taking learning ownership
+# An editorial argues that learning by creation shifts learners from consumers to creators of content and so raises their awareness of learning ownership
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · theoretical `r2` · `q1`
-> **Currency** · newest study 2018 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2018 · checked against its sources 2026-12-23 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
-`q1 i?` Learning by creation is an autonomous learning process that increases learners' awareness of taking learning ownership. [→ Yu-Ju Lan 2018](#yu-ju-lan-2018)
+`q1 i?` The editorial argues, without data, that learning by creation is an autonomous learning process that increases learners' awareness of taking learning ownership. [→ Yu-Ju Lan 2018](#yu-ju-lan-2018)
 
 ## Evidence
 

@@ -47,3 +47,4 @@ Null result from the same 38-versus-38 controlled comparison; Table 1 prints the
 ## Related Claims
 - [BOPPPS-plus-scenario-simulation teaching was associated with significantly higher summative assessment and total scores than traditional lecture-based instruction](boppps-simulation-higher-summative-total-scores.md) — related
 - [BOPPPS with virtual simulation yields significantly higher total internship performance scores than traditional teaching (d = 3.12)](boppps-virtual-simulation-higher-internship-performance.md) — related
+- [No statistically significant difference between groups in total course scores (P = 0.169), attributed to structurally non-comparable formative and laboratory assessment criteria](four-stage-model-total-score-null.md) — related

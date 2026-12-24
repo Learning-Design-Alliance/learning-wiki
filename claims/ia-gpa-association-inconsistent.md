@@ -67,6 +67,6 @@ The review reports that Díaz Cárdenas (Colombian dental students), Fidanci (Tu
 - [Internet use is a significant predictor of increased academic burnout among medical students](ia-predicts-academic-burnout.md) — related
 - [Internet addiction and frequent smartphone use are associated with higher surface learning and lower deep learning among medical students](ia-surface-learning-deep-learning-association.md) — related
 - [Type D personality with self-defeating humor style and problematic mobile phone multitasking during study are risk factors for internet addiction](ia-personality-multitasking-risk-factors.md) — related
-- Reported prevalence of internet addiction among health sciences students varies widely across studies, from 6% to 84% — related
 - [Psychological distress, particularly depression, consistently predicted poorer academic outcomes among university students across the reviewed literature](distress-predicts-poorer-academic-outcomes-university-students.md) — related
 - [Stress shows inconsistent relationships with academic performance in rehabilitation science students](stress-inconsistent-relationship-academic-performance.md) — related
+- [Self-reported internet addiction scores fell in a class of at-risk Chinese university EFL learners that swapped homework for English gameplay tasks, and stayed level in a class doing conventional homework](game-based-intervention-reduces-internet-addiction-efl.md) — related

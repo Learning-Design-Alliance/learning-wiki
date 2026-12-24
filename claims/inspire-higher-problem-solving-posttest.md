@@ -1,7 +1,7 @@
 ---
 type: claim
-title: The INSPIRE learning model produced higher posttest problem-solving skills than discovery learning and guided inquiry among Grade 10 biology students (p < 0.05)
-description: The INSPIRE learning model produced higher posttest problem-solving skills than discovery learning and guided inquiry among Grade 10 biology students (p < 0.05)
+title: "Grade 10 biology students taught with the INSPIRE learning model had higher posttest problem-solving scores than students taught with discovery learning or guided inquiry (p < 0.05)"
+description: "Grade 10 biology students taught with the INSPIRE learning model had higher posttest problem-solving scores than students taught with discovery learning or guided inquiry (p < 0.05)"
 id: inspire-higher-problem-solving-posttest
 status: review
 generated:
@@ -28,7 +28,7 @@ sources:
     rigour: 1
 ---
 
-# The INSPIRE learning model produced higher posttest problem-solving skills than discovery learning and guided inquiry among Grade 10 biology students (p < 0.05)
+# Grade 10 biology students taught with the INSPIRE learning model had higher posttest problem-solving scores than students taught with discovery learning or guided inquiry (p < 0.05)
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r1`–`r2` · `q2`
@@ -62,10 +62,10 @@ One-way ANOVA in the Results (Table 5) of the 108-student quasi-experiment found
 > "Table 5 shows that the difference in problem-solving scores among the three groups was statistically significant ( p < 0.05 ). This result indicates that the groups differed in their post-intervention problem-solving outcomes."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The article prints reliability coefficients of 1.14 and 1.15 for its two outcome tests; a reliability coefficient cannot exceed 1.
 
 ## Related Claims
-- [The INSPIRE learning model produced higher posttest concept mastery of environmental change than discovery learning and guided inquiry among Grade 10 biology students (p < 0.05)](inspire-higher-concept-mastery-posttest.md) — related
+- [Grade 10 biology students taught with the INSPIRE learning model had higher posttest concept mastery of environmental change scores than students taught with discovery learning or guided inquiry (p < 0.05)](inspire-higher-concept-mastery-posttest.md) — related
 - [Students taught light and sound waves with guided inquiry teaching method scored significantly higher at post-test than students taught with the conventional method](gitm-beats-conventional-light-sound-waves.md) — related
 - [Structured inquiry instruction produces significantly higher geometry concept understanding than conventional instruction in a quasi-experiment](structured-inquiry-higher-geometry-concept-understanding.md) — related
 - [Open inquiry instruction produces significantly higher metacognitive skills than conventional teaching in high school biology](open-inquiry-higher-metacognitive-skills.md) — related

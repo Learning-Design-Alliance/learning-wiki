@@ -68,5 +68,4 @@ Transgenic overexpression of constitutively active adenylyl cyclase ACY-1(P260S)
 - [Neuropeptide synthesis enzymes EGL-3 and EGL-21 are required for habituation of ASH response latency and duration](neuropeptide-synthesis-required-ash-habituation.md) — related
 - [PDF ligands pdf-1 and pdf-2 function redundantly through PDFR-1 to promote habituation of ASH-mediated reversals](pdf-ligands-redundantly-promote-habituation.md) — related
 - [Repeated ASH activation increases dispersal (displacement) during habituation training, a plasticity that requires PDF signaling](pdf-signaling-promotes-habituation-induced-dispersal.md) — related
-- A systemic RNAi screen of neuropeptide GPCRs identifies PDFR-1 as the receptor whose knockdown suppresses the glr-1 habituation phenotype — related
 - [Repeated ASH activation increases forward-movement probability and forward speed between stimuli, plasticity shared by PDF signaling mutants but reduced in magnitude](forward-locomotion-sensitization-between-stimuli.md)

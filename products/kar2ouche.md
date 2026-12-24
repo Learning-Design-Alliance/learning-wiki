@@ -33,4 +33,4 @@ An electronic storyboarding tool that lets pupils construct visual representatio
 
 ## Key Sources
 - Christian Greiffenhagen. (2011). Making Rounds: the routine work of the teacher during collaborative learning with computers. International Journal of Computer-Supported Collaborative Learning (forthcoming). https://dspace.lboro.ac.uk/
-- M. Madden, P.W.H. Chung, C.W. Dawson. (2007). The Effect of a Computer-Based Cartooning Tool On Children's Cartoons and Written Stories. Loughborough University Institutional Repository. http://creativecommons.org/licenses/by-nc-nd/2.5/
+- M. Madden, P.W.H. Chung, C.W. Dawson. (2007). The Effect of a Computer-Based Cartooning Tool On Children's Cartoons and Written Stories. Loughborough University Institutional Repository. [doi:10.1016/j.compedu.2007.09.008](https://doi.org/10.1016/j.compedu.2007.09.008)

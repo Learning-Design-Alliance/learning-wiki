@@ -48,6 +48,5 @@ Two-factor ANOVA with interaction effects compared exam percent correct and over
 - [Dispersed videoconferencing students rated interaction highest and were observed interacting more than co-located students](dispersed-videoconference-highest-interaction.md) — related
 - [Fewer questions were asked of the instructor in webcast conditions, suggesting greater transactional distance for webcast and chat media](fewer-webcast-questions-transactional-distance.md) — related
 - [Webcast students rated the instructor significantly higher than videoconference students on encouraging further learning and motivating follow-up](webcast-higher-instructor-encouragement-ratings.md) — related
-- No statistically significant differences among the three sections on mid-term exam, online journal entries, or combined totals — related
 - [Across three midterms, the four feedback conditions (basic, textbook links, AI feedback, AI + textbook) showed no consistently significant differences in exam performance](no-significant-difference-four-feedback-conditions-practice-exams.md) — related
 - [Videoconference and in-person mid-clerkship feedback sessions did not differ significantly in overall experience, helpfulness, or stress ratings](mcf-videoconference-no-difference-experience-helpfulness-stress.md) — a narrower finding that bears on this claim

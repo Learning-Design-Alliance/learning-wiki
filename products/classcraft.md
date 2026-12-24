@@ -23,7 +23,7 @@ ClassCraft is a gamified educational software platform that uses avatars, charac
 - **ClassCraft, a gamified ICT platform with character roles, point systems and clans, delivered the experimental intervention**: ClassCraft is the gamified ICT tool through which the experimental manipulation was delivered: "a gamified Information and Communication Technology (ICT) tool called ClassCraft" used only with the gamified group. Students customised avatars, chose "Warrior, Healer, or Mage" roles, formed coeducational clans of at least three members, and earned or lost experience, health, power, action points and gold pieces under a signed Hero Pact. (Victor Javier Sotos-Martinez et al. (2024))
 
 ### Claims
-- [A 5-week ClassCraft gamification programme significantly increased intrinsic motivation (IM) in university physical-activity students (ES = 0.431)](../claims/classcraft-gamification-intrinsic-motivation-increase.md) [+M]
+- [University physical-activity students' self-reported intrinsic motivation rose over a 5-week ClassCraft-gamified course (ES = 0.431), while the non-gamified group showed no significant change](../claims/classcraft-gamification-intrinsic-motivation-increase.md) [+M]
 - [Self-reported amotivation (Am) scores fell from pre-test to post-test among university physical-activity students in the gamified group (ES = 0.400)](../claims/classcraft-gamification-amotivation-decrease.md) [+M]
 
 ## Related Products and Programmes

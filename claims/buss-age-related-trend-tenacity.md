@@ -65,4 +65,3 @@ Pearson correlational analysis in Study 2 (n=340) replicating the Study 1 age tr
 
 
 ## Related Claims
-- Age showed a weak but significant positive correlation with all evaluation domains, while gender showed no significant effect — a broader claim this one bears on

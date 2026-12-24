@@ -40,7 +40,7 @@ A structured oral-language stimulation program for children aged 3–5 built aro
 
 ## Claims
 
-- [All six oral-language dimensions improved significantly, with the largest gains in verbal fluency, phonological development, pragmatic skills, and receptive and expressive vocabulary](../claims/oral-language-dimension-gains-significant.md) [+M]
+- [In one uncontrolled pre-post study, scores on all six oral-language dimensions were significantly higher after a rhymes, chants, and tongue twisters intervention, with the largest rises in verbal fluency, phonological development, pragmatic skills, and vocabulary](../claims/oral-language-dimension-gains-significant.md) [+M]
 - [Global oral language scores increased significantly from 41.50 to 46.01 after a systematic rhymes, chants, and tongue twisters intervention in children aged 3–5](../claims/oral-language-global-gain-rhymes-chants-tongue-twisters.md) [+M]
 - [Pragmatic skills showed the largest increase in the percentage of children at the high proficiency level (+10.6 points), while several other dimensions and the global score decreased at the high level](../claims/high-level-redistribution-pragmatic-skills.md) [+W]
 - [Score dispersion decreased from pre-test to post-test among children in one uncontrolled pre-post study, with more homogeneous oral-language performance observed at post-test](../claims/oral-language-dispersion-reduction-homogeneity.md) [+W]

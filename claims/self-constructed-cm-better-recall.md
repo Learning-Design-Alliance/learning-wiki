@@ -61,7 +61,7 @@ Within the I+C structure the task effect on recall was especially large ("F (3, 
 > "The effect size of CM creation was especially high in the I  + C structure: F (3, 24)  = 14.7, p <.001, η2 = 0.65."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The printed effect sizes do not fit their F values: F(2,223)=5.86 gives eta squared .05 (printed .12) and F(3,223)=7.1 gives .09 (printed .20); F(3,24)=14.7 for the I+C structure implies about 28 students where Table 2 lists 89, and the Table 2 recall means and SDs imply a much larger task effect than F=7.1. The study calls itself quasi-experimental but says students were randomly assigned.
 
 ## Learner Variables
 - [Long-Term Memory](../learner-variables/long-term-memory.md) — outcome: instruction changes it
@@ -74,4 +74,4 @@ Within the I+C structure the task effect on recall was especially large ("F (3, 
 - [Learner-constructed graphic organizers are not shown to outperform provided ones: the one direct test, with college readers, favoured provided organizers on transfer](learner-constructed-graphic-organizers-outperform-provided.md) — a broader claim this one bears on
 - [Concept mapping improves learning over most comparison conditions by a moderate average amount, but not over time-matched retrieval practice](concept-mapping-improves-learning.md) — a broader claim this one bears on
 - [Technology type, collaboration level, and intervention duration show no significant differences in concept-mapping effects](concept-map-effects-null-technology-collaboration-duration.md) — reports the opposite
-- [Delay does not favor text over summaries; some summary advantage persists even at delays up to 1 year](no-text-retention-advantage-over-summaries.md) — related
+- [Full text shows no retention advantage over summaries, and by 6 to 12 months the summary advantage is no longer significant](no-text-retention-advantage-over-summaries.md) — related

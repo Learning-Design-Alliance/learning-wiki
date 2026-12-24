@@ -48,3 +48,4 @@ Weekly evaluation of 48 students' clinical performance by instructors on a visua
 - [Performance in the VR suture training improved with practice repetitions but reached a plateau after 2 to 4 practices](vr-suture-practice-plateau.md) — related
 - [Offline haptic VR practice scores improved across six weekly sessions, with several procedural items reaching a plateau after 2 to 4 practice sessions](offline-haptic-practice-plateau-two-to-four-sessions.md) — related
 - [Trainees' performance plateaus by the fifth training attempt on the dVSS simulator](dvss-learning-curve-plateau-fifth-attempt.md) — related
+- [Median consultation performance rose from 70.0% at attempt 1 to 84.1% by attempt 6, then fluctuated modestly](performance-rose-attempts-plateau.md) — related

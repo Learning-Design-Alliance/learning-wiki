@@ -47,5 +47,4 @@ Pattern match analysis comparing cluster-level importance and feasibility rating
 ## Related Claims
 - [Stakeholders rate VR-based activities and environmental careers as the least important and least feasible NbSP teaching content, while rating direct nature experience highest](vr-and-environmental-careers-least-prioritized-nbsp.md) — related
 - [Stakeholder statements cluster into seven themes for NbSP pedagogy, with highest congruence in nature self-development and nature-connection clusters](seven-stakeholder-clusters-nbsp-pedagogy.md) — related
-- Stakeholders rate forty of one hundred brainstormed statements as highly relevant for inclusive and effective NbSP course design for allied health professionals — related
 - [Stakeholders prefer students experience social prescriptions in real nature with community organizations, viewing VR as an addition rather than a replacement](prefer-direct-nature-experience-over-virtual.md) — related

@@ -70,10 +70,7 @@ Sensitivity analyses in the same study: intention-to-treat with 20 imputations (
 - [Regression confirms robust intervention effect after covariate adjustment (B=3.924)](llm-vsp-regression-robust-effect.md) — related
 - [The association between structured perioperative observation and the primary outcome remained significant after adjustment for covariates in a linear mixed-effects model](mixed-effects-adjusted-structured-observation-effect.md) — related
 - [Patient-in-classroom teaching was rated higher in overall teaching quality than traditional lectures, with a large effect size](patient-in-classroom-higher-teaching-quality.md) — a broader claim this one bears on
-- ANCOVA confirms the multimedia group's speaking-skill advantage after adjusting for pre-test differences. — related
-- The CBS advantage over RTM in chemistry achievement persists after adjusting post-test scores for prior attainment using KCPE as covariate — related
 - [Terminology test advantage of tracing and pointing is not robust to adjustment for prior knowledge](tracing-pointing-terminology-not-robust-ancova.md) — related
-- ANCOVA of post-test scores covarying pre-test scores confirms the ITS group outperformed the face-to-face group — related
 - [The context-based instructional design produced higher post-test cognitive achievement than the existing curriculum when prior readiness was controlled](context-based-ecosystem-design-higher-achievement.md) — related
 - [ANCOVA controlling for pre-test confirms a significant effect of metacognitive strategy treatment on post-test comprehension](ancova-metacognitive-strategy-effect.md) — related
 - [The posttest advantage of the experimental section remained significant when posttest scores were covaried against pretest scores](ancova-posttest-section-type-significant.md) — related
@@ -89,6 +86,8 @@ Sensitivity analyses in the same study: intention-to-treat with 20 imputations (
 - [Effects of LP-based personalization are robust to individual characteristics such as school satisfaction, technology experience, gender and age](personalization-effects-robust-to-individual-characteristics.md) — related
 - [Including FASD diagnosis as a covariate did not change the pattern of intervention results](fasd-covariate-sensitivity-consistent.md) — related
 - [Pre-intervention examination scores did not differ significantly between the randomised groups](pre-intervention-scores-no-significant-group-difference.md) — related
-- [A gain-score sensitivity analysis produced findings consistent with the ANCOVA results, showing greater improvement in the LBP group](gain-score-sensitivity-lbp-consistent.md) — related
 - [The group effect on post-test CFS remained significant after ANCOVA adjustment for baseline scores, department, and academic year](pk-ancova-group-effect.md) — related
 - [ANCOVA adjustment for baseline imbalance left significant post-test group differences on every outcome but did not remove design concerns](ppa-ancova-adjusted-robustness.md) — related
+- [After adjusting for pre-test scores, students in VR-supported sports training still had higher test scores and self-reported motivation and engagement than traditionally taught students (p < .001)](ancova-vr-training-significant-controlling-pretest.md) — related
+- [ANCOVA adjusting for baseline imbalance shows a large group effect favoring PhET instruction, with partial η² = 0.546](ancova-group-effect-phet-functions.md) — related
+- [The systemic video advantage remained significant after adjusting for theoretical knowledge, practical experience, interest in psychotherapy, empathy subscales, and psychological mindedness](systemic-video-advantage-survives-covariate-adjustment.md) — a narrower finding that bears on this claim

@@ -46,6 +46,9 @@ Quasi-experimental pre/post study with 102 sixth-grade students comparing an exp
 
 ## Related Claims
 - [A 13-week PERMA-based positive education intervention significantly increased intrinsic motivation among Chinese college students relative to a control group](perma-pe-intervention-increases-intrinsic-motivation.md) — related
-- [Girls improved intrinsic motivation to experience, autonomy, and all climate-related variables under TPSR, with additional gains in the whole-context group](tpsr-female-students-broader-improvements.md) — related
+- [Among girls, both TPSR groups reported higher intrinsic motivation to experience, autonomy, and climate at post-test than the control group, with more differences in the whole-context group](tpsr-female-students-broader-improvements.md) — related
 - [Game-based PE students reported higher intrinsic motivation than conventionally taught peers at both pre- and post-intervention](gbl-pe-intrinsic-motivation-higher.md) — related
-- [The program increased intrinsic motivation to experience stimulation relative to regular training despite no overall time effect](pmr-imagery-intrinsic-stimulation.md) — related
+- [Self-reported intrinsic motivation to experience stimulation rose more in a handball club given PMR plus mental imagery than in a comparison club](pmr-imagery-intrinsic-stimulation.md) — related
+- [Among five self-reported motivation dimensions, self-determination showed the largest gain difference between an immersive VR class and a conventionally taught class](ivr-self-determination-largest-motivation-gain.md) — related
+- [A seven-session parkour-based Adventure Education program in primary PE coincided with a statistically significant increase in intrinsic motivation from pre-test to post-test](parkour-ae-program-intrinsic-motivation-increase.md) — related
+- [A multidimensional progress-based assessment standard increased male and female university students' self-reported intrinsic motivation more than conventional assessment](progress-assessment-male-intrinsic-motivation.md) — related

@@ -47,8 +47,6 @@ Conceptual argument advanced in this conceptual paper's abstract. The authors ex
 ## Related Claims
 - [GenAI-era assessment reform should move beyond defensive approaches focused primarily on preventing misconduct or detecting AI use](beyond-defensive-assessment-genai-era.md) — a broader claim this one bears on
 - [AI agents designed for specific educational purposes can support joyful assessment by creating low-stakes opportunities for practice, feedback, reflection, personalization, and multimodal demonstration of learning](ai-agents-support-joyful-assessment.md) — related
-- The book argues that quality assessments can provide accurate and timely information to maximize student learning, in contrast to punitive testing rhetoric — related
 - [Staff recognise substantial opportunities to use GenAI to enhance teaching through streamlined administrative processes, improved curriculum and assessment design, and student-centred learning activities.](staff-see-genai-opportunities-teaching-enhancement.md) — related
-- GenAI in CS education is argued to enhance student engagement, support equitable learning, and relieve instructional burden — related
 - [Binary use/don't-use approaches to GenAI in assessment are inadequate; a scalar approach is needed](binary-genai-bans-inadequate-scalar-approach.md) — related
 - [NGSS addresses culturally diverse classrooms in three ways: success-oriented atmosphere, varied methods, and deep learning](ngss-three-ways-cultural-diversity.md) — related

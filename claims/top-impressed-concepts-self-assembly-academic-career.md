@@ -47,5 +47,4 @@ Ranking question on survey page 5 analyzed with the student impression factor (I
 ## Related Claims
 - [The outside perspective of video-assisted debriefing helped participants observe teammates and see how individual actions related to team performance, though most participants focused mainly on themselves](vad-outside-view-observational-learning.md) — related
 - [In one uncontrolled pre-post study, respondents' self-reported interest and awareness of soft matter rose by an average of 2.78 points out of 10 (27.8%) after watching the homemade soft matter video](video-raises-soft-matter-interest-27-8-percent.md) — related
-- The most frequent student first impression of the GP was professional knowledge enhancement, including corrected misconceptions about ageing — related
 - [Text story modules were rated the most helpful content type in WeChat literature articles, ahead of pictures and audio-video](wechat-text-story-most-helpful-module.md) — related

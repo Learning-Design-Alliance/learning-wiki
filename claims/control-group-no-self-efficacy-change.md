@@ -49,5 +49,4 @@ Paired-samples t-tests within the control class, which received no intervention:
 - [A social media-assisted course produced significantly higher post-test learning self-efficacy than a conventional course across all six dimensions](social-media-course-posttest-self-efficacy-higher.md) — related
 - [Self-efficacy and performance goal motivation did not change significantly in any of the three groups](no-change-self-efficacy-performance-goal.md) — a broader claim this one bears on
 - [The current curriculum produced significant gains on positive and general self-efficacy but no significant difference on geometry knowledge use and negative self-efficacy sub-dimensions](control-curriculum-mixed-self-efficacy-gains.md) — reports the opposite
-- Experimental and control groups were equivalent in geometry self-efficacy before the intervention, with no significant pre-test differences on any sub-dimension — related
 - [Students taught with creative drama-supported PBL showed significant pre-test to post-test gains on every sub-dimension of geometry self-efficacy](experimental-group-pre-post-self-efficacy-gains.md) — related

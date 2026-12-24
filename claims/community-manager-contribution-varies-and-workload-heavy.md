@@ -61,4 +61,3 @@ Post-study interviews with community managers in the field study. One manager wi
 
 ## Related Claims
 - [Small school contexts may both enable and constrain professional communities: collegiality rises but heavy workloads make collective instructional focus difficult](small-school-contexts-enable-and-constrain-communities.md) — related
-- Administrative frameworks of German Skills-Lab PAL programs vary in management, funding, tutor tenure and pay (average 9.2 € per hour) — related

@@ -46,5 +46,4 @@ Subjective assessment via a validated 21-item Likert-scale usability questionnai
 
 
 ## Related Claims
-- [Users rated the e-learning environment's usability at a good level on the Website Usability Scale (dimension means 3.98–4.34)](website-usability-scale-good-ratings.md) — related
 - [The FACTRIA-aware chatbot received good usability ratings (SUS 70.84) and high usefulness ratings from most of the 11 stakeholders](factria-chatbot-usability-sus-70-84.md) — related

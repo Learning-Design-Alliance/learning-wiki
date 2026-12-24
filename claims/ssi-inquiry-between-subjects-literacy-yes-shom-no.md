@@ -57,10 +57,10 @@ Same MANOVA between-subjects analysis: SHOM showed no significant group differen
 > "there was no signiﬁcant diﬀerence for the SHOM studies" (p = 0.663)."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Printed SHOM statistics cannot all be right: Table 2 means rise from 56.843 to 69.656 (12.8 points) but Table 4 gives a paired difference of 2.812 (69.656 is probably a misprint for 59.656); as printed, the post-test means also contradict the between-group p = 0.663; and the within-class d values (2.94 for SHOM, 1.85 for chemical literacy) do not fit the printed t-tests.
 
 ## Related Claims
-- [Within the experimental class, chemical literacy improved significantly from pre- to post-test (d = 1.85, effect 0.448, small-moderate)](chemical-literacy-prepost-gain-experimental-class.md) — related
-- [Inquiry learning using SSI context produced a significant simultaneous difference in students' SHOM and chemical literacy versus the scientific-approach control (MANOVA p = 0.000, 32.3% effective contribution)](ssi-inquiry-manova-omnibus-significant.md) — related
-- [Within the experimental class, SHOM scores rose significantly from pre- to post-test (d = 2.94, effect size 0.662, moderate), with open-mindedness showing the largest gain (0.312) and objectivity decreasing](shom-prepost-gain-experimental-class.md) — related
+- [In the class taught by inquiry with socio-scientific issues, chemical literacy scores were significantly higher at post-test than at pre-test (printed d = 1.85)](chemical-literacy-prepost-gain-experimental-class.md) — related
+- [Students taught by inquiry with socio-scientific issues differed significantly from a scientific-approach class on habits of mind and chemical literacy taken together (MANOVA p = 0.000, 32.3% effective contribution)](ssi-inquiry-manova-omnibus-significant.md) — related
+- [In the class taught by inquiry with socio-scientific issues, self-rated scientific habits of mind were moderately higher after than before, with the largest rise in open-mindedness and a slight fall in objectivity](shom-prepost-gain-experimental-class.md) — related
 - [The SSI-context-based SOIE strategy significantly improves university students' chemical literacy compared with expository teaching](soie-ssi-improves-chemical-literacy.md) — related

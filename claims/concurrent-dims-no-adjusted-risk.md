@@ -66,9 +66,6 @@ Logistic regression in the Bergen Child Study cohort comparing concurrent DIMS c
 - [The association between sleep problems and poor school performance is partly mediated by children's internalizing and externalizing mental health problems, with a direct effect remaining only for persistent DIMS](dims-mediated-by-mental-health.md) — related
 - [Persistent sleep problems (DIMS at both ages 7–9 and 11–13) are associated with higher odds of poor academic performance even after adjusting for mental health, gender, pubertal status and SES (observational; cannot show cause)](persistent-dims-poor-academic-performance.md) — related
 - [Transitory sleep problems (DIMS at age 7–9 only) do not increase the risk of later poor academic performance](transitory-dims-no-increased-risk.md) — related
-- Short sleep duration at age 3 was not associated with quality of life at about age 13 — related
 - [Improving parental mental health in general may not in itself improve children's educational outcomes](improving-parental-mental-health-may-not-improve-achievement.md) — related
 - [Sleep duration, mental health, and cognitive performance mediate the screen time–academic performance association](sleep-mental-health-cognition-mediate-screen-academic-association.md) — related
-- Tablet in the bedroom was associated with poor sleep quality in univariate analysis (86.1% vs 71.7%), but this association did not persist in the multivariable model — related
-- Screen time, sleep duration, and ethnicity are not associated with grades once psychopathology and other confounders are jointly adjusted — a broader claim this one bears on
 - [The association between sleep problems and poor school performance is mediated by children's internalizing and externalizing mental health problems](dims-school-performance-mediated-by-mental-health.md) — related

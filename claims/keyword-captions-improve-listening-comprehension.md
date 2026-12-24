@@ -53,12 +53,10 @@ Paired sample t-test on the keyword-captions group's PET listening pre- and post
 - [Providing captions of any type improved general listening comprehension of EFL students compared with no captions](captions-any-type-effective-listening.md) — a broader claim this one bears on
 - [Full captions significantly improved EFL learners' general listening comprehension from pre-test to post-test](full-captions-improve-listening-comprehension.md) — related
 - [The no-captions control group also improved significantly in listening comprehension over the treatment period](control-group-listening-gains-without-captions.md) — related
-- The four groups were homogeneous in general English proficiency before treatment (placement-test ANOVA sig .881) — related
-- An audio-visual intervention program produces significantly higher post-test language development, listening comprehension and vocabulary in preschool children than no treatment — related
 - [Viewing captioned instructional videos significantly improves EFL learners' overall language proficiency compared to viewing without captions.](captions-improve-language-proficiency-efl.md) — related
 - [Viewing captioned instructional videos does not significantly improve EFL learners' content comprehension compared to viewing without captions.](captions-no-effect-content-comprehension-efl.md) — related
 - [Viewing instructional videos improves EFL learners' language proficiency regardless of whether captions are present.](video-viewing-improves-proficiency-regardless-captions.md) — related
 - [Caption type produced no differences in vocabulary recall scores, with clear ceiling effects in the tested vocabulary](no-vocabulary-recall-differences-ceiling-effects.md) — related
 - [Same-language captions improve second-language learners' listening comprehension across languages and genres](captions-improve-l2-listening-comprehension-across-genres.md) — a narrower finding that bears on this claim
 - [Same-language (English) captions yield better second-language recall than native-language (Japanese) captions](same-language-captions-beat-native-language-captions-l2-recall.md) — related
-- [Using Instagram captions significantly improves vocabulary mastery of grade eight EFL students at SMPN 4 Tanantovea Donggala](instagram-captions-improve-grade-eight-vocabulary-mastery.md) — related
+- [Eighth graders taught vocabulary with printed Instagram captions gained more on a vocabulary test than a traditionally taught group](instagram-captions-improve-grade-eight-vocabulary-mastery.md) — related

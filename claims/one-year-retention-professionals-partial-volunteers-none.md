@@ -49,7 +49,6 @@ Twelve-month follow-up in which 57 of the original 187 rescuers repeated the cou
 - [Professional rescuers outperformed volunteers on the field-management lesson (52.2% vs 76.5% passing first attempt, p = 0.003), while about half of both groups failed the post-traumatic hypothermia lesson.](field-management-lesson-professionals-outperform-volunteers.md) — related
 - [Before the course, professional and volunteer mountain rescuers did not differ significantly in baseline hypothermia knowledge (pretest p = 0.062).](no-baseline-knowledge-difference-professional-volunteer-rescuers.md) — related
 - [Zlotos study found confidence gains at post-test and 6-month follow-up, with knowledge peaking immediately then declining but staying above pretest](zlotos-confidence-knowledge-trajectory.md) — related
-- Post-test repetition rates did not differ significantly between professionals (19.6%) and volunteers (12.5%; p = 0.218). — related
 - [Knowledge gains from the CMV eLearning course decline by three months but remain significantly above pre-course levels](cmv-elearning-knowledge-retained-three-months.md) — related
 - [Students' posttest knowledge differed between groups despite equivalent pretests](students-posttest-difference-equivalent-pretest.md) — related
 - [Declarative knowledge of pre- and post-earthquake actions rose from 0–10% at pretest to 100% at posttest and was maintained at 100% at all follow-ups, reported descriptively](declarative-knowledge-gain-earthquake-actions-descriptive.md) — related

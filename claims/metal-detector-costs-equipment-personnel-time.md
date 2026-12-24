@@ -65,7 +65,6 @@ The brief describes staffing needs: multiple people per station including screen
 
 ## Related Claims
 - [Metal detector effectiveness depends heavily on the human element: training, correct operation and functioning equipment](metal-detector-effectiveness-human-element.md) — related
-- Available data suggest schools with metal detectors identify more weapons through searches without scanning devices than through scanning — related
 - [Students report feeling less safe and more likely to perceive violence and disorder in schools with metal detectors](metal-detectors-lower-student-safety-perceptions.md) — related
 - [Two mass shootings exemplify how metal detectors can be insufficient at stopping such attacks](metal-detectors-insufficient-mass-shooting-cases.md) — related
 - [Metal detector use disproportionately affects students of color, who are more likely to pass through detectors daily](metal-detectors-disproportionate-students-of-color.md) — related

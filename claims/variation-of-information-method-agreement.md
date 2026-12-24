@@ -45,5 +45,4 @@ Comparison of the two clustering methods on the same N = 124 sample using the Va
 
 
 ## Related Claims
-- In the four-cluster k-means partition, cluster Cl1 is the densest and best represented by its centroid, while Cl4 is the most spread out and Cl3's centroid represents it least — related
 - [Hierarchical clustering with weighted average linkage yields a six-cluster partition of the sample under an Inconsistency Coefficient threshold of 1.25, and the Variation Ratio Criterion peaks at six clusters](hierarchical-six-cluster-partition.md) — related

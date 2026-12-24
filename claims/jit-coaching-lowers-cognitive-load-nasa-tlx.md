@@ -52,7 +52,7 @@ Secondary outcome measured with the unweighted NASA-TLX completed immediately af
 - [Spaghetti knotting training lowers perceived mental demand, temporal demand and effort workload more than conventional knotting training](spaghetti-knotting-lower-nasa-tlx-workload.md) — related
 - [Variable practice raises perceived mental demand, frustration, and task complexity at the first session, but lower task complexity by the final session](variable-practice-sim-tlx-cognitive-load-pattern.md) — related
 - [VR-trained students reported mixed workload profiles: less temporal demand but more mental demand, physical demand, and effort than controls, none statistically significant](vr-mixed-nasa-tlx-workload-profile.md) — related
-- [D-Illustrate shows the most consistent impact, significantly reducing multiple types of cognitive demand and enhancing satisfaction](d-illustrate-most-consistent-tlx-gains.md) — related
+- [Deaf and hard-of-hearing learners rated D-Illustrate clips as less demanding and more satisfying than the originals, the most consistent rating gains of four design ideas](d-illustrate-most-consistent-tlx-gains.md) — related
 - [Using the system reduces learners' mental workload on Temporal Demand and Effort dimensions but not on Performance](system-reduces-workload-temporal-effort.md) — related
 - [Switching from long-form videos to LLM-generated reels did not increase cognitive load](reelsed-no-cognitive-load-increase.md) — related
 - [MetaRoundWorm reduced subjective mental, temporal and frustration workload relative to interactive slides](vr-condition-lower-mental-temporal-frustration-workload.md) — related
@@ -65,3 +65,5 @@ Secondary outcome measured with the unweighted NASA-TLX completed immediately af
 - [AI-CAS-PBL students reported lower perceived cognitive workload than conventional PBL students](ai-cas-pbl-lower-cognitive-workload.md) — related
 - [VR-based instruction lowered NASA-TLX frustration relative to traditional lecture](vr-lower-frustration-nasa-tlx.md) — related
 - [VR-based instruction lowered NASA-TLX mental demand relative to traditional lecture among senior technical university students](vr-lower-mental-demand-nasa-tlx.md) — related
+- [Interactive support features reduce perceived cognitive load, with the full-feature interface lowest and the control highest on NASA-TLX](interface-features-reduce-cognitive-load-nasatlx.md) — related
+- [Avatar editing was the highest cognitive-load task (median 7 of 9), and case-solving cognitive load was significantly lower in the second year](avatar-editing-highest-cognitive-load.md) — related

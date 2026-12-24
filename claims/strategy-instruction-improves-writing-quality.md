@@ -105,9 +105,7 @@ Open questions for future evidence entries include the durability of effects aft
 - [Peer Feedback Improves Writing](peer-feedback-improves-writing.md) — related
 - [In one keystroke-logging study, spontaneous sentence production under minimal planning is associated with gains in writers' self-rated understanding and with lower initial text quality](spontaneous-sentence-production-in-synthetic-planning-increases-understanding.md) — related
 - [In one graduate service-learning course, guided written reflection contained more analytic and integrative paragraphs than free reflection](guided-reflection-yields-more-higher-order-paragraphs-than-free.md) — a narrower finding that bears on this claim
-- Skilled EFL writers undergo a recursive writing process in which planning, writing, and reviewing repeat and embed within each other during composing. — related
 - [Metacognitive prompts improve learning](metacognitive-prompts-improve-learning.md) — prompts are a common delivery mechanism for SRL strategy instruction
-- Skilled EFL writers possess declarative knowledge that topic familiarity influences how much and how well they can write about a topic. — related
 - [All types of regulation can be explicitly taught and improved with time, effort, and effective feedback](regulation-skills-can-be-taught.md) — related
 - [Contract grading yields more total work from students, especially skilled writers who previously skipped learning tasks](contract-yields-more-student-work.md) — related
 - [Self-monitoring of work quality requires three student capacities: appreciation of high quality, evaluative skill, and a store of modification tactics](three-capacities-for-evaluative-self-monitoring.md) — related
@@ -124,12 +122,11 @@ Open questions for future evidence entries include the durability of effects aft
 - [Self-regulation and self-directed learning strategies need to be taught and practiced over time](self-regulation-strategies-taught-over-time.md) — related
 - [SRSD instruction had large and consistent positive effects across composition outcomes (0.59–1.04) for primary grade students](srsd-large-consistent-effects-primary-grades.md) — related
 - [For writing quality, SRSD outperformed transcription instruction (β = 1.32) and effects were larger for weak writers (β = 0.92), both significant](srsd-vs-transcription-moderation-writing-quality.md) — related
-- [Teaching more text structures and including writing each increase the effect of text structure instruction](tsi-moderators-structures-and-writing.md) — related
+- [Text structure instruction shows larger effects in studies that teach more text structures and in studies that include writing](tsi-moderators-structures-and-writing.md) — related
 - [Writing instruction effects on quality were descriptively larger for weak writers (0.47) than typical writers (0.08), but not statistically significant without considering instructional focus](weak-writers-larger-quality-effects-descriptive.md) — related
 - [Most studies combined multiple teaching methods, typically didactic instruction followed by templates, writing practice, and feedback](combined-teaching-methods-sequence-documentation.md) — related
 - [SRSD for POW + TREE instruction increases the total number of persuasive elements written by Grade 5–6 rural students compared with business-as-usual control](srsd-pow-tree-increases-persuasive-elements-rural.md) — a narrower finding that bears on this claim
 - [Flipped learning reduces but does not eradicate writer's block in ESP business students relative to traditional teaching](flipped-learning-reduces-writers-block-not-eradicated.md) — related
-- SRSD interventions produce large effect sizes on writing outcomes for students with EBD and meet standards for an evidence-based practice — a narrower finding that bears on this claim
 - [Explicit teaching of literary heuristics improves novices' literary analytic skills](explicit-literary-heuristics-improve-novice-analysis.md) — related
 - [Students' cognitive capability is a weak and inconsistent predictor of writing gains from SRSD instruction](cognitive-ability-weak-inconsistent-predictor-srsd-gains.md) — related
 - [Tier 1 SRSD instruction delivered by general education teachers improves genre elements and quality of story and opinion essay writing for students with and without behavioral challenges](srsd-tier1-improves-writing-elements-quality.md) — a narrower finding that bears on this claim
@@ -138,3 +135,4 @@ Open questions for future evidence entries include the durability of effects aft
 - [Students welcomed the professional writers’ specialist expertise, encouragement and help with idea generation in co-taught lessons](professional-writers-expertise-welcomed-students.md) — related
 - [The Self-Regulated Strategy Development model for teaching writing strategies yielded ES 0.84, exceeding the ES of 0.51 for other approaches to teaching writing strategies](srsd-writing-es-084-vs-other-strategies-051.md) — possibly the same claim (merge candidate)
 - [Meta-analyses identify effective writing and mathematics instructional practices with moderate effect sizes](writing-mathematics-effective-practices-effect-sizes.md) — a broader claim this one bears on
+- [Whether debating comes before or after SRSD writing lessons makes no significant difference to ninth graders' argumentative text quality](debate-before-or-after-srsd-no-difference-in-text-quality.md) — related

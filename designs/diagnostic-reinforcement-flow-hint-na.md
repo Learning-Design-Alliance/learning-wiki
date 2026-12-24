@@ -40,7 +40,7 @@ The article's core pedagogical pattern is a flow chart in which a first diagnost
 
 ### Claims
 
-- [POED diagnostic feedback led students to read supplementary materials after incorrect answers and then answer correctly, while POEE students repeated errors](../claims/poed-diagnostic-feedback-drives-supplementary-material-use.md) [+M]
+- [Students given POED two-tier diagnostic feedback read supplementary materials after incorrect answers and then answered correctly, while POEE students tended to retry and repeat errors](../claims/poed-diagnostic-feedback-drives-supplementary-material-use.md) [+M]
 - [Process mining shows low performers access solutions more and transition to hints after incorrect submissions more than high performers](../claims/process-mining-transitions-differ-by-quartile.md) [+W]
 
 ## Sequence

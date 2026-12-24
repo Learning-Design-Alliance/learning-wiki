@@ -59,4 +59,4 @@ The review recommends using SmartIPLs as a complementary modality rather than a 
 -
 
 ## Key Sources
-- Zhao, Y. (2024). Smartphone-Based Undergraduate Physics Labs: A Comprehensive Review of Innovation, Accessibility, and Pedagogical Impact. https://scholar.google.com/scholar?q=Smartphone-Based+Undergraduate+Physics+Labs
+- Zhao, Y. (2024). Smartphone-Based Undergraduate Physics Labs: A Comprehensive Review of Innovation, Accessibility, and Pedagogical Impact. [doi:10.48550/arXiv.2504.11363](https://doi.org/10.48550/arXiv.2504.11363)

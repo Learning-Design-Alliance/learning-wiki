@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Lower-prior-knowledge learners scored higher on an algebra posttest after full-worked than completion-worked examples, while higher-prior-knowledge learners' non-significant advantage ran the other way"
-description: "Lower-prior-knowledge learners scored higher on an algebra posttest after full-worked than completion-worked examples, while higher-prior-knowledge learners' non-significant advantage ran the other way"
+title: "On difficult algebra tasks, lower-prior-knowledge learners scored higher on a posttest after full-worked than completion-worked examples (p = .05), while higher-prior-knowledge learners' non-significant advantage ran the other way"
+description: "On difficult algebra tasks, lower-prior-knowledge learners scored higher on a posttest after full-worked than completion-worked examples (p = .05), while higher-prior-knowledge learners' non-significant advantage ran the other way"
 id: lower-prior-knowledge-learners-score-higher-with-full-than-completion-worked-examples
 status: review
 generated:
@@ -9,7 +9,6 @@ generated:
   at: 2026-09-24
 evidence_strength: mixed
 newest_evidence: 2020
-source_checked: 2026-12-04
 sources:
   - id: gupta-2020
     resource: "https://doi.org/10.20897/ejsteme/9252"
@@ -29,15 +28,15 @@ sources:
     rigour: 2
 ---
 
-# Lower-prior-knowledge learners scored higher on an algebra posttest after full-worked than completion-worked examples, while higher-prior-knowledge learners' non-significant advantage ran the other way
+# On difficult algebra tasks, lower-prior-knowledge learners scored higher on a posttest after full-worked than completion-worked examples (p = .05), while higher-prior-knowledge learners' non-significant advantage ran the other way
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r2` · `q3`
-> **Currency** · newest study 2020 · checked against its sources 2026-12-04 (automated, 2 of 2 entries) · not reviewed by a person
+> **Currency** · newest study 2020 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i?` In follow-up analysis, lower-prior-knowledge learners performed better on the posttest with full-worked than completion-worked examples (t(1,26) = 1.98, p = .05, 2-tailed). [→ Gupta 2020](#gupta-2020)
-`q3 i?` Higher-prior-knowledge learners had a higher posttest mean with completion-worked (M = 11.19) than full-worked examples (M = 10.00), but the difference did not reach significance (p = .22). [→ Gupta 2020 (2)](#gupta-2020-2)
+`q3 i?` In follow-up analysis on the difficult tasks, lower-prior-knowledge learners performed better on the posttest with full-worked than completion-worked examples (t(1,26) = 1.98, p = .05, 2-tailed). [→ Gupta 2020](#gupta-2020)
+`q3 i?` On the difficult tasks, higher-prior-knowledge learners had a higher posttest mean with completion-worked (M = 11.19) than full-worked examples (M = 10.00), but the difference did not reach significance (p = .22). [→ Gupta 2020 (2)](#gupta-2020-2)
 
 ## Evidence
 
@@ -47,7 +46,7 @@ Gupta, U., & Zheng, R. Z. (2020). Cognitive Load in Solving Mathematics Problems
 
 `q3 · i?` · `causal · r2`
 
-In a 2 x 2 x 2 factorial experiment with college students solving simultaneous equations, a follow-up comparison within the lower-prior-knowledge group reported that these learners "performed better on the posttest with full-worked examples than completion-worked examples" (t(1,26) = 1.98, p = .05, 2-tailed); no effect size is printed.
+In a 2 x 2 x 2 factorial experiment with college students solving simultaneous equations, a follow-up comparison within the lower-prior-knowledge group reported that these learners "performed better on the posttest with full-worked examples than completion-worked examples" (t(1,26) = 1.98, p = .05, 2-tailed); no effect size is printed. The follow-up's degrees of freedom and means fit Table 4's difficult-task cells (6.68 vs 4.79); on easy tasks the means were close (6.16 vs 5.94), and the overall prior knowledge by worked example interaction on the posttest was not significant.
 
 > "Lower -prior knowledge learners performed better on the posttest with full-worked examples than completion-worked examples (t(1,26) = 1.98, p = .05, 2-tailed)."
 
@@ -57,7 +56,7 @@ Gupta, U., & Zheng, R. Z. (2020). Cognitive Load in Solving Mathematics Problems
 
 `q3 · i?` · `causal · r2`
 
-Same factorial experiment, follow-up within the higher-prior-knowledge group: the completion-worked mean (M = 11.19, SD = 2.06) exceeded the full-worked mean (M = 10.00, SD = 2.78), but "the difference did not reach significant level (p = .22, ns.)"; equivalence was not tested.
+Same factorial experiment, follow-up within the higher-prior-knowledge group: the completion-worked mean (M = 11.19, SD = 2.06) exceeded the full-worked mean (M = 10.00, SD = 2.78), but "the difference did not reach significant level (p = .22, ns.)"; equivalence was not tested. These are Table 4's difficult-task means; on easy tasks the full-worked mean was the higher one (12.00 vs 10.87).
 
 > "In contrast, higher-prior knowledge learners demonstrated higher performance mean in completion-worked examples (M = 11.19, SD = 2.06) than full-worked examples (M = 10.00, SD = 2.78). However, the difference did not reach significant level (p = .22, ns.)."
 

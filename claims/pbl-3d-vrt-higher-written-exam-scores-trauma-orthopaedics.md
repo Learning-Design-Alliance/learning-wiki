@@ -81,7 +81,7 @@ Statistical analysis section of the same trial reports a post hoc effect size fo
 > "A post hoc power analysis was conducted based on the difference in written examination scores between the two groups (Cohen's d = 1.02). The calculated statistical power was 0.91 at α = 0.05"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Printed statistics are inconsistent: written exam 84.72 ± 2.39 vs 79.52 ± 2.21 gives d of about 2.3, not 1.02; critical thinking totals 361.36 ± 11.46 vs 256.96 ± 8.89 imply d of about 10 and a 95% CI of about 98.6 to 110.2, not 95.1 to 113.7; the control dimensions sum to 256.00, not 256.96.
 
 ## Related Claims
 - [PBL combined with 3D-VRT produced higher practical operation scores than traditional teaching in trauma orthopaedics education](pbl-3d-vrt-higher-practical-operation-scores.md) — related
@@ -89,4 +89,5 @@ Statistical analysis section of the same trial reports a post hoc effect size fo
 - [In an RCT of trauma orthopedic teaching, PBL combined with virtual simulation produced significantly higher written examination scores than lecture-based teaching (88.48 ± 4.02 vs. 77.04 ± 5.31, p < 0.01)](pbl-virtual-simulation-higher-written-exam-trauma-orthopedics.md) — related
 - [In the same RCT, the experimental group showed greater score gains than the control group in both written examination (22.24 ± 5.20 vs. 10.64 ± 5.96) and practical operation (21.80 ± 4.71 vs. 12.12 ± 4.79) outcomes](pbl-virtual-simulation-greater-score-gains-trauma-orthopedics.md) — related
 - [Replacing the first PbL group meeting with a written internet chat does not worsen summative exam results compared with conventional on-site PbL](bpbl-chat-first-session-no-exam-difference.md) — related
-- [AI-based learning produced higher assessment scores than traditional-resource-based learning among undergraduate medical students](ai-based-learning-higher-scores-than-traditional-resources.md) — related
+- [Medical students scored higher on short assessments after preparing with AI tools than after preparing with traditional resources (68.70% vs 62.84%)](ai-based-learning-higher-scores-than-traditional-resources.md) — related
+- [Intervention-group students score higher on the end-of-clerkship written examination than conventional-group students (Cohen's d = 1.07)](stamp-rally-higher-written-exam-score.md) — related

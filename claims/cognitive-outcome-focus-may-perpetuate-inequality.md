@@ -48,7 +48,6 @@ The article's argumentative review of critical studies in its section on empiric
 - [Assessments like PISA-VET risk reinforcing inequalities in VET if underlying socioeconomic inequities are unaddressed](pisa-vet-equity-risk.md) — a narrower finding that bears on this claim
 - [Contrary to claims that AI will automatically engender a more democratic, equal, and sustainable world, the editorial argues these technologies tend to exacerbate existing inequalities, environmental degradation, and labour precarity](ai-exacerbates-inequalities-environmental-degradation.md) — a broader claim this one bears on
 - [Data construction can embed social values and patterns of privilege into data itself, perpetuating testimonial injustice](data-construction-embeds-privilege-in-data.md) — related
-- AI's democratizing capacity is structurally contradictory: it amplifies existing capabilities rather than closing gaps between users — related
 - [Some personalization methods such as ability tracking may increase achievement gaps, though empirical evidence is mixed](personalization-methods-achievement-inequality-mixed.md) — related
 - [Intelligent learning systems tend to focus more heavily on the cognitive rather than the affective nature of care](intelligent-systems-favour-cognitive-over-affective-care.md) — related
 - [Sustained uncritical imitation of role models may perpetuate undesirable practices and unintended institutional norms](sustained-imitation-perpetuates-undesirable-practices.md) — related

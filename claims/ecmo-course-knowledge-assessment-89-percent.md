@@ -46,4 +46,3 @@ End-of-course formal assessment (14 multiple-choice questions plus scenario-base
 
 
 ## Related Claims
-- Knowledge test scores increased significantly post-course, from a mean of 11.4 to approximately 13 out of 15 points (p<0.001) — related

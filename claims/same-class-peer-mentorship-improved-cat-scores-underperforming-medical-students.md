@@ -49,3 +49,4 @@ Quasi-experimental pretest-posttest control study of a 6-month same-class peer m
 - [Same-class peer mentorship did not significantly improve mentees' overall university engagement relative to controls](peer-mentorship-no-significant-overall-engagement-gain.md) — related
 - [Same-class peer mentorship did not significantly improve mentees' overall subjective vitality relative to controls](peer-mentorship-no-significant-subjective-vitality-gain.md) — related
 - [Descriptive trends showed the treatment group improving slightly from pre- to post-test and continuing to improve at delayed post-test, while the control group declined then recovered](spaceteam-fluency-trend-treatment-improvement.md) — related
+- [Widening scores fell significantly in the prescriptively taught control group, while the exploratory group's scores did not change significantly](control-group-widening-declined.md) — related

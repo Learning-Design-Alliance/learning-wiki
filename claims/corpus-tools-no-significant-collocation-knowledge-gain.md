@@ -48,8 +48,6 @@ One-way ANCOVA on CKT post-test scores with pre-test as covariate in a pre/post 
 - [The corpus-tool production advantage is bounded: findings are limited to verb-noun collocations in one Turkish ELT setting](corpus-tool-collocation-findings-scope-limits.md) — related
 - [Corpus-tool instruction significantly improves EFL student teachers' production of verb-noun collocations in writing, with a medium-to-large effect](corpus-tools-improve-collocation-production-writing.md) — related
 - [Corpus-based instruction using COCA concordance lines improved EFL students' verb-noun collocation recognition more than traditional instruction](corpus-based-activities-improve-verb-noun-collocation-learning.md) — reports the opposite
-- The experimental group's collocation scores improved significantly from pretest to posttest after corpus-based instruction — related
-- Corpus-based collocation findings align with prior concordancing and data-driven learning studies — related
 - [EFL student teachers hold positive views of concordancing for collocation learning and most intend future use](student-teachers-positive-views-concordancing.md) — related
 - [Teaching medical vocabulary through collocations produced higher posttest scores than traditional techniques in Iranian EFL medical students](collocation-instruction-outperforms-traditional-medical-vocabulary-teaching.md) — related
 - [Corpus-based collocation instruction on lexical collocations improved collocational knowledge more than learning individual words](collocation-chunks-beat-individual-words.md) — related
@@ -57,3 +55,4 @@ One-way ANCOVA on CKT post-test scores with pre-test as covariate in a pre/post 
 - [DDL effects are consistent under specific conditions: limited native-speaker instructors, higher-level learners, both computer- and paper-based concordancing, and vocabulary/lexicogrammar uses](ddl-effective-conditions.md) — reports the opposite
 - [Teaching semantic prosody of English verbs through the DDL approach significantly improves EFL learners' vocabulary choice appropriateness compared with traditional instruction](ddl-semantic-prosody-improves-vocabulary-choice.md) — reports the opposite
 - [Chatbot-assisted self-regulated learning improves EFL learners' receptive knowledge of collocations more than traditional instruction](chatbot-srl-improves-collocation-knowledge.md) — related
+- [A corpus-based TALL intervention produced significantly higher post-test medical English writing scores than traditional instruction after controlling for pre-test scores](corpus-tall-raises-medical-english-writing-scores.md) — related

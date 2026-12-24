@@ -48,7 +48,6 @@ Multivariable logistic regression in the cross-sectional survey (N = 600) found 
 - [Age and Developmental Stage](../learner-variables/age-and-developmental-stage.md) — predictor: learners who differ on it differ in outcomes
 
 ## Related Claims
-- Living with one's family is associated with increased odds of a high GPA among Saudi physical therapy students — related
 - [Physical activity category is not statistically significantly associated with GPA category among Saudi physical therapy students](pars3-category-not-associated-gpa-saudi-pt-students.md) — related
 - [Depressive symptom severity (PHQ-9) is not statistically significantly associated with GPA category among Saudi physical therapy students](phq9-not-associated-gpa-saudi-pt-students.md) — related
 - [Anxiety severity (GAD-7) is not statistically significantly associated with GPA category among Saudi physical therapy students](gad7-not-associated-gpa-saudi-pt-students.md) — related

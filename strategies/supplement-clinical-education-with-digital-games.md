@@ -17,7 +17,7 @@ sources:
 # Incorporate digital games as a supplement in clinical education and workplace-based training
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 3 claims (3 for) · 1 study (1 causal), `q3` · 1 of 1 report an effect size · 3 claims rest on one study
+> **Evidence** · 2 claims (2 for) · 1 study (1 causal), `q3` · 1 of 1 report an effect size · 2 claims rest on one study
 
 ## Description
 The authors recommend implementing game-based learning in clinical education curricula focused on laparoscopic surgery, positioning digital games as a supplement to clinical and workplace-based training. In their words, "it is recommended to incorporate digital games as a supplement in clinical education and workplace-based training." The recommendation rests on their finding that game-based learning significantly improved reasoning scores and produced high satisfaction, and on the game's design that integrates instrumentation knowledge with nurses' role-based procedural tasks.
@@ -45,7 +45,6 @@ The authors recommend implementing game-based learning in clinical education cur
 
 - [Digital game-based learning produced significantly higher clinical reasoning scores than conventional lecture-based education in surgical nursing students](../claims/dgl-higher-reasoning-than-lecture-surgical-nursing.md) [+W]
 - [Both lecture and game groups improved reasoning scores pre- to post-intervention, with a significantly larger gain in the game group](../claims/gbl-prepost-gain-larger-than-lecture.md) [+W]
-- [Users reported good overall satisfaction with the Co-Surgeon game, with the highest scores in the software learnability domain](../claims/quis-good-satisfaction-learnability-highest.md) [+W]
 
 ## Related Strategies
 

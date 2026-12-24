@@ -61,14 +61,13 @@ Survey results on the sources of differing student preferences, reported in the 
 > "Some students felt that ChatGPT provided faster and more detailed responses, while oth - ers found human responses more credible and creative."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Table 3 cannot be right as printed: with the same degrees of freedom, F = 4.835 is given p = .001 (Q1) and F = 4.801 p = .411 (Q4), and F = 6.025 p = .501 (Q5). Table 5 prints identical SME and learner columns although the text gives different ranges, and a Shapiro-Wilk p = .01 is read as normal. The per-question accuracy tests are unreliable.
 
 ## Related Claims
 - [SMEs rated ChatGPT's content accuracy acceptable but inconsistent across questions and significantly below human TAs' accuracy](chatgpt-lab-accuracy-acceptable-inconsistent-below-human-tas.md) — related
-- [Human TAs demonstrated stronger instructor voice, understanding, and helpfulness than AI in responding to student laboratory questions](human-tas-stronger-teaching-effectiveness-than-chatgpt.md) — related
+- [SMEs and students rated human TA responses higher than ChatGPT's on instructor voice, understanding of the student and helpfulness for most laboratory questions](human-tas-stronger-teaching-effectiveness-than-chatgpt.md) — related
 - [Students found ChatGPT responses useful but insufficient in depth and detail compared with TA responses](students-find-chatgpt-useful-but-lacking-depth.md) — related
 - [ChatGPT sustains coherent, human-like multi-topic conversation and produces convincing creative content, as shown by the authors' own prompting test](chatgpt-interactive-conversational-capability.md) — related
-- In a pilot with 10 participants, retrieved example recipes were perceived as better (60%) or same level (40%), with none rated much better, supporting the (+0.4, +0.8) quality range. — related
 - [Human-made teaching videos produce a statistically significant but small advantage over AI-generated videos in participants' learning experience ratings](human-made-videos-small-advantage-learning-experience.md) — related
 - [Sixty-eight percent of students preferred the cartooning activity over learning in a traditional question-and-answer format](students-prefer-cartooning-over-traditional-format.md) — related
 - [Students in traditional laboratories access knowledge almost solely from authority, while reformed Scientific Community Labs foster sense-making framing](traditional-labs-authority-versus-scl-sense-making.md) — related

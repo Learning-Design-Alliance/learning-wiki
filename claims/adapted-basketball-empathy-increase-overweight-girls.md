@@ -47,3 +47,5 @@ Randomized controlled trial: 42 girls with overweight randomly assigned to adapt
 - [Adapted basketball sessions significantly decrease emotional splitting in adolescent girls with overweight, who after intervention show lower splitting than the classic-basketball control group](adapted-basketball-emotional-splitting-decrease.md) — related
 - [Self-esteem, measured by the BASE scale, improved significantly more in the intervention group than controls](steps-for-life-self-esteem-improvement.md) — related
 - [Seven weeks of adapted versus classic basketball produce no significant differences in physical fitness measures between groups](adapted-pe-fitness-no-difference.md) — related
+- [Self-reported empathy was higher after a 12-week values-guided basketball program than after conventional physical education, where it did not change significantly](basketball-intervention-improves-empathy.md) — related
+- [Junior high students in a 12-week values-guided basketball program reported more prosocial behavior than a class in conventional physical education](basketball-intervention-improves-prosocial-behavior.md) — related

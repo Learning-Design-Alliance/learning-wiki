@@ -46,8 +46,4 @@ Multisite randomized trial analysis (Bloom & Weiland, 2015) treating each Head S
 
 ## Related Claims
 - [Head Start's impacts on children's cognitive outcomes vary substantially across centers, but not for early numeracy](cross-site-variation-in-cognitive-outcome-impacts.md) — related
-- Random assignment to Head Start increases children's access to formal care and the quality of formal care relative to control — related
 - [Head Start's impacts on ECCE enrollment are larger in states with less rigorous child care licensing regulations](licensing-rigor-moderates-head-start-enrollment-impacts.md) — related
-- The original Head Start Impact Study threshold-variable method conflates low quality with missing data and discards continuous variance — related
-- Tobit models decompose the Head Start impact into a 48-percentage-point increase in probability of an observed quality score and a 2-point increase in quality conditional on observation — related
-- Whether Head Start impacts vary across centers remained undetermined in this abstract, with analyses underway at presentation — related

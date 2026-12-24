@@ -51,5 +51,4 @@ Exploratory factor analysis (maximum likelihood, oblimin rotation, loading cut-o
 - [MAKQ strategy knowledge, but not the self-perception scales, converges with behavioural inhibitory control on the Go-No-Go task](makq-strategy-knowledge-inhibitory-control.md) — related
 - [MAKQ dimensions correlate moderately with each other, with strategy knowledge only weakly related to the self-perception scales](makq-intercorrelations-self-strategy.md) — related
 - [The metacognitive scale yields two factors: Global/Monitoring and Problem Solving](metacognitive-scale-two-factors-global-monitoring-problem-solving.md) — related
-- Metacognition items loaded as a single factor, and time management combined with planning, in the SRL-O structure — related
-- Motivation and learning-strategy scales cluster into three factors: High-Level Learning Strategies, High-Level Motivation, and Low-Level Learning Strategies and Motivation — related
+- [AI-monitored attention and self-ratings did not line up consistently across three programs: steady attention went with self-rated gains in one, falling attention with no change in another, and the highest attention with no change in the third](aida-objective-subjective-group-level-convergence.md) — related

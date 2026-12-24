@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "In the generalized condition, compliance with several suggested actions was associated with higher essay scores, with one exception: note-taking after the last scaffold was associated with lower essay scores."
-description: "In the generalized condition, compliance with several suggested actions was associated with higher essay scores, with one exception: note-taking after the last scaffold was associated with lower essay scores."
+title: "In the generalized condition, executing several suggested actions tended to go with higher essay scores in exploratory tests, with one exception: note-taking after the last scaffold was associated with lower essay scores"
+description: "In the generalized condition, executing several suggested actions tended to go with higher essay scores in exploratory tests, with one exception: note-taking after the last scaffold was associated with lower essay scores"
 id: compliance-suggested-actions-essay-scores-mixed
 status: review
 generated:
@@ -9,7 +9,6 @@ generated:
   at: 2026-10-19
 evidence_strength: weak
 newest_evidence: 2023
-source_checked: 2026-12-05
 sources:
   - id: joep-van-der-graaf-2023
     resource: "https://doi.org/10.1007/s11409-023-09361-y"
@@ -21,16 +20,16 @@ sources:
     rigour: 2
 ---
 
-# In the generalized condition, compliance with several suggested actions was associated with higher essay scores, with one exception: note-taking after the last scaffold was associated with lower essay scores.
+# In the generalized condition, executing several suggested actions tended to go with higher essay scores in exploratory tests, with one exception: note-taking after the last scaffold was associated with lower essay scores
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r2` · `q2` · `i3` large
-> **Currency** · newest study 2023 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2023 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
 `q2 i3` Students who executed scaffold 3 option 1 (review annotations) after the next scaffold showed higher essay scores than those who did not, d = 1.220. [→ Joep van der Graaf 2023](#joep-van-der-graaf-2023)
-`q2 i2` Students who executed scaffold 4 option 4 (write the essay with help from notes) after the next scaffold showed lower essay scores than those who did not, d = 1.000. [→ Joep van der Graaf 2023](#joep-van-der-graaf-2023)
-`q2 i2` Trends towards higher essay scores appeared for executing scaffold 4 option 2 (review the essay rubric, d = 0.801), scaffold 5 options 1 and 4 (d = 0.623), and scaffold 4 option 1 (d = 0.519) before the scaffold. [→ Joep van der Graaf 2023](#joep-van-der-graaf-2023)
+`q2 i3` Students who executed scaffold 4 option 4 (write the essay with help from notes) after the next scaffold showed lower essay scores than those who did not, d = 1.000. [→ Joep van der Graaf 2023](#joep-van-der-graaf-2023)
+`q2 i2` Trends towards higher essay scores appeared for executing scaffold 4 option 2 (review the essay rubric, d = 0.801), scaffold 5 options 1 and 4 (d = 0.623), and scaffold 4 option 1 (d = 0.519) before the scaffold; none reached p < .05 (p = .059 to .148). [→ Joep van der Graaf 2023](#joep-van-der-graaf-2023)
 
 ## Evidence
 

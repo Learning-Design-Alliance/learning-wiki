@@ -48,5 +48,4 @@ An emerging-trends section of the review describes AI-integrated immersive techn
 ## Related Claims
 - [Adult learners expect AI to support transformative and experiential learning through assumption-challenging simulations, role play, and authentic virtual contexts](ai-supports-transformative-experiential-learning.md) — related
 - [Immersive media environments enable higher visual and behavioral realism of pedagogical agents than non-immersive formats](xr-higher-agent-realism-than-non-immersive.md) — related
-- [VR technologies can intensify students' learning experiences toward more immersive and engaging involvement in the learning process in higher education](vr-intensifies-immersive-engaging-learning.md) — related
-- [Immersive environments can support experiential learning processes when pedagogically structured and aligned with curricular goals](immersive-environments-support-experiential-learning-when-structured.md) — related
+- [Generative AI that adapts VR learning environments in real time can increase learner agency, but excessive adaptability may reduce narrative coherence or pedagogical structure](excessive-genai-adaptability-may-weaken-pedagogical-structure-in-vr-learning.md) — related

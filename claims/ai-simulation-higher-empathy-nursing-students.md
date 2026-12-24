@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Multimodal AI-supported simulation produced higher baseline-adjusted postintervention self-reported empathy than conventional role-play in undergraduate nursing students
-description: Multimodal AI-supported simulation produced higher baseline-adjusted postintervention self-reported empathy than conventional role-play in undergraduate nursing students
+title: "Undergraduate nursing students in multimodal AI-supported simulation had higher baseline-adjusted self-reported empathy than those in conventional role-play"
+description: "Undergraduate nursing students in multimodal AI-supported simulation had higher baseline-adjusted self-reported empathy than those in conventional role-play"
 id: ai-simulation-higher-empathy-nursing-students
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 2
 ---
 
-# Multimodal AI-supported simulation produced higher baseline-adjusted postintervention self-reported empathy than conventional role-play in undergraduate nursing students
+# Undergraduate nursing students in multimodal AI-supported simulation had higher baseline-adjusted self-reported empathy than those in conventional role-play
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2` · `i3` large
@@ -45,7 +45,7 @@ Pretest-posttest nonequivalent control group design with 134 nursing students (n
 
 
 ## Related Claims
-- [Multimodal AI-supported simulation produced higher baseline-adjusted communication self-efficacy than conventional role-play](ai-simulation-higher-communication-self-efficacy.md) — related
+- [Nursing students in multimodal AI-supported simulation reported higher baseline-adjusted communication self-efficacy than those in conventional role-play](ai-simulation-higher-communication-self-efficacy.md) — related
 - [Role-playing empathy training significantly raises all three Jefferson Scale dimensions — perspective-taking, compassionate care, and standing in patient's shoes — versus control](empathy-training-raises-all-jse-dimensions.md) — related
 - [Simulation-based learning is associated with statistically significant improvements in self-efficacy, engagement (vigor, absorption, total), and empathy (compassionate care, total) among undergraduate physiotherapy students, with small effect sizes](sbl-improves-self-efficacy-engagement-empathy-pt-students.md) — related
 - [Third- and fourth-year physiotherapy students showed consistent significant improvements across most self-efficacy, engagement, and empathy dimensions after simulation-based learning, with effect sizes approaching medium magnitude in fourth-year students](sbl-improves-outcomes-advanced-year-students.md) — related

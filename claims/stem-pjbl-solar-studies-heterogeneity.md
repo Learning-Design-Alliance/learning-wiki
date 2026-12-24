@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Study effects of STEM–PjBL in solar energy education are heterogeneous, with moderate overall I² but high residual heterogeneity
-description: Study effects of STEM–PjBL in solar energy education are heterogeneous, with moderate overall I² but high residual heterogeneity
+title: "Effects of STEM project-based learning vary widely across the 15 studies in a meta-analysis, with a prediction interval from −0.09 to 3.60"
+description: "Effects of STEM project-based learning vary widely across the 15 studies in a meta-analysis, with a prediction interval from −0.09 to 3.60"
 id: stem-pjbl-solar-studies-heterogeneity
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 2
 ---
 
-# Study effects of STEM–PjBL in solar energy education are heterogeneous, with moderate overall I² but high residual heterogeneity
+# Effects of STEM project-based learning vary widely across the 15 studies in a meta-analysis, with a prediction interval from −0.09 to 3.60
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · quant-synthesis `r2` · `q3`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i?` The Q-test indicates non-homogeneous effect sizes across studies (Q = 82.4; df = 14; p < 0.001), with overall I² = 58% and residual I² ≈ 93% in the meta-regression model. [→ Sherzod Ramankulov 2026](#sherzod-ramankulov-2026)
+`q3 i?` The Q-test indicates non-homogeneous effect sizes across studies (Q = 82.4; df = 14; p < 0.001), with a prediction interval from −0.09 to 3.60 and residual I² ≈ 93% in the meta-regression model. [→ Sherzod Ramankulov 2026](#sherzod-ramankulov-2026)
 
 ## Evidence
 
@@ -37,15 +37,15 @@ Sherzod Ramankulov, Ali Coruh, Makpal Nurizinova, Mazhyn Skakov, Nurkozha Zhaksy
 
 `q3 · i?` · `quant-synthesis · r2`
 
-Heterogeneity analysis of the 15-study random-effects meta-analysis. The article reports the Q-test result and states that "the I² value was 58%", while "residual heterogeneity remained high (I² ≈ 93%)" in the meta-regression model.
+Heterogeneity analysis of the 15-study random-effects meta-analysis. The article reports the Q-test result and states that "the I² value was 58%", while "residual heterogeneity remained high (I² ≈ 93%)" in the meta-regression model. The 58% does not follow from the printed Q (which gives about 83%), and the article's own table prints 92.51% for the model without a moderator. Type of STEM activity (research or engineering) did not explain the variation (p = 0.28).
 
 > "The obtained result (Q = 82.4; df = 14; p < 0.001) indicates that the effect sizes across studies are not homogeneous. This heterogeneity can be explained by differences in the content and duration of solar energy projects, educational levels, and the variety of STEM tools employed"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The printed overall I2 of 58% cannot follow from Q = 82.4 with df = 14 (that gives about 83%), and Table 4 prints Q = 186.86 and I2 = 92.51% for the same intercept-only model.
 
 ## Related Claims
-- [Meta-analysis finds a large overall effect of STEM–PjBL in solar energy education on students' research and engineering activities (d = 1.75)](stem-pjbl-solar-energy-meta-analysis-large-effect.md) — related
+- [Meta-analysis of 15 STEM project-based learning studies finds a large pooled effect (d = 1.75) on student outcomes, falling to 1.07 after adjustment for small-study effects](stem-pjbl-solar-energy-meta-analysis-large-effect.md) — related
 - [Effect sizes show substantial residual heterogeneity across and within studies of dialogue-based CALL](dialogue-based-call-heterogeneity-substantial.md) — a broader claim this one bears on
 - [Effect size distributions were heterogeneous for knowledge-based, ability-based, and attitude-belief outcomes but homogeneous for skill-based outcomes](problem-posing-effect-heterogeneity.md) — a broader claim this one bears on
 - [Effect sizes of technology-delivered literacy instruction are heterogeneous across studies (Q = 165.38, I2 = 68.56)](tech-literacy-effect-heterogeneity.md) — a broader claim this one bears on
@@ -53,3 +53,5 @@ Heterogeneity analysis of the 15-study random-effects meta-analysis. The article
 - [PBL meta-analytic results show a lack of homogeneity (Q = 954.27), indicating moderating factors need examination](pbl-outcomes-heterogeneity-q-954.md) — a broader claim this one bears on
 - [Effect sizes across the included studies are highly heterogeneous (I² = 91.37%), indicating moderating factors](high-heterogeneity-innovative-models-critical-thinking.md) — a broader claim this one bears on
 - [Controlled experiment: STEM–PjBL and control groups did not differ at pre-test but did at post-test, with a large effect (d = 1.27)](stem-pjbl-solar-experiment-post-test-difference.md) — related
+- [Meta-analytic evidence indicates project-based learning improves achievement, attitudes, and thinking skills, with effects conditional on design factors](pbl-meta-analytic-gains-conditional.md) — related
+- [In an exploratory meta-regression of 15 STEM-oriented studies, interactive digital tools and fully applied formats (PBL/PjBL/real-world) were associated with larger effects](meta-regression-moderators-atomic-physics-stem.md) — related

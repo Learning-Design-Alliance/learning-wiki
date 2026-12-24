@@ -43,7 +43,7 @@ sources:
 > **Currency** · newest study 2021 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Normalized learning gains on the FMCE increased after LA implementation, and controlling for instructor of record changed the gains from 32% to 47%. [→ Barrasso 2021](#barrasso-2021)
+`q2 i?` Average normalized learning gains on the FMCE were 32.4% before LAs and 35.8% after; controlling for instructor of record, they were 32% before and 47% after. [→ Barrasso 2021](#barrasso-2021)
 `q2 i?` LA support in a laboratory setting was associated with a larger effect size than LA support in lecture, recitation, or unknown settings. [→ Barrasso 2021 (2)](#barrasso-2021-2)
 `q2 i?` Collaborative learning with LA support was associated with higher post-semester scores than collaborative learning alone. [→ Barrasso 2021 (3)](#barrasso-2021-3)
 

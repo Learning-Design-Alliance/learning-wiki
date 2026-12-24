@@ -43,7 +43,7 @@ Paired t-tests on five oral aspects for 88 students (Table 5): vocabulary p = .0
 > "There were no significant differences between the pre test score and the post test score on the aspects of grammar, fluency, and comprehensibility. However, there was signiificant difference between the pre test score and the post test score in overall performance."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Table 2 tests the pretest and posttest means of written competence each against zero (Test Value = 0), so the reported 0.001 significance is not of the change; the text's means and SDs also differ from its tables.
 
 ## Related Claims
 - [PBL and hybrid PBL improve EFL speaking proficiency, including fluency, grammar, vocabulary, and pronunciation](pbl-improves-efl-speaking-proficiency.md) — related
@@ -51,3 +51,4 @@ Paired t-tests on five oral aspects for 88 students (Table 5): vocabulary p = .0
 - [Immediate task repetition benefits oral performance, including fluency, self-correction and reduced anxiety](immediate-repetition-benefits-oral-performance.md) — related
 - [S&I test scores reflect holistic speaking constructs including language resource, coherence, hesitation and task achievement](si-holistic-speaking-score-constructs.md) — related
 - [GRS-VR outperforms C-VR on four of six English oral dimensions, not accuracy or comprehension](grs-vr-oral-dimension-differences.md) — related
+- [A1-level students using PBL with Microsoft Copilot show larger oral-fluency gains than students receiving expository teaching](copilot-pbl-greater-fluency-gain-than-expository-teaching.md) — related

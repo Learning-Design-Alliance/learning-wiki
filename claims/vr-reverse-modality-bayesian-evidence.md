@@ -42,7 +42,7 @@ Bayesian independent samples t-tests run because the only prior VR study (Bacevi
 > "BF0− = 12.48, which means that our data for recall are approximately 12 times more likely to occur under H0 (i.e., that the visual-only group shows higher learning outcome scores than the audio-visual group)"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The Bayes factors labelled BF0- compare the null hypothesis with one direction, yet the article reads them as evidence for the opposite direction; the posterior medians near zero (e.g. -0.059 for recall) do not show a reversed effect. The claim vr-reverse-modality-bayesian-evidence repeats the authors' reading.
 
 ## Related Claims
 - [No difference in extraneous cognitive load between modality conditions in VR, contrary to the modality principle](vr-modality-no-extraneous-load-difference.md) — related

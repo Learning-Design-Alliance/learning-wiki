@@ -49,3 +49,4 @@ Mixed between-within subjects ANOVA of BRIEF-teacher GEC raw scores in a randomi
 - [No gender differences were found in executive function development across the study period](aol-no-gender-differences-ef.md) — related
 - [The intervention group did not show greater improvement than controls on the metacognition index](aol-no-mi-differential-improvement.md) — related
 - [Teacher-rated executive functioning improved significantly more over four weeks for the Student Strengths Safari intervention group than for waitlist control peers](ef-interaction-strengths-safari-nd-young-children.md) — related
+- [Caregiver-rated executive function scores improved over time in the SEL intervention group compared to the control group in a pilot cluster-randomized trial](sel-program-caregiver-rated-ef-gains-pilot-rct.md) — possibly the same claim (merge candidate)

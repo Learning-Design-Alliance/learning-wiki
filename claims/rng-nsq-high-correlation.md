@@ -45,4 +45,3 @@ Reanalysis of written random number sequences from Experiment 1 of Towse and Val
 
 
 ## Related Claims
-- Human random generation performance is nonunitary: a principal components analysis of written random number sequences yields four factors accounting for 66.9% of variance — related

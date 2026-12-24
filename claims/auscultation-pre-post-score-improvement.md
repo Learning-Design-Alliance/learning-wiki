@@ -10,10 +10,10 @@ generated:
 evidence_strength: moderate
 newest_evidence: 2025
 sources:
-  - id: alicia-s-2025
+  - id: fang-et-al-2025
     resource: "https://doi.org/10.2196/78363"
-    title: "Alicia S, Tiffany L, Tehmina G, Cameron P, Yudong F, Ligang F, Xue L. (2025). Impact of Learner Autonomy on the Performance in Voluntary Online Cardiac Auscultation Courses: Prospective Self-Controlled Study. JMIR Medical Education. https://doi.org/10.2196/78363"
-    author: Alicia S, Tiffany L, Tehmina G, Cameron P, Yudong F, Ligang F, Xue L.
+    title: "Fang, Y., Fang, L., & Lin, X. (2025). Impact of Learner Autonomy on the Performance in Voluntary Online Cardiac Auscultation Courses: Prospective Self-Controlled Study. JMIR Medical Education. https://doi.org/10.2196/78363"
+    author: "Fang, Y., Fang, L., & Lin, X."
     q: 3
     i: "?"
     kind: associational
@@ -27,13 +27,13 @@ sources:
 > **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i?` Posttraining scores improved significantly over pretraining scores (median 40 to 70, P<.001). [→ Alicia S 2025](#alicia-s-2025)
+`q3 i?` Posttraining scores improved significantly over pretraining scores (median 40 to 70, P<.001). [→ Fang et al. 2025](#fang-et-al-2025)
 
 ## Evidence
 
-### Alicia S 2025
+### Fang et al. 2025
 
-Alicia S, Tiffany L, Tehmina G, Cameron P, Yudong F, Ligang F, Xue L. (2025). Impact of Learner Autonomy on the Performance in Voluntary Online Cardiac Auscultation Courses: Prospective Self-Controlled Study. JMIR Medical Education. https://doi.org/10.2196/78363
+Fang, Y., Fang, L., & Lin, X. (2025). Impact of Learner Autonomy on the Performance in Voluntary Online Cardiac Auscultation Courses: Prospective Self-Controlled Study. JMIR Medical Education. https://doi.org/10.2196/78363
 
 `q3 · i?` · `associational · r2`
 
@@ -48,7 +48,6 @@ Prospective self-controlled study of 199 registrants completing 10-item pre- and
 - [In a simulation-based pilot, residents' SAAAR scores improved significantly from pretraining to posttraining across all four domains](saaar-prepost-improvements-all-domains.md) — related
 - [Only 23.1% of registrants attended all four sessions, with a 26.6% dropout rate](low-completion-voluntary-course.md) — related
 - [Individual students' error counts varied from pretraining to posttraining, with 12 students making more errors after training than before](individual-variability-training-response.md) — related
-- The cardiac auscultation lab has run annually since 2016, reaching 549 second-year medical students in three cohorts — related
 - [Cardiology rotation training is not associated with greater cardiac auscultation accuracy among junior doctors](cardiology-rotation-no-auscultation-advantage.md) — related
 - [Cardiac auscultation diagnostic accuracy rose from 28% before to 61% after a simple sound simulation lesson among junior doctors, in a single-group pre-post study with no comparison group](sound-simulation-lesson-improves-auscultation-accuracy.md) — related
 - [A standardized simulation training module significantly increases telestroke knowledge of emergency teams, from 59±13% to 82±10% correct answers](simulation-training-raises-telestroke-knowledge-overall.md) — related

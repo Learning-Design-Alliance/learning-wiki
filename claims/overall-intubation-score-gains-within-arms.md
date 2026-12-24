@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Overall intubation checklist scores rose significantly from baseline to post-training and 6–9-month follow-up within each training arm
-description: Overall intubation checklist scores rose significantly from baseline to post-training and 6–9-month follow-up within each training arm
+title: "Overall ratings of intubation performance rose significantly from baseline to post-training and 6–9-month follow-up within each training arm"
+description: "Overall ratings of intubation performance rose significantly from baseline to post-training and 6–9-month follow-up within each training arm"
 id: overall-intubation-score-gains-within-arms
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 2
 ---
 
-# Overall intubation checklist scores rose significantly from baseline to post-training and 6–9-month follow-up within each training arm
+# Overall ratings of intubation performance rose significantly from baseline to post-training and 6–9-month follow-up within each training arm
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
 > **Currency** · newest study 2022 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i?` Within both the low-fidelity and high-fidelity arms, the overall checklist score increased significantly across baseline, immediately after training, and 6–9 months after training (repeated-measures p = 0.000 in both arms). [→ Al-Wassia H 2022](#al-wassia-h-2022)
+`q3 i?` Within both the low-fidelity and high-fidelity arms, the overall performance score (a 5-point global rating) increased significantly across baseline, immediately after training, and 6–9 months after training (repeated-measures p = 0.000 in both arms). [→ Al-Wassia H 2022](#al-wassia-h-2022)
 
 ## Evidence
 

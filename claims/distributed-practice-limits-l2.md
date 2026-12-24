@@ -9,7 +9,7 @@ generated:
   at: 2026-09-28
 evidence_strength: weak
 newest_evidence: 2022
-source_checked: 2026-11-05
+source_checked: 2026-12-23
 sources:
   - id: robert-dekeyser-2010
     resource: "https://www.um.es/ijes"
@@ -34,7 +34,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 2 studies · 1 quant-synthesis `r?`, 1 review `r2` · `q2`–`q3` · n=48 experiments (98 effect sizes, N=3,411)
-> **Currency** · newest study 2022 · checked against its sources 2026-11-05 (automated, 2 of 2 entries) · not reviewed by a person
+> **Currency** · newest study 2022 · checked against its sources 2026-12-23 (automated, 2 of 2 entries) · not reviewed by a person
 <!-- deprecated title (2026-09-30, overstated its evidence): Distributed practice benefits L2 learning, but distribution over years can be worse than distribution over months -->
 
 ## Subclaims
@@ -73,8 +73,6 @@ Kim and Webb's (2022) meta-analysis supports the benefit of spacing for L2 learn
 - [The optimal interstudy interval increases as the retention interval increases](optimal-isi-increases-with-retention-interval.md) — the general claim this finding bears on, with the studies behind it
 - [Distributed Practice Improves Retention](spaced-practice-improves-retention.md) — a broader claim this one bears on
 - [Gains from a one-week intensive second-language course held at a three-week follow-up with no structured practice afterwards, in a single-group pilot.](l2-fluency-gains-persist-weeks-without-practice.md) — related
-- FH2T was evaluated with nine 30-minute sessions spread across one academic year as a supplemental program — related
 - [Spaced and interleaved homework practice improves learning and retention](spaced-interleaved-homework-practice.md) — related
 - [All 48 reviewed spacing studies obtained the spacing effect using rest-from-deliberate-learning periods](spacing-effect-requires-rest-from-deliberate-learning.md) — related
-- [Spaced practice research addresses the potential for optimal gaps or delays between presentations of the same concept](spaced-practice-optimal-gaps-between-presentations.md) — related
 - [Language models show no critical period for L2 acquisition: delayed L2 exposure does not improve L2 performance](lms-no-critical-period-l2-acquisition.md) — related

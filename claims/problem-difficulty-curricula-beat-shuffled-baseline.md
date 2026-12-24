@@ -45,10 +45,8 @@ Results in Section 3.2.1 (Table 1) from fine-tuning three base models on MetaMat
 
 
 ## Related Claims
-- Dataset difficulty moderates the benefit of difficulty-based sampling: performance differences are more pronounced on challenging datasets like SST-5 and XNLI than on easier ones — related
 - [Reverse curricula on decision variability outperform forward curricula in most settings, with the gap narrowing on harder benchmarks](decision-variability-reverse-wins-most-settings.md) — related
 - [Logit-gap (confidence margin) curricula consistently outperform the shuffled baseline, with Reverse CL providing the most consistent gains](logit-gap-curricula-reverse-most-consistent.md) — related
 - [Sorting training paragraphs by length improves over random baselines, but the article reports no clear recipe on whether increasing or decreasing order is preferred](length-sorting-improves-no-clear-recipe.md) — related
 - [Curriculum learning with easy-to-hard data ordering yields better final performance than shuffled vanilla learning on both benchmarks](yoda-curriculum-learning-improves-robustness.md) — related
 - [A fully learned curriculum (deterministic ordering of generator inputs) makes GTN training more effective than other curriculum variants](gtn-full-curriculum-outperforms-other-variants.md) — related
-- SEC-2D, with one arm per problem-type × difficulty combination, outperforms random curricula and stabilizes multi-task RL fine-tuning across three reasoning domains — related

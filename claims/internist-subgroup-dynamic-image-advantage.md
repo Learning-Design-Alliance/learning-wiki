@@ -49,3 +49,4 @@ Subgroup analysis focusing on internists within the randomised controlled trial.
 - [Dynamic images improve comprehension of pathological findings over static images in ultrasound education](dynamic-images-improve-pathology-comprehension-ultrasound.md) — a broader claim this one bears on
 - [No significant difference between static and dynamic image groups in learning normal sonographic findings](no-group-difference-normal-findings-ultrasound.md) — related
 - [Dynamic group allocation, prior experience above 30 ultrasound examinations, and internal medicine employment predict theory test performance](predictors-ultrasound-theory-test-performance.md) — related
+- [Extended modelling and extended coaching did not differ significantly in static image interpretation or practical skills scores](no-group-difference-static-interpretation-practical-skills.md) — related

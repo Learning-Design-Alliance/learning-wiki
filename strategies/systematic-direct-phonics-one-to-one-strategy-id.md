@@ -52,6 +52,7 @@ The article's implications for practice rest on its finding that phonics instruc
 - [Direct Instruction Phonics](direct_instruction-phonics.md)
 - [Multisensory Phonics Instruction](multisensory-phonics-instruction.md)
 - [Orton Gillingham Approach](orton-gillingham-approach.md)
+- [Teacher recommendations for conducting RR lessons with students with intellectual disability](rr-implementation-strategy-id.md)
 
 ## Examples
 -

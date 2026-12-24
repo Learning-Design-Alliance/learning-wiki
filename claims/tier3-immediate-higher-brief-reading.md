@@ -42,7 +42,7 @@ Subgroup contrast reported in the Findings section of the conference abstract (t
 > "students initially eligible for Tier 3 had the weakest scores over the school year, but students initially eligible for Tier 3 who received the Tier 3 intervention immediately because they were in Dynamic RTI achieved higher Brief Reading scores compared to Tier 3 students in Typical RTI who had to wait until the beginning of Session 3 (see Figure 1)."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: abstract only
 
 ## Related Claims
 - [First graders assigned to Dynamic RTI scored significantly higher on spring reading outcomes than students assigned to Typical RTI, with a moderate effect size of .36](dynamic-rti-beats-typical-rti-spring-reading.md) — a broader claim this one bears on

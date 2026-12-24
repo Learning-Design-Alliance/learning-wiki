@@ -16,7 +16,7 @@ sources:
     title: "Xie Zhi-Bo, Cheng Xin-Yu, Li Xiao-Yan, Zhang Yi-Fan. (2025). Team based learning pedagogy enhances the education quality: a systematic review and meta-analysis. BMC Medical Education. https://doi.org/10.1186/s12909-025-07175-x"
     author: Xie Zhi-Bo, Cheng Xin-Yu, Li Xiao-Yan, Zhang Yi-Fan
     q: 3
-    i: 2
+    i: 3
     kind: quant-synthesis
     rigour: 3
 ---
@@ -24,11 +24,11 @@ sources:
 # TBL students achieve significantly higher post-test final scores than LBL students in medical education
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · quant-synthesis `r3` · `q3` · `i2` medium
+> **Evidence** · 1 study · quant-synthesis `r3` · `q3` · `i3` large
 > **Currency** · newest study 2025 · checked against its sources 2026-10-31 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
-`q3 i2` Students taught with TBL had significantly higher post-test final examination scores than students taught with LBL (SMD = 0.96). [→ Xie Zhi-Bo 2025](#xie-zhi-bo-2025)
+`q3 i3` Students taught with TBL had significantly higher post-test final examination scores than students taught with LBL (SMD = 0.96). [→ Xie Zhi-Bo 2025](#xie-zhi-bo-2025)
 
 ## Evidence
 
@@ -36,7 +36,7 @@ sources:
 
 Xie Zhi-Bo, Cheng Xin-Yu, Li Xiao-Yan, Zhang Yi-Fan. (2025). Team based learning pedagogy enhances the education quality: a systematic review and meta-analysis. BMC Medical Education. https://doi.org/10.1186/s12909-025-07175-x
 
-`q3 · i2` · `quant-synthesis · r3`
+`q3 · i3` · `quant-synthesis · r3`
 
 Meta-analysis of 28 studies comparing TBL and LBL final examination scores in medical education, using a random-effects model. The pooled analysis found "significantly higher post-test scores than students with LBL (SMD = 0.96, 95%CI 0.70 to 1.22".
 
@@ -59,8 +59,8 @@ Meta-analysis of 28 studies comparing TBL and LBL final examination scores in me
 - [PBL produces higher examination scores than LBL in undergraduate pharmacology education (SMD = 2.03)](pbl-higher-examination-scores-pharmacology.md) — related
 - [TBL produces significantly higher theoretical test scores than PBL in medical education (SMD = 0.37)](tbl-higher-theoretical-test-scores-than-pbl.md) — related
 - [TBL pedagogy yields higher objective theoretical test scores than traditional LBL in Chinese pharmacy education](tbl-higher-theoretical-test-scores-than-lbl-chinese-pharmacy.md) — a narrower finding that bears on this claim
-- [TBL significantly increases students' learning skill compared with LBL (pooled SMD = 2.70)](tbl-increases-learning-skill.md) — related
-- [TBL significantly increases medical students' theoretical examination scores compared with LBL in Chinese medical education (pooled SMD = 2.46)](tbl-increases-theoretical-examination-scores-china.md) — possibly the same claim (merge candidate)
+- [Students taught with TBL rated their self-directed learning skill higher than students taught with lectures in five nonrandomized Chinese studies (pooled SMD = 2.70)](tbl-increases-learning-skill.md) — related
+- [Medical students taught with TBL scored higher on theoretical examinations than those taught with lectures across 13 Chinese studies, 11 of them nonrandomized (pooled SMD = 2.46)](tbl-increases-theoretical-examination-scores-china.md) — possibly the same claim (merge candidate)
 - [The CBL group performed significantly better on the final exam than the non-CBL group](cbl-improves-final-exam-performance-biochemistry.md) — related
 - [Both PBL-CBL and traditional teaching groups improve theoretical and skills scores after the course](both-groups-improve-scores-after-course.md) — related
 - [GenAI-assisted progressive-disclosure CBL is associated with modestly higher delayed final exam performance in a nonrandomized class-level comparison](genai-progressive-disclosure-cbl-final-exam.md) — related
@@ -74,3 +74,5 @@ Meta-analysis of 28 studies comparing TBL and LBL final examination scores in me
 - [Post-class quiz scores were significantly higher in the DDBOO group than in the LBL group](ddboo-higher-post-quiz-scores.md) — related
 - [TBL and lecture-based learning showed no significant difference in immediate post-class test scores (ITT1)](tbl-itt1-no-immediate-advantage.md) — reports the opposite
 - [Final exam knowledge scores do not differ significantly between students completing PBL only and students completing PBL plus TBL in a first-year postgraduate medical renal block](tbl-pbl-comparable-exam-scores-pilot.md) — related
+- [The two classes scored comparably on the pre-graduation theoretical final examination](osbc-theory-exam-no-difference.md) — related
+- [Eight-year medical program students taught with RTCi had a significantly higher on-schedule graduation rate than those taught with OSBC](rtci-higher-on-schedule-graduation-than-osbc.md) — related

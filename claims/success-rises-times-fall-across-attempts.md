@@ -46,9 +46,7 @@ Descriptive trend across the three attempts in the mannequin study of 130 studen
 
 ## Related Claims
 - [Regression analysis shows DL's success rate increases more steeply with attempts (slope 0.215) than VL's (slope 0.131), while VL starts higher (intercept 0.531)](dl-steeper-success-slope-regression.md) — a narrower finding that bears on this claim
-- Success rate and intubation time are strongly negatively correlated for both methods (DL r = -0.86, VL r = -0.83) — possibly the same claim (merge candidate)
 - [Video laryngoscopy yields higher intubation success rates than direct laryngoscopy among novice medical students on the first and second attempts, but not on the third](vl-higher-success-first-second-attempt.md) — related
 - [Video laryngoscopy produces shorter intubation times than direct laryngoscopy on the second and third attempts, but not on the first](vl-shorter-times-second-third-attempt.md) — related
 - [Male students show a trend toward more quiz attempts, and time spent per attempt decreases with each new attempt](males-trend-more-quiz-attempts.md) — related
 - [Time spent on successive assessment tasks decreased sharply within each peer assessment meeting](assessment-phase-time-decreased-across-meetings.md) — related
-- Successful intubation times did not differ significantly between DL, KVC and MG, and KVC and MG did not differ from each other in success or time — related

@@ -62,4 +62,3 @@ Exploratory two-level MLM extension with multiply imputed data, adding time logg
 - [No significant correlation between total platform usage time and score improvement](cataract-vsim-usage-time-no-correlation.md) — related
 - [Platform usage metrics showed a positive correlation with final grades, with quiz questions answered showing a moderate significant correlation (r = 0.279)](osmosis-usage-correlates-with-grades.md) — related
 - [Materials Fidelity showed a positive but non-significant association with achievement in treatment classrooms, while classroom-level software usage was unrelated and individual skill mastery was strongly related to posttest scores](fidelity-and-software-usage-achievement-relationships.md) — reports the opposite
-- [The two GenAI conditions did not differ significantly in interaction volume, with all usage-metric effect sizes small](genai-usage-metrics-no-significant-difference.md) — related

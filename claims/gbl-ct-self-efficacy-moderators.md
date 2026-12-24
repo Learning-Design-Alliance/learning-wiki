@@ -73,9 +73,9 @@ Wilcoxon Signed-Rank subgroup tests in the same one-group study. Significant inc
 - [Both male and female students rated their AI knowledge and confidence significantly higher after a one-day AI literacy workshop, which had no comparison group](both-genders-gain-ai-knowledge-confidence-workshop.md) — related
 - [Gender showed no significant effect on test outcomes](gender-no-significant-effect-on-test-outcomes.md) — related
 - [Gender is associated with healthcare leaders' digital competence, with females' computer and patient monitoring system knowledge lower than males'](gender-associated-leaders-digital-competence.md) — related
-- Both male and female students gained from games-based instruction, though the gain was higher for males — related
 - [Male students scored significantly higher than female students in spatial and intrapersonal intelligence](gender-differences-spatial-intrapersonal.md) — related
 - [Female students showed significantly higher learning gain, usability adjective ratings and educational experience than male students, but the SUS difference was not significant](ethics-game-gender-differences-favor-females.md) — related
 - [Male Podium Players showed larger average self-efficacy change than female Podium Players, contradicting the vicarious-experience hypothesis](podium-players-gender-change-contradicts-hypothesis.md) — related
 - [Female-identifying students started lower on self-efficacy items and saw smaller increases, with the PhIS4 shift barely meeting p < 0.05 and the PhIS5 shift not significant](self-efficacy-gains-smaller-for-female-students.md) — related
 - [Gender had no significant effect on learning outcomes under game-based instruction after adjusting for prior knowledge](gender-no-significant-effect-game-based-outcomes.md) — related
+- [Medical staff deployment was significantly associated with professional identity among female but not male medical students, with no test of the gender difference](prosocial-modelling-larger-effect-female-students.md) — related

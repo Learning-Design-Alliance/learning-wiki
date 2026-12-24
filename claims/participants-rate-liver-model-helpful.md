@@ -47,6 +47,5 @@ Post-training evaluation questionnaire with 5-point Likert scales covering sonom
 ## Related Claims
 - [Ninety percent of responding completers rated their preparation program effective or very effective and felt at least adequately prepared across all teaching performance expectation domains](completers-rate-preparation-highly-90-percent.md) — related
 - [Post-session survey responses indicated students found the session relevant and worthwhile, valuing database search skills and citation management software](post-session-survey-perceptions-positive.md) — related
-- [Pre-class preparation (93.5%) and instructor debriefings (93.6%) were rated highly effective](preclass-and-debrief-ratings-pilot.md) — related
 - [In a pilot with 31 second-year medical students, 90% reported that Medifeeding was educationally beneficial and the overall rating averaged 4.13/5](medifeeding-pilot-90-percent-educational-benefit.md) — related
 - [Tutor-rated OSAUS scores improved significantly for image recognition and both in-plane and out-of-plane US-FNA after model training](osaus-scores-improve-after-liver-model-training.md) — related

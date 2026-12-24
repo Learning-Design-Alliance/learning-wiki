@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "AI feedback shifted revision behavior: 88% revised after seeing AI alternatives, with most students creating hybrid integrations rather than adopting AI responses verbatim"
-description: "AI feedback shifted revision behavior: 88% revised after seeing AI alternatives, with most students creating hybrid integrations rather than adopting AI responses verbatim"
+title: "With AI feedback, 15 of 17 utterance reflections (88%) revised the original response against 5 of 10 without it, and most revisions blended the student's words with the AI alternative rather than adopting it verbatim"
+description: "With AI feedback, 15 of 17 utterance reflections (88%) revised the original response against 5 of 10 without it, and most revisions blended the student's words with the AI alternative rather than adopting it verbatim"
 id: ai-feedback-hybrid-revision-patterns
 status: review
 generated:
@@ -20,15 +20,15 @@ sources:
     rigour: 2
 ---
 
-# AI feedback shifted revision behavior: 88% revised after seeing AI alternatives, with most students creating hybrid integrations rather than adopting AI responses verbatim
+# With AI feedback, 15 of 17 utterance reflections (88%) revised the original response against 5 of 10 without it, and most revisions blended the student's words with the AI alternative rather than adopting it verbatim
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i?` With AI Feedback, Utterance Reflection, 15 of 17 students (88%) revised their responses versus 5 of 10 (50%) without AI feedback. [→ Ryan Louie 2026](#ryan-louie-2026)
-`q3 i?` Among revisers, 10 created hybrid responses combining their original with AI suggestions while only 5 accepted the AI alternative verbatim. [→ Ryan Louie 2026](#ryan-louie-2026)
+`q3 i?` With AI Feedback, Utterance Reflection, 15 of 17 responses (88%) were revised versus 5 of 10 (50%) without AI feedback; no test of the difference is reported. [→ Ryan Louie 2026](#ryan-louie-2026)
+`q3 i?` Of the 15 revised responses, 10 were hybrids combining the original with AI suggestions and 5 accepted the AI alternative verbatim. [→ Ryan Louie 2026](#ryan-louie-2026)
 
 ## Evidence
 
@@ -49,4 +49,4 @@ Descriptive analysis of reflection content across the two utterance-reflection c
 - [Qualitatively, AI-peer integrated feedback was associated with a broader repertoire of revision operations and more agentive cognitive strategies than peer feedback alone](ai-peer-feedback-agentive-revision-strategies.md) — related
 - [In this experiment, drafts—human-written or AI-generated—anchored the final essay, with AI-generated drafts revised somewhat more but underlying phrases largely retained across conditions.](drafts-anchor-final-essay-text.md) — related
 - [Learners selectively filtered and adopted AI-generated feedback while maintaining pedagogical agency](learners-selectively-filter-ai-feedback-agency.md) — related
-- [Students valued critically engaging with AI feedback over accepting it, and 47% wished they could choose which utterances to reflect on](student-agency-over-reflection-utterances.md) — related
+- [Six of 10 students using AI feedback with utterance reflection valued critically engaging with it rather than accepting it, and 7 of 15 using utterance reflection without feedback wished they could choose the utterances](student-agency-over-reflection-utterances.md) — related

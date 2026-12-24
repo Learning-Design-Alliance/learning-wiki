@@ -240,14 +240,6 @@ actions:
         slot: element_interactivity
         in:
         - low
-    - claim: easy-task-floor-effect-excluded
-      marker: ~M
-      anchor: Fitting the design to a situation
-      contrast: causal
-      scope:
-        slot: element_interactivity
-        in:
-        - low
     next_observation: Check element interactivity and whether the task has a floor before deciding.
   longer-segments-for-experts:
     status: evidence-supported

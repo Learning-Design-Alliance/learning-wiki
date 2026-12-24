@@ -1,7 +1,7 @@
 ---
 type: claim
-title: One short-term single-group pre-post study showed a small, non-significant rise in academic-performance scores (d = 0.18)
-description: One short-term single-group pre-post study showed a small, non-significant rise in academic-performance scores (d = 0.18)
+title: "One of four short-term comparisons after Wooclap-supported gamified sessions showed only a small, non-significant rise in scores (d = 0.18)"
+description: "One of four short-term comparisons after Wooclap-supported gamified sessions showed only a small, non-significant rise in scores (d = 0.18)"
 id: non-significant-comparison-two
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 1
 ---
 
-# One short-term single-group pre-post study showed a small, non-significant rise in academic-performance scores (d = 0.18)
+# One of four short-term comparisons after Wooclap-supported gamified sessions showed only a small, non-significant rise in scores (d = 0.18)
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2` · `i0` negligible

@@ -45,7 +45,6 @@ Follow-up test 2 weeks after the initial user study, answered from recall withou
 
 
 ## Related Claims
-- Domain experts rated MExplore positively and recommended it for medical expertise acquisition — related
 - [MExplore users completed illness script tasks significantly faster for two of three diseases, with lower variability](mexplore-faster-completion-time.md) — related
 - [Medical students using MExplore achieved significantly higher illness script accuracy than students using other resources](mexplore-higher-illness-script-accuracy.md) — related
 - [Immediate task success does not establish learning that persists without AI support](immediate-performance-not-evidence-of-independent-learning.md) — a broader claim this one bears on

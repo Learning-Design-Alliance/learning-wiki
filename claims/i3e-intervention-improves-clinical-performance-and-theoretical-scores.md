@@ -1,7 +1,7 @@
 ---
 type: claim
-title: I3E intervention improves comprehensive clinical assessment and theoretical examination scores
-description: I3E intervention improves comprehensive clinical assessment and theoretical examination scores
+title: "Nursing interns taught with the I3E program scored higher on comprehensive clinical assessment and theoretical examinations than an earlier cohort taught conventionally"
+description: "Nursing interns taught with the I3E program scored higher on comprehensive clinical assessment and theoretical examinations than an earlier cohort taught conventionally"
 id: i3e-intervention-improves-clinical-performance-and-theoretical-scores
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 2
 ---
 
-# I3E intervention improves comprehensive clinical assessment and theoretical examination scores
+# Nursing interns taught with the I3E program scored higher on comprehensive clinical assessment and theoretical examinations than an earlier cohort taught conventionally
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2`

@@ -66,7 +66,6 @@ Table 4 catalogs common mistakes, including answers like mAgho=(mA+mB)ghf that s
 
 ## Related Claims
 - [About a quarter of algebra-based comparison students scored zero by incorrectly connecting tension directly to gravitational potential energy](algebra-comparison-zero-scores-tension-energy-link.md) — related
-- On a familiar analogous linear-motion problem (bullet embedding in a block), all five professors asked responded correctly, showing familiarity drives expert performance — related
 - [First-year physics graduate students largely succeed on the three-step putty problem without scaffolding, providing an upper-limit benchmark of 9.2 out of 10](graduate-benchmark-putty-problem.md) — related
 - [The solved example mainly helps students invoke the correct principles (especially conservation of momentum), but invoking principles is not enough—students still fail to apply them correctly across connected sub-problems](invoking-versus-applying-principles.md) — related
 - [Fewer than half of calculus-based and fewer than a quarter of algebra-based students discerned the three-step solution structure of the transfer problem, and omitting conservation of momentum was a common control-group error](three-step-structure-discernment-rare.md) — related

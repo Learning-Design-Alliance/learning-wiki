@@ -49,4 +49,3 @@ The article's headline finding from its randomized survey-based experiment: part
 - [Efficiency trap: human critical thinking may decline when AI performs most of the cognitive work](efficiency-trap-critical-thinking-decline.md) — a broader claim this one bears on
 - [University students' engagement with AI tools tends to cluster at two extremes: avoidance and uncritical use](student-ai-engagement-clusters-two-extremes.md) — related
 - [Working with imperfect AI outputs under mentor supervision was followed by students developing skepticism and independent debugging skills](ai-error-debugging-builds-student-skepticism.md) — reports the opposite
-- Participants often agreed with predictions justified by fabricated (randomly highlighted) saliency explanations — a narrower finding that bears on this claim

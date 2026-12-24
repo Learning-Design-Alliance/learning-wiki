@@ -1,7 +1,7 @@
 ---
 type: claim
-title: In peer role plays, students who play the parent show a higher learning gain in the Medical Expert role than those playing physician or observer
-description: In peer role plays, students who play the parent show a higher learning gain in the Medical Expert role than those playing physician or observer
+title: "In peer role plays, students who play the parent report a larger gain in self-rated Medical Expert competency than those playing physician or observer"
+description: "In peer role plays, students who play the parent report a larger gain in self-rated Medical Expert competency than those playing physician or observer"
 id: parent-role-higher-medical-expert-gain
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 2
 ---
 
-# In peer role plays, students who play the parent show a higher learning gain in the Medical Expert role than those playing physician or observer
+# In peer role plays, students who play the parent report a larger gain in self-rated Medical Expert competency than those playing physician or observer
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3` · `i2` medium
 > **Currency** · newest study 2022 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i2` Peer-group students in the parent role showed higher Medical Expert learning gain than those in the physician role (p=0.039, d=0.69) and the observer role (p=0.005, d=0.90). [→ Schneider Achim 2022](#schneider-achim-2022)
+`q3 i2` Peer-group students in the parent role reported a higher gain in self-rated Medical Expert competency than those in the physician role (p=0.039, d=0.69) and the observer role (p=0.005, d=0.90). [→ Schneider Achim 2022](#schneider-achim-2022)
 
 ## Evidence
 
@@ -48,4 +48,4 @@ Kruskal-Wallis H test with Mann-Whitney U post hoc comparisons of Medical Expert
 - [Students who played the tutor role in fixed-role peer tutoring show statistically significant Reading Self-Concept gains, whereas tutees in fixed tutoring and students in reciprocal tutoring show no significant gains](tutor-role-fixed-tutoring-rsc-significant-gains.md) — related
 - [Fourth-year medical students' OSCE tobacco-cessation counseling scores rose significantly from baseline to post-intervention within both the SP and peer role-play groups](sp-and-role-play-modules-increase-osce-counseling-scores.md) — related
 - [Medical students' self-rated competency in all seven CanMEDS roles rose significantly from pre-test to post-test after role plays in a preclinical biochemistry seminar, in a within-group analysis](role-play-biochemistry-canmeds-self-appraisal-gain.md) — related
-- [Students who assume the teacher role show greater SCK gains than those acting as learners, and these gains transfer across the two skills in a crossover design](teacher-role-greater-sck-gains.md) — related
+- [Pre-service PE students trained to take the teacher role gained more pedagogical key-point knowledge (SCK) than those in the comparison role, a pattern seen in both basketball skills of a crossover design](teacher-role-greater-sck-gains.md) — related

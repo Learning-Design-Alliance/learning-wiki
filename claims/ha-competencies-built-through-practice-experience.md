@@ -45,7 +45,5 @@ Grounded-theory telephone interviews with 27 hospital administrators (16 male, 1
 
 
 ## Related Claims
-- Hospital administrators depend on digital technology in their day-to-day work, with self-reported reliance ranging from 50% to full dependency — related
-- Hospital administrators face both controllable challenges (cost, data security, EMR implementation) and uncontrollable challenges (technology and management acceptance) in using HIT — related
 - [Policies and procedures were the most frequently focused HIT competency area among hospital administrators (63%), followed by risk and compliance (48%)](policies-procedures-top-ha-competency-focus.md) — related
 - [Hospital grade, job position, work experience, and teaching experience distinguish core competence levels](demographic-factors-core-competence-nurses.md) — related

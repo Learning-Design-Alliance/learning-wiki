@@ -46,6 +46,4 @@ Meta-analysis of 25 quasi-experimental studies with control groups, using a mult
 
 ## Related Claims
 - [Type of AI moderated effect sizes: VR showed the largest pooled effect (gp = 1.28) and AR the smallest and non-significant in the post-test analysis](ai-type-moderator-vr-largest-effect.md) — a narrower finding that bears on this claim
-- ChatGPT use shows a large positive pooled effect on students' learning performance (g = 0.867) across 44 experimental and quasi-experimental studies — related
-- EAI effectiveness was reported across all educational stages, with most studies in secondary education and university — related
 - [The pre-post meta-analysis of EAI effects did not reach statistical significance (g∆ = 0.552, p = .070)](eai-prepost-meta-analysis-nonsignificant.md) — related

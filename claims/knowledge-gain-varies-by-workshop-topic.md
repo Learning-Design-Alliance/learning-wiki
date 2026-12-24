@@ -45,10 +45,10 @@ Overall pooled analysis of both academic years by workshop type, reported in Res
 
 
 ## Related Claims
-- Simulation training improves cardiac auscultation skills but shows no effect on respiratory auscultation skills — related
 - [Clinical simulation improved overall cardiovascular examination performance compared with traditional lecture in the Brazilian quasi-experimental study (Fernandes et al.)](simulation-vs-lecture-cardiovascular-performance-brazil.md) — related
 - [Peer-assisted simulation workshops significantly improve immediate workshop-specific knowledge test scores in undergraduate medical students](peer-simulation-workshops-immediate-knowledge-gain.md) — related
 - [Knowledge gains from the workshop were largest in sampling and critical care domains for both professional groups](bronchoscopy-workshop-domain-specific-gains.md) — related
 - [A student-led breast cancer awareness workshop significantly improved total breast cancer knowledge scores among female secondary school students.](student-led-bc-campaign-significant-knowledge-gains-adolescents.md) — related
 - [In the OSCE module network, Pediatric Skills and Nursing Skill show the strongest edge, followed by Cardiac Auscultation and Pulmonary Auscultation](osce-network-strongest-module-edges.md) — related
 - [Specific safety-critical ETS steps were widely omitted, including chest auscultation, pre- and post-oxygenation, and cuff pressure checks](ets-safety-steps-widely-omitted.md) — related
+- [Knowledge gains varied by domain, with the largest improvements in GTN management and CIN staging and only modest, non-significant gains in vulvar cancer](cpd-domain-dependent-gains.md) — related

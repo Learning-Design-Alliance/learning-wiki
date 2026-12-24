@@ -45,5 +45,4 @@ Observational analysis of pitch appropriateness across two course offerings (N=6
 
 
 ## Related Claims
-- Requests for solutions to problems already addressed by cheap existing products were common, with 7 of 64 pitches for remote light switches — related
 - [AI projects are argued to form a classroom context highly conducive to creativity because they offer many degrees of design freedom and task-appropriate applications](ai-projects-foster-creativity.md) — related

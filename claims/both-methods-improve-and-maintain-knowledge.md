@@ -47,6 +47,6 @@ Within-group pre-test to post-test comparisons in the crossover study of final-y
 ## Related Claims
 - [Zlotos study found confidence gains at post-test and 6-month follow-up, with knowledge peaking immediately then declining but staying above pretest](zlotos-confidence-knowledge-trajectory.md) — related
 - [Knowledge gains declined significantly from post-training to 3-month follow-up while remaining above baseline](pr-knowledge-decline-at-3-months-above-baseline.md) — related
-- [Game-based training with precision teaching improved disaster knowledge and behavioral fluency more than case-based training, with no significant fluency decline at one month](game-based-precision-teaching-improved-fluency.md) — related
+- [In a quasi-experimental study reported in a review, nursing students given game-based training with precision teaching scored higher on disaster knowledge and behavioral fluency than students given case-based training, with no significant fluency decline at one month](game-based-precision-teaching-improved-fluency.md) — related
 - [Knowledge and skills decline significantly at 3 months after both training modalities](knowledge-and-skills-decline-significantly-at-3-months.md) — reports the opposite
 - [As a single intervention, high-fidelity simulation is not significantly different from case-based discussion in knowledge acquisition or retention for pediatric emergency topics](simulation-vs-case-discussion-no-knowledge-difference.md) — related

@@ -45,7 +45,6 @@ Cross-sectional group comparison among 270 nurses by experience group (≤5 vs >
 
 
 ## Related Claims
-- Educational level shows no significant effect on total clinical competence except a higher ensuring-quality score among master's-degree nurses — related
 - [Nurses' age correlates positively with total clinical competence and its situation management, diagnostic functions, and work role dimensions](age-positive-correlation-clinical-competence-dimensions.md) — related
 - [Lower job titles, fewer years of experience, lower education and lower-level hospitals were associated with better eye care practices, contrary to the knowledge dimension pattern](junior-nurses-better-eye-care-practices-contrary-pattern.md) — related
 - [Sociodemographic and job-related characteristics differ across competence profiles](sociodemographic-differences-across-profiles.md) — related

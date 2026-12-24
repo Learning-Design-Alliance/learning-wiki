@@ -57,3 +57,4 @@ The author's inspection of the generated essay's reference list: the citation na
 - [The most frequently cited ethical concerns about GenAI in research were hallucinated facts, fabricated references, and misleading content](hallucinated-facts-fabricated-references-top-concerns.md) — related
 - [GPT-3 can generate a plausible student essay from a short prompt, including a heading and citation, on its first attempt](gpt3-generates-plausible-student-essay.md) — related
 - [LLMs such as GPT-4 generate citations that do not exist or are irrelevant to the topic, per studies the article cites](llms-generate-nonexistent-or-irrelevant-citations.md) — possibly the same claim (merge candidate)
+- [Some university students using LLM chatbots for academic writing encounter fabricated citations that look real](students-encounter-fabricated-citations-from-llm-chatbots-in-academic-writing.md) — a narrower finding that bears on this claim

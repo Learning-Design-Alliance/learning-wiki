@@ -46,7 +46,6 @@ Review synthesis of studies on internalizing disorders as predictors of dropout,
 
 
 ## Related Claims
-- Early cannabis use is a strong predictor of secondary school dropout, with stronger effects when use begins early in life — related
 - [Disruptive behaviour (externalizing) disorders are strong predictors of high school dropout](externalizing-disorders-predict-high-school-dropout.md) — related
 - [School dropout is a predictor of later internalizing problems, especially depression and suicidal ideation](school-dropout-predicts-internalizing-disorders.md) — related
 - [School dropout increases risk of subsequent substance use and substance use disorders](school-dropout-predicts-substance-use.md) — related

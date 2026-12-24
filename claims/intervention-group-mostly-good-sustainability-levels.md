@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Nearly all intervention-group students reached good overall knowledge, attitude, and behavior levels, versus very few control students
-description: Nearly all intervention-group students reached good overall knowledge, attitude, and behavior levels, versus very few control students
+title: "After a 12-week sustainability programme, over 92% of nursing students fell in the \"good\" band on self-rated knowledge, attitude and behavior questionnaires, against 5% or fewer of non-randomised controls measured only at post-test"
+description: "After a 12-week sustainability programme, over 92% of nursing students fell in the \"good\" band on self-rated knowledge, attitude and behavior questionnaires, against 5% or fewer of non-randomised controls measured only at post-test"
 id: intervention-group-mostly-good-sustainability-levels
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 2
 ---
 
-# Nearly all intervention-group students reached good overall knowledge, attitude, and behavior levels, versus very few control students
+# After a 12-week sustainability programme, over 92% of nursing students fell in the "good" band on self-rated knowledge, attitude and behavior questionnaires, against 5% or fewer of non-randomised controls measured only at post-test
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2`
@@ -37,14 +37,14 @@ Mirfat Mohamed Labib Elkashif, Doaa Mostafa Sheashaa, Mohamed Sayed Abdellatif, 
 
 `q2 · i?` · `causal · r2`
 
-Descriptive post-intervention classification into good/fair/poor levels in the quasi-experiment, reported in Table 1. The study group had "good total knowledge (98.3%)" versus 5.0% of controls; these are descriptive percentages with no test statistic in this sentence.
+Descriptive post-intervention classification into good/fair/poor levels from five-point agreement items, in a post-test-only quasi-experiment, reported in Table 1. The study group had "good total knowledge (98.3%)" versus 5.0% of controls; these are descriptive percentages with no test statistic in this sentence.
 
 > "Overall, nearly all participants in the study group achieved good total knowledge (98.3%), total attitude (95.8%), and total behavior (92.5%) scores, whereas only 5.0%, 2.5%, and 1.7% of the control group, respectively, achieved good overall scores, as shown in"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Knowledge is described as scored 0-9 (one point per correct answer) with "good" at 7-9 points, but Table 5 reports total knowledge means of 39.40 and 27.53, which only fit a 9-45 sum of agreement ratings.
 
 ## Related Claims
 - [Descriptively, the experimental group reached a good achievement category in speaking and writing while the control group reached only average](descriptive-achievement-levels-groups.md) — related
 - [The inquiry-based integrated thematic model was implemented at a very good level (mean RPP implementation score 92) versus good (83) for thematic instruction](implementation-fidelity-inquiry-thematic-model.md) — related
-- [A structured educational training program produced significantly higher self-reported sustainable behavior scores among nursing students than the standard curriculum](structured-sustainability-training-increased-self-reported-behaviors.md) — a broader claim this one bears on
+- [Nursing students who took a structured sustainability programme reported more sustainable behaviors at post-test than students on the standard curriculum, in a non-randomised comparison with no baseline](structured-sustainability-training-increased-self-reported-behaviors.md) — a broader claim this one bears on

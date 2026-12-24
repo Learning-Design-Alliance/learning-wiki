@@ -48,7 +48,6 @@ Subjective post-Mega Code questions asked only of intervention-group students in
 - [Simulator-access students reported significantly lower subjective confidence after the Mega Code than controls despite outperforming them](simulator-access-lower-confidence-despite-performance.md) — related
 - [Simulator access produced no difference in students' self-assessed ACLS knowledge after the Mega Code](simulator-access-no-knowledge-self-assessment-difference.md) — related
 - [Midwives rated the compact training highly, with 81% rating it excellent and all stating they would recommend it](high-satisfaction-compact-training.md) — related
-- [Learners rated RCDP-based simulations highly acceptable and educationally valuable, with most reporting positive impact on task ability, rotation objectives, and comfort managing deteriorating patients](rcdp-high-acceptability-perceived-impact.md) — related
 - [After the course, 92% of participants said they would recommend it and 98% reported that the course would influence their practice](teolc-high-satisfaction-practice-influence.md) — related
 - [Approximately 66% of participants had higher academic stress management RSI scores at post-test than at pre-test after the multicomponent program, in one uncontrolled pre-post study](sixty-six-percent-improved-stress-management.md) — related
 - [Residents rated PERCS-ICU as very useful and high-quality, rated the case scenario as very realistic, and all would recommend the course](percs-icu-high-satisfaction-ratings.md) — related

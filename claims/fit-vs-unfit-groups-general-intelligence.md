@@ -47,5 +47,4 @@ ANCOVA comparing unfit (z-score < 0) and fit (z-score ≥ 0) groups, adjusted fo
 ## Related Claims
 - [Cardiorespiratory fitness is positively associated with general intelligence in adolescents on both the D48 and Raven tests, adjusting for sex and age](crf-associated-with-intelligence-adolescents.md) — possibly the same claim (merge candidate)
 - [Students classified as fit show better academic achievement than unfit students across fitness components](fit-vs-unfit-groups-academic-achievement.md) — related
-- Muscular strength, flexibility and overall fitness show no significant association with general intelligence in adolescents — possibly the same claim (merge candidate)
 - [Cardiorespiratory fitness (VO2max) is the physical fitness measure most strongly correlated with cognitive functioning in adolescents](vo2max-best-correlated-cognition.md) — related

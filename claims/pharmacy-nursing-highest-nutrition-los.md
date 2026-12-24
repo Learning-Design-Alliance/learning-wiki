@@ -47,6 +47,5 @@ Descriptive comparative analysis of Polish educational standards. Pharmacy conta
 ## Related Claims
 - [None of the analysed programmes provide comprehensive training in nutritional care](no-programme-comprehensive-nutrition-care.md) — related
 - [Nutrition-related learning objectives range from 0 to 16 across the ten analysed Polish health professional programmes](nutrition-lo-range-0-to-16-poland.md) — related
-- Nutritional assessment learning objectives appear only in nursing and midwifery standards — related
 - [No nutrition-related learning objectives exist in the standards for paramedics, laboratory diagnostics, and physiotherapy](no-nutrition-los-paramedics-labdiag-physio.md) — related
 - [Food technology learning objectives appear only in the pharmacy educational standard](food-tech-los-pharmacy-only.md) — related

@@ -46,6 +46,4 @@ Comparison of two text-similarity solutions on the SciQ dataset, reported in the
 
 
 ## Related Claims
-- The Siamese network performs best when answer options are compared with the full support text rather than question-augmented or extracted inputs — related
-- Systematic grid-search hyperparameter tuning improved the Siamese network's text-similarity accuracy — related
 - [The multi-task QBERT-RR generalist achieves comparable or better accuracy than single-task SBERT models on question topic, equivalence, and answering tasks](qbert-rr-comparable-or-better-than-single-task.md) — related

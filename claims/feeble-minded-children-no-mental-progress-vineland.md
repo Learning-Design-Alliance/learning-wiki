@@ -13,7 +13,7 @@ recheck_by: 1919
 sources:
   - id: kohs-1914
     resource: "https://doi.org/10.1037/h0071799"
-    title: "Kohs, S. C. (1914). The Binet-Simon Measuring Scale for Intelligence: An Annotated Bibliography. Part II. The Journal of Educational Psychology. https://www.google.com/search?q=%22Binet-Simon+Measuring+Scale+for+Intelligence%22+Kohs+annotated+bibliography [doi:10.1037/h0071799](https://doi.org/10.1037/h0071799)"
+    title: "Kohs, S. C. (1914). The Binet-Simon Measuring Scale for Intelligence: An Annotated Bibliography. Part II. The Journal of Educational Psychology. [doi:10.1037/h0071799](https://doi.org/10.1037/h0071799)"
     author: Kohs, S. C.
     q: 2
     i: "?"
@@ -34,7 +34,7 @@ sources:
 
 ### Kohs 1914
 
-Kohs, S. C. (1914). The Binet-Simon Measuring Scale for Intelligence: An Annotated Bibliography. Part II. The Journal of Educational Psychology. https://www.google.com/search?q=%22Binet-Simon+Measuring+Scale+for+Intelligence%22+Kohs+annotated+bibliography [doi:10.1037/h0071799](https://doi.org/10.1037/h0071799)
+Kohs, S. C. (1914). The Binet-Simon Measuring Scale for Intelligence: An Annotated Bibliography. Part II. The Journal of Educational Psychology. [doi:10.1037/h0071799](https://doi.org/10.1037/h0071799)
 
 `q2 · i?` · `review · r?`
 
@@ -47,4 +47,3 @@ The review attributes to Goddard's 1913 Journal of Psycho-Asthenics article thre
 
 ## Related Claims
 - [Kuhlmann argued the difference between mental age and chronological age does not represent the true degree of deficiency](kuhlmann-rate-of-mental-progress-over-age-difference.md) — related
-- Goddard's Binet results indicated fifteen thousand feeble-minded children in the New York City public schools — related

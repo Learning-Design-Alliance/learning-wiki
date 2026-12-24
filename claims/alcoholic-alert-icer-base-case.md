@@ -52,4 +52,4 @@ Base-case cost-effectiveness analysis of the Alcoholic Alert cluster RCT (n=690 
 - [Including intersectoral costs and benefits (ICBs) in the economic evaluation had an impact on the cost-effectiveness results, especially for certain subgroups.](icbs-impact-cost-effectiveness-results.md) — related
 - [Total intervention costs per participant were an estimated €53, comprising tailored feedback software costs of €28 and participant time valued at €25.](alcoholic-alert-intervention-costs.md) — related
 - [Computer-tailored health communication meta-analyses show tailored messages significantly improve health-related behaviors compared to no intervention or a generic message](cthc-tailoring-improves-health-behaviors.md) — a broader claim this one bears on
-- [The blended-delivery intervention had an estimated annual cost of US $245.79 per child and a benefit-cost ratio of 12.3](blended-reach-up-cost-benefit-ratio-12-3.md) — related
+- [Blended delivery cost US $163.86 per child for 8 months (US $245.79 a year), with a projected benefit-cost ratio of 12.3](blended-reach-up-cost-benefit-ratio-12-3.md) — related

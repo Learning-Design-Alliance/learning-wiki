@@ -64,9 +64,8 @@ Author's interpretation (type e) of why the intercultural adaptation items under
 
 
 ## Related Claims
-- In the course's COIL component, the intercultural environment did not create significantly larger problems than those typically observed in standard group work — related
 - [The original global citizenship scale is employable in a developing-country university context after adjustments to social responsibility and global competence](global-citizenship-scale-employable-developing-context.md) — a broader claim this one bears on
 - [The global civic activism measurement model was fully valid with no items removed, appearing valid across contexts](global-civic-activism-model-fully-valid.md) — related
 - [The social responsibility measurement model required the most item removals, with global justice and personal responsibility items dropped in the Vietnamese context](social-responsibility-model-items-removed-vietnam.md) — related
-- The measurement model showed adequate reliability and convergent validity, and BI and UB models showed substantial explanatory power — related
 - [Intercultural development progress occurred for students in intentionally designed courses regardless of whether study away was a component](idi-progress-regardless-of-study-away.md) — related
+- [Among future educational managers, group work with international colleagues went with a larger change in intercultural competence than in digital or strategic competence](international-group-work-larger-change-intercultural-competence-managers.md) — related

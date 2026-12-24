@@ -21,7 +21,7 @@ sources:
 # Fostering Communities of Learning (FCL)
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 54 claims (36 for, 17 mixed, 1 against) · 59 studies (23 causal, 13 quant-synthesis, 12 review, 6 qualitative, 3 theoretical, 2 associational), `q1`–`q4` · 15 of 59 report an effect size · 42 claims rest on one study
+> **Evidence** · 57 claims (37 for, 19 mixed, 1 against) · 61 studies (25 causal, 13 quant-synthesis, 12 review, 6 qualitative, 3 theoretical, 2 associational), `q1`–`q4` · 16 of 61 report an effect size · 45 claims rest on one study
 
 ## Description and scope
 
@@ -125,24 +125,28 @@ Read against the model on 2026-10-19. Of the eleven claims listed here then, ten
 - [Chunking reduces working memory load by grouping information into fewer, more meaningful units.](../claims/chunking-reduces-working-memory-load.md) [~S] — (not about this page) carried over from the merged jigsaw page, where it was listed as contradicting. Its studies are list-recall experiments on memory capacity; none tests instruction, peer teaching or how large a subtopic should be.
 - [In a two-hour randomized experiment, sixth graders in a jigsaw condition did not outperform those in an individualistic condition on a mathematics learning test](../claims/jigsaw-vs-individualistic-null-math-e1.md) [~W] — attached 2026-10-25 from Arnaud Stanczak et al. (2022), which proposed "The classical three-step jigsaw procedure: jigsaw groups on subtopics, expert groups, then teaching back to the jigsaw group"; tests this page's relationship.
 - [Fourth graders taught science with the Jigsaw strategy acquired more scientific concepts than peers taught the traditional way](../claims/jigsaw-improves-scientific-concept-acquisition-fourth-grade.md) [+W] — attached 2026-11-01 from Dr. Qaseem Mohammad Salim Hamadneh (2017), which proposed "Jigsaw cooperative learning: expert-part groups each master a content part and teach it back to build the full picture"; tests this page's relationship.
-- [Jigsaw cooperative learning produced higher achievement than traditional teaching in the 7th-grade unit \"Science within Time\"](../claims/jigsaw-higher-achievement-science-within-time.md) [+W] — attached 2026-11-02 from Hakkı Yapıcı (2016), which proposed "Jigsaw implementation pattern: home groups, expert subtopics, and peer teaching within a five-week unit"; tests this page's relationship.
-- [Jigsaw cooperative learning produced better retention of knowledge after 11 weeks than traditional teaching](../claims/jigsaw-better-retention-eleven-weeks.md) [+W] — attached 2026-11-02 from Hakkı Yapıcı (2016), which proposed "Jigsaw implementation pattern: home groups, expert subtopics, and peer teaching within a five-week unit"; tests this page's relationship.
+- [Seventh graders taught the unit "Science within Time" with jigsaw scored higher on achievement tests than traditionally taught students](../claims/jigsaw-higher-achievement-science-within-time.md) [+W] — attached 2026-11-02 from Hakkı Yapıcı (2016), which proposed "Jigsaw implementation pattern: home groups, expert subtopics, and peer teaching within a five-week unit"; tests this page's relationship.
+- [Seventh graders taught with jigsaw scored higher on a retention test after 11 weeks than a traditionally taught class](../claims/jigsaw-better-retention-eleven-weeks.md) [+W] — attached 2026-11-02 from Hakkı Yapıcı (2016), which proposed "Jigsaw implementation pattern: home groups, expert subtopics, and peer teaching within a five-week unit"; tests this page's relationship.
 - [Jigsaw cooperative learning produces higher posttest achievement than traditional teaching for preschool sense-organs instruction](../claims/jigsaw-outperforms-traditional-preschool-sense-organs.md) [+W] — attached 2026-11-02 from Nilüfer Okur Akçay (2016), which proposed "Jigsaw structure for preschoolers: five-person basic groups, five expert topics, expert groups, then return and joint product"; tests this page's relationship.
 - [Computer-assisted Jigsaw II cooperative learning produced significantly higher physics post-test achievement than individualized computer instruction.](../claims/caj2-achievement-gains-over-ici.md) [+W] — attached 2026-11-03 from Gambari et al. (2016), which proposed "Jigsaw II home group and expert group rotation with computer-assisted content"; tests this page's relationship.
 - [Jigsaw II students achieved significantly higher academic achievement than animation students in the Light unit](../claims/jigsaw-ii-higher-achievement-than-animations-light-unit.md) [+W] — attached 2026-11-03 from Koç et al. (2016), which proposed "Jigsaw II cooperative learning with expert groups and proficiency exams"; tests this page's relationship.
 - [Jigsaw II produced significantly higher retention of knowledge than both reading-writing-presentation and animations](../claims/jigsaw-ii-highest-knowledge-retention.md) [+W] — attached 2026-11-03 from Koç et al. (2016), which proposed "Jigsaw II cooperative learning with expert groups and proficiency exams"; tests this page's relationship.
 - [Puzzle intervention groups achieve significantly higher quiz accuracy than control groups in antibiotic pharmacology](../claims/puzzle-higher-quiz-accuracy-than-controls.md) [+W] — attached 2026-11-04 from Morén Constanza et al. (2026), which proposed "Adapted Puzzle technique: peer-to-peer teaching with autonomous preparation and faculty validation"; tests this page's relationship.
 - [Puzzle intervention groups achieve significantly higher final exam accuracy than control groups](../claims/puzzle-higher-final-exam-accuracy-than-controls.md) [+W] — attached 2026-11-04 from Morén Constanza et al. (2026), which proposed "Adapted Puzzle technique: peer-to-peer teaching with autonomous preparation and faculty validation"; tests this page's relationship.
-- [The jigsaw method produced significantly higher learning scores than both flipped classroom and lecture-based teaching in nursing students](../claims/jigsaw-higher-learning-scores-than-fc-and-lbt.md) [+M] — attached 2026-11-06 from Khodadadeh Alireza et al. (2025), which proposed "Jigsaw implementation structure with home groups, expert groups, and QR-coded booklet sections"; tests this page's relationship.
+- [Nursing students in a jigsaw cohort scored significantly higher on a learning posttest than cohorts taught by flipped classroom or lecture](../claims/jigsaw-higher-learning-scores-than-fc-and-lbt.md) [+M] — attached 2026-11-06 from Khodadadeh Alireza et al. (2025), which proposed "Jigsaw implementation structure with home groups, expert groups, and QR-coded booklet sections"; tests this page's relationship.
 - [Integrating jigsaw teaching into SRL cycle instruction improves nursing students' total self-regulated learning ability more than traditional lecture teaching](../claims/jigsaw-srl-instruction-raises-srl-ability-nursing.md) [+M] — attached 2026-11-06 from Chen Yiwen et al. (2025), which proposed "Three-phase jigsaw-SRL instructional cycle: forethought, performance, self-reflection".
 - [Jigsaw-plus-SRL instruction improves nursing students' learning engagement, especially vitality and dedication, but not concentration](../claims/jigsaw-srl-raises-learning-engagement.md) [+M] — attached 2026-11-06 from Chen Yiwen et al. (2025), which proposed "Three-phase jigsaw-SRL instructional cycle: forethought, performance, self-reflection".
 - [Post-intervention academic motivation was significantly higher for dental students taught with the jigsaw method than for those taught with tutorials, with no baseline difference between groups](../claims/jigsaw-tutorial-academic-motivation-postintervention.md) [+M] — attached 2026-11-06 from Haider Ambreen Khurshid et al. (2025), which proposed "Use the jigsaw method in settings with restricted faculty and resources because it requires fewer facilitators than tutorials".
 - [Most undergraduate dental students in the jigsaw group reported that the method enhanced their understanding, provided adequate discussion time, and allowed effective contribution](../claims/jigsaw-student-feedback-dental.md) [+M] — attached 2026-11-06 from Haider Ambreen Khurshid et al. (2025), which proposed "Use the jigsaw method in settings with restricted faculty and resources because it requires fewer facilitators than tutorials".
-- [A jigsaw and digitally supported task program produced significant pre-to-post increases in all measured psychological and motivational variables](../claims/jigsaw-digital-program-prepost-psychological-gains.md) [~W] — attached 2026-12-10 from Vaquero-Cristóbal et al. (2021), which proposed "Jigsaw technique with digitally supported tasks: a phased cooperative procedure for university subjects".
-- [Skill-specific CCT gains differ by method: Jigsaw raised explanation and flexibility, Group Investigation raised evaluation, synthesis and creativity, while lecture lowered creativity](../claims/skill-specific-cct-gains-jigsaw-group-investigation.md) [+W] — attached 2026-12-11 from Silva et al. (2023), which proposed "Jigsaw base-group / expert-group cycle for teaching problem-question content".
-- [Only the Jigsaw method improved critical thinking dispositions, overall and across truth-seeking, open-mindedness, systematicity, self-confidence, inquisitiveness and maturity of judgment; Group Investigation improved only inquisitiveness](../claims/jigsaw-improves-ct-dispositions-group-investigation-not.md) [+W] — attached 2026-12-11 from Silva et al. (2023), which proposed "Jigsaw base-group / expert-group cycle for teaching problem-question content".
-- [Jigsaw learning produced significantly higher immediate total post-test scores than student-generated flip flashcard learning among Phase I MBBS students](../claims/jigsaw-beats-student-flashcards-immediate-posttest-mbbs.md) [+M] — attached 2026-12-23 from Sinha S et al. (2026), which proposed "Use structured cooperative jigsaw learning when the goal is immediate conceptual learning of difficult content in competency-based medical education"; tests this page's relationship.
+- [After a jigsaw and digitally supported task program, one group of university students rated task climate, psychological need satisfaction, intrinsic motivation and academic self-concept higher than before, but not ego climate](../claims/jigsaw-digital-program-prepost-psychological-gains.md) [~W] — attached 2026-12-10 from Vaquero-Cristóbal et al. (2021), which proposed "Jigsaw technique with digitally supported tasks: a phased cooperative procedure for university subjects".
+- [From pre-test to post-test, explanation and flexibility scores rose in a Jigsaw class, evaluation, synthesis and creativity scores rose in a Group Investigation class, and flexibility and originality scores fell in a lecture class](../claims/skill-specific-cct-gains-jigsaw-group-investigation.md) [+W] — attached 2026-12-11 from Silva et al. (2023), which proposed "Jigsaw base-group / expert-group cycle for teaching problem-question content".
+- [Self-reported critical thinking dispositions rose from pre-test to post-test in a Jigsaw class, overall and on six of seven subscales, while a Group Investigation class rose only on inquisitiveness](../claims/jigsaw-improves-ct-dispositions-group-investigation-not.md) [+W] — attached 2026-12-11 from Silva et al. (2023), which proposed "Jigsaw base-group / expert-group cycle for teaching problem-question content".
+- [Phase I MBBS students taught by jigsaw scored significantly higher on an immediate post-test than students who made and used their own flip flashcards](../claims/jigsaw-beats-student-flashcards-immediate-posttest-mbbs.md) [+M] — attached 2026-12-23 from Sinha S et al. (2026), which proposed "Use structured cooperative jigsaw learning when the goal is immediate conceptual learning of difficult content in competency-based medical education"; tests this page's relationship.
 - [Students rated jigsaw learning more favourably than flip flashcard learning and preferred it for participation, peer teaching and conceptual understanding](../claims/jigsaw-preferred-perceptions-likert.md) [+W] — attached 2026-12-23 from Sinha S et al. (2026), which proposed "Use structured cooperative jigsaw learning when the goal is immediate conceptual learning of difficult content in competency-based medical education".
+- [A Jigsaw-based workshop was associated with notable knowledge gains in all four preoperative assessment domains, with the largest effect sizes in cardiovascular risk (4.04) and special populations (4.26)](../claims/jigsaw-workshop-knowledge-gains-preoperative.md) [+W] — attached 2026-12-23 from Abeles R et al. (2026), which proposed "Jigsaw-based preoperative workshop structure: expert packets, home-group case solving, debrief, and gamified escape activity".
+- [A flipped jigsaw anatomy class with senior-student mentors reported lower mental effort than an earlier class taught with the flipped jigsaw alone](../claims/peer-mentorship-added-to-flipped-jigsaw-lower-mental-effort-sectional-anatomy.md) [~W] — attached 2026-12-23 from Roozbehi et al. (2025), which proposed "Mentored flipped jigsaw for sectional anatomy".
+- [Adding senior-student mentors to a flipped jigsaw anatomy course was not followed by significantly higher learning scores than the flipped jigsaw alone](../claims/peer-mentorship-added-to-flipped-jigsaw-no-significant-learning-gain-sectional-anatomy.md) [~W] — attached 2026-12-23 from Roozbehi et al. (2025), which proposed "Mentored flipped jigsaw for sectional anatomy".
+- [A mentored flipped jigsaw class scored higher than an unmentored one on all eight dimensions of an interaction skills questionnaire](../claims/peer-mentorship-added-to-flipped-jigsaw-higher-questionnaire-interaction-scores.md) [+W] — attached 2026-12-23 from Roozbehi et al. (2025), which proposed "Mentored flipped jigsaw for sectional anatomy".
 
 ## Illustrative design instance and observation record
 
@@ -161,11 +165,10 @@ This pattern is scoped to a class or cohort that researches the parts of a share
 - [Knowledge-building practices are defined at the community unit of analysis but enacted at the small-group discursive unit](../claims/practices-community-level-enacted-small-group.md) [~W]
 - [Turn-taking test review makes each member's expertise visible, enabling peers to locate and draw on community knowledge](../claims/test-review-brings-expertise-to-open.md) [~W]
 - [Supporting the learning process includes supporting student teamwork, shared learning, and student self-efficacy through standing back and enabling student-led learning](../claims/supporting-learning-process-competencies.md) [+W]
-- [Jigsaw IV instruction produced a statistically significant pre-to-post achievement gain in the experiment group](../claims/jigsaw-iv-significant-pre-post-gain.md) [~W]
+- [Sixth graders' science achievement scores rose significantly from pre-test to post-test in the experiment group taught with Jigsaw IV](../claims/jigsaw-iv-significant-pre-post-gain.md) [~W]
 - [Experimental group students valued expert roles and group knowledge exchange but reported boredom, lack of time and uneven member preparation](../claims/jigsaw-group-opinions-expert-roles-and-drawbacks.md) [~W]
 - [Student teachers' opinions of the Jigsaw and confirmatory laboratory approaches do not differ significantly](../claims/no-opinion-difference-between-laboratory-approaches.md) [~W]
 - [Most experiment students judged reciprocal teaching more effective than their previous comprehension activities, citing ease, effectiveness and fun](../claims/student-opinions-reciprocal-teaching-effectiveness.md) [~W]
-- [Students taught with jigsaw reported positive views, rating it highly effective, student-centered, and achievement-enhancing](../claims/jigsaw-opinions-erzurum-7th-grade.md) [+W]
 - [Students also reported disadvantages of the jigsaw technique, most often that it is time consuming and boring](../claims/student-reported-jigsaw-disadvantages-time-consuming.md) [-W]
 - [Both jigsaw and traditionally taught groups showed statistically significant pre-test to post-test gains, with a larger gain in the jigsaw group](../claims/jigsaw-and-control-both-gain-significantly-pre-to-post.md) [+W]
 - [Students in jigsaw learning groups report that teaching others helps them learn more and retain knowledge longer.](../claims/teaching-others-enhances-learning-retention-jigsaw.md) [+W]
@@ -176,6 +179,7 @@ This pattern is scoped to a class or cohort that researches the parts of a share
 - [Student-Teams Achievement Divisions (STAD)](../strategies/student-teams-achievement-divisions.md) — another small-team cooperative structure, organized around shared whole-class content and individual testing rather than subtopic specialization
 
 ## Examples
+
 - Science communities where learners investigate subtopics and teach findings back to the class.
 - Humanities courses where groups develop domain expertise and contribute to shared interpretive discussions.
 - Professional learning cohorts that collectively build a shared evidence base around practice problems.
@@ -189,6 +193,7 @@ This pattern is scoped to a class or cohort that researches the parts of a share
 - [Jigsaw weekly session cycle: expert teaching, individual quiz, group mind map, reflective evaluation](../designs/jigsaw-weekly-session-cycle.md)
 - [Team Members Teaching Design: a team-teaching approach in which each member studies a different part of the subject and every learner also teaches](../designs/team-members-teaching-design-tmtd-framework.md)
 - [Jigsaw technique step structure and the Jigsaw II / Jigsaw IV variant differences](../designs/jigsaw-technique-step-structure.md)
+- [QR-coded jigsaw session structure: split a real problem into five encoded parts, run expert groups, then recombine experts](../strategies/qr-coded-jigsaw-pbl-session-structure.md)
 
 ## Key Sources
 - Brown, A. L., & Campione, J. C. (1996). Psychological theory and the design of innovative learning environments: On procedures, principles, and systems. In L. Schauble & R. Glaser (Eds.), *Innovations in learning* (pp. 289-325). Erlbaum.
@@ -305,7 +310,7 @@ FCL is strongest when the curriculum can be organized around sustained inquiry a
 # Jigsaw Method
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 5 claims (1 for, 4 mixed) · 16 studies (5 quant-synthesis, 4 causal, 4 review, 1 associational, 1 qualitative, 1 theoretical), `q2`–`q4` · 2 of 16 report an effect size
+> **Evidence** · 4 claims (4 for) · 2 studies (2 qualitative), `q2` · 0 of 2 report an effect size · 4 claims rest on one study
 
 ## Description
 The Jigsaw Method is a cooperative learning pattern in which learners become responsible for one part of a larger topic, develop expertise in that part, and then teach it to peers who depend on them for the whole picture. The pattern is designed to create positive interdependence: no learner can complete the full task alone without contributions from others.
@@ -418,7 +423,7 @@ Two documented variants differ in when specialization happens. In the original v
 # Jigsaw
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 1 claim (1 for) · 2 studies (2 quant-synthesis), `q3` · 1 of 2 report an effect size
+> **Evidence** · 4 claims (4 for) · 2 studies (2 qualitative), `q2` · 0 of 2 report an effect size · 4 claims rest on one study
 
 ## Description
 Jigsaw is the short-form canonical pattern for dividing a topic into expert roles, peer teaching, and synthesis.
@@ -446,7 +451,7 @@ Jigsaw is the short-form canonical pattern for dividing a topic into expert role
 # Jigsaw Learning
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 1 claim (1 for) · 2 studies (2 quant-synthesis), `q3` · 1 of 2 report an effect size
+> **Evidence** · 4 claims (4 for) · 2 studies (2 qualitative), `q2` · 0 of 2 report an effect size · 4 claims rest on one study
 
 ## Description
 Jigsaw Learning is the short-form canonical target for the jigsaw pattern in which learners develop expertise on one part of the material and then teach it to peers so the group can assemble a fuller understanding.
@@ -505,7 +510,7 @@ In contrast to traditional institutional epistemology where knowledge is transmi
 
 - [Plc Nurtures Teacher Metacognition](../claims/plc-nurtures-teacher-metacognition.md) [+M]
 - [Plc Leader Metacognition Shapes Led Work](../claims/plc-leader-metacognition-shapes-led-work.md) [+M]
-- [Disagreements within a PLC can catalyze teacher learning rather than impede it](../claims/plc-disagreements-catalyze-learning.md) [+W]
+- [One of three interviewed PLC leaders believed that disagreements in the group catalyze teacher learning, while another adjourned unproductive discussions](../claims/plc-disagreements-catalyze-learning.md) [+W]
 - [Teachers in CHSRI schools reported statistically significantly higher perceptions of trust and collaboration than teachers in non-CHSRI schools](../claims/chrsi-teachers-higher-trust-collaboration-survey.md) [+W]
 
 ## Related Patterns

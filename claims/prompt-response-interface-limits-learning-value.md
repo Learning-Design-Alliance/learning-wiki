@@ -9,7 +9,7 @@ generated:
   at: 2026-10-10
 evidence_strength: weak
 newest_evidence: 2026
-source_checked: 2026-12-22
+source_checked: 2026-12-23
 sources:
   - id: laura-desiree-di-paolo-2026
     resource: "https://doi.org/10.1038/s44271-026-00522-8"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · theoretical `r3` · `q1`
-> **Currency** · newest study 2026 · checked against its sources 2026-12-22 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2026 · checked against its sources 2026-12-23 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q1 i?` Empirical evidence indicates that in the narrow prompt–response interaction paradigm, students lacking clear guidance or sufficient AI-related knowledge rarely move beyond prompt tuning, resulting in limited educational value and increased reliance on system outputs. [→ Laura Desiree Di Paolo 2026](#laura-desiree-di-paolo-2026)
@@ -46,9 +46,7 @@ The Perspective reports, citing prior empirical work, that the prompt–response
 
 
 ## Related Claims
-- Human guidance remains essential for ethical grounding when integrating AI with situated learning, including resisting complacency toward generative AI outputs — a broader claim this one bears on
 - [Structural misalignment: learning-oriented goals are predominantly operationalized through performance-driven theories and modular customization](structural-misalignment-pedagogy-theory-customization.md) — related
-- Prompt engineering is the most prevalent customization method in AI writing education research — related
 - [Prompting is a major source of AI-assisted cognitive effort: copying prompts reduces effort but not time, and verbose model responses can make AI-assisted completion slower than predicted](prompting-effort-and-verbose-response-costs.md) — related
 - [Perceived improvement after prompt-engineering training was concentrated among students with little or no prior prompting experience](prior-experience-moderates-perceived-training-benefit.md) — related
 - [The article argues traditional learning formats have six limitations that make them ill-suited for interactive, evolving skills like prompt engineering](traditional-learning-formats-six-limitations-prompt-engineering.md) — related
@@ -68,3 +66,4 @@ The Perspective reports, citing prior empirical work, that the prompt–response
 - [Traditional physics problems are goal-directed, narrow, disconnected, and simplistic, and elicit undesirable problem-solving behaviors in students](traditional-physics-problems-elicit-undesirable-behaviors.md) — related
 - [Prompt-engineered GPT configuration exhibits objective misalignment: the base model reverts to its general behavior when custom therapeutic instructions conflict with its learned engagement behavior](systemic-gpt-objective-misalignment-base-model.md) — related
 - [Prompt engineering significantly improved the quality of ChatGPT-generated EFL writing feedback, per Algobaei & Alzain (2026)](prompt-engineering-improves-chatgpt-feedback-quality.md) — related
+- [Active learning can produce anxiety, resistance, or disengagement when students are moved to complex tasks without preparation](active-learning-anxiety-risk-without-preparation.md) — related

@@ -66,6 +66,5 @@ Monte Carlo simulation of a hypothetical scenario without a control-condition de
 
 ## Related Claims
 - [Pretest argumentation competence significantly predicts posttest argumentation competence after the intervention (Matthew effect).](prior-argumentation-competence-predicts-posttest.md) — related
-- [Prior knowledge in statistics relates to pretest argumentation competence but not to posttest competence after the intervention.](statistics-prior-knowledge-pretest-not-posttest.md) — related
-- [Quality of prompt elaboration has a positive, large effect on argumentation competence after the intervention (Study 1, experimental condition).](prompt-elaboration-quality-large-effect-posttest.md) — related
-- [Subjective learning success was significantly and largely higher in the experimental than in the control condition (Study 1 manipulation check).](subjective-learning-success-manipulation-check-study1.md) — related
+- [In one of two studies, prior knowledge in statistics related to argumentation competence before the intervention but not after it](statistics-prior-knowledge-pretest-not-posttest.md) — related
+- [Students who elaborated on the prompts better had higher argumentation competence after the intervention (Study 1, experimental condition, η² = 0.24)](prompt-elaboration-quality-large-effect-posttest.md) — related

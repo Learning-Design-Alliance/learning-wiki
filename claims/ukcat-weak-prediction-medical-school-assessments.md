@@ -52,4 +52,3 @@ Systematic review of 22 studies (approximate total of 23,000 candidates) aggrega
 - [UKCAT continues to predict performance throughout medical school, with some upwards trends over programme years](ukcat-prediction-persists-across-years.md) — related
 - [Non-cognitive personal quality test scores show significant relationships with tutor-assessed professional behaviours in years 1 and 2 of medical school](non-cognitive-tests-predict-tutor-rated-behaviours.md) — related
 - [UKCAT cognitive test scores predict examination results but seldom tutor-rated professional behaviours](cognitive-scores-predict-exams-not-behaviours.md) — related
-- Female sex, white ethnicity, and higher UKCAT scores are significant predictors of FPAS SJT score among graduate entrants — related

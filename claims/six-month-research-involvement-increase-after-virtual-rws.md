@@ -42,7 +42,7 @@ A 6-month follow-up survey of the 307 completers drew 166 responses (54.1%); pai
 > "62.8% students reported involvement in research projects during the 6-months after attending the RWs, as compared to their involvement before attending the RWs (40.4%; p <   0.001)."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: RW5 quiz gains by prior research experience (14.55% and 9.27%) are both below the printed overall RW5 gain (17.49%), which cannot be right if the two subgroups make up the sample.
 
 ## Related Claims
 - [Participants reporting peer-reviewed publications rose from 8.4% to 15.8% six months after the virtual research workshops](six-month-peer-reviewed-publications-increase-virtual-rws.md) — related

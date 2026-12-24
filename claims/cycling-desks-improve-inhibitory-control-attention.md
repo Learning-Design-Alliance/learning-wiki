@@ -82,7 +82,7 @@ Table 4 entry for Ruiter et al. (2019), a non-randomized trial in which grade-8 
 - [Standing desk use shows no meaningful group or group × time effects on inhibitory control (Eriksen flanker task)](standing-desks-no-flanker-effect.md) — related
 - [The Kindness Curriculum did not selectively improve inhibitory control on the Flanker task](kc-no-selective-inhibitory-control-improvement.md) — related
 - [In the Stroop task incongruent block, the low-performing intervention group benefited the most from training while maintaining pre-training reaction times](stroop-lpg-int-greatest-incongruent-gain.md) — related
-- [The intervention improved Stroop and flanker accuracy but not reaction speed, which improved in both groups](stroop-flanker-accuracy-improved-speed-did-not.md) — related
+- [Children in the game sessions gained more Stroop accuracy than children in regular physical education, but not more speed; the flanker accuracy difference fell just short of significance (p = 0.056)](stroop-flanker-accuracy-improved-speed-did-not.md) — related
 - [The waiting-list control group improved most executive function measures after receiving the intervention, except Stroop accuracy and flanker speed](waitlist-control-improved-after-intervention.md) — related
 - [A 20-week multi-faceted school-based physical activity intervention produced no significant improvement in flanker task accuracy or reaction time on congruent or incongruent trials in adolescents](school-pa-intervention-null-flanker-primary-outcomes.md) — related
 - [In-class physical activity programs integrated with academic instruction improve children's academic performance and in-class behavior](in-class-pa-academic-integration-improves-performance.md) — related

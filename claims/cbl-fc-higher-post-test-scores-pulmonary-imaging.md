@@ -54,3 +54,4 @@ Quasi-randomized controlled study of 26 third-year medical imaging students assi
 - [BOPPPS/FC-CBL group achieves significantly higher practical skills scores than LBL group](boppps-fc-cbl-higher-practical-skills-than-lbl.md) — related
 - [BOPPPS/FC-CBL group achieves significantly higher theory test scores than LBL group in general practice residency training](boppps-fc-cbl-higher-theory-test-scores-than-lbl.md) — related
 - [Simulation participants also scored higher on the pulmonary physiology section of the block test](sbe-higher-pulmonary-physiology-section-scores.md) — related
+- [FC-CBL does not significantly improve several theoretical and skill subdomains, including clinical application, safety awareness, and dynamic parameter adjustment](fc-cbl-null-subdomains.md) — related

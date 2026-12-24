@@ -46,12 +46,9 @@ Thematic analysis of focus group Activity 2 discussions (20 students) produced t
 
 
 ## Related Claims
-- Deep Knowledge Tracing has a fundamental limitation that prevents it from supporting mastery learning on multi-step problems — related
-- Teachers reported validity, subjectivity, and feasibility concerns in assessing communication and digital literacy — related
 - [Teacher expectation bias predicted Dutch secondary students' performance up to five years later, after controls for prior achievement, IQ and motivation, in one large correlational cohort study](teacher-expectation-effects-on-achievement.md) — related
 - [A K-3 school-level growth measure was estimated and examined, with validity and precision concerns suggesting cautious use for accountability](k3-growth-measure-validity-precision-caution.md) — related
 - [Prediction algorithms forecast student achievement from small windows of data, more accurately when data are enriched with instructional design and learning-process detail](enriched-data-improve-achievement-prediction.md) — related
 - [Engagement inferred from log data must be treated with caution because digital traces reflect unevenly distributed social and material conditions](log-data-engagement-inference-caution.md) — related
 - [Both students and teachers believe AI cannot capture social dynamics and emotional feelings, but only teachers additionally feared AI use would reduce interpersonal interactions in class](ai-cannot-capture-social-emotional-dynamics.md) — related
-- Mental tests have decided limitations: they miss motivation, persistence, and emotional life, and intelligence ratios are subject to change — related
 - [Patient outcome is a problematic indirect measure of therapist skill because patient characteristics confound it](patient-outcome-poor-competence-measure.md) — related

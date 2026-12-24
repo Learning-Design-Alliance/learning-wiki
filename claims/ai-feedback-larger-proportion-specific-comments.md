@@ -1,7 +1,7 @@
 ---
 type: claim
-title: A significantly larger proportion of AI-assisted feedback provided specific comments on strengths, areas for improvement, and gaps than self-generated feedback
-description: A significantly larger proportion of AI-assisted feedback provided specific comments on strengths, areas for improvement, and gaps than self-generated feedback
+title: "AI-assisted peer feedback more often gave specific comments on strengths and next steps, and more often mentioned a gap at all, than self-generated feedback"
+description: "AI-assisted peer feedback more often gave specific comments on strengths and next steps, and more often mentioned a gap at all, than self-generated feedback"
 id: ai-feedback-larger-proportion-specific-comments
 status: review
 generated:
@@ -36,7 +36,7 @@ sources:
     rigour: 2
 ---
 
-# A significantly larger proportion of AI-assisted feedback provided specific comments on strengths, areas for improvement, and gaps than self-generated feedback
+# AI-assisted peer feedback more often gave specific comments on strengths and next steps, and more often mentioned a gap at all, than self-generated feedback
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (3 entries) · causal `r2` · `q3`
@@ -44,9 +44,9 @@ sources:
 > **Design limits** · Zachary R. Noel 2025: groups were assigned but students were analysed as independent · Zachary R. Noel 2025 (2): groups were assigned but students were analysed as independent · Zachary R. Noel 2025 (3): groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-12)
 
 ## Subclaims
-`q3 i?` A significantly higher proportion of AI-group students provided specific feedback (score of 3) on peers' strengths (37.0% vs. 61.3%). [→ Zachary R. Noel 2025](#zachary-r-noel-2025)
-`q3 i?` A greater percentage of AI-group students identified specific areas for improvement moving forward (13.6% vs. 55.0%). [→ Zachary R. Noel 2025 (2)](#zachary-r-noel-2025-2)
-`q3 i?` Far more AI-group students identified gaps or areas not done well (72.8% vs. 22.8%). [→ Zachary R. Noel 2025 (3)](#zachary-r-noel-2025-3)
+`q3 i?` A significantly higher proportion of AI-group students provided specific feedback (score of 3) on peers' strengths (61.3% vs. 37.0% in the self-generated group). [→ Zachary R. Noel 2025](#zachary-r-noel-2025)
+`q3 i?` A greater percentage of AI-group students identified specific areas for improvement moving forward (55.0% vs. 13.6% in the self-generated group). [→ Zachary R. Noel 2025 (2)](#zachary-r-noel-2025-2)
+`q3 i?` Far more AI-group students gave any feedback on gaps or areas not done well, specific or not (72.8% vs. 22.8%). [→ Zachary R. Noel 2025 (3)](#zachary-r-noel-2025-3)
 
 ## Evidence
 

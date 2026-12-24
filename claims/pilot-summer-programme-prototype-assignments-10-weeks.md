@@ -45,4 +45,3 @@ Descriptive account of the pilot year of the remote undergraduate summer researc
 
 
 ## Related Claims
-- A computational essay assignment was implemented across two semesters, first as a voluntary pilot (17 students, 11 essays) and then as a mandatory course component — related

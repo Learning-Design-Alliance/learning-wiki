@@ -43,10 +43,11 @@ Quasi-experimental pre-test/post-test design without comparison group with 34 vo
 > "IPV SE Knowledge (t (31.28) = 7.27, p < .01); IPV SE Skills (t (19.46) = 5.60, p < .01); IPV SE Attitudes (t (30.28) = 5.97, p < .01)"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The paired t-tests print impossible degrees of freedom for n = 34 (31.28, 19.46, 30.28); they look like mean differences (47.38 to 78.66 is 31.28) printed in the df slot. The Discussion also says older students differed, which Table 3 does not show.
 
 ## Related Claims
 - [In one uncontrolled pre-post study, nursing students' awareness, knowledge, skills, attitudes, and self-efficacy scores rose and perceived barriers fell from pre-test to post-test after simulation-based telenursing training, with moderate to high effect sizes](telenursing-simulation-training-improves-all-outcomes.md) — related
 - [Knowledge and self-efficacy scores remained stable, while attitude scores slightly decreased from post-test to two-month follow-up among medical interns in one uncontrolled pre-post study](knowledge-self-efficacy-attitude-retention.md) — related
 - [Adding a virtual patient simulation to standard nursing training produces significantly greater improvement in confidence in asking about IPV than standard training alone](vp-simulation-greater-confidence-asking-about-ipv.md) — related
 - [Maths self-efficacy showed a statistically significant pre-to-post change in the experimental group, with the printed mean declining slightly](maths-self-efficacy-declines-cooperative-writing.md) — related
+- [Educator self-efficacy (TEIP) showed a non-significant but consistent positive increase across all subscales, with the instruction subscale reaching marginal significance at follow-up](teip-self-efficacy-non-significant-upward-trend.md) — reports the opposite

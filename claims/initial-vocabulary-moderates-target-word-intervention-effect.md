@@ -54,7 +54,6 @@ Multilevel moderation analysis of the efficacy and replication studies using the
 - [Tier-2 vocabulary intervention had no effect on standardized measures of overall vocabulary knowledge (posttest PPVT)](tier2-intervention-no-effect-standardized-vocabulary.md) — related
 - [Initial receptive vocabulary knowledge predicted response to universal Tier-1 vocabulary instruction for students receiving only classroom instruction](initial-vocabulary-predicts-tier1-response.md) — related
 - [Tier-2 intervention closed the target word learning gap between at-risk treatment students and not-at-risk reference students, but not the listening comprehension gap](tier2-closes-target-word-gap-not-comprehension-gap.md) — related
-- Students with underdeveloped initial vocabulary knowledge show greater response to the intervention — reports the opposite
 - [Extra services moderate the intervention effect on comprehension strategy use, with a negligible effect for children receiving fewer extra services](extra-services-moderate-comprehension-intervention-effect.md) — related
 - [Mean effect sizes are positive for every reported outcome variable, favoring the treatment group](ilst-positive-effects-all-outcome-variables.md) — related
 - [Extant evidence favors standardized Tier 2 intervention approaches over problem-solving approaches for early reading and mathematics](tier2-standardized-approaches-favored.md) — related

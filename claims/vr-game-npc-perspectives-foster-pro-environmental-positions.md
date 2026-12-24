@@ -42,9 +42,10 @@ Semi-structured interviews with VR-group students, transcribed verbatim and inde
 > "Interview data showed that, after encountering diverse non-player-character perspectives during play, learners increasingly adopted pro-environmental positions, recognized that pesticide use can harm ecosystems, and emphasized the importance of alternative practices."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Printed statistics cannot be right: the knowledge ANCOVA prints sums of squares (58.80 group, 146.48 error) larger than the total variation its own post-test means and SDs allow (about 91), and the cognitive-load t values (2.82, 3.67) do not follow from the printed means and SDs (about 4.9 and 6.3).
 
 ## Related Claims
 - [Nursing students want VR-based simulation to offer difficulty-phased scenarios, immediate game-like feedback, emergency and rare cases, and communication practice](student-needs-vr-simulation-scenarios-feedback-communication.md) — related
 - [Teachers reported that role-plays and the discussions after them fostered pupils' empathy and knowledge about bullying](role-play-discussion-built-knowledge-empathy.md) — related
 - [Web-group students engaged in rational, policy-level and pluralistic deliberation about environmental issues](web-group-rational-policy-deliberation.md) — related
+- [In interviews, most kindergarten children who took part in project-based environmental STEM learning described caring about the environment and everyday sustainable practices](interviews-internalized-environmental-values.md) — related

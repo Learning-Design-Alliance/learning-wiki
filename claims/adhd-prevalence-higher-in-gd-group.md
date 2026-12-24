@@ -48,4 +48,3 @@ Descriptive statistics from the cross-sectional survey of 348 university student
 ## Related Claims
 - [Both gaming disorder and ADHD symptoms correlate negatively with academic performance (r = -.18 each)](gd-adhd-negative-correlation-academic-performance.md) — related
 - [Gaming disorder prevalence among university students is 4.3% and higher in males (5.3%) than females (1.2%)](gd-prevalence-4-percent-university-students-male-skew.md) — related
-- GD severity correlates with gaming hours (stronger on non-university days) and negatively with sleep hours, with frequent nocturnal awakenings to game in the GD group — related

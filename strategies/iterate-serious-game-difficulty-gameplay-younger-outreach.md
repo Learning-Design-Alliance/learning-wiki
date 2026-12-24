@@ -53,6 +53,7 @@ Based on survey feedback, the authors recommend two forward-looking actions: fut
 - [Introduce simplified game versions to younger learners with rules added gradually alongside the physics](gradual-rule-introduction-simplified-card-game.md)
 - [Extend chatbot serious games with open questions and broader course coverage](expand-chatbot-games-open-questions-strategy.md)
 - [Future fire safety games should add difficulty levels and multi-touch interaction for young learners](future-fire-games-difficulty-levels-multi-touch.md)
+- [Integrate extended reality into fire safety education programs for all age groups](xr-fire-safety-education-integration-strategy.md)
 
 ## Examples
 -

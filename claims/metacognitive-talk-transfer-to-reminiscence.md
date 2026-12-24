@@ -42,7 +42,7 @@ In the same preregistered RCT (43 parent–toddler dyads), the abstract reports 
 > "and transferred to parent–child reminiscence conversations. Critically, children’s early metacognition – measured via eye-tracking in a forced-choice recognition task – improved following the intervention."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: abstract only
 
 ## Related Claims
 - [A seven-week parent training program durably increases parental metacognitive talk during dyadic play with toddlers](rct-parent-training-increases-metacognitive-talk.md) — related

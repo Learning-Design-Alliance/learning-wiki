@@ -15,7 +15,7 @@ sources:
     title: "Anna Apostolidi, Sotirios P. Fortis, Sofia Liossi, Effie G. Papageorgiou, Anastasios G. Kriebardis (2026). Differentiated Instruction and Learning Outcomes in Vocational Pharmacy Education: A Quasi-Experimental Study. Educ. Sci. 16(10), 1578. https://doi.org/10.3390/educsci16101578"
     author: Anna Apostolidi, Sotirios P. Fortis, Sofia Liossi, Effie G. Papageorgiou, Anastasios G. Kriebardis
     q: 2
-    i: 3
+    i: 2
     kind: causal
     rigour: 1
 ---
@@ -23,12 +23,12 @@ sources:
 # First-year students' engagement advantage for differentiated instruction reached nominal significance but did not survive correction for multiple comparisons
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r1` · `q2` · `i3` large
+> **Evidence** · 1 study · causal `r1` · `q2` · `i2` medium
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 > **Design limits** · Anna Apostolidi 2026: the intervention came bundled with another change (read from the study by two models, 2026-12-23)
 
 ## Subclaims
-`q2 i3` In first-year classes the unadjusted engagement difference reached nominal significance (p = 0.031, r = 0.39) but was not significant after Holm-Bonferroni correction (p_adj = 0.093). [→ Anna Apostolidi 2026](#anna-apostolidi-2026)
+`q2 i2` In first-year classes the unadjusted engagement difference reached nominal significance (p = 0.031, r = 0.39) but was not significant after Holm-Bonferroni correction (p_adj = 0.093). [→ Anna Apostolidi 2026](#anna-apostolidi-2026)
 
 ## Evidence
 
@@ -36,7 +36,7 @@ sources:
 
 Anna Apostolidi, Sotirios P. Fortis, Sofia Liossi, Effie G. Papageorgiou, Anastasios G. Kriebardis (2026). Differentiated Instruction and Learning Outcomes in Vocational Pharmacy Education: A Quasi-Experimental Study. Educ. Sci. 16(10), 1578. https://doi.org/10.3390/educsci16101578
 
-`q2 · i3` · `causal · r1`
+`q2 · i2` · `causal · r1`
 
 Engagement comparison in first-year classes using the researcher-developed nine-item questionnaire. The article reports the unadjusted difference "reached nominal significance ( p = 0.031, r = 0.39)" that "did not remain significant" after correction ( p _adj = 0.093); the printed r = 0.39 is the article's effect size.
 
@@ -56,3 +56,4 @@ Engagement comparison in first-year classes using the researcher-developed nine-
 - [Acceptance and satisfaction favored the Five-Step Model group but were not statistically significant after Holm correction; completion showed no significant difference](five-step-model-acceptability-not-significant.md) — related
 - [Second-year students reported significantly higher learning engagement following differentiated instruction than following traditional instruction](di-higher-engagement-second-year.md) — related
 - [First-year students showed no statistically significant differences between differentiated and traditional instruction in quiz performance](di-quiz-no-significant-first-year.md) — related
+- [Image-generative AI during convergence yields higher final Aesthetic Quality at the unadjusted level but not after Holm correction](image-ai-convergence-aesthetic-quality-mixed.md) — related

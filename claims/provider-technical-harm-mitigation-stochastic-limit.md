@@ -66,7 +66,6 @@ Provider interview findings (§4.1). Because mitigations could not guarantee har
 
 ## Related Claims
 - [Edtech providers focus primarily on technical harms while educators are most concerned about broader-impact harms of LLM-based edtech](provider-educator-harm-conception-gap.md) — related
-- Most edtech providers do not explore harms arising from human-LLM interactions such as academic dishonesty — related
 - [Panelists strongly agreed human oversight must remain central in academic decisions involving GenAI, with clear accountability assignments](human-oversight-central-genai-academic-decisions.md) — related
 - [Harm profiles are subject-dependent: metacognitive harm crosses 90% in all three subjects in multi-turn, peaking at 97.44% for Qwen2.5-32B in Mathematics](tutor-harm-subject-dependent-mitigations.md) — related
 - [Reviewed literature reports risks of overreliance, AI errors in complex tasks, and students' uncritical acceptance of AI-generated outputs](ai-math-risks-overreliance-errors-uncritical-trust.md) — related

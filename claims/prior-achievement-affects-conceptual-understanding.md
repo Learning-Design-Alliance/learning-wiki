@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Prior achievement level affects calculus conceptual understanding, and PTFC outperforms CFC across achievement levels, with no interaction
-description: Prior achievement level affects calculus conceptual understanding, and PTFC outperforms CFC across achievement levels, with no interaction
+title: "Calculus conceptual understanding differed by prior achievement level, and the peer-teaching flipped class scored higher than the conventional flipped class with no interaction"
+description: "Calculus conceptual understanding differed by prior achievement level, and the peer-teaching flipped class scored higher than the conventional flipped class with no interaction"
 id: prior-achievement-affects-conceptual-understanding
 status: review
 generated:
@@ -9,7 +9,6 @@ generated:
   at: 2026-10-02
 evidence_strength: moderate
 newest_evidence: 2022
-source_checked: 2026-12-06
 sources:
   - id: ramadoni-2022
     resource: "https://doi.org/10.47750/pegegog.12.03.17"
@@ -21,15 +20,15 @@ sources:
     rigour: 2
 ---
 
-# Prior achievement level affects calculus conceptual understanding, and PTFC outperforms CFC across achievement levels, with no interaction
+# Calculus conceptual understanding differed by prior achievement level, and the peer-teaching flipped class scored higher than the conventional flipped class with no interaction
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2`
-> **Currency** · newest study 2022 · checked against its sources 2026-12-06 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2022 · not yet checked against its sources · not reviewed by a person
 > **Design limits** · Ramadoni 2022: groups were assigned but students were analysed as independent (read from the study by two models, 2026-10-25)
 
 ## Subclaims
-`q2 i?` Prior achievement level significantly affected conceptual understanding, F(2,63)=4.20, p=.019, partial η2=.118; method also significant, F(1,63)=6.05, p=.017, partial η2=.088. [→ Ramadoni 2022](#ramadoni-2022)
+`q2 i?` Conceptual understanding differed significantly by prior achievement level, F(2,63)=4.20, p=.019, partial η2=.118; method also significant, F(1,63)=6.05, p=.017, partial η2=.088. [→ Ramadoni 2022](#ramadoni-2022)
 
 ## Evidence
 
@@ -44,6 +43,7 @@ Two-way ANCOVA (method × prior achievement level, controlling pretest) on conce
 > "the data also shows that there is a statistically significant prior achievement levelwith F(2, 63)=4.20, p=.019, partial η2=.118."
 
 ## Discussion
+Problems in the article itself, found on checking this page against it: Table 14 prints F(1,64)=11518.96 with p=.018 and partial eta squared .074 for the method effect on self-efficacy; these cannot all be right (.074 implies F of about 5.1). No claim quotes that F.
 
 ## Learner Variables
 - [Prior Knowledge](../learner-variables/prior-knowledge.md) — predictor: learners who differ on it differ in outcomes
@@ -51,9 +51,8 @@ Two-way ANCOVA (method × prior achievement level, controlling pretest) on conce
 ## Related Claims
 
 - [Prior Knowledge Determines New Learning](prior-knowledge-determines-new-learning.md) — the general claim this finding bears on, with the studies behind it
-- [Senior high school majors' background affects calculus conceptual understanding and self-efficacy, with no method-by-major interaction](majors-background-affects-outcomes.md) — related
+- [Natural science graduates scored higher than other senior high school majors on calculus conceptual understanding and self-efficacy, whichever flipped method they were taught with](majors-background-affects-outcomes.md) — related
 - [Peer-teaching flipped classroom students show higher calculus conceptual understanding than conventional flipped classroom students after controlling for pretest](ptfc-beats-cfc-conceptual-understanding.md) — related
 - [In one flipped calculus study, teaching method (peer-teaching versus conventional flipped classroom) and prior achievement level interact on self-efficacy](method-achievement-interaction-self-efficacy.md) — related
 - [In one flipped calculus study, prior achievement level had no significant main effect on self-efficacy, although it interacted with teaching method](prior-achievement-null-self-efficacy.md) — related
-- Prior knowledge and type of contextualized learning environment each moderately predicted logic learning, but environment type did not interact with critical thinking disposition — related
 - [Teaching approach interacted with educational background in affecting English proficiency](teaching-approach-background-interaction-english-proficiency.md) — related

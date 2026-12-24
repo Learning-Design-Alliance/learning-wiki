@@ -11,24 +11,24 @@ evidence_strength: weak
 newest_evidence: 1986
 sources:
   - id: kessler-and-anderson-1986
-    resource: "https://scholar.google.com/scholar?q=Learning+Flow+of+Control+Recursive+and+Iterative+Procedures"
-    title: "Claudius M. Kessler and John R. Anderson. (1986). Learning Flow of Control: Recursive and Iterative Procedures. Human-Computer Interaction, Volume 2, pp. 135-165. https://scholar.google.com/scholar?q=Learning+Flow+of+Control+Recursive+and+Iterative+Procedures"
+    resource: "https://doi.org/10.1207/s15327051hci0202_2"
+    title: "Claudius M. Kessler and John R. Anderson. (1986). Learning Flow of Control: Recursive and Iterative Procedures. Human-Computer Interaction, Volume 2, pp. 135-165. [doi:10.1207/s15327051hci0202_2](https://doi.org/10.1207/s15327051hci0202_2)"
     author: Claudius M. Kessler and John R. Anderson
     q: 2
     i: "?"
     kind: causal
     rigour: 1
   - id: kessler-and-anderson-1986-2
-    resource: "https://scholar.google.com/scholar?q=Learning+Flow+of+Control+Recursive+and+Iterative+Procedures"
-    title: "Claudius M. Kessler and John R. Anderson. (1986). Learning Flow of Control: Recursive and Iterative Procedures. Human-Computer Interaction, Volume 2, pp. 135-165. https://scholar.google.com/scholar?q=Learning+Flow+of+Control+Recursive+and+Iterative+Procedures"
+    resource: "https://doi.org/10.1207/s15327051hci0202_2"
+    title: "Claudius M. Kessler and John R. Anderson. (1986). Learning Flow of Control: Recursive and Iterative Procedures. Human-Computer Interaction, Volume 2, pp. 135-165. [doi:10.1207/s15327051hci0202_2](https://doi.org/10.1207/s15327051hci0202_2)"
     author: Claudius M. Kessler and John R. Anderson
     q: 2
     i: "?"
     kind: causal
     rigour: 2
   - id: kessler-and-anderson-1986-3
-    resource: "https://scholar.google.com/scholar?q=Learning+Flow+of+Control+Recursive+and+Iterative+Procedures"
-    title: "Claudius M. Kessler and John R. Anderson. (1986). Learning Flow of Control: Recursive and Iterative Procedures. Human-Computer Interaction, Volume 2, pp. 135-165. https://scholar.google.com/scholar?q=Learning+Flow+of+Control+Recursive+and+Iterative+Procedures"
+    resource: "https://doi.org/10.1207/s15327051hci0202_2"
+    title: "Claudius M. Kessler and John R. Anderson. (1986). Learning Flow of Control: Recursive and Iterative Procedures. Human-Computer Interaction, Volume 2, pp. 135-165. [doi:10.1207/s15327051hci0202_2](https://doi.org/10.1207/s15327051hci0202_2)"
     author: Claudius M. Kessler and John R. Anderson
     q: 2
     i: "?"
@@ -44,14 +44,14 @@ sources:
 
 ## Subclaims
 `q2 i?` Subjects had such a poor mental model of recursion that they developed poor learning strategies which hindered their understanding of iteration. [→ Kessler and Anderson 1986](#kessler-and-anderson-1986)
-`q2 i?` A recursion-iteration subject could copy the example's first three lines but his solution process broke down on the fourth line, where a new control action was required. [→ Kessler and Anderson 1986 (2)](#kessler-and-anderson-1986-2)
+`q2 i?` A recursion-iteration subject could copy the example's first three lines but in his first recursive training problem his solution process broke down on the fourth line, where a new control action was required. [→ Kessler and Anderson 1986 (2)](#kessler-and-anderson-1986-2)
 `q2 i?` Protocol subjects never referenced the instructed template and often forgot basic language commands, relying on the given example instead. [→ Kessler and Anderson 1986 (3)](#kessler-and-anderson-1986-3)
 
 ## Evidence
 
 ### Kessler and Anderson 1986
 
-Claudius M. Kessler and John R. Anderson. (1986). Learning Flow of Control: Recursive and Iterative Procedures. Human-Computer Interaction, Volume 2, pp. 135-165. https://scholar.google.com/scholar?q=Learning+Flow+of+Control+Recursive+and+Iterative+Procedures
+Claudius M. Kessler and John R. Anderson. (1986). Learning Flow of Control: Recursive and Iterative Procedures. Human-Computer Interaction, Volume 2, pp. 135-165. [doi:10.1207/s15327051hci0202_2](https://doi.org/10.1207/s15327051hci0202_2)
 
 `q2 · i?` · `causal · r1`
 
@@ -61,17 +61,17 @@ The article's abstract summary of the protocol study: subjects "had such a poor 
 
 ### Kessler and Anderson 1986 (2)
 
-Claudius M. Kessler and John R. Anderson. (1986). Learning Flow of Control: Recursive and Iterative Procedures. Human-Computer Interaction, Volume 2, pp. 135-165. https://scholar.google.com/scholar?q=Learning+Flow+of+Control+Recursive+and+Iterative+Procedures
+Claudius M. Kessler and John R. Anderson. (1986). Learning Flow of Control: Recursive and Iterative Procedures. Human-Computer Interaction, Volume 2, pp. 135-165. [doi:10.1207/s15327051hci0202_2](https://doi.org/10.1207/s15327051hci0202_2)
 
 `q2 · i?` · `causal · r2`
 
-Protocol of Subject S4, transferring from recursion to iteration: he "could take over the first three lines of code without modification" by checking the example, but "This solution process broke down for the fourth line of code", where skipping was required.
+Protocol of Subject S4 of the recursion-iteration group, solving his first recursive problem in the training phase: he "could take over the first three lines of code without modification" by checking the example, but "This solution process broke down for the fourth line of code", where skipping was required.
 
 > "He was able to convince himself that he could take over the first three lines of code without modification. This solution process broke down for the fourth line of code."
 
 ### Kessler and Anderson 1986 (3)
 
-Claudius M. Kessler and John R. Anderson. (1986). Learning Flow of Control: Recursive and Iterative Procedures. Human-Computer Interaction, Volume 2, pp. 135-165. https://scholar.google.com/scholar?q=Learning+Flow+of+Control+Recursive+and+Iterative+Procedures
+Claudius M. Kessler and John R. Anderson. (1986). Learning Flow of Control: Recursive and Iterative Procedures. Human-Computer Interaction, Volume 2, pp. 135-165. [doi:10.1207/s15327051hci0202_2](https://doi.org/10.1207/s15327051hci0202_2)
 
 `q2 · i?` · `causal · r2`
 
@@ -84,5 +84,5 @@ General characteristic of all eight protocols: "Subjects never made any referenc
 
 ## Related Claims
 - [Transfer from learning iteration to learning recursion is positive, but transfer from recursion to iteration is not, in novice programmers](asymmetric-transfer-iteration-to-recursion.md) — related
-- [The skip/eject dimension of flow of control caused novices the greatest difficulty when writing functions in Experiment 1](skip-eject-dimension-novice-difficulty.md) — related
+- [The first skip problem gave novice programmers the most difficulty in Experiment 1, where task order was fixed; with order varied in Experiment 2, no task was harder than another](skip-eject-dimension-novice-difficulty.md) — related
 - [High-school students commonly hold unclear or erroneous concepts of heat, work and energy, treating heat and work as forms of energy](students-confuse-heat-work-energy-forms.md) — a broader claim this one bears on

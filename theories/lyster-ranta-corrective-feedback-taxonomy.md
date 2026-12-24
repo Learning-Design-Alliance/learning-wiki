@@ -17,7 +17,7 @@ sources:
 # Lyster and Ranta's six-category taxonomy of corrective feedback
 
 > **Theory** · [All theories](index.md)
-> **Evidence** · 4 claims (4 for) · 2 studies (1 causal, 1 quant-synthesis), `q2`–`q3` · 0 of 2 report an effect size · 3 claims rest on one study
+> **Evidence** · 3 claims (3 for) · 2 studies (1 causal, 1 quant-synthesis), `q2`–`q3` · 0 of 2 report an effect size · 2 claims rest on one study
 
 ## Description
 The article adopts Lyster and Ranta's classification of corrective feedback, which the authors call "The most comprehensive taxonomy of corrective feedback." It distinguishes six categories: "explicit correction, recast, metalinguistic feedback, elicitation, repetition, and clarification request." The article groups these along an explicitness dimension, treating explicit correction and metalinguistic feedback as explicit types and recasts and clarification requests as implicit types, and uses three of the categories as its treatment conditions.
@@ -40,9 +40,8 @@ The article adopts Lyster and Ranta's classification of corrective feedback, whi
 ### Claims
 
 - [Metalinguistic Beats Recasts Immediate Not Delayed](../claims/metalinguistic-beats-recasts-immediate-not-delayed.md) [+M]
-- [Metalinguistic feedback and recasts, but not clarification requests, significantly improve Iranian EFL learners' wh-question performance on an immediate post-test](../claims/metalinguistic-recasts-effective-immediate-wh-questions.md) [+W]
+- [Iranian EFL classes given metalinguistic feedback or recasts scored higher than a control class on an immediate wh-question grammaticality test, while a class given clarification requests did not](../claims/metalinguistic-recasts-effective-immediate-wh-questions.md) [+W]
 - [Metalinguistic feedback's gains on wh-question performance decline over a ten-day delay while recast gains hold, leaving the two no different](../claims/recasts-more-enduring-than-metalinguistic-feedback.md) [+W]
-- [Corrective feedback treatment and time interact significantly in shaping wh-question learning gains across the three testing periods](../claims/time-treatment-interaction-corrective-feedback.md) [+W]
 
 ## Related Theories
 

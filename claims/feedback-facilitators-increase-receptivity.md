@@ -51,4 +51,3 @@ The discourse analysis reports, citing multiple studies it reviewed, that facili
 - [Role play in CST is reported to increase empathy and provide safe practice, but students note artificiality and poor acting authenticity](role-play-benefits-and-artificiality-cst.md) — related
 - [CHW trainees value structured preparation, pre-briefing, and immediate SP feedback in simulation-based MI training](chws-value-structure-preparation-and-feedback-in-mi-simulation-training.md) — related
 - [In the feedback-provider discourse, patient assessment data is used to give trainees feedback rather than to make progression decisions](feedback-provider-discourse-formative-use.md) — related
-- In the programmatic-assessment discourse, patients are positioned as complementary stakeholders contributing a holistic perspective across assessment design and use — related

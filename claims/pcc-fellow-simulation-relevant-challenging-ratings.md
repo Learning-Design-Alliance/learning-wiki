@@ -48,4 +48,3 @@ Anonymous 5-point Likert evaluation forms completed by the six fellow learners i
 - [Ratings for the status epilepticus case were slightly less uniform: five of six fellows strongly agreed on relevance, challenge, and expected practice improvement](status-epilepticus-case-five-of-six-strongly-agree.md) — related
 - [Learners rated the multidisciplinary simulation favorably on faculty competence, case relevance, and realism](simulation-learner-feedback-favorable.md) — related
 - [Students recommend integrating computer-based simulation cases into each course to make learning more concrete](students-recommend-simulation-in-each-course.md) — related
-- Within 12 months of implementation, 12 different fellows developed and implemented simulations in the pathophysiology curriculum — related

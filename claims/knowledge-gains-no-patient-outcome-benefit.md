@@ -66,6 +66,6 @@ Review reports the O'Connor 2009 three-arm RCT of primary care physicians (simul
 ## Related Claims
 - [Digital education improves diabetes management–related knowledge and skills of health care professionals more than traditional education, though evidence is heterogeneous and low quality](digital-education-beats-traditional-diabetes-knowledge-skills.md) — related
 - [Interventions that only aimed to improve nutrition knowledge were less likely to change healthcare professionals' nutrition care practice behaviour](knowledge-only-nutrition-training-insufficient-practice-change.md) — related
-- [The closer training content is to authentic clinical scenarios, the smoother its translation into practice](contextualized-teaching-facilitates-transfer.md) — related
+- [Specialty nurses and their trainers reported that the closer training content is to authentic clinical scenarios, the smoother its translation into practice](contextualized-teaching-facilitates-transfer.md) — related
 - [Simulation training is associated with reduced surgical errors and improved team performance, but translation to patient-level outcomes remains unproven](simulation-clinical-outcomes-intermediate-only.md) — related
 - [VR training interventions can promote knowledge and skills acquisition in health care professionals and students for assessing and treating mental health disorders, though the evidence base is uncertain](vr-training-promotes-mental-health-knowledge-skills.md) — related

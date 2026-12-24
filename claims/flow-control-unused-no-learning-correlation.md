@@ -9,6 +9,7 @@ generated:
   at: 2026-10-02
 evidence_strength: weak
 newest_evidence: 2007
+source_checked: 2026-12-23
 sources:
   - id: guttormsen-schär-2007
     resource: "https://doi.org/10.1080/15391523.2007.10782497"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
-> **Currency** · newest study 2007 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2007 · checked against its sources 2026-12-23 (automated, 1 of 1 entry) · not reviewed by a person
 
 <!-- title before 2026-10-14: Learner flow control over animations was rarely used and did not correlate with learning performance -->
 
@@ -48,9 +49,8 @@ Correlation analysis between logged use of navigation elements (stop, start, spo
 ## Related Claims
 
 - [Segmenting multimedia instruction into learner-paced segments improves retention and transfer performance with small-to-medium effects](segmenting-improves-multimedia-learning.md) — the general claim this finding bears on, with the studies behind it
-- [Animations appear to pacify learners: static-picture groups navigated far more actively than the animation group](animations-pacify-learners-navigation-imbalance.md) — related
+- [Learners given static pictures made about four times as many navigation actions as learners given an animation, which the authors read as animations pacifying learners although the counts are not directly comparable](animations-pacify-learners-navigation-imbalance.md) — related
 - [Letting learners pace instruction helped on complex material in one experiment, while learner control in general showed almost no effect across 18 studies](learner-paced-beats-system-paced-complex-material.md) — reports the opposite
-- Control students rarely used the optional game, while treatment students logged in as expected — related
 - [Learner control does not improve retention of the main steps in an animated multimedia instruction](learner-control-no-retention-benefit.md) — related
 - [Learner control over pace and order of an animated multimedia instruction improves transfer performance compared with system control](learner-control-improves-transfer-animated-instruction.md) — related
 - [E-learning platforms allow self-paced navigation, enabling focus on areas of difficulty](e-learning-self-paced-navigation.md) — reports the opposite

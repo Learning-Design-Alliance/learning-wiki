@@ -72,7 +72,6 @@ Descriptive mean difference from the same CA-2006 item analysis: self-assessors 
 - [Graded Exemplars Shift an LLM Grader by the Level They Are Marked At](graded-exemplars-shift-an-llm-grader-by-the-level-they-are-marked-at.md) — related
 - [The share of marks below the upper-second classification boundary fell by 24.7 percentage points, with effects significant at every threshold from 23 to 31 marks and at none above](threshold-effect-upper-second-boundary.md) — related
 - [Showing an LLM Grader a Learner's Prior Performance Biases the Grade](showing-a-grader-a-learners-prior-performance-biases-the-grade.md) — related
-- Item analysis flags items whose marking instructions mislead peer assessors — related
 - [In the authors' protocol, teacher's instruction produced a statistically significant Q1-to-Q2 mark improvement while peer instruction did not](wilcoxon-significant-for-ti-not-pi.md) — related
 - [Reviews from the 1980s found higher-performing students were better self-assessors than poorer-performing students](higher-performers-better-self-assessors.md) — related
 - [On average 64.1% of self-assessors' grades agree with faculty marks](self-teacher-agreement-averages-64-percent.md) — related

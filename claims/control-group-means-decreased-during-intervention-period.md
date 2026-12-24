@@ -44,7 +44,6 @@ Within-group related-samples t tests on mean academic performance in both groups
 
 ## Related Claims
 - [Experimental-group semester grades rose while control-group grades declined over the semester, with a significant between-group post-test difference](3d-simulation-semester-grade-gains.md) — possibly the same claim (merge candidate)
-- Both experimental and control groups improved significantly from pretest to posttest over the four-month period — reports the opposite
 - [Traditional classroom teaching showed no significant improvement in students' critical thinking ability over the same period](traditional-teaching-no-critical-thinking-gain.md) — related
 - [Both the GenAI-permitted and control groups improved significantly in instructional design performance and AI readiness over the course, but not in SRL or critical thinking](within-group-gains-design-and-ai-readiness-only.md) — related
 - [The experimental group's anxiety control changed significantly from pre- to post-treatment while the control group's did not](anxiety-control-change-within-groups.md) — related
@@ -52,3 +51,6 @@ Within-group related-samples t tests on mean academic performance in both groups
 - [Both experimental and control groups improved significantly on social problem-solving over the school period](both-groups-improved-social-problem-solving.md) — related
 - [The experimental group gained substantially in speaking scores from pre-test to post-test](experimental-group-pre-post-speaking-gain.md) — related
 - [Comparison-group students showed a statistically significant decrease in emotional engagement from pretest to posttest](comparison-group-emotional-engagement-decrease.md) — related
+- [Experimental-group students show significant within-group pretest-to-posttest improvement in both critical thinking and literary appreciation over one term](experimental-group-prepost-gains-competencies.md) — related
+- [Belief-alignment gains arise only in the experimental group, shown by a significant group × time interaction](group-time-interaction-belief-alignment-gains.md) — related
+- [The control group showed no statistically significant change in terminal or instrumental value ratings over the same period](control-group-no-significant-value-change.md) — related

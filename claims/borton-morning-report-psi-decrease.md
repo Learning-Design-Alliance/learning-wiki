@@ -42,14 +42,14 @@ Repeated-measures ANOVA of Heppner and Peterson PSI (32 items, range 32–192, l
 > "Problem-solving scores (PSI) decreased significantly, indicating improved performance (F = 23.27, p < 0.001, partial η² = 0.25) (Table 2)."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Table 2's totals do not equal the sums of their subscales (reflective thinking at T4 34.25 against a sum of 32.29; PSI at T4 67.27 against 63.63), and the text says habitual action changed least although its printed effect (0.289) is second largest and understanding's (0.166) is smallest.
 
 ## Learner Variables
 - [Problem Solving](../learner-variables/problem-solving.md) — outcome: measured as an outcome of the instruction studied
 
 ## Related Claims
 - [At post-intervention, higher reflective thinking was negatively correlated with PSI scores, indicating an association with better perceived problem-solving ability](reflective-thinking-psi-negative-correlation.md) — related
-- [Integrating Borton's reflective model into routine morning reports is associated with a significant increase in overall reflective thinking among medical residents and interns](borton-morning-report-reflective-thinking-increase.md) — related
+- [Self-reported overall reflective thinking scores rose among medical residents and interns after Borton's reflective model was integrated into routine morning reports, in one single-group pre-post study](borton-morning-report-reflective-thinking-increase.md) — related
 - [Self-rated PSI subdomains changed significantly across four assessment points in one group with no comparison group, with the largest change in problem-solving confidence](psi-subdomain-changes-confidence-control.md) — a narrower finding that bears on this claim
 - [Outcomes were stable across baseline, observation and conventional morning report phases, with significant changes appearing only after the reflection-based phase](temporal-pattern-change-only-after-reflection-phase.md) — a narrower finding that bears on this claim
 - [Simulation-based training significantly improved problem-solving skills among Vietnamese nursing students, measured as a significant decrease in Problem-Solving Inventory scores](simulation-training-improved-problem-solving-nursing-vietnam.md) — related

@@ -57,4 +57,4 @@ MAI is the article's framework combining the authenticity and story character of
 -
 
 ## Key Sources
-- Kuhn, Jochen; Müller, Andreas; Vogt, Patrik. (2021). Newspaper Story Problems and Other Tasks for Context Based Physics Education: A Research Based Report on Classroom Practice. https://www.google.com/search?q=%22Newspaper+story+problems%22+Kuhn+Müller+Vogt+context+based+physics
+- Kuhn, Jochen; Müller, Andreas; Vogt, Patrik. (2021). Newspaper Story Problems and Other Tasks for Context Based Physics Education: A Research Based Report on Classroom Practice. [doi:10.48550/arxiv.2304.11149](https://doi.org/10.48550/arxiv.2304.11149)

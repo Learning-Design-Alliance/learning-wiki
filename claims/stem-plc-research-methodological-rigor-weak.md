@@ -64,12 +64,8 @@ The synthesis's judgment in the How Well Do We Know It section, based on its met
 
 ## Related Claims
 
-- [Participation in mathematics PLC changed teachers' collaboration norms, understanding of mathematics and its teaching, and ability to design and carry out teaching](plc-participation-changes-teacher-norms-understanding-practice.md) — the general claim this finding bears on, with the studies behind it
-- Online tools are extending STEM PLCs, with skilled facilitators, collaborative tools, and stable platforms identified as key components — related
-- Students of teachers in STEM learning communities learn mathematics better, but published evidence covers only mathematics and remains emerging — reports the opposite
+- [Studies of mathematics PLC describe participating teachers as changing their collaboration norms, their understanding of mathematics and its teaching, and their ability to design and carry out teaching](plc-participation-changes-teacher-norms-understanding-practice.md) — the general claim this finding bears on, with the studies behind it
 - [A small set of mathematics-only studies gives existence proof that teacher participation in a mathematics PLC can enhance student learning, but evidence is insufficient to link formal assessment results to PLC participation](stem-plc-math-student-learning-existence-proof.md) — related
 - [Published policy statements and expert advice universally recommend STEM PLCs, with cautions against superficial definition and implementation](stem-plcs-universally-recommended.md) — related
-- Research on professional community faces conceptual and methodological difficulties: no universal definition exists and operationalization varies across studies — related
 - [Participation in STEM PLCs positively impacts teachers' understanding of or preparedness to teach content and attitudes toward teaching methods](stem-plc-teacher-knowledge-attitude-gains.md) — related
 - [STEM PLC participation increases teachers' deliberation about students' mathematics or science thinking and shifts instruction toward attention to student reasoning and diverse problem-solving modes](stem-plc-instructional-practice-shifts.md) — related
-- Learning is rarely supported by data collected before, after, and long after instruction — related

@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Formative participants preferred post-session debriefing over in-session interruption, with timing treated as contingent on error severity
-description: Formative participants preferred post-session debriefing over in-session interruption, with timing treated as contingent on error severity
+title: "Several medical students preferred a debrief after an AI patient consultation over in-session interruption, except where an error is severe or safety-critical"
+description: "Several medical students preferred a debrief after an AI patient consultation over in-session interruption, except where an error is severe or safety-critical"
 id: feedback-timing-post-session-debrief-preference
 status: review
 generated:
@@ -9,7 +9,6 @@ generated:
   at: 2026-10-11
 evidence_strength: moderate
 newest_evidence: 2026
-source_checked: 2026-12-04
 sources:
   - id: zhiqi-gao-2026
     resource: "https://doi.org/10.48550/arxiv.2606.17512"
@@ -21,14 +20,14 @@ sources:
     rigour: 3
 ---
 
-# Formative participants preferred post-session debriefing over in-session interruption, with timing treated as contingent on error severity
+# Several medical students preferred a debrief after an AI patient consultation over in-session interruption, except where an error is severe or safety-critical
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · qualitative `r3` · `q2`
-> **Currency** · newest study 2026 · checked against its sources 2026-12-04 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Participants preferred feedback after the consultation to preserve clinical flow, while allowing immediate warnings for severe or safety-critical errors. [→ Zhiqi Gao 2026](#zhiqi-gao-2026)
+`q2 i?` Several of the 12 formative participants preferred a debrief after the consultation because interruption could disturb clinical flow; severe or safety-critical errors might justify an immediate warning. [→ Zhiqi Gao 2026](#zhiqi-gao-2026)
 
 ## Evidence
 
@@ -52,7 +51,7 @@ Formative interview finding on feedback timing: a participant stated "Do not int
 - [The review reports that embedded analytics, timely feedback, and structured reflection strengthen conceptual consolidation and learning gains](analytics-feedback-reflection-strengthen-learning-gains.md) — the general claim this finding bears on, with the studies behind it
 
 - [Learners who could decide after a trial whether to receive knowledge of results (Self-After, Self-Both) were more accurate on a 24-h motor retention test than learners who decided before the trial (Self-Before) and than their yoked counterparts.](self-controlled-kr-decided-after-trial-improves-motor-retention.md) — the general claim this finding bears on, with the studies behind it
-- [A formative study with 12 clinical-year medical students produced four design-oriented themes for AI-SP consultation practice](formative-study-four-design-themes-ai-sp.md) — related
+- [Medical students in a formative study wanted AI standardized-patient practice to extend beyond dialogue, connect activities across the encounter and support post-session review](formative-study-four-design-themes-ai-sp.md) — related
 - [Expert evaluation found the virtual patient realistic and immediate ACT feedback increased therapists' awareness of intervention choices](expert-evaluation-realism-and-feedback-awareness.md) — related
 - [In an evaluative study, medical learners interpreted MedEasy as a connected consultation environment and used its components together to judge case coherence](learners-interpret-medeasy-connected-environment.md) — related
 - [Learners valued repeatable practice and recorded review in MedEasy while questioning missing actions and feedback criteria](learners-value-repeatable-practice-question-gaps.md) — related
@@ -75,3 +74,4 @@ Formative interview finding on feedback timing: a participant stated "Do not int
 - [Frequent formative assessment used throughout a course can greatly improve student learning by giving students repeated opportunities to reflect and giving instructors real-time feedback](frequent-formative-assessment-improves-learning.md) — related
 - [Students preferred structured consolidation tasks over open-ended exploration of the exercise scripts](students-prefer-structured-tasks-over-open-exploration.md) — related
 - [Frequent, timely, actionable feedback improves learning, and AI mentors can help provide it under oversight](ai-mentor-frequent-feedback-improves-learning.md) — related
+- [Experts preferred multiple-choice testing with immediate per-question feedback and challenging realistic questions for assessing trauma-management learning](expert-assessment-preferences-mcq-feedback.md) — related

@@ -52,6 +52,7 @@ The authors project future work toward designing training strategies adapted to 
 - [Consider Socio-Cultural Factors](consider_socio-cultural_factors.md)
 - [Local deployment via PyPI installation or flash-drive distribution for regions with limited internet](local-deployment-flash-drive-pypi-distribution.md)
 - [Deploy offline, self-paced technology-enhanced inquiry packages in low-connectivity school contexts](offline-self-paced-inquiry-package-strategy.md)
+- [Deploy low-cost and offline-adaptive AI learning models to maintain equitable access in low-connectivity rural classrooms](offline-adaptive-ai-models-rural-access-strategy.md)
 
 ## Examples
 -

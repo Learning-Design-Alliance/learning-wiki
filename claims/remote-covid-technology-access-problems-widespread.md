@@ -115,15 +115,12 @@ Structured-response survey item on hardware/software problem frequency; ten perc
 ## Related Claims
 
 - [Higher education digital divides are acute at MSIs, HBCUs, and TCUs, which have stark capability deficits in hardware, software, and broadband](msi-hbcu-tcu-digital-capability-deficits.md) — related
-- Nearly half of STEM students experienced internet connectivity problems that interfered with course participation after the COVID shift to remote instruction — a narrower finding that bears on this claim
 - [Technology access problems during the COVID shift were more prevalent among minoritized students and students from lower-income households](covid-stem-tech-access-inequity.md) — related
 - [Hispanic and low-income students reported more challenges and technology problems after the shift online than non-Hispanic White and higher-income peers; rural students did not differ](equity-gaps-online-transition-challenges.md) — related
 - [Immediately after closure, New York charter students lacked adequate devices (44.4% on average) more often than adequate internet access (27.0%), while teachers were almost universally equipped](device-access-gap-internet.md) — related
 - [Motivation, internet connectivity, and hardware/software problems were widespread challenges in remote STEM courses](widespread-remote-stem-challenges-motivation-connectivity.md) — possibly the same claim (merge candidate)
 - [An estimated one-third of students fail to learn because of psychosocial problems that interfere with engagement in instruction](one-third-students-fail-learn-psychosocial-barriers.md) — related
-- Teachers' technology use increased during COVID-19 remote learning, but infrastructure and device barriers hindered effective integration — related
 - [Technical issues (login scanning, internet connectivity, projector setup, and glitches) frustrated students and created a significant barrier to playlist implementation](technical-issues-barrier-playlist-implementation.md) — related
-- In informal virtual programs, technology access was the first and most significant barrier to participating in Hero Elementary — related
 - [AI in adult education risks reinforcing existing inequalities via the digital divide, particularly for rural, low-income, and marginalized learners](ai-digital-divide-reinforces-inequality.md) — related
 - [Students identified weaknesses in the AI feedback model: lack of real-time feedback, software/economic access barriers, and occasional incorrect or inconsistent outputs](genai-feedback-weaknesses-realtime-and-errors.md) — related
 - [Infrastructure and access constraints were reported in 18 of 54 studies (33%) as the second higher-order technical limitation category](infrastructure-access-constraints-ai-efl.md) — related
@@ -138,7 +135,6 @@ Structured-response survey item on hardware/software problem frequency; ten perc
 - [Digital access among adults on the margins is not a one-time event but an ongoing, contingent accomplishment requiring an assemblage of resources](digital-access-ongoing-accomplishment.md) — related
 - [Emergency federal funding narrowed the digital access divide during the pandemic but did not close the digital use divide](pandemic-funding-narrowed-access-not-use-divide.md) — related
 - [Participants who accessed the report card site with mobile devices had more difficulty using it](mobile-access-increases-report-card-difficulty.md) — related
-- Student access to devices and internet rose from about 60 percent in March 2020 to at least 98 percent by March 2021 — related
 - [Infrastructure barriers — limited internet speed, connectivity problems and lack of technical support — hinder effective AI use in nursing education institutions](infrastructure-barriers-ai-use-nursing-education.md) — related
 - [Students with low internet bandwidth could complete the course when offered offline video download and batch mode alternatives](low-bandwidth-mitigation-strategies.md) — related
 - [Mobile devices served as the primary tool for learners and teachers during the emergent remote teaching process of the pandemic](mobile-devices-primary-tool-emergent-remote-teaching.md) — related
@@ -183,5 +179,9 @@ Structured-response survey item on hardware/software problem frequency; ten perc
 - [Uneven access to electricity, internet connectivity, and affordable devices constrains generative AI adoption in LMIC education, as illustrated by reported Honduran school infrastructure deficits](lmic-infrastructure-deficits-constrain-ai-adoption.md) — related
 - [Hardware and software problems including small screens and system crashes hinder mLearning](hardware-software-problems-hinder-mlearning.md) — related
 - [Students report lack of community, technical problems, and difficulty understanding instructional goals as major barriers to online learning](student-perceived-barriers-online-learning.md) — related
-- [Metaverse adoption in education and finance faces challenges including cybersecurity, legislation needs, and digital divide issues](metaverse-challenges-cybersecurity-digital-divide.md) — related
-- [Students' challenges with dynamic visualization (limited ICT skills, device access, technical problems) were largely transitional and diminished with practice](dynamic-visualization-challenges-transitional-with-practice.md) — related
+- [Students interviewed about dynamic visualization said its challenges (limited ICT skills, device access, technical problems) eased as they became familiar with the software](dynamic-visualization-challenges-transitional-with-practice.md) — related
+- [Rural participants attended 23% fewer live webinars than urban peers, indicating infrastructure-related inequity in virtual CPD access](rural-webinar-attendance-gap.md) — related
+- [Technical constraints and connectivity problems disrupted the Kahoot! session for some students and groups](kahoot-connectivity-technical-constraints-limited-implementation.md) — a narrower finding that bears on this claim
+- [TSCL implementation faced connectivity barriers, data access problems and uneven online participation, though most learners wanted continued exposure](tscl-connectivity-barriers.md) — a narrower finding that bears on this claim
+- [In 2021, teachers identified the learning process as unequal among students, with those attending school benefiting more in pronunciation and speaking](unequal-learning-process-attendance-2021.md) — a narrower finding that bears on this claim
+- [E-government and educational portals in developing countries show persistent usability problems in navigation efficiency, mobile responsiveness, information organization, and system performance during peak usage periods](portal-usability-problems-developing-countries.md) — related

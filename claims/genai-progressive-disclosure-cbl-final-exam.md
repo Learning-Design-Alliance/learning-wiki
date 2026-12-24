@@ -9,12 +9,12 @@ generated:
   at: 2026-11-03
 evidence_strength: moderate
 newest_evidence: 2026
-source_checked: 2026-12-05
+source_checked: 2026-12-23
 sources:
-  - id: waseem-j-2026
+  - id: su-2026
     resource: "https://doi.org/10.2196/103584"
-    title: "Waseem J, Ritter Nicola L, McMordie J, Su P, Hu M, Chen C, Xu S. (2026). Generative AI–Assisted Progressive-Disclosure Case-Based Learning for Clinical Reasoning in Occupational Medicine: Quasi-Experimental Study. JMIR Medical Education. https://doi.org/10.2196/103584"
-    author: Waseem J, Ritter Nicola L, McMordie J, Su P, Hu M, Chen C, Xu S.
+    title: "Su P, Hu M, Chen C, Xu S. (2026). Generative AI–Assisted Progressive-Disclosure Case-Based Learning for Clinical Reasoning in Occupational Medicine: Quasi-Experimental Study. JMIR Medical Education. https://doi.org/10.2196/103584"
+    author: Su P, Hu M, Chen C, Xu S.
     q: 2
     i: 1
     kind: causal
@@ -25,16 +25,16 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2` · `i1` small
-> **Currency** · newest study 2026 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2026 · checked against its sources 2026-12-23 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
-`q2 i1` In a nonrandomized comparison with allocation by administrative class, the intervention group scored higher on the delayed final exam than the static-CBL control group (mean 80.96 vs 78.62; P=.02; d=0.31). [→ Waseem J 2026](#waseem-j-2026)
+`q2 i1` In a nonrandomized comparison with allocation by administrative class, the intervention group scored higher on the delayed final exam than the static-CBL control group (mean 80.96 vs 78.62; P=.02; d=0.31). [→ Su 2026](#su-2026)
 
 ## Evidence
 
-### Waseem J 2026
+### Su 2026
 
-Waseem J, Ritter Nicola L, McMordie J, Su P, Hu M, Chen C, Xu S. (2026). Generative AI–Assisted Progressive-Disclosure Case-Based Learning for Clinical Reasoning in Occupational Medicine: Quasi-Experimental Study. JMIR Medical Education. https://doi.org/10.2196/103584
+Su P, Hu M, Chen C, Xu S. (2026). Generative AI–Assisted Progressive-Disclosure Case-Based Learning for Clinical Reasoning in Occupational Medicine: Quasi-Experimental Study. JMIR Medical Education. https://doi.org/10.2196/103584
 
 `q2 · i1` · `causal · r2`
 
@@ -46,12 +46,13 @@ Nonrandomized posttest-only controlled quasi-experiment: 224 undergraduates were
 
 
 ## Related Claims
-- [GenAI-assisted progressive-disclosure CBL improves case-analysis performance with a large effect size](genai-progressive-disclosure-cbl-case-analysis.md) — related
-- [Intervention improves information gathering, hypothesis generation, and differential diagnosis but not treatment planning](genai-cbl-reasoning-dimensions.md) — related
+- [Classes taught with GenAI-assisted progressive-disclosure CBL scored higher on a case-analysis assignment than classes taught with static CBL, a large difference (d = 1.51) in a nonrandomized comparison](genai-progressive-disclosure-cbl-case-analysis.md) — related
+- [Classes taught with GenAI-assisted progressive-disclosure CBL scored higher on information gathering, hypothesis generation and differential diagnosis, but not treatment planning, than static-CBL classes in a nonrandomized comparison](genai-cbl-reasoning-dimensions.md) — related
 - [Intervention group reports higher perceived difficulty, reasoning improvement, engagement, self-efficacy, and course material evaluation](genai-cbl-subjective-experience.md) — related
-- [Intervention increases behavioral engagement: voluntary responses, evidence-referencing, and discussion time](genai-cbl-behavioral-engagement.md) — related
+- [Classes taught with GenAI-assisted progressive-disclosure CBL showed more voluntary responses, evidence-referencing and discussion time than static-CBL classes in a nonrandomized comparison](genai-cbl-behavioral-engagement.md) — related
 - [No reliable evidence that the intervention effect differs by academic major](genai-cbl-subgroup-major.md) — related
-- [PBL improves comprehensive question scores compared with LBL (pooled SMD 0.53)](pbl-comprehensive-question-scores-smd-053.md) — related
+- [Medical cell biology students taught with PBL scored higher on comprehensive questions than students taught with lectures (pooled SMD 0.53, 3 studies)](pbl-comprehensive-question-scores-smd-053.md) — related
 - [TBL students achieve significantly higher post-test final scores than LBL students in medical education](tbl-higher-post-test-scores-than-lbl.md) — related
 - [CBL improved performance at the knowledge level of Bloom's taxonomy, with no differences at comprehension or application levels](cbl-improves-knowledge-level-bloom-performance.md) — related
 - [Web-based Orthotrainer training produced diagnostic performance equivalent to analogue case analysis training across training sessions and the final module exam](orthotrainer-equivalent-diagnostic-performance.md) — related
+- [The intervention produced a small but significant improvement in final exam scores (80.10 vs. 76.57, d = 0.28)](motivation-intervention-improves-exam-scores-small-effect.md) — related

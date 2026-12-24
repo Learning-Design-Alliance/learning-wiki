@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Simulation-based training contributes to patient safety in laparoscopic surgery
-description: Simulation-based training contributes to patient safety in laparoscopic surgery
+title: "A review of simulation-based laparoscopic training argues it has the potential to increase patient safety, citing fewer operating-room errors by trained residents"
+description: "A review of simulation-based laparoscopic training argues it has the potential to increase patient safety, citing fewer operating-room errors by trained residents"
 id: simulation-training-contributes-to-patient-safety
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 2
 ---
 
-# Simulation-based training contributes to patient safety in laparoscopic surgery
+# A review of simulation-based laparoscopic training argues it has the potential to increase patient safety, citing fewer operating-room errors by trained residents
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · review `r2` · `q3`
@@ -42,7 +42,7 @@ Review discussion of patient safety benefits, noting that "Residents who trained
 > "Residents who trained with simulation had fewer errors than control groups (Van Sickle et al., 2008; Hiemstra et al., 2011) while in the OR."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Performance time is reported inconsistently: 'thirteen studies reported statistically significant improvement' of 13, but the same paragraph says two studies found no significant change.
 
 ## Related Claims
 - [Simulation-based training reduces intraoperative errors in laparoscopic surgery](simulation-training-reduces-intraoperative-errors.md) — possibly the same claim (merge candidate)

@@ -49,15 +49,15 @@ Post-task self-report perceptions in Experiment-2 (confidence, helpfulness, idea
 - [Working Memory](../learner-variables/working-memory.md) — outcome: instruction changes it
 
 ## Related Claims
-- [Mindful-condition students rated the pedagogical agent as more supportive and more concerned about their well-being on single items](mindful-agent-single-item-support.md) — related
+- [Mindful-condition students rated the pedagogical agent as more supportive and more concerned about their well-being on two single items, though the full support, warmth and competence scales did not differ significantly](mindful-agent-single-item-support.md) — related
 - [Single-LLM writing assistance increased idea-level homogenization across writers, while a role-specialized duo of architecturally distinct LLMs preserved baseline diversity](role-specialized-duo-preserves-idea-diversity.md) — related
 - [Synchronous autonomous AI suggestions increased perceived writing efficiency but also caused distraction and mental overload during writing](synchronous-suggestions-efficiency-and-distraction.md) — related
-- [In math problem solving, a tutor-plus-peers LLM arrangement produced the strongest unassisted post-task test accuracy, with accuracy increasing monotonically from Control to Tutor + Peers](tutor-plus-peers-strongest-unassisted-math-accuracy.md) — reports the opposite
+- [In math problem solving, unassisted post-task test accuracy was highest after a tutor-plus-peers LLM arrangement, significantly above no agents and peers alone but not significantly above a tutor alone](tutor-plus-peers-strongest-unassisted-math-accuracy.md) — reports the opposite
 - [Training on AI interaction strategies slightly increases cognitive load during AI-assisted design](ai-interaction-training-slightly-increases-cognitive-load.md) — related
 - [Pedagogical agents as coaches and tutors are most useful with novice learners, while virtual role-players benefit learners across expertise levels](agents-most-effective-novice-learners.md) — related
 - [An agentic cursor increased participants' understanding and predictability of the AI agent's actions during collaborative writing](agentic-cursor-increases-agent-understandability.md) — related
 - [Synchronous AI suggestions shape subsequent writing, offering new ideas but risking influence over the writer's voice and argument](synchronous-suggestions-shape-subsequent-writing.md) — related
 - [In open-ended writing, both single-generalist and role-specialized duo LLM assistance improved essay quality over no-AI control, with no significant difference between them](llm-writing-quality-single-and-duo-outperform-control.md) — related
-- The article reports open questions on cognitive load, disorientation, and automated learning-object recommendation in SWBL — related
 - [A standard single-agent LLM baseline produces high perceived understanding despite the lowest objective learning (an overconfidence effect)](baseline-llm-overconfidence-misalignment.md) — related
 - [No difference in cognitive load during experiments between groups with and without MDETs, and no evidence of distraction or overload](no-cognitive-load-difference-mdets.md) — related
+- [Working in cooperative triads on a complex writing task shows no significant difference from individual work in rated mental load or learning efficiency](triads-vs-individual-writing-mental-load-efficiency-no-difference.md) — related

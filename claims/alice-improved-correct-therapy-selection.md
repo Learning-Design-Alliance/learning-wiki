@@ -45,7 +45,6 @@ Pre- and postsimulator comparison of written clinical reasoning files in a singl
 
 
 ## Related Claims
-- Students showed a high level of motivation and high acceptance when using the ALICE simulator — related
 - [Simulator use increased the proportion of students choosing the correct esophageal cancer diagnosis from 65% to 92%](alice-improved-correct-diagnosis-rate.md) — related
 - [Simulator use showed no positive impact on the correct diagnostic pathway parameter, as students selected medically nonindicated tests](alice-no-pathway-improvement-test-selection.md) — related
 - [Between simulator Cases 1 and 3, right-therapy performance rose (P<.01) while diagnosis performance did not significantly change, in one single-group pre-post study with no comparison group](alice-therapy-but-not-diagnosis-improved-across-cases.md) — related

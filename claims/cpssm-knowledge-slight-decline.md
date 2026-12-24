@@ -52,3 +52,4 @@ Descriptive pre-post comparison of the 20-item parallel-form anatomy MCQ reporte
 - [PGY3 residents' knowledge decreased slightly from pre- to postsimulation on acute variceal hemorrhage (84.6% to 81.3%) and nonvariceal GI bleed treatment (100% to 96.9%)](pgy3-knowledge-slight-decrease.md) — related
 - [Learning gains from remote inquiry with virtual and video experiments remain relatively stable from post-test to eight-week follow-up, with a slight decline](remote-inquiry-gains-stable-at-follow-up.md) — related
 - [Phase 1 participants retained their knowledge gains at a 4-week follow-up, with a slight nonsignificant decline from post-test.](venomventure-4week-retention.md) — related
+- [Pre-test and post-test mean SEL scores remain relatively stable with slight competency-specific changes during the PBL period](sel-mean-scores-stable-across-pbl.md) — related

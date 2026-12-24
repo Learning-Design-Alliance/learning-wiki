@@ -61,11 +61,11 @@ Pre-test-to-OSCE comparison: "significant increases in the overall average score
 > "At T2, significant increases in the overall average score of all groups compared to T0 (p < 0.014) were recorded and the highest effect size according to Cohen's d was found in the DEF group (dDEF = 1.15; dIVF = 0.77; dUVF = 1.14)"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Printed statistics are inconsistent for the venous catheter: the DEF group has the largest drop from post-test to OSCE (20.13 to 17.33, d = -1.55), yet only the smaller IVF and UVF drops are reported as significant; "no significant improvement between T1 and T2 in the UVF group (p > 0.9)" conflicts with the significant UVF deterioration T1-T2 (p = 0.042) and appears to mean T0-T2.
 
 ## Related Claims
-- [All three feedback modalities (DEF, IVF, UVF) significantly improve interdental ligature performance from pre-test to post-test with no significant between-group differences at post-test](feedback-modalities-improve-interdental-ligature-performance.md) — related
-- [All three feedback groups significantly improve venous catheter performance from pre-test to post-test, with DEF showing the largest effect size (dDEF = 2.75)](feedback-modalities-improve-venous-catheter-performance.md) — related
+- [Interdental ligature performance rose significantly from pre-test to post-test in all three feedback groups (DEF, IVF, UVF), with no significant between-group differences at post-test](feedback-modalities-improve-interdental-ligature-performance.md) — related
+- [Venous catheter performance rose significantly from pre-test to post-test in all three feedback groups, with the largest gain in the DEF group (dDEF = 2.75)](feedback-modalities-improve-venous-catheter-performance.md) — related
 - [At the 5–13-week retention OSCE no significant difference remains between the video-based 4-step and See One, Do One groups for either skill](no-retention-advantage-video-4-step-t2.md) — related
 - [The See One, Do One group's long-term improvement is attributed to summative assessment driving learning](assessment-drives-learning-sodo-catchup.md) — related
-- [Unsupervised video feedback significantly improved execution time for the interdental ligature, with 81% of UVF students improving speed](uvf-strongest-time-improvement-interdental-ligature.md) — related
+- [Interdental ligature execution time fell significantly only in the unsupervised video feedback group, where 81% of students got faster, but the groups did not differ significantly at post-test](uvf-strongest-time-improvement-interdental-ligature.md) — related

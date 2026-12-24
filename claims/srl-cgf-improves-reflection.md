@@ -46,9 +46,9 @@ Independent samples t test on the Kember et al. reflective-thinking questionnair
 
 
 ## Related Claims
-- [Chatbot-guided feedback SRL improved university students' learning motivation more than conventional SRL](srl-cgf-improves-learning-motivation.md) — related
-- [Chatbot-guided feedback SRL improved university students' meta-cognition tendency and self-regulated learning more than conventional SRL](srl-cgf-improves-metacognition-and-srl.md) — related
-- [Chatbot-guided feedback SRL improved university students' multimedia knowledge performance more than conventional SRL](srl-cgf-improves-multimedia-knowledge-performance.md) — related
+- [University students in a class using self-regulated learning with chatbot-guided feedback reported higher learning motivation than a class using conventional self-regulated learning](srl-cgf-improves-learning-motivation.md) — related
+- [University students in a class using self-regulated learning with chatbot-guided feedback rated their meta-cognition tendency and self-regulated learning higher than a class using conventional self-regulated learning](srl-cgf-improves-metacognition-and-srl.md) — related
+- [University students in a class using self-regulated learning with chatbot-guided feedback scored higher on multimedia knowledge than a class using conventional self-regulated learning](srl-cgf-improves-multimedia-knowledge-performance.md) — related
 - [Using the chatbot-based journaling system improves self-reported SRL strategy use from pre-survey to 12-week follow-up in all groups, including baseline](journaling-system-improves-srl-all-groups.md) — related
 - [In a randomised control study, university students in the combined condition (online SRL training with mobile-app diaries) improved more than participants in the other conditions](combined-srl-training-with-app-diaries-improved-more.md) — related
 - [Chatbot use showed mixed effects on SRL processing and learning performance, with several non-significant results](chatbot-srl-effects-mixed.md) — related

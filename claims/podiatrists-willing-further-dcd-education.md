@@ -46,10 +46,6 @@ Survey section on education preferences (Table 3). The article reports "A strong
 
 
 ## Related Claims
-- Only a minority of Australian podiatrists are familiar with DCD as a diagnosis, though familiarity rises substantially when alternate or outdated terminology is used — related
-- Both DCD-familiar and unfamiliar podiatrists favour referral to other health professionals over completing assessments themselves — related
-- Podiatrists familiar with DCD or its alternate terminology correctly recognise the condition's common signs and symptoms — related
-- Podiatrists familiar with DCD are less likely than unfamiliar podiatrists to identify activities to promote coordination, despite that intervention being supported by evidence — related
 - [Podiatrists unfamiliar with DCD are more likely than familiar podiatrists to identify management strategies not currently supported by evidence, including footwear advice and foot orthoses](unfamiliar-podiatrists-more-non-evidence-based-strategies.md) — related
 - [Task-specific motor skill and strength training programs are an effective intervention to improve motor performance for children with DCD, per the article's cited evidence](task-specific-strength-training-effective-dcd.md) — related
 - [Most medical students demand clinically integrated case teaching and prefer blended learning over traditional classroom instruction](student-demand-case-integrated-blended-statistics-teaching.md) — related

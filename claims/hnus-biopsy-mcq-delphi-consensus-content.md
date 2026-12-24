@@ -66,3 +66,4 @@ Second-round rating of the revised item set: "the panel rated a total of 28 item
 
 ## Related Claims
 - [Seven enablers of LA-based educational interventions were identified and validated by an international expert panel](seven-enablers-la-based-educational-interventions.md) — related
+- [Twelve descriptors of belonging reached consensus, including being accepted, included, connected, valued, respected, safe, cared about, and feeling that one matters](twelve-consensus-descriptors-of-belonging.md) — related

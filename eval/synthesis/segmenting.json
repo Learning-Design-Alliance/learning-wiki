@@ -181,10 +181,6 @@
       "question": "What does segmenting cost, and where does it add little?",
       "members": [
         [
-          "easy-task-floor-effect-excluded",
-          "~"
-        ],
-        [
           "segmentation-moderates-verbal-redundancy",
           "~"
         ],

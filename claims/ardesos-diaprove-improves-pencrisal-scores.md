@@ -50,11 +50,9 @@ Pre-post comparison on the PENCRISAL test (35 open-answer items across five fact
 - [The relation between metacognition and critical thinking is bidirectional: metacognition improves thinking skills and vice versa](metacognition-ct-bidirectional-relation.md) — related
 - [Engagement in deep learning activities, as measured by NSSE's DEEP Learning scale, shows no statistically significant relationship with objectively measured critical thinking at the end of the first year](deep-learning-scale-no-caap-critical-thinking-relationship.md) — related
 - [The same intervention significantly improved learners' problem-solving, with a medium practical effect (d = 0.6)](business-simulation-intervention-improves-problem-solving.md) — related
-- Both instruction groups improved significantly in deductive, inductive and practical reasoning and in decision-making after the ARDESOS-based intervention — related
-- The ARDESOS program produced a significant pre-post improvement in overall critical thinking scores — related
-- Students taught with the DIAPROVE methodology outperformed the ARDESOS-only group in deductive reasoning — related
 - [The ARDESOS v.2 program significantly improved pre-to-post performance on the PENCRISAL critical thinking test across the whole scale and all factors except decision making](ardesos-v2-significant-pre-post-gains-except-decision-making.md) — reports the opposite
 - [Decision making was the one critical thinking dimension that did not significantly improve under ARDESOS v.2, unlike problem solving](decision-making-not-significantly-improved-v2.md) — reports the opposite
 - [Critical thinking scores improved significantly over time across both conditions](critical-thinking-improved-over-time-both-conditions.md) — related
 - [Mind mapping produced no significant changes in critical thinking as measured by HSRT total scores and subscores](mind-mapping-no-hsrt-critical-thinking-change.md) — related
 - [Students' self-rated gains in critical thinking, logical reasoning and decision-making did not differ significantly between PBL and traditional instruction](pbl-no-significant-gain-critical-thinking-logical-reasoning-decision-making.md) — reports the opposite
+- [Preschool-education students' critical thinking (PENCRISAL) scores rose from pre-test to post-test in both a direct-teaching and a semi-directed workshop, but not in a non-randomised control cohort](workshops-significantly-improved-critical-thinking-prepost.md) — related

@@ -48,3 +48,4 @@ Paired-samples t-test on the 36 experimental students' PET speaking scores befor
 - [The experimental group gained substantially in speaking scores from pre-test to post-test](experimental-group-pre-post-speaking-gain.md) — possibly the same claim (merge candidate)
 - [The task-based cognitive-approach programme produced a significantly higher PET speaking post-test score than regular instruction, with a large effect size](task-based-cognitive-program-outperforms-regular-instruction-speaking.md) — related
 - [Tutored problem-based learning through cognition-based tasks significantly increased Iranian intermediate EFL learners' speaking proficiency from pretest to posttest](pbl-cognition-tasks-increase-speaking-proficiency.md) — related
+- [Nine students' self-rated originality rose from 5.89 to 11.22 after an AI-based program, with no comparison group](originality-dimension-gain-pilot.md) — related

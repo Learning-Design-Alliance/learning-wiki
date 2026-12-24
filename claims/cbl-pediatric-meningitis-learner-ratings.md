@@ -46,10 +46,7 @@ Anonymous postsession learner evaluation survey (61.3% response rate) at two res
 
 ## Related Claims
 - [A case-based learning module on pediatric bacterial meningitis produced statistically significant pre/post knowledge gains in postgraduate learners](cbl-pediatric-meningitis-knowledge-gains.md) — related
-- Students in both cohorts responded positively to the XR-CBL modules, with CO 2025 reporting higher satisfaction and perceived learning gains than CO 2024 despite identical module delivery — related
 - [Facilitators reported reduced preparation time using the CBL module compared with preparing didactic teaching materials de novo](cbl-pediatric-meningitis-facilitator-prep-time.md) — related
-- [Pre-class preparation (93.5%) and instructor debriefings (93.6%) were rated highly effective](preclass-and-debrief-ratings-pilot.md) — related
 - [Residents self-report high knowledge acquisition from online pediatric endocrinology CBL modules](online-cbl-self-reported-knowledge-gain-endocrinology.md) — related
 - [Most students were satisfied with the gas exchange program and a higher percentage rated it extremely useful compared with didactic lectures](student-ratings-gas-exchange-program-useful.md) — related
 - [Learner satisfaction with the CONSULT consultation curriculum was high in both second-year and fourth-year cohorts](consult-curriculum-learner-satisfaction.md) — related
-- [Physicians reported satisfaction and self-anticipated practice change after the gamified case series](physicians-self-report-practice-change-and-satisfaction.md) — related

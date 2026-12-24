@@ -46,7 +46,7 @@ Fernandes, D., Buschek, D., Tankelevitch, L., Kosch, T., & Welsch, R. (2026). Ex
 
 `q3 · i1` · `causal · r2`
 
-XAI Trust scale ANOVA was significant with η² = .018; Tukey-adjusted comparisons showed Answer-only (M = 3.61) lower than Full-trace (M = 3.80, padj = .030) and Summary-trace (M = 3.83, padj = .011), with no Full- vs Summary difference.
+XAI Trust scale ANOVA was significant with η² = .018; one-sided planned comparisons showed Answer-only (M = 3.61) lower than Full-trace (M = 3.81, p = .005) and Summary-trace (M = 3.83, p = .002), with no Full- vs Summary difference.
 
 > "Trust in the AI differed significantly across conditions(𝐹( 2, 556)= 5.00,𝑝=. 007,𝜂 2 =. 018)."
 
@@ -56,7 +56,7 @@ Fernandes, D., Buschek, D., Tankelevitch, L., Kosch, T., & Welsch, R. (2026). Ex
 
 `q3 · i2` · `causal · r2`
 
-UEQ-S hedonic quality ANOVA was significant (F(2,556)=13.31, p<.001, η² = .046); both trace conditions exceeded Answer-only while not differing from each other, indicating verbosity beyond summaries added no subjective-experience benefit.
+UEQ-S hedonic quality ANOVA was significant (F(2,553)=13.08, p<.001, η² = .045); both trace conditions exceeded Answer-only while not differing from each other, indicating verbosity beyond summaries added no subjective-experience benefit.
 
 > "For Hedonic Quality, bothFull-traceandSummary-tracewere rated significantly higher thanAnswer-only(both 𝑝𝑎𝑑𝑗 <. 001), with no significant difference betweenFull-traceandSummary-trace( 𝑝𝑎𝑑𝑗 =. 999)."
 
@@ -64,7 +64,7 @@ UEQ-S hedonic quality ANOVA was significant (F(2,556)=13.31, p<.001, η² = .046
 
 
 ## Related Claims
-- [Full reasoning traces impaired task performance relative to both answer-only and summary-trace conditions in AI-assisted LSAT reasoning](full-traces-impair-ai-assisted-reasoning-performance.md) — related
+- [In AI-assisted LSAT reasoning, participants shown full reasoning traces from an open-weight model scored lower than participants shown only answers or summary traces from GPT-5](full-traces-impair-ai-assisted-reasoning-performance.md) — related
 - [Hedonic appeal, not trust, carries the indirect path from trace exposure to performance overestimation, consistent with a processing-fluency account](hedonic-appeal-mediates-overestimation.md) — related
 - [Participants substantially overestimated their performance in all trace conditions, with the largest overestimation under full traces](overestimation-largest-under-full-traces.md) — related
 - [Summary traces preserved task performance at the answer-only baseline while elevating subjective appraisal](summary-traces-preserve-performance-baseline.md) — related

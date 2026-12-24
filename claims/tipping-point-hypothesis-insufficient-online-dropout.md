@@ -9,6 +9,7 @@ generated:
   at: 2026-09-27
 evidence_strength: weak
 newest_evidence: 2017
+source_checked: 2026-12-23
 sources:
   - id: steven-s-christensen-jonathan-s-spackman-2017
     resource: "https://doi.org/10.9743/jeo.2017.14.2.7"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · associational `r1` · `q2`
-> **Currency** · newest study 2017 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2017 · checked against its sources 2026-12-23 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Only 50 of 196 courses (25.5%) had a Tipping Point, leading the authors to abandon the single-Tipping-Point hypothesis in favor of a multi-shape account. [→ Steven S. Christensen & Jonathan S. Spackman 2017](#steven-s-christensen-jonathan-s-spackman-2017)
@@ -51,5 +52,4 @@ Observational analysis of two years of dropout data from 196 university-level on
 - [Student Momentum graph shapes differ markedly by subject area, with math courses predominantly convex slope and political science courses predominantly steep wall](momentum-graph-shapes-vary-by-subject.md) — related
 - [Graphing the Student Momentum Indicator across lessons yields nine dropout-behavior shape categories, with steep wall shapes the most common (25.5%) and flat slope shapes rare (2.6%)](nine-student-momentum-graph-shape-categories.md) — related
 - [Online continuing education courses show lower persistence than comparable onground courses (79% vs 84%) over eight quarters](online-continuing-education-persistence-lower-than-onground.md) — related
-- Research finds concentrated poverty harms achievement, with a tipping point around 50-60% school poverty after which achievement declines dramatically — related
 - [MOOCs failed to deliver on their proponents' promises of transforming higher education](moocs-failed-to-deliver-on-promises.md) — related

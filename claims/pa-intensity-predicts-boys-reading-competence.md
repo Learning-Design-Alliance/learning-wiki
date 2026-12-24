@@ -45,6 +45,5 @@ Multiple regression models for boys in the cross-sectional study. The article re
 
 
 ## Related Claims
-- Fully adjusted regression models explain over 80% of variance in overall academic competence, with confounding variables greatly increasing prediction beyond PA alone — related
 - [Leisure-time physical activity alone statistically significantly but modestly predicts overall academic competence in primary school children (about 3% of variance in girls, 4% in boys)](leisure-pa-modest-predictor-academic-competence.md) — related
 - [Gender-specific PA characteristics predict academic competence: PA frequency for girls and sports club participation for boys](gender-specific-pa-predictors-academic-competence.md) — related

@@ -1,7 +1,7 @@
 ---
 type: claim
-title: The training program significantly improved teacher self-efficacy for instructional strategies across all faculties
-description: The training program significantly improved teacher self-efficacy for instructional strategies across all faculties
+title: "University teachers who chose to attend a self-regulated learning training gained more in self-rated efficacy for instructional strategies than matched non-attenders, across all faculties"
+description: "University teachers who chose to attend a self-regulated learning training gained more in self-rated efficacy for instructional strategies than matched non-attenders, across all faculties"
 id: instructional-strategies-efficacy-all-faculties
 status: review
 generated:
@@ -18,14 +18,14 @@ sources:
     rigour: 2
 ---
 
-# The training program significantly improved teacher self-efficacy for instructional strategies across all faculties
+# University teachers who chose to attend a self-regulated learning training gained more in self-rated efficacy for instructional strategies than matched non-attenders, across all faculties
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2`
 > **Currency** · newest study 2023 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` The time × group interaction for efficacy for instructional strategies was significant, with no differences between faculties, so the treatment was effective independently of faculty. [→ Bruna D 2023](#bruna-d-2023)
+`q2 i?` The time × group interaction for efficacy for instructional strategies was significant in favour of the teachers who attended, with no differences between faculties; attendance was voluntary, not randomised. [→ Bruna D 2023](#bruna-d-2023)
 
 ## Evidence
 
@@ -44,7 +44,7 @@ HLM analysis of the instructional-strategies self-efficacy sub-dimension in the 
 
 ## Related Claims
 - [Teacher Training Self Efficacy Faculty Moderation](teacher-training-self-efficacy-faculty-moderation.md)
-- [The training program significantly improved university teachers' practices for promoting self-regulated learning, with no faculty differences](teacher-training-improves-srl-promotion-practices.md) — related
-- [Training effects on efficacy for classroom management were not significant overall but emerged for Health Sciences, Psychology, and Economics and Business teachers](classroom-management-efficacy-faculty-specific-gains.md) — related
-- [Training effects on efficacy for involving students in learning were not significant overall but emerged for Health Sciences teachers](student-engagement-efficacy-health-sciences-gain.md) — related
+- [University teachers who chose to attend a self-regulated learning training reported a larger increase in practices that promote self-regulated learning than matched non-attenders, with no faculty differences](teacher-training-improves-srl-promotion-practices.md) — related
+- [Self-rated efficacy for classroom management did not rise more overall among university teachers who attended a self-regulated learning training than among non-attenders, but did in Health Sciences, Psychology, and Economics and Business](classroom-management-efficacy-faculty-specific-gains.md) — related
+- [Self-rated efficacy for involving students in learning did not rise more overall among university teachers who attended a self-regulated learning training than among non-attenders, but did in Health Sciences](student-engagement-efficacy-health-sciences-gain.md) — related
 - [A structured faculty development programme significantly increased teacher self-efficacy scores among Bhutanese medical faculty, from 31 to 34 out of 40.](fdp-increased-teacher-self-efficacy-bhutan.md) — related

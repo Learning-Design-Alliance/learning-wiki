@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Students who progressed furthest in the tournament achieved higher pharmacology marks than the rest of the class
-description: Students who progressed furthest in the tournament achieved higher pharmacology marks than the rest of the class
+title: "Tournament participants who reached the quarter-finals or later scored higher on pharmacology questions than non-participants, but not significantly higher than participants eliminated in the group stage"
+description: "Tournament participants who reached the quarter-finals or later scored higher on pharmacology questions than non-participants, but not significantly higher than participants eliminated in the group stage"
 id: pharmacotrophy-progression-pharmacology-marks
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 2
 ---
 
-# Students who progressed furthest in the tournament achieved higher pharmacology marks than the rest of the class
+# Tournament participants who reached the quarter-finals or later scored higher on pharmacology questions than non-participants, but not significantly higher than participants eliminated in the group stage
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r2` · `q2`
 > **Currency** · newest study 2024 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Pharmacology question marks varied with tournament progression (p = 0.0221), with final-stage participants scoring higher than the rest of the class (p = 0.0057). [→ Delage Clément 2024](#delage-clement-2024)
+`q2 i?` Pharmacology question marks varied with tournament progression (p = 0.0221), with participants who reached the quarter-finals or later (n = 29) scoring higher than the rest of the class (p = 0.0057) but not significantly differently from those eliminated in the group stage; with each stage kept separate, marks did not vary significantly (p = 0.0908). [→ Delage Clément 2024](#delage-clement-2024)
 `q2 i?` Non-pharmacology question marks did not vary according to tournament progression (p = 0.3553). [→ Delage Clément 2024](#delage-clement-2024)
 
 ## Evidence
@@ -38,7 +38,7 @@ Delage Clément, Palayer Maeva, Lerouet Dominique, Besson Valérie C. (2024). �
 
 `q2 · i?` · `design · r2`
 
-Combined-ratio analysis of participants split by tournament progression (nGroup stage = 10, nQuarter-final = 13, nSemi-final = 9, nFinal = 7), analysed with Kruskal-Wallis and post-hoc tests. Final-stage students’ ratio of “1.290 ± 0;107 vs 0.986 ± 0.024” for the rest of the class on pharmacology questions.
+Combined-ratio analysis of participants split by tournament progression (nGroup stage = 10, nQuarter-final = 13, nSemi-final = 9, nFinal = 7), analysed with Kruskal-Wallis and post-hoc tests. The quarter-final, semi-final and final groups were pooled (n = 29) to gain statistical power. These pooled students’ ratio of “1.290 ± 0;107 vs 0.986 ± 0.024” for the rest of the class on pharmacology questions.
 
 > "Students reaching the final stage obtained better marks than the rest of the class (1.290 ± 0;107 vs 0.986 ± 0.024; p = 0.0057b)."
 

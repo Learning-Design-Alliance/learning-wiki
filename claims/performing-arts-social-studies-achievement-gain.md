@@ -47,14 +47,11 @@ Quasi-experimental pretest-posttest control group study with 5 experimental (n =
 
 ## Related Claims
 - [Knowledge gained through performing-arts teaching persisted: permanence-test scores four weeks later showed no significant drop from posttest and remained higher than the control group](performing-arts-knowledge-permanence.md) — related
-- ICT-supported social studies teaching produced higher achievement post-test scores than traditional instruction in a quasi-experiment with 6th graders — related
-- ICT-supported short narratives produced higher post-test achievement than regular curriculum instruction in 6th-grade Force and Motion — related
-- Junior secondary students taught algebraic expressions with card games and algebra tic-tacmatics achieved significantly higher adjusted post-test scores than students taught by conventional lecture method — related
 - [Ninth-grade students taught Newton's Laws through project-based learning game techniques scored significantly higher on a concept achievement post-test than students taught by traditional methods](pbl-game-techniques-higher-physics-posttest.md) — related
-- Secondary students taught in an e-classroom with ICT resources significantly outperform students taught by conventional methods on post-test achievement — related
 - [Class IX physical science students taught with the constructivist 7E model achieved significantly higher post-test and gain scores than students taught with traditional methods](7e-model-higher-science-achievement-secondary.md) — related
 - [Students judged mathematics unsuitable for performing-arts teaching (f = 13) while endorsing social studies, theology, science, Turkish, and English](student-views-subject-suitability-performing-arts.md) — related
 - [Fourth graders taught science and social studies through the project method achieved higher final-test knowledge than peers taught in the usual way](project-method-higher-final-knowledge-young-learners.md) — related
 - [Strategy-trained students significantly outperformed control students on the posttest objective and subjective measures](strategy-training-posttest-group-differences.md) — related
 - [In a two-class quasi-experiment, vocational students taught with the Entrepreneurship Learning Model based on Construction Building Project achieved significantly better than students taught by lecture](construction-project-model-achievement-beats-lecture.md) — related
-- [Experimental-group students achieve significantly higher academic performance than controls, with a large effect size](ei-integration-does-not-harm-academic-performance.md) — related
+- [Trainee teachers whose course included an emotional intelligence programme scored higher on the course content test than those without it (d = 1.30)](ei-integration-does-not-harm-academic-performance.md) — related
+- [Intervention students showed significantly larger improvements in academic performance, learning engagement, and persistence than controls at post-intervention](secondary-academic-engagement-persistence-gains.md) — related

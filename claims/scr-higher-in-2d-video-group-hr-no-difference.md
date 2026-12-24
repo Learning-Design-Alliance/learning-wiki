@@ -48,5 +48,6 @@ Psychophysiological recording (Biopac MP36) during the 7-minute exposure in both
 - [Smartphone stereoscopic VR, video, and static 2D image treatments produce no significantly different pre-post gains on electric field direction questions in freshman electrostatics](no-significant-gain-differences-vr-video-images.md) — related
 - [Background construction noise elevates tonic skin conductance, with intermittent noise producing larger responses than continuous noise](noise-tonic-gsr-intermittent-highest.md) — related
 - [During relaxation training, DeLight biofeedback lowered heart rate and skin conductance responses to baseline levels while graphic biofeedback did not](delight-lower-hr-and-arousal-than-graphic.md) — related
-- [A five-minute nature relaxation video reliably returns participants to baseline arousal after VR exposure](relaxation-video-restores-baseline-arousal.md) — related
+- [Self-rated arousal changed over each VR exposure and was back at its earlier level after a five-minute nature video, with no comparison without the video](relaxation-video-restores-baseline-arousal.md) — related
 - [During the personalized-learning phase, skin conductance response frequency was significantly higher in the experimental class than the control class (d = 2.76)](scrf-higher-personalized-phase.md) — related
+- [Nursing students' mean heart rate fell and several heart rate variability measures changed during a short VR game or relaxation session, with no comparison group](ivr-ecg-hrv-relaxed-state.md) — related

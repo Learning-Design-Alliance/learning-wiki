@@ -49,6 +49,7 @@ The review's forward-looking agenda for the field: "Future research should seek 
 - [Report control-condition context fully and adapt comparative methods to information completeness](report-control-context-recommendations.md)
 - [Future research should focus on the noticing–knowledge–beliefs interplay, expertise characteristics, and clear terminology to reduce the jingle-jangle fallacy](future-noticing-research-interplay-terminology-strategy.md)
 - [Prioritise standardised evaluation methods, cost-effectiveness analysis and resource-constrained contexts in future IVR education research](ivr-research-priorities-standardised-evaluation-lmic.md)
+- [Future research should use mixed-method, quasi-experimental, or experimental designs to evaluate the pedagogy's impact on learning outcomes and professional identity](future-research-designs-role-play-gamification.md)
 
 ## Examples
 -

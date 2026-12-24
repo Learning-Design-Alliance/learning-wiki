@@ -56,3 +56,4 @@ In the grounded theory coding of eleven student interviews, system limitations s
 - [Students report negative experiences with ChatGPT including inaccurate outputs, lack of emotional connection, and risk of overreliance, which constrain competence](chatgpt-negative-experiences-inaccuracy-overreliance.md) — related
 - [The pre-guardrail baseline system produced a high proportion of generic, non-instructional output (29.6%) and surfaced stale or incorrect course information](generic-stale-baseline-responses.md) — related
 - [AI-generated misinformation adds a fact-checking layer to science communication, with teachers acting as misinformation detectors who help students verify answers](ai-misinformation-detector-teachers.md) — related
+- [Unverified AI-generated text contains significant rates of hallucinated or inaccurate references and confidently declared errors](unverified-ai-text-hallucinated-references.md) — related

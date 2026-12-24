@@ -69,7 +69,6 @@ Same descriptive comparison extended to speed parameters (Figures 3-4) and item 
 - [Joint IRT models including collateral information (raw score, gender, ethnicity) fit better than item-only base models for both tests](collateral-information-improves-joint-model-fit.md) — related
 - [Scores from a different subject test can serve as collateral information: mathematics scores can improve reading item parameter estimation and vice versa](cross-test-scores-as-collateral-information.md) — related
 - [Rescoring with new item parameters changed average ability estimates negligibly, with new and original scores correlated above 0.99](drift-impact-ability-estimates-negligible.md) — related
-- Computer-based testing's routine capture of item-level response times has driven increased interest in applications of response time to measuring ability and achievement — related
 - [Ability and speed are negatively correlated, and the reading test's ability estimates are more affected by speed than the math test's](negative-ability-speed-correlation-li52-stronger.md) — related
 - [Guessing parameters were at or near zero for most items in both ChatGPT and instructor tests](guessing-near-zero-both-item-sets.md) — related
 - [Collateral information significantly improves the accuracy of short CAT administrations across progression models](collateral-information-improves-cat-accuracy.md) — related

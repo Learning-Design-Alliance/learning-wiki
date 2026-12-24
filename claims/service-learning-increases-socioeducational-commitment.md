@@ -1,14 +1,13 @@
 ---
 type: claim
-title: "Service-Learning significantly increases student teachers' socioeducational commitment, including awareness of social justice and socioeducational action"
-description: "Service-Learning significantly increases student teachers' socioeducational commitment, including awareness of social justice and socioeducational action"
+title: "Student teachers’ self-reported socioeducational commitment, including awareness of social justice and socioeducational action, was higher after a Service-Learning project than before it, in one group with no comparison group"
+description: "Student teachers’ self-reported socioeducational commitment, including awareness of social justice and socioeducational action, was higher after a Service-Learning project than before it, in one group with no comparison group"
 id: service-learning-increases-socioeducational-commitment
 status: review
 generated:
   by: "process:wiki-ingest"
   at: 2026-12-23
 evidence_strength: moderate
-source_checked: 2026-12-23
 sources:
   - id: sánchez-polán-2027
     resource: "https://doi.org/10.29333/iji.2027.2011a"
@@ -28,11 +27,11 @@ sources:
     rigour: 1
 ---
 
-# Service-Learning significantly increases student teachers' socioeducational commitment, including awareness of social justice and socioeducational action
+# Student teachers’ self-reported socioeducational commitment, including awareness of social justice and socioeducational action, was higher after a Service-Learning project than before it, in one group with no comparison group
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r1` · `q3` · `i2` medium
-> **Currency** · no dated study recorded · checked against its sources 2026-12-23 (automated, 2 of 2 entries) · not reviewed by a person
+> **Currency** · no dated study recorded · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
 `q3 i2` After the intervention, awareness of social justice and socioeducational action both increased significantly with moderate effect sizes in the intention-to-treat analysis. [→ Sánchez-Polán 2027](#sanchez-polan-2027)
@@ -46,7 +45,7 @@ Sánchez-Polán, M., Martín-Carrasquilla, O., Santaolalla, E. & Fernández-Riva
 
 `q3 · i2` · `causal · r1`
 
-Intention-to-treat pre–post analysis (n = 36) of university students in the Service-Learning project, using Wilcoxon signed-rank and t-tests. Both STSEC dimensions improved; the printed "η2 = 0.11" for awareness of social justice and "d = -0.63" for socioeducational action indicate moderate effects. Total STSEC also rose (t35 = -3.67; d = -0.61).
+Intention-to-treat pre–post analysis (n = 36) of university students in the Service-Learning project, using Wilcoxon signed-rank and t-tests. There was no comparison group. Both self-reported STSEC dimensions rose; the printed "η2 = 0.11" for awareness of social justice and "d = -0.63" for socioeducational action indicate moderate effects. Total STSEC also rose (t35 = -3.67; d = -0.61).
 
 > "significant differences (p < 0.05) were observed after the intervention in the ITT analysis showing a significant improvement with moderate effect sizes in both dimensions, ‘Awareness of social justice’ (Z = -2.79; p = 0.005; η2 = 0.11) and ‘Socio-educational action’ (t35 = -3.79; d = -0.63; p < 0.001)"
 
@@ -56,12 +55,12 @@ Sánchez-Polán, M., Martín-Carrasquilla, O., Santaolalla, E. & Fernández-Riva
 
 `q3 · i2` · `causal · r1`
 
-Per-protocol analysis (n = 31) excluding five careless responders; both STSEC dimensions improved again, with the printed "d = -0.44" and "d = -0.55", and total sum d = -0.52, confirming the intention-to-treat pattern in this quasi-experimental pre-post design.
+Per-protocol analysis (n = 31) excluding five careless responders; both self-reported STSEC dimensions rose again, with the printed "d = -0.44" and "d = -0.55", and total sum d = -0.52, the same pattern as the intention-to-treat analysis in this one-group pre-post design.
 
 > "significant differences were observed after the intervention in the PP analysis in the two dimensions of the STSEC questionnaire, awareness of social justice with small effect sizes (t30 = -2.44; d = -0.44; p = 0.011) and socioeducational action (t30 = -3.04; d = -0.55; p = 0.002)"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The abstract's Rho = -0.37 (overall motivation and social justice awareness) and the conclusion's negative link between external regulation and mathematics attitudes appear in no table; the printed matrices give positive correlations for the first and non-significant values (-0.11, +0.21) for the second.
 
 ## Learner Variables
 - [Civic Mindedness](../learner-variables/civic-mindedness.md) — outcome: measured as an outcome of the instruction studied
@@ -69,10 +68,8 @@ Per-protocol analysis (n = 31) excluding five careless responders; both STSEC di
 
 ## Related Claims
 - [Autonomous motivation toward PE is positively associated with student teachers' socioeducational commitment after the intervention](autonomous-motivation-associated-socioeducational-commitment.md) — related
-- [Service-Learning significantly increases intrinsic motivation toward Physical Education but only in the intention-to-treat analysis](service-learning-increases-intrinsic-motivation-pe.md) — related
-- [Higher overall motivation was related to lower social justice awareness, and externally regulated motivation was negatively related to attitudes toward Mathematics](higher-motivation-lower-social-justice-awareness.md) — related
+- [Student teachers’ self-reported intrinsic motivation toward Physical Education was higher after a Service-Learning project than before it in the intention-to-treat analysis but not the per-protocol analysis, in one group with no comparison group](service-learning-increases-intrinsic-motivation-pe.md) — related
 - [Positive relationships with professors, community partners, and peer mentors are associated with increased intention to be civically engaged](positive-relationships-increase-civic-engagement-intention.md) — related
 - [Professor-student relationship quality correlates with multiple civic engagement outcomes in both directions](professor-relationship-quality-civic-engagement-bidirectional.md) — related
-- [Service-learning students differ from controls in Civic Action, Political Awareness and Social Justice Attitudes, with small effect sizes](sl-control-differences-civic-action-political-awareness.md) — related
-- [Item-level analysis shows Civic Action gains reflect intentions for future civic activity rather than current participation, and Social Justice shifts concern structural inequality](sl-gains-driven-by-future-civic-intentions.md) — related
 - [Positive SLAM-student relationship qualities correlate with civic action](slam-relationship-quality-correlates-civic-action.md) — related
+- [Service-learning meta-analysis of 62 studies finds significant gains in civic engagement, social skills, academic performance, and attitudes](service-learning-civic-gains-celio.md) — related

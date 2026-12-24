@@ -46,7 +46,5 @@ Self-reported survey item from the discussion of the 212-physician study. The ar
 
 
 ## Related Claims
-- Obstetrician-gynecologists who know the preeclampsia guidelines counsel and follow up patients more often than those who do not — related
-- Most surveyed obstetrician-gynecologists are aware that preeclampsia is associated with elevated long-term risks of hypertension, stroke and kidney disease — related
 - [Fewer than half of surveyed obstetrician-gynecologists know the current German guidelines on follow-up and risk management after preeclampsia](less-than-half-know-dggg-pe-guidelines.md) — related
 - [Nearly all surveyed Turkish family physicians request training in asthma management, with 64.9% preferring face-to-face education](family-physicians-request-asthma-training-face-to-face-preference.md) — related

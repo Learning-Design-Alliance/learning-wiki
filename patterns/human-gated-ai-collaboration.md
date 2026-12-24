@@ -14,7 +14,7 @@ grain_size: lesson
 # Human-Gated AI Collaboration
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 31 claims (17 for, 14 mixed) · 22 studies (10 causal, 3 qualitative, 3 design, 2 review, 2 associational, 2 theoretical), `q1`–`q4` · 5 of 22 report an effect size · 30 claims rest on one study
+> **Evidence** · 34 claims (20 for, 14 mixed) · 25 studies (9 causal, 5 design, 3 review, 3 qualitative, 3 theoretical, 2 associational), `q1`–`q4` · 6 of 25 report an effect size · 33 claims rest on one study
 
 ## Description and scope
 
@@ -66,7 +66,7 @@ A request to "add AI to the lesson" does not specify these inputs. Ask for them 
 - For **restricting the AI to questions**, in a field study of actors journaling, [AI-generated questions instead of draft text](../claims/generative-refusal-reduces-cognitive-burden-journaling.md) [+M] reduced cognitive burden in a randomized crossover comparison with unassisted freewriting. [Participants also reported](../claims/questioning-habits-internalized-after-ai-removal.md) [+M] recalling the AI's questioning style or generating similar questions after the tool was removed (mean 4.87 on a 7-point scale, descriptive). This is a journaling setting with actors, not shown for other tasks or learners.
 - For **what the human must check**, a comparison of ChatGPT-3.5 and an instructor on 30 first-year EAP students' essays reported [close alignment with human scoring on surface-level issues and weaker handling of rhetorical structure and contextual nuance](../claims/chatgpt-feedback-aligns-with-human-scoring-but-weak-on-rhetorical-structure.md) [~M]. This supports a human check, especially on structure and context, but the study was associational.
 - For **gates that check effort**, [a deterministic reflection gate](../claims/reflection-gate-distinguishes-low-effort-defenses.md) [+M] separated filler answers from substantive defences during functional validation, coaching the former rather than unlocking. No student-participant data were collected, so this shows the gate can be built, not that it changes learning.
-- For **the order learners already use**, in one randomized study [all AI-group students used AI, and most drafted feedback with the provided prompt and then modified the output](../claims/ai-group-usage-prompt-then-modify-pattern.md) [~M]. This is AI-first, the reverse of step 2, and the claim reports no comparison of the two orders. Likewise [AI most often serves as an assistant or draft generator](../claims/ai-mostly-assistant-draft-generator-not-co-designer.md) [~M] in a review of teacher-AI design studies (33.3% against 13.3% co-designer or partner). Use it as context for common practice, not as support for either order.
+- For **how AI is commonly used**, [AI most often serves as an assistant or draft generator](../claims/ai-mostly-assistant-draft-generator-not-co-designer.md) [~M] in a review of teacher-AI design studies (33.3% against 13.3% co-designer or partner). Use it as context for common practice, not as support for putting the human's or the AI's draft first.
 - For **teachers treating output as provisional**, [teachers described AI as a starting point whose outputs they adapted rather than adopted](../claims/ai-provisional-thinking-partner-iterative-design.md) [+M] in qualitative lesson-design reflections. In an industry-reported evaluation, [human oversight in co-pilot mode](../claims/agent-laboratory-copilot-quality-gain.md) [+W] raised output quality ratings (3.8/10 to 4.38/10). Both are weak support for the human-final step. [A pretest–posttest study of a role design](../claims/role-design-enhances-collaborative-knowledge-construction-quality.md) [~W] reports higher collaboration quality after it among 58 graduate students, with no comparison group, so the change cannot be attributed to the roles.
 
 Do not rank these by effect labels or carry an originality or writing effect to other outcomes. A precise abstention names the missing comparison: for example, no claim in this wiki compares the same task with and without the unaided-first step while holding the AI's role fixed.
@@ -112,7 +112,11 @@ Claims that bear on this pattern and that the model above does not yet use. Each
 - [College students envisioned over 100 AI usages in project-based learning serving six purposes, from automating tedious tasks to guiding learning](../claims/envisioned-ai-usage-six-purposes-pbl.md) [~M]
 - [Transitions among higher-order collaborative behaviors were observed from pre-test to post-test after role design in human-GAI collaboration, among 58 students in 16 teams with no comparison group](../claims/role-design-facilitates-higher-order-behavior-transitions.md) [~M]
 - [University students who created digital stories with generative-AI help rated their own collaborative problem-solving skills higher than students who created digital stories with traditional digital tools](../claims/gai-assisted-dst-improves-cps-skills.md) [~M]
-- [All AI-generated case drafts required expert correction, with a mean of 1.65 medical errors and 2.43 logical inconsistencies per case](../claims/genai-cbl-hallucination-audit.md) [+W] — attached 2026-12-17 from Waseem J et al. (2026), which proposed "Human-in-the-loop expert verification is required when GenAI generates clinical teaching cases".
+- [All AI-generated case drafts required expert correction, with a mean of 1.65 medical errors and 2.43 logical inconsistencies per case](../claims/genai-cbl-hallucination-audit.md) [+W] — attached 2026-12-17 from Su P et al. (2026), which proposed "Human-in-the-loop expert verification is required when GenAI generates clinical teaching cases".
+- [Unverified AI-generated text contains significant rates of hallucinated or inaccurate references and confidently declared errors](../claims/unverified-ai-text-hallucinated-references.md) [+W] — attached 2026-12-23 from Chisale PB (2026), which proposed "Use AI to extend inquiry rather than bypass it: a cognitive gym, not a prosthetic".
+- [In the latest offering, moderated marks of students interviewed with AI-generated viva questions did not differ detectably from those of the 16 other interviews (pilot 3.5 marks higher, 95% CI for the difference (−13.7, 6.8))](../claims/pilot-no-difference-latest-offering.md) [~M] — attached 2026-12-23 from Md Mainul Islam et al. (2026), which proposed "Keep the lecturer in the loop: every generated viva question must be reviewed before use, and the lecturer conducts the viva".
+- [Biased or opaque AI systems can disadvantage students with disabilities when teachers cannot examine or adjust their recommendations, a literature review argues](../claims/biased-opaque-ai-can-disadvantage-students-with-disabilities.md) [+W] — attached 2026-12-23 from Marcelo Máximo Purificação et al. (2026), which proposed "Use AI to inform, not replace, teachers' decisions in inclusive classrooms".
+- [GPT-4 makes score calculation errors when grading exam answers, most often on a dosage calculation item with many half-mark steps](../claims/gpt-4-score-calculation-errors-highest-on-dosage-item.md) [+W] — attached 2026-12-23 from Wuan Shuen Yap et al. (2025), which proposed "Use GPT-4 grading in parallel with human graders, not in place of them".
 
 ## Related Patterns
 - [AI Tutoring](../patterns/ai-tutoring.md): the AI is the main source of instruction in a dialogue; here the AI is a bounded contributor and the human holds criteria and the final decision.
@@ -121,6 +125,7 @@ Claims that bear on this pattern and that the model above does not yet use. Each
 - [Cognitive Apprenticeship](../patterns/cognitive-apprenticeship.md): an expert models, coaches and fades support; here the fading concerns the AI's role and the human gating, and the proposal for it is untested.
 
 ## Examples
+
 - [AI-integrated educational platform for a university 3D modeling course](../designs/astana-ai-integrated-learning-platform.md)
 - [Developmental-Critical Model for AI-Mediated SSH Pedagogy with Six Checkpoints](../designs/developmental-critical-model-ai-ssh.md)
 - [The diagnostic-review mechanism: AI issue-level diagnosis passing through student interpretation, revision, teacher review, and reflection](../designs/diagnostic-review-mechanism-ai-formative-assessment.md)
@@ -135,6 +140,10 @@ Claims that bear on this pattern and that the model above does not yet use. Each
 - [AI-EDL: a cyclical, theory-grounded framework modeling learning as an iterative feedback loop with Student, AI Agent, and Teacher roles](../designs/ai-edl-framework.md)
 - [Card-based design-time GenUI paradigm for educational content](../designs/card-based-design-time-genui-paradigm.md)
 - [Two-stage data comic creation pattern separating human-led narrative design from human–AI co-creation of visual elements](../designs/two-stage-human-narrative-genai-comic-creation.md)
+- [Constrain GenAI storytelling with a structured four-block prompt protocol and staged quality screening to keep adaptive narrative support within an approved cultural knowledge boundary](../strategies/bounded-genai-storytelling-prompt-protocol-strategy.md)
+- [Assignment-to-Viva Assessment Framework (AVAF)](../designs/avaf-framework.md)
+- [Six-week human-first AI-use intervention pattern: practise the human skill first, use AI for feedback and refinement](../designs/human-first-six-week-ai-use-intervention.md)
+- [Integrated set of six AI tools with differentiated pedagogical functions](../designs/six-ai-tools-research-training-toolset.md)
 
 ## Key Sources
 - Sora Kang. (2026). Stop Writing for Me: Generative Refusal in AI Tools for Thought. In Proceedings of CHI 2026 Workshop on Tools for Thought. https://arxiv.org/abs/2607.24751 [doi:10.48550/arxiv.2607.24751](https://doi.org/10.48550/arxiv.2607.24751)

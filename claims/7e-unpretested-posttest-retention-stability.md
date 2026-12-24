@@ -48,10 +48,7 @@ Dependent-groups t-tests within the unpretested Solomon groups (n=23 each). Expe
 - [Long-Term Memory](../learner-variables/long-term-memory.md) — outcome: instruction changes it
 
 ## Related Claims
-- Descriptive gains show the experimental group's attitude change exceeded the control group's, and pretesting had no effect on the intervention — related
 - [Technology-supported teaching produced higher learning retention four months later, while control-group retention fell below its pre-test level](technology-supported-teaching-higher-retention-four-months.md) — related
 - [Pupils in all three conditions gained significantly from pre-test to post-test and retention test, with no prior-knowledge differences between conditions](all-conditions-significant-gains-history-tasks.md) — related
 - [Differences between the paired experimental groups and between the paired control groups are not statistically significant on achievement or retention tests](synectics-groups-homogeneous-no-within-condition-differences.md) — related
-- The control group's geometry achievement did not change significantly between posttest and one-month retention test — related
-- The experimental group's geometry achievement did not change significantly between posttest and one-month retention test — possibly the same claim (merge candidate)
 - [Knowledge declined significantly from posttest to follow-up within the pretested groups under both methods, but not in the unpretested intervention group](within-group-posttest-followup-decline.md) — related

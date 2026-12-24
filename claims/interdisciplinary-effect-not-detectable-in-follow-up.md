@@ -47,4 +47,3 @@ Descriptive finding from the abstract-level summary of the follow-up survey, cor
 ## Related Claims
 - [Follow-up survey confirmed most positive aspects of Inter-PTT, which performed significantly better in all categories except interdisciplinarity](follow-up-confirms-inter-ptt-benefits.md) — related
 - [Interactive PBL tutor training (Inter-PTT) was rated significantly better than traditional PTT across all evaluation categories](inter-ptt-rated-significantly-better-than-trad-ptt.md) — related
-- Interdisciplinary communication between medical departments is perceived as essential, particularly in the ICU where multiple specialties cooperate — related

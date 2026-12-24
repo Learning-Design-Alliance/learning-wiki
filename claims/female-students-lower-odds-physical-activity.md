@@ -52,4 +52,3 @@ Secondary logistic regression predicting physical activity engagement (Table 4) 
 - [Female gender independently predicts low self-esteem among Saudi medical students](female-gender-predicts-low-self-esteem-medical-students.md) — related
 - [Health maintenance and stress relief are the main motivators, and lack of time and energy the main barriers, to physical activity among Jordanian medical-field students](pa-motivators-barriers-jordanian-medical-students.md) — related
 - [Females with social anxiety disorder are more educationally impaired than males with social anxiety disorder at most educational levels, particularly starting a university degree](sad-females-more-impaired-than-males.md) — related
-- Physical activity is not significantly associated with high academic performance (cGPA > 3.5) among Jordanian medical-field students — related

@@ -50,5 +50,4 @@ Alternate-model analyses in the Results: "there was a significant direct effect 
 ## Related Claims
 - [Lower family income is associated with higher parental economic stress about needs and wants and lower parental SSS](income-parent-stress-sss.md) — related
 - [The hypothesized sequential mediation model fits better than parallel, single-mediator, and reverse-causality alternatives](sequential-model-better-fit-alternatives.md) — related
-- Youth who worry more about their family's economic needs have lower parent-reported academic achievement — related
 - [Parent and youth economic perceptions are selectively linked: needs worries align, parent wants worries relate to lower youth SSS, but parent and youth SSS are unrelated](parent-youth-perception-links.md) — related

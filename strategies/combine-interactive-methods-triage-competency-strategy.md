@@ -42,7 +42,7 @@ Because a three-week role-playing program alone did not improve overall triage c
 
 ## Claims
 
-- [Role-playing KTAS education does not improve overall triage competency more than lectures, but improves its expert assessment and communication sub-factors](../claims/role-playing-no-overall-triage-competency-gain.md) [+W]
+- [Nursing students taught triage through role-playing did not differ significantly from a lecture group in questionnaire-rated overall triage competency, but their expert assessment and communication ratings rose more](../claims/role-playing-no-overall-triage-competency-gain.md) [+W]
 - [The performance advantage of role-playing KTAS education is significant only for KTAS Level 2 'emergency' classification, not other levels](../claims/role-playing-advantage-limited-to-ktas-level-2.md) [+W]
 
 ## Related Strategies

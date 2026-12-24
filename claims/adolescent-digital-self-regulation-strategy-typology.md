@@ -50,6 +50,6 @@ The review's synthesis of prior literature (Table 1) presents four strategy cate
 - [Self Regulated Learning Predicts Achievement](self-regulated-learning-predicts-achievement.md) — a broader claim this one bears on
 - [Students' stated pre-interaction intentions only weakly correspond to their enacted help-seeking with an LLM](stated-intentions-weakly-match-enacted-help-seeking.md) — related
 - [Students' help requests to the AI tutor were predominantly instrumental rather than executive, with procedural content and low verification](instrumental-help-seeking-procedural-low-verification.md) — related
-- [Experimental-group students detected AI errors and enacted verification and ethical self-regulation as routine practices](verification-routines-ethical-self-regulation.md) — related
+- [Experimental-group students reported detecting AI errors, checking AI claims against other sources and setting ethical limits on their AI use](verification-routines-ethical-self-regulation.md) — related
 - [Digital literacy alone does not guarantee effective digital regulation](digital-literacy-alone-does-not-guarantee-regulation.md) — related
 - [Factor 2 student teachers enacted balanced, intentional and ethical engagement with Cipherbot through self-directed strategies](f2-balanced-intentional-ethical-engagement.md) — related

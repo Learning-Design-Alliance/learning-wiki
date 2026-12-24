@@ -44,5 +44,4 @@ Static analysis of the PF group's practice-task programs showed "students drawin
 ## Related Claims
 - [Productive Failure Improves Conceptual Learning](productive-failure-improves-conceptual-learning.md) — a broader claim this one bears on
 - [PF students outperformed direct-instruction students on conceptual understanding and transfer without compromising procedural fluency](pf-outperformed-di-variance-conceptual-transfer.md) — related
-- [The teacher-conference problem met the sweet spot of complexity: 10th graders generated solution ideas containing the targeted errors without solving the problem canonically](pf-problem-sweet-spot-complexity-pilot-tests.md) — related
 - [PF and DI produce similar initial programming performance on Python list tasks immediately after instruction](pf-di-similar-initial-python-list-performance.md) — related

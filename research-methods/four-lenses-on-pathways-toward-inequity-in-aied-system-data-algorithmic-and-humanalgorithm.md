@@ -27,4 +27,4 @@ The chapter proposes an organizing framework of four lenses for examining how AI
 -
 
 ## Key Sources
-- Kenneth Holstein and Shayan Doroudi. (2021). Equity and Artificial Intelligence in Education: Will "AIEd" Amplify or Alleviate Inequities in Education? https://www.google.com/search?q=Equity+and+Artificial+Intelligence+in+Education+Will+AIEd+Amplify+or+Alleviate+Inequities+Holstein+Doroudi
+- Kenneth Holstein and Shayan Doroudi. (2021). Equity and Artificial Intelligence in Education: Will "AIEd" Amplify or Alleviate Inequities in Education? [doi:10.4324/9780429329067-9](https://doi.org/10.4324/9780429329067-9)

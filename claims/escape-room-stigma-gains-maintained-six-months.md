@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Escape-room gains in stigmatizing attitudes are maintained at 6 months, though post-test to follow-up change is very small in magnitude
-description: Escape-room gains in stigmatizing attitudes are maintained at 6 months, though post-test to follow-up change is very small in magnitude
+title: "Six months after the escape room, nursing students' self-reported stigma remained below its pre-test level, with only a very small rise since post-test (no comparison group at follow-up)"
+description: "Six months after the escape room, nursing students' self-reported stigma remained below its pre-test level, with only a very small rise since post-test (no comparison group at follow-up)"
 id: escape-room-stigma-gains-maintained-six-months
 status: review
 generated:
@@ -28,7 +28,7 @@ sources:
     rigour: 2
 ---
 
-# Escape-room gains in stigmatizing attitudes are maintained at 6 months, though post-test to follow-up change is very small in magnitude
+# Six months after the escape room, nursing students' self-reported stigma remained below its pre-test level, with only a very small rise since post-test (no comparison group at follow-up)
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r1`–`r2` · `q3` · `i0`–`i3`
@@ -61,8 +61,8 @@ Paired-samples t-tests comparing post-test with retest in the experimental group
 > "Although it is true that there are statistically significant differences when observing the effect sizes, it can be seen that the changes are of a very small magnitude according to the interpretation that can be attributed to Cohen's d."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The gender MANOVA is reported as Pillai F = 1.421, p = .000 and read as no difference by sex; the p value contradicts both the F value and the conclusion.
 
 ## Related Claims
-- [A digital escape room on severe mental illness reduces nursing students' stigmatizing attitudes more than transmissive lecture, with large effect sizes](escape-room-reduces-stigma-nursing-students.md) — related
-- [Within the treatment group, perceived stress dropped significantly from pre-test to post-test, with no significant further change from post-test to follow-up](ree-within-group-stress-change-sustained.md) — related
+- [Nursing students who played a digital escape room on severe mental illness reported less stigmatizing attitudes afterwards than classes taught by lecture, with large effect sizes](escape-room-reduces-stigma-nursing-students.md) — related
+- [Post-intervention outcomes were sustained at the six-month follow-up within the intervention group, except co-regulation teaching.](ror-gains-sustained-six-month-followup.md) — related

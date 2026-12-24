@@ -48,6 +48,7 @@ The article recommends determining the number of measurements needed to reach a 
 
 - [Run a pilot study before the full experiment and be willing to restart with an improved design](pilot-study-before-full-student-experiment.md)
 - [Use a revised laboratory worksheet that guides students to decide measurement duration and number, discuss uncertainty sources, and preestimate uncertainty ranges before taking data](revised-worksheet-student-designed-measurement-plan.md)
+- [Review the experiment plan before collecting data](review-experiment-plan-before-collecting-data.md)
 
 ## Examples
 -

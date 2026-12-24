@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Compared with controls, the experimental group showed roughly 50% higher task-completion efficiency and a more than 50% higher diversity index for comprehensive-planning schemes"
-description: "Compared with controls, the experimental group showed roughly 50% higher task-completion efficiency and a more than 50% higher diversity index for comprehensive-planning schemes"
+title: "Urban planning students using boundary-managed generative AI spent about 50% less time on survey coding and population prediction than controls, and their comprehensive-planning schemes were more than 50% more diverse"
+description: "Urban planning students using boundary-managed generative AI spent about 50% less time on survey coding and population prediction than controls, and their comprehensive-planning schemes were more than 50% more diverse"
 id: efficiency-and-diversity-gains-versus-control
 status: review
 generated:
@@ -18,7 +18,7 @@ sources:
     rigour: 2
 ---
 
-# Compared with controls, the experimental group showed roughly 50% higher task-completion efficiency and a more than 50% higher diversity index for comprehensive-planning schemes
+# Urban planning students using boundary-managed generative AI spent about 50% less time on survey coding and population prediction than controls, and their comprehensive-planning schemes were more than 50% more diverse
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2`

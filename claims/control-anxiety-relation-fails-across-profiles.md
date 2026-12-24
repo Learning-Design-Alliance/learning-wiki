@@ -45,9 +45,7 @@ Mixture regression (SEM within latent profiles) of control-value relations. The 
 
 
 ## Related Claims
-- Nonlinear CVT extensions show cubic control terms with negative coefficients for negative emotions in the full sample, but the coefficient's sign differs across latent profiles — related
 - [Explained variance of CVT emotion models falls below 15% within latent profiles versus a median above 30% in grouping analyses, beyond what variance restriction explains](explained-variance-declines-within-profiles.md) — related
-- Latent profile analysis of four learning-related achievement emotions yields a five-class solution: four academic-control gradient profiles plus a distinct high-boredom profile — a broader claim this one bears on
 - [In the HghLBO profile, boredom and enjoyment lose nearly all predictive power for persistence, though they predict persistence in full-sample and multigroup analyses](boredom-enjoyment-prediction-lost-in-hghlbo.md) — a broader claim this one bears on
 - [CVT structural relations are largely stable across gender and prior-education groupings, supporting relative universalism under variable-centered tests](cvt-invariant-across-demographic-groupings.md) — related
 - [Students experience a rich diversity of academic emotions, with anxiety reported most often (15-25% of reports) but positive emotions described about as often as negative emotions](academic-emotions-rich-diversity-anxiety-most-frequent.md) — related

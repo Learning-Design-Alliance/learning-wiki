@@ -67,7 +67,6 @@ Word-count analysis of the interview limitations group; "missing (information or
 - [Teams using Visual Clot administer the first correct targeted coagulation product faster than teams using ROTEM temograms](visual-clot-faster-first-targeted-coagulation-product.md) — related
 - [Participants report higher decision confidence when using Visual Clot than when using ROTEM temograms](visual-clot-higher-decision-confidence.md) — related
 - [Positive design features was the most frequently mentioned theme about Visual Clot](visual-clot-positive-design-features-dominant-theme.md) — related
-- Positive and negative statements about Visual Clot did not differ by participants' specialty or level of experience — related
 - [Anesthesia personnel perceived Visual Clot as intuitive and easy to learn, with survey medians differing significantly from neutral](visual-clot-perceived-intuitive-easy-to-learn.md) — related
 - [Users of Visual Clot report high acceptance: feeling better prepared, easy to learn, and willingness to use it clinically](visual-clot-high-user-acceptance-ratings.md) — related
 - [No difference between Visual Clot and ROTEM temograms in correct overall coagulation therapy](visual-clot-no-difference-overall-coagulation-therapy.md) — related

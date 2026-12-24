@@ -49,4 +49,3 @@ Paired samples t-test of the seven-item self-report utilization scale (Table 2),
 - [Residents' self-rated confidence using MI skills rose from pre-test to post-test and remained elevated at 1-month follow-up in one uncontrolled pre-post study](brief-mi-didactic-confidence-gains-residents.md) — related
 - [Residents' MI knowledge scores rose from pre-test to post-test and remained higher at 1-month follow-up in a single-group pre-post study of a 1-h MI didactic](brief-mi-didactic-knowledge-gains-residents.md) — related
 - [Zlotos study found confidence gains at post-test and 6-month follow-up, with knowledge peaking immediately then declining but staying above pretest](zlotos-confidence-knowledge-trajectory.md) — related
-- The reverse-scored desire-to-fix item showed a significant change from pre-test to follow-up and accounted for the greatest utilization change — related

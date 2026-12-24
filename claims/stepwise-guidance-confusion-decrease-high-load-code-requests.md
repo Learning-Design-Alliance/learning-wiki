@@ -50,5 +50,5 @@ Fisher's exact comparison of present versus absent stepwise guidance within the 
 ## Related Claims
 - [Direct answers in high-confusion and high-cognitive-load debugging contexts were followed by higher unresolved continuation](direct-answers-unresolved-continuation-high-load-debugging.md) — related
 - [Scaffolded hints were followed by greater confusion decrease in high-cognitive-load and low-confusion conceptual contexts](scaffolded-hints-confusion-decrease-contexts.md) — related
-- [Delayed cognitive load assessments after learning exceed the average of during-learning assessments only when complexity decreases across the learning material](delayed-icl-exceeds-average-only-decreasing-complexity.md) — related
+- [Delayed ratings of intrinsic cognitive load exceed the average of ratings made during learning only when complexity decreases across the learning material](delayed-icl-exceeds-average-only-decreasing-complexity.md) — related
 - [Response-style effectiveness varies far more in high-cognitive-load and debugging contexts than in conceptual contexts](effectiveness-range-larger-high-load-debugging-contexts.md) — related

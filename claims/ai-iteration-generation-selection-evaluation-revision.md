@@ -9,7 +9,7 @@ generated:
   at: 2026-10-10
 evidence_strength: moderate
 newest_evidence: 2026
-source_checked: 2026-12-22
+source_checked: 2026-12-23
 sources:
   - id: yu-j-2026
     resource: "https://doi.org/10.3389/fpsyg.2026.1897168"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · review `r2` · `q2`
-> **Currency** · newest study 2026 · checked against its sources 2026-12-22 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2026 · checked against its sources 2026-12-23 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` AI-supported design iteration is a sequence of activities including generation, selection, evaluation, and revision, in which prompting becomes a way for students to organise ideas. [→ Yu J 2026](#yu-j-2026)
@@ -46,7 +46,6 @@ Cross-study thematic synthesis of studies of AI-mediated design learning process
 
 
 ## Related Claims
-- Interviewed students adopted an iterative upload–review–revise workflow and perceived the AI feedback as fair and highly useful, though some disregarded recommendations conflicting with their design intent — a narrower finding that bears on this claim
 - [Teachers treated AI as a provisional thinking partner whose outputs required iterative adaptation rather than automatic adoption](ai-provisional-thinking-partner-iterative-design.md) — possibly the same claim (merge candidate)
 - [AI-supported project-based learning at YCHS produced authentic student-designed products through iterative prompting and refinement](ai-supported-pbl-authentic-student-products.md) — a narrower finding that bears on this claim
 - [Active engagement with AI outputs (cross-verifying, refining prompts, revising) supports productive learning and depends on learners' prior knowledge](active-ai-engagement-depends-on-prior-knowledge.md) — related

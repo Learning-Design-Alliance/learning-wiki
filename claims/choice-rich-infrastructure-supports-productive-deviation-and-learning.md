@@ -59,13 +59,11 @@ The authors explicitly frame this as an extreme case chosen to illustrate a *pos
 - [Project-based learning improves achievement](project-based-learning-improves-achievement.md) — a broader claim this one bears on
 - [Spontaneous responsiveness to real-world events in PBL can deepen student-directed inquiry beyond what designed curriculum achieves](spontaneous-authenticity-in-pbl-deepens-student-directed-inquiry.md) — related
 - [In one observed session, six five-year-olds composing text with their teacher as scribe exercised autonomy of composition and judgement and stayed on task for 240 turns](co-construction-scribe-teacher-fosters-composition-autonomy.md) — related
-- K-2 students showed sustained high engagement with Puzzlets, choosing it as their first station choice 27 out of 36 times — related
 - [Co-design dialogue with museum educators revealed an unmet need for digital infrastructure, which students addressed with a bilingual cultural map extending the museum's spatial storytelling](museum-codesign-revealed-digital-infrastructure-need.md) — related
 - [Authentic, challenging projects in the Learning Studio developed students' self-efficacy for future careers](authentic-projects-build-career-self-efficacy.md) — related
 - [Moderate learner agency in game-based learning yields better outcomes than no agency or high agency](moderate-agency-better-learning-outcomes.md) — related
 - [Students in interdisciplinary design studio courses reported high authentic motivation stemming from the problems rather than grades](studio-authentic-motivation-beyond-grades.md) — related
 - [Detailed case study shows a spell checker's affordances are enacted in rich, creative ways beyond designers' intentions](spell-checker-situated-affordances.md) — related
-- Case of positive behavioral change in a sixth-grade student — related
 - [A combination of human facilitators and well-constructed tutorials has the potential to improve girls' self-study skills and prepare them to become more independent learners](e5c-facilitators-tutorials-independent-learning.md) — related
 - [Games can elicit evidence of students' conceptual understanding and inquiry processes](games-elicit-evidence-of-understanding.md) — related
 - [Receptivity frequently intersects with freedom of action in tools affording learner creativity and exploration](receptivity-freedom-of-action-intersection.md) — related
@@ -78,3 +76,6 @@ The authors explicitly frame this as an extreme case chosen to illustrate a *pos
 - [A sixth-grade student's depiction of the decibel scale's factor-ten increase, absent from textbook and instruction, suggests cognitive transfer from mathematics class](decibel-scale-cognitive-transfer-math-class.md) — related
 - [Students found the fractal drum project challenging but motivating, and reported that its scope and difficulty improved their confidence in their own coding abilities](fractal-drum-project-student-confidence-motivation.md) — related
 - [Students' confidence and autonomy with digital tools improved steadily across the intervention lessons](tablet-autonomy-improved-across-lessons.md) — related
+- [Students agreed least that multimedia lessons encouraged them to learn outside class (M = 3.36 of 5)](multimedia-did-not-produce-independent-learning-habits.md) — related
+- [In end-of-course reflections, students said the narrative raised the stakes of their projects, describing work to satisfy their client and represent their company](narrative-raised-stakes-motivation-engagement.md) — related
+- [Improved LMS perception without changed engagement suggests behavioral change requires addressing workload, infrastructure, and the learning environment](perception-engagement-discrepancy-requires-external-factors.md) — related

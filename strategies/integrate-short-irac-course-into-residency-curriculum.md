@@ -17,7 +17,7 @@ sources:
 # Integrate a short, focused IRAC-based medical law course into residency curricula
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 4 claims (3 for, 1 mixed) · 1 study (1 causal), `q2` · 1 of 1 report an effect size · 4 claims rest on one study
+> **Evidence** · 2 claims (2 for) · 1 study (1 causal), `q2` · 1 of 1 report an effect size · 2 claims rest on one study
 
 ## Description
 The authors recommend that curriculum planners integrate a short but focused IRAC-based course into residency programs, arguing it is a feasible and cost-effective route to higher legal competence. The recommendation rests on their finding that the workshop improved measured attitudes and scenario-based reasoning scores while routine training produced no substantial change. "Integrating a short but focused IRAC-based course into the residency curriculum is a feasible and cost-effective strategy for training physicians with higher legal competence."
@@ -38,10 +38,8 @@ The authors recommend that curriculum planners integrate a short but focused IRA
 
 ## Claims
 
-- [IRAC-based medical law education significantly improved residents' total attitude toward medical law reasoning versus a non-randomized control group](../claims/irac-training-improved-medical-law-attitude.md) [+M]
-- [IRAC-based education significantly improved residents' total scenario-based medical law reasoning skill scores versus controls](../claims/irac-training-improved-medical-law-reasoning-skill.md) [+M]
-- [Control-group residents showed no significant change in total attitude or total skill scores under routine training](../claims/routine-training-no-change-medical-law-reasoning.md) [+M]
-- [No significant posttest differences between internal medicine and surgery residents within the intervention group, an exploratory underpowered comparison](../claims/irac-training-exploratory-specialty-subgroup-null.md) [~W]
+- [Residents who took IRAC-based medical law training gained significantly more on self-reported attitude toward medical law reasoning than a non-randomized control group](../claims/irac-training-improved-medical-law-attitude.md) [+M]
+- [Residents who took IRAC-based medical law training gained significantly more on a scenario-based medical law reasoning test than a non-randomized control group](../claims/irac-training-improved-medical-law-reasoning-skill.md) [+M]
 
 ## Related Strategies
 - 

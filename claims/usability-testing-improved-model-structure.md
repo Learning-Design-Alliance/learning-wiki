@@ -58,7 +58,6 @@ Internal validation through model usability tests with the instructional design 
 - [Iterative testing with 120 participants across about 10 versions drove major redesigns, especially of onboarding](iterative-testing-120-testers-onboarding.md) — related
 - [Heuristic evaluation by a human factors engineer identified no critical usability issues but several major or moderate issues, which were addressed through simulator refinement](dka-simulator-usability-testing.md) — related
 - [Pilot participants recommended revising the lecture-heavy session format and revisiting content to remove redundancies across sessions](sattaa-pilot-feedback-redesign.md) — related
-- [Refinement cycles show course activities effective at addressing knowledge revision, organization, and epistemological challenges at a local level](refinement-cycles-local-effectiveness-quantum-course.md) — related
-- The AI Literacy for All curriculum was refined through teaching across multiple settings including general education, CS-major courses, and a summer camp — related
+- [The authors report that cycles of refinement made a set of activities in a secondary-school quantum course effective at a local level, with no comparison group described](refinement-cycles-local-effectiveness-quantum-course.md) — related
 - [Small-scale iterative testing can improve usability: two questionnaire cycles showed improvement after design changes in one reviewed study](two-cycle-testing-improved-usability.md) — related
-- [Three elementary teachers rated the design principles maximally usable for lesson planning](usability-evaluation-teachers-rated-principles-helpful.md) — related
+- [Iterative usability testing of SMARTCLOTH web prototypes showed error rates and required guidance decreasing as prototypes evolved](smartcloth-errors-guidance-decreased-iterations.md) — related

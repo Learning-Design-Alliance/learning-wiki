@@ -47,4 +47,3 @@ Review of laboratory neuroscience studies cited in the article's section on fact
 ## Related Claims
 - [Acetylcholine gates memory encoding: surprising outcomes drive high release that encodes new memories distinct from prior ones, and focus lags alertness by several minutes](acetylcholine-surprise-encoding-focus-lag.md) — related
 - [High levels of the stress hormone cortisol inhibit memory encoding and retrieval and disrupt synaptic plasticity, while mild elevations can boost memory performance](cortisol-high-levels-inhibit-memory-plasticity.md) — related
-- Dopamine neurons treat informational reward like primary reward, and OFC encodes information value separately from reward size — related

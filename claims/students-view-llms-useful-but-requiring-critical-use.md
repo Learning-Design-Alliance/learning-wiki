@@ -50,7 +50,6 @@ Questionnaire with five-point Likert scales and open-text feedback in both user-
 - [Students report negative experiences with ChatGPT including inaccurate outputs, lack of emotional connection, and risk of overreliance, which constrain competence](chatgpt-negative-experiences-inaccuracy-overreliance.md) — possibly the same claim (merge candidate)
 - [Students' top two concerns about educational LLM use are output quality (fabricated or misleading content, 53 mentions) and the verification burden (34 mentions)](students-top-concerns-output-quality-verification-burden.md) — a narrower finding that bears on this claim
 - [The most frequently cited ethical concerns about GenAI in research were hallucinated facts, fabricated references, and misleading content](hallucinated-facts-fabricated-references-top-concerns.md) — related
-- Students raised ethical concerns about GenAI-assisted data comic creation, most frequently misinformation, bias, ownership, and reduced trustworthiness — related
 - [The most reported risks of AI tools in science and chemistry education are ethical issues, including gender and racial bias, hallucinations, copyright infringement, and plagiarism](ethical-issues-most-reported-ai-risk.md) — related
 - [Students perceived the teacher’s modeling with contrasting cases as a turning point that repositioned them as active gatekeepers of AI-generated content](contrasting-cases-gatekeeper-repositioning.md) — related
 - [AI support can improve task performance while weakening users' metacognitive accuracy and leaving their own reasoning unimproved](ai-performance-metacognition-dissociation.md) — related
@@ -59,7 +58,6 @@ Questionnaire with five-point Likert scales and open-text feedback in both user-
 - [Interviewed teachers cite poor AI output quality and risks to students' cognitive engagement as main obstacles, and subject-specific use cases as their top professional-development need](teacher-interviews-obstacles-and-pd-needs.md) — related
 - [Both ChatGPT feedback and peer feedback prompted doctoral students to actively exercise hard evaluative judgement in statistical analysis, through different challenges](both-feedback-modalities-prompt-hard-evaluative-judgement.md) — related
 - [Scholars raise three main concerns about AI chatbots in education: reliability and accuracy, fair assessment, and ethical issues](chatbot-concerns-reliability-assessment-ethics.md) — a broader claim this one bears on
-- Students see obtaining explanations for their doubts as ChatGPT's most useful role in learning computer science — related
 - [Students rarely mentioned the adaptive prompts and those who did perceived them as generic and ignored them](adaptive-prompts-perceived-generic-ignored.md) — related
 - [General-purpose LLMs show accuracy and reliability limits, including hallucinations and task-specific accuracy below perfect, making them risky as expert advice sources](llm-accuracy-hallucination-coaching-risk.md) — related
 - [Students perceived eight GenAI roles but lacked engagement and a sense of achievement](eight-perceived-genai-roles-low-achievement.md) — related
@@ -86,10 +84,12 @@ Questionnaire with five-point Likert scales and open-text feedback in both user-
 - [Navigation to source text and images increases perceived trustworthiness of AI responses by enabling verification](mudoc-trustworthiness-navigation.md) — related
 - [Pre-service physics teachers found chatbot explanations useful entry points but frequently identified conceptual inaccuracies and flawed analogies](chatbot-explanations-entry-points-with-inaccuracies.md) — a narrower finding that bears on this claim
 - [Pedagogical challenges of AI in science education include limited subject-matter comprehension, contextual adaptability, model variability, and ethical risks such as data fabrication](ai-science-education-pedagogical-challenges.md) — related
-- [AI hallucinations, digital literacy gaps, and cultural biases underscored risks of over-reliance and superficial engagement](gai-risks-over-reliance-superficial-engagement.md) — related
+- [Undergraduates using ChatGPT reported unreliable output, difficulty understanding the tool and one-sided answers, which the authors read as risks of over-reliance and superficial engagement](gai-risks-over-reliance-superficial-engagement.md) — related
 - [Unguided use of AI chatbots lets students complete assignments without engaging critical thinking because chatbots are designed to be helpful, not to promote learning.](unguided-ai-chatbots-bypass-critical-thinking.md) — related
 - [The same prompt submitted simultaneously by three researchers returned three responses of different quality, illustrating LLM output inconsistency](llm-same-prompt-different-quality-responses.md) — related
-- A key challenge for educational chatbots is evaluation and research into their effectiveness for education — related
 - [Challenges with chatbot-integrated IDLE differed by achievement level, with digital literacy a barrier across both groups](chatbot-idle-challenges-by-achievement-level.md) — related
 - [Chatbot information reliability poses obstacles in subjects with high academic content such as physics](chatbot-reliability-obstacle-high-academic-content.md) — related
 - [AI-chatbot users did not perform significantly better than matched non-users on DOM-COR reasoning quality in open-web assessment tasks](llm-users-no-better-dom-cor-quality.md) — related
+- [Students identify over-reliance, hallucinated outputs, and cognitive dependency as key limitations of AI in medical training](ai-limitations-overreliance-hallucination-dependency.md) — a narrower finding that bears on this claim
+- [AI hallucination scores did not differ between ChatGPT-4o and DeepSeek-R1, and both LLMs exhibited NRP algorithm deviations](llm-hallucination-no-difference-both-deviate.md) — related
+- [Students valued immediate feedback and debugging support from the AIT system but raised concerns about dependency risk, accuracy, ethical boundaries, and the need for teacher support](ait-open-ended-feedback-valued-and-concerns.md) — related

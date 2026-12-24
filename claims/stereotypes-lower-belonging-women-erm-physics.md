@@ -50,7 +50,6 @@ The article asserts, citing a body of prior literature it lists, that stereotype
 - [Gender](../learner-variables/gender.md) — predictor: outcomes differ by group: a gap reflecting circumstances and treatment, not a cause
 
 ## Related Claims
-- Intersectional brilliance stereotypes show mixed patterns, supporting both intersectional invisibility and double jeopardy accounts — related
 - [Racially marginalized students are less likely to report a sense of belonging in STEM education](marginalized-students-lower-stem-belonging.md) — a broader claim this one bears on
 - [Representation in the sub-discipline relates to belonging: women of color in pSTEM report belonging less frequently than white men](field-representation-relates-to-womens-belonging.md) — a broader claim this one bears on
 - [Female STEM majors report significantly lower sense of belonging than male majors](female-majors-report-less-belonging-than-male-majors.md) — a broader claim this one bears on

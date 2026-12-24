@@ -46,6 +46,5 @@ The article's overall conclusion from three adjusted cohort comparisons (356 stu
 
 ## Related Claims
 - [In the P1 medicinal chemistry cohort, virtual TBL students scored higher on iRATs and tRATs but lower on tAPPs than face-to-face TBL students, with no significant differences in summative exams or total course scores](p1-virtual-tbl-higher-irat-trat-lower-tapp.md) — a narrower finding that bears on this claim
-- The P2 face-to-face and virtual cohorts differed significantly in age, race/ethnicity distribution, and cumulative GPA before the course — related
 - [In the P2 pharmacotherapy cohort, virtual TBL students scored higher on iRATs and tRATs but lower on summative exams and total course scores than face-to-face TBL students, with no significant tAPP difference](p2-virtual-tbl-lower-summative-total.md) — a narrower finding that bears on this claim
 - [In the P3 pharmacoeconomics cohort, virtual TBL students scored significantly higher than face-to-face TBL students on iRATs, tRATs, tAPPs, summative exams, and total course scores](p3-virtual-tbl-higher-all-assessments.md) — a narrower finding that bears on this claim

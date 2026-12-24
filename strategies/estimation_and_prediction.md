@@ -92,12 +92,14 @@ Prediction tasks function as a low-cost metacognitive probe: committing to an es
 5. Close with structured reflection: what information would have made the estimate more accurate, and what will change next time ([Individual Reflection](../elements/individual-reflection.md))
 
 ## Related Strategies
+
 - [Activating Prior Knowledge](../strategies/activating-prior-knowledge.md) — prediction forces the same pre-task survey of what learners already know
 - [Self-Assessment](../elements/self-assessment.md) — the post-hoc counterpart; estimation accuracy improves when paired with rubric-based self-scoring
 - [Goal Setting](../elements/goal-setting.md) — estimates function as provisional goals that feedback then revises
 - [Self-Monitoring](self-monitoring-strategies.md) — prediction is a structured form of self-monitoring with built-in accuracy feedback
 - [Confidence-Based Quizzing](confidence-based-quizzing.md) — item-level confidence ratings as a lightweight prediction variant
 - [Predict-Observe-Explain](predict-observe-explain.md) — the science-classroom instantiation targeting conceptual change
+- [Predict your recall, test it, then compare the estimate with the result](predict-recall-test-then-compare-estimate-with-performance-metamemory-activity.md)
 
 ## Related Elements
 - [Individual Reflection](../elements/individual-reflection.md) — the comparison step where calibration learning actually occurs

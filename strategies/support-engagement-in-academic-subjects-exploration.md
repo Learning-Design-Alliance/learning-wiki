@@ -17,7 +17,7 @@ sources:
 # Support engagement particularly in academic subjects by incorporating exploration and learning by doing
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 4 claims (4 for) · 2 studies (1 associational, 1 design), `q1`–`q2` · 0 of 2 report an effect size · 4 claims rest on one study
+> **Evidence** · 3 claims (3 for) · 1 study (1 associational), `q2` · 0 of 1 report an effect size · 3 claims rest on one study
 
 ## Description
 The authors' conclusion states that "engagement should be supported particularly in academic subjects which do not lend themselves as easily to exploration and learning by doing." Because lesson-to-lesson variation was largest within students and tied to subject, and higher engagement occurred in subjects emphasizing learning by doing (home economics) or exploring and experimenting (physics), teachers should foster active participation and hands-on, exploratory tasks in academic lessons, and actively support lower achieving students' engagement.
@@ -40,7 +40,6 @@ The authors' conclusion states that "engagement should be supported particularly
 
 - [Students report higher engagement and lower disaffection in non-academic subjects (home economics, physical education) than in academic subjects](../claims/non-academic-subjects-higher-situational-engagement.md) [+W]
 - [Mathematics shows the lowest student ratings of situational engagement among school subjects](../claims/mathematics-lowest-situational-engagement.md) [+W]
-- [Students reported that the virtual-lab lesson made learning fun, helped them figure out concepts themselves, and supported thinking like real scientists](../claims/students-report-simulation-lesson-fun-and-concept-figuring.md) [+W]
 - [Lower secondary students' situation-specific engagement varies most strongly between lessons within students, with smaller between-student variation](../claims/engagement-varies-most-between-lessons-within-students.md) [+W]
 
 ## Related Strategies

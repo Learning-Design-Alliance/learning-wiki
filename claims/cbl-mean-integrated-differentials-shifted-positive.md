@@ -47,4 +47,3 @@ Comparative analysis of overall performance trajectories and mean differentials 
 ## Related Claims
 - [Clinical case discussion cohorts outperformed the national average on integrated clinical-anatomy questions in the Proficiency Test, peaking at +3.37](cbl-integrated-proficiency-test-outperformed-national-average.md) — related
 - [The case discussion group's overall Licensing Examination differential rose to a peak of +5.69 in the 2019 cohort, the highest recorded during the study period](cbl-licensing-exam-differential-peak-569.md) — related
-- Interrupted time series showed a large instantaneous level shift in competency performance at the 2022 reform breakpoint, treated as descriptive rather than causal evidence — related

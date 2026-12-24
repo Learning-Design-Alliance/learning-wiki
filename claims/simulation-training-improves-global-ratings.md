@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Simulation-based training improves global rating scores in laparoscopic surgery
-description: Simulation-based training improves global rating scores in laparoscopic surgery
+title: "Simulation-based training raised global rating scores in laparoscopic surgery in some studies but not in others"
+description: "Simulation-based training raised global rating scores in laparoscopic surgery in some studies but not in others"
 id: simulation-training-improves-global-ratings
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 2
 ---
 
-# Simulation-based training improves global rating scores in laparoscopic surgery
+# Simulation-based training raised global rating scores in laparoscopic surgery in some studies but not in others
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · review `r2` · `q3`
@@ -42,7 +42,7 @@ Review of 7 studies using global rating scales including OSATS and GOALS, with o
 > "A different study reported that global assessment scores increased and their standard deviation decreased in the intervention group as compared to the non-trained group (P =.004)"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Performance time is reported inconsistently: 'thirteen studies reported statistically significant improvement' of 13, but the same paragraph says two studies found no significant change.
 
 ## Related Claims
 - [AR-assisted training improves OSATS Global scores in novice laparoscopic learners](ar-training-improves-osats-global-laparoscopic.md) — related

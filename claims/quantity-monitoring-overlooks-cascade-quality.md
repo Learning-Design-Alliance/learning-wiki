@@ -46,7 +46,7 @@ In the qualitative analysis, monitoring was mainly discussed via organizational 
 
 
 ## Related Claims
-- [The TtT model has unique value for MECC because trainers' knowledge of the organizations and individuals they train to increases the quality of MECC training delivered](ttt-local-knowledge-increases-training-quality.md) — related
+- [Participants saw unique value in the TtT model for MECC: trainers who know the organizations and individuals they train were felt to deliver better-quality MECC training](ttt-local-knowledge-increases-training-quality.md) — related
 - [Trainees feel more ready to cascade MECC training when delivery fulfils their role and goals they helped set, and many attendees are not prepared to become trainers](preparedness-role-goals-mecc-cascade.md) — related
 - [Active involvement in tailoring MECC training content builds ownership that facilitates cascade responsibility, particularly for trainers whose delivery is not part of their role](ownership-tailoring-facilitates-cascade.md) — related
 - [High informational load of MECC training content, especially statistics and theory, overwhelms trainees and acts as a barrier to cascade](informational-load-mecc-content-barrier.md) — related

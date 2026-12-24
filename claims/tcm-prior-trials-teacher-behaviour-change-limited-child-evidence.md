@@ -67,8 +67,6 @@ The protocol reports a subsequent RCT involving 12 classes (16 teachers) from 11
 - [The Irish trial estimated TCM to cost approximately €2000 per teacher or €100 per child in schools with a class size of 20](tcm-cost-estimate-irish-trial.md) — related
 - [Distributional re-analysis of the IY TCM trial reveals a general decrease in average disruptive behavior for at-risk students that the traditional mean-focused analysis did not detect](distributional-reanalysis-at-risk-decrease.md) — related
 - [IY TCM teachers implement higher rates of proactive classroom management strategies over time than control teachers](iytcm-teachers-more-proactive-strategies.md) — a narrower finding that bears on this claim
-- IY TCM improves elementary students' emotional regulation — reports the opposite
-- IY TCM improves elementary students' social competence — reports the opposite
 - [The IY TCM program showed no significant effects on disruptive behavior or concentration problems in schools already implementing PBIS](iy-tcm-no-effect-disruptive-concentration.md) — related
 - [The IY TCM program reduced teacher-reported student emotional dysregulation compared to control classrooms (d = −0.14)](iy-tcm-reduced-emotional-dysregulation.md) — reports the opposite
-- IY TCM shows no significant effects on disruptive behavior or concentration problems — related
+- [Teachers delivering Papilio-6to9 rate pupils' emotional and behavioural problems slightly lower after the programme, but not three months later](papilio-6to9-lower-teacher-rated-problems-not-sustained.md) — related

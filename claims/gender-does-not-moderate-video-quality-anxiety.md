@@ -47,5 +47,5 @@ Linear mixed-effects model testing group and gender fixed effects and their inte
 ## Related Claims
 - [Female students had higher math course grades than male students, with no interactions between gender, math anxiety, and intervention group](female-students-higher-grades-no-gender-moderation.md) — related
 - [Gender and baseline performance show no significant main effects or interactions with time on long-term training aftereffects, though descriptively the sustainability of effects was higher in the male group](gender-baseline-no-significant-moderation.md) — related
-- Gender differences in anxiety and satisfaction: female students scored higher on satisfaction (significant only in the intervention group) and male students higher on state anxiety — related
 - [Video quality interference increases medical students' state anxiety during online learning](video-quality-interference-increases-state-anxiety.md) — related
+- [Writing quality and motivation showed no statistically significant gender- or race-related differences in pre-test-to-post-test changes in one group with no comparison group](no-gender-race-moderation-writing-outcomes.md) — related

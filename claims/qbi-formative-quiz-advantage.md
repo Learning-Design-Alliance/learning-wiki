@@ -49,10 +49,7 @@ ANCOVA on weekly formative quiz scores for three intact class sections (N = 90),
 - [Technology acceptance did not differ between Mentimeter and AhaSlides QBI conditions](no-platform-difference-tam.md) — related
 - [QBI conditions showed significantly higher learning engagement, perceived interaction, and course satisfaction than the control, with large effect sizes and no differences between platforms](qbi-engagement-interaction-satisfaction-gains.md) — related
 - [Spaced recall quizzing significantly improves overall post-test performance on fundamental mathematics, with no significant difference on the exam covering current material](spaced-recall-improves-posttest-without-harming-new-learning.md) — related
-- [The formative-assessment-embedded group retained higher NOS and SK scores than the control group on a retention test four weeks after the intervention](formative-assessment-embedded-explicit-reflective-higher-retention-nos-sks.md) — related
+- [In one nonequivalent-groups study, the formative-assessment-embedded group still scored higher than the control group on rating scales of views of the nature of science and scientific knowledge at a retention test given after four weeks](formative-assessment-embedded-explicit-reflective-higher-retention-nos-sks.md) — related
 - [Generative retrieval improves anatomy knowledge retention in anaesthesiology residents at one week and one month](generative-retrieval-improves-anatomy-retention-residents.md) — related
-- Weekly pre-test scores showed no significant treatment-control differences in eight of ten weeks; control scored higher in the first two weeks (p<.05) — related
 - [The open-access online RUSH course significantly improved formative quiz knowledge scores from a median of 60.0 to 86.7 (p < 0.001, effect size −0.949)](rush-mooc-knowledge-gain.md) — a narrower finding that bears on this claim
-- The Buddy Quiz was deployed twice weekly-scale in two Physics First sections without curving grades — related
-- The cohort scored a mean quiz grade of 78.0 ± 12.4 out of 100 — related
 - [The redesign significantly improved learning outcomes, with mean quiz and assignment scores rising from 72.4 to 85.3](redesign-learning-outcomes-improved.md) — related

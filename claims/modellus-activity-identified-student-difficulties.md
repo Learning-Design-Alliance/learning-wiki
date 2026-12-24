@@ -65,7 +65,7 @@ Reported in the Newton's equations section (§3.4) during the ball-throw modelli
 
 ## Related Claims
 - [Computational modelling activities with Modellus identified and resolved student difficulties with key physical and mathematical concepts during class](modellus-activities-identify-resolve-student-difficulties.md) — a broader claim this one bears on
-- [Real-time correspondence between Modellus animations and model mathematics helped students resolve cognitive conflicts and difficulties in key concepts](modellus-real-time-correspondence-resolved-difficulties.md) — possibly the same claim (merge candidate)
-- [Modelling with Modellus helped students distinguish and correctly interpret multiple representations such as trajectories versus coordinate graphs](modellus-multiple-representations-interpretation.md) — a narrower finding that bears on this claim
+- [Instructors judged that the real-time link between Modellus animations and model mathematics helped students resolve difficulties in key concepts](modellus-real-time-correspondence-resolved-difficulties.md) — possibly the same claim (merge candidate)
+- [Students reported that modelling with Modellus helped them distinguish and interpret multiple representations such as trajectories and coordinate graphs](modellus-multiple-representations-interpretation.md) — a narrower finding that bears on this claim
 - [Students reacted positively to the Modellus workshops and preferred team work with guidance, and Modellus enabled students to act as authors of models](modellus-workshops-positive-student-reactions.md) — a broader claim this one bears on
 - [Students showed difficulties distinguishing vectors from their magnitudes and with radian-degree conversion during the circular motion modelling activities](student-difficulties-vector-magnitude-radian-conversion.md) — related

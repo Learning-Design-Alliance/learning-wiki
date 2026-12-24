@@ -51,7 +51,6 @@ Review synthesis of Maboe and Tomas's (2023) qualitative study (n = 17) in South
 
 - [During spring 2020 remote instruction, internet connectivity and hardware/software problems interfered with course participation for large shares of undergraduates](remote-covid-technology-access-problems-widespread.md) — the general claim this finding bears on, with the studies behind it
 - [AI in adult education risks reinforcing existing inequalities via the digital divide, particularly for rural, low-income, and marginalized learners](ai-digital-divide-reinforces-inequality.md) — a broader claim this one bears on
-- Teachers' technology use increased during COVID-19 remote learning, but infrastructure and device barriers hindered effective integration — related
 - [Infrastructure and access constraints were reported in 18 of 54 studies (33%) as the second higher-order technical limitation category](infrastructure-access-constraints-ai-efl.md) — a broader claim this one bears on
 - [Teachers identify attendance, unreliable devices, prior academic gaps, and COVID-related disruption as compounding contextual barriers to persistence](contextual-barriers-persistence-theme.md) — related
 - [Model accuracy of vision-based proctoring systems can vary across demographics, lighting conditions, and hardware setups, potentially disadvantaging some students](proctoring-accuracy-demographic-bias.md) — related
@@ -67,7 +66,6 @@ Review synthesis of Maboe and Tomas's (2023) qualitative study (n = 17) in South
 - [Digital technology broadens inclusion in Critical Indigenous Studies by connecting remote communities and knowledge holders, but can exclude those lacking technology access](cis-digital-inclusion-dilemma.md) — related
 - [The Ecology of Resources framework supports design in informal, low-infrastructure contexts as well as formal school ones](ecology-resources-works-in-informal-contexts.md) — related
 - [Tertiary institutions face substantial ICT infrastructure constraints, with 54.2% of colleges lacking well-equipped computer laboratories and only 46% ICT usage reported](ict-infrastructure-constraints-tertiary-colleges.md) — related
-- The study school faced contextual barriers to game-based learning: teacher shortage, low teacher pedagogic profile, minimal ICT infrastructure, remoteness, and overcrowding — a narrower finding that bears on this claim
 - [Internet connectivity problems hindered remote learning and compounded student anxiety during high-stakes assessments](connectivity-problems-assessment-anxiety-remote.md) — related
 - [Skill-based pharmacy learning (compounding, device counselling, OSCEs) faced validation, access, and transferability challenges when delivered remotely](remote-skill-based-learning-challenges-pharmacy.md) — related
 - [System & technical dimension significantly predicts e-learning satisfaction (β = 0.241), with lecture recording and remote access rated low by students](system-technical-dimension-predicts-satisfaction.md) — related
@@ -85,3 +83,6 @@ Review synthesis of Maboe and Tomas's (2023) qualitative study (n = 17) in South
 - [Uneven access to electricity, internet connectivity, and affordable devices constrains generative AI adoption in LMIC education, as illustrated by reported Honduran school infrastructure deficits](lmic-infrastructure-deficits-constrain-ai-adoption.md) — related
 - [Personal device access is the strongest differentiator of digital reading behaviors](device-access-differentiates-digital-reading-behaviors.md) — related
 - [Metaverse implementation gaps reveal inequalities: developed-economy universities adopt advanced solutions while peripheral-region institutions face technical and training limitations](metaverse-digital-divide-higher-education.md) — a broader claim this one bears on
+- [Rural participants attended 23% fewer live webinars than urban peers, indicating infrastructure-related inequity in virtual CPD access](rural-webinar-attendance-gap.md) — related
+- [AI-powered remote learning significantly reduced anxiety among students in resource-scarce contexts](ai-platform-reduced-anxiety.md) — related
+- [In 2021, teachers identified the learning process as unequal among students, with those attending school benefiting more in pronunciation and speaking](unequal-learning-process-attendance-2021.md) — related

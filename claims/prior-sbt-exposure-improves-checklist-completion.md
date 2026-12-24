@@ -45,7 +45,6 @@ Prospective observational study of 203 third-year students grouped by student nu
 
 
 ## Related Claims
-- Performance competencies show positive intercorrelations during asthma simulation, with patterns differing between groups — related
 - [Prior simulation exposure improves communication skills and medical humanistic care in subsequent asthma simulation training](prior-sbt-exposure-improves-communication-humanistic-care.md) — related
 - [Students trained by high-fidelity simulation scored higher on the acute asthma simulation scenario checklist clinical score than video-case-trained students](hfs-higher-checklist-clinical-score.md) — related
 - [Medical students who receive trauma-informed care training before simulation complete a higher proportion of TIC procedural checklist actions than those trained after simulation](tic-training-before-simulation-improves-checklist-performance.md) — related

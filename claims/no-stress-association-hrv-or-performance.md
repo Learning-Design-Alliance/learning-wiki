@@ -45,7 +45,6 @@ Null finding from the exploratory pilot study's two cohorts (pre-task n = 11, ba
 
 
 ## Related Claims
-- The two cohorts differed significantly in age, years in practice, and performance scores, but not in HRV or self-reported stress — related
 - [In the pre-task cohort, lower HRV recorded immediately before airway simulation is associated with higher supervisor-rated performance](pre-task-hrv-negative-performance-association.md) — related
 - [In the baseline cohort, higher HRV measured several days before airway simulation is associated with higher supervisor-rated performance](baseline-hrv-positive-performance-association.md) — related
 - [HRV–performance association direction differs between cohorts measured pre-task versus at resting baseline, but this is hypothesis-generating only](hrv-performance-direction-differs-by-measurement-context.md) — related

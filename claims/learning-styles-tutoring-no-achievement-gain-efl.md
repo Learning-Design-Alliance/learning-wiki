@@ -47,6 +47,6 @@ Quasi-experimental pre-test, post-test study with 46 volunteers (23 control, 23 
 ## Related Claims
 
 - [Mobile learning applications improve undergraduate academic achievement compared with traditional lecture-based instruction](mobile-learning-improves-achievement-quasi-experiment.md) — related
-- After a 6-week treatment, Turkish EFL learners assigned online reading tasks did not differ in reading test scores from learners who continued reading on paper — related
 - [The system correctly diagnosed 50% of verbal learners and 75% of active learners, which the authors call promising compared to prior studies](verbal-active-learner-diagnosis-rates.md)
-- [In-service personnel using an adaptive microlearning system showed significantly greater learning adaptability than those using a conventional microlearning system](aml-greater-learning-adaptability-than-cml.md) — related
+- [In-service personnel using an adaptive microlearning system reported significantly greater learning adaptability than those using a conventional microlearning system](aml-greater-learning-adaptability-than-cml.md) — related
+- [The authors report no obvious effect of personalizing adaptive e-learning for learning styles on students' metacognitive growth, but print no test of that growth](learning-style-personalization-no-metacognitive-growth.md) — related

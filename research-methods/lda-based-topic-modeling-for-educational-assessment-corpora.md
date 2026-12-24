@@ -39,7 +39,7 @@ A text-mining element in which Latent Dirichlet Allocation distills topics from 
 
 ## Key Sources
 - de Boer, Van Rijnsoever, de Bresser. (2024). Dear admission committee…: Which moves in application essays predict student master grades? PLoS One. https://doi.org/10.1371/journal.pone.0304394
-- Caramaschi, M. and Odden, T. O. B. (2024). Uncovering shifts in the history of Physics education: a systematic, NLP-based, thematic analysis of articles from The Physics Teacher and Physics Education journals (1966 - 2019). https://scholar.google.com/scholar?q=Uncovering+shifts+in+the+history+of+Physics+education
+- Caramaschi, M. and Odden, T. O. B. (2024). Uncovering shifts in the history of Physics education: a systematic, NLP-based, thematic analysis of articles from The Physics Teacher and Physics Education journals (1966 - 2019). [doi:10.48550/arxiv.2504.02703](https://doi.org/10.48550/arxiv.2504.02703)
 - Tor Ole B. Odden, Alessandro Marin, and Marcos D. Caballero. (2018). Thematic Analysis of 18 Years of PERC Proceedings using Natural Language Processing. https://github.com/uio-ccse/PERC_TopicModel
 - Purwoko Haryadi Santoso, Nurlina and Mutmainna. (2026). Trends, Impact, and Thematic Evolution of Physics Education: A Bibliometric and Topic Modelling Analysis of Six Decades of Publications. https://github.com/santosoph/PED-Bibliometric
 - Chary M, Parikh S, Manini AF, Boyer EW, Radeos M. (2019). A Review of Natural Language Processing in Medical Education. Western Journal of Emergency Medicine. https://doi.org/10.5811/westjem.2018.11.39725

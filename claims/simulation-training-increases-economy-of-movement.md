@@ -9,7 +9,7 @@ generated:
   at: 2026-11-01
 evidence_strength: mixed
 newest_evidence: 2015
-source_checked: 2026-11-08
+source_checked: 2026-12-23
 sources:
   - id: vanderbilt-allison-a-2015
     resource: "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4493882/"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · review `r2` · `q3`
-> **Currency** · newest study 2015 · checked against its sources 2026-11-08 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2015 · checked against its sources 2026-12-23 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` Eight studies reported that simulation-based training increased economy of movement, though some studies found no difference. [→ Vanderbilt Allison A. 2015](#vanderbilt-allison-a-2015)
@@ -43,7 +43,7 @@ Review of 8 studies measuring economy of movement including camera navigation, e
 > "The eight studies (38%) reported statistical findings that the intervention increased the economy of movement."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Performance time is reported inconsistently: 'thirteen studies reported statistically significant improvement' of 13, but the same paragraph says two studies found no significant change.
 
 ## Related Claims
 - [Virtual reality training improves economy-of-movement and error global rating scores compared with no additional training in one RCT](vrt-improves-grantcharov-grs-domains.md) — a narrower finding that bears on this claim

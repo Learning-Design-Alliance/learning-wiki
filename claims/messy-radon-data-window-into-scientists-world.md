@@ -51,7 +51,6 @@ The commentary reports, citing Aridor et al. (this issue), a case study of two m
 - [Integrating literacy and science within authentic real-world experiences can produce greater learning in both areas than teaching either separately](integrated-literacy-science-greater-learning-than-separate.md) — a broader claim this one bears on
 - [Teacher-scientist pairs in school citizen science are both motivated largely by educating students, with scientists showing only lesser utilitarian data-collection motives](scientists-motivated-by-educating-students-in-ccs.md) — related
 - [All nine DReaM uncertainty articulation sub-categories were identified in middle school students' citizen science participation](nine-dream-subcategories-articulated-case-study.md) — related
-- Uncertainty types across the three reasoning domains were found to interrelate in students' citizen science activity — related
 - [Data type shapes practice emphasis: first-hand data aligns with problem understanding and experiment design, second-hand data with statistical analysis and synthesis](data-type-first-hand-second-hand-practice-alignment.md) — related
 - [Students perceived CCS tasks as authentic problems whose answers teachers did not already know (52.2%) versus everyday school (8%)](ccs-tasks-authentic-teacher-no-answer.md) — related
 - [Students in an open science citizen science platform gained understanding of experimental design and research ethics but struggled with peer review and aligning methods to questions](open-science-platform-students-gain-design-ethics-struggle-peer-review.md) — related
@@ -61,7 +60,6 @@ The commentary reports, citing Aridor et al. (this issue), a case study of two m
 - [Students most strongly felt like data scientists during the open-ended final project, supporting disciplinary authenticity](final-project-felt-like-data-scientist.md) — related
 - [A culminating final project with a structured reflection script served as authentic assessment mirroring real-world data science practices](final-project-script-authentic-assessment.md) — related
 - [Working with live, real-world datasets promoted students' perception of real-world authenticity and career transferability in a high school data science curriculum](live-real-world-datasets-real-world-authenticity.md) — related
-- The MobiLAP intervention significantly increased ninth-graders' attitudes and perceptions of self as citizen scientists (Ideas about Citizen Science subscale) — related
 - [Higher-scoring students in the data collection phase envisioned more meaningful engagement between scientists and the public](cl-data-collection-phase-meaningful-public-engagement.md) — related
 - [Students who learn about scientists who got wrong answers come to see scientific answers as elusive rather than found in the back of a book](wrong-answer-scientists-teach-answers-are-elusive.md) — related
 - [Students who do not understand how elusive scientific answers are may dismiss science and see lab problems as signs of failure](answer-focus-misconceptions-about-science.md) — related
@@ -69,7 +67,6 @@ The commentary reports, citing Aridor et al. (this issue), a case study of two m
 - [The authors argue that open access to published scientific work may be insufficient to bridge the epistemological divide between scientists and the public](open-access-insufficient-for-public-engagement-with-science.md) — related
 - [Undergraduate research helps students develop professional identity and become scientists](ugr-professional-identity-development.md) — related
 - [Students accept virtual experiments for hands-on activities when the interfaces approximate real instruments, the data are genuinely messy, differences from realistic portrayal are clarified, and the tool is flagged as training](ve-acceptance-messy-data.md) — a narrower finding that bears on this claim
-- Students do not identify the focus-group topic as standard school material but see it as necessary for responsible citizenship — related
 - [Most students chose to re-analyse existing data rather than collect their own for final projects](students-reanalyse-existing-data-final-projects.md) — related
 - [Persisting challenges in teaching ML to physical scientists include access to appropriately complex datasets, teaching cross-disciplinary concepts like uncertainty estimation, and integrating ML with statistics and computational methods courses.](ml-teaching-persisting-challenges.md) — related
 - [The authors report that reviewing popular science books gave students a new perception of scientific literature and developed critical judgment](asimov-prize-student-perception-scientific-literature.md) — related
@@ -77,5 +74,4 @@ The commentary reports, citing Aridor et al. (this issue), a case study of two m
 - [Designing UDIP-4 and analyzing its data gave students real-life experience across all essential areas of an undergraduate physics curriculum plus collaboration and management skills](udip4-curriculum-experience-outcomes.md) — related
 - [Students associated authentic research with meaningful scientific contribution, engagement in authentic scientific practices, and navigating uncertainty and setbacks, though fewer explicitly identified themselves as researchers or scientists](pv-cure-authenticity-perceptions.md) — related
 - [A three-lesson project using Einstein's notes in twelfth grade reported that the authenticity of his calculations added to student motivation](einstein-notes-classroom-project-motivation.md) — related
-- Serving multiple types of player at once is a great challenge for citizen science games — related
 - [A research-intensive constructivist course can be implemented early in the curriculum with a large cohort of 300 students per year](large-cohort-early-research-course-feasibility.md) — related

@@ -46,12 +46,10 @@ Paired-samples t-test of the control group's (n = 25) pretest and posttest score
 
 ## Related Claims
 - [The CL class improved significantly from pretest to posttest while the traditional-taught class did not](cl-gain-significant-control-null.md) — possibly the same claim (merge candidate)
-- Both experimental and control groups improved significantly from pretest to posttest over the four-month period — reports the opposite
 - [The experimental group showed a statistically significant vocabulary gain from pretest to posttest under the flash card treatment](vfc-experimental-group-significant-pre-post-gain.md) — related
-- Explicit instruction alone produced no statistically significant pretest-to-posttest gain in conditional sentences (p=.18) — related
-- The control group, continuing the regular preschool program, also showed significant pretest-to-posttest vocabulary gains — reports the opposite
 - [Intensive exposure to EFL classes alone produced no statistically significant literacy gains in adult learners lacking basic literacy](intensive-exposure-alone-no-literacy-gain.md) — related
 - [Both strategies produced gains in vocabulary knowledge over the course of the treatment](both-strategies-improved-vocabulary-knowledge.md) — reports the opposite
 - [Traditional vocabulary techniques alone produced no statistically significant pretest-to-posttest gain in the control group](traditional-techniques-no-significant-gain.md) — possibly the same claim (merge candidate)
 - [The MoodleReader program produced a larger production-vocabulary effect size (0.85) than the traditional extensive reading program (0.4)](moodlereader-larger-effect-size-than-traditional-er.md) — reports the opposite
 - [Both card-game reinforcement and traditional reinforcement produced significant pretest-to-posttest score increases](both-methods-significant-gains.md) — reports the opposite
+- [Digital literacy scores increased from pretest to posttest in both the CBL-AI class and the traditional teaching class](both-conditions-gained-digital-literacy.md) — related

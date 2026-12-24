@@ -48,20 +48,12 @@ This finding is the empirical backbone of the argument for growth (or "value-add
 
 ## Related Claims
 - [Active learning narrows achievement gaps for disadvantaged and underrepresented students](active-learning-narrows-achievement-gaps.md) — another case where an instructional-design choice has a larger effect on already-disadvantaged students than on their peers
-- District achievement data showed performance dropping off substantially in the middle grades relative to national norms — related
-- Summer reading loss disproportionately widens academic gaps for low-income children — related
 - [Teacher expectation bias predicted Dutch secondary students' performance up to five years later, after controls for prior achievement, IQ and motivation, in one large correlational cohort study](teacher-expectation-effects-on-achievement.md) — related
 - [Disadvantaged students in grades 4-8 receive less effective teaching on average than other students in the same grades](disadvantaged-students-receive-less-effective-teaching.md) — related
 - [Teachers in districts with large fractions of disadvantaged students receive lower value-added ratings when student background characteristics are omitted](vam-omitting-background-lowers-disadvantaged-district-ratings.md) — related
 - [Early socioeconomic math performance gaps grow over time, producing substantial differences by fourth grade](early-math-gaps-grow-by-fourth-grade.md) — related
 - [Accurate teacher-student data links are required when high-stakes teacher evaluation decisions include student achievement growth](accurate-teacher-student-links-high-stakes-evaluation.md) — related
-- The paper examines consequences for teachers versus students of classifying and misclassifying teachers as effective or ineffective — related
 - [Learners face compounding systemic challenges: widening gaps, isolation, and shifting skill demands](systemic-challenges-gaps-isolation-shifting-skills.md) — related
-- Teachers improve faster in supportive professional environments, with gaps widening over time — related
-- Teacher effects are cumulative and long-lived: sequences of effective versus ineffective teachers produce vastly different fifth-grade math outcomes in Tennessee — related
-- In Dallas, sequences of three effective versus three ineffective teachers separated students by more than 35 percentile points in reading and 50 points in math — related
-- Low-income students are disproportionately assigned weak teachers, with cumulative achievement consequences — possibly the same claim (merge candidate)
-- Students' achievement gains depend strongly on the sequence of teachers they are assigned, with several effective teachers producing dramatic gains and two ineffective teachers producing losses students may never recover — related
 - [Highest-performing teachers moved students up 4 to 14 percentile points per school year relative to the average district teacher](highest-performing-teachers-4-to-14-percentile-gains.md) — related
 - [Students in high expectation teachers' classrooms show large achievement gains over one year, while students in low expectation classrooms show very small gains](high-expectation-teachers-large-achievement-gains.md) — related
 - [Students with high reading and math scores gained much more than low nonscience students, and knowledgeable teachers' benefits accrued disproportionately to them](high-nonscience-students-larger-gains-matthew-effect.md) — related

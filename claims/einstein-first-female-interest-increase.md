@@ -61,10 +61,10 @@ Attitudinal Likert questionnaire (AQ 1 and AQ 4) administered pre and post to 10
 - [Participants reported enhanced science-related education (68%) and excitement about the topics covered (80%)](outreach-enhanced-education-excitement.md) — related
 - [School students (N=20) at the public outreach workshop showed strong support for learning Einsteinian physics, with 100% strongly agreeing they wish they could do such experiments at school](pow-students-support-einsteinian-curriculum.md) — related
 - [A sustained five-session outreach programme stimulated self-reported interest in science among 54–64% of sixth-form participants](sustained-outreach-stimulated-interest-science.md) — related
-- Fast 30% of minor-subject students reported having had no interest in physics before beginning their studies — related
 - [Both genders showed equal interest and enthusiasm in learning science, with no gender influence observed](equal-gender-interest-lower-primary-science.md) — related
 - [Female students were less confident in their choice of major than male students before participating in informal physics programs, and this difference disappeared after participation](female-confidence-choice-major-gap-closed-by-outreach.md) — related
 - [Female students report significantly less science confidence and enjoyment and more science anxiety than male peers, and higher prior math achievement predicts better attitudes](gender-and-sat-predict-science-attitudes.md) — related
 - [Correct associations of Einstein with relativity rise from 48.6% to 90.7% post-intervention, though 62.5% of incorrect pre-responses linked him to the light-bulb or electricity](einstein-familiarity-gains-q5.md) — related
 - [The outreach programme reached over 620 students aged 10-15 through more than 25 events in two years, with initial results indicating ignited motivation for physics especially among girls](borgelt-2024-outreach-reached-620-students.md) — related
 - [Students' attention and engagement grew markedly when classical physics was questioned, and nearly all students were astonished by the experiment's outcome](student-engagement-questioning-classical-physics.md) — related
+- [Gender differences in CBL attitudes: females reported greater ability gains; male preference rose from 34.6% before to 88.5% afterwards](cbl-gender-differences-attitudes.md) — related

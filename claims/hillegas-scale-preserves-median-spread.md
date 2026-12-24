@@ -45,6 +45,3 @@ In the same forty-one-judge, twenty-five-composition experiment, Table I showed 
 
 
 ## Related Claims
-- The Hillegas Scale does not raise average interjudge correlations (average r of .48 without and .46 with the scale) — related
-- Using the Hillegas Scale reduces the range of judgments on each composition, with an average reduction of 11.5 points — possibly the same claim (merge candidate)
-- Using the Hillegas Scale reduces the standard deviations of judgments on all but two of the twenty-five compositions — related

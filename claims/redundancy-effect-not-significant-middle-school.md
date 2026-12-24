@@ -9,7 +9,7 @@ generated:
   at: 2026-10-02
 evidence_strength: moderate
 newest_evidence: 2020
-source_checked: 2026-11-05
+source_checked: 2026-12-23
 sources:
   - id: kutbay-2020
     resource: "https://eric.ed.gov/?id=EJ1255527"
@@ -33,7 +33,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r2` · `q2`
-> **Currency** · newest study 2020 · checked against its sources 2026-11-05 (automated, 2 of 2 entries) · not reviewed by a person
+> **Currency** · newest study 2020 · checked against its sources 2026-12-23 (automated, 2 of 2 entries) · not reviewed by a person
 > **Evidence quality** · No study behind this claim is a peer-reviewed article with a DOI: it rests on a source with no registered publication record (a web page, book or unpublished report). It is kept because 5 design pages cite it; treat it as a lead to check, not an established finding.
 
 <!-- title before 2026-10-14: The redundancy effect does not hold for middle school students: adding written text to spoken narration did not significantly change achievement with either abstract or concrete animation -->
@@ -65,7 +65,7 @@ Independent-sample t-test comparing spoken-text-only versus written-plus-spoken 
 > "between the mean achievement scores of the Sp-C group and of the W+Sp-C group; t (168) = .89, p = .372"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Some printed statistics disagree with each other: t(178) = .47 is given with p = .967 (it implies about .64), and t(148) = 2.49 with d = .35 (it implies about .41); no claim's direction or significance changes.
 
 ## Related Claims
 - [Abstract and concrete animation representations do not differ significantly in middle school students' electricity achievement under any of the five text-representation conditions](abstract-concrete-representation-no-difference.md) — related
@@ -83,3 +83,4 @@ Independent-sample t-test comparing spoken-text-only versus written-plus-spoken 
 - [Redundancy effect on comprehension: TP and TO conditions outperformed the TPO condition in a mobile learning experiment](redundancy-effect-comprehension-mobile-learning.md) — related
 - [Component-model pre-training improved problem-solving transfer from narrated animations in Experiments 1 and 2](pretraining-transfer-benefit-brakes-experiments-1-2.md) — related
 - [Students learning from an animation with concurrent narration outperform students learning with concurrent on-screen text on retention, transfer, and matching (Experiment 1)](narration-beats-on-screen-text-exp1.md) — related
+- [Adding redundant on-screen printed text to a tutor's spoken dialog does not significantly change learning gains](redundant-onscreen-text-spoken-tutoring-dialog-nonsignificant.md) — possibly the same claim (merge candidate)

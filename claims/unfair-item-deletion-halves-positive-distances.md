@@ -47,4 +47,3 @@ Numerical result from the real-test example (55 examinees, 40 items). The articl
 ## Related Claims
 - [Item-total correlation is insufficient for unfair-item identification because unfair items can have positive correlations and fair items negative ones](item-total-correlation-insufficient.md) — related
 - [The proposed method identifies unfair items with positive item-total correlations that the traditional method misses, supported by expert judgments](method-finds-unfair-items-positive-correlation.md) — related
-- Teaching influences which items are identified as unfair: three lecturer groups agree on items 5, 25, and 28 but differ on others — related

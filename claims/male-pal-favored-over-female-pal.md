@@ -9,7 +9,6 @@ generated:
   at: 2026-10-16
 evidence_strength: weak
 newest_evidence: 2006
-source_checked: 2026-10-20
 sources:
   - id: yanghee-kim-and-amy-l-baylor-2006
     resource: "https://doi.org/10.1007/s11423-006-0637-3"
@@ -25,7 +24,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · theoretical `r3` · `q2`
-> **Currency** · newest study 2006 · checked against its sources 2026-10-20 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2006 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Both male and female college students perceived a male PAL's persona more positively and recalled more after working with a male PAL than with a female PAL. [→ Yanghee Kim and Amy L. Baylor 2006](#yanghee-kim-and-amy-l-baylor-2006)
@@ -43,7 +42,7 @@ The review reports, citing Kim and Baylor (2005a, 2005b) and Baylor and Kim (200
 > "Both male and female college students perceived the persona of a male PAL more positively than that of a female PAL (Kim & Baylor, 2005a); recalled more after they worked with a male PAL than with a female PAL (Kim & Baylor, 2005b);"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: abstract only
 
 ## Related Claims
 
@@ -57,4 +56,4 @@ The review reports, citing Kim and Baylor (2005a, 2005b) and Baylor and Kim (200
 - [Students across all genders perceive scientific citizenship positively](scientific-citizenship-positive-across-genders.md) — related
 - [Female students showed greater improvement than male students across all categories in both studies](gender-gap-writing-fluency-gains.md) — related
 - [Quizzical participation showed no gender difference even though males outperformed females on course exams in both cohorts](no-gender-difference-quizzical-participation.md) — related
-- [Gender had no effect on recalling cultural content, while post-test understanding favored female students](gender-favoring-females-understanding-metaverse.md) — related
+- [Male and female students did not differ significantly in recalling cultural content after a metaverse experience, while female students scored higher on understanding](gender-favoring-females-understanding-metaverse.md) — related

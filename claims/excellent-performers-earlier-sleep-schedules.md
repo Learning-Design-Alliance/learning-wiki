@@ -70,7 +70,6 @@ Same t-test comparison of weekend wake-up times between performance groups. The 
 - [Average performers report higher perceived stress than Excellent performers](average-performers-higher-perceived-stress.md) — related
 - [Exam-score associations with sleep parameters are pronounced on weekdays but absent on weekends](weekday-sleep-exam-association-weekend-null.md) — related
 - [Total sleep time is significantly shorter on weekdays than weekends in both score groups, with no group difference](tst-shorter-weekdays-weekend-extension.md) — related
-- Average performers take much longer to fall asleep than Excellent performers — related
 - [High-scoring students show lower night-to-night variability (MAD) of sleep efficiency, sleep onset latency, and total sleep time](lower-mad-se-sol-tst-high-scorers.md) — related
 - [Students with higher final exam scores show significantly higher actigraphy sleep efficiency and shorter sleep onset latency than lower-scoring peers](higher-exam-scores-higher-se-shorter-sol-actigraphy.md) — related
-- Poorer school grade average correlates with smaller grey matter volume in medial brain regions within weekend wake-up and bedtime ROI masks, but not the weekday time-in-bed mask — related
+- [Improving relative standing is accompanied by concurrent increases in study investment (weekend cram-school and independent study time), motivation-related responses, review and preparation, and longer school-night sleep, while decline is marked by homework non-completion and rising messaging-app use](improving-versus-declining-concurrent-behavioural-changes.md) — related

@@ -46,14 +46,11 @@ Systematic review synthesis of eleven studies meeting inclusion criteria (data c
 
 
 ## Related Claims
-- Social sciences scores showed no significant decrease after the 2020 school closures — a narrower finding that bears on this claim
 - [Median achievement losses from spring 2020 school closures were similar for mathematics (−0.10 SD) and reading (−0.09 SD), though individual studies found subject-specific differences](covid-closures-subject-specific-effects.md) — a narrower finding that bears on this claim
 - [Younger children were more negatively affected by COVID-19 school closures than older children (−0.37 SD vs. −0.10 SD)](covid-closures-younger-students-more-affected.md) — a narrower finding that bears on this claim
 - [Remote learning implemented during the spring 2020 closures achieved effects similar to no teaching at all during summer vacation](covid-remote-learning-comparable-to-summer-loss.md) — a narrower finding that bears on this claim
-- The 2020 COVID-19 school closures caused a decrease in Flemish grade 6 school-average mathematics scores of roughly 0.19 standard deviations relative to previous cohorts — related
 - [Education leaders had little data on the impacts of school closures on learning at the time of the COVID-19 spring 2020 closures](little-data-closure-impacts-2020.md) — related
 - [Students in The Netherlands lost on average 3.16 percentile points (0.08 SD) in achievement during the 8-week COVID-19 lockdown](dutch-lockdown-learning-loss-3-percentile-points.md) — a narrower finding that bears on this claim
-- Science and French scores also decreased significantly after the 2020 school closures, by roughly 0.22-0.33 and 0.19-0.30 standard deviations respectively — related
 - [Schools reported that about 40 percent of their students experienced considerable or major academic losses since March 2020](charter-schools-reported-student-academic-losses.md) — related
 - [Low-performing students were more affected by closures in mathematics while high-performing students were more affected in reading, and low-performing students benefited more from systematic online learning](covid-closures-achieving-level-differential-effects.md) — related
 - [Achievement declines from 2019 to 2022 were larger for students in high-poverty schools than in low-poverty schools in grades 1–2](early-elementary-covid-losses-school-poverty-disparities.md) — related
@@ -64,7 +61,6 @@ Systematic review synthesis of eleven studies meeting inclusion criteria (data c
 - [Closure-duration losses are larger for boys and immigrant students: boys' overall loss equals girls' at about 40 weeks of full closures, and immigrants' equals natives' at about 25 weeks](gender-immigrant-closure-heterogeneity.md) — related
 - [PISA mathematics scores declined by an average of 12 points (14.2% of a standard deviation, about 7 months of learning) after COVID-19 school closures](pisa-math-decline-14-percent-sd-covid.md) — a narrower finding that bears on this claim
 - [Post-COVID boys showed no significant literacy or schooling-attainment loss and had 2% lower out-of-school rates](post-covid-boys-no-literacy-loss.md) — a narrower finding that bears on this claim
-- Summer math programs have a small significant positive overall effect on students' math scores (d=0.08). — related
 - [Selection into Dutch COVID-19 remediation programs was strongly linked to disadvantage, with students with extremely low test scores most likely to participate](remediation-selection-linked-to-disadvantage.md) — related
 - [Participation in Dutch COVID-19 remediation programs was associated with a statistically significant but small increase of about 0.05 SD in vulnerable students' achievement](remediation-programs-005sd-gain.md) — related
 - [COVID-19 learning losses in Dutch primary education were larger for students from disadvantaged backgrounds than for their fellow students](covid-learning-loss-unequally-distributed-disadvantaged.md) — a narrower finding that bears on this claim

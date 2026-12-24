@@ -48,7 +48,6 @@ Final block of the hierarchical linear regression (n = 89) in the cross-sectiona
 - [Academic screen use is positively associated with self-perceived academic performance, while work-related screen use is negatively associated, in the full regression model](academic-screen-use-positive-work-related-negative-aps.md) — related
 - [ADHD symptoms and depressive symptoms are the only variables remaining significantly correlated with APS after correction across all 26 comparisons](adhd-depression-survive-correction-aps.md) — related
 - [Higher PSMU independently predicts lower odds of high academic performance after confounder adjustment](psmu-independent-predictor-lower-ap-or.md) — related
-- Positive 3Q-TMD screening is more frequent among lower-performing students but is explained by oral parafunctional behavior rather than academic performance — related
 - [Screen time correlates negatively with assessment scores and depression correlates negatively with academic integrity](screen-time-depression-correlate-academic-outcomes-ghana.md) — related
 - [Depression predicts increased assessment dishonesty, amplified among students with high non-academic screen time](depression-predicts-assessment-dishonesty-screen-time-moderation.md) — related
 - [Neither ADHD symptoms alone nor combined with comorbid symptoms significantly predict first-semester GPA; only depressive symptoms show a significant independent contribution](no-adhd-comorbidity-prediction-first-semester-gpa.md) — related

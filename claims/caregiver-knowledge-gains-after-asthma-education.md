@@ -47,3 +47,4 @@ Pre/post telephone survey (n = 102) of caregivers in the APT program; reported e
 ## Related Claims
 - [Interactive asthma education for children and caregivers is associated with significantly fewer ED visits, hospitalizations, and school absences in a rural pediatric population](asthma-education-reduces-rural-healthcare-utilization.md) — related
 - [Postgraduate online students' perceived awareness, understanding and application of self-regulated learning rose from pre-test to post-test after using the ePSRL Management System, in one group with no comparison group](epsrl-increases-perceived-srl-awareness-understanding-application.md) — a broader claim this one bears on
+- [In a week-long wiki-style co-design of an asthma action plan, two-thirds of the final choices were already in place after the first day](first-day-choices-persist-week-long-wiki-codesign.md) — related

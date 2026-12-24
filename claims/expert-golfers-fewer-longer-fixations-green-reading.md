@@ -52,4 +52,8 @@ Review reports the Campbell and Moran (2014) study using a 17-inch notebook with
 - [Total number of fixation points during pressured putting did not change after quiet eye training](qe-training-no-fixation-point-change.md) — related
 - [Quiet eye training prolonged total fixation time during pressured putting](qe-training-prolongs-total-fixation-time.md) — related
 - [Experts show longer fixation durations only in ELN videos, with no overall expertise main effect](fixation-duration-expertise-video-interaction.md) — related
-- [Eye-tracking fixation patterns differed by modality during process simulation: natural-interaction users fixated the tie-dye fabric and virtual hand less long than controller users](fixation-patterns-differ-by-interaction-modality.md) — related
+- [Eye-tracking fixation patterns differed by modality during process simulation: natural-interaction users had shorter average fixations on the tie-dye fabric and virtual hand than controller users](fixation-patterns-differ-by-interaction-modality.md) — related
+- [Expert tennis players gaze longer than novices at the torso, lower limbs and racket-holding arm, while gaze time on the ball and near-court player does not differ significantly](expert-novice-aoi-gaze-differences-tennis.md) — related
+- [Expert female collegiate basketball players make fewer fixations, with a shorter total fixation duration, before a three-point shot than general and novice players](expert-basketball-fewer-fixations-shorter-durations.md) — related
+- [Experts make fewer fixations and saccades than novices overall and in rotation, but fixate longer per fixation in puncture](expert-fewer-fixations-saccades-longer-fixation.md) — related
+- [Gaze-cued shooting practice reduces the number of fixations on hoop, backboard and net, while ordinary practice shows no significant change](gaze-cued-practice-reduces-fixation-count.md) — a narrower finding that bears on this claim

@@ -42,7 +42,7 @@ Cross-sectional TPB study of dentists in Saudi Arabia, reported by the review, u
 > "intention to manage drug users was significantly associated with perceived norms and perceived control, but not with participation in continuing education"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The review gives 74% vs. 42% as implementation rates in Table 3 but as intentions in its text; the claim follows the table.
 
 ## Related Claims
 - [Health professionals' motivation to participate in CPD decreases over time, and high motivation does not always translate into higher CPD participation](sdt-motivation-declines-not-translate-participation.md) — related

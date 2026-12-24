@@ -50,9 +50,7 @@ Review article (Hassevoort, Khan, Hillman, & Cohen) on lifestyle factors, hippoc
 ## Related Claims
 - [Exercise Increases Hippocampal Volume](exercise-increases-hippocampal-volume.md) — related
 - [Hippocampal volume relates to episodic memory differently across development: adults show head/body associations, children show tail associations](developmental-dissociation-hippocampal-volume-episodic-memory.md) — related
-- Hippocampal microstructure continues maturing after early childhood: anterior hippocampus loses mass and posterior hippocampus gains mass from age 4 to 25 — related
 - [Physical well-being — exercise, sleep, and nutrition — impacts learning](physical-wellbeing-impacts-learning.md) — a broader claim this one bears on
-- The anterior hippocampus becomes functionally specialized for episodic memory around the transition to adolescence — related
 - [The authors propose aerobic fitness as a possible predictor of developmental cortical thinning and a pathway to enhanced cognition and scholastic performance](aerobic-fitness-possible-predictor-cortical-maturation-pathway.md) — related
 - [A 9-month classroom-based physical activity intervention did not affect executive functions, aerobic fitness, or body mass index in 7-year-olds](active-math-no-effect-secondary-outcomes.md) — related
 - [The authors attribute the yoga effects to physical-activity-related brain changes, while noting research on mechanisms in children is very limited](yoga-mechanism-brain-changes-hypothesis.md) — related

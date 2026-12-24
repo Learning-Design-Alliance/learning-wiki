@@ -46,7 +46,7 @@ Conclusion of two experimental studies in which Russian words were taught to col
 
 ## Related Claims
 - [Motion in pictures is of no value for teaching foreign vocabulary measured by written recall](motion-in-pictures-no-value-vocabulary.md) — related
-- [Both gesture and picture enrichment enhanced children's test performance compared with non-enriched learning, with benefits persisting up to 6 months for concrete and abstract words](enrichment-benefits-persist-six-months.md) — related
+- [Gesture enrichment enhanced children's vocabulary test performance compared with non-enriched learning for up to 6 months, and picture enrichment did not differ from gesture enrichment](enrichment-benefits-persist-six-months.md) — related
 - [Gesture-enriched learning improves 8-year-olds' L2 vocabulary translation and free recall compared with non-enriched learning, persisting up to 6 months](gesture-enrichment-l2-vocabulary-children.md) — related
 - [Pronunciation of words by a narrator or by the learner inhibits foreign vocabulary learning](pronunciation-inhibits-vocabulary-learning.md) — related
 - [Women were superior to men in learning foreign vocabulary in these studies](women-superior-foreign-vocabulary-learning.md) — related

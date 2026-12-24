@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Cooperative learning via Jigsaw and Group Investigation raised critical and creative thinking skills more than lecture in Portuguese undergraduates
-description: Cooperative learning via Jigsaw and Group Investigation raised critical and creative thinking skills more than lecture in Portuguese undergraduates
+title: "Critical and creative thinking scores rose from pre-test to post-test in Portuguese undergraduate classes taught with Jigsaw or Group Investigation, but not in a lecture class"
+description: "Critical and creative thinking scores rose from pre-test to post-test in Portuguese undergraduate classes taught with Jigsaw or Group Investigation, but not in a lecture class"
 id: cooperative-methods-raise-cct-skills-over-lecture
 status: review
 generated:
@@ -9,7 +9,6 @@ generated:
   at: 2026-12-11
 evidence_strength: moderate
 newest_evidence: 2023
-source_checked: 2026-12-22
 sources:
   - id: silva-2023
     resource: "https://doi.org/10.29333/iji.2023.16315a"
@@ -29,11 +28,11 @@ sources:
     rigour: 1
 ---
 
-# Cooperative learning via Jigsaw and Group Investigation raised critical and creative thinking skills more than lecture in Portuguese undergraduates
+# Critical and creative thinking scores rose from pre-test to post-test in Portuguese undergraduate classes taught with Jigsaw or Group Investigation, but not in a lecture class
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r1` · `q2` · `i3` large
-> **Currency** · newest study 2023 · checked against its sources 2026-12-22 (automated, 2 of 2 entries) · not reviewed by a person
+> **Currency** · newest study 2023 · not yet checked against its sources · not reviewed by a person
 > **Design limits** · Silva 2023 (2): groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-23)
 
 ## Subclaims
@@ -63,15 +62,15 @@ Cohen d effect sizes printed in Table 1 for the CCT gains: "d = 0.91 d = 1.13 d 
 > "Mean differences t(52) = 6.60. p <. 001 t(17) = 4.82. p < .001 t(34) = -1.56. p = .127 d = 0.91 d = 1.13 d = -0.26"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The Jigsaw versus Group Investigation test is printed as t(110), but the two groups hold 71 students (df 69).
 
 ## Related Claims
-- [Skill-specific CCT gains differ by method: Jigsaw raised explanation and flexibility, Group Investigation raised evaluation, synthesis and creativity, while lecture lowered creativity](skill-specific-cct-gains-jigsaw-group-investigation.md) — a narrower finding that bears on this claim
+- [From pre-test to post-test, explanation and flexibility scores rose in a Jigsaw class, evaluation, synthesis and creativity scores rose in a Group Investigation class, and flexibility and originality scores fell in a lecture class](skill-specific-cct-gains-jigsaw-group-investigation.md) — a narrower finding that bears on this claim
 - [No significant overall difference in critical and creative thinking skills between the Jigsaw and Group Investigation methods](no-cct-difference-jigsaw-group-investigation.md) — related
 - [Cooperative learning, with or without concept maps, produced significantly greater critical and creative thinking gains than lecturing over one semester in higher education](cl-greater-cct-gains-than-lecture.md) — a broader claim this one bears on
 - [Dimension-level change diverged by condition: both cooperative learning classes improved significantly in analysis, synthesis and creativity dimensions, while the lecture class improved only in analysis-a and declined significantly in creativity dimensions](dimension-level-cct-change-patterns.md) — related
-- [Only the Jigsaw method improved critical thinking dispositions, overall and across truth-seeking, open-mindedness, systematicity, self-confidence, inquisitiveness and maturity of judgment; Group Investigation improved only inquisitiveness](jigsaw-improves-ct-dispositions-group-investigation-not.md) — related
+- [Self-reported critical thinking dispositions rose from pre-test to post-test in a Jigsaw class, overall and on six of seven subscales, while a Group Investigation class rose only on inquisitiveness](jigsaw-improves-ct-dispositions-group-investigation-not.md) — related
 - [Cooperative learning with Think-Pair-Share and RoundTable was followed by larger critical thinking gains than traditional teaching in 4th graders, in a two-class quasi-experiment](tps-roundtable-cooperative-learning-critical-thinking-gains.md) — related
 - [Adding concept mapping to cooperative learning yielded no statistically significant difference in total CCT score compared with cooperative learning alone](no-total-cct-difference-cl-vs-cl-cm.md) — related
 - [Weak, non-significant correlations between critical and creative thinking skills and dispositions in both cooperative methods](weak-nonsignificant-cct-ctds-correlations.md) — related
-- [Cooperative learning produced statistically significant pre-to-post gains in overall creative writing in 6th graders, whereas traditional lecture did not](cooperative-learning-gains-creative-writing-grade6.md) — related
+- [Overall creative writing scores rose significantly from pre-test to post-test in a 6th-grade class taught with cooperative learning, while a lecture-taught class showed no significant change](cooperative-learning-gains-creative-writing-grade6.md) — related

@@ -67,12 +67,12 @@ Within-group pre-post comparison on the 20-point RCT for the same 49 experimenta
 ## Related Claims
 - [Within the explicit morphology instruction group, the pre-to-post gain ratio was above Blake's 1.2 minimum for morphological awareness (1.28) and below it for reading comprehension (1.06)](emi-effect-size-larger-for-awareness-than-comprehension.md) — related
 - [Explicit morphology instruction raises EFL secondary students' morphological awareness more than regular EFL instruction alone](emi-raises-efl-morphological-awareness.md) — related
-- Experimental and control groups were statistically equivalent on pre-test reading comprehension and morphological awareness — related
-- [Explicit instruction of four reading comprehension strategies with short stories yields higher reading comprehension post-test scores than regular syllabus instruction in EFL preparatory students](explicit-strategy-instruction-short-stories-improve-efl-reading-comprehension.md) — related
-- Experimental and control groups showed no significant pre-test difference in reading comprehension before treatment — related
+- [EFL preparatory students explicitly taught four reading comprehension strategies with short stories scored higher on a reading comprehension post-test than a non-randomised group following the regular syllabus, in a study with no pre-test](explicit-strategy-instruction-short-stories-improve-efl-reading-comprehension.md) — related
 - [Morphological awareness contributes to pseudoword reading and reading comprehension beyond phonological awareness](morphological-awareness-contributes-reading-development.md) — related
 - [Morphological Instruction Improves Vocabulary](morphological-instruction-improves-vocabulary.md) — reports the opposite
 - [Morphological instruction improves word-level literacy outcomes (decoding, spelling, vocabulary, morphological knowledge) but shows no reliable effect on reading comprehension](morphological-instruction-improves-literacy.md) — reports the opposite
 - [Explicit reading strategy instruction produced a statistically significant pre-to-post gain in reading comprehension for Ethiopian EFL university students](strategy-instruction-significant-prepost-gain-efl.md) — related
 - [The experimental group's RCT mean-score increment exceeded the control group's increment (53.26 to 59.63 versus 54.14 to 55.34)](elbrcs-larger-mean-increment-than-control.md) — related
 - [The pattern of positive-or-null associations held across research designs, with 50% of associations positive in the 29 experimental or quasi-experimental studies](association-pattern-consistent-across-research-designs.md) — related
+- [A sixth-grade class given explicit multilingual morphological instruction gained more in morphological awareness in Basque, Spanish, and English than two comparison classes, with large effect sizes](morphological-instruction-gains-across-three-languages.md) — related
+- [A class given six weeks of explicit morphological instruction did not gain significantly more in reading comprehension than comparison classes](no-significant-reading-comprehension-gains.md) — reports the opposite

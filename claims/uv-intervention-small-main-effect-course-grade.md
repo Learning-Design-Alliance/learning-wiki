@@ -56,3 +56,4 @@ Main effect of UV condition on final biology grade in the four-semester randomiz
 - [Biology course grade partially mediates the UV intervention's effects on course continuation and STEM major persistence](grades-mediate-uv-retention-effects.md) — related
 - [Utility-value intervention dosage: at least one assignment improved grades and STEM persistence, with three assignments yielding the highest grades](utility-value-dosage-stem-persistence.md) — a broader claim this one bears on
 - [A utility-value intervention in introductory biology reduced the FG-URM achievement gap by 61%](utility-value-intervention-fg-urm-gap-reduction.md) — a narrower finding that bears on this claim
+- [Students in online upper-level biology courses who write utility value essays are slightly more active on the course site than students who write course summaries](utility-value-writing-more-course-site-activity-online-upper-level-biology.md) — related

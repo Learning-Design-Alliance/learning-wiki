@@ -42,10 +42,11 @@ Discussion analysis of the pre-post quasi-experiment (n = 91) reporting that "th
 > "The observed decline in self-confidence in critical thinking (mean decrease of 2.011 points, p = 0.075), while not reaching statistical significance, represents an intriguing pattern that warrants theoretical consideration."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Table 3 cannot be right: the seven post-training subscale means sum to 256.88, not the printed total of 261.747 (the pre-training means do sum to 249.93), so the total gain would be about 6.9, not 11.813; the SDs of the changes do not match the printed confidence intervals and p values; the self-confidence interval (-3.891 to -0.131) excludes zero while p = 0.075.
 
 ## Related Claims
 - [Cognitive maturity scores rose from pre-test to post-test; this was the largest statistically significant change among the seven critical thinking dimensions after anti-involution training, in one uncontrolled pre-post study.](cognitive-maturity-largest-gain-after-ait.md) — related
 - [CTDI-CV total critical thinking disposition scores rose from pre-test to post-test among young dental healthcare professionals in one uncontrolled pre-post study of one-year anti-involution training (mean pre-post difference 11.813 ± 6.752).](ait-increased-ctdi-cv-total-score-dental-clinics.md) — related
 - [HOTS-oriented teaching improves disposition towards critical thinking subscales including truth-seeking, open-mindedness, self-confidence, and maturity](hots-teaching-improves-ct-dispositions.md) — related
 - [Students' physics self-efficacy decreases significantly over a semester of Modeling Instruction introductory physics](mi-course-physics-self-efficacy-decrease.md) — related
+- [Learners' self-rated knowledge and empathy did not rise significantly while peer ratings rose from mid- to post-course; the authors suggest learners judged themselves more critically as they saw the work's complexity](self-peer-divergence-humility.md) — related

@@ -52,6 +52,6 @@ Linear mixed model on relative monitoring accuracy found measurement point and b
 - [Practice with feedback, regardless of feedback type, improves metacognitive calibration relative to lecture, reducing overconfidence by about 13 percentage points](practice-feedback-improves-metacognitive-calibration.md) — related
 - [Feedback training did not change children's cue utilization despite repeated metacognitive experiences](feedback-training-did-not-change-cue-utilization.md) — related
 - [Monitoring discrimination and overconfidence improve with age between kindergarten and second grade](monitoring-accuracy-improves-kindergarten-to-second-grade.md) — related
-- Prolonged practice yields no evidence of improvement in discrimination for the intensity of sound — related
 - [Pretest variability was not related to success on any learning or transfer measure, contrary to theoretical expectations](pretest-variability-not-predictive-success.md) — related
-- [Metacognitive instruction improved monitoring accuracy (discrimination) on a conceptual physics test](metacognitive-instruction-monitoring-discrimination.md) — reports the opposite
+- [Metacognitive instruction reduced students' tendency to be more confident in wrong than in right answers on a conceptual physics test, but did not improve two other measures of monitoring accuracy](metacognitive-instruction-monitoring-discrimination.md) — reports the opposite
+- [Children's relative monitoring accuracy did not significantly improve with age or testing time in these abstract cognitive tasks](monitoring-accuracy-no-age-improvement-abstract-tasks.md) — related

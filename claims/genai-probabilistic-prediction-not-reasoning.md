@@ -69,8 +69,6 @@ Theoretical argument in the article's introduction framing generative AI tools l
 
 ## Related Claims
 
-- Human guidance remains essential for ethical grounding when integrating AI with situated learning, including resisting complacency toward generative AI outputs — related
-- Generative AI can help people finish tasks more quickly but does not accelerate learning itself — related
 - [Zero-shot LLM errors follow four recurring patterns: over-interpretation, failure to detect relevant information, hallucination, and failure to generate a response](llm-competency-error-patterns-four-types.md) — related
 - [Students report code understanding, debugging, and AI-limitation awareness as primary learning benefits of buggy GenAI programming tasks](student-reflections-buggy-genai-learning-benefits.md) — related
 - [Model self-confidence gauges LLM confidence in probability estimates and helps identify when machine-generated scoring outputs are trustworthy](llm-self-confidence-identifies-trustworthy-scoring-outputs.md) — related
@@ -78,4 +76,4 @@ Theoretical argument in the article's introduction framing generative AI tools l
 - [Syntactic rather than semantic processing of input is essential for correcting incomprehensible output](syntactic-processing-corrects-incomprehensible-output.md) — related
 - [Reviewed literature reports risks of overreliance, AI errors in complex tasks, and students' uncritical acceptance of AI-generated outputs](ai-math-risks-overreliance-errors-uncritical-trust.md) — related
 - [Students' ability to gauge the trustworthiness of ChatGPT's answers during physics lab work is closely linked to their prior knowledge of the underlying physics](prior-knowledge-gauging-chatgpt-answers-trustworthiness.md) — related
-- [Teachers developed conceptual awareness of generative AI's probabilistic modeling and shifted from viewing AI as a static black box](teachers-conceptual-awareness-genai-probabilistic-modeling.md) — related
+- [Interviewed teachers described a growing awareness of generative AI's probabilistic modeling and a shift from viewing AI as a static black box](teachers-conceptual-awareness-genai-probabilistic-modeling.md) — related

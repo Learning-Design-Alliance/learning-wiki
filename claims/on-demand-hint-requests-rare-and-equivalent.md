@@ -9,7 +9,7 @@ generated:
   at: 2026-10-27
 evidence_strength: moderate
 newest_evidence: 2020
-source_checked: 2026-10-27
+source_checked: 2026-12-23
 sources:
   - id: mehak-maniktala-2020
     resource: "https://arxiv.org/abs/2009.13371"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
-> **Currency** · newest study 2020 · checked against its sources 2026-10-27 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2020 · checked against its sources 2026-12-23 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` On-demand hint requests averaged less than one per problem in all conditions, with no significant main effects or interaction of Condition and Prior Proficiency. [→ Mehak Maniktala 2020](#mehak-maniktala-2020)
@@ -56,7 +56,6 @@ Null check before hypothesis testing in the 100-student study. The ART ANOVA on 
 - [Feedback on help seeking produced a lasting improvement in how deliberately students used on-demand help, even after feedback was removed](help-tutor-feedback-lasting-help-seeking-improvement.md) — related
 - [A two-feature combination of average time until skip and average time until first hint request statistically significantly describes students' accumulated perceived task-difficulty across a learning session.](log-feature-combination-significant-accumulated-difficulty.md) — related
 - [On-demand ITS features (worked-out examples, on-demand hints) show significant effects, suggesting student choice enhances learning](its-on-demand-features-significant-effects.md) — related
-- Girls made significantly fewer hint requests, fewer attempts per problem, and fewer bottom-out hint requests than boys while doing online homework — related
 - [Dialog analysis suggests dyads remediated errors collaboratively and jointly interpreted top-level hints instead of requesting bottom-out hints](dyads-remediate-errors-in-dialog.md) — related
 - [Dyads requested nearly half as many total on-demand hints as individual self-explainers while solving Andes physics problems](joint-explanation-fewer-on-demand-hints.md) — reports the opposite
 - [HNU Adaptive students received significantly more total hints than Control, with no difference in on-demand hints or overall hint justification rate](hnu-adaptive-hint-counts-and-justification.md) — related
@@ -71,3 +70,5 @@ Null check before hypothesis testing in the 100-student study. The ART ANOVA on 
 - [Boys' and girls' help-seeking rates differed by activity structure without reaching statistical significance, and the type of help requested differed by sex](sex-differences-help-seeking-rates-and-type.md) — related
 - [Student model changes can modify a tutoring system beyond problem selection, driving the creation of new problems and hint messages](student-model-changes-drive-tutor-content.md) — related
 - [Task goals increased requests for instrumental hints but did not affect requests for executive solutions](task-goal-increases-hint-requests-not-solutions.md) — related
+- [No recorded behavioral-log measure differed significantly among three agent conditions and a no-agent control](behavioral-logs-nonsignificant-across-conditions.md) — related
+- [Students credit immediate explanatory feedback, manageable difficulty steps, hints and varied input modes for enjoying algebra with an AI tutor](ai-tutor-features-students-credit-for-enjoyment-algebra.md) — related

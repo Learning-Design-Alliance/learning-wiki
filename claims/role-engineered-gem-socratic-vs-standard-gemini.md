@@ -46,7 +46,7 @@ Authors' qualitative comparison of dialogues generated with Gemini 2.5 Pro: the 
 
 
 ## Related Claims
-- [A role-engineered Gem guides students through conceptual and spatial reasoning in electromagnetic induction using pre-trained knowledge without instructor-provided Knowledge files](gem-socratic-electromagnetic-induction-reasoning.md) — related
+- [In an author-generated dialogue, a role-engineered Gem guided conceptual and spatial reasoning in electromagnetic induction without instructor-provided Knowledge files](gem-socratic-electromagnetic-induction-reasoning.md) — related
 - [A NotebookLM-based tutor configured with a Training Manual and teacher-curated sources can facilitate Socratic dialogue for conceptual physics problems](notebooklm-socratic-tutor-facilitates-dialogue.md) — related
 - [A role-engineered Gem provides multimodal feedback on hand-drawn force diagrams and enforces course-specific notational rules from a Knowledge file](gem-multimodal-force-diagram-notation-feedback.md) — related
 - [Teachers and students expect PAs to scaffold self-regulated learning by providing hints and questions rather than directly giving solutions](pa-scaffolding-hints-not-solutions.md) — related

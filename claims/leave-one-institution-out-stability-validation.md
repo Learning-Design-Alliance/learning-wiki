@@ -45,5 +45,4 @@ Sensitivity analysis testing whether main coefficients and moderated-mediation p
 
 
 ## Related Claims
-- [Pooled gamification effects remain stable when high-risk-of-bias studies are excluded and in leave-one-out and fixed-effect sensitivity analyses](gamification-sensitivity-analyses-stable-pooled-effects.md) — related
 - [Leave-one-out sensitivity analysis confirms the pooled productivity effect is robust (g = 0.24–0.38, all p < 0.05), with two studies (P002, P004) exerting disproportionate influence.](leave-one-out-productivity-robustness.md) — related

@@ -64,6 +64,8 @@ The physical environment competes directly with instruction for limited attentio
 - [Active Recess](active-recess.md) — extends the movement rationale beyond the classroom walls
 - [Activating Prior Knowledge](activating-prior-knowledge.md) — instructional moves that pair with a low-distraction environment to focus attention on content
 - [Optimize screen-reading environments with enriched presentations and physical adjustments](optimize-screen-reading-environment-enriched-presentations.md)
+- [Treat interior wood coverage as an evidence-based design parameter for educational environments supporting sustained visual attention](wood-coverage-evidence-based-design-parameter-strategy.md)
+- [Incorporate biophilic design elements—natural lighting, living plants, natural ventilation, and natural materials—into higher education classrooms](incorporate-biophilic-elements-classroom-strategy.md)
 
 ## Examples
 - **Clever Classrooms (University of Salford, HEAD project)** — studied 153 classrooms across the UK and found that "naturalness" factors (light, air quality) and "individualisation" (ownership and flexibility of the space) together accounted for meaningful variance in learning progress ([headstudy.org.uk](http://www.headstudy.org)).

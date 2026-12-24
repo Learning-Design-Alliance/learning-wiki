@@ -45,7 +45,5 @@ Analysis of CTC program-reported administrative data for 2022-23, shown in Figur
 
 
 ## Related Claims
-- TRGP-funded resident enrollment in California grew from 297 residents in 2019-20 to 428 in 2022-23, totaling 1,362 residents across 48 funded partnerships over 4 years — related
-- Alder's financial model combines grants, tuition, and LEA contributions, targeting 70–80% tuition funding by 2026–27 while keeping tuition low — related
 - [Most grant-funded residency programs have not yet broadened funding sources or adopted cost-reduction strategies beyond the one-time grant](programs-not-broadening-funding-sources.md) — related
 - [The Teacher Residency Grant Program supported nearly 1,400 funded residents through 2023, with residency programs graduating nearly 5,000 residents between 2021 and 2024, many in shortage fields and most residents people of color](trgp-supported-residents-shortage-fields.md) — related

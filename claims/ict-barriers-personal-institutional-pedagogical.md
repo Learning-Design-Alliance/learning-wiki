@@ -73,5 +73,5 @@ Same review-of-reviews synthesis, drawing on the included systematic reviews. It
 - [Infrastructure, connectivity or limited access is the most frequent barrier (45.2%) to digitally supported teacher education](infrastructure-access-main-barrier-digitally-supported-teacher-education.md) — related
 - [Technical issues (login scanning, internet connectivity, projector setup, and glitches) frustrated students and created a significant barrier to playlist implementation](technical-issues-barrier-playlist-implementation.md) — related
 - [ITS adoption is limited by instructors' lack of programming skills and high outsourcing costs](its-barriers-programming-skills-and-cost.md) — a narrower finding that bears on this claim
-- During the COVID-19 closure of educational institutions in Burkina Faso, the National Public Health School was unable to maintain teaching continuity using ICTs, suspending educational activities for approximately 2.5 months — a narrower finding that bears on this claim
-- Assisted clustering grouped the professors into three clusters strongly influenced by the pedagogical factor — related
+- [Teachers saw pedagogical potential in chatbots but reported limited technical preparedness and infrastructure barriers](teacher-readiness-barriers-chatbot-integration.md) — a narrower finding that bears on this claim
+- [MEP teacher training was irrelevant for connectivity-poor scenarios 3 and 4, so teachers self-directed their professional development](training-mismatch-rural-scenarios-teacher-self-development.md) — related

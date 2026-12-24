@@ -48,5 +48,4 @@ Multicentre cross-sectional online survey of 101 student ultrasound tutors in Ge
 - [Student tutors rate the 'How to present and explain effectively' module highest for improving their general didactic qualification (1.79±0.71)](presentation-module-highest-didactic-qualification-rating.md) — related
 - [After an OMP workshop, tutors' self-rated tutoring competence and frequency of giving feedback on what was not done well increased significantly](omp-workshop-increases-self-rated-competence.md) — related
 - [Peer-to-peer ultrasound teaching achieves learning outcomes comparable to faculty-led instruction when students have pre-existing anatomical knowledge](peer-tutors-comparable-outcomes-ultrasound.md) — related
-- Most interns desired more ultrasound training (93.8% in medical school), expected to use ultrasound in future work (71.0%) and considered it a core intern competence (73.0%) — related
 - [Most trained tutors reported no re-assessment of their clinical knowledge, and no description of such an evaluation mentioned a formal examination](no-formal-reassessment-of-tutor-clinical-knowledge.md) — related

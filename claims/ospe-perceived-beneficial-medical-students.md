@@ -48,4 +48,3 @@ Cross-sectional survey of 451 first- to fifth-year medical students at King Saud
 - [OSCE benefit correlates with career development impact score (r = 0.410) while overall OSPE benefit shows a strong correlation (r = 0.748)](osce-ospe-benefit-career-correlations.md) — related
 - [Medical students rate OSCE as beneficial for medical education and career development (mean 3.80, SD 0.39), higher than OSPE](osce-perceived-beneficial-career-development.md) — related
 - [OSPE monthly examination score correlates negatively with career development impact score (r = −0.131, P = .005)](ospe-monthly-score-negative-career-correlation.md) — related
-- Belief that OSPEs improve clinical skills correlates with OSPE and OSCE benefit scores but not with career development impact — related

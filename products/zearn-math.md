@@ -30,7 +30,6 @@ Zearn Math is a nonprofit-developed online supplemental K–8 mathematics curric
 - **Zearn professional development and coaching supports for educators and school leaders**: Zearn offers professional development through live onsite and virtual sessions that help educators launch the program and use data to identify student needs, with foundational and advanced sessions tailored to implementation goals. It also provides on-demand professional development building pedagogical content knowledge for each K-5 math unit, a library of asynchronous resources including webinars and tutorials, and optional school-based coaching to help establish strong usage routines and support data-driven implementation. No additional personnel are required to use the program. (Zearn Math evidence review (2024))
 
 ### Claims
-- An earlier pilot implementation of Zearn Math without full implementation support found no significant differences versus comparison students [-W] — (also cited [~M])
 - [Zearn Math schools significantly outperformed control schools on NWEA MAP in a large Texas RCT (effect size +0.11 overall)](../claims/zearn-rct-nwea-map-effect-011.md) [+W]
 
 ## Related Products and Programmes

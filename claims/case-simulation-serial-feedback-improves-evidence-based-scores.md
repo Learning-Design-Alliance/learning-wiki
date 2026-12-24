@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Care scores improved from the first to the second case of each pair for diabetes, OA, and asthma but not for pain
-description: Care scores improved from the first to the second case of each pair for diabetes, OA, and asthma but not for pain
+title: "Physicians scored higher on the second simulated case of a pair than the first for diabetes, OA, and asthma, but not for pain"
+description: "Physicians scored higher on the second simulated case of a pair than the first for diabetes, OA, and asthma, but not for pain"
 id: case-simulation-serial-feedback-improves-evidence-based-scores
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 2
 ---
 
-# Care scores improved from the first to the second case of each pair for diabetes, OA, and asthma but not for pain
+# Physicians scored higher on the second simulated case of a pair than the first for diabetes, OA, and asthma, but not for pain
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
@@ -37,13 +37,13 @@ Burgon T, Casebeer L, Aasen H, Valdenor C, Tamondong-Lachica D, de Belen E, Pacu
 
 `q3 · i?` · `causal · r2`
 
-US primary care physicians completed serial weekly case simulations with real-time feedback in this randomized controlled study. Providers performed "1 to 10 percentage points better in the second case compared to the first", with improvements significant for diabetes, OA, and asthma but not pain.
+US primary care physicians completed serial weekly case simulations with real-time feedback; only CME credit was randomised, so this is a before-after comparison without a no-feedback control. Providers performed "1 to 10 percentage points better in the second case compared to the first", with improvements significant for diabetes, OA, and asthma but not pain.
 
 > "we found that providers performed 1 to 10 percentage points better in the second case compared to the first. These improvements were statistically significant for patients with diabetes, OA, and asthma but not for the pain case pair."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The text gives the share finishing at least 6 rounds as '40 of 61' CME and '28 of 59' non-CME, but Table 1 has 59 CME and 61 non-CME participants, with 40 and 29.
 
 ## Related Claims
-- [Provider care variation decreased across serial cases, with a 37.0% relative standard deviation reduction in the diabetes cases](qualityiq-reduces-care-variation-diabetes.md) — related
-- [MIPS-related scoring items with baseline performance below 80% demonstrated strong, statistically significant improvements through serial measurement and feedback](mips-measures-low-baseline-improve-serial-feedback.md) — related
+- [Variation in physicians' simulated-case scores was significantly lower on the second diabetes case than the first (37.0% relative reduction), but not significantly for other case types or overall](qualityiq-reduces-care-variation-diabetes.md) — related
+- [In simulated cases with feedback, most MIPS-related items that physicians met less than 80% of the time at first were met more often in later cases, except pneumococcal vaccination](mips-measures-low-baseline-improve-serial-feedback.md) — related

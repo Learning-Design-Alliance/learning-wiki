@@ -79,11 +79,11 @@ The authors' summary of the regression model in the Discussion section: "gender 
 > "The model found shows that the factors IQ, motivational starting position (motivation in standard science/biology lessons), and participation in the intervention were significant predictors of motivation. However, gender and age were not found to be significant predictors."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The gender effect size in the Reconstruction group (d = 0.170) does not match its own t(129) = 2.108 with 62 boys and 69 girls, which gives d of about 0.37.
 
 ## Related Claims
-- [All three hands-on STEM interventions significantly increase intrinsic motivation relative to standard science/biology lessons](all-three-stem-interventions-raise-intrinsic-motivation.md) — related
-- [Design-based cross-domain STEM lessons produce significantly higher intrinsic motivation than reconstruction-based and biology-only lessons in lower secondary pupils](design-group-higher-intrinsic-motivation-than-reconstruction-biology.md) — related
+- [Pupils reported higher intrinsic motivation for each of three hands-on STEM units than for their standard science/biology lessons](all-three-stem-interventions-raise-intrinsic-motivation.md) — related
+- [Lower secondary pupils in design-based cross-domain STEM lessons reported higher intrinsic motivation than pupils in reconstruction-based or biology-only lessons](design-group-higher-intrinsic-motivation-than-reconstruction-biology.md) — related
 - [Gender, GPA, and prior online-learning experience jointly predict PNS and amotivation; intrinsic motivation is predicted by GPA and prior experience only](mlr-predictors-pns-motivation.md) — related
 - [Cooperative program enrollment and specific professional interest remain significant independent predictors of academic motivation in multiple linear regression](mlr-cooperative-interest-predict-sdi.md) — related
 - [Age, gender, job position, and hospital type did not significantly predict nurses' warfarin-related knowledge scores](demographics-not-significant-warfarin-knowledge-predictors.md) — related

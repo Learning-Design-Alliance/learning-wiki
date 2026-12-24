@@ -49,3 +49,4 @@ Interpretive reading of the successive cross-sectional networks (Figs. 5–6) us
 - [Network connectivity rose across four weeks in 3D VR co-creation while 2D digital co-creation connectivity declined after week 2](vr-network-connectivity-rises-2d-declines.md) — related
 - [Nearly all 3D VR co-creators brokered contacts across the network while many 2D digital co-creators showed no betweenness](vr-cocreators-brokerage-betweenness.md) — related
 - [3D VR co-creators relied on lower-level knowledge co-construction strategies and never targeted the highest IAM strategy, while 2D co-creators quickly reached it](vr-cocreation-lower-level-cognitive-strategies.md) — related
+- [The General LLM condition showed repeated questioning of the LLM, a prominent EX → TE return pattern, and the lowest social-presence densities](general-llm-repeated-questioning-weak-peer-connections.md) — related

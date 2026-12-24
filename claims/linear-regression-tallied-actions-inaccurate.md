@@ -47,4 +47,3 @@ Preliminary test shown in Figure 3 comparing actual and predicted final net ener
 ## Related Claims
 - [Logistic regression on the first 60% of a student's design action sequence predicts zero-net-energy design success with greater than 60% accuracy](early-design-action-sequences-predict-cad-success.md) — related
 - [Logistic regression on tallied design action counts predicts success with accuracy consistently above 50% and mostly above 65%](logistic-tallied-counts-above-chance.md) — related
-- A final net energy range of -10,000 to +10,000 kWh was adopted as the criterion for a successful zero net energy design — related

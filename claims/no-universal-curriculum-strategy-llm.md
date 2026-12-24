@@ -45,6 +45,5 @@ Controlled post-training experiments on Gemma3-4B, Mistral-7B, and Llama3.1-8B a
 
 
 ## Related Claims
-- Curriculum direction systematically shifts model internal states: forward CL yields more cautious internal states than reverse CL for perplexity and logit-gap metrics — related
 - [Reverse curricula on decision variability outperform forward curricula in most settings, with the gap narrowing on harder benchmarks](decision-variability-reverse-wins-most-settings.md) — reports the opposite
 - [In metric-tiered training, the most effective difficulty tier depends on task difficulty: high-entropy tiers help easier tasks, low-entropy tiers help harder ones](metric-tier-effects-depend-task-difficulty.md) — related

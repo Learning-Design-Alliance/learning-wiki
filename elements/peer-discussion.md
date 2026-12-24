@@ -27,7 +27,7 @@ sources:
 # Peer Discussion
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 3 claims (1 for, 2 mixed) · 6 studies (2 quant-synthesis, 2 associational, 1 causal, 1 theoretical), `q2`–`q4` · 1 of 6 report an effect size · 2 claims rest on one study
+> **Evidence** · 2 claims (1 for, 1 mixed) · 5 studies (2 quant-synthesis, 2 associational, 1 causal), `q2`–`q4` · 1 of 5 report an effect size · 1 claim rests on one study
 
 ## Description
 Peer discussion places learners in structured conversation with classmates to articulate, defend, and revise their understanding of ideas. It converts passive reception into generative processing: learners must externalize reasoning, encounter alternative interpretations, and resolve discrepancies between their thinking and others'.
@@ -67,7 +67,6 @@ Peer discussion improves conceptual understanding because verbalizing reasoning 
 
 ### Claims
 <!-- Claims bearing on this element, each a link to a claim page followed by its evidence tag, e.g. [+M] -->
-- [Pilot students reported the conversational format forced explanation of reasoning, with a majority agreeing it combats rote memorization](../claims/socratic-test-pilot-beyond-recall.md) [~W]
 - [Peers identify middle- and upper-class classmates more often than working-class classmates as frequent contributors, but not as lengthy contributors](../claims/peers-identify-class-differences-in-contribution-frequency-only.md) [~W]
 
 ## Related Elements

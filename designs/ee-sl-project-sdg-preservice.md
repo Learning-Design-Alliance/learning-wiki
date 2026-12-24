@@ -17,7 +17,7 @@ sources:
 # Service-learning project in the Environmental Education subject contextualized in the SDGs
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 2 claims (2 for) · 1 study (1 causal), `q2` · 1 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q2` · 1 of 1 report an effect size · 1 claim rests on one study
 
 ## Description
 A service-learning project in the fourth-year Environmental Education subject of a Primary Education Degree, in which preservice teacher teams designed SDG-contextualized learning scenarios and implemented them in educational centres and associations. The article states that "eight working groups were organized, made up of four or five students, in charge of designing a learning scenario" related to selected environmental SDGs, developed over five two-hour sessions with continuous teacher feedback and a final implementation session.
@@ -41,7 +41,6 @@ A service-learning project in the fourth-year Environmental Education subject of
 
 ### Claims
 - [Sl Project Improves Asd All Dimensions](../claims/sl-project-improves-asd-all-dimensions.md) [+M]
-- [Sl Project Rubric Favorable All Items](../claims/sl-project-rubric-favorable-all-items.md) [+M]
 
 ## Sequence
 <!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->

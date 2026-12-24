@@ -66,9 +66,9 @@ Same exploratory coding of free-text detection reasoning. The article reports hi
 
 ## Related Claims
 - [Training improved discrimination sensitivity (d′) with only a small, non-significant criterion shift toward labeling images as AI-generated](training-improves-discrimination-sensitivity-not-response-bias.md) — related
-- Word-frequency changes in reflections suggest a shift away from given-information-based strategies — related
 - [A 30-minute generative AI literacy training increased intelligence analysts' overall accuracy at distinguishing real from AI-generated images by 9 percentage points](brief-generative-ai-literacy-training-raises-analyst-image-discrimination-accuracy.md) — a broader claim this one bears on
 - [Training shows small trends toward better conflict detection on bat-and-ball and base-rate tasks but the opposite trend on the conjunction fallacy task](conflict-detection-trends-task-specific.md) — related
 - [After the AST1000F course, students' free associations with 'astronomy' shifted toward more technical concepts taught in the course](free-association-shift-toward-technical-astronomy-concepts.md) — related
 - [Prior AI usage frequency and general attitudes toward AI do not predict AI-text detection accuracy](ai-usage-attitudes-null-detection.md) — related
 - [Without feedback, participants rely on stereotyped stylistic assumptions about AI texts (static, prepared, cohesive, polythematic); feedback weakens these cues](stylistic-stereotype-cues-no-feedback.md) — related
+- [After the program, students shifted from nonspecific motivation to more concrete images of what they learned from an international perspective](concrete-international-perspective-shift-scct.md) — related

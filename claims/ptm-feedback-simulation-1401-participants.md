@@ -67,6 +67,5 @@ Cluster-level results from the PT46 learning-guide generation. Approachable ques
 - [LDA topic modelling of 6,087 written student feedback responses yields six SET-related topics](lda-six-topics-from-student-feedback.md) — related
 - [LDA topics capture unique information not covered by Likert-scale SET questions](lda-topics-unique-information-beyond-likert.md) — related
 - [Topic modelling yielded 16 topics dominated by four: AI in Education & Pedagogy (39.43%), Applied ML & Data Science (21.33%), AI Ethics Risk & Governance (20.83%), and ChatGPT for Teaching, Writing & Coding (7.13%)](four-dominant-bertopic-topics-aied-twitter.md) — related
-- LDA topic modeling of HI/HIM AI policy documents identifies four dominant themes: academic integrity, generative AI use, AI in research, and ChatGPT engagement — related
 - [ChatGPT 4.0-extracted MeSH terms from PTM questions largely match the NLM MeSH thesaurus and are judged content-related in manual checks](chatgpt-mesh-extraction-high-thesaurus-match.md) — related
 - [The number of feedback topics generated per student was significantly higher in standard groups than large groups on the first and second tests](feedback-topics-higher-standard-groups.md) — related

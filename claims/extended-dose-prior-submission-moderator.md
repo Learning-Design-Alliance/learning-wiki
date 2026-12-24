@@ -47,7 +47,6 @@ Simple-effects moderator analysis from adjusted multivariable models in the rand
 
 ## Related Claims
 - [Extended coaching duration did not significantly improve faculty award outcomes after covariate adjustment, despite positive unadjusted associations](extended-coaching-duration-null-after-adjustment.md) — reports the opposite
-- Faculty success rates in the coaching program exceeded national NIH benchmarks for R01-equivalent and K awards — related
 - [Structured scientific advisor engagement, but not extended coaching dose, doubled faculty success odds among submitters of national proposals](structured-sa-engagement-faculty-success-rates.md) — reports the opposite
 - [Structured scientific advisor engagement benefited URM faculty substantially more than non-URM faculty for R01-like awards and success rates](structured-sa-urm-moderator.md) — related
 - [Grant submission rates did not differ by coaching arm, and were higher for faculty (73%) than postdocs (58%)](submission-rates-no-arm-differences.md) — related

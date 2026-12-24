@@ -47,16 +47,11 @@ Single-factor repeated-measures ANOVA for the 32 experimental-group students; me
 ## Related Claims
 - [Within the experimental group, POESPBEE produced significant gains in attitudes and behaviors that were maintained at follow-up, with large within-group effect sizes](poespbee-within-group-gains-maintained-followup.md) — related
 - [In-service nutrition professional development significantly increases health teachers' nutrition self-efficacy relative to controls](inservice-training-increases-nutrition-teaching-self-efficacy.md) — related
-- Post-test mathematics self-efficacy scores differed significantly between the experimental and control groups, in favour of the concept-cartoon group — related
 - [TPACK-based education applications raise prospective science teachers' self-efficacy belief levels toward science education more than the current curriculum after a 14-week course](tpack-applications-raise-prospective-teacher-science-self-efficacy.md) — related
 - [Within the experimental group, attitudes rose significantly from pretest to posttest and monitoring test, and the gain held between posttest and monitoring test](experimental-group-within-group-attitude-increase.md) — possibly the same claim (merge candidate)
 - [Writing self-efficacy increased significantly in both the Facebook experimental group and the control group](writing-self-efficacy-increased-both-groups.md) — a broader claim this one bears on
-- Both Blended and Behavioral professional development training significantly increased teachers' knowledge, self-efficacy, and self-reported use of instructional methods compared with a no-training control — a broader claim this one bears on
-- The experimental group showed a significant pretest-to-posttest gain in writing scores — related
-- In the experimental group, agreement with having no interest in physical education decreased significantly from pretest to posttest. — related
 - [SRL-based activities reduce lack of self-directedness among teacher candidates](lack-of-self-directedness-decreased.md) — related
 - [Feasibility study found that teachers' self-rated self-efficacy rose from pre-test to post-test after WHS, in one uncontrolled pre-post study](whs-feasibility-self-efficacy-increase.md) — related
-- Science concept gains from keyword strategy instruction are retained six weeks after instruction ends — related
 - [Teachers using We Have Skills! show greater improvement in self-efficacy than control teachers](whs-teacher-self-efficacy-improvement.md) — related
 - [Clinical self-efficacy improves within all training groups but shows no significant between-group differences](clinical-self-efficacy-improves-within-all-groups-no-between-group-difference.md) — related
 - [Puzzle-based teaching increases academic self-efficacy in nursing students](puzzle-teaching-increases-academic-self-efficacy.md) — related
@@ -74,3 +69,5 @@ Single-factor repeated-measures ANOVA for the 32 experimental-group students; me
 - [The EmpowerTeach program significantly improved all six teacher self-efficacy factors in the experimental group compared to the control group](empowerteach-improves-teacher-self-efficacy-factors.md) — related
 - [Self-rated self-achievement scores did not differ significantly between post-test and two-week follow-up in the experimental group](self-achievement-sustained-two-week-follow-up.md) — related
 - [Exposure knowledge, self-efficacy, and beliefs showed no significant change from post-experiential to 1-month follow-up in both delivery conditions](setvr-gains-maintained-one-month-followup.md) — related
+- [Within the experimental group, life skills and TechCheck-K scores did not change significantly between posttest and a three-week follow-up; the article states this does not constitute evidence of sustained effects](seep-three-week-follow-up-null.md) — related
+- [A 16-week school SEL programme in rural China shows no significant difference from a comparison school in self-reported self-efficacy change](rural-china-sel-program-no-self-efficacy-difference.md) — related

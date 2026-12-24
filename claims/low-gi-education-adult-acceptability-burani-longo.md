@@ -46,5 +46,4 @@ The review reports, citing Burani and Longo (2006), an assessment of low-GI MNT 
 
 ## Related Claims
 - [Translating GI jargon into audience-appropriate phraseology makes the concept no harder to teach than standard nutrition therapy concepts](gi-terminology-translation-audience-appropriate.md) — related
-- Children at a diabetes camp rated low-GI foods comparably to standard foods at dinner and snacks but lower at breakfast and lunch — related
 - [Interventions improving healthcare professionals' own personal health habits led to healthier lifestyles and greater counselling confidence](personal-health-habits-nutrition-counselling.md) — related

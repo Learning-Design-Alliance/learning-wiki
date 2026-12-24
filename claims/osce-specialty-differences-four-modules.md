@@ -47,4 +47,5 @@ One-way ANOVA across three majors (clinical medicine, anesthesiology, medical im
 ## Related Claims
 - [Students perform weakest on auxiliary examination analysis and case analysis and strongest on history taking and basic operations in the OSCE](osce-module-strengths-weaknesses-profile.md) — related
 - [Female medical students score significantly higher than male students on OSCE modules and total score except auxiliary examination analysis](female-osce-outperformance-except-auxiliary-examination.md) — related
-- [No significant differences between anesthesiology and emergency medicine residents on any outcome measure, suggesting generalizability across specialties](no-specialty-differences-retention-outcomes.md) — reports the opposite
+- [No significant differences were found between anesthesiology and emergency medicine residents in cricothyroidotomy success rates, performance times, retention indices or self-confidence](no-specialty-differences-retention-outcomes.md) — reports the opposite
+- [Nanshan (organ system-based curriculum) students scored significantly higher than traditional clinical medicine students on the OSCE Medical History Collection and Physical Examination modules](osbc-nanshan-higher-osce-history-physical-exam.md) — related

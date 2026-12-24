@@ -64,6 +64,4 @@ From the same teacher feedback collection: "There are 60% of the teachers expres
 
 
 ## Related Claims
-- Most integrated-course participants reported the format maximized learning time, inspired interest, enhanced understanding of key concepts, and allotted theory-practice time appropriately — related
 - [80.2% of hybrid BOPPPS trainees reported high study pressure, which the authors list as a limitation](boppps-gyn-high-study-pressure.md) — related
-- Students and teachers expressed predominantly positive opinions about the guides and activities, with time pressure the main teacher criticism — related

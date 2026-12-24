@@ -48,3 +48,4 @@ Component-level analysis of RCT gains (Supplementary Table S2; Fig. 4). Componen
 ## Related Claims
 - [All four instructional approaches, including a two-sentence reminder, produced durable learning-oriented prompting gains that persisted six weeks later](brief-instruction-durable-prompting-gains.md) — a broader claim this one bears on
 - [Little reliable moderation by learner characteristics, with one exploratory gender interaction favoring women and non-binary students under constructive instruction](moderation-gender-interaction-exploratory.md) — related
+- [Component-level prompting gains were selective: the brief reminder concentrated on guardrails and tutoring protocol, while instructed conditions most improved rarely-specified components](component-level-prompting-gains-selective.md) — possibly the same claim (merge candidate)

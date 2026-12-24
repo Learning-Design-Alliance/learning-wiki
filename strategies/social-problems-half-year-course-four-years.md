@@ -48,4 +48,4 @@ The author recommends that high school students 'would take the keenest sort of 
 -
 
 ## Key Sources
-- Cook, W. A. (1913). The problem of sex education. The Journal of Educational Psychology, 4(5), 253-260. https://www.google.com/search?q=%22The+problem+of+sex+education%22+Cook+1913
+- Cook, W. A. (1913). The problem of sex education. The Journal of Educational Psychology, 4(5), 253-260. [doi:10.1037/h0072229](https://doi.org/10.1037/h0072229)

@@ -72,3 +72,5 @@ Linear mixed model analysis of self-reported BMI in the RCT (n = 1347). BMI decl
 - [Efficacy of both versions versus generic nutrition information will be tested in a registered three-group randomized controlled trial with four measurements](three-group-rct-nutrition-tailoring-protocol.md) — related
 - [A meta-analysis of RCTs of interactive computer-based dietary interventions found a non-statistically significant weighted mean difference in BMI favouring e-learning devices](meta-analysis-non-significant-bmi-effect-e-lds.md) — related
 - [Computer-tailored interventions show significant effects for each of the four targeted behaviors, with dietary fat reduction largest (g = 0.22) and mammography screening smallest (g = 0.13)](tailored-effects-by-behavior-diet-fat-largest.md) — related
+- [Naji Iriano produces no significant change in BMI relative to control across the trial's three time points](naji-iriano-no-bmi-change.md) — related
+- [Self-control self-perception decreases significantly after PBL participation, with a moderate effect size, as an exploratory finding](self-control-significant-decrease-pbl.md) — related

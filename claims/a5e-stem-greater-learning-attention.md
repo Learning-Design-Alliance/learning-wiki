@@ -1,7 +1,7 @@
 ---
 type: claim
-title: A-5E-STEM teaching produced greater learning attention than 5E-STEM, which exceeded conventional didactic methods
-description: A-5E-STEM teaching produced greater learning attention than 5E-STEM, which exceeded conventional didactic methods
+title: "A class taught with A-5E-STEM reported greater learning attention than a 5E-STEM class, which reported more than a conventional didactic class"
+description: "A class taught with A-5E-STEM reported greater learning attention than a 5E-STEM class, which reported more than a conventional didactic class"
 id: a5e-stem-greater-learning-attention
 status: review
 generated:
@@ -9,7 +9,6 @@ generated:
   at: 2026-12-11
 evidence_strength: moderate
 newest_evidence: 2023
-source_checked: 2026-12-22
 sources:
   - id: vu-thi-ha-2023
     resource: "https://doi.org/10.3390/educsci13030247"
@@ -29,16 +28,16 @@ sources:
     rigour: 1
 ---
 
-# A-5E-STEM teaching produced greater learning attention than 5E-STEM, which exceeded conventional didactic methods
+# A class taught with A-5E-STEM reported greater learning attention than a 5E-STEM class, which reported more than a conventional didactic class
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r1` · `q2`
-> **Currency** · newest study 2023 · checked against its sources 2026-12-22 (automated, 2 of 2 entries) · not reviewed by a person
+> **Currency** · newest study 2023 · not yet checked against its sources · not reviewed by a person
 > **Design limits** · Vu Thi Ha 2023: groups were assigned but students were analysed as independent · Vu Thi Ha 2023 (2): groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-11)
 
 ## Subclaims
-`q2 i?` 5E-STEM significantly increased learning attention means over conventional didactic teaching. [→ Vu Thi Ha 2023](#vu-thi-ha-2023)
-`q2 i?` A-5E-STEM further increased learning attention means over 5E-STEM. [→ Vu Thi Ha 2023 (2)](#vu-thi-ha-2023-2)
+`q2 i?` The 5E-STEM class reported a significantly higher learning attention mean than the conventional didactic class. [→ Vu Thi Ha 2023](#vu-thi-ha-2023)
+`q2 i?` The A-5E-STEM class reported a higher learning attention mean still than the 5E-STEM class. [→ Vu Thi Ha 2023 (2)](#vu-thi-ha-2023-2)
 
 ## Evidence
 
@@ -66,8 +65,8 @@ LSD post-hoc comparison of learning attention between the A-5E-STEM class (6A3) 
 
 
 ## Related Claims
-- [Teaching science using the A-5E-STEM model yielded higher learning achievements than 5E-STEM and conventional didactic methods](a5e-stem-greater-achievement-than-5e-stem-and-didactic.md) — related
+- [A sixth-grade class taught with the A-5E-STEM model scored higher on a science unit posttest than classes taught with 5E-STEM or conventional didactic methods](a5e-stem-greater-achievement-than-5e-stem-and-didactic.md) — related
 - [A class taught with A-5E-STEM reported greater learning interest than classes taught with 5E-STEM and conventional didactic methods across cognitive attention, learning emotion, and thinking activity](a5e-stem-greater-learning-interest.md) — related
 - [Students taught with A-5E-STEM rated their higher-order thinking (collaboration tendency, critical thinking awareness, problem-solving tendency) higher than students taught with 5E-STEM or conventional didactic methods](a5e-stem-greater-higher-order-thinking-skills.md) — related
-- [A-5E-STEM raised learning relevance, confidence, and satisfaction, whereas 5E-STEM did not differ from conventional didactic methods](a5e-stem-relevance-confidence-satisfaction-5e-stem-null.md) — related
+- [A class taught with A-5E-STEM reported greater learning relevance, confidence and satisfaction than 5E-STEM and conventional didactic classes, which did not differ from each other](a5e-stem-relevance-confidence-satisfaction-5e-stem-null.md) — related
 - [The neurocognitive-based model (5P) produced significantly better attention accuracy than the conventional model (5E) in Grade 9 students](5p-model-improves-attention-accuracy.md) — related

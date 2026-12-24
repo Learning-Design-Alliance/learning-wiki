@@ -67,3 +67,4 @@ A baseline balance test on the high and low expectation groups (all variables p 
 - [Teacher expectations correlated positively with academic performance (r = 0.28) and weakly with creativity (r = 0.16)](teacher-expectations-latent-correlations-achievement-creativity.md) — related
 - [Peer relationships are directly and positively associated with academic achievement among junior high school students](peer-relationships-direct-positive-academic-achievement.md) — related
 - [Learning motivation partially mediates the association between peer relationships and academic achievement](learning-motivation-partial-mediation-peer-achievement.md) — related
+- [Interventions that raise teachers' academic expectations have a small average positive effect on student achievement, with inconsistent results across studies](teacher-expectation-interventions-student-achievement-synthesis.md) — related

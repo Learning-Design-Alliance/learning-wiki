@@ -65,7 +65,6 @@ The authors' own effect-size statement about the MANCOVA results in Table 4: the
 
 ## Related Claims
 - [The Montessori-approach advantage over conventional teaching was statistically significant at all three levels of learning: knowledge and understanding (η² = .692), application (η² = .514), and reasoning (η² = .703).](montessori-gains-all-three-knowledge-levels.md) — a narrower finding that bears on this claim
-- Before the intervention, the experimental and control groups were not equivalent in science achievement, differing significantly on the whole test and on the application level. — related
 - [TAIA produced higher adjusted post-test scientific achievement than worksheet-supported inquiry, controlling for pre-test and ICT competency](taia-higher-posttest-achievement-rural.md) — related
 - [Learning cycle approach-based science teaching produced higher academic achievement post-test scores than teacher-centered teaching in 4th-grade students](learning-cycle-higher-achievement-posttest.md) — related
 - [The context-based instructional design produced higher post-test cognitive achievement than the existing curriculum when prior readiness was controlled](context-based-ecosystem-design-higher-achievement.md) — related

@@ -51,7 +51,6 @@ Inductive thematic analysis of open-ended responses from all 149 students, coded
 - [Thematic analysis of students' open-ended responses identified four themes about the blended course experience, including that LXD enhanced engagement and that the teacher's use of multiple solution strategies had pedagogical value](qualitative-four-themes-blended-lxd.md) — related
 - [OLM students reported self-paced viewing as beneficial for retention and motivation, and studied longer than the scheduled lecture time](olm-self-paced-benefits-and-study-time.md) — related
 - [Remote flipped classrooms give pharmacy students time flexibility to engage with recorded lectures and revisit content at their convenience](remote-flipped-flexibility-recorded-lectures.md) — related
-- Students perceived advantages of e-learning for quality of educational life, including flexibility, economic savings, time savings and improved didactic continuity through recorded content — related
 - [Students most valued interaction with peers and educators and flexibility of digital resources, while long seminars and preparation load were the most common complaints](flipped-classroom-positive-negative-factors-physiotherapy.md) — related
 - [Participants' qualitative perceptions of blended learning airway management training were mostly positive, with flexibility and re-playability cited as advantages](qualitative-perceptions-of-bl-mostly-positive.md) — related
 - [Students valued the blended design mainly for flexibility of place and time and for affordability, participating without disrupting daily work](blended-flexibility-and-affordability-benefits.md) — related
@@ -62,3 +61,4 @@ Inductive thematic analysis of open-ended responses from all 149 students, coded
 - [Learners appreciated pace control and topic repetition in a technology-enhanced language learning program](pace-flexibility-appreciated-language-learning-study.md) — related
 - [Students most often cited time management among the flipped classroom's effects on their self-directed learning readiness](sdlr-qualitative-themes-time-management-f41.md) — related
 - [Students and teachers hold positive views on flipped learning](flipped-learning-positive-views.md) — related
+- [Students perceived the hybrid modality as an active pedagogical component that supported learning continuity while demanding greater self-regulation](students-perceive-hybrid-modality-active-component.md) — related

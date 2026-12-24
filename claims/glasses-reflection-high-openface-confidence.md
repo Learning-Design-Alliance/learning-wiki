@@ -48,3 +48,4 @@ Demonstration with example webcam frames of users with and without glasses (Figu
 ## Related Claims
 - [LIME analysis shows the latent features mainly encode information from eye and mouth areas of the face](lime-eye-mouth-areas-in-latent-features.md) — related
 - [Webcam-based gaze features moderately correlate with eye-tracker-based features and can model user engagement and comprehension with similar accuracy](webcam-et-correlates-with-tracker-features.md) — related
+- [Sub-pixel dark-pupil eye tracking with canthus normalisation reduces head-still webcam gaze error from 184.6px (6.26°) with default WebGazer to 41.8px (1.42°) under GazeLearn-UI, remaining 47.6px (1.61°) in low light](gazelearn-ui-gaze-rmse-improvement-webgazer.md) — related

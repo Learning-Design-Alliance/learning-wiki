@@ -50,6 +50,8 @@ Based on the finding that students with different competence levels and risk per
 - [Differentiate AI-integration support by learner profile rather than applying a uniform approach](profile-differentiated-ai-integration-strategies.md)
 - [Integrate text-based GenAI into science curricula while reserving visual and video GenAI for creative, exploratory contexts](modality-matched-genai-integration-strategy.md)
 - [Design GenAI-integrated tasks that cast the tool as an object of critique rather than a solution generator](genai-as-critique-object-task-design.md)
+- [Developmentally differentiated integration of AI tools across grade levels](developmentally-differentiated-ai-integration.md)
+- [Studio strategies for AI-era art and design education: human problem-finding, process annotations, and blind and labelled critiques](studio-ai-strategies-problem-finding-annotations-critiques.md)
 
 ## Examples
 -

@@ -64,5 +64,4 @@ Review's descriptive coding of TPD quality features across the 10 studies with T
 
 
 ## Related Claims
-- [Most included ILS&T interventions were multidisciplinary, used guided inquiry or design, and lasted 20-50 hours](ilst-intervention-characteristics-descriptives.md) — related
 - [The review concludes that interventions with higher integration levels, short duration, and teacher professional development produce higher effect sizes](ilst-moderators-integration-duration-tpd.md) — related

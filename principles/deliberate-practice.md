@@ -23,7 +23,7 @@ sources:
 # Deliberate Practice
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 25 claims (17 for, 8 mixed) · 40 studies (14 quant-synthesis, 9 causal, 8 review, 6 theoretical, 2 associational, 1 design), `q1`–`q4` · 11 of 40 report an effect size · 16 claims rest on one study
+> **Evidence** · 24 claims (16 for, 8 mixed) · 40 studies (14 quant-synthesis, 9 causal, 8 review, 6 theoretical, 2 associational, 1 design), `q1`–`q4` · 11 of 40 report an effect size · 15 claims rest on one study
 
 ## Conditional relationship
 
@@ -69,7 +69,7 @@ The three facts that most change the decision:
 | Setting is `online-self-paced`, no coach present | Give items with automatic checking or a worked answer to compare; have the learner score against annotated exemplars and keep an error log; require one whole-task submission per session reviewed by a person or a rubric-based check | [Self-regulated learning models treat self-monitoring as a core process through which learners notice gaps and adjust strategy](../claims/self-monitoring-improves-self-regulation.md) [+M] (reviews; untested within deliberate practice or online) |
 | `classroom` with one teacher and a large group | Work on the component most of the class misses; pairs score each other's attempts on that one rubric line; the teacher scans every whole-task attempt at the end and gives whole-class feedback on the commonest error | untested proposal |
 | Time is one session only | One component, three rounds of three to five attempts, then a scored whole-task attempt; report the change against the baseline as immediate only, not as retained | untested proposal |
-| Stakes are high (licensing or certification exam) | Choose components from an item analysis of practice exams, practice in the exam's format with feedback on each item, and run timed whole exams at intervals | [Deliberate practice interventions produce higher real estate licensing exam pass rates](../claims/deliberate-practice-raises-licensing-pass-rate.md) [+W] (one dissertation, two self-selected groups, no effect size) |
+| Stakes are high (licensing or certification exam) | Choose components from an item analysis of practice exams, practice in the exam's format with feedback on each item, and run timed whole exams at intervals | [Real estate students who chose a deliberate-practice review course passed a sample licensing exam more often than those who chose the usual lecture review (71% vs 50%)](../claims/deliberate-practice-raises-licensing-pass-rate.md) [+W] (one dissertation, two self-selected groups, no effect size) |
 | Learners are giving up, or the practice feels punitive | Shorten sessions, lower the step to the next standard, show the log of attempts that met it, and let the learner choose which component to work on next | untested; a practitioner assertion that over-challenge with too little support leads to giving up ([Imbalanced challenge and support causes novice library learners to give up or remain dependent](../claims/challenge-support-imbalance-effects-novice-learners.md) [~W], no data) |
 | Feedback is mostly praise, grades or comparison with others | Replace it with feedback about the attempt against the standard and the change to make next | [Feedback improves learning by a medium amount on average, but its effect varies widely with the information it carries, and a substantial share of feedback effects are negative](../claims/feedback-improves-learning.md) [~S] (more than a third of feedback interventions reduced performance, more so when they drew attention to the self; work and laboratory as well as education) |
 
@@ -115,8 +115,7 @@ Learners, tasks and outcomes differ across these claims (health professionals on
 <!-- Added 2026-10-05: claims this page cited before the rewrite and are not used above, and other deliberate-practice claims found when it was rewritten. Each marker is capped by the claim's recorded evidence (strength_cap). Re-read 2026-10-15: the claims that bear on the model were worked in above; the two left here do not. -->
 Re-read against the model on 2026-10-15; these two do not bear on its relationship, a step or a situation row.
 
-- [Students in a deliberate practice group reported satisfaction with the learning process on a survey given only to that group](../claims/deliberate-practice-increases-student-satisfaction.md) [+W] — the same dissertation as the licensing claim; self-reported satisfaction, and the claim page is unclear whether the traditional group was surveyed at all. Too thin to bear on whether learners sustain the effort the design asks for.
-- [Deliberate practice can expand short-term memory capacity beyond the conventional seven-item limit](../claims/deliberate-practice-expands-memory-capacity.md) [+W] — a second-hand report, in the same dissertation, of the digit-span training studies; one entry at `q1`. Shows that specific practice can change a capacity thought fixed; not a design finding.
+- [A dissertation retells Ericsson's digit-recall experiment, in which deliberate practice let a subject recall far more than seven digits](../claims/deliberate-practice-expands-memory-capacity.md) [+W] — a second-hand report, in the same dissertation, of the digit-span training studies; one entry at `q1`. Shows that specific practice can change a capacity thought fixed; not a design finding.
 - [DP-informed simulation-based surgical training is associated with improved psychomotor skill acquisition in laparoscopic surgery](../claims/dp-informed-sbst-improves-laparoscopic-psychomotor-skills.md) [+W] — attached 2026-10-31 from Wickramasinghe D (2025), which proposed "Structure simulation-based surgical training according to deliberate practice principles, including immediate feedback and stepwise task progression"; tests this page's relationship.
 - [DP adherence varied widely across studies, with the most structured programs yielding the greatest benefits](../claims/dp-adherence-variability-influences-outcomes.md) [+W] — attached 2026-10-31 from Wickramasinghe D (2025), which proposed "Structure simulation-based surgical training according to deliberate practice principles, including immediate feedback and stepwise task progression"; tests this page's relationship.
 - [After up-front instruction, students start practice at about 65% correct and need about seven opportunities per knowledge component to reach 80%](../claims/practice-opportunities-needed-after-verbal-instruction.md) [+M] — added 2026-11-05 from Koedinger et al. (2023), 27 datasets from online practice systems with feedback; not yet read against the model above.
@@ -124,7 +123,7 @@ Re-read against the model on 2026-10-15; these two do not bear on its relationsh
 - [In this case, DP supervision of a therapist delivering Behavioral Activation coincided with improved client outcomes, with BDI falling from 31 at intake to 15 at final assessment](../claims/dp-supervision-case-bdi-improvement.md) [+W] — attached 2026-11-06 from Sacks (2025), which proposed "Choose clearly defined, behaviorally described treatments as the vehicle for DP skill training".
 - [Deliberate practice yields significantly higher OSCE scores than conventional lecture in trauma training for pre-clinical medical students](../claims/deliberate-practice-higher-osce-trauma-training.md) [+W] — attached 2026-11-07 from Kanoksin Suksan et al. (2025), which proposed "Use deliberate practice to complement, not replace, lecture-based instruction"; tests this page's relationship.
 - [Students taught with the deliberate practice assignments were 1.56 times more likely to answer phylogenetic final-exam questions correctly than comparison students, while nonphylogenetic performance did not differ significantly](../claims/deliberate-practice-phylogenetics-exam-odds.md) [+W] — attached 2026-11-10 from Hobbs F. Collin et al. (2013), which proposed "Recommend a deliberate practice approach to teaching difficult concepts in the life sciences"; tests this page's relationship.
-- [Performance criteria, easier-level text, and more repeated readings are associated with greater fluency gains, with stated limits on maintenance and generalization](../claims/rr-moderators-criterion-text-difficulty.md) [+W] — attached 2026-12-13 from Stevens et al. (2017), which proposed "Use repeated reading with a fluent model, performance feedback, easier text, and a performance criterion to build fluency for students with LD"; tests this page's relationship.
+- [Easier-level text and more repeated readings are associated with greater fluency gains, with stated limits on generalization; a performance criterion is recommended on thin evidence](../claims/rr-moderators-criterion-text-difficulty.md) [+W] — attached 2026-12-13 from Stevens et al. (2017), which proposed "Use repeated reading with a fluent model, performance feedback, easier text, and a performance criterion to build fluency for students with LD"; tests this page's relationship.
 
 ## Objective and learner-valued goal
 
@@ -171,7 +170,7 @@ See also the strategies [Deliberate Practice](../strategies/deliberate_practice.
 ## Key Sources
 - Ericsson, K. A., Krampe, R. T., & Tesch-Romer, C. (1993). The role of deliberate practice in the acquisition of expert performance. *Psychological Review, 100*(3), 363-406. [https://doi.org/10.1037/0033-295X.100.3.363](https://doi.org/10.1037/0033-295X.100.3.363)
 - Ericsson, K. A. (2006). The influence of experience and deliberate practice on the development of superior expert performance. In K. A. Ericsson et al. (Eds.), *The Cambridge handbook of expertise and expert performance*. Cambridge University Press.
-- Do, P. D. (2024). Deliberate practice: An effective way to raise the real estate licensing passing rate. Bradley University. https://scholar.google.com/scholar?q=Deliberate+Practice+Real+Estate+Licensing+Passing+Rate
+- Do, P. D. (2024). Deliberate practice: An effective way to raise the real estate licensing passing rate. Bradley University. https://eric.ed.gov/?id=ED661883
 
 <!-- deprecated 2026-10-05: superseded by the conditional model above. The previous body, kept verbatim.
 ## Description
@@ -262,7 +261,6 @@ The article recommends that licensing review courses abandon their homogeneous f
 
 ### Claims
 - [Deliberate Practice Raises Licensing Pass Rate](../claims/deliberate-practice-raises-licensing-pass-rate.md) [+M]
-- [Deliberate Practice Increases Student Satisfaction](../claims/deliberate-practice-increases-student-satisfaction.md) [+M]
 
 ## Related Principles
 - 
@@ -271,5 +269,5 @@ The article recommends that licensing review courses abandon their homogeneous f
 -
 
 ## Key Sources
-- Do, P. D. (2024). Deliberate practice: An effective way to raise the real estate licensing passing rate. Bradley University. https://scholar.google.com/scholar?q=Deliberate+Practice+Real+Estate+Licensing+Passing+Rate
+- Do, P. D. (2024). Deliberate practice: An effective way to raise the real estate licensing passing rate. Bradley University. https://eric.ed.gov/?id=ED661883
 -->

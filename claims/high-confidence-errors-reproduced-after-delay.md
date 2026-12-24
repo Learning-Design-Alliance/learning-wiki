@@ -89,3 +89,4 @@ In the 6-min group, subjects "rarely produced the same error on the final test, 
 - [The hypercorrection effect persists over a 1-week delay: higher-confidence errors are more likely to be corrected at both short and long retention intervals](hypercorrection-effect-persists-one-week.md) — related
 - [High-confidence errors are more likely than low-confidence errors to be corrected on a later test after feedback.](high-confidence-errors-improve-retention.md) — related
 - [Subjects accurately recall their initial errors, and higher-confidence errors are recalled more accurately](initial-error-recall-confidence-relationship.md) — related
+- [Given corrective feedback, children in Grades 3 to 6 are more likely to correct errors they made with high confidence than errors made with low confidence](grade-3-6-children-hypercorrect-high-confidence-errors.md) — related

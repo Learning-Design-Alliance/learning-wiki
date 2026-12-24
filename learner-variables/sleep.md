@@ -13,7 +13,7 @@ generated:
 # Sleep
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 168 claims (106 show a difference, 39 mixed, 23 no difference) · 77 studies (39 associational, 25 causal, 9 review, 4 quant-synthesis), `q2`–`q3` · 22 of 77 report an effect size · 167 claims rest on one study
+> **Evidence** · 171 claims (107 show a difference, 40 mixed, 24 no difference) · 78 studies (39 associational, 26 causal, 9 review, 4 quant-synthesis), `q2`–`q3` · 23 of 78 report an effect size · 170 claims rest on one study
 
 ## Description
 Sleep is the period in which consciousness is suspended and the body and brain rest and recuperate. During sleep the brain consolidates memories, the body heals and recovers energy, and waste products of brain activity may be cleared. Its quantity, regularity and quality matter for nearly every aspect of cognition, as well as for physical and emotional well-being. When learners do not get enough good sleep, mood and cognitive skills suffer and focus is lost more easily. Sleep is measured with self-report and parent-report questionnaires on sleep habits, timing, quality and daytime sleepiness. The LVN treats it as relevant from pre-kindergarten to adulthood, and suggests extra cognitive supports, such as redirecting attention when a learner's mind wanders, for students who are short of sleep. It overlaps with [physical well-being](physical-wellbeing.md), of which adequate sleep is a part, and with [long-term memory](long-term-memory.md) through consolidation.
@@ -161,7 +161,6 @@ Sleep is the period in which consciousness is suspended and the body and brain r
 - [Poorer school grade average is associated with later weekend bedtime in 14-year-olds, independent of gender, pubertal stage and IQ](../claims/poor-grades-later-weekend-bedtime.md) [+M] — learners who differ on it differ in outcomes
 - [Positive affect mediates the relation of average sleep quality and average physical activity with learning goal achievement; negative affect does not](../claims/positive-affect-mediates-average-health-behavior-learning-goal-relation.md) [+M] — learners who differ on it differ in outcomes
 - [Technical dexterity of unconsciously competent surgeons did not differ from rested to postcall measurements on basic laparoscopic tasks in a single-group pre-post study](../claims/sleep-deprivation-spares-autonomous-surgeon-dexterity.md) [-M] — learners who differ on it differ in outcomes
-- Sleep-deprived versus intoxicated state did not significantly affect any laparoscopic outcome variable, and participants were faster when intoxicated [-M] — learners who differ on it differ in outcomes
 - [Students with higher average sleep quality report better average learning goal achievement during an examination period](../claims/average-sleep-quality-predicts-learning-goal-achievement.md) [+M] — learners who differ on it differ in outcomes
 - [Weekend bedtime mediates a significant fraction of the relationship between grey matter volume and school performance](../claims/weekend-bedtime-mediation-gmv-school-performance.md) [+M] — learners who differ on it differ in outcomes
 - [A Sleep versus Wake × Learning Intensity interaction confirms sleep-associated retention improvement is confined to weakly encoded associations](../claims/sleep-by-encoding-intensity-interaction.md) [~M] — an instructional effect differs with it
@@ -205,6 +204,9 @@ Sleep is the period in which consciousness is suspended and the body and brain r
 - [Composite Sleep Hygiene Index score showed no statistically significant association with GPA](../claims/shi-gpa-null-association.md) [-M] — learners who differ on it differ in outcomes
 - [Sleeping fewer than five hours was associated with higher adjusted GPA than sleeping more than eight hours — an isolated contrast the authors interpret cautiously](../claims/short-sleep-gpa-isolated-contrast.md) [~W] — learners who differ on it differ in outcomes
 - [Students with good sleep quality had a significantly higher mean GPA than students with poor sleep quality (d = 0.628)](../claims/good-sleep-higher-gpa-lebanese-university-students.md) [+M] — learners who differ on it differ in outcomes
+- [At post-intervention, the video game group reported better general health, bodily pain, vitality, social function, physical health, mnemonic strategy use and sleep hygiene than the online information group, with small-to-medium effect sizes (d 0.42 to 0.65)](../claims/video-game-active-aging-posttest-between-group-gains.md) [+M] — measured as an outcome of the instruction studied
+- [Several outcomes showed no significant group × time interaction effects: physical role, emotional role, memory satisfaction, memory ability, and sleep hygiene](../claims/active-aging-video-game-null-interactions.md) [-M] — measured as an outcome of the instruction studied
+- [Within the video game group, self-reported health, well-being, memory, physical activity and sleep hygiene were better after the program than before; for memory satisfaction and sleep hygiene the change did not differ from the control group's](../claims/video-game-active-aging-within-group-gains.md) [~W] — measured as an outcome of the instruction studied
 
 ## Measures
 - **Sleep Timing Questionnaire** (Monk et al., 2003): self-report of sleep-wake patterns on weekdays and weekends.

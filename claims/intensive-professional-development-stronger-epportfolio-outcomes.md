@@ -1,7 +1,7 @@
 ---
 type: claim
-title: ePortfolio produced more powerful outcomes when faculty and staff received extended intensive professional development than brief training or none
-description: ePortfolio produced more powerful outcomes when faculty and staff received extended intensive professional development than brief training or none
+title: "ePortfolio outcomes were reported as stronger where faculty and staff had extended intensive professional development than where they had brief training or none"
+description: "ePortfolio outcomes were reported as stronger where faculty and staff had extended intensive professional development than where they had brief training or none"
 id: intensive-professional-development-stronger-epportfolio-outcomes
 status: review
 generated:
@@ -9,7 +9,6 @@ generated:
   at: 2026-09-27
 evidence_strength: weak
 newest_evidence: 2021
-source_checked: 2026-11-05
 sources:
   - id: pd-finding
     title: pd-finding
@@ -19,11 +18,11 @@ sources:
     rigour: 2
 ---
 
-# ePortfolio produced more powerful outcomes when faculty and staff received extended intensive professional development than brief training or none
+# ePortfolio outcomes were reported as stronger where faculty and staff had extended intensive professional development than where they had brief training or none
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r2` · `q2`
-> **Currency** · newest study 2021 · checked against its sources 2026-11-05 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2021 · not yet checked against its sources · not reviewed by a person
 > **Evidence quality** · No study behind this claim is a peer-reviewed article with a DOI: it rests on an ERIC document (a report, conference paper or thesis). It is kept because 2 design pages cite it; treat it as a lead to check, not an established finding.
 
 ## Subclaims
@@ -48,9 +47,8 @@ The paper reports this as a cross-institutional pattern, citing Getman-Eraso & C
 - [Students in ePortfolio-based Personal Development Plan sections had significantly higher first-year GPAs and retention than non-ePDP peers, but gains were not sustained without intensive professional development](epdp-pilot-gpa-retention-gains-not-sustained.md) — a narrower finding that bears on this claim
 - [Compared with non-ePortfolio peers, students in courses requiring ePortfolios were generally more engaged, earned higher grades, and were more likely to complete and persist, per the 26-institution project evidence](epportfolio-courses-engagement-grades-persistence.md) — related
 - [Teachers actively synthesize professional-development practices with their own context rather than transferring them intact](teachers-synthesize-pd-practices-with-context-not-just-transfer-them.md) — related
-- Schools provided staff minimal formal SDM training: only 54.6% of staff participated, 58.8% of classroom teachers were non-participants, and most trainees received 8 hours or less — related
 - [An equity and personalization focus led teachers to apply elements of formative assessment without extensive formal training](equity-focus-drives-formative-assessment.md) — related
-- [Philanthropic Studies case: ePortfolio moved from a capstone-only final project (2013) to four required courses (by 2017), described as the foundation for fully integrating it into the curriculum](philanthropic-studies-epportfolio-curricular-integration.md) — related
+- [Philanthropic Studies case: ePortfolio moved from a capstone-only final project (2013) to four courses (by 2017), described as the foundation for fully integrating it into the curriculum](philanthropic-studies-epportfolio-curricular-integration.md) — related
 - [Effective skill training combines theory presentation, demonstration, practice with feedback, and coaching for transfer (review attribution)](skill-training-effective-techniques.md) — related
 - [A course-in-a-box TPD initiative trained 673 faculty and produced 169 new online courses since 2019](cib-673-faculty-169-courses.md) — related
 - [Longitudinal, integrated RaT programs produce more durable teaching skill gains than brief stand-alone workshops](longitudinal-rat-programs-durable-gains.md) — related
@@ -60,3 +58,4 @@ The paper reports this as a cross-institutional pattern, citing Getman-Eraso & C
 - [Extended professional development of 50 or more hours is needed before teachers substantially change their practice](fifty-hour-professional-development-practice-change.md) — related
 - [Teachers' sense of readiness to teach quantum differed by professional development format: 83% of extended in-person workshop participants expressed confidence versus 54% of online workshop participants](pd-format-readiness-quantum.md) — a narrower finding that bears on this claim
 - [Individual or small quantum education programs likely cannot deploy educator professional development at scale or over multiple years without sustained center scaffolding](small-programs-cannot-scale-quantum-pd-without-center.md) — a narrower finding that bears on this claim
+- [Sustained pre-implementation faculty development correlates with higher integration quality in teaching-focused institutions](faculty-development-hours-integration-quality.md) — a narrower finding that bears on this claim

@@ -46,9 +46,8 @@ Results of station 3 (dose calibrator use) in the same quasi-experimental cohort
 
 ## Related Claims
 - [Authors attribute SBT performance advantages to repeated structured rehearsal in a controlled learning environment](sbt-advantage-attributed-repeated-structured-rehearsal.md) — related
-- [Simulation-trained students showed higher mean scores across all four OSCE stations compared with clinically trained peers](sbt-higher-mean-scores-all-osce-stations.md) — a broader claim this one bears on
+- [Simulation-trained students had higher mean scores on all four OSCE stations than clinically trained students at another university, significantly so on three of the four](sbt-higher-mean-scores-all-osce-stations.md) — a broader claim this one bears on
 - [Simulation-trained students significantly outperformed clinically trained peers on the dose preparation and generator handling OSCE station](sbt-outperforms-cbt-dose-preparation-station.md) — related
 - [Simulation-trained students significantly outperformed clinically trained peers on the radiation safety procedures OSCE station](sbt-outperforms-cbt-safety-procedures-station.md) — related
 - [No statistically significant difference between SBT and CBT groups on the theoretical knowledge OSCE station](no-significant-difference-theoretical-knowledge-station.md) — related
 - [No significant difference between WBLP and control students in CPR performance at the OSCE](wblp-no-cpr-performance-difference.md) — related
-- Experimental group outperformed control group at specific individual OSCE stations — related

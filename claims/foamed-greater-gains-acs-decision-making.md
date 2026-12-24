@@ -46,6 +46,6 @@ Same controlled trial's second coprimary outcome, text-based ACS management stat
 
 ## Related Claims
 - [A 30-minute self-learning session with curated FOAMed videos and podcast produces greater short-term gains in high-risk ACS ECG interpretation accuracy than print-based materials among emergency care providers](foamed-greater-gains-acs-ecg-interpretation.md) — related
-- [A single 30-minute self-learning session significantly improves high-risk ACS ECG interpretation and decision-making knowledge in both format groups](thirty-minute-self-learning-improves-acs-knowledge.md) — related
+- [Emergency care providers' scores on high-risk ACS ECG interpretation and decision-making items rose after a single 30-minute self-learning session in both format groups](thirty-minute-self-learning-improves-acs-knowledge.md) — related
 - [FOAMed participants report larger increases in confidence in high-risk ECG recognition and ACS treatment decisions than print-based participants](foamed-larger-confidence-gains.md) — related
-- [Emergency care providers rate FOAMed videos and podcasts more favorably as learning materials than textbooks and guidelines](foamed-materials-rated-more-favorably.md) — related
+- [Emergency care providers rated FOAMed videos more favorably as learning materials than textbooks, a podcast, and guidelines](foamed-materials-rated-more-favorably.md) — related

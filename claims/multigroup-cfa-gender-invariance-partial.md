@@ -53,3 +53,4 @@ Multigroup confirmatory factor analysis examining measurement invariance across 
 - [Only metric invariance of the TSES measure could be achieved across the 32 TALIS countries for both ESEM and CFA](only-metric-invariance-tses-32-countries.md) — related
 - [Strict factorial invariance is required for fairness in employment/admissions testing and salary equity to exist](strict-factorial-invariance-required-for-fairness.md) — related
 - [Measurement instruments showed measurement invariance across gender, permitting multigroup SEM comparison](measurement-invariance-gender-stem-sem.md) — related
+- [Scale parameters of the CSeS-MS were confirmed in an independent second sample of 189 final-year students, including scalar invariance across samples](cses-ms-confirmed-second-sample-scalar-invariance.md) — related

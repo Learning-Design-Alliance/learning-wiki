@@ -47,7 +47,6 @@ Secondary demographic analysis (Mann-Whitney and Kruskal-Wallis tests) of knowle
 
 ## Related Claims
 - [The STP significantly increased physiotherapists' confidence in carer education, outcome measures, goal-setting and telerehabilitation, but not in supporting patients prior to discharge](stp-confidence-gains-four-of-five-items.md) — related
-- Female biology education students' academic achievement in DNA replication increased significantly more than male students' — related
 - [No statistically significant gender differences in perceived learning outcomes across any dimension among higher vocational students](no-gender-differences-perceived-learning-outcomes-vocational.md) — reports the opposite
 - [After gamified security training, female students gave more positive confidence and format-preference ratings than male students (descriptive survey percentages, no inferential test)](gender-differences-gamified-security-training.md) — related
 - [The online STP significantly improved Saudi physiotherapists' knowledge of stroke assessment, goal-setting, self-management and telerehabilitation, but not patient education or discharge planning](stp-significant-knowledge-gains-selective-domains.md) — related
@@ -57,3 +56,5 @@ Secondary demographic analysis (Mann-Whitney and Kruskal-Wallis tests) of knowle
 - [Intervention effectiveness is moderated by demographics: younger, less experienced, female, and Bachelor's-degree nurses improved more](demographics-moderate-nontechnical-skill-intervention-effect.md) — related
 - [Female medical undergraduates had higher total EI scores than males](females-higher-ei-scores-medical-undergraduates.md) — related
 - [Male students scored significantly lower than female students on assignment scores](male-students-lower-assignment-scores.md) — related
+- [After a blended stroke rehabilitation CPD programme, physiotherapists rated their knowledge and skills higher than before, particularly for interventions requiring minimal or no equipment](blended-cpd-improved-self-perceived-knowledge-low-equipment-interventions.md) — related
+- [Self-perceived knowledge of stroke assessment scales and outcome measures rose significantly from pre- to post-in-person training](stroke-assessment-scales-knowledge-gains-myanmar.md) — related

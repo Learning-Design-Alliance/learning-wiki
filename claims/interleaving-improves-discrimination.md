@@ -106,6 +106,7 @@ Brunmair, M., & Richter, T. (2019). Similarity matters: A meta-analysis of inter
 A meta-analysis of interleaved against blocked learning across materials. The overall effect favoured interleaving, and the dominant moderator was the similarity between categories: high-similarity, confusable categories gained most, and the benefit diminished or reversed as categories became more distinct. This is the result that turns interleaving from a universal recommendation into a conditional one.
 
 ## Discussion
+Problems in the article itself, found on checking this page against it: abstract only
 
 **Mechanism.** The leading account is discriminative contrast: when exemplars of different categories appear adjacent in a mixed sequence, learners are forced to notice the features that distinguish them, whereas blocked practice allows a single strategy to be applied repeatedly without comparison. Interleaving also induces desirable difficulties — retrieval of the appropriate strategy from long-term memory rather than holding it active across a block — which can depress practice performance while improving delayed test performance. This retrieval demand connects interleaving to the broader spacing family of effects.
 
@@ -142,7 +143,7 @@ narrow claim may be better supported than a general "interleaving improves learn
 - [Interleaving is especially useful for inductive, subtle pattern learning without a clear verbal rule, but can equal or exceed blocking in rule-based domains too](interleaving-rule-based-learning-boundary.md) — related
 - [Interleaving benefits transfer to novel items from a learned category, with effect sizes of up to 0.66](interleaving-transfer-benefit-meta-analysis.md) — possibly the same claim (merge candidate)
 - [Evidence on working memory capacity as a moderator of the interleaving effect is mixed, but WM does not appear to be a major barrier to classroom use](working-memory-mixed-moderator-interleaving.md) — related
-- [Learners overwhelmingly judge blocking more effective than interleaving even when their test performance favors interleaving](metacognitive-illusion-blocking-interleaving.md) — possibly the same claim (merge candidate)
+- [About two thirds of learners judged blocking more effective than interleaving, although blocking gave worse or no better test performance](metacognitive-illusion-blocking-interleaving.md) — possibly the same claim (merge candidate)
 - [Sequencing rather than concept selection explains most of the EVOL–PPO-vanilla EP gap on ASSIST15 L=10](sequencing-explains-evol-ppo-gap.md) — related
 - [Interleaving during concept learning benefits memory of studied items, with effect sizes (Hedges' g) of up to 0.65](interleaving-memory-benefit-meta-analysis.md) — related
 - [Interleaved practice yields better category learning than blocked practice, and students who choose interleaved practice outperform those who choose blocked practice on novel materials](interleaving-effect-category-learning-paintings.md) — a broader claim this one bears on

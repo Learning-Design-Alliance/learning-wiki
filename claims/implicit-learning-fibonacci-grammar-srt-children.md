@@ -48,3 +48,4 @@ Repeated-measures ANOVA on the modified Simon task (Analysis 1: blue items after
 - [Bilingual children were faster than monolinguals in reaction times on the modified Simon task, irrespective of dyslexia](bilinguals-faster-simon-task-rt.md) — related
 - [A joint context with an active co-actor produces a steeper reaction-time learning slope than a baseline context with a passive observer in a complementary statistical learning task](joint-context-steeper-rt-learning-slope-statistical-learning.md) — related
 - [Children implicitly learn a finger movement sequence, with reaction times improving for repeated sequences but not random ones](children-implicit-finger-sequence-learning-srtt.md) — a broader claim this one bears on
+- [Within the experimental group, simple and complex reaction time improved significantly from pre- to post-intervention with large effect sizes](vr-exergames-within-group-rt-improvements.md) — related

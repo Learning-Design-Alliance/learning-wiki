@@ -46,7 +46,6 @@ Random-effects meta-analysis of the stress–AP relationship across included stu
 
 ## Related Claims
 - [Pooled association between physical activity and academic performance in university students is small and non-significant (r = 0.07)](pa-ap-pooled-null-university-students.md) — related
-- Pooled association between physical activity and stress in university students is near-zero and non-significant (r = −0.05) with considerable heterogeneity — related
 - [Exploratory meta-analysis yields a small, non-significant pooled negative PSMU–AP correlation with substantial heterogeneity](psmu-ap-pooled-r-nonsignificant-heterogeneous.md) — related
 - [Higher Mediterranean diet adherence is associated with better objective academic performance in university students (pooled SMD = 0.49), with considerable between-study heterogeneity](meddiet-adherence-objective-ap-university-meta.md) — related
 - [Substance use is negatively and significantly associated with academic achievement among university students, with a medium pooled effect (SMD = -0.61)](substance-use-negative-association-academic-achievement-smd-061.md) — related

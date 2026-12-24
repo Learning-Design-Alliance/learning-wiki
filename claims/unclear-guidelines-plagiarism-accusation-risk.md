@@ -48,8 +48,8 @@ In the limitations and risks category of the grounded model, coded from the elev
 ## Related Claims
 - [Assessment design, perceived assessment value, self-confidence, and fear of wrongful plagiarism accusations were the most frequently cited reasons for students' GenAI adoption decisions](reasons-students-cite-genai-assessment-decisions.md) — related
 - [Ethical uncertainty around academic integrity and misconduct accusations was a key barrier to full student engagement with the AI learning assistant](ai-ethical-uncertainty-engagement-barrier.md) — related
-- Layer 1 survey (N=54) found mostly daily or weekly but largely passive AI use, with persistent ethical anxiety described as cheating fears or hallucination worries — related
 - [Student anxiety under remote proctoring is mixed: some students report reduced anxiety from home comfort and no travel, while others face anxiety from connectivity issues and fear of wrongful accusations](mixed-anxiety-remote-proctored-exams.md) — related
 - [AI detectors are reported as linguistically biased, unreliable, and psychologically damaging in student discourse](ai-detectors-reported-unreliable-biased.md) — related
 - [The author argues false negatives are potentially more damaging than false positives in promotion decisions](false-negatives-more-damaging-promotion.md) — related
-- [False accusation risk varies widely across detection tools, from zero for half the tools to half of all positive classifications for GPT Zero](ai-detector-false-accusation-risk.md) — related
+- [False accusation risk varies widely across AI-text detection tools: eight of fourteen flagged no human-written documents, while GPT Zero flagged half of them](ai-detector-false-accusation-risk.md) — related
+- [Bangladeshi university students worry about plagiarism when writing with LLM chatbots, and unclear university rules add to the stress](bangladeshi-students-plagiarism-worries-llm-writing-unclear-university-rules.md) — possibly the same claim (merge candidate)

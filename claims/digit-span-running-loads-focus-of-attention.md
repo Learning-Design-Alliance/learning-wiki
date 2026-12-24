@@ -46,11 +46,9 @@ Local fit analysis of the combined hybrid CFA model in the same 168-child sample
 
 ## Related Claims
 - [Binding tasks showed no separate episodic buffer faculty, loading instead with visuospatial tasks or the focus of attention](binding-tasks-load-focus-of-attention-no-episodic-buffer.md) — related
-- Central executive and focus of attention factors were highly correlated but statistically distinct, warranting separate factors in young children — related
 - [A common attentional component is needed for feature binding, running digit span, and visual short-term memory tasks, while phonological storage is separate](common-attentional-component-binding-running-span-visual-stm.md) — a broader claim this one bears on
 - [Cowan's three-factor embedded processes model fit young children's working memory data slightly better than Baddeley and Hitch's three-factor model and decisively better than Baddeley's four-factor episodic buffer model](cowan-embedded-processes-model-best-fit-young-children.md) — related
 - [The focus of attention factor was the only significant predictor of both fluid reasoning and visual processing intelligence when all three working memory factors were entered](focus-of-attention-predicts-gf-gv-children.md) — related
 - [Small between-task relative to within-task interference in dual-task studies supports functional separation of phonological and visuospatial working memory, and newer experiments led Cowan's group to add specialized verbal and visual resources to the embedded-processes account](dual-task-interference-supports-functional-specialization.md) — related
 - [Correlations between performance on different intellectual tasks fail to reach 1.00, indicating specialization of intelligence](intellectual-task-correlations-below-unity-specialization.md) — related
-- The reviewer concludes the advantage of a wide attention span should be made available to young readers through special training in the early grades — related
 - [Low working memory span individuals are more prone to mind-wandering, but only on tasks they want to attend to](low-span-mind-wandering-goal-relevant-tasks.md) — related

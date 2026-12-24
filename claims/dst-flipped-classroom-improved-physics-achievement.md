@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Flipped classroom instruction backed by digital storytelling lectures significantly improved K-12 physics post-test achievement compared with pre-test performance
-description: Flipped classroom instruction backed by digital storytelling lectures significantly improved K-12 physics post-test achievement compared with pre-test performance
+title: "Physics scores rose significantly from pre-test to post-test in a class taught with flipped digital storytelling lectures, and also in the conventionally taught comparison class"
+description: "Physics scores rose significantly from pre-test to post-test in a class taught with flipped digital storytelling lectures, and also in the conventionally taught comparison class"
 id: dst-flipped-classroom-improved-physics-achievement
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 1
 ---
 
-# Flipped classroom instruction backed by digital storytelling lectures significantly improved K-12 physics post-test achievement compared with pre-test performance
+# Physics scores rose significantly from pre-test to post-test in a class taught with flipped digital storytelling lectures, and also in the conventionally taught comparison class
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
 > **Currency** · newest study 2022 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Students taught with the flipped classroom approach backed by digital storytelling-based lectures performed significantly better on the post-test than on the pre-test (p<0.05). [→ Lashari 2022](#lashari-2022)
+`q2 i?` Students taught with the flipped classroom approach backed by digital storytelling-based lectures performed significantly better on the post-test than on the pre-test (p<0.05), but so did the conventionally taught control group, and no test between the groups is reported. [→ Lashari 2022](#lashari-2022)
 
 ## Evidence
 
@@ -37,21 +37,20 @@ Lashari, T. A., Sajid, U., & Lashari, S. A. (2022). The effective use of digital
 
 `q2 · i?` · `causal · r1`
 
-Quasi-experimental study of K-12 pre-engineering physics students (n=41 experimental) at a government college in Gujrat, Pakistan. Paired-samples t-tests on pre/post achievement tests showed the experimental group "performed significantly better on the post-test (p<0.05) compared to the pre-test"; post-test M=6.41 vs pre-test M=2.28.
+Quasi-experimental study of K-12 pre-engineering physics students (n=41 experimental) at a government college in Gujrat, Pakistan. Paired-samples t-tests on pre/post achievement tests showed the experimental group "performed significantly better on the post-test (p<0.05) compared to the pre-test"; post-test M=6.41 vs pre-test M=2.28. The control group (n=36) also rose significantly, from 2.22 to 3.47, and the article prints no between-group test.
 
 > "The paired-samples t-Test shown in table 4 indicates that with flipped Classroom backed with a digital storytelling-based approach, the students performed significantly better on the post-test (p<0.05) compared to the pre-test"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The printed means disagree: experimental post-test 6.71 in the text and 6.41 in Tables 2-4, experimental pre-test 2.61 in the text and 2.28 in Table 3, and Table 2 transposes the control post-test and experimental pre-test (2.28 and 3.47).
 
 ## Related Claims
-- [DST-based instruction was reported to facilitate a conducive flipped-classroom learning environment in which student academic performance was enhanced](dst-facilitated-flipped-environment-performance.md) — a broader claim this one bears on
-- [Flipped classroom instruction produced higher achievement posttest scores than traditional instruction in an instructional technologies course for pre-service mathematics teachers](flipped-classroom-higher-achievement-preservice-math.md) — related
+- [Pre-service mathematics teachers in a flipped instructional technologies course scored higher on the achievement posttest than a traditionally taught group, in a quasi-experiment](flipped-classroom-higher-achievement-preservice-math.md) — related
 - [A blended flipped classroom produced statistically significantly higher post-test scores than traditional teaching in one included histology study (p < 0.0001)](blended-flipped-classroom-higher-posttest-scores.md) — related
 - [BOPPPS-flipped classroom reform is linked to significantly higher regular academic grades in pediatric dentistry than traditional instruction](boppps-flipped-higher-regular-grades-pediatric-dentistry.md) — related
 - [Integrating YouTube videos into EFL instruction produced significantly higher post-test content learning than lecture-based instruction](youtube-integration-higher-efl-posttest-scores.md) — related
 - [A blended/hybrid flipped calculus course with an FC Orientation module improved student learning performance and perceptions significantly over the traditional lecture format](spencer-2022-hybrid-fc-improved-performance.md) — related
-- [The flipped classroom approach significantly enhanced students' self-efficacy for weaving compared with traditional teacher-centred teaching](fc-enhances-weaving-self-efficacy.md) — related
+- [Students in a flipped-classroom weaving class rated their self-efficacy higher after the course than a class taught in the traditional teacher-centred way](fc-enhances-weaving-self-efficacy.md) — related
 - [AI-assisted CBL+FC residents achieve higher OSCE total scores than lecture controls, driven by history collection and physical examination stations](ai-assisted-cbl-fc-osce-total-scores.md) — related
-- [The flipped classroom approach significantly enhanced senior high school students' learning achievement in textile weaving compared with traditional teacher-centred teaching](fc-enhances-weaving-achievement-shs.md) — related
+- [First-year senior high school students in a flipped-classroom weaving class scored higher on the textile weaving post-test than a class taught in the traditional teacher-centred way](fc-enhances-weaving-achievement-shs.md) — related
 - [Flipped classrooms show significantly better pre–post examination gains and course grades than lecture-based learning, but no significant OSCE advantage](fc-prepost-grades-significant-osce-null.md) — related

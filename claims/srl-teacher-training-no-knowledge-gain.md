@@ -43,9 +43,9 @@ Multilevel (HLM) analysis of pre/post questionnaire data from a quasi-experiment
 
 
 ## Related Claims
-- [The SRL teacher training program significantly improved overall teacher self-efficacy, with larger effects in the Health Sciences and Psychology faculties](teacher-training-self-efficacy-faculty-moderation.md) — related
-- [The training program significantly improved university teachers' practices for promoting self-regulated learning, with no faculty differences](teacher-training-improves-srl-promotion-practices.md) — related
-- [Training SRAE facilitators significantly increased their self-reported knowledge of self-regulation](srae-co-regulation-training-increases-self-regulation-knowledge.md) — related
+- [University teachers who chose to attend a self-regulated learning training gained more in overall self-efficacy than matched non-attenders, most of all in the Health Sciences and Psychology faculties](teacher-training-self-efficacy-faculty-moderation.md) — related
+- [University teachers who chose to attend a self-regulated learning training reported a larger increase in practices that promote self-regulated learning than matched non-attenders, with no faculty differences](teacher-training-improves-srl-promotion-practices.md) — related
+- [SRAE facilitators rated their own knowledge of self-regulation higher after an initial training than before it](srae-co-regulation-training-increases-self-regulation-knowledge.md) — related
 - [In a randomized trial of SRL interventions in an online mathematics preparation course, group and time interacted significantly on SRL knowledge, self-efficacy and the SRL overall score, with Group TDP (training + diary + peer feedback) showing the most prominent gains](srl-web-training-peer-feedback-group-by-time-interaction-online-math-prep.md) — related
 - [Web-based SRL training combined with a learning diary (Group TD) produced statistically significant pre-post gains in SRL knowledge, the SRL overall score and self-efficacy, but not in mathematics scores, among prospective university students in an online preparation course](web-based-srl-training-with-diary-raises-srl-knowledge-and-self-efficacy-not-math.md) — related
 - [The interactive training program did not develop planning, locus of control, or self-confidence, which the authors attribute to prior knowledge and insufficient activities](program-failed-planning-locus-self-confidence.md) — related

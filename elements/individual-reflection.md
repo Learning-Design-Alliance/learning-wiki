@@ -90,6 +90,7 @@ Reflection works because it forces self-explanation: articulating one's reasonin
 - [Provide opportunities for independent practice with repeated cycles of use and structured reflection to strengthen regulatory skills over time](../strategies/independent-practice-cycles-for-ai-regulation.md)
 - [Include self and collaborative reflection in future PBL research and practice to evaluate students’ own learning and progress](../strategies/pbl-self-collaborative-reflection-emphasis.md)
 - [Use AI coach prompts for structured reflection and premortems to build metacognition](../strategies/ai-coach-reflection-premortem-strategy.md)
+- [Enhance future mXR co-design iterations with choose-your-own-adventure decision points, reasoning scaffolds, reflective journals and scheduled check-ins](../strategies/future-mxr-codesign-enhancements-strategy.md)
 
 ## Key Sources
 - Schön, D. A. (1983). *The Reflective Practitioner: How Professionals Think in Action*. Basic Books.

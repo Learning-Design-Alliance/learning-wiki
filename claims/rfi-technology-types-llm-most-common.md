@@ -43,14 +43,10 @@ Descriptive statistics on technology selections across projects (Figure 5, N=666
 
 
 ## Related Claims
-- [ASR transcription serves as a diagnostic tool identifying individual learners' pronunciation errors, with function words most commonly mispronounced](asr-diagnostic-identification-pronunciation-errors.md) — related
+- [ASR transcripts flagged individual Korean learners' pronunciation errors, which the authors suggest could make ASR a diagnostic tool; errors with function words were most common](asr-diagnostic-identification-pronunciation-errors.md) — related
 - [Educators report ASR features can be inaccurate for learners' diverse accents, dialects, and speech patterns](asr-inaccuracy-diverse-accents.md) — related
 - [Students responded positively to ASR pronunciation training and the Rainbow passage, but were mixed on technical aspects of recording and voice typing](positive-student-response-asr-pronunciation-training.md) — related
 - [Educators identify real-time translation, dialect handling, and speech recognition as potentially transformative for multilingual learners and students with disabilities, but current speech tools fail on accents and dialects](ai-multilingual-disability-speech-tool-gaps.md) — related
 - [Engineering students most often use LLMs for academic writing (27%), conceptual clarification (20%), programming help (17%) and brainstorming (13%)](students-use-llms-writing-clarification-coding-brainstorming.md) — related
-- Most AIED 2025 conference papers use LLMs, most commonly as components in interactive learning systems — related
-- Most surveyed faculty report some AI use, primarily chatbots, with research use exceeding teaching use — related
-- CA prototype technologies shifted from rule-based and deterministic systems toward open-source tools, pre-trained LLMs, and retrieval-augmented generation pipelines — related
-- Large language models with chatbots and ChatGPT are the most commonly reported AI technology in online higher education research — related
 - [Teachers evaluated the LLM-robot system positively, citing ease of use for differentiated, multilingual lessons and no extra preparation time](teachers-positive-llm-robot-system-feedback.md) — related
 - [Most educational chatbots act as teaching agents, with peer agents the second most common role](educational-chatbots-mostly-teaching-agents.md) — related

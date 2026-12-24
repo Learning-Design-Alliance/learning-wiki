@@ -51,8 +51,6 @@ Heuristic Evaluation phase of the study: one usability expert (the only one appr
 - [Heuristic evaluation of PEMT by three usability experts identified 127 violations with a mean severity of 3 on a 0-4 scale](pemt-heuristic-evaluation-127-violations.md) — related
 - [Heuristic evaluation of the draft eTRIO modules identified 37 usability issues, each rated for severity](etrio-heuristic-evaluation-37-issues.md) — related
 - [Heuristic evaluation by a human factors engineer identified no critical usability issues but several major or moderate issues, which were addressed through simulator refinement](dka-simulator-usability-testing.md) — related
-- [The authors conclude that a usability test using the Nielsen's Attributes of Usability model can be applied to find the quality level of a website](nau-model-applicable-website-quality-level.md) — related
-- Learners rated the VULMS interface below satisfaction on effectiveness and satisfaction, with about 55% disagreeing — related
 - [Expert heuristic evaluation identified interface and content improvements before the student pilot](heuristic-evaluation-expert-feedback-improvements.md) — related
 - [Match between system and real world and consistency and standards were the two most frequently violated heuristics, together accounting for 57% of violations](pemt-most-violated-heuristics-match-consistency.md) — related
 - [Five evaluators are generally accepted to identify about 85% of usability issues, and four evaluators are optimal for small projects by cost-benefit](five-evaluators-85-percent-usability-issues.md) — related

@@ -49,7 +49,5 @@ Spearman rho analysis in the survey study (n = 72) of perceived difficulty again
 - [Time spent studying renal physiology shows no significant difference in exam performance across study-time cohorts](renal-physiology-study-time-no-performance-difference.md) — related
 - [Valuing teachers' professional competence correlates positively with renal physiology performance, not surviving correction](teacher-competence-valuation-positive-correlation.md) — related
 - [Exam-level AI difficulty correlations with student performance are directionally consistent but weaker and only exploratory](exam-level-ai-difficulty-correlation-exploratory.md) — related
-- The negative AI-difficulty–performance correlation is stable across exposure-discount values 0 to 0.40, and is strongest with no adjustment — related
-- Group membership showed weak negative Pearson correlations with knowledge score and perceived interest — related
 - [Pretest scores correlate moderately with game score and finished levels, and all performance predictors negatively correlate with perceived game difficulty](pretest-correlations-game-score-difficulty.md) — related
 - [Perceived programming difficulty is negatively associated with exam performance and highest in lower-performing quartiles](perceived-difficulty-negative-exam-performance-engineering-cs1.md) — related

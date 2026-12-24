@@ -45,8 +45,8 @@ Thematic analysis of RF-MASTER reflective records after the service. The article
 
 
 ## Related Claims
-- [Service-learning placements with ELLs heighten preservice teachers' awareness of diverse learners](sl-with-ells-heightens-pst-awareness.md) — related
+- [In 11 of 12 studies synthesised, preservice teachers showed greater awareness of diverse learners after service-learning placements with ELLs](sl-with-ells-heightens-pst-awareness.md) — related
 - [Direct one-on-one interaction with community partners is reported to help students see community members as people rather than stereotypes](csl-one-on-one-partner-contact-disrupts-stereotypes.md) — related
-- [SL placements shift PSTs away from deficit-model thinking about ELLs](sl-shifts-psts-away-from-deficit-thinking.md) — related
+- [In several qualitative studies, many preservice teachers moved away from deficit thinking about ELLs during service-learning placements, though one study found it reinforced](sl-shifts-psts-away-from-deficit-thinking.md) — related
 - [The service-learning experience positively influenced collaboration among fellow students for 82.6% of respondents](sl-positive-collaboration-fellow-students.md) — related
 - [Preservice teachers improved general digital competence (INCOTIC) after a service-learning music education project](incotic-posttest-gains-sl-music.md) — related

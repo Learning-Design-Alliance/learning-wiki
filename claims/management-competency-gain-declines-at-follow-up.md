@@ -63,3 +63,4 @@ Management competency results from the same three-timepoint study of 91 interns;
 - [The lecture-only control group's cognitive achievement declined significantly one month after online lecturing ended](control-group-lecture-only-decline-one-month.md) — related
 - [Mozart K448's flow-enhancing effect diminished after 30 days of daily familiarization](mozart-flow-effect-habituation-30-days.md) — a narrower finding that bears on this claim
 - [Effects of computer-tailored interventions peak at 4-12 months post baseline and decline significantly after intervention completion](tailored-effects-peak-4-12-months-then-decline.md) — related
+- [Parents' self-rated empowerment was nearly unchanged three months after the activity books ended, and remained well above baseline](empowerment-declines-from-peak-at-three-months.md) — a narrower finding that bears on this claim

@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Item purification made both DIF methods more sensitive, flagging more items
-description: Item purification made both DIF methods more sensitive, flagging more items
+title: "Item purification tended to flag more items as DIF with both methods, though not in every booklet comparison"
+description: "Item purification tended to flag more items as DIF with both methods, though not in every booklet comparison"
 id: item-purification-increases-dif-detection-sensitivity
 status: review
 generated:
@@ -21,7 +21,7 @@ sources:
     rigour: 2
 ---
 
-# Item purification made both DIF methods more sensitive, flagging more items
+# Item purification tended to flag more items as DIF with both methods, though not in every booklet comparison
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · associational `r2` · `q2`
@@ -38,7 +38,7 @@ Soysal, S., & Yilmaz Kogar, E. (2021). An Investigation of Item Position Effects
 
 `q2 · i?` · `associational · r2`
 
-In the TEOG booklet DIF analysis, tables 4-6 show more flagged items under with-purification conditions for both methods; the authors state purification "tended to be more sensitive than performing without purification."
+In the TEOG booklet DIF analysis, tables 4-6 show more flagged items with purification overall (Lord’s chi-square 13 to 17, Raju’s UA 7 to 17 across the three comparisons), but Lord’s chi-square flagged fewer in A versus B (5 to 4) and the same number in A versus C (4); the authors state purification "tended to be more sensitive than performing without purification."
 
 > "Thus, it made us think that performing item purification with Lord's χ2 and Raju's UA methods tended to be more sensitive than performing without purification."
 

@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "48.6% of students adopted new study methods in response to pre-class testing"
-description: "48.6% of students adopted new study methods in response to pre-class testing"
+title: "48.6% of surveyed neuroanatomy students said they adopted different study methods because of pre-class tests"
+description: "48.6% of surveyed neuroanatomy students said they adopted different study methods because of pre-class tests"
 id: pre-class-tests-prompt-study-strategy-adaptation
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 1
 ---
 
-# 48.6% of students adopted new study methods in response to pre-class testing
+# 48.6% of surveyed neuroanatomy students said they adopted different study methods because of pre-class tests
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · associational `r1` · `q2`

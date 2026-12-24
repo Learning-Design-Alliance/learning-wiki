@@ -48,6 +48,5 @@ Chi-square analyses of Kolb inventory data from 21 control-group students (11 fe
 - [Gender](../learner-variables/gender.md) — predictor: outcomes differ by group: a gap reflecting circumstances and treatment, not a cause
 
 ## Related Claims
-- No statistical gender difference appeared in pre-test or comparison scores in either control group — related
 - [Post-test learning styles of the experimental group showed no significant difference by gender](layered-curriculum-posttest-no-gender-difference-experimental.md) — related
 - [Learning styles showed no effect on post-test scores or on pleasure self-assessment across either learning material](learning-styles-no-effect-scores-or-pleasure.md) — related

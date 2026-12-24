@@ -47,11 +47,9 @@ Descriptive questionnaire results from 25 QMUL postgraduate trainees (4 male, 21
 ## Related Claims
 - [Trainees report that 3D simulation training improved their skin analysis, injection treatment planning, and perceived skills for injecting real patients](3d-simulation-app-clinical-skill-enhancement-perceptions.md) — related
 - [Trainees report increased confidence as aesthetic practitioners and increased motivation to learn injection techniques after 3D simulation training](3d-simulation-app-confidence-motivation-perceptions.md) — related
-- Trainees perceive the 3D simulation app as useful for reducing operative time and for planning real injection interventions — related
 - [Prior meta-analytic evidence indicates 3D visualization technology yields superior anatomical knowledge and satisfaction compared to 2D materials](3dvt-meta-analysis-superior-knowledge-satisfaction.md) — a broader claim this one bears on
 - [AR and 2D methods boosted knowledge similarly, but the 3D AR method drew greater satisfaction and student preference (Lopez et al.)](lopez-ar-similar-knowledge-higher-satisfaction.md) — related
 - [Stereoscopic 3D lecture was statistically non-inferior to 2D lecture on knowledge and rated better on spatial understanding and enjoyment (Kockro et al.)](kockro-3d-lecture-noninferior-rated-better.md) — related
 - [Students using the 3D model reported higher confidence, greater ability to visualize spatial relationships, and greater enjoyment than textbook-image students](3d-model-higher-confidence-visualization-enjoyment.md) — related
 - [3D visualisation training outperformed traditional teaching on exam outcomes and clinical practice assessment (Shao et al.)](shao-3d-imaging-outperformed-traditional.md) — related
 - [Students perceived 3D printed bone models as better than 2D images or a single skeleton and reported deeper learning and increased confidence](3d-printed-models-perceived-deeper-learning.md) — related
-- Trainees rate the simulation experience highly and overwhelmingly agree simulation training is essential in cardiovascular fellowship — related

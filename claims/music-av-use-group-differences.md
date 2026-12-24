@@ -45,7 +45,6 @@ Survey of college and high-school groups evaluating educational music films, con
 
 
 ## Related Claims
-- Early research on audio-visual materials in teacher training was repeated in 1958 and 1968, providing a 30-year view — related
 - [Audio-visual in-service training was casual and unplanned, no administrative plan existed for materials production, and there was virtually no state-level audio-visual leadership](unplanned-av-in-service-and-no-state-leadership.md) — related
 - [The surveyed schools had no materials purchase policies, no long-range equipment planning, and budgets not based on planned needs of frequency-of-use and amortization](no-av-purchase-policies-or-long-range-planning.md) — related
 - [Film ratings differed by group: college music educators and nonmusic students gave the lowest ratings while music students and high-school instructors gave the highest over-all ratings](music-film-ratings-group-differences.md) — related

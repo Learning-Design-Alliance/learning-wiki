@@ -68,6 +68,6 @@ Rule classifications checked against observed accuracy in the same study: "Child
 - [Condition effects on Correct Rule adoption were significant among older children but not among younger children](condition-effects-moderated-by-age.md) — related
 - [Children of different ages use different rules on the balance scale task](age-differences-balance-scale-rules.md) — related
 - [Children use rules when solving balance scale problems, as shown by readily interpretable latent classes in well-fitting latent class models](children-use-rules-balance-scale-lca.md) — related
-- [Asking children to explain both correct and incorrect answers promoted acquisition of the Correct Rule more than explaining only correct answers or explaining own answers](explain-correct-and-incorrect-answers-learning.md) — related
+- [Asking children to explain correct answers, alone or together with incorrect ones, promoted acquisition of the Correct Rule more than feedback alone; adding incorrect answers showed only a non-significant trend toward further gain](explain-correct-and-incorrect-answers-learning.md) — related
 - [Children who actively generate their own predictions show better conceptual learning about water displacement than children who observe matched predictions from another learner](diy-prediction-better-conceptual-learning-than-yoked-observation.md) — related
 - [Learning-phase prediction accuracy increased over trial blocks in all conditions, with the largest gains when children explained both correct and incorrect answers](learning-phase-accuracy-gains.md) — related

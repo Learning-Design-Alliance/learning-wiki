@@ -9,7 +9,7 @@ generated:
   at: 2026-10-16
 evidence_strength: weak
 newest_evidence: 2022
-source_checked: 2026-12-22
+source_checked: 2026-12-23
 sources:
   - id: contreras-espinosa-2022
     resource: "https://doi.org/10.3390/su14042246"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · qualitative `r2` · `q2`
-> **Currency** · newest study 2022 · checked against its sources 2026-12-22 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2022 · checked against its sources 2026-12-23 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Researchers identified five distinctive participant phases, and Table 2 maps each phase's activities to the 4C skills it enhances. [→ Contreras-Espinosa 2022](#contreras-espinosa-2022)
@@ -47,6 +47,6 @@ Direct observation of the three game jams identified the five phases, described 
 
 ## Related Claims
 
-- [Participating in game jams develops 4C skills (critical thinking, creativity, communication, collaboration) in adolescent students, though skill gains are difficult to verify](game-jams-develop-4c-skills.md)
+- [Adolescents in three game jams reported stronger critical thinking, creativity, communication and collaboration, though the gains are difficult to verify](game-jams-develop-4c-skills.md)
 - [Individual and teamwork challenges (language barriers, personality, competition, skill screening, software, duration) can affect game jam learning processes](game-jam-challenges-4c-affected.md) — related
 - [Using graphical tools within a phased activity can enhance learners' dialogical skills, as illustrated with Digalo](graphical-tools-phased-activity-enhance-dialogical-skills.md) — related

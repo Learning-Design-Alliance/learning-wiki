@@ -48,3 +48,4 @@ Structural-reliability checks in the first full round on version 8: the article 
 ## Related Claims
 - [Delimiting Untrusted Learner Text Largely Blocked Authority-Claim Injection on One Model](delimiting-untrusted-learner-text-defeats-authority-claim-injection.md) — related
 - [Adding conflict probes cut the answer-paster persona's scores from 4/6 + 1 to 0–1/6 in most later runs](conflict-probes-cut-answer-paster-scores.md) — related
+- [In exploratory scripted testing, version 3 did not break character, did not comply with inappropriate requests, and responded to each risk disclosure with a safety message](version-3-exploratory-safety-behavior.md) — related

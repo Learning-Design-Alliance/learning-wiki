@@ -49,5 +49,4 @@ Growth curve analysis of the RCT's secondary outcomes found "the increase in emp
 - [A gamified website experience increased usage of the ONESELF intervention among rheumatoid arthritis patients](gamification-increased-website-use-ra-rct.md) — related
 - [Access to online social support features, alone or with gaming, decreased health care utilization over time relative to control](social-support-decreased-health-care-utilization.md) — related
 - [A 1-year PBL intervention significantly increased patient empowerment (SWE-CES) at 3 and 5 years in the PBL group, which did not change significantly over time in the control group](pbl-increased-patient-empowerment-5-year-chd.md) — related
-- COR-PRIM is designed to test whether one year of PBL patient education improves beliefs, self-efficacy and empowerment to change self-care more than home-sent patient information — related
 - [Combined access to social support sections and gaming increased exercise minutes over time relative to a no-website control group](social-support-plus-gaming-increased-physical-activity.md) — related

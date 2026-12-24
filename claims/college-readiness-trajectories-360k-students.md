@@ -46,7 +46,6 @@ Nationwide longitudinal observational study described in the abstract: math and 
 
 
 ## Related Claims
-- Student-level and school-level demographic characteristics significantly predict middle school academic trajectories toward college readiness — a narrower finding that bears on this claim
 - [Middle school on-track status for college readiness is stable for most students across grades 6 to 8](middle-school-on-track-status-stable.md) — a narrower finding that bears on this claim
 - [Higher proportions of Black and Hispanic students than White and Asian students are off-track for college readiness throughout middle school](black-hispanic-students-off-track-throughout-middle-school.md) — a narrower finding that bears on this claim
 - [Most high-achieving middle schoolers were on track for college readiness, but students in wealthy schools were more often on track than those in poor schools](college-readiness-gaps-high-achievers-poverty.md) — a narrower finding that bears on this claim

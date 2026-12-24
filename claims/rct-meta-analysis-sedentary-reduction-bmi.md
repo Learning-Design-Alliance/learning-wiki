@@ -46,5 +46,5 @@ Random-effects meta-analysis (DerSimonian-Laird) of 4 RCTs reporting change in m
 
 ## Related Claims
 - [Most reviewed interventions significantly increased physical activity, but BMI reductions did not reach significance and sedentary-lifestyle results were mixed](pa-increased-bmi-not-significant.md) — reports the opposite
-- [Classroom movement breaks increase physical activity and reduce sedentary behaviour during university classes](cmb-increases-class-physical-activity.md) — related
-- [Classroom-based physical activity interventions did not affect children's overall physical activity levels in meta-analysis (SMD = 0.40, CI crossing zero)](classroom-physical-activity-no-effect-overall-pa.md) — related
+- [University students walk or stand more in classes with movement breaks or sit-stand desks than in classes without them](cmb-increases-class-physical-activity.md) — related
+- [Classroom-based physical activity interventions showed no statistically significant pooled effect on children's physical activity levels (SMD = 0.40, CI crossing zero)](classroom-physical-activity-no-effect-overall-pa.md) — related

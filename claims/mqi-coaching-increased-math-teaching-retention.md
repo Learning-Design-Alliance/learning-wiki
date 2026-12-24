@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Random assignment to MQI Coaching increased the likelihood that teachers taught math again in the follow-up year
-description: Random assignment to MQI Coaching increased the likelihood that teachers taught math again in the follow-up year
+title: "Random assignment to MQI Coaching increased the likelihood that teachers taught math again in the follow-up year, an exploratory finding"
+description: "Random assignment to MQI Coaching increased the likelihood that teachers taught math again in the follow-up year, an exploratory finding"
 id: mqi-coaching-increased-math-teaching-retention
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 3
 ---
 
-# Random assignment to MQI Coaching increased the likelihood that teachers taught math again in the follow-up year
+# Random assignment to MQI Coaching increased the likelihood that teachers taught math again in the follow-up year, an exploratory finding
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r3` · `q4`
@@ -37,7 +37,7 @@ Kraft, Matthew, and Heather Hill. (2019). Developing Ambitious Mathematics Instr
 
 `q4 · i?` · `causal · r3`
 
-Follow-up-year attrition analysis from the randomized field trial: coaching assignment "increased the likelihood that teachers taught math again in the follow-up year by 10.6 percentage points" and taught math in a tested grade by 17.7 percentage points; percentage-point effects only, no standardized effect size printed.
+Exploratory follow-up-year attrition analysis, not pre-registered, from the randomized field trial: coaching assignment "increased the likelihood that teachers taught math again in the follow-up year by 10.6 percentage points" and taught math in a tested grade by 17.7 percentage points; percentage-point effects only, no standardized effect size printed.
 
 > "However, we do find that being randomly assigned to participate in MQI Coaching increased the likelihood that teachers taught math again in the follow-up year by 10.6 percentage points and taught math in a tested grade by 17.7 percentage points."
 

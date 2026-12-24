@@ -49,3 +49,4 @@ Narrative review of nine unique empirical studies: content analysis identified f
 - [Reminders and pushed quizzes via chatbot improved pre-class preparation, and mind map guidance increased chatbot interaction](chatbot-reminders-improve-class-preparation.md) — a narrower finding that bears on this claim
 - [Providing all students with instant personalised guidance at the same time is a challenge for flipped learning that ChatGPT-FLGA was designed to address](flipped-learning-personalised-guidance-gap.md) — related
 - [Three challenges recur in chatbot-supported flipped learning: limited technical functionality, lacking authenticity, and insufficient student motivation](chatbot-flipped-learning-challenges-three.md) — related
+- [Students using AI-based chatbots report higher motivation, confidence, and classroom engagement, attributed to interactive and immediate feedback](chatbot-efl-motivation-engagement.md) — related

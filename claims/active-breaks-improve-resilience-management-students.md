@@ -49,7 +49,7 @@ A 12-week randomized controlled pilot with 60 management students (30 per group)
 - [Dose-response evidence suggests 10-minute active breaks, moderate intensity, and twice-daily frequency favour academic-related outcomes](active-break-dose-response-academic-outcomes.md) — related
 - [Concentration levels increased in all three in-class break intervention groups (BALANCE, CARDIO and MENTAL) after 5 weeks of daily 15-min sessions in primary school children](in-class-breaks-increase-concentration-all-formats.md) — related
 - [A 10-minute run break midway through a lecture improves objectively measured visual attention in university students](cmb-run-improves-visual-attention.md) — related
-- [Classroom movement breaks increase vigour and concentration and decrease fatigue immediately after the break](cmb-vigour-concentration-fatigue.md) — related
+- [University students report more vigour and concentration and less fatigue right after an active classroom movement break than with no break](cmb-vigour-concentration-fatigue.md) — related
 - [Classroom physical activity increases children's on-task behaviour, with no consistent gain on attention or other cognitive tests](classroom-physical-activity-improves-attention.md) — related
 - [MITCA prevented the growth of self-regulatory deficits seen under traditional homework over twelve weeks](mitca-limits-self-regulatory-deficits.md) — related
 - [A 12-week classroom-based physical activity break program significantly increases scholastic self-efficacy in adolescents compared with regular lessons](active-breaks-increase-scholastic-self-efficacy.md) — related
@@ -57,3 +57,6 @@ A 12-week randomized controlled pilot with 60 management students (30 per group)
 - [Significant time-by-group interactions indicate the two conditions produced different development in vocabulary knowledge and self-regulatory capacity](time-group-interaction-vocabulary-and-self-regulation.md) — related
 - [The intervention's effect on psychological resilience significantly interacted with group membership, indicating effectiveness varied between the CBGC and control groups](cbgc-resilience-intervention-group-interaction.md) — related
 - [Resilience changed differently over time by group: the mentoring group increased while the control group significantly decreased](mentoring-resilience-interaction-case-up-control-down.md) — related
+- [An 8-week mindfulness training program is associated with large improvements in total psychological resilience in adolescent athletes, while the control group shows no significant changes](mindfulness-training-large-resilience-gains-adolescent-athletes.md) — related
+- [A twelve-week programme joining school subjects with sport, arts and community activities raises self-reported psychological well-being more than traditional teaching](formal-non-formal-program-larger-rise-in-self-reported-well-being.md) — related
+- [Self-reported mathematical resilience shows no significant time effect after a 12-week module, which the authors read as an early plateau](resilience-module-no-significant-time-effect-plateau.md) — related

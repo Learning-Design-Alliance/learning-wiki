@@ -16,7 +16,7 @@ sources:
     title: "Shi Guochun, Shi Zimo, Wang Qianqian. (2026). Cross-sectional bidirectional associations between executive function and emotion regulation in adolescents: the moderating role of digital engagement intensity. BMC Psychology. https://doi.org/10.1186/s40359-026-05038-8"
     author: Shi Guochun, Shi Zimo, Wang Qianqian
     q: 3
-    i: 2
+    i: "?"
     kind: associational
     rigour: 2
   - id: ahmed-saz-p-2015
@@ -32,7 +32,7 @@ sources:
 # Stronger executive function is concurrently associated with greater cognitive reappraisal and less expressive suppression in adolescents
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 2 studies · 1 review `r3`, 1 associational `r2` · `q2`–`q3` · `i2` medium
+> **Evidence** · 2 studies · 1 review `r3`, 1 associational `r2` · `q2`–`q3`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
@@ -47,7 +47,7 @@ sources:
 
 Shi Guochun, Shi Zimo, Wang Qianqian. (2026). Cross-sectional bidirectional associations between executive function and emotion regulation in adolescents: the moderating role of digital engagement intensity. BMC Psychology. https://doi.org/10.1186/s40359-026-05038-8
 
-`q3 · i2` · `associational · r2`
+`q3 · i?` · `associational · r2`
 
 Structural equation modeling in a cross-sectional study of 368 adolescents aged 12–17, with EF and ER as latent variables indicated by behavioral tasks and self-reports. The article reports "the cross-sectional association between EF and cognitive reappraisal was robust (β = 0.42, p < .001)". Hierarchical regressions additionally showed EF explained 23% of reappraisal variance versus 11% for suppression.
 
@@ -77,9 +77,7 @@ A self-report questionnaire study of adolescents aged 12-18 (N=70) cited by the 
 - [Emotion regulation is concurrently associated with executive performance in the reverse direction, with habitual suppression linked to diminished EF](reappraisal-and-suppression-reverse-linked-to-ef.md) — related
 - [Inhibitory control is the strongest concurrent correlate of cognitive reappraisal among EF components](inhibitory-control-strongest-reappraisal-correlate.md) — a narrower finding that bears on this claim
 - [Reappraisal ability shows linear and quadratic relationships with age, while self-reported emotional reactivity shows no age differences](reappraisal-ability-linear-quadratic-age-development.md) — related
-- Instructed reappraisal success improves with age across ages 10-23, following linear and quadratic trends — related
-- [Digital use intensity attenuates the positive EF–reappraisal association, more pronouncedly on the EF→ER pathway than the reverse](digital-intensity-attenuates-ef-reappraisal-link.md) — related
+- [In a cross-sectional adolescent sample, the positive EF–reappraisal association was weaker at higher digital use, somewhat more so on the EF→reappraisal path than the reverse](digital-intensity-attenuates-ef-reappraisal-link.md) — related
 - [High-intensity digital users show lower EF and reappraisal than moderate and low users, suggesting a threshold rather than linear dose-response pattern](digital-use-threshold-pattern-ef-er.md) — related
-- Direct repression subdues outward emotional expression but is incomplete as a means of control and may damage the child — related
 - [Recess quality is associated with adaptive classroom behavior, resilience, and lower externalizing problems](recess-quality-associated-behavior-resilience.md) — related
 - [Reappraisal of arousal improved math but not verbal performance, a section-specific effect the authors attribute to executive-resource demands](reappraisal-effect-limited-to-math-section.md) — related

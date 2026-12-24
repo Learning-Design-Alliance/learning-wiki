@@ -57,3 +57,4 @@ The report's theory of action holds that performance measures provide informatio
 
 ## Key Sources
 - Garet, M.S., Wayne, A.J., Brown, S., Rickles, J., Song, M., and Manzeske, D. (2017). The Impact of Providing Performance Feedback to Teachers and Principals (NCEE 2018-4001). Washington, DC: National Center for Education Evaluation and Regional Assistance, Institute of Education Sciences, U.S. Department of Education. http://ies.ed.gov/ncee
+- Austin, Megan, Matt Farmer, Michael Kruse, Preeya P. Mbekeani, Sara Mitrano, and Robert Nathenson. (2026). The Effects of An Automatic Notification Tool to Increase Participation in Advanced High School Courses: Results from a Large-Scale Cluster Randomized Controlled Trial. (EdWorkingPaper: 26-1427). https://doi.org/10.26300/5s80-9t41

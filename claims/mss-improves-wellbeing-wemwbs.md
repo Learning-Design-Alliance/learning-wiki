@@ -42,10 +42,11 @@ Prespecified secondary outcome (14 item Warwick–Edinburgh Mental Wellbeing Sca
 > "Warwick–Edinburgh Mental Wellbeing Scale scores among support as usual participants decreased over the academic year, whereas for MSS participants, wellbeing increased after the course and was maintained during the examination period, although less so than CORE–OM scores (figure 3)."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The abstract prints the exam-period adjusted mean difference as -0.14 (p=0.001); Table 3 and the Results give -0.25 for that outcome and -0.14 for post-intervention. The wiki claims use neither figure.
 
 ## Related Claims
 - [MSS participants reported fewer problems affecting study and university experience, with no difference in how often they would consider leaving their course](mss-fewer-problems-affecting-study-experience.md) — related
 - [An 8 week mindfulness course for university students (MSS) reduced psychological distress during the examination period compared with support as usual, with a moderate effect size](mss-reduces-exam-period-distress.md) — related
 - [The mindfulness course reduced distress immediately after the course compared with support as usual](mss-reduces-post-intervention-distress.md) — related
 - [More longitudinal studies are needed to see if the effects are maintained over time.](more-longitudinal-studies-needed-to-see-if-effects-maintained.md) — related
+- [Primary school students in the Sustainability for Well-Being programme showed a larger rise in psychological well-being (WEMWBS +14.8%) than a non-randomised control group, whose indicators changed within 1.5-3%](sustainability-well-being-programme-wemwbs-gains.md) — related

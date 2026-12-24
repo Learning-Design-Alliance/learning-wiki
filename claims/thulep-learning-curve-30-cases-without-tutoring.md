@@ -45,7 +45,6 @@ Prospective evaluation of the first 100 consecutive ThuLEP patients at a single 
 
 
 ## Related Claims
-- Adenoma volume, not accumulating surgical experience, linearly predicts ThuLEP laser emission time — related
 - [Most ThuLEP complications during the learning phase occur during morcellation, not enucleation](thulep-complications-during-morcellation.md) — related
 - [Laser-naive urologists with endoscopic experience can learn ThuLEP without tutoring when aided by a simulator](thulep-feasible-without-tutoring-simulator-aided.md) — a narrower finding that bears on this claim
 - [ThuLEP with simulator-aided self-training achieves symptom resolution and functional outcomes comparable to other laser case series](thulep-functional-outcomes-comparable-series.md) — related

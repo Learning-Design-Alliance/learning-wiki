@@ -54,7 +54,6 @@ In vivo classroom experiment comparing an Explanation Condition of the Geometry 
 - [Tutor-based practice produced greater learning gains than paper-based practice on matched problem sets](tutor-practice-greater-learning-gains-than-paper.md) — related
 - [Learning from examples depends on the explaining mode: prompting principle-based self-explanations and guided comparison of examples improves transfer](examples-facilitate-explaining.md) — related
 - [Galperin-based geometry instruction enabled poorly performing sixth graders to identify geometric items correctly, with 93% giving conceptual explanations](galperin-geometry-concept-teaching-experiment.md) — related
-- Classroom homework materials rarely include worked examples or explanation requests — related
 - [RelLab's frame-switching simulation supports student reasoning beyond static event diagrams and improved concept-question performance](rellab-frame-switching-supports-reasoning.md) — related
 - [A worked-example intervention in regular high-school science classrooms yields significant and practically relevant gains in procedural and conceptual knowledge of USS and OMR, including near and far transfer, relative to a conventional-task control group](worked-examples-improve-uss-omr-knowledge.md) — related
 - [Adding self-explanation prompts to tutored practice produced greater explanation ability and conceptual transfer without extra instructional time](self-explanation-prompts-improve-transfer.md) — related
@@ -66,5 +65,5 @@ In vivo classroom experiment comparing an Explanation Condition of the Geometry 
 - [Metacognitive instruction improved far transfer on a delayed conceptual physics test](metacognitive-instruction-far-transfer-fci.md) — a narrower finding that bears on this claim
 - [No condition differences at posttest on problem-solving skills practiced in the tutor](no-condition-differences-practiced-skills-posttest.md) — reports the opposite
 - [Solving problems produced better learning than answering reflection questions about the same examples](problem-solving-beats-reflection-questions.md) — reports the opposite
-- [Self-explanation and analogical comparison of worked examples each improved multiple-choice conceptual understanding beyond the traditional worked example (reading) condition in classroom physics](self-explanation-analogy-conceptual-gains-classroom-physics.md) — related
-- [Generating more self-explanations while studying worked-out problems improves transfer performance (the self-explanation effect)](self-explanation-effect-transfer-worked-examples.md) — related
+- [Among the upper half of learners in each condition, prompted self-explanation and analogical comparison of worked examples each gave higher multiple-choice conceptual scores than reading worked examples in classroom physics](self-explanation-analogy-conceptual-gains-classroom-physics.md) — related
+- [College students who generated more self-explanations while studying worked-out problems solved more transfer problems than those who generated few (the self-explanation effect)](self-explanation-effect-transfer-worked-examples.md) — related

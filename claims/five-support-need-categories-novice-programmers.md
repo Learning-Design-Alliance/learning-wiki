@@ -48,4 +48,3 @@ Qualitative open and axial coding of support needs in the 1,500 posts (inter-rat
 ## Related Claims
 - [Debugging struggles and uncertainty about how to begin learning are leading causes of novice programmers' emotions in informal settings](debugging-and-kickoff-uncertainty-top-emotion-causes.md) — related
 - [Teachers' concerns in online distance teaching fall into five categories — pedagogical, social, emotional, cognitive, and system support — identified from grounded-theory analysis of interviews.](five-categories-teacher-online-distance-concerns.md) — related
-- Twitter users' concerns about ChatGPT in education converge on five frequently discussed categories: academic integrity, impact on learning outcomes and skill development, limitation of capabilities, policy and social concerns, and workforce challenges — related

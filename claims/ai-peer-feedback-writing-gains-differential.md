@@ -1,7 +1,7 @@
 ---
 type: claim
-title: AI-peer integrated feedback yields significant gains on all four writing dimensions, with the group × dimension interaction showing differential improvement favoring task achievement and lexical resource over coherence and cohesion
-description: AI-peer integrated feedback yields significant gains on all four writing dimensions, with the group × dimension interaction showing differential improvement favoring task achievement and lexical resource over coherenc...
+title: "In one quasi-experiment with intact EFL classes, students given AI-peer integrated feedback scored higher on all four writing dimensions than students given peer feedback alone, with larger gains in task achievement and lexical resource than in coherence and cohesion"
+description: "In one quasi-experiment with intact EFL classes, students given AI-peer integrated feedback scored higher on all four writing dimensions than students given peer feedback alone, with larger gains in task achievement and lexical resource than in coherence and cohesion"
 id: ai-peer-feedback-writing-gains-differential
 status: review
 generated:
@@ -9,12 +9,11 @@ generated:
   at: 2026-10-10
 evidence_strength: moderate
 newest_evidence: 2026
-source_checked: 2026-12-05
 sources:
   - id: liu-w-2026
     title: Liu W 2026
     q: 3
-    i: 3
+    i: 1
     kind: causal
     rigour: 2
   - id: liu-w-2026-2
@@ -25,15 +24,15 @@ sources:
     rigour: 1
 ---
 
-# AI-peer integrated feedback yields significant gains on all four writing dimensions, with the group × dimension interaction showing differential improvement favoring task achievement and lexical resource over coherence and cohesion
+# In one quasi-experiment with intact EFL classes, students given AI-peer integrated feedback scored higher on all four writing dimensions than students given peer feedback alone, with larger gains in task achievement and lexical resource than in coherence and cohesion
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 2 studies · 2 causal `r1`–`r2` · `q3` · `i3` large
-> **Currency** · newest study 2026 · checked against its sources 2026-12-05 (automated, 2 of 2 entries) · not reviewed by a person
+> **Evidence** · 2 studies · 2 causal `r1`–`r2` · `q3` · `i1`–`i3`
+> **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 > **Design limits** · Liu W 2026: groups were assigned but students were analysed as independent · Liu W 2026 (2): groups were assigned but students were analysed as independent (read from the study by two models, 2026-10-25)
 
 ## Subclaims
-`q3 i3` The group × writing dimension interaction was significant (partial η2 = 0.024), and the mixed-design ANCOVA also showed a significant main effect of group (partial η2 = 0.26), indicating the intervention's effectiveness varied across the four writing criteria. [→ Liu W 2026](#liu-w-2026)
+`q3 i1` The group × writing dimension interaction was significant but small (partial η2 = 0.024), and the mixed-design ANCOVA also showed a significant main effect of group (partial η2 = 0.26), indicating that the between-group difference varied across the four writing criteria. [→ Liu W 2026](#liu-w-2026)
 `q3 i3` Simple effects favored the experimental group on all four dimensions, with effect sizes descending from task achievement (d = 1.41) to grammatical range and accuracy (d = 1.16). [→ Liu W 2026 (2)](#liu-w-2026-2)
 
 ## Evidence
@@ -42,7 +41,7 @@ sources:
 
 Liu W (2026) AI-peer integrated feedback in second language writing classes: exploring students' engagement and writing performance. Front. Psychol. 17:1871951. https://doi.org/10.3389/fpsyg.2026.1871951
 
-`q3 · i3` · `causal · r2`
+`q3 · i1` · `causal · r2`
 
 A 2 (group) × 4 (writing dimension) mixed-design ANCOVA with composite pretest writing score as covariate; the omnibus interaction tested whether intervention effectiveness varied across the four IELTS-based writing criteria. The main effect of group was also significant (partial η2 = 0.26).
 
@@ -75,5 +74,5 @@ Bonferroni-adjusted follow-up simple-effect analyses on the mixed-design ANCOVA.
 - [Professional accuracy showed the smallest improvement among the five dimensions, with some students scoring lower due to uncritical adoption of AI-generated content.](professional-accuracy-gains-smallest-among-dimensions.md) — related
 - [No differential effect of feedback condition on writing performance: no significant time*group interaction](no-differential-feedback-type-effects-on-writing-performance.md) — related
 - [Integrating structured formative assessment into peer-assisted learning produced significant group × time interactions favoring the intervention group on all primary outcomes](pal-fa-group-time-interactions-all-outcomes.md) — related
-- [Differential improvements favoured the experimental group across all four communicative dimensions, most pronounced for communicative effectiveness and fluency](ai-lms-model-all-four-dimensions-improved.md) — related
-- [WETA gains extend to all four IELTS scoring sub-criteria, with the largest gain in Lexical Resources](weta-gains-all-four-ielts-subcriteria-lexical-resources-largest.md) — related
+- [Pre-service language teachers taught with an AI-integrated LMS model gained more than a conventional-LMS group on all four communicative dimensions, most in communicative effectiveness and fluency](ai-lms-model-all-four-dimensions-improved.md) — related
+- [The WETA class outscored the traditionally taught class on all four IELTS Writing Task 2 sub-criteria, with the largest effect size in Lexical Resources](weta-gains-all-four-ielts-subcriteria-lexical-resources-largest.md) — related

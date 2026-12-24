@@ -12,7 +12,7 @@ newest_evidence: 1963
 sources:
   - id: carroll-1962
     resource: "https://doi.org/10.1177/016146816306400801"
-    title: "John B. Carroll. (1963). A Model Of School Learning. Harvard University. https://www.google.com/search?q=%22A+Model+Of+School+Learning%22+Carroll [doi:10.1177/016146816306400801](https://doi.org/10.1177/016146816306400801)"
+    title: "John B. Carroll. (1963). A Model Of School Learning. Harvard University. [doi:10.1177/016146816306400801](https://doi.org/10.1177/016146816306400801)"
     author: John B. Carroll
     q: 1
     i: "?"
@@ -33,7 +33,7 @@ sources:
 
 ### Carroll 1962
 
-John B. Carroll. (1963). A Model Of School Learning. Harvard University. https://www.google.com/search?q=%22A+Model+Of+School+Learning%22+Carroll [doi:10.1177/016146816306400801](https://doi.org/10.1177/016146816306400801)
+John B. Carroll. (1963). A Model Of School Learning. Harvard University. [doi:10.1177/016146816306400801](https://doi.org/10.1177/016146816306400801)
 
 `q1 · i?` · `theoretical · r3`
 
@@ -45,6 +45,5 @@ Definitional/theoretical statement in the Time Needed in Learning section. Aptit
 
 
 ## Related Claims
-- [Retrieval practice research extends to determining the optimal amount of practice testing for individual students](optimal-amount-of-practice-testing-individual-students.md) — related
 - [Criterion-referenced tests require empirically-based construct validation studies](criterion-referenced-tests-need-construct-validation.md) — related
 - [Poor instructional quality increases time needed, and the handicap is a function of ability to understand instruction](instruction-quality-handicap-understanding-ability.md) — a narrower finding that bears on this claim

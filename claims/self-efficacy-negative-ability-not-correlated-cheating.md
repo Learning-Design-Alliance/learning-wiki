@@ -52,10 +52,10 @@ The article reports the meta-analytic finding of Krou et al. (2021) second-hand:
 
 - [Learners' task-specific self-efficacy beliefs predict whether they initiate, persist through, and recover from difficulty on academic tasks.](self-efficacy-predicts-academic-persistence.md) — the general claim this finding bears on, with the studies behind it
 - [Extrinsic goals are more strongly associated with cheating than intrinsic enjoyment of learning](extrinsic-goals-associated-with-cheating.md) — related
-- Learning goals and self-evaluation raise task orientation and lower ego orientation, and self-efficacy correlates positively with task orientation — related
 - [Cheating tendency significantly predicts AI-assisted academic dishonesty, and the association is stronger at higher levels of AI use](cheating-tendency-predicts-ai-dishonesty-moderated-by-ai-use.md) — related
 - [Academic procrastination and learned helplessness positively predict cheating tendency, while academic self-efficacy negatively predicts it among university students](psychological-antecedents-predict-cheating-tendency.md) — related
 - [Beliefs about action and willpower, shaped by discussion, causally alter behaviour such as cheating and persistence](metacognitive-beliefs-alter-behaviour.md) — related
 - [Mastery goals are negatively associated with academic dishonesty across studies](mastery-goals-negative-academic-dishonesty.md) — related
 - [Self‐reported self‐efficacy questionnaires may not reflect actual teaching behaviour quality](self-report-self-efficacy-may-not-reflect-teaching-behaviour.md) — related
 - [Performance goals show mixed evidence for increasing cheating, while mastery goals promote sportsmanship](performance-goals-cheating-mixed-evidence.md) — related
+- [Higher AI-literacy is associated with lower propensity for academic dishonesty among undergraduates](ai-literacy-negatively-correlated-with-academic-dishonesty.md) — related

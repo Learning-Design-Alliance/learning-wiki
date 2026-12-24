@@ -56,10 +56,10 @@ Survey analysis by gender; the article reports 80% of male students scored above
 - [Cognitive strategy use was highest in social studies and lowest in mathematics, and females reported more use than males](cognitive-strategy-use-varies-by-subject-area.md) — related
 - [Male students report significantly higher overall technological self-efficacy than female students (p = 0.001)](overall-gender-gap-technological-confidence.md) — related
 - [Gender differences in AI perception scores appear only in the overall score and attitudes dimension, with males scoring higher](gender-differences-ai-perceptions-limited-dimensions.md) — related
-- EFA of the CONNECT instrument identifies seven transversal-skill components — related
 - [Male students score significantly higher than females on Openness to Experience and Extraversion, while age shows no significant correlation with personality](gender-age-personality-differences.md) — related
 - [Female students showed greater improvement than male students across all categories in both studies](gender-gap-writing-fluency-gains.md) — related
 - [Male students' self-assessment of communication is statistically higher than female students' self-assessment](male-students-higher-self-assessment.md) — possibly the same claim (merge candidate)
 - [Male students reported higher e-learning readiness than female students, with no difference by age](e-learning-readiness-higher-males.md) — related
 - [Gender differences in self-assessment were not significant for general programme questions, but only female students showed a significant pre-programme gap between female and male examination skill ratings](gender-analysis-mixed-significance.md) — related
 - [GRAS-DK score differed slightly by gender and by highest-taxonomy-level elective, but not by age, study progression, or extracurricular activity](gras-dk-background-variable-correlates.md) — related
+- [Male faculty reported higher baseline self-efficacy for designing a study than female faculty, with no other significant self-efficacy differences by gender or URM status](male-faculty-higher-study-design-self-efficacy.md) — related

@@ -48,7 +48,5 @@ Periodontal-systemic domain comparison (Table 3). The article notes the small ab
 ## Related Claims
 - [Knowledge gaps among internal medicine physicians are largest for pregnancy-related, smoking-related and radiographic periodontal knowledge](ims-largest-gaps-pregnancy-smoking-radiographic.md) — related
 - [Internal medicine specialists/residents in Turkey demonstrate significantly lower periodontal knowledge than dentists, an effect independent of demographic confounders](ims-lower-periodontal-knowledge-than-dentists-turkey.md) — reports the opposite
-- Only 23.4% of internal medicine physicians report referring patients with suspected dental infections directly to a dentist without prescribing antibiotics or antiseptic mouthwash — related
 - [Internal medicine physicians' self-assessed periodontal knowledge increased significantly after completing the survey despite objective knowledge gaps](ims-self-assessment-increased-post-survey.md) — related
 - [Internal medicine specialists score significantly higher than residents across all periodontal knowledge domains, with specialist status independent of age](specialists-outperform-residents-periodontal-knowledge.md) — related
-- Diabetes, cardiovascular disease and hypertension were the most prevalent medical conditions encountered in Tunisian dental practice — related

@@ -64,7 +64,7 @@ Null questionnaire results: overall satisfaction and perceived medical writing i
 
 
 ## Related Claims
-- Most VSP-trained students reported the training benefited history collection, condition analysis, diagnosis, treatment, and clinical thinking abilities — related
 - [VSP-TCM training improves summative assessment outcomes in systematic knowledge, TCM technology application, syndrome differentiation, and communication skills, but not medical writing](vsp-tcm-summative-assessment-gains.md) — related
 - [Students in both SP-TCM groups reported higher satisfaction, confidence, motivation, and perceived skill gains than TT students](sp-tcm-student-feedback-advantage.md) — related
 - [VSP training produced significantly greater improvement in medical history-taking ability than traditional teaching](cl-vsp-greater-history-taking-gains.md) — related
+- [Item-level self-efficacy analyses showed differential improvement in patient communication, technology utilization, critical thinking, and management skills favoring RITBE](ritbe-item-level-self-efficacy-improvements.md) — related

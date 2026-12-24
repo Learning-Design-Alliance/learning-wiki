@@ -9,7 +9,7 @@ generated:
   at: 2026-10-10
 evidence_strength: weak
 newest_evidence: 2026
-source_checked: 2026-11-05
+source_checked: 2026-12-23
 sources:
   - id: kirk-vanacore-2026
     resource: "https://arxiv.org/abs/2602.19303"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · review `r2` · `q2`
-> **Currency** · newest study 2026 · checked against its sources 2026-11-05 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2026 · checked against its sources 2026-12-23 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` There is evidence that over-reliance on generative AI might negatively affect students' self-regulated learning behaviors, potentially impacting their ability to retain and transfer knowledge to novel contexts. [→ Kirk Vanacore 2026](#kirk-vanacore-2026)
@@ -87,7 +87,6 @@ Narrative review reporting cited evidence that over-reliance on generative AI "m
 
 ## Related Claims
 - [Over-reliance on AI scaffolding risks learned helplessness, so focus should shift to fostering self-regulated AI interaction](ai-scaffolding-fading-learned-helplessness.md) — possibly the same claim (merge candidate)
-- Teachers raise big-picture concerns about GenAI including surveillance, over-reliance, reduced teacher collaboration, job replacement, and training needs — related
 - [Faster rate of learning may be negatively related to long-term retention (efficiency-effectiveness trade-off)](learning-rate-retention-tradeoff.md) — related
 - [Risk aversion plays a significant role in teachers' GenAI adoption decisions](risk-aversion-significant-in-genai-adoption.md) — related
 - [Effective AI use increases AI over-reliance, which negatively affects sustainable learning performance](effective-ai-use-increases-over-reliance-harming-learning.md) — related
@@ -115,5 +114,6 @@ Narrative review reporting cited evidence that over-reliance on generative AI "m
 - [Sustained interactive dialogue with generative AI over 14 weeks may catalyze rather than constrain learner agency, unlike shorter one-way automated feedback](sustained-ai-dialogue-catalyzes-agency.md) — reports the opposite
 - [Adding goal-monitoring prompts to a scripted conversational agent's weekly goal-setting raised undergraduates' self-reported goal attainment over reflection-only and goal-setting-only conditions](scripted-agent-delivers-srl-support.md) — related
 - [Review reports personalized, interactive LLM content has the potential to improve student engagement, retention, and learning outcomes](llm-personalized-tutoring-engagement-outcomes.md) — reports the opposite
-- [AI tools support learner autonomy and self-directed learning, though nine studies report reduced cognitive engagement](ai-supports-learner-autonomy-review.md) — reports the opposite
+- [In a review of AI in STEM education, 19 of 28 studies on learner autonomy highlight AI's potential to support self-directed learning, while nine raise concerns about reduced cognitive engagement](ai-supports-learner-autonomy-review.md) — reports the opposite
 - [AI benefits higher-order learning only within metacognitively scaffolded pedagogy; without scaffolds students use AI passively](ai-benefits-require-metacognitive-scaffolding.md) — related
+- [GenAI scaffolding shows advantages over traditional static scaffolding in learning outcomes and self-regulated learning behaviors (reported by Gong et al., 2026)](gong-2026-genai-scaffolding-advantages-over-static.md) — related

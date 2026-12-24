@@ -65,13 +65,11 @@ The review attributes peer-feedback hesitation to Burgess et al. and Lerchenfeld
 
 ## Related Claims
 - [TBL remains largely supplementary in pre-clinical medical education, with only a few institutions using it as the primary teaching method](tbl-largely-supplementary-preclinical.md) — related
-- Pre-clinical TBL research is dominated by first-year, in-person implementations, with most studies using classical rather than modified TBL — related
-- Reporting of the 4S framework in application design and of peer evaluation is limited: only 3 of 37 studies used 4S principles and about one-third reported peer evaluation — related
 - [Students perceived peer group feedback as contextually rich but sometimes subjective, and ChatGPT-4o feedback as more objective and well structured but occasionally lacking contextual sensitivity](student-perceptions-human-contextual-ai-objective-structured.md) — related
 - [Most implementations of TBL in clinical disciplines are modified versions missing one or more TBL steps, with the peer-review step most often omitted](tbl-clinical-disciplines-mostly-modified-implementation.md) — related
 - [Participant feedback yielded four central themes: engagement, clinical reasoning development, collaborative learning, and professional relevance](cbcl-feedback-four-themes-radiology-residency.md) — related
 - [Students found peer evaluation the most challenging aspect of TBL, citing difficulty of honest review and relationship-dependent fairness.](tbl-peer-evaluation-challenge.md) — related
-- Most students agreed TBL enhanced critical thinking, engagement, accountability, and conceptual understanding, but only about half wanted TBL extended to other modules. — related
 - [Students want peer-teacher training to include evidence-based educational theory and contextualized practical teaching experience with feedback](desired-training-content-theory-practice-feedback.md) — related
 - [A systematic review cited by the authors found positive results in 7 of 8 studies evaluating peer feedback for professional behavior development at the undergraduate level](peer-feedback-positive-7-of-8-studies-review.md) — related
 - [Students who appreciated the virtual slides more than their peers had a distinct profile of professionally motivated active learners](professionally-motivated-active-learner-profile.md) — related
+- [In two environmental engineering courses, student reflections indicated enhanced contextual understanding, engagement, professional reasoning, and collaborative problem-solving (exploratory, perception-based)](role-play-outcomes-contextual-understanding-engagement.md) — related

@@ -48,4 +48,4 @@ The review reports Amorim et al.'s study in which a mental rotation task was emb
 - [Spatial Ability](../learner-variables/spatial-ability.md) — outcome: instruction changes it
 
 ## Related Claims
-- Children showed match advantages in both the sentence-picture verification task and the sentence-sensibility judgment task, replicating prior embodied-comprehension findings — related
+- [Recorded body movement and head pitch/roll rotations are positively correlated with sketch quality, but yaw rotation is not](body-and-head-movement-correlate-vr-sketch-quality.md) — related

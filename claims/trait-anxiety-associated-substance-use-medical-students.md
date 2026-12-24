@@ -68,6 +68,4 @@ Mann–Whitney comparisons (Table 1) of STAI scores by ASSIST intervention categ
 - [60% of post-pandemic freshmen say the pandemic improved their examination grades, with venting, sedative use, and gambling severity positively and intrinsic motivation negatively associated](pandemic-improved-grades-predictors.md) — related
 - [Students in the pre-clinical cycle of the medical course use amphetamines/ecstasy and inhalants more, and internship students use tobacco less, than students in other cycles](pre-clinical-cycle-higher-substance-use-medical-students.md) — related
 - [State anxiety of medical students is positively correlated with the intensity of alcohol use](state-anxiety-correlated-alcohol-use-medical-students.md) — related
-- Lower academic performance in medical students is associated with previous use of tobacco, marijuana, amphetamines or ecstasy, and hypnotics or sedatives — related
-- The academic performance coefficient of medical students is negatively correlated with the intensity of tobacco, alcohol, cannabis and hypnotic/sedative use — related
 - [Trait anxiety intensity of medical students is negatively correlated with academic performance, while the state anxiety correlation did not reach significance](trait-anxiety-negatively-correlated-academic-performance.md) — related

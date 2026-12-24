@@ -46,7 +46,6 @@ Zero-shot evaluation of Qwen on the reformulated hard dataset D'hard (problems s
 
 
 ## Related Claims
-- Cog-DRIFT outperforms GRPO and guided-exploration baselines, unlocking gains on originally unsolvable problems (+10.11% Qwen, +8.64% Llama on BigMath-Hard) — related
 - [An instance-level adaptive curriculum that promotes problems upon reaching 50% accuracy improves sample efficiency and prevents performance plateaus](instance-level-curriculum-sample-efficiency.md) — related
 - [Exposure to a diverse mixture of reformulations is critical for transfer; single-format training does not improve over no training](reformulation-diversity-critical.md) — related
 - [Learning from reformulated problems transfers back to original open-ended hard problems, and more generative formats transfer better](reformulation-transfers-back-to-open-ended.md) — related

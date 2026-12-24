@@ -9,7 +9,7 @@ generated:
   at: 2026-09-24
 evidence_strength: weak
 newest_evidence: 1994
-source_checked: 2026-11-05
+source_checked: 2026-12-23
 sources:
   - id: funds-of-knowledge-learning-from-language-minority-households-eric-digest-1994
     resource: "https://eric.ed.gov/?id=ED367146"
@@ -41,7 +41,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (3 entries) · review `r1`–`r2` · `q1`
-> **Currency** · newest study 1994 · checked against its sources 2026-11-05 (automated, 3 of 3 entries) · not reviewed by a person
+> **Currency** · newest study 1994 · checked against its sources 2026-12-23 (automated, 3 of 3 entries) · not reviewed by a person
 > **Evidence quality** · No study behind this claim is a peer-reviewed article with a DOI: it rests on an ERIC document (a report, conference paper or thesis). It is kept because 3 design pages cite it; treat it as a lead to check, not an established finding.
 <!-- deprecated title (2026-09-30, overstated its evidence): Teacher-researchers in funds of knowledge work face difficulties, including helpless pessimism and heavy time demands, which reflective after-school labs helped them overcome; they judged the process worthwhile. -->
 
@@ -89,5 +89,5 @@ The digest reports the study groups offered "a safe, non-judgmental environment 
 - [Teachers Have Readier Household Entree Than Anthropologists](teachers-have-readier-household-entree-than-anthropologists.md)
 - [Assessment tasks built on family-identified funds of knowledge elicited computational thinking from K-2 children in a small design-based study that made no comparison with standard assessment](funds-of-knowledge-tasks-reveal-computational-thinking.md) — related
 - [The OSP approach helps users overcome barriers in creating, using and scaling up meaningful ICT use in education](osp-overcomes-ict-barriers.md) — related
-- [Teachers who took part in funds of knowledge household research came to view their minority students as competent and raised their expectations of them.](funds-of-knowledge-research-raises-teacher-expectations.md) — related
+- [Teachers who took part in funds of knowledge household research are reported to have come to view their minority students as competent and to have raised their expectations of them.](funds-of-knowledge-research-raises-teacher-expectations.md) — related
 - [Family engagement programs can integrate mathematical thinking and activities across a range of settings](family-engagement-programs-can-integrate-early-math.md) — related

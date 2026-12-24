@@ -49,3 +49,4 @@ Review synthesis of two pilot RCTs: Mache et al. 2016 (psychosocial skills train
 - [School meditation programmes foster small improvements in well-being, more consistently reducing negative outcomes than promoting positive ones](meditation-small-wellbeing-gains-negative-outcomes.md) — related
 - [Across all RCTs, mindfulness-based interventions significantly improve mindfulness, executive functioning, attention, depression, anxiety/stress and negative behaviours in youth, with small effect sizes](mbis-small-positive-effects-all-rcts-youth.md) — related
 - [There is weak evidence to support one resilience intervention over another for physicians who have completed training](weak-evidence-resilience-interventions-physicians.md) — related
+- [The same online wellbeing programme shows no significant difference from a waiting control group in self-reported resilience](online-wellbeing-programme-no-difference-resilience.md) — reports the opposite

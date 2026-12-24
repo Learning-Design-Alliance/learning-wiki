@@ -50,11 +50,7 @@ Subgroup analyses extended the main OLS model with treatment-by-characteristic i
 
 ## Related Claims
 - [Effects were larger in intervention schools with a higher percentage of economically disadvantaged students or a lower percentage of White students](assistments-school-composition-moderators.md) — related
-- The OCR program shows a positive differential impact for Hispanic students — related
-- Quest showed no differential effects by gender, FSM eligibility, or prior reading attainment — related
 - [Treatment effects were not moderated by special education or English learner status, but the condition by initial skill level interaction approached significance](nsl1-moderation-sped-ell-initial-skill.md) — related
-- Gender and ethnicity moderated the impact of self-affirmation rather than a uniform main effect — related
-- Achievement variation by gender and ethnicity appears slighter in the self-affirmation condition — related
 - [No statistically significant interaction effects by gender or socioeconomic status in improvement of geospatial skills or atmospheric science knowledge](no-gender-ses-interaction-gst-learning-gains.md) — related
 - [There was no evidence of an interaction between candidate sex and ethnicity in any of the three subgroups](no-sex-ethnicity-interaction-paces.md) — related
 - [MTP-S program effectiveness shows no significant moderation by teacher characteristics (age, education, gender, minority status) or classroom characteristics (size, grade level, composition)](mtp-s-no-teacher-classroom-moderation.md) — related
@@ -64,3 +60,4 @@ Subgroup analyses extended the main OLS model with treatment-by-characteristic i
 - [CSRP treatment effects on job stressors and confidence were not moderated by teacher race/ethnicity, education, teaching experience, or teacher type](no-moderation-csrp-stressor-effects.md) — possibly the same claim (merge candidate)
 - [Academic and engagement gains were broadly similar across SES, IEP, and ELL subgroups in game-based Grade 1 instruction](game-based-gains-similar-across-demographics.md) — related
 - [Exploratory analyses suggested the intervention effect was broadly consistent across gender, race/ethnicity, parental education, lunch status, and living arrangement, with caution urged because of unequal subgroup sizes](intervention-effect-consistent-across-demographics.md) — related
+- [Main and moderating effects are robust across gender, major, and grade subgroups, though subgroup power for interaction tests is limited](subsample-robustness-dual-dimensional-effects.md) — related

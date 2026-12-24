@@ -9,6 +9,7 @@ generated:
   at: 2026-09-26
 evidence_strength: weak
 newest_evidence: 2011
+source_checked: 2026-12-23
 sources:
   - id: sempowicz-2011
     resource: "https://doi.org/10.14221/ajte.2011v36n8.4"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · qualitative `r3` · `q2`
-> **Currency** · newest study 2011 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2011 · checked against its sources 2026-12-23 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Scaffolding the mentee through one lesson repeated six times with groups of four children led her to review and modify her classroom management strategies between repetitions and to teach a whole-class lesson confidently by week three. [→ Sempowicz 2011](#sempowicz-2011)
@@ -52,7 +53,6 @@ Case-study finding from written reflections, subsequent lesson plans and researc
 - [Mentor modelling and a school-wide behaviour program's strategies transferred to the mentee's classroom management practices](mentor-modelling-strategies-transfer-mentee-behaviour-management.md) — related
 - [Literacy coaching responsibilities fall into two major areas: teacher mentoring and literacy program advocacy](coaching-responsibilities-mentoring-and-advocacy.md) — related
 - [A continuous cycle of authentic experiences and feedback supports preservice teachers to build their digital practice](authentic-experience-feedback-cycle-digital-practice.md) — a broader claim this one bears on
-- Student journal reflections surfaced comprehension difficulties that the teacher then addressed in instruction — related
 - [Interview participants attributed speaking gains to small groups, relaxed environment, and non-interrupting instructor mentoring](interviews-attribute-gains-to-relaxed-small-group-format.md) — related
 - [Participants described developing a clinical teacher identity, growing confidence, and taking on new educational roles after the program.](pedagogical-internship-track-clinical-teacher-identity.md) — related
 - [Peer group reflection combined with teaching self-assessment produces deeper critical reflection and more specific teaching-modification plans](peer-group-reflection-deeper-critical-reflection.md) — related

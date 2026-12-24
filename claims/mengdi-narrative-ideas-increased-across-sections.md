@@ -47,5 +47,4 @@ Case-study analysis across all worksheet sections of the one focus-group student
 
 ## Related Claims
 - [Peer comments during small-group sharing changed a student's visual narrative representation of electric charges](peer-comments-shaped-visual-narratives.md) — related
-- [In her first comic-strip narrative, a student mentioned no electricity ideas at all](no-electricity-ideas-in-first-narrative.md) — related
 - [Students express that opposite charges attract and like charges repel across multiple activity sections](opposite-attract-like-repel-student-idea.md) — related

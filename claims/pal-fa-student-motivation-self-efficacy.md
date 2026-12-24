@@ -41,7 +41,7 @@ LMM pre–post analysis of the 28-item Academic Motivation Scale and the 8-item 
 > "Among first-year students, both academic motivation (F = 27.5, p < 0.001, η2 = 0.06) and academic self-efficacy (F = 37.1, p < 0.001, η2 = 0.07) increased significantly more in the intervention group than in the control group."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The printed Cohen's d values for PES-TBL, Mini-CEX and DOPS (0.47, 0.42, 0.82) cannot come from the printed means, SDs and t(120) values, which give about 1.3, 1.7 and 2.0.
 
 ## Related Claims
 - [First-year students taught by intervention-group peer tutors showed significantly larger knowledge-score gains than control students (partial η2 = 0.18)](pal-fa-student-knowledge-gains.md) — related

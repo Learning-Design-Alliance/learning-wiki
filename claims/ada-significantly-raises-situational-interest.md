@@ -68,6 +68,12 @@ Group comparison in the cluster-randomized controlled study (N = 195 ninth-grade
 - [Learning with AI-generated explanations raises sixth-graders' positive-activating emotions compared with textbook materials](ai-explanations-raise-positive-activating-emotions.md) — related
 - [Learning with AI-generated explanations raises situational interest compared with textbook materials](ai-explanations-raise-situational-interest.md) — related
 - [Personalized learning guidance based on interest direction showed a better trend in students' learning needs, and customized content enhanced learning experience and performance](personalized-guidance-learning-needs-better-trend.md) — related
-- [The AIIL chatbot produced a Cohen's d effect size of 0.93 (high category) for increasing learning outcomes](aiil-chatbot-cohens-d-093-learning-outcome.md) — related
+- [The difference in normalized gain between students using a physics chatbot and a control group was large (d = 0.93), in groups that started 17 points apart](aiil-chatbot-cohens-d-093-learning-outcome.md) — related
 - [The digital game-based AI chatbot raised both intrinsic and extrinsic learning motivation more than the traditional AI chatbot](game-based-ai-chatbot-learning-motivation.md) — related
 - [Learners in the AI-supported condition demonstrated higher post-intervention mathematical interest and confidence than learners in the conventional condition](fgii-interest-confidence-secondary-outcome.md) — related
+- [Qualitative findings indicated increased student motivation, interest, and interaction during AI-chatbot-supported English learning activities](ai-chatbot-motivation-interest-interaction.md) — related
+- [High school students rated their science experiences more positively on all five subdomains after a six-lesson AI chatbot-integrated unit than before it (overall d = 0.85), with no control group](chatbot-instruction-improved-science-positive-experiences.md) — related
+- [More students taught with chatbots than students taught traditionally reported interest, enjoyment, less fear of mistakes and confidence in their knowledge](chatbot-motivation-confidence-ukrainian-students.md) — related
+- [Students taught with a chatbot-supported system that included a new distance course showed larger gains in digital-culture levels than a traditionally taught control group](chatbot-system-effective-digital-culture.md) — related
+- [Socratic tutoring raised situational interest and judgments of learning relative to explanation-only conditions](socratic-tutoring-raises-interest-and-jol.md) — related
+- [AI-enhanced instruction raised learners' self-reported motivation with a large effect](ai-instruction-raises-motivation.md) — related

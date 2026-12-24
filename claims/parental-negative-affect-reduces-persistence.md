@@ -47,3 +47,4 @@ The review attributes this to laboratory research in which children entering ele
 ## Related Claims
 - [Children showing high levels of negative externalizing emotions during the challenge task are rated as less socially competent, more hyperactive, and with poorer interpersonal and self-regulatory skills](negative-externalizing-emotions-predict-poorer-readiness.md) — related
 - [Observed anxiety expressions during challenging tasks predict lower teacher-rated work-related and self-regulation skills](observed-anxiety-predicts-lower-work-self-regulation.md) — related
+- [Mothers who took the RoR parent programme taught more and gave fewer directives during a structured challenge task than a non-randomised control group](ror-shifted-co-regulation-teaching-directives.md) — related

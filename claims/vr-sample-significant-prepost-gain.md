@@ -45,9 +45,10 @@ Paired sample t-test on the 24-participant sample group's pre- and post-test sco
 
 
 ## Related Claims
-- [VR contextual media significantly improved grade X history learning outcomes from pretest to post-test in the experimental class](vr-media-improved-history-learning-outcomes-quasi-experiment.md) — related
-- [In one group measured before and after, learning satisfaction and self-evaluation ratings were significantly higher after VR-based training than after conventional training](vr-training-higher-satisfaction-self-evaluation.md) — related
+- [Grade X history scores rose significantly from pretest to post-test in the class taught with VR contextual media, while the change in a smaller comparison class from another school was not significant](vr-media-improved-history-learning-outcomes-quasi-experiment.md) — related
+- [Students rated learning satisfaction and self-evaluation significantly higher after VR-based training than after conventional training, which all of them completed first](vr-training-higher-satisfaction-self-evaluation.md) — related
 - [Both VR and mannequin simulation situational-awareness scores rose significantly from pre-test to post-test within each group](both-modalities-improved-sa-within-groups.md) — related
-- [Students' ratings for medical safety awareness and radiation protection rose significantly from pre-test to post-test after VR-based training in one single-group pre-post study with no comparison group (r=0.856)](vr-training-higher-safety-awareness-ratings.md) — related
-- [Within-group paired comparisons showed statistically significant improvement in all compliance domains for the game-based virtual reality phone application group but no statistically significant improvement for the traditional laboratory class group.](game-based-vr-significant-compliance-gains-traditional-lab-no-gains.md) — related
+- [Students rated their medical safety awareness and radiation protection higher after VR-based training than after conventional training, which all of them completed first (r=0.856)](vr-training-higher-safety-awareness-ratings.md) — related
+- [Observed compliance with standard precautions rose in both groups, and by more with a game-based virtual reality phone application (23.5 to 42.1) than with a traditional laboratory class (20.1 to 31.6)](game-based-vr-significant-compliance-gains-traditional-lab-no-gains.md) — related
 - [Knowledge test performance rose significantly from pre- to post-VR training (46.7% to 86.7%) in one uncontrolled pre-post study](vr-chest-tube-knowledge-gains-significant.md) — related
+- [After non-contextual VR fire safety training, adults scored significantly higher than before on four of six knowledge questions, with smaller gains than the contextual group and no significant change on two](noncontextual-vr-prepost-mixed-gains.md) — a narrower finding that bears on this claim

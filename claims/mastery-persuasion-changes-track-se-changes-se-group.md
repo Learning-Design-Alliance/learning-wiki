@@ -32,7 +32,7 @@ sources:
 
 ## Subclaims
 `q2 i3` In the SE group, changes in mastery experiences (rS = 0.48) and social persuasions (rS = 0.43) were positively associated with changes in math SE. [→ Koponen T 2021](#koponen-t-2021)
-`q2 i?` Among skill-group participants, changes in source experiences and math SE were not related, with correlations generally very low (0.09 to 0.18). [→ Koponen T 2021 (2)](#koponen-t-2021-2)
+`q2 i?` Among skill-group participants, changes in source experiences and math SE were not related, with correlations mainly very low (0.09 to 0.18); the exception was mastery experiences, whose intermediate correlation did not reach significance (rS = 0.32, p = 0.085). [→ Koponen T 2021 (2)](#koponen-t-2021-2)
 
 ## Evidence
 
@@ -60,7 +60,7 @@ Same correlation analysis among skill-group children, which found no relation: '
 
 
 ## Related Claims
-- [Integrating explicit self-efficacy support with calculation strategy training improved math self-efficacy among low-performing children with initially low math self-efficacy (large effect size)](integrated-se-intervention-boosts-math-se-low-se-children.md) — related
+- [Children with poor calculation fluency and initially low math self-efficacy reported higher math self-efficacy after strategy training integrated with explicit self-efficacy support (large within-group change), but not after strategy training alone](integrated-se-intervention-boosts-math-se-low-se-children.md) — related
 - [Among children with initially low math self-efficacy, the SE group increased math self-efficacy more than the skill-only group (r = 0.39)](low-se-children-se-group-exceeds-skill-group.md) — related
 - [Source experiences increased during the intervention, and social-persuasion experiences strengthened in the SE group while decreasing in the skill group](source-experiences-increased-social-persuasions-diverged.md) — related
 - [Increasing math self-efficacy co-occurs with increasing verbal persuasion, vicarious experiences, and mastery experiences and decreasing negative arousal](increasing-se-social-sources-support.md) — a broader claim this one bears on

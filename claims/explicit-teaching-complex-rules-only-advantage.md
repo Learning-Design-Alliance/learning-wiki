@@ -9,7 +9,7 @@ generated:
   at: 2026-09-27
 evidence_strength: moderate
 newest_evidence: 2010
-source_checked: 2026-11-05
+source_checked: 2026-12-23
 sources:
   - id: raafat-gabriel-2009
     resource: "https://eric.ed.gov/?id=ED509345"
@@ -34,7 +34,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 2 studies · 1 quant-synthesis `r?`, 1 review `r2` · `q2`–`q3` · n=41 studies
-> **Currency** · newest study 2010 · checked against its sources 2026-11-05 (automated, 2 of 2 entries) · not reviewed by a person
+> **Currency** · newest study 2010 · checked against its sources 2026-12-23 (automated, 2 of 2 entries) · not reviewed by a person
 <!-- deprecated title (2026-09-30, overstated its evidence once the syntheses were added): Explicit grammar teaching improves performance on complex rules but equals implicit teaching for simple rules -->
 
 ## Subclaims
@@ -73,9 +73,8 @@ Spada and Tomita (2010), a meta-analysis of 41 studies, found larger effects for
 ## Related Claims
 - [Review synthesis: explicit teaching matters, but its advantage over other approaches varies by context and structure](explicit-instruction-context-dependent-synthesis.md) — possibly the same claim (merge candidate)
 - [High-explicitness rule-oriented instruction outperforms implicit instruction or no instruction](rule-oriented-explicit-outperforms-implicit.md) — related
-- [Explicit teaching is more effective for EFL copular be learning but its effect is not durable](explicit-teaching-effective-but-not-durable.md) — related
+- [In three intact EFL classes, the class taught the copular be explicitly outperformed the implicitly taught and untaught classes, but the advantage did not last](explicit-teaching-effective-but-not-durable.md) — related
 - [Majorities of students believed inductive instruction more effective for simple structures and, conversely, for difficult structures](student-beliefs-inductive-effectiveness-structure-complexity.md) — related
-- ESL learners rate deductive and inductive consciousness-raising tasks equally effective, regardless of proficiency — related
 - [All student groups preferred explicit over implicit grammar instruction](efl-students-prefer-explicit-over-implicit-grammar-instruction.md) — related
 - [Prep School and undergraduate students differed significantly on overall beliefs, MFI-FFI and FonF-FonFs, but not on implicit-explicit or inductive-deductive preferences](prep-undergrad-belief-differences-mixed-across-constructs.md) — related
 - [Applying skill theory to grammar conflates constructs: pedagogical rules are not what exists in learners' mental representation](grammar-as-skill-is-a-conflation.md) — related
@@ -100,5 +99,4 @@ Spada and Tomita (2010), a meta-analysis of 41 studies, found larger effects for
 - [L2 pre-college students taught X-Word Grammar showed larger improvement in verb construct accuracy than students taught traditional grammar, borderline significant](xword-grammar-larger-verb-construct-improvement.md) — a narrower finding that bears on this claim
 - [The study could not determine which instruction type was better; per Figure 2 the implicit group slightly outperformed the explicit group by a small margin](instruction-type-comparison-inconclusive-implicit-slight-edge.md) — reports the opposite
 - [Inductive grammar teaching produced significantly higher post-test grammar achievement than deductive teaching among Jordanian elementary-stage EFL students](inductive-beats-deductive-grammar-elementary-jordan.md) — related
-- Focus on Form (FonF) has a place within meaning-oriented FL teaching but its effectiveness depends on teacher and learner characteristics — related
 - [Passive, exposure-based training before test boosts learning of both simple and complex grammatical rules relative to test-only performance](exposure-training-boosts-grammar-learning.md) — related

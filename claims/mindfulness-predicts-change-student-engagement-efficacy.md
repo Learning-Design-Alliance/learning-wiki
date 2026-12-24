@@ -45,7 +45,3 @@ Longitudinal regression analysis of 30 wait-list control educators, predicting s
 
 
 ## Related Claims
-- Awareness subscales (IMTS Present-Centered Awareness and FFMQ Acting with Awareness) predict all three efficacy domains — a broader claim this one bears on
-- IMTS subscales and FFMQ Observing and Acting with Awareness predict change in classroom management efficacy — related
-- IMTS Present-Centered Awareness and FFMQ Acting with Awareness and Non-judging predict change in instructional practices efficacy — related
-- Teacher efficacy is moderately to highly stable from fall to spring of the school year — related

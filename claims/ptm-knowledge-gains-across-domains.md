@@ -42,7 +42,7 @@ Area-wise knowledge tables (Tables 1–3, N = 40) show overall mean knowledge ro
 > "the interventional group showed an increase in post-test mean scores, whereas the control group did not"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Table 8 prints the intervention group's hygiene skill as 6.60 ± 9.9, an SD impossible on a 7-item yes/no checklist (probably 0.99).
 
 ## Related Claims
 - [Post-test newborn-care knowledge was significantly higher among mothers who received the PTM with newborn simulation than among controls](ptm-simulation-higher-posttest-knowledge.md) — possibly the same claim (merge candidate)

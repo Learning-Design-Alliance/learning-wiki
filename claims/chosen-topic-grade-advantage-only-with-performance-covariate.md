@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "In-depth study of a topic produced better grades on that topic only when results were related to students' academic performances"
-description: "In-depth study of a topic produced better grades on that topic only when results were related to students' academic performances"
+title: "Students who chose a topic for in-depth jigsaw study did not score significantly higher on it than classmates; a difference appeared only in a model with academic performance as covariate"
+description: "Students who chose a topic for in-depth jigsaw study did not score significantly higher on it than classmates; a difference appeared only in a model with academic performance as covariate"
 id: chosen-topic-grade-advantage-only-with-performance-covariate
 status: review
 generated:
@@ -28,7 +28,7 @@ sources:
     rigour: 1
 ---
 
-# In-depth study of a topic produced better grades on that topic only when results were related to students' academic performances
+# Students who chose a topic for in-depth jigsaw study did not score significantly higher on it than classmates; a difference appeared only in a model with academic performance as covariate
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r1` · `q2`

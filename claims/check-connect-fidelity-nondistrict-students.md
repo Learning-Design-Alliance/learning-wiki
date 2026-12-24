@@ -45,5 +45,4 @@ Descriptive implementation analysis of monthly mentor monitoring forms over thre
 
 
 ## Related Claims
-- Monthly check-data documentation declined across the three years, reaching only about 65% of treatment students in year one and 60% of nontransfer students by year three — a narrower finding that bears on this claim
 - [Enrollment in nondistrict schools or leaving the district created structural barriers that substantially lowered Check & Connect implementation for transfer students](transfer-students-structural-barriers-implementation.md) — related

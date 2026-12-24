@@ -9,6 +9,7 @@ generated:
   at: 2026-12-11
 evidence_strength: moderate
 newest_evidence: 2023
+source_checked: 2026-12-23
 sources:
   - id: tursynkulova-e-2023
     title: Tursynkulova E 2023
@@ -22,7 +23,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r?` · `q2`
-> **Currency** · newest study 2023 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2023 · checked against its sources 2026-12-23 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Students taught with PBL rated their problem-solving gains significantly higher than students receiving traditional instruction in solving geometric construction problems. [→ Tursynkulova E 2023](#tursynkulova-e-2023)
@@ -40,7 +41,7 @@ Quasi-experimental t-test comparison after a 15-week PBL geometry course; the co
 > "Regarding problem-solving, the mean score of the control group (M = 3.12, SD = 0.76) was significantly lower compared to the experimental group (M = 3.98, SD = 0.92). The t-value of 2.86* indicated a statistically significant difference (p < 0.05)."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Printed statistics cannot be right: with 49 experimental and 53 control students, the printed means and SDs give t of about 2.7 (critical thinking), 5.1 (problem-solving), 7.1 (creativity) and 6.4 (decision-making), not the printed 1.52, 2.86, 4.23 and 1.67; the 'non-significant' decision-making and critical-thinking results would be significant.
 
 ## Learner Variables
 - [Problem Solving](../learner-variables/problem-solving.md) — outcome: measured as an outcome of the instruction studied

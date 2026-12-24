@@ -45,5 +45,4 @@ Qualitative field notes and observations gathered daily during the study, plus i
 
 
 ## Related Claims
-- Both SRE approaches produced significant but small effects on basic story comprehension measures — related
 - [Treated students showed high fidelity to the cognitive process of values affirmation, while student engagement varied regardless of condition assignment](high-fidelity-to-treatment-student-engagement-varies.md) — related

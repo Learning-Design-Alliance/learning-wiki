@@ -1,7 +1,7 @@
 ---
 type: claim
-title: TPV did not reduce motion sickness and was less preferred than FPV despite higher global usefulness ratings for FPV
-description: TPV did not reduce motion sickness and was less preferred than FPV despite higher global usefulness ratings for FPV
+title: "Third-person view did not reduce motion sickness and was rated less useful overall than first-person view in a VR excavator simulator"
+description: "Third-person view did not reduce motion sickness and was rated less useful overall than first-person view in a VR excavator simulator"
 id: tpv-no-sickness-reduction-lower-preference
 status: review
 generated:
@@ -28,7 +28,7 @@ sources:
     rigour: 2
 ---
 
-# TPV did not reduce motion sickness and was less preferred than FPV despite higher global usefulness ratings for FPV
+# Third-person view did not reduce motion sickness and was rated less useful overall than first-person view in a VR excavator simulator
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r2` · `q3` · `i3` large
@@ -64,7 +64,7 @@ Wilcoxon comparison of global usefulness ratings on a 7-point Likert scale betwe
 
 
 ## Related Claims
-- [Hybrid mixed perspective (FPV plus external display and miniature model) received the highest subjective control and planning ratings](mixed-perspective-highest-subjective-ratings.md) — related
+- [Users rated a mixed perspective (first-person view plus external display and miniature model) higher for control than either single view, though it was always tried last](mixed-perspective-highest-subjective-ratings.md) — related
 - [Third-person view improved undercarriage learning performance in the VR walking excavator simulator](tpv-better-undercarriage-task-vr-simulator.md) — related
-- [First-person view was superior for uppercarriage task learning in the exercise phase](fpv-better-uppercarriage-task-vr-simulator.md) — related
+- [First-person view gave better uppercarriage performance than third-person view during VR practice, but not in the later test](fpv-better-uppercarriage-task-vr-simulator.md) — related
 - [Motion sickness remains a disagreeable side effect of IVR serious games for a minority of participants](ivr-sgs-motion-sickness-side-effect.md) — related

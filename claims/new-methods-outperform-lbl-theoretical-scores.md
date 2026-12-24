@@ -16,7 +16,7 @@ sources:
     title: "Guan Cheng Ye, Chun Ping Liu, Wei Li, Hua Chao Zhu, Liu Lv, Zhen Hong Zhu, Yong Hong Wang, Jie Hu, Xiao Jia Zheng, Jing Ying Fang, Yu Cao Ma, Ming Xuan Liu, Yi Wen Wang, Ying Kai Gao, Zi Yu Zhang, Lu Ming Zhao, Cun Xiang Xie, Min Yee Lim, Hai Long Wang. (2025). Effectiveness of multiple teaching methods in standardized training of internal medicine residents in China: a network meta-analysis. BMC Medical Education. https://doi.org/10.1186/s12909-025-07020-1"
     author: Guan Cheng Ye, Chun Ping Liu, Wei Li, Hua Chao Zhu, Liu Lv, Zhen Hong Zhu, Yong Hong Wang, Jie Hu, Xiao Jia Zheng, Jing Ying Fang, Yu Cao Ma, Ming Xuan Liu, Yi Wen Wang, Ying Kai Gao, Zi Yu Zhang, Lu Ming Zhao, Cun Xiang Xie, Min Yee Lim, Hai Long Wang
     q: 3
-    i: 2
+    i: 3
     kind: quant-synthesis
     rigour: 3
 ---
@@ -24,11 +24,11 @@ sources:
 # Eight new teaching methods (PBL + CBL, PBL + CP, CBL + WeChat, PBL + WeChat, TBL, PBL, PBL + EBM, CBL) each significantly outperform LBL on residents' theoretical scores
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · quant-synthesis `r3` · `q3` · `i2` medium
+> **Evidence** · 1 study · quant-synthesis `r3` · `q3` · `i3` large
 > **Currency** · newest study 2025 · checked against its sources 2026-11-05 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
-`q3 i2` In a network meta-analysis of internal medicine residents in China, PBL + CBL, PBL + CP, CBL + WeChat, PBL + WeChat, TBL, PBL, PBL + EBM and CBL each show significantly higher theoretical scores than LBL, with SMDs from 0.98 to 2.30. [→ Guan Cheng Ye 2025](#guan-cheng-ye-2025)
+`q3 i3` In a network meta-analysis of internal medicine residents in China, PBL + CBL, PBL + CP, CBL + WeChat, PBL + WeChat, TBL, PBL, PBL + EBM and CBL each show significantly higher theoretical scores than LBL, with SMDs from 0.98 to 2.30. [→ Guan Cheng Ye 2025](#guan-cheng-ye-2025)
 
 ## Evidence
 
@@ -36,7 +36,7 @@ sources:
 
 Guan Cheng Ye, Chun Ping Liu, Wei Li, Hua Chao Zhu, Liu Lv, Zhen Hong Zhu, Yong Hong Wang, Jie Hu, Xiao Jia Zheng, Jing Ying Fang, Yu Cao Ma, Ming Xuan Liu, Yi Wen Wang, Ying Kai Gao, Zi Yu Zhang, Lu Ming Zhao, Cun Xiang Xie, Min Yee Lim, Hai Long Wang. (2025). Effectiveness of multiple teaching methods in standardized training of internal medicine residents in China: a network meta-analysis. BMC Medical Education. https://doi.org/10.1186/s12909-025-07020-1
 
-`q3 · i2` · `quant-synthesis · r3`
+`q3 · i3` · `quant-synthesis · r3`
 
 In the theoretical-score NMA (72 studies, 4874 trainees), eight interventions each beat LBL significantly (P < 0.05), with printed SMDs and 95% CIs as quoted.
 
@@ -54,7 +54,7 @@ In the theoretical-score NMA (72 studies, 4874 trainees), eight interventions ea
 - [PBL combined with WeChat outperforms LBL in theoretical test scores and reduces dissatisfaction among Chinese internal medicine residents](pbl-wechat-outperforms-lbl-theoretical-scores-residents.md) — a narrower finding that bears on this claim
 - [PBL combined with clinical practice yields the largest improvement in medical record analysis scores versus LBL](pbl-clinical-practice-medical-record-scores.md) — related
 - [PBL alone most improves self-directed learning ability of internal medicine residents versus LBL](pbl-improves-self-directed-learning-residents.md) — related
-- [Both Chinese and Western students benefit from TBL, with Western students showing larger score improvements](tbl-benefits-chinese-and-western-students.md) — related
+- [TBL students outscore LBL students both in Chinese studies and in studies from elsewhere, with a larger pooled difference outside China](tbl-benefits-chinese-and-western-students.md) — related
 - [TBL students show significantly higher classroom engagement than LBL students](tbl-higher-engagement-than-lbl.md) — related
 - [TBL students show significantly higher knowledge retention than LBL students](tbl-higher-knowledge-retention-than-lbl.md) — related
 - [TBL students achieve significantly higher post-test final scores than LBL students in medical education](tbl-higher-post-test-scores-than-lbl.md) — a narrower finding that bears on this claim

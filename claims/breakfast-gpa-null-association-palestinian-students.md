@@ -47,10 +47,7 @@ In the fully adjusted regression model (Model 3) among the 220 students, breakfa
 ## Related Claims
 - [Regular breakfast consumption is consistently associated with good academic performance across clusters](breakfast-consumption-academic-performance-association.md) — reports the opposite
 - [Regular breakfast consumption is associated with increased odds of high academic achievement in Norwegian adolescent girls and boys, most strongly in girls](regular-breakfast-associated-high-academic-achievement-norwegian-adolescents.md) — reports the opposite
-- Skipping breakfast is associated with low academic performance in univariate analysis but not after adjustment for other lifestyle factors — possibly the same claim (merge candidate)
-- Unhealthy behaviors cluster: students with lower physical activity, irregular breakfast, and abnormal SDQ scores were more prone to frequent sweet eating — related
 - [Breakfast skipping is associated with higher odds of poor Mathematics performance](breakfast-skipping-poor-mathematics-performance.md) — reports the opposite
-- Eating breakfast is associated with about four times better academic performance among Ethiopian first-cycle primary school students — reports the opposite
 - [Daily sweet consumption is associated with lower GPA among Palestinian university medical students, remaining significant after full covariate adjustment](daily-sweet-consumption-lower-gpa-palestinian-students.md) — related
 - [Students who always skip breakfast have increased risk of low achievement on numeracy (RR = 1·78) and reading (RR = 1·63) after adjustment for confounding](always-breakfast-skippers-increased-risk-low-achievement.md) — reports the opposite
 - [Not consuming breakfast daily is associated with lower GPA among university students](breakfast-skipping-lower-gpa-university-students.md) — reports the opposite

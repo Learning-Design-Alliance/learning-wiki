@@ -48,5 +48,4 @@ Analysis of example elaborations focused on each lesson's main topic: "Within ea
 - [Strategy training produced significantly greater gains in elaborating the main ideas of the text](bielaczyc-1995-main-idea-elaboration-gains.md) — related
 - [Elaborative Interrogation Improves Learning](elaborative-interrogation-improves-learning.md) — a broader claim this one bears on
 - [Elaborative interrogation improved true/false test performance in an introductory biology course context](elaborative-interrogation-biology-course-context.md) — related
-- [Strategy use increased overall from pre- to postinterventions lessons in both groups](bielaczyc-1995-phases-main-effect-strategy-use.md) — a broader claim this one bears on
 - [Strategy training produced greater increases in evaluating example code on specific inputs](bielaczyc-1995-example-evaluation-strategy-increase.md) — related

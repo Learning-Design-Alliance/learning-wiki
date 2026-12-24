@@ -45,5 +45,4 @@ Correlation and multiple regression analyses (Tables 3 and 5) in the 210-student
 
 
 ## Related Claims
-- Age, gender, and academic year predict academic achievement in pharmacology alongside perceptions — possibly the same claim (merge candidate)
 - [Students' perceptions of motivationally supportive instruction were associated with higher positive motivational beliefs](m-plans-student-perceptions-linked-to-motivation.md) — related

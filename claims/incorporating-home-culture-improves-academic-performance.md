@@ -63,8 +63,6 @@ The paper's conclusion asserts, citing Delpit and Cazden & Mehan, that "incorpor
 The only source recorded here states this effect as a conclusion and supports it by citation (Delpit; Cazden & Mehan), not with data of its own, so it is coded `q1` and the page records an argument, not a finding. Studies that measure academic performance under instruction drawing on students' home language and experience, with a comparison group, are what is missing; the works it cites would be the place to start.
 
 ## Related Claims
-- [The perception that language minority students bring language disadvantages and knowledge deficiencies from home has too often led to lowered academic expectations for them.](deficit-view-of-minority-households-lowers-academic-expectations.md) — related
-- Expanding the quilt task into an integrated STEM project was judged by its two designers to give students multiple entry points and to feel fun rather than too school-like — related
 - [The article argues education for global citizenship has the potential to improve quality of life and lessen inter- and intra-group violence toward a culture of peace](gced-potential-culture-of-peace.md) — related
 - [A teacher whose home culture was excluded from school brought her home culture into her teaching so students could express and maintain their identities](teacher-brings-home-culture-into-teaching.md) — related
 - [Research suggests that using culturally responsive and sustaining education practices in mathematics can enhance learning and academic success](crse-math-enhances-learning-and-success.md) — possibly the same claim (merge candidate)

@@ -48,4 +48,3 @@ A paired-samples t-test compared the experimental group's (n=20) posttest scores
 - [English verbal songs significantly improve connected speech aspects of adult EFL learners' speech production](english-verbal-songs-improve-connected-speech-production.md) — related
 - [Song intervention significantly improves connected speech in reading-aloud mode](songs-improve-reading-aloud-connected-speech.md) — a narrower finding that bears on this claim
 - [Song intervention significantly improves connected speech in speaking mode](songs-improve-speaking-connected-speech.md) — a narrower finding that bears on this claim
-- Songs were selected based on popularity, familiarity, amount, and speed of speech delivery criteria — related

@@ -18,7 +18,7 @@ sources:
 # Social Interdependence
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 28 claims (11 for, 16 mixed, 1 against) · 24 studies (10 causal, 5 review, 4 quant-synthesis, 2 design, 2 theoretical, 1 associational), `q1`–`q4` · 6 of 24 report an effect size · 24 claims rest on one study
+> **Evidence** · 29 claims (11 for, 17 mixed, 1 against) · 25 studies (10 causal, 5 review, 4 quant-synthesis, 3 design, 2 theoretical, 1 associational), `q1`–`q4` · 6 of 25 report an effect size · 25 claims rest on one study
 
 ## Conditional relationship
 
@@ -117,7 +117,8 @@ Claims this page cited before it was rewritten, and neighbours found while rewri
 - [Interdependent cooperative-learning modules did not raise weekly quiz achievement once between-classroom variance was controlled](../claims/interdependent-cooperative-learning-no-quiz-gain.md) [~M] — attached 2026-11-09 from Premo Joshua et al. (2018), which proposed "Integrating interdependence-based tasks can foster collaborative engagement, but by itself may not increase achievement"; tests this page's relationship.
 - [Students are 67% less likely to report a dominator during jigsaw activities than during single-group activities](../claims/jigsaw-reduces-dominator-reporting.md) [+W] — attached 2026-11-09 from Theobald EJ et al. (2017), which proposed "Structure group work to promote positive interdependence, turn-taking, and explicit prompts for explaining reasoning to reduce inequitable group dynamics"; tests this page's relationship.
 - [Requiring each discipline's contribution from the first assignment improved team cohesion and later collaboration](../claims/discipline-interaction-improved-team-cohesion.md) [+W] — attached 2026-11-17 from J. M. Deutsch (2013), which proposed "Interdisciplinary three-student teams working weekly software-based biophysics projects"; tests this page's relationship.
-- [Perceived positive social interdependence improves significantly during team-based learning in both online and face-to-face environments, with no significant difference in overall gain between the two](../claims/ocl-non-inferior-social-interdependence-tbl.md) [~W] — attached 2026-12-10 from Ikuo Shimizu et al. (2022), which proposed "Online collaborative learning can be adopted without sacrificing positive social interdependence, provided compensatory strategies address its specific weaknesses".
+- [Perceived positive social interdependence rose from before to after team-based learning classes both online and face to face, with no significant difference in overall gain between the two](../claims/ocl-non-inferior-social-interdependence-tbl.md) [~W] — attached 2026-12-10 from Ikuo Shimizu et al. (2022), which proposed "Online collaborative learning can be adopted without sacrificing positive social interdependence, provided compensatory strategies address its specific weaknesses".
+- [Roles fixed by initial tool use created imbalances, including one disengaged player for 26% of a play session](../claims/fixed-roles-created-disengagement.md) [~W] — attached 2026-12-23 from Paraschivoiu et al. (2026), which proposed "Immersive team training should combine communication design, interdependence, role metaphors, and structured reflection".
 
 ## Objective and learner-valued goal
 

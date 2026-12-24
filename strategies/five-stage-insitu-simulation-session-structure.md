@@ -54,6 +54,7 @@ The validated scenario organizes each in-situ simulation session into an explici
 - [Classroom implementation structure: preparation, introduction, activity, feedback cycle](activity-feedback-cycle-classroom-structure.md)
 - [Use a three-phase branching narrative with converging checkpoints to place learners in diverse communicative scenarios](three-phase-branching-narrative-strategy.md)
 - [Provide sufficient pre-briefing time and question-and-answer feedback sessions to maximize learning transfer in simulation and demonstration](sufficient-prebriefing-qa-feedback-learning-transfer.md)
+- [Structure simulation sessions with prebriefing, a standard scripted scenario, and a debriefing to manage stress and convert it into learning](prebriefing-standard-scenario-debriefing-structure.md)
 
 ## Examples
 -

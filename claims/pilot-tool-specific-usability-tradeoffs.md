@@ -47,5 +47,4 @@ Classroom experience with Miro.com during the pilot: teachers reported "long loa
 
 ## Related Claims
 - [Simultaneous use of multiple platforms produced a fragmented lesson experience that confused students and teachers](multi-platform-use-fragmented-lesson-experience.md) — related
-- A pilot digital module combining Miro, Formative, Wizer.me, PhET, and Google Classroom was implemented with two ninth-grade physics classes — related
 - [Students reported implementation challenges with flipped learning: technical difficulties, workload, and deadlines](fl-implementation-challenges-technical-workload-deadlines.md) — related

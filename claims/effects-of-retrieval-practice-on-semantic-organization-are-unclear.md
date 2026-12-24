@@ -40,7 +40,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (3 entries) · review `r2`–`r3` · `q2`
-> **Currency** · newest study 2017 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2017 · 2 of 3 entries checked against their sources (automated) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` The chapter reports, citing Zaromb and Roediger (2010) and Congleton and Rajaram (2012), that initial free recall practice enhanced final semantic organization. [→ Karpicke 2017](#karpicke-2017)
@@ -80,6 +80,7 @@ The chapter reports Whiffen and Karpicke (2017): "initial retrieval practice wit
 > "Whiffen and Karpicke (2017) found that initial retrieval practice with a list discrimination task produced lower scores on measures of semantic organization during ﬁnal recall, relative to restudy conditions."
 
 ## Discussion
+Problems in the article itself, found on checking this page against it: src_001.txt is cut off at about 120,000 characters, partway through section 2.27.6.2, so the sections behind classroom-quizzing-improves-exam-performance-across-grades-and-content, students-report-classroom-retrieval-practice-helps-learning-and-reduces-exam-nervousness, whether-element-interactivity-limits-retrieval-practice-effects-is-contested and two entries of retrieval-practice-benefits-extend-to-nonverbal-spatial-and-differently-structured-text-materials could not be read; those were checked only against the sentences the pages quote.
 
 ## Learner Variables
 - [Long-Term Memory](../learner-variables/long-term-memory.md) — outcome: instruction changes it

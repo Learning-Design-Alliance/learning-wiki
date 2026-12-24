@@ -47,6 +47,7 @@ Same two-way ANOVA on IELTS post-test scores: urban pre-service teachers scored 
 
 ## Related Claims
 - [Urban pre-service teachers significantly outperformed their urban peers in the traditional classroom under the flipped approach, while rural pre-service teachers showed no significant difference between approaches](urban-benefit-flipped-rural-no-difference.md) — related
-- [Flipped classroom produced significantly higher English proficiency than traditional teacher-centered teaching in first-year Chinese pre-service teachers](flipped-classroom-main-effect-english-proficiency.md) — related
+- [First-year Chinese pre-service teachers in a flipped classroom scored significantly higher on an English proficiency post-test than those in a traditional teacher-centered classroom](flipped-classroom-main-effect-english-proficiency.md) — related
 - [Urban pre-service teachers significantly outperformed rural classmates in the flipped classroom, but no significant urban–rural difference emerged in the traditional classroom](urban-rural-gap-flipped-not-traditional.md) — related
 - [Teaching approach interacted with educational background in affecting English proficiency](teaching-approach-background-interaction-english-proficiency.md) — related
+- [Teachers' self-rated ADDIE competency differs between districts of East Nusa Tenggara and is highest in urban Kupang, which the authors link to access to professional learning](urban-rural-addie-competency-differential-ntt.md) — related

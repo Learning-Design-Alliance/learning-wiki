@@ -45,7 +45,6 @@ Quasi-experimental comparison of written responses from 64 biology majors in a s
 
 
 ## Related Claims
-- The performance differences between IPLS and non-IPLS students on the diffusion task cannot be attributed to overall academic performance as measured by science course GPA. — related
 - [Students who completed one or more IPLS courses scored significantly higher than non-IPLS students on general quantitative skill code elements, but the advantage was significant only for students who had taken both semesters.](ipls-general-quantitative-skills-gain.md) — related
 - [The IPLS 1 advantage on diffusion-specific code elements is durable: no significant difference appears among capstone students who took IPLS 1 concurrently, one year before, or two or more years before the task.](ipls1-skills-durable-two-years.md) — related
 - [Students who took non-IPLS college physics showed no significant benefit over students with no college physics on the IPLS 1-specific diffusion code elements.](non-ipls-physics-no-diffusion-benefit.md) — related

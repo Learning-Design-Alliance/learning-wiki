@@ -44,6 +44,7 @@ The authors' forward-looking recommendations for improving the digital training:
 - [For computer-based physics exercises with broadly distributed abilities, keep the task level as baseline, add flexibility, and retain a text-based completion option](vispa-course-iteration-recommendations.md)
 - [Offer adult learners flexible, continuously available tutoring outside traditional work hours](flexible-after-hours-tutor-availability-adults.md)
 - [Offer flexible, accessible geriatrics teaching formats (microlearning, e-learning, case-based videoconferencing) during postgraduate training](flexible-geriatrics-teaching-forms-postgraduate.md)
+- [Extend simulator-based safety-planning training with longer or repeated sessions, diverse vignettes, richer interaction formats, and voice or avatar interfaces](extend-genai-simulator-training-sessions-and-vignettes.md)
 
 ## Examples
 -

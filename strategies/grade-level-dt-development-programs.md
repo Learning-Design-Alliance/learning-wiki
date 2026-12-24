@@ -17,7 +17,7 @@ sources:
 # Design creativity-promoting programs and curricula that account for grade-level developmental specificities and the moderators of DT growth
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 6 claims (6 for) · 2 studies (2 quant-synthesis), `q3` · 0 of 2 report an effect size · 5 claims rest on one study
+> **Evidence** · 6 claims (6 for) · 1 study (1 quant-synthesis), `q3` · 0 of 1 report an effect size · 6 claims rest on one study
 
 ## Description
 The authors recommend using the meta-analytic findings to guide curriculum development and interventions that promote divergent thinking in line with grade-level and developmental specificities. They state the findings "could have significant implications for development and education scientists, educators, and policymakers" and "might be used to guide curriculum development and implementation to promote DT growth." Because moderators differ by period, programs should be tailored rather than uniform across grades.
@@ -53,4 +53,4 @@ The authors recommend using the meta-analytic findings to guide curriculum devel
 -
 
 ## Key Sources
-- Said-Metwaly, S., Fernández-Castilla, B., Kyndt, E., Van den Noortgate, W., & Barbot, B. (2019). Does the Fourth-Grade Slump in Creativity Actually Exist? A Meta-Analysis of the Development of Divergent Thinking in School-Age Children and Adolescents. https://scholar.google.com/scholar?q=Does+the+Fourth-Grade+Slump+in+Creativity+Actually+Exist
+- Said-Metwaly, S., Fernández-Castilla, B., Kyndt, E., Van den Noortgate, W., & Barbot, B. (2019). Does the Fourth-Grade Slump in Creativity Actually Exist? A Meta-Analysis of the Development of Divergent Thinking in School-Age Children and Adolescents. [doi:10.1007/s10648-020-09547-9](https://doi.org/10.1007/s10648-020-09547-9)

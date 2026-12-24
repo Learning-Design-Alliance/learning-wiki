@@ -68,4 +68,3 @@ The review cites a single study of 231 patients in which 29% of deteriorations w
 - [Twenty-four-hour consolidation of motor skill differs according to the time of day of training, with deterioration in the morning, stabilization in the afternoon, and improvement in the evening](consolidation-depends-on-training-time-of-day.md) — related
 - [National audit data reveal large adherence gaps in fundamental stroke nursing practices such as fever treatment, insulin timing, and swallow screening](stroke-nursing-adherence-gaps-audit.md) — related
 - [Small stroke units managing as few as 100 admissions annually have demonstrated benefits of stroke unit care](small-stroke-units-benefit-100-admissions.md) — related
-- [Learners rated RCDP-based simulations highly acceptable and educationally valuable, with most reporting positive impact on task ability, rotation objectives, and comfort managing deteriorating patients](rcdp-high-acceptability-perceived-impact.md) — related

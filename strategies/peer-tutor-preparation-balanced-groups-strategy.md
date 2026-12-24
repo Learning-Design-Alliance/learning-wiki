@@ -39,7 +39,7 @@ The article's practical-implications section recommends that instructors adoptin
 ## Claims
 
 - [Students in peer-led swimming instruction reported higher satisfaction, learning initiative, collaborative communication and self-rated swimming skill than students in traditional instruction](../claims/peer-led-higher-satisfaction-and-learning-experience.md) [+M]
-- [Peer-led instruction produced greater improvement in 25-m breaststroke kick time than traditional teacher-centred instruction over a 12-week university swimming course (Cohen's d ≈ 0.57)](../claims/peer-led-instruction-greater-breaststroke-kick-improvement.md) [+M]
+- [Students in peer-led swimming classes improved their 25-m breaststroke kick time more over 12 weeks than students in traditional teacher-centred classes (Cohen's d ≈ 0.57)](../claims/peer-led-instruction-greater-breaststroke-kick-improvement.md) [+M]
 
 ## Related Strategies
 

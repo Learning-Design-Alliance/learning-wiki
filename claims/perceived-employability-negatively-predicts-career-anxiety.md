@@ -43,9 +43,7 @@ Hierarchical regression in the 526-student survey with the same six control vari
 
 
 ## Related Claims
-- AI employment threat perception positively predicts career decision-making anxiety among Chinese college students — related
 - [AI employment threat perception negatively predicts perceived employability among Chinese college students](ai-threat-negatively-predicts-perceived-employability.md) — related
-- Perceived employability partially mediates the relationship between AI employment threat perception and career decision-making anxiety — related
 - [Growth mindset moderates the negative effect of AI employment threat perception on perceived employability, weakening it at higher mindset levels](growth-mindset-moderates-ai-threat-employability-link.md) — related
 - [Growth mindset weakens the indirect effect of AI employment threat perception on career decision-making anxiety through perceived employability](growth-mindset-weakens-moderated-mediation-indirect-effect.md) — related
 - [GenAI use is positively associated with self-perceived employability among business students](genai-use-positive-employability.md) — related
@@ -53,3 +51,4 @@ Hierarchical regression in the 526-student survey with the same six control vari
 - [AI anxiety correlates negatively with career adaptability, self-efficacy, and career decisions in Chinese college students](ai-anxiety-negative-correlations-career-variables.md) — related
 - [Career adaptability positively predicts college students' career decisions](career-adaptability-positively-predicts-career-decisions.md) — related
 - [Self-reported critical-thinking disposition is positively associated with self-perceived employability among business students](ct-disposition-positive-employability.md) — related
+- [Self-rated GenAI literacy and employment anxiety are significantly and negatively correlated among Chinese pre-service L2 teachers](genai-literacy-employment-anxiety-negative-correlation.md) — related

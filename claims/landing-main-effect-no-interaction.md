@@ -48,4 +48,4 @@ ANOVA of landing scores in the 2×8 randomized design (n = 40). The article repo
 - [The two training groups did not differ significantly in any flight task at baseline](baseline-equivalence-flight-tasks.md) — related
 - [The traditional training group plateaued on carrier landing while the efficient training group continued to improve significantly](carrier-landing-ttg-plateau-etg-improves.md) — related
 - [The efficient training group achieved rapid flight-control improvement after the first training session, whereas the traditional group improved significantly only after the third](etg-rapid-flight-control-gain-first-session.md) — related
-- [Objective IPV knowledge scores are consistently higher in the VP group, driven by a significant main group effect rather than a differential improvement rate](vp-group-consistently-higher-objective-knowledge.md) — related
+- [Objective IPV knowledge scores were higher in the VP group at every wave, including before VP training, with no significantly greater gain than in the control group](vp-group-consistently-higher-objective-knowledge.md) — related

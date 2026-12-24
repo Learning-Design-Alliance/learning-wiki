@@ -56,3 +56,5 @@ Qualitative video-graph comparison of thematic episodes across 11 groups' transc
 - [Groups' final solution scores were significantly higher on the scaffolded task than the non-scaffolded task](scaffolds-higher-final-solution-scores.md) — related
 - [Practices P1, P2, P3, P4 and P7 received the highest percentages at the Redefinition level](p1-p2-p3-p4-p7-highest-redefinition-percentages.md) — related
 - [In the authors' proposed freshman-lab cycloid experiment, the cycloid path (P4) gives the minimum descent time, with times decreasing from P1 to P4 and increasing again from P5 to P8](cycloid-p4-minimum-descent-time-verified.md) — related
+- [A proposed, untested theory holds that learners with lower creative self-efficacy need more scaffolding to reach equivalent creative activation (P4a)](p4a-creative-self-efficacy-scaffolding-condition.md) — related
+- [In the Juthur pilot, real-time scaffolding adjustments during tactile work were associated with increased task persistence (r = .71), an association only](relational-presence-amplification-tactile-episodes.md) — related

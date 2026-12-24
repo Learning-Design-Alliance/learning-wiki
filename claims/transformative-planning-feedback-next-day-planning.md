@@ -49,3 +49,4 @@ Exploratory multilevel follow-up comparing next-day responses after specific fee
 - [Daily automated feedback improves university students' daily goal setting, planning, self-efficacy, satisfaction with the study day, and adherence to time schedule over 36 days](daily-feedback-improves-daily-srl-processes.md) — related
 - [Feedback containing concrete suggestions is significantly related to successful uptake of peer feedback in higher education](concrete-suggestions-linked-successful-uptake-peer-feedback.md) — related
 - [Daily automated feedback improves university students' daily goal setting, planning, self-efficacy, satisfaction, and adherence to their time schedule](daily-feedback-improves-process-srl.md) — a broader claim this one bears on
+- [The effectiveness of planning prompts depended on plan quality: the higher the plan quality, the more likely children were to study the next day](plan-quality-moderates-prompt-effectiveness.md) — related

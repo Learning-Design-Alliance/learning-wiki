@@ -9,7 +9,7 @@ generated:
   at: 2026-10-11
 evidence_strength: weak
 newest_evidence: 2026
-source_checked: 2026-12-05
+source_checked: 2026-12-23
 sources:
   - id: wei-j-and-shang-y-2026
     resource: "https://doi.org/10.3389/fpsyg.2026.1965371"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · review `r2` · `q1`
-> **Currency** · newest study 2026 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2026 · checked against its sources 2026-12-23 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q1 i?` Across the focused evidence set, even stronger behavioral designs generally stop at immediate accuracy rather than delayed, unaided learning outcomes such as retention, transfer, or independent error detection. [→ Wei J and Shang Y 2026](#wei-j-and-shang-y-2026)
@@ -50,7 +50,7 @@ The review's analysis of its Table 1 studies: several observe an immediate answe
 | Study | Design | Effect as recorded | Bears on this claim through |
 |---|---|---|---|
 | [Wei J and Shang Y 2026](https://doi.org/10.3389/fpsyg.2026.1965371) | q1 · review · r2 | i? | this claim |
-| [Ehsan Rassaei 2011](https://doi.org/10.5539/elt.v4n2p97) | q2 · causal · r2 | i? | [Metalinguistic feedback outperforms recasts on the immediate post-test, but the two do not](metalinguistic-beats-recasts-immediate-not-delayed.md) (supports) |
+| [Ehsan Rassaei 2011](https://doi.org/10.5539/elt.v4n2p97) | q2 · causal · r2 | i? | [In a study of four intact EFL classes, the class given metalinguistic feedback outscored the class given recasts on an immediate wh-question grammaticality test, but not significantly on the delayed test](metalinguistic-beats-recasts-immediate-not-delayed.md) (supports) |
 | [Dana Opre 2023](https://doi.org/10.35923/jes.2023.2.16) | q2 · causal · r1 | i0 | [The immediate advantage of deep-processing prompts does not persist at a 5-month follow-up](deep-prompt-advantage-fades-at-follow-up.md) (supports) |
 | [Malikova Z 2026](https://doi.org/10.3389/feduc.2026.1964629) | q2 · review · r3 | i? | [AI-generated and prebuilt simulations produced higher immediate conceptual-assessment scor](simulation-advantage-immediate-not-sustained.md) (supports) |
 | [Yossi Ben-Zion 2026](https://doi.org/10.1103/s8dy-kqy5) | q2 · causal · r1 | i? | [AI-generated and prebuilt simulations produced higher immediate conceptual-assessment scor](simulation-advantage-immediate-not-sustained.md) (supports) |
@@ -72,7 +72,6 @@ The review's analysis of its Table 1 studies: several observe an immediate answe
 - [Gains from a one-week intensive second-language course held at a three-week follow-up with no structured practice afterwards, in a single-group pilot.](l2-fluency-gains-persist-weeks-without-practice.md) — related
 - [AI-induced gains are not purely delegation: treated participants do not perform worse once AI is removed, and lower-education participants retain part of their gain, though a 0.200 SD gap re-emerges](ai-gains-carry-over-followup-not-pure-delegation.md) — related
 - [One week later, the AI-access group's lead on unaided assessments shrinks to 3.9 pp (0.21 SD), short of statistical significance (p = 0.068)](genai-learning-gain-persists-one-week.md) — related
-- Agentivism generates six empirically testable propositions linking delegation structure, verification, reconstruction, and reduced-support transfer to learning outcomes — a narrower finding that bears on this claim
 - [Proposition 1: outcome-aligned ownership performances will predict later individual transfer beyond AI-assisted product quality alone](proposition-1-ownership-predicts-transfer.md) — a narrower finding that bears on this claim
 - [Developers who used AI assistance scored 17% lower on a subsequent comprehension assessment than developers who completed the same tasks without AI, per the cited controlled study](ai-assistance-lower-comprehension-17-percent.md) — a narrower finding that bears on this claim
 - [AI-assisted performance during skill-building does not transfer to subsequent unassisted performance](ai-assisted-performance-no-unassisted-transfer.md) — a narrower finding that bears on this claim
@@ -94,3 +93,5 @@ The review's analysis of its Table 1 studies: several observe an immediate answe
 - [Prior ITS assessment work focused on predicting immediate next performance rather than long-term retention](its-work-focused-on-immediate-performance.md) — related
 - [ChatGPT-4.0 provided no statistically significant short-term retention advantage one week later, with all groups retaking the quiz without resources](chatgpt-no-retention-advantage-week2.md) — a narrower finding that bears on this claim
 - [No consistent pattern links the timing of case-orientation calibration to subsequent scoring outcomes, though one-month follow-ups showed sustained improvements](calibration-timing-no-consistent-pattern.md) — related
+- [Students who received instructor feedback scored higher on a delayed accessibility exam than students who received AI-generated feedback](instructor-feedback-beats-ai-feedback-delayed-accessibility-exam.md) — related
+- [BOPPPS advantages were expressed through psychological and engagement processes rather than immediate assessed performance, with session-specific rather than sustained effects](boppps-session-specific-psychological-effects-thesis.md) — related

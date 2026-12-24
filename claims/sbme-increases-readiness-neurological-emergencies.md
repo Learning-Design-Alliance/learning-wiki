@@ -66,7 +66,6 @@ Same single-arm pre-post cohort study; readiness to manage rose from "2.61 (SD0.
 ## Related Claims
 - [In one pre-post study, STAI-6 anxiety scores fell from pre-test to post-test in the medical sector but did not significantly change in the nursing sector; self-reported readiness to identify and manage neurological emergencies rose from pre-test to post-test in both sectors](sbme-anxiety-reduction-medical-not-nursing-sector.md) — related
 - [Self-readiness to manage each of five emergency neurology scenarios increases significantly after simulation training](sbme-scenario-specific-readiness-gains.md) — a narrower finding that bears on this claim
-- Participants rate the multidisciplinary neurology simulation course very positively and report high confidence in identifying and managing acute neurological scenarios — related
 - [Simulation-based training reduces self-reported anxiety among novice neurology trainees measured by both a general VAS scale and the STAI-6](sbme-reduces-anxiety-neurology-trainees.md) — related
 - [Confidence rose significantly in all five CBOS competency areas, each with a large effect size (r ≈ .84–.88)](tbl-sbl-clinic-confidence-cbos-subdomains.md) — related
 - [Novice trainees' confidence in laparoscopic skill rose from pre-test to post-test within Group A after training with AEDS real-time feedback](aeds-feedback-increases-novice-confidence.md) — a narrower finding that bears on this claim

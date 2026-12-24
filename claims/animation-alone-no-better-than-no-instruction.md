@@ -49,4 +49,4 @@ Experiment 1 authors' summary of the transfer findings across presentation forma
 - [Concurrent animation with narration improved problem-solving transfer over all other formats in the brake lesson replication](mayer-anderson-1992-concurrent-problem-solving-brakes.md) — related
 - [The animation advantage is largest when instruction includes no accompanying text](animation-advantage-largest-without-accompanying-text.md) — related
 - [Component-model pre-training improved problem-solving transfer from narrated animations in Experiments 1 and 2](pretraining-transfer-benefit-brakes-experiments-1-2.md) — related
-- [All narration or animation treatments produced equivalent retention that exceeded a no-instruction control in the pump lesson](mayer-anderson-1992-retention-pumps.md) — related
+- [All narration or animation treatments exceeded a no-instruction control on retention in the pump lesson, with only one difference among the treatments](mayer-anderson-1992-retention-pumps.md) — related

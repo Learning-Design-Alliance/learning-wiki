@@ -47,5 +47,4 @@ Parallel two-arm randomized controlled study with 76 PNLD analysts; the AI-assis
 
 ## Related Claims
 - [AI-supported analysts achieved a statistically significant, modestly higher percentage of correct image classifications than controls](ai-component-higher-percentage-correct-responses.md) — related
-- Experimental-group analysts reported predominantly positive perceptions of the AI component's usefulness, acceptance, and productivity potential, with mixed views on role replacement — related
 - [Analyst performance with AI support was heterogeneous relative to the standalone AI component: 21 of 39 analysts outperformed it with broadly comparable aggregate accuracy](human-ai-collaboration-heterogeneous-vs-standalone-ai.md) — related

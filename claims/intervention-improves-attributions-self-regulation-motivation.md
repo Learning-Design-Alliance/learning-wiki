@@ -46,7 +46,6 @@ Paired-samples t-tests (n = 84) in a one-group pre-test-post-test quasi-experime
 
 
 ## Related Claims
-- Tenth-grade students who wrote structured reflective science journals significantly outperformed control students on overall self-regulation strategies — related
 - [Web-based SRL training combined with a learning diary (Group TD) produced statistically significant pre-post gains in SRL knowledge, the SRL overall score and self-efficacy, but not in mathematics scores, among prospective university students in an online preparation course](web-based-srl-training-with-diary-raises-srl-knowledge-and-self-efficacy-not-math.md) — related
 - [A daily learning diary alone (Group D) did not produce statistically significant pre-post gains on any measured outcome in an online mathematics preparation course](learning-diary-alone-no-significant-srl-gains-online-math-prep-course.md) — related
 - [Pre-service teachers' open-ended responses most frequently attribute to mind-map planning effects on metacognitive self-regulation, concentration and planned study](mind-map-planning-qualitative-views-metacognition.md) — related
@@ -54,3 +53,4 @@ Paired-samples t-tests (n = 84) in a one-group pre-test-post-test quasi-experime
 - [Educational interventions including reflective learning, peer counselling and attribution training can improve nursing students' professional self-concept](self-concept-interventions-effective.md) — related
 - [Pre-course motivation to learn predicts post-course SEPCQ scores, supporting self-regulated learning theory](motivation-predicts-sepcq-gains.md) — related
 - [The intervention had no main effect on course-specific motivation (self-concept, self-efficacy, intrinsic and utility values)](no-intervention-effect-course-specific-motivation.md) — related
+- [Eighth graders' science test scores nearly doubled from before to after a year of platform-supported STEAM units (d = 3.04), in one group with no control](student-achievement-gains-d3-04.md) — related

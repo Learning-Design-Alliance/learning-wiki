@@ -9,7 +9,7 @@ generated:
   at: 2026-09-24
 evidence_strength: weak
 newest_evidence: 2017
-source_checked: 2026-11-05
+source_checked: 2026-12-23
 sources:
   - id: karpicke-2017
     resource: "https://doi.org/10.1016/B978-0-12-809324-5.21055-9"
@@ -49,7 +49,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (4 entries) · review `r3` · `q2`
-> **Currency** · newest study 2017 · checked against its sources 2026-11-05 (automated, 4 of 4 entries) · not reviewed by a person
+> **Currency** · newest study 2017 · checked against its sources 2026-12-23 (automated, 4 of 4 entries) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` The chapter reports, citing Karpicke et al. (2016), that children aged 9-11 who practiced retrieval of word pairs without feedback showed benefits on final free recall and recognition tests. [→ Karpicke 2017](#karpicke-2017)
@@ -100,6 +100,7 @@ The chapter reports that "Several recent studies have shown promising results us
 > "Several recent studies have shown promising results using retrieval practice as a memory remediation technique. This work has been done with patients with multiple sclerosis (Sumowski et al., 2010a ; Sumowski et al., 2013 ), traumatic brain injuries ( Pastotter et al., 2013 ; Sumowski et al., 2010b ), and dementia of the Alzheimer ’s type ( Balota et al., 2006 )."
 
 ## Discussion
+Problems in the article itself, found on checking this page against it: src_001.txt is cut off at about 120,000 characters, partway through section 2.27.6.2, so the sections behind classroom-quizzing-improves-exam-performance-across-grades-and-content, students-report-classroom-retrieval-practice-helps-learning-and-reduces-exam-nervousness, whether-element-interactivity-limits-retrieval-practice-effects-is-contested and two entries of retrieval-practice-benefits-extend-to-nonverbal-spatial-and-differently-structured-text-materials could not be read; those were checked only against the sentences the pages quote.
 
 ## Learner Variables
 - [Age and Developmental Stage](../learner-variables/age-and-developmental-stage.md) — moderator: an instructional effect differs with it

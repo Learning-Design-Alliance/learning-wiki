@@ -49,4 +49,3 @@ Structural model results for H3 in the PLS-SEM analysis of the USTF undergraduat
 - [Academic engagement is significantly positively related to academic achievement in the UAE e-learning model](academic-engagement-achievement-ustf.md) — related
 - [E-learning environment shows no statistically significant relation to e-learning adoption](elearning-environment-adoption-null-ustf.md) — related
 - [Extroversion has no direct effect on attitude toward the combined use of video recording and a wiki](extroversion-no-direct-attitude-effect.md) — related
-- [Students' ability to process results has a small positive relationship with their attitudes toward the learning environment](results-processing-small-positive-attitude-relationship.md) — related

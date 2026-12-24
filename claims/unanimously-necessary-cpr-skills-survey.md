@@ -47,5 +47,5 @@ Survey of computational physicists who supervise undergraduate research, asking 
 
 ## Related Claims
 - [Basic programming skill is the clearest example of a skill students should acquire before starting computational physics research](basic-programming-best-learned-before-research.md) — related
-- [Effective AI help-seeking is itself a skill unevenly distributed among students, and access to an assistant is not equivalent to effective help-seeking](ai-help-seeking-is-a-skill.md) — related
+- [Preliminary evidence suggests effective AI help-seeking is itself a skill whose benefits may be unevenly distributed among students, so access to an assistant is not equivalent to effective help-seeking](ai-help-seeking-is-a-skill.md) — related
 - [Students' baseline SRL profiles show help-seeking as the highest and reflection FOR action as the lowest skill in both cohorts](baseline-srl-help-seeking-highest-reflection-for-action-lowest.md) — related

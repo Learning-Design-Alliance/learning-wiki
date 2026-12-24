@@ -42,7 +42,7 @@ In-situ researcher observation records of 3 children with developmental delays i
 > "In social contexts, participants moved from passive observation to active engagement in gameplay. They also maintained sustained attention and displayed positive affect (eg, smiling and verbal excitement) during the activities"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Printed statistics are inconsistent: motor items are rated 1 to 4, yet the total 'mean' is 4.17 to 4.33 while every item mean is below 4; F(1,58) = 8.15 is printed with P<.001 (it gives about .006); within-group t tests print 59 degrees of freedom for groups of 41 and 20.
 
 ## Related Claims
 - [MUECIP significantly increased the experimental group's general developmental level and sub-dimension scores from pretest to posttest](muecip-experimental-group-prepost-gains.md) — related

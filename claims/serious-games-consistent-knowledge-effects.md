@@ -42,7 +42,7 @@ Subgroup analysis of four RCTs (n=135) of standalone serious games within the kn
 > "These interventions (four studies, n=135) exhibited a large effect size (SMD=0.84, 95% CI [0.43, 1.25]) with moderate heterogeneity (I 2=61%). The purpose-built educational games used in these studies integrated learning content within immersive narrative and simulation environments."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The flipped-classroom subgroup prints SMD = 1.62, 95% CI [0.18, 3.43] but the text says the interval crosses zero; 1.62 is the midpoint of [-0.18, 3.43], so a minus sign was probably dropped.
 
 ## Related Claims
 - [Gamified flipped classroom/animation knowledge effects are inconclusive due to few studies and extreme heterogeneity](gamified-flipped-classroom-inconclusive-knowledge.md) — related
@@ -56,8 +56,6 @@ Subgroup analysis of four RCTs (n=135) of standalone serious games within the kn
 - [In the under-18 primary network, Hybrid TGfU-SE, Nonlinear, and Functional games are the only nodes whose estimates versus Control exclude zero, led by Hybrid TGfU-SE (SMD 1.35)](tgfu-se-nonlinear-functional-games-beat-control-under18.md) — related
 - [Most included studies reported a positive effect of game-thinking on academic achievement](majority-studies-report-positive-effect.md) — a broader claim this one bears on
 - [The gamified class achieved a higher average final grade (61% vs 53%), with correlation to gamification unconfirmed](gamification-higher-final-grades-python-course.md) — related
-- GSIL produced significant positive effects on knowledge acquisition across all achievement bands, largest for low achievers — related
-- A mobile application combining educational content with scenario-based games was designed and used as the gamified flipped learning environment — related
 - [No significant difference in theoretical knowledge between mobile app and control groups](no-theoretical-knowledge-difference-mobile-app.md) — related
 - [AI-enhanced gamification yields more consistent and sustainable educational outcomes than standalone gamification, though efficacy depends on instructional design quality](ai-gamification-outperforms-standalone.md) — related
 - [Individually played serious games with objective knowledge assessment outperform traditional learning for health professions knowledge, with moderate-to-large effect sizes](serious-gaming-knowledge-superior-traditional-learning.md) — related

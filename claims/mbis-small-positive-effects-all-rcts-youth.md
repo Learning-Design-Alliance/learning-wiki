@@ -64,7 +64,6 @@ Random effects meta-analysis of 33 RCTs including 3,666 children and adolescents
 
 - [CCT shows no significant effects on executive functions or attention in healthy older adults](cct-no-effect-executive-attention.md) — the general claim this finding bears on, with the studies behind it
 - [Age significantly moderates MBI effects on executive functions across all RCTs (larger benefits with older age) and on negative behaviour in active-control RCTs (larger benefits with younger age)](age-moderates-mbi-outcomes.md) — related
-- Effect sizes vary by control group type, with wait-list controls yielding the largest mean effect and no-contact controls the smallest — related
 - [When only RCTs with active control groups are analysed, MBI benefits are restricted to Mindfulness (d = .42), Depression (d = .47) and Anxiety/Stress (d = .18)](active-control-rcts-benefits-restricted.md) — a narrower finding that bears on this claim
 - [Publication bias is evident for Negative Behaviour and Anxiety/Stress across all RCTs and for Mindfulness in active-control RCTs, suggesting overestimation of MBI effects](publication-bias-mbi-youth-rcts.md) — related
 - [Total training hours significantly moderate MBI effects on negative behaviour across all RCTs, with more hours associated with larger reductions](training-dose-moderates-negative-behaviour.md) — related
@@ -87,7 +86,6 @@ Random effects meta-analysis of 33 RCTs including 3,666 children and adolescents
 - [Brief mindfulness meditation does not significantly change alerting or orienting network efficiency](bmm-no-alerting-orienting-effects.md) — related
 - [Large-scale RCTs show school mindfulness training does not benefit overall well-being or social-emotional functioning and can harm those most at risk](mindfulness-rcts-no-benefit-possible-harm.md) — reports the opposite
 - [Isolated school mindfulness programs show mixed results, with one multi-site trial showing no improvement and increased anxiety in some subgroups](school-mindfulness-mixed-results.md) — reports the opposite
-- Many students reported stress, anxiety and related wellbeing challenges while studying online, with over 50% of respondents naming stress or anxiety as key challenges — related
 - [PP interventions reduce language learning anxiety](pp-interventions-reduce-language-anxiety.md) — a narrower finding that bears on this claim
 - [Interventions also produce a small pooled effect on academic emotion regulation itself (d = 0.14)](academic-emotion-intervention-pooled-effect-emotion.md) — related
 - [Mental training methods for surgical stress management show positive effects on stress experience and technical performance](mental-training-positive-effects-surgical-stress.md) — related
@@ -108,7 +106,8 @@ Random effects meta-analysis of 33 RCTs including 3,666 children and adolescents
 - [Whole school interventions yield small but statistically significant post-intervention improvements in social and emotional adjustment, behavioural adjustment, and internalising symptoms](whole-school-small-significant-sel-effects.md) — related
 - [Participant age moderates effects, with youths showing smaller quasi-experimental effects than young adults and adults](age-moderates-video-game-effects.md) — related
 - [Meditation effects on youth depression were inconsistent: 1 of 3 studies showed significant reductions while 2 null studies had low baseline depression scores](sitting-meditation-youth-depression-mixed.md) — a narrower finding that bears on this claim
-- Youth meditation effect sizes are slightly smaller than those reported in adult samples, with both typically yielding small-to-medium effects — related
 - [Classroom mindfulness meditation and a matched active control produced equally large reductions in sixth-graders' internalizing, externalizing, and attention problems](mindfulness-rct-ysr-improvements-both-groups.md) — a narrower finding that bears on this claim
 - [Mindfulness training did not increase self-reported mindfulness (CAMS-R) in meditators or controls](mindfulness-training-no-cams-r-change.md) — reports the opposite
-- [Post-intervention, the experimental group showed positive changes across all key parameters, with the most pronounced growth in cognitive interest and learning-behavioral engagement and more moderate executive regulation dynamics](constructive-play-intervention-positive-changes-experimental-group.md) — related
+- [Preschoolers in a 12-week constructive-play programme had larger adult-rated gains in cognitive interest and learning behaviour than a non-randomised comparison group](constructive-play-intervention-positive-changes-experimental-group.md) — related
+- [A third-grade class with short yoga sessions three times a week reports lower stress and negative emotions at post-test than a parallel class](classroom-yoga-class-lower-self-reported-stress-than-parallel-class.md) — a narrower finding that bears on this claim
+- [Mindfulness interventions reduce teachers’ self-reported stress and anxiety, but are not clearly better than other interventions](teacher-mindfulness-interventions-stress-anxiety-synthesis.md) — related

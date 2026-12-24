@@ -47,5 +47,5 @@ Retrospective baseline analysis of the 3rd-year fundamental pharmacology exam, c
 
 ## Related Claims
 - [Participation in the Pharmacotrophy tournament was associated with 20.1% higher pharmacology exam marks than non-participants, with comparable overall academic levels](pharmacotrophy-higher-pharmacology-marks.md) — related
-- [Students who progressed furthest in the tournament achieved higher pharmacology marks than the rest of the class](pharmacotrophy-progression-pharmacology-marks.md) — related
+- [Tournament participants who reached the quarter-finals or later scored higher on pharmacology questions than non-participants, but not significantly higher than participants eliminated in the group stage](pharmacotrophy-progression-pharmacology-marks.md) — related
 - [CLIL groups started with higher marks before CLIL introduction, making the later convergence likely coincidental](clil-group-higher-baseline-marks.md) — related

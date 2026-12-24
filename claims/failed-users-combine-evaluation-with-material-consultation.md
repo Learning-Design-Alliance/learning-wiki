@@ -47,7 +47,7 @@ Based on process mining graphs comparing users who pass with those who do not. T
 ## Related Claims
 - [Users who stay and finish the MOOC utilize the course material better than those who do not, suggesting interest in learning from the material is a contributing factor for completion.](course-completers-utilize-material-better.md) — related
 - [Process mining of MOOC event logs reveals that users who fail or drop out exhibit distinct patterns of intra-session and extra-session procrastination compared to users who pass.](process-mining-reveals-procrastination-patterns-linked-to-mooc-failure.md) — related
-- [POED diagnostic feedback led students to read supplementary materials after incorrect answers and then answer correctly, while POEE students repeated errors](poed-diagnostic-feedback-drives-supplementary-material-use.md) — related
+- [Students given POED two-tier diagnostic feedback read supplementary materials after incorrect answers and then answered correctly, while POEE students tended to retry and repeat errors](poed-diagnostic-feedback-drives-supplementary-material-use.md) — related
 - [Students consult progress test feedback more after a summative PT than after a purely formative PT, in self-report and in logged system use](summative-pt-more-feedback-consultation-than-formative.md) — related
 - [Failing students' forum posts associate more with application activities while passing students' forum posts associate with project work](forum-post-associations-passing-failing.md) — related
 - [Passing students' discovered learning paths show forum-supported collaborative learning actions that are absent from failing students' models](pass-students-forum-actions-absent-in-fail.md) — possibly the same claim (merge candidate)

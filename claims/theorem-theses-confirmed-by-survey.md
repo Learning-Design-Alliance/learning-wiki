@@ -9,7 +9,7 @@ generated:
   at: 2026-09-26
 evidence_strength: moderate
 newest_evidence: 2010
-source_checked: 2026-11-05
+source_checked: 2026-12-23
 sources:
   - id: miyazoe-2010
     resource: "http://www.eurodl.org/?article=397"
@@ -26,7 +26,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · associational `r1` · `q2` · n=236
-> **Currency** · newest study 2010 · checked against its sources 2026-11-05 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2010 · checked against its sources 2026-12-23 (automated, 1 of 1 entry) · not reviewed by a person
 > **Evidence quality** · No study behind this claim is a peer-reviewed article with a DOI: it rests on a source with no registered publication record (a web page, book or unpublished report). It is kept because 2 design pages cite it; treat it as a lead to check, not an established finding.
 
 ## Subclaims
@@ -49,13 +49,7 @@ Authors' conclusion drawn from the full survey of 236 students, in which student
 The survey measured students' stated priorities among three kinds of interaction. It did not measure learning or satisfaction, which is what the Interaction Equivalency Theorem's two theses are about, so the confirmation is the authors' reading of preference data, not a test of either thesis. The slug's "confirmed" is kept only so that links resolve.
 
 ## Related Claims
-- Open-ended responses rank the review section and practice questions as the most-liked lesson features — related
 - [Students prioritize teacher interaction for face-to-face learning but content interaction for online learning](interaction-priority-f2f-teacher-online-content.md) — a narrower finding that bears on this claim
-- Students prioritize teacher interaction in skill-oriented language courses but show no unified preference in knowledge-oriented general education courses — a narrower finding that bears on this claim
-- Students' general expectations of interaction for learning quality show no single priority order common to all — a broader claim this one bears on
-- In online learning, the perceived importance of teacher and student interaction decreases with student age — related
-- Experience of blended course design shifts students' interaction priorities from teacher toward student interaction — related
-- Both educator groups rank research to inform best practices in teaching and learning as the most important research goal — related
 - [A meta-analysis quantitatively verified the importance of three types of interaction in distance and online learning: among students, between instructor and students, and between students and content](three-interaction-types-verified-meta-analysis-distance-learning.md) — related
 - [Attending to students' experiences and three interaction types is proposed as a route to more equitable online courses](equitable-online-courses-through-interaction-design.md) — related
 - [Students in this study ranked feedback elements highest, diverging from prior findings that students preferred praise over constructive behavior-orientated feedback](students-ranked-constructive-feedback-high-diverging-boehler.md) — related

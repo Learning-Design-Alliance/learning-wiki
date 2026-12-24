@@ -76,3 +76,4 @@ Between-group comparison (Mann–Whitney U) after 6 weeks among students (n = 11
 - [The simulator's automatic plane rating shows a high false-rejection rate: 268 obtained images required expert reevaluation, of which only 32 were clinically insufficient](simulator-rating-discrepancy-268-reevaluated.md) — related
 - [No significant difference in time required to perform ultrasound or palpation examinations](no-examination-time-difference-mobile-app.md) — related
 - [Substituting eight hours of ultrasound simulation for live-model scanning in a 24-hour introductory course did not enhance written or image-acquisition performance](hour-for-hour-simulation-substitution-no-benefit.md) — related
+- [Extended coaching produced faster ultrasound examination completion than extended modelling](extended-coaching-faster-examination-time-efficiency.md) — related

@@ -38,7 +38,7 @@ The article suggests combining electronic learning with conventional classroom t
 
 ## Claims
 
-- [Blended learning or flipped classroom models may combine e-learning and traditional modalities](../claims/blended-flipped-classroom-anaesthesia.md) [+W]
+- [A review suggests putting theory in self-paced e-learning before hands-on practical training in anaesthesia education](../claims/blended-flipped-classroom-anaesthesia.md) [+W]
 - [Electronic resources as adjuncts to in-person teaching were associated with increased attendance in three studies](../claims/electronic-resources-adjunct-increased-attendance.md) [+W]
 
 ## Related Strategies

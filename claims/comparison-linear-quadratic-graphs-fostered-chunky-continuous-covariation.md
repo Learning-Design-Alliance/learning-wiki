@@ -45,7 +45,6 @@ Teaching experiment in which two ninth-grade students compared a curved height-t
 
 
 ## Related Claims
-- One student exhibited covariational reasoning at the smooth continuous covariation stage when interpreting the graph's final vertical segment — related
 - [A student conceived of the non-canonical height-time graph as a trace of a point whose position was determined by the covarying quantities height and time](graph-as-trace-of-covarying-quantities.md) — related
 - [Students developed a meaning for the projectile height-time relationship in which the ball's height changed by progressively smaller amounts as time increased uniformly](quadratic-height-time-meaning-progressively-smaller-height-change.md) — related
 - [Middle school students constructed a meaning for linear relationships in which the change in one quantity remains constant when the change in the other quantity is constant](linear-relationship-meaning-constant-change-both-quantities.md) — related

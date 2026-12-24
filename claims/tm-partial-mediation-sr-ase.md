@@ -49,4 +49,5 @@ Bootstrapping procedure with 5,000 resamples testing mediation in the SEM. The a
 - [Academic self-efficacy and academic buoyancy partially mediate the effects of teacher support and parental involvement on mathematics performance](ase-ab-partial-mediation-support-math.md) — related
 - [Self-control mediates the relationship between time management and study engagement](self-control-mediates-time-management-study-engagement.md) — related
 - [Self-efficacy mediates the relationship between self-management and academic achievement](self-efficacy-mediation-self-management-achievement.md) — related
-- [T1 metacognitive regulation mediates the longitudinal intervention effect on T3 motivation and achievement in a four-wave design](metacognitive-regulation-longitudinal-mediation-t3.md) — related
+- [Self-reported metacognitive regulation at week 9 mediates the intervention effect on motivation and color-work achievement at week 18 in a four-wave trial](metacognitive-regulation-longitudinal-mediation-t3.md) — related
+- [In a path model of college student-athletes, self-regulation statistically mediated the link between psychological interventions and academic performance](self-regulation-mediates-athlete-psychological-training-academic-performance.md) — related

@@ -46,6 +46,6 @@ Comparative analysis of error variances for ratings, regression-based, and rule-
 
 
 ## Related Claims
-- [In the generalizability structure of expert ratings, person variance dominates, the Person x Task interaction is the largest error component, and rater stringency contributes about 3% of error](clauser-1999-person-x-task-largest-error-component-in-ratings.md) — related
+- [For ratings averaged over 16 tasks, differences between examinees dominate the variance, the Person x Task interaction is the largest source of error, and rater stringency adds about 3% of error](clauser-1999-person-x-task-largest-error-component-in-ratings.md) — related
 - [The theoretical upper limit for the regression-based scoring approach is a generalizability of .82 for a 16-task test, above the .79 observed](clauser-1999-upper-limit-generalizability-82-regression-based.md) — related
 - [Regression-based automated scores are nearly as generalizable as expert ratings for a computer-based patient-management simulation assessment](clauser-1999-regression-scores-nearly-as-generalizable-as-ratings.md) — related

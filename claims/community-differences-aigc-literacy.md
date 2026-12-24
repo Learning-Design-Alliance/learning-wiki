@@ -48,4 +48,4 @@ One-way ANOVA across communities (Table 3): Using AI F=36.724, Evaluating AI F=2
 - [AIGC literacy rises with academic cohort, with the 2021 cohort highest and the 2024 cohort lowest on both dimensions](cohort-gradient-aigc-literacy.md) — related
 - [Motivational efficacy differs significantly across the four disciplinary communities, declining from science-dominant to humanities and social sciences](community-differences-motivational-efficacy.md) — related
 - [Motivational efficacy partially mediates the negative effect of moving from science to humanities communities on Using AIGC, with skill efficacy the largest indirect path](mediation-community-using-aigc.md) — related
-- Within-community homogeneity holds for skill and usage efficacy and both AIGC literacy dimensions, but value efficacy diverges within communities 3 and 4 — related
+- [No disciplinary differences emerged in any trust dimension across administrative/economics, humanities, and scientific majors](no-disciplinary-differences-trust-ai-content.md) — reports the opposite

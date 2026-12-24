@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "A virtual escape room improved EM residents' knowledge more than a lecture, but motivation advantages varied by site"
-description: "A virtual escape room improved EM residents' knowledge more than a lecture, but motivation advantages varied by site"
+title: "EM residents' knowledge rose after a virtual escape room but not significantly after a lecture on the same topics, and motivation favoured the escape room at only one of two sites"
+description: "EM residents' knowledge rose after a virtual escape room but not significantly after a lecture on the same topics, and motivation favoured the escape room at only one of two sites"
 id: virtual-escape-room-versus-lecture-resident-knowledge
 status: review
 generated:
@@ -28,7 +28,7 @@ sources:
     rigour: 2
 ---
 
-# A virtual escape room improved EM residents' knowledge more than a lecture, but motivation advantages varied by site
+# EM residents' knowledge rose after a virtual escape room but not significantly after a lecture on the same topics, and motivation favoured the escape room at only one of two sites
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · review `r2` · `q2`
@@ -64,11 +64,11 @@ In the same study, motivation measured by the Intrinsic Motivation Inventory dif
 
 
 ## Related Claims
-- [An escape room group achieved higher declarative mental health knowledge than case-based learning, but elevated anxiety and motivation negatively correlated with knowledge acquisition](escape-room-mental-health-knowledge-anxiety-motivation-tradeoff.md) — related
-- [A sepsis-themed educational escape room improved residents' knowledge scores with retention at three months](sepsis-escape-room-resident-knowledge-retention.md) — related
+- [In one study cited by a review, nursing students in an escape room scored higher on declarative mental health knowledge and reported more anxiety than a case-based learning group, and their motivation and satisfaction were negatively correlated with knowledge acquisition](escape-room-mental-health-knowledge-anxiety-motivation-tradeoff.md) — related
+- [Pediatric nursing and medical residents' knowledge scores were higher after a sepsis-themed escape room than before it, and stayed higher three months later, in one group with no comparison group reported](sepsis-escape-room-resident-knowledge-retention.md) — related
 - [An escape room intervention improved clinical reasoning and teamwork skills among fourth-year nursing students](escape-room-nursing-clinical-reasoning-teamwork.md) — related
 - [Prisma residents rated the escape room as significantly more attention-holding than the lecture, while UCI ratings did not differ](escape-room-attention-holding-prisma-only.md) — related
-- [Residents at Prisma reported higher motivation for the escape room than the lecture, while UCI residents rated the formats equivalently](escape-room-motivation-program-difference.md) — possibly the same claim (merge candidate)
+- [Residents at Prisma reported higher enjoyment of the escape room than the lecture, while UCI residents' enjoyment ratings did not differ significantly](escape-room-motivation-program-difference.md) — possibly the same claim (merge candidate)
 - [Emergency medicine residents showed significant pre-to-post quiz gains on escape-room content but not on lecture content at both programs](virtual-escape-room-knowledge-gains-over-lecture.md) — possibly the same claim (merge candidate)
-- [Educational escape rooms increase medical students' engagement, motivation, knowledge, and confidence](er-engagement-motivation-knowledge-gains.md) — a broader claim this one bears on
+- [Reviewed studies, most of them single-group, report higher engagement, motivation, knowledge and confidence among medical students after educational escape rooms](er-engagement-motivation-knowledge-gains.md) — a broader claim this one bears on
 - [Escape room participants scored significantly higher on final exams than non-participants in a quasi-experimental human physiology study](carrasco-er-participants-higher-final-exam.md) — related

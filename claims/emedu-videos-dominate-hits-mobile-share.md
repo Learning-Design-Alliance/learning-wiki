@@ -65,5 +65,4 @@ The same 7-year cumulative hits dataset stratified by access device. The study p
 
 ## Related Claims
 - [Clinical cases accounted for only 5.8% of e-MedEdu hits, and their use varied widely across subjects (98.05–360.22 per case by organ system)](clinical-cases-low-and-uneven-use.md) — possibly the same claim (merge candidate)
-- Annual website hits at the e-MedEdu medical e-learning portal rose consistently over the decade from 84,361 in 2009 to 508,857 in 2018 — related
 - [Procedural-skills videos received the most hits among e-MedEdu online videos, averaging 4,163.26 hits per clip versus 1,043.47 for patient-encounter clips](procedural-skills-videos-most-viewed.md) — related

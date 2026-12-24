@@ -49,8 +49,9 @@ Cross-group comparison within the qualitative case study of fifteen participants
 - [Adaptability and resilience are identified as defining attributes enabling graduates to function beyond the structured academic environment](adaptability-resilience-preparedness-attribute.md) — related
 - [Critical thinking and clinical judgment are identified as central indicators of readiness for autonomous dental hygiene practice](critical-thinking-clinical-judgment-readiness-indicator.md) — related
 - [Nursing students report that purely theoretical delirium education is insufficient for clinical readiness](theory-alone-insufficient-delirium-education.md) — related
-- [Learners valued safe, repeatable, nonjudgmental AI practice environments that reduced anxiety and bridged the theory-practice gap](ai-simulation-safe-practice-environments.md) — related
+- [In qualitative studies, learners valued safe, repeatable, nonjudgmental AI practice environments and said they felt less anxious and better able to bridge theory and practice](ai-simulation-safe-practice-environments.md) — related
 - [Policy awareness and professional advocacy are identified as part of preparedness for safe, accountable practice](policy-awareness-advocacy-preparedness.md) — related
 - [Stakeholders view application of scientific knowledge to clinical care as a core attribute of prepared dental hygiene graduates](scientific-knowledge-application-core-preparedness-attribute.md) — related
 - [Qualitative findings identify a gap between theoretical instruction and clinical practice, with students seeking experiential and simulation-based learning](cl-theory-practice-gap-qualitative-pi.md) — related
 - [Role differences in readiness emphasis: clinicians highlight triage, adaptation of care, and functional endurance while leaders highlight command, coordination, and operational order](role-differences-readiness-emphasis.md) — related
+- [Dental educators' assessment beliefs are centered on patient safety and graduate readiness for independent practice](dental-educator-assessment-beliefs-centered-on-patient-safety.md) — related

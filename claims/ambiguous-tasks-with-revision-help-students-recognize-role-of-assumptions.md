@@ -63,4 +63,4 @@ This is design-based research across a small number of intensively-analyzed clas
 - [In the photometer activity, students proposed a broader range of revisions than they performed, with performed revisions concentrated on the easiest-to-implement assumptions](photometer-proposals-broader-than-revisions.md) — related
 - [Students' unarticulated assumptions and unfamiliar concepts act as barriers to modeling during experiments](student-barriers-assumptions-model-limitations.md) — related
 - [Theoretical physicists make and refine assumptions throughout the research process rather than in a single step](theorists-assumptions-ongoing-throughout-project.md) — related
-- [Refinement cycles show course activities effective at addressing knowledge revision, organization, and epistemological challenges at a local level](refinement-cycles-local-effectiveness-quantum-course.md) — related
+- [The authors report that cycles of refinement made a set of activities in a secondary-school quantum course effective at a local level, with no comparison group described](refinement-cycles-local-effectiveness-quantum-course.md) — related

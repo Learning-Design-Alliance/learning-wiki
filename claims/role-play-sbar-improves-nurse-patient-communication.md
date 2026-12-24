@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Role-playing simulation with SBAR-based observation improves nurse-patient communication behaviors among nursing students
-description: Role-playing simulation with SBAR-based observation improves nurse-patient communication behaviors among nursing students
+title: "Among nursing students, observed nurse-patient communication behaviors improved between the first and second role-playing simulations, in one uncontrolled pre-post study"
+description: "Among nursing students, observed nurse-patient communication behaviors improved between the first and second role-playing simulations, in one uncontrolled pre-post study"
 id: role-play-sbar-improves-nurse-patient-communication
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 1
 ---
 
-# Role-playing simulation with SBAR-based observation improves nurse-patient communication behaviors among nursing students
+# Among nursing students, observed nurse-patient communication behaviors improved between the first and second role-playing simulations, in one uncontrolled pre-post study
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
@@ -42,11 +42,11 @@ Observation of 78 nursing students using an SBAR-inspired 10-item grid (three-po
 > "Higher improvements were noted in areas such as asking for the patient's name (0.87 to 1.8), determining the reason for consultation (0.87 to 1.56), and answering patient questions (0.67 to 1.56)."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The abstract and discussion give allergy verification as 44.3% to 91.8% and patient identification as 53.6% to 94.7%, but the results section gives 10.3% to 74.4% and 7.7% to 84.6% for what appear to be the same checks.
 
 ## Related Claims
-- [Hybrid simulation with role-playing improves hand hygiene compliance and PPE use in medication administration among nursing students](hybrid-simulation-improves-hand-hygiene-and-ppe-nursing.md) — related
-- [Hybrid simulation with role-playing improves patient identification accuracy and allergy verification among nursing students](hybrid-simulation-improves-patient-id-and-allergy-verification.md) — related
+- [Among nursing students, hand hygiene compliance and PPE use in medication administration rose between the first and second hybrid simulation sessions with role-playing, in one uncontrolled pre-post study](hybrid-simulation-improves-hand-hygiene-and-ppe-nursing.md) — related
+- [Among nursing students, patient identification and allergy checks rose between the first and second hybrid simulation sessions with role-playing, in one uncontrolled pre-post study](hybrid-simulation-improves-patient-id-and-allergy-verification.md) — related
 - [Structured communication tools such as SBAR incorporated into simulation are associated with improved team coordination and information transfer](sbar-structured-communication-in-simulation.md) — a broader claim this one bears on
 - [Effects of SBAR-based simulation on communication ability, critical thinking, confidence, learning self-efficacy, and attitude toward patient safety are divergent across studies](sbar-simulation-divergent-other-outcomes.md) — related
 - [SBAR-based simulation programs produce significant improvements in communication clarity for nursing students in six of twelve reviewed studies](sbar-simulation-improves-communication-clarity-nursing-students.md) — related

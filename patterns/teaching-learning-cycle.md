@@ -102,9 +102,9 @@ This pattern is scoped to a unit teaching one genre or product type with a known
 ## Further evidence, not yet read against this model
 Claims that bear on this pattern and that the model above does not yet use. Each marker's direction is the writer's reading and its strength is capped by the claim's recorded evidence.
 - [Formative reflection led to dropping the group reciprocal-teaching stage from the EDI structure](../claims/edi-group-reciprocal-teaching-dropped.md) [~W]
-- [Including the Teach component (real school teaching) in the Plan–Teach–Reflect Cycle strengthens the effect on pre-service biology teachers' pPCK compared with replacing it by oral presentations of lesson plans](../claims/teach-component-strengthens-ppck-effect.md) [~M]
-- [Including the Teach component in the Plan–Teach–Reflect Cycle strongly strengthens the effect on pre-service biology teachers' motivational orientations compared with oral presentations of lesson plans](../claims/teach-component-strengthens-motivational-effect.md) [~M]
-- [Training the Plan–Teach–Reflect Cycle of ePCK produces a strong increase in pre-service biology teachers' motivational orientations to implement language-sensitive biology instruction](../claims/ptr-cycle-training-enhances-motivational-orientations.md) [~M]
+- [Pre-service biology teachers who taught in a school as part of the Plan–Teach–Reflect Cycle gained more pPCK than a self-selected group that gave oral presentations of lesson plans instead](../claims/teach-component-strengthens-ppck-effect.md) [~M]
+- [Pre-service biology teachers who taught in a school as part of the Plan–Teach–Reflect Cycle gained more in self-reported motivational orientations than a self-selected group that gave oral presentations of lesson plans instead](../claims/teach-component-strengthens-motivational-effect.md) [~M]
+- [Pre-service biology teachers' self-reported motivational orientations to implement language-sensitive biology instruction rose strongly from before to after a seminar training the Plan–Teach–Reflect Cycle of ePCK](../claims/ptr-cycle-training-enhances-motivational-orientations.md) [~M]
 - [Expansive learning actions in the meeting followed by and large the theory-predicted order, forming a mini-cycle of two main parts with iterations](../claims/learning-actions-follow-predicted-order-two-parts.md) [~M]
 - [A single meeting of self-regulating pre-service teachers contained an almost complete expansive mini-cycle of learning actions, with all expansive actions except consolidating the new practice](../claims/single-meeting-almost-complete-expansive-mini-cycle.md) [~M]
 
@@ -115,9 +115,12 @@ Claims that bear on this pattern and that the model above does not yet use. Each
 - [Direct Instruction](../patterns/direct-instruction.md): the teacher explains and practice follows; here the explanation is spread across analysis and joint construction, and learners produce a whole text in the last phase.
 
 ## Examples
+
 - [Concentrated Language Encounter (CLE) approach: staged lesson sequences producing target texts through scaffolding, routines, and teacher-student negotiation](../designs/cle-concentrated-language-encounter-theory.md)
 - [Genre-based teaching-learning cycle of five stages as the core instructional design of the ESP writing course](../designs/feez-five-stage-teaching-learning-cycle-esp-writing.md)
 - [The genre-based approach derived from systemic functional linguistics, operationalized as the teaching-learning cycle of modeling, joint negotiation of text, and independent construction](../designs/genre-based-approach-teaching-learning-cycle.md)
+- [Design AI-mediated language tasks as component-specific multi-stage actions with multilingual critical comparison](../strategies/component-specific-ai-task-design-strategy.md)
+- [Genre-based strategy instruction (Strategy for Teaching Strategies, STS) as an organizing framework for yearlong writing curricula](../designs/sts-genre-based-strategy-instruction-framework.md)
 
 ## Key Sources
 - Inga Glogger-Frey, Anne-Katrin Treier, Alexander Renkl. (2022). How preparation-for-learning with a worked versus an open inventing problem affect subsequent learning processes in pre-service teachers. Instructional Science. https://doi.org/10.1007/s11251-022-09577-6

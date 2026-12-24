@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Drawing conditions that were compared to control outperformed the read-only control condition on transfer performance
-description: Drawing conditions that were compared to control outperformed the read-only control condition on transfer performance
+title: "Unsupported drawing and drawing with local support outperformed reading only on a transfer test, while drawing with global support did not differ from reading only"
+description: "Unsupported drawing and drawing with local support outperformed reading only on a transfer test, while drawing with global support did not differ from reading only"
 id: drawing-outperforms-control-transfer
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 2
 ---
 
-# Drawing conditions that were compared to control outperformed the read-only control condition on transfer performance
+# Unsupported drawing and drawing with local support outperformed reading only on a transfer test, while drawing with global support did not differ from reading only
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3` · `i2` medium
 > **Currency** · newest study 2020 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i2` Both the no support and the local support drawing conditions outperformed the control condition on the transfer test, with a significant overall condition effect (partial η2 = 0.05). [→ Steffen P. Schmidgall 2020](#steffen-p-schmidgall-2020)
+`q3 i2` Both the no support and the local support drawing conditions outperformed the control condition on the transfer test, with a significant overall condition effect (partial η2 = 0.05); the global support condition did not differ from control. [→ Steffen P. Schmidgall 2020](#steffen-p-schmidgall-2020)
 
 ## Evidence
 

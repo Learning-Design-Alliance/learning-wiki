@@ -45,6 +45,5 @@ Because the randomly divided groups' ages were not controlled, the authors compa
 
 
 ## Related Claims
-- Before implementation the experimental and control groups were equivalent on nearly all social-behaviour scales, differing only on Secure-Anxious — related
 - [EPM-based learning shows better 6-week delayed recall of recognition and pronunciation than traditional content, though group differences narrow](epm-content-better-six-week-recall.md) — related
 - [Adult non-literates learning with EPM-based content achieve higher alphabet-letter recognition scores than those learning with traditional content](epm-content-higher-recognition-non-literates.md) — related

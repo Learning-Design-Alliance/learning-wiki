@@ -32,4 +32,4 @@ CoCalc is a web-based cloud platform for collaborative computation, course manag
 
 ## Key Sources
 - MaiiaV. Popel. (2018). USING COCALC AS A TRAINING TOOL FOR MATHEMATICS TEACHERS’ PRE-SERVICE TRAINING. Information Technologies and Learning Tools, Vol 68, №6. https://portal.issn.org/resource/ISSN/2076-8184
-- Maiia Marienko and Kateryna Bezverbna. (2020). The Key Features of the CoCalc Cloud Service Use in the Process of Mathematics and Science Teachers Training. https://creativecommons.org/licenses/by/4.0/
+- Maiia Marienko and Kateryna Bezverbna. (2020). The Key Features of the CoCalc Cloud Service Use in the Process of Mathematics and Science Teachers Training. [doi:10.55056/ceur-ws.org/vol-2732/20201141.pdf](https://doi.org/10.55056/ceur-ws.org/vol-2732/20201141.pdf)

@@ -56,4 +56,5 @@ Pairwise McNemar tests with Bonferroni correction compared the four main models 
 - [GPT-4.1 achieved the highest accuracy among GPT-4.1, GPT-4o and GPT-4 on Taiwan plastic surgery board questions, but no model reached accuracy sufficient for independent clinical education use](gpt41-highest-accuracy-but-below-clinical-education-threshold.md) — related
 - [Post-hoc comparisons show ChatGPT o1 performed significantly better than most other models across both question types (p < 0.0031)](chatgpt-o1-posthoc-significantly-better.md) — related
 - [GPT-4 answers higher-order anesthesiology questions significantly better than first-order questions; clinical-case inclusion shows no significant difference](gpt4-higher-order-versus-first-order-questions.md) — related
-- [DeepSeek-V3 achieved the highest and most stable AHTQS accuracy among the three benchmarked LLMs](deepseek-v3-highest-stable-ahtqs-accuracy.md) — related
+- [DeepSeek-V3 answered 96.2% of 104 undergraduate art history questions correctly, just ahead of Qwen2.5-Plus (95.2%) and ChatGPT-4o (92.6%)](deepseek-v3-highest-stable-ahtqs-accuracy.md) — related
+- [Six LLMs differ significantly in total scores, forming three performance tiers with distinct consistency levels](llm-tier-differentiation-dental-attending-exam.md) — related

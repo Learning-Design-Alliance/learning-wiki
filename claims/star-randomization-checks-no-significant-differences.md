@@ -48,8 +48,6 @@ Randomization validity checks reported for the STAR experiment, comparing pre-as
 - [Sample characteristics (immigrant/minority status, L2 status, age) show no significant moderator effects, and several program and delivery features are also nonsignificant](flp-nonsignificant-moderators.md) — related
 - [Little evidence of heterogeneity in preschool effects by child characteristics, with suggestive larger behavioral drawbacks for lower-SES children](preschool-effects-homogeneous-child-characteristics.md) — related
 - [Exploratory moderation analyses found no significant moderators (age, gender, SES, baseline self-control, baseline life events) of the life events–self-control relation](no-moderators-life-events-self-control.md) — related
-- No significant baseline differences in engagement, positive emotions, or academic emotions by most demographic variables — related
 - [Age, gender, developmental status, SES, and sample region do not significantly moderate the inhibitory control–mathematical ability correlation](no-demographic-moderation-inhibitory-control-math.md) — related
-- Background variables: gender, school socio-economic status, and prior acquaintance with students showed no significant differences in experiences, while number of children and seniority correlated positively with positive and negatively with negative experiences. — related
 - [MTP-S program effectiveness shows no significant moderation by teacher characteristics (age, education, gender, minority status) or classroom characteristics (size, grade level, composition)](mtp-s-no-teacher-classroom-moderation.md) — related
 - [Baseline demographic characteristics were homogeneous between the virtual and simulation groups](baseline-homogeneity-vr-vs-simulation-groups.md) — related

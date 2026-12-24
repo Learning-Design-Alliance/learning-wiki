@@ -69,7 +69,6 @@ Same study reporting that Truth-seeking, Maturity, and Open-mindedness dimension
 
 ## Related Claims
 - [CCTDI subscale improvements favour non-traditional methods on six of seven dispositions, with maturity not reaching significance](cctdi-subscales-favour-non-traditional-methods.md) — related
-- No significant differences in critical thinking dispositions were found among PBL, B-PBL, and traditional lecture groups at pretest or posttest — related
 - [Structured PEARLS debriefing is associated with higher theoretical exam scores in surgical nursing simulation education](debriefing-higher-theoretical-exam-scores-surgical-nursing.md) — related
 - [Scenario-based simulation ward rounds combined with video feedback improve critical thinking disposition in gastroenterology residents](simulation-ward-rounds-video-feedback-improve-critical-thinking.md) — related
 - [AI-enabled personalized teaching improved several CTDI-CV subdimensions but not critical thinking self-confidence or cognitive maturity](ctdi-cv-subdimension-effects-mixed.md) — related
@@ -95,11 +94,13 @@ Same study reporting that Truth-seeking, Maturity, and Open-mindedness dimension
 - [Third-year medical students at Peking University showed a positive average critical thinking disposition (mean CTDI-CV 297.72)](positive-ct-disposition-medical-students.md) — related
 - [Sandwich teaching significantly improved nursing students' total critical thinking disposition, with significant gains in systematization ability and cognitive maturity](sandwich-teaching-improved-critical-thinking-nursing.md) — related
 - [The teaching mode raises four CTDI-CV dimensions — Open-Mindedness, Analyticity, Systematicity and Critical Thinking Self-Confidence — relative to traditional teaching](four-ctdi-cv-dimensions-higher-case-scenario-mode.md) — related
-- [Team-based mixed reality CPR simulation increased critical thinking disposition in nurses compared with written CPR materials](mr-team-cpr-simulation-critical-thinking-increase.md) — related
+- [Nurses in a team-based mixed reality CPR simulation group rated their critical thinking disposition higher than a non-randomised group given written CPR materials](mr-team-cpr-simulation-critical-thinking-increase.md) — related
 - [TFC improved critical thinking disposition on the CTDI, with no significant improvement on the systematicity subscale](tfc-improves-critical-thinking-disposition.md) — related
 - [All evaluated critical-thinking disposition domains and the total score were higher in the CBL-SS group and remained significant after FDR correction](cbl-ss-critical-thinking-disposition-higher.md) — related
-- [Adding Horos-based cardiac visualization to routine ward-round training did not produce a significant additional overall longitudinal effect on nurses' theoretical knowledge, critical-thinking disposition, or core competence](horos-cardiac-visualization-no-additional-longitudinal-effect.md) — related
+- [Adding Horos-based cardiac visualization to routine ward-round training did not produce a significant additional overall longitudinal effect on nurses' theoretical knowledge or their questionnaire-rated critical-thinking disposition and core competence](horos-cardiac-visualization-no-additional-longitudinal-effect.md) — related
 - [AI-assisted feedback and assessment significantly improved design students' critical thinking dispositions relative to a no-AI control after controlling for pre-test scores](ai-feedback-improves-design-students-critical-thinking.md) — related
-- [Improvement in critical thinking disposition does not directly equate to improvement in actual critical thinking skills, per the article's own limitation](inclination-not-skills-limitation.md) — related
 - [AI-CAS-PBL students reported higher self-efficacy and higher critical-thinking disposition than conventional PBL students](ai-cas-pbl-higher-self-efficacy-critical-thinking.md) — related
 - [Blended learning is associated with a slight increase in total critical thinking tendency, with open-mindedness the only subscale remaining significant after Holm correction](blended-learning-critical-thinking-tendency-open-mindedness.md) — related
+- [Nursing students who checked AI-written simulation scripts, enacted them and debriefed with structured prompts self-reported higher critical thinking disposition than lecture classes](ai-script-appraisal-simulation-3c-debriefing-self-reported-critical-thinking-disposition.md) — related
+- [Nursing students in classes using AI-script simulation with structured debriefing scored modestly higher on a theory knowledge test than lecture classes](ai-script-simulation-3c-debriefing-nursing-knowledge-test-modestly-higher.md) — related
+- [Nursing interns taught with BOPPPS ward rounds and empathy mapping had higher self-rated critical-thinking disposition than interns in routine ward rounds](boppps-empathy-mapping-ward-rounds-critical-thinking-disposition.md) — related

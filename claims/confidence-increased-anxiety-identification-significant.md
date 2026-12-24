@@ -66,3 +66,4 @@ Real-world confidence ratings collected within the ADAPT CRCT from health profes
 ## Related Claims
 - [In a pre-post simulation pilot, the online training produced a large and significant improvement in communication when making a referral (g = .83), while introducing screening and negotiating a referral improved non-significantly](pilot-referral-communication-significant-improvement.md) — related
 - [Real-world uptake of the online training during the ADAPT CRCT was low: 12.9% of active portal users accessed it, and only 54% of those who accessed it completed the modules](low-real-world-uptake-adapt-online-training.md) — related
+- [Outreach events bring only pockets of health professionals into an online training when no national body can adopt it for everyone](outreach-events-yield-pockets-of-uptake-online-gp-training.md) — related

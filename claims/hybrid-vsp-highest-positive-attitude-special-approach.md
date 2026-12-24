@@ -43,8 +43,8 @@ Results section reporting attitude response by domain (readiness to practice, re
 > "Furthermore, the hybrid group also revealed the highest level of positive attitude toward the need for a special approach for assessment of older adults, 80.0% (n = 53/66)."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Printed statistics are inconsistent: attitude baseline F = 3.218 is given p = 0.854 with 198 students; Table 4 mean differences do not match the Table 3 means (hybrid vs pure at T1 is 7.68 from the means, printed 2.480); the pure VSP vs control D-I-D of 6.179 is about 2.2 from the means, and hybrid vs pure (1.119) is not the difference of the other two coefficients; 13/66 is printed as 16.5%; F values are called effect sizes.
 
 ## Related Claims
-- [Video-selfie pedagogy arms significantly improved gerontological assessment skill levels over time while conventional didactic teaching showed no significant change](vsp-training-improved-gerontological-assessment-skills.md) — related
-- [Difference-in-Difference analysis showed video-selfie pedagogy had a significantly positive effect on nursing students' attitudes toward gerontological assessment versus control, with the hybrid group showing the largest effect](vsp-did-improved-gerontological-assessment-attitudes.md) — related
+- [Observer-rated gerontological assessment skills rose over time in nursing students taught with video-selfie pedagogy, while students taught conventionally showed no significant change](vsp-training-improved-gerontological-assessment-skills.md) — related
+- [Nursing students taught with video-selfie pedagogy showed larger gains in self-rated attitudes toward gerontological assessment than a control group, with no significant difference between the hybrid and pure video-selfie groups](vsp-did-improved-gerontological-assessment-attitudes.md) — related

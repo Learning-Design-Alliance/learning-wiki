@@ -9,7 +9,7 @@ generated:
   at: 2026-10-02
 evidence_strength: weak
 newest_evidence: 1999
-source_checked: 2026-11-05
+source_checked: 2026-12-23
 sources:
   - id: kluge-1999
     resource: "https://eric.ed.gov/?id=ED437840"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · review `r1` · `q1`
-> **Currency** · newest study 1999 · checked against its sources 2026-11-05 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 1999 · checked against its sources 2026-12-23 (automated, 1 of 1 entry) · not reviewed by a person
 > **Evidence quality** · No study behind this claim is a peer-reviewed article with a DOI: it rests on an ERIC document (a report, conference paper or thesis). It is kept because 4 design pages cite it; treat it as a lead to check, not an established finding.
 
 ## Subclaims
@@ -58,8 +58,6 @@ In the Team Formation element discussion, the chapter states that "heterogeneous
 - [Different group compositions adopted different collaboration strategies: homogeneous groups split interface and programming work, while the heterogeneous CS/non-CS pair showed the most divergent behavior patterns](grouping-type-different-collaboration-strategies.md) — related
 - [The article treats group composition, friendship, and similarity as central antecedents of student project team formation](friendship-similarity-antecedents-team-formation.md) — related
 - [Heterogeneous groups show greater learning achievements than homogeneous groups, most pronounced for students with little prior knowledge](heterogeneous-groups-greater-achievement.md) — a narrower finding that bears on this claim
-- Prior research cited by the article reports teacher and student support for cooperative learning in mathematics, with benefits that may take time to appear — related
-- All pairwise comparisons of grouping compositions differ significantly on individual achievement, including the heterogeneous group versus each homogeneous group — related
 - [CATME-based maximally heterogeneous assignment measurably changed group composition, producing fewer homogeneous groups and more mixed or isolated-member groups than random assignment](catme-changed-group-composition.md) — a narrower finding that bears on this claim
 - [Self-formed laboratory groups show demographic homogeneity varying by section: a physics-major section split by gender while a teacher-major section formed heterogeneous groups](lab-group-composition-demographic-variation.md) — related
 - [Simulations predict higher final knowledge when students form clusters than when working individually, with low-achieving students most favored](cluster-formation-improves-simulated-achievement.md) — related

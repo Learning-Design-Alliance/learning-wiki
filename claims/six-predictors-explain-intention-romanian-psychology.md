@@ -45,7 +45,6 @@ Step 4 of a hierarchical multiple regression in a cross-sectional online questio
 
 
 ## Related Claims
-- Perceived acceptance from family and friends, and academic self-efficacy, were not significant incremental predictors of intention to complete studies — related
 - [Satisfaction with specialization, self-regulated learning, and perceived stress predict intention to complete studies in hierarchical regression](satisfaction-srl-stress-predict-completion-intention.md) — related
 - [Perceived stress correlates negatively with self-regulation in study behavior among first-year psychology students](stress-negative-correlation-self-regulation.md) — related
 - [Academic self-efficacy partially mediates the relationship between specialization satisfaction and academic adjustment](self-efficacy-partially-mediate-satisfaction-adjustment.md) — related

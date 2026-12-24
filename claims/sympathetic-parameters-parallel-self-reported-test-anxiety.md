@@ -45,7 +45,6 @@ Real-life physiological sampling before written and oral physiology exams in the
 
 
 ## Related Claims
-- Stress biomarker and self-report measures show negative correlations with simulation performance across outcome categories — related
 - [Threat-appraising students showed a significant cortisol increase after Scenario 1, while the challenge group's rise was not significant](threat-appraisal-cortisol-increase-scenario1.md) — related
 - [Acute stress response in simulated emergencies is measured with multiple cardiovascular, endocrine, immune and psychological markers because no gold standard exists](multimarker-acute-stress-measurement-simulation.md) — related
 - [Across both scenarios, participants showed significant increases in systolic blood pressure and heart rate, with a notably higher relative increment in the threat group](cardiovascular-increases-both-groups-threat-higher.md) — related
@@ -57,3 +56,4 @@ Real-life physiological sampling before written and oral physiology exams in the
 - [Negative affect is higher and positive affect lower on the morning of an exam day than a neutral day, but neither relates significantly to cortisol measures](exam-day-affect-shifts-uncorrelated-cortisol.md) — related
 - [Anticipated exam stress raises the integrated volume of the cortisol awakening response (CARauc) on an exam day compared with a neutral day in female students](exam-day-higher-carauc-female-students.md) — related
 - [Examination periods are associated with elevated physiological stress and self-reported anxiety](exam-periods-elevated-physiological-stress-anxiety.md) — a broader claim this one bears on
+- [Self-reported academic stress and study habits show no significant correlation with physiological stress markers in final-year medical students during procedural simulation](self-reported-academic-stress-not-correlated-with-physiological-stress-simulation.md) — reports the opposite

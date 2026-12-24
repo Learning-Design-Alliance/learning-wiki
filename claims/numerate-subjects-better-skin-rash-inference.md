@@ -49,5 +49,4 @@ The article's experiment presented subjects a difficult problem requiring valid 
 
 ## Related Claims
 - [Politically charged framing (gun control ban) makes responses to the same data politically polarized and less accurate](gun-control-framing-polarizes-and-reduces-accuracy.md) — related
-- Numeracy is defined and used as a measure of the ability and disposition to make use of quantitative information in causal-inference tasks — related
 - [Contrary to the science comprehension thesis, political polarization of data interpretation did not abate among the most numerate subjects but increased](polarization-increases-with-numeracy.md) — related

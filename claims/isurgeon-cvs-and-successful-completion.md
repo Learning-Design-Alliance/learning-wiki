@@ -44,12 +44,11 @@ Secondary endpoints of the randomized controlled study (n = 40), reported in Tab
 > "Additionally, the iSurgeon group achieved the CVS in 79.5% of the training sessions, while the control group achieved it in only 41.4% (175 vs. 91 times, p ≤ 0.001) (Fig. 5)."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Control-group complication mean is printed three ways (3.6 abstract, 3.8 text, 3.7 Table 2), and the first-session control SD for task-specific GOALS is printed as 23 (4.4 ± 23), a misprint.
 
 ## Related Claims
-- [Baseline laparoscopic performance is comparable between groups, but the iSurgeon group was faster only at baseline](isurgeon-baseline-comparable-faster-baseline-time.md) — related
 - [AR training is consistently associated with reduced procedural errors across all studies measuring that outcome](ar-reduces-procedural-errors.md) — related
-- [AR telestration guidance reduces intraoperative complications in novice-performed laparoscopic cholecystectomies compared with verbal-only guidance](isurgeon-fewer-complications.md) — related
+- [AR telestration guidance reduces intraoperative complications when novices perform laparoscopic cholecystectomies on ex vivo porcine livers, compared with verbal-only guidance](isurgeon-fewer-complications.md) — related
 - [The performance advantage of AR telestration guidance is already visible after the first guided laparoscopic cholecystectomy](isurgeon-advantage-after-first-lc.md) — related
 - [AR telestration guidance does not change total operating time in repeated novice laparoscopic cholecystectomies](isurgeon-no-operating-time-difference.md) — related
 - [AR telestration guidance (iSurgeon) yields higher cumulative global and task-specific OSATS and GOALS scores than verbal-only guidance across ten repeated laparoscopic cholecystectomies](isurgeon-telestration-higher-osats-goals-scores.md) — related

@@ -54,7 +54,6 @@ Randomized classroom experiment with 138 biochemistry students assigned to I-PS 
 - [Order of worked examples and problem solving had no significant effect on application and transfer scores in experimental design or graphing](we-ps-sequence-no-effect-inquiry-competencies.md) — related
 - [Prior knowledge strongly predicts post-test application and transfer scores in both topics](pretest-predicts-inquiry-outcomes.md) — related
 - [PS-I research demonstrates beneficial effects on conceptual knowledge and knowledge transfer relative to I-PS](ps-i-benefits-conceptual-knowledge-transfer.md) — reports the opposite
-- The self-selected experimental group had significantly lower prior knowledge than the control group, while hard-working level and class attendance did not differ significantly — related
 - [Experiment 1: no significant difference between sequences on transfer post-test questions](exp1-no-difference-transfer-questions.md) — related
 - [Experiment 2: with element interactivity increased, explicit instruction first was superior on both similar and transfer questions](exp2-explicit-first-superior-similar-and-transfer.md) — related
-- [The transfer model's effect on problem solving was topic-specific: significant for level of sound intensity and Doppler effect but not for sound intensity](transfer-math-gains-topic-specific-sound-wave.md) — related
+- [Classes taught with the mathematics-transfer model solved problems better than conventionally taught classes on level of sound intensity and the Doppler effect, but not on sound intensity](transfer-math-gains-topic-specific-sound-wave.md) — related

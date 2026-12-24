@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Comprehensive help-seeking support in Study 2 reduced faulty hint requests and hint levels while in effect
-description: Comprehensive help-seeking support in Study 2 reduced faulty hint requests and hint levels while in effect
+title: "While comprehensive help-seeking support was in effect in Study 2, students in the supported classes made fewer faulty hint requests and asked for lower hint levels than comparison classes"
+description: "While comprehensive help-seeking support was in effect in Study 2, students in the supported classes made fewer faulty hint requests and asked for lower hint levels than comparison classes"
 id: study2-comprehensive-support-reduces-hint-errors
 status: review
 generated:
@@ -36,7 +36,7 @@ sources:
     rigour: 2
 ---
 
-# Comprehensive help-seeking support in Study 2 reduced faulty hint requests and hint levels while in effect
+# While comprehensive help-seeking support was in effect in Study 2, students in the supported classes made fewer faulty hint requests and asked for lower hint levels than comparison classes
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (3 entries) · causal `r1`–`r2` · `q3` · `i3` large
@@ -45,7 +45,7 @@ sources:
 
 ## Subclaims
 `q3 i3` Help students committed fewer help-seeking errors on hints than Control in Month 1 (13% vs. 20%, d = 1.2) and Month 3 (12% vs. 19%, d = 1.47). [→ Roll 2011](#roll-2011)
-`q3 i3` The Help Tutor reduced mean hint level in both months (3.1 vs. 3.7; 3.3 vs. 3.9). [→ Roll 2011 (2)](#roll-2011-2)
+`q3 i3` Help students had a lower mean hint level than Control students in both supported months (3.1 vs. 3.7; 3.3 vs. 3.9). [→ Roll 2011 (2)](#roll-2011-2)
 `q3 i3` Help students took longer reading hints (6 vs. 5 seconds, d = 0.84) and before attempts (16 vs. 14 seconds, d = 0.62), but not before first hint requests. [→ Roll 2011 (3)](#roll-2011-3)
 
 ## Evidence
@@ -56,7 +56,7 @@ Roll, I., Aleven, V., McLaren, B. M., & Koedinger, K. R. (2011). Improving stude
 
 `q3 · i3` · `causal · r1`
 
-Study 2 (67 students, class-level assignment) hint error rates during supported months: 13% vs. 20% in Month 1 (d = 1.2) and 12% vs. 19% in Month 3 (d = 1.47).
+Study 2 (67 students in four classes, assigned to conditions in consultation with teachers rather than at random) hint error rates during supported months: 13% vs. 20% in Month 1 (d = 1.2) and 12% vs. 19% in Month 3 (d = 1.47).
 
 > "students in the Help condition committed significantly fewer help-seeking errors on hints, compared to their counterparts in the Control condition, that is, 13% vs. 20% in Month 1, t(52) = 4.3, p < .001, Cohen's d = 1.2, and 12% vs. 19% in Month 3, t(56) = 5.5, p < .001, Cohen's d = 1.47"
 
@@ -85,7 +85,7 @@ Study 2 timing: no difference before first hint; hint reading 6 vs. 5 seconds in
 
 ## Related Claims
 - [Metacognitive help-seeking feedback did not improve domain-level learning gains in either study](help-seeking-feedback-no-domain-gain.md) — related
-- [After two units with a help-seeking tutor, students read hints longer and judged help-seeking dilemmas better once support ended, but their lower hint use was only marginal](help-seeking-transfer-after-extended-support.md) — related
+- [After two units with bundled help-seeking support, students in the supported classes read hints longer and judged help-seeking dilemmas better than comparison classes, but their lower hint use was only marginal](help-seeking-transfer-after-extended-support.md) — related
 - [Metacognitive feedback did not reduce help avoidance or improve performance on paper-based help-seeking measures in Study 1](help-tutor-no-effect-avoidance-paper-measures.md) — related
 - [Immediate metacognitive feedback on help-seeking errors improves students' help-seeking behavior while learning with a tutoring system](metacognitive-feedback-improves-help-seeking-behavior.md) — a broader claim this one bears on
 - [Feedback on help seeking produced a lasting improvement in how deliberately students used on-demand help, even after feedback was removed](help-tutor-feedback-lasting-help-seeking-improvement.md) — related

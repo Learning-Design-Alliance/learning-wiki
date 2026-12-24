@@ -67,4 +67,3 @@ The discussion notes a counterpoint: "two integrated medical schools provided an
 - [Data-based recording of educational processes risks narrowing education to quantifiable output indicators and raises data sovereignty and algorithmic ethics issues](datafication-risks-narrowing-educational-processes.md) — a broader claim this one bears on
 - [Only 15 of responding UK medical schools teach the current Chief Medical Officer guidance for physical activity](only-15-uk-medical-schools-teach-cmo-pa-guidance.md) — related
 - [UK medical schools devote on average only 4.2 hours to physical activity teaching across the entire curriculum, negligible compared with 109 hours for pharmacology](pa-teaching-4-2-hours-vs-109-pharmacology.md) — related
-- The modules containing physical activity teaching vary greatly between UK medical schools — related

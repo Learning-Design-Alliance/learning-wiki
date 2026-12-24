@@ -71,3 +71,6 @@ Null result on the implant-specific surgical steps Likert domain (difference 0.3
 - [Participants rated AR training higher than video on perceived usefulness, engagement, and behavioral intention, with no difference in ease of use](ar-higher-tam-ratings-than-video.md) — related
 - [Nurses rated the dynamic scenario-based module significantly higher than the static module on all five engagement and satisfaction domains](dynamic-education-module-higher-nurse-satisfaction.md) — related
 - [Students' learning experiences favored IVR in 67% of studies, but the binomial test did not reach statistical significance](ivr-learning-experience-favored-not-significant.md) — related
+- [Students rated the iVR experience higher than the video on heuristic evaluation overall (p = 0.01), except for perceived ease of use, which did not differ.](ivr-heuristic-evaluation-favors-ivr-except-ease-of-use.md) — related
+- [Students reported higher engagement with the iVR Krebs cycle experience than with the video (total 4.60 vs 4.33), with most engagement items favoring iVR.](ivr-higher-engagement-than-video.md) — related
+- [Undergraduate students showed greater quiz-score improvement after an iVR Krebs cycle experience than after a popular biochemistry video (0.72-point mean difference).](ivr-krebs-cycle-quiz-gains-exceed-video.md) — related

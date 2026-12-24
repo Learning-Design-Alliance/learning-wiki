@@ -64,5 +64,3 @@ Same seven-student focus experiment; time-on-task measured via screen logs and v
 
 
 ## Related Claims
-- [A three-method user study with 65 film studies undergraduates produced design guidelines that shaped the MOVIEBROWSER2 interface](user-study-informed-moviebrowser2-design.md) — related
-- [During a 12-week deployment, 40% of enrolled students accessed MOVIEBROWSER2 and 72% of respondents said they would use it in the future](moviebrowser2-deployment-usage-adoption.md) — related

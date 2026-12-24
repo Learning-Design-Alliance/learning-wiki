@@ -47,3 +47,4 @@ Content analysis of four team co-creation outputs against a seven-item coding fr
 ## Related Claims
 - [Over two semesters the LearnAI deployment reached 18 courses (293 enrolled students) and 35 co-creation clients who produced 36 portfolio websites and over 20 deployed applications](learnai-reach-artifacts-two-semesters.md) — related
 - [The cartooning activity engaged students in cognitive processes beyond the first level of Bloom's taxonomy, including analysis, evaluation and creativity](cartooning-blooms-taxonomy-higher-order.md) — related
+- [Multimodal and collaborative re-creation of the story, including a student dramatization, extended engagement and reportedly involved normally reserved students](multimodal-dramatization-transmedia-engagement.md) — related

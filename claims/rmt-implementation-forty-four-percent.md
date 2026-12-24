@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "44% of train-the-trainer attendees reported implementing research mentor training at their institutions"
-description: "44% of train-the-trainer attendees reported implementing research mentor training at their institutions"
+title: "After train-the-trainer workshops, 44% of attendees reported scheduled or actual implementation of research mentor training at their institutions (58% responding)"
+description: "After train-the-trainer workshops, 44% of attendees reported scheduled or actual implementation of research mentor training at their institutions (58% responding)"
 id: rmt-implementation-forty-four-percent
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 3
 ---
 
-# 44% of train-the-trainer attendees reported implementing research mentor training at their institutions
+# After train-the-trainer workshops, 44% of attendees reported scheduled or actual implementation of research mentor training at their institutions (58% responding)
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r3` · `q2`
 > **Currency** · newest study 2015 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Of 195 attendees trained since Fall 2010, 44% reported scheduled or actual implementations of research mentor training. [→ Pfund Christine 2015](#pfund-christine-2015)
+`q2 i?` Of 195 attendees trained since Fall 2010, 44% reported scheduled or actual implementations of research mentor training, with 58% of attendees reporting. [→ Pfund Christine 2015](#pfund-christine-2015)
 
 ## Evidence
 
@@ -46,6 +46,5 @@ Follow-up electronic surveys administered to all facilitator training attendees 
 
 ## Related Claims
 - [Trained facilitators report that institutional support is essential to implementing research mentor training](institutional-support-barrier-rmt-implementation.md) — related
-- [Train-the-trainer workshops for research mentor training produce significant retrospective gains in facilitator confidence](train-the-trainer-confidence-gains-rmt.md) — related
-- [Attendees rate the streamlined train-the-trainer workshop highly satisfactory](ft-workshop-satisfaction-ratings.md) — related
+- [Attendees at train-the-trainer workshops for research mentor training retrospectively rated their facilitation confidence higher after the workshop than before it](train-the-trainer-confidence-gains-rmt.md) — related
 - [Trainees feel more ready to cascade MECC training when delivery fulfils their role and goals they helped set, and many attendees are not prepared to become trainers](preparedness-role-goals-mecc-cascade.md) — related

@@ -46,11 +46,6 @@ Analytical methodological result derived from the article's key insight about pa
 
 
 ## Related Claims
-- Identifying and estimating the CACE parameter in the multi-armed context requires complex assumptions — related
-- Design-based estimators for two-group designs require modification for multi-armed designs when comparing pairs of research groups — a broader claim this one bears on
-- In multi-armed trials seeking the most effective treatments, each pairwise contrast sample is representative of the full set of randomized units — related
-- Appropriate average treatment effect estimators can be derived for both finite-population and super-population models of clustered RCTs — related
 - [In time-series field studies of behavior modification, all 17 quasi-d feedback effects were positive with a mean quasi-d of 1.69](fi-time-series-field-studies-all-positive.md) — related
 - [The working paper examines the sensitivity and precision of teacher value-added estimates under specifications differing in student-level, peer-level, and double-lagged achievement controls](vam-sensitivity-student-peer-controls-examined.md) — related
 - [Adding a polygenic score as a control variable in a randomized controlled trial can be worth a 13% reduction in sample size](pgs-control-variable-rct-sample-savings.md) — related
-- The pooled standard deviation is the best estimate of the population standard deviation for between-group designs assuming homogeneous variances — related

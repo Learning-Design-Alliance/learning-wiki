@@ -76,7 +76,6 @@ Narrative review of CLT collaboration research, citing Kirschner, Paas, & Kirsch
 - [Tool-using individuals show advantages on conceptual knowledge while collaborative learners spend less time-on-task](conceptual-knowledge-interaction-and-time-on-task.md) — related
 - [Collaborative tasks should be complex enough that joint effort is worthwhile, engaging the collective working memory effect](collective-working-memory-effect-task-complexity.md) — possibly the same claim (merge candidate)
 - [Collaborating learners learn more effectively and efficiently than individual learners on cognitively challenging tasks, but group work becomes disadvantageous on cognitively unchallenging tasks](task-complexity-moderates-group-learning-advantage.md) — related
-- The experiment method showed positive instructional efficiency (EE = 0.37) while the traditional method showed negative efficiency (EC = -0.37) — related
 - [Conceptual chunking recodes concepts into fewer dimensions, saving capacity at the cost of making some relations temporarily inaccessible](conceptual-chunking-reduces-dimensions-inaccessible-relations.md) — related
 - [Collaboration facilitates learning only under specific knowledge and experience conditions; with advanced learners it can be detrimental via the expertise reversal effect](collaboration-beneficial-conditions-expertise-reversal.md) — related
 - [Collaborative situations often fail to be productive in practice, so orchestrating collaboration is not simple](collaborative-situations-often-fail-productive.md) — related

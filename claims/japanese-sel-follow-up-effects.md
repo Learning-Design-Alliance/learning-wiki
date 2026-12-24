@@ -83,3 +83,4 @@ Per-category follow-up effects in the same subset: SE skills, attitudes, positiv
 - [Universal school-based SEL programs show a small significant overall effect (ES = 0.26) at post-intervention among Japanese children](japanese-sel-small-overall-post-intervention-effect.md) — related
 - [SEL programs reduce disruptive behavior problems and emotional distress and foster prosocial behavior](sel-programs-reduce-behavior-problems-distress.md) — related
 - [Whole school interventions yield small but statistically significant post-intervention improvements in social and emotional adjustment, behavioural adjustment, and internalising symptoms](whole-school-small-significant-sel-effects.md) — related
+- [A subset of students in an AI remote learning trial scored higher on academic performance, emotional regulation and learning motivation four weeks after the programme than at its end](four-week-follow-up-sustainability.md) — a narrower finding that bears on this claim

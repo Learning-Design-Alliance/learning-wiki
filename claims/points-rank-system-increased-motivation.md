@@ -1,7 +1,7 @@
 ---
 type: claim
-title: The points-and-rank system motivated students to complete course work
-description: The points-and-rank system motivated students to complete course work
+title: "Five of eleven interviewed students said the points-and-rank system motivated them"
+description: "Five of eleven interviewed students said the points-and-rank system motivated them"
 id: points-rank-system-increased-motivation
 status: review
 generated:
@@ -28,7 +28,7 @@ sources:
     rigour: 3
 ---
 
-# The points-and-rank system motivated students to complete course work
+# Five of eleven interviewed students said the points-and-rank system motivated them
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · qualitative `r3` · `q2`
@@ -66,5 +66,4 @@ Interview coding analysis: the point-system design code co-occurred with increas
 ## Related Claims
 - [Most students in the game-inspired computational physics courses reacted positively to the course design overall](game-inspired-cp-positive-overall-reactions.md) — related
 - [Students credited infinite retries under a mastery standard with increased content learning](infinite-retries-increased-content-learning.md) — related
-- Students expressed satisfaction, engagement and motivation with all three systems, with final average assessments of 4.28, 4.61 and 4.47 out of 5. — related
 - [The self-paced design prompted students to reflect on their self-discipline](self-paced-design-self-discipline-reflection.md) — related

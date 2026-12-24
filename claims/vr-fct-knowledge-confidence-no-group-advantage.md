@@ -45,6 +45,6 @@ The article's abstract states that the Content Knowledge Test (10 multiple-choic
 
 
 ## Related Claims
-- [No significant differences between VR-based and conventional training in operational understanding, technical skills, or system usability](no-difference-operational-skills-usability.md) — related
+- [Students' self-ratings of operational understanding, technical skills and system usability did not differ significantly between VR-based and conventional training](no-difference-operational-skills-usability.md) — related
 - [Teacher candidates trained with lecture, modeling, and VR practice complete more correct FCT steps at post-test and maintenance than lecture-and-modeling controls](vr-fct-training-outperforms-lecture-modeling.md) — related
 - [Self-perceived knowledge, confidence, and usefulness of FCT improved over time in both training groups, with no group differences](skil-self-report-time-effect-no-group-difference.md) — related

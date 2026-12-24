@@ -48,6 +48,6 @@ Moderator analysis (treatment duration) in the three-level meta-analysis: long i
 - [AWE feedback shows a large significant effect on transfer tasks (learning) but a small non-significant effect on revision tasks (performance)](awe-transfer-vs-revision-outcome-moderator.md) — related
 - [Intervention duration significantly moderates Gen-AI's effect on HOT, with the strongest effects at 8–16 weeks (ES = 0.759) and weaker effects for shorter (0.494) and longer (0.372) interventions](genai-intervention-duration-moderator.md) — related
 - [Interventions lasting one to two months show the largest effect, and effects do not increase consistently with longer duration](ai-effect-duration-one-to-two-months-peak.md) — related
-- [Scaffold effects peak at 2–4 weeks of treatment and decrease dramatically for treatments lasting 9–24 weeks](treatment-duration-moderates-scaffold-effects.md) — related
+- [Effects of SRL scaffolds did not differ significantly by treatment duration, though 2–4 week studies had the largest mean effect](treatment-duration-moderates-scaffold-effects.md) — related
 - [Longer VR interventions (at least 1 day) show larger score effects than interventions under 1 day](vr-anatomy-duration-moderates-effects.md) — related
 - [For HOTS, only duration of instruction is a significant moderator, with longer duration more effective; approach and orientation show no significant differences](stem-hots-only-duration-moderator-significant.md) — related

@@ -1,7 +1,7 @@
 ---
 type: claim
-title: LAs increase time spent in productive clicker-question discussion, and the discussion techniques LAs use shape that discussion
-description: LAs increase time spent in productive clicker-question discussion, and the discussion techniques LAs use shape that discussion
+title: "Students working with LAs spent more time in clicker-question discussion, with a larger productive share, and LAs' prompting questions drew out more discussion than their own explanations did"
+description: "Students working with LAs spent more time in clicker-question discussion, with a larger productive share, and LAs' prompting questions drew out more discussion than their own explanations did"
 id: la-technique-shapes-clicker-discussion
 status: review
 generated:
@@ -28,7 +28,7 @@ sources:
     rigour: 3
 ---
 
-# LAs increase time spent in productive clicker-question discussion, and the discussion techniques LAs use shape that discussion
+# Students working with LAs spent more time in clicker-question discussion, with a larger productive share, and LAs' prompting questions drew out more discussion than their own explanations did
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · review `r2`–`r3` · `q2`

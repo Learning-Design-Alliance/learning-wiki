@@ -50,3 +50,4 @@ Quasi-experimental one-group pretest-posttest study of 64 professional nurses in
 - [Nurse self-rated attitudes toward EBP were more positive post-intervention than pre-intervention in one uncontrolled pre-post study](web-based-ebp-training-improved-nurse-attitudes.md) — related
 - [An EBP educational program produces a statistically significant intervention-by-time interaction on undergraduate nursing students' EBP knowledge and skills](ebp-program-interaction-ebp-knowledge-skills.md) — related
 - [The experimental group's sentence-level fluency rose from M = 10.45 to M = 17.82 over the intervention, with a printed effect size of d = 2.65](ai-flashcards-experimental-large-prepost-gain.md) — related
+- [The pretest–posttest changes show a very large effect size for navigational knowledge (d_z = 4.45) and a large effect size for attitude (d_z = 0.79)](onboard-training-effect-sizes-dz.md) — related

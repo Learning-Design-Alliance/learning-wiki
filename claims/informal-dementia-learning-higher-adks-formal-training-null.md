@@ -73,3 +73,5 @@ Same cross-sectional survey (N = 231): the 24 participants with dementia trainin
 - [Health care staff in a regional Australian health district show moderate overall dementia knowledge, averaging 79% correct on the ADKS](health-staff-moderate-dementia-knowledge-adks-79.md) — related
 - [Self-rated dementia knowledge correlates positively with measured ADKS performance](self-rated-knowledge-correlates-adks.md) — related
 - [Dementia knowledge (DKS) was not improved by the online clinical practice intervention](dks-knowledge-not-improved-online-practice.md) — related
+- [Prior caregiving experience, prior contact with people with dementia, and recent dementia training each associated with higher self-perceived competency](prior-experience-contact-training-higher-dementia-competency.md) — related
+- [Among nine self-rated dementia care domains, recent dementia training was associated with higher ratings only in understanding symptoms, diagnosis and treatment](training-associated-only-with-understanding-domain.md) — reports the opposite

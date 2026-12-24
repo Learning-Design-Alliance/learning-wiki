@@ -51,4 +51,4 @@ Dimensional analysis interrogates an expression at the level of units, where "in
 -
 
 ## Key Sources
-- Julia Hofmann, Pascal Klein, Andreas Müller, Josefine Neuhaus. (2026). Sensemaking of physics equations: Rationale, conceptualization, and core strategies. https://www.google.com/search?q=%22Sensemaking+of+physics+equations%22
+- Julia Hofmann, Pascal Klein, Andreas Müller, Josefine Neuhaus. (2026). Sensemaking of physics equations: Rationale, conceptualization, and core strategies. [doi:10.48550/arXiv.2610.04458](https://doi.org/10.48550/arXiv.2610.04458)

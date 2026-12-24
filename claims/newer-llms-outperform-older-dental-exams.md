@@ -46,7 +46,6 @@ The review reports, citing Danesh et al, that in a study evaluating ChatGPT-3.5 
 
 
 ## Related Claims
-- LLMs have been applied across seven distinct domains in dental education, with dental examinations the most frequent (n = 24) — related
 - [Direct comparisons confirm ChatGPT-4 significantly outperformed earlier versions and some competitor models on dental examination questions](chatgpt4-outperforms-earlier-versions-dental-questions.md) — possibly the same claim (merge candidate)
 - [Newer OpenAI LLM versions achieve significantly higher pooled accuracy on biomedical MCQs than earlier versions (GPT‐4o–o1: 90%; GPT‐4: 82%; GPT‐3/3.5: 59%)](openai-llm-accuracy-improves-across-versions-biomedical-mcq.md) — a broader claim this one bears on
 - [GPT‐4 through o1 models achieve pooled accuracy of 87% in the anatomical sciences and ≥83% in five of six biomedical disciplines, consistently above older versions](gpt4-o1-discipline-pooled-accuracy-biomedical.md) — a broader claim this one bears on
@@ -59,3 +58,4 @@ The review reports, citing Danesh et al, that in a study evaluating ChatGPT-3.5 
 - [The advanced o1 Preview model did not consistently outperform GPT-4, underperforming V3 on descriptive tasks](o1-preview-no-consistent-advantage.md) — related
 - [GPT-4o and GPT-4 significantly outperform GPT-3.5 and Google Bard on overall accuracy across four medical licensing examinations](gpt4o-gpt4-outperform-gpt35-bard-medical-licensing-exams.md) — related
 - [ChatGPT 4.0 significantly outperforms ChatGPT 3.5 and Google Bard in accuracy on English NCLEX-RN practice MCQs](chatgpt-4-highest-accuracy-english-nclex-rn-mcqs.md) — a narrower finding that bears on this claim
+- [Five AI models differed in accuracy on dental-specific exam questions, while no significant difference was detected on general-knowledge questions](ai-models-differ-on-dental-specific-not-general-enade-items.md) — related

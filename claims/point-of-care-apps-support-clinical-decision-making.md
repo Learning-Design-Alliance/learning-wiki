@@ -48,5 +48,4 @@ The review reports, citing a systematic review of handheld computers in clinical
 - [Assessing the quality of medical app content is challenging, and apps and 'adds' may require regulation as medical devices](medical-app-quality-regulation-gap.md) — related
 - [Mobile device use in the workplace raises professionalism, etiquette, distraction and dependency concerns that the authors say demand further research](mobile-device-workplace-challenges-professionalism-distraction-dependency.md) — related
 - [Interventions including chatbots, blended learning programs, and mobile devices show positive effects on SDL among healthcare professionals](interventions-positive-effects-sdl-hcp.md) — related
-- Reading text and presenting graphics on handheld screens are more difficult than on paper, and interactivity may be compromised — related
 - [mLearning devices are valued for efficiency and personalization but raise concerns over vigilance and poor device functionality](mlearning-devices-valued-efficiency-personalization-concerns.md) — related

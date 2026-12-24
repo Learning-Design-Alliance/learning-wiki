@@ -65,4 +65,4 @@ Finding from the PAs' activities theme in the interview study: teachers describe
 - [Scaffolds such as prompts, thinking aloud, checklists, and expert models helped students learn difficult tasks](rosenshine-scaffolds-difficult-tasks.md) — related
 - [At the interpersonal level, pedagogical agents scaffold learning by giving feedback, prompts, hints, and task-related messages](pa-interpersonal-scaffolding-feedback-prompts.md) — related
 - [Nurses across all levels envision a \"Socratic AI\" that questions and prompts rather than provides answers, with personalized pre-assessment and dynamic feedback loops](socratic-ai-nurse-preferences.md) — related
-- [AI chatbot use fostered students' learning independence, with students becoming more accustomed to finding answers and solutions independently](ai-chatbot-use-fostered-learning-independence.md) — related
+- [High school students who used AI chatbots reported greater learning independence afterwards, though no scores or group comparison are given](ai-chatbot-use-fostered-learning-independence.md) — related

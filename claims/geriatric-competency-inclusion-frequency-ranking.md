@@ -47,6 +47,5 @@ Descriptive results of the 52-program curriculum review report inclusion frequen
 ## Related Claims
 - [Integration of geriatric competencies varied sharply by country: all 10 UK programs included at least one competency versus 25% of USA programs](country-variation-geriatric-competency-integration.md) — related
 - [Interdisciplinary teamwork and patient/caregiver needs are significantly underrepresented in geriatric core competencies](geriatric-competencies-underrepresent-teamwork-caregiver-needs.md) — related
-- Researchers report that a lack of knowledge about legal, ethical, and methodological issues is the root of the exclusion of adults lacking capacity to consent from trials — related
 - [No single postgraduate program addressed all 13 core geriatric competencies, with UK General Practice covering the most (12)](no-program-covered-all-geriatric-competencies.md) — related
 - [Nearly half (46%) of 52 reviewed postgraduate medical training programs included no core geriatric competencies in their curricula](46-percent-postgraduate-programs-no-geriatric-competencies.md) — related

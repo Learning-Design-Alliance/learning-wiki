@@ -48,13 +48,11 @@ Descriptive analysis of interviews with 10 students, triangulated with student a
 ## Related Claims
 - [Instruction should present the learning task as engaging and meaningful and promote positive expectations of success, because effort requires that learners value the task and believe they can succeed](effort-requires-task-value-and-expectation-of-success-arcs-rationale.md) — a broader claim this one bears on
 - [Learners invest more effort in tasks they perceive as interesting, personally important, or useful to their future goals.](task-value-increases-motivation-and-engagement.md) — a broader claim this one bears on
-- Students' written opinions indicated they enjoyed concept-cartoon lessons, attended more, and came to believe they could understand mathematics — related
 - [Students exposed to the layered curriculum chose activities they believed would reinforce learning and reported increased motivation and responsibility](layered-curriculum-student-activity-choice-motivation.md) — related
-- About two thirds of the preservice teachers (67%) reported choosing the CEIT department willingly — related
 - [Free choice of book motivated students to read more and gain more enjoyment](rsa-free-book-choice-motivates.md) — related
 - [Clinical teachers judged the haptics software's available learning activities excessive for the required competence and curriculum time](haptics-tasks-exceed-required-competence.md) — related
 - [Willingness to learn was the leading competency in the can-do attitude domain](hst-willingness-to-learn-leading-cando-competency.md) — related
 - [A majority of residents (80.0%) choose extracurricular educational topics based on recent clinical encounters](topics-chosen-from-clinical-encounters.md) — related
 - [Authors judge the revised tiered scheme successful, with advanced tasks rewarding and learnable by choice](authors-judge-tiered-scheme-works-student-feedback.md) — related
 - [Students attributed their enjoyment of the reading programme chiefly to interesting storybooks and the freedom to choose books](storybook-enjoyment-interest-and-choice.md) — related
-- [Motivational planning deliberately avoids advancing to a harder topic for low-confidence students who succeed, disagreeing with the domain-based planner](motivational-planner-overrides-domain-traversal-low-confidence.md) — related
+- [MORE's motivational planner avoids advancing to a harder topic when a low-confidence student succeeds only with considerable effort, disagreeing with the domain-based planner](motivational-planner-overrides-domain-traversal-low-confidence.md) — related

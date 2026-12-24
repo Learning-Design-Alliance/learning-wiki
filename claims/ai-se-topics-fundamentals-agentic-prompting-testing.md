@@ -47,9 +47,7 @@ Qualitative coding of 211 topic entries from 18 courses with public topic inform
 ## Related Claims
 - [Among AI-assisted software engineering courses with public objectives, human-AI collaboration, tool development, and evaluation are the most common learning-objective themes](ai-se-courses-objectives-collaboration-building-evaluation.md) — related
 - [In AI-assisted software engineering courses, AI-required and programming work carry high median grade weights while proctored assessment is rare](ai-required-work-high-grade-weights-proctored-rare.md) — related
-- Two GPT-4-based models showed strong semantic alignment in topic labels and descriptions — related
 - [Existing ML educational tools rarely integrate intermodal transfer, computational thinking, and explanatory thinking in one resource](ml-tools-rarely-integrate-three-didactic-facets.md) — related
-- LDA topic modeling of 242 LDT syntheses reveals eight thematic areas, with computational tools most prevalent (21.7%) and generative AI integration emerging (8.2%) — related
 - [Topic modelling yielded 16 topics dominated by four: AI in Education & Pedagogy (39.43%), Applied ML & Data Science (21.33%), AI Ethics Risk & Governance (20.83%), and ChatGPT for Teaching, Writing & Coding (7.13%)](four-dominant-bertopic-topics-aied-twitter.md) — related
 - [Programming support is the most common instructional objective for AI agents in programming education, reported in 94.83% of reviewed studies](programming-support-dominant-ai-objective.md) — related
 - [MÜDEK-accredited computer engineering programs' curricula include mobile technologies, parallel programming and expert systems, and commonly start instruction with Java](mudek-programs-curricula-java-mobile-parallel.md) — related

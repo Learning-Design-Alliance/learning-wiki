@@ -46,4 +46,3 @@ Analytical result (Theorem 1) deriving the differential privacy guarantee of the
 
 ## Related Claims
 - [The RP-RCT difference-in-means estimator is never as asymptotically efficient as the standard RCT estimator when privacy is guaranteed](rp-rct-efficiency-cost-of-privacy.md) — related
-- The RP-RCT identifies the ATE among non-cheaters and the proportion of cheaters from privatized outcomes — possibly the same claim (merge candidate)

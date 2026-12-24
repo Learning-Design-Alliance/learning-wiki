@@ -72,3 +72,4 @@ Majors/nonmajors comparison within the pooled EDAT data (Table 6 footnote). The 
 - [Students majoring in a course's field outperform nonmajors (β 0.027–0.114; 0.088–0.397 grade points higher)](major-status-boost-life-science-grades.md) — related
 - [Freshmen in the CREATE Cornerstone course had significantly higher experimental design ability scores on the EDAT post-test than pre-test in one uncontrolled pre-post study, with a large reported effect size (0.91)](create-cornerstone-edat-gains.md) — related
 - [Completing UED significantly improves students' experimental design skills on an independent MV-EDAT transfer task](ued-improves-mv-edat-transfer.md) — related
+- [Research design ability scores on the EDAT/E-EDAT rose from pre-test to post-test in one group with no comparison group](cure-edat-research-design-gains.md) — related

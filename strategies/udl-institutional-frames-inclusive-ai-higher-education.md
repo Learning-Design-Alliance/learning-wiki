@@ -53,4 +53,4 @@ L'article propose d'articuler outils d'IA et pratiques inclusives via l'Approche
 -
 
 ## Key Sources
-- Fatiha TALI OTMANI. (2025). L'intelligence artificielle générative et la marginalisation des savoirs minoritaires dans l'enseignement supérieur. Le cas du handicap. https://scholar.google.com/scholar?q=%22marginalisation+des+savoirs+minoritaires+dans+l%27enseignement+sup%C3%A9rieur%22
+- Tali-Otmani, F. (2026). Generative artificial intelligence and the marginalization of minoritized knowledges in higher education: the case of disability. arXiv. [doi:10.48550/arXiv.2605.26769](https://doi.org/10.48550/arXiv.2605.26769)

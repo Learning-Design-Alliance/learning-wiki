@@ -46,6 +46,7 @@ The article recommends that training should prioritize the most challenging comp
 
 - [Personalize remediation based on each student's position on the latent trait scale](personalized-remediation-latent-trait.md)
 - [Introduce complex semi-quantitative assessments after trainees establish foundational skills, using targeted image review sessions for challenging parameters](staggered-learning-approach-ius-training.md)
+- [Optimize instructional design by test-item type, upholding traditional methods for foundational items and simulations for advanced skills](item-type-differentiated-instructional-design.md)
 
 ## Examples
 -

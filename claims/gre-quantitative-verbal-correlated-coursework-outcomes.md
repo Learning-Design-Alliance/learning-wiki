@@ -69,7 +69,6 @@ Same retrospective cohort correlational analysis of admissions statistics agains
 - [GRE scores and undergraduate GPA do not predict PhD candidacy exam outcomes](gre-scores-gpa-no-candidacy-prediction.md) — related
 - [Verbal GRE percentiles predict PhD candidacy exam outcomes](verbal-gre-percentiles-predict-candidacy.md) — related
 - [GRE scores and undergraduate GPA showed weak, non-significant associations with first-semester Ph.D. GPA among UR trainees](gre-weak-non-significant-predictor-first-semester-gpa.md) — related
-- Faculty rating correlated with undergraduate country (US/Canada rated higher) but not with other performance metrics; domestic students scored higher on GRE analytical writing while nondomestic students scored higher on quantitative — related
 - [Undergraduate GPA was not correlated with faculty rating in this highly selected graduate cohort](undergraduate-gpa-not-correlated-faculty-rating.md) — related
 - [GRE Quantitative and Verbal scores moderately predict first-semester grades in biomedical graduate coursework](gre-moderately-predict-first-semester-grades.md) — related
 - [GRE Verbal scores predict some faculty evaluation items but show no consistent pattern across mentor ratings](gre-verbal-predicts-some-faculty-evaluations.md) — related
@@ -81,3 +80,4 @@ Same retrospective cohort correlational analysis of admissions statistics agains
 - [UGPA and GRE-P are weak but statistically significant predictors of graduate GPA, while GRE-Q and GRE-V are not, in a multiple regression on 1,955 US physics PhD students](ugpa-grep-significant-weak-predictors-ggpa.md) — related
 - [uGPA was a more consistent predictor than the MCAT of graduate school GPA and medical school preclinical and clinical GPAs across cohorts](ugpa-more-consistent-predictor-than-mcat.md) — related
 - [The MAT generalizably predicts graduate academic performance, with corrected validities of .39 for graduate GPA, .41 for first-year GPA, and .37 for faculty ratings](mat-predicts-graduate-academic-criteria.md) — related
+- [Student performance and course rating were not correlated.](performance-course-rating-not-correlated.md) — related

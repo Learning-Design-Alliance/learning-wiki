@@ -65,4 +65,3 @@ Deferred skills comparison with 37 control and 29 experimental participants; Tab
 
 ## Related Claims
 - [Students' self-perceived ability to perform CPR was similar in both groups immediately and at seven months, with higher means in the blended group](als-cpr-self-perception-similar.md) — related
-- Knowledge scores rose significantly from pre-test to post-test within both groups, but the between-group difference in non-technical skills seen at T0 was no longer present at one month — related

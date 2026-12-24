@@ -43,7 +43,7 @@ Omnibus interaction test from the ANOVAs in Experiments 1 and 2, in which cued r
 > "The interaction of presentation con dition x testing day was not reliable (F < 1). As in the analysis of the results of Experiment 1, we performed a sign test on the number of subjects showing an advantage at cued recall for the TTST condition."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Experiment 3's sign test is printed as z = 1.83 for 32 against 13 subjects, but those counts give about 2.7; 1.83 is also Experiment 2's Day 2 value, so it looks like a misprint. The conclusion (reliable) is unchanged.
 
 ## Related Claims
 - [The testing benefit for map learning holds under both quadrant-based and relative-position-based scoring, liberal and stringent](testing-benefit-all-four-scoring-procedures.md) — related
@@ -60,12 +60,10 @@ Omnibus interaction test from the ANOVAs in Experiments 1 and 2, in which cued r
 - [In Experiment 3, individual learners showed greater forgetting over 24 hours than paired learners](condition-by-delay-interaction-experiment-3.md) — related
 - [The retrieval benefit occurs at the level of individual items, not through general practice at retrieval](retrieval-benefit-item-level.md) — related
 - [Several candidate moderators show no reliable effects: retention interval, test type, presentation mode, and publication status](interleaving-null-moderators-retention-test-presentation.md) — related
-- [The retention-interval main effect shows forgetting occurred over one week in both experiments](one-week-forgetting-main-effect-both-experiments.md) — related
 - [Retrieval practice takes more learning time than worked examples, and variability slows improvement during practice](retrieval-practice-time-cost-and-slower-varied-learning.md) — related
 - [Retention declines with interval (time-dependent forgetting) across images, details, and details-per-image measures](time-dependent-forgetting-across-intervals.md) — related
 - [Vocabulary retention declines from immediate to 24-hour-delayed no-feedback testing, and goal-directed associations are more semantically distant but slower to produce than free associations](retention-declines-and-goal-directed-costs-more-effort.md) — related
 - [Losses after long breaks in naturalistic practice are rapidly offset by very little practice: a single gameplay can restore prior performance levels even after delays of hundreds of days](rapid-relearning-single-gameplay.md) — related
-- Repeating a single demonstration produces more learning than an equivalent number of different demonstrations — related
 - [Delay between learning and testing reduces accuracy only after one day, and equally across learning strategies](one-day-delay-reduces-accuracy-equally.md) — related
 - [The test-type by learning-condition interaction on delayed performance was significant in Experiment 1 but not in Experiment 2](test-condition-interaction-mixed-across-experiments.md) — related
 - [Overall forgetting rates are similar for item and associative recognition over retention intervals up to 7 days](item-associative-similar-long-term-forgetting.md) — related
@@ -73,7 +71,7 @@ Omnibus interaction test from the ANOVAs in Experiments 1 and 2, in which cued r
 - [No evidence of forgetting was found over the 10-day retention interval compared with the 10-min interval](ci-no-forgetting-ten-day-interval.md) — related
 - [Expanding retrieval schedules benefit short-delay retention, whereas equal-interval schedules benefit long-delay retention](expanding-vs-equal-interval-retrieval-schedules.md) — related
 - [Testing effects are strongest at long retention delays of several days to weeks](testing-effects-strongest-long-delays.md) — reports the opposite
-- [Delay does not favor text over summaries; some summary advantage persists even at delays up to 1 year](no-text-retention-advantage-over-summaries.md) — related
+- [Full text shows no retention advantage over summaries, and by 6 to 12 months the summary advantage is no longer significant](no-text-retention-advantage-over-summaries.md) — related
 - [In paired vocabulary drill, longer lags between feedback tests sharply reduce accuracy on the second same-day test](longer-lags-reduce-sameday-test2-accuracy.md) — related
 - [Covert retrieval practice improves nonverbal map learning relative to additional study](covert-retrieval-improves-map-learning.md) — related
 - [Retrieval practice benefits generalize across test direction and slow the rate of forgetting](retrieval-practice-generalizes-slows-forgetting.md) — related

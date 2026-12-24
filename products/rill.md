@@ -24,7 +24,7 @@ RILL is a structured, scripted 15-week Welsh-language literacy intervention deli
 ### Claims
 - [A 15-week Welsh structured literacy intervention significantly improves Welsh word reading efficiency at posttest in bilingual children with poor reading skills (d = 0.21)](../claims/welsh-intervention-improves-welsh-word-reading-posttest.md) [+M]
 - [Welsh-language literacy instruction transfers short-term to English word reading at posttest in children with reading difficulties (d = 0.20)](../claims/cross-language-transfer-welsh-english-posttest.md) [+M]
-- [The intervention produces large immediate gains in taught Welsh expressive vocabulary (d = 0.71) that persist at follow-up as a timing advantage (d = 0.44)](../claims/welsh-vocabulary-gains-rill.md) [+M]
+- [The intervention improves taught Welsh expressive vocabulary at posttest (d = 0.71), and children treated earlier still score higher at follow-up than children treated later (d = 0.44)](../claims/welsh-vocabulary-gains-rill.md) [+M]
 
 ## Related Products and Programmes
 -

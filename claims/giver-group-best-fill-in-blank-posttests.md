@@ -1,7 +1,7 @@
 ---
 type: claim
-title: The gloss-giver group outscored the receiver and control groups on the fill-in-the-blank test at the posttests
-description: The gloss-giver group outscored the receiver and control groups on the fill-in-the-blank test at the posttests
+title: "The gloss-giver group outscored the control group on both fill-in-the-blank posttests, but the gloss-receiver group significantly only on the delayed posttest"
+description: "The gloss-giver group outscored the control group on both fill-in-the-blank posttests, but the gloss-receiver group significantly only on the delayed posttest"
 id: giver-group-best-fill-in-blank-posttests
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 1
 ---
 
-# The gloss-giver group outscored the receiver and control groups on the fill-in-the-blank test at the posttests
+# The gloss-giver group outscored the control group on both fill-in-the-blank posttests, but the gloss-receiver group significantly only on the delayed posttest
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`

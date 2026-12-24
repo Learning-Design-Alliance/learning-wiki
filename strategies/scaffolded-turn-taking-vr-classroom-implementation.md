@@ -17,7 +17,7 @@ sources:
 # Implement classroom VR instruction with a scaffolded multi-week sequence, shared headsets with turn-taking, and a constant instructional structure across conditions
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 3 claims (3 for) · 1 study (1 causal), `q2` · 1 of 1 report an effect size · 3 claims rest on one study
+> **Evidence** · 2 claims (2 for) · 1 study (1 causal), `q2` · 1 of 1 report an effect size · 2 claims rest on one study
 
 ## Description
 The article's implementation model for bringing VR into a regular elementary classroom: a six-week timeline with a pilot and pretest week, four weeks of two 40-minute lessons per week, and a posttest week. Instruction followed a "progressive, scaffolded structure delivered through two sequential VR learning experiences", each building on the previous one. Five headsets served the class with students taking turns, and every session followed the same sequence of review, presentation, structured activity, and closing discussion, differing only in medium.
@@ -41,12 +41,12 @@ The article's implementation model for bringing VR into a regular elementary cla
 
 - [Sixth-graders taught the Solar System through immersive VR attained significantly higher adjusted post-test achievement than students taught the same content traditionally, controlling for pre-test scores](../claims/vr-solar-system-higher-adjusted-achievement.md) [+M]
 - [Students taught the Solar System through VR reported significantly higher post-test motivation toward science learning than traditionally taught students, controlling for pre-test motivation](../claims/vr-solar-system-higher-motivation.md) [+M]
-- [After the VR sessions, students reported very positive perceptions of VR, with subdimension means from 4.18 to 4.45 on a five-point scale and most students agreeing it was useful, enjoyable, easy to use, and engaging](../claims/vr-solar-system-student-perceptions-positive.md) [+M]
 
 ## Related Strategies
 
 - [Deploy VR lab activities through a buddy system and reserve time for unscripted exploration](vr-buddy-system-and-unscripted-exploration-strategy.md)
 - [Deploy brief school-based VR nutrition education using inexpensive headsets to supplement health concepts](school-based-vr-nutrition-supplementation-strategy.md)
+- [Running headset VR in small groups with a shared monitor](small-group-headset-vr-shared-monitor.md)
 
 ## Examples
 -

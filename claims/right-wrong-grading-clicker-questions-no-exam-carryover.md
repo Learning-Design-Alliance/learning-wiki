@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Grading clicker questions for right/wrong answers improved performance on the clicker questions themselves but did not carry over to written exam performance
-description: Grading clicker questions for right/wrong answers improved performance on the clicker questions themselves but did not carry over to written exam performance
+title: "Students whose clicker questions were graded for right/wrong answers did better on those questions than students graded for participation, but no better on written exams"
+description: "Students whose clicker questions were graded for right/wrong answers did better on those questions than students graded for participation, but no better on written exams"
 id: right-wrong-grading-clicker-questions-no-exam-carryover
 status: review
 generated:
@@ -28,7 +28,7 @@ sources:
     rigour: 2
 ---
 
-# Grading clicker questions for right/wrong answers improved performance on the clicker questions themselves but did not carry over to written exam performance
+# Students whose clicker questions were graded for right/wrong answers did better on those questions than students graded for participation, but no better on written exams
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r2` · `q3`
@@ -66,7 +66,7 @@ Fall 2005 ANCOVA on common exam questions (335 of 400 points) with predicted gra
 
 ## Related Claims
 - [The four spring 2005 course designs (clickers/cards × online/study-group practice) worked equally well overall, with a low-risk advantage for cards and a non-significant high-risk trend favoring clickers](four-course-designs-equally-effective.md) — related
-- [Graded clicker questions raised attendance relative to ungraded cards, and attendance significantly predicted final course grade](graded-clickers-attendance-predicts-grade.md) — related
+- [Attendance was higher in a section with graded clicker questions than in one with ungraded cards, and attendance predicted final course grade](graded-clickers-attendance-predicts-grade.md) — related
 - [Classroom quizzing delivered by clickers, computer software, or paper improves student performance on classroom exams in middle school and college courses](classroom-quizzing-improves-exam-performance-across-grades-and-content.md) — reports the opposite
 - [HOCS clicker questions during learning improve performance on LOCS exam questions more than LOCS clicker questions do](hocs-clickers-improve-locs-exam-performance.md) — related
-- [Any clicker participation outperforms absence on exam questions, but the lowest quartile sees no significant benefit](any-clicker-pattern-beats-absence-except-lowest-quartile.md) — related
+- [Overall, students with any clicker vote pattern scored higher on related exam questions than absent students, but by quartile only answering both votes correctly was significantly better, and only for the second and fourth quartiles](any-clicker-pattern-beats-absence-except-lowest-quartile.md) — related

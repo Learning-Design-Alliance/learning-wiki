@@ -47,3 +47,4 @@ Mann–Whitney tests comparing workshop (n = 8) and home-based (n = 7) groups at
 ## Related Claims
 - [In the Fit Families pilot, the home-based group showed a significant pre-to-post increase in GMQ scores while the workshop group did not](fit-families-home-group-significant-gmq-gain.md) — related
 - [Both groups retained their GMQ scores three months after the intervention](fit-families-gmq-retention-three-months.md) — related
+- [No sustained difference between intervention and control groups at three-month follow-up](proper-no-sustained-difference-versus-control.md) — related

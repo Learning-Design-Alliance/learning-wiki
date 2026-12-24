@@ -47,4 +47,4 @@ Chi-square comparison of discrimination index categories across the three course
 
 ## Related Claims
 - [Faculty development workshops significantly improved the difficulty index of MCQ examinations, shifting items toward moderate difficulty](fdp-improves-mcq-difficulty-index.md) — related
-- [Students in the target group obtained statistically significantly higher post-test than pre-test scores after the student development project](student-teamwork-posttest-gains-300.md) — related
+- [Students rated their own teamwork skills higher after a two-month teacher-guided development project than before it](student-teamwork-posttest-gains-300.md) — related

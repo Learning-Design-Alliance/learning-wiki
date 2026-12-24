@@ -45,7 +45,6 @@ Exploratory analysis reported in Figure 4: a series of quantile regression model
 
 
 ## Related Claims
-- The effect of Mathematics Mastery did not differ significantly between children with different levels of prior achievement — related
 - [Quantile regression revealed larger intervention effects on GMRT reading comprehension at the .25–.30 quantiles (g = .35, ~9 points) and the .50 quantile (g = 0.22, ~5 points), but not at other quantiles or on WJ-III Passage Comprehension](quantile-regression-larger-effects-25-50-quantiles.md) — related
 - [The contextual-mean effect remains negative across every achievement decile and across MSC quantiles, with no systematic attenuation at the top](bflpe-robust-across-deciles-and-quantiles.md) — related
 - [Chatbot treatment effects on final grades were statistically significant between the 35th and 75th quantiles of the course grade distribution and at the 95th](chatbot-quantile-effects-middle-distribution.md) — related
@@ -55,3 +54,4 @@ Exploratory analysis reported in Figure 4: a series of quantile regression model
 - [No strong evidence that Mathematics Mastery had a greater impact on lower-attaining than higher-attaining pupils](maths-mastery-no-differential-effect-by-attainment.md) — possibly the same claim (merge candidate)
 - [At Site 2, in one group with no comparison group, below-grade-level students passed more lessons during tutoring than before, while at-or-above-grade-level students passed fewer lessons](site2-needy-students-pass-more-lessons.md) — related
 - [Students at all levels of the initial achievement distribution benefited from tracking, including those assigned to lower-achieving peers](tracking-benefits-all-quantiles.md) — related
+- [Achievement gains in AI-supported mathematics learning differed across the score distribution: higher-achieving students improved earlier, while lower- and median-achieving students showed delayed improvement](ai-math-quantile-heterogeneous-trajectories.md) — reports the opposite

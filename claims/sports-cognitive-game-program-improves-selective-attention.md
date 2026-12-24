@@ -46,11 +46,11 @@ A 2 × 2 mixed-design ANOVA on per-protocol data (n = 95; 45 experimental, 50 co
 
 ## Related Claims
 - [Individual changes in selective attention and in Fz theta/beta ratio were not correlated across participants](attention-and-tbr-changes-uncorrelated.md) — related
-- The control group showed no statistically significant change over time on either outcome, though its confidence intervals did not exclude small changes — related
 - [At post-test the experimental group scored higher on d2 TN-E and lower on Fz theta/beta ratio than the control group](posttest-between-group-differences-attention-and-tbr.md) — a broader claim this one bears on
-- The program was associated with a greater reduction in resting Fz theta/beta ratio than no intervention, as an exploratory neurophysiological outcome — related
 - [Selective attention (d2 test accuracy) showed no significant changes in either group over the 16-week intervention](d2-attention-no-significant-change.md) — related
 - [Rope-skipping improved d2 attention accuracy (TN-E) relative to control, with a medium interaction effect](rope-skipping-improves-d2-tn-e-accuracy.md) — related
 - [Both experimental and control groups improved on D2 attention performance over time, with the greater gain in the experimental group once pretest levels were controlled](both-groups-improved-d2-gain-greater-experimental.md) — related
 - [Eight weeks of soroban abacus training improved concentration but not selective attention in primary school children](abacus-concentration-improved-attention-not.md) — related
-- [Life Kinetik training significantly improves attention, concentration, psychomotor speed, and error rates on the d2 test relative to regular physical education](life-kinetik-d2-attention-improvements-mid.md) — related
+- [Boys with mild intellectual disability who added Life Kinetik training gained more on d2 test attention, concentration, speed and error measures than a non-randomised group with regular physical education only](life-kinetik-d2-attention-improvements-mid.md) — related
+- [A fifth-grade class given a 12-week fancy rope-skipping program scored higher on attention allocation than a class in standard physical education](fancy-rope-skipping-improves-attention-allocation.md) — related
+- [Among four eight-week psychological interventions for college student-athletes, attention training was followed by larger performance gains than cognitive restructuring, emotional regulation or goal setting](attention-training-largest-performance-gains-among-four-athlete-interventions.md) — related

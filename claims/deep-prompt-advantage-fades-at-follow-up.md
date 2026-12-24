@@ -66,7 +66,6 @@ Authors' interpretation of the Experiment B follow-up data: even high-quality de
 - [Immediate task success does not establish learning that persists without AI support](immediate-performance-not-evidence-of-independent-learning.md) — the general claim this finding bears on, with the studies behind it
 - [Cognitive prompts activating deep learning strategies produce a marginally significant immediate exam advantage over prompts activating shallow strategies in a real psychology course](deep-prompts-marginal-immediate-exam-advantage.md) — related
 - [Spaced Repetition Improves Retention](spaced-practice-improves-retention.md) — related
-- Pretend play enactment of stories facilitates narrative recall and expression over shorter time periods but not later unprompted recall — related
 - [Sporadic, disconnected professional learning does not change practice long term, whereas well-structured programs can build differentiation skills with positive student outcomes](structured-professional-learning-builds-differentiation-skills.md) — related
 - [Shifting away from traditional IRE recitation toward student participation in discussion improves student learning](ire-shift-toward-discussion-improves-learning.md) — related
 - [Participating in a relevant group discussion, whether explaining or listening, raises immediate recall relative to an irrelevant discussion, but this advantage does not persist one month later](relevant-discussion-immediate-recall-advantage-fades.md) — related
@@ -76,3 +75,4 @@ Authors' interpretation of the Experiment B follow-up data: even high-quality de
 - [One month after the course, knowledge retention did not differ significantly between the AI-assisted and traditional-teaching groups](deepseek-assistant-no-retention-advantage-one-month.md) — related
 - [Advantages of scaffolded case-based learning persist and widen at Week 8, including significant knowledge retention differences](scaffolded-cbd-week8-retention.md) — reports the opposite
 - [Long-term advantage of video-based over text-based key feature testing is statistically non-significant, with only weak Bayesian support](video-testing-retention-weak-evidence.md) — related
+- [Preschool language-intervention effects on expressive language persist at a 7-month follow-up (d = 0.493) but fade completely by 4 years (d = 0.100)](preschool-language-intervention-effects-fade-by-fourth-grade.md) — related

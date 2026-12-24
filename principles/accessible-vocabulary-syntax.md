@@ -31,7 +31,7 @@ sources:
 # Accessible Vocabulary & Syntax
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 24 claims (18 for, 4 mixed, 2 against) · 32 studies (11 causal, 7 review, 4 quant-synthesis, 4 design, 2 associational, 2 qualitative, 2 theoretical), `q1`–`q4` · 4 of 32 report an effect size · 19 claims rest on one study
+> **Evidence** · 26 claims (19 for, 5 mixed, 2 against) · 33 studies (12 causal, 7 review, 4 quant-synthesis, 4 design, 2 associational, 2 qualitative, 2 theoretical), `q1`–`q4` · 5 of 33 report an effect size · 21 claims rest on one study
 
 ## Conditional relationship
 
@@ -117,6 +117,8 @@ Claims this page cited before it was rewritten as a conditional model. They are 
 - [Comprehensible input alone is insufficient for acquisition of high levels of grammatical proficiency](../claims/comprehensible-input-insufficient-grammar-acquisition.md) [-M]
 - [Lexical simplification (high-frequency target words) substantially reduces word-level processing times in adult sentence reading](../claims/lexical-simplification-reduces-target-word-processing.md) [+W] — attached 2026-10-22 from Miriam Rivero-Contreras et al. (2023), which proposed "Apply Easy-to-Read adaptations—visual support and lexical simplification—to facilitate adult sentence processing"; tests this page's relationship.
 - [Readability formulas measure stylistic qualities and miss content readability, so they cannot substitute for editorial judgment](../claims/readability-formulas-miss-content-readability.md) [+W] — attached 2026-11-03 from Audio-Visual Communication Review et al. (1955), which proposed "Use readability formulas as an aid to editorial judgment, not as a substitute for it".
+- [Linguistically complex wording lowers students' success on real-life linear-function tasks only slightly when the mathematics is held constant](../claims/complex-wording-slightly-lowers-success-on-real-life-linear-function-tasks.md) [~W] — attached 2026-12-23 from Timo Ehmke et al. (2025), which proposed "Do not avoid real-life mathematics tasks because of their wording; support language instead"; tests this page's relationship.
+- [Complex wording of real-life mathematics tasks costs students with low language proficiency more than students with high proficiency](../claims/complex-task-wording-costs-low-language-proficiency-students-more-in-real-life-mathematics.md) [+W] — attached 2026-12-23 from Timo Ehmke et al. (2025), which proposed "Do not avoid real-life mathematics tasks because of their wording; support language instead"; tests this page's relationship.
 
 ## Objective and learner-valued goal
 

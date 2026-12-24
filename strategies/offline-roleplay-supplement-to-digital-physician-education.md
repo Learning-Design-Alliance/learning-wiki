@@ -47,12 +47,13 @@ The article recommends pairing prevalent online continuing medical education wit
 - [Patients whose physicians received role-playing–based intensive training had a higher HbA1c control rate at 6 months than patients whose physicians received regular training](../claims/roleplay-physician-training-hba1c-control-6-months.md) [+W]
 - [The intervention effect on 6-month HbA1c control was consistent across physician subgroups but appeared greater among physicians with a bachelor's degree, junior or intermediate titles, or secondary-hospital settings](../claims/roleplay-training-effect-subgroup-heterogeneity.md) [+W]
 - [Patients of intensively trained physicians showed greater reductions in BMI, waist circumference, fasting glucose, and systolic blood pressure at 12 months](../claims/roleplay-training-greater-metabolic-improvements-12-months.md) [+W]
-- [Patients of intensively trained physicians adopted healthier lifestyle behaviors, including reduced drinking, higher fruit and vegetable intake, and better sleep duration](../claims/roleplay-training-patient-lifestyle-behaviors.md) [+W]
+- [At 12 months, patients of intensively trained physicians reported some healthier lifestyle behaviors than patients of regularly trained physicians (fewer current drinkers, higher fruit and vegetable intake), but exercise adherence did not improve significantly](../claims/roleplay-training-patient-lifestyle-behaviors.md) [+W]
 - [Physicians who received role-playing–based intensive training improved diabetes-related knowledge and personal lifestyle behaviors more than regularly trained physicians](../claims/roleplay-training-physician-knowledge-behavior-gains.md) [+W]
 
 ## Related Strategies
 
 - [Use experiential learning cycles to structure continuing health education for chronic disease management](experiential-learning-cycle-continuing-health-education.md)
+- [Adopt gamified narrative role-play as a supplement to standardized residency training, validated with larger multi-center trials and standardized assessment tools](script-killing-supplement-residency-strategy.md)
 
 ## Examples
 -

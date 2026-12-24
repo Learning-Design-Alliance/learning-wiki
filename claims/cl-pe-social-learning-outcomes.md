@@ -74,4 +74,4 @@ The review reports, citing Goudas and Magotsiou (2009), that increased cooperati
 - [Students perceive that interacting with others in experiential learning fosters empathy and a sense of community by enhancing perspective-taking (beauty)](students-interaction-empathy-perspective-taking.md) — related
 - [Tutoring participation fostered tutors' metacognitive development, relational skills, empathy, and emerging professional identity](tutor-development-through-peer-tutoring.md) — related
 - [Interviewed students reported empathy development through role-playing and enhanced cooperation awareness and skills](larp-qualitative-empathy-cooperation-themes.md) — related
-- [Role rotation and cooperative play restructured interpersonal relationships, reducing static subgroups and increasing relational permeability](baskin-reduces-static-subgroups.md) — related
+- [Students and teachers described new relationships across the class and fewer static subgroups during a Baskin programme built on role rotation and cooperative play](baskin-reduces-static-subgroups.md) — related

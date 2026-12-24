@@ -1,7 +1,7 @@
 ---
 type: claim
-title: In a matched quasi-experiment, all twelve DID interaction coefficients for problem-solving, ethics literacy, and learner agency were positive, with problem-solving rising monotonically across four courses
-description: In a matched quasi-experiment, all twelve DID interaction coefficients for problem-solving, ethics literacy, and learner agency were positive, with problem-solving rising monotonically across four courses
+title: "Urban planning students using boundary-managed generative AI showed larger pre-post gains than controls in problem-solving, AI ethics literacy and learner agency across four courses, with six of twelve estimates significant after correction"
+description: "Urban planning students using boundary-managed generative AI showed larger pre-post gains than controls in problem-solving, AI ethics literacy and learner agency across four courses, with six of twelve estimates significant after correction"
 id: did-positive-interaction-coefficients-four-course-chain
 status: review
 generated:
@@ -18,7 +18,7 @@ sources:
     rigour: 2
 ---
 
-# In a matched quasi-experiment, all twelve DID interaction coefficients for problem-solving, ethics literacy, and learner agency were positive, with problem-solving rising monotonically across four courses
+# Urban planning students using boundary-managed generative AI showed larger pre-post gains than controls in problem-solving, AI ethics literacy and learner agency across four courses, with six of twelve estimates significant after correction
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2`
@@ -36,7 +36,7 @@ Tang L, Wang LB, Chen YD and Han G (2026) Dynamic boundary management of generat
 
 `q2 · i?` · `causal · r2`
 
-Difference-in-differences analysis of 30 students (15 per arm) across four courses with one pre and one post observation per student per course, estimated by OLS with student-level clustered standard errors. Coefficients are interaction terms; none of these values is an effect size. Six coefficients remained significant after Holm–Bonferroni correction.
+Difference-in-differences analysis of 30 students (15 per arm) across four courses with one pre and one post observation per student per course, estimated by OLS with student-level clustered standard errors. Rubric scores were standardized within course and occasion, so the coefficients are in standardized units; GenAI access, boundary rules and instructional support were bundled, and the authors call the results exploratory rather than causal. Six coefficients remained significant after Holm–Bonferroni correction.
 
 > "all twelve interaction coefficients are positive (Table 1), consistent with larger pre-post gains in the experimental group. The problem-solving coefficients rise monotonically across the four courses (0.412, 0.478, 0.527, 0.589)"
 
@@ -48,4 +48,4 @@ Difference-in-differences analysis of 30 students (15 per arm) across four cours
 
 ## Related Claims
 - [GenAI ethics literacy gains peaked during model instability in the urban-sociology course, consistent with regulated exposure rather than blanket prohibition](ethics-literacy-peaks-during-restricted-exposure.md) — related
-- [In math problem solving, a tutor-plus-peers LLM arrangement produced the strongest unassisted post-task test accuracy, with accuracy increasing monotonically from Control to Tutor + Peers](tutor-plus-peers-strongest-unassisted-math-accuracy.md) — related
+- [In math problem solving, unassisted post-task test accuracy was highest after a tutor-plus-peers LLM arrangement, significantly above no agents and peers alone but not significantly above a tutor alone](tutor-plus-peers-strongest-unassisted-math-accuracy.md) — related

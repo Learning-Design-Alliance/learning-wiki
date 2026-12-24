@@ -57,6 +57,7 @@ Based on the study's findings, the authors recommend multi-level strategies to e
 
 - [Implementation recommendations for WeChat-based PBL: small teams, 1-week advance materials, active facilitation, and workload refinements](wechat-pbl-implementation-recommendations.md)
 - [Support faculty development and student scaffolding when implementing the PBL-CBL-RISE model, especially in resource-limited settings](pbl-cbl-rise-implementation-support-strategy.md)
+- [Implement PBL sequentially with progressive refinement, embedding it in longitudinal frameworks that adjust complexity, group formats and assessment tools based on student feedback](sequential-progressively-refined-pbl-strategy.md)
 
 ## Examples
 -

@@ -89,6 +89,4 @@ Same pre-post questionnaire analysis: item 20 "was the only statement in the ent
 - [Student satisfaction with the gamified radiology training exceeds the acceptance cutoff across all seven TAM components, with enjoyment among the highest-rated dimensions](tam-satisfaction-above-cutoff-all-components.md) — related
 - [Experimental-group students reported enjoying learning Newton's Laws through game-based projects and wanted the method used in other lessons](pbl-game-student-enjoyment-interviews.md) — related
 - [Compared to students in traditional lecture-based courses, HoS students changed in the opposite direction on all four attitude dimensions (significant group × time interactions)](hos-versus-lecture-opposite-attitude-change.md) — related
-- Gamification-group students reported positive technology acceptance, with Perceived Usefulness, Concentration, and Attitude towards Using the highest-rated TAM domains — related
-- User satisfaction and motivation metrics consistently exceeded 4.75/5 across all measured dimensions — related
 - [The gamified course showed significant pre-post changes on 21 of 22 questionnaire items, which the authors contrast with a prior non-gamified administration of the same course](gamified-vs-nongamified-cohort-contrast.md) — a broader claim this one bears on

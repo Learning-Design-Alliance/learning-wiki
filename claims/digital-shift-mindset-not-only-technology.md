@@ -45,6 +45,4 @@ Editorial summary of Assaf's theoretical response; the claim rests on an analogy
 
 
 ## Related Claims
-- The current educational moment is analogous to the London Stock Exchange's Big Bang — possibly the same claim (merge candidate)
-- The Big Bang electronic transformation in distance education ultimately worked — related
 - [The COVID-19 shift to digital revealed inequality in access to education caused by technology access and online delivery that may not address student voice](pandemic-revealed-inequality-in-access-to-education.md) — related

@@ -38,7 +38,7 @@ To facilitate students' intervention during the online meetings, the organizers 
 
 ## Claims
 
-- [Completing meaning-focused tasks through CMC fosters negotiated interactions in all three modes (discussion board, text chat, videoconferencing)](../claims/cmc-meaning-focused-tasks-foster-negotiated-interactions.md) [+M]
+- [Learners completing meaning-focused tasks through CMC negotiated meaning in all three modes (discussion board, text chat, videoconferencing)](../claims/cmc-meaning-focused-tasks-foster-negotiated-interactions.md) [+M]
 
 ## Related Strategies
 

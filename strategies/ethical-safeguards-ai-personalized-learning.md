@@ -78,6 +78,7 @@ The review identifies three central ethical challenges for AI-driven personalize
 - [Use cost-effective non-digital or simple digital games, embodiment principles, and data-protection safeguards to address the limitations of DGBL](dgbl-limitations-mitigation-strategies.md)
 - [Counter algorithmic bias with representative training datasets and continuous algorithm auditing](bias-mitigation-representative-datasets-auditing.md)
 - [Safeguard emotional data in AI-supported assessment: anonymise, restrict use to teacher support, and exclude it from grading](aivaluate-emotion-data-ethics-strategy.md)
+- [Address privacy, data governance, and LMS integration conditions when deploying learning analytics dashboards](lad-deployment-privacy-governance-strategy.md)
 
 ## Examples
 -

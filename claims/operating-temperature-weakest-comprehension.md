@@ -46,4 +46,3 @@ Pooled multiple-choice results from the 45-participant usability questionnaire s
 
 ## Related Claims
 - [After 2–3 hours of training, 78% of 45 health workers across three countries met the 85% comprehension criterion for the Standard G6PD Test, rising to 82% under critical-error weighting](g6pd-test-training-78-percent-pass.md) — related
-- Participants read and recorded simulated test results with few errors, but classifying intermediate and borderline results was error-prone and haemoglobin transcription was more problematic than G6PD transcription — related

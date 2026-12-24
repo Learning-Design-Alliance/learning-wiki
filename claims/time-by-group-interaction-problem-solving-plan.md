@@ -66,7 +66,6 @@ The interaction is described as disordinal and strongest for females who receive
 ## Related Claims
 - [In one word-problem study, females' scores rose significantly from pre-test to post-test in the unformatted-to-formatted sequence and fell from pre-test to post-test in the formatted-to-unformatted sequence, based on within-group pre-post measurements](females-benefit-free-exploration-then-plan.md) — related
 - [No significant gender difference in word-problem performance on either formatted or unformatted test forms](no-gender-difference-either-test-form.md) — related
-- Retention differs by type of knowledge tested, with concepts and rules retained best and problem solving worst — related
 - [In a randomized trial of SRL interventions in an online mathematics preparation course, group and time interacted significantly on SRL knowledge, self-efficacy and the SRL overall score, with Group TDP (training + diary + peer feedback) showing the most prominent gains](srl-web-training-peer-feedback-group-by-time-interaction-online-math-prep.md) — related
 - [SRL interventions in a four-week online mathematics preparation course did not significantly change the mathematics overall score (interaction marginal), while the mathematics focus score on self-chosen chapters showed a statistically significant group by time interaction](srl-interventions-math-overall-score-marginal-focus-score-significant-online-prep-course.md) — related
 - [Comprehension ratings diverge across training conditions over repeated passages, with a significant condition-by-trial interaction](comprehension-ratings-diverge-by-contextual-variability.md) — related
@@ -81,9 +80,6 @@ The interaction is described as disordinal and strongest for females who receive
 - [Multivariate ANOVAs showed a significant time-of-measurement by condition interaction on fractions scores in both countries](multivariate-interaction-combination-effect.md) — related
 - [Music group students' mathematics process ability (model, strategy, application) improved significantly across the intervention, with large effect sizes](music-math-process-ability-gains-time-series.md) — related
 - [Within-group score changes across pre-test, post-test and retention test were significant in both pretested groups, with larger variance explained in the experimental group](7e-within-group-gains-anova.md) — related
-- ECHOS teachers significantly improved their PreSCOT scores in predicting, investigating, and evaluating across the year while control teachers did not — related
-- The F-Ratio from Repeated Measures ANOVA was significant (p < .001) for the overall observation score and for each composite score (N = 40) for the five observations. — related
-- Repeated Measures ANOVA on MAP scores in the fall and the spring indicated a significant difference (p < .001) for the overall composite score and for general science content and process standards separately. — related
 - [The group-by-exposure interaction was statistically significant for both mathematics and reading comprehension](hpsf-group-exposure-interaction-significant.md) — related
 - [Group×time interactions were significant for all four outcomes in two-way repeated measures ANOVA](snpcohs-group-time-interaction-significant.md) — a narrower finding that bears on this claim
 - [Communication self-confidence improved significantly over time in both groups, with a significant group-by-time interaction favoring the experimental group](communication-confidence-time-effect-and-interaction.md) — related
@@ -96,5 +92,3 @@ The interaction is described as disordinal and strongest for females who receive
 - [In Experiment 2, the PEIM and control groups differed significantly on the TEDI-MATH test for both measurement time and group](peim-experiment2-tedimath-main-effects.md) — related
 - [Sketchnote-only training significantly improves word problem solving from post-test to follow-up for students with dyscalculia](sketchnote-only-improves-word-problem-solving.md) — related
 - [Both spatial training groups improved word problem performance from pre- to post-test while control did not](word-problem-gains-both-spatial-trainings.md) — related
-- [Performance test scores differed significantly among the post-learning, OSCE and retention timepoints (repeated-measures ANOVA)](repeated-measures-anova-performance-timepoints.md) — related
-- [Knowledge scores differ significantly across the four testing rounds over time](time-trend-knowledge-scores-testing-rounds.md) — related

@@ -66,4 +66,4 @@ Descriptive post-test results of the quasi-experiment: the experimental (DT) gro
 ## Related Claims
 - [No statistically significant difference between the experimental and control groups in final assessment scores after the podcasting intervention](podcasting-no-achievement-difference-greek-secondary-esl.md) — related
 - [All three instructional groups showed significant pre- to post-class quiz improvements with no statistically significant between-group difference in knowledge gains](equal-quiz-gains-across-srp-teaching-groups.md) — related
-- [Questionnaire, workshop and test-project scores differed statistically (p < 0.001) between the design thinking and traditional learning groups](dt-tl-questionnaire-workshop-project-differences.md) — related
+- [Design-thinking classes averaged higher on workshop and project marks but lower on the questionnaire than traditionally taught classes (p < 0.001), and final scores did not differ](dt-tl-questionnaire-workshop-project-differences.md) — related

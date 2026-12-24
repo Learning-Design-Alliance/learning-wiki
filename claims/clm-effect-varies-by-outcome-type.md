@@ -48,8 +48,5 @@ Q-between moderator analysis of the 21 effect sizes grouped by outcome type (ach
 - [The effect of constructivist learning models on student outcomes varies significantly by location, with Turkey (ES=.87) and Indonesia (ES=1.07) showing high-level effects and China (ES=.58) and mixed-country samples (ES=.67) medium-level effects](clm-effect-varies-by-location.md) — related
 - [Constructivist learning models have a medium-level overall effect (ES=.78) on K-12 student outcomes across 19 meta-analyses](clm-medium-overall-effect-second-order-meta-analysis.md) — a broader claim this one bears on
 - [The constructivist approach produces more positive attitudes towards lessons than traditional teaching, with an overall effect size of 0.728 across 43 Turkish studies](constructivist-approach-positive-attitudes-meta-analysis.md) — related
-- Effect sizes do not differ significantly by sample size, practice time, or constructivist method used. — related
-- The constructivist learning approach has a strong positive overall effect on students' academic achievement compared to traditional teaching methods (ES = 1.156). — related
 - [Flipped classrooms in higher education show a medium overall positive effect on student outcomes compared with traditional lecture-based classrooms](flipped-classroom-medium-overall-effect-higher-education.md) — related
-- Brain-based learning has a moderate positive effect on attitude in science education in Turkey (ES = 0.466) — related
 - [Constructivist instruction shows a medium random-effects effect size on learner attitudes (ES = 0.4394)](constructivist-approach-attitude-es-0-4394.md) — related

@@ -51,9 +51,8 @@ Classification accuracy results in Tables 2.9 and 2.10 for the primary and secon
 - [Cross-validation in an independent Indiana sample was consistent with the primary-sample classification accuracy results](map-growth-cut-scores-cross-validation-indiana.md) — related
 - [Classification accuracy of the screening cut scores is lower for Grades K-2 than Grades 3-8, attributed to a 12-36 month lapse between MAP Growth and criterion measures](map-growth-screening-accuracy-lower-grades-k-2.md) — related
 - [MAP Growth cut scores at the 30th percentile of national norms best identify Grade K-8 students in need of intensive intervention in reading and mathematics](map-growth-30th-percentile-screening-cut-scores.md) — related
-- Classification threshold trades sensitivity against specificity: 0.30 yields 91.3% sensitivity, 0.60 yields 89.7% specificity — related
 - [Only four screeners demonstrated acceptable diagnostic accuracy for distinguishing children with or at-risk of mathematical learning difficulties](four-screeners-acceptable-diagnostic-accuracy.md) — related
 - [The Rasch assessment model demonstrates high discriminative performance with area under the curve of 0.93](rasch-model-high-discriminative-performance.md) — related
 - [A SCAS cut-off score of 92 distinguishes research assistants participating in at least one publication or project, with AUC 0.669](scas-cut-off-92-roc-auc-0669.md) — related
 - [ROC analysis identifies preliminary best cut points distinguishing competent from non-competent clinicians, with the 24-item set showing the highest AUC (0.972)](roc-cut-points-therapist-competence.md) — related
-- [ROC analysis establishes an ALMAS cutoff of 33.50 for better motivation, with 91.3% sensitivity, 76.9% specificity and an AUC of 0.878](almas-roc-cutoff-diagnostic-accuracy.md) — related
+- [Prioritising the highest-risk 20% of students yielded high PPV but identified on average only 27.3% of students who later experienced diagnostic non-success](top-20-percent-prioritisation-high-ppv-limited-recall.md) — related

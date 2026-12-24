@@ -17,7 +17,7 @@ sources:
 # Use foam-projectile embodied metaphors to teach four key concepts of neural communication
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 2 claims (2 for) · 1 study (1 design), `q2` · 0 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · 1 claim (1 for) · 1 study (1 design), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
 
 ## Description
 A four-part classroom activity sequence in which students in pairs or small groups use foam projectiles such as Nerf guns to act out neural processes: firing threshold, all-or-none principle and refractory period (action potentials); exocytosis and ionotropic vs metabotropic receptor action (neurotransmission); EPSPs and IPSPs; and reuptake, degradation, diffusion and glial clearance (neurotransmitter inactivation). The article presents it as "an easy and low-budget embodied-learning activity" that "can be easily completed within 30 min."
@@ -45,8 +45,7 @@ A four-part classroom activity sequence in which students in pairs or small grou
 
 ## Claims
 
-- [Embodied Nerf-gun activities increased students' self-reported understanding of, and ability to explain, key neural communication concepts in a pre-post seminar design](../claims/embodied-nerf-activities-increase-self-reported-understanding-neural-communication.md) [+W]
-- [In an initial feedback survey, students strongly agreed the embodied activities were memorable, helped learning beyond lecture alone, and were recommendable to future groups](../claims/initial-student-feedback-memorability-and-recommendation.md) [+W]
+- [Students rated their understanding of, and ability to explain, key neural communication concepts higher after a seminar of embodied Nerf-gun activities than before it (one group, no comparison)](../claims/embodied-nerf-activities-increase-self-reported-understanding-neural-communication.md) [+W]
 
 ## Related Patterns
 - [Embodied Concept Enactment](../patterns/embodied-concept-enactment.md): carries out the whole pattern

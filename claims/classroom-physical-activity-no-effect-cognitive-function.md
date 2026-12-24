@@ -43,7 +43,7 @@ Random-effects meta-analysis combining five acute and chronic studies (fewer tha
 > "Results from the meta-analysis indicate classroom-based physical activity had no effect on cognitive function (standardised mean difference = 0.33 (95% CI: -0.11,0.77)"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Several printed intervals cannot be right: SMD = -1.13 (95% CI -0.72 to 0.46) for national standardised tests lies outside its own interval; the lower limit for progress monitoring tools is 0.22 in the abstract and -0.22 in the results; the lower limit for physical activity is -1.15 in the abstract and -0.15 in the results; and the passive-break coefficient B = 0.27 is printed with an interval of -0.35 to -0.18. The claims use the results-section values.
 
 ## Related Claims
 
@@ -51,7 +51,7 @@ Random-effects meta-analysis combining five acute and chronic studies (fewer tha
 - [In-classroom physical activity breaks show no significant effects on children's executive function and attention outcomes](icpab-no-effect-cognition.md) — a narrower finding that bears on this claim
 - [In-classroom physical activity breaks show no significant effect on primary school children's mathematics performance](icpab-no-effect-mathematics.md) — related
 - [School-based physical activity programs significantly improve mathematics achievement in children and adolescents (SMD = 0.11)](school-based-physical-activity-improves-mathematics-achievement.md) — related
-- [Classroom-based physical activity interventions did not affect children's overall physical activity levels in meta-analysis (SMD = 0.40, CI crossing zero)](classroom-physical-activity-no-effect-overall-pa.md) — related
+- [Classroom-based physical activity interventions showed no statistically significant pooled effect on children's physical activity levels (SMD = 0.40, CI crossing zero)](classroom-physical-activity-no-effect-overall-pa.md) — related
 - [Physically active classrooms produce a small improvement in academic performance compared with traditional sedentary classrooms](active-classrooms-small-academic-gain.md) — related
 - [In-classroom physical activity breaks show no significant effect on primary school children's reading performance](icpab-no-effect-reading.md) — related
 - [No published studies examine classroom-based physical activity in high school classrooms on adolescent cognitive and academic outcomes](no-high-school-classroom-physical-activity-studies.md) — related

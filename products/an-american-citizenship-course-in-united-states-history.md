@@ -28,4 +28,4 @@ A four-book United States history curriculum with an additional General Course, 
 - [Facing History and Ourselves](facing-history-and-ourselves.md)
 
 ## Key Sources
-- New Publications. (1921). The Journal of Educational Psychology. https://www.google.com/search?q=%22New+Publications%22+%22Journal+of+Educational+Psychology%22+1921
+- New Publications. (1921). The Journal of Educational Psychology.

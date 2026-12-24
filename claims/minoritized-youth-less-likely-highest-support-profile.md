@@ -48,7 +48,4 @@ Multinomial logistic regression (manual three-step approach, n = 697) predicting
 ## Related Claims
 - [Higher family social support and family financial resources predict membership in higher-support profiles; ninth graders are more likely than sixth graders to be in lower-support profiles](covariates-predict-support-profile-membership.md) — related
 - [Adolescents' experiences of culturally relevant school support fall into four latent profiles varying across teacher support, cultural competence promotion, and critical consciousness socialization](four-culturally-relevant-school-support-profiles.md) — related
-- Profile composition differs by grade (older youth overrepresented in lower-support profiles) but is distributionally similar across ethnoracial background — reports the opposite
-- Most adolescents (83%) experience moderate-to-high culturally relevant school support, with few experiencing very low or very high levels — related
-- The four support profiles are characterized by distinct relative levels: one profile is low on all dimensions, and one profile is high on all three dimensions — related
 - [Teacher support, promotion of cultural competence, and critical consciousness socialization are each positively correlated with behavioral and emotional academic engagement, while only teacher support correlates with academic aspirations and expectations](support-dimensions-correlated-engagement.md) — related

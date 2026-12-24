@@ -46,4 +46,3 @@ Theoretical argument in the article's abstract, offered as a CFT-based position 
 
 ## Related Claims
 - [Much of what is important for a better future of online learning can also be done well now](design-for-now-better-future-online-learning.md) — related
-- Adaptive skill is becoming increasingly essential for life and work — related

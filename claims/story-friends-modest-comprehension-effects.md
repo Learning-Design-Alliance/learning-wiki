@@ -67,5 +67,5 @@ Mixed 2 × 4 ANOVA on the four inferential ASC questions (maximum 8 points) in t
 - [Inferencing](../learner-variables/inferencing.md) — outcome: instruction changes it
 
 ## Related Claims
-- [Embedded comprehension lessons did not improve story comprehension relative to story exposure alone](no-comprehension-effect-asc.md) — possibly the same claim (merge candidate)
+- [Preschoolers hearing stories with embedded vocabulary and comprehension lessons did not score significantly higher on story comprehension than children hearing the stories alone](no-comprehension-effect-asc.md) — possibly the same claim (merge candidate)
 - [Story Friends produced no group differences on distal standardized language measures (PPVT-IV, CELF-P)](no-distal-language-effects-ppvt-celf.md) — related

@@ -72,3 +72,4 @@ Sundararajan and Adesope's meta-analysis on seductive details, reported in the i
 - [Coherence Principle Irrelevant Material Hurts Learning](coherence-principle-irrelevant-material-hurts-learning.md) — a narrower finding that bears on this claim
 - [Interest correlates moderately with academic achievement (mean correlation r = .31, meta-analytic)](interest-achievement-correlation-31.md) — possibly the same claim (merge candidate)
 - [No seductive details effect on transfer was observed, and no definitive conclusions about comprehension effects can be drawn from the multiple-choice transfer data](no-transfer-effect-seductive-details.md) — reports the opposite
+- [Personal interest is more strongly related to deep comprehension of a text than to learning its surface details, but not to building a model of the situation it describes](personal-interest-deep-more-than-surface-text-learning.md) — related

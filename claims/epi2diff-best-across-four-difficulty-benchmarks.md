@@ -64,3 +64,4 @@ Benchmark evaluation on four educational datasets (SAT Math, SAT Reading & Writi
 - [SMART outperforms direct item difficulty prediction methods on both datasets, largely maintaining the advantage with a 1B base LLM](smart-outperforms-direct-difficulty-prediction.md) — related
 - [LLM judges rate pipeline-generated explanations higher than direct prompting and hand-crafted templates across USML domains](llm-judges-rate-pipeline-explanations-higher.md) — related
 - [Zero-shot LLaSA estimates question difficulty without student question-solving records, with performance comparable to strong baseline models](zeroshot-llasa-difficulty-estimation-without-records.md) — related
+- [Multi-agent workflows with a curation step scored slightly higher than single-prompt baselines on GPT-4 ratings of generated mathematics questions, mostly on difficulty matching and answerability](multi-agent-workflows-improve-generated-math-question-quality.md) — related

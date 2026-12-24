@@ -48,9 +48,7 @@ Quantitative usability assessment in the UAM pilot: the SUS was administered to 
 
 
 ## Related Claims
-- In a real academic pilot, AISSA processed 90 presentations reliably at 1–3 minutes per submission and an estimated cost of $0.06–0.07 USD per evaluation — related
 - [Students rated the usability of the AIvaluate assessment in the SUS 'good' range](aivaluate-sus-usability-good-range.md) — related
-- Students in initial deployment perceived AI-assisted feedback as highly coherent and useful, with excellent usability acceptance — a broader claim this one bears on
 - [The Bloom classification UI shows low perceived workload and high usability in a 50-participant user study](bloom-ui-low-workload-high-usability.md) — related
 - [The system receives a good average usability rating (SUS 69.7, grade B) but with wide individual variation, which the authors take to suggest UI consistency issues](photon-fusion-sus-good-but-variable-usability.md) — related
 - [After design adjustments, the LAD achieved good–excellent usability (SUS M = 4.13, equal to 78.25%)](thermos-lad-sus-good-excellent-usability.md) — related
@@ -68,4 +66,4 @@ Quantitative usability assessment in the UAM pilot: the SUS was administered to 
 - [Metabook enables novice users to create 3D books with high usability, and usability and time satisfaction are uncorrelated with education level and waiting time](metabook-high-usability-novice-creation.md) — related
 - [Malinowski's Lens received an overall SUS score of 83/100, in the 'excellent' usability range](malinowskis-lens-sus-83.md) — related
 - [Usability testing with the System Usability Scale rated Termbot at an average score of 83.25, which the authors interpret as user satisfaction](termbot-sus-usability-83-25.md) — related
-- [Users showed a good level of attitude toward the e-learning environment, indicating satisfaction](positive-attitudes-e-learning-satisfaction.md) — related
+- [A full-feature interface yields higher perceived usability than a minimal control interface in an AI-driven digital learning system](full-feature-interface-highest-sus-usability.md) — related

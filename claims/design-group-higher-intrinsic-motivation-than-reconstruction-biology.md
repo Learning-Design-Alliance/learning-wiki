@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Design-based cross-domain STEM lessons produce significantly higher intrinsic motivation than reconstruction-based and biology-only lessons in lower secondary pupils
-description: Design-based cross-domain STEM lessons produce significantly higher intrinsic motivation than reconstruction-based and biology-only lessons in lower secondary pupils
+title: "Lower secondary pupils in design-based cross-domain STEM lessons reported higher intrinsic motivation than pupils in reconstruction-based or biology-only lessons"
+description: "Lower secondary pupils in design-based cross-domain STEM lessons reported higher intrinsic motivation than pupils in reconstruction-based or biology-only lessons"
 id: design-group-higher-intrinsic-motivation-than-reconstruction-biology
 status: review
 generated:
@@ -9,7 +9,6 @@ generated:
   at: 2026-12-11
 evidence_strength: moderate
 newest_evidence: 2024
-source_checked: 2026-12-11
 sources:
   - id: markus-reiser-2024
     resource: "https://doi.org/10.3390/educsci14060607"
@@ -29,11 +28,11 @@ sources:
     rigour: 2
 ---
 
-# Design-based cross-domain STEM lessons produce significantly higher intrinsic motivation than reconstruction-based and biology-only lessons in lower secondary pupils
+# Lower secondary pupils in design-based cross-domain STEM lessons reported higher intrinsic motivation than pupils in reconstruction-based or biology-only lessons
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r2` · `q2` · `i2` medium
-> **Currency** · newest study 2024 · checked against its sources 2026-12-11 (automated, 2 of 2 entries) · not reviewed by a person
+> **Currency** · newest study 2024 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
 `q2 i2` The three intervention groups differ significantly in post-intervention intrinsic motivation (η² = 0.046). [→ Markus Reiser 2024](#markus-reiser-2024)
@@ -62,11 +61,11 @@ Tukey post hoc test following the between-group ANOVA; the article reports "sign
 > "The Tukey post hoc test reveals significantly higher motivation values in the Design group compared to the other two groups (Biology: p = 0.003, Reconstruction: p < 0.001)."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The gender effect size in the Reconstruction group (d = 0.170) does not match its own t(129) = 2.108 with 62 boys and 69 girls, which gives d of about 0.37.
 
 ## Related Claims
-- [All three hands-on STEM interventions significantly increase intrinsic motivation relative to standard science/biology lessons](all-three-stem-interventions-raise-intrinsic-motivation.md) — related
+- [Pupils reported higher intrinsic motivation for each of three hands-on STEM units than for their standard science/biology lessons](all-three-stem-interventions-raise-intrinsic-motivation.md) — related
 - [The motivational advantage of design-based lessons is carried by the girls, with no significant differences among the boys](design-motivation-advantage-carried-by-girls.md) — a narrower finding that bears on this claim
-- [Within the reconstruction-based intervention boys show significantly higher intrinsic motivation than girls, with a very small effect; no gender differences appear in the other interventions](reconstruction-group-gender-gap-favoring-boys.md) — related
+- [Within the reconstruction-based intervention boys reported significantly higher intrinsic motivation than girls; no significant gender differences appeared in the other interventions](reconstruction-group-gender-gap-favoring-boys.md) — related
 - [IQ, motivational starting position and intervention type significantly predict intrinsic motivation, while gender and age do not](iq-starting-motivation-intervention-type-predict-motivation.md) — related
 - [Increases in intrinsic motivation and behavioral learning significantly predicted communication skills change in latent change score modeling](motivation-behavioral-learning-predict-communication-change.md) — related

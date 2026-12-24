@@ -12,7 +12,7 @@ newest_evidence: 2026
 sources:
   - id: anna-maria-velentza-2026
     resource: "https://doi.org/10.1109/ro-man72286.2026.11714558"
-    title: "Anna-Maria Velentza, Konstantina Nikou, Anne-Gwenn Bosser, Nikolaos Fachantidis. (2026). What Robots Do Matters More Than What They Look Like: Task Context Shapes Trust in Educational HRI. https://www.google.com/search?q=%22What+Robots+Do+Matters+More+Than+What+They+Look+Like%22 [doi:10.1109/ro-man72286.2026.11714558](https://doi.org/10.1109/ro-man72286.2026.11714558)"
+    title: "Anna-Maria Velentza, Konstantina Nikou, Anne-Gwenn Bosser, Nikolaos Fachantidis. (2026). What Robots Do Matters More Than What They Look Like: Task Context Shapes Trust in Educational HRI. [doi:10.1109/ro-man72286.2026.11714558](https://doi.org/10.1109/ro-man72286.2026.11714558)"
     author: Anna-Maria Velentza, Konstantina Nikou, Anne-Gwenn Bosser, Nikolaos Fachantidis
     q: 3
     i: "?"
@@ -33,7 +33,7 @@ sources:
 
 ### Anna-Maria Velentza 2026
 
-Anna-Maria Velentza, Konstantina Nikou, Anne-Gwenn Bosser, Nikolaos Fachantidis. (2026). What Robots Do Matters More Than What They Look Like: Task Context Shapes Trust in Educational HRI. https://www.google.com/search?q=%22What+Robots+Do+Matters+More+Than+What+They+Look+Like%22 [doi:10.1109/ro-man72286.2026.11714558](https://doi.org/10.1109/ro-man72286.2026.11714558)
+Anna-Maria Velentza, Konstantina Nikou, Anne-Gwenn Bosser, Nikolaos Fachantidis. (2026). What Robots Do Matters More Than What They Look Like: Task Context Shapes Trust in Educational HRI. [doi:10.1109/ro-man72286.2026.11714558](https://doi.org/10.1109/ro-man72286.2026.11714558)
 
 `q3 · i?` · `causal · r2`
 
@@ -51,3 +51,4 @@ In the N = 81 within-subjects experiment, participants had hypothesized higher t
 - [Robot appearance showed no meaningful effect on trust: pairwise robot differences did not reach significance after Bonferroni adjustment](robot-appearance-no-meaningful-trust-effect.md) — possibly the same claim (merge candidate)
 - [A conceptual framework paper reports, citing a meta-analysis (Roesler et al., 2021), that anthropomorphism benefits human-robot interaction with effects varying across task contexts and design implementations](anthropomorphism-benefits-vary-by-context.md) — related
 - [People preferred interacting with a humanoid robot over a comparable on-screen agent and showed less socially undesirable behaviour](robot-preferred-over-screen-agent-less-undesirable-behavior.md) — related
+- [With a social communication style, a humanoid virtual teacher was rated higher for learning satisfaction than a cartoon one; with a task-oriented style the two did not differ significantly](humanoid-social-communication-satisfaction-advantage.md) — related

@@ -15,7 +15,7 @@ sources:
     title: "Jun Li, Robert Bray, Sébastien Martin, Nils Van den Steen, Andrew Wu, et al. (2026). Instructor-designed AI improves learning in a randomized trial across 19 universities. arXiv preprint. [doi:10.48550/arXiv.2611.19099](https://doi.org/10.48550/arXiv.2611.19099)"
     author: Jun Li, Robert Bray, Sébastien Martin, Nils Van den Steen, Andrew Wu, et al
     q: 4
-    i: "?"
+    i: 0
     kind: causal
     rigour: 2
 ---
@@ -23,11 +23,11 @@ sources:
 # Instructor-designed AI showed no statistically significant effect on student satisfaction measured by course evaluations
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r2` · `q4`
+> **Evidence** · 1 study · causal `r2` · `q4` · `i0` negligible
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q4 i?` Satisfaction effect estimates were −0.11 SD (student level) and −0.10 SD (class level), both non-significant. [→ Jun Li 2026](#jun-li-2026)
+`q4 i0` Satisfaction effect estimates were −0.11 SD (student level) and −0.10 SD (class level), both non-significant. [→ Jun Li 2026](#jun-li-2026)
 
 ## Evidence
 
@@ -35,9 +35,9 @@ sources:
 
 Jun Li, Robert Bray, Sébastien Martin, Nils Van den Steen, Andrew Wu, et al. (2026). Instructor-designed AI improves learning in a randomized trial across 19 universities. arXiv preprint. [doi:10.48550/arXiv.2611.19099](https://doi.org/10.48550/arXiv.2611.19099)
 
-`q4 · i?` · `causal · r2`
+`q4 · i0` · `causal · r2`
 
-Same RCT using numerical approval scores of course or instructor from institutions' end-of-term evaluations, standardized at the class level and analyzed with the pre-registered difference-in-differences design. No effect size printed for this null result; equivalence was not tested.
+Same RCT using numerical approval scores of course or instructor from institutions' end-of-term evaluations, standardized at the class level and analyzed with the pre-registered difference-in-differences design. The printed estimates are −0.11 SD (student level) and −0.10 SD (class level); equivalence was not tested.
 
 > "The satisfaction effect estimates are −0.11 SD at the student level (SE=0.10; P=0.29; 95% CI=[−0.31, 0.10]) and −0.10 SD at the class level (SE=0.09; P=0.30; 95% CI=[−0.29, 0.10])."
 

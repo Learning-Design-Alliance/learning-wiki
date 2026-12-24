@@ -65,5 +65,4 @@ The same measurement for the German philosophy lecture: explanations generated f
 
 ## Related Claims
 - [Pre-producing LLM explanations enables significant caching and a negligible operational carbon footprint](preproduced-explanations-caching-carbon-reduction.md) — related
-- The review reports that training a single deep learning model may have a carbon footprint comparable to several automobiles over their lifespan — related
 - [Interacting with an eco-feedback LLM interface surfaces gaps in students' understanding of digital sustainability and supports learning about the environmental impact of everyday LLM use](eco-feedback-interface-supports-sustainability-learning.md) — related

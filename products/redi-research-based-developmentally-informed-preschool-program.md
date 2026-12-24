@@ -37,7 +37,6 @@ A preschool intervention developed by researchers that combines the Preschool PA
 - **REDI (Research-based, Developmentally-Informed) Head Start enrichment program**: REDI is a comprehensive Head Start enrichment program integrating evidence-based curricula in language/emergent literacy and social-emotional domains. It includes "dialogic reading, phonological awareness training, and systematic support for letter knowledge acquisition" plus the Preschool PATHS curriculum, delivered by Head Start teachers with manuals, materials, three-day training, and weekly mentoring of about three hours per classroom. Teachers reported high implementation rates, e.g. 6.08 of 7 weekly dialogic reading activities. (Bierman Karen L. et al. (2014))
 
 ### Claims
-- REDI effects largely fade by end of kindergarten, with significant positive effects only on TOWRE Phonetic Decoding Efficiency [-W] — (also cited [~M])
 - [The REDI preschool SEL enrichment reduced high school behavior problems (d = 0.27) and emotional symptoms (d = 0.41) 14 years later in an RCT of Head Start classrooms.](../claims/redi-preschool-sel-reduced-high-school-symptoms.md) [+M]
 - [The REDI intervention improves positive emotional climate in Head Start classrooms.](../claims/redi-improves-positive-emotional-climate.md) [+M]
 - [The REDI intervention improves classroom management, especially proactive-preventive strategies.](../claims/redi-improves-classroom-management.md) [+M]

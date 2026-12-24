@@ -9,6 +9,7 @@ generated:
   at: 2026-12-22
 evidence_strength: moderate
 newest_evidence: 2022
+source_checked: 2026-12-23
 sources:
   - id: kleopatra-mageira-2022
     resource: "https://doi.org/10.3390/app12073239"
@@ -32,7 +33,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · design `r2` · `q2`
-> **Currency** · newest study 2022 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2022 · checked against its sources 2026-12-23 (automated, 2 of 2 entries) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` 91% of participants agreed a student can learn cultural content with a chatbot, 93% found the conversation engaging, 98% found it user-friendly, and 91% found the dialogue simple and understandable. [→ Kleopatra Mageira 2022](#kleopatra-mageira-2022)
@@ -69,5 +70,4 @@ Profile section of the same 44-student questionnaire: only 23% (10 of 44) had pr
 - [Users rate chatbots easy to use with clear, relevant, largely accurate responses, but the intrusive pop-up design is the largest annoyance](chatbot-ux-clear-relevant-popup-annoyance.md) — related
 - [Students rate the AISP chatbot highly usable, with robotic conversational style the most common concern](aisp-cortex-usability-cuq-findings.md) — related
 - [LLM-based chatbots receive significantly higher usability ratings than predefined chatbots in a VR cultural heritage game](llm-chatbot-higher-usability-vr-heritage.md) — related
-- Students rated the chatbot interface highly, with 100% strongly agreeing the on-screen words were easy to read and 85.7% strongly agreeing multimedia improved case presentation — related
 - [Descriptive gains favoured the chatbot group for cultural content but the control group for language learning, aligning with students' more reserved attitudes toward chatbot-based language learning](descriptive-gain-cultural-vs-language-split.md) — related

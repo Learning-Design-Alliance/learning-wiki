@@ -48,5 +48,4 @@ MANOVA over seven assignment scores rated by two experts with checklists, in the
 - [Flipped classroom group scored significantly higher on Satisfaction, Involvement, Task Orientation, and Innovation, but not on Personalization, Student Cohesiveness, or Individualization](flipped-rct-cucei-four-of-seven-subscales.md) — related
 - [MANOVA on the seven CUCEI subscales yielded a significant multivariate effect favoring the flipped classroom (Pillai's Trace = 0.93)](flipped-rct-cucei-manova-omnibus.md) — related
 - [Students taught with identical flipped active-learning instruction show no performance difference between a SCALE-UP–type classroom and a traditional lecture hall](scale-up-classroom-no-performance-advantage.md) — related
-- Baseline academic achievement was homogeneous between the flipped and semi-traditional groups before the experiment — related
 - [Flip teaching in laboratory sessions produces significantly higher laboratory grades than traditional methodology in Physics and Electricity courses.](flipped-lab-teaching-higher-lab-grades.md) — related

@@ -43,7 +43,7 @@ A structured approach guiding learners to interact collaboratively with ChatGPT 
 
 ## Claims
 
-- [Collaborative prompt use mediated the regulated-AI group's advantage over the general-AI group in independent originality](../claims/collaborative-prompts-mediate-independent-originality.md) [+W]
+- [Asking ChatGPT to improve one's own initial ideas mediated the regulated-AI group's advantage over the general-AI group in independent originality](../claims/collaborative-prompts-mediate-independent-originality.md) [+W]
 - [The general-AI group most often dictated ChatGPT to directly generate solutions while the regulated-AI group more frequently collaborated to improve self-generated ideas](../claims/prompt-type-differences-general-vs-regulated.md) [+W]
 - [The regulated 'think first, ChatGPT later' group outperformed both other groups in independent originality on the unassisted task despite no assisted-task advantage](../claims/regulated-ai-outperforms-independent-originality.md) [+W]
 - [The regulated-AI group sustained originality across tasks while both other groups declined from the easier to the more complex task](../claims/regulated-ai-sustains-originality-across-tasks.md) [+W]

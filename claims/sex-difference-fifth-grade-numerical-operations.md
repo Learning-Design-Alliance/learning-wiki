@@ -51,10 +51,10 @@ Multilevel model sex contrasts (Table 3) in the 177-child sample. For word readi
 - [The reading sex difference favoring girls grew over the decade and was driven by very poor performance of boys at the low end](reading-gap-growing-driven-by-low-performing-boys.md) — related
 - [The mathematics sex difference favoring boys is more consistently found among higher-achieving nations, with considerable variability among lower-scoring countries](math-sex-difference-larger-in-higher-achieving-nations.md) — related
 - [Boys scored significantly higher than girls on IQ in the sample (p=.001)](sex-difference-iq-boys-higher-sample.md) — related
-- [SAT scores underpredict the academic performance of high school girls, who average lower scores than boys despite higher grades](sat-underpredicts-girls-performance.md) — related
+- [Testimony at a 1987 congressional hearing argued that the SAT underpredicts girls' academic performance, citing averages 61 points below boys' despite higher grades](sat-underpredicts-girls-performance.md) — related
 - [Boys received more process praise and scored higher in 4th grade math than girls in this sample](gender-differences-process-praise-and-fourth-grade-math.md) — related
 - [Gender effects on growth were small: boys grew more quickly in math in most cohorts, with small intercept differences by grade](gender-small-effects-math-growth-intercepts.md) — related
 - [Low iron stores were associated with worse school performance in girls but not boys, with sex-specific patterns in reading outcomes](iron-stores-school-performance-sex-differences.md) — related
 - [No significant gender difference in math word problem performance was observed after the intervention in either grade](no-gender-difference-posttest-math-word-problems.md) — related
-- No significant interaction effect of numerical ability and gender on mathematics achievement — related
 - [Girls outperform boys in literacy achievement while no gender difference appears in mathematics performance](gender-literacy-advantage-no-math-difference.md) — reports the opposite
+- [No significant gender difference in reading competence after the second schoolyear among Icelandic children](no-gender-gap-icelandic-second-grade-literacy.md) — related

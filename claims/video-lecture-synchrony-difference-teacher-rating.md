@@ -64,5 +64,4 @@ Correlation between teacher likeability ratings (collected once after the semest
 
 
 ## Related Claims
-- Student-to-group synchrony correlates strongly with post-semester teaching-style ratings (r = .61) — related
 - [Teaching style significantly affects both student ratings and brain-to-brain synchrony, with videos and discussions preferred over lectures and reading aloud](teaching-style-affects-brain-synchrony-and-ratings.md) — a broader claim this one bears on

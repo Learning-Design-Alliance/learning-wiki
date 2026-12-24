@@ -46,3 +46,4 @@ Analysis of first-time-seen status exam grades plotted in Figure 3 with a linear
 
 ## Related Claims
 - [A generalized linear model of status-exam performance shows a highly significant effect of the drillset in which the question is seen](glm-significant-drillset-position-effect.md) — related
+- [Capstone Business Plan scores rise with the number of completed Vantage practice tasks among treatment students](vantage-dosage-associated-with-higher-scores.md) — related

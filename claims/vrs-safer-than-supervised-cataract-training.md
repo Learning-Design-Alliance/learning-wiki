@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Virtual reality simulation training is associated with safer cataract surgery outcomes than supervised surgical training on actual patients alone
-description: Virtual reality simulation training is associated with safer cataract surgery outcomes than supervised surgical training on actual patients alone
+title: "Across separate studies, complication rates were lower after virtual reality simulation training than in supervised cataract surgery training on patients"
+description: "Across separate studies, complication rates were lower after virtual reality simulation training than in supervised cataract surgery training on patients"
 id: vrs-safer-than-supervised-cataract-training
 status: review
 generated:
@@ -9,7 +9,6 @@ generated:
   at: 2026-10-31
 evidence_strength: weak
 newest_evidence: 2024
-source_checked: 2026-12-04
 sources:
   - id: dormegny-lea-2024
     resource: "https://doi.org/10.1186/s12909-024-06245-w"
@@ -21,14 +20,14 @@ sources:
     rigour: 2
 ---
 
-# Virtual reality simulation training is associated with safer cataract surgery outcomes than supervised surgical training on actual patients alone
+# Across separate studies, complication rates were lower after virtual reality simulation training than in supervised cataract surgery training on patients
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · review `r2` · `q2`
-> **Currency** · newest study 2024 · checked against its sources 2026-12-04 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2024 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Across the reviewed studies, virtual reality simulation training was associated with lower intraoperative complication rates than supervised surgical training on actual patients. [→ Dormegny Lea 2024](#dormegny-lea-2024)
+`q2 i?` The median posterior capsular rupture rate was 2.6% in virtual reality simulation studies and 8% in supervised surgery studies; these are separate sets of studies, and the supervised ones had no comparison group. [→ Dormegny Lea 2024](#dormegny-lea-2024)
 
 ## Evidence
 
@@ -38,7 +37,7 @@ Dormegny Lea, Lansingh Van Charles, Lejay Anne, Chakfe Nabil, Yaici Rémi, Sauer
 
 `q2 · i?` · `review · r2`
 
-Scoping review synthesis comparing supervised surgery studies with VRS studies. The review reports complication rates were relatively high compared to VRS studies, with a "median PCR rate of 8% vs. 2.6%". No pooled effect size was computed.
+Scoping review synthesis comparing supervised surgery studies with VRS studies. The review reports complication rates were relatively high compared to VRS studies, with a "median PCR rate of 8% vs. 2.6%". The supervised surgery studies were non-comparative observational studies (one a case report), mostly in low- and middle-income settings, so the gap may reflect setting. No pooled effect size was computed.
 
 > "The supervised surgery studies reported intensive cataract surgery training with high number of surgeries performed by the trainees. Intra- and post-operative complications were frequently reported (75%): complication rates were relatively high compared to VRS studies (median PCR rate of 8% vs. 2.6%, respectively)"
 

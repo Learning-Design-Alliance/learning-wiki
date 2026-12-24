@@ -45,8 +45,7 @@ Post-intervention Mann-Whitney U comparison of the LD-i and TD groups in the qua
 
 
 ## Related Claims
-- At pre-intervention, the two LD groups did not differ from each other, but children with LD scored significantly below TD peers in all performed tasks — related
 - [The LD-i group improved to a greater extent than the LD-w group in all tasks, while TD group scores remained very similar over the four weeks](ldi-greater-gains-than-waiting-control-td-stable.md) — related
-- At pre-intervention, the LD-i group scored significantly lower than the TD group on the Digits and Letters and Numbers subtests — related
 - [The intervention group (LD-i) scored higher than the waiting control group (LD-w) after the intervention, with statistically significant differences in pseudoword dictation and lexical stress awareness](game-based-writing-intervention-outperformed-waiting-control.md) — related
 - [Students with a learning disability started about one standard deviation lower in reading comprehension and did not catch up to typically developing peers by fourth grade, which the authors interpret as a developmental deficit](ld-reading-comprehension-developmental-deficit.md) — reports the opposite
+- [Balance and total scores of DCD intervention children are reported as comparable to typically developing peers after the program, although the results table marks them as significantly different](dcd-intervention-balance-total-reached-td-levels.md) — related

@@ -52,3 +52,4 @@ Cross-sectional quasi-experimental controlled comparison of 20 MR-group and 16 V
 - [VR sickness symptoms at a 'significant' level (SSQ total score 11.43) occur after VR/MR paramedic team training](vr-sickness-significant-ssq-paramedic-training.md) — related
 - [Superiority of MR over VR for paramedic team training could not be shown by this study](mr-superiority-not-shown-over-vr.md) — related
 - [Amotivation is significantly lower in the MR group with haptic manikin than in the VR group, with no other significant group differences](mr-group-lower-amotivation-than-vr-group.md) — related
+- [High school students' spatial sense of presence was significantly higher than that of college, undergraduate, and master's/doctoral students (F=6.767), while the other four presence dimensions showed no significant between-group differences](spatial-presence-high-school-significantly-higher.md) — related

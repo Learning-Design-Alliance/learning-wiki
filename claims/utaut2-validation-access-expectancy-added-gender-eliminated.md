@@ -66,5 +66,4 @@ The study's UTAUT2 modification: access expectancy was added because coding inst
 
 ## Related Claims
 - [VR simulation's capacity to facilitate distance learning and expand access to education was a significant driver of use behavior](vr-distance-learning-expands-access.md) — related
-- The most frequently coded strengths of VR in Türkiye are effectiveness (f=9) and motivation (f=6), while weaknesses (cost, isolation, online safety, access, technology gap, security) each appear only once — related
-- [Interview-based thematic analysis supports high user acceptance of WETA across all four core UTAUT constructs, led by performance expectancy](weta-utaut-user-acceptance-performance-expectancy-dominant.md) — related
+- [In interviews, six WETA students spoke most often about its usefulness for their writing, and less often about ease of use, peer and teacher support, and technical conditions](weta-utaut-user-acceptance-performance-expectancy-dominant.md) — related

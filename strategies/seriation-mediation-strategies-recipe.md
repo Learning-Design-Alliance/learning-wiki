@@ -45,7 +45,7 @@ The article's mediation recipe teaches children to order multi-dimensional sets 
 ## Claims
 
 - [Mediated seriation teaching within computerized dynamic assessment improves seriation performance more than unmediated practice in kindergarten and Grade 1 children](../claims/mediation-cda-improves-seriation-kindergarten-grade1.md) [+W]
-- [Mediation gains transfer to seriation items with novel, unmediated dimensions (Cylinders and Cones problems)](../claims/mediation-transfers-to-novel-dimension-items.md) [+W]
+- [Mediation gains extend to seriation items whose dimensions were not introduced in the preliminary stage (Cylinders and Cones problems)](../claims/mediation-transfers-to-novel-dimension-items.md) [+W]
 - [Seriation accuracy is highest for quantity, and mediation modifies size and darkness dimensions more than quantity](../claims/seriation-dimension-differential-modifiability.md) [+W]
 - [Mediated seriation intervention transfers to math readiness more than unmediated practice](../claims/seriation-intervention-transfers-to-math-readiness.md) [+W]
 - [Seriational modifiability predicts post-teaching math readiness beyond prior math scores and demographics](../claims/seriational-modifiability-predicts-math-modifiability.md) [+W]

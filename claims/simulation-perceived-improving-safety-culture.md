@@ -54,9 +54,7 @@ Self-reported survey of 81 respondents (65% response rate) among 125 simulation 
 - [Simulation-based handoff training with a structured communication tool enhanced nurse anesthesia students' perceived confidence in team communication and patient safety interventions.](sim-handoff-training-increased-perceived-team-communication-safety-confidence.md) — related
 - [Participants rate in-situ bronchoscopy simulation training positively on relevance, safety, realism, and perceived team competence gains](positive-reaction-to-in-situ-bronchoscopy-simulation.md) — related
 - [Nearly all simulation participants agreed they could provide ALS more confidently in their future careers, and rated the training 4.88 of 5](high-satisfaction-confidence-after-als-simulation.md) — related
-- Trainees rate the simulation experience highly and overwhelmingly agree simulation training is essential in cardiovascular fellowship — related
 - [A brief in-situ simulation intervention mitigated an MRSA outbreak in a newly renovated NICU and improved hand hygiene compliance](in-situ-simulation-mrsa-outbreak-nicu.md) — related
 - [Frontline nursing home staff rate in situ fall simulation training highly, with 98.5% rating the simulation good or very good](nursing-home-staff-rate-fall-simulation-highly.md) — related
 - [Participants rated the training highly relevant and reported clear objectives and applicability to practice](training-rated-relevant-and-applicable.md) — related
 - [More than 90% of participating second-year medical students endorsed each objective on the post-simulation Likert survey](pidd-simulation-likert-90-percent-endorsement.md) — related
-- Participants and program directors perceive strong educational value in the one-day bronchoscopy course — related

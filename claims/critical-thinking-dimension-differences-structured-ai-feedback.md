@@ -49,7 +49,13 @@ Secondary matched-pair regression analyses of the five WGCTA-framework dimension
 - [Critical Thinking](../learner-variables/critical-thinking.md) — outcome: measured as an outcome of the instruction studied
 
 ## Related Claims
-- [Debating via Zoom improved secondary students' critical thinking, with the experimental group outperforming the control group in all tested dimensions after the intervention](dvz-improves-critical-thinking-post-test.md) — related
+- [After debating via Zoom, secondary students outscored non-randomised comparison classes on every tested critical thinking dimension](dvz-improves-critical-thinking-post-test.md) — related
 - [The training program improved four of five critical thinking subtests (identifying assumptions, interpretation, discussion, deduction) but not the conclusion subtest](subtest-gains-except-conclusion.md) — related
 - [Mind mapping produced no significant changes in critical thinking as measured by HSRT total scores and subscores](mind-mapping-no-hsrt-critical-thinking-change.md) — related
 - [Undergraduate data science students receiving structured AI feedback showed higher post-test critical thinking than matched controls receiving instructor feedback (adjusted difference 5.64 points)](structured-ai-feedback-higher-critical-thinking-psm.md) — a broader claim this one bears on
+- [Secondary students in Lima who took the ten-session PIBIAC chatbot programme scored higher on evaluation of arguments than a non-randomised comparison class](pibiac-significant-argument-evaluation-improvement.md) — related
+- [Secondary students in Lima who took the ten-session PIBIAC chatbot programme scored higher on recognising assumptions than a non-randomised comparison class](pibiac-significant-assumption-improvement.md) — related
+- [Secondary students in Lima who took the ten-session PIBIAC chatbot programme scored higher on deduction than a non-randomised comparison class](pibiac-significant-deduction-improvement.md) — related
+- [Secondary students in Lima who took the ten-session PIBIAC chatbot programme scored higher on the inference part of a critical thinking test than a non-randomised comparison class](pibiac-significant-inference-improvement.md) — related
+- [Secondary students in Lima who took the ten-session PIBIAC chatbot programme scored higher on interpretation than a non-randomised comparison class](pibiac-significant-interpretation-improvement.md) — related
+- [Secondary students in Lima who took the ten-session PIBIAC chatbot programme scored higher on a critical thinking test than a non-randomised comparison class](pibiac-significant-overall-critical-thinking-gain.md) — related

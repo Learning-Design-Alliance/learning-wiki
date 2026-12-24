@@ -41,8 +41,8 @@ Two cooperative learning routines the article implemented across fifteen 90-minu
 
 ## Claims
 
-- [Cooperative learning produced statistically significant pre-to-post gains in overall creative writing in 6th graders, whereas traditional lecture did not](../claims/cooperative-learning-gains-creative-writing-grade6.md) [+W]
-- [Cooperative learning significantly increased 6th graders' self-efficacy in Portuguese](../claims/cooperative-learning-raises-portuguese-self-efficacy.md) [+W]
+- [Overall creative writing scores rose significantly from pre-test to post-test in a 6th-grade class taught with cooperative learning, while a lecture-taught class showed no significant change](../claims/cooperative-learning-gains-creative-writing-grade6.md) [+W]
+- [6th graders' self-reported self-efficacy in Portuguese rose significantly from pre-test to post-test in a class taught creative writing with cooperative learning](../claims/cooperative-learning-raises-portuguese-self-efficacy.md) [+W]
 - [Among students in the cooperative-learning experimental group, creative writing dimension scores rose from pre-test to post-test in fluency, originality, textual organization and expressive resources, but not in elaboration or flexibility](../claims/creative-writing-dimension-gains-cooperative-learning.md) [+W]
 
 ## Related Strategies

@@ -68,4 +68,4 @@ Same mediation analysis; the direct path was not significant: "a direct effect o
 
 ## Related Claims
 - [Essay Length Correlates Mtc Arguments Integration](essay-length-correlates-mtc-arguments-integration.md)
-- [Explicit instruction through video-modelling affected socio-scientific content learning indirectly, through learning of argument–counterargument integration processes](explicit-instruction-indirect-effect-via-integration.md) — related
+- [Explicit instruction through video-modelling without a guide, compared with no instructional aids, was linked to greater socio-scientific content learning only indirectly, through gains in argument–counterargument integration](explicit-instruction-indirect-effect-via-integration.md) — related

@@ -45,5 +45,4 @@ The same end-of-semester questionnaire (Q2, n = 51) reported ease of use at "M =
 
 
 ## Related Claims
-- Students in a large statics lecture rated the individual exercise assignments positively, with perceived usefulness and usability above the scale mean — related
 - [Mobile AR for anatomy education received a mean System Usability Scale score of 58.25 (SD ±15.41), below the average threshold of 68 and translating to a 'D' grade](mobile-ar-anatomy-sus-58-25-d-grade.md) — related

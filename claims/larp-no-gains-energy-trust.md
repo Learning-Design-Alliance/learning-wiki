@@ -65,4 +65,4 @@ Table 7 repeated-measures ANOVA row for Trust: all effects non-significant, with
 
 ## Related Claims
 - [Larp Improved Six Sec Subdimensions](larp-improved-six-sec-subdimensions.md)
-- [An 8-week educational LARP program produced significant pre-post gains in all three primary social–emotional competence dimensions for Chinese college students, with significant group×time interactions](larp-significant-gains-three-sec-dimensions.md) — related
+- [Chinese college students in an 8-week educational LARP program gained significantly on all three self-rated social–emotional competence dimensions, with significant group×time interactions against an inactive control group](larp-significant-gains-three-sec-dimensions.md) — related

@@ -80,7 +80,7 @@ Post-test independent-samples t-test on the encapsulation concept in the quasi-e
 > "Concerning the concept of “encapsulation,” statistically significant differences were also found between the mean scores of the control and experimental groups in the post-measurement in favor of the experimental group, with a t-value of 21.336, significant at the 0.05 level."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Printed statistics cannot be right: achievement t values are about twice what the means and SDs give (total 30.82 SD 5.76 vs 11.38 SD 3.94, n = 30 each, gives t of about 15, printed 32.2), engagement t values are far too small (skills gives about 31, printed 3.1), and the engagement total (33.64) is less than the sum of its factors (87.3).
 
 ## Related Claims
 - [GMCLMS students reported significantly higher post-test engagement than Moodle controls across the engagement factors](gmclms-engagement-factors-post-test-higher.md) — related

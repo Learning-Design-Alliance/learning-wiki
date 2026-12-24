@@ -56,4 +56,4 @@ Results-section behavioral measure from the debridement animal experiment class:
 - [The feedback group takes significantly longer total operative time than the control group](feedback-group-longer-operative-time.md) — related
 - [Safety engineering students taught with the virtual simulation platform scored significantly higher on the post-test than students taught by traditional teaching](virtual-simulation-platform-higher-post-test-scores.md) — related
 - [Blended BOPPPS–SPOC training produced significantly shorter operation time than traditional teaching in simulated skills assessment](blended-boppps-spoc-shorter-operation-time.md) — related
-- [AI-based learning produced higher assessment scores than traditional-resource-based learning among undergraduate medical students](ai-based-learning-higher-scores-than-traditional-resources.md) — related
+- [Medical students scored higher on short assessments after preparing with AI tools than after preparing with traditional resources (68.70% vs 62.84%)](ai-based-learning-higher-scores-than-traditional-resources.md) — related

@@ -53,3 +53,4 @@ Thematic analysis of stakeholder interviews. Graduates reported policy awareness
 - [Professionalism, ethics, and role identity are identified as core attributes of a prepared dental hygienist](professionalism-ethics-role-identity-preparedness.md) — related
 - [Students, recent graduates, and educators emphasize different aspects of preparedness, with graduates highlighting a theory–practice gap](stakeholder-groups-differ-in-preparedness-emphasis.md) — related
 - [Stakeholders view application of scientific knowledge to clinical care as a core attribute of prepared dental hygiene graduates](scientific-knowledge-application-core-preparedness-attribute.md) — related
+- [Dental educators' assessment beliefs are centered on patient safety and graduate readiness for independent practice](dental-educator-assessment-beliefs-centered-on-patient-safety.md) — related

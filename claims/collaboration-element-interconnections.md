@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Three interconnection patterns among primary elements: goal–communication reciprocity, role clarity as foundation, and mutual respect mediating structural elements"
-description: "Three interconnection patterns among primary elements: goal–communication reciprocity, role clarity as foundation, and mutual respect mediating structural elements"
+title: "Three interconnection patterns among collaboration elements: goal–communication reciprocity, role clarity as foundation, and mutual respect mediating structural elements"
+description: "Three interconnection patterns among collaboration elements: goal–communication reciprocity, role clarity as foundation, and mutual respect mediating structural elements"
 id: collaboration-element-interconnections
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 2
 ---
 
-# Three interconnection patterns among primary elements: goal–communication reciprocity, role clarity as foundation, and mutual respect mediating structural elements
+# Three interconnection patterns among collaboration elements: goal–communication reciprocity, role clarity as foundation, and mutual respect mediating structural elements
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · qualitative `r2` · `q2`

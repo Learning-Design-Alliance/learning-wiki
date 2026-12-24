@@ -46,5 +46,4 @@ Pearson correlation analysis (N = 123) of anxiety scores against basic nursing s
 
 ## Related Claims
 - [Fine motor hand-function subtests correlate positively, though weakly, with specific basic nursing skills (nasogastric drug administration, blood collection, sterile glove wearing, subcutaneous injection) in first-year nursing students](hand-function-correlates-specific-nursing-skills-first-year.md) — related
-- No significant correlation was found between hand function and anxiety levels in first-year nursing students — related
 - [Trait anxiety is only weakly associated with final national ranking in a high-stakes medical examination.](trait-anxiety-weakly-associated-with-ranking.md) — related

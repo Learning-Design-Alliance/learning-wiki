@@ -14,7 +14,7 @@ grain_size: course
 # Iterative Feedback and Revision Cycles
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 30 claims (14 for, 15 mixed, 1 against) · 28 studies (11 design, 9 causal, 5 qualitative, 2 review, 1 associational), `q1`–`q3` · 1 of 28 report an effect size · 29 claims rest on one study
+> **Evidence** · 29 claims (14 for, 14 mixed, 1 against) · 27 studies (10 design, 9 causal, 5 qualitative, 2 review, 1 associational), `q1`–`q3` · 1 of 27 report an effect size · 28 claims rest on one study
 
 ## Description and scope
 
@@ -111,10 +111,9 @@ Claims that bear on this pattern and that the model above does not yet use. Each
 - [Iterative revision of EPAs based on feedback was undertaken in two included studies.](../claims/iterative-revision-of-epas-from-feedback.md) [~M]
 - [Feedback quality rubric criteria showed significant pre-test-to-post-test gains across models after a single judge-guided regeneration step, with self-regulated next steps showing the largest gain, in one single-group pre-post study.](../claims/judge-guided-regeneration-improves-feedback-quality.md) [~M]
 - [AI-supported design iteration consists of generation, selection, evaluation, and revision rather than one-off generation](../claims/ai-iteration-generation-selection-evaluation-revision.md) [~M]
-- [Iterative refinement across ten academic cycles targeted scenario fidelity, debriefing structure, and CR alignment, without an evaluation of outcomes](../claims/iterative-refinement-ten-academic-cycles.md) [~M]
 - [Pilot testing led to two design revisions: adding a post-RCDP debriefing and reordering cases to expose pulseless-patient treatment earlier](../claims/rcdp-acls-pilot-design-revisions.md) [~W]
 - [Nearly all interviewed instructors described student engagement in at least one of four types of iteration, with apparatus revisions the most commonly described](../claims/instructors-describe-four-iteration-types-engagement.md) [+M]
-- [Refinement cycles show course activities effective at addressing knowledge revision, organization, and epistemological challenges at a local level](../claims/refinement-cycles-local-effectiveness-quantum-course.md) [~M]
+- [The authors report that cycles of refinement made a set of activities in a secondary-school quantum course effective at a local level, with no comparison group described](../claims/refinement-cycles-local-effectiveness-quantum-course.md) [~M]
 - [First-year students' weekly reflections focused most on organization, collaboration, and persistence](../claims/reflections-focus-organization-collaboration-persistence.md) [~M]
 
 ## Related Patterns

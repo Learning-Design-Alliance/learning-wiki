@@ -54,3 +54,4 @@ Randomized controlled trial of 86 second-year dental technology students (n = 43
 - [Immersive technologies such as virtual reality should reinforce, not substitute, the original educational action](vr-reinforcement-not-substitute.md) — related
 - [Pre-laboratory virtual simulation training raises medical students' pathogenic cocci test scores overall in a randomized controlled trial](virtual-simulation-raises-microbiology-lab-test-scores-rct.md) — related
 - [Structured education with hands-on practice outperformed no training and theory-only instruction](hands-on-pocus-practice-beats-theory-only.md) — related
+- [Pharmacy students who score higher on a virtual simulation test also score higher in the following hands-on laboratory assessments](virtual-simulation-test-score-predicts-hands-on-lab-performance.md) — related

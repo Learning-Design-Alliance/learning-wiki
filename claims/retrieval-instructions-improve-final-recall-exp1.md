@@ -15,7 +15,7 @@ sources:
     title: "Ariel, R., & Karpicke, J. D. (2018). Improving Self-Regulated Learning With a Retrieval Practice Intervention. Journal of Experimental Psychology: Applied. https://doi.org/10.1037/xap0000133"
     author: "Ariel, R., & Karpicke, J. D."
     q: 3
-    i: 2
+    i: 3
     kind: causal
     rigour: 2
 ---
@@ -23,11 +23,11 @@ sources:
 # Retrieval practice instructions improved final recall of translations in Experiment 1
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r2` · `q3` · `i2` medium
+> **Evidence** · 1 study · causal `r2` · `q3` · `i3` large
 > **Currency** · newest study 2018 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i2` Purdue undergraduates who received retrieval practice instructions recalled more translations on a delayed criterial test than a neutral-instruction control group. [→ Ariel 2018](#ariel-2018)
+`q3 i3` Purdue undergraduates who received retrieval practice instructions recalled more translations on a delayed criterial test than a neutral-instruction control group. [→ Ariel 2018](#ariel-2018)
 
 ## Evidence
 
@@ -35,13 +35,14 @@ sources:
 
 Ariel, R., & Karpicke, J. D. (2018). Improving Self-Regulated Learning With a Retrieval Practice Intervention. Journal of Experimental Psychology: Applied. https://doi.org/10.1037/xap0000133
 
-`q3 · i2` · `causal · r2`
+`q3 · i3` · `causal · r2`
 
 Randomized experiment with 60 undergraduates assigned to retrieval practice instructions or control, learning 20 Lithuanian–English translations with self-regulated practice before a delayed final test. The instructed group recalled more (M = .87 vs .64), "t(58) = 3.36, p < .001, d = 0.88".
 
 > "The retrieval practice instructions group recalled more translations (M = .87, SE = .03) than did the control group (M = .64, SE = .06) on the delayed criterial test, t(58) = 3.36, p < .001, d = 0.88"
 
 ## Discussion
+Problems in the article itself, found on checking this page against it: Experiment 2 cumulative recall contradicts itself: the text says the instructed group recalled more unique items during learning (significant in the transfer session, d = 0.61), but Table 2 prints lower final values for it than for control (.73 vs .81; .92 vs .94).
 
 ## Learner Variables
 - [Long-Term Memory](../learner-variables/long-term-memory.md) — outcome: instruction changes it

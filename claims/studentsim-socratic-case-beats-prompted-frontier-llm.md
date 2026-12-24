@@ -1,7 +1,7 @@
 ---
 type: claim
-title: A 4B per-student simulator solves a held-out Socratic-guidance chess case where prompted GPT-5.4 fails, indicating multi-turn training adds guidance-following capability beyond hint copying
-description: A 4B per-student simulator solves a held-out Socratic-guidance chess case where prompted GPT-5.4 fails, indicating multi-turn training adds guidance-following capability beyond hint copying
+title: "In one held-out chess position, a 4B per-student simulator followed Socratic guidance to the best move where prompted GPT-5.4 did not, a single case its authors read as evidence for multi-turn training"
+description: "In one held-out chess position, a 4B per-student simulator followed Socratic guidance to the best move where prompted GPT-5.4 did not, a single case its authors read as evidence for multi-turn training"
 id: studentsim-socratic-case-beats-prompted-frontier-llm
 status: review
 generated:
@@ -21,7 +21,7 @@ sources:
     rigour: 2
 ---
 
-# A 4B per-student simulator solves a held-out Socratic-guidance chess case where prompted GPT-5.4 fails, indicating multi-turn training adds guidance-following capability beyond hint copying
+# In one held-out chess position, a 4B per-student simulator followed Socratic guidance to the best move where prompted GPT-5.4 did not, a single case its authors read as evidence for multi-turn training
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2`

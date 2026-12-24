@@ -40,14 +40,14 @@ Related-samples t-test comparing post and follow-up measurements on the experime
 > "The t-test results in Table 5 show that there is no statistically significant difference at the level (0.05) between the average scores of the experimental group members on the self-achievement questionnaire in the two post-measurements and follow- up measurement two weeks after the end of the training program"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The printed effect (t = 55.304, eta squared 0.9795, d = 13.62 in Table 4 but 13.82 in the text) is implausible for a questionnaire, and the post-test mean differs between tables (121.76 and 121.67).
 
 ## Related Claims
-- [Within the experimental group, self-achievement rose significantly from pre- to post-measurement under Camtasia-supported flipped learning](experimental-group-pre-post-self-achievement-gain.md) — related
+- [Within the experimental group, self-rated self-learning achievement rose from pre- to post-measurement under Camtasia-supported flipped learning](experimental-group-pre-post-self-achievement-gain.md) — related
 - [Within the experimental group, scores rose significantly from baseline to week 4 and week 8, with no significant change between week 4 and week 8; the comparison group showed no significant changes over time](snpcohs-within-group-gains-sustained-to-week8.md) — related
 - [Within the experimental group, self-efficacy rose significantly from pretest to posttest and follow-up, with no significant drop from posttest to follow-up](experimental-group-within-group-self-efficacy-gain.md) — related
 - [ICU nurses' MDRO infection control knowledge scores rose from baseline to 2 weeks and remained elevated at 3 months in a one-group pre-post study of repeated education](repeated-education-increased-mdro-knowledge-icu-nurses.md) — related
 - [Knowledge and self-efficacy scores remained stable, while attitude scores slightly decreased from post-test to two-month follow-up among medical interns in one uncontrolled pre-post study](knowledge-self-efficacy-attitude-retention.md) — related
 - [Gains were maintained at the three-week follow-up, with the experimental group higher than the control group on all criteria, though some effect sizes decreased slightly](ds-followup-maintenance-partial-decline.md) — related
 - [Zlotos study found confidence gains at post-test and 6-month follow-up, with knowledge peaking immediately then declining but staying above pretest](zlotos-confidence-knowledge-trajectory.md) — related
-- [Within the treatment group, perceived stress dropped significantly from pre-test to post-test, with no significant further change from post-test to follow-up](ree-within-group-stress-change-sustained.md) — related
+- [Gains from the basic skills program on quantitative reasoning and mathematical performance are maintained five weeks after the final session](basic-skills-program-gains-maintained-five-week-follow-up.md) — related

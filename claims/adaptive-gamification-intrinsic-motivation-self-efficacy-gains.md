@@ -61,7 +61,7 @@ Descriptive MSLQ intrinsic-motivation subscale means (1–5 scale) from the same
 > "The experimental group’s mean climbed from M = 3.1 ( S D = 0.5 ) to M = 4.0 ( S D = 0.4 ) , whereas the control group’s mean rose from M = 3.1 ( S D = 0.6 ) to M = 3.5 ( S D = 0.6 )"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Printed statistics do not agree: 185 ± 40 vs. 145 ± 30 minutes with 125 per group gives t of about 8.9, not 6.02; a rise from 62.3 (SD 7.1) to 84.5 (SD 6.5) is about three SDs, not d = 1.23; post-test means are given as 84.5/78.8 and later as 85.2/78.5.
 
 ## Related Claims
 - [Positive feedback produces higher self-efficacy for learning and performance than negative feedback.](positive-feedback-higher-self-efficacy.md) — related
@@ -70,3 +70,5 @@ Descriptive MSLQ intrinsic-motivation subscale means (1–5 scale) from the same
 - [After the Student Success Course, test anxiety significantly decreased while intrinsic goal orientation and self-efficacy significantly increased, but task value and control beliefs did not improve](ssc-motivation-changes-test-anxiety-self-efficacy.md) — related
 - [Attentive-group participants reported higher motivation than non-attentive participants on the MSLQ subscales of intrinsic goal orientation, self-efficacy, and task value](attentive-group-higher-motivation-mslq.md) — related
 - [In an eight-week PSAU pilot, the adaptive gamified group outperformed the control group on post-test scores](adaptive-gamified-posttest-gains-psau.md) — related
+- [Motivation change was specific to the intervention condition: the experimental group rose from pre- to post-test (d = 1.87) while the control group remained stable (d = −0.01)](motivation-gain-specific-to-intervention-condition.md) — related
+- [Experimental groups reported higher intrinsic goal orientation, task value, self-efficacy, cognitive strategy use, and self-regulation than the control group, with causality unwarranted](mslq-higher-in-experimental-groups-correlational.md) — related

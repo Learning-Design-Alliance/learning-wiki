@@ -1,7 +1,7 @@
 ---
 type: claim
-title: The flipped classroom model produced significantly higher post-test attitudes toward science (ATSI total) and perceptions of the science teacher than the control group
-description: The flipped classroom model produced significantly higher post-test attitudes toward science (ATSI total) and perceptions of the science teacher than the control group
+title: "Pre-service teachers in the flipped classroom class reported more positive attitudes toward science (ATSI total) and toward the science teacher at post-test than the control class"
+description: "Pre-service teachers in the flipped classroom class reported more positive attitudes toward science (ATSI total) and toward the science teacher at post-test than the control class"
 id: fcm-atsi-science-teacher-perception-improvement
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 1
 ---
 
-# The flipped classroom model produced significantly higher post-test attitudes toward science (ATSI total) and perceptions of the science teacher than the control group
+# Pre-service teachers in the flipped classroom class reported more positive attitudes toward science (ATSI total) and toward the science teacher at post-test than the control class
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
@@ -42,10 +42,10 @@ Post-test Mann–Whitney comparison of the experimental and control groups on th
 > "A statistically significant difference was identified between the experimental and control groups in the ATSI total score and in the Science Teacher scale, in favor of the experimental group [U(37) = 97.5, p = 0.012; U(37) = 82.0, p = 0.003]."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Printed Mann-Whitney results cannot be right with n = 17 and 22: the pre-test U = 388 exceeds the maximum possible U (374), and U = 145 for the achievement post-test gives p of about .23, not < 0.001 (the means, 144.5 vs 93.5, do differ widely). PSTE U = 127 gives a two-sided p of about .09; the printed 0.044 matches a one-sided test.
 
 ## Related Claims
 - [The FCM group scored significantly higher than the control group on the general science academic achievement test at post-test](fcm-academic-achievement-improvement-psts.md) — related
 - [No post-test differences between the FCM and control groups in anxiety toward science, enjoyment of science, or science in society subscales](fcm-atsi-remaining-subscales-no-difference.md) — reports the opposite
-- [The flipped classroom model produced significantly higher post-test personal science teaching efficacy (PSTE) and STEBI-B total scores than the control group](fcm-pste-self-efficacy-increase-psts.md) — related
+- [Pre-service teachers in the flipped classroom class reported higher post-test personal science teaching efficacy (PSTE) and STEBI-B total scores than the control class](fcm-pste-self-efficacy-increase-psts.md) — related
 - [No significant post-test difference between the FCM and control groups in science teaching outcome expectancy (STOE)](fcm-stoe-no-posttest-difference.md) — related

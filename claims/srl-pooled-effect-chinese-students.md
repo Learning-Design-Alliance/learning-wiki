@@ -41,10 +41,10 @@ Random-effects meta-analysis of 55 cross-sectional and 4 intervention studies fr
 > "When all the empirical studies were pulled together, the eﬀect size of SRL was 0.435. Heterogeneity test found that there was considerable heterogeneity across the independent samples [Q(263) = 3,766.115, p < 0.001, I2 = 93.0%], suggesting the presence of moderators."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The pooled effect is 0.435 in the text but 0.365 with a CI of 0.392–0.401 in Table 2, which excludes its own estimate; the table row is misprinted.
 
 ## Related Claims
-- [Self-regulated learning strategies have a large pooled effect (d = 0.859) on academic achievement across 21 Turkish studies](srl-strategies-large-effect-academic-achievement.md) — related
+- [Self-regulated learning strategies show a large pooled association (d = 0.859) with academic achievement across 21 Turkish studies, 12 of them correlational](srl-strategies-large-effect-academic-achievement.md) — related
 - [Self-efficacy, self-evaluation, and task strategies show the largest effect sizes among SRL strategies for Chinese students, while goal orientation and attribution show small ones](srl-key-strategies-self-efficacy-task-strategies-self-evaluation.md) — a narrower finding that bears on this claim
 - [SRL scaffolds in computer-based learning environments produce a medium, significantly positive effect on academic performance (ES = 0.438)](srl-scaffolds-positive-effect-academic-performance.md) — related
 - [Self Regulated Learning Predicts Achievement](self-regulated-learning-predicts-achievement.md) — related

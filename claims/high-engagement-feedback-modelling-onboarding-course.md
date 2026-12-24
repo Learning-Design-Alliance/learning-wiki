@@ -47,5 +47,4 @@ Course feedback questionnaire (items adapted from the EDUCATOOL toolkit) adminis
 
 ## Related Claims
 - [Students rated the virtual simulation system highly across learning effectiveness, usability, instructional value, and satisfaction (means above 4.2/5; Cronbach's α > 0.80)](vs-irrigation-questionnaire-high-acceptability.md) — related
-- Learners reported high satisfaction, rating the simulation 97% relevant, 97% effective, and 90% high quality — related
 - [Students rated the dermatology e-learning course highly, with 90.9% rating it very good to excellent](elearning-dermatology-high-satisfaction-90-9.md) — related

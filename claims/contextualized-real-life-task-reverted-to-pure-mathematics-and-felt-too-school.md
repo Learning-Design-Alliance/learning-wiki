@@ -64,14 +64,10 @@ Reflection stage of the same narrative inquiry. Both designers "were not very sa
 
 ## Related Claims
 
-- [The closer training content is to authentic clinical scenarios, the smoother its translation into practice](contextualized-teaching-facilitates-transfer.md) — the general claim this finding bears on, with the studies behind it
+- [Specialty nurses and their trainers reported that the closer training content is to authentic clinical scenarios, the smoother its translation into practice](contextualized-teaching-facilitates-transfer.md) — the general claim this finding bears on, with the studies behind it
 
 - [A systematic review argues that concrete materials aid mathematics and science learning when they are explicitly and gradually connected to the abstract symbols they represent](manipulatives-require-connection-to-concept.md) — the general claim this finding bears on, with the studies behind it
-- In one narrative inquiry, boundary crossing collaboration between a mathematics education researcher and an informal educator created a space for a new understanding of mathematics as normal human practice — related
-- Expanding the quilt task into an integrated STEM project was judged by its two designers to give students multiple entry points and to feel fun rather than too school-like — reports the opposite
 - [A geometry-software model of the quilt problem helped an informal educator understand its spatial relations, by her own report](geometry-software-model-helped-informal-educator-understand-spatial-relations.md) — related
-- Narrative inquiry uses research puzzles rather than research problems because it is a searching again rather than a problem with a clear solution — related
 - [Students responded most positively to projects that felt authentic and were organized in a clear sequence with manageable milestones](student-engagement-authenticity-clear-sequence.md) — related
-- Learning-stories research indicates meaningful learning involves felt ownership of knowledge, emotional integration, generativity, real-life context, interaction with others' learning, and transformed self-perceptions — related
 - [Working with mathematical modeling can motivate students and teachers and make statistics content meaningful and concrete](modeling-motivates-and-concretizes-statistics-content.md) — related
 - [Pupils perceive newspaper story problems as authentic, avoiding merely external contexts](pupils-perceive-nsp-authentic.md) — related

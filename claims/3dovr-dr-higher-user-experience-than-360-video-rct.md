@@ -47,7 +47,5 @@ Randomized controlled trial in which 79 dental hygiene students were assigned to
 
 ## Related Claims
 - [All 22 user-experience questionnaire items showed significantly higher ratings for the 3D object-based VR group than the 360° video group](3dovr-dr-all-22-items-significantly-higher.md) — related
-- The authors state that educational effectiveness of 3DOVR-DR on clinical skills remains untested and requires quantitative assessment — related
-- The largest between-group difference in user experience was observed on the item assessing 3D access — a narrower finding that bears on this claim
 - [VR module matched a textbook on anatomy knowledge at pre-, post- and retention testing while being rated more engaging and motivating (Stepan et al.)](stepan-vr-equal-knowledge-higher-motivation.md) — related
 - [High-immersion VR produced significantly higher enjoyment than video instruction, with a medium effect size](vr-higher-enjoyment-than-video.md) — a broader claim this one bears on

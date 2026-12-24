@@ -51,3 +51,4 @@ Verbalization analysis of dyad conversations using Tropes speech-analysis softwa
 - [Visual-haptic training reduces the frequency of missed targets in collaborative needle insertion](vh-training-reduces-missed-targets.md) — related
 - [With current technology, IVR is a barrier to training sensorimotor skills and non-verbal teamwork skills, while verbal communication goals remain feasible](ivr-limits-sensorimotor-and-nonverbal-teamwork-skills.md) — related
 - [Early adopters use immersive VR simulation primarily to teach cognitive skills, with psychomotor skill teaching limited by haptic technology](vr-simulation-teaches-cognitive-skills-limited-psychomotor.md) — related
+- [Touch (haptic) feedback is reported to support dialogue and collaboration in shared virtual environments, even when partners see different views](haptic-feedback-supports-collaboration-virtual-environments-review.md) — related

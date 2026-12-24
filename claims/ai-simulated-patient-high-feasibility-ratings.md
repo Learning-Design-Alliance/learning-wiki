@@ -49,5 +49,3 @@ Post-exercise questionnaire ratings from 110 medical students who completed the 
 - [Students valued VSP convenience but rated realism and feedback value below human standardized patients](vsp-student-feedback-convenience-high-realism-low.md) — related
 - [Participants report high satisfaction and perceived utility for the MeTra simulator and the new basic course overall](metra-course-high-satisfaction.md) — related
 - [LLM-based standardized virtual patient responses are largely authentic in dental history-taking simulations](llm-virtual-patients-largely-authentic-dialogue.md) — related
-- [Participants rated SOPHIE 2.0 as engaging, easy to use, and clinically relevant in a self-service format](sophie2-high-perceived-usability-and-value.md) — related
-- Students reported high satisfaction with the simulated-patient bad-news training, rating feedback from simulated patients 4.88 ± 0.50 — related

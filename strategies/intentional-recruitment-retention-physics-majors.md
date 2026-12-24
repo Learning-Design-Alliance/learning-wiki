@@ -59,4 +59,4 @@ The article recommends that increasing physics majors, especially women, "would 
 -
 
 ## Key Sources
-- Kyle M. Whitcomb, Danny Doucette, Chandralekha Singh. (2021). Comparing major declaration, attrition, migration, and completion in physics with other STEM disciplines: A sign of inequitable physics culture? https://scholar.google.com
+- Kyle M. Whitcomb, Danny Doucette, Chandralekha Singh. (2021). Comparing major declaration, attrition, migration, and completion in physics with other STEM disciplines: A sign of inequitable physics culture? [doi:10.33423/jhetp.v22i17.5658](https://doi.org/10.33423/jhetp.v22i17.5658)

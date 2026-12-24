@@ -27,7 +27,7 @@ sources:
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i3` SDF differed significantly from DF on both ENA network axes (Cohen's d = 3.51 horizontal; d = 0.76 vertical), with SDF showing stronger Co-opt-Add and Add-Agree connections and DF stronger Repeat-Agree connections. [→ Li 2026](#li-2026)
+`q3 i3` SDF differed significantly from DF on both ENA network axes (Cohen's d = 3.51 horizontal; d = 0.76 vertical), with SDF showing stronger Co-opt-Add and Add-Request connections and DF stronger Repeat-Agree connections. [→ Li 2026](#li-2026)
 
 ## Evidence
 

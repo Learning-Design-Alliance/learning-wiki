@@ -52,7 +52,8 @@ The article discusses the use of spatial audio guides in museums and exhibitions
 - [In Experiment 2, externalization, perceived direction and plausibility of audio-room congruency did not differ significantly between the three audio-location conditions](../claims/exp2-control-variables-null.md) [~W]
 
 ## Related Strategies
-- 
+
+- [Imagination pre-training before an audio-guided virtual-reality lesson](imagination-pretraining-before-audio-guided-ivr-lesson.md)
 
 ## Examples
 -

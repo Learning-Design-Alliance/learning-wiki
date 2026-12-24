@@ -51,4 +51,4 @@ From the CFA measurement model (Figure 1, N = 251): the latent TUT factor correl
 - [Mind-wandering rates across four diverse tasks load onto a single latent factor, reflecting a stable individual difference](tut-single-latent-factor-stable-individual-difference.md) — related
 - [The variance shared between WMC and attention-control tasks, rather than WMC's memory-related variance, drives the WMC–comprehension correlation](wmc-attention-shared-variance-drives-comprehension-link.md) — related
 - [In a prior SART study, mind-wandering rate accounted for about half of WMC's shared variance with task performance](tut-partially-mediates-wmc-sart-performance.md) — related
-- [Digital stress and mental wandering are directly correlated among university students](direct-correlation-digital-stress-mental-wandering.md) — related
+- [Digital stress and self-reported mind wandering were weakly positively correlated among 40 university students selected for high levels of both (r = 0.311)](direct-correlation-digital-stress-mental-wandering.md) — related

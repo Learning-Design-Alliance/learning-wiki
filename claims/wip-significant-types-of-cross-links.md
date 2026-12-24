@@ -42,7 +42,7 @@ Independent-samples t-test on the types-of-cross-links indicator of the CCM scor
 > "However, there was significance in the types of cross-links (t (6) = 2.78, p = 0.03) with a large effect size (η2 = 0.16) for the CCMs in the WIP condition."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Two printed statistics do not agree with the article's own figures: eta squared = 0.16 for types of cross-links does not follow from t(6) = 2.78 (which gives about 0.56), and the epistemic chi-square of 22.85 does not follow from the counts in Figure 1 (which give about 54.7, matching the printed Cramer's V of 0.14). Directions and significance are unaffected.
 
 ## Related Claims
 - [An individual preparation phase before collaborative concept mapping yields significantly more clarification and positioning statements and less non-task talk in the epistemic dimension](wip-more-clarification-positioning-epistemic.md) — related

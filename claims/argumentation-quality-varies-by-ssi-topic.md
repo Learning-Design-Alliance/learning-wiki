@@ -41,7 +41,7 @@ Descriptive coding of argumentation items (items 6, 11, 15, 19 of the A-BCLT) fo
 > "Table 7 shows that the students' argumentation toward acid rain as an SSI had the highest score compared to other SSIs (mean value 1.687 from a maximum score of 2)."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Printed SHOM statistics cannot all be right: Table 2 means rise from 56.843 to 69.656 (12.8 points) but Table 4 gives a paired difference of 2.812 (69.656 is probably a misprint for 59.656); as printed, the post-test means also contradict the between-group p = 0.663; and the within-class d values (2.94 for SHOM, 1.85 for chemical literacy) do not fit the printed t-tests.
 
 ## Learner Variables
 - [Critical Thinking](../learner-variables/critical-thinking.md) — outcome: measured as an outcome of the instruction studied

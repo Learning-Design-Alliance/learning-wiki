@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Endpoint scores after completing both interventions were significantly higher than post-wetlab scores for knowledge, skills and confidence
-description: Endpoint scores after completing both interventions were significantly higher than post-wetlab scores for knowledge, skills and confidence
+title: "Pharmacy students rated their knowledge, skills and confidence higher after completing both a wetlab and a virtual microbiology simulation than students did after the wetlab alone"
+description: "Pharmacy students rated their knowledge, skills and confidence higher after completing both a wetlab and a virtual microbiology simulation than students did after the wetlab alone"
 id: endpoint-combined-interventions-outperform-post-wetlab
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 2
 ---
 
-# Endpoint scores after completing both interventions were significantly higher than post-wetlab scores for knowledge, skills and confidence
+# Pharmacy students rated their knowledge, skills and confidence higher after completing both a wetlab and a virtual microbiology simulation than students did after the wetlab alone
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
 > **Currency** · newest study 2021 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i?` Statistically significant differences were recorded for endpoint scores compared to post-wetlab scores across knowledge, skills and confidence, suggesting completing both activities benefits learning more than either alone. [→ Baumann-Birkbeck L 2021](#baumann-birkbeck-l-2021)
+`q3 i?` Self-rated knowledge, skills and confidence were significantly higher at endpoint than post-wetlab on most topics, which the authors read as completing both activities being more beneficial than either alone; students had also had three more weeks of sessions by then. [→ Baumann-Birkbeck L 2021](#baumann-birkbeck-l-2021)
 
 ## Evidence
 
@@ -45,7 +45,7 @@ Endpoint survey comparison in the randomised crossover study, after students had
 
 
 ## Related Claims
-- [VUMIE™ produced higher multiple-choice knowledge scores than the wetlab, with the highest scores at endpoint](vumie-higher-mcq-post-intervention-scores-endpoint-highest.md) — related
-- [Both VUMIE™ and wetlab interventions produced statistically significant improvements from baseline in knowledge, skills and confidence](vumie-wetlab-significant-gains-from-baseline.md) — related
-- [VUMIE™ produced learning outcomes statistically comparable to the wetlab, with no significant difference between the two interventions](vumie-wetlab-comparable-outcomes-no-significant-difference.md) — related
-- [Overall Gram stain skills improved significantly from baseline after VUMIE™ but not after the wetlab alone](gram-stain-skills-wetlab-nonsignificant-vumie-significant.md) — related
+- [Students scored higher on four multiple-choice knowledge questions after VUMIE™ than after the wetlab, and highest after both, with no significance test reported](vumie-higher-mcq-post-intervention-scores-endpoint-highest.md) — related
+- [Students' self-rated knowledge, skills and confidence were significantly higher after VUMIE™ and after the wetlab than at baseline, except Gram stain skills after the wetlab](vumie-wetlab-significant-gains-from-baseline.md) — related
+- [Students' self-rated knowledge, skills and confidence did not differ significantly after a virtual microbiology simulation (VUMIE™) and after a wetlab](vumie-wetlab-comparable-outcomes-no-significant-difference.md) — related
+- [Students' self-rated Gram stain skills were significantly above baseline after VUMIE™ but not after the wetlab, though both groups' mean rating was the same (3.9 of 5)](gram-stain-skills-wetlab-nonsignificant-vumie-significant.md) — related

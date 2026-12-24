@@ -45,13 +45,7 @@ Pretest comparison after matching on pretest scores; whole-group means were 47.1
 
 
 ## Related Claims
-- Test and control groups were equivalent at pretest on both Turkish verbal skills and speech anxiety — related
-- The experimental and control groups did not differ significantly on the pre test — related
 - [Experimental and control groups were equivalent in speaking achievement before the intervention](abl-speaking-pretest-equivalence.md) — related
-- Pre-test scores showed no statistically significant difference between control and experiment groups, confirming equivalent starting points before the homework intervention — related
-- VLI and TCI groups did not differ significantly in creative thinking before instruction — related
-- [Experimental and control groups did not differ significantly on pre-test NOS or SK scores](pretest-equivalence-noss-sks-groups.md) — related
-- The two groups did not differ significantly on the pretest before instruction — related
 - [Experimental and control groups did not differ significantly in pre-test science achievement before the intervention](7e-study-pretest-equivalence.md) — related
 - [The DwGJ and control groups did not differ in admission theoretical or skill examination scores at baseline](dwgj-trial-baseline-equivalence-admission-scores.md) — related
 - [No significant pre-intervention difference in creative thinking scores between the experimental and control groups](pjbl-tps-pretest-no-significant-difference.md) — related

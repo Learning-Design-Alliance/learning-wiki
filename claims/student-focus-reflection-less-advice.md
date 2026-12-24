@@ -46,5 +46,4 @@ Quasi-experimental 2x2 manipulation in the online study (N = 70): reflection ins
 
 ## Related Claims
 - [Academics with a higher student focus (ATI-R CCSF) advise more deep learning strategies in out-of-class email advice](student-focus-deep-learning-strategy-advice.md) — related
-- Academics' advice focused mainly on resource management (34% of advice), with surface and deep strategies together under 30% — related
 - [Children aged 7–9 give more empowerment help (hints) to competent peers and more non-empowerment help (answers) to incompetent peers](children-differentiate-help-by-peer-competence.md) — related

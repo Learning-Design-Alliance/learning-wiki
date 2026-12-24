@@ -43,9 +43,9 @@ Null results from the study's two-way ANOVA hypothesis tests, as stated in the c
 > "2) the students' academic capability did not influence on the students' learning outcomes, and 3) the interaction between 4C learning model and academic capability did not influence on the first-year students'"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The abstract and conclusion report a 2x3 two-way ANOVA on cognitive, psychomotor and affective outcomes and on academic capability, but the methods and results describe only a t-test on a critical thinking essay; no data for the ANOVA results are printed.
 
 ## Related Claims
-- [The 4C learning model influenced students' psychomotor and affective learning outcomes](4c-influences-psychomotor-affective-outcomes.md) — related
+- [Psychomotor and affective learning outcomes were reported to differ significantly between a class taught with the 4C model and a class taught with lectures](4c-influences-psychomotor-affective-outcomes.md) — related
 - [The 4C model's influence on cognitive-domain outcomes was not statistically significant](4c-cognitive-domain-not-significant.md) — related
 - [Students' academic ability did not significantly influence their scientific-writing learning outcomes](academic-ability-no-effect-scientific-writing.md) — possibly the same claim (merge candidate)

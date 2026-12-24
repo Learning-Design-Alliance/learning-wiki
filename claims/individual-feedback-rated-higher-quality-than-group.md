@@ -46,7 +46,6 @@ Descriptive comparison of Likert-scale feedback-quality ratings (median and IQR)
 
 
 ## Related Claims
-- [Students in both feedback arms evaluated the peer-led mock OSCE setup positively](positive-osce-setup-evaluation-both-arms.md) — related
 - [Within a peer-led mock OSCE, median confidence increased significantly in both the individual and group feedback arms from pre-OSCE to post-feedback](mock-osce-feedback-both-arms-confidence-increase.md) — related
 - [Within a peer-led mock OSCE, median anxiety decreased significantly in both the individual and group feedback arms from pre-OSCE to post-feedback](mock-osce-feedback-both-arms-anxiety-decrease.md) — related
 - [Post-feedback confidence and anxiety did not differ significantly between the individual and group feedback arms](post-feedback-no-between-arm-differences.md) — related

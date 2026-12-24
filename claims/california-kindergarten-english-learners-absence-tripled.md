@@ -49,9 +49,6 @@ Figure 2 of the brief, using California Department of Education DataQuest absent
 - [English-Learner Status](../learner-variables/english-learner-status.md) — predictor: learners who differ on it differ in outcomes
 
 ## Related Claims
-- Chronic absence among students in foster care peaked after the pandemic, with nearly half chronically absent in 2021–22 — related
 - [In Western states during 2022–23, multilingual learners' chronic absence averaged 34.3 percent versus 28.9 percent for all students](western-states-34-3-percent-english-learner-absence.md) — related
-- Chronic absenteeism roughly doubled nationwide to about 16 million students after the pandemic — related
 - [Chronic absence in West Kern Consortium schools dropped 9 percentage points from its 2021–22 peak, with large district-level reductions](west-kern-chronic-absence-reduction.md) — related
 - [Absenteeism severity varies by grade level, peaking in kindergarten, middle school, and 12th grade](absenteeism-severity-grade-level-pattern.md) — related
-- By 2021–22, 36 percent of English learners were chronically absent versus 30 percent of students overall, reversing a prepandemic attendance advantage — related

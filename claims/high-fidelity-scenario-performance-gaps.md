@@ -42,11 +42,10 @@ Observation of six residents in high-fidelity SimMOM scenarios (two per session)
 > "All participants successfully diagnosed shoulder dystocia and called for assistance, including a neonatologist, within one minute of the dystocia. However, no one documented the time of head release, and two performed inappropriate maneuvers"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The sample size is inconsistent: 14 residents enrolled, but test and satisfaction results are given for 42 candidates (probably 14 residents counted at each of three sessions).
 
 ## Related Claims
-- [Structured debriefings enabled all scenario participants to reflect on and discuss their performance with constructive instructor feedback](three-phase-debriefing-reflection-feedback.md) — related
-- [Prior evidence cited by the article shows simulation training improved shoulder dystocia delivery outcomes and reduced neonatal complications](prior-evidence-simulation-improves-outcomes.md) — related
+- [Prior studies cited by the article report more successful shoulder dystocia deliveries and fewer brachial plexus injuries after simulation training than before it](prior-evidence-simulation-improves-outcomes.md) — related
 - [Residents' theoretical knowledge scores for shoulder dystocia management rose from pre-test to post-test after simulation training, in a single-group pre-post study](simulation-improved-theoretical-knowledge-shoulder-dystocia.md) — related
 - [Intraoperative calls for help were infrequent in resident-led cases](resident-imn-low-call-for-help-rate.md) — related
 - [Half of teams did not use suprapubic pressure at all, and no team performed the Gaskin or Zavanelli maneuver](suprapubic-pressure-omitted-gaskin-zavanelli-not-performed.md) — related

@@ -41,7 +41,7 @@ The article proposes that immersive VR training systems "may be a valuable tool 
 
 - [VR-trained novices scored significantly higher than standard-guide trainees in all Global Assessment categories for a simulated tibial IMN procedure](../claims/vr-higher-global-assessment-scores-phase1.md) [+W]
 - [VR-trained novices completed a significantly higher percentage of procedure-specific checklist steps correctly than standard-guide trainees](../claims/vr-more-checklist-steps-correct-phase1.md) [+W]
-- [VR-trained novices again scored significantly higher than standard-guide trainees in phase-II evaluation two weeks after training](../claims/vr-advantage-persists-phase2.md) [+W]
+- [VR-trained novices again scored significantly higher than standard-guide trainees in the phase-II evaluation two weeks later, after both groups repeated their training](../claims/vr-advantage-persists-phase2.md) [+W]
 - [VR-trained novices completed the simulated tibial IMN procedure faster than standard-guide trainees in phase I](../claims/vr-faster-procedure-completion-phase1.md) [+W]
 - [Immersive VR training yields higher overall OSATS scores than textbook-and-video training in thyroidectomy steps, driven by knowledge of instruments and flow of operation](../claims/ivr-training-higher-osats-thyroidectomy.md) [+W]
 - [VR tools enhance acquisition and retention of clinical and procedural skills but face barriers including cybersickness, limited tactile feedback and variable long-term skill transfer](../claims/vr-enhances-practical-skill-acquisition-with-barriers.md) [~W]

@@ -47,5 +47,3 @@ Inductive qualitative content analysis of the 126 questions, with categories der
 
 ## Related Claims
 - [About 18% of prioritised GP questions reflect knowledge gaps about complementary and alternative therapies](cam-knowledge-gap-eighteen-percent-gp-questions.md) — related
-- Treatment questions are the most common category of clinical questions Australian GPs prioritise for answering, followed by diagnosis and epidemiology — related
-- Prioritised GP clinical questions map onto common clinical presentations, with endocrine/metabolic and nutritional the most common ICPC-2 chapter — related

@@ -53,3 +53,4 @@ Primary ANCOVA on posttest scores of the parallel-group RCT (N=52; VR n=28, cont
 - [Screen-based 360° contextual simulation videos yield higher posttest Student Satisfaction and Self-Confidence in Learning scores than dose-matched 2D videos](360-video-higher-scls-nursing.md) — related
 - [Screen-based 360° contextual simulation videos yield higher posttest Educational Practices Questionnaire scores than dose-matched 2D videos](360-video-higher-epq-nursing.md) — related
 - [Metaverse-based interactive VR instruction is associated with higher overall anatomy test performance than a conventional 2D online lecture](metaverse-vr-higher-overall-anatomy-test-performance.md) — related
+- [Post-session self-rated understanding was higher after the interactive 360 video module than after catheterization-laboratory observation](interactive-360-video-higher-post-session-understanding-than-cathlab-observation.md) — related

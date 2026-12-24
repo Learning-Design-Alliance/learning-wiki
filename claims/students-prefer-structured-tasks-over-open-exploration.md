@@ -46,6 +46,6 @@ Focus group feedback from the remote course. The original design centred on stud
 
 ## Related Claims
 - [The review reports that embedded analytics, timely feedback, and structured reflection strengthen conceptual consolidation and learning gains](analytics-feedback-reflection-strengthen-learning-gains.md) — a broader claim this one bears on
-- [Formative participants preferred post-session debriefing over in-session interruption, with timing treated as contingent on error severity](feedback-timing-post-session-debrief-preference.md) — related
+- [Several medical students preferred a debrief after an AI patient consultation over in-session interruption, except where an error is severe or safety-critical](feedback-timing-post-session-debrief-preference.md) — related
 - [Published undergraduate biology inquiry-based laboratory exercises are most often guided-inquiry exercises in molecular subdisciplines aimed at upper-level majors courses](biology-lab-exercises-mostly-guided-inquiry-upper-level.md) — related
 - [Student feedback consistently rated the coding exercises as the most valuable and effective learning activity in Fundamentals of Quantum Engineering.](qe-coding-exercises-most-valuable-activity.md) — related

@@ -48,6 +48,5 @@ Fisher's z comparisons of semantic-writing correlations by age group on Level 2 
 - [Age and Developmental Stage](../learner-variables/age-and-developmental-stage.md) — predictor: learners who differ on it differ in outcomes
 
 ## Related Claims
-- The higher semantic-writing correlations in older examinees are not explained by overall ability level: high and low Kanken scorers show similar or reversed correlation patterns — related
 - [Kanji reading, semantic comprehension and writing scores all increase with age group from high-school age to middle adulthood in both 2006 and 2016 cohorts](kanji-scores-increase-with-age-group-both-cohorts.md) — related
 - [The age pattern of kanji writing accuracy differs between cohorts: writing peaked in early adulthood in 2006 but continued increasing into middle adulthood in 2016](writing-accuracy-age-pattern-cohort-difference.md) — related

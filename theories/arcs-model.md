@@ -100,6 +100,7 @@ ARCS is explicitly integrative: Keller built it by synthesizing constructs from 
 - [Adopt learning models reported to raise self-efficacy: realistic mathematics education, Problem-Based Learning, or the ARCS model](../strategies/rme-pbl-arcs-increase-math-self-efficacy.md)
 - [Five-phase design process for gamified AIER instruction](../strategies/five-phase-gamified-aier-design-process.md)
 - [Interest-sustaining tactics: interview-style chatbot conversation, gamified rewards, and a named chatbot persona](../strategies/chatbot-interest-sustaining-tactics.md)
+- [Structure a short virtual exchange as synchronized country lectures plus small multicultural group work with presentations, designed with the ARCS motivation model](../strategies/arcs-structured-lecture-groupwork-virtual-exchange.md)
 
 ## Key Sources
 - Keller, J. M. (1987). Development and use of the ARCS model of instructional design. *Journal of Instructional Development, 10*(3), 2–10. [doi:10.1007/bf02905780](https://doi.org/10.1007/bf02905780)

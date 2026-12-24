@@ -45,6 +45,7 @@ The report describes a reusable evaluation strategy: curate a bank of 49 structu
 - [Use simulated student profiles (expected path, struggling learner, off-topic input) as test scenarios for AI tutor QA](simulated-student-profile-test-scenarios.md)
 - [Evaluate chatbot-based digital tutors in real field settings rather than only laboratory experiments](field-evaluation-of-digital-tutors.md)
 - [Establish standardized, shared training scenario banks across institutions](standardized-shared-scenario-bank.md)
+- [Combine curated real-case image banks with expert-validated comparison tasks, formative feedback, repeatable practice, and flexible access in digital morphology CPD](digital-morphology-cpd-design-strategy.md)
 
 ## Examples
 -

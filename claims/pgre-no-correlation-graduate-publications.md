@@ -46,11 +46,6 @@ Correlational analysis comparing self-reported PGRE percentiles to first-author 
 
 
 ## Related Claims
-- Low PGRE scorers among prize fellows did not generally have strong undergraduate publication records that would have compensated in admissions — a narrower finding that bears on this claim
 - [A 60th-percentile PGRE cutoff would have eliminated 43.6% of prize fellows overall and 60.4% of female fellows](pgre-cutoff-eliminates-fellows-disproportionately-women.md) — related
-- The average number of first-author publications among prize fellows is insensitive to the PGRE cutoff score applied — related
-- PGRE score distributions differ notably by gender among prize fellows, with about 42% of female fellows below the 50th percentile — related
-- Prize postdoctoral fellows in astronomy report Physics GRE scores spanning the full percentile range, with about 30% below the 50th percentile — related
 - [Undergraduate GPA is a stronger predictor of graduate outcomes than GRE scores](undergrad-gpa-stronger-predictor-than-gre.md) — related
 - [GRE verbal and quantitative scores correlated with course average, first-year graduate GPA, and exit exam scores in a medical physics graduate cohort](gre-quantitative-verbal-correlated-coursework-outcomes.md) — related
-- Among HBCU-trained IMSD graduates, lower GRE verbal scores correlated with higher final graduate GPA, and higher publication counts correlated with first-authored publications and post-doctoral fellowships — related

@@ -42,7 +42,7 @@ To address foreseeable hurdles, the article recommends building a dynamic case b
 
 ## Claims
 
-- [Permanent group membership over a six-week course may cause students to lose motivation, and rotating group members is recommended.](../claims/permanent-groups-reduce-motivation-rotation-recommended.md) [+W]
+- [A few students in a six-week jigsaw course disliked staying in the same group, and the authors suggest rotating group membership](../claims/permanent-groups-reduce-motivation-rotation-recommended.md) [+W]
 - [Role rotation created opportunities for perspective-taking and collaborative accountability, but also produced difficulty adapting to unfamiliar roles and uneven participation](../claims/role-rotation-perspective-taking-and-challenges.md) [+M]
 - [Systematic role rotation structured pre-service educational psychologists' engagement in AI-supported case-based learning by distributing problem-framing, analytical, intervention-oriented, and reflective responsibilities](../claims/role-rotation-distributes-professional-engagement-ai-cases.md) [+W]
 
@@ -52,6 +52,7 @@ To address foreseeable hurdles, the article recommends building a dynamic case b
 - [Continuously optimize BOPPPS-simulation training by refining objectives, personalizing scenario difficulty, and tracking long-term outcomes](optimize-boppps-training-objectives-difficulty-tracking.md)
 - [Prepare standardized PBL cases ahead of time and store them in a PBL case bank](standardized-pbl-case-bank-strategy.md)
 - [Tutor carousel rotation to reduce tutor variation in multi-tutor online courses](tutor-carousel-rotation-strategy.md)
+- [Continuously and case-related integrate theoretical knowledge with specific challenging situations across seminar and internship, linking selected video cases to self-experienced teaching situations](case-related-integration-theory-practice-pete-strategy.md)
 
 ## Examples
 -

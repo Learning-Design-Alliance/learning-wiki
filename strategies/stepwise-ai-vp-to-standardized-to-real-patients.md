@@ -62,6 +62,7 @@ The review proposes a progressive training pathway in which learners begin clini
 - [Sequence novice educators' challenges in increasing complexity: individual patient education first, then group education, then individual counseling and follow-ups](graduated-complexity-educator-development-sequence.md)
 - [Use virtual patients as the first rung in escalating simulations from computer-based to live SP to actual clinical encounters](escalating-simulations-vp-to-sp-to-clinical.md)
 - [Design AI-enhanced virtual patients starting from the intended reasoning outcome, matching AI role to instructional function](ai-vp-design-outcome-first-strategy.md)
+- [Practise medical interviews with an AI patient first, then move to human standardized patients](staged-medical-interview-practice-ai-patient-then-human-standardized-patient.md)
 
 ## Examples
 -

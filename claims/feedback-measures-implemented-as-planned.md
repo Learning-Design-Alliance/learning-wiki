@@ -1,7 +1,7 @@
 ---
 type: claim
-title: The performance measures were implemented largely as planned, with teachers receiving nearly the intended four feedback sessions per year, though fewer than half accessed online growth reports in Year 1
-description: The performance measures were implemented largely as planned, with teachers receiving nearly the intended four feedback sessions per year, though fewer than half accessed online growth reports in Year 1
+title: "Fewer than half of teachers and principals opened online growth reports despite well-attended webinars; printed reports the next year reached nearly all of them"
+description: "Fewer than half of teachers and principals opened online growth reports despite well-attended webinars; printed reports the next year reached nearly all of them"
 id: feedback-measures-implemented-as-planned
 status: review
 generated:
@@ -28,7 +28,7 @@ sources:
     rigour: 2
 ---
 
-# The performance measures were implemented largely as planned, with teachers receiving nearly the intended four feedback sessions per year, though fewer than half accessed online growth reports in Year 1
+# Fewer than half of teachers and principals opened online growth reports despite well-attended webinars; printed reports the next year reached nearly all of them
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r2` · `q2`

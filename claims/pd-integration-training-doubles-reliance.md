@@ -70,8 +70,6 @@ The report cites survey statistics on teacher training and technology reliance i
 - [Group-level scaffolding training increases teacher process support and student participation](group-level-scaffolding-training-increases-teacher-process-support-and-student-participation.md) — related
 - [Schools spend far less per student on teacher technology training than on hardware, software, and connectivity, below the recommended 30 percent share](technology-training-spending-inadequate.md) — related
 - [Sanction threats tend to raise school spending on instructional technology, curricular development, and teacher training](sanction-threats-raise-instructional-spending.md) — related
-- About 70 percent of teachers use the internet weekly for lesson preparation, but only 45 to 50 percent use software in instruction or expect weekly student use — related
-- Teachers rely more on experience and instinct than on academic research, and teachers who rely on research are more comfortable with and positive about edtech — related
 - [DLP-coached teachers reported greater increases in frequency of technology use than non-DLP teachers](dlp-coaching-increases-teacher-technology-use-frequency.md) — related
 - [Professional development needs roughly 50 hours in a specific area, and long-term content-specific support outperforms one-shot sessions](fifty-hours-content-specific-pd.md) — related
 - [Integrated instructional hours correlate more positively with technology integration ability than stand-alone technology courses](integrated-hours-beat-standalone-tech-courses.md) — related
@@ -82,3 +80,4 @@ The report cites survey statistics on teacher training and technology reliance i
 - [Receiving additional training in physical activity support is associated with higher capability and motivation of direct support professionals to support physical activity in people with ID](pa-training-higher-capability-motivation-dsp.md) — related
 - [Provision of teacher training on digital tool use significantly moderates the effect of digital tools on learning](teacher-training-moderates-digital-tool-effect.md) — related
 - [Greater training extent and receiving training were associated with better self-rated preparation, but not with self-efficacy or teaching-skills preparation](training-extent-preparation-associations.md) — related
+- [Rural teachers' self-rated digital and instructional competence rose more in a course with coaching and between-session tasks than in conventional training with the same content](coached-cpd-self-rated-teacher-competence-gain-vs-conventional-training.md) — related

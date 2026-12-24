@@ -68,5 +68,3 @@ Component-level helpfulness ratings on a two-point scale collected from teachers
 - [The Roundies program increased teacher-rated prosocial behaviors in children compared to a control group](roundies-prosocial-increase.md) — related
 - [The Roundies program reduced teacher-rated SDQ total difficulties in children compared to a control group](roundies-sdq-total-difficulties-reduction.md) — related
 - [Roundies intervention effects did not differ according to children's initial prosocial or difficulty levels](roundies-effect-independent-of-initial-level.md) — related
-- Differences among teachers accounted for 40 percent of the variance in children's prosocial post-test scores — related
-- Boys showed lower prosocial behaviors than girls at post-test after accounting for pre-test scores — related

@@ -46,14 +46,13 @@ Subgroup analysis across school levels within the meta-analysis of 99 effect siz
 
 ## Related Claims
 - [AI-enabled personalized STEM education yields a statistically significant overall effect of g = 0.455, which its authors class as small, compared with traditional non-AI instruction in K-12 schools](ai-personalized-stem-overall-effect-g0455.md) — related
-- The effect of ChatGPT on learning performance is moderated by type of course, learning model, and duration, with problem-based learning and 4–8-week interventions showing the largest effects — related
 - [Subject significantly moderates effects, with AI-enabled personalized STEM education most effective in comprehensive courses (g = 2.161)](comprehensive-courses-largest-subject-effect.md) — related
 - [AR/VR tools show the largest effect among AI application types (g = 1.765), while ITS and personalized educational games show small effects](arvr-largest-effect-ai-application-type.md) — related
 - [GAI-related and GAI-unrelated AI tools show no significant difference in their moderating effects on K-12 STEM learning outcomes](gai-usage-no-moderating-effect.md) — related
 - [Personalized learning models combining classroom use with student-centered pedagogies (Model C) exert larger effects than fully automated platforms (Model A)](hybrid-learning-models-outperform-fully-automated.md) — related
 - [Coaching effects do not differ significantly across school levels, and in-person versus virtual delivery shows no significant difference](coaching-no-school-level-or-mode-differences.md) — related
 - [ITS produce significant positive effects at all grade levels and in almost all subject domains evaluated, with exceptions such as chemistry](its-effects-across-grades-subjects-prior-knowledge.md) — related
-- [The effect of SRL interventions does not differ significantly by course type, SRL strategy type, school level, or learning context](srl-effect-no-significant-moderator-differences.md) — reports the opposite
+- [One meta-analysis reports that the effect of self-regulated learning does not differ by course type, strategy type, school level or learning context, but its printed statistics contradict this for all but strategy type](srl-effect-no-significant-moderator-differences.md) — reports the opposite
 - [Neither grade level nor outcome type significantly moderates the effects of Spanish reading programs](no-moderator-effects-grade-or-outcome.md) — reports the opposite
 - [Dynamic coupling-improvement effects are grade-dependent, significant in junior but not senior students](coupling-dynamic-effects-junior-subsample.md) — related
 - [Educational level moderates AWE effectiveness: university students show larger effects (g = 0.58–0.62) than junior and senior high students (0.25–0.50)](awe-educational-level-moderator.md) — related
@@ -64,3 +63,4 @@ Subgroup analysis across school levels within the meta-analysis of 99 effect siz
 - [Blended instruction effects exceed 0.5 at every education level, peaking at senior secondary (SMD = 0.867), with no significant between-group difference](blended-instruction-effects-education-levels.md) — related
 - [Effect of MIT-based instruction differs significantly by educational level, largest at high school (d = 1.516) and smallest at elementary (d = 0.925)](mit-effect-differs-by-educational-level.md) — related
 - [The relationship between student characteristics and academic achievement is strongest at kindergarten level and declines through elementary and secondary school](school-level-moderates-characteristics-achievement-link.md) — related
+- [Average effects of constructivist learning models are larger in primary school than in senior high school across 17 articles](constructivist-learning-effect-larger-primary-than-senior-high.md) — reports the opposite

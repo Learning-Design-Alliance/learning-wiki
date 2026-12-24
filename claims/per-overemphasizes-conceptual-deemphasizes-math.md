@@ -45,7 +45,6 @@ The author's interpretive assessment of recent PER literature, citing several st
 
 
 ## Related Claims
-- Stakeholders worry administrative and managerial skills have been de-emphasized despite instructional leadership being a clear focus — related
 - [Psychiatric nurses report that safety training overemphasizes theory, uses outdated monotonous formats, and lacks experience-sharing opportunities](nurse-demands-safety-training-reform.md) — related
 - [Overemphasizing learner satisfaction can undermine educational quality, as educators become disincentivized from delivering critical feedback](overemphasizing-learner-satisfaction-undermines-quality.md) — related
 - [Mental health nursing assessment overemphasizes knowledge and attitudes relative to practical skills, risking theoretically knowledgeable but hands-on incompetent clinicians](mhn-assessment-overemphasizes-knowledge-attitudes-over-skills.md) — related

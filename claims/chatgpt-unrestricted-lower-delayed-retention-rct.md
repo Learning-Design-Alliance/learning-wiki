@@ -51,3 +51,6 @@ The review attributes to Barcaui's (2025) randomized controlled trial, with 120 
 - [VR-based basic life support training shows comparable three-month retention to traditional training despite lower immediate post-training scores](vr-bls-comparable-three-month-retention.md) — related
 - [ChatGPT use can inflate subjective mastery without stronger retention (borrowed competence)](borrowed-competence-chatgpt-mastery-retention.md) — possibly the same claim (merge candidate)
 - [ChatGPT-supported personalized adaptive learning improves knowledge mastery compared with traditional teaching in undergraduate political science](chatgpt-pal-knowledge-mastery-gain.md) — reports the opposite
+- [AI Cosmos learners' programs reached criterion-level algorithmic mastery more often than LLM-as-Teacher learners' did; the difference from a vanilla LLM, which had a similar passing rate, was not significant](ai-cosmos-criterion-mastery-vs-passing-score.md) — related
+- [Four-week retention ordering favors AI Cosmos but is underpowered and inconclusive](ai-cosmos-four-week-retention-inconclusive.md) — related
+- [AI Cosmos yields larger immediate legal-reasoning learning gains than a conventional LLM with the same underlying model](ai-cosmos-greater-legal-reasoning-gains-vs-vanilla-llm.md) — related

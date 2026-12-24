@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Mentor-guided SRL approaches positively affected residents' practice, including progressive independence in goal setting and improved practice habits"
-description: "Mentor-guided SRL approaches positively affected residents' practice, including progressive independence in goal setting and improved practice habits"
+title: "Residents in mentor-guided SRL approaches became progressively more independent in goal setting and improved in the tasks they practised, in two studies (review-reported)"
+description: "Residents in mentor-guided SRL approaches became progressively more independent in goal setting and improved in the tasks they practised, in two studies (review-reported)"
 id: mentor-guided-srl-positive-resident-practice
 status: review
 generated:
@@ -9,7 +9,6 @@ generated:
   at: 2026-11-01
 evidence_strength: moderate
 newest_evidence: 2018
-source_checked: 2026-12-04
 sources:
   - id: van-houtenschat-maaike-a-2018
     resource: "https://doi.org/10.1111/medu.13615"
@@ -21,14 +20,14 @@ sources:
     rigour: 3
 ---
 
-# Mentor-guided SRL approaches positively affected residents' practice, including progressive independence in goal setting and improved practice habits
+# Residents in mentor-guided SRL approaches became progressively more independent in goal setting and improved in the tasks they practised, in two studies (review-reported)
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · review `r3` · `q2`
-> **Currency** · newest study 2018 · checked against its sources 2026-12-04 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2018 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Two studies showed a mentor-guided SRL approach affected residents' practice positively: residents demonstrated progressive independence in setting learning goals, and all residents displayed improvement in all practised tasks. [→ van Houten‐Schat Maaike A 2018](#van-houtenschat-maaike-a-2018)
+`q2 i?` The review reads two studies as showing a positive effect of mentor-guided SRL on residents' practice, though it reports no comparison group: residents demonstrated progressive independence in setting learning goals, and all residents displayed improvement in all practised tasks. [→ van Houten‐Schat Maaike A 2018](#van-houtenschat-maaike-a-2018)
 
 ## Evidence
 

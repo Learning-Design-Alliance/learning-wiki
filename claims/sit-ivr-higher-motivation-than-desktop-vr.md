@@ -15,7 +15,8 @@ sources:
     title: "Weili, T., Chau, K. T., & Yahaya, W. A. J. W. (2026). Effectiveness of AI-supported situated immersive virtual reality environment on learning motivation, flow experiences, and achievement in packaging structure design. Journal of Education and E-Learning Research, 13(3), 286–294. https://doi.org/10.20448/jeelr.v13i3.9378"
     author: "Weili, T., Chau, K. T., & Yahaya, W. A. J. W."
     q: 3
-    i: "?"
+    i: 3
+    n: 80
     kind: causal
     rigour: 2
 ---
@@ -23,11 +24,11 @@ sources:
 # Design students using a SIT-IVR environment with AI-supported scaffolding report significantly higher learning motivation than peers using desktop VR
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r2` · `q3`
+> **Evidence** · 1 study · causal `r2` · `q3` · `i3` large · n=80
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i?` The experimental group using SIT-IVR showed significantly higher learning motivation than the control group using desktop VR. [→ Weili 2026](#weili-2026)
+`q3 i3` The experimental group using SIT-IVR reported significantly higher learning motivation than the control group using desktop VR (3.73 vs 3.17 on a 5-point scale, d = 1.07). [→ Weili 2026](#weili-2026)
 
 ## Evidence
 
@@ -35,9 +36,9 @@ sources:
 
 Weili, T., Chau, K. T., & Yahaya, W. A. J. W. (2026). Effectiveness of AI-supported situated immersive virtual reality environment on learning motivation, flow experiences, and achievement in packaging structure design. Journal of Education and E-Learning Research, 13(3), 286–294. https://doi.org/10.20448/jeelr.v13i3.9378
 
-`q3 · i?` · `causal · r2`
+`q3 · i3` · `n=80` · `causal · r2`
 
-Quasi-experiment with 80 third-year undergraduates in Shanghai randomly assigned to SIT-IVR (N = 40) or desktop VR (N = 40); MANOVA, independent-samples t-tests and ANOVA were used, and the study reports "learning motivation and flow experience were significantly higher" for the experimental group.
+Quasi-experiment with 80 third-year undergraduates in Shanghai randomly assigned to SIT-IVR (N = 40) or desktop VR (N = 40); after one 35-minute session, motivation was measured with a 12-item self-report survey (t(78) = 4.772, p < .001, d = 1.07). The desktop version had no AI scaffolding, so headset and scaffolding effects cannot be separated. The study reports "learning motivation and flow experience were significantly higher" for the experimental group.
 
 > "The results showed that the experimental group’s learning motivation and flow experience were significantly higher than those of the control group."
 

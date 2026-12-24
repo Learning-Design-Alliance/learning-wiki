@@ -46,7 +46,7 @@ A conceptual paper on feedback, care and trust in the age of GenAI, reporting no
 
 ## Related Claims
 - [AI reduces foreign language anxiety and strengthens self-efficacy and self-confidence, supporting the Affective Foundation Pathway](ai-reduces-fl-anxiety-private-practice.md) — a broader claim this one bears on
-- [Learners valued safe, repeatable, nonjudgmental AI practice environments that reduced anxiety and bridged the theory-practice gap](ai-simulation-safe-practice-environments.md) — a broader claim this one bears on
+- [In qualitative studies, learners valued safe, repeatable, nonjudgmental AI practice environments and said they felt less anxious and better able to bridge theory and practice](ai-simulation-safe-practice-environments.md) — a broader claim this one bears on
 - [Excessive dependence on AI may reduce human interaction and dehumanize adult education](over-reliance-ai-reduces-human-interaction.md) — related
 - [Co-regulation strategies were reported to create a safe, positive classroom climate and to help youth manage emotions](co-regulation-supports-climate-and-youth-emotion-regulation.md) — related
 - [High-tech VAD equipment made some participants feel under observation and stressed, and viewing recorded mistakes before teammates was seen as critical in both VAD forms, a potential threat to psychological safety](vad-stress-psychological-safety-threat.md) — related
@@ -73,4 +73,9 @@ A conceptual paper on feedback, care and trust in the age of GenAI, reporting no
 - [AI feedback was associated with self-efficacy gains and anxiety reduction, but post hoc between-group contrasts were not significant and confidence can also decline](ai-feedback-confidence-outcomes-mixed-no-competence-evidence.md) — related
 - [Feedback separated from ASSESSMENT, as in coaching clearly distinguished from evaluation, fosters psychological safety and openness about weaknesses](feedback-without-assessment-fosters-psychological-safety.md) — related
 - [AI chatbot use in EFL is associated with increased learner confidence and reduced language anxiety](ai-chatbots-reduce-language-anxiety-raise-confidence-efl.md) — related
-- [Chatbots can be perceived as safe conversation partners supporting reflection and confession, while simultaneously fostering isolation, emotional dependence and deterioration of interpersonal relationships](chatbot-safe-confidant-but-isolation-dependence.md) — related
+- [Chatbots can be perceived as safe conversation partners supporting reflection and confession, but may also promote isolation, emotional dependence and deterioration of interpersonal relationships](chatbot-safe-confidant-but-isolation-dependence.md) — related
+- [More students practising with an AI chatbot than conventionally taught students reported increased motivation to learn a foreign language (78% vs 42%)](ai-chatbot-confidence-active-participation.md) — related
+- [Some students in a corpus-based (DCI) class said that having corpus data behind their word choices made them less afraid of errors and more confident](dci-corpus-data-reduces-anxiety-builds-agency.md) — related
+- [Interviewed English students said voice chatbots let them practise speaking more, at their own pace and without fear of being judged](vbc-student-perceptions-interviews-explored.md) — related
+- [EFL learners said that repeated AI hints in AI-assisted dynamic assessment made struggle feel like part of learning and helped them not give up](ai-da-constructive-struggle-perseverance.md) — a narrower finding that bears on this claim
+- [A proposed, untested theory holds that reflective engagement raises divergent- and convergent-thinking performance only under psychological safety and meaningful challenge (P2)](p2-reflective-engagement-creative-activation.md) — related

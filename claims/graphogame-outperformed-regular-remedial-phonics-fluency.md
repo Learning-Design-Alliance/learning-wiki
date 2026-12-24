@@ -50,3 +50,4 @@ This review article summarises a randomized remedial study in Finland (it did no
 - [Only 11% of the GraphoGame group versus 44% of the regular-remediation group still showed severe word reading fluency deficits one year later](graphogame-severe-deficit-11-versus-44-percent.md) — a narrower finding that bears on this claim
 - [Remedial reading programs show effects around 0.49 for struggling readers and 0.54 for more severe difficulties](remedial-reading-programs-effectful-struggling-readers.md) — a broader claim this one bears on
 - [Poor cognitive skills of the lowest-performing first-grade school entrants can be remediated through a two-year training intervention](poor-cognitive-skills-remediated-primary-intervention.md) — related
+- [Phonics-based curricula targeting decoding and fluency may be necessary beyond grades K-2 for third graders with word-recognition difficulties](phonics-beyond-k2-for-third-grade-struggling-readers.md) — related

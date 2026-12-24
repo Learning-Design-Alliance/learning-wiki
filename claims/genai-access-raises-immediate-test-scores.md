@@ -9,14 +9,14 @@ generated:
   at: 2026-10-10
 evidence_strength: moderate
 newest_evidence: 2026
-source_checked: 2026-11-05
+source_checked: 2026-12-23
 sources:
   - id: zara-contractor-and-germán-reyes-2026
     resource: "https://doi.org/10.48550/arxiv.2607.08849"
     title: "Zara Contractor and Germán Reyes. (2026). Experimental Evidence on the Learning Impact of Generative AI. https://arxiv.org/abs/2607.08849 [doi:10.48550/arxiv.2607.08849](https://doi.org/10.48550/arxiv.2607.08849)"
     author: Zara Contractor and Germán Reyes
     q: 4
-    i: "?"
+    i: 1
     kind: causal
     rigour: 3
 ---
@@ -24,11 +24,11 @@ sources:
 # AI access raises immediate unaided test scores by 7.2 percentage points (0.28 SD) after a timed learning phase
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r3` · `q4`
-> **Currency** · newest study 2026 · checked against its sources 2026-11-05 (automated, 1 of 1 entry) · not reviewed by a person
+> **Evidence** · 1 study · causal `r3` · `q4` · `i1` small
+> **Currency** · newest study 2026 · checked against its sources 2026-12-23 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
-`q4 i?` Undergraduates randomly allowed to use generative AI while learning an unfamiliar topic score 7.2 pp (0.28 SD) higher on an immediate unaided knowledge test than the AI-forbidden control group. [→ Zara Contractor and Germán Reyes 2026](#zara-contractor-and-german-reyes-2026)
+`q4 i1` Undergraduates randomly allowed to use generative AI while learning an unfamiliar topic score 7.2 pp (0.28 SD) higher on an immediate unaided knowledge test than the AI-forbidden control group. [→ Zara Contractor and Germán Reyes 2026](#zara-contractor-and-german-reyes-2026)
 
 ## Evidence
 
@@ -36,7 +36,7 @@ sources:
 
 Zara Contractor and Germán Reyes. (2026). Experimental Evidence on the Learning Impact of Generative AI. https://arxiv.org/abs/2607.08849 [doi:10.48550/arxiv.2607.08849](https://doi.org/10.48550/arxiv.2607.08849)
 
-`q4 · i?` · `causal · r3`
+`q4 · i1` · `causal · r3`
 
 Intent-to-treat estimate from a proctored, in-person randomized experiment (211 undergraduates, Session One) in which the AI-allowed group could use any generative AI during a 35-minute learning phase and all students took the test without resources. The article reports "a 13 percent improvement over the control mean" and a standardized 0.28 SD effect (p= 0.021); the corresponding TOT estimate is 10.4 pp, or 0.41 SD.
 
@@ -58,7 +58,7 @@ Intent-to-treat estimate from a proctored, in-person randomized experiment (211 
 - [In a randomized experiment on fraction problems, participants who used an AI assistant solved fewer unassisted test problems and skipped more than control participants](ai-assistance-impairs-unassisted-fraction-performance-exp1.md) — reports the opposite
 - [Students show large immediate pre-to-post knowledge gains within a single LLM-supported learning session](large-immediate-gains-llm-supported-session.md) — related
 - [Among GPT-assisted students, proactive and critical engagement patterns are associated with higher exam scores while limited engagement shows little benefit relative to control](proactive-critical-ai-engagement-higher-exam-scores.md) — related
-- [In math problem solving, a tutor-plus-peers LLM arrangement produced the strongest unassisted post-task test accuracy, with accuracy increasing monotonically from Control to Tutor + Peers](tutor-plus-peers-strongest-unassisted-math-accuracy.md) — a narrower finding that bears on this claim
+- [In math problem solving, unassisted post-task test accuracy was highest after a tutor-plus-peers LLM arrangement, significantly above no agents and peers alone but not significantly above a tutor alone](tutor-plus-peers-strongest-unassisted-math-accuracy.md) — a narrower finding that bears on this claim
 - [Both AI and human tutoring produce larger GRE learning gains than a no-tutoring control](ai-human-tutoring-beat-control-gre-gains.md) — a narrower finding that bears on this claim
 - [Immediate task success does not establish learning that persists without AI support](immediate-performance-not-evidence-of-independent-learning.md) — related
 - [Undergraduates learning IoT tasks in VR with ChatGPT-integrated feedback reached significantly higher cognitive levels on memory, understanding, and application tasks than peers receiving traditional VR feedback](gpt-feedback-vr-higher-cognitive-levels.md) — related
@@ -80,3 +80,9 @@ Intent-to-treat estimate from a proctored, in-person randomized experiment (211 
 - [RL-timed GenAI access yields higher objective post-test scores than unrestricted access in higher education students](rl-timed-genai-access-beats-always-allow-posttest.md) — related
 - [Adaptive LLM-guided problem sequencing improves unassisted final exam performance by 0.156 SD relative to a fixed easy-to-hard sequence](adaptive-problem-sequencing-exam-gain-0-15sd.md) — related
 - [The intervention increases science content knowledge, showing students learned content during a reading-focused intervention](tier2-intervention-increases-science-knowledge.md) — related
+- [Students flagged 70% more discrepancies in news articles when working with AI tools than in their earlier unaided analyses](ai-assisted-bias-identification-increased-70-percent.md) — related
+- [In high-school mathematics, standard and guarded GPT access raised assisted practice scores by 13.7 and 36.1 percentage points over control, but neither arm showed an adjusted unaided exam advantage](gpt-practice-gains-not-unaided-exam-advantage.md) — related
+- [In one uncontrolled pre-post study, student-teachers' total knowledge-test scores rose significantly from pre-test to post-test after an AI-assisted task in which ChatGPT was a peer-like group member, with the clearest rise in technology-related knowledge](chatgpt-peer-task1-knowledge-gain.md) — a narrower finding that bears on this claim
+- [Socratic LLM tutoring improved learning on practice-aligned transfer questions by 0.24 SD relative to explanation-only feedback conditions](socratic-tutoring-practice-aligned-transfer-benefit.md) — related
+- [The tutoring package produced positive effects on English (0.238 SD), AI knowledge (0.309 SD), and the independent third-term school exam (0.206 SD), but the digital-skills estimate was imprecise](generative-tutoring-domain-effects-english-ai-school-exam.md) — related
+- [Assignment to a six-week teacher-guided generative tutoring package raised overall assessment scores by 0.310 SD in resource-limited urban Nigerian secondary schools](generative-tutoring-package-overall-assessment-gain-nigeria.md) — related

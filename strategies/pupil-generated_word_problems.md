@@ -63,6 +63,7 @@ Generating problems requires learners to analyze the deep structure of word prob
 - [Peer Discussion](peer-discussion.md) — the critique phase where structural awareness is made explicit
 - [Assign students new word problems requiring them to discover their own solution steps and algorithms.](assign-novel-word-problems-self-discovery.md)
 - [Three-category extension framework: optimise, understand, hypothesise](optimise-understand-hypothesise-extensions.md)
+- [Teachers write a real-world problem for their own pupils after each lesson](teachers-design-problem-for-own-pupils-after-geometry-lesson.md)
 
 ## Examples
 - **Cognitively Guided Instruction classrooms** use problem-posing extensions after children solve story problems, asking them to invent new problems for the same number relationship ([Cognitively Guided Instruction (CGI) for Math](../principles/responsive-teaching.md))

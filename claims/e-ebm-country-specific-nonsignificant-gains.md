@@ -46,5 +46,4 @@ Country-specific analysis of pre- to post-course knowledge scores in the five-co
 
 ## Related Claims
 - [Postgraduate trainees' knowledge scores rose from pre- to post-course across all five modules after a multilingual e-learning EBM course, in one uncontrolled pre-post study](e-ebm-course-knowledge-gain-all-modules.md) — reports the opposite
-- Skills improved more in Spain while knowledge improved most in the United Kingdom — related
 - [Online modules show significant pre-post knowledge gains in psychiatric trainees](online-modules-knowledge-gains-psychiatric-trainees.md) — related

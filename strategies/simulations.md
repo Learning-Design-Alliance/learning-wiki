@@ -67,6 +67,7 @@ Simulation works because it lets learners practice whole tasks with realistic de
 - [Use hybrid simulations combining real-world materials with low-cost simulators to enable realistic, interactive scenarios at reduced cost](hybrid-simulation-real-world-materials-low-cost-simulators.md)
 - [Combine low-fidelity theoretical training with high-fidelity real-world application to prepare teams for complex tasks.](combine-low-and-high-fidelity-sbt.md)
 - [Use repeatable VR emergency scenarios as a safe precursor to live-fire training](vr-repeatable-emergency-training-precursor.md)
+- [Deliver videography content through chatbot conversations, guided exercises, and real-world simulations](chatbot-conversation-exercise-simulation-strategy.md)
 
 ## Related Elements
 - [Practice](../elements/practice.md) — the core activity the simulation hosts

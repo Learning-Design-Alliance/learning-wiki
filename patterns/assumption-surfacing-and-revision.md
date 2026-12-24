@@ -14,7 +14,7 @@ grain_size: unit
 # Assumption Surfacing and Revision
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 29 claims (15 for, 12 mixed, 2 against) · 27 studies (13 qualitative, 8 design, 3 causal, 2 theoretical, 1 associational), `q1`–`q3` · 3 of 27 report an effect size · 29 claims rest on one study
+> **Evidence** · 28 claims (15 for, 11 mixed, 2 against) · 26 studies (13 qualitative, 7 design, 3 causal, 2 theoretical, 1 associational), `q1`–`q3` · 3 of 26 report an effect size · 28 claims rest on one study
 
 ## Description and scope
 
@@ -100,11 +100,10 @@ This pattern is scoped to a unit in which beliefs are the target. It does not re
 
 ## Further evidence, not yet read against this model
 Claims that bear on this pattern and that the model above does not yet use. Each marker's direction is the writer's reading and its strength is capped by the claim's recorded evidence.
-- [Refinement cycles show course activities effective at addressing knowledge revision, organization, and epistemological challenges at a local level](../claims/refinement-cycles-local-effectiveness-quantum-course.md) [+M]
+- [The authors report that cycles of refinement made a set of activities in a secondary-school quantum course effective at a local level, with no comparison group described](../claims/refinement-cycles-local-effectiveness-quantum-course.md) [+M]
 - [Learners construct theoretical understanding through varied approaches including deconstructing theory, distinguishing terminology, integrating with previous knowledge, openness to perspectives, personalizing, and application](../claims/sensemaking-approaches-varied.md) [+M]
 - [Developing curricular design knowledge enables small-scale responsive adaptations within a structured curriculum](../claims/curricular-knowledge-enables-responsive-instructional-moves.md) [~M]
 - [Latent transition analysis extracted four ability-profiles of hypothesis-based reasoning across affirmative, refuting, and irrelevant evidence](../claims/four-hbr-ability-profiles-lta.md) [~M]
-- [Nearly all surveyed students reported some degree of perceived conceptual improvement after engaging with the P-A.I.R. framework](../claims/pair-perceived-conceptual-improvement.md) [~M]
 - [Distributed epistemic agency emerges as learners attribute authority to AI outputs and shift responsibility for knowledge validation, though some engage dialogically](../claims/distributed-epistemic-agency-machine-authority.md) [~M]
 
 ## Related Patterns

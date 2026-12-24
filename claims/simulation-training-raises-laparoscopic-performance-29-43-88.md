@@ -45,7 +45,6 @@ Prospective observational study of 43 residents completing face-to-face Basic an
 
 
 ## Related Claims
-- Participants approved the simulation-based laparoscopic training program at very high rates, with module ratings of excellent or very good for all respondents — related
 - [Two-day simulation-based laparoscopic suturing training halved the average time residents took to tie an intracorporeal knot](simulation-training-halves-knot-tying-time.md) — related
 - [Post-training objective assessments show significantly reduced operation time in pattern cutting and suturing tasks and improved suturing quality](objective-task-time-reduction-suturing-quality-gain.md) — related
 - [Among PGY-1 and PGY-2 obstetrics and gynecology residents, task completion times were shorter in later weeks than in Week 1 of a structured four-week laparoscopic simulator curriculum, in one uncontrolled study with no pre-training baseline.](laparoscopic-simulator-training-improves-task-efficiency-pgy1-pgy2.md) — related
@@ -53,3 +52,4 @@ Prospective observational study of 43 residents completing face-to-face Basic an
 - [Laparoscopic suturing task performance rose significantly from pre-test to post-test after an intensive hands-on training course, in one uncontrolled pre-post study](suturing-scores-improve-after-training-course.md) — related
 - [Staged simulation training increased the number of endosuture stitches completed in time, with an average increase of 1.36 points across training stages](staged-simulation-increases-endosuture-stitches.md) — related
 - [Wound suturing checklist scores rose from 4.14 to 7.72 among pediatric emergency practitioners after the BEST 3N1 workshop, in a single-group pre-post study (mean change 3.58 points on a 0-8 scale)](best-3n1-suturing-checklist-improvement.md) — related
+- [MRI completion was reported as 97.7% with VR preparation against 88.4%, with no significance test](vr-preparation-increases-mri-completion-rate.md) — related

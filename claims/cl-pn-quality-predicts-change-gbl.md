@@ -85,5 +85,5 @@ Bivariate Spearman correlations between PN quality and retention differentials a
 
 ## Related Claims
 - [At a one-year delayed follow-up, misconception reduction differed between stimulus groups, with GBL trending toward better retention than baseline](cl-delayed-retention-gbl.md) — related
-- [Game-based learning resolved more misconceptions than baseline while the interactive simulation showed only a trending improvement, with no difference between the two interventions](cl-gbl-immediate-misconception-resolution.md) — related
+- [Students who played a learning game resolved more misconceptions than a non-randomised baseline group, simulation users only tended to, and the randomised game and simulation groups did not differ](cl-gbl-immediate-misconception-resolution.md) — related
 - [GBL gameplay elicited significantly more productive negativity events while the simulation elicited more demonstrations of correct conceptual knowledge and a higher PN quality ratio](cl-gbl-more-pn-sim-more-dcck.md) — related

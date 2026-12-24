@@ -10,10 +10,10 @@ generated:
 evidence_strength: moderate
 newest_evidence: 2026
 sources:
-  - id: sapci-a-hasan-2026
+  - id: qunaibi-et-al-2026
     resource: "https://doi.org/10.2196/75534"
-    title: "Sapci A Hasan, Gupta Gaurav Kumar, Tran Tu K, Vejdanihemmat Mohsen, Qunaibi Eyad A, Al-Qaaneh Ayman M, Ismail Baraa F, Muhidat Hussam I, Rageh Farhia S, Musallam Najwa A, Fawzy Alaa K. (2026). Effectiveness of Informed AI Use on Clinical Competence of General Practitioners and Internists: Pre-Post Intervention Study. JMIR Medical Education. https://doi.org/10.2196/75534"
-    author: Sapci A Hasan, Gupta Gaurav Kumar, Tran Tu K, Vejdanihemmat Mohsen, Qunaibi Eyad A, Al-Qaaneh Ayman M, Ismail Baraa F, Muhidat Hussam I, Rageh Farhia S, Musallam Najwa A, Fawzy Alaa K.
+    title: "Qunaibi, E. A., Al-Qaaneh, A. M., Ismail, B. F., Muhidat, H. I., Rageh, F. S., Musallam, N. A., & Fawzy, A. K. (2026). Effectiveness of Informed AI Use on Clinical Competence of General Practitioners and Internists: Pre-Post Intervention Study. JMIR Medical Education. https://doi.org/10.2196/75534"
+    author: "Qunaibi, E. A., Al-Qaaneh, A. M., Ismail, B. F., Muhidat, H. I., Rageh, F. S., Musallam, N. A., & Fawzy, A. K."
     q: 2
     i: "?"
     kind: causal
@@ -27,13 +27,13 @@ sources:
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` After the AI training course, mean test scores improved from 56.88% (SD 15.65%) to 77.56% (SD 12.71%) and the pass rate rose from 6.4% to 58.6% (P<.001). [→ Sapci A Hasan 2026](#sapci-a-hasan-2026)
+`q2 i?` After the AI training course, mean test scores improved from 56.88% (SD 15.65%) to 77.56% (SD 12.71%) and the pass rate rose from 6.4% to 58.6% (P<.001). [→ Qunaibi et al. 2026](#qunaibi-et-al-2026)
 
 ## Evidence
 
-### Sapci A Hasan 2026
+### Qunaibi et al. 2026
 
-Sapci A Hasan, Gupta Gaurav Kumar, Tran Tu K, Vejdanihemmat Mohsen, Qunaibi Eyad A, Al-Qaaneh Ayman M, Ismail Baraa F, Muhidat Hussam I, Rageh Farhia S, Musallam Najwa A, Fawzy Alaa K. (2026). Effectiveness of Informed AI Use on Clinical Competence of General Practitioners and Internists: Pre-Post Intervention Study. JMIR Medical Education. https://doi.org/10.2196/75534
+Qunaibi, E. A., Al-Qaaneh, A. M., Ismail, B. F., Muhidat, H. I., Rageh, F. S., Musallam, N. A., & Fawzy, A. K. (2026). Effectiveness of Informed AI Use on Clinical Competence of General Practitioners and Internists: Pre-Post Intervention Study. JMIR Medical Education. https://doi.org/10.2196/75534
 
 `q2 · i?` · `causal · r1`
 
@@ -53,4 +53,4 @@ Quasi-experimental pre-post crossover study of 326 physicians who took a precour
 - [Diagnosis, treatment planning, and patient counseling scores rose from pre-test to post-test after informed AI use, in one uncontrolled pre-post study](ai-informed-gains-across-three-skill-domains.md) — a narrower finding that bears on this claim
 - [Mean clinical decision-making scores increased pre to post in both groups, with the intervention group scoring higher at posttest (52.24 vs 48.09).](atls-simulation-prepost-score-gains-intervention-vs-control.md) — related
 - [Student mean scores and overall passing rates rose from before to after the faculty development intervention in one single-group pre-post study](fdp-associated-student-performance-gains.md) — related
-- [Clinical decision-making accuracy rose more than sevenfold from pre-test to post-test among students, indicating improvement over the intervention period](vpar-pre-post-odds-gain-734.md) — related
+- [The odds of a correct diagnostic answer rose from pre-test to post-test across both groups (OR 7.34), with a larger rise in mean accuracy in the AR virtual patient group](vpar-pre-post-odds-gain-734.md) — related

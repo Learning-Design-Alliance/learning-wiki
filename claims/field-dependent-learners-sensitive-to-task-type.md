@@ -48,6 +48,5 @@ Tukey HSD post-hoc comparisons of the four subgroups in the randomized controlle
 - [Under dynamic task-type instruction, field-dependent learners significantly outperform field-independent learners, while within the static group FI learners significantly outperform FD learners](fd-outperforms-fi-under-dynamic-instruction.md) — related
 - [Field-independent learners show no significant vocabulary difference between static and dynamic task-type instruction, with only a marginal trend favouring static](field-independent-learners-insensitive-to-task-type.md) — related
 - [Dynamic task-type vocabulary instruction produces significantly better vocabulary gains than static task-type instruction among intermediate EFL learners](dynamic-task-type-better-vocabulary-gains.md) — a broader claim this one bears on
-- Vocabulary instruction type and cognitive style interacted in ESP reading comprehension, with FI students highest overall — related
 - [Field independent students outperform field dependent students on trigonometry concept understanding in both conditions](fi-outperform-fd-trigonometry-understanding.md) — related
 - [No interaction between collaborative TPS/m-Learning instruction and cognitive style on trigonometry concept understanding](no-interaction-tps-mlearning-cognitive-style.md) — related

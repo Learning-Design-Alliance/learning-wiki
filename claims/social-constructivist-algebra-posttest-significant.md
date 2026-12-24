@@ -47,19 +47,14 @@ Posttest t-test analysis of the same two intact sections (control N 26, treatmen
 
 
 ## Related Claims
-- Pretest analysis showed the control and treatment groups of 7th graders were parallel in previous algebra knowledge — related
 - [Class IX physical science students taught with the constructivist 7E model achieved significantly higher post-test and gain scores than students taught with traditional methods](7e-model-higher-science-achievement-secondary.md) — related
-- Junior secondary students taught algebraic expressions with card games and algebra tic-tacmatics achieved significantly higher adjusted post-test scores than students taught by conventional lecture method — related
-- Posttest score distributions differed qualitatively: the control group showed an either-or pattern while the treatment group showed a gradual trend of broader gains — a narrower finding that bears on this claim
-- Students taught college algebra via the scientific heuristic method performed significantly better on the post-test than students taught by direct instruction — related
-- The 5E instructional model produced significantly higher posttest mathematics achievement than traditional instruction in a Nigerian quasi-experiment — related
 - [In a quasi-experiment with 40 fifth-grade girls in Kermanshah, Iran, those taught science through inquiry-based instruction supported by the 5E learning cycle achieved significantly higher post-test scores than those taught by traditional methods](5e-inquiry-higher-achievement-than-traditional.md) — related
 - [Ninth-grade students taught Newton's Laws through project-based learning game techniques scored significantly higher on a concept achievement post-test than students taught by traditional methods](pbl-game-techniques-higher-physics-posttest.md) — related
 - [Experiential learning-based Mathematics teaching material improves fifth-graders' Mathematics cognitive ability more than conventional teaching material](experiential-material-improves-math-cognitive-ability.md) — related
-- Fifth-graders taught with PAIKEM achieved higher mathematics learning results than those taught with conventional methods — related
 - [The Constructivist Learning Model improved eighth-grade students' scientific thinking more than traditional teaching](clm-improves-scientific-thinking.md) — related
 - [The Constructivist Learning Model improved eighth-grade science achievement more than traditional teaching](clm-improves-8th-grade-science-achievement.md) — related
 - [No statistically significant difference in mathematics achievement between objectivist-based and constructivist-based teaching strategies](no-significant-difference-objectivist-constructivist-online-math.md) — reports the opposite
 - [Mathematical communication skills of 7th-grade algebra students taught with the PINTER model are better than those of students taught with traditional learning](pinter-communication-better-than-traditional.md) — related
 - [Higher-order thinking skills of 7th-grade algebra students taught with the PINTER model are better than those of students taught with traditional learning](pinter-hots-better-than-traditional.md) — related
 - [Students taught Algebra with Gagné's instructional strategy significantly outperformed those taught with the conventional method after adjusting for pretest scores, with a large effect](gagne-strategy-outperforms-conventional-algebra-performance.md) — related
+- [A class taught with scaffolding-based differentiated instruction had higher adjusted posttest algebra scores than a lecture-taught class after controlling for pretest scores](sbdi-algebra-ancova-effect.md) — related

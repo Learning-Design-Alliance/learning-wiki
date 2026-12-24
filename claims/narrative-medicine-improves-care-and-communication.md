@@ -71,7 +71,6 @@ Random-effects meta-analysis of 7 randomized controlled studies (197 vs 196 resi
 - [Narrative medicine education shows no significant effect on residents' theoretical knowledge scores compared with lecture-based learning](narrative-medicine-no-effect-theoretical-knowledge.md) — related
 - [Residents report higher satisfaction with narrative medicine education than lecture-based learning, but the effect is not robust to publication-bias adjustment](narrative-medicine-satisfaction-publication-bias.md) — related
 - [Narrative medicine education improves residents' procedural skill scores compared with lecture-based learning](narrative-medicine-improves-procedural-skill.md) — related
-- Only 18% of studies provided a definition of communication skills and only 37% reported a communication framework — related
 - [3D visualization technology supports doctor-patient communication in resident training](3d-visualization-supports-doctor-patient-communication.md) — related
 - [SFHC intervention improved doctor-patient communication (SEGUE) scores post-intervention](sfhc-improved-segue-communication.md) — related
 - [In a comparison of two consecutive cohorts, adding peer role-play and peer assessment was associated with higher scores on non-technical clinical competencies (doctor-patient communication, humanistic care, preoperative preparation)](peer-roleplay-improves-nontechnical-clinical-competencies.md) — related

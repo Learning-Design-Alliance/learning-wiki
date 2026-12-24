@@ -9,7 +9,7 @@ generated:
   at: 2026-09-25
 evidence_strength: weak
 newest_evidence: 1999
-source_checked: 2026-11-05
+source_checked: 2026-12-23
 sources:
   - id: gilbert-1999
     resource: "https://eric.ed.gov/?id=ED436153"
@@ -33,7 +33,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · theoretical `r2`–`r3` · `q2`
-> **Currency** · newest study 1999 · checked against its sources 2026-11-05 (automated, 2 of 2 entries) · not reviewed by a person
+> **Currency** · newest study 1999 · checked against its sources 2026-12-23 (automated, 2 of 2 entries) · not reviewed by a person
 > **Evidence quality** · No study behind this claim is a peer-reviewed article with a DOI: it rests on an ERIC document (a report, conference paper or thesis). It is kept because 5 design pages cite it; treat it as a lead to check, not an established finding.
 
 ## Subclaims
@@ -67,7 +67,4 @@ The paper reports, citing Perkins (1985), that many student users' individual go
 ## Related Claims
 
 - [Community projects need conceptual framing to avoid narrowing the learning object](community-projects-need-conceptual-framing-to-avoid-narrowing-the-learning-object.md) — the general claim this finding bears on, with the studies behind it
-- Contradictions within and across activity systems are vital forces for change and provide a rationale for CSL — a broader claim this one bears on
-- Contradictions surrounding the OLR drove students to appropriate it, transforming it from an object of confusion into an instrument of critical reflection — a narrower finding that bears on this claim
 - [Cognitive Overload Degrades Learning](cognitive-overload-degrades-learning.md) — related
-- AI's democratizing capacity is structurally contradictory: it amplifies existing capabilities rather than closing gaps between users — related

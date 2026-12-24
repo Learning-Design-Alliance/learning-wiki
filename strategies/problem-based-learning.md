@@ -12,7 +12,7 @@ generated:
 # Problem Based Learning
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 3 claims (1 for, 1 mixed, 1 against) · 12 studies (5 causal, 3 review, 3 theoretical, 1 quant-synthesis), `q1`–`q4` · 3 of 12 report an effect size
+> **Evidence** · 3 claims (1 for, 1 mixed, 1 against) · 12 studies (5 causal, 3 review, 3 theoretical, 1 quant-synthesis), `q1`–`q4` · 2 of 12 report an effect size
 
 ## Description
 Problem Based Learning (PBL) organizes instruction around an authentic, ill-structured problem that students encounter *before* receiving formal instruction on the underlying content. Working in small groups with a facilitator rather than a lecturer, students analyze the problem, identify what they need to know (a "learning needs" step), self-direct their inquiry, and return to apply new knowledge to a proposed solution. The problem functions as both the trigger for learning and the organizing structure for the knowledge built around it.
@@ -72,6 +72,7 @@ PBL aims to build flexible, usable knowledge by anchoring it in the context of a
 - [Introduce and promote PBL pedagogy in undergraduate pharmacology education](promote-pbl-undergraduate-pharmacology.md)
 - [Design PBL courses around small group size and realistic case scenarios to support student satisfaction](pbl-small-groups-realistic-cases-satisfaction.md)
 - [Structure PBL instruction through the five steps of question, analysis, problem solving, results reporting, and reflection and evaluation](pbl-five-step-english-teaching-strategy.md)
+- [Five-stage inquiry sequence around a modeling tool: problem posing, variable setup, data generation, analysis and interpretation, reflection](five-stage-ibl-modeling-sequence.md)
 
 ## Examples
 - **McMaster University Medical School** — the original PBL curriculum (1969), in which small tutorial groups work through patient problems; adopted widely, notably at Maastricht University ([https://www.maastrichtuniversity.nl](https://www.maastrichtuniversity.nl))

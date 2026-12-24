@@ -42,7 +42,7 @@ Inductive thematic analysis of open-question responses from the 205 participants
 > "Around 60% (123/205) of the participants suggested the inclusion of interactive and practical sessions to reinforce through hands-on practice."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Printed statistics conflict: second-year e-learning gains have 95% CIs that exclude zero (0.83-7.17; 4.57-9.43) but P=.74 and .14; group sizes are swapped between text (116 e-learning, 89 F2F) and tables (116 F2F, 89 e-learning).
 
 ## Related Claims
 - [Focus groups identify structured practice, limited emotional realism, and recommendations for case variety and curriculum integration](aisp-focus-group-three-themes.md) — related

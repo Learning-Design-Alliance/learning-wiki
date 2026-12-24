@@ -47,6 +47,7 @@ The review concludes that "Education for dietitians and nutrition professionals 
 ## Related Strategies
 
 - [Combine practical, experiential methods with traditional lecturing to enhance sustainability learning in dietetics education](combine-practical-methods-with-lecturing-sustainability.md)
+- [Enhance teaching quality through coherent integration of multiple dimensions rather than isolated interventions](coherent-integration-of-dimensions-strategy.md)
 
 ## Examples
 -

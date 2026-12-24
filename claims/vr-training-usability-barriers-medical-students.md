@@ -9,13 +9,13 @@ generated:
   at: 2026-11-05
 evidence_strength: moderate
 newest_evidence: 2026
-source_checked: 2026-12-05
+source_checked: 2026-12-23
 recheck_by: 2029
 sources:
-  - id: chartash-david-2026
+  - id: sharma-et-al-2026
     resource: "https://doi.org/10.2196/74301"
-    title: "Chartash David, Jones Geraint, Mergen Marvin, Sanverdi Mustafa, Sharma Vanshika, Park Sohee, Voinescu Alexandra, Jacobs Chris. (2026). Medical Students’ Experiences With Virtual Reality Simulation Training: Qualitative Study. JMIR Medical Education. https://doi.org/10.2196/74301"
-    author: Chartash David, Jones Geraint, Mergen Marvin, Sanverdi Mustafa, Sharma Vanshika, Park Sohee, Voinescu Alexandra, Jacobs Chris
+    title: "Sharma, V., Park, S., Voinescu, A., & Jacobs, C. (2026). Medical Students’ Experiences With Virtual Reality Simulation Training: Qualitative Study. JMIR Medical Education. https://doi.org/10.2196/74301"
+    author: "Sharma, V., Park, S., Voinescu, A., & Jacobs, C."
     q: 2
     i: "?"
     kind: qualitative
@@ -26,16 +26,16 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · qualitative `r3` · `q2`
-> **Currency** · newest study 2026 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person · recheck by 2029: tool and model accuracy changes quickly
+> **Currency** · newest study 2026 · checked against its sources 2026-12-23 (automated, 1 of 1 entry) · not reviewed by a person · recheck by 2029: tool and model accuracy changes quickly
 
 ## Subclaims
-`q2 i?` Medical students reported headset wearability discomfort, cost concerns, technical glitches, and a need for more scenario variability and familiarization time as usability barriers to VR training. [→ Chartash David 2026](#chartash-david-2026)
+`q2 i?` Medical students reported headset wearability discomfort, cost concerns, technical glitches, and a need for more scenario variability and familiarization time as usability barriers to VR training. [→ Sharma et al. 2026](#sharma-et-al-2026)
 
 ## Evidence
 
-### Chartash David 2026
+### Sharma et al. 2026
 
-Chartash David, Jones Geraint, Mergen Marvin, Sanverdi Mustafa, Sharma Vanshika, Park Sohee, Voinescu Alexandra, Jacobs Chris. (2026). Medical Students’ Experiences With Virtual Reality Simulation Training: Qualitative Study. JMIR Medical Education. https://doi.org/10.2196/74301
+Sharma, V., Park, S., Voinescu, A., & Jacobs, C. (2026). Medical Students’ Experiences With Virtual Reality Simulation Training: Qualitative Study. JMIR Medical Education. https://doi.org/10.2196/74301
 
 `q2 · i?` · `qualitative · r3`
 
@@ -59,7 +59,7 @@ Deductive thematic analysis of interviews with 11 medical students after VR simu
 - [Students rated Meta Quest 3 headset usability and comfort very highly (mean 4.7 ± 0.5) and openness to curricular VR integration rose from 3.6 to 4.4](vr-pilot-headset-usability-openness.md) — reports the opposite
 - [Reported challenges of applying immersive learning environments include headset discomfort, inadequate tracking, lack of tutorials, inadequate vision, and difficulty handling equipment](ile-review-usability-challenges.md) — possibly the same claim (merge candidate)
 - [Widespread AR/VR adoption remains constrained by hardware cost, usability, discomfort, accessibility, interoperability, privacy, institutional readiness, and limited longitudinal evidence](arvr-adoption-barriers-review.md) — a broader claim this one bears on
-- Later meta-analysis finds small positive effect of headset immersive VR versus non-immersive instruction, moderated by learner level and domain — related
 - [The most frequent potential challenges of IVR in physics education are discomfort, unreliable interaction, orchestration issues, high costs, and extraneous cognitive load](ivr-challenges-physics-learning-review.md) — related
 - [Qualitative feedback identified physical discomfort, logistical barriers and usability problems for immersive video, and content-quality and camera-angle concerns for non-immersive video](qualitative-modality-challenges-themes.md) — related
-- [VR intervention delivered through Sharecare YOU VR across four physiology practical sessions in dedicated ITEVR classrooms](sharecare-you-vr-physiology-session-setup.md) — related
+- [Coaches and lecturers see technical complexity as a barrier to adopting VR training and coach involvement as necessary for its use](coaches-see-simple-interface-and-coach-guidance-as-adoption-conditions.md) — related
+- [Medical students rate a VR protective-equipment game as more usable than an instructional video controlled inside a headset](vr-ppe-game-rated-more-usable-than-instructional-video-watched-in-headset.md) — related

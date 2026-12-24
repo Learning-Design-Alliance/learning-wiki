@@ -46,6 +46,3 @@ The authors derive this ranking from the matched-groups ratio analysis of the fi
 
 
 ## Related Claims
-- Arithmetical reasoning and symbol-digit substitution favor training and chronological maturity, showing the reverse pattern from opposites — related
-- Order-of-merit judgment serves as the criterion by which vocational tests and scales are established — related
-- The card list elicits ranking from judges unwilling to write names in order of merit — related

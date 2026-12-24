@@ -72,4 +72,4 @@ Within-subjects contrasts comparing accuracy after TUT versus on-task reports. S
 - [Higher WMC is associated with lower mind-wandering rates, consistent with the control-failures view and against the executive-resources view](wmc-negatively-predicts-tut-rate.md) — related
 - [An executive-attention factor (variance common to WMC and attention-control tasks) predicts comprehension both directly and indirectly through mind wandering](executive-attention-factor-predicts-comprehension-via-tut.md) — related
 - [WMC predicts SART performance and TUT rate in the Standard SART but not in the Vigilance SART](wmc-predicts-performance-and-tut-only-in-standard-sart.md) — related
-- [Digital stress and mental wandering are directly correlated among university students](direct-correlation-digital-stress-mental-wandering.md) — related
+- [Digital stress and self-reported mind wandering were weakly positively correlated among 40 university students selected for high levels of both (r = 0.311)](direct-correlation-digital-stress-mental-wandering.md) — related

@@ -52,4 +52,3 @@ Adjusted quantile median regression models estimating service intensity for each
 ## Related Claims
 - [Discipline-specific intensity associations: developmental intervention with social-emotional gains and speech therapy with adaptive function gains](ei-discipline-specific-functional-gain-associations.md) — related
 - [Greater clinical severity and older child age were associated with more timely EI care plan receipt in a safety-net cohort](ei-timeliness-severity-and-age-associations.md) — related
-- EI service intensity was low in the safety-net cohort, with a median of 2.7 hours per month across all services — related

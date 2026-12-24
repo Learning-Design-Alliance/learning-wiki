@@ -49,4 +49,3 @@ A clinical service evaluation of 201 consecutive case records at Cardiff Univers
 - [An overall DPI cut-off score of 3 corresponded with level 3 complexity in the other grading systems in this secondary-care sample](dpi-cutoff-3-equates-level3-complexity.md) — related
 - [DPI scores correlate only weakly and positively with ECS, EA and E-CAT complexity levels](dpi-weak-correlation-other-grading-systems.md) — related
 - [Agreement between contemporary endodontic complexity grading systems is moderate–substantial between E-CAT and ECS but only fair where EA is involved](grading-system-agreement-kappa-ecs-ea-ecat.md) — related
-- Canal negotiability (ECS) and endodontic treatment need (DPI) were the most frequent factors increasing complexity scores — related

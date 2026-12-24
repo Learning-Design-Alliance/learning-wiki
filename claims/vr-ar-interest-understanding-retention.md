@@ -45,7 +45,6 @@ The review's concluding synthesis of the 33 analyzed articles. The authors state
 
 
 ## Related Claims
-- [Students reported realism, deeper understanding, and empathy building from the VR experience, alongside cybersickness and device-weight complaints](vr-experience-student-feedback-empathy-cybersickness.md) — a narrower finding that bears on this claim
 - [AR-assisted learning produced higher performance in learning complex motor skills than video-and-textbook instruction in physical education](ar-assisted-learning-complex-motor-skills.md) — a narrower finding that bears on this claim
 - [Immersion principle: people do not necessarily learn better in 3D immersive virtual reality than with a corresponding 2D desktop presentation (d = -0.10 across 9 tests)](immersion-principle-no-vr-benefit.md) — reports the opposite
 - [Increased perceptual fidelity fails to reliably improve serious game learning outcomes (the fidelity fallacy)](fidelity-fallacy-serious-games.md) — reports the opposite
@@ -53,4 +52,3 @@ The review's concluding synthesis of the 33 analyzed articles. The authors state
 - [Immersive technologies such as virtual reality should reinforce, not substitute, the original educational action](vr-reinforcement-not-substitute.md) — related
 - [The virtual learning resource was feasible and perceived as more engaging than traditional teaching in a 12-student pilot](vr-resource-feasibility-pilot-engagement.md) — related
 - [Students reported that the flipped classroom with clinical scenarios helped them remember material longer and achieve deeper understanding of basic and clinical science concepts](flipped-scenario-deeper-understanding-student-report.md) — related
-- [VR-enhanced physics instruction increased student engagement and conceptual understanding of body acceleration](vr-instruction-engagement-conceptual-understanding.md) — a narrower finding that bears on this claim

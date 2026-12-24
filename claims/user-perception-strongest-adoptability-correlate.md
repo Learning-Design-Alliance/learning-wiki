@@ -42,11 +42,10 @@ Spearman rank correlation analysis of the survey data from study participants on
 > "User perception exhibited the statistically most significant positive correlation with willingness to adopt AI-based learning (Spearman's rho (ρ):0.625, p-value:<0.001)."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The overall AI-group score is printed as 68.70% in the text and abstract but 70.60% in Table 3.
 
 ## Related Claims
 - [User competencies positively predicted adoptability of AI-based learning among medical students](user-competencies-predict-ai-adoptability.md) — related
 - [Perceived usefulness, rather than perceived ease of use, was the primary predictor of LLM adoption across TAM-based studies](perceived-usefulness-predicts-llm-adoption.md) — related
-- Students express willingness to integrate GenAI in learning and future careers, and willingness correlates with knowledge and frequency of use — related
 - [A tailored AI training course plus informed AI use significantly improved physicians' perceptions of AI accuracy, time efficiency, training value, and willingness to adopt AI](ai-training-improves-physician-perceptions-of-ai.md) — related
-- [Ethical concerns about AI did not reduce students' willingness to adopt AI-based learning despite students reporting strong ethical concerns](ethical-dissonance-ai-adoptability.md) — related
+- [Medical students' ethical concerns about AI were not associated with their willingness to adopt AI-based learning](ethical-dissonance-ai-adoptability.md) — related

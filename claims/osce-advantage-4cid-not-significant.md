@@ -53,7 +53,7 @@ In the same quasi-experiment, blinded trained raters scored blueprint-aligned OS
 - [Heritage learners scored only slightly higher than non-heritage learners on listening tasks, with no statistically significant group difference](hll-nhll-listening-scores-not-significant.md) — related
 - [Four interrelated components are essential in blueprints for complex learning](four-components-essential-complex-learning-blueprints.md) — related
 - [MPathic-VR-trained students achieve significantly higher composite scores than computer-based learning students on a subsequent advanced communication OSCE, several days later](mpathic-vr-osce-composite-transfer.md) — related
-- [A 4C/ID-based online learning environment improves upper secondary students' research skills test scores from pretest to posttest](4cid-environment-improves-lrst-scores.md) — related
+- [Upper secondary students scored higher on a research skills test after working in a 4C/ID-based online learning environment than before it](4cid-environment-improves-lrst-scores.md) — related
 - [Improvement in Orthopaedic In-Training Examination scores showed no significant correlation with OSCE scores](oite-improvement-no-osce-correlation.md) — related
 - [Informed consent chart documentation OSCE scores correlate significantly with clerkship performance](informed-consent-documentation-correlates-with-clerkship.md) — related
 - [4C/ID shifts instruction from fragmented teaching toward integrated, holistic learning of complex professional skills](4cid-integrated-holistic-complex-skill-teaching.md) — related

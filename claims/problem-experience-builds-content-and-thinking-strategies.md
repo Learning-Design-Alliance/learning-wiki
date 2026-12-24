@@ -43,10 +43,9 @@ The article cites psychological research and theory as the basis for the claim t
 > "Psychological research and theory suggests that by having students learn through the experience of solving problems, they can learn both content and thinking strategies."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: abstract only
 
 ## Related Claims
-- Introducing CT as a problem-solving approach that often involves digital technology helped teachers — related
 - [Prompting learners to self-explain improves understanding and problem solving on immediate tests by a moderate average amount, with little evidence yet on delayed or classroom gains.](self-explanation-improves-conceptual-understanding.md) — related
 - [Adult learners expect AI to support problem-centered learning by activating background knowledge, generating diagnostic insights, and strengthening critical thinking](ai-supports-problem-centered-critical-thinking.md) — related
 - [Strategy Instruction Improves Learning](strategy-instruction-improves-learning.md) — a broader claim this one bears on
@@ -55,5 +54,4 @@ The article cites psychological research and theory as the basis for the claim t
 - [The worked example effect is explained by reduced element interactivity relative to problem solving, and reverses with expertise](worked-example-effect-element-interactivity-explanation.md) — related
 - [Inquiry-based learning strategies in laboratory courses are reported to significantly improve critical thinking skills](inquiry-based-lab-learning-improves-ct.md) — a narrower finding that bears on this claim
 - [Problem-solving facilitates diagnostic competences independent of learners' professional knowledge base](problem-solving-facilitates-diagnostic-competences-regardless-knowledge-base.md) — a narrower finding that bears on this claim
-- Clinical reasoning facilitation employs both analytical and non-analytical thinking approaches — a narrower finding that bears on this claim
 - [The problem-solving-skills and knowledge-acquisition approaches to PBL are epistemologically incompatible: problem-solving cannot be both content-independent and content-dependent](pbl-problem-solving-content-independent-and-dependent-incompatible.md) — a narrower finding that bears on this claim

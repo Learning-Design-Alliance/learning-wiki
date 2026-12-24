@@ -46,18 +46,13 @@ Analytical discussion in the reliability section of the paper, drawing on classi
 
 
 ## Related Claims
-- In clustered school-based RCTs, OLS mediator analyses yield precise teacher practice-achievement estimates only with about 150 to 200 study schools — related
 - [IF-AT-scored physics midterm and final exams yield good test reliability (α = 0.71 and 0.82; α50 = 0.86 and 0.90)](if-at-exams-good-reliability.md) — related
 - [Standardized test data proved too statistically unreliable for determining individual teacher effectiveness, and support for its use is waning](test-based-teacher-effectiveness-unreliable.md) — related
-- Standardized effect sizes communicate the practical significance of results and enable meta-analyses and a-priori power analyses, facilitating cumulative science — related
 - [Mood-related measures (contentedness, smiling, fidgetiness) did not vary systematically across the reliable and unreliable conditions](mood-measures-did-not-vary-across-conditions.md) — related
 - [A low alpha for the dependent variable leaves the unstandardized regression coefficient unbiased but attenuates the standardized coefficient and reduces statistical power](low-alpha-dependent-variable-bias-and-power.md) — possibly the same claim (merge candidate)
 - [Defining facilitation as speech produced by facilitators imposes a low performance ceiling on predictive facilitative models](facilitator-speech-definition-performance-ceiling.md) — a narrower finding that bears on this claim
 - [Comprehension strategy instruction shows a large overall effect, but reliability is undermined by few standardized measures](comprehension-strategy-large-effect-unreliable.md) — a narrower finding that bears on this claim
-- Most studies of literacy resilience have (very) small sample sizes and low statistical power to find relevant effects — related
 - [Subjective symptoms are an unreliable measure of fatigue, and physiological tests have not yet yielded a reliable measurement method (Offner)](unreliable-subjective-physiological-fatigue-measures.md) — a narrower finding that bears on this claim
-- The study was powered to detect effect sizes from d = 0.34 to 0.65 across the five tasks, so smaller effects would not have been reliably detected — related
 - [The one-minute paper significantly enhances students' statistics knowledge in an OLS controlled-vs-experimental comparison](one-minute-paper-ols-significant-knowledge-gain.md) — related
 - [At least 7–10 SETs per teacher are needed for reliable ratings, making SET feedback in small programs infrequent and unreliable](seven-to-ten-sets-needed-reliable-ratings.md) — related
 - [Further simulations suggest the mean-of-cases estimator may be reliable in low-pretest-mean settings, and bias shrinks when score variance is reduced](appendix-simulations-low-pretest-reliable-mean-of-cases.md) — related
-- [The study was powered only to detect a medium-to-large effect, so smaller educationally meaningful differences between modalities cannot be ruled out](underpowered-to-detect-medium-to-large-only.md) — related

@@ -9,7 +9,7 @@ generated:
   at: 2026-10-18
 evidence_strength: moderate
 newest_evidence: 2019
-source_checked: 2026-12-22
+source_checked: 2026-12-23
 sources:
   - id: martin-2019
     resource: "https://doi.org/10.1007/s11251-018-9474-0"
@@ -33,7 +33,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · design `r2` · `q2`
-> **Currency** · newest study 2019 · checked against its sources 2026-12-22 (automated, 2 of 2 entries) · not reviewed by a person
+> **Currency** · newest study 2019 · checked against its sources 2026-12-23 (automated, 2 of 2 entries) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` A repeated-measures ANCOVA revealed a significant interaction between instructor and material scaffolding level on Report Out scores. [→ Martin 2019](#martin-2019)
@@ -62,7 +62,7 @@ Pairwise t-tests with Holm–Bonferroni correction following the significant int
 > "Mrs. Lewis’s students performed significantly better than Mr. Green’s students on the Report Out activities in the experiments with Medium Material Support (t(54.37) = 2.81, p = .013) and Low Material Support (t(55.27) = 6.23, p < .001)."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Minor print errors: F(1,46) = 7.24 is given as p < .001 (it is about .01), and the handover and static-support tests carry identical statistics (F(1,46) = 4.58, p = .038).
 
 ## Related Claims
 

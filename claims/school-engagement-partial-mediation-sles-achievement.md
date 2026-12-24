@@ -53,7 +53,7 @@ Same cross-sectional path analysis (N = 293). Both the direct path from stressfu
 - [School engagement mediates the relationship between campus climate and academic achievement among historically marginalized adolescents](school-engagement-mediation-campus-climate-achievement.md) — related
 - [School engagement partially mediates the association between earlier community violence exposure and later cumulative GPA](school-engagement-partially-mediates-violence-gpa-link.md) — related
 - [School-related challenges are the most detrimental type of stressful life event, predicting lower achievement, higher distress, and lower engagement](school-related-challenges-strongest-sle-predictor.md) — related
-- Stressful life events were highly prevalent in this suburban sample, exceeding national prevalence estimates — related
 - [Stress mediates the negative paths from psychological distress and workload to academic performance, with motivation buffering the workload path](stress-mediation-motivation-moderation-blended.md) — related
 - [Student engagement partially mediates the association between negative affective teacher–student relationships and achievement](engagement-partially-mediates-negative-tsr-achievement.md) — related
 - [Partial mediation by engagement is also found in a longitudinal subsample of studies](partial-mediation-longitudinal-subsample.md) — related
+- [SRL gains partially mediated intervention effects on academic and engagement-related outcomes, with a compensatory equity pattern favoring lower-resource students](srl-mediation-compensatory-moderation.md) — related

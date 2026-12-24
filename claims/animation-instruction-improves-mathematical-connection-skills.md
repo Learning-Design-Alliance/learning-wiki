@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Animation-supported instruction significantly improved pre-service teachers' overall mathematical connection skills compared with conventional teaching (ANCOVA η² = .360)."
-description: "Animation-supported instruction significantly improved pre-service teachers' overall mathematical connection skills compared with conventional teaching (ANCOVA η² = .360)."
+title: "Pre-service teachers taught with animation-supported instruction scored higher on mathematical connection skills than those taught conventionally, after adjusting for pretest (η² = .360)"
+description: "Pre-service teachers taught with animation-supported instruction scored higher on mathematical connection skills than those taught conventionally, after adjusting for pretest (η² = .360)"
 id: animation-instruction-improves-mathematical-connection-skills
 status: review
 generated:
@@ -28,7 +28,7 @@ sources:
     rigour: "?"
 ---
 
-# Animation-supported instruction significantly improved pre-service teachers' overall mathematical connection skills compared with conventional teaching (ANCOVA η² = .360).
+# Pre-service teachers taught with animation-supported instruction scored higher on mathematical connection skills than those taught conventionally, after adjusting for pretest (η² = .360)
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r2` · `q2` · `i3` large
@@ -67,5 +67,7 @@ Independent-samples t-test on pretest–posttest difference scores from the same
 ## Related Claims
 - [The experimental group's MCST scores rose from low to high achievement from pretest to posttest within the animation condition (d = 2.05).](animation-group-pretest-posttest-gain-very-large.md) — related
 - [Pre-service teachers who learned ICT spreadsheets via a Semantic Web based learning environment achieved significantly higher post-test scores than those receiving traditional teaching](swbl-higher-ict-achievement-than-traditional-teaching.md) — related
-- [Animation-supported instruction's effect was most pronounced on internal connections, especially connection among concepts (d = 1.70) and connection among representations (d = 1.45).](animation-largest-gains-concepts-representations.md) — a narrower finding that bears on this claim
-- [Conventional teaching produced smaller and less consistent improvements than animation-supported instruction across most connection dimensions.](control-group-smaller-inconsistent-gains.md) — related
+- [In the animation-supported group, pretest-to-posttest gains were largest for internal connections (d = 1.89), including connections among concepts (d = 1.70) and among representations (d = 1.45)](animation-largest-gains-concepts-representations.md) — a narrower finding that bears on this claim
+- [Students taught conventionally showed smaller and less consistent pretest-to-posttest gains than students taught with animation-supported instruction across most connection dimensions](control-group-smaller-inconsistent-gains.md) — related
+- [Merrill's First Principles-based training significantly improved healthcare providers' adolescent nutrition knowledge post-test versus conventional training after adjusting for pretest](merrill-principles-training-improved-provider-nutrition-knowledge.md) — a narrower finding that bears on this claim
+- [After controlling for pretest scores, MB-SEPBL students achieved significantly higher posttest creative competency than conventional-instruction students (F(1, 177) = 334.75, p < .001, partial η² = .654)](mb-sepbl-ancova-posttest-effect.md) — related

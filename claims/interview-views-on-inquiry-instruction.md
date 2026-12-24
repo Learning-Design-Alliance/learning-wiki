@@ -53,8 +53,6 @@ Semi-structured interviews with all 12 experimental-group participants in week 1
 - [Pre-service science teachers' scientific process skills rose significantly from pretest to post-test within the experimental group during inquiry-based instruction in a university biology laboratory](inquiry-instruction-improved-preservice-spst-pre-post.md) — related
 - [Role rotation created opportunities for perspective-taking and collaborative accountability, but also produced difficulty adapting to unfamiliar roles and uneven participation](role-rotation-perspective-taking-and-challenges.md) — related
 - [The inquiry-based instruction group scored significantly higher than the traditional-approach group on the post-test of laboratory usage self-efficacy](inquiry-group-higher-post-test-lusps.md) — related
-- [Students reported that the virtual-lab lesson made learning fun, helped them figure out concepts themselves, and supported thinking like real scientists](students-report-simulation-lesson-fun-and-concept-figuring.md) — related
 - [Students' views on the animated 5E activities clustered around active learning, motivation and enjoyment, with time demands as the main disadvantage](student-views-animated-5e-advantages.md) — related
-- Students report that Parole makes vocabulary learning permanent but time-consuming — related
-- Scenario-based learning through assignments was viewed as making learning more permanent — related
 - [Students reported practical barriers including discomfort photographing in public, difficulty photographing children, unequal group participation, and time management difficulties](photovoice-tbl-practical-barriers.md) — a narrower finding that bears on this claim
+- [Using an anatomy VR application prompts some pre-service teachers to rethink how they want to teach](using-anatomy-vr-prompts-pre-service-teachers-to-rethink-their-teaching.md) — related

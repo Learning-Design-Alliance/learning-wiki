@@ -56,3 +56,4 @@ One-month follow-up OSCE assessment in the RCT (t = 8.551, P < 0.001 in Table 5)
 - [The essentials of the IO access procedure can be taught to medical students in a four-hour human cadaver course using a modified Walker and Peyton four-step approach](io-access-taught-four-step-cadaver-course.md) — related
 - [VR-based basic life support training shows comparable three-month retention to traditional training despite lower immediate post-training scores](vr-bls-comparable-three-month-retention.md) — related
 - [Two days after teaching, the blended approach produced significantly better skill retention than the traditional 4-step approach for pelvic binder application](blended-approach-better-two-day-retention-pelvic-binder.md) — related
+- [TST-trained residents showed better 2-month skill retention, with smaller score declines between post-training and follow-up assessments](tst-better-two-month-retention.md) — related

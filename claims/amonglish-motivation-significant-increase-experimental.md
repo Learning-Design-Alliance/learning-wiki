@@ -46,8 +46,9 @@ Paired Samples tests on the motivational assessment test, adapted from the M.A.P
 
 ## Related Claims
 - [Gamified exergaming shows no intrinsic-motivation harm: intrinsic motivation and amotivation changed adversely only in the control group, and external regulation fell only in the experimental group](gamified-exergaming-motivation-sdt-outcomes.md) — related
-- [Gamified group improved significantly from pre to post on all variables with medium-to-large effects, while the control group showed no significant changes](gamification-within-group-flow-gains-control-unchanged.md) — related
+- [The gamified group's self-reported flow and Spanish grades rose significantly from pre to post, with small-to-medium effects, while the control group showed no significant changes](gamification-within-group-flow-gains-control-unchanged.md) — related
 - [Gamification increased external regulation in university PE students only in the gamified group, with no change in other regulations](gamification-increased-external-regulation-university-pe.md) — related
 - [The control group declined significantly in LASSI motivation from pretest to posttest whereas the self-reflective intervention group (EGI) showed no significant change in motivation](control-motivation-decline-egi-protected.md) — related
 - [Experimental (ABSI) group's achievement scores increased significantly from pre-test to post-test, while the control group's did not](absi-within-group-gain-significant.md) — related
-- [A 5-week ClassCraft gamification programme significantly increased intrinsic motivation (IM) in university physical-activity students (ES = 0.431)](classcraft-gamification-intrinsic-motivation-increase.md) — related
+- [University physical-activity students' self-reported intrinsic motivation rose over a 5-week ClassCraft-gamified course (ES = 0.431), while the non-gamified group showed no significant change](classcraft-gamification-intrinsic-motivation-increase.md) — related
+- [Fifth-grade students' self-reported social skills scores rose significantly from before to after five weeks of gamified learning, in one group with no control](gamification-pretest-posttest-social-skills-gain.md) — related

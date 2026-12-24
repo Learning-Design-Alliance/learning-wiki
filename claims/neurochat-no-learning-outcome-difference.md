@@ -51,4 +51,4 @@ Within-subjects comparison of quiz (fill-in-the-blank and MCQ, blind-scored) and
 - [Experimental evaluations of educational chatbots primarily point to improved learning and subjective satisfaction](chatbot-experiments-improved-learning.md) — reports the opposite
 - [Advanced-level experimental and control groups showed no statistically significant difference in essay outcomes after the chatbot intervention](advanced-group-no-significant-chatbot-effect.md) — related
 - [AI chatbot use produced no significant difference in student engagement compared with traditional instruction](ai-chatbots-no-engagement-difference.md) — related
-- [AI-enhanced videos produced significantly higher short-term knowledge acquisition than standard faculty-recorded videos (7.3 percentage points, d = 0.76)](ai-enhanced-videos-higher-knowledge-acquisition.md) — related
+- [Trainees shown AI-enhanced videos scored higher on an immediate knowledge test than trainees shown standard faculty-recorded videos (7.3 percentage points, d = 0.76)](ai-enhanced-videos-higher-knowledge-acquisition.md) — related

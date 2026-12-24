@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Self- and peer-assessment showed no big differences between groups except a more intensive inquiry process in the scaffolded group
-description: Self- and peer-assessment showed no big differences between groups except a more intensive inquiry process in the scaffolded group
+title: "Self- and peer-assessment showed no big differences between groups, though the scaffolded group was rated higher on its inquiry process and its decision-making argumentation"
+description: "Self- and peer-assessment showed no big differences between groups, though the scaffolded group was rated higher on its inquiry process and its decision-making argumentation"
 id: self-peer-assessment-inquiry-process-scaffolded-advantage
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 1
 ---
 
-# Self- and peer-assessment showed no big differences between groups except a more intensive inquiry process in the scaffolded group
+# Self- and peer-assessment showed no big differences between groups, though the scaffolded group was rated higher on its inquiry process and its decision-making argumentation
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
 > **Currency** · newest study 2014 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` In self- and peer assessment of the Three Stage Model, there were no big differences between the groups, though the scaffolded group rated its inquiry process (searching for information) very good while the unscaffolded group rated it good. [→ Sirpa Kärkkäinen 2014](#sirpa-karkkainen-2014)
+`q2 i?` In self- and peer assessment of the Three Stage Model, there were no big differences between the groups, though the scaffolded group's inquiry process and its Decision-making Stage (argumentation) were rated very good and the unscaffolded group's good. [→ Sirpa Kärkkäinen 2014](#sirpa-karkkainen-2014)
 
 ## Evidence
 
@@ -37,7 +37,7 @@ Sirpa Kärkkäinen, Jari Kukkonen and Tuula Keinonen. (2014). Scaffolding in a M
 
 `q2 · i?` · `causal · r1`
 
-Qualitative analysis of the student teachers' self-assessment and peer assessment after their oral presentations, summarised in Table 4 (+++ = very good, ++ = good). The scaffolded group's inquiry process was rated +++ versus ++. No effect size is printed.
+Qualitative analysis of the student teachers' self-assessment and peer assessment after their oral presentations, summarised in Table 4 (+++ = very good, ++ = good). The scaffolded group was rated +++ versus ++ on the inquiry process and on the Decision-making Stage (argumentation). No effect size is printed.
 
 > "In this respect, there were no big differences between the groups. The scaffolded group’s inquiry process was more intensive, because they used the given websites (not Google); they also highlighted the reliability of the websites in their presentation and in the Decision-making Stage, and included arguments and multiple decisions for treatment suggestions."
 

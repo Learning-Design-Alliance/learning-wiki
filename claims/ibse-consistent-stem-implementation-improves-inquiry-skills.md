@@ -67,3 +67,4 @@ The authors' discussion of the same quasi-experiment reports "an effect size (Co
 - [The Formulate hypothesis skill showed a low initial level and no practical improvement after IBSE implementation](formulate-hypothesis-no-practical-improvement.md) — a narrower finding that bears on this claim
 - [The six measured inquiry-skill scores rose from pre-test to post-test in one group with no comparison group (Hotelling T2 = 605.24)](ibse-omnibus-improvement-all-inquiry-skills.md) — related
 - [The experimental group's formulating scores rose significantly from pre-test to post-test (d = 1.081)](strategy-training-within-group-gain.md) — related
+- [Senior secondary students who chose school-based STEM projects gained more on a STEM competency rubric (2.11 to 3.41, within-group d = 2.14) than an observational group (2.08 to 2.56)](stem-project-participation-large-competency-gains.md) — related

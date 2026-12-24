@@ -81,7 +81,6 @@ Exploratory Mann-Whitney U comparison of per-student transition probabilities be
 ## Related Claims
 - [Buggy and Guided interactive worked examples produced significantly higher posttest problem scores than passive worked examples in logic tutoring](buggy-guided-higher-posttest-scores.md) — related
 - [Guided examples improved posttest rule application accuracy over Control while Buggy accuracy did not differ significantly after correction](guided-rule-accuracy-gain-buggy-null.md) — related
-- Markov transition analysis shows the three clusters differ in workflow dynamics: iterative optimization loops, rapid prototyping flows, and browsing-anchored exploration — related
 - [Students rarely request on-demand hints in this tutor, with no significant differences between conditions or proficiency groups](on-demand-hint-requests-rare-and-equivalent.md) — related
 - [Error rates per completed problem-solving step did not significantly differ between conditions](no-difference-error-rate-log.md) — related
 - [Mindful-condition students completed fewer problem-solving steps and requested fewer hints per step than Cognitive-condition students](mindful-condition-fewer-steps-hints.md) — related

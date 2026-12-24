@@ -48,5 +48,4 @@ Baseline-versus-precompetitive comparisons by sports success group (Table 2, N =
 - [Motivation](../learner-variables/motivation.md) — predictor: learners who differ on it differ in outcomes
 
 ## Related Claims
-- Motivation does not differ by playing position, though IM to stimulating experiences drops precompetitively in all positions — related
 - [U16 soccer players show significantly lower intrinsic motivation and higher demotivation in the precompetitive context than at baseline training](precompetition-lowers-intrinsic-motivation-u16-soccer.md) — related

@@ -49,5 +49,3 @@ Program outcome reporting for the UCLA IMPACT ECE/Multiple Subject program (2010
 - [Residency completers are retained at higher rates than other new teachers in the same districts](residency-graduates-higher-retention.md) — a broader claim this one bears on
 - [Well-prepared and well-mentored teachers stay in teaching at more than twice the rate of unprepared entrants, and teacher residency programs typically retain more than 80% over five years](teacher-preparation-mentoring-retention.md) — a broader claim this one bears on
 - [Fresno Unified's TK–3 residency placed 30 new early-grade teachers in 2 years with an 83% retention rate as of spring 2022](fresno-tk3-residency-30-teachers-83-percent-retention.md) — related
-- Teachers of color disproportionately enter through alternative certification pathways, which predict higher turnover — related
-- Residency graduates show high retention rates of roughly 80-90% after three years and 70-80% after five years — a broader claim this one bears on

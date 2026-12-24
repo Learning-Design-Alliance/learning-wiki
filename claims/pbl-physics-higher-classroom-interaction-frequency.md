@@ -42,7 +42,7 @@ Structured classroom observations conducted in both PBL and traditional settings
 > "On average, the experimental group recorded 15.8 interactions per 30-min session compared to 5.3 interactions in the control group, as detailed in Table 2."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Printed statistics do not agree with each other: mean gains of 19.9 (SD 9.2) and 6.6 (SD 8.3) with n = 75 give paired t of about 18.7 and 6.9, not 12.35 and 4.56, and the MANOVA F values (4.50 to 6.89) are far too small for the printed effect sizes (0.12 to 0.20) with 150 students.
 
 ## Related Claims
 - [PBL with 3D visualization raised spinal surgery trainees' learning interest, classroom atmosphere, interaction and teaching satisfaction compared with traditional teaching](pbl-3dv-higher-interest-interaction-satisfaction.md) — related

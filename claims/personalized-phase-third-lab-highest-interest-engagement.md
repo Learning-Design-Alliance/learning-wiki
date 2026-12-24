@@ -45,5 +45,4 @@ Third of three EEG-monitored laboratories in the Microcontrollers class; the pro
 
 
 ## Related Claims
-- Focus and engagement showed closely connected behaviour in the captured EEG metrics — related
 - [Pre-med aspiration, excitement about learning, and competitiveness each predict higher engagement; gender, race, and most pre-college measures do not](motivation-and-background-predictors-engagement.md) — related

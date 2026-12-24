@@ -50,6 +50,6 @@ Experiment 1 between-groups comparison of first-test cued recall in Session 2 ac
 - [One relearning session to one correct recall nearly eliminated the effect of initial learning criterion on cued recall, indicating subadditive effects](relearning-eliminates-initial-criterion-recall-effect.md) — related
 - [Initial learning criterion showed a small persistent effect on relearning rate after relearning: lower-criterion items required more relearning trials](initial-criterion-persistent-relearning-rate-exp1.md) — related
 - [Three versus one relearning sessions substantially improved final cued recall about five weeks after the last relearning session](three-relearning-sessions-boost-final-recall-exp2.md) — related
-- First-pass recall accuracy rises while trials-to-criterion and exposure duration fall across the three weekly relearning sessions — related
 - [Quiz-module learning gains show diminishing returns after about 17 tests, with no obvious difference between competition and non-competition groups before that point](quiz-diminishing-returns-after-17-tests.md) — related
 - [Initial learning criterion effects do not reemerge after a one-month retention interval, and forgetting rates seem equivalent regardless of prior learning level](no-criterion-effect-reemergence-one-month-delay.md) — related
+- [Setting a practice schedule with prior estimates of item difficulty improves performance during learning but shows no effect on recall a week later](prior-item-difficulty-estimates-help-practice-not-one-week-recall.md) — related

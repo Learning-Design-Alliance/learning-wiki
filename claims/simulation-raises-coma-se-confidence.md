@@ -59,3 +59,5 @@ Pre-post analysis of twenty-two surveys from four coma and status epilepticus ca
 - [The training intervention significantly increases participants' confidence to consult with and communicate with adolescents](gp-adolescent-health-workshop-confidence-communicating-increase.md) — related
 - [Self-assessment of knowledge improved in all branches, led by the e-learning group](self-assessment-improved-el-led.md) — related
 - [Medical students' confidence in addressing microaggressions rose significantly from pre-test to post-test after I-RANT training, in a single-group pre-post study](irant-confidence-improvement.md) — related
+- [Self-perceived knowledge of stroke assessment scales and outcome measures rose significantly from pre- to post-in-person training](stroke-assessment-scales-knowledge-gains-myanmar.md) — related
+- [Psychology undergraduates’ self-rated communicative self-efficacy rose from a retrospective pre-rating to a post-rating around one 60-minute simulated-patient session, in one group with no comparison group](psychology-simulated-patient-session-self-rated-communication-efficacy.md) — related

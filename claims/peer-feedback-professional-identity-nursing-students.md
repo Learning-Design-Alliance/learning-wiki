@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Peer feedback contributed positively to nursing students' construction of professional identity, a finding the article reports as new"
-description: "Peer feedback contributed positively to nursing students' construction of professional identity, a finding the article reports as new"
+title: "Nursing students' accounts suggest peer feedback helped them build a professional identity, a finding the article reports as new"
+description: "Nursing students' accounts suggest peer feedback helped them build a professional identity, a finding the article reports as new"
 id: peer-feedback-professional-identity-nursing-students
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 3
 ---
 
-# Peer feedback contributed positively to nursing students' construction of professional identity, a finding the article reports as new
+# Nursing students' accounts suggest peer feedback helped them build a professional identity, a finding the article reports as new
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r3` · `q2`
 > **Currency** · newest study 2023 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Students' participation in peer feedback made a positive contribution to the construction of professional identity, which the article presents as a new finding. [→ António Ferreira 2023](#antonio-ferreira-2023)
+`q2 i?` Students' accounts indicated that taking part in peer feedback contributed positively to building their professional identity, which the article presents as a new finding. [→ António Ferreira 2023](#antonio-ferreira-2023)
 
 ## Evidence
 

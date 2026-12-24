@@ -41,7 +41,7 @@ The authors propose extending the game beyond regular math lessons into flipped 
 ## Claims
 
 - [Correctly solved math exercises also increased significantly in the intervention group over 2 weeks while the control group showed no significant change](../claims/token-game-improved-math-correctness.md) [+W]
-- [A non-digital token-based classroom game increased engagement (completed math exercises) in third-grade intervention students over 2 weeks, while the control group showed no significant change](../claims/token-game-increased-engagement-elementary-math.md) [+W]
+- [Third graders completed more math exercises after 2 weeks of a token-based classroom game, while the control classes showed no significant change](../claims/token-game-increased-engagement-elementary-math.md) [+W]
 
 ## Related Strategies
 

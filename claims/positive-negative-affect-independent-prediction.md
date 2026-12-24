@@ -65,4 +65,3 @@ Integrative affect model with PALMA test scores as the achievement measure. The 
 
 ## Related Claims
 - [Neither negative nor positive emotional functioning alone was statistically powerful enough to explain achievement scores independently of the other](single-emotional-dimensions-insufficient-predictors.md) — related
-- Self-reported anxiety and positive affect did not significantly predict NAPLAN scores, though anxiety may have a small non-significant positive effect when depression is held fixed — related

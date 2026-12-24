@@ -50,7 +50,6 @@ The article's relatedness section links IE's care element to SDT's relatedness n
 - [Social Supports](../learner-variables/social-supports.md) — predictor: learners who differ on it differ in outcomes
 
 ## Related Claims
-- Both SDT and IE hold that people's actions are based on their perceptions of their contexts — related
 - [Self-determination theory holds that autonomy support raises intrinsic motivation, and a meta-analysis finds expected tangible rewards undermine it](autonomy-supports-intrinsic-motivation.md) — related
 - [Positive teacher–student relationships are associated with greater student engagement and, more weakly, with achievement](teacher-student-relationships-improve-engagement.md) — related
 - [A perspective piece argues that well-designed games can promote persistence in practice and high-quality engagement, and speculates that where basic needs are met, outsourcing cognitive effort to LLMs may become less tempting](well-designed-games-foster-practice-and-intrinsic-motivation.md) — related
@@ -67,4 +66,4 @@ The article's relatedness section links IE's care element to SDT's relatedness n
 - [The findings challenge self-determination theory's assumption that intrinsic motivation leads to higher mathematics achievement in early elementary school](findings-challenge-sdt-motivation-drives-achievement.md) — related
 - [Personality and psychological features shape engagement and outcomes in online peer feedback](psychological-features-shape-peer-feedback-engagement.md) — related
 - [Teacher engagement in HPE is influenced by individual, institutional, student, and relationship factors](hpe-teacher-engagement-four-factor-categories.md) — related
-- [Students and teacher reported that Gen-AI integrated reading supported autonomy, competence, and relatedness needs underlying intrinsic motivation](gen-ai-reading-sdt-needs-mechanisms.md) — related
+- [Students and their teacher described more interest, understanding, and personalized guidance in Gen-AI integrated reading, which the authors interpret as support for autonomy, competence, and relatedness](gen-ai-reading-sdt-needs-mechanisms.md) — related

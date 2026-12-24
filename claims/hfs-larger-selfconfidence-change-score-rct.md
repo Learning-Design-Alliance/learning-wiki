@@ -51,3 +51,4 @@ In the randomized controlled trial of 38 senior nursing students (19 per group),
 - [Screen-based simulation produces higher post-test student satisfaction and self-confidence in learning (SCLS overall) than verbal instruction](screen-simulation-raises-satisfaction-self-confidence-scls.md) — related
 - [No significant difference between groups in self-confidence in learning or total satisfaction-and-confidence scores](no-self-confidence-difference-game-simulation.md) — reports the opposite
 - [Both high-fidelity simulation and case-based discussion increased medical students' self-confidence, with no significant difference between groups](hfs-cbd-equal-self-confidence-gains.md) — related
+- [Self-rated satisfaction and self-confidence in learning (SSCLS) were significantly higher after high-fidelity simulation with a remote facilitator than after a simulation laboratory with a face-to-face facilitator](sscls-satisfaction-higher-high-fidelity.md) — related

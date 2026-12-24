@@ -45,8 +45,7 @@ One-way ANOVA on the expressive technique dimension of posttest poster scores in
 
 
 ## Related Claims
-- [Narrative theory instruction improved students' image creativity scores for poster design](narrative-theory-improved-image-creativity-scores.md) — related
-- [Narrative theory instruction improved students' visual aesthetic scores for poster design](narrative-theory-improved-visual-aesthetic-scores.md) — related
-- [Narrative theory instruction improved overall public welfare poster design performance in a 4-week university graphic design course](narrative-theory-instruction-improved-total-poster-design-score.md) — related
-- [Narrative theory instruction improved students' thematic concept scores for poster design](narrative-theory-improved-thematic-concept-scores.md) — related
-- [Posttest scoring by three judges showed high inter-judge reliability across all four poster dimensions](posttest-judge-reliability-kendall-w.md) — related
+- [Students taught with narrative theory scored higher on image creativity in poster design than a matched group taught by the case method](narrative-theory-improved-image-creativity-scores.md) — related
+- [Students taught with narrative theory scored higher on visual aesthetics in poster design than a matched group taught by the case method](narrative-theory-improved-visual-aesthetic-scores.md) — related
+- [Students taught with narrative theory scored higher on overall public welfare poster design than a matched group taught by the case method over 4 weeks](narrative-theory-instruction-improved-total-poster-design-score.md) — related
+- [Students taught with narrative theory scored higher on thematic concept in poster design than a matched group taught by the case method](narrative-theory-improved-thematic-concept-scores.md) — related

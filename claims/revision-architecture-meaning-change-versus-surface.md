@@ -9,7 +9,7 @@ generated:
   at: 2026-10-10
 evidence_strength: moderate
 newest_evidence: 2026
-source_checked: 2026-12-05
+source_checked: 2026-12-23
 sources:
   - id: yao-x-c-and-fan-l-2026
     title: Yao X-C and Fan L 2026
@@ -23,7 +23,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2`
-> **Currency** · newest study 2026 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2026 · checked against its sources 2026-12-23 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` The Control group's surface-level revisions accounted for 36.5%, 42.4%, and 40.6% of coded revisions across the three cycles, while Diagnostic Review surface revisions stayed near one-third with larger combined shares of meaning-change, organization, and content/argument revisions. [→ Yao X-C and Fan L 2026](#yao-x-c-and-fan-l-2026)
@@ -66,7 +66,7 @@ Revision coding across the three cycles in the two-class quasi-experiment, shown
 
 ## Related Claims
 - [AI-teacher diagnostic agreement was higher in the Diagnostic Review class and varied by issue type, with local language issues best diagnosed](ai-teacher-agreement-issue-type-variation.md) — related
-- [The Diagnostic Review class scored higher on diagnostic accuracy, actionability, comprehension, revision quality, and self-assessment accuracy across all three cycles](diagnostic-review-higher-process-indicators.md) — related
+- [The Diagnostic Review class had higher AI-teacher diagnostic agreement, feedback actionability, feedback comprehension and revision quality than the Control class in all three cycles, and higher self-assessment accuracy in cycles 2 and 3 only](diagnostic-review-higher-process-indicators.md) — related
 - [The Diagnostic Review class gained more writing points across three cycles than the Control class (Hedges' g = 1.12)](diagnostic-review-larger-writing-gains.md) — related
 - [Diagnostic Review reflection records contained fewer misunderstanding codes and higher reflection quality than Control follow-up records](reflective-uptake-fewer-misunderstandings.md) — related
 - [Assessment for learning improves achievement](assessment-for-learning-improves-achievement.md) — a broader claim this one bears on

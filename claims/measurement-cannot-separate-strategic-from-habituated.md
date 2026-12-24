@@ -62,5 +62,5 @@ Theoretical argument in the commentary about measurement limits: relying on self
 - [Epistemic beliefs may be tacit commitments inferred from actions rather than explicitly verbalizable beliefs](tacit-epistemic-beliefs-inferred-from-actions.md) — related
 - [Log-data analytics (LA/EDM) offer unobtrusive SRL measurement that can co-occur with interventions, unlike obtrusive self-reports](la-edm-unobtrusive-srl-measurement.md) — reports the opposite
 - [The eye-mind hypothesis predominantly held in a geometry problem-solving case study, but even when it held, mental processes were not unambiguously inferable from eye movements](emh-predominantly-held-geometry-ambiguous.md) — a narrower finding that bears on this claim
-- Eye-tracking offers opportunities for geometry education, including insights into the sensory/cognitive dichotomy and real-time supportive feedback based on eye movement data — reports the opposite
 - [When the EMH held in geometry, the same eye movement patterns corresponded to multiple different mental processes (e.g., looking back and forth between two corners)](same-pattern-multiple-mental-processes.md) — a narrower finding that bears on this claim
+- [Eye-tracking findings from one medical task or context should be generalised to others only with caution](gaze-data-task-specific-not-sole-basis-for-judgement.md) — related

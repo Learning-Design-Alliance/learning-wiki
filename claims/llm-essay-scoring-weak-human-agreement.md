@@ -87,3 +87,5 @@ Evaluation of six GPT and Llama models prompted out-of-the-box to score essays o
 - [ChatGPT-based automated scoring correlates strongly with human ratings of L2 writing accuracy, surpassing Grammarly in one comparison](chatgpt-writing-accuracy-assessment-human-correlation.md) — related
 - [Expert adjudication of discrepant q-entries split between the two sources, overriding ChatGPT-4o on attribute G4 and endorsing its coding on attribute D7](chatgpt4o-qmatrix-discrepancy-expert-adjudication.md) — related
 - [LLM-generated scores show moderate agreement (pooled QWK = .572) with human ratings on TOEFL11 essays](pooled-qwk-0572-toefl11-llm-aes.md) — related
+- A ResNet-50 surrogate fitted to grader scores showed limited agreement, constraining interpretation of its attribution maps — related
+- [GPT-4 agrees less with human graders on high-scoring exam answers than on the full set of answers](gpt-4-grading-agreement-weaker-for-high-scoring-answers.md) — related

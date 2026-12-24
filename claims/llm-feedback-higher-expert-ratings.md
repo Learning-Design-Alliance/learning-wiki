@@ -48,8 +48,6 @@ Expert quality-rating study (§5.1): two blind college-level English instructors
 ## Related Claims
 - [Instructors use more first-person and second-person pronouns and more questions than LLMs in feedback comments](instructors-more-pronouns-and-questions.md) — related
 - [A substantial part of the LLM rating advantage appears attributable to comment length, as length-adjusted scores converge on every dimension except tone](length-explains-llm-rating-advantage.md) — related
-- Insta-Reviewer generates near-human-quality feedback on student project reports, outperforming expert feedback on Problems and Positive Tone but trailing it on Readability, Suggestions, and Factuality — related
 - [LLMs and instructors agree broadly on where feedback belongs but diverge on exact sentence spans, with span overlap strongly goal-dependent and LLMs highlighting more of each essay](llm-instructor-span-overlap-goal-dependent.md) — related
 - [Children's plan quality improves substantially after receiving LLM-generated adaptive feedback](plan-quality-improves-after-llm-adaptive-feedback.md) — related
 - [Expert raters rate TeachingCoach higher than a GPT-4o baseline on clarity, tone, reflection, and acknowledgment of user input](teachingcoach-outperforms-gpt4o-expert-ratings.md) — related
-- [Students rated LLM-generated explanations more favorably than instructors across all evaluation dimensions](students-rate-llm-explanations-favorably-instructors-cautious.md) — related

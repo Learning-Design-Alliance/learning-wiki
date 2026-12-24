@@ -45,7 +45,7 @@ Self-report EBPQ completed by 82 of the 147 trial students (BL n=44, DL n=38); T
 
 
 ## Related Claims
-- [An online EBM course integrated with clinical clerkships significantly improved question development, sources of evidence, and search strategies scores among medical students](online-ebm-course-domain-gains.md) — related
+- [Medical students scored higher on question development, sources of evidence, and search strategies after an online EBM course run alongside clinical clerkships than before it](online-ebm-course-domain-gains.md) — related
 - [Exposure to a 14-session EBM intervention was associated with higher confidence in critical appraisal skills among medical students (M5 EBM 17.1 vs. M5 non-EBM 8.4, P<0.001)](ebm-exposure-higher-appraisal-confidence.md) — related
 - [Blended and didactic learning produce no significant difference in EBM competency on the ACE tool](bl-vs-dl-no-competency-difference-ace.md) — related
 - [Blended-learning students reported higher self-perceived critical appraisal competence and greater satisfaction with the EBM course than didactic students](blended-higher-self-perceived-appraisal-satisfaction.md) — related

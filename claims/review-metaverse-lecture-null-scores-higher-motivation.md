@@ -47,7 +47,7 @@ The review reports this comparison, citing Cuevas-Ortuño and Zavala; it is a se
 ## Related Claims
 - [Social presence did not differ significantly between metaverse-based and traditional vocabulary classes](mblt-social-presence-not-significant.md) — related
 - [VR module matched a textbook on anatomy knowledge at pre-, post- and retention testing while being rated more engaging and motivating (Stepan et al.)](stepan-vr-equal-knowledge-higher-motivation.md) — related
-- [Pre-training first aid test scores showed no statistically significant difference between the metaverse and traditional teaching groups (P = 0.134)](pretraining-first-aid-scores-equivalent-groups.md) — related
 - [A randomized controlled trial found VR and conventional 2D approaches both improved orthognathic diagnosis and treatment planning understanding with no significant difference between groups](vr-versus-conventional-orthognathic-planning-no-difference.md) — related
 - [Stereoscopic 3D lecture was statistically non-inferior to 2D lecture on knowledge and rated better on spatial understanding and enjoyment (Kockro et al.)](kockro-3d-lecture-noninferior-rated-better.md) — related
 - [The review reports that metaverse and VR-based learning environments can positively impact knowledge transfer and engagement compared to traditional approaches, though benefits vary by implementation](review-metaverse-positive-knowledge-transfer-varies.md) — related
+- [Students taught sailing with VR reported higher post-test intrinsic motivation and identified regulation than lecture students, but their gains over time did not differ significantly](vr-raises-intrinsic-motivation-identified-regulation.md) — related

@@ -46,8 +46,10 @@ Table 4 of the forming experiment reports final assessments in percentages for e
 
 ## Related Claims
 - [Education-oriented tuning produces the largest gains in scaffolded instruction and use of longitudinal student evidence, with LongTutor Evidence averages rising sharply at all scales](omniedu-largest-gains-scaffolding-longitudinal-evidence.md) — related
-- Academic self-concept components increased under CPS-ALM, with the self-view-toward-future component rising most (59.38%) — related
 - [Initial formation levels are predominantly low and medium in both experimental and control groups, with the high level absent in the experimental group](predominantly-low-medium-initial-formation-levels.md) — related
 - [Creative action increased in both experimental groups, with learners working creatively only fragmentally rising sharply](creative-action-increased-experimental-groups.md) — related
 - [Skill gains occurred in every experimental group but varied by institution, from 12.5 to 19.0 percentage points, attributed to implementation fidelity](institution-level-gain-variation-fidelity.md) — related
-- [Growth differed by formation criterion: motivational-axiological rose most (+24.3 points) and reflexive-creative least (+20.5 points)](criterion-level-differential-growth.md) — related
+- [In the AI-literacy course, scores rose by similar amounts on all three information culture criteria: 24.3 points on motivation and values, 22.2 on cognitive-operational skill and 20.5 on reflexive-creative skill](criterion-level-differential-growth.md) — related
+- [Experimental students outperform control students by 35–40 percentage points on facet-based items probing comparison and operational manipulation of the sum](dmr-facet-item-itemlevel-advantage.md) — related
+- [The share of future teachers self-rated at the high communicative-tolerance level rose from 11% to 43% in a chatbot-design group and stayed at 14% in the control group](high-tolerance-level-gain-experimental-group.md) — related
+- [By the end of first grade, classes given a package of emotional support, choice and play-based activities averaged a high level of adaptation to school learning (30.62 points) while comparison classes stayed at an average level (25.25)](component-level-gains-emotional-value-largest.md) — reports the opposite

@@ -75,6 +75,7 @@ The fetched sources do not agree on what "experience" should count. Usage-based 
 - [Allocate more teaching time to difficult constructions and select light verbs for beginner and intermediate learners](../strategies/prioritize-difficult-constructions-and-light-verbs.md)
 - [Teach prepositions by presenting the core spatial sense first, then deriving metaphoric senses, supported by diagrams and schemas](../strategies/core-sense-first-diagram-preposition-teaching.md)
 - [Teach the conceptual underpinnings of L2 forms rather than only their structural aspects or formulaic units](../principles/teach-conceptual-underpinnings-of-l2-forms.md)
+- [Design digital grammar practice as an extension of construction-based instruction rather than a replacement for grammar teaching](../strategies/digital-practice-extension-of-constructional-instruction.md)
 
 ## Key Sources
 

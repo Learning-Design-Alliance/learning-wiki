@@ -45,7 +45,6 @@ The commentary reports, citing Lingard et al., that "preoperative checklists... 
 
 
 ## Related Claims
-- Almost half of surveyed cathlabs do not complete a morning safety brief or operative checklist — related
 - [Performance support tools (briefings, handoffs, and checklists) introduced in the work setting produced sustained improvements in teamwork processes for 6 to 18 months after implementation](support-tools-sustained-process-improvements.md) — a broader claim this one bears on
 - [Checklist-supported simulation teams missed fewer critical actions (6%) than unsupported teams (23%) in simulated crises](checklists-reduce-missed-critical-actions-simulation.md) — related
 - [Use of a surgical safety checklist alongside team training was associated with the lowest adverse event rate compared with a historical control and team training without a checklist](surgical-checklist-lowest-adverse-events.md) — related

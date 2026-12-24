@@ -45,7 +45,7 @@ The review reports a 2013 randomized controlled trial by Hermann-Werner and coll
 
 
 ## Related Claims
-- [The video-based 4-step Approach's short-term advantage is confined to the more complex subparts of both skills](video-4-step-complex-subparts-item-analysis.md) — related
+- [The video-based 4-step Approach's short-term advantage appeared in most subparts of both skills, including the more complex ones, but not in the extraoral examination or tamponade fixation](video-4-step-complex-subparts-item-analysis.md) — related
 - [Stepped teaching models enhance acquisition of simple procedural skills but may have limited utility for complex skills](stepped-models-simple-vs-complex-skills.md) — a broader claim this one bears on
 - [Immediately after training, students taught with the video-based 4-step Approach insert a modified Bellocq's tamponade significantly better than students taught with the video-based See One, Do One approach](video-4-step-bt-short-term-superiority.md) — related
 - [A single simulation session with at least one hands-on simulator practice did not produce competence in IJV catheter insertion](single-simulation-session-no-expertise-cvc.md) — related

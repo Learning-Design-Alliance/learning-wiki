@@ -9,7 +9,7 @@ generated:
   at: 2026-10-27
 evidence_strength: moderate
 newest_evidence: 2025
-source_checked: 2026-12-10
+source_checked: 2026-12-23
 sources:
   - id: jheng-2025
     resource: "https://doi.org/10.1038/s41539-025-00324-3"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
-> **Currency** · newest study 2025 · checked against its sources 2026-12-10 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2025 · checked against its sources 2026-12-23 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` Participants who read any refutation text attained significantly higher overall (postCombine) scores than those who read non-refutation texts. [→ Jheng 2025](#jheng-2025)
@@ -49,3 +49,4 @@ Same preregistered online experiment (56 adults, mixed-effects models with Bonfe
 - [Reading standard, positive, or negative refutation texts yields significantly higher open-ended explanation scores than reading non-refutation texts in adults](refutation-texts-explanation-knowledge-revision-adults.md) — related
 - [Refutation text type shows no significant effect on binary True/False posttest scores](refutation-texts-no-tf-effect.md) — related
 - [Refutation text produces a moderate positive effect on learning compared to non-refutation text conditions](refutation-text-moderate-overall-effect.md) — related
+- [The advantage of a refutational text for fifth graders appears for two of three light phenomena, including light propagation and vision](refutational-text-benefit-varies-across-light-concepts.md) — a narrower finding that bears on this claim

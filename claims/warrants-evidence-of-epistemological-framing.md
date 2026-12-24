@@ -54,7 +54,6 @@ Methodological claim grounded in the authors' videotaped observations of group p
 - [Michael's epistemological stance leads him to seek physically and mathematically convincing explanations while many classmates seek the \"right answer\"](sense-maker-different-warrants-peers.md) — a narrower finding that bears on this claim
 - [Dynamic handling of epistemological framing is an independent strength of advanced journeymen, dissociable from whether the student gets the problem right](epistemic-sophistication-independent-of-correctness.md) — related
 - [In a ticker-tape Tutorial, students' confidently wrong answer about segment timing is an epistemological framing error, corrected when later questions shift the context](ticker-tape-framing-error-not-misconception.md) — a narrower finding that bears on this claim
-- Physics and life-science faculty in one college differed epistemologically over whether scientific theories require ongoing investigation — related
 - [Productive problem solving can occur in any epistemological frame provided students transition appropriately between frames](productive-solving-any-frame-with-appropriate-transitions.md) — related
 - [Student difficulties using graphs in physics are often epistemological framing errors, not just transferred math difficulties](framing-errors-graphs-physics.md) — related
 - [Students' belief that they only need to get answers in a science class often blocks building an appropriate story](answer-focus-blocks-story-building.md) — related

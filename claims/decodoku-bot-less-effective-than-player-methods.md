@@ -45,5 +45,4 @@ Numerical evaluation of the tutorial bot, whose pair-ranking rules incorporate t
 
 
 ## Related Claims
-- Player-submitted methods fulfilled the project's secondary aim of contributing to science — related
 - [High physics interest and low (0-3 years) additional physics education predict more play activity, but neither predicts tutorial scores](physics-interest-education-predict-play-not-score.md) — related

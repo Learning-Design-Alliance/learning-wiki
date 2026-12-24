@@ -48,11 +48,10 @@ Qualitative analysis of post-conversation participant interviews from three teac
 ## Related Claims
 
 - [Instruction should present the learning task as engaging and meaningful and promote positive expectations of success, because effort requires that learners value the task and believe they can succeed](effort-requires-task-value-and-expectation-of-success-arcs-rationale.md) — the general claim this finding bears on, with the studies behind it
-- Participants identified performance concerns, classroom distractions, unclear purpose of learning, and time/coverage pressures as barriers to adolescent healthy risk-taking, with relevance and feeling heard as promoters — related
-- [Fortnightly web conferences with open-ended discussion supported students' academic and social engagement and community formation](web-conferences-support-online-community.md) — related
+- [Teachers of one redesigned online unit judged that fortnightly web conferences with open-ended discussion engaged students in the content and helped form their learning community](web-conferences-support-online-community.md) — related
 - [In Layers, Context-Centered-mindset participants drew on students' communities and home lives while Context-Neutral-mindset participants adapted content without students' out-of-school experiences](layers-topics-track-context-centered-mindsets.md) — related
 - [Learners invest more effort in tasks they perceive as interesting, personally important, or useful to their future goals.](task-value-increases-motivation-and-engagement.md) — related
-- [The redesigned unit promoted engagement across all five elements of the Engagement Framework, including professional relevance rated 4.86 on SETL](redesigned-unit-engaged-all-framework-elements.md) — related
+- [Students in one redesigned online unit showed or reported engagement across all five elements of the Engagement Framework, including professional relevance rated 4.86 out of 5](redesigned-unit-engaged-all-framework-elements.md) — related
 - [AI agents designed for specific educational purposes can support joyful assessment by creating low-stakes opportunities for practice, feedback, reflection, personalization, and multimodal demonstration of learning](ai-agents-support-joyful-assessment.md) — related
 - [Developing a common understanding of expected learning helps all students succeed, not only those with school-aligned prior knowledge](shared-understanding-expected-learning-helps-all-students.md) — related
 - [Adult learners expect AI to enhance relevance through real-time goal monitoring, goal breakdown, career companionship, and networking recommendations](ai-enhances-learning-relevance-goal-career.md) — related

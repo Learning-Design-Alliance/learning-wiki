@@ -46,8 +46,6 @@ The review's synthesis of associations across 90 studies, counting positive, neg
 
 
 ## Related Claims
-- The review counts positive, negative and null associations rather than pooling effect sizes, because heterogeneity of measures and methods makes meta-analysis unsuitable — possibly the same claim (merge candidate)
-- The review's evidence base comprises 90 studies reporting 870 associations of interaction quality with child developmental and educational outcomes, covering 108,693 children — related
 - [Prior meta-analyses report few or weak associations between ECEC quality indices and child progress, with process quality more predictive than structural quality](prior-meta-analyses-weak-quality-outcome-associations.md) — a broader claim this one bears on
 - [Measures of individual children's experiences within the ECEC group predict child development outcomes with higher effect sizes than global quality measures](individualised-measures-better-prediction-than-global.md) — related
 - [Interventions that change educator behaviour to match standard global definitions of quality have delivered negligible effects on children's developmental outcomes](educator-behaviour-interventions-negligible-child-outcomes.md) — related

@@ -86,6 +86,10 @@ The authors recommend a "scaffolded integration of these methods": utilizing "Ca
 - [Incorporate CBL into medical curricula with standardized assessment, faculty development, and attention to implementation features](cbl-curriculum-implementation-strategy.md)
 - [Integrate PBL activities that deliberately target both cognitive and interpersonal dimensions of practice, introduced earlier in the curriculum](pbl-dual-cognitive-interpersonal-integration-strategy.md)
 - [Sequence active learning from guided SCL in early years toward more autonomous SDL in clinical years](scl-to-sdl-progression-across-curriculum.md)
+- [Integrate CBPD-CM alongside other active learning methods: before or after lectures, during early clinical exposure, and as revision before assessments](integrate-cbpd-cm-active-learning.md)
+- [Adopt interactive multi-guideline knowledge graph platforms with case simulations in CAP curricula, adding progressively complex cases](kg-platform-case-simulation-strategy.md)
+- [Adapt NbS pedagogical complexity progressively across educational levels from sensory exploration to transdisciplinary engagement](nbs-pedagogical-progression-across-levels.md)
+- [Adopt scaffolded, tiered IVR case design progressing from simple to complex CTG scenarios](tiered-ivr-case-scaffolding-strategy.md)
 
 ## Examples
 -

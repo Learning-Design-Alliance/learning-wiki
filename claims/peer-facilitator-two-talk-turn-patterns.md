@@ -49,3 +49,4 @@ Observational analysis of four peer-led introductory biology groups in the third
 - [Discussion participation shifted from teacher-driven exchanges with few contributors to broader student participation and student-to-student argumentation](discussion-participation-shift-over-module.md) — related
 - [Despite longer AI-led sessions, the proportion of student-generated dialogue was markedly and significantly lower with the AI than with the teacher in both grades](ai-conversational-dominance-lower-student-contribution.md) — related
 - [Student–chatbot dialogues followed distinct sequential patterns, while student–peer exchanges were more diverse and less predictable](chatbot-dialogue-sequential-patterns-distinct-vs-peer.md) — related
+- [Communication was harder in the four-player timed scenario where overlapping talk interfered with information exchange](communication-harder-four-player-scenario.md) — related

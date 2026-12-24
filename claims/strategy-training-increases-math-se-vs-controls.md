@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Calculation strategy training, with or without explicit SE support, increased math self-efficacy during the intervention while business-as-usual controls did not increase
-description: Calculation strategy training, with or without explicit SE support, increased math self-efficacy during the intervention while business-as-usual controls did not increase
+title: "Children given calculation strategy training reported larger gains in math self-efficacy than business-as-usual classmates, but after correction for multiple tests only the group that also had explicit self-efficacy support differed"
+description: "Children given calculation strategy training reported larger gains in math self-efficacy than business-as-usual classmates, but after correction for multiple tests only the group that also had explicit self-efficacy support differed"
 id: strategy-training-increases-math-se-vs-controls
 status: review
 generated:
@@ -24,15 +24,15 @@ sources:
     rigour: "?"
 ---
 
-# Calculation strategy training, with or without explicit SE support, increased math self-efficacy during the intervention while business-as-usual controls did not increase
+# Children given calculation strategy training reported larger gains in math self-efficacy than business-as-usual classmates, but after correction for multiple tests only the group that also had explicit self-efficacy support differed
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 2 studies · 2 causal `r2` · `q2`
 > **Currency** · newest study 2021 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Math SE increased significantly in both intervention groups during the intervention but not in controls; the effect was intermediate in the SE group and small in the skill group. [→ Koponen T 2021](#koponen-t-2021)
-`q2 i?` Intervention groups showed a larger math SE increase during the intervention than business-as-usual controls. [→ Koponen T 2021 (2)](#koponen-t-2021-2)
+`q2 i?` Math SE increased significantly in both intervention groups during the intervention but not in controls; the effect was intermediate in the SE group and small in the skill group, and only the SE group's change stayed significant after Bonferroni correction. [→ Koponen T 2021](#koponen-t-2021)
+`q2 i?` Intervention groups showed a larger math SE increase during the intervention than business-as-usual controls; after Bonferroni correction the difference held for the SE group (p = 0.02) but not the skill group (p = 0.08). [→ Koponen T 2021 (2)](#koponen-t-2021-2)
 
 ## Evidence
 
@@ -60,7 +60,7 @@ Kruskal-Wallis comparison of SE gain scores (Post–Pre2) among the SE, skill, a
 
 
 ## Related Claims
-- [Integrating explicit self-efficacy support with calculation strategy training improved math self-efficacy among low-performing children with initially low math self-efficacy (large effect size)](integrated-se-intervention-boosts-math-se-low-se-children.md) — related
+- [Children with poor calculation fluency and initially low math self-efficacy reported higher math self-efficacy after strategy training integrated with explicit self-efficacy support (large within-group change), but not after strategy training alone](integrated-se-intervention-boosts-math-se-low-se-children.md) — related
 - [Among children with initially low math self-efficacy, the SE group increased math self-efficacy more than the skill-only group (r = 0.39)](low-se-children-se-group-exceeds-skill-group.md) — related
 - [Multi-component derived fact strategy training improves addition fluency in children with poor calculation fluency more than business-as-usual or reading intervention controls during the intervention period](derived-fact-strategy-training-improves-addition-fluency.md) — related
 - [Arithmetic fluency improved during the intervention but progress did not differ from business-as-usual controls](arithmetic-fluency-improved-not-differential-from-controls.md) — related

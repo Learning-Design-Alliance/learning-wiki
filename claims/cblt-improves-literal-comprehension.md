@@ -52,3 +52,4 @@ Univariate ANCOVA follow-up to the significant MANCOVA, comparing adjusted postt
 - [Reading strategies training improves literal reading comprehension of elementary-proficiency EFL vocational students relative to conventional teaching](strategies-training-improves-literal-comprehension-efl.md) — related
 - [Reading strategies training also improves inferential reading comprehension of elementary-proficiency EFL vocational students](strategies-training-improves-inferential-comprehension-efl.md) — related
 - [Saudi young EFL learners taught reading with talking story books significantly outperformed control-group peers on the combined reading comprehension measures](talking-story-books-manova-omnibus-significant.md) — related
+- [A Voscreen-taught EFL section outscored a traditionally taught section on literal, inferential and critical reading, with the largest differences at the inferential and critical levels](voscreen-reading-subskills-effects.md) — related

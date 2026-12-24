@@ -65,10 +65,9 @@ Thematic coding of the Challenges and Barriers theme in the first two academic y
 
 
 ## Related Claims
-- GPT4-coded sentiment of students' open-ended general feedback about the intervention was overwhelmingly positive — related
 - [Thematic analysis of open-ended feedback finds roughly twice as many positive as negative comments on the VR station, dominated by realism and fairness](vrs-thematic-realism-fairness.md) — related
 - [Most students responded positively to video recording and feedback: 66% of open-ended survey comments were positive, and three quarters agreed the video provided an authentic picture of their skills (M = 4.0, SD = 1.47)](positive-student-perceptions-video-feedback.md) — related
 - [Students cite research skill development, collaboration skills, active learning, and increased motivation as the most beneficial aspects of the PBL-based CRE](cre-open-ended-benefits.md) — related
 - [Qualitative analysis found predominantly positive perceptions of iVR, with real-time feedback the most valued element and lack of realism the main concern](qualitative-ivr-perceptions-feedback-valued-realism-concern.md) — related
-- Perceived benefit of GenAI for learning was positive across all cohorts and by 2025 100% of respondents rated it positive or strongly positive — related
 - [Intervention students most often described the gamified activities as engaging, but 41.5% reported nervousness during gameplay](gamified-activities-engaging-but-nervousness-common.md) — related
+- [Qualitative comments valued the additional time in PBL2, while PBL1 comments raised time and workload concerns and PBL2 comments were divided on teacher-assigned groups](pbl-qualitative-time-workload-group-composition.md) — related

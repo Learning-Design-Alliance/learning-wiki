@@ -48,6 +48,5 @@ Regression of adult offspring educational attainment on transmitted and non-tran
 - Genetic Nurturing Design Transmitted Nontransmitted Alleles
 - [Non-transmitted parental polygenic scores predict offspring educational attainment, evidencing genetic nurturing effects in adults](genetic-nurturing-nontransmitted-pgs-adult-attainment.md) — possibly the same claim (merge candidate)
 - [The transmitted EA polygenic score is significantly associated with childhood academic achievement (β = 0.24), but the non-transmitted EA PGS is not, showing no genetic nurturing for achievement around the end of primary school](transmitted-ea-pgs-childhood-academic-achievement.md) — reports the opposite
-- For childhood outcomes (academic achievement, ADHD symptoms), genetic-nurturing designs found only direct genetic effects and no genetic nurturing — related
 - [No robust evidence of genetic nurture: direct effects of parents' education polygenic scores on children's educational performance and language were not significant in trio models](no-genetic-nurture-parent-pgsedu-education.md) — reports the opposite
 - [Direct genetic effects are larger for educational achievement than attainment, while genetic nurture effects are similar across outcome types](outcome-type-moderates-direct-genetic-effects.md) — related

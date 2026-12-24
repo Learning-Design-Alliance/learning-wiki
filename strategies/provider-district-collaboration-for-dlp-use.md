@@ -43,6 +43,7 @@ The report recommends that providers and school districts work continuously toge
 - [Support gamified learning implementation with teacher training, technical preparedness, and regular tool evaluation](gamification-implementation-support-strategy.md)
 - [Continuously assess and re-evaluate feature implementation through user-centered research, including default-setting experiments](continuous-assessment-edtech-feature-implementation.md)
 - [Prioritize process-data instrumentation, open collaboration, and dissemination in learning platforms](platform-instrumentation-open-research-recommendations.md)
+- [Strengthen school–university continuity through practical training, shared digital platforms and joint STEM projects](continuity-practical-training-shared-platforms-joint-projects-strategy.md)
 
 ## Examples
 -

@@ -49,5 +49,4 @@ Post-intervention between-group comparisons on the 16-item Compassion Competence
 - [An aesthetics-based educational intervention significantly increased psychiatric nurses' overall aesthetic nursing care scores compared with a control group one month after training](aesthetics-training-increases-aesthetic-care-psychiatric-nurses.md) — related
 - [The aesthetics-based educational intervention significantly increased psychiatric nurses' overall compassion competence compared with controls](aesthetics-training-increases-compassion-competence.md) — a broader claim this one bears on
 - [Tabriz nursing students reported a high level of compassion competence (mean 4.02 of 5), highest in sensitivity and lowest in insight](compassion-competence-level-tabriz-nursing-students.md) — related
-- Tabriz nursing students reported a moderate-to-high level of professional commitment (mean 71.12 of a possible 104) — related
 - [Participation in the Complexity and Adversity Network program is associated with a statistically significant increase in compassion satisfaction among primary care nurses](compassion-satisfaction-significant-increase-cand.md) — related

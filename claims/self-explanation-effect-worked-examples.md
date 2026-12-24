@@ -87,7 +87,6 @@ The review reports, citing Renkl, a study of qualitative differences in college 
 ## Related Claims
 - [Prompting learners to self-explain improves understanding and problem solving on immediate tests by a moderate average amount, with little evidence yet on delayed or classroom gains.](self-explanation-improves-conceptual-understanding.md) — possibly the same claim (merge candidate)
 - [Prompting learners to self-explain, one generative strategy, improves learning by a moderate average amount; other generative activities are not tested by the evidence recorded here](generative-processing-improves-learning.md) — a broader claim this one bears on
-- Students with more controlled interaction patterns in iSTART-2 generated higher-quality self-explanations than students with more random patterns — related
 - [The assisting self-explanation prompt effect: assisting prompts elicit high-quality self-explanations and deep understanding](assisting-self-explanation-prompt-effect.md) — related
 - [Explaining one's own potentially incorrect ideas can reduce learning, while explaining known-correct content supports it](explaining-own-incorrect-ideas-reduces-learning.md) — related
 - [Self-explaining worked examples improve declarative knowledge of CDR strategies more than solving problems](worked-examples-improve-cdr-declarative-knowledge.md) — related
@@ -101,5 +100,5 @@ The review reports, citing Renkl, a study of qualitative differences in college 
 - [Requiring self-explanations did not significantly improve problem-solving performance, and did not interact with example format](self-explanation-no-effect-procedural-word-problems.md) — reports the opposite
 - [Self-explanation prompts led students to notice more similarities and differences between contrasting cases](self-explanation-improves-comparison-noticing.md) — a narrower finding that bears on this claim
 - [The amount of self-explanation correlated with deep (Integration) learning, most strongly for the upper quartile of explainers](self-explanation-amount-correlates-with-integration-learning.md) — a narrower finding that bears on this claim
-- [Self-explanation and analogical comparison of worked examples each improved multiple-choice conceptual understanding beyond the traditional worked example (reading) condition in classroom physics](self-explanation-analogy-conceptual-gains-classroom-physics.md) — related
-- [Generating more self-explanations while studying worked-out problems improves transfer performance (the self-explanation effect)](self-explanation-effect-transfer-worked-examples.md) — related
+- [Among the upper half of learners in each condition, prompted self-explanation and analogical comparison of worked examples each gave higher multiple-choice conceptual scores than reading worked examples in classroom physics](self-explanation-analogy-conceptual-gains-classroom-physics.md) — related
+- [College students who generated more self-explanations while studying worked-out problems solved more transfer problems than those who generated few (the self-explanation effect)](self-explanation-effect-transfer-worked-examples.md) — related

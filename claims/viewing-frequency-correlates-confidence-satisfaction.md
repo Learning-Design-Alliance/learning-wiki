@@ -49,3 +49,4 @@ Secondary correlational analysis of intervention-group experience data (mean 3.8
 - [Perceived usefulness of the mobile video correlates strongly with motivation, confidence, and satisfaction](perceived-usefulness-correlates-with-affective-outcomes.md) — related
 - [Catheterization knowledge and skill performance were not significantly correlated with motivation, confidence, or satisfaction](knowledge-skill-uncorrelated-with-affective-outcomes.md) — related
 - [Satisfaction with the digital course correlates moderately with practical test scores and independently predicts them in regression (β = 0.28)](satisfaction-correlates-practical-performance.md) — related
+- [High video users scored significantly higher on the motivation/learning satisfaction factor than low users (d = 0.744)](motivation-factor-higher-high-usage.md) — related

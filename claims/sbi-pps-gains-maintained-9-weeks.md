@@ -61,7 +61,6 @@ HLM analysis of the PPS delayed posttest, administered approximately nine weeks 
 
 ## Related Claims
 
-- Students with MD-PS and their teachers reported positive perceptions of the SBI intervention's diagrams and problem-solving procedures — related
 - [SBI did not moderate student growth over time in proportional problem solving for students with MD-PS](sbi-did-not-moderate-growth-over-time.md) — related
 - [Schema-based instruction improves immediate proportional problem-solving performance of seventh graders with mathematics problem-solving difficulties](sbi-improves-pps-posttest-mdps.md) — related
 - [SBI effects for students with MD-PS hold for ratio and proportion problems at both time points but for percent problems only at immediate posttest](sbi-subscale-effects-ratio-proportion-versus-percent.md) — a narrower finding that bears on this claim

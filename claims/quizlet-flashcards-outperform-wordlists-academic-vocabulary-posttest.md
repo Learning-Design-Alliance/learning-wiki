@@ -52,3 +52,4 @@ Between-groups analysis of post-test scores on the New Academic Word List Test c
 - [After a semester of treatment, the three learning conditions differed significantly in receptive academic vocabulary knowledge, with very large effects on both measures](df-posttest-anova-large-effects.md) — related
 - [Before treatment, the three groups did not differ significantly in receptive knowledge of the 361 target academic words](pretest-equivalence-three-vocabulary-groups.md) — related
 - [Over the semester, the digital flashcard group learned around 126 more items, reaching around 68% mastery (35% improvement) of the 361 target words](df-semester-68-percent-mastery-gains.md) — related
+- [Flashcard application users showed no significant difference in 6-month infectiology test scores compared with slideshow-only controls](flashcards-no-significant-difference-6-month-infectiology.md) — reports the opposite

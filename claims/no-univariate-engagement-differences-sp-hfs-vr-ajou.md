@@ -109,4 +109,4 @@ Univariate ANOVA on the flow sub-scale (four Exit Survey items measuring immersi
 - [One-way MANOVA found no significant difference between the two game-version groups on engagement or performance, with univariate effects stronger on engagement than performance.](manova-no-group-difference-engagement-performance.md) — related
 - [Sexual counseling skill scores did not differ significantly between the virtual patient, virtual peer, and face-to-face peer simulation groups](no-group-difference-in-sexual-counseling-skill-scores.md) — related
 - [No significant difference between AR-based and web-based groups in perceived balance between ability level and challenge](no-difference-challenge-skill-balance-ar-web.md) — related
-- [Learning engagement (emotional and cognitive) is higher in a VR-based teaching group than in a control group](vr-environment-higher-engagement.md) — reports the opposite
+- [Engineering students taught in VR rated their emotional and cognitive engagement slightly higher than classmates taught with PowerPoint, with no significance test reported](vr-environment-higher-engagement.md) — reports the opposite

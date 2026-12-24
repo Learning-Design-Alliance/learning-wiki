@@ -47,6 +47,7 @@ Based on the findings, the article recommends "the need of s ystematic mentoring
 
 - [Design structured, competency-based, stage-specific transition programmes for new nurse managers with mentoring by experienced managers](structured-stage-specific-nurse-manager-transition-programmes.md)
 - [Develop instructional design competence through integrated curricula combining knowledge, hands-on design practice, and personal attributes](integrated-idc-teacher-preparation-curriculum.md)
+- [Integrate real school STEM cases, artifact-based pedagogical analysis, and pre-service teachers as co-mentors into master's curricula](school-stem-cases-in-masters-curricula.md)
 
 ## Examples
 -

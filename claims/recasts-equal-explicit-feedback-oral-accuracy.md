@@ -46,7 +46,7 @@ Tukey HSD test on session 6 oral accuracy comparing the recast group and the del
 
 ## Related Claims
 - [Delayed explicit and metalinguistic feedback outperforms no feedback on oral accuracy in the final session (p = .044)](delayed-explicit-metalinguistic-feedback-outperforms-no-feedback.md) — related
-- [Metalinguistic feedback outperforms recasts on the immediate post-test, but the two do not differ significantly on the delayed post-test](metalinguistic-beats-recasts-immediate-not-delayed.md) — reports the opposite
+- [In a study of four intact EFL classes, the class given metalinguistic feedback outscored the class given recasts on an immediate wh-question grammaticality test, but not significantly on the delayed test](metalinguistic-beats-recasts-immediate-not-delayed.md) — reports the opposite
 - [Prompts were overall more effective than recasts as corrective feedback for L2 grammar learning](prompts-more-effective-than-recasts-overall.md) — related
 - [Explicit metalinguistic feedback outperforms recasts on the delayed oral imitation posttest measuring implicit knowledge](metalinguistic-feedback-beats-recasts-delayed-oral-imitation.md) — reports the opposite
 - [Explicit metalinguistic feedback outperforms recasts on the delayed grammaticality judgment posttest](metalinguistic-feedback-beats-recasts-delayed-gjt.md) — related

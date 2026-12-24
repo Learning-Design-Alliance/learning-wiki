@@ -72,3 +72,4 @@ Narrative review reporting that essay word count consistently mediates UVI effec
 - [Performance benefits of UVIs may be limited to the perceived-useful content unless usefulness generalizes or interest develops](uvi-performance-benefits-context-limited.md) — related
 - [Perceived control and choice benefit motivation and simple-fact learning, but most students do not manage their learning effectively when given choice](choice-benefits-motivation-but-learners-manage-poorly.md) — related
 - [The UVI influenced short-term performance through engagement and long-term persistence through personal focus, two distinct motivational processes](uvi-two-distinct-motivational-processes.md) — related
+- [Elementary students given tasks set in their own interests reported more interest in the learning content than students given magnetism tasks, a difference accounted for by interest in the task context](context-personalization-increases-interest-learning-content.md) — related

@@ -56,9 +56,7 @@ Narrative review of research on age effects in pronunciation acquisition, citing
 - [Adults learn languages more quickly than children in the early stages of second language acquisition](adults-faster-early-stage-language-learning.md) — related
 - [Mere exposure to the target language does not automatically lead to native-like communicative competence in adult learners](mere-exposure-insufficient-advanced-l2-communicative-competence.md) — related
 - [A 2010 narrative review reports that even very advanced L2 learners read more slowly than native speakers and miss subtle anaphoric interpretation distinctions](l2-skill-never-fully-native-like.md) — related
-- The article reports, citing Graham (1985), that teenagers' superiority in language acquisition over adults is due to social factors and peer group influence rather than physiological limits or a critical period — related
 - [The learner's first language influences target-language pronunciation and is a significant factor in foreign accents, causing errors in aspiration, intonation, and rhythm](native-language-interference-shapes-pronunciation-errors.md) — related
 - [Metacognitive monitoring deficits are unlikely to be the primary source of academic performance differences between native and non-native speaking students](monitoring-not-primary-source-of-performance-differences.md) — related
 - [A practitioner digest asserts, without cited studies, that no research evidence suggests older adults cannot succeed in learning another language](no-evidence-older-adults-cannot-learn-language.md) — related
-- EFL teacher trainees perceived a native-like accent as a measure of being a good language teacher — related
 - [Secondary and adult education teachers use AI for pronunciation teaching more frequently than primary education teachers](secondary-adult-teachers-use-ai-pronunciation-more-than-primary.md) — related

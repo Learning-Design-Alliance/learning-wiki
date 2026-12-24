@@ -46,3 +46,4 @@ Age-partialed Pearson correlations between raw time and accuracy scores (Table 3
 
 ## Related Claims
 - [Complex EF performance on the three CAS Planning tasks improves until at least age 15, with significant age differences on all three tasks](complex-ef-improves-until-age-15.md) — related
+- [Inspection accuracy is negatively correlated with completion time in the VR walk-around task](accuracy-completion-time-negative-correlation.md) — related

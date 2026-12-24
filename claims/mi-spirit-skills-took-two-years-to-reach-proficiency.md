@@ -46,7 +46,6 @@ MITI MI Spirit scores (mean of Evocation, Collaboration and Autonomy Support) fr
 
 
 ## Related Claims
-- All three counsellors scored below Beginning Proficiency on every MITI variable at baseline — related
 - [Mean MI skill of quitline counsellors improved in most MITI variables over two-and-a-half years of training and supervision](mi-skill-improved-most-miti-variables.md) — a broader claim this one bears on
 - [Open Questions skill was not retained after October 2006](open-questions-skill-not-retained-after-october-2006.md) — related
 - [The Reflections-to-Questions ratio was the fastest-acquired skill, reaching proficiency within about six months](reflections-to-questions-ratio-reached-threshold-six-months.md) — related

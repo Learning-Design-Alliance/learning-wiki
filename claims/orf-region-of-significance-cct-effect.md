@@ -46,7 +46,6 @@ Regions-of-significance procedures in Mplus conditioned the treatment effect on 
 
 ## Related Claims
 - [The CCT intervention produced statistically significant main effects favoring CCT on reading comprehension (ES = 0.14), TOSREC (ES = 0.28), and taught vocabulary (ES = 0.43), but not on SWE or ORF](cct-main-effects-comprehension-tosrec-vocabulary.md) — related
-- In the year 3 longitudinal comparison, the CCT effect was not significant with pretest controlled (ES = 0.13) but significant without it (ES = 0.19) — related
 - [Pretest oral reading fluency moderated the effects of the CCT intervention on reading comprehension, with greater benefits for students with lower pretest fluency](pretest-orf-moderates-cct-comprehension-effects.md) — possibly the same claim (merge candidate)
 - [The CCT intervention showed no statistically significant effect on posttest oral reading fluency, including within the low-fluency region of significance](cct-no-posttest-orf-effect.md) — related
 - [Intervention effects on WJIII passage comprehension were moderated by pretest: only students starting at or above the 60th percentile benefited](pretest-moderation-wjiii-passage-comprehension.md) — related
@@ -55,3 +54,4 @@ Regions-of-significance procedures in Mplus conditioned the treatment effect on 
 - [K–2 children receiving conceptually coherent texts performed similarly to children receiving leveled texts on standardized reading comprehension outcomes](cct-versus-lt-similar-reading-comprehension.md) — a broader claim this one bears on
 - [Adequate response on an oral reading fluency benchmark was low, with only 32% of extended-schedule and 20% of concentrated-schedule students meeting the 35 wcpm criterion](low-orf-adequate-response-first-grade-tier2.md) — related
 - [Interventions targeting anxiety alongside reading show preliminary benefits for reading outcomes](anxiety-reading-intervention-preliminary-evidence.md) — related
+- [MAP Fluency picture-vocabulary and listening-comprehension performance-level distributions descriptively favored treatment students but chi-square tests were not significant](jrr-map-fluency-descriptive-patterns.md) — related

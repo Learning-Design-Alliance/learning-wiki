@@ -46,9 +46,10 @@ Descriptive comparison of intervention and control groups in a study of 250 unde
 
 ## Related Claims
 - [Positive sustainability attitudes are associated with higher learning outcomes and post-test scores in VR-based engineering education](sustainability-attitudes-associated-learning-outcomes.md) — related
-- [Online PBL produced larger pre-to-post test-score gains than traditional online teaching in a practical Chinese course for engineering students](online-pbl-higher-test-gains-chinese-engineering.md) — related
+- [In a practical Chinese course for engineering students, test scores rose significantly from pre-test to post-test with online PBL (+8.27) but not with traditional online teaching (+2.775); the difference in gains was not tested](online-pbl-higher-test-gains-chinese-engineering.md) — related
 - [Medical students using the schistosomiasis VR simulation gained significantly more knowledge than lecture students on the immediate post-intervention test](simulation-higher-post-intervention-knowledge.md) — related
 - [The intervention group receiving lecture plus clinical simulation showed greater cognitive-performance improvement (67.8%) than the control group receiving lecture plus routine training (57.4%), a statistically significant intergroup difference](pph-simulation-outperforms-lecture-intergroup.md) — related
 - [VR-based soft skills training produces significantly larger knowledge gains than traditional workshop training, with a large effect size](vr-training-larger-knowledge-gains-than-traditional.md) — related
 - [FIT-based adaptive feedback improves VR hands-on learning outcomes more than static feedback after controlling for pretest knowledge](fit-adaptive-feedback-improves-vr-learning-outcomes.md) — a narrower finding that bears on this claim
-- [VR-based learning significantly enhances historical retention compared to traditional instruction in history education](vr-enhances-historical-retention.md) — related
+- [Students taught history with VR scored higher on a historical knowledge test than a non-randomised group taught with text and lectures](vr-enhances-historical-retention.md) — related
+- [Undergraduate sports-science students receiving VR-supported sports training achieved significantly higher post-test learning outcomes than control students receiving traditional instruction (d = 1.28).](vr-sports-training-higher-learning-outcomes.md) — related

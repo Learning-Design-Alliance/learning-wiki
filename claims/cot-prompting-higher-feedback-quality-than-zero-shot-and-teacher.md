@@ -48,7 +48,6 @@ One-way ANOVA in the randomized three-group experiment (teacher, Zero-shot, CoT;
 ## Related Claims
 - [GenAI feedback quality correlates with initial essay quality while teacher feedback quality does not](genai-feedback-quality-tracks-initial-essay-quality.md) — related
 - [Zero-shot GenAI feedback quality is statistically comparable to teacher feedback quality](zero-shot-feedback-quality-comparable-to-teacher.md) — reports the opposite
-- Zero-shot prompt type has minimal impact on LLM-human coding concordance — related
 - [Students' argumentative essay quality improves substantially from initial to revised drafts regardless of feedback source](essay-quality-improves-from-initial-to-revised.md) — related
 - [Reasoning-capable model variants and chain-of-thought prompting yield no measurable improvement in either alignment axis for classroom evaluation](reasoning-variants-no-alignment-improvement.md) — related
 - [ChatGPT-3.5 feedback on EAP argumentative essays aligns closely with human instructor scoring and identifies surface-level issues, but is less effective on rhetorical structure and contextual nuance](chatgpt-feedback-aligns-with-human-scoring-but-weak-on-rhetorical-structure.md) — related
@@ -64,3 +63,4 @@ One-way ANOVA in the randomized three-group experiment (teacher, Zero-shot, CoT;
 - [Chain-of-thought prompting increases recall at the expense of precision for GPT-4 but lowers GPT-3.5 performance](cot-recall-precision-tradeoff-socratic.md) — related
 - [Prompting technique effects are task-dependent: few-shot and self-consistency help, while chain-of-thought helps praise detection but hurts error recognition](prompting-techniques-task-dependent-tutor-moves.md) — related
 - [Both AI-generated and teacher feedback produced higher revised-essay quality than a no-feedback control in undergraduate argumentative writing](ai-and-teacher-feedback-beat-control-revised-essay-quality.md) — related
+- [Prospective biology teachers in a section using an AI Socratic tutor reached higher overall argumentation quality than a section using peer discussion, in a non-randomised comparison](genai-socratic-tutor-higher-argumentation-quality.md) — related

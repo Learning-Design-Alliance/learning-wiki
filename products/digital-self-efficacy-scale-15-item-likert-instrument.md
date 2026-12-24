@@ -22,7 +22,7 @@ A 15-item five-point Likert self-report scale developed by Al-Qahtani AM to meas
 <!-- A programme's own frameworks, tools, indicators and instruments, as its sources describe them -->
 
 ### Claims
-- [Microlearning-based training produced higher post-test digital self-efficacy than traditional instruction (moderate-to-large effect d = 0.86)](../claims/microlearning-higher-digital-self-efficacy.md) [+M]
+- [Female college students trained by microlearning reported higher post-test digital self-efficacy than students taught traditionally (d = 0.86)](../claims/microlearning-higher-digital-self-efficacy.md) [+M]
 
 ## Related Products and Programmes
 -

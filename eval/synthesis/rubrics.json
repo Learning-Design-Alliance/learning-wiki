@@ -25,10 +25,6 @@
       "question": "Do raters applying a rubric agree, and what in the rubric's design brings their scores closer?",
       "members": [
         [
-          "engineering-rubric-low-scoring-reliability",
-          "~"
-        ],
-        [
           "hts-rubrics-good-inter-rater-consistency",
           "~"
         ],

@@ -50,4 +50,3 @@ Preliminary student evaluation form with a Likert-scale section rating tasks, su
 - [Most students expressed positive attitudes toward ILC tasks, integration, and laboratory procedures](ilc-positive-student-perceptions.md) — related
 - [Pediatric sedation simulation participants rated the scenarios as clinically relevant, comfort-improving, and the debrief as valuable and safe, with means above 4 on a 5-point Likert scale](sedation-simulation-likert-ratings-favorable.md) — related
 - [Students rated the Moodle e-learning environment very good, with average scores between 1.54 and 1.75 on a six-point scale](moodle-course-rated-very-good-154-175.md) — related
-- Most participating surgeons found the VR hip arthroscopy simulator a non-threatening and enjoyable learning environment — related

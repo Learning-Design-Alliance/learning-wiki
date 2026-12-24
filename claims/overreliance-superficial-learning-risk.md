@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Over-reliance on AI leading to superficial learning is the most frequently reported learning risk, documented in 65.52% of reviewed studies"
-description: "Over-reliance on AI leading to superficial learning is the most frequently reported learning risk, documented in 65.52% of reviewed studies"
+title: "Over-reliance on AI leading to superficial learning is the most frequently raised learning concern, in 65.52% of reviewed studies"
+description: "Over-reliance on AI leading to superficial learning is the most frequently raised learning concern, in 65.52% of reviewed studies"
 id: overreliance-superficial-learning-risk
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 3
 ---
 
-# Over-reliance on AI leading to superficial learning is the most frequently reported learning risk, documented in 65.52% of reviewed studies
+# Over-reliance on AI leading to superficial learning is the most frequently raised learning concern, in 65.52% of reviewed studies
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · review `r3` · `q2`
@@ -52,4 +52,4 @@ Synthesis of implementation challenges across the 58 included studies (Section 5
 - [Verification bottleneck: as reliance on AI increases, accuracy in detecting AI errors decreases while confidence does not](verification-bottleneck-confidence-dissociation.md) — related
 - [Over-reliance on genAI led to false model assumptions, wasted time, and skipped learning of modeling fundamentals](genai-over-reliance-risks-modeling-fundamentals.md) — a narrower finding that bears on this claim
 - [A minority of students used AI tools for surface-level task completion that bypassed deeper processing](minority-surface-level-ai-use.md) — a narrower finding that bears on this claim
-- [Some included studies caution against over-reliance on AI chatbots in EFL learning](studies-caution-against-chatbot-over-reliance-efl.md) — a broader claim this one bears on
+- [Some reviewed EFL studies warn that heavy reliance on AI chatbots might hold back interpersonal communication and pragmatic language use](studies-caution-against-chatbot-over-reliance-efl.md) — a broader claim this one bears on

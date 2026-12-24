@@ -66,4 +66,3 @@ Same pre-post figure-reported trend across the three groups: "the TD group’s s
 ## Related Claims
 - [The intervention group (LD-i) scored higher than the waiting control group (LD-w) after the intervention, with statistically significant differences in pseudoword dictation and lexical stress awareness](game-based-writing-intervention-outperformed-waiting-control.md) — a narrower finding that bears on this claim
 - [After the intervention, performance levels were equalized between children with LD and children with TD in several tasks](intervention-equalized-performance-with-td-peers.md) — related
-- At pre-intervention, the two LD groups did not differ from each other, but children with LD scored significantly below TD peers in all performed tasks — related

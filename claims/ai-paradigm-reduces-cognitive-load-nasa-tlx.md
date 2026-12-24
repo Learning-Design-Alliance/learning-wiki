@@ -52,3 +52,4 @@ Course-level RCT (n = 60) comparing AI paradigm to traditional teaching. Cogniti
 - [Personalized paths reduced self-reported cognitive load on all six adapted NASA-TLX dimensions with large effect sizes](personalized-paths-lower-cognitive-load.md) — related
 - [AI assistance reduces subjective mental effort across all tasks even when it does not reduce completion time, dissociating time and effort](ai-effort-reduction-time-effort-dissociation.md) — related
 - [Cognitive load reduction is maximal when explainable guidance and adaptive scheduling are combined](cognitive-load-reduction-maximal-when-combined.md) — related
+- [Students learning with theory-driven PowerPoint DMRs report significantly lower cognitive load than students receiving traditional instruction](ppt-dmr-lower-cognitive-load.md) — related

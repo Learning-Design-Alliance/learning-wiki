@@ -10,10 +10,10 @@ generated:
 evidence_strength: moderate
 newest_evidence: 2026
 sources:
-  - id: steenstra-ivan-2026
+  - id: gayan-et-al-2026
     resource: "https://doi.org/10.2196/78701"
-    title: "Steenstra Ivan, Flanagan Octavia, Benni Jyoti M, Schreckenbach Teresa, Gayan Mondeep MS, Shrivastava Sandeep MS, Sonowal Kiran MS, Gogoi Amilee MD, Goswami Hrishikesh MS, Pathak Prasenjit MS, Kumar Bhawesh MS. (2026). Standardized Patient vs Video Demonstration for Teaching Psychomotor Skills in Spinal Injury Management to Undergraduate Medical Students: Prospective Interventional Comparative Study. JMIR Formative Research. https://doi.org/10.2196/78701"
-    author: Steenstra Ivan, Flanagan Octavia, Benni Jyoti M, Schreckenbach Teresa, Gayan Mondeep MS, Shrivastava Sandeep MS, Sonowal Kiran MS, Gogoi Amilee MD, Goswami Hrishikesh MS, Pathak Prasenjit MS, Kumar Bhawesh MS
+    title: "Gayan, M., Shrivastava, S., Sonowal, K., Gogoi, A., Goswami, H., Pathak, P., & Kumar, B. (2026). Standardized Patient vs Video Demonstration for Teaching Psychomotor Skills in Spinal Injury Management to Undergraduate Medical Students: Prospective Interventional Comparative Study. JMIR Formative Research. https://doi.org/10.2196/78701"
+    author: "Gayan, M., Shrivastava, S., Sonowal, K., Gogoi, A., Goswami, H., Pathak, P., & Kumar, B."
     q: 3
     i: "?"
     kind: causal
@@ -27,13 +27,13 @@ sources:
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i?` Mean scores at the log-rolling maneuver station (2.27 VD vs 2.33 SP, P=.74) and the cervical spine immobilization station (3.20 VD vs 3.27 SP, P=.79) did not differ significantly between groups. [→ Steenstra Ivan 2026](#steenstra-ivan-2026)
+`q3 i?` Mean scores at the log-rolling maneuver station (2.27 VD vs 2.33 SP, P=.74) and the cervical spine immobilization station (3.20 VD vs 3.27 SP, P=.79) did not differ significantly between groups. [→ Gayan et al. 2026](#gayan-et-al-2026)
 
 ## Evidence
 
-### Steenstra Ivan 2026
+### Gayan et al. 2026
 
-Steenstra Ivan, Flanagan Octavia, Benni Jyoti M, Schreckenbach Teresa, Gayan Mondeep MS, Shrivastava Sandeep MS, Sonowal Kiran MS, Gogoi Amilee MD, Goswami Hrishikesh MS, Pathak Prasenjit MS, Kumar Bhawesh MS. (2026). Standardized Patient vs Video Demonstration for Teaching Psychomotor Skills in Spinal Injury Management to Undergraduate Medical Students: Prospective Interventional Comparative Study. JMIR Formative Research. https://doi.org/10.2196/78701
+Gayan, M., Shrivastava, S., Sonowal, K., Gogoi, A., Goswami, H., Pathak, P., & Kumar, B. (2026). Standardized Patient vs Video Demonstration for Teaching Psychomotor Skills in Spinal Injury Management to Undergraduate Medical Students: Prospective Interventional Comparative Study. JMIR Formative Research. https://doi.org/10.2196/78701
 
 `q3 · i?` · `causal · r1`
 

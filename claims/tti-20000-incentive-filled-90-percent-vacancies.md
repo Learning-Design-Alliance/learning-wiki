@@ -77,9 +77,6 @@ Implementation analysis of TTI program records in seven cohort 1 districts repor
 - [TTI was more cost-effective than similar teacher-transfer incentive interventions](tti-more-cost-effective-than-similar-interventions.md) — related
 - [Highest-performing teachers moved students up 4 to 14 percentile points per school year relative to the average district teacher](highest-performing-teachers-4-to-14-percentile-gains.md) — related
 - [TTI did not increase test scores in middle schools](tti-no-middle-school-effects.md) — related
-- Budget cuts reduced North Carolina's teaching force by 5 percent from 2009 to 2018 even as enrollment grew, with rural districts losing more than 20 percent of teachers in a single year and 1,621 unfilled vacancies in 2017-18 — related
-- Michigan's teacher vacancy data are severely underreported, with nearly 90% of districts reporting zero vacancies in 2021-22 — related
 - [Most TTI teachers stayed on the job even after incentive payments ended](tti-teachers-retained-after-payments.md) — related
 - [The paper examines high-performing teachers' willingness to transfer and the transfer offer's effect on receiving schools' internal dynamics](transfer-offer-effects-teacher-willingness-and-school-dynamics.md) — related
-- The Talent Transfer Initiative offered highest value-added teachers $20,000 over two years to transfer to and remain in low-achieving schools — related
 - [A large candidate pool was needed: 1,012 candidates were identified for 63 transfers, a ratio of 16 candidates per slot](tti-large-candidate-pool-per-transfer.md) — related

@@ -13,7 +13,7 @@ generated:
 # Act It Out
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 35 claims (25 for, 7 mixed, 3 against) · 42 studies (20 causal, 7 quant-synthesis, 7 review, 4 theoretical, 2 design, 1 associational, 1 qualitative), `q1`–`q4` · 9 of 42 report an effect size · 31 claims rest on one study
+> **Evidence** · 34 claims (25 for, 6 mixed, 3 against) · 41 studies (20 causal, 7 quant-synthesis, 7 review, 4 theoretical, 1 associational, 1 qualitative, 1 design), `q1`–`q4` · 9 of 41 report an effect size · 30 claims rest on one study
 
 ## Description
 Act It Out asks learners to physically perform a concept, process, historical event, social interaction, or procedure rather than only describe or discuss it. Learners take on roles, gesture abstract relationships, or simulate a system's behavior with their bodies, producing an enactive representation of the content that complements verbal and visual encoding.
@@ -68,7 +68,6 @@ Enactment leverages the self-performed, embodied encoding of content: motor enga
 - [Most children taught with movements spontaneously use movements when naming letter-sounds, unlike non-motor-taught children](../claims/movement-use-during-letter-sound-test.md) [+W]
 - [The Perform First Hypothesis proposes direct sensorimotor action early in expertise and observing, imagining, or abstract representations later](../claims/perform-first-hypothesis-zhang-2026.md) [+W]
 - [Observing and producing gestures can enhance comprehension of verbal messages including narratives](../claims/gesture-enhances-verbal-comprehension-established.md) [+W]
-- [Future research should test efficacy of the embodied activities with knowledge tests rather than self-reported impressions](../claims/future-research-knowledge-tests-for-embodied-activities.md) [~W]
 - [In a randomised experiment, young children who watched geography videos with whole-body movements showed no greater knowledge recall than children who watched the same videos seated](../claims/movement-videos-no-knowledge-gain-young-children.md) [-M] — attached 2026-10-27 from Mavilidi et al. (2026), which proposed "Online movement-based geography video intervention for young children (embodied cognition condition)"; tests this page's relationship.
 - [Gesture-enacted L2 vocabulary learning yields significantly better memory and more sustained retention than non-gesture learning, lasting 2–6 months](../claims/gesture-learning-sustained-l2-retention.md) [+W]
 - [Deictic gestures had stronger connections to other features in the high-learning group, suggesting a more effective use of embodied representations to ground abstract concepts and direct attention.](../claims/deictic-gestures-stronger-connections-high-learning.md) [~W]

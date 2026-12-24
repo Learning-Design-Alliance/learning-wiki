@@ -25,8 +25,8 @@ EIRT is described as "a special name given to models of multilevel, categorical 
 ### Claims
 - [The effect of min-counting on solution time and accuracy varies significantly across both items and persons](../claims/min-counting-effects-vary-items-persons.md) [+M]
 - [Interactive tutoring feedback leads to greater progression in children's analogy solving than multiple-try feedback, which is more effective than no feedback](../claims/tutoring-feedback-greatest-analogy-gains-children.md) [+M]
-- [Working memory moderates feedback effects: higher working memory children gain more from tutoring feedback and no feedback, but gains in the multiple-try condition are unrelated to working memory](../claims/wm-moderates-feedback-effects-analogy.md) [+M]
-- [Children who initially used non-analogical strategies improved more from pretest to posttest than analogical reasoners, especially with tutoring feedback](../claims/non-analogical-reasoners-gain-more-feedback.md) [+M]
+- [Working memory moderates feedback effects: children with higher working memory gain more with no feedback and, marginally, with tutoring feedback, but gains in the multiple-try condition are unrelated to working memory](../claims/wm-moderates-feedback-effects-analogy.md) [+M]
+- [Children who initially used non-analogical strategies improved more from pretest to posttest than analogical reasoners, with a marginally larger difference under tutoring feedback](../claims/non-analogical-reasoners-gain-more-feedback.md) [+M]
 
 ## Related Research Methods
 -

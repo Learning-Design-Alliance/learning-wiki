@@ -37,7 +37,7 @@ sources:
 
 ## Subclaims
 `q2 i3` Pedagogy Score showed significant group × time interactions for both techniques: overhead shot η² = 0.23 and chest pass η² = 0.44. [→ Yongsheng Pan 2026](#yongsheng-pan-2026)
-`q2 i?` At post-test the experimental group scored significantly higher on pedagogy scores than the control group (overhead shot p = 0.001, MD = 1.83; chest pass p < 0.001, MD = 2.08). [→ Yongsheng Pan 2026 (2)](#yongsheng-pan-2026-2)
+`q2 i?` At post-test the experimental group scored significantly higher on pedagogy scores than the control group (overhead shot p = 0.001, MD = 1.83; chest pass p < 0.001, MD = 2.08), although it already scored higher on chest-pass pedagogy at pre-test (p = 0.01, MD = 0.51). [→ Yongsheng Pan 2026 (2)](#yongsheng-pan-2026-2)
 
 ## Evidence
 
@@ -62,10 +62,9 @@ Simple effect analysis (Table 6) for indicators with significant interactions in
 > "Post-test: Experimental group scored significantly higher (p = 0.001; MD = 1.83)"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Table 4 cannot be right as labelled: its chest-pass description mean (9.08 ± 1.72) exceeds the 9-point maximum and its overhead-shot demonstration mean (6.58) exceeds the 5-point maximum; the two skills appear swapped there, and Table 6 matches it only after swapping.
 
 ## Related Claims
-- [The peer-teaching group scored higher than the control group on chest passing pedagogy already at pre-test, though the gap widened at post-test](chest-pass-pedagogy-pretest-difference.md) — related
-- [Students who assume the teacher role show greater SCK gains than those acting as learners, and these gains transfer across the two skills in a crossover design](teacher-role-greater-sck-gains.md) — related
+- [Pre-service PE students trained to take the teacher role gained more pedagogical key-point knowledge (SCK) than those in the comparison role, a pattern seen in both basketball skills of a crossover design](teacher-role-greater-sck-gains.md) — related
 - [The peer teaching model produces significantly greater gains in chest passing total score than conventional instruction](peer-teaching-chest-pass-total-score.md) — related
 - [Peer teaching yields no significant additional gains in common content knowledge (demonstration and description scores) over conventional instruction](peer-teaching-no-cck-gains.md) — related

@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Explicit information showed no within-instruction effect: PI+EI equalled PI-EI and PBI+EI equalled PBI-EI on both tasks over time"
-description: "Explicit information showed no within-instruction effect: PI+EI equalled PI-EI and PBI+EI equalled PBI-EI on both tasks over time"
+title: "Adding explicit information did not help either processing or production-based instruction, and the production-based group given it scored lower on immediate interpretation"
+description: "Adding explicit information did not help either processing or production-based instruction, and the production-based group given it scored lower on immediate interpretation"
 id: ei-no-within-instruction-effect
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 2
 ---
 
-# Explicit information showed no within-instruction effect: PI+EI equalled PI-EI and PBI+EI equalled PBI-EI on both tasks over time
+# Adding explicit information did not help either processing or production-based instruction, and the production-based group given it scored lower on immediate interpretation
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
 > **Currency** · newest study 2017 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i?` Comparisons of PI+EI to PI-EI and of PBI+EI to PBI-EI revealed no significant differences on interpretation or production tasks, indicating EI was not a necessary component within either instruction type. [→ Adem Soruç 2017](#adem-soruc-2017)
+`q3 i?` Processing instruction with and without explicit information (PI+EI, PI-EI) did not differ on either task. Production-based instruction without it (PBI-EI) beat the version with it (PBI+EI) on the immediate interpretation test (Mdiff = 1.85, p < .05); the two did not differ on the delayed test or on oral production. [→ Adem Soruç 2017](#adem-soruc-2017)
 
 ## Evidence
 
@@ -48,5 +48,4 @@ Summary of within-instruction pairwise comparisons in the Results/Discussion of 
 - [Explicit information mediated PI's superiority over PBI on interpretation: PI-EI and PBI-EI performed equally, so the PI+EI advantage was attributed to EI, not structured input alone](ei-mediates-pi-advantage-interpretation.md) — reports the opposite
 - [PI+EI outperformed PBI+EI on the aural interpretation task at the immediate posttest, but the advantage did not persist at the delayed posttest](pi-ei-beats-pbi-ei-interpretation-immediate-only.md) — related
 - [All four instructional groups (PI and PBI, with and without EI) outperformed the control group on the aural interpretation task at immediate and delayed posttests](pi-pbi-interpretation-outperform-control.md) — related
-- Replication studies attribute PI's effects mainly to structured input activities rather than to explicit information or explicit feedback — possibly the same claim (merge candidate)
-- [All four programs improved argumentative synthesis integration equally over time, but the DD + EI program reached a higher final integration level than the other conditions](integration-learning-gains-dd-ei-highest.md) — related
+- [Students in all four programs wrote more integrated argumentative syntheses after than before, with no difference in improvement, though the DD + EI group ended at a higher integration level than the others](integration-learning-gains-dd-ei-highest.md) — related

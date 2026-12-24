@@ -9,7 +9,6 @@ generated:
   at: 2026-09-25
 evidence_strength: weak
 newest_evidence: 2007
-source_checked: 2026-11-05
 sources:
   - id: gaofeng-yeyu-2007
     resource: "https://eric.ed.gov/?id=ED500172"
@@ -25,12 +24,12 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r1` · `q2`
-> **Currency** · newest study 2007 · checked against its sources 2026-11-05 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2007 · not yet checked against its sources · not reviewed by a person
 > **Evidence quality** · No study behind this claim is a peer-reviewed article with a DOI: it rests on an ERIC document (a report, conference paper or thesis). It is kept because 3 design pages cite it; treat it as a lead to check, not an established finding.
 <!-- title before 2026-10-15: Peer assisted learning is an effective learning approach that promotes knowledge construction, collaboration ability, and interpersonal interaction -->
 
 ## Subclaims
-`q2 i?` Acquiring knowledge and skills through peers' assistance and support, including peer tutoring, peer modeling, peer education, peer counseling, peer monitoring, and peer assessment, promotes knowledge construction, collaboration ability, and interpersonal interaction. [→ Online peer assisted learning community model and its application in ZJNU 2008](#gaofeng-yeyu-2007)
+`q2 i?` The article defines peer assisted learning as acquiring knowledge and skills through peers' assistance and support, including peer tutoring, peer modeling, peer education, peer counseling, peer monitoring, and peer assessment, and asserts, without testing it, that it promotes knowledge construction, collaboration ability, and interpersonal interaction. [→ Online peer assisted learning community model and its application in ZJNU 2008](#gaofeng-yeyu-2007)
 
 ## Evidence
 
@@ -52,7 +51,6 @@ The article's review section defines peer assisted learning as "acquiring knowle
 - [Active and collaborative approaches promote higher-order thinking and complex reasoning (attributed to earlier studies in a framework paper)](active-collaborative-approaches-higher-order-thinking.md) — related
 - [A descriptive report of a blended online peer-assisted learning community in a Zhejiang Normal University distance-education course asserts, without reported data, that it promoted interpersonal interaction and informal learning](blended-peer-assisted-learning-experiment-effective-at-zjnu.md) — a narrower finding that bears on this claim
 - [An ICAP theory article reports, second-hand and without describing the design, a study in which concept mapping with a peer enhanced learning more than concept mapping alone](interactive-beats-constructive-concept-mapping.md) — related
-- Online peer assisted learning communities foster informal learning and spontaneous interest-based groups — a narrower finding that bears on this claim
 - [Structured Peer Tutoring Outperforms Unstructured](structured-peer-tutoring-outperforms-unstructured.md) — a narrower finding that bears on this claim
 - [Peer-assisted learning interventions improve achievement for elementary students](peer-assisted-learning-improves-achievement.md) — a narrower finding that bears on this claim
 - [Teaching Others Generative Strategy](learning-by-teaching-improves-tutor-learning.md) — a narrower finding that bears on this claim

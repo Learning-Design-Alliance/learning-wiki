@@ -47,4 +47,4 @@ One-way ANCOVA on posttest speaking ability (PET-based, CEF rubrics) with pretes
 ## Related Claims
 - [Group dynamics-oriented instruction significantly improves Iranian EFL learners' willingness to communicate](gdoi-improves-wtc-iranian-efl.md) — related
 - [The CEA learning model has a significant simultaneous effect on EFL students' speaking performance and feedback literacy](cea-simultaneous-effect-speaking-feedback-literacy.md) — related
-- [Learning-oriented assessment significantly improves Iranian EFL learners' speaking performance compared with traditional assessment (d = 1.49)](loa-improves-efl-speaking-performance-iran.md) — related
+- [An intact class of Iranian EFL learners taught with learning-oriented assessment scored higher on a speaking test than a class given traditional assessment (d = 1.49)](loa-improves-efl-speaking-performance-iran.md) — related

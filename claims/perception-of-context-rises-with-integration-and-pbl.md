@@ -46,5 +46,5 @@ Descriptive comparison of DREEM total scores across the three educational contex
 
 ## Related Claims
 - [In the traditional lecture-based curriculum, students used about as much deep as surface approaches, whereas in both integrated curricula they used deeper and less surface approaches](traditional-lecture-curriculum-deep-surface-parity.md) — related
-- [PBL is associated with higher overall DREEM medical educational environment scores than LBL in randomized trials](pbl-higher-dreem-than-lbl.md) — a broader claim this one bears on
+- [PBL is associated with higher student ratings of the medical educational environment (DREEM) than LBL across six Chinese trials, three of them not properly randomised](pbl-higher-dreem-than-lbl.md) — a broader claim this one bears on
 - [An integrated lecture-based curriculum increases deep approaches (total standardized effect 0.26) and decreases surface approaches (−0.18) compared with a traditional lecture-based curriculum, through cumulative direct and perception-mediated paths](integrated-lecture-curriculum-cumulative-deep-approach-effect.md) — related

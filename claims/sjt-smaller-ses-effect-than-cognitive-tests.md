@@ -62,11 +62,11 @@ Effect size analysis of the 2013 cohort (n = 15 454) comparing SES groups. The S
 > "There were significant differences between the lower and higher SES groups on the cognitive ability tests composite score (d = 0.35). The average effect size associated with the SJT score was higher (d = 0.20) than in 2012, and can be classified as a small effect."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Table 5 (SES simulation) cannot be literal shares of admitted students: lower-SES applicants are 23.2% of the 2012 pool, so they cannot be 47.2% of the top 85%, and the "All" row (76.8% and 33.2%) sums to 110%. The claim sjt-weighting-simulation-increases-lower-ses-female-admits rests on this table.
 
 ## Related Claims
 - [SES is no longer related to SJT scores when cognitive ability is controlled for, while ethnicity and gender effects remain](ses-effect-on-sjt-nonsignificant-controlling-cognitive-ability.md) — related
 - [SJT scores showed no significant differences by socio-economic status indicators (high school origin and parental educational background) in either pilot year](sjt-no-ses-score-differences-indonesia-pilot.md) — related
 - [Ethnicity subgroup differences on the SJT are substantial and similar to those on cognitive ability tests, favouring White candidates](sjt-ethnicity-gap-similar-to-cognitive-tests.md) — related
 - [Subgroup analyses show the largest SJT ethnicity gap is White–Asian whereas the largest cognitive-test gap is White–Black](sjt-cognitive-ethnicity-subgroup-patterns-differ.md) — related
-- [Simulated admissions scenarios show weighting the SJT at 50% with a stringent selection ratio admits more lower-SES and female students](sjt-weighting-simulation-increases-lower-ses-female-admits.md) — related
+- [Simulated admissions scenarios show weighting the SJT at 50% with a stringent selection ratio admits slightly more lower-SES students and more female students](sjt-weighting-simulation-increases-lower-ses-female-admits.md) — related

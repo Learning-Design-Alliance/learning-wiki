@@ -66,5 +66,5 @@ Challenges synthesis of the REA: "challenges in designing an evaluation plan and
 ## Related Claims
 - [Mutual self-disclosure increases mentees' and mentors' rapport in novel mentoring interactions](self-disclosure-increases-rapport-mentoring.md) — related
 - [Mentors and mentees in remote STEM mentoring perceived different sets of challenges: mentees time management and logistics, mentors STEM content delivery and social challenges](remote-mentoring-divergent-challenges-by-role.md) — related
-- [Serving as mentors benefits students, including normalising academic challenges and building relationships, communication skills, and commitment to university](mentoring-benefits-mentors-normalising-challenges.md) — related
+- [Across reviewed studies, students who mentored peers with disabilities most often reported building relationships, seeing academic challenges as normal, better communication skills and more commitment to university](mentoring-benefits-mentors-normalising-challenges.md) — related
 - [Mutual self-disclosure lowers negative affect in novel mentoring interactions, for both mentees and mentors](self-disclosure-reduces-negative-affect-mentoring.md) — related

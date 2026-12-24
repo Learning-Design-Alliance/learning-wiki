@@ -29,4 +29,4 @@ The article adopts the covariational reasoning framework, which describes reason
 
 ## Key Sources
 - Yosep Dwi Kristanto, Teo Paoletti, Russasmita Sri Padmi, Serli Evidiasari, Zsolt Lavicza, Tony Houghton, Houssam Kasti. (2025). Exploring Students' Understanding of Linear and Quadratic Relationships in a Projectile Motion Context. Author accepted manuscript. https://arxiv.org/abs/2512.11518
-- Julia Hofmann, Pascal Klein, Andreas Müller, Josefine Neuhaus. (2026). Sensemaking of physics equations: Rationale, conceptualization, and core strategies. https://www.google.com/search?q=%22Sensemaking+of+physics+equations%22
+- Julia Hofmann, Pascal Klein, Andreas Müller, Josefine Neuhaus. (2026). Sensemaking of physics equations: Rationale, conceptualization, and core strategies. [doi:10.48550/arXiv.2610.04458](https://doi.org/10.48550/arXiv.2610.04458)

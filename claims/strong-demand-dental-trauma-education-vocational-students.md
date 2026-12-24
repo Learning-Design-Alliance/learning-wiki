@@ -47,7 +47,6 @@ Descriptive results from the 333-student survey (Table 3): 299 students (89.8%) 
 
 ## Related Claims
 - [Health vocational students in Turkey show limited knowledge of dental trauma emergency management, with only 7.2% receiving first aid training that included dental trauma content](limited-dental-trauma-knowledge-turkish-vocational-students.md) — related
-- Most participants believed oxygen therapy training is necessary, with no significant difference between nurses and physicians — related
 - [Most fourth-year dental students at one Australian university report low confidence in managing TDI cases despite having average knowledge.](dental-students-low-confidence-tadi-management.md) — related
 - [Attendance at dental-injury classes shows no statistically significant difference in TDI-KNOW scores (66.51% vs 63.14%, p = 0.09)](no-significant-difference-attendance-dental-trauma-classes.md) — related
 - [Most undergraduate nursing students believe they have insufficient knowledge about dental trauma (79.8% self-report inadequate knowledge)](nursing-students-self-report-insufficient-dental-trauma-knowledge.md) — related

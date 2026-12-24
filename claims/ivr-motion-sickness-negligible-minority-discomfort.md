@@ -53,7 +53,6 @@ Simulator Sickness Questionnaire administered to the experimental group after th
 - [Motion sickness remains a disagreeable side effect of IVR serious games for a minority of participants](ivr-sgs-motion-sickness-side-effect.md) — related
 - [Immersion in the virtual classroom did not induce unwanted negative side effects (cybersickness)](vr-immersion-no-cybersickness.md) — related
 - [Adverse effects of IVR simulation in nursing education are generally mild visual and vestibular symptoms](ivr-adverse-effects-mild-visual-vestibular.md) — related
-- Reviews of eduXR experiences reveal human interface issues, motion sickness, and problems with interaction affordances — a broader claim this one bears on
 - [SVVR training is well tolerated, with only mild discomfort and no discontinuation due to adverse effects](svvr-training-well-tolerated-mild-discomfort.md) — related
 - [VR participants report more technical issues and cybersickness symptoms than slideshow participants](vr-technical-issues-cybersickness.md) — related
 - [Simulator sickness was low (median SSQ 1.9) with no serious adverse events](ncpr-vr-low-simulator-sickness.md) — related
@@ -69,11 +68,13 @@ Simulator Sickness Questionnaire administered to the experimental group after th
 - [Most students found the teaching mode combining virtual simulation experiments with Icourse useful, though a small number experienced discomfort](virtual-simulation-acceptance-clinical-biochemistry.md) — related
 - [VR firearms training was generally well tolerated, though several officers exceeded simulator sickness thresholds](simulator-sickness-ssq-thresholds-exceeded.md) — related
 - [VR sickness was minimal and unchanged by training (pretest and posttest means both 0.44)](vr-sickness-minimal-unchanged.md) — related
-- [Engagement in an IVR pedestrian safety experience significantly improves children's traffic knowledge and pedestrian behavior regardless of debriefing](ivr-experience-improves-childrens-pedestrian-knowledge-and-behavior.md) — related
-- [IVR-based lessons produce moderate motion sickness symptoms, with means below the scale midpoint across three measurement points](moderate-motion-sickness-ivr-lessons.md) — related
+- [Children's traffic knowledge and pedestrian behavior scores rose from before to after an IVR pedestrian safety session, with and without debriefing](ivr-experience-improves-childrens-pedestrian-knowledge-and-behavior.md) — related
+- [Retail trainees reported moderate motion sickness symptoms after IVR lessons, with means below the scale midpoint at all three measurement points](moderate-motion-sickness-ivr-lessons.md) — related
 - [Motion sickness symptoms experienced during IVR lessons show no significant link to domain-specific posttest performance](motion-sickness-no-link-posttest.md) — related
 - [VR tour participants described positive experiences of autonomy and immersiveness, desired a wider range of actions, and at times reported motion sickness and discomfort](vr-tour-perceptions-autonomy-immersion.md) — related
 - [Median SSQ Total Severity after VR exposure remained below the problematical threshold (TS < 20) for all three groups](median-ts-below-concern-threshold.md) — related
 - [Simulator motion cues at the tested levels induced minimal motion sickness, with 95% of participants scoring low on the MISC scale](minimal-motion-sickness-motion-cues.md) — related
 - [Discomfort such as dizziness or vertigo was reported more often in the immersive VR condition than in the desktop condition, though the difference was not statistically significant](vr-flight-sim-discomfort-nonsignificant.md) — related
 - [Cybersickness was low among VR completers, but motion-sickness and technical exclusions were non-trivial and qualify the safety profile](vrsq-low-completers-attrition-limits-feasibility.md) — related
+- [A minority of pupils permanently discontinued headset use because of discomfort in IVR lessons](ivr-discomfort-discontinuation.md) — a narrower finding that bears on this claim
+- [Dizziness or discomfort in VR leads some pre-service teachers to stop early and miss content](motion-discomfort-in-vr-makes-some-pre-service-teachers-stop-and-miss-content.md) — related

@@ -47,7 +47,7 @@ A multi-dimensional evaluation system assessed three-dimensional teaching object
 ## Related Claims
 - [The ARCS + BOPPPS blended learning model significantly enhances student learning motivation across all four ARCS dimensions in Endodontics education](arcs-boppps-blended-model-enhances-learning-motivation.md) — related
 - [The ARCS + BOPPPS blended learning model significantly improves practical skills, innovative ability, and overall comprehensive competency but not theoretical knowledge](arcs-boppps-blended-model-improves-competencies-not-theoretical-knowledge.md) — reports the opposite
-- [BOPPPS-based blended teaching produces significantly higher overall course scores than traditional lecture-based teaching](boppps-higher-overall-course-scores.md) — related
+- [In one nonrandomised study, students in a BOPPPS-based blended class had significantly higher overall course scores than students in a traditional lecture-based class](boppps-higher-overall-course-scores.md) — related
 - [Blended BOPPPS teaching is associated with higher total scores than lecture-based learning in Chinese medical undergraduates](blended-boppps-higher-total-scores.md) — a broader claim this one bears on
 - [In one nonrandomised quasi-experiment, a BOPPPS-based blended teaching class scored significantly higher on final examination and process assessment than a traditional lecture-based class](boppps-higher-final-exam-process-assessment.md) — related
 - [Gain scores were significantly larger in the BOPPPS-CBL group than the LBL group (Cohen's d = 1.77)](boppps-cbl-larger-gain-scores.md) — related
@@ -59,4 +59,7 @@ A multi-dimensional evaluation system assessed three-dimensional teaching object
 - [Students in the blended teaching group reported higher overall teaching satisfaction than the traditional teaching group](wechat-tbl-flipped-teaching-satisfaction.md) — related
 - [Course objective attainment degrees were higher for the experimental group across all three BSE course objectives](wfc-boppps-course-objective-attainment-higher.md) — related
 - [Experimental students reported significantly greater achievement of learning objectives and ability improvements on six evaluation metrics, with no significant difference in communication and collaboration skills](wfc-boppps-survey-six-metrics-significant.md) — related
-- [Course satisfaction was high in both groups with no significant between-group differences, and 71.67% of students said blended teaching most helped knowledge integration and clinical transformation](high-satisfaction-knowledge-integration.md) — reports the opposite
+- [Nursing students taught with BOPPPS reported higher course satisfaction across knowledge, skills and emotional domains than an earlier cohort taught with traditional lectures](boppps-raises-course-satisfaction-blood-purification-nursing.md) — related
+- [Surgical nursing students taught with “BOPPPS + PAD” blended learning rated their self-directed learning ability higher than the previous year's cohort under traditional blended learning](boppps-pad-self-directed-learning-ability.md) — related
+- [Students taught with the “BOPPPS + PAD” blended learning model report higher course satisfaction than students under traditional blended learning](boppps-pad-course-satisfaction.md) — related
+- [CBL and traditional groups did not differ significantly on clarity of learning objectives, satisfaction with teaching quality, or overall course satisfaction](cbl-no-difference-satisfaction-items.md) — related

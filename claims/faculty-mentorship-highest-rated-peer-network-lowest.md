@@ -45,5 +45,4 @@ Survey study in which scholars rated quality of five Cal-Bridge elements on a po
 
 
 ## Related Claims
-- Cal-Bridge scholars most frequently name faculty mentorship as the best part of the program: 72% of open-ended survey respondents mentioned it, accounting for 44% of all responses — related
 - [The Peer Mentorship Program increased scholars' sense of community, with 95% of 2020-21 survey respondents reporting connections they could reach out to for help, up from no more than 50% the first year](peer-mentorship-program-increased-sense-community.md) — related

@@ -43,12 +43,11 @@ The randomized trial reported the video-assisted PBL group achieved the highest 
 > "self-directed learning readiness (118.38 ± 3.76), followed by the traditional PBL group (72.22 ± 6.96, 67.70 ± 7.78, and 113.84 ± 11.72, respectively), whereas the control group demonstrated the lowest scores"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Post hoc knowledge differences (8.10, 23.14, 15.04) do not match the means they compare (77.30, 72.22, 59.98 give 5.08, 17.32, 12.24), and the baseline p values in Table 9 are copied from Table 7. The direction of the results is unaffected.
 
 ## Related Claims
 - [Video-assisted PBL enhances academic self-efficacy more than traditional PBL](video-assisted-pbl-enhances-academic-self-efficacy.md) — related
 - [Video-assisted PBL yields higher pediatric nursing knowledge than traditional PBL and conventional teaching](video-assisted-pbl-higher-pediatric-knowledge.md) — related
-- Web-assisted instruction with emotional intelligence content produced higher post-test academic achievement, environmental attitudes and emotional intelligence than traditional lecture in 8th-grade energy-saving instruction — related
 - [3DIPT-assisted teaching produces higher self-directed anatomy learning scores than traditional teaching after 6 months](3dipt-higher-self-directed-anatomy-learning.md) — related
 - [3DIPT-assisted teaching produces higher mobile learning willingness scores than traditional teaching after 6 months](3dipt-higher-mobile-learning-willingness.md) — related
 - [PBL teaching produced significantly higher post-intervention self-directed learning ability scores than traditional teaching among nursing interns (P = 0.005)](pbl-higher-self-directed-learning-nursing-interns.md) — related

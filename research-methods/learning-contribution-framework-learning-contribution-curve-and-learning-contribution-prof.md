@@ -33,4 +33,4 @@ A distributional complement to class-average measures of conceptual learning. St
 - [Latent profile analysis (LPA)](latent-profile-analysis-lpa.md)
 
 ## Key Sources
-- Tianlong Zu. (2024). A Framework for Characterizing Learning Contributions Across the Initial-Achievement Spectrum. https://scholar.google.com/scholar?q=A+Framework+for+Characterizing+Learning+Contributions+Across+the+Initial-Achievement+Spectrum
+- Tianlong Zu. (2024). A Framework for Characterizing Learning Contributions Across the Initial-Achievement Spectrum. [doi:10.48550/arxiv.2609.12753](https://doi.org/10.48550/arxiv.2609.12753)

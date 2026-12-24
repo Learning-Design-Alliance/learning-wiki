@@ -47,6 +47,3 @@ The review's synthesis of 54 documents from 21 national contexts reports that "c
 
 ## Related Claims
 - [Fatalistic narratives such as \"there is no other way out of the neoliberal game\" appear prevalent in how academics narrate careers under marketization](fatalistic-neoliberal-career-narratives-prevalent.md) — related
-- Narratives of love and happiness for academic work intertwine with normalization of exploitation, producing a \"passion trap\" of pain and fatigue amid unstable contracts — related
-- The article argues STEM research and pedagogy are shaped by constructs of property, sovereignty, and personhood through the Academic Industrial Complex — related
-- The anticipated WissZeitVG revision allowing more fixed-term contracts is expected to disproportionately affect early-career researchers and women, exacerbating the leaky pipeline — possibly the same claim (merge candidate)

@@ -68,4 +68,4 @@ Author interpretation of the age distribution comparison shown in Fig. 1, noting
 
 - [VP collection may convey a hidden curriculum through unrepresentative demographics](vp-collection-hidden-curriculum.md)
 - [VP diagnoses and disease onset are broadly comparable to German healthcare data](vp-diagnoses-comparable-to-healthcare-data.md)
-- [Culturally and linguistically diverse students are underrepresented in gifted identification nationwide](gifted-underrepresentation-diverse-students.md) — related
+- [Culturally and linguistically diverse students, except Asian students, are underrepresented in gifted identification nationwide](gifted-underrepresentation-diverse-students.md) — related

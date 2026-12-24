@@ -42,7 +42,7 @@ sources:
 # Autonomy
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 89 claims (49 for, 37 mixed, 3 against) · 78 studies (21 causal, 17 associational, 14 review, 10 theoretical, 6 qualitative, 6 design, 4 quant-synthesis), `q1`–`q4` · 11 of 78 report an effect size · 81 claims rest on one study
+> **Evidence** · 91 claims (49 for, 38 mixed, 4 against) · 79 studies (22 causal, 17 associational, 14 review, 10 theoretical, 6 qualitative, 6 design, 4 quant-synthesis), `q1`–`q4` · 12 of 79 report an effect size · 83 claims rest on one study
 
 ## Conditional relationship
 
@@ -147,7 +147,7 @@ Read against the model on 2026-10-19. Of the eighteen claims that had gathered h
 - [Students respond positively to e-mail exchanges, guest speaker interviews, and video projects aimed at cross-cultural awareness](../claims/positive-student-response-cross-cultural-activities.md) [+W] — read 2026-10-19: course-evaluation comments from one EFL course; the activities were not compared with a less autonomous version and no learning was measured. Satisfaction only, the case the last situation row warns about. Marker lowered from `M` because nothing in the entry tests autonomy.
 - [Educators view ANVIL as a creative collaborator requiring instructor control and editability, not an autonomous content creator](../claims/anvil-educators-instructor-control-editability.md) [~W] — (not about this page) read 2026-10-19: nine educators in focus groups wanted control over an AI lesson-video generator. It concerns teachers' control of an authoring tool, not learners' autonomy.
 - [Teacher autonomy support and provision of structure are positively correlated across studies, with a pooled correlation of r = 0.53](../claims/autonomy-support-structure-positive-correlation.md) [+M] — attached 2026-10-21 from Alexandra Patzak (2025), which proposed "Blend teacher autonomy support with provision of structure rather than treating them as opposites"; tests this page's relationship.
-- [Both autonomy support and structure elevate students' motivation, engagement, and need satisfaction with moderate to large effect sizes](../claims/autonomy-structure-student-outcomes.md) [+M] — attached 2026-10-21 from Alexandra Patzak (2025), which proposed "Blend teacher autonomy support with provision of structure rather than treating them as opposites".
+- [Teacher autonomy support and structure are each positively correlated with students' motivation, engagement, and need satisfaction, with moderate to large correlations](../claims/autonomy-structure-student-outcomes.md) [+M] — attached 2026-10-21 from Alexandra Patzak (2025), which proposed "Blend teacher autonomy support with provision of structure rather than treating them as opposites".
 - [A minority of studies report negative autonomy support–structure correlations, concentrated among teacher-report measures](../claims/negative-correlations-teacher-reports.md) [~W] — attached 2026-10-21 from Alexandra Patzak (2025), which proposed "Blend teacher autonomy support with provision of structure rather than treating them as opposites"; tests this page's relationship.
 - [Perceived individual and class-directed autonomy support positively predict students' intrinsic motivation, effort, and persistence](../claims/autonomy-support-predicts-intrinsic-motivation-effort-persistence.md) [+W] — attached 2026-10-22 from Flunger et al. (2024), which proposed "Support autonomy at both the individual and class level; class-directed support alone omits essential information"; tests this page's relationship.
 - [Students' perceived relative lack of autonomy support positively predicts extrinsic regulation](../claims/relative-lack-of-autonomy-support-predicts-extrinsic-regulation.md) [+W] — attached 2026-10-22 from Flunger et al. (2024), which proposed "Support autonomy at both the individual and class level; class-directed support alone omits essential information"; tests this page's relationship.
@@ -182,6 +182,8 @@ Read against the model on 2026-10-19. Of the eighteen claims that had gathered h
 - [In a pilot experiment, the purpose manipulation increased the personal meaningfulness of tedious academic tasks relative to a neutral control](../claims/purpose-manipulation-increases-task-meaningfulness.md) [+W] — attached 2026-12-13 from Yeager et al. (2014), which proposed "Design purpose interventions to catalyze students' own reflections rather than telling them what their purpose should be".
 - [Autonomy-supportive practices, including homework choice, increase engagement, intrinsic motivation, and test performance](../claims/autonomy-support-choice-engagement-motivation.md) [+W] — attached 2026-12-13 from Lisa Linnenbrink-Garcia et al. (2016), which proposed "Support students' autonomy through opportunities for student decision making and direction"; tests this page's relationship.
 - [Autonomy-supportive climate is positively associated with academic self-efficacy among STEM students in both the overall model and both gender groups](../claims/autonomy-climate-associated-self-efficacy-stem.md) [+W] — attached 2026-12-17 from Navarro Ricardo et al. (2026), which proposed "Supporting STEM students' autonomy and metacognitive strategy use may strengthen academic self-efficacy in both men and women".
+- [Seven weeks of drawing-based modelling with ClassDojo points shows no significant difference from lectures in anatomy students' self-reported autonomous regulation](../claims/gamified-drawing-anatomy-no-autonomous-regulation-difference.md) [~W] — attached 2026-12-23 from Lorena Latre-Navarro (2025), which proposed "Pair point rewards with choice and personal relevance".
+- [Anatomy students taught with drawing and grade-bearing ClassDojo points report higher controlled regulation than lecture students at another university, without a significant difference in change over time](../claims/gamified-drawing-anatomy-higher-controlled-regulation.md) [-M] — attached 2026-12-23 from Lorena Latre-Navarro (2025), which proposed "Pair point rewards with choice and personal relevance".
 
 ## Objective and learner-valued goal
 
@@ -203,7 +205,7 @@ Motivation during a task, free-choice engagement afterwards, immediate learning,
 - [Students had little meaningful choice about participation in the student success information system, as they could not remove themselves from the system as a whole](../claims/limited-student-choice-opt-out-system.md) [-W]
 - [Students perceived AIvaluate assessments as reducing social pressure and offering flexible pacing and ease of use, but noted technical challenges and lack of dynamic human interaction](../claims/aivaluate-thematic-advantages-and-limitations.md) [+W]
 - Constrained Authoring Improves Puzzle Quality [+M]
-- [Meaningful choice about learning tasks increases interest, but only under boundary conditions](../claims/meaningful-choice-increases-interest-limited.md) [~W]
+- [Meaningful choice about learning tasks can increase interest, though the effect may be limited to students who already have good interest and enough prior knowledge about the choices](../claims/meaningful-choice-increases-interest-limited.md) [~W]
 - [Student choice about learning content and path was limited: most teachers did not report high levels of student choice, and two-thirds to three-quarters of students reported sometimes, rarely, or never choosing](../claims/pl-student-choice-limited-teacher-driven.md) [-W]
 - [People offered a reward generally choose the easiest possible task, whereas children without rewards pick tasks just beyond their current ability](../claims/rewards-easiest-task-choice.md) [+W]
 - [The autonomy support–structure relationship is moderated by data collection method and school level](../claims/autonomy-structure-relationship-moderators.md) [~W]
@@ -216,7 +218,7 @@ Motivation during a task, free-choice engagement afterwards, immediate learning,
 - [Teachers' perceptions of class average self-determination predict their reported use of autonomy support, involvement, and structure](../claims/teacher-perceptions-class-sdi-predict-strategies.md) [~W]
 - [Children in the active condition report higher perceived autonomy than yoked children, and autonomy predicts posttest learning](../claims/diy-increases-perceived-autonomy-which-predicts-learning.md) [+W]
 - [No significant quantitative change in autonomy after the SDT-based online unit](../claims/sdt-based-online-unit-autonomy-not-significant.md) [-W]
-- [Situational comic play creation improved elementary students' English performance and expressed learning autonomy](../claims/comic-drama-creation-improved-english-autonomy.md) [+W]
+- [Fifth graders in classes that created situational comic plays outperformed a conventionally taught class in English and reported greater learning autonomy](../claims/comic-drama-creation-improved-english-autonomy.md) [+W]
 - [Teachers tend to exert more control online while students are underprepared for autonomy, per cited literature](../claims/teacher-control-versus-student-autonomy-online.md) [~W]
 - [Hybrid models combining SDVT with real-time feedback may enhance learner autonomy while maintaining instructional oversight](../claims/hybrid-sdvt-rt-feedback-benefits.md) [+W]
 - [No significant difference between the models in perceived option or pressure/tension dimensions](../claims/sem-no-difference-perceived-option-pressure-tension.md) [~W]
@@ -650,7 +652,7 @@ The paper argues that if learning to read and write are seen as complex cognitiv
 - [Autonomy At One Level May Inhibit Another](../claims/autonomy-at-one-level-may-inhibit-another.md) [~W]
 - [In teacher-led big-book reading, children exercise cognitive autonomy by making their own connections between spoken and written words within the activity's boundaries](../claims/big-book-reading-cognitive-autonomy.md) [+W]
 - [In one observed session, six five-year-olds composing text with their teacher as scribe exercised autonomy of composition and judgement and stayed on task for 240 turns](../claims/co-construction-scribe-teacher-fosters-composition-autonomy.md) [+W]
-- [Autonomy alone cannot secure orthographic mastery: most children need explicit instruction about the orthographic system](../claims/orthographic-autonomy-requires-instruction.md) [~W]
+- [Autonomy alone cannot secure orthographic mastery: most children need instruction about the orthographic system](../claims/orthographic-autonomy-requires-instruction.md) [~W]
 - [Self-determination theory holds that autonomy support raises intrinsic motivation, and a meta-analysis finds expected tangible rewards undermine it](../claims/autonomy-supports-intrinsic-motivation.md) [+M]
 
 ## Related Principles

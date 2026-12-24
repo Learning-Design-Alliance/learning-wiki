@@ -45,15 +45,11 @@ Quantitative component of a descriptive mixed-methods study: 103 second-year nur
 
 
 ## Related Claims
-- Nursing students express positive perception of preclinical maternity simulation sessions, with objectives and information rated highest and fidelity/realism rated lowest — related
-- Learners self-reported high satisfaction (4.4/5) and perceived educational value (4.9/5) for the curriculum — related
-- [In one group measured before and after, learning satisfaction and self-evaluation ratings were significantly higher after VR-based training than after conventional training](vr-training-higher-satisfaction-self-evaluation.md) — related
+- [Students rated learning satisfaction and self-evaluation significantly higher after VR-based training than after conventional training, which all of them completed first](vr-training-higher-satisfaction-self-evaluation.md) — related
 - [In a 16-rater usability survey after a session, CoLearn scores an overall mean of 4.0/5 with no dimension below ≈3.7, and 75% (12/16) would reuse it; Responsiveness is the lowest dimension](collearn-usability-survey-4-of-5.md) — related
-- Students assigned the highest clinical education scores to instructor performance and monitoring and evaluation, and the lowest to the learning environment. — related
 - [Most nurses expressed satisfaction with the AMS course content and its relevance to everyday practice](nursing-ams-course-satisfaction-relevance.md) — related
 - [INACSL-standard-based training improves perceived simulation design, especially objectives/information and guided reflection/feedback](inacsl-simulation-improves-design-perceptions.md) — related
 - [Nurses report very high satisfaction with the BOPPPS-plus-simulation training course, with objectives and assessment criteria rated lowest](high-satisfaction-boppps-simulation-training.md) — related
 - [Both groups report similarly high satisfaction with the simulation training, with session duration rated lowest](high-satisfaction-similar-groups-duration-lowest.md) — related
 - [Nursing students report high satisfaction with creating educational videos, with applicability rated highest (4.12 ± 0.59) and complexity lowest (3.47 ± 0.69)](nursing-students-high-satisfaction-video-creation.md) — related
 - [Nursing students rate support, objectives and information, and fidelity as the highest-rated simulation design dimensions](jordan-students-rate-support-objectives-fidelity-highest-sds.md) — reports the opposite
-- [Satisfaction with peer and instructor interaction was lowest among microlearning course satisfaction dimensions](interaction-dimension-lowest-satisfaction-microlearning.md) — related

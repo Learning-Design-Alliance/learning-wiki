@@ -57,10 +57,10 @@ The report identifies a policy-research tension: CPS retained test-score benchma
 - [Among Chicago graduates who enter four-year colleges, high school GPA is the strongest predictor of graduating within six years](gpa-strongest-predictor-chicago-four-year-graduation.md) — related
 - [Across the college-going population, course grades are consistently the strongest indicators of students' general academic preparation](grades-strongest-indicator-academic-preparation.md) — related
 - [GPAΔ predicts achievement slopes as well as the traditional ability-based discrepancy index (cogΔ), and the two indices jointly predict 26% of slope variance](gpad-equals-cogdelta-prediction-and-joint-26-percent.md) — related
-- Common weaknesses in OER efficacy studies include reliance on non-standard learning measures and challenges with randomization. — related
 - [The treatment groups showed no pre-existing differences on college GPA, high school GPA, class rank, or SAT scores](no-preexisting-covariate-differences.md) — related
 - [SAT distributions of graduates and non-graduates are identical, while low high school GPA predicts non-graduation](hsgpa-not-sat-predicts-graduation.md) — a narrower finding that bears on this claim
 - [Admissions metrics (SAT, high school GPA, GMAT) correlate poorly with subsequent college grades compared with college GPA](admissions-metrics-poor-predictors-of-grades.md) — reports the opposite
 - [Prior academic achievement (e.g., HSGPA, entrance exams) is more strongly related to academic performance than SES](prior-achievement-stronger-than-ses.md) — related
 - [High school debate participation is associated with improved graduation and college-readiness outcomes for at-risk adolescents](debate-participation-at-risk-college-readiness.md) — related
 - [UW GPA and SAT verbal were the most reliable predictors of failure risk in the initial biology course, with URM and EOP students disproportionately at high risk](uw-gpa-sat-verbal-predict-biology-failure.md) — related
+- [A significantly higher proportion of community school students met eighth-grade college readiness GPA benchmarks than matched comparison students](community-school-college-readiness-benchmarks.md) — a narrower finding that bears on this claim

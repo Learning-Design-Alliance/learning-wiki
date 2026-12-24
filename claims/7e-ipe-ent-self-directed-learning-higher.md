@@ -65,10 +65,10 @@ Table 4 row for the post-intervention SRSSDL total score: experimental 218.89 ±
 
 ## Related Claims
 - [Nurse job esteem was higher across all five dimensions in the integrated 7E group than in the traditional teaching group](7e-ipe-ent-job-esteem-higher.md) — related
-- [Formative evaluation improved self-directed learning ability overall and in four SRSSDL dimensions, with no significant difference in interpersonal skills](formative-evaluation-ed-intern-self-directed-learning.md) — related
+- [Intern nurses mentored with formative evaluation rated their self-directed learning higher than the comparison group overall and in four SRSSDL dimensions, with no significant difference in interpersonal skills](formative-evaluation-ed-intern-self-directed-learning.md) — related
 - [PBL-FC teaching raises all five self-directed learning sub-dimensions (learning awareness, strategies, behavior, evaluation, interpersonal relationships) relative to traditional teaching](pbl-fc-raises-all-sdl-subdimensions.md) — related
 - [SDL improvement held in learning motivation, planning and implementation, and self-management, but not in interpersonal communication](sdl-dimensions-mixed-oamas.md) — related
 - [The blended group's total independent learning ability score and its learning motivation, learn-and-collaborate, and self-management dimensions were significantly higher than the control group's](independent-learning-ability-dimensions-higher-blended-group.md) — related
-- Before the internship, the experiment and control groups did not differ significantly on SRSSDL self-directed learning dimensions or in gender and educational background composition — related
-- [I3E intervention raises nursing interns' academic self-efficacy, including learning ability and learning behaviour subdomains](i3e-intervention-raises-academic-self-efficacy.md) — related
+- [Nursing interns taught with the I3E program reported higher academic self-efficacy, including learning ability and learning behaviour, than an earlier cohort taught conventionally](i3e-intervention-raises-academic-self-efficacy.md) — related
 - [Blended online-offline teaching is associated with higher self-reported self-directed learning ability in nursing interns (Cohen's d = 0.46)](blended-learning-self-directed-learning-nursing-interns.md) — related
+- [Grade 8 learners rated their self-directed learning higher in mathematics on all four dimensions after a six-week technology-supported cooperative learning intervention (Cycle 1)](tscl-cycle1-significant-sdl-gains.md) — related

@@ -46,5 +46,4 @@ Cross-case analysis of state program requirements (Tables 3 and 8–16) in the P
 
 ## Related Claims
 - [Setting common quality standards for all preschool classes helps address disparities in program quality requirements across the mixed delivery system](common-quality-standards-address-disparities.md) — a broader claim this one bears on
-- Systemic quality differences between LEA and non-LEA providers are smallest where policies are similar across settings — a broader claim this one bears on
 - [Most state-funded preschool programs use a mixed delivery system, with some states serving over half of children in non-LEA settings](most-state-preschool-programs-mixed-delivery.md) — related

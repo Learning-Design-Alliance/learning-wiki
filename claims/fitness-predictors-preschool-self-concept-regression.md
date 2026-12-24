@@ -43,9 +43,8 @@ Stepwise multiple regression with total self-concept as the dependent variable a
 > "the 20-meter shuttle run emerged as a significant positive predictor of preschool children's self-concept (β = 0.332, p = .016), and bilateral consecutive hopping (inverted) also served as a significant positive predictor (β = 0.269, p = .031)"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The article says 60 children with no dropouts, but its F and partial eta squared values imply about 44 children in the fitness analyses and 40 in the self-concept analyses; several printed Cohen's d values do not follow from their means and SDs (20-m shuttle run gives about 1.2, not 0.91).
 
 ## Related Claims
-- [A purely aerobic running program does not improve preschoolers' perceived cognitive competence](aerobic-morning-run-null-cognitive-competence-self-concept.md) — related
-- [The aerobic program promotes more positive global self-concept in preschoolers (medium effect)](aerobic-morning-run-raises-total-self-concept-preschoolers.md) — related
-- Cardiorespiratory endurance correlates most broadly with preschoolers' self-concept, while anthropometric indices correlate with none — related
+- [Preschoolers in a purely aerobic running program did not gain significantly more in perceived cognitive competence than children in a comparison kindergarten](aerobic-morning-run-null-cognitive-competence-self-concept.md) — related
+- [Preschoolers in a kindergarten with an aerobic morning-run program gained more in self-reported global self-concept than children in a comparison kindergarten (medium difference)](aerobic-morning-run-raises-total-self-concept-preschoolers.md) — related

@@ -49,7 +49,6 @@ SEM path analysis with gender, job category, education level, work experience, a
 
 ## Related Claims
 - [Experiential learning partially mediates the relationship between creative thinking and organizational maturity](experiential-learning-partially-mediates-creative-thinking-maturity.md) — a broader claim this one bears on
-- Work experience, but not gender, education, or job category, significantly predicts organizational maturity — related
 - [Creative thinking is positively associated with organizational maturity among knowledge management professionals](creative-thinking-positively-associated-organizational-maturity.md) — related
 - [Experiential learning is strongly positively associated with organizational maturity](experiential-learning-strongly-associated-organizational-maturity.md) — related
 - [Creative thinking is positively associated with experiential learning among knowledge management professionals](creative-thinking-positively-associated-experiential-learning.md) — related

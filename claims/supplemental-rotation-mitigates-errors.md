@@ -45,4 +45,3 @@ Qualitative analysis of think-aloud interview data using iterative coding identi
 
 
 ## Related Claims
-- Two types of equation in school mathematics are easily confused and the confusion can be avoided by suggested means — related

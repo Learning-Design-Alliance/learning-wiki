@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Performance loss after breaks in practice grows with delay: a 100-day delay yields a 20% reduction and a 400-day delay a 50% reduction in first-gameplay performance"
-description: "Performance loss after breaks in practice grows with delay: a 100-day delay yields a 20% reduction and a 400-day delay a 50% reduction in first-gameplay performance"
+title: "In self-scheduled play of two cognitive training games, first-gameplay performance was about 20% lower after a 100-day break and 50% lower after a 400-day break"
+description: "In self-scheduled play of two cognitive training games, first-gameplay performance was about 20% lower after a 100-day break and 50% lower after a 400-day break"
 id: delay-dependent-forgetting-naturalistic-practice
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 2
 ---
 
-# Performance loss after breaks in practice grows with delay: a 100-day delay yields a 20% reduction and a 400-day delay a 50% reduction in first-gameplay performance
+# In self-scheduled play of two cognitive training games, first-gameplay performance was about 20% lower after a 100-day break and 50% lower after a 400-day break
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · associational `r2` · `q2`
 > **Currency** · newest study 2022 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` For the first gameplay within a session, longer retention intervals produce proportionally larger performance losses in naturalistic practice data. [→ Aakriti Kumar 2022](#aakriti-kumar-2022)
+`q2 i?` For the first gameplay within a session, longer retention intervals go with larger proportional performance losses in naturalistic practice data. [→ Aakriti Kumar 2022](#aakriti-kumar-2022)
 
 ## Evidence
 

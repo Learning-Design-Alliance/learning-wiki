@@ -68,5 +68,4 @@ Same mediation analysis; the authors conclude dynamic effects of predictive cues
 - [Reward prediction errors are positively correlated with putamen, vmPFC, amygdala and posterior cingulate and anticorrelated with aIns, dmPFC and dlPFC](rpe-network-positive-and-anticorrelated-regions.md) — related
 - [A rostroventral medulla brainstem cluster and lateral prefrontal regions maintain responses to originally paired contingencies despite reversals, driven mostly by non-reversal in Uninstructed participants](rvm-maintains-initial-contingencies.md) — related
 - [Prefrontal cortex separates other-referenced prediction errors by subtype: dlPFC for other's actions, vmPFC for other's outcomes](prefrontal-subtype-other-referenced-prediction-errors.md) — related
-- Mentalizing-network regions (TPJ, STS, dmPFC, MTG) signal social prediction errors beyond ToM tasks — related
 - [Following retrieval failure, feedback is accompanied by elevated prefrontal activity (outside VS), identified only at a lenient threshold](post-failure-feedback-prefrontal-activity-lenient-threshold.md) — related

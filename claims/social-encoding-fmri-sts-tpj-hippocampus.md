@@ -47,7 +47,6 @@ The review reports a follow-up fMRI study by Jeong et al. examining encoding und
 ## Related Claims
 - [The mere presence of a social partner facilitates L2 word learning, with right SMG and IFG activity tracking learning outcomes and partner coordination](partner-presence-facilitates-l2-word-learning.md) — related
 - [Encoding L2 words by viewing videos of social situations engages more native-like neural responses than textual translation, and in a second study improved behavioral performance over non-social videos](social-encoding-yields-native-like-neural-processing.md) — related
-- Mentalizing-network regions (TPJ, STS, dmPFC, MTG) signal social prediction errors beyond ToM tasks — related
 - [L2 words learned via simulated social interaction are processed like L1 words, engaging right SMG rather than left middle frontal gyrus](social-video-l2-words-engage-right-smg-like-l1.md) — related
 - [VR-based interactive L2 vocabulary learning shows cortical-thickness correlations in right IPL across training and with delayed retention, unlike non-VR learning](vr-l2-cortical-thickness-right-ipl.md) — related
 - [Brain activation associated with theory of mind increases with the human-likeness of an interaction partner](human-likeness-increases-theory-of-mind-activation.md) — related

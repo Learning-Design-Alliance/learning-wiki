@@ -47,7 +47,6 @@ Human scoring by the researcher, a PhD in science education, of 100 Midjourney-g
 
 ## Related Claims
 - [gpt-4.1-mini can detect stereotypical features in AI-generated scientist images with 79% average human-machine agreement on the same 100 images](gpt-mini-detects-dast-stereotypes-79-mha.md) — related
-- Machine scoring of an additional 1,000 Midjourney images replicates the stereotype pattern (lab coat 97%, eyeglasses 95%, male gender 82%, Caucasian 67%) — related
 - [Machine-human agreement on DAST-C features varies widely, from 49-100%, being high for concrete features and low for uncertain ones such as scientist working indoors and middle-aged/elderly appearance](mha-varies-concrete-vs-uncertain-features.md) — related
 - [Commercial text-to-image models produce accurate images for broad nuclear concepts but fail on specialized engineering prompts](commercial-models-fail-specialized-nuclear-prompts.md) — related
 - [A gender-biased system prompt induces large gender-differentiated language in LLM-generated career essays, while a neutral prompt does not](biased-prompt-induces-gender-differentiated-llm-essays.md) — related

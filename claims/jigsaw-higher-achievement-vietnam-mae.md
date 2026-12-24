@@ -47,10 +47,9 @@ Quasi-experimental ANCOVA on post-test scores of two matched groups of 40 studen
 ## Related Claims
 - [Jigsaw cooperative learning produces greater knowledge retention than lecture-based teaching in delayed testing](jigsaw-greater-retention-vietnam-mae.md) — related
 - [Cooperative learning produced significantly higher overall learning motivation than lecture-based teaching in a nine-week Vietnamese higher education course](cooperative-learning-higher-motivation-vietnamese-higher-ed.md) — related
-- [Jigsaw cooperative learning produces more positive student attitudes toward learning than traditional lecture-based instruction in Vietnamese higher education.](jigsaw-learning-positive-attitudes-vietnamese-higher-ed.md) — related
 - [Eighth-standard students taught mathematics through cooperative learning achieved higher gain scores than control-group students taught by lecture method](cooperative-learning-higher-math-gain-scores-eighth-standard.md) — related
 - [Jigsaw instruction produced more favourable student attitudes toward ethnic integration than conventional lecture in Nigerian Social Studies classrooms](jigsaw-improves-attitude-ethnic-integration-nigeria.md) — related
-- [Jigsaw cooperative learning produced higher achievement than traditional teaching in the 7th-grade unit \"Science within Time\"](jigsaw-higher-achievement-science-within-time.md) — related
+- [Seventh graders taught the unit "Science within Time" with jigsaw scored higher on achievement tests than traditionally taught students](jigsaw-higher-achievement-science-within-time.md) — related
 - [Jigsaw-plus-SRL instruction raises nursing students' learning cooperation and information literacy relative to lecture teaching](jigsaw-srl-raises-cooperation-information-literacy.md) — related
 - [Cooperative learning reduced test anxiety relative to lecture-based teaching](cooperative-learning-lower-test-anxiety.md) — related
 - [Cooperative learning produced significantly higher biology post-test scores than lecture teaching among tenth-grade Bhutanese students](cl-raised-grade10-biology-achievement-bhutan.md) — related

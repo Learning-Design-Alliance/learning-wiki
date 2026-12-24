@@ -65,5 +65,4 @@ Bower paired-associate reanalysis: the authors attribute to Bower the report tha
 
 
 ## Related Claims
-- Binomial goodness-of-fit tests on pre-last-error responses hold in nine of ten groups, with one highly significant exception — related
 - [Stationarity tests show no evidence of learning in responses prior to the last error across the experimental groups](stationarity-before-last-error-supported.md) — related

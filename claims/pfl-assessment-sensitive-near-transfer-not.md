@@ -64,6 +64,5 @@ Trial result for the near transfer test: the "Unsupervised, Supported group scor
 
 
 ## Related Claims
-- [Baseline intubation performance correlated with near transfer scores (r = 0.30, p = 0.03) but not significantly with PFL scores (r = 0.20, p = 0.16)](baseline-correlates-near-transfer-not-pfl.md) — related
 - [Training without supervision or SRL-supports was non-inferior on near transfer, but its PFL disadvantage versus both supported groups was inconclusive](unsupported-training-pfl-inconclusive.md) — related
 - [Training with SRL-supports without a supervisor was non-inferior to supervised training on near transfer and PFL outcomes of simulated intubation](srl-supports-non-inferior-to-supervision.md) — related

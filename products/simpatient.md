@@ -34,4 +34,4 @@ SimPatient is an AI-powered virtual standardized-patient chatbot developed by St
 -
 
 ## Key Sources
-- Steenstra Ivan, Rubinstein Beny, Dehnert Marco, Thompson Charee, Wang Xining, Duggal Sandhya, Hughes Alun, Murad Sayed, O'Malley Andrew. (2026). Evaluating an AI-Powered Patient Simulator for Communication Skills Training: One-Year Randomized Controlled Trial. Journal of Medical Internet Research. https://doi.org/10.2196/91886
+- Wang, X., Duggal, S., Hughes, A., Murad, S., & O’Malley, A. (2026). Evaluating an AI-Powered Patient Simulator for Communication Skills Training: One-Year Randomized Controlled Trial. Journal of Medical Internet Research. https://doi.org/10.2196/91886

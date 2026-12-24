@@ -60,8 +60,6 @@ Post-intervention qualitative survey of providers at both hospitals; 25 of 28 sp
 - [House officers report greater familiarity with psychiatric hospital emergency equipment after simulation training](equipment-familiarity-gain-psychiatric-simulation.md) — related
 - [Confidence gains after psychiatric simulation training are significant for each scenario: post-injection syndrome, deliberate self-harm, and non-fatal hanging](scenario-specific-confidence-gains-psychiatric-simulation.md) — related
 - [A tailored SIMBA programme significantly increases LEDs' self-reported confidence in managing acute medical scenarios, with greater gains in simulated than non-simulated cases](simba-boosts-led-confidence-acute-care.md) — a narrower finding that bears on this claim
-- In satisfaction surveys (n = 650), 94.3% of students reported increased confidence and 89.6% reported improved timing and team communication after simulation training — a narrower finding that bears on this claim
-- Participants rate the multidisciplinary neurology simulation course very positively and report high confidence in identifying and managing acute neurological scenarios — related
 - [Intervention completers' mental health knowledge scores rose from baseline to post-course on the embedded course quiz in one uncontrolled pre-post study](mhfa-elearning-improves-course-quiz-knowledge.md) — related
 - [Mental Health First Aid training increases high school teachers' mental health knowledge, with gains sustained at 6 months](mhfa-training-increases-teacher-mental-health-knowledge.md) — related
 - [Pre- and post-exercise surveys of two six-student teams gauged shifts in students' awareness of open-source science and open hardware](student-teams-osh-awareness-surveys.md) — related

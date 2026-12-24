@@ -48,13 +48,10 @@ Authors' stated limitations in the paper's discussion section (§9.3). The paper
 ## Related Claims
 - [Phase VI AI-enabled systems face six documented challenges: explainability, hallucination risk, prompt sensitivity, computational cost, validation complexity, and limited large-scale evidence](phase-vi-ai-systems-six-challenges.md) — related
 - [Intelligent tutoring systems improve achievement over non-individualised instruction](adaptive-learning-improves-outcomes.md) — related
-- The FTS proposes that fading distinguishes expert from non-expert peers via a game-progress threshold, and peer-tutoring collaboration is expected to improve non-expert game progress and knowledge gained — related
 - [The interaction taxonomy's effectiveness within Memdora has not been empirically evaluated](memdora-taxonomy-not-empirically-evaluated.md) — possibly the same claim (merge candidate)
 - [Instructional design models are rarely tested against outcomes; their credibility comes from practitioners finding them useful.](instructional-design-models-are-validated-by-adoption-not-testing.md) — related
 - [Optimizing prompts can vastly improve the accuracy of LLM outputs, but critical evaluation of the resulting outputs still requires domain expertise.](prompt-optimization-improves-accuracy-expertise-still-needed.md) — related
 - [Runtime GenUI adaptation is too late, too costly, and accuracy-risky to be equitable at scale for learners needing non-default representations](runtime-genui-too-late-costly-inequitable.md) — related
 - [No empirical evidence has been examined that an interactive open learner model leads to better learning than a non-negotiable or absent open learner model](no-evidence-iolm-beats-non-negotiable-olm.md) — related
-- Openness entails inherent partial understanding of learner actions in collaborative settings — related
 - [The index system lacks empirical verification: it has not undergone large-sample, multi-centre reliability and validity testing, and contextualized weight stratification across clinical settings has not been done](index-system-lacks-empirical-verification-and-context-weights.md) — related
 - [The authors assert the proposed system can improve learning results significantly, without reporting any empirical evaluation](claimed-significant-learning-improvement-unevaluated.md) — possibly the same claim (merge candidate)
-- [The proposed XR design guidelines are theoretically motivated design propositions not yet empirically validated](xr-guidelines-not-yet-empirically-validated.md) — related

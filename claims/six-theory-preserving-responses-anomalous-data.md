@@ -48,5 +48,4 @@ Theoretical analysis, not a new experiment: the authors classify responses along
 - [Instructional interventions using anomalous data have produced core theory change within a single session](anomalous-data-instruction-single-session-theory-change.md) — related
 - [The more entrenched a prior theory, the less likely an individual is to abandon it in response to anomalous data](entrenchment-reduces-theory-change.md) — related
 - [Faulty ontological beliefs lead students to make theory-preserving responses to anomalous data](ontological-beliefs-theory-preserving-responses.md) — a narrower finding that bears on this claim
-- [Ways of dealing with anomalous data, and the conditions determining them, can be described during PBL problem analysis](anomalous-data-handling-conditions-pbl.md) — related
 - [Students frequently reject anomalous data on methodological grounds even when the data are correct](students-reject-anomalous-data-methodological-error.md) — a narrower finding that bears on this claim

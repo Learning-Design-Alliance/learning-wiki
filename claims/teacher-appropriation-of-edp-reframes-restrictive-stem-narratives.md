@@ -51,8 +51,6 @@ This is a single-case study (n=1) with research questions about appropriation an
 ## Related Claims
 - (none yet linked)
 - [Teacher agency development proceeds through temporal phases in which different subsystems dominate](agency-subsystems-dominate-temporally.md) — related
-- Assigned subject names are inherently obsolescent with respect to both past and future discourses (Buckland's account) — related
-- [A six-step C/I cycle administered in a sophomore engineering physics class and a graduate physics class guided a group to select a conveyor-belt power-calibration method via a co-constructed decision metric](ci-cycle-metric-guided-solution-quarry-problem.md) — related
 - [Course-based emphasis on reframing and stakeholder inquiry shifts pre-service teachers toward informed-designer stances](course-emphasis-on-reframing-shifts-teachers-toward-designerly-stances.md) — related
 - [Participant examples support identity reconstruction through academic content](participant-examples-support-identity-reconstruction-through-academic-content.md) — related
 - [Reflexive noticing shifts teacher discourse from stabilization to possibility, while surprises alone often re-stabilize it](reflexive-noticing-shifts-stabilization-to-possibility-discourse.md) — related
@@ -60,3 +58,4 @@ This is a single-case study (n=1) with research questions about appropriation an
 - [Restorying supports Black girls' identification of and resistance to dominant narratives in computing](restorying-supports-computing-identity-reconstruction.md) — related
 - [Conversation alone, via empathetic listening and reflective questioning, shifted faculty attitudes markedly toward openness to ESR in the QIS classroom](conversation-alone-shifted-faculty-attitudes-esr.md) — related
 - [A teacher's contact with Astrobiology themes prompted her to reframe her conception of science as open and unfinished and to reconsider routinised classroom practice](astrobiology-reframed-science-conception-teacher.md) — related
+- [In end-of-course reflections, many students reported moving from a linear or vague view of the engineering design process to seeing it as cyclical and iterative](narrative-shifted-linear-to-cyclical-edp-view.md) — related

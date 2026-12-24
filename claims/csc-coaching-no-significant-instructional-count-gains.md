@@ -48,4 +48,3 @@ One-sample t test on standardized IS Counts change scores in the same 32-teacher
 - [Delayed CSC coaching significantly improved waitlist control teachers' standardized behavior management strategy counts (d = .42)](csc-coaching-improved-behavior-management-counts.md) — related
 - [CSC coaching significantly reduced teachers' need for change in instructional practices (IS discrepancy scores, d = .88)](csc-reduced-instructional-discrepancy-scores.md) — related
 - [CSC coaching significantly reduced teachers' need for change in behavior management practices (BMS discrepancy scores, d = .68)](csc-reduced-behavior-management-discrepancy-scores.md) — related
-- Teachers rated the CSC coaching as highly satisfactory (TCES total M = 89.92) — related

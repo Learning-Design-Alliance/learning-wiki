@@ -45,5 +45,5 @@ Fixed-effects subgroup analysis of the three measurement types across 29 studies
 
 
 ## Related Claims
-- [The intervention produced a large treatment effect on sixth graders' recognition of taught bound roots](large-treatment-effect-root-recognition-grade-6.md) — a narrower finding that bears on this claim
+- [Sixth graders in the RAVE vocabulary intervention recognised taught bound roots far better than control students](large-treatment-effect-root-recognition-grade-6.md) — a narrower finding that bears on this claim
 - [A meta-analysis of 40 studies reports elaborated feedback in computer-based learning environments yields an overall effect size of 0.49 (attributed to Van der Kleij et al. 2015)](elaborated-feedback-effect-size-0-49.md) — related

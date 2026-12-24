@@ -67,5 +67,4 @@ Three-way interaction from the MTurk replication with the strengthened highlight
 - [Visual Processing](../learner-variables/visual-processing.md) — moderator: an instructional effect differs with it
 
 ## Related Claims
-- Bold-text visual attention cues do not significantly affect trust in AI-generated health information in either experiment (null) — related
 - [Higher learned dependency weakens sensitivity to information accuracy (negative accuracy × dependency interaction)](dependency-weakens-trust-calibration.md) — related

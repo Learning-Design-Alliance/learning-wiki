@@ -46,7 +46,6 @@ Focus group theme on structure and processes: while tailored ad hoc content suit
 
 ## Related Claims
 - [Group supervision is perceived as an adjunct to, not a substitute for, direct supervision for aquatic physiotherapy skill development](group-supervision-adjunct-not-substitute-direct-supervision.md) — related
-- [Structured debriefings enabled all scenario participants to reflect on and discuss their performance with constructive instructor feedback](three-phase-debriefing-reflection-feedback.md) — related
 - [Peer observation and structured debriefing are perceived by students as key opportunities for reflection and learning during simulation](debriefing-peer-observation-reflection.md) — related
 - [Faculty members identify five facilitators of effective feedback: ethical feedback, communication-based feedback, giver personality traits, receiver psychological readiness, and structured feedback](faculty-perceived-facilitators-effective-feedback.md) — related
 - [Interactivity between colleagues with diverse clinical experience is perceived as the main strength of group clinical supervision](group-interactivity-main-strength-group-supervision.md) — related

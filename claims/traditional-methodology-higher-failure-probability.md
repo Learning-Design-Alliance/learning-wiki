@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Probability of failing is higher under traditional methodology
-description: Probability of failing is higher under traditional methodology
+title: "Failing is more common under traditional teaching than under the flipped classroom"
+description: "Failing is more common under traditional teaching than under the flipped classroom"
 id: traditional-methodology-higher-failure-probability
 aliases: [flipped-classroom-pass-rates-or-155]
 status: review
@@ -29,15 +29,15 @@ sources:
     rigour: 3
 ---
 
-# Probability of failing is higher under traditional methodology
+# Failing is more common under traditional teaching than under the flipped classroom
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 2 studies · 1 causal `r1`, 1 quant-synthesis `r3` · `q3`
-> **Currency** · newest study 2022 · 1 of 2 entries checked against their sources (automated) · not reviewed by a person
+> **Currency** · newest study 2022 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
 
-`q3 i?` The probability of failing the subject is 1.538 times greater when students are taught using the traditional method (Fisher exact test, p = .002). [→ Torres-Martín 2022](#torres-martin-2022)
+`q3 i?` The odds of failing the subject were 1.538 times greater, and the probability 1.388 times greater, in the cohorts taught traditionally than in the later flipped classroom cohorts (Fisher exact test, p = .002). [→ Torres-Martín 2022](#torres-martin-2022)
 
 `q3 i?` The overall mean effect size for pass rates is an odds ratio of 1.55, corresponding to a risk ratio of 1.08, in favor of the flipped classroom. [→ Torstein Låg 2019](#torstein-lag-2019)
 
@@ -51,7 +51,7 @@ Torres-Martín, C., Acal, C., El-Homrani, M., & Mingorance-Estrada, Á. C. (2022
 
 `q3 · i?` · `causal · r1`
 
-Fisher exact test on fail/pass categories for 522 traditional and 635 flipped classroom students (Table 6). The article reports the probability of failing is "1.538 greater" under traditional methodology, with relative risk 1.388.
+Fisher exact test on fail/pass categories for 522 traditional and 635 flipped classroom students (Table 6). The article words its odds ratio as a probability, "1.538 greater" under traditional methodology; the relative risk is 1.388 (28% against 20% failed). The cohorts were taught in different years and not randomised.
 
 > "The probability of failing the subject is 1.538 greater when the student body has been given class using the traditional method. The fraction of failed students opposing those that managed to pass the subject is 1.388 times larger when they carried out their classes applying the traditional methodology."
 
@@ -72,7 +72,7 @@ Meta-analysis of 45 samples reporting pass/fail or DFW rates. The article report
 ## Related Claims
 
 - [Cohorts taught with the flipped classroom earned significantly higher average grades than earlier cohorts taught traditionally, in a non-equivalent-groups comparison](flipped-classroom-higher-grades-than-traditional.md) — related
-- [Probability of notable grades is substantially higher under flipped classroom methodology](flipped-classroom-notable-grade-odds.md) — related
+- [Notable grades were far more common in the cohorts taught with the flipped classroom than in earlier cohorts taught traditionally (39% vs 6%)](flipped-classroom-notable-grade-odds.md) — related
 - [No significant difference in distinction grades by teaching methodology](no-methodology-difference-distinction-grades.md) — related
 - [Teaching methodology has no effect on student withdrawal from the exam](no-methodology-effect-exam-withdrawal.md) — related
 - [Probability of a passing grade (5–7) is higher under traditional methodology](traditional-methodology-higher-pass-band-probability.md) — related
@@ -89,3 +89,5 @@ Meta-analysis of 45 samples reporting pass/fail or DFW rates. The article report
 - [The final exam score distribution shifted upward under flipped classroom, with more excellent and fewer fair or failing students than traditional teaching](flipped-classroom-better-qualitative-grade-distribution-social-work.md) — related
 - [Course performance rate and success rate were significantly higher under gamification, with most effect sizes in the large range](gamification-raises-performance-success-rates.md) — related
 - [The grade-category distribution did not differ significantly between the traditional and three-step teaching cohorts](grade-distribution-no-significant-difference.md) — related
+- Students taught speaking with Siri and the traditional PPP framework still mostly failed the post-test — related
+- [Post-test pass rates in speaking were substantially higher for the CAPE+Siri group than for the PPP+Siri group](cape-siri-higher-speaking-pass-rates-than-ppp-siri.md) — related

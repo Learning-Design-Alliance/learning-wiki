@@ -49,8 +49,6 @@ A conceptual argument in the literature-review section, not a tested result. The
 - [Teachers' self-reported AI literacy correlates only weakly with their objectively measured performance (r = 0.07–0.24)](weak-sr-ob-correlation-ai-literacy.md) — a narrower finding that bears on this claim
 - [Prior Knowledge Needed For Accurate Self Assessment](prior-knowledge-needed-for-accurate-self-assessment.md) — a broader claim this one bears on
 - [Questionnaire data may capture learners' perceptions rather than the strategies they actually performed](questionnaires-measure-perception-not-performed-strategies.md) — possibly the same claim (merge candidate)
-- Findings are limited by perception-based self-report measures and a single online context, requiring further research on generalizability — related
 - [Integrating examination-based and non-examination-based assessments is the most effective strategy for identifying weaknesses in clinical reasoning skills](combined-assessment-approach-clinical-reasoning-identification.md) — related
 - [The Assessment of Clinical Skills/Competence/Performance framework indicates four domains of competence: knowledge, competence, performance, and action.](four-domains-knowledge-competence-performance-action.md) — related
-- The curriculum's generalizability is limited by a single-institution convenience sample and reliance on self-efficacy measures — a narrower finding that bears on this claim
 - [The DTI measures self-assessment of clinical reasoning, not actual diagnostic ability, limiting cross-faculty calibration](dti-measures-self-assessment-not-actual-ability.md) — a narrower finding that bears on this claim

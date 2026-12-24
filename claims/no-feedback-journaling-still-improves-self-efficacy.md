@@ -42,7 +42,7 @@ Scheffe comparison between the no-feedback journal condition and the no-journal 
 > "students who used non-collaborative reflective journals and did not receive feedback from either their peers or their instructor (NFC) were still able to outperform NJC learners, showing that reflective journaling alone is also able to assist students with developing self-efficacy beliefs."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The printed omega squared of .061 cannot be right: Table 1's sums of squares give about .70.
 
 ## Related Claims
 - [Teacher-feedback collaborative journaling produced the highest posttest self-efficacy, significantly outperforming no-feedback and no-journal conditions](teacher-feedback-journaling-highest-self-efficacy.md) — related

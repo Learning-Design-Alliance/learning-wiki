@@ -47,7 +47,6 @@ Repeated measures MANOVA on parent and teacher DBDRS Inattention and Hyperactivi
 ## Related Claims
 - [Parent-rated EF behavior and general problem behavior improved significantly over time in all conditions, without differing between treatment conditions](bgb-ef-and-problem-behavior-nonspecific-gains.md) — related
 - [Behavioral functioning improves significantly across all intervention groups in similar magnitude](behavioral-improvement-equivalent-across-groups.md) — possibly the same claim (merge candidate)
-- Both intervention and control groups remained significantly more symptomatic than the normal comparison group at post-assessment — related
 - [Internalizing symptoms decreased in all three intervention arms whereas externalizing symptoms decreased only in the full-package arm](internalizing-decreased-all-arms-externalizing-group-c-only.md) — related
 - [Parent-rated behavior differences favoring the intervention were significant unadjusted but only the Cognitive Problems/Inattention scale remained significant after adjustment](cprs-inattention-favors-intervention-adjusted.md) — related
 - [CWMT Active shows no benefit over a well-controlled CWMT Placebo on parent- or teacher-rated ADHD symptoms](cwmt-no-benefit-adhd-symptoms.md) — related

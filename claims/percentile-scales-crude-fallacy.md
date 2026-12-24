@@ -8,21 +8,21 @@ generated:
   by: "process:wiki-ingest"
   at: 2026-10-24
 evidence_strength: weak
-newest_evidence: 1915
-recheck_by: 1918
+newest_evidence: 1918
+recheck_by: 1921
 sources:
-  - id: wells-1915
-    resource: "https://www.google.com/search?q=%22An+Apparatus+for+the+Mirror-Drawing+Test%22"
-    title: "Wells, G. R. (1915). An apparatus for the mirror-drawing test; Percentile norms for scaling data. Journal of Educational Psychology. https://www.google.com/search?q=%22An+Apparatus+for+the+Mirror-Drawing+Test%22"
-    author: Wells, G. R.
+  - id: kohs-1918
+    resource: "https://doi.org/10.1037/h0074789"
+    title: "Kohs, S. C. (1918). Percentile norms for scaling data. *Journal of Educational Psychology, 9*(2), 101–102. [doi:10.1037/h0074789](https://doi.org/10.1037/h0074789)"
+    author: Kohs, S. C.
     q: 1
     i: "?"
     kind: design
     rigour: 1
-  - id: wells-1915-2
-    resource: "https://www.google.com/search?q=%22An+Apparatus+for+the+Mirror-Drawing+Test%22"
-    title: "Wells, G. R. (1915). An apparatus for the mirror-drawing test; Percentile norms for scaling data. Journal of Educational Psychology. https://www.google.com/search?q=%22An+Apparatus+for+the+Mirror-Drawing+Test%22"
-    author: Wells, G. R.
+  - id: kohs-1918-2
+    resource: "https://doi.org/10.1037/h0074789"
+    title: "Kohs, S. C. (1918). Percentile norms for scaling data. *Journal of Educational Psychology, 9*(2), 101–102. [doi:10.1037/h0074789](https://doi.org/10.1037/h0074789)"
+    author: Kohs, S. C.
     q: 1
     i: "?"
     kind: design
@@ -33,17 +33,17 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · design `r1` · `q1`
-> **Currency** · newest study 1915 · not yet checked against its sources · not reviewed by a person · **overdue for a recheck since 1918**: tool and model accuracy changes quickly
+> **Currency** · newest study 1918 · not yet checked against its sources · not reviewed by a person · **overdue for a recheck since 1921**: tool and model accuracy changes quickly
 
 ## Subclaims
-`q1 i?` The article argues that scales built on percentile differences are crude and fallacious, and that raw percentile values from different tests cannot be equated, translated or combined. [→ Wells 1915](#wells-1915)
-`q1 i?` Adjacent percentile intervals differ in size, unlike equal-unit scales: the gap between the 0th and 10th percentiles is not equal to the gap between the 50th and 60th. [→ Wells 1915 (2)](#wells-1915-2)
+`q1 i?` The article argues that scales built on percentile differences are crude and fallacious, and that raw percentile values from different tests cannot be equated, translated or combined. [→ Kohs 1918](#kohs-1918)
+`q1 i?` Adjacent percentile intervals differ in size, unlike equal-unit scales: the gap between the 0th and 10th percentiles is not equal to the gap between the 50th and 60th. [→ Kohs 1918 (2)](#kohs-1918-2)
 
 ## Evidence
 
-### Wells 1915
+### Kohs 1918
 
-Wells, G. R. (1915). An apparatus for the mirror-drawing test; Percentile norms for scaling data. Journal of Educational Psychology. https://www.google.com/search?q=%22An+Apparatus+for+the+Mirror-Drawing+Test%22
+Kohs, S. C. (1918). Percentile norms for scaling data. *Journal of Educational Psychology, 9*(2), 101–102. [doi:10.1037/h0074789](https://doi.org/10.1037/h0074789)
 
 `q1 · i?` · `design · r1`
 
@@ -51,9 +51,9 @@ A theoretical argument (type e) about scaling practice, offered without data. Th
 
 > "Scales devised upon a basis of percentile differences are bound to be very crude, besides embodying a fundamental fallacy."
 
-### Wells 1915 (2)
+### Kohs 1918 (2)
 
-Wells, G. R. (1915). An apparatus for the mirror-drawing test; Percentile norms for scaling data. Journal of Educational Psychology. https://www.google.com/search?q=%22An+Apparatus+for+the+Mirror-Drawing+Test%22
+Kohs, S. C. (1918). Percentile norms for scaling data. *Journal of Educational Psychology, 9*(2), 101–102. [doi:10.1037/h0074789](https://doi.org/10.1037/h0074789)
 
 `q1 · i?` · `design · r1`
 
@@ -65,7 +65,5 @@ The article's illustration of unequal percentile intervals, contrasted with scal
 
 
 ## Related Claims
-- The two test forms were built to pair exercises of closely the same value, equal total values, and similar inter-exercise intervals, with 100 total points per form — related
-- The Organization Test exercises were scaled on 1634 children in grades three to eight, yielding difficulty values from .03 to 6.4 units — related
 - [Against Stanford Binet criteria for 300 grade 3–6 children, the mental index correlated .47, the educational index .52, crude score with mental age .80, mental with educational index .62, and Difference with I.Q. .21](binet-agreement-correlations.md) — related
 - [Scaling is a sine qua non for experimental use of tests, and unscaled tests interpreted as scaled do harm](scaling-sine-qua-non-experimental-use.md) — a narrower finding that bears on this claim

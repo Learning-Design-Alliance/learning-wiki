@@ -50,3 +50,4 @@ Within-group repeated-measure analysis across the three measurement points in th
 - [Zlotos study found confidence gains at post-test and 6-month follow-up, with knowledge peaking immediately then declining but staying above pretest](zlotos-confidence-knowledge-trajectory.md) — related
 - [TBL scores continue improving 48 hours later while passive learning scores peak then drop](tbl-continued-improvement-48-hours-passive-learning-declines.md) — related
 - [TBL and lecture-based learning showed no significant difference in immediate post-class test scores (ITT1)](tbl-itt1-no-immediate-advantage.md) — related
+- [Team-based learning students in a large class reported higher motivation than lecture students only when their initial motivation was below a threshold](team-based-learning-motivation-advantage-only-low-pretest-students-large-class.md) — related

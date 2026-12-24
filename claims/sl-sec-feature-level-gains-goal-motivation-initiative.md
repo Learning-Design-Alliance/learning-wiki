@@ -57,13 +57,11 @@ The Discussion's feature-level analysis of the quantitative data reports that in
 > "Initiative represents the best improvement between pre-test and post-test measurements in the quantitative analysis for both groups."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The degrees of freedom do not fit the sample: the article reports 28 and 61 students, but prints t(29) for both paired tests and t(58) between groups, which imply 30 per group. Table 3 also totals 3,029 interview references, not the 'more than 2,400' in the text.
 
 ## Related Claims
-- [SEC categories and features correlated positively and significantly, with all three category correlations and 92 of 136 feature correlations significant](sec-category-feature-positive-correlations.md) — related
-- [Qualitative life histories of EGI students showed substantial development of all personal, social, and innovative SEC features, with more than 2,400 interview references to social entrepreneurship](sl-life-histories-substantial-sec-development.md) — related
-- [The qualitative data transformation showed social features as the most cited SEC category, with more comments addressing innovative than personal features](sl-qual-transformation-social-features-most-cited.md) — related
-- [Category-level pre-test to post-test SEC gains were significant only in EGI, which also recorded superior post-test results in all three categories and 16 of 17 features](sl-sec-category-gains-significant-only-egi.md) — related
+- [In life-history interviews, students in the longer service-learning group (EGI) described developing all personal, social, and innovative SEC features, with more than 2,400 references to social entrepreneurship](sl-life-histories-substantial-sec-development.md) — related
+- [Self-rated SEC category scores rose significantly from pre-test to post-test only in the longer service-learning group (EGI), whose higher post-test scores did not differ significantly from EGII's](sl-sec-category-gains-significant-only-egi.md) — related
 - [The control group declined significantly in LASSI motivation from pretest to posttest whereas the self-reflective intervention group (EGI) showed no significant change in motivation](control-motivation-decline-egi-protected.md) — related
 - [Against a common control group, the self-reflective format (EGI) produced significant gains on five outcome measures while the theoretical-only format (EGII) produced significant gains on three](egi-five-egii-three-gains-over-control.md) — related
 - [The self-reflective (EGI) and theoretical-only (EGII) intervention formats did not differ significantly in change over time on LASSI scales or self-efficacy for learning](egi-egii-equivalent-no-interactions.md) — related

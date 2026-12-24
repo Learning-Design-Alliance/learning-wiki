@@ -9,27 +9,26 @@ generated:
   at: 2026-10-17
 evidence_strength: moderate
 newest_evidence: 2018
-source_checked: 2026-10-19
 sources:
   - id: seo-s-m-2018
     resource: "https://doi.org/10.1589/jpts.30.324"
-    title: "Seo S-M. (2018). The effect of fine motor skills on handwriting legibility in preschool age children. J. Phys. Ther. Sci. 30: 324–327. https://creativecommons.org/licenses/by-nc-nd/4.0/ [doi:10.1589/jpts.30.324](https://doi.org/10.1589/jpts.30.324)"
+    title: "Seo S-M. (2018). The effect of fine motor skills on handwriting legibility in preschool age children. J. Phys. Ther. Sci. 30: 324–327. [doi:10.1589/jpts.30.324](https://doi.org/10.1589/jpts.30.324)"
     author: Seo S-M.
     q: 3
     i: 3
     kind: associational
     rigour: 1
   - id: seo-s-m-2018-2
-    resource: "https://creativecommons.org/licenses/by-nc-nd/4.0/"
-    title: "Seo S-M. (2018). The effect of fine motor skills on handwriting legibility in preschool age children. J. Phys. Ther. Sci. 30: 324–327. https://creativecommons.org/licenses/by-nc-nd/4.0/"
+    resource: "https://doi.org/10.1589/jpts.30.324"
+    title: "Seo S-M. (2018). The effect of fine motor skills on handwriting legibility in preschool age children. J. Phys. Ther. Sci. 30: 324–327. [doi:10.1589/jpts.30.324](https://doi.org/10.1589/jpts.30.324)"
     author: Seo S-M.
     q: 3
     i: 3
     kind: associational
     rigour: 2
   - id: seo-s-m-2018-3
-    resource: "https://creativecommons.org/licenses/by-nc-nd/4.0/"
-    title: "Seo S-M. (2018). The effect of fine motor skills on handwriting legibility in preschool age children. J. Phys. Ther. Sci. 30: 324–327. https://creativecommons.org/licenses/by-nc-nd/4.0/"
+    resource: "https://doi.org/10.1589/jpts.30.324"
+    title: "Seo S-M. (2018). The effect of fine motor skills on handwriting legibility in preschool age children. J. Phys. Ther. Sci. 30: 324–327. [doi:10.1589/jpts.30.324](https://doi.org/10.1589/jpts.30.324)"
     author: Seo S-M.
     q: 3
     i: 3
@@ -41,7 +40,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (3 entries) · associational `r1`–`r2` · `q3` · `i3` large
-> **Currency** · newest study 2018 · checked against its sources 2026-10-19 (automated, 3 of 3 entries) · not reviewed by a person
+> **Currency** · newest study 2018 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
 `q3 i3` Handwriting legibility correlates significantly with fine motor precision (r=0.78). [→ Seo S-M 2018](#seo-s-m-2018)
@@ -52,7 +51,7 @@ sources:
 
 ### Seo S-M 2018
 
-Seo S-M. (2018). The effect of fine motor skills on handwriting legibility in preschool age children. J. Phys. Ther. Sci. 30: 324–327. https://creativecommons.org/licenses/by-nc-nd/4.0/ [doi:10.1589/jpts.30.324](https://doi.org/10.1589/jpts.30.324)
+Seo S-M. (2018). The effect of fine motor skills on handwriting legibility in preschool age children. J. Phys. Ther. Sci. 30: 324–327. [doi:10.1589/jpts.30.324](https://doi.org/10.1589/jpts.30.324)
 
 `q3 · i3` · `associational · r1`
 
@@ -62,7 +61,7 @@ Pearson product-moment correlation analysis in 52 preschool children (mean age 6
 
 ### Seo S-M 2018 (2)
 
-Seo S-M. (2018). The effect of fine motor skills on handwriting legibility in preschool age children. J. Phys. Ther. Sci. 30: 324–327. https://creativecommons.org/licenses/by-nc-nd/4.0/
+Seo S-M. (2018). The effect of fine motor skills on handwriting legibility in preschool age children. J. Phys. Ther. Sci. 30: 324–327. [doi:10.1589/jpts.30.324](https://doi.org/10.1589/jpts.30.324)
 
 `q3 · i3` · `associational · r2`
 
@@ -72,7 +71,7 @@ Same Pearson correlation analysis of 52 preschool children, for the BOT-2 manual
 
 ### Seo S-M 2018 (3)
 
-Seo S-M. (2018). The effect of fine motor skills on handwriting legibility in preschool age children. J. Phys. Ther. Sci. 30: 324–327. https://creativecommons.org/licenses/by-nc-nd/4.0/
+Seo S-M. (2018). The effect of fine motor skills on handwriting legibility in preschool age children. J. Phys. Ther. Sci. 30: 324–327. [doi:10.1589/jpts.30.324](https://doi.org/10.1589/jpts.30.324)
 
 `q3 · i3` · `associational · r2`
 

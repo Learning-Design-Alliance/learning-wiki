@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Question-authoring quality predicts molecular biology multiple-choice exam performance after controlling for prior grades and self-testing, in a 632+-student biochemistry cohort
-description: Question-authoring quality predicts molecular biology multiple-choice exam performance after controlling for prior grades and self-testing, in a 632+-student biochemistry cohort
+title: "Question-authoring quality predicts molecular biology multiple-choice exam performance after controlling for prior grades and self-testing, in a 634-student biochemistry cohort"
+description: "Question-authoring quality predicts molecular biology multiple-choice exam performance after controlling for prior grades and self-testing, in a 634-student biochemistry cohort"
 id: question-authoring-quality-predicts-mcq-exam
 status: review
 generated:
@@ -9,7 +9,6 @@ generated:
   at: 2026-11-07
 evidence_strength: moderate
 newest_evidence: 2022
-source_checked: 2026-12-22
 sources:
   - id: hilton-2022
     resource: "https://doi.org/10.1187/cbe.19-11-0249"
@@ -21,11 +20,11 @@ sources:
     rigour: 2
 ---
 
-# Question-authoring quality predicts molecular biology multiple-choice exam performance after controlling for prior grades and self-testing, in a 632+-student biochemistry cohort
+# Question-authoring quality predicts molecular biology multiple-choice exam performance after controlling for prior grades and self-testing, in a 634-student biochemistry cohort
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · associational `r2` · `q2`
-> **Currency** · newest study 2022 · checked against its sources 2026-12-22 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2022 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Each unit increase in solo-authored question quality score predicted a 6.5% higher molecular biology MCQ exam mark in a marginal structural model with inverse-probability weighting. [→ Hilton 2022](#hilton-2022)
@@ -51,3 +50,4 @@ Marginal structural model (Tables 1 and Figure 1) on 634 students who authored q
 - [Self-testing via answering PeerWise questions showed no significant effect on the molecular biology multiple-choice exam section](no-significant-self-testing-effect-mcq-section.md) — related
 - [The tutor-access learning gain was concentrated in conceptual depth of written answers rather than multiple-choice scores](tutor-gain-concentrated-in-written-reasoning-depth.md) — related
 - [Requiring students to author multiple-choice questions is associated with higher course performance after controlling for prior academic performance](mcq-authoring-course-performance.md) — related
+- [Exam questions written by students in the infusive course reached deeper SOLO levels than control students' questions and more often dealt with cultural practice (62% against 28%)](infusive-group-deeper-solo-cognitive-depth-emotional-resonance.md) — related

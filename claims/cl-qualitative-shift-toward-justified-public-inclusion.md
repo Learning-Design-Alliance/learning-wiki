@@ -36,7 +36,7 @@ sources:
 
 ## Subclaims
 `q2 i?` Post-course reasoning shifted from uncritical adherence to technical experts' practices toward justified, epistemically viable inclusion of public actors. [→ Hall Troy E. 2018](#hall-troy-e-2018)
-`q2 i?` In the conceptualization phase, most implementation students improved and almost none regressed. [→ Hall Troy E. 2018 (2)](#hall-troy-e-2018-2)
+`q2 i?` In the conceptualization phase, 11 of 27 implementation students rose on expertise (none fell), 14 rose on risk (one fell) and 10 rose on sociopolitical constraints (five fell). [→ Hall Troy E. 2018 (2)](#hall-troy-e-2018-2)
 
 ## Evidence
 

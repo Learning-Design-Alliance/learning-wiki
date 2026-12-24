@@ -65,9 +65,7 @@ The review attributes this national finding to Han et al. (2017), noting it limi
 
 ## Related Claims
 - [Displaced students in receiving schools with high student-teacher trust and teacher personal attention showed larger reading and math gains than those in low-support schools](teacher-relationships-moderate-displaced-student-gains.md) — a narrower finding that bears on this claim
-- In an urban district facing shrinking enrollment, student achievement was incorporated as a factor in deciding which schools to close, and the study examined whether student outcomes depended on which schools were closed — related
 - [Officials raised equity concerns that closing low-performing charter schools may not better serve students when alternative district schools perform even worse](ri-charter-closure-equity-concern-no-better-alternatives.md) — related
-- Two-thirds of reenrolled displaced students attended their designated welcoming school, with rates varying from 6 to 90 percent across closed schools — related
 - [Turnaround schools generally served the same students after reform, except Closure and Restart schools, which shifted toward more advantaged, higher-achieving students](turnaround-student-composition-stable-except-restart.md) — related
 - [Displaced students in the highest-achieving receiving schools gained about a month in reading and over two months in math above expectations, while those in the weakest schools lost achievement](receiving-school-academic-quality-moderates-gains.md) — possibly the same claim (merge candidate)
 - [School closure was associated with smaller achievement gains for displaced students compared to matched peers](school-closure-negative-achievement-gains.md) — a narrower finding that bears on this claim

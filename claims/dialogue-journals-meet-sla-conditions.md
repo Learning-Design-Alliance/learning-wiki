@@ -50,9 +50,6 @@ Theoretical argument by the author, citing second language acquisition research 
 - [Reading and Language](../learner-variables/reading-and-language.md) — outcome: instruction changes it
 
 ## Related Claims
-- There is no direct evidence that comprehensible input is necessary for L2 acquisition; the input hypothesis remains untested — reports the opposite
-- Khanmigo fully supports the language learning potential criterion through abundant input, extended output, adaptive feedback, and negotiation of meaning — related
-- Comprehensible input in natural language contexts is presented as essential to second language acquisition — a broader claim this one bears on
 - [Comprehensible input alone is insufficient for acquisition of high levels of grammatical proficiency](comprehensible-input-insufficient-grammar-acquisition.md) — related
 - [Student-centered writing environments are argued to lower anxiety, increase confidence, and provide natural language contexts](student-centered-environments-lower-anxiety-increase-confidence.md) — a broader claim this one bears on
 - [Syntactic rather than semantic processing of input is essential for correcting incomprehensible output](syntactic-processing-corrects-incomprehensible-output.md) — related

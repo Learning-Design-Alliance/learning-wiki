@@ -9,6 +9,7 @@ generated:
   at: 2026-09-27
 evidence_strength: moderate
 newest_evidence: 2026
+source_checked: 2026-12-23
 sources:
   - id: alave-mamani-2026
     resource: "https://doi.org/10.1186/s40359-026-05450-0"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · associational `r2` · `q2`
-> **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2026 · checked against its sources 2026-12-23 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Configural–metric–scalar invariance held (ΔCFI ≤ 0.003 at every step), while the free-versus-constrained structural comparison rejected equivalence (Δχ2(8)=17.86, p=0.022). [→ Alave Mamani 2026](#alave-mamani-2026)
@@ -50,7 +51,6 @@ Three-stage WLSMV multigroup invariance sequence (Nmen=251, Nwomen=255) followed
 ## Related Claims
 - [Transformational leadership's protective effect against harassment operates among women but not men, while its self-efficacy effect operates among men but not women (exploratory)](transformational-leadership-gender-specific-pathways.md) — related
 - [Both transformational and servant leadership are negatively associated with workplace harassment among university teachers](transformational-servant-leadership-negatively-associated-workplace-harassment.md) — related
-- Teachers identifying as women or non-binary/third gender reported higher relationship management scores than men, while men reported higher well-being — related
 - [The dual cognitive pathway model is structurally invariant across China, Europe, and the United States, with region-specific intensities](cross-cultural-invariance-dual-pathway-model.md) — related
 - [SFAILQ shows scalar measurement invariance across adolescents, young adults, and middle-aged adults](sfailq-scalar-invariance-age-groups.md) — related
 - [The cross-lagged model holds equally for intervention and control groups and for boys and girls](model-invariance-gender-and-intervention-groups.md) — related
@@ -64,6 +64,5 @@ Three-stage WLSMV multigroup invariance sequence (Nmen=251, Nwomen=255) followed
 - [The AGS shows scalar measurement invariance across gender among Chinese early adolescents](ags-scalar-invariance-gender.md) — related
 - [The factor structure of the Spanish ARS is invariant with respect to gender at the measurement-weight level](spanish-ars-gender-invariance.md) — related
 - [Effects of mathematics tutoring quality were similar across below-average, average, and above-average performing students](tutoring-quality-effects-similar-across-achievement-subgroups.md) — related
-- Teenagers’ gender moderates the links between parental socialization and adjustment and academic performance: the model structure is equivalent across gender but the structural relationships are not invariant — related
 - [Measurement invariance holds by gender and no gender differences appear in any predictive paths; differences occur only in high school GPA and introductory physics intercepts](no-gender-differences-in-predictive-paths-sem.md) — reports the opposite
 - [Women and men respondents produce significantly different ASES network partitions, with the men network most similar and the women network least similar to the full network](women-men-ases-partition-differences.md) — related

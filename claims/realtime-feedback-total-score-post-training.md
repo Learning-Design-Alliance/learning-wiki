@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Immediately after training, real-time feedback produced a significantly better total compression score than training without monitoring (p = 0.001)
-description: Immediately after training, real-time feedback produced a significantly better total compression score than training without monitoring (p = 0.001)
+title: "While they could still see the feedback monitor, CPR trainees had a better total compression score than trainees without it (93 vs 74, p = 0.001)"
+description: "While they could still see the feedback monitor, CPR trainees had a better total compression score than trainees without it (93 vs 74, p = 0.001)"
 id: realtime-feedback-total-score-post-training
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 2
 ---
 
-# Immediately after training, real-time feedback produced a significantly better total compression score than training without monitoring (p = 0.001)
+# While they could still see the feedback monitor, CPR trainees had a better total compression score than trainees without it (93 vs 74, p = 0.001)
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
@@ -37,7 +37,7 @@ Burak Katipoglu, Marcin Andrzej Madziala, Togay Evrin, Pawel Gawlowski, Agnieszk
 
 `q3 · i?` · `causal · r2`
 
-Immediate post-training phase of the randomized simulation study; Table 1 shows total compression score 93 (87–100) in the experimental group vs 74 (51–85) in controls, p = 0.001. No effect size printed.
+Immediate post-training phase of the randomized simulation study, in which the experimental group still compressed on the basis of the simulator's indications and the control group did not; Table 1 shows total compression score 93 (87–100) in the experimental group vs 74 (51–85) in controls, p = 0.001. No effect size printed.
 
 > "After training, study participants had access to a monitor indicating the quality of chest compression and a statistically significant better total compression score was obtained in comparison with non-real time monitoring of chest compression  (p = 0.001)."
 

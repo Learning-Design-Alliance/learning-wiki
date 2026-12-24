@@ -77,7 +77,6 @@ Post-survey questionnaire results from the think-aloud study. Participants repor
 - [The system receives a good average usability rating (SUS 69.7, grade B) but with wide individual variation, which the authors take to suggest UI consistency issues](photon-fusion-sus-good-but-variable-usability.md) — related
 - [In an 18-participant user study, the system received a 4.00/5 overall recommendation, with hallucination resistance rated 4.44/5 and highest ratings for ease of starting a conversation (4.39/5) and response relevance and accuracy (4.06/5)](user-study-18-participants-recommendation-4-of-5.md) — related
 - [Learner acceptance of AI simulations is generally high, with System Usability Scale scores of 61.6 to 78.56 and 72%-93% willingness to recommend](ai-simulation-high-learner-acceptance.md) — related
-- Participants held generally positive attitudes toward VISIGARP but rated diagram layout clarity low while finding layout easy to adjust — related
 - [Users rate chatbots easy to use with clear, relevant, largely accurate responses, but the intrusive pop-up design is the largest annoyance](chatbot-ux-clear-relevant-popup-annoyance.md) — related
 - [Students rated AISSA's usability as excellent, with an average SUS score of 83.38 from 30 of 46 pilot students](aissa-sus-usability-83.md) — related
 - [Experimental-group participants rated TibetCPR highly usable (SUS = 84.3, an Excellent rating), with the highest items on voluntary engagement and independent use](tibetcpr-high-usability-sus-84-3.md) — related
@@ -87,7 +86,6 @@ Post-survey questionnaire results from the think-aloud study. Participants repor
 - [The DCBL platform achieved marginal-to-average usability (mean SUS 62.4) with moderate cognitive workload](dcbl-platform-usability-sus-workload.md) — related
 - [Students rate the AISP chatbot highly usable, with robotic conversational style the most common concern](aisp-cortex-usability-cuq-findings.md) — related
 - [The AI chatbot received excellent usability ratings for scenario accuracy and feedback quality, but scoring speed and understanding of traditional Korean medicine terminology fell below the satisfaction benchmark](chatbot-usability-strengths-feedback-weaknesses-tkm-speed.md) — related
-- OSCEai received an overall learning-tool rating of 4.62 and a recommendation likelihood of 4.78 out of 5 — related
 - [Students rated Orthotrainer as usable (mean SUS 77.62) and reported high online learning readiness](orthotrainer-sus-and-olrs-favourable.md) — related
 - [Platform usability was rated high marginal (SUS 64.04) with no age-group difference, and chatbot usability was poor for older adults](epa-coach-usability-sus-cuq-ratings.md) — related
 - [The TV-based home telehealth technology was easy to learn and use, with a mean System Usability Scale score of 94.4](high-usability-tv-based-rehab-technology.md) — related
@@ -97,8 +95,8 @@ Post-survey questionnaire results from the think-aloud study. Participants repor
 - [Counselors rate AI feedback highly for awareness, direction, and confidence in interviews](counselor-interview-ratings-ai-feedback.md) — related
 - [Usability testing with the System Usability Scale rated Termbot at an average score of 83.25, which the authors interpret as user satisfaction](termbot-sus-usability-83-25.md) — related
 - [The evaluated Blackboard system achieved an overall usability score of 343 out of 500, which students considered usable](blackboard-overall-usability-score-343.md) — related
-- [Field-trial participants were generally satisfied but most had difficulty recovering from problems or mistakes](field-trial-satisfaction-recovery-difficulty.md) — related
+- [Field-trial participants were generally satisfied, but only 39% agreed they could easily and quickly correct a mistake](field-trial-satisfaction-recovery-difficulty.md) — related
 - [System usability was high overall but significantly lower with the omnidirectional treadmill than with the gamepad](vronsite-sus-lower-with-treadmill.md) — related
-- [Users showed a good level of attitude toward the e-learning environment, indicating satisfaction](positive-attitudes-e-learning-satisfaction.md) — related
 - [Students rated the ARCS-based Facebook Messenger chatbot's usability at a good level overall (4.20, S.D. = 0.32)](chatbot-usability-rated-good.md) — related
 - [System usability was above average in all cue conditions except the avatar condition, with volumetric playback rated highest](sus-above-average-except-avatar.md) — related
+- [Teachers rate the usability of a UDL-based design chatbot as moderate, highest for usefulness and lowest for reliability and security](udl-chatbot-usability-rated-moderate-highest-usefulness-lowest-reliability-security.md) — related

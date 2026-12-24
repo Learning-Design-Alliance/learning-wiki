@@ -48,7 +48,6 @@ The article reports, citing prior educational research (Trumper; Brown & Neale),
 
 ## Related Claims
 - [The activity failed to convey the three-dimensional structure of constellations and created a new misunderstanding about the distance over which constellation shapes change](constellation-activity-fails-3d-structure.md) — related
-- Semi-structured interviews with 110 undergraduates confirmed factual preconceptions about moons, including confusing moons with stars and asteroids and believing moons originate only as captured asteroids — related
 - [A role-play constellation activity dramatically reduced the misconception that the Pole Star is the brightest star in the sky](constellation-activity-reduces-pole-star-brightness-misconception.md) — a narrower finding that bears on this claim
 - [Documented student difficulties included moon-phase diagrams, Kepler's second law triangle areas, parallax math, and celestial-sphere visualization](astronomy-student-difficulty-areas-documented.md) — related
 - [The stellar-dimming conceptual question in Essay 3 was the least successful, with only 36% of responses correct and 21% of students misinterpreting the question as asking about the duration of dimming](dimming-question-least-successful-misinterpretation.md) — related
@@ -59,3 +58,4 @@ The article reports, citing prior educational research (Trumper; Brown & Neale),
 - [Widespread ideas opposing the scientific view persist among secondary students across all cohorts, including that there are hundreds of stars in our solar system and that stars are permanent objects](widespread-ideas-opposing-scientific-views-stars.md) — possibly the same claim (merge candidate)
 - [Most Boyacá secondary students struggle with stellar concepts: 72% fail to relate the Sun's temperature to Morgan-Keenan class and 63% cannot identify the four types of nucleosynthesis](boyaca-students-stellar-classification-nucleosynthesis-difficulties.md) — related
 - [SkyField-computed stellar positions for the Hipparcos catalog are accurate to about 0.5 milliarcsecond, sufficient for educational and even research use](nox-minima-skyfield-accuracy.md) — related
+- [Preservice primary teachers who built embodied models of the solar system scored higher on delayed astronomy questions than a lecture group, most clearly on parallax](embodied-modeling-group-higher-astronomy-explanations.md) — related

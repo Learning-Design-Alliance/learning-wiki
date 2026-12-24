@@ -43,7 +43,7 @@ The intervention was a 90-min lesson that "included (1) a brief introduction to 
 
 - [Control group showed no significant pre-to-post gain, ruling out cloze practice effects](../claims/control-group-no-cloze-practice-effect.md) [+W]
 - [For Untrained material, accuracy for characters containing untaught radicals rose from pre-test to post-test within the experimental groups receiving semantic radical teaching](../claims/semantic-radical-strategy-transfer-untaught-radicals.md) [+W]
-- [A 90-minute \"old-for-new\" semantic radical teaching session improves CFL learners' inference of unfamiliar characters containing taught radicals](../claims/semantic-radical-teaching-trained-inference-gain.md) [+W]
+- [After a 90-minute "old-for-new" semantic radical lesson, CFL learners inferred unfamiliar characters containing the taught radicals more accurately than before it, while a control group did not change significantly](../claims/semantic-radical-teaching-trained-inference-gain.md) [+W]
 - [The teaching effect on trained radicals was larger than the transfer effect on untaught radicals](../claims/teaching-effect-exceeds-transfer-effect-cloze.md) [+W]
 
 ## Related Patterns

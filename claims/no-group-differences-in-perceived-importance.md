@@ -66,7 +66,6 @@ Near-threshold Kruskal–Wallis result for postural drainage importance in the s
 
 ## Related Claims
 - [No group difference in perceived emphasis on learning content under the combined virtual patient and mind mapping model](dxr-mindmap-content-emphasis-null.md) — related
-- Respondents rate core assessment and treatment techniques as highly important, with near-universal agreement on spirometry, breathing exercises, and strength/endurance training — related
 - [Self-assessed competence in postural drainage and manual chest techniques differs significantly by group, with large effects favouring experienced physiotherapists over early-year students](competence-gaps-postural-drainage-manual-techniques.md) — related
 - [No significant group differences in self-assessed competence for basic techniques (strength/endurance training and breathing exercises)](null-group-differences-basic-technique-competence.md) — related
 - [Experienced physiotherapists (≥6 years) rate their pulmonary rehabilitation experience significantly higher than second-year students](experienced-clinicians-higher-experience-ratings-than-students.md) — related

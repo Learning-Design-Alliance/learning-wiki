@@ -65,8 +65,6 @@ Convergent validity analysis (Table 9). All CR values "exceed 0.7"; AVE values b
 
 
 ## Related Claims
-- All AITAQS items load above 0.50 on their target factor with cross-loadings below 0.30, in the hypothesized assignment (X1–X3 Feedback Quality through X10–X12 User Trust). — related
-- The AITAQS item pool shows sampling adequacy for factor analysis, with KMO = 0.758 and a significant Bartlett test (χ² = 438.75, df = 66, p < 0.001). — related
 - [The GenAI-SRL scale shows satisfactory reliability, convergent validity, and discriminant validity across its six dimensions](genai-srl-scale-reliability-validity.md) — related
 - [The survey instrument's nine constructs show convergent and discriminant validity in this sample](genai-motivation-survey-measurement-validity.md) — related
 - [TAILS dimensions show high internal consistency, with Cronbach's alpha values above 0.90](tails-high-internal-consistency.md) — related
@@ -90,6 +88,4 @@ Convergent validity analysis (Table 9). All CR values "exceed 0.7"; AVE values b
 - [The developed instruments for aesthetic (IaePP) and affective (IafPP) perception of science-related pictures show internal consistencies well above 0.7](iaepp-iafpp-instruments-validated-perception-pictures.md) — related
 - [SDL instruments show good internal consistency, with Cronbach's alpha above 0.71 and reliability estimates from 0.73 to 0.91](sdl-instruments-internal-consistency-good.md) — related
 - [The argumentation post-test instrument showed item correlations of 0.709 and 0.770 and Cronbach's Alpha of 0.782](argumentation-test-validity-reliability-0782.md) — related
-- Several attitude items in the Society and Education dimensions showed effect sizes smaller than the article's average-effect value of d = 0.5 — related
 - [Acceptable alpha values (≥0.7) can be reported even when instruments have recognised problems such as multiple constructs, loosely related items, or poor factor loadings](acceptable-alpha-with-instrument-problems.md) — a broader claim this one bears on
-- [The administered instruments showed high internal consistency within the sample](nln-instrument-internal-consistency-sample.md) — related

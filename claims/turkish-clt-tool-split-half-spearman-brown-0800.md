@@ -47,8 +47,6 @@ Split-half reliability analysis (odd versus even items) of the 101 students' res
 
 ## Related Claims
 - [The final test variants met reliability criteria: split-half correlations exceeded the critical value and the Brown-Spearman reliability coefficient was 0,8](test-reliability-splithalf-brown-spearman.md) — related
-- The 60-item achievement test showed very good pilot reliability (r = .90) before mode administration — related
-- Both computer-based and paper-based versions of the achievement test show high split-half reliability coefficients — related
 - [The multiple intelligences questionnaire demonstrated reliability with an overall Cronbach's alpha of 0.8587](mi-questionnaire-reliability.md) — related
 - [Concept Test reliability was 0.72, rising to r = 0.84 after Spearman-Brown correction](concept-test-reliability-spearman-brown-084.md) — related
 - [A DistilBERT essay-scoring model shows sufficiently high internal consistency with Spearman-Brown coefficients from .77 to .92](distilbert-internal-consistency-spearman-brown-77-92.md) — related
@@ -56,3 +54,4 @@ Split-half reliability analysis (odd versus even items) of the 101 students' res
 - [Split-half administration shows comparable performance on the 22 common items regardless of item order, supporting reliability](stpfasllong-split-half-reliability-common-items.md) — related
 - [The C-SCCS shows high internal consistency (Cronbach's alpha .93, .92, .89) and split-half reliability of .84](c-sccs-internal-consistency-alphas-split-half.md) — related
 - [The posttest instrument showed high reliability and validity coefficients (Pearson .987; Spearman-Brown .985)](yati-posttest-reliability-validity.md) — related
+- [Split-half reliability of the 12-station v-OSCE is acceptable, with even and odd station scores correlating significantly](vosce-split-half-reliability.md) — related

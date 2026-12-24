@@ -48,7 +48,6 @@ Practitioner perspectives in the primer identify these barriers: scaffolding and
 - [Teachers who perceive the challenges and barriers of using AI as high (cost) may be less motivated to use it (theoretical argument).](teacher-perceived-cost-reduces-motivation-to-use-ai.md) — related
 - [Systems-level barriers to school AAC use include limited clinical expertise, need–system mismatch, funding difficulty, and unfamiliar communication partners](systems-level-aac-implementation-barriers.md) — related
 - [A key barrier to using MI Write is a lack of both curriculum integration and alignment](curriculum-integration-alignment-barrier-mi-write.md) — related
-- Integrating academic learning into CTE classes is challenging for educators and curriculum developers — related
 - [College leaders identify educator unfamiliarity with GenAI, lack of training infrastructure, and institutional unpreparedness as key challenges](educator-ai-literacy-professional-learning-gaps.md) — related
 - [Teacher-AI design collaboration faces recurring challenges including prompt literacy, curriculum misalignment, epistemic uncertainty, and explainability barriers](teacher-ai-codesign-challenges-prompt-literacy-alignment-trust.md) — related
 - [Limited teacher knowledge of language development and curriculum procedures was the third key implementation barrier](knowledge-barriers-language-development-procedural.md) — related
@@ -58,8 +57,6 @@ Practitioner perspectives in the primer identify these barriers: scaffolding and
 - [Teachers support interdisciplinary curriculum integration but identify resource limitations, not curricular constraints, as the main barrier](e-textile-steam-integration-attitudes-barriers.md) — related
 - [Trust between policy and practice, and between national and school levels, is a core attribute of curriculum renewal alignment](trust-core-attribute-curriculum-alignment.md) — related
 - [Barriers to soft skills integration: time constraints, systemic obstacles, learner emotional strain, and adapting to new modalities](soft-skills-curricular-barriers-medical-education.md) — related
-- Lack of support and infrastructure at the school level hinders curricular change implementation — related
-- Patient-related, technical and organisational challenges hindered clinical LUS integration — related
 - [Logistical constraints, including limited time for individualized feedback and challenges related to the physical learning environment, were identified as barriers to the integrated module.](logistical-constraints-limit-individualized-feedback.md) — related
 - [Institutional support and opportunities to teach were identified as key facilitators, while time constraints were the primary barrier to sustained skill application](facilitators-and-barriers-to-sustained-teaching-skills.md) — related
 - [Five barriers hinder implementation of physically active university teaching: uncertainty, lack of space, lack of time, students' unwillingness to move, and organisational social norms](five-barriers-physically-active-teaching.md) — related
@@ -69,3 +66,5 @@ Practitioner perspectives in the primer identify these barriers: scaffolding and
 - [The co-designing teacher reported that the BFS module fit well within the health science unit and supported both science and AI learning outcomes](teacher-interview-curriculum-fit.md) — related
 - [Adoption of modeling instruction at the university level is impeded by lack of familiarity, resources, and suitable textbooks](modeling-adoption-impediments-university.md) — related
 - [Teacher social validity was generally favorable, with instructional time identified as a major implementation barrier and lower agreement that lessons fit in one class period](teacher-social-validity-time-barrier.md) — related
+- [Teachers and students report that existing biology textbooks and inquiry-based materials pose identifiable challenges: simplistic inquiry steps, missing safety warnings, weak student self-learning and experimental skills, and limited life experience](inquiry-biology-teaching-challenges-teachers-students.md) — related
+- [Teachers implementing the program reported challenges including limited time, too many alternatives, uncertainty about effectiveness, and extra responsibilities](teacher-reported-implementation-challenges-growth-mindset-program.md) — related

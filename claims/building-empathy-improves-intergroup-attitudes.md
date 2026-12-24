@@ -122,8 +122,7 @@ The authors review 418 prejudice-reduction experiments published 2007–2019, es
 - [Counselors without prior training on prostitution/sex trafficking endorsed more stigmatizing beliefs and more rape myths](lack-of-trafficking-training-linked-stigma-rape-myths.md) — related
 - [Reading fiction gives at most a very small gain on theory-of-mind and social-cognition tasks, and the single-passage literary-fiction effect did not replicate](reading-literary-fiction-improves-theory-of-mind.md) — related
 - [SEL programs improve social emotional skills](sel-programs-improve-social-emotional-skills.md) — related
-- [Sharing experiences in class discussion modifies learners' attitudes and interpretations](sharing-experiences-modifies-attitudes.md) — related
-- Participating youth appeared to develop perspective-taking skills, with 84% of students reporting greater openness to others' perspectives — related
+- [Sharing experiences in discussion is argued to modify learners' attitudes and interpretations (Dewey, quoted in an essay on adult education)](sharing-experiences-modifies-attitudes.md) — related
 - [Induced perspective-taking strategies affect SPT outcomes, but no consensus exists on the most effective strategy](strategy-inductions-affect-spt-outcomes.md) — related
 - [Review reports a game-based learning course increased adolescents' empathy and compassion in migration/refugee context](game-based-learning-empathy-sec.md) — related
 - [Counselors exposed to 'sex trafficking' labels reported more victimization-oriented attitudes than counselors exposed to 'prostitute' labels](trafficking-labels-shift-counselor-attitudes-toward-victimization.md) — related
@@ -132,6 +131,4 @@ The authors review 418 prejudice-reduction experiments published 2007–2019, es
 - [Honours community members report isolation and negative bias from regular students and lecturers](honours-community-isolation-from-regular-students.md) — related
 - [Teachers reported that role-plays and the discussions after them fostered pupils' empathy and knowledge about bullying](role-play-discussion-built-knowledge-empathy.md) — a narrower finding that bears on this claim
 - [Drama and theatre-based work forms in teacher education are associated with equity-related outcomes including empathy, perspective-taking, collaboration, attitude shifts, and advocacy](drama-work-forms-equity-outcomes-empathy-advocacy.md) — related
-- Students exposed to the Generalisation Assessment Game had significantly less ethnic prejudice than students not exposed — a narrower finding that bears on this claim
-- Students exposed to the Generalisation Assessment Game had significantly less religious prejudice than students not exposed — a narrower finding that bears on this claim
 - [Group peer mentoring improved mentoring self-efficacy, cognitive empathy, and anti-sexism/anti-racism skills but not valuing diversity](peer-mentoring-improved-secondary-cross-cultural-outcomes.md) — related

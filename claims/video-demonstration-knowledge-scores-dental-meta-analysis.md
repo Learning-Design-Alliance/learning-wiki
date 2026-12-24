@@ -47,3 +47,5 @@ Meta-analysis of three studies assessing student knowledge via written exams amo
 ## Related Claims
 - [The review's meta-analysis reports a combined effect size (Cohen's d) of 1.4597 indicating a substantial positive impact of video-based learning over live demonstrations across measures](video-based-learning-combined-effect-size-1-4597.md) — related
 - [Meta-analysis of seven dental-education trials finds psychomotor skills scores significantly improved following video demonstrations compared to live demonstrations (Cohen's d = 0.68), with high heterogeneity driven by one study](video-demonstration-psychomotor-skills-dental-meta-analysis.md) — related
+- [Theoretical knowledge scores did not differ significantly across live, video and combined demonstration groups](theoretical-essay-scores-no-difference-three-groups.md) — reports the opposite
+- [Buccal canine retractor construction scores did not differ significantly between students shown a video demonstration and students shown the video followed by a live demonstration](video-and-combined-demonstration-equal-bcr-construction.md) — related

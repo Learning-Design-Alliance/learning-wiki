@@ -45,9 +45,4 @@ Interaction model testing whether mathematics-score associations with diffusion 
 
 
 ## Related Claims
-- Higher fractional anisotropy and lower radial and mean diffusivity in widespread bilateral white matter are associated with better mathematics performance in 13-year-old VPT and FT children — related
-- Axial diffusivity, neurite orientation dispersion and intrinsic diffusivity show no significant association with mathematics performance — a narrower finding that bears on this claim
-- Word reading performance shows no significant association with any white matter microstructure parameter in 13-year-old VPT and FT children — related
-- Very preterm birth is associated with widespread white matter microstructural alterations across infancy, adolescence and young adulthood — related
-- VPT children with a mathematics impairment have lower SMT neurite density than VPT children without an impairment — related
 - [VPT 13-year-olds perform below FT peers in mathematics even after controlling for age and social risk](vpt-below-ft-mathematics-age-social-risk-adjusted.md) — related

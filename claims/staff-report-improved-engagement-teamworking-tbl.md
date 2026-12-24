@@ -50,4 +50,4 @@ Inductive thematic analysis of three staff focus groups and eight session observ
 ## Related Claims
 - [Staff focus groups compare integrated TBL to PBL across facilitator interactions, facilitator teamworking, effort and reward, and overall student learning impacts.](staff-compare-tbl-to-pbl-four-subthemes.md) — related
 - [Staff focus groups identify student preparedness, engagement and teamworking as sub-themes of student learning outcomes in integrated TBL.](staff-focus-groups-student-learning-outcomes-tbl.md) — related
-- [TBL provided academic staff with a more engaging and enjoyable teaching role, with the team-working, collaboration and networking element of TBL positively received over the absence of these opportunities with PBL.](tbl-more-engaging-enjoyable-teaching-role-for-staff.md) — possibly the same claim (merge candidate)
+- [In focus groups, academic staff described TBL as a more engaging and enjoyable teaching role than PBL, though one that took more effort](tbl-more-engaging-enjoyable-teaching-role-for-staff.md) — possibly the same claim (merge candidate)

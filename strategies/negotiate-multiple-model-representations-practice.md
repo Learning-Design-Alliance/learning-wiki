@@ -44,7 +44,7 @@ The article recommends that instructors align models with their representations 
 ## Claims
 
 - [Ability to translate among representation modes depended on concept understanding rather than physics domain, with the most difficult translation differing by domain](../claims/translation-difficulty-depends-on-concept-understanding.md) [+W]
-- [Modelling with Modellus helped students distinguish and correctly interpret multiple representations such as trajectories versus coordinate graphs](../claims/modellus-multiple-representations-interpretation.md) [+W]
+- [Students reported that modelling with Modellus helped them distinguish and interpret multiple representations such as trajectories and coordinate graphs](../claims/modellus-multiple-representations-interpretation.md) [+W]
 - [In verbal protocols, references concentrated on the model (44.4%) and graph (39.4%) with few to the equation (16.1%), and students referenced multiple representations on 42.6% of questions](../claims/verbal-protocol-representation-reference-frequencies.md) [+W]
 
 ## Related Strategies

@@ -49,7 +49,7 @@ Students reported that "the theory remains somewhat abstract" and that seeing de
 - [First encounters with delirium produce intense fear, professional inadequacy, and empathy-based emotional burden in nursing students](delirium-first-encounter-emotional-burden.md) — related
 - [Nurses who encounter delirium cases during follow-up report higher confidence than those without such experience](clinical-exposure-reinforces-confidence.md) — related
 - [Repeated clinical exposure reduces fear and develops professional self-efficacy in nursing students managing delirium](repeated-exposure-builds-delirium-self-efficacy.md) — related
-- [The closer training content is to authentic clinical scenarios, the smoother its translation into practice](contextualized-teaching-facilitates-transfer.md) — a broader claim this one bears on
+- [Specialty nurses and their trainers reported that the closer training content is to authentic clinical scenarios, the smoother its translation into practice](contextualized-teaching-facilitates-transfer.md) — a broader claim this one bears on
 - [Managers describe a gap between practical skills learned in nursing education and the situations encountered in working life](education-work-gap-practical-clinical-skills.md) — related
 - [Literature identifies antecedents of delirium-care competence including foundational knowledge, clinical exposure, experiential learning and supportive environments](cdcc-antecedents-from-literature.md) — a broader claim this one bears on
 - [Competent and proficient nurses report a theory–practice gap and advocate contextualized interactive teaching based on real clinical cases](competent-nurses-contextualized-interactive-teaching.md) — related

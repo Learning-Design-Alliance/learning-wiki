@@ -50,4 +50,3 @@ Spearman correlation analyses between residualized GMVs of the six GPA-associate
 - [Impulsivity partially mediates the relationships of left cerebellar and right caudate gray matter volumes with college GPA](impulsivity-partially-mediates-brain-gpa-links.md) — related
 - [In college students, gray matter volume of the cerebellum is positively associated with GPA, while caudate nucleus and left lateral orbitofrontal cortex volumes are negatively associated with GPA](cerebellum-positive-caudate-ofc-negative-gmv-gpa-college.md) — related
 - [Trait impulsivity is negatively associated with college GPA](impulsivity-negatively-associated-college-gpa.md) — related
-- The study's brain–GPA and impulsivity findings are limited to young adults and cannot support causal claims — related

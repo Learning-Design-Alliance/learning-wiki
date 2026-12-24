@@ -9,7 +9,7 @@ generated:
   at: 2026-09-28
 evidence_strength: weak
 newest_evidence: 2010
-source_checked: 2026-12-04
+source_checked: 2026-12-23
 sources:
   - id: robert-dekeyser-2010
     resource: "https://doi.org/10.6018/ijes/2010/1/114021"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · theoretical `r3` · `q1`
-> **Currency** · newest study 2010 · checked against its sources 2026-12-04 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2010 · checked against its sources 2026-12-23 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q1 i?` When practice is defined as opportunities for meaningful receptive and productive language use and for thoughtful, effortful practice of difficult linguistic features, its role in L2 acquisition is beneficial and even essential. [→ Robert DeKeyser 2010](#robert-dekeyser-2010)
@@ -55,8 +55,6 @@ Theoretical argument in a position paper. The author endorses Lightbown's formul
 - [Student-centered writing environments are argued to lower anxiety, increase confidence, and provide natural language contexts](student-centered-environments-lower-anxiety-increase-confidence.md) — related
 - [Extramural English gaming relates to better L2 proficiency, but effects vary by activity type and strategy](extramural-gaming-vocabulary-effects-mixed.md) — related
 - [Digital game-based learning supports long-term retention of second-language vocabulary](dgbl-long-term-vocabulary-retention.md) — related
-- Comprehensible input in natural language contexts is presented as essential to second language acquisition — related
-- Frequency should be reinstated as a bridging variable binding the different schools of language acquisition research — related
 - [A 1982 bilingual-education teacher-training packet asserts, citing Krashen, that repetitive drill and grammar-focused instruction are ineffective for second language acquisition](drill-and-grammar-focus-ineffective-for-l2-acquisition.md) — reports the opposite
 - [Tasks with higher involvement load, involving search and evaluation, are conducive to better word retention, with marginal glosses efficient for incidental learning](involvement-load-tasks-improve-word-retention.md) — related
 - [Adventure video games with supplementary vocabulary material outperform control conditions on receptive and productive vocabulary tests](adventure-games-supplementary-material-vocabulary.md) — related

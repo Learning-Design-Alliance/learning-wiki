@@ -50,5 +50,4 @@ Academic performance comparison using the students' average score for the academ
 - [Fewer non-HPS students had consumed hashish or marijuana at least once](non-hps-fewer-hashish-marijuana-once.md) — related
 - [Non-HPS students demonstrated higher self-efficacy than HPS students](non-hps-students-higher-self-efficacy.md) — related
 - [Non-HPS students did more physical activity while HPS students more often walked or cycled to school](non-hps-more-physical-activity-hps-active-transport.md) — related
-- More non-HPS students spent two hours or less in front of a screen on weekdays — related
 - [No significant differences between HPS and non-HPS students in social skills or affect balance](no-hps-difference-social-skills-affect-balance.md) — related

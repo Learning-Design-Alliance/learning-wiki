@@ -53,4 +53,3 @@ Descriptive follow-up comparison in the Solomon four-group RCT: total interventi
 - [Knowledge gains persisted one month post-intervention despite a slight decline, remaining above pre-intervention levels](knowledge-gains-persisted-one-month-post-intervention.md) — related
 - [Midwives' knowledge gains from e-learning decay: one-month retention knowledge is significantly lower than immediately post-intervention but still significantly above pre-intervention](knowledge-decays-one-month-after-e-learning-but-stays-above-baseline.md) — related
 - [The study could not determine whether integrated FC through NPE outperforms flipped classroom or near-peer education alone](integration-vs-components-untested.md) — related
-- [Precourse assessment introduced no pretest sensitization effects in the Solomon 4-group design](no-pretest-sensitization-solomon-design.md) — related

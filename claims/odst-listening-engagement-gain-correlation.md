@@ -43,13 +43,13 @@ Exploratory correlational analysis within the ODST class (n = 30) found "gains i
 > "Within the ODST group, exploratory correlational analysis further showed that gains in listening comprehension were positively associated with increases in overall engagement (r =.47, p =.009, 95% CI [0.13, 0.71])."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The listening ANCOVA prints F(1, 55) = 16.45 with an adjusted difference of 6.40, 95% CI [4.85, 7.95]; that interval implies an F near 69, and the posttest means and SDs (21.80 vs 15.40, SDs about 3) imply a d above 2. The printed statistics disagree with each other, so the F and partial eta squared may be wrong.
 
 ## Learner Variables
 - [Oral Language](../learner-variables/oral-language.md) — predictor: learners who differ on it differ in outcomes
 
 ## Related Claims
-- [Online digital storytelling improved Grade 7 EFL learners' comprehension of authentic listening materials more than conventional instruction](odst-authentic-listening-comprehension-gains.md) — related
+- [Grade 7 EFL learners in an online digital storytelling class scored higher on authentic listening comprehension than a class given conventional instruction](odst-authentic-listening-comprehension-gains.md) — related
 - [Interviewed ODST students attributed improved comprehension and persistence to multimodal scaffolds and narrative features, while control students described audio-only tasks as fast, monotonous, and discouraging](odst-interview-perception-themes.md) — related
-- [ODST yielded significantly higher post-intervention behavioral, emotional, and cognitive engagement than conventional instruction](odst-engagement-dimensions-gains.md) — related
+- [Grade 7 EFL learners in an online digital storytelling class reported higher behavioral, emotional and cognitive engagement than a class given conventional instruction](odst-engagement-dimensions-gains.md) — related
 - [Greater Medly engagement was positively associated with post-test attainment, treated as exploratory rather than causal](medly-engagement-attainment-associational.md) — related

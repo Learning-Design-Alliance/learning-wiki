@@ -45,7 +45,6 @@ A single-group pre-post quasi-experimental study of an asynchronous virtual care
 
 
 ## Related Claims
-- Healthcare providers report high satisfaction with an asynchronous virtual care CPD module — related
 - [Healthcare providers' objective knowledge scores rose from pre-test to post-test after an asynchronous virtual care CPD module, in one uncontrolled pre-post study](virtual-care-cpd-module-improves-knowledge.md) — related
 - [Integrating the AMA BPM Essentials module significantly improves healthcare students' BPM knowledge and self-reported confidence](ama-bpm-module-improves-student-knowledge-confidence.md) — related
 - [The authors interpret the OLM's advantages as stemming primarily from learner autonomy and asynchronicity rather than online delivery per se](autonomy-asynchronicity-interpretation-olm-advantage.md) — related

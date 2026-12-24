@@ -46,6 +46,5 @@ Narrative review and policy analysis. The review reports that 'training pathways
 
 ## Related Claims
 - [AATS certification requires substantial prior cardiac surgery experience and at least 50 supervised robotic cases](aats-certification-prerequisites-supervised-cases.md) — related
-- Brazilian regulations lack specialty-specific criteria for robotic cardiac surgery training — a narrower finding that bears on this claim
 - [Lack of standardised AI reporting undermines reproducibility, peer review, meta-analysis, and impact](unstandardised-ai-reporting-harms-reproducibility-and-review.md) — related
 - [Procedure-specific assessment tools hold greater educational potential than readily available global tools, though few provide benchmark scores](procedure-specific-tools-educational-potential.md) — related

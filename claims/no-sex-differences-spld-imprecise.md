@@ -50,4 +50,4 @@ Exploratory moderation analyses in the quasi-experimental design. Within the SpL
 
 ## Related Claims
 - [The Altair (engine) main effect is not significant for winter RIT scores in either content area, but an Altair-by-sex interaction is significant in Reading only](altair-effect-null-reading-sex-interaction.md) — related
-- [Across eight delayed-test comparisons, testing showed a small numerical advantage over restudy, but confidence intervals were wide and the combined effect imprecise](small-scale-meta-analysis-testing-restudy-imprecise.md) — related
+- [Across eight delayed-test comparisons, testing after worked examples showed only a small, non-significant advantage over restudy (d = 0.19, p = .076)](small-scale-meta-analysis-testing-restudy-imprecise.md) — related

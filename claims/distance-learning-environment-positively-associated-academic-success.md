@@ -66,6 +66,4 @@ Multiple linear regression (Enter method) on the 208-student survey; the model e
 ## Related Claims
 - [Medical sciences students reported moderate academic success and rated their distance education learning environment as having more positive than negative points](moderate-academic-success-positive-distance-environment-ratings.md) — related
 - [Field satisfaction is associated with higher academic success (β = 9.797, P = 0.001)](field-satisfaction-associated-academic-success.md) — related
-- Student perception, one DELES component, correlates negatively with academic success (r = -0.189), contrary to the other components — related
-- Academic success shows no statistically significant association with gender, marital status, GPA, academic year, residence status, or income adequacy — related
 - [Academic success differs by school, with medical students scoring lowest (P = 0.011)](school-differences-academic-success-medicine-lowest.md) — related

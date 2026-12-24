@@ -86,11 +86,7 @@ general education setting 53 (42–68) 57 (42–78) 0.56*"
 
 
 ## Related Claims
-- No meaningful differences in characteristics, inclusion, or academic outcomes among midsized districts in SELPAs with versus without a large district — related
 - [Among small districts in multidistrict SELPAs, membership in a SELPA without a large district was associated with higher preK inclusion but lower K–12 inclusion](small-districts-mixed-inclusion-by-selpa-composition.md) — related
-- No meaningful differences in academic outcomes (graduation, dropout, ELA/math/alternative assessment proficiency) exist between single- and multidistrict SELPAs or between SELPA compositions — related
 - [Single-district SELPAs had meaningfully lower inclusion rates, with a higher proportion of students with disabilities in general education less than 40 percent of the school day](single-district-selpas-lower-inclusion-restrictive-settings.md) — related
-- Federal IDEA funding has provided only about 15 percent of the national average per-pupil expenditure, versus the 40 percent originally promised — related
 - [A state funding report's research review, citing earlier studies, states that inclusive preschool special education benefits students with and without disabilities and that effective early education reduces later special education identification](inclusive-preschool-benefits-reduced-identification.md) — related
-- California's special education allocation is not purely census-based: legacy J-50 cost-based rates produce per-student funding ranging from $557 to more than $900 across SELPAs — related
 - [Per-student special education costs fall with enrollment up to an ideal size, then rise as diseconomies of scale set in](special-education-economies-of-scale-ideal-enrollment.md) — related

@@ -43,5 +43,5 @@ Qualitative finding from the VR Forge user study's free-form comments, observati
 
 
 ## Related Claims
-- [Domain experts rated the VR Forge authoring tool positively, with all aspect means above the neutral value and significant differences from neutral](vr-forge-study-positive-ratings.md) — related
+- [Seventeen participants without VR expertise rated the VR Forge authoring tool above neutral on ease of use, workflow and efficiency](vr-forge-study-positive-ratings.md) — related
 - [Spatial authoring tasks via desktop UI in VR Forge were perceived as counter-intuitive, with Q7 rated lowest](vr-forge-spatial-tasks-counter-intuitive.md) — related

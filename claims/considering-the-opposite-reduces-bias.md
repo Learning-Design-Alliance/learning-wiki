@@ -66,11 +66,11 @@ This PRISMA-based systematic review screened 86 articles down to 12 studies (17 
 - [Fluent Illusions Mislead Self Assessment](fluent-illusions-mislead-self-assessment.md) — related
 - [Critical science education requires explicit attention to philosophy of science and rival theories](critical-science-education-philosophy-of-science.md) — related
 - [Critical disposition is least spontaneous when confronting one's most basic prejudices or deeply held convictions](critical-temper-weakest-on-basic-prejudices.md) — related
-- Goffman rejected laboratory experiments because they had not uncovered fields of naturalistic study and fostered bias toward negative cases — related
-- Drawing on the positional reflexivity of two researchers with distinct perspectives can function as a strength for cogenerating themes and theory in policy evaluation — related
 - [Ammons's influential 1956 review concluded that feedback improves learning and motivation without considering the contradictory evidence available to him](ammons-review-ignored-contradictory-evidence.md) — related
 - [Learners design poor experiments: confirmation bias, inconclusive designs, and ineffective variable manipulation are common](poor-experiment-design-in-discovery.md) — related
 - [Programs should facilitate cognitive disequilibrium so students question ethnocentric views and consider other cultural perspectives](programs-facilitate-cognitive-disequilibrium-ethnocentric-views.md) — related
 - [Anchoring-and-adjusting perspective taking saves effort but adjustments systematically fall short](anchoring-adjustment-insufficient.md) — related
 - [Boundary conditions: some biases fit the two meta-biases only with argument or for some subgroups](meta-bias-boundary-conditions.md) — related
 - [Full disclosure of case content to faculty introduces hindsight bias into traditional case-based learning, risking reduced student exposure to diagnostic uncertainty](cl-full-disclosure-cbl-hindsight-bias.md) — related
+- [Brief lessons on cognitive biases and ways to counter them are reported to reduce bias for at least two to three months](brief-bias-education-reduces-bias-for-months-review.md) — related
+- [The authors argue that adding education about cognitive biases to existing social cognition programmes will make them more effective](debiasing-education-added-to-social-cognition-programmes-argument.md) — related

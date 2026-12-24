@@ -50,4 +50,4 @@ Meta-analysis of OG-branded and unbranded studies (Grades K-12, mostly elementar
 ## Related Claims
 - [Phonics instruction has a small but statistically confirmed effect for children with reading disabilities, while Orton-Gillingham structured-literacy programs show positive but non-significant effects](structured-literacy-interventions-help-struggling-readers.md) — related
 - [Phonics instruction is the only treatment approach whose effectiveness on reading performance in children and adolescents with reading disabilities is statistically confirmed](phonics-instruction-only-confirmed-reading-treatment.md) — related
-- [Among reading-intervention approaches, systematic phonics instruction is the only one with statistically confirmed efficacy on reading and spelling](phonics-only-statistically-confirmed-reading-approach.md) — related
+- [Among treatments for children and adolescents with reading disabilities, systematic phonics instruction is the only one with statistically confirmed efficacy on reading and spelling](phonics-only-statistically-confirmed-reading-approach.md) — related

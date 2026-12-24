@@ -48,3 +48,4 @@ Follow-up student-level ANCOVA controlling for pretest engagement on the adapted
 - [Eight weeks of emotion regulation training was associated with a multivariate group difference in adjusted speaking anxiety, academic engagement, and oral performance among Chinese undergraduate EFL learners](ert-efl-multivariate-outcome-association.md) — a broader claim this one bears on
 - [Emotion regulation training was associated with higher oral performance after baseline adjustment in Chinese undergraduate EFL learners](ert-efl-oral-performance-improvement.md) — related
 - [Emotion regulation training was associated with lower speaking anxiety after baseline adjustment in Chinese undergraduate EFL learners](ert-efl-speaking-anxiety-reduction.md) — related
+- [Descriptive engagement differences favored the experimental group on all three perception-scale dimensions](engagement-dimension-differences-descriptive.md) — related

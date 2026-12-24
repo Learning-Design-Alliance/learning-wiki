@@ -47,4 +47,4 @@ Item-level response in the same survey: all CRUSH-arm participants ("n = 16, 100
 
 ## Related Claims
 - [A large majority of students perceived the gamified review activities as useful, motivating, and enjoyable](students-perceive-gamification-useful-motivating-enjoyable.md) — related
-- [Peer competition and focus on the activity were the most highly rated engagement aspects of gamified TP ARS games, with most flow-related prompts endorsed by at least 85% of respondents.](peer-competition-focus-top-engagement-aspects.md) — related
+- [Medical students rated friendly peer competition and focus on the activity highest among the engagement features of gamified TurningPoint games, and focus on the prize lowest](peer-competition-focus-top-engagement-aspects.md) — related

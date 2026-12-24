@@ -51,6 +51,4 @@ Chi-square tests in the 121-student cross-sectional survey found no statisticall
 - [University entrance score is significantly associated with pre-OSCE state anxiety level](entrance-score-associated-state-anxiety.md) — related
 - [Combining work and study is significantly associated with higher pre-OSCE anxiety levels](work-study-balance-associated-anxiety.md) — related
 - [Trait anxiety shows a similar sociodemographic pattern to state anxiety before the OSCE](trait-anxiety-similar-pattern-state-anxiety.md) — related
-- Gender and accommodation type showed no statistically significant relationship with summative assessment marks — related
-- No statistically significant gender differences in MEQ* or MEQ-1 total scores — related
 - [STEM courses increased the frequency and intensity of anxiety episodes for students with anxiety-related diagnoses, and testing accommodations reduced test anxiety](stem-course-anxiety-testing-accommodations.md) — related

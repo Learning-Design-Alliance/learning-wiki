@@ -50,5 +50,5 @@ The editorial reports, citing Song, a study adopting productive failure (PF) ins
 
 ## Related Claims
 - [In young elementary students with a comparing-and-contrasting activity in instruction, problem solving prior to instruction (PF) showed no advantage over direct instruction (DI) for conceptual knowledge](pf-no-advantage-young-students-conceptual-knowledge.md) — related
-- [PF students did not outperform DI students when learning social science research methods in two quasi-experimental studies with 10th graders, failing to replicate the STEM-domain PF effect](pf-effect-not-replicated-non-stem-research-methods.md) — related
+- [Productive Failure did not beat direct instruction for 10th graders learning social science research methods: direct instruction did better in one quasi-experimental study and the two did not differ in the other](pf-effect-not-replicated-non-stem-research-methods.md) — related
 - [PF students outperformed direct-instruction students on conceptual understanding and transfer without compromising procedural fluency](pf-outperformed-di-variance-conceptual-transfer.md) — a broader claim this one bears on

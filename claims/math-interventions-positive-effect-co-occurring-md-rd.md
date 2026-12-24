@@ -47,7 +47,5 @@ Multilevel correlated and hierarchical effects (CHE) meta-analysis of nine RCTs 
 ## Related Claims
 - [Effective mathematics interventions for students with co-occurring difficulties commonly included explicit instruction, overall structure, repetition, and strategy learning](effective-intervention-characteristics-co-occurring.md) — a narrower finding that bears on this claim
 - [Effect sizes across studies show substantial heterogeneity, with wide prediction intervals spanning large negative to large positive true effects](heterogeneity-math-interventions-co-occurring.md) — related
-- Formal tests find no substantial evidence of publication bias or small-study effects in the meta-analysis — related
 - [Prior meta-analyses found word-problem interventions less effective for students with co-occurring difficulties than for students with mathematics difficulties only](prior-reviews-co-occurring-less-responsive.md) — related
 - [Mathematics interventions for students with mathematics difficulty in grades 4–12 show a statistically significant pooled treatment effect of 0.85 under a random-effects model](math-interventions-grades-4-12-rve-effect-085.md) — related
-- One included study (Sun-Lin & Chiou, 2017) was determined to be an outlier, prompting a reconstructed meta-analysis without it — related

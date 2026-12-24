@@ -47,7 +47,6 @@ The paper reports, citing Liang et al. (2023), that detectors use perplexity as 
 
 
 ## Related Claims
-- GPT detectors frequently misclassify non-native English writing as AI-generated, raising fairness concerns for AI policy — possibly the same claim (merge candidate)
 - [AI-text detectors misclassify authentic TOEFL essays by non-native English speakers at a mean false-positive rate of 61.3% across seven detectors, far more often than native-speaker essays](detector-61-3-percent-false-positives-non-native-toefl.md) — possibly the same claim (merge candidate)
 - [AI-detection tools produce inequitable outcomes, disadvantaging non-native English speakers through false positives](ai-detection-tools-inequitable-false-positives.md) — a broader claim this one bears on
 - [The review reports that AI detection tools disproportionately flag multilingual writers, which the authors frame as digital structural violence](detection-tools-disproportionately-flag-multilingual-writers.md) — a broader claim this one bears on
@@ -62,3 +61,5 @@ The paper reports, citing Liang et al. (2023), that detectors use perplexity as 
 - [ICLR 2023 papers by first authors from countries whose native language is not English showed lower text perplexity than native English-speaking counterparts](non-native-first-author-papers-lower-text-perplexity.md) — possibly the same claim (merge candidate)
 - [TOEFL essays unanimously identified as AI-generated exhibited significantly lower text perplexity](unanimously-identified-toefl-essays-lower-text-perplexity.md) — a narrower finding that bears on this claim
 - [TOEFL essay GPT detector misclassification fell from pre-test to post-test after ChatGPT vocabulary enhancement, while US eighth-grade essay GPT detector misclassification rose from pre-test to post-test after vocabulary simplification, in single-group pre-post studies](vocabulary-enhancement-reduces-detector-misclassification.md) — related
+- [AI text detectors frequently misclassify human writing and disproportionately target non-native English speakers](ai-text-detectors-bias-against-non-native-english-writers.md) — a broader claim this one bears on
+- [AI-detection tools produce false positives, particularly for non-native English speakers, and detection-only governance erodes student-teacher trust](ai-detection-tools-false-positives-erode-trust.md) — a broader claim this one bears on

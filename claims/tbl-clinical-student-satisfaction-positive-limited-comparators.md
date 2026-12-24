@@ -28,7 +28,7 @@ sources:
 
 ## Subclaims
 `q2 i?` Thirty-one of 34 studies reporting satisfaction found positive attitudes toward TBL or high satisfaction. [→ Sterpu Irene 2024](#sterpu-irene-2024)
-`q2 i?` More than half of the satisfaction studies had no comparator, and three studies showed no difference or lower satisfaction with TBL. [→ Sterpu Irene 2024](#sterpu-irene-2024)
+`q2 i?` Thirteen of the 34 satisfaction studies had no comparator, and three studies showed no difference or lower satisfaction with TBL. [→ Sterpu Irene 2024](#sterpu-irene-2024)
 
 ## Evidence
 
@@ -43,7 +43,7 @@ The review's synthesis of the satisfaction outcome (34 studies, 21 with comparat
 > "Thirty-one of the studies reported that students had positive attitudes toward TBL and a high level of satisfaction with the TBL sessions or that TBL facilitated deeper learning, was better at fulfilling learning objectives, or was a valuable experience according to students’ self-reporting."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The article contradicts itself on the 34 satisfaction studies: the results say 21 had a comparator and 13 had none, the discussion says more than half had no comparator.
 
 ## Related Claims
 - [All studies measuring student engagement reported higher engagement when TBL was used in clinical disciplines](tbl-clinical-higher-student-engagement.md) — related

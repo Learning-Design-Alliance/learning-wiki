@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Effective AI help-seeking is itself a skill unevenly distributed among students, and access to an assistant is not equivalent to effective help-seeking
-description: Effective AI help-seeking is itself a skill unevenly distributed among students, and access to an assistant is not equivalent to effective help-seeking
+title: "Preliminary evidence suggests effective AI help-seeking is itself a skill whose benefits may be unevenly distributed among students, so access to an assistant is not equivalent to effective help-seeking"
+description: "Preliminary evidence suggests effective AI help-seeking is itself a skill whose benefits may be unevenly distributed among students, so access to an assistant is not equivalent to effective help-seeking"
 id: ai-help-seeking-is-a-skill
 status: review
 generated:
@@ -9,7 +9,6 @@ generated:
   at: 2026-10-11
 evidence_strength: moderate
 newest_evidence: 2026
-source_checked: 2026-11-05
 recheck_by: 2031
 sources:
   - id: qusay-h-mahmoud-2026
@@ -30,11 +29,11 @@ sources:
     rigour: 1
 ---
 
-# Effective AI help-seeking is itself a skill unevenly distributed among students, and access to an assistant is not equivalent to effective help-seeking
+# Preliminary evidence suggests effective AI help-seeking is itself a skill whose benefits may be unevenly distributed among students, so access to an assistant is not equivalent to effective help-seeking
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · associational `r1` · `q2`
-> **Currency** · newest study 2026 · checked against its sources 2026-11-05 (automated, 2 of 2 entries) · not reviewed by a person · recheck by 2031: baselines and conditions change
+> **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person · recheck by 2031: baselines and conditions change
 
 ## Subclaims
 `q2 i?` In an ACE 2024 survey of 47 computing students with eight interviews, GenAI had not displaced traditional help resources; preferences varied with task, quality, latency, and trustworthiness. [→ Qusay H. Mahmoud 2026](#qusay-h-mahmoud-2026)
@@ -48,7 +47,7 @@ Qusay H. Mahmoud. (2026). Judgment-Centred Software Engineering Education: A Pos
 
 `q2 · i?` · `review · r2`
 
-The review reports Hou et al.'s ACE 2024 study combining a survey of 47 computing students with eight interviews: "GenAI had not displaced traditional help resources", with preliminary evidence that effective AI help-seeking is itself a skill unevenly distributed.
+The review reports Hou et al.'s ACE 2024 study combining a survey of 47 computing students with eight interviews: "GenAI had not displaced traditional help resources", with preliminary evidence that effective AI help-seeking is itself a skill and that its benefits may be unevenly distributed among students.
 
 > "Hou et al. [2024a] found that GenAI had not displaced traditional help resources; preferences varied with the task and with perceived quality, latency, and trustworthiness."
 
@@ -82,7 +81,6 @@ The review reports Sheese et al.'s 12-week deployment with 52 students and more 
 ## Related Claims
 
 - [Post-training GenAI use patterns were unevenly distributed: efficient collaborators were the largest profile (47.5%), followed by over-revisers (26.2%) and mixed users (21.2%)](uneven-post-training-genai-use-patterns.md) — related
-- Students shifted AI usage toward debugging and concept explanation over the semester, with 31 of 89 reporting more debugging use — related
 - [Student-agent interaction produced far more help-seeking but a non-uniform cognitive distribution dominated by lower-order engagement (54.52%), unlike the balanced distribution of student-instructor interaction](agent-context-lower-order-dominance.md) — related
 - [More than half of participants' ChatGPT queries sought knowledge or advice, with methodological knowledge and classroom management the largest prompt categories](chatgpt-queries-sought-knowledge-advice.md)
 - [HelpCoach led to greater knowledge retention one week later than pre-task help-seeking training alone](helpcoach-greater-knowledge-retention-one-week.md) — related

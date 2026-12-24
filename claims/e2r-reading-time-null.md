@@ -49,5 +49,3 @@ LMM on log-transformed reading time in the within-subject eye-tracking experimen
 - [Easy-to-Read format produces larger average saccade amplitudes than both control and hard-to-read formats](e2r-larger-saccade-amplitudes.md) — related
 - [Easy-to-Read format produces shorter average fixation durations than both control and hard-to-read formats](e2r-shorter-fixation-durations.md) — related
 - [Hard-to-read format elevates fixation count relative to control, but E2R differences are not significant](hard-to-read-elevates-fixation-count-not-e2r.md) — related
-- [E2R effects reflect the combined format and cannot be attributed to any single visual or typographic adaptation](e2r-combined-format-attribution-limit.md) — related
-- [Reading behavior improves with trial order independent of text format](trial-order-effect-reading-measures.md) — related

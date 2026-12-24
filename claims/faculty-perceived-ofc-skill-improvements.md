@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Faculty perceived the OFC approach supported improvements in student problem solving skills, analytic skills and ability to tackle unfamiliar problems
-description: Faculty perceived the OFC approach supported improvements in student problem solving skills, analytic skills and ability to tackle unfamiliar problems
+title: "Two or three of five faculty agreed more with statements about problem-solving, analytic and unfamiliar-problem skills for the online flipped classroom than for face-to-face teaching, with no statistical evidence of a difference"
+description: "Two or three of five faculty agreed more with statements about problem-solving, analytic and unfamiliar-problem skills for the online flipped classroom than for face-to-face teaching, with no statistical evidence of a difference"
 id: faculty-perceived-ofc-skill-improvements
 status: review
 generated:
@@ -18,14 +18,14 @@ sources:
     rigour: 1
 ---
 
-# Faculty perceived the OFC approach supported improvements in student problem solving skills, analytic skills and ability to tackle unfamiliar problems
+# Two or three of five faculty agreed more with statements about problem-solving, analytic and unfamiliar-problem skills for the online flipped classroom than for face-to-face teaching, with no statistical evidence of a difference
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
 > **Currency** · newest study 2023 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` In trend analysis of agreement from face-to-face to online teaching, more faculty agreed the OFC supported student problem solving (Q2), analytic skills (Q6) and tackling unfamiliar problems (Q12). [→ Ní Gabhann-Dromgoole J 2023](#ni-gabhann-dromgoole-j-2023)
+`q2 i?` In trend analysis of agreement from face-to-face to online teaching, agreement rose for 3 of 5 faculty on student problem solving (Q2), 2 of 5 on analytic skills (Q6) and 2 of 5 on tackling unfamiliar problems (Q12); the tests found no evidence of a difference. [→ Ní Gabhann-Dromgoole J 2023](#ni-gabhann-dromgoole-j-2023)
 
 ## Evidence
 
@@ -48,4 +48,4 @@ Trend analysis of faculty agreement changes from face-to-face teaching to the on
 ## Related Claims
 - [Students rated the FC-TCLEBL class higher than the LBC class on teamwork ability, analytical skills, and problem-solving skills](fc-tclebl-student-questionnaire-skill-ratings.md) — related
 - [Higher engagement with case-based learning is significantly associated with greater satisfaction, better understanding, and enhanced perceived skills](cbl-engagement-associated-with-satisfaction-and-perceived-benefits.md) — a broader claim this one bears on
-- [OFC students found the course significantly less beneficial for helping develop their problem skills than the TD group](ofc-less-problem-skills-benefit.md) — related
+- [Medical students in an online flipped classroom were less likely than traditionally taught students to say the course helped their problem-solving skills, though not significantly after correction for multiple tests](ofc-less-problem-skills-benefit.md) — related

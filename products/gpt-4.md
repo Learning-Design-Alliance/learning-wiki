@@ -24,7 +24,7 @@ GPT-4 is OpenAI's decoder-only generative large language model, accessed primari
 
 ### Claims
 - [Review reports personalized, interactive LLM content has the potential to improve student engagement, retention, and learning outcomes](../claims/llm-personalized-tutoring-engagement-outcomes.md) [+W]
-- [ChatGPT-assisted students score higher than controls on the orthopedics examination after a 2-week intervention](../claims/chatgpt-group-higher-orthopedics-test-score.md) [+M]
+- [Medical students who reviewed with ChatGPT for a week scored higher on an orthopedics examination than students who reviewed with the internet](../claims/chatgpt-group-higher-orthopedics-test-score.md) [+M]
 - [ChatGPT-4.0 answers orthopedics-related MCQs with 70.60% accuracy across 1051 questions](../claims/chatgpt-4-orthopedics-mcq-70-6-percent-accuracy.md) [+M]
 
 ## Related Products and Programmes
@@ -32,4 +32,4 @@ GPT-4 is OpenAI's decoder-only generative large language model, accessed primari
 
 ## Key Sources
 - Kavish Sanghvi, Aparna S. Sharma, Surbhi Hooda. (2026). A comparative review of modern large language model paradigms: GPT-4, BERT, Gemini, and DeepSeek. Computer Science and Information Technologies, 7(3). https://doi.org/10.11591/csit.v7i3.p404-418
-- de Azevedo Cardoso Taiane, Eysenbach Gunther, Liao Zhifeng, Tang Fu, Gan Wenyi, Ouyang Jianfeng, Li Hua, Xue Zhaowen, Zhang Yiming, Dong Qiu, Huang Jiadong, Zheng Xiaofei, Zhang Yiyi. (2024). Integrating ChatGPT in Orthopedic Education for Medical Undergraduates: Randomized Controlled Trial. Journal of Medical Internet Research. https://doi.org/10.2196/57037
+- Gan, W., Ouyang, J., Li, H., Xue, Z., Zhang, Y., Dong, Q., Huang, J., Zheng, X., & Zhang, Y. (2024). Integrating ChatGPT in Orthopedic Education for Medical Undergraduates: Randomized Controlled Trial. Journal of Medical Internet Research. https://doi.org/10.2196/57037

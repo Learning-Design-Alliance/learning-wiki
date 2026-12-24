@@ -68,3 +68,4 @@ Discussion §6.4 case analysis of Claude Sonnet 4.5 reranking: the correct misco
 - [Adding the generative stage improves or maintains MAP@k and NDCG performance for most model configurations](generative-stage-improves-map-ndcg.md) — related
 - [Qwen 2.5 7B performs comparably to Claude Sonnet 4.5 for dialogue-based misconception diagnosis despite being much smaller](qwen-7b-comparable-to-claude-misconception-diagnosis.md) — related
 - [LoRA fine-tuning improves generated misconception style and raises cosine similarity with expert labels, letting small open-source models rival larger closed-source ones](lora-finetuning-improves-misconception-generation-style.md) — related
+- [Hybrid BM25-plus-dense retrieval outperformed either single retrieval method, and adding a cross-encoder reranker raised recall further at a latency cost](hybrid-retrieval-beats-single-methods.md) — related

@@ -50,9 +50,9 @@ Exploratory correlational analysis in 86 third graders testing whether domain-ge
 - [Teacher-rated inhibition (BRIEF) does not correlate with stroop-based cognitive inhibition measures](brief-uncorrelated-stroop-inhibition.md) — related
 - [Children with developmental dyscalculia are more susceptible to task-irrelevant information than controls across five experiments](dd-interference-suppression-impairment.md) — related
 - [Symbolic numerical magnitude processing is a powerful unique predictor of arithmetic fact retrieval](symbolic-nmp-strong-predictor-fact-retrieval.md) — related
-- Adults with DD show a reduced Number Stroop effect during physical comparison, suggesting weaker automatic activation of number magnitude — related
 - [Adults with DD show deficient time/duration processing but preserved length processing, with mixed findings across studies](dd-adults-time-duration-deficit-length-mixed.md) — related
 - [No significant independent relationship was found between inhibition and factual knowledge of arithmetic in either children or adults](no-inhibition-factual-knowledge-relationship.md) — related
 - [Adults with dyslexia without dyscalculia show no deficit in nonsymbolic numerical magnitude processing](dyslexia-without-dyscalculia-intact-magnitude-processing.md)
 - [Working memory and symbolic number processing are both linked to adult arithmetic and numeracy, replicating prior research](wm-np-predict-adult-math.md) — related
 - [Children show a larger Stroop-like congruency effect than adults in non-symbolic magnitude comparison, which cognitive-control accounts attribute to poorer inhibition](children-larger-congruency-effect-poorer-inhibition.md) — related
+- [Digits that are irrelevant to the task worsen duration discrimination in adults with dyscalculia but not in controls](task-irrelevant-digits-disrupt-duration-discrimination-dyscalculia.md) — related

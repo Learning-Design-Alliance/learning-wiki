@@ -42,12 +42,11 @@ Observational assessment of the primary outcome using the CCTQES-ST (Cronbach's 
 > "Compared with the control group, the intervention group achieved signiﬁcantly higher scores in overall classroom teaching quality,curriculum design,classroom interactioneﬀectiveness,and empatheticteachinglanguage(all P < 0.001)(Table3)."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Table 3's t values cannot be right: the printed means, SDs and n = 60 per group give about 13.9, 16.1, 14.6 and 18.9, not 18.260, 23.052, 20.415 and 27.183. Table 2's baseline t values fit n = 240 per group even for the preservice teachers, although the text says teachers (n = 60 per group) were the unit of analysis.
 
 ## Related Claims
-- [Empathetic teaching language showed the largest between-group gain among teaching-quality dimensions, rising from 68.25 to 91.34 in the intervention group](empathetic-teaching-language-largest-gain.md) — a narrower finding that bears on this claim
-- [The integrated intervention raised preservice teachers' professional identity and teaching reflection ability compared with conventional training](integrated-training-professional-identity-reflection.md) — related
-- [Children taught by preservice teachers receiving integrated training showed higher social-emotional competence, classroom emotional experience, and teacher–student relationship quality than children taught by control-group teachers after 16 weeks](integrated-teacher-training-children-positive-classroom-outcomes.md) — related
-- Qualitative interviews identified three themes: distributed curriculum leadership awareness, empathetic communication patterns, and teaching competence with professional development — related
+- [Empathetic teaching language showed the largest post-intervention between-group difference among teaching-quality dimensions (91.34 in the intervention group against 68.52 in the control group)](empathetic-teaching-language-largest-gain.md) — a narrower finding that bears on this claim
+- [The integrated intervention raised preservice teachers' self-reported professional identity and teaching reflection compared with conventional training](integrated-training-professional-identity-reflection.md) — related
+- [Children taught by preservice teachers receiving integrated training scored higher on questionnaire scales of social-emotional competence, classroom emotional experience, and teacher–student relationship quality than children taught by control-group teachers after 16 weeks](integrated-teacher-training-children-positive-classroom-outcomes.md) — related
 - [Internalizing and externalizing behavioral problems decreased more in children taught by intervention-group preservice teachers than in the control group](integrated-teacher-training-reduced-behavioral-problems.md) — related
 - [Repeated-measures ANOVA showed significant time × group interactions for all child and teacher outcomes, indicating greater improvement in the intervention group](rm-anova-significant-interaction-effects.md) — related

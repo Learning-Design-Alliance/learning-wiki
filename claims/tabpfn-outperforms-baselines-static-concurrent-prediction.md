@@ -50,3 +50,4 @@ Cross-validated static concurrent prediction (Fig. 2) comparing TabPFN, Random F
 - [DMO-GRU attains the lowest MAE and RMSE and the highest R2 score among the compared regression models for forecasting student success](dmo-gru-lowest-regression-error-highest-r2.md) — related
 - [Machine learning methods outperformed logistic regression in classification accuracy across reviewed studies](ml-outperforms-logistic-regression-aied.md) — related
 - [Regression-based XGBoost outperforms the classification formulation for automated speech scoring on the SOPI dataset](xgboost-regression-beats-classification-speech-scoring.md) — related
+- [A tuned XGBoost model predicts adolescents' mathematics anxiety from PISA 2022 questionnaire and achievement data better than linear benchmarks, explaining about 27% of variance](xgboost-predicts-math-anxiety-mena-pisa.md) — related

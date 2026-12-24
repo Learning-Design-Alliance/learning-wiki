@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Gender had no effect on recalling cultural content, while post-test understanding favored female students
-description: Gender had no effect on recalling cultural content, while post-test understanding favored female students
+title: "Male and female students did not differ significantly in recalling cultural content after a metaverse experience, while female students scored higher on understanding"
+description: "Male and female students did not differ significantly in recalling cultural content after a metaverse experience, while female students scored higher on understanding"
 id: gender-favoring-females-understanding-metaverse
 status: review
 generated:
@@ -28,7 +28,7 @@ sources:
     rigour: 1
 ---
 
-# Gender had no effect on recalling cultural content, while post-test understanding favored female students
+# Male and female students did not differ significantly in recalling cultural content after a metaverse experience, while female students scored higher on understanding
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r1` · `q2` · `i0`–`i2`
@@ -64,7 +64,6 @@ Mann–Whitney comparison of post-test understanding by gender, printing U = 139
 
 
 ## Related Claims
-- [Reading comprehension post-test scores differed by gender in favor of female third-grade students](gender-effect-favoring-females-third-grade-reading-comprehension.md) — related
 - [Learners perceived male PALs more positively and recalled more with them than with female PALs, reflecting gender stereotypes](male-pal-favored-over-female-pal.md) — related
 - [Quizzical participation showed no gender difference even though males outperformed females on course exams in both cohorts](no-gender-difference-quizzical-participation.md) — related
 - [Female students show broader post-workshop gains than males, including significant increases in AI and computer science career interest, while males show no statistically significant change in career interest](females-broader-gains-career-interest-narrow-gap.md) — related

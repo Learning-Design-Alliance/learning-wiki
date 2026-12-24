@@ -47,12 +47,10 @@ The review's narrative synthesis reports, citing Sayed (2022), that Egyptian pha
 
 ## Related Claims
 - [Psychological distress, particularly depression, consistently predicted poorer academic outcomes among university students across the reviewed literature](distress-predicts-poorer-academic-outcomes-university-students.md) — related
-- Many students reported stress, anxiety and related wellbeing challenges while studying online, with over 50% of respondents naming stress or anxiety as key challenges — related
 - [Distress tolerance and intolerance of uncertainty are consistently associated with mental health problems](distress-tolerance-uncertainty-intolerance-associations.md) — related
 - [Internet addiction is associated with adverse physical health outcomes including musculoskeletal discomfort and daytime sleepiness](ia-physical-health-consequences.md) — related
 - [Type D personality with self-defeating humor style and problematic mobile phone multitasking during study are risk factors for internet addiction](ia-personality-multitasking-risk-factors.md) — related
 - [Internet use is a significant predictor of increased academic burnout among medical students](ia-predicts-academic-burnout.md) — related
-- Reported prevalence of internet addiction among health sciences students varies widely across studies, from 6% to 84% — related
 - [Internet addiction and frequent smartphone use are associated with higher surface learning and lower deep learning among medical students](ia-surface-learning-deep-learning-association.md) — related
 - [Stress, anxiety, and depressive symptoms show predominantly negative associations with academic performance in medical students](stress-anxiety-depression-negative-association-medical-students.md) — related
 - [Low physical activity and psychological distress are highly prevalent among Saudi physical therapy students](high-prevalence-low-activity-distress-saudi-pt-students.md) — related
@@ -61,5 +59,5 @@ The review's narrative synthesis reports, citing Sayed (2022), that Egyptian pha
 - [Connectivity and access problems during online study were accompanied by self-reported depression, stress, and anxiety among students in developing countries](online-access-problems-student-psychological-distress.md) — related
 - [Newspapers most frequently report health deterioration, led by dependence/addiction, from teenage smartphone use](newspapers-health-drawbacks-smartphone-teens.md) — related
 - [Burnout generates adverse psychological, health, behavioral and organizational consequences](burnout-adverse-consequences-review.md) — related
-- Cell phone addiction risk, anxiety, suicidal ideation, physical activity and peer substance use were associated with life skills in univariate analysis — related
 - [Burnout and depression show a significant positive association (r = 0.520) that is not strong enough to indicate they are the same construct](burnout-depression-association-r0520.md) — related
+- [Self-reported internet addiction scores fell in a class of at-risk Chinese university EFL learners that swapped homework for English gameplay tasks, and stayed level in a class doing conventional homework](game-based-intervention-reduces-internet-addiction-efl.md) — a narrower finding that bears on this claim

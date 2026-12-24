@@ -45,7 +45,4 @@ Scheffe post hoc comparisons from the factorial ANOVA on course exam scores in t
 
 
 ## Related Claims
-- The no-aids condition outperformed the instructor-prepared aids condition, but only marginally — related
-- Testing condition significantly affects exam scores in introductory statistics, with student-prepared aids outperforming instructor-prepared aids and the open textbook — a broader claim this one bears on
 - [Student-prepared aids did not yield significantly better exam performance than standard no-aids testing conditions](student-prepared-aids-not-significantly-better-than-no-aids.md) — related
-- Students most preferred the student-prepared aids testing condition — related

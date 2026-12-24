@@ -54,3 +54,4 @@ Theoretical argument in the Discussion, citing Darling-Hammond (2006) that subje
 - [Mastery experiences may not be the optimal method for initially increasing preservice agriculture teachers' self-efficacy](mastery-experiences-not-optimal-initially-preservice-efficacy.md) — related
 - [The MTIS treatment did not significantly change preservice agricultural teachers' personal mathematics efficacy in a teaching methods course](mtis-no-effect-personal-mathematics-efficacy.md) — related
 - [Case-study teaching can include quantitative reasoning and is not limited to qualitative learning in quantitative science courses](case-study-supports-quantitative-reasoning.md) — related
+- [An opinion article argues that an engineering degree without pedagogical preparation does not equip instructors to teach foundational sciences well](engineering-degree-alone-does-not-qualify-to-teach-basic-sciences-argument.md) — related

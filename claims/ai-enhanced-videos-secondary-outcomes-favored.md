@@ -42,10 +42,10 @@ Secondary self-report outcomes in the same quasi-experiment, measured immediatel
 > "Participants reported greater visual comfort (mean 4.48 vs. 3.91; t = 8.16, p < 0.001; d = 1.07) and professionalism (mean 4.51 vs. 3.89; t = 8.62, p < 0.001; d = 1.13)"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The clarity comparison prints t = 11.37, but its means, SDs and group sizes give about 9.5; the CI and d fit the lower value.
 
 ## Related Claims
-- [Locally deployed AI-enhanced lecture videos produced significantly higher perceived educational clarity than standard faculty-recorded videos in pediatric surgery teaching (d = 1.24)](ai-enhanced-videos-higher-educational-clarity.md) — related
+- [Trainees shown AI-enhanced lecture videos rated educational clarity higher than trainees shown standard faculty-recorded videos in pediatric surgery teaching (d = 1.24)](ai-enhanced-videos-higher-educational-clarity.md) — related
 - [Computing students rate short AI-generated Markdown videos favorably across quality, comprehension, and accuracy dimensions](students-rate-ai-markdown-videos-favorably.md) — related
 - [Learn Your Way students reported more positive learning experiences than textbook students, especially on perceived usefulness, test-taking comfort, and perceived effectiveness](learn-your-way-positive-learning-experience.md) — related
 - [All surveyed students perceive the near-peer tutorial as superior to lectures, textbooks, or videos for learning musculoskeletal examination](near-peer-tutorial-superior-to-traditional-resources.md) — related

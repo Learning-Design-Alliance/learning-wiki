@@ -49,6 +49,7 @@ From the trial's three stated lessons, the authors recommend that future trials 
 - [Future CB-PA research and practice should use standardized, ecologically valid outcome measures, objective activity parameters, and longitudinal designs](standardized-ecologically-valid-cbpa-measures-strategy.md)
 - [Pilot multi-component interventions before trial and choose outcome tests that capture the targeted skill](pilot-multicomponent-interventions-and-align-outcome-test.md)
 - [Provide a programme manual plus mentoring and support before scaling up a teacher-developed physical activity intervention](manual-and-mentoring-before-full-trial.md)
+- [Design future school-based movement studies as cluster-randomized trials with blinded, standardized outcome assessment and documented fidelity](cluster-randomized-fidelity-design-strategy.md)
 
 ## Examples
 -

@@ -17,7 +17,7 @@ sources:
 # Set part of the final exam from the student-question repository so exam results become the prize for good game preparation
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 4 claims (4 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 4 claims rest on one study
+> **Evidence** · 3 claims (3 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 3 claims rest on one study
 
 ## Description
 Tell students up front that good questions they author may be used to set part of the final exam, have the instructor review and amend them, build a large repository with answer keys, use it for a class game, and select a balanced subset for the exam MCQ test. "a subset of repository questions was selected by the instructor to set the MCQ test for the ﬁnal exam."
@@ -40,10 +40,9 @@ Tell students up front that good questions they author may be used to set part o
 
 ## Claims
 
-- [Students who authored MCQs scored significantly higher on the exam's student-question-based MCQ test than a traditionally taught control group](../claims/mcq-authoring-higher-exam-mcq-score.md) [+W]
+- [Students who authored MCQs scored higher on an exam MCQ test drawn from their own question bank than the previous year's traditionally taught class scored on an instructor-written test](../claims/mcq-authoring-higher-exam-mcq-score.md) [+W]
 - [Authoring MCQs was not detrimental to problem-solving performance: problem-solving and global scores were higher but not significantly different](../claims/mcq-authoring-problem-solving-not-significant.md) [+W]
 - [Instructor review of student-authored MCQs retained most of them in a repository whose questions spanned diverse taxonomic levels of knowledge](../claims/student-mcq-repository-quality.md) [+W]
-- [Students surveyed reported highly positive attitudes toward the MCQ-authoring method and perceived benefits for understanding and problem-solving](../claims/survey-positive-attitudes-mcq-authoring.md) [+W]
 
 ## Related Patterns
 - [Scaffolded Student Question Authoring](../patterns/scaffolded-student-question-authoring.md): carries out Author questions

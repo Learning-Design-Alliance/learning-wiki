@@ -42,7 +42,7 @@ Item-level Wilcoxon comparisons in the results of the single-group pretest–pos
 > "While no statistically significant change was found in the steps of wearing disposable gloves (p = 1.000) and withdrawing the needle at the same angle as insertion (p = 0.102), these outcomes represent ethically and clinically significant findings rather than instructional limitations."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Table 2 item 8 cannot be right: 0.40 ± .30 to 0.48 ± .85 is printed with Z = -4.379, P < 0.001. Satisfaction is also given as both 84.3% and 97.8%.
 
 ## Related Claims
 - [CHWs maintained blood-safety practices over 12 months, with no needle-stick injuries observed or reported and only isolated lancet and glove errors](chws-maintain-blood-safety-12-months.md) — related

@@ -45,6 +45,5 @@ Cross-sectional comparison of 7th-semester students from RUB's traditional and m
 
 
 ## Related Claims
-- Most-advanced-semester students differ across schools: W/HU scores highest, RUB intermediate, UoC lowest — related
 - [Curricula with the greatest amount of PBL and practical clinical experience show the highest self-assessed clinical reasoning scores](pbl-and-clinical-experience-amounts-track-dti-scores.md) — related
 - [The DTI measures self-assessment of clinical reasoning, not actual diagnostic ability, limiting cross-faculty calibration](dti-measures-self-assessment-not-actual-ability.md) — related

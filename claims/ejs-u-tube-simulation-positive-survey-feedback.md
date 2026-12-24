@@ -46,13 +46,10 @@ Survey of students and teachers in a Vibrations and Waves course for third-year 
 
 
 ## Related Claims
-- GPT4-coded sentiment of students' open-ended general feedback about the intervention was overwhelmingly positive — related
 - [Students' feedback on embedding wxMaxima and other CAS in Calculus courses was predominantly negative](student-feedback-negative-toward-cas-embedding.md) — related
-- 90% of open-ended survey responses about the ChatGPT activity were neutral in sentiment, with 2% positive and 8% negative — related
 - [Among RFETM-group students, 95.85% gave positive open-ended feedback, 3.63% neutral or uncertain, and 0.52% negative](rfetm-open-ended-comments-mostly-positive.md) — related
 - [Teachers who engaged with EducaSim generally viewed it as a positive experience](educasim-positive-teacher-sentiment-254-sessions.md) — related
 - [Student feedback on the EYE-ECG2 video was largely positive or neutral, with 74% of intervention students responding](student-feedback-mostly-positive-neutral.md) — related
 - [Thematic analysis of open-ended feedback finds roughly twice as many positive as negative comments on the VR station, dominated by realism and fairness](vrs-thematic-realism-fairness.md) — related
-- No statistically significant differences in coded statement frequencies between first-year Metacognition students and sophomore Vibrations & Waves students — related
 - [Students trained with formative assessment reported positive course experiences, with 81.4% of open-ended responses expressing positive sentiment](positive-student-satisfaction-formative-assessment-course.md) — related
 - [Most AI-student conversation comments were lexically positive, suggesting generally positive engagement with the simulator](sentiment-majority-positive-ai-conversations.md) — related

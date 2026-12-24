@@ -64,6 +64,5 @@ The review attributes to prior work the claim that "Such chronic distress impair
 
 
 ## Related Claims
-- Moderate-to-severe stress and depression are highly prevalent among the sampled medical students — related
 - [In the post-COVID-19 context, prevalence of depression, anxiety, and stress among university students is high, with severe anxiety the most prevalent severe level (42.6%)](post-covid-high-prevalence-negative-affectivity-university-students.md) — related
 - [Psychological distress, particularly depression, consistently predicted poorer academic outcomes among university students across the reviewed literature](distress-predicts-poorer-academic-outcomes-university-students.md) — a broader claim this one bears on

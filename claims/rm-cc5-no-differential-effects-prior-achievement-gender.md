@@ -60,14 +60,9 @@ Confirmatory RQ2 subgroup analyses of the MCIS RCT: students divided into four G
 - [The exam playbook intervention showed no statistically significant treatment-effect differences by gender, race, class standing, or prior performance](exam-playbook-no-subgroup-treatment-differences.md) — related
 - [The simulation advantage and interest differences hold across subgroups of age, gender, school form, and grade](no-subgroup-differences-method-comparison.md) — related
 - [No significant gender differences in CTAT performance within either educational pathway](no-gender-differences-ctat-performance.md) — related
-- Experimental groups differed significantly on prior VR experience and gender composition, which were used as covariates — related
 - [The blended learning treatment effect on reading scores did not differ as a function of grade](core5-treatment-effect-uniform-across-grades.md) — related
-- Treatment and gender do not interact significantly in their effect on mathematics achievement — related
 - [Small group size functions as a manipulable proxy for treatment intensity in early mathematics interventions, though its intensity advantage did not improve outcomes in this trial](group-size-as-treatment-intensity-proxy.md) — related
-- Achievement gains from pictorial-story instruction showed no significant differences due to gender or the group-by-gender interaction — related
-- Female students score significantly higher than male counterparts in the experiment group, but show no differential experiment-class gains in regression — related
 - [Age and gender showed no significant effects on performance in the sample, though the authors call for exploration of their combined effect with a larger sample](age-gender-no-significant-effects-infant-sample.md) — related
-- No significant interaction between gender and ability level on achievement under reflective inquiry — related
 - [Blended learning treatment showed no significant reading achievement advantage over face-to-face instruction for sixth-grade ELA students](blended-learning-no-reading-achievement-advantage-middle-school.md) — related
 - [No significant difference in recall between video podcast and live lecture holds across topics, genders and prior academic performance subgroups](recall-equivalence-robust-across-subgroups.md) — related
 - [The peer assessment effect was homogeneous: no subgroup differences by gender, race, prior coursework, class year or aptitude](peer-assessment-effect-homogeneous-across-subgroups.md) — related
@@ -75,4 +70,3 @@ Confirmatory RQ2 subgroup analyses of the MCIS RCT: students divided into four G
 - [The negative Cognitive Tutor effect did not vary significantly by school discipline environment, school mathematics proficiency, students' prior achievement, or teachers' accumulating experience with the curriculum](cognitive-tutor-effect-no-significant-moderators.md) — related
 - [PARLO's achievement benefit did not statistically differ by course enrollment, pretest score, baseline expectancy, race, or gender.](parlo-no-achievement-covariate-interactions.md) — related
 - [There seems to be no need to differentiate between female and male students in TSR research and interventions](tsr-outcome-links-similar-female-male-students.md) — related
-- [The two GenAI conditions did not differ significantly in interaction volume, with all usage-metric effect sizes small](genai-usage-metrics-no-significant-difference.md) — related

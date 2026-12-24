@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "SEM paths: interaction positively predicts physical presence and agency, which drive intrinsic motivation and engagement, and engagement predicts learning outcomes"
-description: "SEM paths: interaction positively predicts physical presence and agency, which drive intrinsic motivation and engagement, and engagement predicts learning outcomes"
+title: "In a path model of VR anatomy learning, rated interactivity predicts physical presence and agency, presence predicts intrinsic motivation and engagement, and engagement weakly predicts knowledge scores"
+description: "In a path model of VR anatomy learning, rated interactivity predicts physical presence and agency, presence predicts intrinsic motivation and engagement, and engagement weakly predicts knowledge scores"
 id: sem-paths-presence-motivation-engagement
 status: review
 generated:
@@ -28,15 +28,15 @@ sources:
     rigour: 2
 ---
 
-# SEM paths: interaction positively predicts physical presence and agency, which drive intrinsic motivation and engagement, and engagement predicts learning outcomes
+# In a path model of VR anatomy learning, rated interactivity predicts physical presence and agency, presence predicts intrinsic motivation and engagement, and engagement weakly predicts knowledge scores
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r2` · `q3`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i?` Interaction significantly and positively influences physical presence (β = 0.623, p < 0.001) and agency (β = 0.640, p < 0.001). [→ Xiao Yao 2026](#xiao-yao-2026)
-`q3 i?` Physical presence positively affects intrinsic motivation (β = 0.562, p < 0.001) and learning engagement (β = 0.293, p < 0.001); intrinsic motivation affects engagement (β = 0.613, p < 0.001); agency affects embodied learning (β = 0.893, p = 0.005); learning engagement affects learning outcomes (β = 0.080, p = 0.030). [→ Xiao Yao 2026 (2)](#xiao-yao-2026-2)
+`q3 i?` Self-rated interactivity positively predicted physical presence (β = 0.623, p < 0.001) and agency (β = 0.640, p < 0.001). [→ Xiao Yao 2026](#xiao-yao-2026)
+`q3 i?` Physical presence predicted intrinsic motivation (β = 0.562, p < 0.001) and learning engagement (β = 0.293, p < 0.001); intrinsic motivation predicted engagement (β = 0.613, p < 0.001); agency predicted embodied learning (β = 0.893, p = 0.005); learning engagement weakly predicted learning outcomes (β = 0.080, p = 0.030). All but learning outcomes were self-rated. [→ Xiao Yao 2026 (2)](#xiao-yao-2026-2)
 
 ## Evidence
 
@@ -61,13 +61,13 @@ SEM path analysis found "Intrinsic motivation significantly and positively influ
 > "Prediction 5: Intrinsic motivation significantly and positively influences learning engagement (β = 0.613, p < 0.001). Hypothesis 5 is supported."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Printed statistics that cannot be right: embodied learning F(4, 168) = 4.978 is reported with p = 0.448 (that F gives p below 0.001), and β = 0.090 with p = 0.003 is called not significant. The claim resting on them is marked for removal.
 
 ## Related Claims
-- [Embodied learning does not significantly differ by interaction modality, and its paths in the SEM were not supported](embodied-learning-null-vr-medical-theory.md) — related
 - [Flow positively affects intrinsic motivation, situational interest, and self-efficacy in VR nursing training](flow-boosts-motivation-interest-self-efficacy.md) — related
 - [Presence positively affects the flow state in VR learning, explaining 65.1% of flow variance](presence-drives-flow-vr-learning.md) — related
 - [Social presence positively influences active learning in social web-based collaborative learning](social-presence-positive-influence-active-learning-swbcl.md) — related
 - [SEM shows perceived presence and realism are positively and significantly related to motivation (perceived value and enjoyment), supporting CAMIL](sem-presence-realism-motivation.md) — related
 - [Teacher-student interaction positively influences active learning directly and via emotional engagement](teacher-student-interaction-active-learning.md) — related
 - [Interaction modality significantly affects intrinsic motivation, with scores increasing with interaction complexity](vr-interaction-intrinsic-motivation-anova.md) — a narrower finding that bears on this claim
+- [In the structural model, VR-supported training significantly and positively predicted motivation (β = 0.38) and engagement (β = 0.45), which in turn predicted learning outcomes (β = 0.29 and β = 0.31).](structural-model-direct-effects-vr-motivation-engagement.md) — related

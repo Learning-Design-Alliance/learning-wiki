@@ -45,5 +45,5 @@ Nested qualitative study of 48 semi-structured interviews with 24 URM PhD studen
 
 
 ## Related Claims
-- At baseline, 42% of URM PhD students felt their relationship with research mentors was limited, mainly because mentors were too busy for career-related discussions — related
 - [Coaching support was not always perceived as needed or accessible: some students relied on supportive mentors, and others could not engage due to time constraints and infrequent group meetings](coaching-support-not-always-accessible.md) — related
+- [Six months after a perspective-getting intervention, doctoral students dissatisfied with their mentoring reported higher research self-efficacy than controls and satisfied students reported lower, in an exploratory analysis](satisfaction-moderates-perspective-getting-six-months.md) — related

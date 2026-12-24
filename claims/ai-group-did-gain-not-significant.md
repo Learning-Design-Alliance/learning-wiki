@@ -10,10 +10,10 @@ generated:
 evidence_strength: weak
 newest_evidence: 2026
 sources:
-  - id: steenstra-ivan-2026
+  - id: wang-et-al-2026
     resource: "https://doi.org/10.2196/91886"
-    title: "Steenstra Ivan, Rubinstein Beny, Dehnert Marco, Thompson Charee, Wang Xining, Duggal Sandhya, Hughes Alun, Murad Sayed, O'Malley Andrew. (2026). Evaluating an AI-Powered Patient Simulator for Communication Skills Training: One-Year Randomized Controlled Trial. Journal of Medical Internet Research. https://doi.org/10.2196/91886"
-    author: "Steenstra Ivan, Rubinstein Beny, Dehnert Marco, Thompson Charee, Wang Xining, Duggal Sandhya, Hughes Alun, Murad Sayed, O'Malley Andrew"
+    title: "Wang, X., Duggal, S., Hughes, A., Murad, S., & O’Malley, A. (2026). Evaluating an AI-Powered Patient Simulator for Communication Skills Training: One-Year Randomized Controlled Trial. Journal of Medical Internet Research. https://doi.org/10.2196/91886"
+    author: "Wang, X., Duggal, S., Hughes, A., Murad, S., & O’Malley, A."
     q: 2
     i: "?"
     kind: causal
@@ -27,13 +27,13 @@ sources:
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` In a difference-in-differences analysis (AI n=22, control n=28), the group×time interaction was positive but not statistically significant (β=4.42, 95% CI −13.61 to 22.44; P=.63). [→ Steenstra Ivan 2026](#steenstra-ivan-2026)
+`q2 i?` In a difference-in-differences analysis (AI n=22, control n=28), the group×time interaction was positive but not statistically significant (β=4.42, 95% CI −13.61 to 22.44; P=.63). [→ Wang et al. 2026](#wang-et-al-2026)
 
 ## Evidence
 
-### Steenstra Ivan 2026
+### Wang et al. 2026
 
-Steenstra Ivan, Rubinstein Beny, Dehnert Marco, Thompson Charee, Wang Xining, Duggal Sandhya, Hughes Alun, Murad Sayed, O'Malley Andrew. (2026). Evaluating an AI-Powered Patient Simulator for Communication Skills Training: One-Year Randomized Controlled Trial. Journal of Medical Internet Research. https://doi.org/10.2196/91886
+Wang, X., Duggal, S., Hughes, A., Murad, S., & O’Malley, A. (2026). Evaluating an AI-Powered Patient Simulator for Communication Skills Training: One-Year Randomized Controlled Trial. Journal of Medical Internet Research. https://doi.org/10.2196/91886
 
 `q2 · i?` · `causal · r2`
 
@@ -49,4 +49,5 @@ Difference-in-differences analysis on the full randomized sample of 50 participa
 - [Greater communication skills improvement was associated with decreased confidence in AI use within the AI group (exploratory)](confidence-decline-associated-skill-gain.md) — related
 - [Digital teaching of clinical skills improves medical trainees' assessment outcomes compared with other formats, with a pooled mean difference of 1.93](digital-clinical-skills-teaching-assessment-outcome-md-1-93.md) — related
 - [Subjective learning gains were descriptively higher in the intervention group for 13 of 14 comparative self-assessment items, with four nominally significant item-level differences that did not survive Holm correction](subjective-learning-gains-higher-ig-13-of-14-items-null-after-holm.md) — related
-- [Simulation-integrated PBL produced greater improvement in appropriate oxygen use than PBL alone, while venous access gains were comparable](simulation-integrated-pbl-oxygen-use-improvement.md) — related
+- [After training, 44% of interns taught with simulation-integrated PBL answered the oxygen-use test item correctly against 22% taught with PBL alone, a difference that was not tested, while venous access items were similar](simulation-integrated-pbl-oxygen-use-improvement.md) — related
+- [Students with AI-facilitated discussions reported significantly higher confidence in understanding the course material](gpt-facilitator-higher-learning-confidence.md) — related

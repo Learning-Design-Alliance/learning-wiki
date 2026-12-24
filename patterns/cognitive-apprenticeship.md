@@ -142,16 +142,16 @@ This pattern is general across domains; a clinical round, a writing workshop or 
 
 ## Claims
 
-- [Scaffolded task progression shifts novice reasoning from local completion toward diagnosis and systematic debugging as task demands increase](../claims/scaffolded-task-progression-diagnostic-shift.md) [~W]
+- [As high-school novices moved through a scaffolded task progression, their observed reasoning shifted from local completion toward diagnosis and systematic debugging](../claims/scaffolded-task-progression-diagnostic-shift.md) [~W]
 - [Integrating cognitive apprenticeship methods in a Web-based course required a significant and largely unbounded instructor time investment](../claims/web-based-ca-instructor-time-burden.md) [~W]
-- [Scaffolding effects varied by education population, with traditional learners significantly outperforming underperforming learners](../claims/education-population-moderates-scaffolding-effect.md) [~W]
+- [Scaffolding effects varied by education population, with a significantly larger effect for traditional than for underperforming learners](../claims/education-population-moderates-scaffolding-effect.md) [~W]
 - [No effect of fading on productive learning events including self-explanations was found in Experiment 2's think-aloud analysis](../claims/fading-no-effect-productive-learning-events.md) [-W]
 - [Teacher and researcher coaches both used a cognitive apprenticeship approach but differed in scaffolding style](../claims/bioworld-coaching-styles-cognitive-apprenticeship.md) [~W]
 - [Expert scaffolding is associated with ILS adoption, but the fading stage shows a comparatively low rate (8.27%) and was a non-significant predictor](../claims/expert-scaffolding-associated-with-adoption-except-fading.md) [~W]
 - [Model-observer gender combination affects mental effort invested during example study: male students invest less effort with a male model, female students more effort with a male model](../claims/gender-interaction-mental-effort-example-study.md) [~W]
 - [No significant differences in learning measures across teacher-coached, researcher-coached, and BioWorld-alone conditions](../claims/bioworld-coaching-condition-null-manova.md) [-W]
 - [Students start with video modeling examples but shift toward worked examples and practice problems as the learning phase progresses](../claims/video-examples-first-shift-to-worked-examples.md) [~W]
-- [Scaffold effects peak at 2–4 weeks of treatment and decrease dramatically for treatments lasting 9–24 weeks](../claims/treatment-duration-moderates-scaffold-effects.md) [~W]
+- [Effects of SRL scaffolds did not differ significantly by treatment duration, though 2–4 week studies had the largest mean effect](../claims/treatment-duration-moderates-scaffold-effects.md) [~W]
 - [Experts introduce procedure and planning explanations over time, typically after an initial step or action is completed](../claims/planning-explanations-later-in-turn.md) [+W]
 - [Experts scaffold by reassuring novices to continue acting or thinking, removing uncertainty about whether they chose the right action](../claims/reassurance-cues-sustain-novice-continuation.md) [~W]
 - [Active verbal cues from experts most often prompt nonverbal action from novices, often preceding explanatory information](../claims/verbal-cues-prompt-nonverbal-action.md) [~W]

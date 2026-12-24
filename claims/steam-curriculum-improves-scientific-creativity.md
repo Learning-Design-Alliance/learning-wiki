@@ -48,8 +48,8 @@ Paired t-test analysis of pre-test and post-test Scientific Creativity Test scor
 ## Related Claims
 - [The sequence of course stages did not significantly affect final scientific creativity performance](course-sequence-no-final-difference.md) — related
 - [The sequence of the two curriculum stages (Lock Science first vs STEAM-based first) shows no significant difference in final scientific creativity](course-sequence-no-significant-difference-scientific-creativity.md) — related
-- [Gear wheel science courses alone did not improve scientific creativity, but students who took STEAM courses first improved in both stages](gear-wheel-stage-no-gain-steam-first-persists.md) — related
-- [STEAM-based courses significantly improved scientific creativity whether taken as the first or the second stage](steam-stage-improves-creativity-either-sequence.md) — possibly the same claim (merge candidate)
-- [A two-stage project-based STEAM-based curriculum significantly improves elementary students' overall scientific creativity scores from pretest to posttest](steam-curriculum-improves-scientific-creativity-elementary.md) — related
-- [STEAM-based curriculum effects on scientific creativity are similar across genders, though control-group females showed no significant pretest-posttest gain](steam-gender-similar-scientific-creativity-gains.md) — related
-- [STEAM-based curriculum significantly improves the fluency and flexibility components of scientific creativity but not the originality component](steam-improves-fluency-flexibility-not-originality.md) — related
+- [Scientific creativity scores did not rise after gear wheel science lessons taken first, but students who took STEAM lessons first scored higher after each of the two stages](gear-wheel-stage-no-gain-steam-first-persists.md) — related
+- [Scientific creativity scores were significantly higher after STEAM-based courses than before, whether the courses came first or second](steam-stage-improves-creativity-either-sequence.md) — possibly the same claim (merge candidate)
+- [Elementary students’ scientific creativity scores rose significantly from before to after a two-stage project-based STEAM curriculum](steam-curriculum-improves-scientific-creativity-elementary.md) — related
+- [Scientific creativity scores rose significantly for both boys and girls overall after a STEAM curriculum, though girls in the control group showed no significant gain](steam-gender-similar-scientific-creativity-gains.md) — related
+- [After a STEAM curriculum, elementary students’ fluency and flexibility scores in scientific creativity rose significantly, but originality did not change significantly](steam-improves-fluency-flexibility-not-originality.md) — related

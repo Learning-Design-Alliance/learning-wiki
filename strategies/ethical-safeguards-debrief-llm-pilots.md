@@ -49,6 +49,7 @@ The article recommends that any experimental pilot of LLM agents with learners e
 - [Safeguard LLM feedback for students by stripping identity information, limiting interaction rounds, and forcing validated JSON output](llm-feedback-safety-safeguards-strategy.md)
 - [Safeguards for equitable and unbiased educational GAI deployment: access subsidies, bias testing, and diverse training datasets](gai-education-equity-bias-safeguards.md)
 - [Design AI tutoring copilots with human oversight, hallucination mitigation, and privacy safeguards](cotutor-human-oversight-hallucination-mitigation-strategy.md)
+- [Use structured prompt engineering, teacher-guided contextualization, and source-verification pathways when deploying AI historical personas](structured-prompt-verification-ai-history-strategy.md)
 
 ## Examples
 -

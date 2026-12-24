@@ -45,4 +45,3 @@ The second behavior identified in the MAP Growth adaptive testing data is within
 
 
 ## Related Claims
-- Teachers adapt TEFA to their own terms and contexts, with learning trajectories that are personal and idiosyncratic — related

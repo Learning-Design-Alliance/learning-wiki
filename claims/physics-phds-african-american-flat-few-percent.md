@@ -49,7 +49,6 @@ Narrative review citing AIP Statistical Research Center studies as printed in th
 - [Race and Ethnicity](../learner-variables/race-and-ethnicity.md) — predictor: outcomes differ by group: a gap reflecting circumstances and treatment, not a cause
 
 ## Related Claims
-- The APS Bridge Program aims, within a decade, to raise the URM share of physics PhDs to match the bachelor's degree share, a gap of roughly 30 more doctoral degrees — related
 - [Physics degrees are unequally awarded relative to population composition, and out-of-school informal STEM experiences were the most frequent influence on Black physics degree recipients](ipe-recruitment-retention-representation-gap.md) — related
 - [URM students earn a small share of physics degrees, with physics near the lowest fraction of the physical sciences for bachelor's degrees earned by Black/African-American and Hispanic Americans](urm-degree-representation-physics-lowest-physical-sciences.md) — related
 - [The percentage of physics bachelor's degrees earned by African Americans has been steadily falling over the last 10-15 years, while Hispanic American growth appears proportional to population growth](urm-physics-bachelors-degree-trends.md) — related

@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Spacing benefits are attributed to encoding variability accounts, but the data rule out developmental explanations of the lag effect
-description: Spacing benefits are attributed to encoding variability accounts, but the data rule out developmental explanations of the lag effect
+title: "The lag effect did not vary with age or memory span, which the authors argue rules out explanations based on processes that develop with age"
+description: "The lag effect did not vary with age or memory span, which the authors argue rules out explanations based on processes that develop with age"
 id: lag-effect-rules-out-developmental-accounts
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 2
 ---
 
-# Spacing benefits are attributed to encoding variability accounts, but the data rule out developmental explanations of the lag effect
+# The lag effect did not vary with age or memory span, which the authors argue rules out explanations based on processes that develop with age
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q1`
@@ -45,5 +45,3 @@ Authors' interpretive argument in the General Discussion, drawing on Experiment 
 
 
 ## Related Claims
-- Preschoolers' recall of repeated items exceeds the maximum predicted by encoding variability theories assuming independent encodings — related
-- A rehearsal-based deficient-processing account cannot explain the developmental emergence of the spacing effect — related

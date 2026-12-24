@@ -43,7 +43,7 @@ Independent-samples t-tests comparing post-session FSS and MSLQ-SE scores betwee
 
 
 ## Related Claims
-- [Both interaction modalities improved tie-dye knowledge, but natural interaction yielded significantly higher delayed post-test scores after pre-test adjustment](natural-interaction-higher-delayed-knowledge-gains.md) — related
-- [Eye-tracking fixation patterns differed by modality during process simulation: natural-interaction users fixated the tie-dye fabric and virtual hand less long than controller users](fixation-patterns-differ-by-interaction-modality.md) — related
+- [Learners using natural interaction scored significantly higher on a one-week delayed tie-dye knowledge test than controller users after pre-test adjustment; both groups scored above their own pre-test](natural-interaction-higher-delayed-knowledge-gains.md) — related
+- [Eye-tracking fixation patterns differed by modality during process simulation: natural-interaction users had shorter average fixations on the tie-dye fabric and virtual hand than controller users](fixation-patterns-differ-by-interaction-modality.md) — related
 - [Controller interaction imposes lower cognitive load in pattern design, while natural interaction imposes lower cognitive load in craft process simulation](cognitive-load-flips-across-design-and-simulation-phases.md) — related
 - [Prior knowledge, flow experience, self-efficacy, and blink rate positively predicted delayed post-test knowledge in hierarchical regression](predictors-of-ivr-tiedye-knowledge-acquisition.md) — related

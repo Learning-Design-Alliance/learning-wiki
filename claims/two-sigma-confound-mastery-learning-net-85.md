@@ -45,6 +45,6 @@ Theoretical reanalysis in the Introduction: the authors subtract the mastery-lea
 
 
 ## Related Claims
-- [Mastery learning effects are smaller in science than in mathematics, social studies, and language arts, contrary to theory, partly due to grade-level confounding](mastery-science-smaller-effects.md) — related
+- [In one synthesis, mastery learning effects were smaller in science than in mathematics, social studies and language arts, contrary to theory, which the authors think may be due mainly to the higher grade levels of the science studies](mastery-science-smaller-effects.md) — related
 - [AutoTutor yields average learning gains of 0.3 to 0.8 sigma compared to reading text for an equivalent amount of time](autotutor-learning-gains-0-3-to-0-8-sigma-vs-reading.md) — related
 - [AutoTutor produces learning gains averaging about 0.8 standard deviations over static-textbook controls, and bystanders cannot distinguish its tutoring turns from a human tutor's](autotutor-learning-gains-0-8-sigma.md) — related

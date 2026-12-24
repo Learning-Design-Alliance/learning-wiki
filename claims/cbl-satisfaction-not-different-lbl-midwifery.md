@@ -43,7 +43,7 @@ Chi-square comparison of a 7-item 5-point Likert satisfaction questionnaire (CVI
 > "There was no significant difference in the scores given to satisfaction questions between groups (p > 0.05)."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Table 2 cannot be right: the total-score coefficient B = 1.00 lies outside its own CI (1.38-5.81), the easy-question row pairs bootstrap p = 0.003 with group-effect p = 0.747 and partial eta squared 0.335, and observed power is about 0.05 for effects reported at p = 0.001-0.026.
 
 ## Related Claims
 - [Students report higher class satisfaction with CBL than with LBL (RR = 1.63)](cbl-higher-class-satisfaction-than-lbl.md) — reports the opposite

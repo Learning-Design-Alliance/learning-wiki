@@ -65,4 +65,4 @@ Cohen's d effect sizes reported in a new column of the Z-test table; the article
 
 ## Related Claims
 - [Semester-long gamification significantly improved pass, failure, and first-time pass rates in two business courses, consistently favoring the gamified cohorts](gamification-improves-pass-failure-first-time-pass-rates.md) — related
-- [Probability of failing is higher under traditional methodology](traditional-methodology-higher-failure-probability.md) — related
+- [Failing is more common under traditional teaching than under the flipped classroom](traditional-methodology-higher-failure-probability.md) — related

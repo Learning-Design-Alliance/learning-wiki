@@ -49,4 +49,3 @@ Covariate estimates from RI-CLPM models in the ALSPAC cohort, with peer victimiz
 
 ## Related Claims
 - [Academic achievement correlated inversely with depression, anxiety, stress, and hyperarousal, most strongly with stress (r = −0.632)](inverse-correlation-mental-health-gpa-wartime-students.md) — related
-- Depressive symptoms and academic achievement are negatively associated across adolescence, with a stronger overall association in boys than in girls — related

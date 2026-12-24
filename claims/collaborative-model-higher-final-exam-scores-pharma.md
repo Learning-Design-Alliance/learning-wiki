@@ -41,9 +41,10 @@ Independent-samples t-test comparing intact undergraduate classes in a non-rando
 > "the collaborative learning group obtained significantly higher overall final exam scores than the traditional teaching group (85.35 ± 7.27 vs. 80.40 ± 10.52, t = 2.87, p = 0.013, Cohen's d = 0.54"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Printed t statistics do not fit the printed means, SDs and n: total score t = 2.87 with p = 0.013 (the data give t of about 2.6), and analytical score t = 2.84 (the data give about 3.1). The effect sizes d = 0.54 and 0.66 do fit.
 
 ## Related Claims
 - [Second-year nursing students taught with blended learning combined with a flipped classroom design achieved significantly higher course grades than students taught by traditional teacher-centred learning](blended-flipped-learning-higher-nursing-course-grades.md) — related
-- [Flipped classroom students earned significantly higher final exam scores than traditional-lecture students on total, objective and subjective question scores](fc-higher-final-exam-score-physiology.md) — related
+- [Flipped classroom students earned significantly higher final exam scores than traditional-lecture students, in total and on objective questions](fc-higher-final-exam-score-physiology.md) — related
 - [Nursing undergraduates in the smart-classroom blended group scored significantly higher on theoretical assessment, experimental assessment, and subjective questions than the lecture-based control group](smart-classroom-blended-higher-theory-and-practical-scores.md) — related
+- [The two classes scored comparably on the pre-graduation theoretical final examination](osbc-theory-exam-no-difference.md) — related

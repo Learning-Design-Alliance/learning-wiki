@@ -13,7 +13,7 @@ generated:
 # Invention
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 9 claims (2 for, 6 mixed, 1 against) · 12 studies (6 causal, 3 theoretical, 1 quant-synthesis, 1 review, 1 design), `q2`–`q4` · 6 of 12 report an effect size · 8 claims rest on one study
+> **Evidence** · 9 claims (2 for, 6 mixed, 1 against) · 12 studies (6 causal, 3 theoretical, 1 quant-synthesis, 1 review, 1 design), `q1`–`q4` · 5 of 12 report an effect size · 8 claims rest on one study
 
 ## Description
 An invention task presents learners with a novel problem and asks them to create their own solution procedure, formula, or representation — typically before any direct instruction on the canonical method. The goal is not to produce the correct answer but to surface gaps in prior knowledge and build readiness for the instruction that follows. This is the core move of "inventing to prepare for future learning" [Invention tasks before instruction improve later learning from that instruction.](../claims/invention-tasks-prepare-future-learning.md) [+M].
@@ -54,7 +54,7 @@ Invention tasks work by activating relevant prior knowledge and making learners 
 ### Claims
 <!-- Claims bearing on this element, each a link to a claim page followed by its evidence tag, e.g. [+M] -->
 - [Productive failure, problem-solving before instruction, shows a measured benefit of about d = 0.36 rising to about 0.58 at high design fidelity (as reported)](../claims/productive-failure-improves-conceptual-learning.md) [+W]
-- [Contrary to expectation, the worked-example group applied suboptimal criteria more often, and fewer suboptimal applications mediated inventing's transfer](../claims/suboptimal-criteria-application-worked-example-contrary-hypothesis.md) [~W]
+- [Contrary to expectation, the worked-example group applied suboptimal criteria more often, which offset part of its transfer advantage over inventing](../claims/suboptimal-criteria-application-worked-example-contrary-hypothesis.md) [~W]
 - [Solution quality correlates with conceptual knowledge and gap awareness only for individual problem solvers](../claims/pf-solution-quality-correlation-individual-only.md) [~W]
 - [PS-I sequence outperforms I-PS on conceptual knowledge only when instruction builds on student solutions](../claims/ps-i-superior-only-with-student-solutions.md) [~W]
 - [In PS-I, prompting students to generate multiple strategies during the initial phase generally outperformed inventing one strategy or I-PS](../claims/multiple-strategies-prompt-outperformed-other-conditions.md) [~W]

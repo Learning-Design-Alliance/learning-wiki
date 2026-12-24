@@ -67,7 +67,6 @@ On the reverse-worded item 24, "the median response was 2.0 (IQR of 1.0), with 8
 - [Participants reported enhanced science-related education (68%) and excitement about the topics covered (80%)](outreach-enhanced-education-excitement.md) — related
 - [Changes after the gamification intervention were gender-differentiated: men showed greater interest in learning about the subjects while women increased their confidence in teaching them](gamification-gender-differentiated-changes.md) — related
 - [Qualitative analysis found students attributed increased motivation, interest and teaching self-confidence to the gamified course](qualitative-gamification-motivation-confidence.md) — related
-- [Expectations that MC-Duell would activate students to study EbM more frequently and enjoyment declined after training](mc-duell-motivation-expectations-declined.md) — related
+- [Smaller shares of students rated MC-Duell as activating or enjoyable after training than had expected it to be, but the authors attribute the changes to chance](mc-duell-motivation-expectations-declined.md) — related
 - [A 14-week structural gamification course improved preservice primary teachers' attitudes and motivation towards physics and chemistry across the past, present and future dimensions](gamified-course-improved-attitudes-motivation.md) — a broader claim this one bears on
 - [Course satisfaction reached 96.1%, with over 80% agreeing the course stimulated interest and initiative](oamas-teaching-satisfaction-96.md) — related
-- More than 80% of flipped classroom students were satisfied and none disagreed about using the model — related

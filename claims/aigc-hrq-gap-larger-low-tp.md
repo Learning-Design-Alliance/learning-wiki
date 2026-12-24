@@ -49,6 +49,5 @@ Bonferroni-adjusted simple-effects tests for HRQ in the quasi-experiment; the hi
 ## Related Claims
 - [Undergraduate design students in AIGC-supported heritage learning produced higher expert-rated heritage representation quality than peers in traditional digital learning](aigc-mode-higher-heritage-representation-quality.md) — related
 - [Technology proficiency moderated flow experience: the AIGC flow advantage was larger for high-TP students, and only within the AIGC condition did high-TP students report more flow](aigc-fle-moderated-by-technology-proficiency.md) — related
-- [Learning mode and technology proficiency showed significant multivariate main and interaction effects on creative, experiential, and motivational outcomes](multivariate-mode-tp-effects.md) — related
 - [AIGC-supported instruction was associated with stronger sustainable heritage engagement intention than traditional digital learning, while technology proficiency showed no significant main effect on SHEI](aigc-mode-stronger-heritage-engagement-intention.md) — related
 - [In the pooled sample, heritage representation quality, flow experience, and engagement intention were intercorrelated, and technology proficiency correlated positively with HRQ and FLE but not with SHEI](pooled-correlations-hrq-fle-shei-tp.md) — related

@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Strategy-based instruction in Finding Relationships, Using Variables, Drawing Diagrams and Simplification significantly improves tenth-graders' formulating skills compared with normal instruction"
-description: "Strategy-based instruction in Finding Relationships, Using Variables, Drawing Diagrams and Simplification significantly improves tenth-graders' formulating skills compared with normal instruction"
+title: "Tenth graders taught four problem-formulating strategies (finding relationships, using variables, drawing diagrams, simplification) scored higher on a formulating test than a class given normal instruction (d = 0.876)"
+description: "Tenth graders taught four problem-formulating strategies (finding relationships, using variables, drawing diagrams, simplification) scored higher on a formulating test than a class given normal instruction (d = 0.876)"
 id: strategy-training-improves-formulating-skills
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 2
 ---
 
-# Strategy-based instruction in Finding Relationships, Using Variables, Drawing Diagrams and Simplification significantly improves tenth-graders' formulating skills compared with normal instruction
+# Tenth graders taught four problem-formulating strategies (finding relationships, using variables, drawing diagrams, simplification) scored higher on a formulating test than a class given normal instruction (d = 0.876)
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3` · `i3` large
@@ -49,5 +49,4 @@ Quasi-experimental pretest-posttest control group study with 52 tenth-grade stud
 - [The experimental group's formulating scores rose significantly from pre-test to post-test (d = 1.081)](strategy-training-within-group-gain.md) — a narrower finding that bears on this claim
 - [After strategy training, more experimental-group students moved into higher formulating achievement levels](achievement-level-shifts-strategy-training.md) — a narrower finding that bears on this claim
 - [Students' formulating difficulties concentrate in transforming real-life situations into mathematical structures, identifying relationships and variables, and constructing representations](formulating-is-hardest-literacy-process.md) — related
-- [The control group showed no significant pre-test to post-test change in formulating skill (d = 0.190)](control-group-no-significant-gain.md) — a narrower finding that bears on this claim
 - [Fifth graders receiving metacognitive instruction significantly outperformed control peers on post-test math word problem solving](metacognitive-instruction-fifth-grade-posttest-advantage.md) — related

@@ -43,9 +43,9 @@ Descriptive categorization of dominant learning strategies as frequencies and pe
 > "The distribution of dominant learning strategies in the intervention and control groups before and after the intervention is presented in Table 4. In both groups, visual learning strategy was the most frequently observed dominant learning strategy, followed by tactile learning strategy. No notable changes were observed in the distribution of dominant learning strategies after the intervention in either group."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Table 5 cannot be right against Tables 2 and 3: auditory scores rose by about 0.06 in both groups and ended at 3.29 vs 3.28 (p = 1.000), yet the auditory interaction is F = 32.852, partial eta squared 0.230; kinesthetic scores rose 0.16 vs about 0.02, yet that interaction is F = 0.000. The partial eta squared values also imply about 110 error degrees of freedom, not the 92 that 94 students give.
 
 ## Related Claims
 - [Within-group learning strategy scores increase in all domains in the GBL group but show no significant change in the control group](gbl-within-group-learning-strategy-increases.md) — reports the opposite
 - [Visual learning styles are dominant among surveyed physics students, reaching 53.06% at SHS A](visual-learning-style-dominant-physics-survey.md) — related
-- [Significant group × time interactions favor the GBL intervention for visual, tactile, and auditory learning strategy domains](gbl-group-time-interactions-visual-tactile-auditory.md) — reports the opposite
+- [Self-reported visual and tactile learning strategy scores rose more with added game-based learning than with the standard curriculum alone; the auditory interaction the article reports does not match its group means](gbl-group-time-interactions-visual-tactile-auditory.md) — reports the opposite

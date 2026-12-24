@@ -53,7 +53,6 @@ Reliability analysis within the same RCT: two trained raters scored each session
 - [Remote AR simulation is noninferior to traditional in-person simulation for team leader checklist performance in a VF cardiac arrest scenario](remote-ar-noninferior-checklist-team-leader-performance.md) — related
 - [Calibrated dentist ratings of appliance quality showed good interrater reliability (ICC = 0.826)](good-interrater-reliability-calibrated-dentist-appliance-ratings.md) — related
 - [Simulation-based assessment scoring shows strong inter-rater reliability (ICC 0.77–0.84) and internal consistency (Cronbach's alpha 0.83) across raters and scenarios](hfscoring-reliability-icc-alpha.md) — related
-- Blinded independent radiographic assessment of implant alignment showed good or excellent interrater agreement, with ICC ranging from 0.77 to 0.96 — related
 - [The researcher-made Mini-CEX and Logbook checklists showed high inter-rater consistency (average measure ICC = 0.990)](mini-cex-logbook-checklist-icc-0-990.md) — related
 - [Interrater reliability of QASSH ratings is moderate to good for most measures but low (ICC 0.21) for the high-quality procedural simulation scenario](qassh-interrater-icc-low-one-measure.md) — related
 - [Student knot-tying attempts scored with an adapted OSATS tool showed high median scores and good interrater reliability between two blinded surgeon assessors](adapted-osats-good-interrater-reliability.md) — related
@@ -75,4 +74,4 @@ Reliability analysis within the same RCT: two trained raters scored each session
 - [Assessment instruments show excellent internal consistency and inter-rater reliability in the feasibility study](simulator-assessment-reliability-excellent.md) — related
 - [Validity evidence for pandemic-adapted assessments was strikingly limited, confined to inter-rater reliability in a minority of studies](covid19-validity-evidence-limited.md) — related
 - [The adapted SPIKES-Based Performance Evaluation Checklist showed a reliability coefficient of 0.82, with positive correlations between the SPIKES subgroups and the measurement tool](spikes-checklist-reliability-alpha-082.md) — related
-- [Inter-rater reliability of physical exam checklist scores was excellent (ICC = 0.965)](pe-checklist-icc-0-965-excellent.md) — related
+- [DOPS checklist scores correlated strongly with global expert impression, while subjective competence correlated only weakly with objective performance](dops-global-impression-correlation-subjective-objective-weak.md) — related

@@ -32,6 +32,6 @@ The article adopts this theoretical framework to analyse the effectiveness of te
 -
 
 ## Key Sources
-- Wei Dai, Yi-Shan Tsai, Jionghao Lin, Ahmad Aldino, Hua Jin, Tongguang Li, Dragan Gašević, Guanliang Chen. (2023). Assessing the Proficiency of Large Language Models in Automatic Feedback Generation: An Evaluation Study. Preprint submitted to Elsevier. https://scholar.google.com/scholar?q=Assessing+the+Proficiency+of+Large+Language+Models+in+Automatic+Feedback+Generation
+- Wei Dai, Yi-Shan Tsai, Jionghao Lin, Ahmad Aldino, Hua Jin, Tongguang Li, Dragan Gašević, Guanliang Chen. (2023). Assessing the Proficiency of Large Language Models in Automatic Feedback Generation: An Evaluation Study. Preprint submitted to Elsevier. [doi:10.35542/osf.io/s7dvy](https://doi.org/10.35542/osf.io/s7dvy)
 - Lee R., Dhami N., Gibson W., Hamza D. M., Oswald A. E., Moffat M. (2026). Assessing the Quality of Narrative Feedback in Entrustable Professional Activities Using the EFeCT Feedback Scoring Tool. The Clinical Teacher 23(1): e70295. https://doi.org/10.1111/tct.70295
 - Nord Anette, Hult Håkan, Kreitz-Sandberg Susanne, Herlitz Johan, Svensson Leif, Nilsson Lennart. (2017). Effect of two additional interventions, test and reflection, added to standard cardiopulmonary resuscitation training on seventh grade students' practical skills and willingness to act: a cluster randomised trial. BMJ Open. https://doi.org/10.1136/bmjopen-2016-014230

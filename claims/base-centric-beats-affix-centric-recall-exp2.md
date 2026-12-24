@@ -42,7 +42,7 @@ Planned comparison in Experiment 2 between base-centric and affix-centric condit
 > "The planned comparison between the affix- and base-centric conditions was again significant, t1(42) = 2.93, p = .005; t2(63) = 11.01, p < .001, corresponding to a large effect size (Cohen’s d = 0.88), with the contrast between the base- and affix-centric conditions failing to achieve significance in memory test 1 for the participant analyses, t1(42) = 1.67, p = .102 and significant in the item analyses, t2(63) = 5.78, p < .001 (Cohen’s d = 0.52), and robust in memory test 2 for both participant and item analyses, t1(42) = 2.559, p = 0.014; t2(63) = 11.76, p < .001 (Cohen’s d = 0.79)."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The text gives overall Experiment 1 recall as 28.3%, which the three printed condition means (17.6%, 24.2%, 29.0%) cannot average to; no claim uses that figure.
 
 ## Related Claims
 - [The memory advantage of base-centric matrix study extends to low-frequency and novel (zero-frequency) morphologically complex words](base-centric-advantage-extends-novel-words.md) — related

@@ -13,7 +13,7 @@ generated:
 # Critical Thinking
 
 > **Theory** · [All theories](index.md)
-> **Evidence** · 41 claims (27 for, 8 mixed, 6 against) · 38 studies (12 causal, 8 qualitative, 6 review, 5 associational, 4 design, 3 quant-synthesis), `q1`–`q3` · 5 of 38 report an effect size · 41 claims rest on one study
+> **Evidence** · 42 claims (28 for, 8 mixed, 6 against) · 39 studies (13 causal, 8 qualitative, 6 review, 5 associational, 4 design, 3 quant-synthesis), `q1`–`q3` · 6 of 39 report an effect size · 42 claims rest on one study
 
 ## Description
 Critical thinking requires both a skill (analyzing the reliability and validity of information) and a disposition to actually apply that skill, in principle across any realm of knowledge, not only a single subject or topic (Halpern, 2003; Williams, Oliver, & Stockade, 2004). A critical thinker is not simply someone with a negative or fault-finding attitude; rather, the critical thinker asks key questions, evaluates evidence for ideas, reasons about problems logically and objectively, and expresses ideas and conclusions clearly and precisely — and can carry these habits of mind across more than one domain of life or knowledge.
@@ -55,7 +55,7 @@ Second, who should be taught critical thinking. Surveys have found that teachers
 - [In the SEM, GenAI dependence is positively associated with critical thinking (β = 0.492), human–AI collaboration quality (β = 0.538), and research creativity (β = 0.064), with satisfactory model fit](../claims/sem-genai-dependence-positive-paths-creativity.md) [+W]
 - [Explicit CT instruction combined with practice improves students' unbiased reasoning on instructed and practiced heuristics-and-biases items from pretest to immediate posttest](../claims/ct-instruction-practice-improves-unbiased-reasoning.md) [+W]
 - [A few students reasoned second-order about Wikipedia's distributed oversight, but not about specific content](../claims/second-order-wikipedia-oversight-reasoning.md) [~W]
-- [Students' AI workflows shifted toward guided, step-by-step use and more sophisticated prompting and critical evaluation over the semester](../claims/ai-workflows-shifted-toward-guided-use.md) [+W]
+- [Students' written descriptions of their AI use mentioned guided step-by-step workflows, deliberate prompt constraints and skepticism about AI output more often at the end of the semester than at the start](../claims/ai-workflows-shifted-toward-guided-use.md) [+W]
 - [Critical thinking skills can be significantly developed in early primary (grades 1-4), a level where evidence was scarce](../claims/critical-thinking-developable-early-primary.md) [+W]
 - [GenAI use is positively associated with self-reported critical-thinking disposition among business students only in the adjusted structural model, with a near-zero zero-order correlation](../claims/genai-use-adjusted-positive-ct-disposition.md) [+W]
 - [A student maintained critical distance from GenAI outputs through a paradoxical trust in their untrustworthiness, deriving practical value while staying sceptical](../claims/paradoxical-trust-untrustworthy-genai.md) [+W]
@@ -69,8 +69,8 @@ Second, who should be taught critical thinking. Surveys have found that teachers
 - [Domain-specific CT performance (CTEM) significantly predicted domain-general CT performance (posttest HCTA)](../claims/ctem-predicts-posttest-hcta.md) [~W]
 - [No included study measured critical thinking as an explicit outcome or compared simulation modalities directly](../claims/sbe-delirium-no-explicit-ct-measure.md) [-W] — attached 2026-10-31 from EL Hussein Mohamed Toufic et al. (2026), which proposed "Four interrelated domains of critical thinking developed through simulation for delirium recognition".
 - [The certainty of evidence for the effects of teaching strategies on critical thinking ranges from very low to moderate, with no strategy rated high.](../claims/certainty-of-evidence-teaching-strategies-critical-thinking-very-low-to-moderate.md) [~W]
-- [An elective EBM course for pharmacy students improved pre-post course scores from 8.6/15 to 13.7/15, with preceptors and students reporting improved literature critique and interpretation confidence](../claims/pharmacy-elective-course-gains-and-preceptor-views.md) [+W]
-- [A multifaceted information-skills elective produced pre-post gains across search-related tasks among medical students, including assessing reliability/validity of web information (2.59 to 3.77)](../claims/information-skills-elective-task-gains.md) [+W]
+- [Pharmacy students' course scores rose from 8.6/15 before an elective EBM course to 13.7/15 after it, and preceptors and students reported better literature critique and interpretation confidence](../claims/pharmacy-elective-course-gains-and-preceptor-views.md) [+W]
+- [Medical students scored higher on search-related tasks after a multifaceted information-skills course than before it, including assessing reliability/validity of web information (2.59 to 3.77)](../claims/information-skills-elective-task-gains.md) [+W]
 - [Commercialized critical thinking measures have limited validity for nursing-specific contextual performance](../claims/commercialized-ct-measures-limited-validity.md) [-W]
 - [Concept-cartoon-based teaching significantly increased seventh graders' critical thinking scores within the experimental group](../claims/concept-cartoons-increase-cct-x-experimental-group.md) [~W]
 - [Using a module containing critical thinking aspects produces significantly higher academic achievement than the commonly used school module in 8th-grade human circulatory system learning](../claims/cta-module-higher-academic-achievement-circulatory.md) [+W] — attached 2026-11-01 from Wicaksana et al. (2020), which proposed "Critical thinking aspects (CTa) framework: interpretation, analysis, evaluation, inference, explanation and self-regulation embedded in module components".
@@ -82,6 +82,7 @@ Second, who should be taught critical thinking. Surveys have found that teachers
 - [Water Module students found the active, integrative teaching style stimulating for independent and critical thinking despite initial discomfort](../claims/water-module-active-learning-reception.md) [+W]
 - [Distance education was perceived to negatively affect both professional competencies and critical thinking skills](../claims/distance-education-negative-effects-competencies-ct.md) [-W]
 - [Students engaged in evaluative and verification practices when encountering unreliable AI-generated writing content](../claims/visar-students-verify-ai-outputs.md) [+W] — attached 2026-11-21 from Yinuo Yang et al. (2026), which proposed "Critical AI literacy as a situated capability enacted through concrete writing practices".
+- [Pre-service teachers' self-reported critical thinking dispositions were higher after a 9-week critical thinking course than before it (dz = 0.67), with no comparison group](../claims/structured-ct-training-improves-dispositions.md) [+M] — attached 2026-12-23 from Önal İ et al. (2026), which proposed "Critical thinking as a two-dimension construct of dispositions and skills".
 
 ## The evidence by question
 - *Does teaching critical thinking explicitly, rather than expecting it to emerge from other activities, improve learners' critical thinking, and does it transfer beyond the subject it was taught in?* [Direct CT instruction combined with modeling, coaching, and discussion yields more consistent CT improvement than implicit teaching strategies](../claims/direct-ct-instruction-outperforms-implicit-strategies.md) [+M]
@@ -103,6 +104,7 @@ Second, who should be taught critical thinking. Surveys have found that teachers
 - [Deliver a critical thinking module through three sequenced instructional strategies ending in applied reflection](../strategies/three-strategy-critical-thinking-module-sequence.md)
 - [Bring physics–environment relations into teaching practice through interdisciplinarity, contextualization of concepts, complex thinking and critical thinking](../strategies/physics-environment-teaching-four-emergent-categories.md)
 - [Embed a timestamped three-step annotation heuristic with theory-aligned prompts in practicum seminars](../strategies/timestamped-three-step-annotation-heuristic-strategy.md)
+- [Speak–Think–Feel–Verify sequence: express independently, reason, consider others' emotions, then verify AI output](../strategies/speak-think-feel-verify-sequence.md)
 
 ## Key Sources
 - Halpern, D. F. (2003). *Thought and knowledge: An introduction to critical thinking* (4th ed.). Lawrence Erlbaum Associates.

@@ -80,7 +80,7 @@ Group-specific correlation in the experimental condition: quiz attempts and post
 > "In the experimental group, the correlation between quiz attempts and post-test performance was especially pronounced (r = 0.61, p < 0.01), suggesting that repeated practice under adaptive feedback fostered deeper mastery."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Printed statistics do not agree: 185 ± 40 vs. 145 ± 30 minutes with 125 per group gives t of about 8.9, not 6.02; a rise from 62.3 (SD 7.1) to 84.5 (SD 6.5) is about three SDs, not d = 1.23; post-test means are given as 84.5/78.8 and later as 85.2/78.5.
 
 ## Related Claims
 - [On Platform B, exercise performance and completion correlate with learning gains and post-quiz scores](exercise-behavior-correlates-with-gains.md) — related

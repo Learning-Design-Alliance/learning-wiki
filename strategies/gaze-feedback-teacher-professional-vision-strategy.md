@@ -46,6 +46,7 @@ The review's practical recommendations highlight that wearable eye-trackers help
 - [Use camera-based joint visual attention measurement to evaluate collaboration quality without eye-trackers or one-time self-reports](camera-based-jva-collaboration-evaluation-strategy.md)
 - [Move beyond explorative expert-novice comparisons to hypothesis-driven designs investigating application of evidence-based pedagogical principles](hypothesis-driven-designs-beyond-expert-novice.md)
 - [Design training videos that utilize experts' ways of seeing and thinking to develop novices' professional vision](expert-viewpoint-training-videos-professional-vision.md)
+- [Select video vignettes with stronger emphasis on inclusive practices and heterogeneity-related classroom situations for professional vision research and training](select-inclusion-focused-video-vignettes.md)
 
 ## Examples
 -

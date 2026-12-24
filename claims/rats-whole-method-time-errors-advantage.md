@@ -1,7 +1,7 @@
 ---
 type: claim
-title: For rats, whole and part maze learning show no difference in trials, but the whole method saves time and errors
-description: For rats, whole and part maze learning show no difference in trials, but the whole method saves time and errors
+title: "For rats, whole and pure part maze learning show no difference in trials, but the whole method saves time and errors"
+description: "For rats, whole and pure part maze learning show no difference in trials, but the whole method saves time and errors"
 id: rats-whole-method-time-errors-advantage
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 1
 ---
 
-# For rats, whole and part maze learning show no difference in trials, but the whole method saves time and errors
+# For rats, whole and pure part maze learning show no difference in trials, but the whole method saves time and errors
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
 > **Currency** · newest study 1917 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Rats showed neither advantage nor disadvantage for number of trials under the whole method, but a decided advantage of 13 and 44% respectively for time and errors. [→ Pechstein 1917](#pechstein-1917)
+`q2 i?` Rats showed neither advantage nor disadvantage for number of trials under the whole method compared with the pure part method, but a decided advantage of 13 and 44% respectively for time and errors; modified part methods such as progressive part beat the whole method. [→ Pechstein 1917](#pechstein-1917)
 
 ## Evidence
 

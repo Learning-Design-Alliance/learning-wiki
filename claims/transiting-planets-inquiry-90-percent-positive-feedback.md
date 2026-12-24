@@ -47,13 +47,9 @@ Instructor-reported evaluation of the Fall 2009 Hartnell Astro 1L implementation
 ## Related Claims
 - [Post-semester self-efficacy, scientist identity, and career commitment rose significantly in both inquiry and pre-inquiry semesters](post-semester-gains-self-efficacy-identity-commitment.md) — related
 - [No statistically significant difference between inquiry and pre-inquiry semesters on survey constructs, with only two inquiry activities among 18 labs](no-semester-difference-inquiry-survey-outcomes.md) — related
-- [Students reported that the virtual-lab lesson made learning fun, helped them figure out concepts themselves, and supported thinking like real scientists](students-report-simulation-lesson-fun-and-concept-figuring.md) — related
-- Students respond positively to the OD3R method, reporting the course becomes more fun and laboratory reports easier to prepare — related
 - [Students responded favorably to the modified labs, with 76.5% preferring technology-based labs and 60.3% reporting increased interest](favorable-student-perceptions-spirometry-lab.md) — related
-- Students report high satisfaction with CAMI, finding it more interesting and easier to understand than traditional instruction — related
 - [Post-program surveys show most students felt more likely to pursue STEM, more comfortable in university labs, and found the program appropriately challenging](discovery-survey-attitudes-comfort-pursuit.md) — related
 - [Exoplanet transit exercise uses 20 Spitzer images of HD 189733b for students to measure light curves and derive planet size and distance](spitzer-transit-exoplanet-exercise.md) — related
 - [Students respond positively to the Astroparticle Masterclass, especially to hands-on work with real experimental data](masterclass-positive-student-feedback-auger.md) — related
 - [Students and teaching assistants qualitatively reported preference for AHaH activities over standard lab exercises](ahah-qualitative-preference-ta-feedback.md) — related
-- More than 90 percent of MEU students agreed that learning with activities is fun, and 73 percent agreed they like doing activities to learn about numbers — related
 - [Most surveyed students perceived MOON as useful and reported it helped them follow the execution order](moon-user-study-perceived-usefulness.md) — related

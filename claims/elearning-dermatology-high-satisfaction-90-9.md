@@ -46,14 +46,10 @@ End-of-course satisfaction questionnaire administered to the online-group studen
 
 
 ## Related Claims
-- Students showed high satisfaction with the ICM-based module, rating it very good (13.66±1.04 of 15) and supporting permanent curricular integration — related
-- Participants approved the simulation-based laparoscopic training program at very high rates, with module ratings of excellent or very good for all respondents — related
 - [Student satisfaction was highest in the interactive flipped classroom, with 97.7% rating the experience Excellent or Very Good](satisfaction-highest-interactive-flipped-classroom.md) — related
 - [Learners rated the microlearning-based pharmacovigilance e-learning modules very highly, with over 90% selecting 'excellent' or 'good'](over-90-percent-rated-modules-excellent-or-good.md) — related
-- Participants rated the simulation's effectiveness and performance very good or excellent, supporting content validity — related
 - [Students rate digital simulated-person communication seminars highly, with 63% giving a very good and 37% a good overall grade](digital-sp-seminars-high-student-acceptance.md) — related
 - [Students rated the virtual simulation system highly across learning effectiveness, usability, instructional value, and satisfaction (means above 4.2/5; Cronbach's α > 0.80)](vs-irrigation-questionnaire-high-acceptability.md) — related
-- Interns evaluate the 5-day intensive curriculum very positively, with most endorsing continuation and expansion — related
 - [Participants rated the modelling course highly, with over 90% rating sessions highly for satisfaction, engagement, and applicability](high-engagement-feedback-modelling-onboarding-course.md) — related
 - [A difference-score analysis indicated a significant training effect of the dermatology e-module in the interventional group relative to the conventional group](dermatology-e-module-training-effect-difference-score.md) — related
 - [Learners' satisfaction with the e-Writing instructional design program averaged 4.34, an excellent level](ewriting-satisfaction-rated-excellent-434.md) — related

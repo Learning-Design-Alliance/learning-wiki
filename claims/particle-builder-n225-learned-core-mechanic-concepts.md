@@ -50,4 +50,3 @@ The review reports, citing its reference, a study of the online game Particle Bu
 - [A double lesson of Particle Builder produced an average gain of 0.16, comparable to 1.5 weeks of traditional instruction (gain 0.17) and below a quark-puzzle control group (0.23)](particle-builder-double-lesson-gain-comparable-traditional-instruction.md) — related
 - [Students rated Particle Builder more enjoyable and more effective for learning than regular classroom lessons](particle-builder-higher-enjoyment-than-lessons.md) — related
 - [94% of students found Particle Builder more enjoyable and 88% found it more engaging than a normal science lesson](particle-builder-more-enjoyable-engaging-than-normal-lesson.md) — related
-- 68% of students reported learning more than in a normal lesson, while 32% found the game more difficult — related

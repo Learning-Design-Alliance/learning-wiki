@@ -17,7 +17,7 @@ sources:
 # Deploy VR scenarios for clinical skills that are uncommon, unavailable, or unrepeatable with real patients
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 3 claims (2 for, 1 mixed) · 1 study (1 causal), `q3` · 0 of 1 report an effect size · 3 claims rest on one study
+> **Evidence** · 2 claims (2 for) · 1 study (1 causal), `q3` · 0 of 1 report an effect size · 2 claims rest on one study
 
 ## Description
 The article recommends VR as an alternative when patients with the needed symptom or disease do not visit the hospital during the education period, or when patient safety limits hands-on opportunities. VR scenarios "can be made whatever it is if needed for education and repeatable that allows learners to make mistakes safely and then learn through deliberate practice," and can be objective and standardized. VR is not suitable for simple task training such as abdominal palpation or for teaching delivery of bad news.
@@ -40,7 +40,6 @@ The article recommends VR as an alternative when patients with the needed sympto
 
 - [Medical students taught neurological examination with VRNET alongside a standardized patient achieved higher Neurologic Physical Exam scores than students taught with conventional SP methods](../claims/vrnet-higher-npe-score-vs-conventional-sp.md) [+W]
 - [Students rated realness and satisfaction of the VRNET-supported SP scenario similar to the conventional SP scenario](../claims/vrnet-realness-satisfaction-no-difference.md) [+W]
-- [The VRNET study did not evaluate whether students recognized abnormal neurological findings, and its results may not transfer to actual clinical situations](../claims/vrnet-study-limitations-recognition-and-transfer.md) [~W]
 
 ## Related Patterns
 - [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out Practice

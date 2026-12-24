@@ -50,7 +50,6 @@ Discussion of the multivariate twin results; the article attributes age-to-age c
 - [A Classical Twin Design model of educational attainment in the TwinLife sample estimates shared environmental influence at 43% and additive genetic influence at 34%](ctd-ea-ace-twinlife-43-c.md) — related
 - [Twin-specific shared environments account for a substantial portion of CTD shared-environment estimates for educational attainment and cannot be interpreted as between-family environmental differences](twin-specific-environments-not-between-family.md) — related
 - [GPAΔ is strikingly highly heritable (85%), exceeding the heritability of achievement itself (67%)](gpad-heritability-85-percent-exceeds-achievement.md) — reports the opposite
-- Educational achievement is highly heritable, and the common environmental variance is attributable to SES effects — related
 - [Educational achievement is highly stable from age 7 to 16, with age-to-age phenotypic correlations ranging from 0.66 to 0.85](achievement-stability-age-7-16-correlations-066-085.md) — related
 - [Genetic stability of educational achievement persists after controlling for general cognitive ability (g), with genetic factors explaining about 60% of stability](genetic-stability-persists-controlling-for-g.md) — related
 - [Educational achievement is highly heritable across school years and subjects, with twin heritability around 60% and SNP heritability around 30%](educational-achievement-heritability-60-percent-twin-30-snp.md) — related

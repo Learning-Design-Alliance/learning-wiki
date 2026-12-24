@@ -43,10 +43,6 @@ Descriptive statistics tracked exam and overall course grades and retention for 
 > "the retention rate from fall to spring was 84% for students in the study group as compared  to 73% for a comparison group from the same entrance class with similar SAT prof iles, and (f) students in the study group had an 84% success rate (grade C or better) in the environmental science course"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The results say the groups did not differ at the start, but Table 1 prints p = 0.02 for Resilience (61.67 against 48.82), and the printed df (35, 18, 15) imply 19 and 16 or 18 students where the text says 18 and 15.
 
 ## Related Claims
-- Fall-to-spring and fall-to-fall retention rates did not differ significantly between intervention and control undecided students — related
-- Undecided FTIC students in both the FYS and FYS/LC interventions had significantly higher fall-to-spring rates of good academic standing than control students — related
-- Statistically significant GPA and good-standing advantages for intervention groups disappeared by fall-to-fall measurement — related
-- Undecided FTIC students in an FYS/learning-community intervention achieved significantly higher fall-to-spring GPA than control students — related

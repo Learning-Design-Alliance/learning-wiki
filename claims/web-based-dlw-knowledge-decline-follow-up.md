@@ -51,3 +51,4 @@ Pairwise comparisons from a 2-way repeated-measures ANOVA of knowledge scores in
 - [Clinical performance gains after virtual patient simulation decayed significantly at 2.5 months, while mannequin-based simulation gains were sustained](virtual-simulation-gain-decay-2-5-months.md) — related
 - [Web-based and in-person DLW workshops produced no statistically significant difference in knowledge change at pretest, posttest, and 3-month follow-up among Canadian occupational therapists](web-based-in-person-dlw-knowledge-equivalent.md) — related
 - [No significant difference between post and one-month follow-up cognitive achievement scores, both significantly higher than pretest](cognitive-gains-retained-one-month-online.md) — reports the opposite
+- [No sustained difference between intervention and control groups at three-month follow-up](proper-no-sustained-difference-versus-control.md) — related

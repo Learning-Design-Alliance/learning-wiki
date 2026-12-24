@@ -51,4 +51,3 @@ This is the trial's stated primary hypothesis, printed in the Hypotheses section
 - [Complier-average causal effect estimates were in line with the intention-to-treat null results](fit-to-study-cace-null.md) — related
 - [The HIIT-style VPA intervention did not significantly improve executive function, relational memory or processing speed in young adolescents](fit-to-study-null-cognition.md) — related
 - [Moderate and vigorous physical activity show no significant associations with cognitive or academic performance in adjusted models](mpa-vpa-null-cognitive-academic.md) — related
-- The ERGUER protocol hypothesizes that both physically active lessons and physically active breaks will enhance schoolchildren's cognitive outcomes and academic performance compared with a control group. — related

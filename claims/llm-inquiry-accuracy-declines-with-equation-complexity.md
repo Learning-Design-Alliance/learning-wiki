@@ -47,4 +47,3 @@ Analysis of accuracy across equation complexity (3, 4, or 5 independent variable
 ## Related Claims
 - [LLM-based agents show limited inherent inquiry capabilities, with low rates of correctly discovered equations that improve with in-context examples](llm-agents-limited-inherent-inquiry-capabilities.md) — related
 - [Guided Inquiry Learning scaffolding improves LLM agents' equation-discovery success over unguided IL for most models](gil-scaffolding-improves-llm-equation-discovery.md) — related
-- Domain priors from meaningful variable names improve LLM mathematical model discovery compared with abstract variable names — related

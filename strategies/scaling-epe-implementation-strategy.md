@@ -17,7 +17,7 @@ sources:
 # Scaling elective PE in high schools: teacher development, resource matching, cross-class scheduling, and fidelity supports
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 4 claims (4 for) · 1 study (1 causal), `q2` · 1 of 1 report an effect size · 4 claims rest on one study
+> **Evidence** · 3 claims (3 for) · 1 study (1 causal), `q2` · 1 of 1 report an effect size · 3 claims rest on one study
 
 ## Description
 The article's recommendations for scaling EPE: "teacher professional development should prioritize autonomy-supportive pedagogy" including meaningful choice, rationale, and competence-oriented feedback; schools should match parallel modules to venue capacity with minimum resource benchmarks; scheduling should enable cross-class regrouping with transparent selection rules and balanced group sizes; and scale-up should include "standardized teaching plans, periodic peer observation or instructional coaching, and simple process indicators".
@@ -38,10 +38,9 @@ The article's recommendations for scaling EPE: "teacher professional development
 
 ## Claims
 
-- [EPE yields greater pre–post gains in athletic ability than conventional PE (partial η² = 0.08)](../claims/epe-greater-athletic-ability-gains.md) [+M]
-- [EPE yields greater pre–post gains in health behaviors than conventional PE (partial η² = 0.05)](../claims/epe-greater-health-behaviors-gains.md) [+M]
-- [EPE yields greater pre–post gains in sport morals than conventional PE (partial η² = 0.06)](../claims/epe-greater-sport-morals-gains.md) [+M]
-- [EPE and conventional PE groups showed no baseline differences in CCPE or any domain before the intervention](../claims/epe-study-baseline-equivalence-ccpe.md) [+W]
+- [Students at a school offering elective PE reported larger pre-post gains in perceived athletic ability than students at a school keeping conventional PE (partial η² = 0.08)](../claims/epe-greater-athletic-ability-gains.md) [+M]
+- [Students at a school offering elective PE reported larger pre-post gains in health behaviors than students at a school keeping conventional PE (partial η² = 0.05)](../claims/epe-greater-health-behaviors-gains.md) [+M]
+- [Students at a school offering elective PE reported larger pre-post gains in sport morals than students at a school keeping conventional PE (partial η² = 0.06)](../claims/epe-greater-sport-morals-gains.md) [+M]
 
 ## Related Strategies
 

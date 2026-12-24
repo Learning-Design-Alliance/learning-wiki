@@ -49,6 +49,5 @@ Comparator-stratified synthesis of the 19 included articles. Against teaching as
 - [eCREST improved final-year medical students' ability to gather essential information from patients compared with teaching as usual](ecrest-improved-essential-information-gathering.md) — a narrower finding that bears on this claim
 - [Controlled GenAI virtual-patient and communication studies reported short-term skill gains, but positive findings were not universal](genai-virtual-patient-short-term-gains-mixed.md) — related
 - [Virtual patient simulations show mixed effects: improved diagnostic accuracy in one trial, no advantage over video teaching in another, and short-lived knowledge gains](virtual-patients-mixed-psychiatry.md) — related
-- Attitude and satisfaction outcomes were mostly measured by item-by-item survey comparisons and showed generally positive but mixed results — related
 - [Just over half of experimental evaluations report that virtual patient tools significantly improve undergraduate medical students’ clinical reasoning skills](vp-tools-positive-effect-reasoning-majority.md) — related
 - [Virtual patient tools improve case-specific clinical reasoning domains (data gathering, ideas about diagnoses, patient management) more consistently than general reasoning domains](vp-case-specific-domains-improve-more-consistently.md) — related

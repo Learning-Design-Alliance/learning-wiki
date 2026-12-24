@@ -47,7 +47,4 @@ Cross-sectional questionnaire survey of 1200 elementary school nurses in Taiwan 
 
 ## Related Claims
 - [Taiwanese elementary school nurses perceive themselves as having insufficient EBP skills, especially critical appraisal and database access](school-nurses-insufficient-ebp-skills-taiwan.md) — related
-- School nurses hold positive attitudes toward EBP but believe EBP implementation would increase their workload — related
 - [School nurses report moderate self-efficacy for EBP, lowest for reading English research articles](school-nurses-moderate-self-efficacy-ebp.md) — related
-- School nurses perceive multiple factors influencing EBP implementation in schools, including English-language barriers and lack of skills, support, and resources — related
-- Only 5.3% of Taiwanese school nurses attended EBP training in the previous year, though 84% cited job requirements as motivation — related

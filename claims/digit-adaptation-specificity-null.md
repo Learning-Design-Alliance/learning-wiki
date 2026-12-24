@@ -45,8 +45,5 @@ Control analysis in the fMRI sample using a digit adaptation task (Arabic digits
 
 
 ## Related Claims
-- More frequent home literacy practices are associated with enhanced neural adaptation to printed words in children's left posterior inferior frontal sulcus (r = 0.322) — related
 - [More frequent home literacy practices are associated with children's vocabulary skill but not with reading accuracy or speed](home-literacy-vocabulary-not-reading-fluency.md) — related
-- Children's vocabulary skill mediates the relation between home literacy practices and word adaptation in the left pIFs — related
 - [The home literacy–vocabulary and home literacy–word adaptation relations persist after controlling for parental reading skill and parental perception of the child's reading skill](literacy-practices-robust-to-parental-skill-controls.md) — related
-- Home literacy practices were not associated with parental education or income in the behavioral sample, with negative education tendencies in the fMRI sample — related

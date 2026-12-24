@@ -77,7 +77,7 @@ Narrative review reporting the D'Angelo et al. (2014) meta-analysis: supplementi
 | [Slava Kalyuga 2010](https://doi.org/10.1007/s11251-009-9102-0) | q2 · review · r2 | i? | [Instructional guidance that helps novices can become redundant or counterproductive as exp](expertise-reversal-effect.md) (qualifies) |
 | [Leonard Tetzlaff 2021](https://doi.org/10.1007/s10648-020-09570-w) | q2 · review · r2 | i? | [Instructional guidance that helps novices can become redundant or counterproductive as exp](expertise-reversal-effect.md) (qualifies) |
 | [Podolefsky 2013](https://doi.org/10.48550/arxiv.1306.6544) | q2 · qualitative · r2 | i? | [A student began interacting with the sim within 10 seconds and verbalized sense-making wit](implicit-scaffolding-supports-immediate-exploration.md) (qualifies) |
-| Tao 1997 | q2 · qualitative · r2 | i? | [Computer-supported collaborative learning with simulation programs fostered conceptual cha](cscl-simulation-conceptual-change-cognitive-engagement.md) (qualifies) |
+| Tao 1997 | q2 · qualitative · r2 | i? | [In a case study of seven dyads in one class, collaborative learning with simulation programs was followed by conceptual change for students who were cognitively engaged and prepared to reflect on and reconstruct their conceptions](cscl-simulation-conceptual-change-cognitive-engagement.md) (qualifies) |
 <!-- synthesis:end -->
 
 ## Discussion

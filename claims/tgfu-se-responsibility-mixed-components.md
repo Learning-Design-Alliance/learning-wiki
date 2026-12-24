@@ -1,7 +1,7 @@
 ---
 type: claim
-title: TGfU-SE improved responsibility more than TGfU on effort, self-direction, helping others and following class rules, but not on respect for others or cooperation
-description: TGfU-SE improved responsibility more than TGfU on effort, self-direction, helping others and following class rules, but not on respect for others or cooperation
+title: "Junior high classes taught with TGfU-SE reported more effort, self-direction, helping others and following class rules than classes taught with TGfU alone, but not more respect for others or cooperation"
+description: "Junior high classes taught with TGfU-SE reported more effort, self-direction, helping others and following class rules than classes taught with TGfU alone, but not more respect for others or cooperation"
 id: tgfu-se-responsibility-mixed-components
 status: review
 generated:
@@ -9,7 +9,6 @@ generated:
   at: 2026-12-11
 evidence_strength: mixed
 newest_evidence: 2023
-source_checked: 2026-12-22
 sources:
   - id: pan-y-h-2023
     title: Pan Y-H 2023
@@ -31,11 +30,11 @@ sources:
     rigour: 2
 ---
 
-# TGfU-SE improved responsibility more than TGfU on effort, self-direction, helping others and following class rules, but not on respect for others or cooperation
+# Junior high classes taught with TGfU-SE reported more effort, self-direction, helping others and following class rules than classes taught with TGfU alone, but not more respect for others or cooperation
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 3 studies · 3 causal `r2` · `q2` · `i2` medium
-> **Currency** · newest study 2023 · checked against its sources 2026-12-22 (automated, 3 of 3 entries) · not reviewed by a person
+> **Currency** · newest study 2023 · not yet checked against its sources · not reviewed by a person
 > **Design limits** · Pan Y-H 2023: groups were assigned but students were analysed as independent · Pan Y-H 2023 (2): groups were assigned but students were analysed as independent · Pan Y-H 2023 (3): groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-11)
 
 ## Subclaims
@@ -76,15 +75,14 @@ Independent t-tests on progress scores for the two remaining responsibility comp
 > "but both respect for others (t (88) = 1.60, p > 0.05) and cooperation (t (88) = 0.11, p > 0.05) were not significantly different between the TGfU-SE model and TGfU model."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The article contradicts itself on group sizes: the text gives 46 students in TGfU-SE and 44 in TGfU, Table 3 the reverse.
 
 ## Related Claims
-- [Hybrid TGfU-SE improved learning motivation more than TGfU alone in junior high physical education](tgfu-se-better-learning-motivation-tgfu.md) — related
-- [Video-based fidelity checks indicated both teachers implemented TGfU and TGfU-SE with all fit means above 0.80](tgfu-se-model-fidelity-checks.md) — related
-- [TGfU-SE improved game performance only in decision-making, while skill execution and support showed no significant difference from TGfU](tgfu-se-game-performance-decision-making-only.md) — related
-- [Hybrid TGfU-SE improved sport enjoyment more than TGfU alone across all four enjoyment components](tgfu-se-better-sport-enjoyment-tgfu.md) — related
+- [Junior high classes taught with hybrid TGfU-SE reported higher learning motivation after 10 weeks of physical education than classes taught with TGfU alone](tgfu-se-better-learning-motivation-tgfu.md) — related
+- [Junior high classes taught with TGfU-SE made better decisions in games than classes taught with TGfU alone, but did not differ significantly in skill execution or support](tgfu-se-game-performance-decision-making-only.md) — related
+- [Junior high classes taught with hybrid TGfU-SE reported higher sport enjoyment than classes taught with TGfU alone on all four enjoyment components](tgfu-se-better-sport-enjoyment-tgfu.md) — related
 - [Effort, self-direction and respect each showed significant pre-test to post-test differences in the TPSR intervention group](tpsr-first-order-effort-selfdirection-respect-gains.md) — related
 - [TGfU studies generally report positive results for game performance and understanding, but reveal weaknesses in the social domain relative to other models](tgfu-positive-results-with-social-domain-weakness.md) — related
 - [A social responsibility education program significantly improves the respect component among football sports school students](sr-program-improves-respect-sports-school.md) — related
 - [Post-test scores differed between the TPSR intervention and control groups on three items: helping others, being pleasant toward teammates, and making an effort](tpsr-intervention-vs-control-item-differences.md) — related
-- [TGfU students outperform control students in intrinsic motivation, perceived equal treatment, decision-making, support, and game performance at post-test](tgfu-posttest-outperforms-control-psychosocial-game-performance.md) — related
+- [After a TGfU football unit that also taught gender equality, students reported higher intrinsic motivation and equal treatment and scored higher on decision-making, support and game performance than classes in the regular football unit](tgfu-posttest-outperforms-control-psychosocial-game-performance.md) — related

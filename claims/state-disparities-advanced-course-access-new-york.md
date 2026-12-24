@@ -49,12 +49,8 @@ State-by-state analysis (Appendix B, Table B1) of 2017-18 CRDC data sorting each
 - [Race and Ethnicity](../learner-variables/race-and-ethnicity.md) — predictor: outcomes differ by group: a gap reflecting circumstances and treatment, not a cause
 
 ## Related Claims
-- Florida shows more equitable advanced course offerings between high- and low-poverty schools, attributed by others to statewide opportunity efforts begun in the early 2000s — related
 - [U.S. high schools with high enrollments of students from low-income families are less likely to offer advanced mathematics courses than low-poverty schools](high-poverty-schools-offer-fewer-advanced-math-courses.md) — related
 - [U.S. high schools with high student of color enrollment are less likely to offer advanced mathematics courses than schools with low student of color enrollment](high-student-of-color-schools-offer-fewer-advanced-math-courses.md) — a broader claim this one bears on
 - [U.S. high schools with high student of color enrollment are less likely to offer advanced science courses than schools with low student of color enrollment](high-student-of-color-schools-offer-fewer-advanced-science-courses.md) — a broader claim this one bears on
 - [Washington State's automatic-enrollment academic acceleration policy is associated with more equitable advanced course offerings, reversing the typical gap](washington-automatic-enrollment-equity-course-access.md) — related
-- Massachusetts high schools with majority-Black or majority-Latino enrollment are much less likely to offer any AP course than majority-White schools — related
-- U.S. high schools with high enrollments of students from low-income families are less likely to offer advanced science courses than low-poverty schools — related
-- Schools serving large numbers of students of color and students from low-income families have significantly fewer resources than schools serving more affluent White students — a broader claim this one bears on
 - [Students attending high-poverty US high schools are significantly less likely to have the option to take calculus, and schools with high Black and Latino enrollment offer it less often](high-poverty-schools-less-calculus-access.md) — a broader claim this one bears on

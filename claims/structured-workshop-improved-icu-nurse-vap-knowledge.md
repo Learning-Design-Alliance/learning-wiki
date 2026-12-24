@@ -52,3 +52,4 @@ Single-group quasi-experimental pre-test–post-test study of ICU nurses (pre-te
 - [After a peer-led workshop, the proportion of students classified as high knowledge rose from 41.9% at pre-test to 86.0% at post-test in one uncontrolled pre-post study](knowledge-category-shift-after-peer-led-workshop.md) — related
 - [Among ICU nurses, scores for skills, knowledge, practice, motivation and work engagement for VAP prevention rose from pre-test to post-test after EBP training with mentoring, in one uncontrolled pre-post study (all p < 0.001)](ebp-training-mentoring-improves-icu-nurse-competency.md) — related
 - [Nurses' poststroke depression knowledge scores rose significantly from 62.5 to 86.07 out of 100 after the education program](psd-nurse-knowledge-score-increase.md) — related
+- [Residents' mean knowledge scores improved significantly after the ICU training course](icu-rotation-training-improved-resident-scores.md) — related

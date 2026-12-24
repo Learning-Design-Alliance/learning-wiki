@@ -17,7 +17,7 @@ sources:
 # WhatsApp-delivered REE stress management program: 10 weekly 75-minute virtual sessions with homework and the ABCDE model
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 3 claims (3 for) · 1 study (1 causal), `q3` · 0 of 1 report an effect size · 3 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 The treatment condition was a weekly REE series of "duration of 10 weeks which lasted 75 minutes per session," delivered through WhatsApp. It adapted therapeutic techniques from a previous rational emotive stress management program and aimed to aid students "through a sequence of REE virtual exercises geared towards decreasing their stress level." Participants were exposed to therapeutic techniques for managing stress, homework assignments were given at the end of every session, and the ABCDE model of the rational emotive approach was applied to illustrate how students can handle stress.
@@ -38,9 +38,6 @@ The treatment condition was a weekly REE series of "duration of 10 weeks which l
 
 ### Claims
 
-- [Ree Whatsapp Reduces Stress Posttest Religious Education Undergraduates](../claims/ree-whatsapp-reduces-stress-posttest-religious-education-undergraduates.md) [+M]
-- [Ree Stress Reduction Maintained Followup](../claims/ree-stress-reduction-maintained-followup.md) [+M]
-- [Within the treatment group, perceived stress dropped significantly from pre-test to post-test, with no significant further change from post-test to follow-up](../claims/ree-within-group-stress-change-sustained.md) [+W]
 
 ## Sequence
 <!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->

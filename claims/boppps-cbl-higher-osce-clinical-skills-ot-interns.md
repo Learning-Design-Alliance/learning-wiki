@@ -49,3 +49,4 @@ Change-score analysis, pre-specified as primary for clinical skills after a sign
 - [Gain scores were significantly larger in the BOPPPS-CBL group than the LBL group (Cohen's d = 1.77)](boppps-cbl-larger-gain-scores.md) — related
 - [The BOPPPS group improved 26.47 points more than controls on a standardized composite of knowledge and skill scores](boppps-total-score-improvement.md) — related
 - [Undergraduate occupational therapy interns taught with a multi-component BOPPPS-CBL programme scored significantly higher on post-test theoretical knowledge than interns receiving traditional lecture-based learning](boppps-cbl-higher-post-test-theoretical-knowledge-ot-interns.md) — related
+- [Knowledge scores rose more in FAI-D than in FAI-MP from pre-test to post-test, with FAI-MP scoring higher pre-test and FAI-D higher post-test, in one group with no comparison group](fai-d-gains-exceed-fai-mp-in-gamified-clinical-case-game.md) — related

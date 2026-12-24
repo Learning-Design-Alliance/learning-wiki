@@ -1,7 +1,7 @@
 ---
 type: claim
-title: All three interventions (RFB, MT, CT) significantly reduced heart rate, with CT producing the greatest reduction relative to control in police cadets
-description: All three interventions (RFB, MT, CT) significantly reduced heart rate, with CT producing the greatest reduction relative to control in police cadets
+title: "Combined breathing and mindfulness training reduced police cadets' resting heart rate more than routine instruction, while the falls after breathing or mindfulness training alone were within-group changes only"
+description: "Combined breathing and mindfulness training reduced police cadets' resting heart rate more than routine instruction, while the falls after breathing or mindfulness training alone were within-group changes only"
 id: psychological-skills-training-reduces-heart-rate-police-cadets
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 2
 ---
 
-# All three interventions (RFB, MT, CT) significantly reduced heart rate, with CT producing the greatest reduction relative to control in police cadets
+# Combined breathing and mindfulness training reduced police cadets' resting heart rate more than routine instruction, while the falls after breathing or mindfulness training alone were within-group changes only
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3` · `i2` medium
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i2` Over four weeks, RFB, MT, and CT each significantly reduced resting HR in police cadets, and CT showed a significantly greater HR reduction than the control group. [→ Liang X 2026](#liang-x-2026)
+`q3 i2` Over four weeks, resting HR fell significantly within the RFB, MT, and CT groups of police cadets, but only CT is reported to show a significantly greater HR reduction than the control group. [→ Liang X 2026](#liang-x-2026)
 
 ## Evidence
 
@@ -42,7 +42,7 @@ Welch ANOVA on change scores (ΔHR) from a four-week randomized controlled trial
 > "revealed significant between-group differences in HR [F(3, 41.878) = 3.323, p = 0.029, ηp 2 = 0.114], with the CT group showing a greater reduction in heart rate than the control group (p = 0.020)"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Table 2 is internally inconsistent: LF/HF is printed as two to three times the ratio of the printed LF and HF means (CT post-test 31.83 against 1646.86/168.63, about 9.8; RFB 23.47 against about 9.4), so the HRV ratio results cannot be right as printed; the shooting results are unaffected.
 
 ## Related Claims
 - [CT produced the largest increases in HRV frequency-domain indices, with all three interventions exceeding control in police cadets](ct-greatest-hrv-frequency-domain-gains.md) — related

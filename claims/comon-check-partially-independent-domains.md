@@ -48,3 +48,4 @@ Spearman correlation matrix across subscales B, C, E and items A1, A2, D from th
 - [ComOn check item-total correlations range from 0.31 to 0.78 among significant items, with item A1 not significantly associated and the global rating correlating 0.91 with the sum score](comon-check-item-total-correlations.md) — related
 - [ComOn check shows moderate to high inter-rater reliability (ICCs 0.41-0.84), except item A2 with a low ICC](comon-check-inter-rater-reliability.md) — related
 - [ComOn check subscales B, C, and E and the overall sum score show Cronbach's alpha greater than 0.77](comon-check-subscale-internal-consistency.md) — related
+- [STEM identity and engagement subscales were almost entirely uncorrelated among 47 grade 9–10 students across a project-based learning unit](no-significant-identity-engagement-correlation.md) — related

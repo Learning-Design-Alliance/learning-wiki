@@ -70,7 +70,7 @@ Same RQ2 model (Table 2): baseline self-efficacy was the only significant fixed 
 ## Related Claims
 
 - [Proximal goals and ability attributional feedback for early learning raise self-efficacy more than distant goals and effort feedback, by a review's report of earlier studies](proximal-goals-feedback-peer-models-build-learning-efficacy.md) — the general claim this finding bears on, with the studies behind it
-- [Adding small peer feedback groups to web-based SRL training and a diary (Group TDP) produced statistically significant gains in SRL knowledge, the SRL overall score, self-efficacy and the mathematics focus score, the last of which Group TD did not show](peer-feedback-groups-added-to-web-based-srl-training-raise-srl-self-efficacy-and-math-focus-score.md) — related
+- [Students given web-based SRL training, a diary and small peer feedback groups (Group TDP) showed statistically significant pre-post gains in SRL knowledge, self-reported SRL, self-efficacy and the mathematics focus score; only the mathematics gain was absent in Group TD, which had no peer feedback](peer-feedback-groups-added-to-web-based-srl-training-raise-srl-self-efficacy-and-math-focus-score.md) — related
 - [AI-TPACK positively predicts science teaching self-efficacy among Chinese pre-service science teachers](ai-tpack-predicts-science-teaching-self-efficacy.md) — related
 - [The effect of practice condition on learning gains was moderated by a three-way interaction of condition, baseline self-efficacy, and favorability](three-way-interaction-condition-self-efficacy-favorability-learning.md) — related
 - [In Study 1, differences in self-efficacy between the three conditions did not reach significance](chattutor-self-efficacy-null-study1.md) — related

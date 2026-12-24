@@ -67,7 +67,5 @@ In the same retrospective study, the impact section reports career-awareness out
 - [About 80% of remote-mentored girls chose computer-programming-based projects, an imbalance the authors attribute to mentors' computer science backgrounds](programming-dominated-remote-mentoring-projects.md) — related
 - [Mentors and mentees in remote STEM mentoring perceived different sets of challenges: mentees time management and logistics, mentors STEM content delivery and social challenges](remote-mentoring-divergent-challenges-by-role.md) — related
 - [Skype and Google Hangout were the most popular communication tools for remote mentor-mentee pairs, used by 39% and 21% of pairs respectively](skype-hangout-popular-remote-mentoring-tools.md) — related
-- Remote-mentored girls completed tangible STEM projects distributed across computation (44%), game/animation/web (36%), and non-programming (20%) categories — related
 - [Over 20 years the author supervised 65 undergraduates and 44 high school students in variable-star research projects, roughly evenly split by gender and about half visible minorities](percy-65-undergrads-44-high-school-students.md) — related
 - [Mentees' physics and researcher identity shifted from low-level to higher-level over the remote REU program](remote-reu-identity-growth.md) — related
-- Annual student feedback reports at least 70% felt more confident and enthusiastic about pursuing a STEM career — related

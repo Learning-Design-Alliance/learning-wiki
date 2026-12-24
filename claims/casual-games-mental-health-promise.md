@@ -46,6 +46,6 @@ The review reports, citing Pine and colleagues [2020], a meta-analysis of 13 stu
 - [Casual games show weak to no cognitive benefits compared to other interventions, except for elderly adults and people with specific cognitive impairments](casual-games-weak-cognitive-benefits-except-elderly.md) — related
 - [Pokémon Go play is associated with improved social well-being, belonging, and connection, and reduced anxiety about leaving the house](pokemon-go-social-wellbeing-benefits.md) — related
 - [Mental health, especially depression, is probably the single most decisive factor in refugee language learning](depression-decisive-factor-refugee-language-learning.md) — related
-- Many students reported stress, anxiety and related wellbeing challenges while studying online, with over 50% of respondents naming stress or anxiety as key challenges — related
 - [Excessive smartphone use in childhood is linked to higher levels of perceived depression, anxiety, and stress and unregulated emotional states, while educational applications and games drive pupils' motivation and engagement.](screen-use-risks-and-benefits-childhood.md) — related
 - [Examiner variability (66.7% of studies) and student anxiety (41.2%) are the most frequently reported challenges of oral examinations](examiner-variability-top-challenge.md) — related
+- [A meta-analysis reviewed in the paper found that digital games alone had a negligible effect on mathematics anxiety](digital-games-alone-negligible-effect-math-anxiety-review.md) — related

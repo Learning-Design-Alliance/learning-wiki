@@ -45,6 +45,6 @@ Repeated measurement of self-reported stress/overload at four time points (basel
 
 
 ## Related Claims
-- [A brief task-focusing stress-coping instruction significantly reduces perceived stress/overload during simulated CPR](task-focusing-instruction-reduces-cpr-stress.md) — related
+- [A brief task-focusing stress-coping instruction slightly lowers self-reported stress/overload averaged across a simulated CPR scenario, but not at the resuscitation itself](task-focusing-instruction-reduces-cpr-stress.md) — related
 - [Higher perceived stress/overload is associated with less hands-on time during simulated CPR](stress-overload-negatively-correlated-hands-on-time.md) — related
 - [Participation in neonatal simulation raises salivary cortisol, but the rise is not dependent on whether the manikin dies](cortisol-rise-simulation-not-scenario-dependent.md) — related

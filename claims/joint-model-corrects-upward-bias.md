@@ -51,6 +51,5 @@ Comparison of Table 4 (SES + PGS) with Tables 2 and 3 in the combined sample. Th
 - [A positive G×E interaction between the education PGS and SES indicates a favorable SES environment enhances the effect of offspring genome](gene-environment-interaction-ses-pgs.md) — related
 - [Incremental R2s for offspring genome, genomic component in parental SES, and environmental SES are about 1.5%, 1.5%, and 7.8%, yielding total genomic R2 of 3% and environmental R2 of 7.8%](incremental-r2-genome-versus-ses.md) — related
 - [Education and cognitive-ability polygenic scores significantly predict verbal ability, with the education PGS far more robust](pgs-predict-verbal-ability.md) — related
-- Children in higher SES families have higher average polygenic scores for educational attainment — related
 - [Parental SES context significantly and simultaneously predicts youth verbal ability in Add Health, with mother's education the largest SES coefficient](ses-context-predicts-verbal-ability-add-health.md) — related
 - [Non-transmitted parental polygenic scores predict offspring educational attainment, evidencing genetic nurturing effects in adults](genetic-nurturing-nontransmitted-pgs-adult-attainment.md) — related

@@ -49,7 +49,7 @@ Skipping-behavior analysis across the first four cycles of the skipping-permitte
 - [Learners' self-assessments of response correctness are imperfect, with asymmetric error rates for incorrect and correct responses](imperfect-correctness-self-assessment.md) — related
 - [Final recall does not differ reliably between participant-controlled and computer-controlled feedback skipping](participant-computer-controller-no-recall-difference.md) — related
 - [Participants' willingness to skip feedback after correct responses increases substantially across retrieval-practice cycles](skipping-after-correct-increases-across-cycles.md) — related
-- [When total learning time is fixed, permitting learners to skip feedback after retrieval improves delayed final recall compared with mandatory feedback](skipping-feedback-fixed-time-improves-recall.md) — related
+- [When total learning time is fixed, allowing feedback after retrieval to be skipped, by the learner or by a computer, improves delayed final recall compared with mandatory feedback](skipping-feedback-fixed-time-improves-recall.md) — related
 - [The opt-out and curiosity–accuracy findings replicate in a larger UK sample (Experiment 3A)](opt-out-curiosity-findings-replicate-uk-sample.md) — related
 - [Heuristic cues — response time, familiarity, problem complexity, and context reinstating — guide opting-out decisions](heuristic-cues-guide-opting-out.md) — related
 - [Computer-assisted personal interviewing introduced in 1994 prevented incorrect skips and removed basal/ceiling decisions from interviewers](capi-1994-reduced-piat-scoring-errors.md) — related

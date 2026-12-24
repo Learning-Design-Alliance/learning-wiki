@@ -11,8 +11,8 @@ evidence_strength: moderate
 newest_evidence: 1918
 sources:
   - id: mitchell-1918
-    resource: "https://www.google.com/search?q=%22Variability+in+Memory+Span%22+Mitchell+1918"
-    title: "Mitchell, David. (1918). Variability in Memory Span. The Journal of Educational Psychology. https://www.google.com/search?q=%22Variability+in+Memory+Span%22+Mitchell+1918"
+    resource: "https://doi.org/10.1037/h0072434"
+    title: "Mitchell, David. (1918). Variability in Memory Span. The Journal of Educational Psychology. [doi:10.1037/h0072434](https://doi.org/10.1037/h0072434)"
     author: Mitchell, David
     q: 3
     i: "?"
@@ -33,7 +33,7 @@ sources:
 
 ### Mitchell 1918
 
-Mitchell, David. (1918). Variability in Memory Span. The Journal of Educational Psychology. https://www.google.com/search?q=%22Variability+in+Memory+Span%22+Mitchell+1918
+Mitchell, David. (1918). Variability in Memory Span. The Journal of Educational Psychology. [doi:10.1037/h0072434](https://doi.org/10.1037/h0072434)
 
 `q3 · i?` · `associational · r1`
 

@@ -45,7 +45,6 @@ Kruskal–Wallis comparison of specific-transfer task scores (task 6) between co
 
 
 ## Related Claims
-- Pupils in experimental groups showed larger gains in research-skill development levels than control-group pupils, moving to a new level in 80% (successfulness) and 75% (mastery) versus 30% and 32% in the control group — related
 - [Seventh graders taught technical education with a hypertext didactic text scored higher on a final didactic test than pupils taught by traditional methods](hypertext-didactic-text-higher-didactic-test-scores-grade-7.md) — a broader claim this one bears on
 - [Experimental-group pupils outperformed control-group pupils at the memorization level of the Niemierko taxonomy](hypertext-text-memorization-level-advantage.md) — related
 - [Experimental-group pupils outperformed control-group pupils at the non-specific transfer level](hypertext-text-non-specific-transfer-advantage.md) — related

@@ -43,7 +43,7 @@ In the preregistered RCT, toddlers' metacognition was assessed with an eye-track
 > "Critically, children’s early metacognition – measured via eye-tracking in a forced-choice recognition task – improved following the intervention."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: abstract only
 
 ## Learner Variables
 - [Metacognition](../learner-variables/metacognition.md) — outcome: measured as an outcome of the instruction studied

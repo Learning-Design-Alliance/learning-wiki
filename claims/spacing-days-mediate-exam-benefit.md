@@ -36,7 +36,7 @@ sources:
 
 ## Subclaims
 `q3 i?` GSEM mediation analysis shows the treatment's impact on exam scores was mediated by days of practice; the number of questions practiced had no significant effect on final exam score. [→ Iman YeckehZaare & Paul Resnick 2025](#iman-yeckehzaare-paul-resnick-2025)
-`q3 i?` Spacing practice over more days reduced the correlation between prior GPA and exam scores in the GSEM analysis. [→ Iman YeckehZaare & Paul Resnick 2025 (2)](#iman-yeckehzaare-paul-resnick-2025-2)
+`q3 i?` Spacing practice over more days was associated with a weaker correlation between prior GPA and exam scores in the GSEM analysis. [→ Iman YeckehZaare & Paul Resnick 2025 (2)](#iman-yeckehzaare-paul-resnick-2025-2)
 
 ## Evidence
 

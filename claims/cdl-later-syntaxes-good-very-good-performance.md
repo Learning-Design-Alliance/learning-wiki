@@ -61,7 +61,7 @@ Analysis of worksheet performance across the six CDL syntaxes (Table 3); the art
 > "As referred to on the observation results in Table 3, there are still two syntaxes that are difficult to be achieved properly by students, that is stimulus syntax and problem identification."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The text and tables disagree: control groups’ highest scores (48, 48, 56, 48) are called poor although Table 1 puts them in fair or good; exam behaviours are called poor in all classes although Table 4 rates several fair or good; the same test statistic, 6.18, is printed for three of the four schools.
 
 ## Related Claims
 - [Observed implementation of the model was practical: learning-activity elements averaged in the good category and 85.7% of students responded positively](cmtl-model-practicality-observations.md) — related

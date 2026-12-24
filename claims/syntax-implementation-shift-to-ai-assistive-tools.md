@@ -46,6 +46,5 @@ Theoretical argument in the abstract, modeled on the three mathematics steps (de
 
 ## Related Claims
 - [AI programming tools are fundamentally changing the concept of plagiarism in Computer Science and shifting teaching toward computational thinking and theory](ai-code-generators-shift-cs-teaching.md) — related
-- Students regard reduced critical thinking and originality as the biggest threat of ChatGPT use in academia — related
-- [Scaffolded task progression shifts novice reasoning from local completion toward diagnosis and systematic debugging as task demands increase](scaffolded-task-progression-diagnostic-shift.md) — related
+- [As high-school novices moved through a scaffolded task progression, their observed reasoning shifted from local completion toward diagnosis and systematic debugging](scaffolded-task-progression-diagnostic-shift.md) — related
 - [Institutional GenAI guidance is more pro-use than computing course syllabus policies, where 92% of syllabi set explicit permissions and half prohibit use outright](institutional-pro-use-course-guarded-genai-policies.md) — related

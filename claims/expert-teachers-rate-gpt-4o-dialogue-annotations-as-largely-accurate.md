@@ -77,7 +77,6 @@ Inter-rater reliability from the same human evaluation, using exact overlap and 
 
 ## Related Claims
 - [Gpt 4O Final Turn Correctness Labeling Is Close To Human Level](gpt-4o-final-turn-correctness-labeling-is-close-to-human-level.md)
-- [In one community-college lab class, six scorers rating six teams with an engineering rubric differed by a mean of 1.2 of 9 points, which the authors read as a sign the rubric may not be reliable](engineering-rubric-low-scoring-reliability.md) — related
 - [GPT-4o's correctness-labeling errors concentrate on final turns requiring numerical calculation, and its main KC-labeling error is assigning too few standards to a turn.](gpt-4o-annotation-errors-concentrate-on-final-turns-and-too-few-kcs.md) — related
 - [Three independent expert instructors reached exceptionally high inter-rater reliability when grading 1200 bash exam responses, establishing a reliable human reference standard](expert-triad-high-inter-rater-reliability-bash-grading.md) — related
 - [GPT-4o's rubric-guided grading of team communication disagreed with instructors at near-chance levels (55% RMSE), while GPT-5.2 improved but remained insufficiently aligned (35%)](llm-communication-grading-insufficient-alignment-ttx.md) — related
@@ -93,3 +92,4 @@ Inter-rater reliability from the same human evaluation, using exact overlap and 
 - [Students rate human teachers higher than ChatGPT on problem-solving proficiency and prefer dialogues with human teachers](students-prefer-human-teacher-dialogue.md) — related
 - [GPT-4o identifies learners' thought-process step statuses more accurately from code than from natural-language descriptions, with the largest gap for sequence-change errors](gpt4o-code-vs-natural-language-step-status-accuracy.md) — related
 - [Human annotators agree poorly on which tutor utterance will elicit correct student responses (Kendall's τ = 0.06), while agreement on pedagogical rubric scoring is higher](low-inter-rater-agreement-predicting-student-correctness.md) — related
+- [The expert annotation step required to initialize the knowledge network is time-intensive and may limit scalability, with large language models proposed as a future remedy](expert-annotation-time-intensive-limits-scalability.md) — related

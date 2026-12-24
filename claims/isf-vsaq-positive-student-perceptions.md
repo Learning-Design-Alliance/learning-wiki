@@ -50,6 +50,5 @@ Five 5-point Likert perception questions administered after the exam to the part
 - [In ISF-VSAQ path analysis, the second-attempt self-reflected understanding level directly affects final MCQ score (β = 0.25, p = 0.033), while passing the VSAQ does not](understanding-level-predicts-mcq-not-vsaq-score.md) — related
 - [VSAQ scores differ by self-reflected understanding tertile on both attempts (η² = 0.44 and 0.45), and overall understanding scores rose from first to second attempt (d = 0.24)](vsaq-scores-stratified-understanding-tertiles.md) — related
 - [Over 98% of students in the video feedback group were satisfied with the smartphone-based video feedback teaching method](high-student-satisfaction-smartphone-video-feedback.md) — related
-- Students in the FC physiology course report positive perceptions of its effect on learning, motivation and thinking skills — related
 - [Parent questionnaire survey of 60 preschoolers showed basically qualified reliability and validity](parent-questionnaire-reliability-validity-qualified.md) — related
 - [Most participants found the learning path useful and were satisfied, with no significant differences between groups](high-usefulness-satisfaction-no-group-difference.md) — related

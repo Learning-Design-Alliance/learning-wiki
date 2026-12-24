@@ -15,7 +15,7 @@ sources:
     title: "Sarah R Powell. (2011). Solving Word Problems using Schemas: A Review of the Literature. Learn Disabil Res Pract. https://doi.org/10.1111/j.1540-5826.2011.00329.x"
     author: Sarah R Powell
     q: 3
-    i: 1
+    i: 2
     kind: review
     rigour: 2
   - id: powell-2011-2
@@ -31,11 +31,11 @@ sources:
 # Schema-based instruction outperformed general-strategy instruction on word-problem measures
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study (2 entries) · review `r2` · `q3` · `i1` small
+> **Evidence** · 1 study (2 entries) · review `r2` · `q3` · `i2` medium
 > **Currency** · newest study 2011 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i1` Third-grade students in schema-based instruction outperformed general-strategy students on an experimenter-designed word-problem measure (ES = 0.52) and at six-week delayed posttest (ES = 0.69). [→ Powell 2011](#powell-2011)
+`q3 i2` Third-grade students in schema-based instruction outperformed general-strategy students on an experimenter-designed word-problem measure (ES = 0.52) and at six-week delayed posttest (ES = 0.69). [→ Powell 2011](#powell-2011)
 `q3 i?` Griffin and Jitendra (2009) did not replicate the advantage: no significant differences between schema-based and general-strategy groups at posttest or 12-week maintenance. [→ Powell 2011 (2)](#powell-2011-2)
 
 ## Evidence
@@ -44,7 +44,7 @@ sources:
 
 Sarah R Powell. (2011). Solving Word Problems using Schemas: A Review of the Literature. Learn Disabil Res Pract. https://doi.org/10.1111/j.1540-5826.2011.00329.x
 
-`q3 · i1` · `review · r2`
+`q3 · i2` · `review · r2`
 
 The review reports Jitendra, Griffin, Haria, et al. (2007) randomly assigned 88 third-grade students (4 with LD) to schema-based or general-strategy instruction across 41 lessons; the schema condition "outperformed students in the general-strategy condition" with ES = 0.52, and ES = 0.69 at six-week delayed posttest.
 
@@ -64,7 +64,7 @@ The review reports Griffin and Jitendra (2009) matched 60 third-grade students (
 
 
 ## Related Claims
-- [Explicit multiplication instruction outperformed constructivist and control instruction for students with LD](explicit-instruction-beats-constructivist-for-ld.md) — related
+- [Explicit multiplication instruction outperformed constructivist and control instruction for students with LD or behavior disorders](explicit-instruction-beats-constructivist-for-ld.md) — related
 - [Schema-broadening tutoring with mathematical equations improves word-problem outcomes for students at-risk for or with LD](schema-broadening-equations-tutoring.md) — related
 - [Schema-broadening instruction with explicit transfer-feature instruction improves word-problem transfer, with wider feature coverage aiding the most distant transfer](schema-broadening-transfer-features.md) — related
 - [SBI effects did not accrue on the ITBS Problem Solving and Data Interpretation measure](sbi-no-itbs-effect.md) — related

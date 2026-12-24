@@ -42,7 +42,7 @@ Scheffe's test comparing the two collaborative conditions in the four-group expe
 > "the mean difference between the students in the TFC and PFC was not detected as significant, indicating that collaborative journal writing in both forms (peer and teacher) were effective."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The printed omega squared of .061 cannot be right: Table 1's sums of squares give about .70.
 
 ## Related Claims
 - [Peer-feedback collaborative journaling significantly outperformed no-feedback and no-journal conditions on self-efficacy](peer-feedback-journaling-beats-no-feedback-control.md) — related

@@ -9,7 +9,7 @@ generated:
   at: 2026-09-27
 evidence_strength: weak
 newest_evidence: 1966
-source_checked: 2026-11-05
+source_checked: 2026-12-23
 sources:
   - id: glaser-1966
     resource: "https://eric.ed.gov/?id=ED010518"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · theoretical `r3` · `q1`
-> **Currency** · newest study 1966 · checked against its sources 2026-11-05 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 1966 · checked against its sources 2026-12-23 (automated, 1 of 1 entry) · not reviewed by a person
 > **Evidence quality** · No study behind this claim is a peer-reviewed article with a DOI: it rests on an ERIC document (a report, conference paper or thesis). It is kept because 7 design pages cite it; treat it as a lead to check, not an established finding.
 
 ## Subclaims
@@ -47,10 +47,8 @@ A conceptual analysis: response precision and associations appear not to require
 
 
 ## Related Claims
-- Retention differs by type of knowledge tested, with concepts and rules retained best and problem solving worst — related
 - [Interleaving category examples improves inductive category learning for visual and mathematical materials, but not for expository texts or word categories](interleaving-improves-inductive-learning.md) — related
 - [Majorities of students believed inductive instruction more effective for simple structures and, conversely, for difficult structures](student-beliefs-inductive-effectiveness-structure-complexity.md) — a narrower finding that bears on this claim
 - [Learning relational categories becomes more difficult as the complexity of the knowledge type increases](knowledge-type-complexity-learning-difficulty.md) — related
 - [Explicit grammar teaching outperforms implicit teaching; one review found the advantage only for complex rules, but a meta-analysis found it for simple rules too](explicit-teaching-complex-rules-only-advantage.md) — related
 - [Generation Effect Improves Retention](generation-effect-improves-retention.md) — related
-- The best teaching approach may vary depending on the skill being taught, warranting research on skills such as eye contact and imitation — a narrower finding that bears on this claim

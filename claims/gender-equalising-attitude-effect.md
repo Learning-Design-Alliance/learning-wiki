@@ -69,8 +69,9 @@ Post-programme attitudinal results from the three-week Indonesian intervention (
 - [Year 6 students find Einsteinian concepts interesting and do not consider themselves too young to learn them](einstein-first-year6-attitudes.md) — related
 - [88% of students said hands-on activities helped them understand Einsteinian concepts, and 70% wanted to learn more Einsteinian physics](hands-on-activities-helped-clarity-einsteinian-concepts.md) — related
 - [Attitude towards mathematical calculations showed no significant change after the Einsteinian programmes](no-change-liking-calculations.md) — related
-- Fast 30% of minor-subject students reported having had no interest in physics before beginning their studies — related
 - [Both male and female students' physics self-efficacy and interest declined from the beginning to the end of the course, with female students declining more](self-efficacy-interest-decline-pre-post-females-more.md) — related
 - [Both genders showed equal interest and enthusiasm in learning science, with no gender influence observed](equal-gender-interest-lower-primary-science.md) — related
 - [Correct associations of Einstein with relativity rise from 48.6% to 90.7% post-intervention, though 62.5% of incorrect pre-responses linked him to the light-bulb or electricity](einstein-familiarity-gains-q5.md) — related
 - [Positive feelings towards science declined over the first semester, creating a gender gap that did not exist at entry](affect-towards-science-declines-gender-gap-emerges.md) — related
+- [Female students reported more favorable attitudes toward people with disabilities than male students after watching a short video (p = 0.033), a gap that was not significant beforehand (p = 0.059); gender did not change the effect of the video type](gender-posttest-attitude-difference.md) — related
+- [Gender differences in CBL attitudes: females reported greater ability gains; male preference rose from 34.6% before to 88.5% afterwards](cbl-gender-differences-attitudes.md) — related

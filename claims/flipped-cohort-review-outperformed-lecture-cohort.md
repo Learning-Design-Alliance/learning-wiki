@@ -45,10 +45,10 @@ Retrospective comparison of exam scores exported from course gradebooks: a 2018 
 
 
 ## Related Claims
-- [Additional review questions raised exam scores within the same class format](additional-review-questions-raise-scores-within-format.md) — a narrower finding that bears on this claim
+- [Cohorts given more review questions scored higher on exams than earlier cohorts taught in the same class format](additional-review-questions-raise-scores-within-format.md) — a narrower finding that bears on this claim
 - [Perceived learning and course ratings were similar between cohorts despite a large exam-score gap](cohort-perceptions-similar-despite-score-gap.md) — related
 - [Cohorts taught with the flipped classroom earned significantly higher average grades than earlier cohorts taught traditionally, in a non-equivalent-groups comparison](flipped-classroom-higher-grades-than-traditional.md) — a broader claim this one bears on
 - [Medical students taught histology with a flipped-classroom blended model scored significantly higher on the end-of-course exam than students taught conventionally in a randomized trial](flipped-classroom-higher-histology-exam-scores.md) — related
 - [Flipped and lecture sections with equivalent review questions had similar exam averages in a randomized trial](rct-equivalent-review-flipped-lecture-similar-exam-averages.md) — related
-- [Repeated review raised exam scores by about a letter grade, with an exception on the first exam](repeated-review-raises-exam-scores-letter-grade.md) — related
+- [Students scored about a letter grade higher on exam questions linked to review or quiz questions than on unreviewed questions, except on the first exam](repeated-review-raises-exam-scores-letter-grade.md) — related
 - [Medical students taught under the reformed biochemistry model (stomatology cohorts) earned significantly higher final-exam grades than traditionally taught peers (clinical medicine cohorts) across 2020–2022, with mean differences of 2.76–3.92 points](biochem-reform-higher-exam-scores-three-cohorts.md) — related

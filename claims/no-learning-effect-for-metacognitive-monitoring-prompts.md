@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "No behavioral measure of compliance with MetaTutor's stay-on-page and move-to-next-page prompts relates to learning gains"
-description: "No behavioral measure of compliance with MetaTutor's stay-on-page and move-to-next-page prompts relates to learning gains"
+title: "In a 16-student dataset, behavioral measures of compliance with MetaTutor's stay-on-page and move-to-next-page prompts were not significantly related to learning gains"
+description: "In a 16-student dataset, behavioral measures of compliance with MetaTutor's stay-on-page and move-to-next-page prompts were not significantly related to learning gains"
 id: no-learning-effect-for-metacognitive-monitoring-prompts
 status: review
 generated:
@@ -9,7 +9,6 @@ generated:
   at: 2026-10-02
 evidence_strength: weak
 newest_evidence: 2017
-source_checked: 2026-11-05
 sources:
   - id: lallé-2017
     resource: "https://educationaldatamining.org/EDM2017/"
@@ -21,15 +20,15 @@ sources:
     rigour: 1
 ---
 
-# No behavioral measure of compliance with MetaTutor's stay-on-page and move-to-next-page prompts relates to learning gains
+# In a 16-student dataset, behavioral measures of compliance with MetaTutor's stay-on-page and move-to-next-page prompts were not significantly related to learning gains
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · associational `r1` · `q2`
-> **Currency** · newest study 2017 · checked against its sources 2026-11-05 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2017 · not yet checked against its sources · not reviewed by a person
 > **Evidence quality** · No study behind this claim is a peer-reviewed article with a DOI: it rests on a source with no registered publication record (a web page, book or unpublished report). It is kept because 2 design pages cite it; treat it as a lead to check, not an established finding.
 
 ## Subclaims
-`q2 i?` No effects and small effect sizes were found for the stay on page and move to next page inferred compliance prompts. [→ Lallé 2017](#lalle-2017)
+`q2 i?` The authors "found no effects and small effect sizes" for the stay on page and move to next page prompts, and draw no final conclusion because the dataset is small. [→ Lallé 2017](#lalle-2017)
 
 ## Evidence
 
@@ -39,11 +38,12 @@ Lallé, S., Mudrick, N., Conati, C., Taub, M., Azevedo, R. (2017). On the Influe
 
 `q2 · i?` · `associational · r1`
 
-Regressions over the three behavioral measures for the 16 students with valid gaze data found no effects for these metacognitive monitoring prompts; Appendix B reports effect sizes such as ηp2 = .00 to .03. The authors caution the dataset is not large.
+Regressions over the three behavioral measures for the 16 students with valid gaze data found no significant effects for these metacognitive monitoring prompts; Appendix B reports effect sizes such as ηp2 = .00 to .03. The authors caution that the dataset is not large and that no final conclusion about these prompts can be drawn from it.
 
 > "We found no effects and small effect sizes  (see Appendix B)  for the other inferred compliance pro mpts, namely stay on page  and move to next page , two prompts related to metacognitive monitor ing processes."
 
 ## Discussion
+Problems in the article itself, found on checking this page against it: The printed partial eta squared values do not fit their F values and df: F(1,20)=11.4 gives .36 (printed .27), F(1,20)=7.43 gives .27 (printed .16), F(1,20)=6.17 gives .24 (printed .15), F(1,3)=13 gives .81 (printed .29); they may be plain eta squared, so the effect-size codes resting on them are uncertain.
 
 ## Related Claims
 

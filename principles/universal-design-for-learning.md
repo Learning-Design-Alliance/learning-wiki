@@ -35,7 +35,7 @@ sources:
 # Universal Design For Learning
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 27 claims (18 for, 9 mixed) · 41 studies (15 review, 10 causal, 5 quant-synthesis, 4 theoretical, 3 qualitative, 3 design, 1 associational), `q1`–`q4` · 6 of 41 report an effect size · 19 claims rest on one study
+> **Evidence** · 28 claims (19 for, 9 mixed) · 42 studies (15 review, 10 causal, 5 quant-synthesis, 4 qualitative, 4 theoretical, 3 design, 1 associational), `q1`–`q4` · 6 of 42 report an effect size · 20 claims rest on one study
 
 ## Conditional relationship
 
@@ -140,8 +140,9 @@ Learners, tasks and outcomes differ across these claims (memory experiments, phy
 - [Proactive and reactive investment are complementary types of accessibility work, with proactive strategies benefiting all learners](../claims/proactive-reactive-investment-labs.md) [+W] — attached 2026-11-19 from D. R. Dounas-Frazer et al. (2021), which proposed "Incorporate Universal Design for Learning principles into the design and implementation of laboratory courses and activities".
 - [UDL-transformed CS1 lecture slides raised simulated average scores for dyslexia, ADHD and neurotypical personas relative to control groups](../claims/udl-slides-higher-simulated-scores-dyslexia-adhd-neurotypical.md) [+W] — attached 2026-11-21 from DiverseClaire: Simulating Students to Improve Introductory Programming Course Materials fo, which proposed "UDL and WCAG 2.2 slide-transformation pattern for accessible course materials"; tests this page's relationship.
 - [UDL interventions to lecture slides offered no benefit to simulated ASD learners, with each intervention rated lower on average than the original slides](../claims/udl-interventions-no-benefit-asd-learners.md) [~W] — attached 2026-11-21 from DiverseClaire: Simulating Students to Improve Introductory Programming Course Materials fo, which proposed "UDL and WCAG 2.2 slide-transformation pattern for accessible course materials"; tests this page's relationship.
-- [A pilot BVI-accessible planetarium show combining narration, sonifications and tactile models, with visuals excluded, was judged an overall success with positive feedback including from qualified teachers of visually impaired children](../claims/dark-tour-of-universe-pilot-success.md) [+W] — attached 2026-11-23 from Chris Harrison et al. (2022), which proposed "Distribute accessible shows as online audio-visual files with tactile models as an optional addition, because mandatory tactile models limit reach and dissemination".
+- [A pilot BVI-accessible astronomy show combining narration, sonifications and tactile models, with visuals excluded, was judged an overall success with positive feedback including from qualified teachers of visually impaired children](../claims/dark-tour-of-universe-pilot-success.md) [+W] — attached 2026-11-23 from Chris Harrison et al. (2022), which proposed "Distribute accessible shows as online audio-visual files with tactile models as an optional addition, because mandatory tactile models limit reach and dissemination".
 - [In the preliminary study, the video-based representation had advantages over the pop-up text but not over the comic-based representation](../claims/video-representation-advantage-over-popup-text.md) [~W] — attached 2026-12-06 from Roski et al. (2021), which proposed "Apply UDL principles with care: applying more UDL principles did not yield better epistemic-belief outcomes".
+- [Passport was not differentiated for children with SEND, lower attainment or EAL, and where activities were not adaptable pupils could not participate fully](../claims/passport-limited-differentiation-send-eal.md) [+W] — attached 2026-12-23 from Demkowicz et al. (2026), which proposed "Universal SEL design should be inclusive, sensitive and context-responsive, with implementation guidance and support that sustain fidelity without compromising flexibility".
 
 ## Objective and learner-valued goal
 
@@ -188,6 +189,7 @@ The expectation should weaken if comparisons of a design with several routes aga
 - [Design physics courses with UDL by examining the why, what, and how of teaching to find student barriers, then adding supports and options](../strategies/why-what-how-udl-course-examination-strategy.md)
 - [Offer CS1 course materials in multiple formats to accommodate different learner preferences](../strategies/multiple-format-cs1-materials-strategy.md)
 - [Adaptive feedback designs that tailor feedback elaboration and representational format to learner profiles](../strategies/adaptive-feedback-tailoring-elaboration-and-format.md)
+- [Using researcher-provided AI prompts during UDL training to generate inclusive materials, differentiated activities, and alternative representations](../strategies/ai-prompts-for-udl-lesson-design-strategy.md)
 
 ### Illustrative
 

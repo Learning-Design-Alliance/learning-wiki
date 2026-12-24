@@ -17,7 +17,7 @@ sources:
 # Objeto de aprendizaje en realidad virtual en dos modalidades: inmersiva (Meta Quest 3) y de escritorio, evaluado con SUS y pruebas objetivas
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 2 claims (2 for) · 1 study (1 causal), `q3` · 0 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · 2 claims (2 for) · 1 study (1 causal), `q2` · 1 of 1 report an effect size · 2 claims rest on one study
 
 ## Description
 Artefacto instruccional evaluado en el estudio: un objeto de aprendizaje implementado en realidad virtual en dos modalidades, "RV inmersiva (Meta Quest 3) o de escritorio", administrado a 336 estudiantes universitarios de educación en un diseño con pretest y postest. El aprendizaje se midió "mediante pruebas objetivas" y la usabilidad "se evaluó mediante la System Usability Scale (SUS)".

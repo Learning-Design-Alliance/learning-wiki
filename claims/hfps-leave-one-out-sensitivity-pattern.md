@@ -66,10 +66,7 @@ Leave-one-out sensitivity analysis for self-efficacy: the effect "remained not s
 
 ## Related Claims
 - [Scenario, manikin brand and control intervention explain heterogeneity only for self-efficacy, not for the other HFPS learning outcomes](hfps-heterogeneity-moderators-self-efficacy-only.md) — related
-- [The pooled TBL effect on examination scores is robust to leave-one-out sensitivity analysis and model choice, and publication bias was not detected](tbl-effect-robustness-sensitivity.md) — related
 - [The CBL exam-score advantage is robust to subgroup and leave-one-out sensitivity analyses but shows potential publication bias](cbl-exam-effect-robustness-publication-bias.md) — related
-- [No single study affected the statistically significant PBL advantage in sensitivity analysis](pbl-advantage-robust-to-single-study-removal.md) — related
-- [Pooled gamification effects remain stable when high-risk-of-bias studies are excluded and in leave-one-out and fixed-effect sensitivity analyses](gamification-sensitivity-analyses-stable-pooled-effects.md) — related
 - [Removing 5 heterogeneous studies leaves the PBL advantage intact (SMD 0.79) with reduced heterogeneity, and the Liu et al study most affects stability](sensitivity-analysis-pbl-pooled-smd-stable.md) — related
 - [Leave-one-out sensitivity analysis confirms the pooled productivity effect is robust (g = 0.24–0.38, all p < 0.05), with two studies (P002, P004) exerting disproportionate influence.](leave-one-out-productivity-robustness.md) — related
 - [Sensitivity and publication-bias analyses indicate the pooled CBL effect is stable despite slight publication bias](cbl-meta-analysis-stability-publication-bias.md) — related
@@ -79,5 +76,4 @@ Leave-one-out sensitivity analysis for self-efficacy: the effect "remained not s
 - [HFPS based on life-threatening scenarios shows no significant difference from other teaching methods on nursing students' satisfaction](hfps-no-significant-satisfaction-difference.md) — related
 - [HFPS based on life-threatening scenarios shows no significant difference from other teaching methods on nursing students' self-confidence](hfps-no-significant-self-confidence-difference.md) — related
 - [HFPS based on life-threatening scenarios shows no significant difference from other teaching methods on nursing students' self-efficacy (d=0.05)](hfps-no-significant-self-efficacy-difference.md) — related
-- [The pooled VR score effect is robust to study removal and shows no significant publication bias](vr-anatomy-effect-robust-no-publication-bias.md) — related
 - [The narrative advantage is robust to leave-one-out sensitivity analyses at the effect-size and study levels](narrative-advantage-robust-sensitivity-analyses.md) — related

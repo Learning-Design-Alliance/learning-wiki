@@ -64,6 +64,7 @@ The review identifies three primary ethical concerns—data privacy and security
 - [Counter algorithmic bias with representative training datasets and continuous algorithm auditing](bias-mitigation-representative-datasets-auditing.md)
 - [Policy and practice strategies for ethical, equitable integration of AI chatbots in schools](ai-chatbot-school-integration-policy-strategies.md)
 - [Train education stakeholders on benefits, limitations, and risks of AI tools and implement data-protection policies](responsible-ai-use-training-and-policies.md)
+- [Address privacy, data governance, and LMS integration conditions when deploying learning analytics dashboards](lad-deployment-privacy-governance-strategy.md)
 
 ## Examples
 -

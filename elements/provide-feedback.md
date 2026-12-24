@@ -13,7 +13,7 @@ generated:
 # Provide Feedback
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 41 claims (24 for, 15 mixed, 2 against) · 41 studies (11 causal, 9 quant-synthesis, 9 review, 4 design, 3 associational, 3 qualitative, 2 theoretical), `q1`–`q4` · 7 of 41 report an effect size · 36 claims rest on one study
+> **Evidence** · 40 claims (23 for, 15 mixed, 2 against) · 40 studies (10 causal, 9 quant-synthesis, 9 review, 4 design, 3 associational, 3 qualitative, 2 theoretical), `q1`–`q4` · 7 of 40 report an effect size · 35 claims rest on one study
 
 ## Description
 Providing feedback gives learners information about the gap between their current and desired performance, so they can correct errors and refine understanding. Effective feedback answers three questions: Where am I going? How am I doing? Where to next? ([Hattie & Timperley, 2007](https://doi.org/10.3102/003465430298487)). It functions as the corrective loop that makes [Practice](practice.md) productive rather than merely repetitive.
@@ -76,9 +76,6 @@ Feedback is among the most powerful influences on learning, but its effects are 
 - [A prior meta-analysis cited in the review found feedback interventions worsened performance in 50 of 131 well-designed studies](../claims/kluger-denis-feedback-worse-50-of-131.md) [-M]
 - [The review attributes to Kluger and DeNisi the largest beneficial feedback elements: changes since previous attempt (0.55), specific challenging goals (0.51), low self-esteem threat (0.47) and correct-outcome information (0.43)](../claims/kluger-denis-feedback-elements-effect-sizes.md) [+W]
 - [Students overwhelmingly prefer focused written corrective feedback targeting specific errors at a time](../claims/students-prefer-focused-wcf.md) [+W]
-- [Most treatment teachers and principals rated the study's feedback as more useful, specific, objective, and actionable than their districts' existing feedback](../claims/educators-rated-study-feedback-more-useful.md) [+W]
-- A remedial grammar error correction session produced no statistically significant posttest difference between the experimental and control groups [-W] — attached 2026-11-02 from Fulda Karaazmak (2018), which proposed "Remedial grammar error correction session based on errors from a written pretest"; tests this page's relationship.
-- The experimental group's grammar scores increased significantly from pretest to posttest after the error correction session [+W] — attached 2026-11-02 from Fulda Karaazmak (2018), which proposed "Remedial grammar error correction session based on errors from a written pretest"; tests this page's relationship.
 - [Learners perceived instructor corrective feedback delivered through Voice Thread as helpful for improving grammar accuracy](../claims/online-instructor-feedback-perceived-helpful.md) [+W]
 - [Direct versus indirect written corrective feedback proved inconclusive: DCF showed five large positive and two negative effects, ICF results were split](../claims/dcf-vs-icf-inconclusive.md) [~W]
 - [Young EFL learners receiving input-providing corrective feedback had significantly higher grammar scores at the immediate and delayed posttests than at pretest, with no significant change between posttests, in one uncontrolled pre-post study](../claims/input-providing-group-significant-gains-over-time.md) [+W]

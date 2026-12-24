@@ -22,9 +22,9 @@ A structured play-based curriculum developed by the Intellectual Athlete program
 <!-- A programme's own frameworks, tools, indicators and instruments, as its sources describe them -->
 
 ### Claims
-- [The IA play-based curriculum increases elementary-to-middle-school students' persistence under challenge relative to an activity-matched control](../claims/ia-curriculum-increases-persistence-under-challenge.md) [+M]
-- [IA students transfer regulation skills to home settings, using them more often and perceiving them as more effective relative to controls](../claims/ia-skills-transfer-to-home-settings.md) [+M]
-- [IA reduces anxiety symptoms in middle school students (GAD-2) relative to controls](../claims/ia-reduces-middle-school-anxiety-gad2.md) [+M]
+- [Elementary and middle school students taught the play-based IA curriculum reported larger gains in persistence under challenge than controls given activity without the mental skills training](../claims/ia-curriculum-increases-persistence-under-challenge.md) [+M]
+- [Students taught the IA curriculum reported larger gains than controls on items about using and benefiting from regulation skills at home](../claims/ia-skills-transfer-to-home-settings.md) [+M]
+- [Middle school athletes who received IA in team practice reported larger reductions in anxiety symptoms (GAD-2) than peers not selected for the team](../claims/ia-reduces-middle-school-anxiety-gad2.md) [+M]
 
 ## Related Products and Programmes
 -

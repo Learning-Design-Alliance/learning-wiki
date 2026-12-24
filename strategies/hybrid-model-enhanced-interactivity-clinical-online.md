@@ -56,6 +56,7 @@ Because online teaching could not fully replace face-to-face teaching for clinic
 - [Improve platform technical support and academic-related interactions, and use blended learning with virtual simulation for students in higher learning phases](platform-support-interactions-virtual-simulation-strategy.md)
 - [Precede non-obligatory e-learning with face-to-face education that explains the subject's importance to enhance autonomous motivation and participation](face-to-face-rationale-before-elearning.md)
 - [Integrate disaster medicine into the fifth-year medical curriculum with a blended e-learning plus F2F practical-sessions design](blended-disaster-medicine-fifth-year-integration-strategy.md)
+- [Use high-quality asynchronous web-based learning for baseline dementia knowledge, complemented by in-person skills training as part of a blended strategy](asynchronous-web-based-baseline-knowledge-blended-dementia-education.md)
 
 ## Examples
 -

@@ -46,5 +46,4 @@ Theoretical argument within the SPF learning-cycle section, represented by an ar
 
 ## Related Claims
 - [SPF proposes that students may begin error revision from seeing-domain frames (PL, VL, PHL) rather than returning only to algorithmic frames](spf-seeing-domain-error-revision.md) — related
-- Gestural and metaphorical elements accompany the pulling out resource, evidencing its procedural status — related
 - [SPF makes semiotic misalignments — metaphor misuse, language conflicts, and graph misreads — analyzable where prior framing frameworks could not capture them in detail](spf-makes-semiotic-misalignments-analyzable.md) — related

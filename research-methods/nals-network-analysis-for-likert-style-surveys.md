@@ -19,7 +19,6 @@ The NALS methodology "is designed to enable the modeling of survey items as a ne
 
 ## Accounts
 <!-- How each source describes or uses the method -->
-- **NALS: network analysis for Likert-style surveys**: The NALS methodology "is designed to enable the modeling of survey items as a network built from survey responses", with individual survey items as nodes and edges weighted by the similarity in responses between those nodes. Unlike exploratory factor analysis, it "allows investigation of the multilevel complexities of subclusters within each theme". In this study NALS is combined with fast-greedy clustering, bootstrapping, and centrality measures to compare ASES networks across demographic groups. (Robert P. Dalka et al. (2024))
 
 ### Claims
 - [Each demographic-based ASES network contains a unique set of edges relative to the full network](../claims/demographic-networks-unique-edge-sets.md) [+M]

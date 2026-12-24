@@ -29,4 +29,4 @@ A dataset created by Wei Dai et al. containing 103 anonymised postgraduate data-
 -
 
 ## Key Sources
-- Wei Dai, Yi-Shan Tsai, Jionghao Lin, Ahmad Aldino, Hua Jin, Tongguang Li, Dragan Gašević, Guanliang Chen. (2023). Assessing the Proficiency of Large Language Models in Automatic Feedback Generation: An Evaluation Study. Preprint submitted to Elsevier. https://scholar.google.com/scholar?q=Assessing+the+Proficiency+of+Large+Language+Models+in+Automatic+Feedback+Generation
+- Wei Dai, Yi-Shan Tsai, Jionghao Lin, Ahmad Aldino, Hua Jin, Tongguang Li, Dragan Gašević, Guanliang Chen. (2023). Assessing the Proficiency of Large Language Models in Automatic Feedback Generation: An Evaluation Study. Preprint submitted to Elsevier. [doi:10.35542/osf.io/s7dvy](https://doi.org/10.35542/osf.io/s7dvy)

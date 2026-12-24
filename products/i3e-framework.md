@@ -23,8 +23,8 @@ A four-phase clinical-teaching framework comprising import of structured learnin
 - **Four-phase clinical teaching pattern: import, export, evaluate, excitate**: The intervention operationalized the I3E framework as "4 integrated phases." The import phase standardized curricula with visual aids and micro-lectures; the export phase required competency demonstrations via SBAR handovers, case-based discussions, and structured reflections using Gibbs' cycle; the evaluate phase combined self-evaluations, preceptor validations, and head nurse audits; and the excitate phase added motivational strategies such as skills competitions and scholarly writing opportunities. (Wang Yan et al. (2026))
 
 ### Claims
-- [I3E intervention raises nursing interns' academic self-efficacy, including learning ability and learning behaviour subdomains](../claims/i3e-intervention-raises-academic-self-efficacy.md) [+M]
-- [I3E intervention improves comprehensive clinical assessment and theoretical examination scores](../claims/i3e-intervention-improves-clinical-performance-and-theoretical-scores.md) [+M]
+- [Nursing interns taught with the I3E program reported higher academic self-efficacy, including learning ability and learning behaviour, than an earlier cohort taught conventionally](../claims/i3e-intervention-raises-academic-self-efficacy.md) [+M]
+- [Nursing interns taught with the I3E program scored higher on comprehensive clinical assessment and theoretical examinations than an earlier cohort taught conventionally](../claims/i3e-intervention-improves-clinical-performance-and-theoretical-scores.md) [+M]
 
 ## Related Products and Programmes
 -

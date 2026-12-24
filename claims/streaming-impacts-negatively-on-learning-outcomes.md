@@ -9,7 +9,6 @@ generated:
   at: 2026-10-07
 evidence_strength: weak
 newest_evidence: 2021
-source_checked: 2026-12-05
 sources:
   - id: marks-2021
     resource: "https://doi.org/10.29333/iejme/11198"
@@ -25,12 +24,12 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · theoretical `r?` · `q1`
-> **Currency** · newest study 2021 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2021 · not yet checked against its sources · not reviewed by a person
 
 <!-- title before 2026-10-15: Attainment (ability) grouping is generally reported to impact negatively on student learning outcomes -->
 
 ## Subclaims
-`q1 i?` The literature generally shows that streaming, setting or tracking based on attainment impacts negatively on student learning outcomes, with the greatest disadvantages for lower-achieving students. [→ Marks 2021](#marks-2021)
+`q1 i?` The article quotes a statement that the literature, though contested, generally shows streaming impacts negatively on student learning outcomes, and adds that it may affect lower-achieving students more; it also cites disadvantages for students in the highest groups. [→ Marks 2021](#marks-2021)
 
 ## Evidence
 
@@ -69,7 +68,6 @@ A conceptual article that develops a differentiated-instruction practice framewo
 - [Sorting by ability affects grades and pass rates differently from test scores: high-skilled students' grades and pass rates decline while low-skilled students' grades improve](sorting-opposite-effects-grades-vs-test-scores.md) — related
 - [Below-norm students' algebra test scores improved despite having lower-skill peers post-policy, consistent with additional supports offsetting compositional decline](below-norm-scores-improved-despite-lower-peers.md) — related
 - [In one Chicago study, above-norm students' post-policy algebra test gains were partly explained by higher peer ability and by having classmates who took support algebra](above-norm-score-gains-peer-ability-spillover.md) — related
-- Streaming restructured musician economics before generative AI, with per-stream payouts of fractions of a cent — related
 - [Some personalization methods such as ability tracking may increase achievement gaps, though empirical evidence is mixed](personalization-methods-achievement-inequality-mixed.md) — possibly the same claim (merge candidate)
 - [Learners who had narrowly failed (code 2) or attained distinctions (code 7) in Grade 9 derived the greatest benefit from regular use](prior-attainment-codes-2-and-7-greatest-benefit.md) — related
 - [Learning outcome did not differ between the two game streams (starting at level A vs level B), despite different in-game error rates](stream-order-no-posttest-difference-vector-game.md) — related

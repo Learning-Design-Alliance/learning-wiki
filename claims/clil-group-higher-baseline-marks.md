@@ -45,10 +45,8 @@ Graphical comparison of year-to-year mark variations (Figures 1 and 2) for the C
 
 
 ## Related Claims
-- [CLIL applications helped an initially disadvantaged experimental group become statistically similar to the control group in English test scores](clil-experimental-group-levels-with-control-posttest.md) — related
-- Before implementation, treatment students performed significantly below control students on the standardized reading test — related
+- [Nursing students taught with CLIL activities started behind a comparison group in English and no longer differed significantly from it at post-test, though both groups gained similar amounts](clil-experimental-group-levels-with-control-posttest.md) — related
 - [CLIL participation shows no significant effect on primary students' Galician-language subject marks](clil-no-significant-effect-galician-marks.md) — related
 - [CLIL participation shows no significant effect on primary students' Spanish-language subject marks](clil-no-significant-effect-spanish-marks.md) — related
-- School marks differ significantly across academic years and, for Spanish, across educational levels — related
 - [Correlation between CLIL exposure and evaluations over time is very low for both subjects](low-correlation-clil-evaluations-over-time.md) — related
 - [Tournament participants and non-participants showed similar pharmacology levels in the year before the tournament](pharmacotrophy-baseline-equivalence.md) — related

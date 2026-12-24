@@ -47,4 +47,3 @@ Retrospective observational study of 43 trainees in the IAD_PLSC program (2021�
 ## Related Claims
 - [With 3-mm instruments, OSATS scores improved markedly between sessions and 79.1% of trainees mastered the ILK by the end of session 2](3mm-osats-improved-between-sessions.md) — related
 - [Knot completion times were strongly correlated between the two sessions while OSATS scores showed only a mild correlation](between-session-correlation-knot-time-strong.md) — related
-- Post hoc subgroup analysis: trainees who improved their OSATS score between sessions had shorter PT times and faster knot completion at session 2 — related

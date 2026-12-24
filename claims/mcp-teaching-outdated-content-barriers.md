@@ -66,7 +66,6 @@ The authors state the deficit in Modern and Contemporary Physics teaching arises
 
 ## Related Claims
 - [Physics faculty lack consensus on what topics should be taught in modern physics](no-faculty-consensus-modern-physics-topics.md) — related
-- The article argues that most K-12 education still operates on a 17th-century Comenian model of 'printing minds' for passing on static knowledge — a broader claim this one bears on
 - [Educators identify curriculum problems including poor subject integration, late clinical exposure, and outdated content, and report that faculty development changed their teaching](curriculum-integration-faculty-development-theme.md) — related
 - [Instructors most often named quantum information, entanglement, the EPR paradox and Bell inequality as contemporary topics, but reported limited course time](qm-contemporary-topics-limited-course-time.md) — related
 - [MIT mechanical engineering reached near gender parity (49.5% women in 2017) through deliberate structural interventions including recruitment programs, hiring women faculty, and curriculum modernization](mit-mechanical-engineering-gender-parity-interventions.md) — related

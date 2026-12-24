@@ -71,7 +71,6 @@ QNTS null result for the DCCS measure of cognitive flexibility, tested at 63 mon
 - [The mediating contribution of preschool crystallized abilities to school achievement is time-limited, fading after grade 3](crystallized-contribution-time-limited-after-grade-3.md) — related
 - [Preschool fluid abilities (visual-spatial skills, short-term memory) predict crystallized abilities, supporting the mediation sequence](fluid-abilities-predict-crystallized-factor.md) — related
 - [Preschool crystallized abilities are the strongest predictors of early-grade school achievement over and above fluid abilities and controls](preschool-crystallized-strongest-predictor-early-achievement.md) — related
-- The reverse mediation model, with fluid abilities as mediator, fits the data poorly and is theoretically unlikely — related
 - [The set of executive-function and intelligence predictors of academic achievement differs across Grades 2, 4, and 6, with EF contributions appearing cumulative as students get older](ef-predictors-of-achievement-differ-across-grades.md) — related
 - [Cognitive flexibility uniquely predicts mathematics achievement in Grades 4 and 6, with a larger effect in Grade 6 than in Grade 4](cognitive-flexibility-unique-predictor-math-grades-4-6.md) — reports the opposite
 - [Neuropsychological double dissociations and fractionation evidence contradict interpreting g as a within-individual general cognitive ability](neuropsychological-dissociation-against-general-ability.md) — related

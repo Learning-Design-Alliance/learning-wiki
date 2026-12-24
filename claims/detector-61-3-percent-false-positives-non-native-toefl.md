@@ -75,7 +75,6 @@ Evaluation of GPT detectors on essays by non-native and native English writers: 
 
 - [A detector can achieve high aggregate accuracy while producing materially different over-detection rates across author groups](aggregate-accuracy-group-fairness-detectors.md) — a broader claim this one bears on
 - [Applicants who submitted AI-written essays were admitted at lower rates than comparable non-users, with an estimated penalty of about 1.5 percentage points per AI-written essay](ai-essay-use-penalized-in-admissions.md) — related
-- GPT detectors frequently misclassify non-native English writing as AI-generated, raising fairness concerns for AI policy — a broader claim this one bears on
 - [AI-detection tools produce inequitable outcomes, disadvantaging non-native English speakers through false positives](ai-detection-tools-inequitable-false-positives.md) — a broader claim this one bears on
 - [Universities disabling AI detection cite false-positive risk at scale, and detector influence persists in individual grading, journal screening, and institutions without policy revision](detector-false-positives-at-scale-institutional-retreat.md) — related
 - [Independent evaluation found commercial AI-text detectors neither sufficiently accurate nor sufficiently reliable for high-stakes use](detectors-insufficient-accuracy-high-stakes.md) — a broader claim this one bears on
@@ -90,7 +89,6 @@ Evaluation of GPT detectors on essays by non-native and native English writers: 
 - [AI-generated-text detectors are reported as ineffective against current sophisticated language models, and students can alter text to evade detection](ai-text-detectors-ineffective.md) — related
 - [Blinded review identified 68% of ChatGPT-generated abstracts as chatbot-produced while 14% of authentic abstracts were misclassified as chatbot-generated](chatgpt-abstract-detection-68-14-percent.md) — related
 - [The review reports that AI detection tools disproportionately flag multilingual writers, which the authors frame as digital structural violence](detection-tools-disproportionately-flag-multilingual-writers.md) — a broader claim this one bears on
-- Humanizer sites frame AI humanization as a rational, ethically defensible response to flawed surveillance and false positives — a broader claim this one bears on
 - [Educators run more proctored AI-free assessments conditionally on compromised outcomes, and reject AI detectors based on classroom experience of false positives](conditional-ai-free-assessment-detector-false-positives.md) — related
 - [ChatGPT-generated essays showed high written English and PEEL-framework structure across native and non-native speakers](chatgpt-essays-high-english-structure-peel.md) — related
 - [Lower-performing groups gain relative advantage because the scorer detects incorrect responses better for them, producing more false positives](lower-performers-more-false-positives-advantage.md) — related
@@ -103,3 +101,6 @@ Evaluation of GPT detectors on essays by non-native and native English writers: 
 - [ICLR 2023 papers by first authors from countries whose native language is not English showed lower text perplexity than native English-speaking counterparts](non-native-first-author-papers-lower-text-perplexity.md) — related
 - [TOEFL essays unanimously identified as AI-generated exhibited significantly lower text perplexity](unanimously-identified-toefl-essays-lower-text-perplexity.md) — related
 - [TOEFL essay GPT detector misclassification fell from pre-test to post-test after ChatGPT vocabulary enhancement, while US eighth-grade essay GPT detector misclassification rose from pre-test to post-test after vocabulary simplification, in single-group pre-post studies](vocabulary-enhancement-reduces-detector-misclassification.md) — related
+- [AI text detectors frequently misclassify human writing and disproportionately target non-native English speakers](ai-text-detectors-bias-against-non-native-english-writers.md) — a broader claim this one bears on
+- [Video-based authentication of written assignments assesses ownership of thinking more equitably than detector-led judgment, per the author's practice](video-authentication-assesses-ownership-not-conformity.md) — related
+- [AI-detection tools produce false positives, particularly for non-native English speakers, and detection-only governance erodes student-teacher trust](ai-detection-tools-false-positives-erode-trust.md) — a broader claim this one bears on

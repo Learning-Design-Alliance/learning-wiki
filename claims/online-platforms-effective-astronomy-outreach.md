@@ -45,8 +45,8 @@ This is the authors' interpretive assertion in Section 2.2, offered without a di
 
 
 ## Related Claims
-- MICA's weekly popular science lectures in Second Life drew typical audiences of about 50-70 avatars — related
 - [DES social media primarily reached users already predisposed to science; the article finds no evidence the products inspired new interest in science](des-social-media-reaches-science-predisposed-audiences.md) — reports the opposite
 - [Swift informal outreach reached mass audiences: the Black Holes planetarium show played in over 30 venues, the PBS Nova episode was initially viewed by over 10 million people, and the Supernova! toolkit reached over 138,000 attendees through 1,284 events](swift-informal-outreach-mass-reach.md) — related
 - [Scientific idioms such as black holes and time travel have become popular among non-specialists through internet and social media](modern-physics-idioms-popular-among-non-specialists.md) — related
 - [The outreach pipeline reached about 130 people in a messaging group, 36 live attendees at the preparatory remote class, and over 95 later video views](outreach-reach-messaging-group-remote-class.md) — a narrower finding that bears on this claim
+- [Outreach events bring only pockets of health professionals into an online training when no national body can adopt it for everyone](outreach-events-yield-pockets-of-uptake-online-gp-training.md) — related

@@ -28,7 +28,7 @@ sources:
 <!-- deprecated title (2026-11-05, overstated its evidence): Students perceive debriefing and guided psychometric-property exploration as the most beneficial components of a simulated clinical course -->
 
 ## Subclaims
-`q2 i?` Participants reported widespread agreement that weekly debriefing meetings let them discuss questions, and that guided exploration of psychometric properties benefited their clinical knowledge. [→ Elliott 2021](#elliott-2021)
+`q2 i?` There was widespread agreement among participants that weekly debriefing meetings let them discuss questions, and students reported benefit from interpreting psychometric properties through a guided process. [→ Elliott 2021](#elliott-2021)
 
 ## Evidence
 
@@ -51,12 +51,8 @@ Focus-group theme from the qualitative pilot (two focus groups, 10 graduate stud
 - [Students recommend integrating computer-based simulation cases into each course to make learning more concrete](students-recommend-simulation-in-each-course.md) — related
 - [In a qualitative pilot with 10 speech-language pathology graduate students, most felt the Simucase assessment cases lacked authenticity because they included too few behavioral modifications](simucase-lacks-behavioral-authenticity.md) — related
 - [Students report increased confidence in selecting, administering, scoring, and interpreting assessments after a simulated clinical course](simucase-increases-assessment-confidence.md) — related
-- Students who reported their teacher was more knowledgeable with the program perceived education technology as more beneficial — related
 - [Some Chinese students felt uncomfortable with case-based learning due to lack of structured instruction content](case-based-learning-uncomfortable-unstructured-instruction.md) — related
 - [Students find computer-based simulation feedback insufficient because incorrect responses are marked without explanation](simucase-feedback-insufficient.md) — related
-- Participants generally perceive NTS training programs as beneficial despite variations in teaching strategies — related
-- [Structured debriefings enabled all scenario participants to reflect on and discuss their performance with constructive instructor feedback](three-phase-debriefing-reflection-feedback.md) — related
 - [Group reflection and debriefing after VR simulation is perceived by students as the aspect providing the most learning benefits](group-reflection-debriefing-most-learning-benefit-students.md) — related
-- [Pre-class preparation (93.5%) and instructor debriefings (93.6%) were rated highly effective](preclass-and-debrief-ratings-pilot.md) — related
 - [Medical students valued debriefing sessions after VR training as key opportunities for reflection and consolidating learning](debriefing-valued-reflection-consolidation-vr.md) — related
 - [Debriefing and reflection are absent from LTT courses, and participants did not report on these known benefits of simulation training](ltt-debriefing-absent.md) — related

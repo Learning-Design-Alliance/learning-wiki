@@ -46,4 +46,3 @@ Meta-analysis of studies combining simulation-based education with clinical teac
 
 ## Related Claims
 - [Simulation-based education compared to patient-based clinical teaching alone shows a large pooled advantage in objectively assessed outcomes in undergraduate nursing students](sbe-vs-clinical-pooled-smd-0-96.md) — related
-- No included comparative study assessed patient-based clinical outcomes, patient acceptability of care, or staff resource time — related

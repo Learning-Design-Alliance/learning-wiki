@@ -64,5 +64,4 @@ Model 3 multilevel logistic regression on PPV among the 595 older adults complet
 
 ## Related Claims
 - [Nurses and public health physicians achieve higher positive predictive value than general practitioners in unadjusted models, but this does not persist after full adjustment](occupation-ppv-unadjusted-fades-adjusted.md) — related
-- Higher dementia-care skills scores are associated with a higher positive rate of dementia screening — related
 - [Prior experience providing dementia care is associated with higher PPV, and GPs with experience score higher on dementia-care skills](dementia-care-experience-ppv-skills.md) — related

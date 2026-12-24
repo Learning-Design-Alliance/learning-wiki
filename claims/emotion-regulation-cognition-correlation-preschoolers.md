@@ -41,7 +41,7 @@ Correlational analysis of pooled post-intervention data presented in Table 4 and
 > "Pearson correlation analysis showed that the four indicators of emotional regulation were significantly correlated with the core indicators of cognitive functions (r = 0.426–0.578, p < 0.01) (Table 4; Figure 4)"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Printed effect sizes do not match the printed means and SDs: emotion recognition 84.72 ± 5.36 vs 68.54 ± 6.72 gives d of about 2.7, not 1.86, and negative-emotion duration 4.32 ± 1.25 vs 7.86 ± 1.58 gives about 2.5, not 1.23; the within-group t values also do not follow from the printed change scores.
 
 ## Learner Variables
 - [Affect Regulation](../learner-variables/affect-regulation.md) — predictor: learners who differ on it differ in outcomes

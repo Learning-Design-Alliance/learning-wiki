@@ -67,6 +67,5 @@ Overall treatment outcome from the same trial's treatment plan assessment: impro
 - [VSP training produced significantly greater improvement in physical and auxiliary examination ability than traditional teaching](cl-vsp-greater-physical-auxiliary-exam-gains.md) — related
 - [VSP training produced significantly greater improvement in theoretical knowledge scores than traditional case-based teaching](cl-vsp-greater-theoretical-knowledge-gains.md) — related
 - [VSP training produced significantly greater improvement in total virtual clinical reasoning training system test scores than traditional teaching](cl-vsp-greater-vsp-system-total-score-gains.md) — related
-- Most VSP-trained students reported the training benefited history collection, condition analysis, diagnosis, treatment, and clinical thinking abilities — related
 - [VSP training produced significantly greater improvement in medical history-taking ability than traditional teaching](cl-vsp-greater-history-taking-gains.md) — related
 - [VSP training improved initial diagnosis scores more than traditional teaching, but differential diagnosis improvement did not differ between groups](cl-vsp-initial-diagnosis-gains-differential-null.md) — related

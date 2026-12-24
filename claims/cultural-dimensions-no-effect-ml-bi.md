@@ -46,7 +46,6 @@ SEM hypothesis testing on the pooled 588-respondent dataset; hypotheses H7–H9 
 
 ## Related Claims
 - [Most adoption variables differ significantly across Tunisia, Morocco, and Libya, except social influence and power distance](anova-country-differences-ml-variables.md) — related
-- Hofstede's five-dimension cultural model is frequently mapped as a guide to user interface design in HCI — related
 - [Social influence predicts m-learning behavioural intention only in Morocco, not in Tunisia or Libya](si-predicts-bi-only-morocco.md) — related
 - [Trust positively influences both behavioural intention and use behaviour of m-learning](trust-predicts-ml-bi-ub.md) — related
 - [Compatibility influences m-learning behavioural intention and use behaviour in the pooled sample, with effects varying across countries](compatibility-predicts-ml-adoption.md) — related

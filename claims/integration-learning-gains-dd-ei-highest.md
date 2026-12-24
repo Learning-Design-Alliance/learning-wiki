@@ -1,7 +1,7 @@
 ---
 type: claim
-title: All four programs improved argumentative synthesis integration equally over time, but the DD + EI program reached a higher final integration level than the other conditions
-description: All four programs improved argumentative synthesis integration equally over time, but the DD + EI program reached a higher final integration level than the other conditions
+title: "Students in all four programs wrote more integrated argumentative syntheses after than before, with no difference in improvement, though the DD + EI group ended at a higher integration level than the others"
+description: "Students in all four programs wrote more integrated argumentative syntheses after than before, with no difference in improvement, though the DD + EI group ended at a higher integration level than the others"
 id: integration-learning-gains-dd-ei-highest
 status: review
 generated:
@@ -36,7 +36,7 @@ sources:
     rigour: 1
 ---
 
-# All four programs improved argumentative synthesis integration equally over time, but the DD + EI program reached a higher final integration level than the other conditions
+# Students in all four programs wrote more integrated argumentative syntheses after than before, with no difference in improvement, though the DD + EI group ended at a higher integration level than the others
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (3 entries) · causal `r1`–`r2` · `q2`
@@ -44,7 +44,7 @@ sources:
 
 ## Subclaims
 `q2 i?` All students improved the integration level of their syntheses from pre-test to post-test. [→ Casado-Ledesma 2023](#casado-ledesma-2023)
-`q2 i?` The DD + EI program produced a higher final integration level than all other conditions. [→ Casado-Ledesma 2023 (2)](#casado-ledesma-2023-2)
+`q2 i?` Students in the DD + EI program ended at a higher final integration level than those in all other conditions. [→ Casado-Ledesma 2023 (2)](#casado-ledesma-2023-2)
 `q2 i?` The time × condition interaction was not significant, so improvement was equal across the four conditions. [→ Casado-Ledesma 2023 (3)](#casado-ledesma-2023-3)
 
 ## Evidence
@@ -65,7 +65,7 @@ Casado-Ledesma, L., Cuevas, I., & Martín, E. (2023). Learning science through a
 
 `q2 · i?` · `causal · r2`
 
-A main effect of condition (χ2 (3) = 18.056; p < .01) was followed by Bonferroni post-hoc tests: "the level of integration of the final syntheses elaborated by students from DD + EI program was higher than that achieved by students in all the other conditions" (p < .01).
+A main effect of condition (χ2 (3) = 18.056; p < .01) was followed by Bonferroni post-hoc tests: "the level of integration of the final syntheses elaborated by students from DD + EI program was higher than that achieved by students in all the other conditions" (p < .01). That group also had the highest mean at pretest (4.85 vs. 3.34 to 4.24), and the gains did not differ by condition.
 
 > "the results of applying the Bonferroni post-hoc test showed that the level of integration of the final syntheses elaborated by students from DD + EI program was higher than that achieved by students in all the other conditions (p < .01)."
 
@@ -85,4 +85,4 @@ In the same models on integration learning, "the interaction between measurement
 ## Related Claims
 - [Instructional program (explicit instruction, guide, or both) had no direct effect on socio-scientific content learning in either topic](no-direct-instructional-effect-content-learning.md) — related
 - [Explicit information mediated PI's superiority over PBI on interpretation: PI-EI and PBI-EI performed equally, so the PI+EI advantage was attributed to EI, not structured input alone](ei-mediates-pi-advantage-interpretation.md) — related
-- [Explicit information showed no within-instruction effect: PI+EI equalled PI-EI and PBI+EI equalled PBI-EI on both tasks over time](ei-no-within-instruction-effect.md) — related
+- [Adding explicit information did not help either processing or production-based instruction, and the production-based group given it scored lower on immediate interpretation](ei-no-within-instruction-effect.md) — related

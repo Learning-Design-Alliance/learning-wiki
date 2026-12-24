@@ -50,7 +50,6 @@ Anonymous perception survey of the 24-resident postgraduate dental cohort, deliv
 ## Related Claims
 - [Vdt Low Risk Error Recovery Practice](vdt-low-risk-error-recovery-practice.md)
 - [Postgraduate dental students rated both the Anatomage and SECTRA virtual dissection tables as very useful and user-friendly with very satisfying digital image quality, with no statistically significant difference between the two tables](vdt-usefulness-user-friendliness-ratings.md) — related
-- In open-ended feedback, 83% of postgraduate dental students stated they had no further suggestions and were satisfied with the VDT sessions — related
 - [Perceived VDT utility did not always correspond to measurable academic advantage](perceived-utility-not-always-academic-advantage.md) — related
 - [Medical students report high satisfaction with Anatomage-based anatomy learning across multiple studies](anatomage-student-satisfaction-studies.md) — related
 - [Virtual technologies improved dental education outcomes in a majority of reviewed studies and were positively perceived by participants](vr-improves-dental-education-outcomes-review.md) — a broader claim this one bears on

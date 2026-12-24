@@ -46,5 +46,3 @@ Multiple regression (Table 3) predicting DASC score from controls, self-reported
 
 ## Related Claims
 - [Delay discounting is negatively correlated with children's addictive use of digital devices, with the LDR proportion the only significant predictor in a controlled regression](delay-discounting-addictive-digital-use-children.md) — reports the opposite
-- Self-reported usage relates to addictive use but not to delay discounting in children — related
-- Delay discounting correlates specifically with the Withdrawal, Deception and Mood Modification subscales of the DASC — related

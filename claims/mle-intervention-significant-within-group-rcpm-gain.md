@@ -46,5 +46,3 @@ Paired t-tests on pre-post RCPM scores (out of 24) in a pre-post quasi-experimen
 
 
 ## Related Claims
-- The pre-test score gap between the experimental and control groups narrowed from pre-test to post-test in favour of the experimental group — related
-- ANCOVA on post-test RCPM scores found no statistically significant difference between the experimental and control groups — related

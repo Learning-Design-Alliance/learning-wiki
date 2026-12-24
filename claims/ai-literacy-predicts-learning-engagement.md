@@ -54,7 +54,6 @@ PLS-SEM path analysis of cross-sectional questionnaire data from 1,198 undergrad
 - [Instructional approach, AI technology type, assessment instrument, educational level, and publication year do not significantly moderate AI literacy intervention effects](five-moderators-non-significant-ai-literacy.md) — related
 - [Teacher support directly and positively predicts learning engagement in AI-assisted English learning](teacher-support-direct-effect-engagement-ai.md) — related
 - [The direct association between GAI use and learning engagement is not statistically significant, while the indirect association through need satisfaction is significant but small](gai-engagement-direct-null-indirect-small.md) — related
-- Professional commitment is essentially uncorrelated with AI literacy and shows no significant bivariate correlation with learning engagement — related
 - [Teacher–AI collaboration is positively related to university teachers' work engagement](teacher-ai-collaboration-positively-related-work-engagement.md) — related
 - [Higher education teachers' digital competence positively and significantly correlates with their work engagement and effort expectancy](digital-competence-correlates-work-engagement.md) — related
 - [Higher digital competence is positively associated with students' digital informal learning and academic engagement](digital-competence-positive-association-dil-engagement.md) — related
@@ -62,3 +61,4 @@ PLS-SEM path analysis of cross-sectional questionnaire data from 1,198 undergrad
 - [Digital technology use, emotional intelligence, and learning engagement are each significantly positively correlated with English academic performance](correlations-digital-technology-ei-engagement-english-performance.md) — related
 - [High school science achievement, but not science interest, directly predicted AI use at age 24 (β = .18, p < .001)](science-achievement-predicts-adult-ai-use.md) — related
 - [All paths in the Technology Acceptance Model-based mediation chain from AI competence through relevance to study use were statistically significant](tam-mediation-chain-significant-paths.md) — related
+- [AI use for learning is positively correlated with learning motivation among Israeli secondary students (r = 0.41)](ai-use-learning-motivation-positive-correlation.md) — related

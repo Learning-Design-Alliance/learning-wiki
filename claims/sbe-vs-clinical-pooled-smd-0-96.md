@@ -45,7 +45,6 @@ Systematic review meta-analysis of comparative studies in undergraduate nurses u
 
 
 ## Related Claims
-- No included comparative study assessed patient-based clinical outcomes, patient acceptability of care, or staff resource time — related
 - [Simulation-based education plus clinical teaching compared to clinical teaching only shows a large pooled advantage (SMD 0.82) in undergraduate nursing students](sbe-plus-clinical-pooled-smd-0-82.md) — related
 - [Simulation Based Education Improves Outcomes](simulation-based-education-improves-outcomes.md) — a broader claim this one bears on
 - [Funnel-plot asymmetry suggests small studies with negative or null results may be missing from the simulation-versus-clinical meta-analysis](funnel-plot-missing-negative-studies.md) — related

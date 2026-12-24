@@ -45,4 +45,3 @@ Reported result of the two WHO global HHSAF surveys (2011 and 2015) as summarize
 
 
 ## Related Claims
-- In the WHO HHSAF global surveys, the African region scored lowest, which the authors link to poorer IPC infrastructure and resources — related

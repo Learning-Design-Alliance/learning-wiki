@@ -42,10 +42,11 @@ The authors report presenting model-discovery strategies and applying them to a 
 > "We present strategies for discovering potential flaws in existing student models and use them to identify improvements in a Geometry model."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: abstract only
 
 ## Related Claims
 - [A DataShop-derived cognitive model of problem-decomposition planning skills improved learner mastery when used to redesign a geometry cognitive tutor unit](datashop-model-improved-geometry-mastery.md) — related
 - [LFA discovered that backward application of the circle area formula is a distinct, harder skill with no transfer from forward application](lfa-circle-area-backward-separate-skill.md) — a narrower finding that bears on this claim
-- [Learning-curve analysis of tutor logs revealed a flaw in the algebra cognitive model's handling of equations of the form ax = b when the coefficient is 1, and the tutor now provides targeted extra practice on that skill](learning-curve-revealed-coefficient-one-flaw.md) — related
+- [Learning-curve analysis of tutor logs revealed a flaw in the algebra cognitive model's handling of equations of the form ax = b when the coefficient is −1, and the tutor now provides targeted extra practice on that skill](learning-curve-revealed-coefficient-one-flaw.md) — related
 - [LFA finds alternative cognitive models with better statistical fit than the original Geometry Area Unit model](lfa-improves-cognitive-model-fit.md) — related
+- [Data collected by a tutor that uses a student model to declare mastery can hide that model’s own flaws](mastery-learning-data-can-hide-student-model-flaws.md) — a narrower finding that bears on this claim

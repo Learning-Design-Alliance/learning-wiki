@@ -52,3 +52,4 @@ In the Results, the authors single out one QualiPresc indicator: "the indicator 
 - [Despite decline from post-simulation levels, delayed procedural skill scores remain significantly above pre-simulation baseline](delayed-scores-above-baseline.md) — a broader claim this one bears on
 - [Practical examination performance declines significantly from posttest to two-week follow-up while written performance is retained](practical-skill-declines-two-week-follow-up.md) — related
 - [Midwives' knowledge gains from e-learning decay: one-month retention knowledge is significantly lower than immediately post-intervention but still significantly above pre-intervention](knowledge-decays-one-month-after-e-learning-but-stays-above-baseline.md) — related
+- [Knowledge gains from the 4-week SEMc were partly retained at one-month follow-up: scores stayed above baseline (d = 0.91) but fell from the immediate post-test (d = -0.75)](semc-knowledge-one-month-retention.md) — related

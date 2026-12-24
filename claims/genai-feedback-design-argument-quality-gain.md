@@ -69,7 +69,6 @@ Multisite cluster-randomized longitudinal field experiment with 1,176 first-year
 - [Feedback improves learning by a medium amount on average, but its effect varies widely with the information it carries, and a substantial share of feedback effects are negative](feedback-improves-learning.md) — the general claim this finding bears on, with the studies behind it
 - [Reflective and hybrid feedback outperform direct GenAI feedback on delayed AI-free transfer](agentic-designs-delayed-ai-free-transfer.md) — related
 - [Hybrid feedback outperforms direct GenAI feedback on conceptual learning; the reflective–direct contrast is positive but non-significant](hybrid-feedback-conceptual-learning-advantage.md) — related
-- Randomization produced baseline-equivalent conditions across the four feedback designs — related
 - [Argument quality gains favored the PS-GenAI-PF group over the PF group, while elaboration gains favored the GenAI-PF group](genai-peer-feedback-raises-argument-quality.md) — related
 - [The PS-GenAI-PF group outperformed the PF group on rebuttal data and warrant and on addressing the opposing view](ps-genai-pf-improves-rebuttals-and-opposing-view.md) — related
 - [Most individual argument structure and quality dimensions showed no significant differences across the three peer feedback conditions](null-results-argument-dimensions-genai-peer-feedback.md) — related
@@ -81,4 +80,7 @@ Multisite cluster-randomized longitudinal field experiment with 1,176 first-year
 - [Engagement time with AI-generated feedback does not differ significantly across directive, metacognitive, and hybrid conditions](ai-feedback-type-engagement-time-null.md) — related
 - [Resource quality outcomes do not differ significantly across directive, metacognitive, and hybrid AI feedback conditions](ai-feedback-type-resource-quality-null.md) — related
 - [A KLI-informed hybrid LLM agent that adapts scaffolding to the practiced diagnostic strategy is hypothesized to enable better learning gains than globally applied scaffolding](kli-informed-hybrid-llm-agent-hypothesis.md) — related
-- [Pre-service teachers who received hybrid AI and teacher feedback rated the feedback as more useful than those who received teacher feedback only](hybrid-feedback-higher-perceived-usefulness.md) — related
+- [Nearly all pre-service teachers found the feedback on their writing useful, whether from the teacher only (36 of 41) or from AI plus the teacher (46 of 48)](hybrid-feedback-higher-perceived-usefulness.md) — related
+- [Participation fell off less across tasks with individual AI feedback than with group-level lecturer feedback only, a difference significant only at the 10% level](aif-sustains-participation-better-than-lf.md) — related
+- [Students who rated their feedback judged peer feedback slightly more valid, and reacted to it more positively, than AI feedback](algorithm-aversion-peer-feedback-rated-higher.md) — related
+- [Peer feedback provision is unreliable: most peer-feedback students received no textual feedback, unlike the AI condition](peer-feedback-provision-unreliable.md) — related

@@ -64,7 +64,6 @@ In robust regression models for GP psychosocial skills, GP suitability and OSCE 
 
 
 ## Related Claims
-- After adjustment for age and years in the profession, female GPs scored significantly higher than male GPs on three of the 13 questions — related
 - [Young female candidates outperform young male candidates at MMI simulation and interview stations but not at group stations, with the gender gap smaller or non-significant among candidates aged 21 or older](young-female-mmi-advantage-simulation-interview-not-group.md) — a narrower finding that bears on this claim
 - [The prediction of OSCE communication performance by MMI scores did not differ across sociodemographic subgroups, supporting the predictive fairness of the Hamburg MMI](hamburg-mmi-predictively-fair-across-subgroups.md) — related
 - [Age and gender are associated with baseline motivation and Session 1 performance among preservice teachers](age-gender-associated-with-preservice-motivation.md) — related

@@ -72,3 +72,4 @@ Same Q10-Q13 analysis: some participants varied input-output formats, considered
 - [AI-supported argumentative writing yields three distinct uptake clusters (text reproducers, text integrators, text reconstructors) based on recurring n-gram overlap](three-uptake-clusters-human-ai-cowriting.md) — related
 - [In an exploratory pilot, a soft barrier shifted participants from direct copying toward editing, understanding, and iterative resubmission without preventing task completion](soft-barrier-shifts-users-toward-editing.md) — related
 - [Students used ChatGPT more for code optimization and comparison than for code generation under adjusted assignments](chatgpt-use-optimization-over-generation.md) — related
+- [Most higher education students now use generative AI in some form, with a minority incorporating AI-generated text directly into assignments](hepi-2025-nearly-all-students-use-ai.md) — related

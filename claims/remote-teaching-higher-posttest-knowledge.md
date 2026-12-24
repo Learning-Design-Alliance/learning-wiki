@@ -66,6 +66,6 @@ ANCOVA analysis with posttest knowledge as dependent variable, teaching modality
 
 ## Related Claims
 - [Both teaching groups showed substantial pre-post OSCE improvement in tendon reflex examination, with no statistically significant between-group difference in improvement (Cohen d=−0.26; P=.21)](osce-improvement-comparable-across-modalities.md) — related
-- [Prior neurology rotation experience did not moderate the effect of teaching modality on knowledge or OSCE outcomes (interaction P=.97)](no-rotation-experience-moderation.md) — related
+- [Prior neurology rotation experience did not significantly moderate the effect of teaching modality on OSCE scores (interaction P=.97) or on knowledge](no-rotation-experience-moderation.md) — related
 - [Higher motivational beliefs (MSLQ) were associated with greater OSCE improvement, particularly in the synchronous remote group, but explained limited variance (R²=0.117); technology acceptance showed no association with outcomes](motivation-linked-osce-gains-not-technology-acceptance.md) — related
 - [Participants without prior neurology rotations showed exploratory, greater OSCE improvements than those with rotations, despite lower baseline scores](novice-learners-greater-osce-gains-exploratory.md) — related

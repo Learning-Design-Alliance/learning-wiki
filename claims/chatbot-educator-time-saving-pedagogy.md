@@ -9,7 +9,7 @@ generated:
   at: 2026-10-15
 evidence_strength: moderate
 newest_evidence: 2023
-source_checked: 2026-10-20
+source_checked: 2026-12-23
 sources:
   - id: lasha-labadze-2023
     resource: "https://doi.org/10.1186/s41239-023-00426-1"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · review `r2` · `q2`
-> **Currency** · newest study 2023 · checked against its sources 2026-10-20 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2023 · checked against its sources 2026-12-23 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` AI chatbots save educators time on routine tasks such as scheduling, grading, and providing information, and can augment instruction with personalized support. [→ Lasha Labadze 2023](#lasha-labadze-2023)
@@ -62,5 +62,4 @@ Narrative synthesis in the educator-advantages section of the review. The review
 - [Computer-based learning systems need to adapt to learners' needs to provide effective personalised instruction](adaptation-needed-for-personalised-instruction.md) — related
 - [Teachers and students envision PAs providing practical learning support such as reminders, task organization, and repetition-based practice in math and languages](pa-practical-learning-support-reminders-repetition.md) — related
 - [Most DES respondents favor centralized EPO efforts, valuing time savings and avoidance of duplicated effort](epo-centralization-favorable.md) — related
-- AI tools enhance administrative efficiency and sustainability in higher education by automating enrollment, scheduling, and student support — related
-- [Assistive and AI-mediated technology extends access when aligned with instructional goals](assistive-ai-technology-extends-access.md) — related
+- [Assistive technology extends access to biliteracy instruction when aligned with instructional goals, while evidence for AI tools is still preliminary](assistive-ai-technology-extends-access.md) — related

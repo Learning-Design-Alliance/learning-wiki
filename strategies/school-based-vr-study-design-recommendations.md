@@ -38,9 +38,9 @@ The article translates its appraisal framework into design recommendations for s
 
 ## Claims
 
-- [Positive VR transfer findings concentrate in comparisons against no training, whereas comparisons against active physical practice produced positive, null and negative results](../claims/vr-transfer-evidence-map-comparison-type.md) [+W]
+- [Positive VR transfer findings concentrate in comparisons against no training or unspecified control activity, whereas comparisons against active physical practice produced positive, null and negative results](../claims/vr-transfer-evidence-map-comparison-type.md) [+W]
 - [VR golf putting practice produced no group difference in improvement compared with real putting practice, and equivalence was not established](../claims/vr-vs-real-practice-null-group-difference.md) [+W]
-- [VR training produced negative or partial transfer to physical performance, including disrupted putting in experts, lower dart accuracy, and only partial transfer and retention of obstacle avoidance](../claims/vr-negative-partial-transfer.md) [+W]
+- [In three of the reviewed studies VR practice gave negative or only partial transfer to physical performance: temporarily disrupted putting in experts, lower dart accuracy, and partial transfer and retention of obstacle avoidance](../claims/vr-negative-partial-transfer.md) [+W]
 - [VR motor training improves corresponding physical skill relative to no-training controls, and adaptive VR training improved baseball batting performance beyond extra physical practice](../claims/vr-positive-transfer-physical-performance.md) [+W]
 
 ## Related Strategies

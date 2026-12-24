@@ -72,3 +72,4 @@ Gender-split 3-way ANCOVAs on the N = 3481 matched subsample, controlling for pr
 - [Transformed DATA Lab courses produced higher expert-like attitudes about experimental physics than traditional lab courses after controlling for incoming E-CLASS scores](data-lab-e-class-gains-over-traditional-labs.md) — related
 - [Men scored higher than women on post E-CLASS scores, controlling for pre E-CLASS, high school GPA, and lab factors](men-higher-post-e-class-than-women.md) — related
 - [Post-test scientific-writing knowledge differences by gender and age were not statistically significant in the gamified platform study](no-gender-age-differences-writing-knowledge-gains.md) — related
+- [With generative AI in active learning, writing gains were larger among women than men, while under textbook instruction only men gained significantly](genai-active-learning-writing-gains-by-gender-pakistan.md) — a narrower finding that bears on this claim

@@ -37,7 +37,7 @@ Vaughn, S., Cirino, P. T., Wanzek, J., Wexler, J., Fletcher, J. M., Denton, C. D
 
 `q3 · i?` · `causal · r2`
 
-Discussion of a large-scale randomized trial in which 241 Tier 2 and 115 comparison struggling sixth-graders were compared after random assignment within school; the authors state gains were "small and were more apparent in particular subgroups of students."
+Discussion of a large-scale randomized trial in which 212 Tier 2 and 115 comparison struggling sixth-graders were compared after random assignment within school (29 further Tier 2 students did not receive the intervention); the authors state gains were "small and were more apparent in particular subgroups of students."
 
 > "As expected, students who received Tier 2 intervention outperformed those in the comparison condition on several measures, including word attack, spelling, comprehension, and phonemic decoding efficiency. In most cases, gains were small and were more apparent in particular subgroups of students"
 
@@ -52,3 +52,4 @@ Discussion of a large-scale randomized trial in which 241 Tier 2 and 115 compari
 - [A 13-week multicomponent small-group reading intervention did not produce significantly better word reading, comprehension, or fluency outcomes than typical remedial instruction for middle school students with severe reading difficulties](multicomponent-reading-intervention-null-effect-middle-school-severe-readers.md) — related
 - [Despite intervention gains, roughly half of students in both conditions remained below a standard score of 85 in reading at posttest](students-remain-below-grade-level-posttest.md) — related
 - [The intervention produced no statistically significant effects on standardized measures of reading comprehension](no-transfer-to-standardized-reading-comprehension.md) — related
+- [A yearlong, high-dose (five days per week, 45-minute sessions, September-to-April) intervention may have been optimal for fostering meaningful reading growth in struggling third graders](high-dose-yearlong-dosage-reading-growth.md) — related

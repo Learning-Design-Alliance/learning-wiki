@@ -9,6 +9,7 @@ generated:
   at: 2026-11-01
 evidence_strength: moderate
 newest_evidence: 2017
+source_checked: 2026-12-23
 sources:
   - id: austin-2017
     resource: "https://doi.org/10.1177/0731948717714446"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · review `r3` · `q3` · `i2` medium
-> **Currency** · newest study 2017 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2017 · checked against its sources 2026-12-23 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q3 i2` The intensified Tier 3 group performed worse than controls continuing Tier 2 without intensification on word-level measures (e.g., Phonemic Decoding Efficiency d = −0.57). [→ Austin 2017](#austin-2017)
@@ -52,10 +53,9 @@ Study in Table 6 of the synthesis: grade 1 inadequate responders received an int
 - [In Denton et al. (2006), a Tier 3 Phono-Graphix intervention for grades 1–3 inadequate responders produced significantly better performance than inadequate-responder controls on all reading measures](denton-2006-phonographix-tier3-effects.md) — related
 - [In Denton et al. (2013), an adapted Tier 3 intervention with data-based decision making produced positive effects for grade 2 inadequate responders versus inadequate-responder controls](denton-2013-adapted-responsive-reading-tier3.md) — related
 - [When Tier 3 inadequate responders are compared with higher-responding peers, treatment groups show large negative effects, indicating they often fail to catch up](tier3-inadequate-responders-trail-responsive-peers.md) — related
-- [In Wanzek and Vaughn (2008), doubling Tier 3 dosage to two daily 30-min sessions did not produce positive effects, while one daily session showed mixed effects for grade 1 inadequate responders versus at-risk controls](wanzek-vaughn-2008-tier3-dosage-mixed.md) — related
+- [In Wanzek and Vaughn (2008), neither one nor two daily 30-min Tier 3 sessions improved word identification or oral reading fluency for grade 1 inadequate responders versus at-risk controls; one session raised word attack scores, two did not](wanzek-vaughn-2008-tier3-dosage-mixed.md) — related
 - [Tier 3 interventions produce significant positive effects for K–3 inadequate responders when compared with control groups of also-inadequate responders, in three of four studies with comparable controls](tier3-significant-growth-inadequate-responders.md) — reports the opposite
 - [In Scanlon et al. (2005), both a Text-Emphasis and a Phonological-Skills-Emphasis Tier 3 condition produced positive effects for grade 1 inadequate responders versus typical school remediation](scanlon-2005-tier3-text-phonological-emphasis.md) — related
-- [Studies intensified Tier 3 interventions in varied ways: duration most often (66.7%), group size reduction (58.3%), session length (50%), frequency (33%), and instructor expertise or data-based decision making (25% each)](tier3-intensification-methods-variability.md) — related
 - [The short-term intervention did not produce significant gains on norm-referenced word reading measures, though effects were marginal with medium-to-large effect sizes](no-significant-norm-referenced-word-reading-gains.md) — related
 - [Tier 3 students receiving the individualized research intervention showed significantly greater gains than typical-school-instruction controls in word reading, word reading efficiency (sight word), and sentence/paragraph comprehension](tier3-individualized-intervention-improves-word-reading-comprehension.md) — related
 - [Tier 3 intervention effects were not statistically significant on phonemic decoding efficiency, text reading fluency, or comprehension of extended text, though effect sizes met substantive-importance criteria](tier3-nonsignificant-fluency-extended-text-outcomes.md) — a broader claim this one bears on

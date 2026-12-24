@@ -27,7 +27,7 @@ sources:
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i?` Effects for segmentation, pseudoword decoding, and timed word reading were descriptively larger in Luganda than Lusoga, but only as descriptive patterns with no printed effect sizes in this excerpt. [→ Kabugo 2026](#kabugo-2026)
+`q3 i?` Effects for segmentation, pseudoword decoding, and timed word reading were descriptively larger in Luganda (g = 0.42, 0.45 and 0.39) than in Lusoga (g = 0.21, 0.18 and 0.14); no test of the language difference is printed for these outcomes. [→ Kabugo 2026](#kabugo-2026)
 
 ## Evidence
 
@@ -37,7 +37,7 @@ Kabugo, D. (2026). Orthographic complexity and blending in Luganda and Lusoga: a
 
 `q3 · i?` · `causal · r2`
 
-The trial reports that "Luganda effects were also larger descriptively" for segmentation, pseudoword decoding, and timed word reading; no statistics for these outcomes are printed in the excerpt.
+The trial reports that "Luganda effects were also larger descriptively" for segmentation, pseudoword decoding, and timed word reading. Adjusted differences in Luganda were 2.1 points (g = 0.42), 2.3 points (g = 0.45) and 3.1 words per minute (g = 0.39); in Lusoga they were 1.2 points (g = 0.21), 0.9 points (g = 0.18) and 1.1 words per minute (g = 0.14), and the Lusoga intervals for decoding and word reading include zero. The trial randomized 24 schools and assessed 489 learners at endline.
 
 > "Luganda effects were also larger descriptively for segmentation, pseudoword decoding, and timed word reading."
 
@@ -47,5 +47,5 @@ The trial reports that "Luganda effects were also larger descriptively" for segm
 ## Related Claims
 - [A 12-week NCDC-aligned gradual-release blending routine improves oral blending in Luganda-medium Primary 3 classrooms (g = 0.63).](blending-routine-luganda-oral-blending-gain.md) — related
 - [The same blending routine produced a smaller adjusted oral-blending effect in Lusoga-medium classrooms (g = 0.31), with a language-by-condition contrast of 1.4 points.](blending-routine-lusoga-smaller-oral-blending-effect.md) — related
-- [Print-structure-related reteaching occurred more often in Lusoga observations (58%) than Luganda observations (27%), with high inter-rater agreement (κ = 0.84).](print-structure-reteaching-more-frequent-lusoga.md) — related
-- [The NCDC-aligned blending routine supports early reading instruction in both Luganda- and Lusoga-medium Ugandan Primary 3 classrooms.](ncdc-routine-effective-both-languages.md) — related
+- [When the same blending routine was used in both languages, teachers had to stop and reteach items because of their print structure more often in Lusoga (58% of visits) than in Luganda (27%)](print-structure-reteaching-more-frequent-lusoga.md) — related
+- [A 12-week NCDC-aligned blending routine improves oral blending in both Luganda- and Lusoga-medium Ugandan Primary 3 classrooms, but carry-over to decoding and word reading is uncertain in Lusoga](ncdc-routine-effective-both-languages.md) — related

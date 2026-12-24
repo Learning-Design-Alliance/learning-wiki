@@ -42,12 +42,10 @@ Quasi-experimental pretest-posttest non-equivalent control group study of 388 se
 > "An analysis of the posttest achievement scores of the students in the two experimental and one control groups using the Analysis of Covariance as contained in Table 6 below showed that the difference in means among the three groups was statistically significant (F (2,387)=30.112, p=0.000, η2p=0.136)."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Table 3's blended-learning posttest mean (34.36) cannot be right: Table 5's subgroup means and Table 6's sums of squares both give about 24.36, which makes the BL gain about 8.0, not 17.98.
 
 ## Related Claims
-- [Descriptive gains in algebra achievement were largest for the blended learning group, followed by PBL and then TLM](bl-largest-descriptive-gain-algebra.md) — related
 - [Both blended learning and problem-based learning produced significantly higher algebra achievement than traditional lecture method, while BL and PBL did not differ significantly](bl-pbl-outperform-tlm-algebra.md) — related
 - [Treatment and gender did not interact significantly in their effects on algebra achievement](no-treatment-gender-interaction-algebra.md) — related
-- The utilization of educational technology techniques and innovations has a high effect size on academic achievement (η² = 0.916, D = 6.60) — related
 - [AI-supported PBL produced a large multivariate effect on the combined outcomes of engagement, motivation, and achievement compared with traditional PBL](ai-supported-pbl-multivariate-effect.md) — related
 - [Online active learning techniques produced a statistically significant main effect on cognitive achievement in an online physical education methods e-course](online-active-learning-cognitive-achievement-effect.md) — a narrower finding that bears on this claim

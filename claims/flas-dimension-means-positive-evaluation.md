@@ -49,7 +49,7 @@ Descriptive analysis of FLAS dimension scores for 432 nursing students after the
 - [Students expressed no clear preference between the flipped classroom and traditional methodology, with ease of concentration scoring lowest](no-clear-preference-fc-vs-traditional.md) — related
 - [In multiple regression, academic year significantly predicted only the materials/organisation dimension, age only lecturer performance, and gender no dimension](regression-year-d1-age-d2-gender-null.md) — related
 - [Third-year nursing students rated the flipped classroom significantly higher than first-year students on the FLAS total scale and all three dimensions, with small effect sizes](third-year-students-rate-flas-higher-than-first-year.md) — related
-- [Probability of failing is higher under traditional methodology](traditional-methodology-higher-failure-probability.md) — related
+- [Failing is more common under traditional teaching than under the flipped classroom](traditional-methodology-higher-failure-probability.md) — related
 - [Students rated lecturer's work highest and comparison with traditional classes lowest among FLAS dimensions](flas-dimension-means-lecturer-highest-comparison-lowest.md) — possibly the same claim (merge candidate)
 - [Nursing students rated satisfaction and self-confidence above 4 on the 5-point scale, with satisfaction (4.2) slightly higher than self-confidence (4.1)](scls-spanish-high-satisfaction-selfconfidence-scores.md) — related
 - [Students expressed high satisfaction with the flipped classroom methodology across theoretical and practical credits, teaching quality and organisation](flipped-classroom-student-satisfaction-credits-teaching.md) — related

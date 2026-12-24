@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Promotive interaction and mutual support and motivation were reported in all nine groups as factors in effective collaboration
-description: Promotive interaction and mutual support and motivation were reported in all nine groups as factors in effective collaboration
+title: "Promotive interaction was reported in all nine groups, and mutual support and motivation in five, as factors in effective collaboration"
+description: "Promotive interaction was reported in all nine groups, and mutual support and motivation in five, as factors in effective collaboration"
 id: promotive-interaction-mutual-support
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 3
 ---
 
-# Promotive interaction and mutual support and motivation were reported in all nine groups as factors in effective collaboration
+# Promotive interaction was reported in all nine groups, and mutual support and motivation in five, as factors in effective collaboration
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · qualitative `r3` · `q2`
@@ -37,7 +37,7 @@ Scager K, Boonstra J, Peeters T, Vulperhorst J, Wiegant F. (2016). Collaborative
 
 `q2 · i?` · `qualitative · r3`
 
-Focus group result: indicators included discussions, exchange of information, arguments, building on one another's ideas, explaining, peer feedback, and critical questions; students said these discussions enhanced understanding and discussion skills. Students also talked enthusiastically about mutual support and motivation.
+Focus group result: indicators included discussions, exchange of information, arguments, building on one another's ideas, explaining, peer feedback, and critical questions; students said these discussions enhanced understanding and discussion skills. Students in five of the nine groups also talked about mutual support and motivation.
 
 > "All nine groups mentioned the need for promotive interaction several times, drawing attention to the need to discuss content to accomplish team goals."
 

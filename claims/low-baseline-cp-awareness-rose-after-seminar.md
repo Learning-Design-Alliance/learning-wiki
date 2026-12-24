@@ -45,5 +45,4 @@ Descriptive results from the pretest-posttest survey of 223 health care personne
 
 
 ## Related Claims
-- Sites that adopted Centering Pregnancy differed from nonadopters in staff age, race, provision of prenatal care, and prior awareness of CP — related
 - [A one-hour informational seminar significantly improves health care personnel's overall knowledge of the 14 essential elements of the Centering Pregnancy model](one-hour-seminar-improves-cp-essential-elements-knowledge.md) — related

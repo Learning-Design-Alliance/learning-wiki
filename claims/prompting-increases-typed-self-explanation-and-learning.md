@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Content-free prompting increased typed self-explanations and both prompted groups improved their vocabularies
-description: Content-free prompting increased typed self-explanations and both prompted groups improved their vocabularies
+title: "Prompted students typed more self-explanations than unprompted students in a separate experiment, and both prompted groups scored higher on vocabulary after the session than before"
+description: "Prompted students typed more self-explanations than unprompted students in a separate experiment, and both prompted groups scored higher on vocabulary after the session than before"
 id: prompting-increases-typed-self-explanation-and-learning
 status: review
 generated:
@@ -28,15 +28,15 @@ sources:
     rigour: 1
 ---
 
-# Content-free prompting increased typed self-explanations and both prompted groups improved their vocabularies
+# Prompted students typed more self-explanations than unprompted students in a separate experiment, and both prompted groups scored higher on vocabulary after the session than before
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r1` · `q2`
 > **Currency** · newest study 2002 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Students generated more self-explanations when prompted than when left to self-explain spontaneously. [→ Hausmann 2002](#hausmann-2002)
-`q2 i?` Both the human- and automatically-prompted groups increased their vocabularies from pre- to post-test. [→ Hausmann 2002 (2)](#hausmann-2002-2)
+`q2 i?` Students in the prompted experiment typed more self-explanations (6.5 on average) than students left to self-explain spontaneously in a separate, earlier experiment (1.0). [→ Hausmann 2002](#hausmann-2002)
+`q2 i?` Vocabulary scores rose from pre- to post-test in both the human- and automatically-prompted groups; there was no unprompted group in that experiment. [→ Hausmann 2002 (2)](#hausmann-2002-2)
 
 ## Evidence
 
@@ -56,7 +56,7 @@ Hausmann, R. G. M., & Chi, M. T. H. (2002). Can a Computer Interface Support Sel
 
 `q2 · i?` · `causal · r1`
 
-Pre-post vocabulary test for the 20 Experiment 2 participants (10 per prompting condition). Both groups increased their vocabularies; the printed post-test statistics are M = 23.1 (SD = 11.67) for human and M = 25.0 (SD = 14.90) for automatic prompting, with no effect size reported.
+Pre-post vocabulary test for the 20 Experiment 2 participants (10 per prompting condition). Both groups increased their vocabularies; the printed mean gains are 23.1 points (SD = 11.67) for human prompting (49.3% to 72.4%) and about 25.0 (SD = 14.90) for automatic prompting (51.7% to 75.7%), with no effect size reported. Unprompted and read-only students in Experiment 1 gained about the same (around 24%).
 
 > "The human (M = 23.1, SD = 11.67) and automatic (M =25.0, SD = 14.90) prompting groups both increased their vocabularies from pre- to post-test (see Table 4)."
 
@@ -65,7 +65,7 @@ Pre-post vocabulary test for the 20 Experiment 2 participants (10 per prompting 
 
 ## Related Claims
 - [Automatic prompting was as effective as human prompting for learning with the computer interface](automatic-prompting-equivalent-to-human-prompting.md) — a broader claim this one bears on
-- [Computer-delivered content-free prompts elicited effective self-explanations, with human and automatic prompting equally effective](computer-prompted-self-explanation-human-automatic-equivalent.md) — related
+- [College students gave self-explanations and learned under both human and automatic computer content-free prompting, with no difference between the two](computer-prompted-self-explanation-human-automatic-equivalent.md) — related
 - [Content-free prompting to self-explain produced larger learning gains for eighth graders reading a circulatory-system passage](content-free-prompted-self-explanation-gains-eighth-graders.md) — related
 - [Prompting learners to self-explain, one generative strategy, improves learning by a moderate average amount; other generative activities are not tested by the evidence recorded here](generative-processing-improves-learning.md) — a broader claim this one bears on
 - [Prompting learners to self-explain improves understanding and problem solving on immediate tests by a moderate average amount, with little evidence yet on delayed or classroom gains.](self-explanation-improves-conceptual-understanding.md) — a broader claim this one bears on

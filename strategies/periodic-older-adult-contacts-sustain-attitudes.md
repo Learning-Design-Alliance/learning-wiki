@@ -53,6 +53,7 @@ Because attitude reductions in the trial faded within 1 month, the authors recom
 - [Add post-training support measures and competency-refresh strategies to sustain effects and enable real-world implementation of change-agent actions](post-training-support-measures-ca-role.md)
 - [Implement longer, interdisciplinary sustainability interventions in PE rather than short single-subject units](longer-interdisciplinary-esd-interventions.md)
 - [Keep learners connected with experts after continuing education ends, for example through mentorship](post-workshop-expert-connection-mentorship.md)
+- [Extend follow-up and add parental involvement and environmental reinforcement to sustain physical activity gains from health game interventions](parental-support-extended-followup-for-pa-games.md)
 
 ## Examples
 -

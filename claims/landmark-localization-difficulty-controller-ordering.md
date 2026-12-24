@@ -42,10 +42,9 @@ Stage 1 five-participant within-subjects study using a five-point Likert difficu
 > "the participants found locating the virtual eye landmarks less difficult when using the HTC Vive controller with a Median = 2 equivalent to "Disagree", followed by the Valve Index with a Median = 3 equivalent to "Neutral""
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The earlier 10-participant pilot is reported two ways: section 2 gives Valve Index 92.5 and HTC Vive 88.5, section 5.1 gives HTC Vive 92.50 and Valve Index 84.50; section 2 also gives higher TLX workload scores to the controllers (92.5, 89.16) than to the HoloLens (60.83) while calling them lower load.
 
 ## Related Claims
 - [Physical VR controllers required lower task workload than Microsoft HoloLens 1 hand gesticulation in the virtual DO examination (Stage 1)](controllers-lower-rtlx-workload-than-gesticulation.md) — related
 - [Physical VR controllers (HTC Vive, Valve Index) received higher usability scores than Microsoft HoloLens 1 hand gesticulation in a virtual direct ophthalmoscopy examination (Stage 1, n=5)](vr-controllers-higher-sus-than-hololens-gesticulation-do.md) — related
-- [Stage 1 controller-versus-gesticulation findings replicate the authors' prior 10-participant preliminary study](stage1-replicates-preliminary-usability-study.md) — related
 - [Chan et al. found physical-controller VR examination has higher ease of use and lower cognitive load than hand-tracking gestures](physical-controller-vr-higher-ease-of-use-lower-cognitive-load.md) — a broader claim this one bears on

@@ -42,7 +42,7 @@ Quasi-experimental pre-post control group comparison of VR (n = 40) versus tradi
 > "The VR group outperformed in learning (MCQ: M = 23.4/30 vs. 19.7/30, d = 1.00)"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: abstract only
 
 ## Related Claims
 - [Oral placement therapists viewing unmodified 2D lecture video scored higher on a knowledge test than those viewing modified stereoscopic 3D VR video (92.00% vs 77.80% average)](vr-video-lower-knowledge-test-than-2d-lecture.md) — reports the opposite

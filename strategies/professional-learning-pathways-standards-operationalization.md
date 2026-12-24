@@ -75,6 +75,7 @@ The article recommends embedding the standards into structured professional lear
 - [Organize flat-optics workforce development as three recurring pathways grouped by handoffs and deliverables rather than device label](three-workforce-development-pathways.md)
 - [Structure reverse mentoring programmes with participant matching, orientation, mentor preparation, defined objectives and organisational support](reverse-mentoring-implementation-supports-strategy.md)
 - [Formally integrate and sustain digital-age teaching modules in pre-service teacher education with monitoring, capacity building, and tool provision](formal-integration-digital-age-teacher-education-strategy.md)
+- [Sequence micro-modules with applied components front-loaded and reflective modules for consolidation](sequence-applied-micro-modules-early-reflective-late.md)
 
 ## Examples
 -

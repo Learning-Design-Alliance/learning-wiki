@@ -45,8 +45,7 @@ The article argues, within its literature synthesis, that assessment is more tha
 
 ## Related Claims
 - [Learner agency in GenAI-mediated learning is enacted through prompting, questioning, verification, comparison, revision, and disciplinary judgment](learner-agency-genai-verification-revision.md) — related
-- [Interactive dialogue with the AI tool, available only in some sites, promoted deeper engagement and student agency during revision](interactive-genai-dialogue-promotes-engagement.md) — related
-- Family-side evidence on GenAI guidance is thin, largely descriptive, and centered on parental beliefs and mediation strategies — related
+- [Some students and teachers described an interactive AI dialogue feature, available at three of five schools, as supporting engagement and agency during revision](interactive-genai-dialogue-promotes-engagement.md) — related
 - [Summative examinations have a dual function: measuring achieved learning while also shaping and supporting learning through engagement with tasks](summative-assessment-dual-function-measure-and-support-learning.md) — related
 - [Students' generative AI use may function either as a scaffold supporting thinking or as a shortcut bypassing essential cognitive processes](ai-scaffold-or-shortcut-pathways.md) — related
 - [Detection-oriented integrity approaches are increasingly misaligned with GenAI-augmented assessment (theoretical argument)](detection-approaches-misaligned-genai-assessment.md) — related

@@ -57,8 +57,8 @@ ANCOVA of posttest achievement goals with pretest scores as covariate (Table 3) 
 > "The ANCOVA (Table 3) shows signiﬁcant diﬀerences (p < 0.05) between the groups (experimental and control) for the learning goals factor, with a large eﬀect size (η2 = 0.14), and the achievement goals factor, with a small eﬀect size (η2 = 0.02)."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Table 2 prints the same t (7.558) for the learning-goals change in both groups, though the mean changes (+1.51 and −1.12), group sizes and effect sizes (0.32 and 0.22) differ, so one is probably a copying error. Table 2 also has 121 control students against 187 enrolled, with no explanation.
 
 ## Related Claims
-- [Structured cooperative learning raises university students' learning goals relative to traditional group work](cooperative-learning-raises-learning-goals.md) — related
+- [University students in structured cooperative learning groups reported higher learning goals at posttest than students in non-randomised traditional group-work classes](cooperative-learning-raises-learning-goals.md) — related
 - [Within the cooperative learning group, learning goals increased significantly from pretest to posttest](cooperative-learning-within-group-learning-goals-increase.md) — related

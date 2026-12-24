@@ -42,11 +42,10 @@ Effect size analysis of both cohorts comparing White versus BME candidates. Tabl
 > "Results showed that the effect sizes obtained for the SJT and the cognitive ability tests were substantial and similar: White candidates scored on average half an SD higher than BME candidates on both the cognitive ability tests and the SJT."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Table 5 (SES simulation) cannot be literal shares of admitted students: lower-SES applicants are 23.2% of the 2012 pool, so they cannot be 47.2% of the top 85%, and the "All" row (76.8% and 33.2%) sums to 110%. The claim sjt-weighting-simulation-increases-lower-ses-female-admits rests on this table.
 
 ## Related Claims
 - [Subgroup analyses show the largest SJT ethnicity gap is White–Asian whereas the largest cognitive-test gap is White–Black](sjt-cognitive-ethnicity-subgroup-patterns-differ.md) — related
-- Female sex, white ethnicity, and higher UKCAT scores are significant predictors of FPAS SJT score among graduate entrants — related
 - [National demographic data show significant differential attainment on prescribing-related assessments by age, sex and ethnicity](differential-attainment-national-prescribing-assessments.md) — related
 - [Lower starting age, higher GAMSAT score, and BME ethnicity independently predict successful completion of medical school among graduate entrants](gamsat-age-bme-predict-completion.md) — related
 - [SJT reductions in subgroup differences depend on the subgroup of interest: Asians score lower than Whites on SJTs but higher on cognitive ability](sjt-differences-depend-on-subgroup.md) — related

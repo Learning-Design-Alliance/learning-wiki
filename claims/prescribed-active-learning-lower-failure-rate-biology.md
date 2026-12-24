@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Prescribed active-learning course designs significantly lowered the failure rate in introductory biology compared with a modified Socratic version of the same course
-description: Prescribed active-learning course designs significantly lowered the failure rate in introductory biology compared with a modified Socratic version of the same course
+title: "The failure rate in introductory biology was lower in the first term of prescribed active learning than in an earlier version of the course (10.9% vs. 15.6%), but the difference was not significant in the repeat term"
+description: "The failure rate in introductory biology was lower in the first term of prescribed active learning than in an earlier version of the course (10.9% vs. 15.6%), but the difference was not significant in the repeat term"
 id: prescribed-active-learning-lower-failure-rate-biology
 status: review
 generated:
@@ -28,7 +28,7 @@ sources:
     rigour: 2
 ---
 
-# Prescribed active-learning course designs significantly lowered the failure rate in introductory biology compared with a modified Socratic version of the same course
+# The failure rate in introductory biology was lower in the first term of prescribed active learning than in an earlier version of the course (10.9% vs. 15.6%), but the difference was not significant in the repeat term
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r2` · `q3`
@@ -69,7 +69,6 @@ Fall 2005 replication quarter, repeating the clickers (graded) + online design. 
 - [Raw failure rates in the introductory biology course declined from 18.2% to 6.3% as course structure increased across quarters](failure-rate-declined-18-to-6-percent.md) — related
 - [High course structure significantly reduces failure rates in introductory biology independent of student ability, while moderate structure has a marginal effect](high-structure-reduces-failure-intro-biology.md) — a broader claim this one bears on
 - [UW GPA and SAT verbal were the most reliable predictors of failure risk in the initial biology course, with URM and EOP students disproportionately at high risk](uw-gpa-sat-verbal-predict-biology-failure.md) — related
-- In preintervention quarters, PEER students received lower first-exam scores than their classmates in introductory biology — related
 - [Student academic ability varied across quarters but not systematically with changes in course structure](student-ability-varied-not-with-structure.md) — related
 - [Active learning reduced failure rate in introductory physics by 9.1 percentage points compared with traditional lectures](active-learning-reduces-failure-rate-intro-physics-chile.md) — related
 - [Active-learning techniques improve STEM student performance relative to traditional lecture, including reduced failure and withdrawal among underrepresented groups](active-learning-outperforms-lecture-stem.md) — a broader claim this one bears on

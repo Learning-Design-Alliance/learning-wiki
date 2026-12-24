@@ -48,7 +48,7 @@ The review synthesises findings across included studies and reports that "studen
 - [Domain Context](../learner-variables/domain-context.md) — predictor: learners who differ on it differ in outcomes
 
 ## Related Claims
-- [The redesigned unit promoted engagement across all five elements of the Engagement Framework, including professional relevance rated 4.86 on SETL](redesigned-unit-engaged-all-framework-elements.md) — related
+- [Students in one redesigned online unit showed or reported engagement across all five elements of the Engagement Framework, including professional relevance rated 4.86 out of 5](redesigned-unit-engaged-all-framework-elements.md) — related
 - [Anticipating application of learning in the distant future broadens generalization relative to anticipating near-future application](temporal-distance-broadens-generalization.md) — related
 - [Team training delivered in the anticipated operational context with realistic scenario-based experiences is more likely to transfer to operational performance](team-training-operational-context-transfer.md) — related
 - [Curricular elements such as learning activities and opportunities are associated with improving the student learning experience in SDL](curricular-elements-improve-sdl-experience.md) — a broader claim this one bears on

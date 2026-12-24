@@ -66,4 +66,3 @@ Control group posttest map: RESISTANCE, the last stimulus word to appear, was as
 ## Related Claims
 - [Stem Approach More Complex Posttest Cognitive Maps](stem-approach-more-complex-posttest-cognitive-maps.md)
 - [After the STEM approach, experimental-group students associated the stimulus words with curricular concepts such as Electrons, Ammeter, Volt and Voltmeter](posttest-curricular-associations-experimental-group.md) — related
-- Before instruction, the two groups' cognitive structures were nearly identical, dominated by daily-life associations, with about 60% of associations being alternative conceptions — related

@@ -42,9 +42,9 @@ Error count is one of the six evaluation indicators reported in Table 2 for the 
 > "The experimental group made only 12.7 errors, far fewer than the control groups 34.8."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Table 3 does not reproduce the printed totals: 1,103 of 1,200 is 91.9%, not 91.5%, and the five units' recommendation rates average about 94%, not 96.2%.
 
 ## Related Claims
-- [VR-based training reduces Nanjing brocade weaving skill mastery time by 64.9% compared with oral master-apprentice instruction](vr-weaving-training-shortens-mastery-time.md) — related
+- [VR-taught learners mastered basic Nanjing brocade weaving skills in 64.9% less time than learners taught orally by a master](vr-weaving-training-shortens-mastery-time.md) — related
 - [VR-trained learners reach a 92.3% operational accuracy rate in weaving tasks, 13.7 percentage points above orally taught controls](vr-weaving-higher-operational-accuracy.md) — related
 - [IVR-trained residents made fewer critical procedural errors in guide pin insertion, glenoid reaming, and baseplate sizing than video-trained controls](ivr-training-fewer-critical-errors-rsa.md) — related

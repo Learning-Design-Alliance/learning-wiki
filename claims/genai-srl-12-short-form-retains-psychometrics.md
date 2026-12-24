@@ -67,13 +67,10 @@ p < 0.001) followed the correlational pattern of the full scale."
 
 
 ## Related Claims
-- GenAI-supported SRL in L2 writing has a six-factor latent structure spanning cognitive, metacognitive, motivational, affective, social-behavioral, and environmental regulation — a broader claim this one bears on
 - [All six GenAI-SRL dimensions correlate positively with learners' perceived writing improvement (r = 0.275–0.338)](genai-srl-dimensions-correlate-perceived-writing-gains.md) — related
 - [The GenAI-SRL scale shows satisfactory reliability, convergent validity, and discriminant validity across its six dimensions](genai-srl-scale-reliability-validity.md) — related
 - [The ten-construct instrument showed strong psychometric quality, with the four ARCS dimensions forming a psychometrically sound higher-order motivation construct](utaut3-arcs-instrument-psychometric-validity.md) — related
 - [The self-report measure supports a refined 13-item, four-factor model with good fit](sr-measure-four-factor-cfa.md) — related
-- Acceptance of individual and collective cheating form two distinct factors in students' responses — related
-- CFA partially supports the six-dimension structure of perceived AI competence — related
 - [Only 10 of 211 SRL scale items were feasible to operationalize as learning analytics indicators in an LMS](ten-of-211-srl-items-feasible-lms-indicators.md) — related
 - [Confirmatory factor analysis with 448 secondary students showed the 32-item SAICS measurement model has good fit and high validity and reliability](saics-cfa-good-model-fit-448-students.md) — related
 - [The MID competency scale showed acceptable model fit except for a mediocre RMSEA](mid-competency-instrument-model-fit.md) — related
@@ -82,4 +79,3 @@ p < 0.001) followed the correlational pattern of the full scale."
 - [Confirmatory factor analysis supports STRICT's construct validity with acceptable fit indices](strict-cfa-acceptable-fit.md) — related
 - [Factor analysis of GLBCC implementation identified four factors from ten retained variables](glbcc-four-implementation-factors.md) — related
 - [Three-item short forms of academic anxiety and academic self-concept scales show satisfactory reliability (omega .75-.89)](three-item-short-forms-satisfactory-reliability-motivational-affective.md) — related
-- [The LDSS two-factor model (visual and phonetic spelling) achieved acceptable fit and significant factor loadings, supporting the scale's reliability](ldss-two-factor-structure-validated.md) — a narrower finding that bears on this claim

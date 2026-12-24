@@ -46,6 +46,6 @@ Qualitative comparison of pre and post "statements of teaching" from course eval
 
 ## Related Claims
 - [Professional learning experiences shift teachers' beliefs away from traditional views toward practice-based science and increase implementation confidence, with gains leveling off after initial workshops](openscied-pd-shifts-teacher-beliefs-confidence.md) — related
-- [The two-week SCIS workshop shifted participants' concerns from lower-stage nonuser patterns toward higher-stage user patterns](workshop-shifts-concerns-toward-user-profile.md) — related
+- [After a two-week SCIS workshop, participants' concerns were lower at the early stages and higher at the later stages than before it, with no comparison group](workshop-shifts-concerns-toward-user-profile.md) — related
 - [Students' appropriation of class interaction practices was mediated by prior sociohistorical educational experiences](prior-practices-mediate-class-interaction-appropriation.md) — related
 - [Prior evaluation found Teaching and Learning Physics increased student mastery of physics, teaching proficiency, and shifted views from transmissionist to constructivist perspectives](tlp-ucsd-evaluation-outcomes.md) — related

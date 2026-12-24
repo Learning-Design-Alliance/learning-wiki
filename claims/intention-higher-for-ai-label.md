@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Intention to receive additional feedback was the only perception dimension on which the AI-label group reported a higher mean
-description: Intention to receive additional feedback was the only perception dimension on which the AI-label group reported a higher mean
+title: "Intention to receive more feedback was the only favorable perception on which the AI-label group's mean was higher than the teacher-label group's, and the difference was not significant"
+description: "Intention to receive more feedback was the only favorable perception on which the AI-label group's mean was higher than the teacher-label group's, and the difference was not significant"
 id: intention-higher-for-ai-label
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 2
 ---
 
-# Intention to receive additional feedback was the only perception dimension on which the AI-label group reported a higher mean
+# Intention to receive more feedback was the only favorable perception on which the AI-label group's mean was higher than the teacher-label group's, and the difference was not significant
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
@@ -37,7 +37,7 @@ Haiyan Yu. (2026). Students’ psychological biases towards teacher and AI-gener
 
 `q3 · i?` · `causal · r2`
 
-Independent-samples t-test of the intention subscale within the seven-dimension perception questionnaire. "yielding a small effect in the opposite direction (Cohen’s d = −0.21, 95% CI [−0.27, 0.59])"; not statistically significant (p = .271).
+Independent-samples t-test of the intention subscale within the seven-dimension perception questionnaire. Table 1 also shows a slightly higher AI-label mean for perceived cost (2.51 vs. 2.41), an unfavorable dimension. "yielding a small effect in the opposite direction (Cohen’s d = −0.21, 95% CI [−0.27, 0.59])"; not statistically significant (p = .271).
 
 > "the only dimension on which the AI-label group reported a higher mean was intention to receive additional feedback (M = 4.44, SD = 0.70) compared to the teacher-label group (M = 4.28, SD = 0.82), yielding a small effect in the opposite direction (Cohen’s d = −0.21"
 
@@ -45,5 +45,5 @@ Independent-samples t-test of the intention subscale within the seven-dimension 
 
 
 ## Related Claims
-- [Identical feedback labeled as teacher-generated is rated more favorably than when labeled AI-generated across all seven perception dimensions, though differences do not reach statistical significance](teacher-label-favorable-perceptions-non-significant.md) — reports the opposite
+- [Learners' ratings of identical feedback did not differ significantly whether it was labeled teacher-generated or AI-generated, though six of seven dimensions leaned toward the teacher label](teacher-label-favorable-perceptions-non-significant.md) — reports the opposite
 - [Under blind conditions, students rated GenAI feedback more positively than tutor-generated feedback, with a statistically significant difference only on Genuineness favouring GenAI](genai-feedback-rated-higher-genuineness-blind.md) — related

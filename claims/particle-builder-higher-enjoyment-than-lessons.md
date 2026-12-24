@@ -45,7 +45,6 @@ Student survey administered alongside the classroom lesson in four Canberra scho
 
 
 ## Related Claims
-- [Students reported that the virtual-lab lesson made learning fun, helped them figure out concepts themselves, and supported thinking like real scientists](students-report-simulation-lesson-fun-and-concept-figuring.md) — related
 - [Students report high enjoyment and perceived usefulness of the quantum mechanics game after a class test](entangle-game-high-acceptance-survey.md) — related
 - [Experimental-group students reported enjoying learning Newton's Laws through game-based projects and wanted the method used in other lessons](pbl-game-student-enjoyment-interviews.md) — related
 - [83% of students preferred simulation-driven classroom teaching over non-simulation-driven teaching](students-prefer-simulation-driven-teaching.md) — related
@@ -53,5 +52,5 @@ Student survey administered alongside the classroom lesson in four Canberra scho
 - [Over 90% of elementary and middle school students rated the Quarked! hands-on program 3 or higher out of 5, with more than half giving the top rating](quarked-hands-on-program-high-engagement-ratings.md) — related
 - [Playing Particle Builder significantly improved high school students' understanding of particle physics concepts](particle-builder-significant-learning-gains.md) — related
 - [94% of students found Particle Builder more enjoyable and 88% found it more engaging than a normal science lesson](particle-builder-more-enjoyable-engaging-than-normal-lesson.md) — related
-- 68% of students reported learning more than in a normal lesson, while 32% found the game more difficult — related
 - [Particle Builder study (N=225) found students learned concepts directly related to the game's core mechanics](particle-builder-n225-learned-core-mechanic-concepts.md) — related
+- [Students rate an AI tutor as enjoyable and helpful in a course where the tutor produced no significant learning difference](favourable-ai-tutor-ratings-without-learning-gains.md) — related

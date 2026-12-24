@@ -45,6 +45,5 @@ Chi-square analysis of post-test Kolb inventory data from the same 22 experiment
 
 
 ## Related Claims
-- Pre-test learning styles of the experimental group differed significantly by gender, with females dominant in converging and males in accommodating styles — related
 - [Control-group learning styles showed no significant difference by gender at either pre-test or post-test](control-group-no-gender-difference-pre-post.md) — related
 - [The authors report that experimental-group students' learning styles did not change from pre-test to post-test](learning-styles-unchanged-pre-post-experimental.md) — related

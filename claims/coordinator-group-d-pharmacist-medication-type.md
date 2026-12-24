@@ -45,7 +45,4 @@ Chi-square comparisons in the coordinator survey. Group D answered yes significa
 
 
 ## Related Claims
-- Clinical nurses perform treatment-related and workshop activities more than public health nurses, but report more deficiencies — related
-- Group A, composed primarily of public health nurses, performs information-provision and testing-recommendation activities — related
-- Group C, composed primarily of clinical nurses, performs all surveyed coordinator activities and acts as organizational leaders — related
 - [Coordinators' professional skills from their original occupations are reflected in their activities, but additional skills are needed](coordinator-occupation-skills-reflected-in-activities.md) — a broader claim this one bears on

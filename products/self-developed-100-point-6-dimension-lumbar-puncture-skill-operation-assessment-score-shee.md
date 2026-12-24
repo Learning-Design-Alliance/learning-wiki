@@ -13,7 +13,7 @@ generated:
 # Self-developed 100-point, 6-dimension Lumbar Puncture Skill Operation Assessment Score Sheet
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q3` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q3` · 1 of 1 report an effect size · 1 claim rests on one study
 
 ## Description
 A 100-point expert-reviewed scoring sheet developed by Hao Yu et al. to assess medical interns' simulated lumbar puncture performance across six procedural dimensions.

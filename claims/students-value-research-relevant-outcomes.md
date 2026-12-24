@@ -50,7 +50,6 @@ Thematic analysis of five graduate student interviews. Riley summarized that "th
 
 ## Related Claims
 - [Students also valued coursework for exploring physics subfields and building general skills, while noting gaps in research preparation](coursework-subfield-exploration-general-skills.md) — reports the opposite
-- All five students described at least one graduate course in which they felt minimal learning occurred — related
 - [Physics Ph.D. students found required core coursework generally not relevant to their research](physics-phd-core-coursework-not-relevant-to-research.md) — related
 - [Physics professors emphasize a 'physics approach' and non-content skills while non-physics professors emphasize discipline-relevant physics content as the value of physics for non-majors](physics-approach-vs-discipline-content-stakeholder-emphasis.md) — related
 - [Stakeholders (students, physics faculty, non-physics faculty) generally align on the interdisciplinary role of physics in a non-major introductory physics course, with divergence in articulation](stakeholder-alignment-interdisciplinary-role-physics-non-majors.md) — related

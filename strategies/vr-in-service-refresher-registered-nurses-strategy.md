@@ -17,7 +17,7 @@ sources:
 # Adapt the 360-degree VR procedural video as a scalable in-service refresher tool for registered nurses' competency maintenance
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 4 claims (3 for, 1 mixed) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 4 claims rest on one study
+> **Evidence** · 3 claims (2 for, 1 mixed) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 3 claims rest on one study
 
 ## Description
 The article argues that the demonstrated 2-month skill maintenance after a single VR observation session gives VR-based observation "great potential beyond the undergraduate level, extending into continuing professional development." It recommends adapting the 360-degree VR model as a scalable in-service training tool within clinical settings to refresh practicing nurses' procedural skills, supporting sustained clinical proficiency and long-term patient safety.
@@ -41,7 +41,6 @@ The article argues that the demonstrated 2-month skill maintenance after a singl
 - [Total deltoid IM injection skill scores rose significantly from pre-test to a 2-month delayed post-test among nursing students in one single-group pre-post study with no comparison group after 360-degree immersive VR observation training](../claims/vr-video-deltoi-im-total-skill-increase-two-months.md) [+W]
 - [Statistically significant rises in scores for critical safety-related procedural steps such as hand hygiene, patient identification, and allergy assessment, from pre-test to post-test in one single-group study](../claims/vr-safety-steps-significant-improvements.md) [+W]
 - [Glove-wearing and needle-withdrawal steps showed no statistically significant change, reflecting near-ceiling baseline safety competencies sustained through the 2-month interval](../claims/vr-gloves-needle-withdrawal-ceiling-sustained.md) [~W]
-- [Nursing students reported high satisfaction and acceptance of 360-degree VR, with 97.8% satisfied and 88.8% willing to repeat the experience](../claims/vr-high-satisfaction-acceptance-nursing-students.md) [+W]
 
 ## Related Strategies
 

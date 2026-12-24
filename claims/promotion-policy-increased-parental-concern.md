@@ -45,10 +45,6 @@ Jacob, R. T., Stone, S., & Roderick, M. (2004). Ending Social Promotion: The Res
 
 
 ## Related Claims
-- Teachers and principals reported the policy made them feel extra responsibility and more sensitive to student needs — related
-- Principals expressed somewhat greater concern about retention's negative effects than teachers — related
 - [Approximately 40 percent of educators reported spending less time on social studies and science as a result of the promotion policy](policy-reduced-time-social-studies-science.md) — related
 - [Stakeholders reported parents became less involved in schools after the 1988 reform act, despite the act's involvement goal](parent-involvement-declined-after-reform-act.md) — reports the opposite
-- Most Chicago teachers and principals reported that Summer Bridge and Lighthouse had positive effects on participating students — related
-- Two-thirds of teachers and 72 percent of principals believed the threat of retention motivated students to work harder — related
 - [The simulation increased teacher candidates' confidence and self-efficacy for addressing sensitive topics, but did not alleviate concerns about parent and administrator backlash](simulation-confidence-gain-persistent-backlash-concerns.md) — related

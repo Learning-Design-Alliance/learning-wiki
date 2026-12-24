@@ -40,7 +40,7 @@ A specific implementable continuation plan following an initial BEmONC-based wor
 
 - [After delayed access to the simulation package, Cluster B's skills recovered and the two clusters performed similarly at 12 months](../claims/delayed-package-access-restored-skills-12-months.md) [+W]
 - [At 6 months, the cluster with facility-based simulation package access outperformed the delayed cluster on the aggregate OSCE](../claims/simulation-package-aggregate-osce-advantage-6-months.md) [+W]
-- [Skill decay by 6 months occurred in the cluster without package access, with score losses on ANC, ECEB and BAB OSCEs](../claims/skill-decay-without-package-access-6-months.md) [+W]
+- [By 6 months, mean skill scores had fallen on the ANC, BAB and HBB OSCEs in the cluster without package access, and were flat on ECEB](../claims/skill-decay-without-package-access-6-months.md) [+W]
 - [At 12 months post-training, the LDHF/m-mentoring arm had better scores for specific BEmONC skills including assisted normal birth, AMTSL, manual removal of placenta, bimanual and abdominal aortic compression, and PE/E management](../claims/ldhf-better-per-skill-scores-12-months.md) [+W]
 
 ## Related Strategies

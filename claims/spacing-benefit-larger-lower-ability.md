@@ -1,7 +1,7 @@
 ---
 type: claim
-title: The spacing benefit on quiz performance is larger for lower-ability students than for higher-ability students
-description: The spacing benefit on quiz performance is larger for lower-ability students than for higher-ability students
+title: "The positive association between spacing and quiz performance is larger for students with lower final exam grades (the study's proxy for ability) than for those with higher grades"
+description: "The positive association between spacing and quiz performance is larger for students with lower final exam grades (the study's proxy for ability) than for those with higher grades"
 id: spacing-benefit-larger-lower-ability
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 2
 ---
 
-# The spacing benefit on quiz performance is larger for lower-ability students than for higher-ability students
+# The positive association between spacing and quiz performance is larger for students with lower final exam grades (the study's proxy for ability) than for those with higher grades
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · associational `r2` · `q2` · `i0` negligible

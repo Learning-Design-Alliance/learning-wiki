@@ -47,5 +47,5 @@ The authors' overall assessment statement for the BioLEd curriculum, evaluated v
 
 ## Related Claims
 - [Published undergraduate biology inquiry-based laboratory exercises are most often guided-inquiry exercises in molecular subdisciplines aimed at upper-level majors courses](biology-lab-exercises-mostly-guided-inquiry-upper-level.md) — related
-- [PBL combined with virtual simulation improved theoretical knowledge and practical skills in clinical biochemistry](pbl-virtual-simulation-improves-theory-and-skills.md) — related
+- [Students taught with PBL plus virtual simulation scored higher in clinical biochemistry theory and practical skills than a non-randomised group taught by lectures and traditional labs](pbl-virtual-simulation-improves-theory-and-skills.md) — related
 - [Simulation-based biochemistry teaching yields significantly greater theoretical knowledge gains than traditional practical instruction](simulation-greater-theoretical-knowledge-gains-biochemistry.md) — related

@@ -72,4 +72,6 @@ The conclusion reports the gain increase "occurs in every aspect of students' cr
 - [The 4C group outperformed the lecture group on five of six critical thinking aspects, but the lecture group scored higher on interpretation](4c-critical-thinking-aspect-pattern.md) — related
 - [Experimental-group students scored higher on mathematics learning outcome posttest than control-group students (mean 57.94 vs 51.2)](treffinger-rme-higher-math-outcome-posttest.md) — related
 - [The experimental group's N-gain average (0.5904) was higher than the control group's (0.3065), with both in the moderate category](n-gain-experimental-higher-control.md) — related
-- [Normalized gain for the VR class was 0.5 (medium category) versus 0.2 (low category) for the conventional class](vr-medium-n-gain-medium-vs-control-low.md) — related
+- [Normalized gain for the VR class was 0.5 (medium category) and was low for the conventional class, printed as 0.2 in the text and 0.02 in the table](vr-medium-n-gain-medium-vs-control-low.md) — related
+- [Both groups improved from pretest to posttest in blood cell morphology performance](both-groups-improved-morphology-pretest-posttest.md) — related
+- [Scores on all six critical thinking indicators (analysis, interpretation, conclusion, evaluation, explanation, self-regulation) were higher after a STEM-AR/VR unit than before it, by small to medium amounts](stem-arvr-gains-all-six-ct-indicators.md) — related

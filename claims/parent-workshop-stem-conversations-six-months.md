@@ -45,6 +45,5 @@ Treatment-effects analysis of a longitudinal quasi-experiment (N = 288; Interven
 
 
 ## Related Claims
-- The treatment group reported higher state family obligations than Control Group 2 at six months, with group differences dissipating by 12 months — related
 - [The parent intervention did not change students' perceptions of parents' STEM values at either follow-up](parent-workshop-no-effect-stem-values.md) — related
 - [The intervention group reported higher state parental support than the unreachable/non-interested control group at the 12-month follow-up](parent-workshop-support-twelve-months.md) — related

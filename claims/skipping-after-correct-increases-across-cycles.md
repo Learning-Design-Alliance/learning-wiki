@@ -27,7 +27,7 @@ sources:
 > **Currency** · newest study 2010 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i?` Skipping after correct responses rose from below half on Cycle 1 (M = .49) to reliably more on Cycles 2 and 3, reaching a level matching their incorrect-assessment rate by Cycle 4. [→ Matthew Jensen Hays 2010](#matthew-jensen-hays-2010)
+`q3 i?` Skipping after correct responses rose from below half on Cycle 1 (M = .49) to reliably more on Cycles 2 and 3, and by Cycle 4 (M = .85) they failed to skip about as often as they mistook correct responses for incorrect ones. [→ Matthew Jensen Hays 2010](#matthew-jensen-hays-2010)
 
 ## Evidence
 
@@ -47,6 +47,6 @@ Cross-cycle analysis of skipping behavior in the skipping-permitted condition; t
 ## Related Claims
 - [Learners' self-assessments of response correctness are imperfect, with asymmetric error rates for incorrect and correct responses](imperfect-correctness-self-assessment.md) — related
 - [Participants' feedback-skipping decisions diverge from the optimal computer algorithm: they skip after some incorrect responses and fail to skip after many correct responses](skipping-decisions-diverge-from-computer.md) — related
-- [When total learning time is fixed, permitting learners to skip feedback after retrieval improves delayed final recall compared with mandatory feedback](skipping-feedback-fixed-time-improves-recall.md) — related
+- [When total learning time is fixed, allowing feedback after retrieval to be skipped, by the learner or by a computer, improves delayed final recall compared with mandatory feedback](skipping-feedback-fixed-time-improves-recall.md) — related
 - [Permitting feedback skipping increases the number of retrieval attempts completed within a fixed learning time](skipping-permits-more-retrieval-attempts.md) — related
 - [Final recall does not differ reliably between participant-controlled and computer-controlled feedback skipping](participant-computer-controller-no-recall-difference.md) — related

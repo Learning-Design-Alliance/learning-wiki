@@ -58,3 +58,4 @@ Pre-post comparison of total examination time for the complete 16-view protocol 
 - [Time to complete the practical TEE examination decreased across successive tests in all groups](tee-practical-exam-time-decreased-across-tests.md) — related
 - [Novices' median total procedure time fell from 561 s to 216 s from pre-test to post-test in the novice group after self-training (p = 0.002)](self-training-halves-novice-procedure-time.md) — related
 - [Simulation-based training after a theoretical lecture outperforms video-based training on 1-week retention of TEE view interpretation in novice medical students](tee-simulation-better-retention-1-week.md) — related
+- [Undergraduate interns taught echocardiography in graded stages with heart models and mind maps complete examinations faster than interns taught traditionally](staged-image-model-teaching-faster-echocardiography-exams-interns.md) — related

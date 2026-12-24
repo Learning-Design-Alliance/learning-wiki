@@ -60,4 +60,3 @@ The article's contextual assertion, offered without data: the pandemic "pushed m
 - [The review finds digital environments produce disparate, even counterproductive effects during abrupt transitions and in low-resource communities](abrupt-transition-disparate-counterproductive-effects.md) — related
 - [A fully open-inquiry, Arduino-based, flipped lab course continued through the COVID-19 campus closure with only minor instructional changes](maker-lab-pandemic-resilient-open-inquiry.md) — a narrower finding that bears on this claim
 - [The e-learning shift during COVID-19 was feasible, but the main drawback in medical education is the impossibility to practice in person](e-learning-shift-feasible-practice-drawback.md) — a narrower finding that bears on this claim
-- The Covid-19 pandemic acted as a catalyst for a paradigm shift in curriculum development toward online learning in higher education — related

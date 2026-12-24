@@ -45,7 +45,6 @@ Objective stress measurement in the Lizotte 2017 parallel-group randomised trial
 
 
 ## Related Claims
-- Stress biomarker and self-report measures show negative correlations with simulation performance across outcome categories — related
 - [Healthcare professionals report that paediatric manikin death increases the realism of simulation scenarios](manikin-death-increases-scenario-realism.md) — related
 - [Paediatric manikin death does not impair resuscitation performance measured against the NRP algorithm](manikin-death-no-performance-impairment-nrp.md) — related
 - [Prebrief disclosure that the manikin may die was not reported by participants as essential for psychological safety](prebrief-death-disclosure-not-essential.md) — related
@@ -57,3 +56,4 @@ Objective stress measurement in the Lizotte 2017 parallel-group randomised trial
 - [Perceived stress/overload rises significantly during the resuscitation period compared with periods before and after](stress-overload-peaks-during-resuscitation.md) — related
 - [Stress values stayed below the threshold of 50 throughout the monitored teaching period](stress-below-threshold-50-during-teaching.md) — related
 - [AR and manikin simulations produced no statistically significant differences in self-reported stress, negative affect, or emotion word use](ar-manikin-no-psychological-differences.md) — related
+- [The SAM environment significantly increases objective stress (cardiac reactivity) during 5-minute lay resuscitation](sam-environment-raises-cardiac-reactivity-during-resuscitation.md) — related

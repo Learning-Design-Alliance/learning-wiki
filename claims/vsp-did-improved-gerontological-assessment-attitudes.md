@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Difference-in-Difference analysis showed video-selfie pedagogy had a significantly positive effect on nursing students' attitudes toward gerontological assessment versus control, with the hybrid group showing the largest effect"
-description: "Difference-in-Difference analysis showed video-selfie pedagogy had a significantly positive effect on nursing students' attitudes toward gerontological assessment versus control, with the hybrid group showing the larg..."
+title: "Nursing students taught with video-selfie pedagogy showed larger gains in self-rated attitudes toward gerontological assessment than a control group, with no significant difference between the hybrid and pure video-selfie groups"
+description: "Nursing students taught with video-selfie pedagogy showed larger gains in self-rated attitudes toward gerontological assessment than a control group, with no significant difference between the hybrid and pure video-selfie groups"
 id: vsp-did-improved-gerontological-assessment-attitudes
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 2
 ---
 
-# Difference-in-Difference analysis showed video-selfie pedagogy had a significantly positive effect on nursing students' attitudes toward gerontological assessment versus control, with the hybrid group showing the largest effect
+# Nursing students taught with video-selfie pedagogy showed larger gains in self-rated attitudes toward gerontological assessment than a control group, with no significant difference between the hybrid and pure video-selfie groups
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2`
@@ -43,9 +43,8 @@ Results section reporting a Linear Mixed Model difference-in-difference analysis
 > "The D-I-D coefficient reflecting comparison between the hybrid and control group was 8.384 with a p value < 0.05, between pure VSP and control was 6.179 with a p value < 0.05, and between hybrid and Pure VSP was 1.119 with a p value of 0.071."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Printed statistics are inconsistent: attitude baseline F = 3.218 is given p = 0.854 with 198 students; Table 4 mean differences do not match the Table 3 means (hybrid vs pure at T1 is 7.68 from the means, printed 2.480); the pure VSP vs control D-I-D of 6.179 is about 2.2 from the means, and hybrid vs pure (1.119) is not the difference of the other two coefficients; 13/66 is printed as 16.5%; F values are called effect sizes.
 
 ## Related Claims
 - [The hybrid VSP group showed the highest positive attitude toward the need for a special assessment approach for older adults by domain](hybrid-vsp-highest-positive-attitude-special-approach.md) — related
-- After adjustment, no socio-demographic characteristic was associated with nursing students' attitudes toward gerontological assessment — related
-- [Video-selfie pedagogy arms significantly improved gerontological assessment skill levels over time while conventional didactic teaching showed no significant change](vsp-training-improved-gerontological-assessment-skills.md) — related
+- [Observer-rated gerontological assessment skills rose over time in nursing students taught with video-selfie pedagogy, while students taught conventionally showed no significant change](vsp-training-improved-gerontological-assessment-skills.md) — related

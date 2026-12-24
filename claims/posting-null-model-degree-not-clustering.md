@@ -46,4 +46,3 @@ The article reports, citing its authors' earlier study (Poquet et al. 2020), tha
 
 
 ## Related Claims
-- Expert scientists fulfilled a crucial role in generating scientific discussion, with one expert holding the highest degree centrality in the scientific network — related

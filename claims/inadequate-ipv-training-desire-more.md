@@ -68,4 +68,3 @@ Chi-squared comparison (Table 4) between medical students and surgical residents
 - [Male trainees are significantly less likely than female trainees to disagree with victim-blaming statements about IPV](gender-difference-ipv-victim-blaming.md) — related
 - [Perceived barriers to IPV assessment include lack of time, lack of knowledge, and personal discomfort, with medical students reporting these barriers more than surgical residents](ipv-assessment-barriers-trainees.md) — related
 - [Most medical students and surgical residents underestimate IPV prevalence in their intended practice, estimating it at 10% or less](trainees-underestimate-ipv-prevalence.md) — related
-- Most Saudi students in the sample had received no training in using the e-learning system — related

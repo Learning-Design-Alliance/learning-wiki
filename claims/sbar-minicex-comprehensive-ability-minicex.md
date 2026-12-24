@@ -54,3 +54,4 @@ Between-group mini-CEX comparison in the RCT of 405 interns, evaluated by a blin
 - [Mini-CEX evaluation produced significantly higher post-intervention clinical competency scores than portfolio evaluation in nursing students](mini-cex-higher-clinical-competency-than-portfolio.md) — related
 - [Nurse anesthesia students reported high satisfaction with mini-CEX formative assessment (76.3 out of 95)](high-satisfaction-minicex-nurse-anesthesia.md) — related
 - [Repeated mini-CEX formative assessment improved nurse anesthesia students' clinical skills more than conventional evaluation](mini-cex-improves-nurse-anesthesia-clinical-skills.md) — related
+- [Interns taught with problem-based learning and mini-CEX feedback rate their own self-learning, literature searching and teamwork higher than interns taught with lectures and rounds](pbl-mini-cex-urology-interns-self-rated-learning-skills.md) — related

@@ -46,12 +46,8 @@ The report's review of recent literature on equity-oriented principal preparatio
 
 
 ## Related Claims
-- Individual biases and narratives influence how systems are investigated in continuous improvement, potentially leading projects to address symptoms rather than root causes — related
 - [Empathy interviews are among the most commonly discussed continuous improvement practices for advancing equity](empathy-interviews-central-equity-practice.md) — related
-- Education leaders believe continuous improvement, when done well, can unearth issues of equity and reveal root causes of inequities in education systems — related
-- More than two thirds of principals want equity-focused professional development, with significant differences by community type — related
 - [Field-based internships and on-the-job coaching by expert principals are reported as principals' most valuable but least experienced learning opportunity](principal-internships-expert-coaching-value.md) — related
 - [State policy differences shape principals' access to high-quality learning: California principals report more access than national peers, North Carolina principals less](state-policy-shapes-principal-learning-access.md) — related
 - [Principals with access to high-quality professional learning opportunities are more likely to stay in the profession](principal-pd-linked-retention.md) — related
-- Societal agency roots in early socialization and disorienting dilemmas, and drives design choices toward access, equity and social justice — related
-- Principal's shift to giving public addresses in Spanish indexed a radical shift in stance toward Latino parents — a narrower finding that bears on this claim
+- [Master's students in teacher education developed mentoring, analytical, and project-based research competencies through observing and supporting the school projects](masters-student-mentoring-competencies.md) — related

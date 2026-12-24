@@ -64,7 +64,6 @@ Principal survey item on the place of Annenberg among school programs. "Approxim
 
 
 ## Related Claims
-- Chicago Annenberg Challenge schools enrolled about 220 schools and 42 percent of CPS students, with demographics largely representative of the system — related
 - [Principals in implementation networks reported moderate school improvement from working with external partners and other network schools, attributed largely to teacher collaboration](network-participation-moderate-school-improvement.md) — related
 - [Resource limitations from the redesigned policy are felt at the program, district, and principal candidate levels](illinois-principal-preparation-resource-limitations.md) — related
 - [Most principals in implementation networks reported moderate reductions in school-community isolation as a result of network participation](networks-reduce-school-community-isolation.md) — related
@@ -72,7 +71,5 @@ Principal survey item on the place of Annenberg among school programs. "Approxim
 - [Whole-person initiatives often fail to achieve desired outcomes because they operate in fragmented, uncoordinated siloes](whole-person-initiatives-fragmented-siloes-fail.md) — related
 - [External partners played the central role in forming and running implementation networks, with most principal interaction directed at partners rather than other schools](external-partners-central-to-network-function.md) — related
 - [Time for teacher learning and collaboration is scarce and fragmented under the standard CPS contract, limiting reform and professional community](teacher-collaboration-time-scarce-contract.md) — related
-- Managing resources under student-based budgeting was the single most challenging roadblock CPS administrators reported since 1992, with 66 percent rating it a significant or complete roadblock in 2017 — related
 - [A baseline survey of online course stakeholders found widespread duplication of orientation resources across courses, reflecting siloed development.](molh-baseline-survey-duplicated-orientation-resources.md) — related
-- Few, if any, schools implemented Quest as designed, with low implementation possibly diluting any impact — related
 - [A network of about 40 parent-supported Teachers Centers in Poland could produce roughly 4000 great high school teachers in 10 years, about 8 percent of all high school teachers, and about a quarter after 30 years.](teachers-center-network-great-teacher-projection.md) — related

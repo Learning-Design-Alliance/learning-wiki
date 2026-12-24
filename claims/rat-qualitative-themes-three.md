@@ -52,7 +52,7 @@ Reflexive thematic analysis following Braun and Clarke's six-phase framework on 
 - [Thematic analysis of students' open-ended responses identified four themes about the blended course experience, including that LXD enhanced engagement and that the teacher's use of multiple solution strategies had pedagogical value](qualitative-four-themes-blended-lxd.md) — related
 - [Remote Anatomage Teaching via a smart digital podium is technically feasible for large-group anatomy lectures without interruption](rat-technically-feasible-large-group-lectures.md) — related
 - [Students preferred face-to-face delivery over virtual delivery for both CBL and GBL](face-to-face-preferred-over-virtual.md) — related
-- [ICM students became more open to innovative and digital teaching methods and valued combining digital and face-to-face teaching](icm-openness-digital-teaching-methods.md) — related
+- [ICM students' ratings of the importance of in-person teaching changed over twelve weeks, which the authors read as growing openness to digital formats](icm-openness-digital-teaching-methods.md) — related
 - [Most students wanted more laboratory time and to try other modalities, with cross-modality preferences favoring the alternative they had not experienced](students-want-more-lab-time-and-other-modalities.md) — related
 - [Interviews revealed three themes: e-learning structure and control, the need of technical background information, and mnemonic strategies including PLI color visualization](brainstem-elearning-interview-themes.md) — related
 - [Combining in-person tactile activities with virtual sound-only activities is the article's recommended post-pandemic modality](combined-in-person-tactile-and-virtual-sonic-activities.md) — related

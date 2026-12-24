@@ -49,7 +49,6 @@ Qualitative case-study interview data reported in the Teaching is My Favorite Co
 
 ## Related Claims
 - [One Black male educator reported that Admiral Squad participation raised his confidence, sense of belonging, and sense of purpose](admiral-squad-confidence-beloning-impact.md) — related
-- A teacher mentioning her own less-celebrated identities opens the door for students to include their perspectives and identities — related
 - [A teacher whose home culture was excluded from school brought her home culture into her teaching so students could express and maintain their identities](teacher-brings-home-culture-into-teaching.md) — related
 - [Qualitative research shows marginalized students' sense of belonging depends on maintaining connections to their valued identities at school (self-concept fit)](self-concept-fit-qualitative-belonging.md) — a broader claim this one bears on
 - [Black women and participants with intersecting identities report being overlooked, facing microaggressions, and experiencing imposter syndrome in tech spaces](intersectional-identity-impact-black-women-tech.md) — related

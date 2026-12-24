@@ -67,5 +67,4 @@ Ta sama relacja studium przypadku: obiekt rozwinął się z ogólnej idei międz
 
 - [W Change Laboratory nauczycieli gimnazjum pozytywne wypowiedzi o uczniach rozszerzyły repertuar nauczycieli bez zastępowania negatywnych](change-lab-teacher-discourse-expansion.md) — related
 - [W analizie sądu okręgowego ekspansywne uczenie się przebiegało małymi stopniowymi krokami poprzez zwiastuny reform w strefie najbliższego rozwoju](haavisto-court-zpd-reform-harbingers.md) — related
-- Rozbudowane cykle ekspansywne składają się z miniaturowych cykli innowacyjnego uczenia się, które są potencjalnie, ale nie automatycznie, ekspansywne — related
 - [Wprowadzenie nowego narzędzia może pełnić podwójną funkcję w sąsiadujących cyklach ekspansywnych](dual-function-tool-across-cycles.md)

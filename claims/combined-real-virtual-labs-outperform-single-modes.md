@@ -45,7 +45,7 @@ Narrative thematic synthesis of the review corpus (21 reports, 20 studies suppor
 
 
 ## Related Claims
-- [Affective outcomes of virtual-laboratory modalities are divided and interact with learners' initial attitude profiles](affective-outcomes-divided-moderated-by-attitudes.md) — related
+- [Affective results for virtual-laboratory modalities are divided, and learners' initial attitude profiles interact with their conceptual gains from immersive VR](affective-outcomes-divided-moderated-by-attitudes.md) — related
 - [Virtual laboratories match physical laboratories on conceptual mastery, with domain-specific advantages and disadvantages](virtual-matches-physical-conceptual-mastery.md) — related
 - [Physical and virtual laboratory modalities produce different learning processes and transfer despite equivalent test scores](modality-differences-in-process-and-transfer.md) — related
 - [Combining a video experiment with a virtual experiment does not foster conceptual understanding more than a virtual experiment alone during remote schooling](video-virtual-combination-no-advantage-over-virtual-only.md) — reports the opposite

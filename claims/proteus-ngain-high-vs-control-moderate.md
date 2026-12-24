@@ -46,4 +46,3 @@ N-Gain analysis (Hake, 1998 criteria) comparing both groups (n = 31 each) in the
 ## Related Claims
 - [The Proteus-plus-differentiation group scored significantly higher than the conventional-instruction control group on the posttest](proteus-differentiation-outperforms-conventional-posttest.md) — related
 - [Vocational students' cognitive achievement scores rose significantly from pretest to posttest in the experimental group after Proteus simulation-based learning with process differentiation](proteus-simulation-within-group-gain-vocational-electronics.md) — related
-- [Baseline pretest scores did not differ significantly between the experimental and control groups](proteus-study-baseline-pretest-equivalence.md) — related

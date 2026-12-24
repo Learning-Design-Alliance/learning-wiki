@@ -45,4 +45,3 @@ Descriptive comparison from Table 5 of the quasi-experimental study: mean score 
 
 
 ## Related Claims
-- Peer-led and clinical educator-led group teaching produce no significant difference in student test scores in clinical physiotherapy placements — related

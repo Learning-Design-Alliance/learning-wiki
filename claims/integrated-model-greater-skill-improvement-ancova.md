@@ -46,10 +46,11 @@ Prospective non-randomized historical cohort comparison of two consecutive cohor
 
 
 ## Related Claims
-- ANCOVA showed a significant training-group effect on post-test practical teaching skills controlling for pre-test skill (partial η² = 0.278) — related
-- [Both cohorts had significantly higher practical microsurgical skill scores at post-training than at baseline](both-cohorts-improved-practical-skills.md) — related
+- [Both cohorts had significantly better (lower) practical microsurgical skill scores at post-training than at baseline](both-cohorts-improved-practical-skills.md) — related
 - [BOPPPS-CBL instruction is associated with significantly higher adjusted post-test knowledge scores than lecture-based learning in undergraduate HAI education](boppps-cbl-higher-adjusted-posttest-hai-knowledge.md) — related
 - [The context-based instructional design produced higher post-test cognitive achievement than the existing curriculum when prior readiness was controlled](context-based-ecosystem-design-higher-achievement.md) — related
 - [Regression confirms robust intervention effect after covariate adjustment (B=3.924)](llm-vsp-regression-robust-effect.md) — related
 - [The iHEC cohort showed higher post-rotation critical thinking disposition than the conventional cohort (Cohen's d = 0.75)](ihec-higher-critical-thinking.md) — related
 - [TAIA produced higher adjusted post-test scientific achievement than worksheet-supported inquiry, controlling for pre-test and ICT competency](taia-higher-posttest-achievement-rural.md) — related
+- [Merrill's First Principles-based training significantly improved healthcare providers' adolescent nutrition knowledge post-test versus conventional training after adjusting for pretest](merrill-principles-training-improved-provider-nutrition-knowledge.md) — related
+- [After adjusting for baseline ICT differences, the blended group showed a significant adjusted post-test ICT advantage (partial η2 = 0.048), interpreted cautiously due to baseline non-equivalence](blended-learning-ict-competence-ancova-advantage.md) — related

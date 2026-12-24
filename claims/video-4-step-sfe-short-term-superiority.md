@@ -47,4 +47,4 @@ Quasi-randomized controlled curricular study of 102 naïve fourth-year medical s
 ## Related Claims
 - [At the 5–13-week retention OSCE no significant difference remains between the video-based 4-step and See One, Do One groups for either skill](no-retention-advantage-video-4-step-t2.md) — related
 - [Immediately after training, students taught with the video-based 4-step Approach insert a modified Bellocq's tamponade significantly better than students taught with the video-based See One, Do One approach](video-4-step-bt-short-term-superiority.md) — related
-- [The video-based 4-step Approach's short-term advantage is confined to the more complex subparts of both skills](video-4-step-complex-subparts-item-analysis.md) — related
+- [The video-based 4-step Approach's short-term advantage appeared in most subparts of both skills, including the more complex ones, but not in the extraoral examination or tamponade fixation](video-4-step-complex-subparts-item-analysis.md) — related

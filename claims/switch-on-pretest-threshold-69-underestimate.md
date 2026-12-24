@@ -46,5 +46,3 @@ Crossplot analysis of pre- and post-test scores (Figure 2) in the randomised tri
 
 
 ## Related Claims
-- Using raw rather than age-standardised scores reverses the FSM picture, yielding +0.36 for FSM-eligible pupils — related
-- Switch-on Reading shows a considerably higher effect for pupils with special educational needs (+0.33) — related

@@ -37,7 +37,7 @@ Kurz, S., Gottfried, K., Moos, A., Moos, M., Dreimueller, N., & Engelhard, K. (2
 
 `q3 · i?` · `causal · r2`
 
-Within-group follow-up of 30 exposure-group completers in the randomized trial; the mean grade slipped from 1.5 to 1.63 and "no statistically significant difference (p = 0.101, Wilcoxon test)" was found. No effect size for the null change is printed.
+Within-group follow-up of 30 exposure-group completers in the randomized trial; the mean grade slipped from 1.5 to 1.63 and "no statistically significant difference (p = 0.101, Wilcoxon test)" was found. The article prints r = 0.3 for this non-significant change; 10 of the 40 students did not return for the follow-up.
 
 > "The mean grade was 1.5 at T1 and 1.63 at T2, with no statistically significant difference (p = 0.101, Wilcoxon test)"
 

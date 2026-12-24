@@ -45,7 +45,7 @@ Structured departmental satisfaction questionnaire administered at the end of tr
 
 
 ## Related Claims
-- [Emergency medicine trainees receiving a medical humanism–centered curriculum show higher posttraining humanistic competence than conventionally trained peers](humanism-centered-curriculum-higher-hpas-hsp-em-trainees.md) — related
+- [Emergency medicine trainees who received a medical humanism–centered curriculum score higher on a humanistic-competence questionnaire after training than an earlier conventionally trained cohort](humanism-centered-curriculum-higher-hpas-hsp-em-trainees.md) — related
 - [PBL-trained kidney transplantation trainees report higher satisfaction with training than traditionally trained trainees](pbl-higher-trainee-satisfaction-kidney-transplant.md) — related
 - [Experimental-group students rated the IAVSE course significantly higher than the control group rated traditional instruction across seven Likert-scale pedagogical dimensions](iavse-higher-likert-feedback.md) — related
 - [Trainees who assessed peer performance during simulation training were more satisfied with the training format than those who did not](peer-assessment-raises-training-satisfaction.md) — related

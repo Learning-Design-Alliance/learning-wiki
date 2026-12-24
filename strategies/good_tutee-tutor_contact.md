@@ -61,6 +61,7 @@ Contact quality predicts both motivation and achievement: learner-centered teach
 - [Achievable Micro-Goals](achievable_micro-goals.md) — gives each contact a visible success, reinforcing the relationship with progress
 - [Action Planning](action_planning.md) — structures what tutees commit to between contacts
 - [Peer tutoring reading strategy instruction with tutor selection, tutor training, and reading scenarios](peer-tutoring-reading-strategy-instruction-steps.md)
+- [Structured peer-tutoring program using vetted volunteer tutors, micro-teaching sessions, small tutor-to-tutee ratios, and preparatory training](structured-peer-tutoring-program-nursing-research-strategy.md)
 
 ## Related Elements
 - [Coaching](../elements/coaching.md) — the instructional mode that depends on the rapport contact establishes

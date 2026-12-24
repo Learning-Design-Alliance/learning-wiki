@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "A 10-week digital literacy training program produces significantly greater improvement in college students' overall self-leadership than a waitlist control, sustained at 1-month follow-up"
-description: "A 10-week digital literacy training program produces significantly greater improvement in college students' overall self-leadership than a waitlist control, sustained at 1-month follow-up"
+title: "A 10-week digital literacy training program raised college students' self-rated self-leadership more than a waitlist control, with the gain still present at 1-month follow-up"
+description: "A 10-week digital literacy training program raised college students' self-rated self-leadership more than a waitlist control, with the gain still present at 1-month follow-up"
 id: digital-literacy-training-improves-self-leadership
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 2
 ---
 
-# A 10-week digital literacy training program produces significantly greater improvement in college students' overall self-leadership than a waitlist control, sustained at 1-month follow-up
+# A 10-week digital literacy training program raised college students' self-rated self-leadership more than a waitlist control, with the gain still present at 1-month follow-up
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3` · `i3` large
@@ -28,7 +28,7 @@ sources:
 > **Design limits** · Kefei Tan 2026: the intervention came bundled with another change (read from the study by two models, 2026-12-23)
 
 ## Subclaims
-`q3 i3` In a randomized controlled trial, the experimental group improved significantly more than the waitlist control in total self-leadership from pre-test to post-test (Group × Time interaction, η2 = 0.15), with gains sustained at the 1-month follow-up. [→ Kefei Tan 2026](#kefei-tan-2026)
+`q3 i3` In a randomized controlled trial, the experimental group improved significantly more than the waitlist control in self-rated total self-leadership from pre-test to post-test (Group × Time interaction, η2 = 0.15), with gains sustained at the 1-month follow-up. [→ Kefei Tan 2026](#kefei-tan-2026)
 
 ## Evidence
 
@@ -43,9 +43,9 @@ Mixed-design repeated-measures ANOVA in an RCT with 158 Chinese undergraduates r
 > "there was a significant Group × Time interaction, F(2, 312) = 28.02, p < 0.001, η2 = 0.15, 95% CI [0.08, 0.23], consistent with H1"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Printed statistics are inconsistent: the ANOVAs give error df of 312, which needs all 158 participants at all three waves, though 146 completed T2 and 140 completed T3 and listwise deletion was used. The TOST equivalence claim cannot hold as printed: observed effects (0.01-0.02) and 90% CIs up to 0.05 exceed the 0.01 bound.
 
 ## Related Claims
-- [Digital literacy training affects self-leadership sub-strategies differentially: six subscales improve while five show genuine null effects](differential-sub-strategy-responsiveness.md) — related
-- [Digital literacy training improves all three primary self-leadership strategy domains—behavior-focused, natural reward, and constructive thought pattern strategies](digital-literacy-training-improves-three-strategy-domains.md) — a narrower finding that bears on this claim
-- [The intervention produced a large increase in digital literacy itself, confirming successful manipulation](digital-literacy-training-manipulation-check.md) — related
+- [Digital literacy training raised students' self-ratings on six self-leadership sub-strategies but showed no significant effect on the other five](differential-sub-strategy-responsiveness.md) — related
+- [Digital literacy training raised students' self-ratings in all three self-leadership strategy domains: behavior-focused, natural reward and constructive thought pattern strategies](digital-literacy-training-improves-three-strategy-domains.md) — a narrower finding that bears on this claim
+- [Students given a 10-week digital literacy training program rated their own digital literacy higher at post-test than a waitlist control group (d = 1.34)](digital-literacy-training-manipulation-check.md) — related

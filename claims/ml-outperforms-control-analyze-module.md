@@ -65,7 +65,5 @@ Results Summary of the same intervention's Remember module summative assessment.
 
 ## Related Claims
 - [Mastery Learning students' formative assessment scores improved on second attempts in the Understand, Analyze, and Evaluate modules](fa-retakes-improve-pcp-module-scores.md) — related
-- On the Evaluate module's summative assessment, ML students answered Questions 2 and 6 with higher accuracy than Control students, while few students in either group answered Question 9 correctly — related
 - [ML students reported higher median confidence in creating a PCP (7.0) than Control students (5.0) on a 7-point scale](ml-group-higher-pcp-creation-confidence.md) — related
 - [On Understand module Question 9, 48% of ML students answered correctly versus 25% of Control students](ml-understand-q9-higher-accuracy.md) — related
-- Students articulated the strengths and weaknesses of PCPs compared with scatterplot matrices, which the authors take as evidence of PCP understanding — related

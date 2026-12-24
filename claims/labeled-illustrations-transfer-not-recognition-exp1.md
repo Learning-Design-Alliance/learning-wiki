@@ -44,7 +44,7 @@ Transfer and recognition posttests in Experiment 1, comparing unknowledgeable st
 > "As predicted, the illustrations group generated significantly more creative answers to transfer questions than did the no- illustrations group, t{32) - 3.05, p \< .01, but the groups did not differ on recognition, t(32) \< \\,ns."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The Experiment 1 recall interaction, F(1, 32) = 4.513, is printed as p < .02 but gives about p = .04; still significant.
 
 ## Learner Variables
 - [Problem Solving](../learner-variables/problem-solving.md) — outcome: measured as an outcome of the instruction studied

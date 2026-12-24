@@ -45,7 +45,5 @@ Single-institution quality improvement project at the Gunma University Heavy Ion
 
 
 ## Related Claims
-- The 2017 pre-project simulation showed 6 minutes 45 seconds from discovery to arrival of support staff — related
 - [In the first on-site simulation the MET arrived at 5 minutes and the patient reached the emergency room at 16 minutes after the alarm](first-simulation-time-course-met-5min-emergency-room-16min.md) — related
-- In almost 95% of hospital cases from 2018 to 2020, the MET team arrived anywhere in the hospital within 5 minutes (external benchmark) — related
 - [In the second, unannounced on-site simulation the ICU team arrived at 4 minutes and the patient reached the emergency room at 18 minutes after the alarm](second-unannounced-simulation-icu-arrival-4min-emergency-room-18min.md) — related

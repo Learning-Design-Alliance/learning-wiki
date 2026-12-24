@@ -50,5 +50,3 @@ Two-sample tests for equality of proportions and independent t-tests compared st
 - [Stress from quota obligations is highest for uncertainty about future working regions and the ten-year commitment, while specialty and rural placement restrictions are less burdensome](rdq-stress-uncertainty-regions-ten-year-commitment.md) — related
 - [Foster care alumni students carry a substantially higher economic burden than their student peers, with more work income, more financial worries and less parental financial support](foster-alumni-economic-burden.md) — related
 - [Weekly study hours related positively and outside employment negatively to CGPA, while demographic variables showed no differences](study-hours-positive-employment-negative-cgpa.md) — related
-- RDQ students in Bavaria express positive attitudes toward rural general practice, including interest independent of the contractual obligation — related
-- Intentions to circumvent or withdraw from contractual rural service obligations are low, and social stigma is low, though some Non-RDQ students perceive the quota as unfair — related

@@ -58,7 +58,7 @@ Qualitative semi-structured interviews with four OFD participants (S1–S4), ana
 - [Students reported positive motivation and engagement during the CA-PT despite its perceived difficulty](ca-pt-motivation-engagement-positive.md) — related
 - [Students identified authentic cases, collaborative learning, feedback, worksheets, journal writing, and appropriate difficulty as beneficial, with time constraints and workload as challenges](focus-group-benefits-challenges-flipped-reasoning.md) — related
 - [Technology affordances such as synchronous discussion, video assessment, and mobile or blog support enhance peer feedback outcomes](technology-affordances-enhance-peer-feedback-outcomes.md) — related
-- [Interview themes indicated PBL increased students' thesis-project skills, enhanced their autonomy and independence, and promoted their dignity and status](pbl-thesis-skills-autonomy-dignity-interviews.md) — related
+- [In interviews, students said PBL gave them skills for their thesis projects, more autonomy and independence, and more respect and status](pbl-thesis-skills-autonomy-dignity-interviews.md) — related
 - [Students and teachers reported improved autonomous learning, participation, and peer interaction in interviews after the integrated course](wfc-boppps-interviews-autonomous-learning.md) — related
 - [EFL learners report positive attitudes toward chatbot-assisted vocabulary learning, citing autonomy, motivation, and reduced boredom](efl-learner-attitudes-chatbot-vocabulary.md) — related
-- [Student interviews identified visualization, iterative feedback, and teacher scaffolding as mechanisms of the unit's motivational benefits, alongside cognitive overload and technical challenges](kortam-2026-interview-themes.md) — related
+- [Teachers reported implementation difficulties alongside perceived gains in confidence, classroom organization, and student vocabulary and comprehension](golden-triangle-teacher-perceptions.md) — related

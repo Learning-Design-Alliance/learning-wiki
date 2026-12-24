@@ -65,3 +65,4 @@ The review cites the Kulik, Kulik, and Bangert-Drowns (1990) meta-analysis of le
 
 ## Related Claims
 - [Higher degree of original learning differentially improves retention, with the rate of forgetting decreasing as original learning increases](original-learning-degree-retention-interaction.md) — a narrower finding that bears on this claim
+- [Mastery students retain more after four days than nonmastery students, but use more learning time to do so](mastery-learning-higher-retention-more-time-four-days.md) — related

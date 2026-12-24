@@ -69,4 +69,3 @@ Post-intervention independent t-test comparing the two groups' mean KAP scores i
 - [Knowledge item scores rose post-intervention in the experimental group while falling in the control group](ipsshaic-knowledge-scores-divergence.md) — related
 - [Post-intervention, more experimental than control participants answered the hepatitis B needlestick transmission knowledge item correctly (97.2% vs 85%)](hepatitis-b-needlestick-knowledge-gap.md) — related
 - [Quasi-experimental Korean simulation-based IPE studies show mixed effectiveness: positive effects in Jeon (2022), environment-dependent effects in Jung et al. (2020), and null changes in Park and Park (2021)](korean-sim-ipe-quasi-experimental-mixed-effectiveness.md) — related
-- The smallest post-intervention practice gain occurred on consuming food and beverages in patient care areas, in both groups — related

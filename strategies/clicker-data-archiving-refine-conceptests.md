@@ -50,4 +50,4 @@ Because clickers let instructors archive ConcepTest data, the data can be used i
 -
 
 ## Key Sources
-- N. Lasry. (2004). Peer Instruction: Comparing Clickers to Flashcards. https://scholar.google.com/scholar?q=Peer+Instruction+Comparing+Clickers+to+Flashcards
+- N. Lasry. (2004). Peer Instruction: Comparing Clickers to Flashcards. [doi:10.48550/arXiv.physics/0702186](https://doi.org/10.48550/arXiv.physics/0702186)

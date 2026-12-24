@@ -50,4 +50,4 @@ Per-food-group repeated measures ANOVA of self-reported dietary behavior in the 
 - [The constructivist nutrition intervention significantly increased students' dietary self-efficacy in four of five areas, but not for drinking less soda/pop](constructivist-nutrition-education-self-efficacy-gains.md) — related
 - [The intervention changed dietary behaviors for fruits, vegetables, meats and 'other' foods, but not for dairy or grains](constructivist-nutrition-education-behavior-changes.md) — related
 - [Foodbot Factory produced significant gains in the Vegetables and Fruits, Protein Foods, and Whole Grain Foods sub-scores, but not in the Drinks sub-score](foodbot-factory-subscore-gains-drinks-null.md) — related
-- [Food consumption subscale showed a significant main effect of group (η2p = 0.059) but no significant pairwise differences or change over time](pk-food-consumption-group-effect.md) — related
+- [The food consumption subscale showed no differential change over time between groups, and its main effect of group (p = 0.028, η2p = 0.059) did not meet the study's corrected significance threshold](pk-food-consumption-group-effect.md) — related

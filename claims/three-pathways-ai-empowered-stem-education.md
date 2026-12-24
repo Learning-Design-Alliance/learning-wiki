@@ -84,17 +84,7 @@ Bibliometric keyword-evolution analysis (Path 3). Early research centered on kno
 
 ## Related Claims
 - [AI's key contribution in STEM education is intelligent scaffolding that lowers the threshold for understanding knowledge, driving a shift from knowledge transmission to capability development](ai-intelligent-scaffolding-lowers-knowledge-threshold.md) — related
-- Research on AI in STEM education evolved through three stages, from proof-of-concept learning systems to generative-AI-centered adaptive instruction (2015–2025) — related
-- CA prototype technologies shifted from rule-based and deterministic systems toward open-source tools, pre-trained LLMs, and retrieval-augmented generation pipelines — a narrower finding that bears on this claim
-- Co-word analysis of AI-in-business-education research reveals three conceptual trends: technological transformation, integration of generative AI tools, and advancements in educational quality — related
 - [Intelligent tutoring systems are a mature, technologically sophisticated implementation of AI-driven personalized learning with mostly positive outcomes in programming, mathematics, and STEM](its-mature-implementation-personalized-learning.md) — related
 - [Current AI deployments in higher education remain task-oriented rather than ecosystem-oriented despite advances in LLMs and multimodal AI](functional-fragmentation-persists-despite-llm-advances.md) — related
-- Keyword co-occurrence analysis identifies three thematic clusters: traditional AI/predictive modeling, medical education with generative AI, and ethics/knowledge/healthcare integration — related
-- A datafication-to-commodification governance pathway can shift education from a value-based practice toward a commodified service — related
-- AI knowledge and education are increasingly emphasized in Federal STEM education programs and are a component of the Computer Science for All initiative — related
 - [AI applications contributed to STEM students' higher-order thinking, including problem-solving, computational thinking, and self-regulated learning](ai-stem-higher-order-thinking-effects.md) — related
-- Early conceptual and terminological choices, such as the shift from cybernetics to artificial intelligence, have shaped current AI-in-education debates — related
-- The gold standard for advanced cyberlearning technology shifted from one-on-one tutoring parity to empowering individuals and teams in dynamic configurations (authors' historical account) — related
-- AWE technology has evolved through four distinct generations from traditional NLP-based systems to AI-driven LLM-integrated tools (2000–2024) — a narrower finding that bears on this claim
-- The authors recommend longer-term use of integrated STEM education and process-oriented assessment to clarify its effects on achievement — related
 - [The literature converges on key competencies in sustainability despite apparent terminological disagreement](convergence-on-key-competencies-sustainability.md) — related

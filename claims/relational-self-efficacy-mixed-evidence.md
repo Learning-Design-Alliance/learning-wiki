@@ -72,3 +72,4 @@ Narrative review of cited studies: some (Hajovsky et al.; Summers et al.) found 
 - [Teachers' subjective task values for TSRs—intrinsic, attainment, utility, and cost—shape their motivation to build relationships](teacher-values-shape-tsr-motivation.md) — related
 - [Teacher-reported relationship conflict, but not closeness, is modestly related to teacher efficacy beliefs and depression, though findings are mixed](relationship-conflict-linked-teacher-efficacy-depression.md) — related
 - [Domain- and task-specific self-efficacy measures predict outcomes better than global 'omnibus' measures](domain-specific-efficacy-measures-better-predictors.md) — related
+- [Teachers’ self-efficacy is positively related to commitment to teaching, more so when self-efficacy is measured as Bandura defined it](teacher-self-efficacy-commitment-synthesis.md) — related

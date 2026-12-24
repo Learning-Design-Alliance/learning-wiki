@@ -48,6 +48,5 @@ Same quasi-experimental comparison of coded write-ups (traditional N = 47, trans
 
 ## Related Claims
 - [Students in a transformed electronics course whose lab guides explicitly prompted modeling identified the measurement-model discrepancy in a voltage-divider experiment more often than the previous year's traditional cohort](explicit-prompting-increases-discrepancy-identification.md) — related
-- [With explicit prompting, students universally engage in the expert-like practice of refining measurement models](universal-engagement-with-prompting.md) — possibly the same claim (merge candidate)
-- [Without explicit prompting, students do not resolve discrepancies between model and measurement even when aware of them](students-do-not-resolve-discrepancies-unprompted.md) — related
-- [Authors report a preliminary, unquantified indication that students in the transformed course compare and refine models in later weeks, with internalization left for future study](preliminary-internalization-later-weeks.md) — related
+- [In a transformed electronics course whose guide explicitly prompted each modeling step, all 44 students' write-ups of one voltage-divider lab refined the measurement model](universal-engagement-with-prompting.md) — possibly the same claim (merge candidate)
+- [In a traditional electronics lab whose guide did not explicitly prompt model revision, most students identified why model and measurement disagreed but only 27% refined the model](students-do-not-resolve-discrepancies-unprompted.md) — related

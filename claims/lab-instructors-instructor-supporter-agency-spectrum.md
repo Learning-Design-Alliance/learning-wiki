@@ -46,5 +46,3 @@ Thematic analysis of the Personal agency code across 11 interviews. The article 
 
 
 ## Related Claims
-- Lab instructor job descriptions are often vague or unclear and become disconnected from the actual work instructors do — related
-- Lab instructors wear many hats with broad overlapping expertise, occupying a liminal space between canonical roles in physics departments — related

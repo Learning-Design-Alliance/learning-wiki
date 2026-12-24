@@ -33,7 +33,7 @@ Edmodo is a private educational micro-blogging and learning-management platform 
 - [Students reported technical difficulties with Edmodo more than financial ones, with the small mobile screen and slow internet the top challenges](../claims/edmodo-technical-and-financial-challenges.md) [~M]
 - [Scenario based learning produced higher academic achievement than reflective learning in a 12-week Teaching Practice course](../claims/sbl-higher-achievement-than-reflective-learning.md) [+M]
 - [EFL students taught paragraph writing with Edmodo as a blended follow-up tool outperformed traditionally taught peers on post-test paragraph writing](../claims/edmodo-blended-improves-efl-paragraph-writing.md) [+M]
-- [Blended learning with an Edmodo-assisted scientific approach has a significant effect on grade VIII students' independence and science learning outcomes, better than conventional learning](../claims/bl-edmodo-scientific-approach-significant-effect-independence-outcomes.md) [+M]
+- [Grade VIII students taught with Edmodo-assisted blended learning and a scientific approach ended with higher self-rated independence and science test scores than conventionally taught classes](../claims/bl-edmodo-scientific-approach-significant-effect-independence-outcomes.md) [+M]
 
 ## Related Products and Programmes
 -

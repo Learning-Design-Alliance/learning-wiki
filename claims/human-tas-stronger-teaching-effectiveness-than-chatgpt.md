@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Human TAs demonstrated stronger instructor voice, understanding, and helpfulness than AI in responding to student laboratory questions
-description: Human TAs demonstrated stronger instructor voice, understanding, and helpfulness than AI in responding to student laboratory questions
+title: "SMEs and students rated human TA responses higher than ChatGPT's on instructor voice, understanding of the student and helpfulness for most laboratory questions"
+description: "SMEs and students rated human TA responses higher than ChatGPT's on instructor voice, understanding of the student and helpfulness for most laboratory questions"
 id: human-tas-stronger-teaching-effectiveness-than-chatgpt
 status: review
 generated:
@@ -9,7 +9,6 @@ generated:
   at: 2026-10-10
 evidence_strength: moderate
 newest_evidence: 2026
-source_checked: 2026-12-10
 recheck_by: 2029
 sources:
   - id: m-said-doğru-emily-k-faulconer-2026
@@ -38,11 +37,11 @@ sources:
     rigour: 1
 ---
 
-# Human TAs demonstrated stronger instructor voice, understanding, and helpfulness than AI in responding to student laboratory questions
+# SMEs and students rated human TA responses higher than ChatGPT's on instructor voice, understanding of the student and helpfulness for most laboratory questions
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (3 entries) · causal `r1` · `q2`
-> **Currency** · newest study 2026 · checked against its sources 2026-12-10 (automated, 3 of 3 entries) · not reviewed by a person · recheck by 2029: tool and model accuracy changes quickly
+> **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person · recheck by 2029: tool and model accuracy changes quickly
 
 ## Subclaims
 `q2 i?` On most questions, both SME and student ratings of instructor voice were significantly higher for human TA responses than for AI responses. [→ M. Said Doğru & Emily K. Faulconer 2026](#m-said-dogru-emily-k-faulconer-2026)
@@ -82,7 +81,7 @@ Per-question t-tests on the 'helpfulness' component, rated by SMEs and students 
 > "Most questions showed significant differences in the effectiveness of helpfulness, rated by both SMEs and students, with human TAs demonstrating stronger helpfulness for these questions."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Table 3 cannot be right as printed: with the same degrees of freedom, F = 4.835 is given p = .001 (Q1) and F = 4.801 p = .411 (Q4), and F = 6.025 p = .501 (Q5). Table 5 prints identical SME and learner columns although the text gives different ranges, and a Shapiro-Wilk p = .01 is read as normal. The per-question accuracy tests are unreliable.
 
 ## Related Claims
 - [SMEs rated ChatGPT's content accuracy acceptable but inconsistent across questions and significantly below human TAs' accuracy](chatgpt-lab-accuracy-acceptable-inconsistent-below-human-tas.md) — related

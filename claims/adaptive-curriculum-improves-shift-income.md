@@ -66,4 +66,3 @@ Probe-assertion scores on fixed training probes: "gains of 16, 18, and 26 percen
 ## Related Claims
 - [Training sequences sampled from an optimized time-varying word distribution yield significantly higher generalization accuracy than frequency-based and uniform baselines in a connectionist reading model](optimized-word-sequence-beats-frequency-baselines-reading-ann.md) — related
 - [An instance-level adaptive curriculum that promotes problems upon reaching 50% accuracy improves sample efficiency and prevents performance plateaus](instance-level-curriculum-sample-efficiency.md) — related
-- Scaling training environments improves shift income under a fixed interaction budget: a 47% gain from scaling the task pool within one city and a 61% gain from scaling from one to eight training maps — related

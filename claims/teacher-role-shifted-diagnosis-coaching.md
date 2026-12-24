@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Self-regulation limits supported a targeted teacher role: many students rarely thought before asking AI or could not tell when an AI explanation was wrong"
-description: "Self-regulation limits supported a targeted teacher role: many students rarely thought before asking AI or could not tell when an AI explanation was wrong"
+title: "Half of 18 surveyed students said they rarely or only sometimes thought before asking AI, and seven said the same of spotting wrong AI explanations, which the authors read as a reason to keep a targeted teacher role"
+description: "Half of 18 surveyed students said they rarely or only sometimes thought before asking AI, and seven said the same of spotting wrong AI explanations, which the authors read as a reason to keep a targeted teacher role"
 id: teacher-role-shifted-diagnosis-coaching
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 2
 ---
 
-# Self-regulation limits supported a targeted teacher role: many students rarely thought before asking AI or could not tell when an AI explanation was wrong
+# Half of 18 surveyed students said they rarely or only sometimes thought before asking AI, and seven said the same of spotting wrong AI explanations, which the authors read as a reason to keep a targeted teacher role
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r2` · `q2`
@@ -48,4 +48,3 @@ Self-regulation items from the end-of-term survey (N=18). The authors read these
 - [Students in a 13-week lecture-free course reported accepting the weekly closed-book gate and rated the format as deeper and faster than lectures](tdaa-student-acceptance-weekly-gate.md) — related
 - [Learners misjudge which learning strategies are effective](learners-misjudge-effective-learning-strategies.md) — a broader claim this one bears on
 - [Most direct SRL promotion targeted cognitive capabilities and rarely mentioned the benefit of strategy use](cognitive-capability-dominance-benefit-rarely-mentioned.md) — related
-- Students see obtaining explanations for their doubts as ChatGPT's most useful role in learning computer science — related

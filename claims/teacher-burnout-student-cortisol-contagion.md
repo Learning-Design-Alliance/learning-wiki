@@ -45,5 +45,4 @@ The review reports, from the Oberle & Schonert-Reichl (2016) cross-sectional mul
 
 
 ## Related Claims
-- Teacher burnout shows a complex association with cortisol, including hypocortisolism, blunted responses, and higher response sensitivity — related
 - [Perceived student misbehavior is consistently identified as a key source of teacher stress and is positively associated with emotional exhaustion](student-misbehavior-teacher-stress-emotional-exhaustion.md) — related

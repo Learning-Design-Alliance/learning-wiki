@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Affective outcomes of virtual-laboratory modalities are divided and interact with learners' initial attitude profiles"
-description: "Affective outcomes of virtual-laboratory modalities are divided and interact with learners' initial attitude profiles"
+title: "Affective results for virtual-laboratory modalities are divided, and learners' initial attitude profiles interact with their conceptual gains from immersive VR"
+description: "Affective results for virtual-laboratory modalities are divided, and learners' initial attitude profiles interact with their conceptual gains from immersive VR"
 id: affective-outcomes-divided-moderated-by-attitudes
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 3
 ---
 
-# Affective outcomes of virtual-laboratory modalities are divided and interact with learners' initial attitude profiles
+# Affective results for virtual-laboratory modalities are divided, and learners' initial attitude profiles interact with their conceptual gains from immersive VR
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · review `r3` · `q3`

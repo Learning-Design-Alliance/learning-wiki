@@ -33,4 +33,4 @@ The article adopts Brennan and Resnick (2012)'s framework as its theoretical sca
 ## Key Sources
 - Suya Liu · Yun Dai · Oi Lam Ng · Zhihui Cai. (2025). Gender Disparity in Computational Thinking Pedagogy and Assessment: A Three-Level Meta-Analysis. Educational Psychology Review. https://doi.org/10.1007/s10648-025-10095-3
 - García-Valcárcel Muñoz-Repiso, A., & Caballero-González, Y. (2019). Robotics to develop computational thinking in early Childhood Education. Comunicar, 59, XXVII. https://doi.org/10.3916/C59-2019-06
-- Wan Chong Choi & Iek Chong Choi. (2022). The Influence and Relationship between Computational Thinking, Learning Motivation, Attitude, and Achievement of Code.org in K-12 Programming Education. https://www.google.com/search?q=%22The+Influence+and+Relationship+between+Computational+Thinking%2C+Learning+Motivation%2C+Attitude%2C+and+Achievement+of+Code.org%22
+- Choi, W. C., & Choi, I. C. (2024). The Influence and Relationship between Computational Thinking, Learning Motivation, Attitude, and Achievement of Code.org in K-12 Programming Education. arXiv. [doi:10.48550/arXiv.2412.14180](https://doi.org/10.48550/arXiv.2412.14180)

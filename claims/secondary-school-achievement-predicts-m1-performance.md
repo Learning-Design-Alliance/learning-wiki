@@ -65,7 +65,6 @@ Same SEM on the MHH sample: the direct effect of Gymnasium attendance on M1 grad
 
 ## Related Claims
 - [Admission routes weighting non-cognitive criteria are independently associated with lower M1 performance relative to the grade-based quota](non-cognitive-admission-route-lower-m1.md) — related
-- Background characteristics influence admission and life-course outcomes predominantly through indirect educational-pathway mediation, but play a limited mediating role for academic performance — related
 - [Bivariately, poorer M1 grades correlate moderately with lower school performance and higher age at enrolment, and M1 performance differs across admission quotas](bivariate-m1-correlates-and-route-differences.md) — related
 - [Parental education and family financial support show no direct association with medical school performance; maternal German nativity is an exception](parental-background-no-direct-performance-effect.md) — related
 - [Higher secondary-school grades and private preparatory class attendance were independently associated with entrance exam success](grades-and-preparatory-classes-predict-entrance-success.md) — related

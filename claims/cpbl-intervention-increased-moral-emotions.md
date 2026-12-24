@@ -51,3 +51,4 @@ Quasi-experimental pre-test/post-test study of 145 Primary Education students (e
 - [Experimental-group membership predicted literacy competence one year later, while moral emotions, online empathy, and anger management did not](intervention-group-predicts-literacy-longitudinal.md) — related
 - [Moral emotions, online empathy, and anger management related to social and emotional competencies and empathy but not to literacy competence](moral-emotions-online-empathy-anger-not-literacy.md) — related
 - [Post-intervention qualitative evaluation suggested the intervention promoted social competencies and positive identity, plus anger management, family communication and assertiveness](qualitative-evaluation-sel-positive-effects.md) — related
+- [Sustainability for Well-Being participation was associated with increased empathy (+18.4%), cooperation (+24.3%) and social responsibility (+26.5%) in primary school students](esd-socio-emotional-competency-gains.md) — related

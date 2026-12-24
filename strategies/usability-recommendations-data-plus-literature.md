@@ -17,7 +17,7 @@ sources:
 # Build usability-improvement recommendations from analyzed data plus literature study
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 2 claims (2 for) · 1 study (1 design), `q2` · 0 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · 2 claims (2 for) · 1 study (1 design), `q1` · 0 of 1 report an effect size · 2 claims rest on one study
 
 ## Description
 The article's method for constructing recommendations is to base them on solution alternatives derived from the analyzed usability data, supported by a literature study. The authors state that "The recommendations constructed to solve the usability problems were based on solution alternatives from the analyzed data supported by literature study." This produced seven main recommendations and an extra recommendation for SCeLE.
@@ -38,8 +38,8 @@ The article's method for constructing recommendations is to base them on solutio
 
 ## Claims
 
-- [A usability evaluation of SCeLE combining student questionnaires and lecturer/student interviews identified usability problems and solution alternatives](../claims/scele-usability-evaluation-identified-problems.md) [+W]
-- [The evaluation produced seven main recommendations and one extra recommendation for SCeLE usability improvement](../claims/seven-main-recommendations-scele-usability.md) [+W]
+- [Students rated a Moodle-based university platform lowest on freedom from technical problems and on making learning engaging and motivating](../claims/scele-usability-evaluation-identified-problems.md) [+W]
+- [A usability evaluation of a Moodle-based platform recommended a Moodle upgrade, placing important elements first, tagging and search, recent-activity notices, tooltips and user-chosen themes](../claims/seven-main-recommendations-scele-usability.md) [+W]
 
 ## Related Strategies
 - 

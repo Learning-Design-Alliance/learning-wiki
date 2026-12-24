@@ -50,4 +50,4 @@ The authors recommend that future virtual simulation IPE give all professions co
 -
 
 ## Key Sources
-- Sarvestan Javad, Jung Sun-Young, Lee Chao-Yang, Jitwiriyanont Sujinat, Rawan Rattanasuwan, Narajeenron Khuansiri. (2025). Advancing Politeness and Assertive Communication Through Tone of Voice in Crisis Team Situations: Pre-Post Acoustic Analysis Study of TeamSTEPPS Virtual Simulation for Interprofessional Education in Health Care Undergraduate Students. Journal of Medical Internet Research. https://doi.org/10.2196/66988
+- Jitwiriyanont, S., Rawan, R., & Narajeenron, K. (2025). Advancing Politeness and Assertive Communication Through Tone of Voice in Crisis Team Situations: Pre-Post Acoustic Analysis Study of TeamSTEPPS Virtual Simulation for Interprofessional Education in Health Care Undergraduate Students. Journal of Medical Internet Research. https://doi.org/10.2196/66988

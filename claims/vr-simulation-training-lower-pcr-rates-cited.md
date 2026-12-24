@@ -45,7 +45,7 @@ Second-hand finding reported in this article's discussion, attributed to referen
 
 
 ## Related Claims
-- [Virtual reality simulation training is associated with safer cataract surgery outcomes than supervised surgical training on actual patients alone](vrs-safer-than-supervised-cataract-training.md) — a broader claim this one bears on
+- [Across separate studies, complication rates were lower after virtual reality simulation training than in supervised cataract surgery training on patients](vrs-safer-than-supervised-cataract-training.md) — a broader claim this one bears on
 - [An intensive 5-day cataract surgery simulation program lowered posterior capsule rupture rates versus standard training, with competency gains normalizing by 15 months](cataract-simulation-lower-rupture-competency-normalizes.md) — related
 - [Simulation training strategy showed no significant effect on intraoperative complication rates or total operation time in trainees' first three phacoemulsification surgeries](simulation-no-effect-complications-operation-time.md) — reports the opposite
 - [Supervised surgery studies on actual patients were all observational, reported high surgical volumes, and showed higher complication rates than VRS studies](supervised-surgery-studies-observational-high-complications.md) — related

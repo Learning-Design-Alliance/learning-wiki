@@ -9,6 +9,7 @@ generated:
   at: 2026-12-22
 evidence_strength: moderate
 newest_evidence: 2025
+source_checked: 2026-12-23
 sources:
   - id: behnam-behforouz-2025
     resource: "https://doi.org/10.26803/ijlter.24.7.1"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
-> **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2025 · checked against its sources 2026-12-23 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` Omani intermediate EFL learners who received extra chatbot practice through WhatsApp alongside normal classes performed significantly better in vocabulary knowledge than learners who only attended normal face-to-face classes. [→ Behnam Behforouz 2025](#behnam-behforouz-2025)
@@ -49,9 +50,15 @@ Four-week randomized experiment with sixty Omani learners of intermediate Englis
 - [The study found a statistically significant improvement in ESP vocabulary acquisition from chatbot use](chatbot-use-significant-esp-vocabulary-gains.md) — related
 - [Using the Dialogflow AI chatbot significantly improves ESP vocabulary acquisition compared with instruction without the chatbot](dialogflow-chatbot-improves-esp-vocabulary.md) — related
 - [Pre-intermediate EFL learners using an interactive WhatsApp chatbot alongside in-class grammar instruction made statistically significant greater posttest progress than learners receiving in-class instruction alone](whatsapp-chatbot-grammar-significant-posttest-gains.md) — related
-- [EFL learners using an interactive WhatsApp chatbot for three weeks outperformed control-group learners on reading comprehension post-test and delayed post-test](whatsapp-chatbot-reading-comprehension-outperformed-control.md) — related
+- [EFL learners given three weeks of extra reading practice through a WhatsApp chatbot outscored learners with regular lessons only on immediate and delayed post-tests](whatsapp-chatbot-reading-comprehension-outperformed-control.md) — related
 - [Experimental group significantly outperformed control group on post-test vocabulary test score](experimental-group-outperformed-control-vocabulary-posttest.md) — related
 - [Intermediate EFL learners taught vocabulary through online Wikipedia texts outperformed learners taught with printed Wikipedia handouts on a researcher-made vocabulary posttest](wikipedia-online-texts-improve-efl-vocabulary.md) — related
 - [Dynamic task-type vocabulary instruction produces significantly better vocabulary gains than static task-type instruction among intermediate EFL learners](dynamic-task-type-better-vocabulary-gains.md) — related
 - [Teaching vocabulary through TMM software produced significantly higher post-test vocabulary scores than conventional instruction in Iranian intermediate EFL learners](tmm-call-outperforms-conventional-vocabulary-instruction.md) — related
 - [Intermediate EFL learners using the Digital Kitchen achieved significantly higher immediate post-test vocabulary gains than learners using a printed recipe in a normal kitchen](digital-kitchen-post-test-vocabulary-gains.md) — related
+- [Second-year medical students who used AI chatbots improved more in Medical English vocabulary retention and contextual use than a conventionally taught control group](ai-chatbots-greater-vocabulary-retention-contextual-usage.md) — related
+- [Students who used the chatbot three times a week more often progressed in forming constructions than those working only in lessons, and students with more trust in AI had better vocabulary and grammar results](chatbot-usage-frequency-trust-correlates-speech-activity.md) — related
+- [Omani EFL learners given extra punctuation practice through a WhatsApp chatbot, on top of in-class instruction, scored higher on a punctuation posttest than learners given in-class instruction only](whatsapp-chatbot-improves-efl-punctuation.md) — related
+- [Vocational students using a WhatsApp-integrated Meta AI chatbot scored significantly higher on critical thinking than students receiving conventional instruction](whatsapp-meta-ai-chatbot-raises-vocational-critical-thinking.md) — related
+- [Omani EFL learners given extra punctuation practice through a WhatsApp chatbot still scored higher than the control group on a delayed posttest](chatbot-punctuation-gains-retained-delayed-posttest.md) — related
+- [Undergraduates given staged chatbot speaking practice on top of English classes score higher on a speaking test than those with classes only](staged-chatbot-speaking-practice-added-to-class-raises-efl-speaking-scores-undergraduates.md) — related

@@ -73,10 +73,10 @@ SUS questionnaire completed by the eight HL-group students after tutorials. The 
 - [Intervention-group participants rated the game positively on experience and usability (SUS total 71.5, SD=5.92; high positive affect, flow and immersion; PAESIS α=0.74)](reverie-user-experience-sus-geq-paesis.md) — related
 - [Stressjam receives a high usability rating on the System Usability Scale](stressjam-high-sus-usability.md) — related
 - [vIS receives a higher average SUS usability score (76) than 2D video (72) and text manual (62)](vis-sus-score-76-higher-than-comparisons.md) — related
-- The nursing VR simulation content achieved a usability score of 78.13±9.80 out of 100, rated acceptable and good — related
 - [The IVR prototype achieved a high System Usability Scale score of 85.88, superior to over 96 percent of evaluated systems](ivr-prototype-sus-85-88.md) — related
 - [System usability was above average in all cue conditions except the avatar condition, with volumetric playback rated highest](sus-above-average-except-avatar.md) — related
 - [The VR scenarios achieved above-average system usability, with a total SUS score of 74.25](vr-scenarios-sus-74-25.md) — related
 - [The VR education system scores statistically significantly higher on the System Usability Scale than traditional paper-based education, though the total is only average](vr-system-usability-scale-superior-but-average.md) — related
 - [The contextual VR condition was rated far more usable than the non-contextual condition on a modified SUS-style scale](contextual-vr-usability-4-62-noncontextual-2-96.md) — related
-- [Users rated the gesture-learning totem as highly usable, with a System Usability Scale median of 82.5, above the threshold of 68](sus-median-82-5-gesture-totem.md) — related
+- [All three virtual field trip modalities achieved acceptable System Usability Scale grades, with the desktop walkthrough scoring highest (mean SUS 79.96)](acceptable-sus-all-three-modalities.md) — related
+- [Students' usability ratings of a VR chemistry laboratory rose from before to after a redesign adding a tutorial, tool descriptions and undo, in one group with no comparison group](vr-chemistry-lab-usability-ratings-rise-after-tutorial-tool-labels-and-undo-are-added.md) — related

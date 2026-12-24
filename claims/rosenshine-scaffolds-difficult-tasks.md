@@ -71,3 +71,4 @@ The article reports that question-generation prompts like "who," "why," and "how
 - [Pedagogical interventions and scaffolds increase learners' use of self-regulated reading strategies](pedagogy-increases-self-regulated-reading-strategies.md) — related
 - [In group think-aloud interviews, students collaboratively solved conceptual spherical-unit-vector problems that previous students had found difficult to solve individually](groups-solve-difficult-spherical-unit-vector-problems.md) — related
 - [At the interpersonal level, pedagogical agents scaffold learning by giving feedback, prompts, hints, and task-related messages](pa-interpersonal-scaffolding-feedback-prompts.md) — a narrower finding that bears on this claim
+- [EFL learners said that individualized AI prompts in AI-assisted dynamic assessment kept them working on difficult reading tasks](ai-da-scaffolding-persistence.md) — a narrower finding that bears on this claim

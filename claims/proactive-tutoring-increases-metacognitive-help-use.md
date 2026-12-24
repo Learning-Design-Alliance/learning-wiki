@@ -43,14 +43,14 @@ Analysis of variance in an experimental study of 120 distance learners in four t
 > "The analysis of the variance (Table 5) shows a signiﬁcant VVS eﬀect at 0.000 in favour of the pro-active mode."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: abstract only
 
 ## Related Claims
 - [Learners use navigational help less when a human tutor is accessible, contradicting the expected direction](human-tutor-presence-reduces-navigational-help-use.md) — related
 - [Neither tutoring mode nor human tutor access affects learners' use of conceptual help tools](no-tutoring-effect-on-conceptual-help-use.md) — related
 - [Proactive tutoring increases learners' use of lexical help tools compared with reactive tutoring](proactive-tutoring-increases-lexical-help-use.md) — related
 - [Tutor promptings and information items explain only a limited share of variance in help tool use](promptings-limited-explanatory-power-help-use.md) — related
-- [At the median cutoff, proactive and reactive tutoring show no significant difference in MAP growth, with proactive benefits increasing for students farther below the cutoff](didc-cutoff-null-proactive-benefit-increases-below-cutoff.md) — related
+- [At the median cutoff, proactive and reactive tutoring show no significant difference in MAP growth, and the larger proactive benefit estimated for students farther below the cutoff was not statistically significant](didc-cutoff-null-proactive-benefit-increases-below-cutoff.md) — related
 - [Learners heed proactive promptings more systematically when a human tutor is accessible than when it is not](promptings-heeded-more-with-human-tutor.md) — related
-- [Human-AI tutoring increases IXL time on task by 25% with no significant difference between proactive and reactive groups](human-ai-tutoring-increases-time-on-task.md) — related
-- [Proactive tutoring produced larger relative MAP growth than reactive tutoring on average (75% marginally significant in the IK bandwidth)](proactive-tutoring-larger-relative-map-growth.md) — related
+- [IXL time on task was 25% higher in the human-AI tutoring period than in the earlier AI-only period, with no significant difference between proactive and reactive groups](human-ai-tutoring-increases-time-on-task.md) — related
+- [Below-median students given proactive tutoring gained more in relative MAP growth than higher-scoring students given reactive tutoring, significantly in the full sample but only marginally near the cutoff (p = .065)](proactive-tutoring-larger-relative-map-growth.md) — related

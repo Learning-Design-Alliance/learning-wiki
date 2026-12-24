@@ -45,9 +45,5 @@ Narrative review discussion attributing this to cited US studies (refs 26–28);
 
 
 ## Related Claims
-- The most important CV selection criteria across Western ophthalmic training bodies are research experience, academic achievements, references and ophthalmology-related extracurricular activities — related
 - [Conventional medical school evaluation metrics only vaguely capture students' self-directed learning readiness, with no combination of grades or test scores strongly predicting it](assessment-metrics-vaguely-capture-sdlr-medical-students.md) — related
 - [No evaluation variable predicted the self-determination subscale of self-directed learning readiness](no-predictor-self-determination-subscale.md) — related
-- Seven institutional variables correlate significantly with both Step 1 and Step 2 scores, while total enrollment does not — related
-- Preadmission academic variables correlate moderately with preclerkship and USMLE Step 1 performance, and the two outcomes correlate strongly with each other (r = 0.75) — related
-- Only 51 of 174 accredited ophthalmology training programs in the Western world publish a publicly available selection criteria policy — related

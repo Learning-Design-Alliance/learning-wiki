@@ -28,4 +28,4 @@ A computer-based mathematics intervention developed to support elementary learne
 -
 
 ## Key Sources
-- Influence of initial mathematical competencies on the effectiveness of an intervention. (2017). https://scholar.google.com/scholar?q=Influence+of+initial+mathematical+competencies+on+the+effectiveness+of+an+intervention
+- Cueli, M., Areces, D., García, T., Rodríguez, C., Vallejo, G., & González‐Castro, P. (2018). Influence of initial mathematical competencies on the effectiveness of a classroom‐based intervention. *British Journal of Educational Psychology, 89*(2), 288-306. [doi:10.1111/bjep.12239](https://doi.org/10.1111/bjep.12239)

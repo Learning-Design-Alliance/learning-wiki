@@ -66,4 +66,3 @@ A clinical fellow described being verbally assaulted and having trays hurled in 
 ## Related Claims
 - [Knowledge learned in the fellowship was not always transferable to daily practice due to the practice environment, patient population and social-structural barriers](knowledge-transfer-limited-by-practice-environment.md) — related
 - [Therapists identify relational safety and a trusting therapeutic container as a critical prerequisite for deeper exploration and healing in KAT](relational-safety-prerequisite-kat.md) — related
-- Students propose humanizing care for critically ill patients and better supporting their families, including adequate information and comfortable visiting — related

@@ -42,7 +42,7 @@ Covariance analysis of the final knowledge test's reproduction section (Table 2 
 > "Therefore regarding the first level of questions – level of reproduction and recollection, on the basis of the results (Table 3) (p=0.000 on the level  of significance of 0.05) it is noted that the experimental group achieved significantly better results."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The sample counts do not add up: 150 learners at the start, 120 analysed, but only twenty described as excluded.
 
 ## Related Claims
 - [Project-method learners significantly outperformed control learners on the final test's application-level questions](project-method-application-level-final-test.md) — related

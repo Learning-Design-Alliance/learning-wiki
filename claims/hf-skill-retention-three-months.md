@@ -42,7 +42,7 @@ Retention analysis restricted to two RCTs (references 19 and 40) measuring skill
 > "Only two RCTs [19, 40] measured skill 3 months after training and demonstrated that HF simulation was associated with moderate benefits for retaining ALS skills at 3 months after training (P ≤ 0.001)."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Printed results conflict: skill SMD = 0.63 (I2 = 92%) lies outside both its comparator subgroups (0.36 and -0.08, each I2 = 0%); the text calls it non-significant with P = 0.003; and knowledge versus traditional training is 0.71 in the results but 0.51 in the abstract.
 
 ## Related Claims
 - [HF simulation improves ALS skill performance at course conclusion versus LF simulation and traditional training (pooled SMD = 0.63) with high heterogeneity](hf-simulation-improves-als-skill-course-conclusion.md) — related

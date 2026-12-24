@@ -47,10 +47,7 @@ Thematic analysis of a corpus of research interviews with quantum industry profe
 
 ## Related Claims
 - [Twenty-five of 36 interviewees leveraged more than one trajectory, indicating preparation emerges from combinations of educational, professional, and relational experiences](trajectory-co-occurrence-quantum-careers.md) — a narrower finding that bears on this claim
-- Seventeen of 36 interviewees entered the quantum industry by reframing expertise from prior technical work experience (trajectory T2) — a narrower finding that bears on this claim
 - [Fifteen of 36 interviewees described incremental engagement with quantum-related activities as part of their preparation, and none described this trajectory in isolation (trajectory T3)](t3-incremental-engagement-quantum-entry.md) — a narrower finding that bears on this claim
 - [Fifteen of 36 interviewees described entry into the quantum industry as facilitated by recognition or introduction from existing members of the field (trajectory T4)](t4-network-enabled-entry-quantum.md) — a narrower finding that bears on this claim
-- Twenty-five of 36 interviewees described academic research experience as continuous with their industry work (trajectory T1) — a narrower finding that bears on this claim
-- Higher education feeds the quantum industry mainly through physics degrees, with most companies reporting at least one physics Ph.D. employee who often moves into engineering roles — related
 - [Experimental skills needed for bachelor's-level quantum industry positions thematically synthesize into four categories: instrumentation, computation and data analysis, experimental and project design, and communication and collaboration](qise-bachelors-experimental-skills-four-categories.md) — related
 - [Interviews with QISE company managers and employees identify job roles tiered by quantum requirement: awareness, conversational, proficient, and expert](quantum-job-roles-four-requirement-levels.md) — related

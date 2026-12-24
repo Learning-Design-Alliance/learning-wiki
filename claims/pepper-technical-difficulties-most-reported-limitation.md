@@ -77,8 +77,9 @@ Review synthesis of implementation issues across the 13 included studies. The re
 - [Pre-service teachers valued AI-generated feedback for immediacy and improvement suggestions but reported lack of precision and technical issues as drawbacks](ai-feedback-immediacy-advantage-precision-limitation.md) — related
 - [DST implementation faced technological barriers, digital literacy issues, feasibility concerns, and needs for culturally tailored interventions](dst-implementation-challenges-immigrant-groups.md) — related
 - [Students report lack of community, technical problems, and difficulty understanding instructional goals as major barriers to online learning](student-perceived-barriers-online-learning.md) — related
-- Respondents treat chatbot malfunctions as a technological issue, defining the technology discourse negatively — a narrower finding that bears on this claim
 - [Poor pedagogical design is a main barrier type in online education](poor-pedagogical-design-hinders-online-learning.md) — related
 - [Difficulties in executive and psycho-emotional functions are a main barrier type in online education](psycho-emotional-difficulties-hinder-online-learning.md) — related
 - [Students identified chatbot limitations including lack of voice recognition, internet dependency, limited AI language capacity, and lack of dynamic content](student-identified-chatbot-limitations.md) — a narrower finding that bears on this claim
-- [Students' challenges with dynamic visualization (limited ICT skills, device access, technical problems) were largely transitional and diminished with practice](dynamic-visualization-challenges-transitional-with-practice.md) — related
+- [Students interviewed about dynamic visualization said its challenges (limited ICT skills, device access, technical problems) eased as they became familiar with the software](dynamic-visualization-challenges-transitional-with-practice.md) — related
+- [Teachers saw pedagogical potential in chatbots but reported limited technical preparedness and infrastructure barriers](teacher-readiness-barriers-chatbot-integration.md) — related
+- [TSCL implementation faced connectivity barriers, data access problems and uneven online participation, though most learners wanted continued exposure](tscl-connectivity-barriers.md) — a narrower finding that bears on this claim

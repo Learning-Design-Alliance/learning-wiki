@@ -45,6 +45,5 @@ CIFAR10 NAS experiments in which the GTN was meta-trained ahead of time on small
 
 
 ## Related Claims
-- GTN evaluation rank-correlates with standard search evaluation on CIFAR10, reaching 0.5582 for the top half of architectures at roughly 9x lower cost — related
 - [A fully learned curriculum (deterministic ordering of generator inputs) makes GTN training more effective than other curriculum variants](gtn-full-curriculum-outperforms-other-variants.md) — related
 - [Weight normalization substantially improves robustness to hyperparameters and final learner performance in meta-gradient training of GTNs](weight-normalization-stabilizes-meta-gradient-gtn-training.md) — related

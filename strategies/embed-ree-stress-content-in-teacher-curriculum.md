@@ -17,7 +17,7 @@ sources:
 # Embed REE stress management content in the religious education curriculum so students acquire stress-management skills for themselves and their future students
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 5 claims (5 for) · 1 study (1 causal), `q3` · 0 of 1 report an effect size · 5 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 The authors recommend "a stress management intervention strategy with an REE-driven curriculum" because the activities of schools are directed by the curriculum. They state that "the religious education program curriculum for undergraduate students could be improved to include REE stress management contents," furnishing students with skills for managing stress as future teachers of religious studies and preparing them to pass such skills on to their own students. The recommendation rests on the trial evidence that REE reduced and sustained lower stress in participants.
@@ -41,11 +41,6 @@ The authors recommend "a stress management intervention strategy with an REE-dri
 
 ## Claims
 
-- [ANOVA by demographic subgroups (sex, residence, year of study, monthly allowance, ethnicity, location) indicated significant group differences at post-test and follow-up](../claims/ree-stress-effects-across-demographic-subgroups.md) [+W]
-- [The stress reduction achieved by the REE program was maintained at 3-month follow-up, with treatment-group scores remaining far below control-group scores](../claims/ree-stress-reduction-maintained-followup.md) [+W]
-- [Religious education undergraduates showed very high baseline perceived stress with no significant difference between treatment and control groups before the intervention](../claims/ree-trial-high-baseline-stress-equivalent-groups.md) [+W]
-- [A 10-week REE program delivered via WhatsApp significantly reduced perceived stress at post-test among religious education undergraduates compared with a control group](../claims/ree-whatsapp-reduces-stress-posttest-religious-education-undergraduates.md) [+W]
-- [Within the treatment group, perceived stress dropped significantly from pre-test to post-test, with no significant further change from post-test to follow-up](../claims/ree-within-group-stress-change-sustained.md) [+W]
 
 ## Related Strategies
 

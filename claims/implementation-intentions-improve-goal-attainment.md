@@ -113,7 +113,7 @@ performance](goal-setting-improves-performance.md).
 
 ## Related Claims
 
-- [Self-regulated learning interventions have a moderate effect (0.65) on learning outcomes in online and blended environments](srl-interventions-moderate-effect-online-blended.md) — the general claim this finding bears on, with the studies behind it
+- [In a meta-analysis of 15 intervention and association studies, self-regulated learning had a moderate pooled effect size (0.65) on learning outcomes in online and blended environments](srl-interventions-moderate-effect-online-blended.md) — the general claim this finding bears on, with the studies behind it
 
 - [Goal setting improves performance](goal-setting-improves-performance.md) — related: goal setting is the step an implementation intention is added to
 - [Self-regulated learning improves achievement](self-regulated-learning-improves-achievement.md) — related: if-then planning is a forethought-phase strategy
@@ -125,6 +125,6 @@ performance](goal-setting-improves-performance.md).
 - [Open-ended planning prompts at the start of a MOOC increase course completion by 29%](planning-prompts-increase-mooc-completion.md) — a narrower finding that bears on this claim
 - [Within-person reminders of implementation intentions improve students' short-term study behaviour](within-person-reminders-improve-study-behaviour.md) — a narrower finding that bears on this claim
 - [Adolescents classified as impatient are more likely to drop out of high school even when they state an intention to finish](adolescent-impatience-predicts-high-school-dropout.md) — related
-- [Goal setting and strategic planning positively predict attainment of personal course goals in MOOCs](goal-setting-strategic-planning-predict-mooc-goal-attainment.md) — related
+- [Goal setting positively predicts attainment of personal course goals in MOOCs, and strategic planning does so when goal setting is left out of the model](goal-setting-strategic-planning-predict-mooc-goal-attainment.md) — related
 - [Online strategic mindset intervention increases intentions to use effective learning strategies in college students](strategic-mindset-intervention-increases-strategy-intentions.md) — a narrower finding that bears on this claim
 - [Intentions rather than attitudes alone predict behaviour when people have control over performance](intentions-predict-behaviour-better-than-attitudes.md) — related

@@ -50,4 +50,4 @@ Hierarchical linear regression on data from 260 middle school students interacti
 - [Within-session SRL change shows no detectable association with unaided post-test performance](srl-change-no-posttest-association.md) — related
 - [Self-assessment was associated with 10% additional explained variance in post-test SRL beyond pre-test SRL in one single-group pre-test/post-test study with no comparison group](self-assessment-predicts-srl-beyond-pretest.md) — related
 - [Simple on-line process measures (time per operation, errors, help seeking) model prior knowledge and predict probe-test outcomes](process-measures-model-ability-and-outcomes.md) — related
-- [Pre-learning total score significantly predicted post-learning declarative knowledge, but not procedural or total post-learning performance](prelearning-predicts-declarative-only.md) — related
+- [Pre-learning scores predicted post-learning declarative knowledge, but not procedural or total post-learning performance](prelearning-predicts-declarative-only.md) — related

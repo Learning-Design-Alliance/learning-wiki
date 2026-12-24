@@ -9,6 +9,7 @@ generated:
   at: 2026-11-02
 evidence_strength: moderate
 newest_evidence: 2019
+source_checked: 2026-12-23
 sources:
   - id: türkben-2019
     resource: "https://doi.org/10.29329/ijpe.2019.203.3"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q3`
-> **Currency** · newest study 2019 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2019 · checked against its sources 2026-12-23 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` The test group showed significantly higher reading motivation post-test scores than the control group after the self-regulation based reading intervention. [→ Türkben 2019](#turkben-2019)
@@ -46,6 +47,6 @@ Mann Whitney U test on Reading Motivation Scale post-tests compared the test gro
 
 ## Related Claims
 - [Self-regulation based strategic reading education produces significantly higher reading comprehension post-test scores than the current program in 5th grade students](srl-reading-education-improves-comprehension.md) — related
-- [Self-regulation based reading education significantly increases 5th graders' use of reading strategies relative to the current program](srl-reading-education-improves-reading-strategies.md) — related
+- [Self-regulation based reading education significantly increases 5th graders' self-reported awareness and use of reading strategies relative to the current program](srl-reading-education-improves-reading-strategies.md) — related
 - [Self-regulation based reading education significantly improves 5th graders' motivation and learning strategies (self-regulation skills) relative to the current program](srl-reading-education-improves-self-regulation-skills.md) — related
 - [A teacher-led SRL and reading intervention did not increase 5th and 6th graders' reported SRL activities at post-test or follow-up](teacher-led-srl-reading-intervention-no-reported-srl-gain.md) — related

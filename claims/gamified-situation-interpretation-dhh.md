@@ -45,5 +45,5 @@ Secondary component outcome from the same mixed-effects analysis; the adjusted d
 
 ## Related Claims
 - [The social decision-making advantage in the gamified condition was positive but did not remain significant after multiplicity correction](gamified-decision-making-inconclusive-dhh.md) — related
-- [A 12-week gamified digital programme produced greater gains in social-cognitive composite performance than an active non-digital programme for deaf and hard-of-hearing primary-school children](gamified-intervention-social-cognitive-composite-dhh.md) — a broader claim this one bears on
+- [Deaf and hard-of-hearing primary-school children in a 12-week gamified digital programme gained more on a social-cognitive composite than children in an active non-digital programme, in a non-randomised comparison](gamified-intervention-social-cognitive-composite-dhh.md) — a broader claim this one bears on
 - [No clear between-group difference in observed everyday social behaviour was detected after the gamified intervention](gamified-observed-behaviour-null-dhh.md) — related

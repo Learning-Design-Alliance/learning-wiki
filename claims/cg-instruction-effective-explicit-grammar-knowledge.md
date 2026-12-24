@@ -57,3 +57,4 @@ Quasi-experiment with pretest, immediate posttest and delayed posttest; 50 Polis
 - [Most participants preferred the focus on formS approach and deemed it the most effective tense-teaching method](students-prefer-focus-on-forms-tense-teaching.md) — related
 - [CG-based grammar instruction produces significant short- and long-term learning gains in use of the English active and passive voice](cg-based-voice-instruction-significant-gains.md) — related
 - [No significant differences between STAN and COG on the two written tests](no-significant-written-between-group-differences.md) — a narrower finding that bears on this claim
+- [Senior high school students' mean subject-verb agreement scores rose from 15.6 (Fair) to 21.4 (Good) over five days of ChatGPT practice, with no comparison group](chatgpt-practice-mean-score-gain-subject-verb-agreement.md) — related

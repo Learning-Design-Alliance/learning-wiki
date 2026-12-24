@@ -46,6 +46,3 @@ Cross-topic distributional comparison of Cohen's d values for Mechanics versus E
 
 
 ## Related Claims
-- Search declines are geographically heterogeneous: English-speaking regions show stability or moderate declines while several non-English regions show reductions exceeding 50% — related
-- Relative search interest in ChatGPT within the Science category is highest in India, Brazil, and Argentina — the regions with the largest physics search declines — and follows academic cycles — related
-- Physics-related search volume declined substantially worldwide between the 2023 reference and 2025 integration academic years, with preserved seasonal structure — a broader claim this one bears on

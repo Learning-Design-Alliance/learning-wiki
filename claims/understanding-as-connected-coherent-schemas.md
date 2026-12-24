@@ -55,7 +55,6 @@ Theoretical argument reviewing expertise research: adaptive experts' knowledge i
 - [Software analyses are presented as illuminating advantages of the reorganizer view for new visions of computers' cognitive benefits](software-analyses-illuminate-reorganizer-advantages.md) — related
 - [Learners construct theoretical understanding through varied approaches including deconstructing theory, distinguishing terminology, integrating with previous knowledge, openness to perspectives, personalizing, and application](sensemaking-approaches-varied.md) — related
 - [Deconstructing theory into smaller concepts alone is insufficient for deep theoretical understanding](deconstructing-theory-alone-insufficient.md) — a narrower finding that bears on this claim
-- Ability for creative independent work is assessed at four levels, from ignorance of theory to independently posing and solving a problem — related
 - [New information fitting an existing schema is consolidated into neocortex more rapidly](schema-based-prior-knowledge-rapid-consolidation.md) — related
 - [After deep explanation of recoil, 18 students reported learning something new and benefiting from the discussion](post-instruction-students-receptive-recoil-discussion.md) — a narrower finding that bears on this claim
 - [Informal interviews indicated that problem modifiers showed deep understanding and transfer to novel difficult scenarios](problem-modding-transfer-interviews.md) — a narrower finding that bears on this claim
@@ -66,3 +65,4 @@ Theoretical argument reviewing expertise research: adaptive experts' knowledge i
 - [Comparing two cases yields a marked advantage over studying the same two cases separately for schema abstraction and transfer](comparison-beats-separate-case-study.md) — a narrower finding that bears on this claim
 - [Students in constructivist classrooms tend to show deeper understanding through connecting new information to prior knowledge](constructivist-classrooms-deeper-understanding-prior-knowledge.md) — related
 - [Watching worked examples fosters narrow pattern-matching schemas rather than flexible ones](worked-examples-foster-pattern-matching-schemas.md) — a narrower finding that bears on this claim
+- [After an Ausubelian text-based stage and an Arduino-based stage, one class's concept maps had changed in ways consistent with the taught content](interventions-reorganized-concept-maps.md) — a narrower finding that bears on this claim

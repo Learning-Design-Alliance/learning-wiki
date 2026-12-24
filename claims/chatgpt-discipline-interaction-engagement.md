@@ -48,6 +48,6 @@ Factorial ANOVA interaction tests in the Results section of the quasi-experiment
 ## Related Claims
 - [ChatGPT condition had no main effect on collaborative interdisciplinary problem-solving or engagement](chatgpt-condition-no-main-effect.md) — related
 - [Prior biology knowledge tentatively moderates material effectiveness: non-STEM students favor narratives, STEM students favor expository texts for recall and understanding](prior-knowledge-moderates-narrative-effectiveness.md) — related
-- [Learning mechanisms are triggered to a greater extent for non-STEM-background students in the narrative condition and for STEM-background students in the expository condition](learning-mechanisms-moderated-by-educational-background.md) — related
+- [Tentative, mostly non-significant evidence suggests narrative materials raise engagement-related and cognitive load ratings more for non-STEM-background students, and expository materials for STEM-background students](learning-mechanisms-moderated-by-educational-background.md) — related
 - [Discipline significantly moderates the effects of educational robotics on STEM learning, with larger effects in technology and cross-disciplinary contexts than in science and mathematics](discipline-moderates-robotics-stem-effects.md) — a broader claim this one bears on
 - [STEM and non-STEM students did not differ in sentiment toward using ChatGPT in collaborative interdisciplinary learning](chatgpt-sentiment-no-discipline-difference.md) — related

@@ -42,19 +42,17 @@ Self-report teaching satisfaction scale completed at the immediate post-interven
 > "The mean self-reported teaching satisfaction score was 24.00 ± 0.91 in the experimental group and 15.70 ± 1.21 in the control group, with an unadjusted mean difference of 8.30 points (95% CI, 7.75–8.85; P < .001)"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Printed baseline tests do not follow from the printed means and SDs (prior performance 82.5 ± 3.2 vs 81.9 ± 3.5, n = 30 each, gives t of about 0.69, not 0.325; digital literacy gives about 0.66, not 0.512); the outcome statistics are internally consistent.
 
 ## Related Claims
 - [Medical imaging interns receiving the SPOC-based blended package achieve higher department-specific end-of-rotation examination scores than controls, with a more modest absolute difference](spoc-blended-package-higher-end-of-rotation-exam.md) — related
 - [Medical imaging interns receiving an integrated SPOC-based blended teaching package report higher perceived job competency than interns receiving conventional teaching at immediate post-intervention](spoc-blended-package-higher-perceived-job-competency.md) — related
 - [Medical imaging interns receiving the SPOC-based blended package report higher self-directed learning ability than controls, with the experimental mean near the scale ceiling](spoc-blended-package-higher-self-directed-learning.md) — related
-- [Intervention adherence in the experimental group is high, with a 96.7% mean micro-video completion rate, 100% online quiz participation, and 93.3% mean seminar attendance](spoc-blended-package-high-adherence.md) — related
 - [All 4 principal between-group comparisons remain statistically significant after exploratory Holm correction, and bootstrap confidence intervals are consistent with conventional estimates](spoc-blended-package-sensitivity-analyses-robust.md) — related
 - [In the same RCT, PBL combined with virtual simulation received significantly higher student evaluations of teaching effectiveness (17.72 ± 1.24 vs. 12.72 ± 1.02, p < 0.01) and teaching satisfaction (86.96 ± 6.46 vs. 70.24 ± 8.71, p < 0.05)](pbl-virtual-simulation-higher-satisfaction-trauma-orthopedics.md) — related
 - [A significantly larger proportion of integrated-teaching trainees positively evaluate the teaching method (100% vs. 86.0%)](teaching-satisfaction-proportion-chi-square.md) — related
 - [Participants showed near-ceiling representational competence with the provided external representations before the learning unit](representational-competence-ceiling.md) — related
 - [No between-group difference in satisfaction with teachers or in demand for more SPOC&TBL training](no-satisfaction-difference-teachers-training-demand.md) — related
-- [Trainees in the blended BOPPPS–SPOC group reported high contentment with the teaching strategy](high-satisfaction-blended-boppps-spoc-training.md) — related
 - [Intervention-group students reported greater learner satisfaction than control-group students, with a large standardized difference](illness-script-higher-learner-satisfaction.md) — related
-- [A larger share of blended-arm students scored 4 or higher and achieved full marks (88.7% vs. 61.9%; exploratory chi-square 18.71, p < 0.001)](high-mcq-score-proportions-blended-arm.md) — related
+- [A larger share of blended-arm than traditional-arm dental students scored 4 or higher out of 5 (88.7% vs. 61.9%), in an exploratory comparison of non-randomized groups that ignores subgroup allocation](high-mcq-score-proportions-blended-arm.md) — related
 - [Medical students taught with SPOC+TBL blended teaching reported much higher independent learning ability than traditionally taught students (d = 3.50)](spoc-tbl-independent-learning-ability-gains.md) — related

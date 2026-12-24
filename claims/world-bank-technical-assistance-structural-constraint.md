@@ -48,4 +48,3 @@ The review's synthesis of technical assistance studies: Carney and Bista (2009) 
 - [Loans are the most common pathway of World Bank influence, and their scale and discretionary weight amplify their impact](world-bank-loans-most-common-pathway.md) — related
 - [Reviewed AI literature portrays AI as having transformative capacity to reshape educational methodologies, with a need for balancing guidelines](ai-transformative-capacity-guidelines.md) — related
 - [Existing institutional AI literacy frameworks converge on a consumer model with no substantive treatment of training data politics or governance participation](existing-ai-literacy-frameworks-consumer-model.md) — related
-- The competency model of AI literacy functions as a Freirean banking model, training users to adapt rather than transform — related

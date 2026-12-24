@@ -89,4 +89,4 @@ Independent-samples t-test on immediate post-test scores "indicated that the dif
 - [The dynamic assessment group showed a statistically significant pretest-to-posttest gain in reading comprehension with a large effect size](da-group-significant-pretest-posttest-gain-reading.md) — related
 - [Presentation strategy instruction produces significantly higher reading comprehension post-test scores than ordinary strategy-based instruction for Iranian intermediate EFL learners](presentation-strategy-improves-efl-reading-comprehension.md) — related
 - [Experimental-group EFL learners had significantly higher reading-comprehension scores in the post-test and delayed post-test than in the pre-test](chatbot-group-significant-within-group-gains.md) — related
-- [Control-group EFL learners also improved significantly from pre-test to post-test and delayed post-test in reading comprehension](control-group-significant-reading-gains.md) — related
+- [EFL learners with regular reading lessons only scored higher after three weeks than before, but most of the gain was gone two weeks later](control-group-significant-reading-gains.md) — related

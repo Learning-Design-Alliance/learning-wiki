@@ -45,8 +45,6 @@ Correlational analysis of over 100,000 learning records from the MAIC pilot, reg
 
 
 ## Related Claims
-- Early-semester LMS interaction data predicts AI-assisted cheating risk in the final exam, with Logistic Regression achieving AUC = 0.763 under LOOCV — related
-- Course-module views, assignment submissions, and video-access days are the most stable predictors, all lower in the high-risk group (Cliff's delta values from 0.50 to 0.60) — related
 - [Instruction type predicts post-test performance with a large effect size after controls (linear and quantile regression)](ai-tutor-regression-large-effect-size.md) — related
 - [Students in MAIC tend to prefer the passive continuous mode over interactive mode](students-prefer-continuous-mode.md) — related
 - [Pre-course SRL level statistically significantly predicted participation in collaborative chat activities](pre-course-srl-predicts-collaborative-participation.md) — related
@@ -60,12 +58,11 @@ Correlational analysis of over 100,000 learning records from the MAIC pilot, reg
 - [In face-to-face scenarios, workspace monitoring data yields a better estimate of academic achievement than LMS forum data](workspace-monitoring-beats-lms-forum-prediction.md) — related
 - [Time spent on tasks, days to hand in, and words in forums were the variables most related to final marks.](time-task-days-handin-word-forum-related-to-marks.md) — related
 - [Online learners' chat engagement and question quality improved over the five days of the online module](chat-engagement-improved-over-five-days.md) — related
-- Semester control-question results correlated positively (r = 0.5530) with final-test results, supporting the evaluation system's predictive accuracy — related
-- SAT math score significantly predicts final exam performance and moderates the effect of delivery mode — related
 - [In low-performing online participants, self-organization, commuting time, and preference for intensive reviewing predict examination scores](low-performers-online-predictors.md) — related
 - [Higher e-module engagement clusters had marginally higher final course grades, with significant differences for the Journal Article assignment and Concept Map modules](engagement-final-grade-differences-journal-concept-map.md) — related
 - [Class participation significantly moderates the knowledge-score change from mid-test to post-test in flipped classroom learning](class-participation-moderates-flipped-gain.md) — related
 - [Student engagement predicts lab exam performance after controlling for pre-test scores](engagement-correlates-lab-learning.md) — related
 - [Course grades significantly predict participation: A students participate at far higher rates than F students, but practices did not differentially motivate high and low performers](course-grade-predicts-assessment-participation.md) — related
 - [Students of AP science teachers who spent time in an online forum subsequently performed higher on AP exams, even when teachers were passive participants](otpd-forum-participation-higher-ap-exam-scores.md) — related
-- [CR-DDL courses showed a larger increase in total engagement than standard LMS-based courses over the semester](cr-ddl-larger-total-engagement-gain.md) — related
+- [Self-reported total engagement rose more in CR-DDL courses than in standard LMS-based courses over the semester, in a non-randomised comparison](cr-ddl-larger-total-engagement-gain.md) — related
+- [GPA predicted aggregate engagement volume but not per-unit interaction-quality indicators](gpa-predicts-volume-not-per-unit-quality.md) — related

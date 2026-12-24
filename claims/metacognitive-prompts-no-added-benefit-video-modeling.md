@@ -15,7 +15,7 @@ sources:
     title: "Omarchevska, Y., Lachner, A., Richter, J., & Scheiter, K. (2022). Do Video Modeling and Metacognitive Prompts Improve Self-Regulated Scientific Inquiry? Educational Psychology Review. https://doi.org/10.1007/s10648-021-09652-3"
     author: "Omarchevska, Y., Lachner, A., Richter, J., & Scheiter, K."
     q: 3
-    i: "?"
+    i: 0
     kind: causal
     rigour: 3
   - id: omarchevska-2022-2
@@ -23,7 +23,7 @@ sources:
     title: "Omarchevska, Y., Lachner, A., Richter, J., & Scheiter, K. (2022). Do Video Modeling and Metacognitive Prompts Improve Self-Regulated Scientific Inquiry? Educational Psychology Review. https://doi.org/10.1007/s10648-021-09652-3"
     author: "Omarchevska, Y., Lachner, A., Richter, J., & Scheiter, K."
     q: 3
-    i: "?"
+    i: 0
     kind: causal
     rigour: 3
 ---
@@ -31,12 +31,12 @@ sources:
 # Adding metacognitive prompts to video modeling examples yields no added benefit for inquiry products
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study (2 entries) · causal `r3` · `q3`
+> **Evidence** · 1 study (2 entries) · causal `r3` · `q3` · `i0` negligible
 > **Currency** · newest study 2022 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i?` VMP and VM did not differ significantly in hypothesis or argumentation quality in the training task. [→ Omarchevska 2022](#omarchevska-2022)
-`q3 i?` VMP and VM did not differ significantly in hypothesis quality in the transfer task. [→ Omarchevska 2022 (2)](#omarchevska-2022-2)
+`q3 i0` VMP and VM did not differ significantly in hypothesis or argumentation quality in the training task. [→ Omarchevska 2022](#omarchevska-2022)
+`q3 i0` VMP and VM did not differ significantly in hypothesis quality in the transfer task. [→ Omarchevska 2022 (2)](#omarchevska-2022-2)
 
 ## Evidence
 
@@ -44,7 +44,7 @@ sources:
 
 Omarchevska, Y., Lachner, A., Richter, J., & Scheiter, K. (2022). Do Video Modeling and Metacognitive Prompts Improve Self-Regulated Scientific Inquiry? Educational Psychology Review. https://doi.org/10.1007/s10648-021-09652-3
 
-`q3 · i?` · `causal · r3`
+`q3 · i0` · `causal · r3`
 
 Contrast 2 (1, -1, 0) comparing the prompting condition against video modeling only in the training task found "no significant differences" on both products; printed effects were negligible (d = 0.02).
 
@@ -54,7 +54,7 @@ Contrast 2 (1, -1, 0) comparing the prompting condition against video modeling o
 
 Omarchevska, Y., Lachner, A., Richter, J., & Scheiter, K. (2022). Do Video Modeling and Metacognitive Prompts Improve Self-Regulated Scientific Inquiry? Educational Psychology Review. https://doi.org/10.1007/s10648-021-09652-3
 
-`q3 · i?` · `causal · r3`
+`q3 · i0` · `causal · r3`
 
 In the transfer task, VMP and VM again did not differ significantly on hypothesis quality (t(124) = -0.22, p = 0.83, d = 0.05); the article concludes there was no significant added benefit of metacognitive prompts.
 

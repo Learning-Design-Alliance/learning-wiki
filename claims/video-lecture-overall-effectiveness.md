@@ -1,7 +1,7 @@
 ---
 type: claim
-title: The video lectures were effective overall, producing significant knowledge gains
-description: The video lectures were effective overall, producing significant knowledge gains
+title: "Preservice teachers who took the video lectures gained more knowledge on all three topics than a non-randomised control group that only took the tests"
+description: "Preservice teachers who took the video lectures gained more knowledge on all three topics than a non-randomised control group that only took the tests"
 id: video-lecture-overall-effectiveness
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 2
 ---
 
-# The video lectures were effective overall, producing significant knowledge gains
+# Preservice teachers who took the video lectures gained more knowledge on all three topics than a non-randomised control group that only took the tests
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
 > **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i?` The combined experimental groups outperformed the control group on knowledge gains for all three topics, indicating overall effectiveness of the video lectures. [→ Reuter 2025](#reuter-2025)
+`q3 i?` The combined video lecture groups gained more knowledge than a non-randomised control group, which took the tests without the course, on all three topics. [→ Reuter 2025](#reuter-2025)
 
 ## Evidence
 
@@ -37,7 +37,7 @@ Reuter, T., Lazzara, L., & Leuchter, M. (2025). Static, dynamic, or human? The r
 
 `q3 · i?` · `causal · r2`
 
-Comparing the combined experimental groups with the control group, "Significant interactions between change over time (pre-posttest) and group" were found for all three topics, "indicating an overall effectiveness of the video lectures."
+Comparing the combined experimental groups (238 elementary education students) with the control group (74 special education students recruited by convenience sampling, not randomly assigned), "Significant interactions between change over time (pre-posttest) and group" were found for all three topics, "indicating an overall effectiveness of the video lectures."
 
 > "Significant interactions between change over time (pre-posttest) and group in participants’ knowledge of samples, B = 3.03, SE = 0.25, t(312) = 11.90, p <.001, research designs, B = 2.84, SE = 0.27, t(312) = 10.44, p <.001, and measurement, B = 4.50, SE = 0.23, t(312) = 19.44, p <.001, were found, indicating an overall effectiveness of the video lectures."
 

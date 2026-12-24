@@ -45,7 +45,5 @@ Comparison in the parsing experiments section (Table 2): DiaParser with English 
 
 
 ## Related Claims
-- Parsing Old English with Modern English-trained parsers improves when annotated features (hyperlemma, gloss) replace raw forms as input — related
-- Current LLM outputs in Old English do not reflect authentic syntax but can be mitigated by post-editing — related
 - [Multilingual student models perform better for low-resource languages while monolingual models suit high-resource languages](multilingual-student-models-lrl-monolingual-hrl.md) — related
 - [Novice student annotators with minimal UD instruction achieve attachment scores comparable to experienced annotators on an Old English treebanking assignment](novice-annotators-comparable-ud-accuracy.md) — related

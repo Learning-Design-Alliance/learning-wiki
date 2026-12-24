@@ -46,7 +46,6 @@ Informal feedback from the teachers of the involved classes, reported in the fee
 
 ## Related Claims
 - [Teachers judged the Quarked! programs valuable from both a curriculum and affective perspective](teachers-judge-quarked-programs-valuable.md) — related
-- Student engagement in individual-level Kahoot! competition declined over the semester while team-based WWTBAM engagement remained unchanged — related
 - [Experimental-group students reported enjoying learning Newton's Laws through game-based projects and wanted the method used in other lessons](pbl-game-student-enjoyment-interviews.md) — related
 - [Over half of surveyed students would tell friends they enjoyed the program, and 46% would mention specific program content](students-would-share-enjoyment-with-friends.md) — related
 - [Students in the game group reported significantly more positive attitudes toward the learning experience than the script group on all three questionnaire items](gbel-more-positive-attitudes-fun-confidence.md) — related
@@ -54,3 +53,5 @@ Informal feedback from the teachers of the involved classes, reported in the fee
 - [83% of students preferred simulation-driven classroom teaching over non-simulation-driven teaching](students-prefer-simulation-driven-teaching.md) — related
 - [Most students in a Computer Architecture course report that playing Kahoot is fun and supports learning, and a majority consider it necessary or essential](kahoot-survey-fun-learn-necessary.md) — related
 - [Students reported the game as enjoyable and replayable, with boys rating it more favorably than girls](game-affective-response-gender-gap.md) — related
+- Fourth-grade students reported near-universal enjoyment of Kahoot! and perceived it as useful for content revision in a Portuguese primary classroom — related
+- [The class teacher perceived Kahoot! as valuable for real-time formative assessment and reported improved student attention and collaboration](teacher-perceived-kahoot-formative-assessment-benefits.md) — related

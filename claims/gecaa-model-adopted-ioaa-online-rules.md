@@ -45,4 +45,3 @@ Narrative follow-up account in the article's Follow-up section describing instit
 
 
 ## Related Claims
-- 69% of professors opted for blended teaching and 91% agreed with the staggered timetable (AP1) — related

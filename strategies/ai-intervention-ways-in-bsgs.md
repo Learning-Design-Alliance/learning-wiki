@@ -44,7 +44,7 @@ Based on the configuration analysis, the article recommends concrete ways AI can
 
 - [Four configurations of five antecedent conditions (teacher participation, failure, participation, flow experience, operating performance) are sufficient for improving entrepreneurial attitude in BSGs](../claims/four-fsqca-configurations-attitude-promotion.md) [+M]
 - [No single antecedent condition is necessary for improving entrepreneurial attitude in BSGs; improvement results from combinations of conditions](../claims/no-necessary-condition-attitude-improvement.md) [+M]
-- [Participating in a business simulation game significantly improves college students' entrepreneurial attitude, while attitude does not change significantly without the game](../claims/bsg-significantly-improves-entrepreneurial-attitude.md) [+W]
+- [Self-reported entrepreneurial attitude rose significantly among students who took a business simulation game course but not among a comparison group; the two changes were not tested against each other](../claims/bsg-significantly-improves-entrepreneurial-attitude.md) [+W]
 
 ## Related Strategies
 

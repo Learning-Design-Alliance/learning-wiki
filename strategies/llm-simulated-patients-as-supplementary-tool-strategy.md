@@ -61,4 +61,4 @@ The article recommends that LLM-based medical interview simulation training serv
 -
 
 ## Key Sources
-- Lesselroth Blake, Berg Helen, Komasawa Nobuyasu, Hui Vanessa W, Leung Doris G, Lo Chi Ngai, Yamamoto Akira, Koda Masahide, Ogawa Hiroko, Miyoshi Tomoko, Maeda Yoshinobu, Otsuka Fumio, Ino Hideo. (2024). Enhancing Medical Interview Skills Through AI-Simulated Patient Interactions: Nonrandomized Controlled Trial. JMIR Medical Education. https://doi.org/10.2196/58753
+- Yamamoto, A., Koda, M., Ogawa, H., Miyoshi, T., Maeda, Y., Otsuka, F., & Ino, H. (2024). Enhancing Medical Interview Skills Through AI-Simulated Patient Interactions: Nonrandomized Controlled Trial. JMIR Medical Education. https://doi.org/10.2196/58753

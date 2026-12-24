@@ -65,8 +65,6 @@ The article's synthesis of cited sources (Henrich et al. 2010a; TALIS 2009; Purd
 
 
 ## Related Claims
-- AIED research effort is imbalanced across learning contexts, with workplace, professional and continuing education far less studied than K-12 and higher education — related
-- AIED conference authorship is strongly WEIRD-imbalanced, with 90% of first authors from WEIRD institutions and no African first authors — a narrower finding that bears on this claim
 - [School belonging research is geographically concentrated in WEIRD contexts, with entire world regions virtually absent from the evidence base](weird-concentration-school-belonging-research.md) — a narrower finding that bears on this claim
 - [Students in countries culturally more distant from the US (less WEIRD) endorse growth mindsets less, r(46) = -.47](non-weird-countries-endorse-growth-mindsets-less.md) — a narrower finding that bears on this claim
 - [AI systems are non-neutral socio-technical artifacts embedding cultural assumptions and power relations](ai-non-neutral-embeds-power-relations.md) — related

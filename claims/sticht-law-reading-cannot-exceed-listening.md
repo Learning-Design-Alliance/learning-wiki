@@ -9,7 +9,7 @@ generated:
   at: 2026-09-28
 evidence_strength: weak
 newest_evidence: 1997
-source_checked: 2026-11-05
+source_checked: 2026-12-23
 sources:
   - id: neiburg-1997
     resource: "https://eric.ed.gov/?id=ED417613"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · theoretical `r2` · `q1`
-> **Currency** · newest study 1997 · checked against its sources 2026-11-05 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 1997 · checked against its sources 2026-12-23 (automated, 1 of 1 entry) · not reviewed by a person
 > **Evidence quality** · No study behind this claim is a peer-reviewed article with a DOI: it rests on an ERIC document (a report, conference paper or thesis). It is kept because 3 design pages cite it; treat it as a lead to check, not an established finding.
 
 ## Subclaims
@@ -55,6 +55,3 @@ The article reports, citing Sticht's work with native language learners in readi
 - [A 1997 conference paper reports, citing Sticht, a positive correlation between preschool oral language skills and later reading achievement](oral-language-predicts-reading-achievement.md) — a broader claim this one bears on
 - [Oral language measures of syntax, listening comprehension, and oral vocabulary do not predict which English learners will struggle with learning to read](oral-language-measures-do-not-predict-reading-struggle.md) — reports the opposite
 - [L2 oral language proficiency predicts reading comprehension more strongly than decoding skills](oral-proficiency-predicts-l2-reading-comprehension.md) — related
-- The literature review reports multiple ways YouTube can support language learning, including listening skills, reading comprehension and learner autonomy — related
-- 81% of AL2 studies focus on written language, with only 16% targeting aural-oral skills — related
-- Japanese university students recognize English words more easily visually than aurally — reports the opposite

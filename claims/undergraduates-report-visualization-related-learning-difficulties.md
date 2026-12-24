@@ -47,3 +47,4 @@ Survey of 38 undergraduate mathematics and natural science majors in the United 
 ## Related Claims
 - [Finding the right visual metaphors was key to students interpreting scientific concepts accurately without being too literal](metaphor-finding-key-art-science-interpretation.md) — related
 - [Students reacted positively to the Modellus activities, found Modellus easy to learn and user-friendly, and preferred working in teams, though they felt content load was too heavy and time insufficient](positive-student-receptivity-modellus-activities.md) — related
+- [Visual literacy and infographic interpretation scores were much higher at the end of a 14-week educational technology course than at the start, in a sample where half the students also used a learning assistant](pre-post-gains-visual-literacy-infographic-interpretation.md) — related

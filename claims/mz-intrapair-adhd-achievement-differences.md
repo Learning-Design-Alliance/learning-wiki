@@ -49,6 +49,4 @@ MZ twin intra-pair differences model correlating within-pair differences in moth
 - [Genetic factors account for a substantial share of variation in educational outcomes and related behavioral traits](genetic-factors-substantial-share-educational-outcome-variation.md) — a broader claim this one bears on
 - [A Classical Twin Design model of educational attainment in the TwinLife sample estimates shared environmental influence at 43% and additive genetic influence at 34%](ctd-ea-ace-twinlife-43-c.md) — related
 - [The best-fitting NTFD model estimates heritability of educational attainment at 51% and total shared environmental influence at 26%, disaggregated into twin-specific (16%) and sibling-shared (10%) components](ntfd-best-fit-aste-51-26.md) — related
-- Educational achievement is highly heritable, and the common environmental variance is attributable to SES effects — related
-- Twin and adoption studies suggest that 50–80% of IQ variation is due to genetic differences, with the range reflecting population heritability — related
 - [Maternal and paternal educational attainment remain associated with child ADHD symptoms after accounting for shared genetic and family environmental factors](parental-education-adhd-phenotypic-effect.md) — related

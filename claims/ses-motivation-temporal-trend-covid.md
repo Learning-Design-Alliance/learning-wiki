@@ -1,7 +1,7 @@
 ---
 type: claim
-title: The SES–achievement motivation association increased over historical time but declined after the COVID-19 pandemic
-description: The SES–achievement motivation association increased over historical time but declined after the COVID-19 pandemic
+title: "The SES–achievement motivation association increased slightly over two decades of PISA but was smaller after the onset of the COVID-19 pandemic"
+description: "The SES–achievement motivation association increased slightly over two decades of PISA but was smaller after the onset of the COVID-19 pandemic"
 id: ses-motivation-temporal-trend-covid
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: "?"
 ---
 
-# The SES–achievement motivation association increased over historical time but declined after the COVID-19 pandemic
+# The SES–achievement motivation association increased slightly over two decades of PISA but was smaller after the onset of the COVID-19 pandemic
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · quant-synthesis `r?` · `q3`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i?` The association increased over historical time but declined following the onset of the COVID-19 pandemic. [→ Sarah Grünthal 2026](#sarah-grunthal-2026)
+`q3 i?` The association increased slightly over historical time (by 0.01 per decade) but was smaller after the onset of the COVID-19 pandemic (β = .04) than before it (β = .13). [→ Sarah Grünthal 2026](#sarah-grunthal-2026)
 
 ## Evidence
 
@@ -37,7 +37,7 @@ Sarah Grünthal, Lena Keller, Julia Kretschmann, Hanna Dumont, and Martin Brunne
 
 `q3 · i?` · `quant-synthesis · r?`
 
-Moderator analyses using year of PISA data collection as a linear trend moderator and a binary pre-/post-2020 COVID indicator across eight cycles (2000–2022). No effect sizes for these moderator effects are printed in the excerpt provided.
+Moderator analyses using year of PISA data collection as a linear trend moderator and a binary pre-/post-2020 COVID indicator across eight cycles (2000–2022). The time trend was b = 0.001 per year; the average association was β = .13 before and β = .04 after the outbreak, the latter resting on the 2022 cycle alone.
 
 > "The association increased over historical time but declined following the onset of the COVID-19 pandemic."
 

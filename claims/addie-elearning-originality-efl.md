@@ -54,4 +54,3 @@ Independent-samples t-test on the originality skill posttest for the same 60-stu
 - [ADDIE-designed e-learning improves fluency in EFL creative writing more than traditional instruction](addie-elearning-fluency-efl.md) — related
 - [ADDIE-designed e-learning improves self-expression in EFL creative writing more than traditional instruction](addie-elearning-self-expression-efl.md) — related
 - [A computer program based on the ADDIE model produced significantly higher reading comprehension post-test scores than traditional teaching among Jordanian ninth graders](addie-computer-program-improves-reading-comprehension-ninth-graders.md) — related
-- [Be creative and be fluent instructions increased over time whereas be flexible instructions decreased](dt-instruction-trends-over-time.md) — related

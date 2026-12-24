@@ -50,7 +50,7 @@ Pre-test t-test comparison of the two groups' mean scores on the science process
 - [The contextual and structural groups were statistically equivalent on the pretest before instruction](pretest-equivalence-contextual-structural-groups.md) — related
 - [Experimental and control groups did not differ significantly in pre-test science achievement before the intervention](7e-study-pretest-equivalence.md) — related
 - [Environmental approach-based learning produced significantly higher cognitive achievement post-test scores than conventional teaching in the same quasi-experiment](environmental-approach-improves-cognitive-achievement.md) — related
-- Both the flipped-learning group and the lecture-based control group showed statistically significant within-group gains from pre-test to post-test — related
 - [Differences between the paired experimental groups and between the paired control groups are not statistically significant on achievement or retention tests](synectics-groups-homogeneous-no-within-condition-differences.md) — related
 - [The ADI group showed significant within-group gains on demonstrated scientific literacy from pre- to post-test, while the structured-inquiry group did not](adi-within-group-sla-d-gain-comparison-null.md) — related
 - [In the LLM-chatbot cohort, both experimental and control groups improved significantly over time, but post-test outcomes did not differ between groups](llm-chatbot-no-posttest-difference-both-groups-improved.md) — related
+- [In the 2024 LLM-chatbot phase, both groups improved significantly over time but showed no statistically significant post-test difference (Cohen's d = 0)](llm-chatbot-no-significant-posttest-difference-2024.md) — related

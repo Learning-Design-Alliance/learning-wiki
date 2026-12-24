@@ -48,9 +48,8 @@ Mixed-design ANOVA on generation responses in the memory experiment showed young
 - [Older adults produced more non-specific responses than younger adults only in the memory experiment, not in problem solving](age-nonspecific-responses-memory-only.md) — related
 - [Older adults produce fewer internal details than younger adults during elaboration across both experiments](aging-fewer-internal-details-elaboration.md) — related
 - [Generation and elaboration specificity correlate for autobiographical memory but not for problem solving in both age groups](generation-elaboration-correlation-memory-only.md) — related
-- Specificity measures correlate more strongly across tasks for older adults than younger adults, suggesting semantic strategy reliance — related
 - [Older adults manifest more than twice as many user difficulties as younger users in ICT contexts](older-adults-twice-user-difficulties-ict.md) — related
 - [Older adults produced more external details than younger adults only in the memory experiment, not in problem solving](age-external-details-memory-only.md) — related
 - [Older adults describe less effective problem-solving solutions, producing fewer relevant steps than younger adults](aging-fewer-relevant-steps-meps.md) — related
 - [Younger adults show higher learning performance than older adults in collaborative concept-map learning of psychological concepts, and older adults show no learning gain](older-adults-no-learning-gain-cscl-concept-maps.md) — related
-- [Two case groups showed difficulties in the generating-alternatives step, producing fewer solution proposals in the last grand design challenge than in earlier ones](dbl-case-generating-alternatives-difficulties.md) — a narrower finding that bears on this claim
+- [Two case groups produced fewer solution proposals in the last grand design challenge than in earlier ones, which the authors read as difficulty for one group and left open for the other](dbl-case-generating-alternatives-difficulties.md) — a narrower finding that bears on this claim

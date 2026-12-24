@@ -46,6 +46,4 @@ National cross-sectional survey of Italian surgical ward nurses (1305 of 1313 qu
 
 
 ## Related Claims
-- Knowledge of smoking as an SSI risk factor and of care bundles, and use of adhesive drapes, predict proper hand antisepsis, while graduation 16–30 years earlier predicts lower odds — related
 - [Nearly all nurses (97.8%) report interest in more education about SSI prevention, with guidelines (73.6%) and continuing education courses (51.6%) the main information sources](nurses-demand-ssi-education-sources.md) — related
-- Only 14.1% of surveyed nurses reported the proper duration of antibiotic prophylaxis (<24 hours after surgery) in their unit — related

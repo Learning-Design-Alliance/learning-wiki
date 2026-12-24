@@ -53,7 +53,7 @@ Cooperation orientation ratings did not differ significantly between tutor types
 - [Staff tutors rated higher on using subject-matter knowledge and relevance, but peer tutors rated higher on these behaviors in year one](tutor-behavior-ratings-interaction-year.md) — related
 - [Student perceptions of tutors are generally positive for both staff and student tutors, with significant differences appearing in only one course and not consistently across courses](tutor-perceptions-positive-inconsistent-differences.md) — related
 - [Focus group data indicate student tutors show more social congruence, being more involved with the group and more open to student opinions](student-tutors-social-congruence-focus-group.md) — related
-- [Tutorial group size moderates SDL gains in PBL: small and medium groups gained SDL, large groups declined](tutorial-group-size-moderates-sdl.md) — related
+- [In one study, scores on a self-directed learning readiness questionnaire rose over a PBL course in groups of three and six and fell in groups of nine](tutorial-group-size-moderates-sdl.md) — related
 - [Student tutors refer to end-of-course examinations more frequently than staff tutors to direct student learning](student-tutors-more-assessment-oriented.md) — related
 - [Students rated their near-peer tutored sessions more positively than staff-tutored sessions on most tutorial-evaluation items in both halves of the module](near-peer-tutorials-rated-better.md) — related
 - [Prior experience with peer or near-peer assessment showed no significant difference in perceptions](no-experience-effect-on-assessment-perceptions.md) — related

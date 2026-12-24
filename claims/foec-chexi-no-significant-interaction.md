@@ -44,6 +44,7 @@ Mixed-design ANOVA in the same 80-child randomized trial found no significant CH
 
 
 ## Related Claims
-- [Significant interaction effects on the BRIEF were concentrated in the Inhibit, Shift, Initiate, Plan/Organize, and Metacognition Index domains, favoring the FOEC group](foec-brief-domain-interactions-favor-foec.md) — related
-- [In a randomized trial with 80 children with ADHD, FOEC-based immersive VR added to conventional EF training produced greater pre-to-post improvements than EF training alone on the BRIEF and EFAS](foec-vr-brief-efas-interaction-greater-than-ef-only.md) — related
+- [On the parent-reported BRIEF, significant interaction effects were concentrated in the Inhibit, Shift, Initiate, Plan/Organize, and Metacognition Index domains, favoring the FOEC group](foec-brief-domain-interactions-favor-foec.md) — related
+- [In a randomized trial with 80 children with ADHD, adding FOEC-based immersive VR to conventional EF training produced greater pre-to-post improvements in parent-reported executive function (BRIEF and EFAS) than EF training alone](foec-vr-brief-efas-interaction-greater-than-ef-only.md) — related
 - [Self-reported cultural safety intentions and transcultural self-efficacy rose similarly from pre-test to post-test within the game jam and lecture plus interactive workshop groups](both-training-forms-improved-cultural-safety-outcomes.md) — related
+- [No significant change in teacher-rated executive function scores between the SEL intervention and control groups](sel-program-teacher-rated-ef-no-effect.md) — related

@@ -53,3 +53,4 @@ Multiple linear regression in the same quasi-experiment (N = 55), knowledge adju
 - [Obstetric midwives' and nurses' knowledge test scores rose from pre-test to post-test after completing the abuse-response e-learning program, with a large effect size, in a single-group pre-post study with no comparison group](elearning-abuse-program-raises-knowledge-scores.md) — related
 - [Exploratory post hoc subgroup analysis suggests the postpartum haemorrhage e-learning module outperformed the preeclampsia module](pph-elearning-outperformed-pe-explorative.md) — related
 - [Knowledge of SAM management rose from pre-test to post-test after the malnutrition eLearning course, in one uncontrolled pre-post study, with a mean score gain of 11.8 points (P<.001)](malnutrition-elearning-knowledge-gain.md) — related
+- [Nine students' self-rated originality rose from 5.89 to 11.22 after an AI-based program, with no comparison group](originality-dimension-gain-pilot.md) — related

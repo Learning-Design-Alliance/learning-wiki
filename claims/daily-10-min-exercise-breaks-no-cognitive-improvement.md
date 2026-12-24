@@ -49,5 +49,5 @@ Cluster-RCT of 512 children aged 9–12 in 21 classes of eight Dutch primary sch
 - [The authors' hypothesis that acute cognitive effects of short exercise bouts accumulate over time was not confirmed](acute-exercise-effects-do-not-accumulate-9-weeks.md) — possibly the same claim (merge candidate)
 - [Physical activity, including brief aerobic exercise sessions, improves children's selective attention](physical-activity-improves-children-selective-attention.md) — related
 - [A 10-minute run break midway through a lecture improves objectively measured visual attention in university students](cmb-run-improves-visual-attention.md) — related
-- [Classroom movement breaks increase vigour and concentration and decrease fatigue immediately after the break](cmb-vigour-concentration-fatigue.md) — related
+- [University students report more vigour and concentration and less fatigue right after an active classroom movement break than with no break](cmb-vigour-concentration-fatigue.md) — related
 - [A 20-week classroom PA break program combining high cognitive engagement with high physical exertion improves children's shifting performance more than a low-cognitive-engagement aerobic program](combo-pa-breaks-improve-shifting.md) — related

@@ -1,7 +1,7 @@
 ---
 type: claim
-title: In math problem solving, a tutor-plus-peers LLM arrangement produced the strongest unassisted post-task test accuracy, with accuracy increasing monotonically from Control to Tutor + Peers
-description: In math problem solving, a tutor-plus-peers LLM arrangement produced the strongest unassisted post-task test accuracy, with accuracy increasing monotonically from Control to Tutor + Peers
+title: "In math problem solving, unassisted post-task test accuracy was highest after a tutor-plus-peers LLM arrangement, significantly above no agents and peers alone but not significantly above a tutor alone"
+description: "In math problem solving, unassisted post-task test accuracy was highest after a tutor-plus-peers LLM arrangement, significantly above no agents and peers alone but not significantly above a tutor alone"
 id: tutor-plus-peers-strongest-unassisted-math-accuracy
 status: review
 generated:
@@ -28,14 +28,14 @@ sources:
     rigour: "?"
 ---
 
-# In math problem solving, a tutor-plus-peers LLM arrangement produced the strongest unassisted post-task test accuracy, with accuracy increasing monotonically from Control to Tutor + Peers
+# In math problem solving, unassisted post-task test accuracy was highest after a tutor-plus-peers LLM arrangement, significantly above no agents and peers alone but not significantly above a tutor alone
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r?` · `q3`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i?` Unassisted test accuracy increased monotonically across support conditions, with Tutor + Peers (~65%) highest and Control (~42%) lowest, and Tutor + Peers produced the largest significant gain over Control. [→ Harsh Kumar 2026](#harsh-kumar-2026)
+`q3 i?` Unassisted test accuracy increased monotonically across support conditions, with Tutor + Peers (~65%) highest and Control (~42%) lowest, and Tutor + Peers produced the largest significant gain over Control but did not differ significantly from Tutor Only (χ²(1)=1.05, p=.307). [→ Harsh Kumar 2026](#harsh-kumar-2026)
 
 ## Evidence
 
@@ -84,4 +84,5 @@ Same Experiment-1 test-phase analysis of isomorphic problem variants solved unas
 - [Guided hints achieve the largest learning gains over baseline in problem solving, with a frustration reversal as engagement increases](guided-hints-largest-learning-gains.md) — related
 - [Open-ended LLM-feedback self-explanation shows no significant advantage over control or menu-based conditions on ordinary post-test problem-solving accuracy in calculus.](no-condition-difference-post-test-problem-solving-accuracy.md) — related
 - [DeepSeek-R1 assistance significantly improved junior anesthesiologists' decision scores versus unassisted juniors across accuracy, comprehensiveness, and safety](deepseek-r1-improved-junior-decision-scores.md) — related
-- [In a matched quasi-experiment, all twelve DID interaction coefficients for problem-solving, ethics literacy, and learner agency were positive, with problem-solving rising monotonically across four courses](did-positive-interaction-coefficients-four-course-chain.md) — related
+- [Urban planning students using boundary-managed generative AI showed larger pre-post gains than controls in problem-solving, AI ethics literacy and learner agency across four courses, with six of twelve estimates significant after correction](did-positive-interaction-coefficients-four-course-chain.md) — related
+- [LLM-generated hints improve unassisted first-attempt success on the next problem for students with zero prior correctness (OR 1.07)](llm-hints-improve-next-problem-unassisted-success.md) — related

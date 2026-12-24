@@ -49,4 +49,4 @@ Civic imagination is an organizing framework the project borrows from Sam Ford's
 - [Use peer-led, project-based professional development led by teachers in similar contexts](../strategies/peer-led-project-based-ct-teacher-training.md)
 
 ## Key Sources
-- Drawing on Kinship: Rurally Sustaining Computational Thinking Pathways. (2022). Presentation, Learning Design Wiki extraction. https://creativecommons.org/licenses/by/4.0/
+- Drawing on Kinship: Rurally Sustaining Computational Thinking Pathways. (2022). Presentation, Learning Design Wiki extraction.

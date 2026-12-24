@@ -48,5 +48,5 @@ Analysis of the middle segment (Blocks 7-10) of each day in Experiment 1, compar
 - [Trials on which participants reported using the rule were faster than trials on which they reported using an example](rule-reports-faster-than-example-reports.md) — related
 - [Repeated test examples were answered faster and more accurately than unique examples, with effects depending on the repetition conditions](repeated-example-retrieval-advantage.md) — related
 - [Repeated test examples are answered faster and more accurately than unique examples, supporting retrieval of specific examples](repeated-example-advantage-skill-acquisition.md) — related
-- [Participants respond faster on trials where they report using a rule rather than an example, and reported strategy shifts over days](strategy-reports-rule-faster-than-example.md) — related
+- [Participants who reported using both methods responded faster on trials where they reported using a rule rather than an example, and the size of that difference changed over days](strategy-reports-rule-faster-than-example.md) — related
 - [The benefit of example repetition depends on the repetition condition, with intrusions indicating repeated items are processed by retrieval](repetition-condition-modulates-retrieval-intrusions.md) — related

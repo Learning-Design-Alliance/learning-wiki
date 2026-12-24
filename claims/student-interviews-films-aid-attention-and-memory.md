@@ -47,8 +47,8 @@ Qualitative group interviews conducted by the independent RITE office with stude
 ## Related Claims
 - [The Physics in Films approach, which uses popular movie scenes to illustrate physical principles, excited student interest and improved student performance in general education physical science.](physics-in-films-improved-interest-performance.md) — related
 - [Students perceive interactive virtual exploration of a case family as deepening understanding and aiding retention compared with traditional teaching](vr-exploration-deeper-understanding-retention.md) — related
-- Experimental group students reported higher attention and concept understanding during activity-based lessons — related
-- Students reported that interactive engagement with the simulations was fun, engaging, and helped them remember how to read the scales — related
 - [Students reflected more positively on multiple intelligences activities than on traditional instruction, reporting the lessons more interesting, enjoyable and easier to learn from](mi-activities-positive-student-reflections.md) — related
 - [Students and tutors perceived interest integration positively — students found lessons more casual, familiar, and engaging, while tutors valued the resulting interactivity](positive-perceptions-interest-integration.md) — related
 - [Students rated digital storytelling positively but a minority of the experimental group did not prefer it over standard teaching](eds-student-perceptions-economics-mixed.md) — related
+- [Interpreting students describe the duty to assess peers as keeping them attentive when it is not their turn to perform](assessing-peers-keeps-interpreting-students-attentive-between-turns.md) — related
+- [Secondary students in sonification workshops said music made science content more interesting and easier to remember, while some doubted it would change interest in science](sonification-workshop-students-perceive-music-makes-science-interesting-memorable.md) — related

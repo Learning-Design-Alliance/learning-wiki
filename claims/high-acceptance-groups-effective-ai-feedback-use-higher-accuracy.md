@@ -45,8 +45,7 @@ Quantitative finding from the mixed methods study: overall acceptance of both so
 
 
 ## Related Claims
-- Students in initial deployment perceived AI-assisted feedback as highly coherent and useful, with excellent usability acceptance — related
-- [The Diagnostic Review class scored higher on diagnostic accuracy, actionability, comprehension, revision quality, and self-assessment accuracy across all three cycles](diagnostic-review-higher-process-indicators.md) — related
+- [The Diagnostic Review class had higher AI-teacher diagnostic agreement, feedback actionability, feedback comprehension and revision quality than the Control class in all three cycles, and higher self-assessment accuracy in cycles 2 and 3 only](diagnostic-review-higher-process-indicators.md) — related
 - [Diagnostic Review revisions contained larger shares of meaning-change, organization, and content/argument work, while Control revisions remained more dependent on surface-level editing](revision-architecture-meaning-change-versus-surface.md) — related
 - [Group-by-cycle interactions were significant for diagnostic accuracy, comprehension, revision quality, and self-assessment accuracy, but not for actionability](group-cycle-interactions-formative-outcomes.md) — related
 - [Revision after chatbot feedback predominantly results in successful uptake, indicating effective error correction](penny-feedback-successful-uptake.md) — related

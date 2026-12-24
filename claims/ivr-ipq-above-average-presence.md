@@ -48,3 +48,4 @@ IPQ questionnaire completed by the 32 participants for the IVR application; scor
 - [Participants experience the VR emergency scenarios with a high degree of presence (mean IPQ general presence 6.0 of 7) without differences between experience groups](vr-scenarios-high-presence-ipq.md) — related
 - [Sense of presence in the virtual environment is acceptable, with lower scores for experienced realism and involvement](presence-acceptable-lower-realism.md) — related
 - [User experience favored attractiveness, stimulation, and novelty, but IPQ involvement was unsatisfactory and realism only satisfactory](ncpr-vr-ueq-ipq-profile.md) — reports the opposite
+- [Immersive VR increases self-reported involvement but not presence overall, with no Violence x Immersivity interaction on presence](ive-increases-involvement-partial-presence.md) — related

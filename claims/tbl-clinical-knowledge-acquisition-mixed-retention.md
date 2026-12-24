@@ -61,14 +61,14 @@ The review reports, citing Langer et al. and Krase et al., no difference in long
 > "While most of the studies showed that knowledge increased after undertaking a TBL module, Langer et al. [53] and Krase et al. [31] found that there was no difference in long-term knowledge retention."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The article contradicts itself on the 34 satisfaction studies: the results say 21 had a comparator and 13 had none, the discussion says more than half had no comparator.
 
 ## Learner Variables
 - [Long-Term Memory](../learner-variables/long-term-memory.md) — outcome: instruction changes it
 
 ## Related Claims
 - [Most implementations of TBL in clinical disciplines are modified versions missing one or more TBL steps, with the peer-review step most often omitted](tbl-clinical-disciplines-mostly-modified-implementation.md) — related
-- [TBL in medical ethics education improves knowledge retention compared to lectures](tbl-improves-ethics-knowledge-retention.md) — related
+- [In one medical ethics clerkship study, TBL groups outscored lecture groups at 1 and 2 years, although end-of-clerkship scores did not differ significantly](tbl-improves-ethics-knowledge-retention.md) — related
 - [The long-term impact of simulation-based learning on knowledge retention and clinical practice remains uncertain](sbl-long-term-retention-uncertain.md) — related
 - [All studies measuring student engagement reported higher engagement when TBL was used in clinical disciplines](tbl-clinical-higher-student-engagement.md) — related
 - [Most studies report positive student satisfaction with TBL in clinical disciplines, but firm conclusions are limited by uncontrolled designs](tbl-clinical-student-satisfaction-positive-limited-comparators.md) — related

@@ -46,6 +46,7 @@ The article recommends a progressive beginner curriculum in which "athletes firs
 ## Related Strategies
 
 - [Teach athletes, especially elite players in sports with the lowest effects, to independently plan specific, achievable training goals and use self-talk, breathing, or meditation to regulate arousal](teach-elite-athletes-goal-planning-and-arousal-regulation-strategies.md)
+- [Use VR-supported imagery training to raise muscle activation and imagery skills, and schedule training around expected peak weeks](vrbi-imagery-training-strategy.md)
 
 ## Examples
 -

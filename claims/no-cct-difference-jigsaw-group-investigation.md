@@ -27,7 +27,7 @@ sources:
 > **Currency** · newest study 2023 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Posttest CCT total scores did not differ significantly between the Group Investigation and Jigsaw groups. [→ Silva 2023](#silva-2023)
+`q2 i?` CCT total scores did not differ significantly between the Group Investigation and Jigsaw groups. [→ Silva 2023](#silva-2023)
 
 ## Evidence
 
@@ -37,14 +37,14 @@ Silva, H., Lopes, J., Morais, E., & Dominguez, C. (2023). Fostering critical and
 
 `q2 · i?` · `causal · r1`
 
-Between-group comparison of posttest CCT total scores in the same quasi-experiment; the article reports that "no significant differences were found between the two intervention groups that used the Group Investigation method and the Jigsaw method".
+Between-group comparison of CCT total scores in the same quasi-experiment (the article does not say whether post-test or gain scores were compared); the article reports that "no significant differences were found between the two intervention groups that used the Group Investigation method and the Jigsaw method".
 
 > "However, no significant differences were found between the two intervention groups that used the Group Investigation method and the Jigsaw method (t(110) = -0.343, p = .732)."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The Jigsaw versus Group Investigation test is printed as t(110), but the two groups hold 71 students (df 69).
 
 ## Related Claims
-- [Cooperative learning via Jigsaw and Group Investigation raised critical and creative thinking skills more than lecture in Portuguese undergraduates](cooperative-methods-raise-cct-skills-over-lecture.md) — related
+- [Critical and creative thinking scores rose from pre-test to post-test in Portuguese undergraduate classes taught with Jigsaw or Group Investigation, but not in a lecture class](cooperative-methods-raise-cct-skills-over-lecture.md) — related
 - [Weak, non-significant correlations between critical and creative thinking skills and dispositions in both cooperative methods](weak-nonsignificant-cct-ctds-correlations.md) — related
-- [Skill-specific CCT gains differ by method: Jigsaw raised explanation and flexibility, Group Investigation raised evaluation, synthesis and creativity, while lecture lowered creativity](skill-specific-cct-gains-jigsaw-group-investigation.md) — related
+- [From pre-test to post-test, explanation and flexibility scores rose in a Jigsaw class, evaluation, synthesis and creativity scores rose in a Group Investigation class, and flexibility and originality scores fell in a lecture class](skill-specific-cct-gains-jigsaw-group-investigation.md) — related

@@ -47,5 +47,4 @@ Narrative attribution in the discussion: the review of prior work states "Estima
 ## Related Claims
 - [The BMI–operative time correlation in TEP hernioplasty is statistically significant only during the learning period](bmi-tep-correlation-significant-only-learning-period.md) — a narrower finding that bears on this claim
 - [Learning curve estimates in robot-assisted surgery vary substantially between studies of the same procedure and are subject to considerable uncertainty](robotic-learning-curve-estimates-heterogeneous-uncertain.md) — a broader claim this one bears on
-- Prior studies of the robot-assisted sacrocolpopexy learning curve report considerably higher proficiency case numbers than this study, with heterogeneous analysis methods — related
 - [Learning-curve literature suggests a certain number of repetitions is required for proficiency, favouring trainees with a workplace to themselves](learning-curve-repetitions-favour-solo-workplace.md) — a broader claim this one bears on

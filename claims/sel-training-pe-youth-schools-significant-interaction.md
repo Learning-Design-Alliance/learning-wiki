@@ -9,6 +9,7 @@ generated:
   at: 2026-12-06
 evidence_strength: moderate
 newest_evidence: 2021
+source_checked: 2026-12-23
 sources:
   - id: malinauskas-r-and-malinauskiene-v-2021
     title: Malinauskas R and Malinauskiene V 2021
@@ -22,7 +23,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3` · `i3` large
-> **Currency** · newest study 2021 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2021 · checked against its sources 2026-12-23 (automated, 1 of 1 entry) · not reviewed by a person
 > **Design limits** · Malinauskas R and Malinauskiene V 2021: groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-06)
 
 ## Subclaims
@@ -47,6 +48,6 @@ A 2 (Group) × 2 (Time) repeated measures MANOVA on 104 youth school students ra
 - [Social Awareness and Relationship Skills](../learner-variables/social-awareness-and-relationship-skills.md) — outcome: measured as an outcome of the instruction studied
 
 ## Related Claims
-- [Following the intervention, experimental-group students scored higher than controls on all four emotional skills and total emotional skills, with effects from small to medium](sel-training-pe-emotional-skills-outcomes.md) — a narrower finding that bears on this claim
-- [Following the intervention, experimental-group students scored higher than controls on all four social skills and total social skills, with effects from small to medium](sel-training-pe-social-skills-outcomes.md) — a narrower finding that bears on this claim
+- [After social-emotional skills training in physical education, students rated their own emotional skills higher than controls on all four skills and in total, with small to medium effects](sel-training-pe-emotional-skills-outcomes.md) — a narrower finding that bears on this claim
+- [After social-emotional skills training in physical education, students rated their own social skills higher than controls on all four skills and in total, with small to medium effects](sel-training-pe-social-skills-outcomes.md) — a narrower finding that bears on this claim
 - [A three-session SEL intervention in elementary PE significantly improved teamwork, self-awareness, and creative thinking across sessions](sel-pe-within-group-gains-across-sessions.md) — related

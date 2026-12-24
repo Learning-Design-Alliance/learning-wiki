@@ -25,7 +25,7 @@ SELKIS is a manualized small-group intervention run by trained special education
 
 ### Claims
 - [Multi-component derived fact strategy training improves addition fluency in children with poor calculation fluency more than business-as-usual or reading intervention controls during the intervention period](../claims/derived-fact-strategy-training-improves-addition-fluency.md) [+M]
-- [A calculation strategy intervention improved calculation fluency on multi-digit, derived-fact problems in children with comorbid fluency problems](../claims/calculation-intervention-improves-calculation-fluency-comorbid.md) [+M]
+- [Children with comorbid fluency problems given a calculation strategy intervention gained more in calculation fluency than children given usual support or a reading intervention](../claims/calculation-intervention-improves-calculation-fluency-comorbid.md) [+M]
 
 ## Related Products and Programmes
 -

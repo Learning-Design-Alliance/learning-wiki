@@ -47,8 +47,6 @@ Nonparametric Mann-Whitney U tests on VASS scores (pre-test n = 239, post-test n
 ## Related Claims
 - [Female students increased their attitudes toward physical education classes more than male students.](female-students-greater-attitude-increase.md) — related
 - [Attitude gains were significant in male students but not in female students](csas-gains-males-not-females.md) — related
-- Gender was not a significant factor in students' attitudes toward entrepreneurial skills acquisition after gardening instruction — related
-- Case-study instruction affected male and female students' environmental attitudes at the same level — related
 - [Jigsaw's advantage over conventional instruction held for both male and female students, with no significant main effect of treatment on gender](jigsaw-gender-neutral-attitude-effect.md) — related
 - [Posttest attitude differences between experimental and control groups did not vary by gender](mesnevi-values-education-no-gender-difference.md) — related
 - [No statistically significant difference in physics attitudes between public and private school students under PBL or traditional instruction](no-school-type-difference-physics-attitude.md) — related
@@ -59,5 +57,5 @@ Nonparametric Mann-Whitney U tests on VASS scores (pre-test n = 239, post-test n
 - [No evidence that female students or statistically underrepresented ethnicities have lower or higher pre-course, post-course, or shift scores on the CLASS in UMI sections](umi-no-gender-ethnic-attitude-gaps.md) — related
 - [Male and female students did not differ significantly in any of the questions about students' views towards early clinical exposure](ece-attitudes-no-gender-differences.md) — related
 - [PBL did not significantly change 10th-grade students' attitudes and beliefs toward physics measured by the CLASS](pbl-no-significant-class-attitude-change.md) — related
-- [GIBLEI promoted gender equity in biology attitudes while gender gaps persisted under traditional instruction](giblei-gender-equity-in-attitudes.md) — related
+- [Male and female students held similar overall biology attitudes both before and after GIBLEI, while the female advantage already present in the traditional group persisted](giblei-gender-equity-in-attitudes.md) — related
 - [The significant pre-to-post accuracy gain held for male, female, British and international students alike](accuracy-gain-across-gender-and-nationality-subgroups.md) — related

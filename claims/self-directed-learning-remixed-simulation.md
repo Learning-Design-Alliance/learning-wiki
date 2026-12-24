@@ -45,7 +45,6 @@ Triangulated qualitative and survey data from the implementation stage: field ob
 
 
 ## Related Claims
-- [Elementary students reported a positive learning experience with the remixed energy simulation](elementary-positive-learning-experience-energy-simulation.md) — related
 - [Misconceptions were addressed in nine reviewed articles, all in science, via augmented activation, refutation texts, or analogical reasoning, though one study found activating inaccurate information may not be detrimental](misconception-addressing-techniques-science-review.md) — a broader claim this one bears on
 - [The zero-velocity/zero-acceleration misconception at maximum height was virtually absent in this sample](absence-zero-velocity-acceleration-misconception.md) — related
 - [The tape timer affords study of downward motion only, so the direction of acceleration and the acceleration at the turning point cannot be addressed](tape-timer-one-direction-limit.md) — related

@@ -1,7 +1,7 @@
 ---
 type: claim
-title: The intervention improved transactive memory specialization and credibility but not coordination
-description: The intervention improved transactive memory specialization and credibility but not coordination
+title: "Footballers whose team did team building within tactical training rated transactive memory specialization more favorably over time than a comparison team, but not coordination"
+description: "Footballers whose team did team building within tactical training rated transactive memory specialization more favorably over time than a comparison team, but not coordination"
 id: tactical-team-building-improves-tms-specialization-credibility
 status: review
 generated:
@@ -24,7 +24,7 @@ sources:
     rigour: 1
 ---
 
-# The intervention improved transactive memory specialization and credibility but not coordination
+# Footballers whose team did team building within tactical training rated transactive memory specialization more favorably over time than a comparison team, but not coordination
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 2 studies · 2 causal `r1` · `q2`
@@ -42,7 +42,7 @@ Tassi JM, López-Gajardo MA, Leo FM, Díaz-García J and García-Calvo T (2023) 
 
 `q2 · i?` · `causal · r1`
 
-Mixed repeated-measures ANOVA on the TMS specialization factor; the interaction was significant, with "increases were observed from pretest to posttest (p = 0.001)" in the experimental group against declines in the control group.
+Mixed repeated-measures ANOVA on the TMS specialization factor, from players' own ratings (one under-17 team against one under-16 team, not randomised); the interaction was significant, with "increases were observed from pretest to posttest (p = 0.001)" in the experimental group against declines in the control group.
 
 > "There was a significant Condition x Time interaction for specialization (p = 0.008). Pairwise comparison showed decreases from pretest to follow-up (p < 0.001) and from posttest to follow-up (p < 0.001) in the control group, whereas increases were observed from pretest to posttest (p = 0.001), from pretest to follow-up (p < 0.001), and from posttest to follow-up (p = 0.016) in the experimental group."
 
@@ -57,8 +57,8 @@ Mixed repeated-measures ANOVA on the TMS coordination factor; "there was not a s
 > "By contrast, there was not a significant Condition x Time interaction for coordination factor (p = 0.535)."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Table 4 is wrong for credibility: the experimental means (6.76 ± 1.83, 7.75 ± 0.99, 7.70 ± 0.62) exceed the 1-5 scale and repeat the ATG-S row. The text also reports distinctiveness rising in the control group, while Table 3 shows it falling there (6.38 to 5.76) and rising in the experimental group.
 
 ## Related Claims
-- [The intervention improved collective efficacy and perceived team performance but not individual performance](tactical-team-building-improves-collective-efficacy-team-performance.md) — related
-- [Team-building strategies embedded in technical-tactical training tasks improved role clarity and team identification in young elite footballers](tactical-team-building-improves-role-clarity-and-identification.md) — related
+- [Footballers whose team did team building within tactical training rated collective efficacy and team performance more favorably over time than a comparison team, but not their individual performance](tactical-team-building-improves-collective-efficacy-team-performance.md) — related
+- [Young elite footballers whose team did team building within tactical training rated role clarity and team identification more favorably over time than a comparison team](tactical-team-building-improves-role-clarity-and-identification.md) — related

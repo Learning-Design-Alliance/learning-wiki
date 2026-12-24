@@ -54,8 +54,5 @@ Multivariate analysis of variance (Table 3) on the two dependent measures across
 - [Learning from a single static picture is significantly more successful than learning from an animation or four pictures when identifying spatial arrangements of joined links](single-picture-beats-animation-for-spatial-arrangements.md) — a narrower finding that bears on this claim
 - [Learning from an animation is significantly more successful than learning from static pictures when identifying the specific motions of a gear mechanism's links](animation-beats-static-pictures-for-identifying-motions.md) — a narrower finding that bears on this claim
 - [A re-analysis of a meta-analysis found learning from animations more effective than static pictures only when features of the displayed changes were relevant to learning](reanalysis-features-of-change-moderator.md) — related
-- The omnibus multivariate tests detected significant differences among the three groups at both post-test and postponed test — related
-- Learning method has a significant multivariate effect on the combined personal intelligence outcomes (interpersonal and intrapersonal) — related
-- A significant multivariate group effect emerged on post-test cognitive and affective variables after groups were confirmed equivalent at pre-test — related
 - [The omnibus multivariate test showed an overall treatment effect across eight reading outcomes (Wilks's λ = 0.58)](manova-omnibus-treatment-effect-reading-outcomes.md) — related
 - [Wilks' Lambda MANOVA showed significant posttest differences among the three groups with a large multivariate effect size (η² = .53)](wilks-lambda-manova-group-differences-vocabulary.md) — related

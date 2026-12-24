@@ -46,6 +46,5 @@ Null result from the total-time ANOVA on the same 216 students; the article stat
 
 ## Related Claims
 - [Learning conditions did not differ in total questions attempted, ruling out differential effort quantity as the source of create-question differences](no-condition-difference-total-questions-generated.md) — related
-- [Students in the GD and TD conditions did not differ significantly in time online or in adding, editing, or deleting elements in the Debate-tool.](no-condition-difference-tool-activity.md) — related
 - [The TMR-SD effect did not differ for objects with low versus high pre-nap spatial error, ruling out memory strength as the explanation](tmr-sd-effect-independent-of-prenap-accuracy.md) — related
 - [ChatGPT recommendation accuracy was comparable between the open-support and reflection conditions, ruling out unequal exposure to erroneous advice](comparable-chatgpt-recommendation-accuracy.md) — related

@@ -42,5 +42,5 @@ Pearson correlations (Fig. 3) between trust ratings and reliance on AI. For carb
 
 
 ## Related Claims
-- [A trade-off exists between acceptability of the human-AI interface and its effectiveness at reducing overreliance: participants preferred and trusted the designs that reduced overreliance the most the least](acceptability-effectiveness-tradeoff-cognitive-forcing.md) — related
+- [Participants who trusted and preferred the AI interface more made fewer correct decisions when the AI was wrong, which the authors read as a trade-off between acceptability and effectiveness](acceptability-effectiveness-tradeoff-cognitive-forcing.md) — related
 - [Better awareness calibration co-occurs with lower incorrect-advice acceptance and lower attribution bias, interpreted associationally only](calibration-negatively-associated-overreliance.md) — related

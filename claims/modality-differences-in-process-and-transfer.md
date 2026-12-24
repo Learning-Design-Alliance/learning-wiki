@@ -45,7 +45,7 @@ Review synthesis of the few studies analysing collaboration structure, including
 
 
 ## Related Claims
-- [Affective outcomes of virtual-laboratory modalities are divided and interact with learners' initial attitude profiles](affective-outcomes-divided-moderated-by-attitudes.md) — related
+- [Affective results for virtual-laboratory modalities are divided, and learners' initial attitude profiles interact with their conceptual gains from immersive VR](affective-outcomes-divided-moderated-by-attitudes.md) — related
 - [Combining real and virtual laboratories outperforms either single modality in physics learning outcomes](combined-real-virtual-labs-outperform-single-modes.md) — related
 - [Virtual laboratories match physical laboratories on conceptual mastery, with domain-specific advantages and disadvantages](virtual-matches-physical-conceptual-mastery.md) — related
 - [Physical Experience Enhances Science Learning](physical-experience-enhances-science-learning.md) — related

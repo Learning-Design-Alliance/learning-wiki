@@ -42,10 +42,10 @@ Experiment 1 ANCOVA comparing CSCL script conditions on domain-specific MAS with
 > "An ANCOVA with post-test domain-specific MAS as the dependent vairable, the type of CSCL script as the independent variable, and pre-test domain-specific MAS as the covariate revealed a significant effect of the script condition on students' acquisition of domain-specific MAS (F(2,92) = 3.91, p = 0.02, part. η2 = 0.08)."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Table 10's maximal and adaptable rows (coefficients and R2) are identical to Table 9's although the outcome differs, so one of the two tables is misprinted.
 
 ## Related Claims
-- [In Experiment 1, dyads that more often chose maximum CSCL scaffolding had lower post-test socio-discursive MAS](more-maximal-script-choices-correlated-lower-socio-discursive-mas.md) — related
+- [In Experiment 1, learners who more often chose maximum CSCL scaffolding had lower post-test socio-discursive MAS](more-maximal-script-choices-correlated-lower-socio-discursive-mas.md) — related
 - [In Experiment 1, self-regulation skills significantly predicted socio-discursive MAS only in the adaptable CSCL script condition](self-regulation-predicts-socio-discursive-mas-adaptable-script.md) — related
 - [Self-regulation skills are particularly needed when learning with minimally structured or adaptable collaboration scripts in CSCL](self-regulation-needed-minimally-structured-adaptable-scripts.md) — related
 - [Effects of collaboration scripts combined with heuristic worked examples on mathematical argumentation skills depend on prior knowledge and working-memory capacity, consistent with a Matthew Effect](script-worked-example-fading-matthew-effect.md) — related

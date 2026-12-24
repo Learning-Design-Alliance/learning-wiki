@@ -81,7 +81,7 @@ Moderator analysis using a three-way Trt × MGS × intensity interaction in the 
 |---|---|---|---|
 | [Theobald Elli J. et al 2020](https://doi.org/10.1073/pnas.1916903117) | q3 · quant-synthesis · r3 | i? | this claim |
 | [Freeman S 2014](https://doi.org/10.1073/pnas.1319030111) | q4 · quant-synthesis · r3 | i? | [Active learning benefits students in all class sizes, with the greatest effects in classes](active-learning-strongest-small-classes.md) (qualifies) |
-| Martella 2021 | q2 · review · r2 | i? | [Most active learning college science conditions contain a substantial lecture component de](active-learning-courses-retain-lecture-component.md) (qualifies) |
+| Martella 2021 | q2 · review · r2 | i? | [Most active learning conditions in college science courses contain some lecture, and most with a main class session spend at least 20% of it on lecture](active-learning-courses-retain-lecture-component.md) (qualifies) |
 <!-- synthesis:end -->
 
 ## Discussion
@@ -100,7 +100,7 @@ Moderator analysis using a three-way Trt × MGS × intensity interaction in the 
 - [Active learning narrows achievement gaps for disadvantaged and underrepresented students](active-learning-narrows-achievement-gaps.md) — related
 - [Whether timing, intensity, and duration of class size reduction moderate its effect remains an open question in the literature the review synthesises](timing-intensity-duration-moderators-open-question.md) — related
 - [Active Learning Improves Exam Performance](active-learning-improves-exam-performance.md) — related
-- [Most active learning college science conditions contain a substantial lecture component despite the active-learning-versus-lecture dichotomy](active-learning-courses-retain-lecture-component.md) — related
+- [Most active learning conditions in college science courses contain some lecture, and most with a main class session spend at least 20% of it on lecture](active-learning-courses-retain-lecture-component.md) — related
 - [Students in traditional lecture STEM courses are 1.5 times more likely to fail than students in active-learning courses](lecturing-increases-stem-failure-rates.md) — related
 - [Active learning in an entry-level biology course closed performance gaps between underrepresented and non-underrepresented minority students and increased all students' self-efficacy](active-learning-closed-gaps-increased-self-efficacy.md) — related
 - [The effect of active learning on achievement gaps varies extensively across studies, and in some studies active learning increased gaps](active-learning-gap-variation-across-studies-ipd.md) — related

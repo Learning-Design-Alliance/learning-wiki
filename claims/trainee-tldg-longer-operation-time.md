@@ -50,7 +50,5 @@ Surgical outcomes comparison in the retrospective cohort of 92 TLDG cases. Table
 - [Trainee learning curve for TLDG plateaus after five cases, though a gap with trainers remains](trainee-tldg-learning-curve-plateau-five-cases.md) — related
 - [Operative times of both trainer and trainee decreased significantly from the first 10 to the last 10 cases of the observation period (both p < 0.001)](mie-operative-time-decreased-first-vs-last-10-cases.md) — related
 - [Procedures rated difficult take significantly longer than non-difficult procedures, while trainee experience shows no significant operating-time difference](difficult-procedures-longer-operating-time.md) — related
-- Regional lymph node dissection times are longer for trainees than trainers except along the lesser curvature — possibly the same claim (merge candidate)
-- When comparing between surgeons rather than within surgeons, operative times differed significantly across all first, middle, and last cohorts — related
 - [Coached surgeons decreased operative time for sleeve gastrectomy by 14 minutes compared to uncoached surgeons](coached-surgeons-decreased-operative-time-14-minutes.md) — related
 - [Expert surgeons took significantly less operation time than novices in laparoscopic distal gastrectomy (28.1 vs 49.3 min average per surgery)](experts-shorter-operation-time-gastrectomy.md) — related

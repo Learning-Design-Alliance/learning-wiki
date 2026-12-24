@@ -46,4 +46,4 @@ Drawing on Rizov and Rizova, the article distinguishes "підготовлено
 -
 
 ## Key Sources
-- Modlo E. O., Echkalo Y. V., Semerikov S. O., Tkachuk V. V. (2016). USING TECHNOLOGY OF AUGMENTED REALITY IN A MOBILE-BASED LEARNING ENVIRONMENT OF THE HIGHER EDUCATIONAL INSTITUTION. НАУКОВI ЗАПИСКИ Серія: Проблеми методики фізико-математичної і технологічної освіти, Випуск 11(І). https://scholar.google.com/scholar?q=Using+Technology+of+Augmented+Reality+in+a+Mobile-Based+Learning+Environment+of+the+Higher+Educational+Institution
+- Modlo E. O., Echkalo Y. V., Semerikov S. O., Tkachuk V. V. (2016). USING TECHNOLOGY OF AUGMENTED REALITY IN A MOBILE-BASED LEARNING ENVIRONMENT OF THE HIGHER EDUCATIONAL INSTITUTION. НАУКОВI ЗАПИСКИ Серія: Проблеми методики фізико-математичної і технологічної освіти, Випуск 11(І). [doi:10.48550/arXiv.1807.10659](https://doi.org/10.48550/arXiv.1807.10659)

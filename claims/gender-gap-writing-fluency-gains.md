@@ -54,7 +54,6 @@ Cross-study observation reported in the discussion of Study 2 results. The autho
 - [Male students report significantly higher overall technological self-efficacy than female students (p = 0.001)](overall-gender-gap-technological-confidence.md) — related
 - [Gender differences in perceived transversal skills, with male students higher](gender-differences-transversal-skills-male-higher.md) — related
 - [Country significantly moderates the gender gap in L2 achievement, favoring females in China and males in Türkiye](country-moderates-l2-gender-gap-china-turkiye.md) — related
-- Post-achievement differed significantly by gender in favor of males — related
 - [No significant gender difference in word-problem performance on either formatted or unformatted test forms](no-gender-difference-either-test-form.md) — related
 - [Learners perceived male PALs more positively and recalled more with them than with female PALs, reflecting gender stereotypes](male-pal-favored-over-female-pal.md) — related
 - [Male students reported higher perceived skill improvements and more favorable domain scores than female students across all journal club domains](journal-club-gender-differences-self-reported.md) — reports the opposite

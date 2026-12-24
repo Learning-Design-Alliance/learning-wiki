@@ -17,7 +17,7 @@ sources:
 # Small-group turn-taking metacognitive questioning routine within biology lessons
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 4 claims (4 for) · 2 studies (2 causal), `q2`–`q3` · 0 of 2 report an effect size · 2 claims rest on one study
+> **Evidence** · 4 claims (4 for) · 2 studies (2 causal), `q2` · 0 of 2 report an effect size · 2 claims rest on one study
 
 ## Description
 An implementable classroom routine: the teacher introduces the topic to the whole class, students are allocated to small groups, each mini-group receives topic-specific prompt cards, and "students taking turns to resolve problems while responding to the questions posed on the cards". Learners seek consensus through discussions guided by the prompts and may use their gadgets to search for assignment-related information. The routine was run weekly within the standard biology curriculum for 10 weeks.
@@ -46,10 +46,10 @@ An implementable classroom routine: the teacher introduces the topic to the whol
 
 ## Claims
 
-- [Metacognitive questioning produces higher post-intervention biology test scores than conventional classroom instruction in eighth-grade biology](../claims/metacognitive-questioning-biology-comprehension-gains.md) [+W]
-- [Metacognitive questioning raises eighth-graders' post-intervention metacognition scores relative to regular classroom activities](../claims/metacognitive-questioning-metacognition-gains.md) [+W]
+- [Eighth-graders in classes using metacognitive questioning scored higher on a post-intervention biology test than those in conventional classes](../claims/metacognitive-questioning-biology-comprehension-gains.md) [+W]
+- [Eighth-graders in classes using metacognitive questioning reported higher post-intervention metacognition than those in regular classes](../claims/metacognitive-questioning-metacognition-gains.md) [+W]
 - [Students perceive metacognitive questioning as fostering collaboration and deepened understanding in the biology course](../claims/student-perceptions-collaboration-understanding-themes.md) [+W]
-- [Learning approach (deep vs. surface) does not moderate the effect of metacognitive questioning on students' metacognition](../claims/learning-approach-no-moderation-metacognition.md) [+W]
+- [Learning approach (deep vs. surface) did not significantly moderate the effect of metacognitive questioning on students' self-reported metacognition](../claims/learning-approach-no-moderation-metacognition.md) [+W]
 
 ## Related Strategies
 
@@ -57,6 +57,7 @@ An implementable classroom routine: the teacher introduces the topic to the whol
 - [Bounce Cards](bounce_cards.md)
 - [KWL](kwl.md)
 - [Reciprocal Teaching](reciprocal_teaching.md)
+- [Assign each student a peer-expert role with mini-lessons to scaffold cross-disciplinary collaboration](peer-expert-role-mini-lessons-strategy.md)
 
 ## Examples
 -

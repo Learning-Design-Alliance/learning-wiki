@@ -66,6 +66,8 @@ Same theme cluster; one participant said it is important that the simulation ena
 ## Related Claims
 - [Nursing students express needs for optimized VS technology and cases: more diverse scenarios, greater realism, multilingual support, flexible training content, and culturally contextualized cases](vs-student-needs-optimization.md) — related
 - [Nursing students perceive simulation-based BLS scenarios as realistic and clinically relevant, which enhances their understanding of BLS procedures and readiness for emergencies](simulation-bls-perceived-realism-clinical-relevance.md) — related
-- [Learners valued safe, repeatable, nonjudgmental AI practice environments that reduced anxiety and bridged the theory-practice gap](ai-simulation-safe-practice-environments.md) — related
+- [In qualitative studies, learners valued safe, repeatable, nonjudgmental AI practice environments and said they felt less anxious and better able to bridge theory and practice](ai-simulation-safe-practice-environments.md) — related
 - [VR game interviews showed learners adopting pro-environmental positions after encountering non-player-character perspectives](vr-game-npc-perspectives-foster-pro-environmental-positions.md) — related
 - [Health-related VR applications warrant greater usability testing focus than nonhealth applications because their user base is diverse and may have special needs](health-vr-needs-heightened-usability-testing.md) — related
+- [Interviewed students said the knowledge graph made guideline differences visible and the case simulations helped them reason like clinicians, and they wanted more complex cases](kg-cap-interview-themes.md) — related
+- [Coaches and lecturers want VR basketball training that makes players take match-like decisions rather than follow instructions passively](coaches-want-vr-drills-requiring-match-decisions.md) — related

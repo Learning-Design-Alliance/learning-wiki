@@ -67,4 +67,3 @@ Secondary analysis of knowledge, attitudes and skills by experience within each 
 - [Nurses and public health physicians achieve higher positive predictive value than general practitioners in unadjusted models, but this does not persist after full adjustment](occupation-ppv-unadjusted-fades-adjusted.md) — related
 - [Primary care providers' dementia-care knowledge scores differ significantly by occupation, while attitudes and skills scores do not](pcp-dementia-knowledge-varies-by-occupation.md) — related
 - [More positive attitudes towards dementia care are associated with a lower positive screening rate and a higher positive predictive value](positive-attitudes-screening-rate-ppv.md) — related
-- Higher dementia-care skills scores are associated with a higher positive rate of dementia screening — related

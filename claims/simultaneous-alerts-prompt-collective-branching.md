@@ -46,7 +46,7 @@ Qualitative analysis of one whole-class episode; after the triple alert the teac
 
 
 ## Related Claims
-- [Affective reinforcement after a negative alert coincided with stabilization of an ongoing engagement structure, producing a brief affective shift from confusion to reassurance that returned to confusion](affective-reinforcement-stabilizes-engagement-structure.md) — related
+- [Brief teacher affirmation after a negative alert coincided with stabilization of one student's ongoing engagement structure and a momentary shift from confusion to reassurance](affective-reinforcement-stabilizes-engagement-structure.md) — related
 - [A negative-emotion alert followed by cognitive-affective reframing of the task coincided with branching of one student's engagement structure from completion-oriented to exploratory engagement](alert-reframing-branches-engagement-structure.md) — related
 - [Strategic non-intervention informed by class-level emotional trends coincided with stabilization of students' engagement structures without reorganization](class-level-trends-inform-strategic-non-intervention.md) — related
 - [Repeated negative alerts for one student prompted the teacher to revisit her and shift from explanation to inquiry, and reorganization of her engagement occurred only after this second intervention](repeated-alerts-prompt-iterative-instructional-revision.md) — related

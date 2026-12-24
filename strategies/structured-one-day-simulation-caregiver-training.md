@@ -17,7 +17,7 @@ sources:
 # Use a structured one-day simulation program combining pre-briefing, theoretical training, practical skills practice, scenario-based simulation, and video-based debriefing
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 8 claims (7 for, 1 against) · 3 studies (1 causal, 1 review, 1 design), `q2` · 0 of 3 report an effect size · 8 claims rest on one study
+> **Evidence** · 7 claims (6 for, 1 against) · 2 studies (1 causal, 1 review), `q2` · 0 of 2 report an effect size · 7 claims rest on one study
 
 ## Description
 The article describes a specific instructional sequence for caregiver emergency-response training: a structured pre-briefing covering objectives and psychological safety, theoretical training on common emergencies, individual practical skills practice under instructor supervision, a five-minute scenario-based simulation using medium-fidelity pediatric mannequins, and a structured video-based debriefing following the PEARLS framework. This sequence was designed to develop both theoretical understanding and practical psychomotor skills.
@@ -46,7 +46,6 @@ The article describes a specific instructional sequence for caregiver emergency-
 - [Simulation-based PBLS training significantly improves specific life-support skills including airway opening, rescue breathing, and chest compression quality](../claims/simulation-pbls-improves-specific-pbls-steps.md) [+W]
 - [After simulation-based PBLS training, caregivers report high confidence and satisfaction with the training (measured only after training)](../claims/simulation-pbls-increases-caregiver-confidence.md) [+W]
 - [The proportion of successful attempts on key PBLS actions rose significantly from pre-test to post-test after training, in one uncontrolled pre-post study](../claims/simulation-pbls-increases-successful-attempts.md) [+W]
-- [Structured debriefings enabled all scenario participants to reflect on and discuss their performance with constructive instructor feedback](../claims/three-phase-debriefing-reflection-feedback.md) [+W]
 - [A competency-based multiactor emergency preparedness training curriculum improved cognitive knowledge, self-assessed skill, and scenario performance after video debriefing](../claims/competency-based-multiactor-ept-improved-performance.md) [+W]
 - [The one-step checklist item for checking chest expansion showed no statistically significant change from pre-test to post-test in one group after training, with no comparison group](../claims/chest-expansion-check-not-significant.md) [-W]
 - [Caregivers of children with Rett syndrome have limited baseline PBLS proficiency prior to training](../claims/rett-caregivers-low-baseline-pbls-proficiency.md) [+W]
@@ -81,6 +80,7 @@ The article describes a specific instructional sequence for caregiver emergency-
 - [Structure game-based simulation training as interactive lectures followed by timed competitive rounds with debriefing](competitive-game-based-simulation-strategy.md)
 - [Implement XR case simulations with a simulation checklist, fiction contract, structured debriefing, and a competence-oriented approach delivered by a competent simulation faculty](xr-simulation-checklist-fiction-contract-debriefing-strategy.md)
 - [Derive PBL problems and simulation scenarios from learners' pre-test performance and self-identified concerns, then deliver a low-resource simulation model without high-fidelity equipment](needs-driven-low-resource-pbl-simulation-strategy.md)
+- [Structure simulation sessions with prebriefing, a standard scripted scenario, and a debriefing to manage stress and convert it into learning](prebriefing-standard-scenario-debriefing-structure.md)
 
 ## Examples
 -

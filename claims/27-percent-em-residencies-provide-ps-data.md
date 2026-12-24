@@ -46,7 +46,4 @@ Prospective needs-assessment survey of the CORD-EM faculty listserv, with 168 re
 
 
 ## Related Claims
-- Only 35% of residencies report any organized patient experience curriculum, most offering multiple modalities — related
 - [AOA and ACGME programs show no significant differences in PS data provision or PE curricula](aoa-acgme-no-significant-difference-pe.md) — related
-- Among programs providing PE education, all describe methods to improve PS scores and 47% describe differences between PS surveys — related
-- Only three of the reviewed studies were specific to Emergency Medicine, suggesting further research in that specialty is warranted — related

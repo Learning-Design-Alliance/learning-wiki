@@ -47,3 +47,4 @@ Two-way repeated measures ANOVA on conceptual understanding. Both groups started
 ## Related Claims
 - [Two-way repeated measures ANOVA showed a significant method-by-time interaction for learning motivation favouring the VR group](anova-interaction-learning-motivation.md) — related
 - [A VR tour of renewable energy installations produced significantly larger conceptual-understanding gains than conventional lecture-based instruction](vr-tour-improves-renewable-energy-conceptual-understanding.md) — related
+- [VR tennis training produces larger pre-to-post gains in intention to use than traditional training (g = 0.61)](vr-tennis-training-greater-intention-to-use-gains.md) — related

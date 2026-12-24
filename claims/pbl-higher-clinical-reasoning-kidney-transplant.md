@@ -48,7 +48,6 @@ Structured case-analysis assessment scored in 4 domains (0–25 each) by trained
 - [PBL-trained kidney transplantation trainees perform better in multidisciplinary case discussions than traditionally trained trainees](pbl-better-multidisciplinary-discussion-performance.md) — related
 - [PBL-trained kidney transplantation trainees achieve higher OSCE scores than traditionally trained trainees across all stations](pbl-higher-osce-scores-kidney-transplant.md) — related
 - [PBL-trained kidney transplantation specialist trainees achieve higher post-training theoretical examination scores than traditionally trained trainees across all tested domains](pbl-higher-theoretical-scores-kidney-transplant-training.md) — related
-- Control and PBL cohorts of kidney transplantation trainees were comparable at baseline on demographics, training exposure, and initial theoretical performance — related
 - [The evidence that PBL improves specialist transplant training outcomes is limited by single-institution quasi-experimental design, unblinded assessment, and possible Hawthorne effects](pbl-transplant-study-design-limitations.md) — related
 - [PBL-trained kidney transplantation trainees report higher satisfaction with training than traditionally trained trainees](pbl-higher-trainee-satisfaction-kidney-transplant.md) — related
 - [PBL-DeepSeek students show higher Mini-CEX clinical competence across all seven domains than traditionally taught students](deepseek-pbl-minicex-clinical-gains.md) — related

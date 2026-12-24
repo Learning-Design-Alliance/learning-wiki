@@ -65,8 +65,9 @@ Same within-group paired t-test analysis; extrinsic motivation rose from 50.727 
 
 ## Related Claims
 - [After the intervention, academic motivation and its intrinsic and extrinsic dimensions were significantly higher in the flipped-jigsaw group than in the synchronous online group (ANCOVA p = 0.007, 0.038, 0.010)](ancova-flipped-jigsaw-higher-than-synchronous-online.md) — a broader claim this one bears on
-- [The flipped-jigsaw method significantly increased nursing students' total academic motivation scores after nine online sessions (p = 0.002)](flipped-jigsaw-increased-total-academic-motivation.md) — related
+- [Nursing students' self-reported academic motivation was significantly higher after nine online flipped-jigsaw sessions than before (p = 0.002)](flipped-jigsaw-increased-total-academic-motivation.md) — related
 - [Synchronous online classes produced no significant change in intrinsic or extrinsic academic motivation before and after the intervention](synchronous-online-no-motivation-change.md) — related
-- [Flipped learning increases both intrinsic and extrinsic learning motivation compared with traditional teaching in high school language learning](flipped-learning-increases-intrinsic-extrinsic-motivation-language.md) — related
+- [High school students taught language with flipped learning reported higher intrinsic and extrinsic learning motivation than students taught traditionally](flipped-learning-increases-intrinsic-extrinsic-motivation-language.md) — related
 - [Intrinsic and extrinsic motivation each positively predict academic success, while amotivation shows no significant direct effect](motivation-predicts-academic-success-nursing-gpa.md) — related
 - [The gamified e-book flipped group scored higher on both intrinsic and extrinsic motivation, while the traditional flipped group exceeded only the traditional group on extrinsic motivation](giefc-higher-intrinsic-extrinsic-motivation.md) — related
+- [A multidimensional progress-based assessment standard increased male and female students' self-reported extrinsic motivation more than conventional assessment](progress-assessment-extrinsic-motivation.md) — related

@@ -65,6 +65,4 @@ Subgroup of the same GEE analysis for hospitals at or below the median nurse par
 
 ## Related Claims
 - [Physician training participation above the median was not associated with a significant change during the training period, with significance emerging only in the post-intervention period](physician-participation-delayed-vaginal-birth-gains.md) — related
-- Private hospitals showed significant increases in vaginal deliveries across all period contrasts, while public hospitals showed no significant change — related
-- Hospitals in the Appropriate Delivery Project pilot showed a significant, sustained increase in the percentage of vaginal deliveries across the three observation periods — related
 - [After the training, the estimated median duration of active labor until vaginal delivery was longer (330 to 435 minutes)](longer-active-labor-duration-post-training.md) — related

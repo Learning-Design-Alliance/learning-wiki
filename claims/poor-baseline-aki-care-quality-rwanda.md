@@ -49,4 +49,3 @@ Retrospective case file review of 138 pre-intervention pediatric AKI cases acros
 - [Healthcare providers in Rwandan district hospitals have uniformly low knowledge of pediatric AKI, with a mean score of 2.1/5.0 (42%) and only 3.6% achieving adequate performance.](rwandan-provider-pediatric-aki-knowledge-low.md) — related
 - [Renal recovery status was undocumented at discharge in 74.4% of pediatric AKI cases, representing a critical continuity-of-care gap.](undocumented-renal-recovery-discharge-gap.md) — related
 - [A single KDIGO-based training session did not significantly improve composite care quality (40.6% to 44.4%; OR 1.17, p=0.802), a null result attributed to underpowering.](single-training-session-no-significant-composite-improvement.md) — related
-- Post-intervention patients showed a shift toward earlier KDIGO staging (Stage 1: 22.2% vs. 2.2%, p=0.015), though causal attribution is precluded by demographic differences. — related

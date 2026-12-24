@@ -50,4 +50,3 @@ Rows 4 and 5 of the multi-site IV analysis (Table 3) treated the self-reported n
 ## Related Claims
 - [Assignment to READS increased children's self-reported summer book reading by about 1.1 books, with a larger increase in high poverty than moderate poverty schools.](reads-increased-self-reported-summer-reading.md) — related
 - [Instrumental variables estimates indicate that classroom-level participation in home-based summer book reading routines (trifold returns) was associated with larger delayed reading comprehension effects, particularly in high poverty schools.](trifold-routines-mediator-iv-effect.md) — related
-- [About half of children in each treatment condition returned a postcard indicating they read part or all of at least one book](postcard-return-half-treatment-children.md) — related

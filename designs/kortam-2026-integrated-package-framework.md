@@ -17,7 +17,7 @@ sources:
 # Teacher-guided AI-supported digital ecosystem learning as an integrated instructional package of visualization, feedback, collaboration, and teacher scaffolding
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q1` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · no claims cited
 
 ## Description
 The article frames teacher-guided AI-supported digital ecosystem learning as "a set of instructional affordances" combining visualization and interactive representations, immediate feedback with opportunities to revise explanations, and structured collaboration under explicit teacher scaffolding. These affordances are expected to support achievement by helping students organize causal relationships and test explanations, while strengthening situational interest, attitudes, and self-efficacy through successful, supported learning experiences. The framework explicitly treats the intervention as a pedagogically structured package, not an isolated AI effect.
@@ -39,7 +39,6 @@ The article frames teacher-guided AI-supported digital ecosystem learning as "a 
 - Science motivation including interest, attitudes, and self-efficacy
 
 ### Claims
-- [Kortam 2026 Interview Themes](../claims/kortam-2026-interview-themes.md) [+M]
 
 ## Sequence
 <!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->

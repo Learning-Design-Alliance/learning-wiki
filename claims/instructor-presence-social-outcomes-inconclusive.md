@@ -48,5 +48,3 @@ Systematic review synthesis of social outcome studies. The review reports that "
 - [On-screen instructor presence does not reliably improve learning performance, retention, or transfer](instructor-presence-cognitive-outcomes-inconclusive.md) — related
 - [Frontal addressing in an instructional video enhances parasocial interaction and retention performance](frontal-addressing-enhances-psi-and-retention.md) — related
 - [Instructor presence did not raise self-reported social presence or perceived learning, contrary to a recent meta-analytic finding](instructor-presence-no-social-presence-effect.md) — possibly the same claim (merge candidate)
-- CASTLE's interaction hypothesis states that social processes influence and are influenced by motivational, emotional, and metacognitive processes — a broader claim this one bears on
-- CASTLE's activation hypothesis states that social cues activate social schemata and trigger social processes — a broader claim this one bears on

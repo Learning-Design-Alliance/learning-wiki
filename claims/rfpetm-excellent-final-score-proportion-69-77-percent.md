@@ -57,4 +57,5 @@ Distribution analysis of final scores across five evaluation levels for both gro
 - [The post-test achievement distribution shifted upward in the VR group, with fewer students in weak/average bands and more reaching good or excellent performance levels](bio-vr-posttest-distribution-shift.md) — related
 - [A far larger share of simulation-cohort students reached the satisfactory skill category after training compared with the control cohort](skill-category-shift-simulation-vs-control.md) — related
 - [A larger share of the SPOC+TBL group reached excellent or good overall grades](spoc-tbl-excellent-good-rate-ophthalmology.md) — related
-- [The three-step teaching cohort achieved higher clinical performance ratings across all five core pediatric dentistry procedures, with lower fail rates](three-step-clinical-skills-improved.md) — related
+- [The three-step teaching cohort had more excellent or good ratings and fewer fails than the previous year's cohort on five pediatric dentistry procedures, with no significance test reported](three-step-clinical-skills-improved.md) — related
+- [Grade distributions differed between nursing cohorts with and without short anatomy videos, with fewer very low grades and more grades of 6.1–8.0 in the video cohorts](grade-distribution-shift-educational-pills.md) — related

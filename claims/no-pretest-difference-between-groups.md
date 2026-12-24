@@ -52,8 +52,6 @@ Pre-test administered to both groups on the same day to establish baseline equal
 - [Before the intervention, the control and experimental groups were statistically equivalent in geometric thinking](vhpi-groups-equivalent-at-pretest.md) — related
 - [The two groups did not differ significantly in listening ability at pretest, supporting group homogeneity](pretest-homogeneity-listening-groups.md) — related
 - [Before the intervention, experimental and control groups showed no significant difference in self-esteem pre-test scores, though descriptively favoring the control group](pre-test-self-esteem-no-significant-difference.md) — related
-- Before treatment, the experimental and control groups showed no significant difference in overall language proficiency — related
 - [Before treatment, the flipped and non-flipped groups showed no significant difference in grammatical competence or paragraph writing pretest scores.](pretest-group-equivalence-grammar-writing.md) — a broader claim this one bears on
-- Before the intervention, the blended and traditional groups showed no statistically significant difference in CET4 scores — related
 - [ChatGPT-assisted students outperformed control students on content, organization, vocabulary, and mechanics, but the language use difference was insignificant](chatgpt-component-gains-ancova-content-organization-vocabulary-mechanics.md) — related
 - [Before the intervention, the control and experimental groups showed no significant difference in overall writing performance.](pretest-equivalence-whatsapp-writing-groups.md) — possibly the same claim (merge candidate)

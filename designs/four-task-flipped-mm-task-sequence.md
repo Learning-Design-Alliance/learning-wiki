@@ -58,4 +58,4 @@ The flipped classroom was operationalised by assigning each student a task chain
 -
 
 ## Key Sources
-- Vera Montalbano. (2015). Promoting Multimedia in Physics Teaching Through the Flipped Classroom in Pre-Service Education. University of Siena. https://www.google.com/search?q=%22Promoting+Multimedia+in+Physics+Teaching+Through+the+Flipped+Classroom+in+Pre-Service+Education%22+Montalbano
+- Montalbano, V. (2016). Promoting Multimedia in Physics Teaching Through the Flipped Classroom in Pre-Service Education. arXiv. [doi:10.48550/arXiv.1601.01328](https://doi.org/10.48550/arXiv.1601.01328)

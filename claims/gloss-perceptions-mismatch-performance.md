@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Learners hold positive attitudes toward glosses, but their perceptions of which gloss type works best do not match measured performance
-description: Learners hold positive attitudes toward glosses, but their perceptions of which gloss type works best do not match measured performance
+title: "Learners hold positive attitudes toward glosses, but whether they can judge which gloss type works best was not established"
+description: "Learners hold positive attitudes toward glosses, but whether they can judge which gloss type works best was not established"
 id: gloss-perceptions-mismatch-performance
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 2
 ---
 
-# Learners hold positive attitudes toward glosses, but their perceptions of which gloss type works best do not match measured performance
+# Learners hold positive attitudes toward glosses, but whether they can judge which gloss type works best was not established
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2`
 > **Currency** · newest study 2009 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` 75% of experimental-group subjects said glosses were helpful for comprehension and vocabulary learning, yet subjects' perceptions of the most helpful gloss type did not match the test results. [→ Cheng 2009](#cheng-2009)
+`q2 i?` 75% of experimental-group subjects said glosses were helpful for comprehension and vocabulary learning, but because test scores did not differ significantly between gloss types, the study could not establish whether subjects can tell which type helps most. [→ Cheng 2009](#cheng-2009)
 
 ## Evidence
 
@@ -37,7 +37,7 @@ Cheng, Y.-H., & Good, R. L. (2009). L1 glosses: Effects on EFL learners’ readi
 
 `q2 · i?` · `causal · r2`
 
-Descriptive questionnaire (24 items, in Chinese) administered to all subjects after the posttest. Item 6: 42% thought L1-gloss-L2-ex best for learning words, but in-text glosses scored slightly higher (M = 8.68 vs 8.53, not significant); the authors conclude perceptions do not match performance.
+Descriptive questionnaire (24 items, in Chinese) administered to all subjects after the posttest. Item 6: 42% thought L1-gloss-L2-ex best for learning words, but in-text glosses scored slightly higher on the first delayed test (M = 8.68 vs 8.53, not significant), while on the immediate test L1-gloss-L2-ex scored highest (M = 9.94 vs 9.58). The authors say perceptions do not match performance, but that with non-significant differences they cannot conclude whether learners can distinguish the gloss types.
 
 > "the results for both items showed that 75% of subjects in the experimental groups responded positively saying vocabulary glosses were helpful for text comprehension and vocabulary learning during the study"
 
@@ -51,12 +51,10 @@ Descriptive questionnaire (24 items, in Chinese) administered to all subjects af
 - [Multimedia glosses improve EFL students' immediate vocabulary acquisition relative to reading the same texts without glosses](multimedia-glosses-improve-efl-vocabulary-acquisition.md) — related
 - [Learners showed positive attitudes toward receiving SMS vocabulary messages, and instant messaging raised intercultural awareness](sms-positive-attitudes-intercultural-awareness.md) — related
 - [Adolescent EFL learners perceive cartoon-based pictorial elucidation as helpful for accurate vocabulary use and engagement](students-perceive-cartoons-helpful-vocabulary-accuracy.md) — related
-- A multiple-choice gloss format (L1 + L2) produced significantly higher vocabulary posttest scores than a single-gloss format in Nagata's Japanese study — related
 - [Questionnaire data may capture learners' perceptions rather than the strategies they actually performed](questionnaires-measure-perception-not-performed-strategies.md) — a broader claim this one bears on
 - [Only L1-gloss-L2-ex and L1-in-text-gloss conditions significantly outperform the no-gloss control on all three vocabulary recall tests](gloss-l2-ex-and-in-text-gloss-beat-control-scheffe.md) — related
 - [All three L1 gloss conditions significantly improve immediate vocabulary recall over a no-gloss control in EFL reading](l1-glosses-improve-immediate-vocabulary-recall.md) — related
 - [Textual material treated with embedded aids produced 10-15% higher reading comprehension scores than conventional text, statistically significant at the .01 level, in a science-material study with approximately 200 tenth graders across three schools.](embedded-aids-improve-reading-comprehension.md) — related
-- Journal writing generated positive attitudes and intrinsic motivation for writing among EFL students — related
 - [In Salem's (2006) CALL study, adding more gloss types beyond L1 textual glosses progressively lowered reading comprehension scores](salem-more-gloss-types-lower-scores.md) — related
 - [Progress is greatest when vocabulary questions match the student's proficiency level while grammar and reading comprehension questions are set one level lower](personalized-strategy-vocabulary-matched-grammar-reading-lower.md) — related
 - [Multimedia glosses of all three types improved EFL learners' reading comprehension from pre-test to post-test](multimedia-glosses-improve-efl-reading-comprehension.md) — related

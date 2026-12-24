@@ -47,10 +47,9 @@ Thai-version UEQ administered post-training to the 20 residents; results were be
 
 ## Related Claims
 - [All 20 enrolled residents completed the full simulation-based mastery learning program for nasolacrimal duct probing](sbml-nasolacrimal-probing-feasibility-completion.md) — related
-- Users rated the pediatric endocrinology e-learning tool positively across all six UEQ categories, with attractiveness and stimulation highest and dependability lowest — related
 - [The post-study survey instrument showed high internal consistency (alpha = 0.90)](cyberagents-survey-alpha-090.md) — related
 - [User experience favored attractiveness, stimulation, and novelty, but IPQ involvement was unsatisfactory and realism only satisfactory](ncpr-vr-ueq-ipq-profile.md) — related
-- [Structured prompting raises perceived interaction clarity and dependability but reduces perceived novelty of AI-supported learning](prompting-raises-perspicuity-dependability-lowers-novelty.md) — related
+- [Students rated AI-supported review clearer but less novel than slide-based review, with structured prompting rated slightly higher than unprompted AI on clarity and dependability](prompting-raises-perspicuity-dependability-lowers-novelty.md) — related
 - [UEQ-S user-experience ratings were positive across tasks except one hedonic item on Task 1, with pragmatic qualities rated higher than hedonic](nev-ueq-positive-except-task1-hedonic.md) — related
 - [The EyelearnMR platform received positive User Experience Questionnaire evaluations for attractiveness, efficiency, dependability, stimulation, and novelty, with perspicuity neutral](eyelearnmr-positive-ueq-evaluations.md) — related
 - [User Experience Questionnaire evaluations did not differ significantly between the EyelearnMR and control groups](no-ueq-difference-between-arms.md) — related
@@ -58,3 +57,4 @@ Thai-version UEQ administered post-training to the 20 residents; results were be
 - [Against the UEQ benchmark, attractiveness, novelty, perspicuity, and stimulation scored excellent and dependability and efficiency scored good](esnpnsd-ueq-benchmark-comparison.md) — related
 - [Nursing students rated the ESNPNSD positively on all six UEQ dimensions](esnpnsd-positive-ueq-scores-all-dimensions.md) — related
 - [The PediAppRREST app received positive usability evaluations across all six UEQ scales in a simulation pilot with pediatric residents](pediaprrrest-positive-usability-ueq-pilot.md) — related
+- [User experience ratings of an English learning app prototype were slightly higher after redesign on all six UEQ dimensions, most of all novelty (1.55 to 1.90)](ueq-dimensions-enhanced-average-1-92.md) — related

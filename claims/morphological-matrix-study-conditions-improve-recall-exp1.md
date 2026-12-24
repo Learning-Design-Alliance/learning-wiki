@@ -42,7 +42,7 @@ A 3 x 2 between-within mixed ANOVA on Experiment 1 (N = 62 undergraduates, three
 > "More importantly, we observed a main effect of study condition, F1(2, 59) = 16.37, MSE = .197, p < .001; F2 (2, 78) = 38.07, MSE = .463, p < .001, with both the affix-centric (24.2% recall) and base-centric (29.0% recall) conditions supporting better recall than the control condition (17.6% recall)."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The text gives overall Experiment 1 recall as 28.3%, which the three printed condition means (17.6%, 24.2%, 29.0%) cannot average to; no claim uses that figure.
 
 ## Related Claims
 - [Experiment 1 shows base-centric matrix study improves recall over affix-centric study with a medium effect that emerges mainly on the second memory test](base-centric-beats-affix-centric-recall-exp1.md) — related

@@ -55,3 +55,4 @@ A parallel-group randomized controlled trial of 70 medical students (35 per grou
 - [Prehospital staff showed inadequate burns assessment skills, with only 13% of resuscitation fluid calculations correct in one simulation study](inadequate-burns-assessment-skills-prehospital-staff.md) — related
 - [Mini-CEX evaluation produced significantly higher post-intervention clinical competency scores than portfolio evaluation in nursing students](mini-cex-higher-clinical-competency-than-portfolio.md) — related
 - [The serious game significantly outperformed the documentary in enhancing learning motivation](serious-game-higher-motivation-than-documentary.md) — related
+- [Under the observed schedules, the game-based group scored higher on adjusted post-test knowledge than the conventional teaching group (adjusted difference 1.036 points), but the difference cannot be attributed to game-based learning alone](gbg-higher-adjusted-posttest-scores-confounded.md) — related

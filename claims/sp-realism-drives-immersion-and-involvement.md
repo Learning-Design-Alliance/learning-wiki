@@ -85,4 +85,4 @@ Same qualitative study, Theme 1. Participants reported that the standardized pat
 - [Simulated participants contribute to healthcare education as valued collaborators whose work spans scenario development, role portrayal, patient-centered feedback, and learner assessment ratings](sps-as-educational-change-agents.md) — related
 - [Focus group participants described VR as realistic, interactive and immersive, enabling safe practice and learning from mistakes, but noted haptics limitations and distraction for VR novices](qualitative-vr-safe-practice-haptics-limits.md) — related
 - [SP scenarios with video reflection improve empathy and caring behaviors, but gaps persist between students' intended and observed behaviors](sp-empathy-caring-intent-observation-gap.md) — related
-- [Students reported realism, deeper understanding, and empathy building from the VR experience, alongside cybersickness and device-weight complaints](vr-experience-student-feedback-empathy-cybersickness.md) — related
+- [Cause involvement positively moderates the relationship between empathy and intention to help](cause-involvement-moderates-empathy-helping.md) — related

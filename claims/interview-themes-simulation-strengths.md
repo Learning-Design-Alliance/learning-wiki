@@ -46,10 +46,10 @@ Qualitative in-depth interviews (approximately 50 minutes, 8 guide questions) wi
 
 ## Related Claims
 - [Thematic analysis identified hands-on practice, contextualization, educator variety, and clinical application as key student-perceived themes](thematic-themes-scenario-feedback.md) — related
-- Qualitative interviews identify five themes: learning interest, self-directed learning, communication and humanistic care, clinical thinking, and improvement suggestions — related
 - [Nursing students perceive simulation-based BLS scenarios as realistic and clinically relevant, which enhances their understanding of BLS procedures and readiness for emergencies](simulation-bls-perceived-realism-clinical-relevance.md) — related
 - [Focus group interviews identified four user-experience themes: individualized learning, clinical reasoning engagement, educational applicability, and areas for improvement](vega-focus-group-four-themes.md) — related
 - [Focus groups identified five themes about riAniMO: realism, team strength, reduced training burden, facilitator feedback, and evaluation transparency](rianimo-focus-group-five-themes.md) — related
 - [A single facilitated work-through with instant feedback restored decayed performance to proficiency on a simulated model](brief-facilitated-retraining-restores-proficiency.md) — related
 - [Tutors regarded keeping EBM relevant and applicable to students' clinical practice as key to successful learning](tutors-relevance-to-clinical-practice-key.md) — related
-- [Qualitative analysis identified interactivity, visual format, and practical applicability as main strengths and excessive group size as the dominant weakness](masscas-qualitative-strengths-weaknesses.md) — related
+- [Medical students named interactivity and the visual format as the main strengths of a tabletop disaster game, and groups too large for everyone to have an active role as its main weakness](masscas-qualitative-strengths-weaknesses.md) — related
+- [Interviewed students said the knowledge graph made guideline differences visible and the case simulations helped them reason like clinicians, and they wanted more complex cases](kg-cap-interview-themes.md) — related

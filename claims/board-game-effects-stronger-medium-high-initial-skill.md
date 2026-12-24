@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Board-game intervention effects are stronger for children with medium and high initial skill levels, becoming significant above a pretest score of about 73
-description: Board-game intervention effects are stronger for children with medium and high initial skill levels, becoming significant above a pretest score of about 73
+title: "The board-game classroom's advantage over the comparison classroom was larger for children with medium and high initial skill, becoming significant above a pretest score of about 73"
+description: "The board-game classroom's advantage over the comparison classroom was larger for children with medium and high initial skill, becoming significant above a pretest score of about 73"
 id: board-game-effects-stronger-medium-high-initial-skill
 status: review
 generated:
@@ -28,7 +28,7 @@ sources:
     rigour: 1
 ---
 
-# Board-game intervention effects are stronger for children with medium and high initial skill levels, becoming significant above a pretest score of about 73
+# The board-game classroom's advantage over the comparison classroom was larger for children with medium and high initial skill, becoming significant above a pretest score of about 73
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r1` · `q2` · `i3` large
@@ -65,6 +65,6 @@ Johnson-Neyman and simple-slopes probing (Figure 7, Table 3). Group differences 
 
 
 ## Related Claims
-- [Change-score analysis corroborates the board-game intervention effect on mathematical reasoning](board-game-change-score-analysis-corroborates-effect.md) — related
-- [A six-week structured board-game intervention raises preschool children's overall early mathematical reasoning posttest scores after controlling for pretest](board-game-intervention-improves-preschool-mathematical-reasoning.md) — related
+- [Preschool children in a classroom that played board games gained more in mathematical reasoning than children in a comparison classroom on change scores](board-game-change-score-analysis-corroborates-effect.md) — related
+- [Preschool children in a six-week structured board-game program had higher early mathematical reasoning posttest scores than a comparison classroom, after controlling for pretest](board-game-intervention-improves-preschool-mathematical-reasoning.md) — related
 - [Children with less initial fraction knowledge showed greater pretest-to-posttest gains, reversing the typical Matthew effect](lower-initial-knowledge-greater-gains.md) — related

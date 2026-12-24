@@ -51,3 +51,4 @@ The review's synthesis of educational stages reports that at the high-school-to-
 - [Mentored inquiry with staged mechanistic sensemaking supports the transition from intuitive to formal equation reasoning](mentored-inquiry-supports-transition-from-intuitive-to-formal-equation-reasoning.md) — related
 - [No-code quantum simulation tools are limited when learners do not transition to more formal mathematical approaches](no-code-quantum-tools-limited-without-formal-transition.md) — related
 - [Instructors' major concern is students' conceptual difficulties in QM, which one instructor viewed as avoidable in many situations if inaccurate descriptions are not taught](qm-instructors-conceptual-difficulties-primary-concern.md) — related
+- [Active learning can produce anxiety, resistance, or disengagement when students are moved to complex tasks without preparation](active-learning-anxiety-risk-without-preparation.md) — related

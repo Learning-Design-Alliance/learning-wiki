@@ -47,4 +47,3 @@ Multiple regression of student-to-group TI on personality traits with teaching s
 ## Related Claims
 - [Student focus predicts synchrony independent of teaching style, while post-semester ratings do not](focus-predicts-synchrony-beyond-stimulus.md) — related
 - [Teaching style significantly affects both student ratings and brain-to-brain synchrony, with videos and discussions preferred over lectures and reading aloud](teaching-style-affects-brain-synchrony-and-ratings.md) — related
-- Student-to-group synchrony correlates strongly with post-semester teaching-style ratings (r = .61) — related

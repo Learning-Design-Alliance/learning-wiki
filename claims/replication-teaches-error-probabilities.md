@@ -10,10 +10,10 @@ generated:
 evidence_strength: weak
 newest_evidence: 2024
 sources:
-  - id: de-azevedo-cardoso-taiane-2024
+  - id: thiesmeier-orsini-2024
     resource: "https://doi.org/10.2196/52679"
-    title: "de Azevedo Cardoso Taiane, Waleed Muhammad, Ogut Eren, Marques da Cruz Manuel, Thiesmeier Robert, Orsini Nicola. (2024). Rolling the DICE (Design, Interpret, Compute, Estimate): Interactive Learning of Biostatistics With Simulations. JMIR Medical Education. https://doi.org/10.2196/52679"
-    author: de Azevedo Cardoso Taiane, Waleed Muhammad, Ogut Eren, Marques da Cruz Manuel, Thiesmeier Robert, Orsini Nicola
+    title: "Thiesmeier, R., & Orsini, N. (2024). Rolling the DICE (Design, Interpret, Compute, Estimate): Interactive Learning of Biostatistics With Simulations. JMIR Medical Education. https://doi.org/10.2196/52679"
+    author: "Thiesmeier, R., & Orsini, N."
     q: 1
     i: "?"
     kind: design
@@ -27,13 +27,13 @@ sources:
 > **Currency** · newest study 2024 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q1 i?` The authors' intended learning lessons include that error probabilities (type I, type II, and power) can be easily evaluated by replicating the study many times under similar conditions using a simulation, and that students should appreciate the distinction between analysis of a single study and of a collection of estimates from its replication. [→ de Azevedo Cardoso Taiane 2024](#de-azevedo-cardoso-taiane-2024)
+`q1 i?` The authors' intended learning lessons include that error probabilities (type I, type II, and power) can be easily evaluated by replicating the study many times under similar conditions using a simulation, and that students should appreciate the distinction between analysis of a single study and of a collection of estimates from its replication. [→ Thiesmeier & Orsini 2024](#thiesmeier-orsini-2024)
 
 ## Evidence
 
-### de Azevedo Cardoso Taiane 2024
+### Thiesmeier & Orsini 2024
 
-de Azevedo Cardoso Taiane, Waleed Muhammad, Ogut Eren, Marques da Cruz Manuel, Thiesmeier Robert, Orsini Nicola. (2024). Rolling the DICE (Design, Interpret, Compute, Estimate): Interactive Learning of Biostatistics With Simulations. JMIR Medical Education. https://doi.org/10.2196/52679
+Thiesmeier, R., & Orsini, N. (2024). Rolling the DICE (Design, Interpret, Compute, Estimate): Interactive Learning of Biostatistics With Simulations. JMIR Medical Education. https://doi.org/10.2196/52679
 
 `q1 · i?` · `design · r1`
 

@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Students reported preparation effort for the collaborative exam comparable to individual examinations, indicating the team format did not reduce preparation
-description: Students reported preparation effort for the collaborative exam comparable to individual examinations, indicating the team format did not reduce preparation
+title: "About two-thirds of surveyed students disagreed that they had prepared less for the collaborative exam than for individual examinations"
+description: "About two-thirds of surveyed students disagreed that they had prepared less for the collaborative exam than for individual examinations"
 id: whisper-exam-preparation-effort-comparable
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 2
 ---
 
-# Students reported preparation effort for the collaborative exam comparable to individual examinations, indicating the team format did not reduce preparation
+# About two-thirds of surveyed students disagreed that they had prepared less for the collaborative exam than for individual examinations
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r2` · `q2`

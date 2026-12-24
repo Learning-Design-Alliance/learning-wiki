@@ -53,7 +53,9 @@ VRSQ administered before and after the MR activity to the eight MR-condition par
 - [Motion sickness after the iVR experience was negligible for most participants, but a minority felt significant discomfort](ivr-motion-sickness-negligible-minority-discomfort.md) — related
 - [A two-hour AR/MR-enhanced pilot procedural training session with approximately 40 learners was completed without physical discomfort, but with no objective metrics obtained](ar-mr-pilot-session-feasibility-40-learners.md) — related
 - [Adverse effects of IVR simulation in nursing education are generally mild visual and vestibular symptoms](ivr-adverse-effects-mild-visual-vestibular.md) — related
-- [Team-based mixed reality CPR simulation produced higher learning immersion in simulation than written CPR materials](mr-team-cpr-simulation-learning-immersion-increase.md) — related
-- [Team-based mixed reality CPR simulation increased nurses' communication confidence compared with written CPR materials](mr-team-cpr-simulation-communication-confidence-increase.md) — related
+- [Nurses in a team-based mixed reality CPR simulation group reported higher learning immersion than a non-randomised group given written CPR materials](mr-team-cpr-simulation-learning-immersion-increase.md) — related
+- [Nurses in a team-based mixed reality CPR simulation group rated their communication confidence higher than a non-randomised group given written CPR materials](mr-team-cpr-simulation-communication-confidence-increase.md) — related
 - [VR sickness was minimal and unchanged by training (pretest and posttest means both 0.44)](vr-sickness-minimal-unchanged.md) — possibly the same claim (merge candidate)
 - [Cybersickness was low among VR completers, but motion-sickness and technical exclusions were non-trivial and qualify the safety profile](vrsq-low-completers-attrition-limits-feasibility.md) — related
+- [Delivery of VR fire-safety training was feasible, with only two mild transient adverse-symptom reports and one minor technical issue](vr-fire-safety-delivery-feasible-mild-adverse-events.md) — related
+- [Cybersickness symptoms (VRSQ) did not differ significantly between VR and MR modes](no-vrsq-difference-vr-mr-older-adults.md) — related

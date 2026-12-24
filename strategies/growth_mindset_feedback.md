@@ -67,6 +67,7 @@ Feedback that addresses the task and the learning process produces stronger lear
 - [Embed growth-mindset messages framing technological competence as developable into existing curricula as a low-cost, broad-reach intervention](embed-growth-mindset-messages-in-curricula-for-ai-literacy.md)
 - [Values-aligned teacher training that connects growth mindset-supportive practices to teachers' core professional values](values-aligned-teacher-training-strategy.md)
 - [Phrase praise modestly and focus on strategies rather than effort to prevent ability-denigrating inferences](modest-strategy-focused-praise-older-children.md)
+- [Embed growth mindset principles across the educational ecosystem—teachers emphasize mastery goals and effort, institutions recognize improvement](embed-growth-mindset-across-educational-ecosystem.md)
 
 ## Examples
 - **Mueller & Dweck (1998) studies** — Children praised for effort after success subsequently chose harder tasks and persisted longer after failure than children praised for intelligence [+S]

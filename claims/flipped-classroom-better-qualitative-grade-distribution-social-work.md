@@ -81,10 +81,13 @@ Distribution analysis of final exam scores in the same randomized comparison sho
 - [The BOPPPS score advantage concentrated in the 80–89 band, with more control students in the 70–79 band, in a post-hoc reading of the score distribution](boppps-score-range-80-89-gain-pattern.md) — related
 - [Probability of a passing grade (5–7) is higher under traditional methodology](traditional-methodology-higher-pass-band-probability.md) — reports the opposite
 - [Cohorts taught with the flipped classroom earned significantly higher average grades than earlier cohorts taught traditionally, in a non-equivalent-groups comparison](flipped-classroom-higher-grades-than-traditional.md) — related
-- [Probability of failing is higher under traditional methodology](traditional-methodology-higher-failure-probability.md) — related
-- [Probability of notable grades is substantially higher under flipped classroom methodology](flipped-classroom-notable-grade-odds.md) — related
+- [Failing is more common under traditional teaching than under the flipped classroom](traditional-methodology-higher-failure-probability.md) — related
+- [Notable grades were far more common in the cohorts taught with the flipped classroom than in earlier cohorts taught traditionally (39% vs 6%)](flipped-classroom-notable-grade-odds.md) — related
 - [Kahoot! grades showed positive predictive values of 60.3% for passing, 96.0% for notable and 26.5% for outstanding final grades](kahoot-positive-predictive-values-final-grade-bands.md) — related
 - [Flipped BBCALL participants made statistically outstanding progress in reading comprehension compared with non-flipped participants (d = 0.55)](cl-flipped-bbcall-reading-comprehension-outperformance.md) — related
 - [Continuously reviewing learning objectives is associated with significantly higher grades in flipped classrooms](reviewing-learning-objectives-higher-grades.md) — related
 - [The post-test achievement distribution shifted upward in the VR group, with fewer students in weak/average bands and more reaching good or excellent performance levels](bio-vr-posttest-distribution-shift.md) — related
 - [The grade-category distribution did not differ significantly between the traditional and three-step teaching cohorts](grade-distribution-no-significant-difference.md) — related
+- [Grade distributions differed between nursing cohorts with and without short anatomy videos, with fewer very low grades and more grades of 6.1–8.0 in the video cohorts](grade-distribution-shift-educational-pills.md) — related
+- [Students shifted from lower achievement levels at pretest to higher achievement levels at posttest in research competencies.](achievement-level-shift-pre-post.md) — related
+- [Student course-evaluation ratings were more favourable in the reformed cohort than in the lecture-based cohort, mainly through a shift from \"good\" to \"excellent\"](smart-reform-favorable-course-evaluations.md) — related

@@ -49,3 +49,4 @@ One-way ANOVA on Paas Mental Effort ratings and the two-dimensional Instructiona
 - [No significant difference among PPBL, HPBL, and lecturing groups on lower-order performance at posttest](no-posttest-difference-lower-order-performance.md) — related
 - [Performance declined from posttest to delayed posttest in all groups, but the decline was greater for the lecturing group, whose instructional efficiency fell while PBL groups' rose](time-by-strategy-interaction-retention.md) — related
 - [Pure PBL and Hybrid PBL groups outperformed the lecturing group on overall and higher-order performance at posttest in pediatric nursing](pbl-higher-overall-higher-order-performance-posttest.md) — related
+- [A flipped jigsaw anatomy class with senior-student mentors reported lower mental effort than an earlier class taught with the flipped jigsaw alone](peer-mentorship-added-to-flipped-jigsaw-lower-mental-effort-sectional-anatomy.md) — related

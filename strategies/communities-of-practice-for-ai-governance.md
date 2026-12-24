@@ -108,6 +108,7 @@ The article recommends that universities move away from rigid, top-down AI polic
 - [Online and hybrid communities of physics educators supporting EBAE adoption](online-community-physics-educators-ebae-support.md)
 - [Shift institutional professional development toward Pedagogical AI Orchestration and require human validation filters for AI feedback](pedagogical-ai-orchestration-training-and-guardrails.md)
 - [Policy and practice strategies for ethical, equitable integration of AI chatbots in schools](ai-chatbot-school-integration-policy-strategies.md)
+- [Introduce chatbots within an institutional framework that supports faculty and protects human teaching](institutional-framework-for-chatbot-integration-higher-education.md)
 
 ## Examples
 -

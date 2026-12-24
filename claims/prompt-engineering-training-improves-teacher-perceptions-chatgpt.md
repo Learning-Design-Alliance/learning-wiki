@@ -65,6 +65,5 @@ Bootstrapping analysis of the same pilot data using 10,000 resamples with replac
 
 
 ## Related Claims
-- Teachers, especially in the sciences, tend to hold a positive attitude toward using ChatGPT in the educational process (as reported in prior research cited by the article) — a broader claim this one bears on
 - [Participants' prompting was often limited, with poorly formulated prompts leading to vague or unhelpful outputs](poorly-formulated-prompts-vague-outputs.md) — related
 - [A majority of physics students (76%) perceived a positive change in their Gen AI interactions after prompt-engineering training](prompt-engineering-training-improves-perceived-gen-ai-interactions.md) — related

@@ -47,4 +47,3 @@ Authors' interpretation (type e) from the discussion of the five-school explorat
 ## Related Claims
 - [Achieved technology integration at schools with different educational concepts does not necessarily differ when integration encompasses teachers' appreciation](integration-not-dependent-on-school-concept.md) — related
 - [Concept-guided development produced no significant difference between 'traditional' and 'innovative' schools in the total number of different technology tools used](no-school-type-difference-total-tools.md) — related
-- Teachers at all five schools perceived the developed technology as common and indispensable, with no differences between school types — related

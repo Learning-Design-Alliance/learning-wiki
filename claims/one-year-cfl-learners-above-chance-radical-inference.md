@@ -1,7 +1,7 @@
 ---
 type: claim
-title: After one year of Chinese study, CFL learners infer radical-based character meanings above chance without explicit teaching
-description: After one year of Chinese study, CFL learners infer radical-based character meanings above chance without explicit teaching
+title: "After a year of Chinese study, CFL learners chose the right unfamiliar character in a sentence cloze about half the time (chance 25%) before any radical lesson, which the authors attribute to implicit radical knowledge"
+description: "After a year of Chinese study, CFL learners chose the right unfamiliar character in a sentence cloze about half the time (chance 25%) before any radical lesson, which the authors attribute to implicit radical knowledge"
 id: one-year-cfl-learners-above-chance-radical-inference
 status: review
 generated:
@@ -18,14 +18,14 @@ sources:
     rigour: 2
 ---
 
-# After one year of Chinese study, CFL learners infer radical-based character meanings above chance without explicit teaching
+# After a year of Chinese study, CFL learners chose the right unfamiliar character in a sentence cloze about half the time (chance 25%) before any radical lesson, which the authors attribute to implicit radical knowledge
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
 > **Currency** · newest study 2017 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i?` One-year CFL learners' pre-test accuracy of 0.49 exceeded the 0.25 chance level, which the authors attribute to implicit learning of semantic radical categories. [→ Nguyen TP 2017](#nguyen-tp-2017)
+`q3 i?` One-year CFL learners' pre-test accuracy of 0.49 was above the 0.25 chance level (no significance test is printed, and the sentences also gave context cues), which the authors attribute to implicit learning of semantic radical categories. [→ Nguyen TP 2017](#nguyen-tp-2017)
 
 ## Evidence
 
@@ -43,7 +43,7 @@ The authors' interpretation of the sentence cloze pre-test: accuracy of 0.49 amo
 
 
 ## Related Claims
-- [A 90-minute \"old-for-new\" semantic radical teaching session improves CFL learners' inference of unfamiliar characters containing taught radicals](semantic-radical-teaching-trained-inference-gain.md) — related
+- [After a 90-minute "old-for-new" semantic radical lesson, CFL learners inferred unfamiliar characters containing the taught radicals more accurately than before it, while a control group did not change significantly](semantic-radical-teaching-trained-inference-gain.md) — related
 - [For Untrained material, accuracy for characters containing untaught radicals rose from pre-test to post-test within the experimental groups receiving semantic radical teaching](semantic-radical-strategy-transfer-untaught-radicals.md) — related
 - [The teaching effect on trained radicals was larger than the transfer effect on untaught radicals](teaching-effect-exceeds-transfer-effect-cloze.md) — related
 - [Control group showed no significant pre-to-post gain, ruling out cloze practice effects](control-group-no-cloze-practice-effect.md) — related

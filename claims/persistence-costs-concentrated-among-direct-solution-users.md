@@ -49,11 +49,11 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 2 studies (4 entries) · 1 causal `r2`, 1 theoretical `r3` · `q2` · `i1` small
-> **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2026 · 3 of 4 entries checked against their sources (automated) · not reviewed by a person
 
 ## Subclaims
 
-`q2 i1` AI-usage groups did not differ at pretest but differed significantly at test in solve rate (η² = 0.040) and skip rate (η² = 0.014). [→ Grace Liu 2026](#grace-liu-2026)
+`q2 i1` The control group and the three AI-usage groups did not differ at pretest but differed significantly at test in solve rate (η² = 0.040) and skip rate (η² = 0.014). [→ Grace Liu 2026](#grace-liu-2026)
 `q2 i1` Direct-solution users showed lower test solve rates than controls, hint-users, and non-users. [→ Grace Liu 2026 (2)](#grace-liu-2026-2)
 `q2 i1` Direct-solution users also skipped more at test than controls and hint-users. [→ Grace Liu 2026 (3)](#grace-liu-2026-3)
 
@@ -67,7 +67,7 @@ Grace Liu, Brian Christian, Tsvetomira Dumbalska, Michiel A. Bakker, Rachit Dube
 
 `q2 · i1` · `associational · r2`
 
-Cross-sectional analysis of the AI-assisted subset of Experiment 2, grouping participants by self-reported usage (direct answers 61%, hints 27%, no usage 12%). Pretest ANOVAs showed no group differences; test ANOVAs were significant for both measures.
+Cross-sectional analysis of Experiment 2 comparing four groups: the control group and the AI-assisted participants split by self-reported usage (direct answers 61%, hints 27%, no usage 12%). Pretest ANOVAs showed no group differences; test ANOVAs were significant for both measures.
 
 > "However, a one-way ANOVA test revealed a significant difference between the groups for both test solve rate (F(3, 581) = 8.15, P< 0.001, η2 = 0.040) and test skip rate (F(3, 581) =2.80,P=0.039,η 2 =0.014)."
 
@@ -114,13 +114,13 @@ The article reports, citing Liu et al. (2026), a randomized controlled trial in 
 | Reshaping Undergraduate Computer Science Education in the Generative AI Era 2026 | q2 · qualitative · r1 | i? | [Reviews citing one randomised trial (Bastani et al. 2025) report that unrestricted GPT-4 a](gpt4-access-harms-learning-after-withdrawal.md) (supports) |
 | [Zemin Guo 2026](https://doi.org/10.1016/j.caeai.2026.100679) | q1 · review · r2 | i? | [Reviews citing one randomised trial (Bastani et al. 2025) report that unrestricted GPT-4 a](gpt4-access-harms-learning-after-withdrawal.md) (supports) |
 | [Khosravi 2026](https://doi.org/10.48550/arxiv.2605.04816) | q2 · theoretical · r3 | i? | [Reviews citing one randomised trial (Bastani et al. 2025) report that unrestricted GPT-4 a](gpt4-access-harms-learning-after-withdrawal.md) (supports) |
-| [Chen X 2026](https://doi.org/10.3389/fpsyg.2026.1906199) | q2 · causal · r2 | i? | [Open AI collaboration yielded the highest supported writing quality, while bounded AI supp](genai-supported-performance-independent-divergence.md) (supports) |
+| [Chen X 2026](https://doi.org/10.3389/fpsyg.2026.1906199) | q2 · causal · r2 | i? | [Classes using open AI collaboration had the highest supported writing quality, while classes using bounded AI support had the highest independent no-AI Week 8 performance](genai-supported-performance-independent-divergence.md) (supports) |
 | [Steve Woollaston 2026](https://doi.org/10.48550/arxiv.2606.04543) | q1 · review · r2 | i? | [Over-reliance on AI scaffolding risks learned helplessness, so focus should shift to foste](ai-scaffolding-fading-learned-helplessness.md) (supports) |
 | [Mahbub Ul Alam 2026](https://doi.org/10.48550/arxiv.2609.13155) | q2 · design · r1 | i? | [High-school students given GPT-4 access solved more problems in the moment but performed w](gpt4-access-worse-after-removal-math.md) (supports) |
 | [Suhyeon Lee 2026](https://doi.org/10.48550/arxiv.2608.22993) | q2 · associational · r2 | i? | [LLM scaffolding level varies systematically across student request types and across assign](scaffolding-varies-by-request-and-assignment.md) (qualifies) |
 | [Gao X 2026](https://doi.org/10.3389/fpsyg.2026.1887565) | q3 · causal · r2 | i? | [Immediate unsupported application on a new passage showed no material-condition effect and](no-short-term-dependence-cost-unsupported-application.md) (qualifies) |
 | [S P 2026](https://doi.org/10.3389/fdpys.2026.1835258) | q1 · theoretical · r2 | i? | [AI scaffolding differs from human scaffolding in availability, feedback timing, and dynami](ai-scaffolding-developmental-impact-conditional.md) (qualifies) |
-| [Zara Contractor and Germán Reyes 2026](https://doi.org/10.48550/arxiv.2607.08849) | q3 / q4 · causal · r3 | i?; i1 · small effect, 0.21 SD (not significant, p = 0.068) | [Learning outcomes differ by how students use AI: augmentation and mixed users show gains i](genai-outcomes-differ-by-use-type.md) (supports); [One week later, the AI-access group's lead on unaided assessments shrinks to 3.9 pp (0.21 ](genai-learning-gain-persists-one-week.md) (qualifies) |
+| [Zara Contractor and Germán Reyes 2026](https://doi.org/10.48550/arxiv.2607.08849) | q3 / q4 · causal · r3 | i?; i1 · small effect, 0.21 SD (not significant, p = 0.068) | [Outcomes differed by how students chose to use AI: augmentation and mixed users scored above controls right after learning, while automation users' essay advantage was absent from their unaided essays a week later](genai-outcomes-differ-by-use-type.md) (supports); [One week later, the AI-access group's lead on unaided assessments shrinks to 3.9 pp (0.21 ](genai-learning-gain-persists-one-week.md) (qualifies) |
 | [Sebastian Maier 2026](https://doi.org/10.48550/arxiv.2609.20143) | q2 / q3 · causal · r3 | i? | [Greater answer offloading during learning is associated with lower subsequent unaided perf](answer-offloading-associated-lower-unaided-performance-exploratory.md) (supports); [In one preregistered experiment, metacognitive feedback on learners' own LLM use lowered t](metacognitive-feedback-reduces-llm-answer-offloading-improves-unaided-performance.md) (supports); [Access to an LLM assistant during practice did not significantly lower subsequent unaided ](llm-access-no-significant-lower-unaided-performance.md) (qualifies) |
 | [Ates 2026](https://doi.org/10.1186/s41239-026-00614-9) | q4 · causal · r3 | i1 | [Reflective and hybrid feedback outperform direct GenAI feedback on delayed AI-free transfe](agentic-designs-delayed-ai-free-transfer.md) (supports) |
 | [Markos Stamatakis 2026](https://doi.org/10.48550/arxiv.2606.15919) | q2 · causal · r2 | i? | [Descriptive user-study patterns that the authors read as GPT output possibly scaffolding I](gpt-output-effect-depends-on-prior-knowledge-and-domain.md) (qualifies) |
@@ -139,15 +139,14 @@ The article reports, citing Liu et al. (2026), a randomized controlled trial in 
 - [Experiment 2 replicates the unassisted-performance impairment with a pretest-based exclusion, but the aggregate skip-rate difference does not reach significance](ai-assistance-impairs-performance-replication-exp2.md) — related
 - [AI assistance impairs unassisted performance and persistence in reading comprehension, replicating the fraction-task effects in a second domain](ai-assistance-impairs-reading-comprehension-exp3.md) — related
 - [In a randomized experiment on fraction problems, participants who used an AI assistant solved fewer unassisted test problems and skipped more than control participants](ai-assistance-impairs-unassisted-fraction-performance-exp1.md) — related
-- [The majority of AI-assisted participants self-report using the AI primarily to get answers directly, a pattern validated against chatlogs](majority-use-ai-for-direct-answers.md) — related
+- [The majority of participants given an AI assistant reported using it primarily to get answers directly](majority-use-ai-for-direct-answers.md) — related
 - [AI assistance reduces persistence: persistence costs concentrate among learners who used AI for direct solutions, not hints](ai-assistance-persistence-costs-direct-solutions.md) — possibly the same claim (merge candidate)
 - [Unguarded answer-giving AI harmed unaided exam performance while a guarded version of the same model erased the harm (Bastani et al., 2025, as reported)](gpt4-access-harms-learning-after-withdrawal.md) — related
 - [Intensive AI assistance predicts strong task performance even with low engagement, but follow-up performance is substantially higher only when intensive AI use is combined with sustained task engagement](intensive-ai-use-carryover-requires-task-engagement.md) — related
 - [Access to an LLM assistant during practice did not significantly lower subsequent unaided test performance](llm-access-no-significant-lower-unaided-performance.md) — related
-- [Students use standard GPT-4 access as a crutch—copying answers rather than engaging with the material—which explains the harm to learning](gpt-base-crutch-mechanism.md) — related
+- [Students mostly asked standard GPT-4 for answers rather than engaging with the material, which the authors suggest is the main way it harmed learning](gpt-base-crutch-mechanism.md) — related
 - [Nearly all students valued learning through effort while feeling drawn toward AI, and split into those who limited use and those whose use conflicted with stated values](value-effort-tension-ai-shortcuts.md) — related
 - [Adaptive spaced retrieval practice produced higher end-of-semester posttest performance than learner-directed AI study, but fixed spaced retrieval did not significantly outperform learner-directed study](adaptive-retrieval-posttest-retention-advantage.md) — related
-- Dual-threshold instability: accelerated breakdown when internal generative engagement and genAI reliability both fall below task demands — related
 - [Students use the integrated AI assistant differently across writing stages: clarification early, verification late](assistant-use-varies-by-writing-stage.md) — related
 - [AI-assisted speed becomes a recalibrated performance baseline, making manual work feel slow and inadequate](genai-speed-recalibrates-performance-baseline.md) — related
 - [After workshops, students' active GenAI use concentrated in uncertain design phases and decreased or disappeared in more certain phases](genai-use-concentrates-in-uncertain-design-phases.md) — related

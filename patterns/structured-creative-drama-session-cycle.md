@@ -14,7 +14,7 @@ grain_size: lesson
 # Structured Creative Drama Session Cycle
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 26 claims (16 for, 10 mixed) · 12 studies (5 causal, 4 quant-synthesis, 3 qualitative), `q2`–`q3` · 2 of 12 report an effect size · 26 claims rest on one study
+> **Evidence** · 26 claims (17 for, 9 mixed) · 13 studies (6 causal, 4 quant-synthesis, 3 qualitative), `q2`–`q3` · 2 of 13 report an effect size · 26 claims rest on one study
 
 ## Description and scope
 
@@ -102,16 +102,17 @@ This pattern is scoped to a lesson-sized structure inside a larger unit. It is n
 4. **Closing** (settle): an element the wiki does not have yet (relaxation-and-reflection). Close the session with relaxation or reflective debrief activities.
 
 ## Further evidence, not yet read against this model
+
 Claims that bear on this pattern and that the model above does not yet use. Each marker's direction is the writer's reading and its strength is capped by the claim's recorded evidence.
 - [All three instruction groups (creative drama, computer-based, standard curriculum) showed statistically significant pre-test to post-test achievement gains](../claims/all-three-it-methods-improved-pre-post-scores.md) [~M]
 - [The authors interpret the drama method's effects through active, constructivist learning in which learners reconstruct and give new meanings to knowledge](../claims/creative-drama-active-reconstruction-interpretation.md) [+W]
 - [Preservice teachers' interview views indicate drama supports expression, empathy, creativity, communication and group work](../claims/drama-preservice-teacher-views-positive.md) [+M]
-- [Thematic document analysis of included studies yields five themes on drama's contributions, including a theme of negative aspects of using drama](../claims/drama-thematic-analysis-five-themes.md) [~M]
 - [Five-day-per-week PBL problem-finding sessions structured around scenarios were the core activity across the experimental units](../claims/pbl-session-scenario-structure-element.md) [~M]
 - [Teachers perceive roda viva as useful for debates and for student-led resolution of intra-group conflicts](../claims/roda-viva-perceived-useful-debates-conflict-resolution.md) [+M]
 - [After improv exposure, growth in sentence usage exceeded growth in word usage, suggesting 'Yes, and...' was internalized as a writing prompt](../claims/sentence-over-word-growth-yes-and.md) [+M]
-- [Creative drama instruction produces significantly higher social studies achievement than traditional instruction when pre-test scores are controlled](../claims/creative-drama-improves-social-studies-achievement.md) [+M]
-- [Creative drama instruction produces significantly more positive attitudes towards social studies than traditional instruction when pre-test attitudes are controlled](../claims/creative-drama-improves-attitude-towards-social-studies.md) [+M]
+- [Fourth graders taught with creative drama scored higher on a social studies post-test than traditionally taught classes, after adjusting for pre-test scores](../claims/creative-drama-improves-social-studies-achievement.md) [+M]
+- [Fourth graders taught with creative drama reported more positive attitudes towards social studies than traditionally taught classes, after adjusting for pre-test attitudes](../claims/creative-drama-improves-attitude-towards-social-studies.md) [+M]
+- [Preschoolers taught vocabulary through structured, educator-led role-play scored higher on a vocabulary posttest than peers taught the same words with flashcards, repetition and worksheets](../claims/structured-role-play-vs-flashcards-preschool-vocabulary-scores.md) [+W] — attached 2026-12-23 from Zhiyenbayeva et al. (2026), which proposed "Structured thematic role-play sessions for preschool vocabulary".
 
 ## Related Patterns
 - [Experiential Learning Cycle](../patterns/experiential-learning-cycle.md): a general cycle of experience and reflection. This pattern fixes the experience as drama enactment and adds a warm-up and a settling phase.

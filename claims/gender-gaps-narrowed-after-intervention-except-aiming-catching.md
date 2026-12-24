@@ -68,3 +68,5 @@ Post-test gender comparison within the control group (n = 76): differences were 
 - [Boys score higher on catching and throwing while girls score higher on static and dynamic balance](sex-differences-gmc-components-balance-object-control.md) — related
 - [Control-group children following regular PE classes improved significantly only in aiming and catching and total percentile score, with no significant change in balance](regular-pe-classes-improved-aiming-catching-only.md) — related
 - [After the program, the intervention group scored significantly higher than the control group on aiming and catching, balance and total percentile score, but not on manual dexterity](specialist-pe-program-outperformed-regular-pe-mabc2.md) — related
+- [Boys' and girls' 12-week fitness gains differed on one test under the LEG curriculum and on three under conventional activities](leg-curriculum-no-new-gender-differences.md) — related
+- [Aquatic competence gains (ΔAC) were significantly higher in the aquatic course group than in the control group for both boys and girls, with no pre- or post-test gender differences](delta-ac-significantly-higher-experimental-group.md) — related

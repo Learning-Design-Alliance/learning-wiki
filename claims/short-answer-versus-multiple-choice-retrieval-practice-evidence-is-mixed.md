@@ -9,7 +9,7 @@ generated:
   at: 2026-09-24
 evidence_strength: mixed
 newest_evidence: 2017
-source_checked: 2026-11-05
+source_checked: 2026-12-23
 sources:
   - id: karpicke-2017
     resource: "https://doi.org/10.1016/B978-0-12-809324-5.21055-9"
@@ -57,7 +57,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (5 entries) · review `r3` · `q2` · `i0` negligible
-> **Currency** · newest study 2017 · checked against its sources 2026-11-05 (automated, 5 of 5 entries) · not reviewed by a person
+> **Currency** · newest study 2017 · checked against its sources 2026-12-23 (automated, 5 of 5 entries) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` The chapter reports, citing Butler and Roediger (2007), that performance on a final short-answer test 1 month later was best after an initial short-answer test. [→ Karpicke 2017](#karpicke-2017)
@@ -132,7 +132,7 @@ The chapter reports laboratory experiments by Smith and Karpicke (2014), includi
 <!-- synthesis:end -->
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: src_001.txt is cut off at about 120,000 characters, partway through section 2.27.6.2, so the sections behind classroom-quizzing-improves-exam-performance-across-grades-and-content, students-report-classroom-retrieval-practice-helps-learning-and-reduces-exam-nervousness, whether-element-interactivity-limits-retrieval-practice-effects-is-contested and two entries of retrieval-practice-benefits-extend-to-nonverbal-spatial-and-differently-structured-text-materials could not be read; those were checked only against the sentences the pages quote.
 
 ## Related Claims
 - [Whether prompting students to construct explanations during retrieval adds benefit beyond initial free recall is mixed across studies](adding-explanation-prompts-to-free-recall-retrieval-has-mixed-effects.md) — related
@@ -150,10 +150,8 @@ The chapter reports laboratory experiments by Smith and Karpicke (2014), includi
 - [In a Terracotta study across classes, retrieval practice review outperformed restudy review on subsequent exams](terracotta-retrieval-practice-outperforms-restudy.md) — related
 - [Students created and took peer assessments in Forms, learning through writing quiz questions and answer options](forms-peer-collaboration-quiz-authoring.md) — related
 - [Participating in peer assessment produced a statistically significant but small improvement (d = .115) in short-term achievement on unit quizzes in a college statistics course](peer-assessment-improves-unit-quiz-achievement.md) — related
-- [Retrieval-based learning research emphasizes both direct and indirect effects of retrieval on learning](retrieval-based-learning-direct-indirect-effects.md) — related
 - [Practice testing outperforms no-activity controls and restudy, with format and feedback moderators](practice-testing-superior-to-restudy.md) — related
 - [Evidence on practice effects of VSAQs versus MCQs is mixed, with no consistent advantage for either format](vsaq-practice-effects-mixed-inconclusive.md) — related
-- Both SRE approaches produced significant but small effects on basic story comprehension measures — related
 - [Switching from written short-answer to multiple-choice test format did not substantially change score levels](test-format-written-vs-mcq-little-difference.md) — related
 - [Question-generation strategy produces significantly better overall reading comprehension performance than conventional instruction](question-generation-significant-overall-effect-reading-comprehension.md) — related
 - [The number of quiz questions (five vs. ten) does not moderate the improvement in exam performance](quiz-question-number-does-not-moderate-testing-effect.md) — related

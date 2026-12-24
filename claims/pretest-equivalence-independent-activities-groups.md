@@ -47,9 +47,4 @@ Pre-test comparison using the t test for independent focus groups after a Levene
 ## Related Claims
 - [Both experimental and control groups improved significantly from initial test to post-test](within-group-gains-both-focus-groups-significant.md) — related
 - [Experimental and control groups did not differ significantly in listening comprehension achievement before the intervention](iwb-study-pretest-equivalence.md) — related
-- [Experimental and control groups did not differ significantly on pre-test NOS or SK scores](pretest-equivalence-noss-sks-groups.md) — related
 - [Before the intervention, experimental and control groups showed no significant difference in self-esteem pre-test scores, though descriptively favoring the control group](pre-test-self-esteem-no-significant-difference.md) — related
-- Before treatment, the experimental and control groups showed no significant difference in overall language proficiency — related
-- The Jigsaw and control groups differed significantly in scientific process skills before treatment — related
-- The control and experimental groups showed no significant difference in English skills at pretest — related
-- Groups were equivalent at pre-test but differed significantly at post-test — related

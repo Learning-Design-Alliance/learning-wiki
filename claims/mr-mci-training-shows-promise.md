@@ -52,4 +52,3 @@ Overall conclusion drawn from the exploratory multi-method study comparing MR tr
 - [Participants view virtual training as a resource-efficient supplement to, not a replacement for, real-life exercises](virtual-training-supplement-not-replacement.md) — a narrower finding that bears on this claim
 - [Interprofessional mass casualty incident simulation increased disaster-response confidence in 96% of participating pre-licensed nursing students](mass-casualty-simulation-confidence.md) — related
 - [VR training for mass casualty incidents shows high overall acceptability and applicability for most users, with exceptions for users experiencing obstacles](vr-mci-training-high-acceptability.md) — related
-- [Prior MCI training hours were not related to self-efficacy scores in any dimension, supporting the game as a first-contact intervention](prior-mci-training-unrelated-to-self-efficacy.md) — related

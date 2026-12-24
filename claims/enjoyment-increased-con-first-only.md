@@ -42,7 +42,7 @@ Exploratory post-hoc satisfaction questionnaire completed after each teaching ac
 > "Mean scores for the item 'I enjoy this mode of teaching.' increased significantly from 4.09 at T2 to 4.58 at T3 for the CON-first group (p = 0.019). In contrast, scores in the SIM-first group remained similar across two timepoints (4.18 vs. 4.27, p = 0.763)."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Table 2 prints an adjusted T2 difference of 0.492 for CCQ3 while Table 1 gives nearly equal T2 means (3.68 vs 3.74) from nearly equal baselines; the two are hard to reconcile and the direction is not stated.
 
 ## Related Claims
 - [Self-perceived endoscopy-related competence (CCQ) improved significantly from baseline after the first teaching activity in both SIM-first and CON-first groups](sbme-360-video-ccq-improves-both-sequences.md) — related

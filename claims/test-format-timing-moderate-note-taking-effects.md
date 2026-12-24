@@ -70,3 +70,4 @@ Narrative review of Bui et al. (2013, study 2, n = 76), a 2x2 design with organi
 - [Taking and reviewing handwritten notes yields slightly higher achievement than typing notes among college students, by one meta-analysis reported second-hand](handwritten-notes-higher-achievement-than-typing.md) — related
 - [Typically developing children benefit from both handwriting and typing when learning novel words](td-children-benefit-from-both-writing-modalities.md) — related
 - [Readers tend to give higher scores to handwritten than to word-processed essays, even after targeted training](handwritten-essays-receive-higher-scores.md) — related
+- [Five minutes of reviewing notes before a delayed retest is followed by higher free-response scores whichever way the notes were taken](note-review-free-response-gain-no-tool-condition-interaction.md) — related

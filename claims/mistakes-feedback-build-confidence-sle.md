@@ -48,9 +48,10 @@ Thematic analysis of two focus group discussions (n = 8 each) held two weeks aft
 - [Self-Efficacy](../learner-variables/self-efficacy.md) — outcome: measured as an outcome of the instruction studied
 
 ## Related Claims
-- [Learners valued safe, repeatable, nonjudgmental AI practice environments that reduced anxiety and bridged the theory-practice gap](ai-simulation-safe-practice-environments.md) — a broader claim this one bears on
+- [In qualitative studies, learners valued safe, repeatable, nonjudgmental AI practice environments and said they felt less anxious and better able to bridge theory and practice](ai-simulation-safe-practice-environments.md) — a broader claim this one bears on
 - [Simulation increased male nursing students' self-confidence for clinical practice](simulation-increased-male-students-self-confidence.md) — related
 - [VR-trained radiographers report higher confidence, faster adaptation, valued immediate feedback and advanced scenarios, and needed less initial supervision](qualitative-themes-vr-preparedness-benefits.md) — a broader claim this one bears on
 - [Trainee focus groups identified that simulation training built a stronger, more confident team and created a space for communication and decision-making](ecmo-sim-qualitative-confidence-themes.md) — related
 - [Periodic in-class surveys showed improved self-confidence in all identified skills, with lab and class activities cited far more often than the blog](in-class-surveys-confidence-improved-lab-and-activities-cited.md) — related
 - [Active learning is reported to increase students' self-efficacy (review-attributed)](active-learning-increases-math-self-efficacy-indonesia.md) — related
+- [Students attributed stronger receptive and productive Chinese self-efficacy to AI-supported practice, immediate feedback, and visible progress](ai-feedback-confidence-progress-themes.md) — related

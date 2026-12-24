@@ -46,5 +46,4 @@ The review's overall synthesis across 33 heterogeneous studies, many using non-s
 
 
 ## Related Claims
-- CK-SRL is the most frequently examined dimension of teachers' SRL knowledge, while AK-SRL receives the least attention — a narrower finding that bears on this claim
 - [In an AI-guided PD program, rural teachers engaged with mathematical creativity, content knowledge, and PCK as interconnected forms of reasoning rather than isolated domains](ai-guided-pd-integrated-mc-ck-pck-engagement.md) — related

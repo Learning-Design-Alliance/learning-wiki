@@ -56,4 +56,3 @@ Descriptive SUS result from the healthy sample (n = 111) after one session; the 
 - [The tangible Engineering Toolkit was rated significantly more usable than Mixed Reality on the System Usability Scale, d = 1.58](et-higher-usability-than-mr.md) — related
 - [System usability was high overall but significantly lower with the omnidirectional treadmill than with the gamepad](vronsite-sus-lower-with-treadmill.md) — related
 - [Healthy participants show a significantly more positive stress mindset after one 1-hour Stressjam session](stressjam-one-session-improves-stress-mindset-healthy.md) — related
-- [Users rated the gesture-learning totem as highly usable, with a System Usability Scale median of 82.5, above the threshold of 68](sus-median-82-5-gesture-totem.md) — related

@@ -46,6 +46,5 @@ Covariate analysis of profile transitions in the longitudinal sample; the articl
 
 ## Related Claims
 - [Supportive leadership increased the likelihood of transitioning to the Ambitious profile](supportive-leadership-increases-ambitious-transition-likelihood.md) — related
-- Latent transition profile analysis shows 28% of teachers changed striving and wellbeing profiles from early to mid-career — related
 - [Striving and wellbeing profiles relate to professional engagement, with Wornout lowest and Ambitious and Good health highest by mid-career](profiles-relate-to-professional-engagement-wornout-lowest.md) — related
 - [Excessive perceived workload is positively associated with a surface approach and negatively with a deep approach to learning](perceived-workload-surface-approach.md) — related

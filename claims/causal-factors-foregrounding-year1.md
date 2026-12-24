@@ -64,8 +64,6 @@ Transcript-based analysis of an exchange in the same April 2010 episode: after D
 
 
 ## Related Claims
-- In a year-2 enactment of the same lesson, Mr. S primarily attended and responded to students' causal stories explaining their predictions — related
-- The key-drop discussion served a different role in the year-1 lesson plan, one in which identifying manipulable causal factors was crucial — related
 - [A shift in Mr. S's own explanations toward mechanistic causal stories between years likely contributed to his shift in classroom foregrounding](teacher-own-explanations-shift.md) — related
 - [Students commonly predict that a harder or faster hand motion creates a faster wavepulse, with explanations strongly connected to their gestures](students-predict-harder-flick-faster-wavepulse.md) — related
 - [The Ohm's p-prim can be modeled as emerging within the wavepulse context rather than being activated as a pre-existing idea](ohm-p-prim-emerges-from-blend.md) — related

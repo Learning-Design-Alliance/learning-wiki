@@ -42,7 +42,7 @@ Meta-analysis pooling 32 effect sizes from studies of multimedia pedagogical age
 > "Our meta-analysis of 32 effect sizes ( N = 2104) revealed a small overall effect ( g + = 0.20), showing that learning with multimedia pedagogical agents was more effective than learning without these agents."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: abstract only
 
 ## Related Claims
 - [2D pedagogical agents tended to be more effective than 3D agents (g+ = 0.38 vs. g+ = 0.11), as predicted by the redundancy effect and the coherence principle](2d-agents-tend-more-effective-than-3d.md) — related

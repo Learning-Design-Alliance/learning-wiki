@@ -46,6 +46,5 @@ Chi-square analysis of the cohort's top/bottom scoring groups; Table 2 reports t
 
 ## Related Claims
 - [Low MCAT scorers are more likely to remain low USMLE scorers than high MCAT scorers are to remain high scorers, with weak-to-moderate associations (Cramer's V 0.05–0.24)](low-mcat-predicts-low-usmle-chi-square.md) — related
-- Among the small subset scoring 40+ on the MCAT (N=9), 100% scored in the top half of Step 1 and Step 2 CK — related
 - [MCAT components explain 12.0% of variance in USMLE Step 2 CK scores, where VR is more predictive than PS](mcat-components-regression-step2ck.md) — related
 - [MCAT BS, PS and VR components together explain 17.7% of variance in USMLE Step 1 scores, with BS most predictive](mcat-components-regression-step1.md) — related

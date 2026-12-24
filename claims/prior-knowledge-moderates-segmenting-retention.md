@@ -9,6 +9,7 @@ generated:
   at: 2026-10-13
 evidence_strength: moderate
 newest_evidence: 2019
+source_checked: 2026-12-23
 sources:
   - id: rey-2019
     resource: "https://doi.org/10.1007/s10648-018-9456-4"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · quant-synthesis `r?` · `q3`
-> **Currency** · newest study 2019 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2019 · checked against its sources 2026-12-23 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` Prior knowledge moderates the segmenting effect for retention: learners with high prior knowledge benefited more from segmenting than learners with no or low prior knowledge. [→ Rey 2019](#rey-2019)
@@ -56,7 +57,7 @@ Moderation analysis within the meta-analysis of 56 investigations found that "le
 <!-- synthesis:end -->
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: abstract only
 
 ## Learner Variables
 - [Prior Knowledge](../learner-variables/prior-knowledge.md) — moderator: an instructional effect differs with it

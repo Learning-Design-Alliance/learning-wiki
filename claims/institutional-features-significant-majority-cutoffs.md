@@ -48,4 +48,3 @@ Significance analysis of 19 logistic regression models (cut-offs 620-800) summar
 ## Related Claims
 - [The set of significant and important features changes with the P-GRE cut-off, though institutional features contribute at every cut-off](feature-significance-varies-with-cutoff.md) — a broader claim this one bears on
 - [Adding institutional features to a conditional inference forest improves accuracy and AUC for predicting P-GRE cut-off attainment at every cut-off](institutional-features-improve-pgre-cutoff-prediction.md) — related
-- U-GPA and gender odds ratios are statistically significant at every P-GRE cut-off, with male applicants' odds about 5.9 times those of female applicants — related

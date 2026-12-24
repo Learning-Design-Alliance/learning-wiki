@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "The flipped-jigsaw method significantly increased nursing students' total academic motivation scores after nine online sessions (p = 0.002)"
-description: "The flipped-jigsaw method significantly increased nursing students' total academic motivation scores after nine online sessions (p = 0.002)"
+title: "Nursing students' self-reported academic motivation was significantly higher after nine online flipped-jigsaw sessions than before (p = 0.002)"
+description: "Nursing students' self-reported academic motivation was significantly higher after nine online flipped-jigsaw sessions than before (p = 0.002)"
 id: flipped-jigsaw-increased-total-academic-motivation
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 1
 ---
 
-# The flipped-jigsaw method significantly increased nursing students' total academic motivation scores after nine online sessions (p = 0.002)
+# Nursing students' self-reported academic motivation was significantly higher after nine online flipped-jigsaw sessions than before (p = 0.002)
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
@@ -49,3 +49,4 @@ Within-group paired t-test comparison in the flipped-jigsaw arm of a quasi-exper
 - [Both intrinsic and extrinsic dimensions of academic motivation increased significantly in the flipped-jigsaw group (p = 0.003 and p = 0.031)](flipped-jigsaw-intrinsic-extrinsic-dimensions-increased.md) — related
 - [Synchronous online classes produced no significant change in intrinsic or extrinsic academic motivation before and after the intervention](synchronous-online-no-motivation-change.md) — related
 - [Cooperative learning produced significantly higher overall learning motivation than lecture-based teaching in a nine-week Vietnamese higher education course](cooperative-learning-higher-motivation-vietnamese-higher-ed.md) — related
+- [Students in a mentored flipped jigsaw anatomy class reported higher satisfaction on six of seven dimensions than students in an unmentored class](peer-mentorship-added-to-flipped-jigsaw-higher-student-satisfaction.md) — related

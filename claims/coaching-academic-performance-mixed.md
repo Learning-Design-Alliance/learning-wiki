@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Effects of coaching on academic performance outcomes are mixed, with benefits for exam remediation but non-significant effects on GPA and exam scores
-description: Effects of coaching on academic performance outcomes are mixed, with benefits for exam remediation but non-significant effects on GPA and exam scores
+title: "Evidence on coaching and academic performance is mixed: most learners passed a repeat exam after coaching in an uncontrolled study, but comparisons in two other studies found no significant differences in GPA or exam scores"
+description: "Evidence on coaching and academic performance is mixed: most learners passed a repeat exam after coaching in an uncontrolled study, but comparisons in two other studies found no significant differences in GPA or exam scores"
 id: coaching-academic-performance-mixed
 status: review
 generated:
@@ -28,14 +28,14 @@ sources:
     rigour: 2
 ---
 
-# Effects of coaching on academic performance outcomes are mixed, with benefits for exam remediation but non-significant effects on GPA and exam scores
+# Evidence on coaching and academic performance is mixed: most learners passed a repeat exam after coaching in an uncontrolled study, but comparisons in two other studies found no significant differences in GPA or exam scores
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · review `r2` · `q2`
 > **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Faculty coaching remediation improved repeat exam performance with a high pass rate. [→ Donaldson M 2025](#donaldson-m-2025)
+`q2 i?` After faculty coaching for exam remediation, 91.2% of learners who had failed or scored low passed the repeat exam; there was no comparison group. [→ Donaldson M 2025](#donaldson-m-2025)
 `q2 i?` Coaching/mentoring showed no significant differences in GPA or exam scores in some studies. [→ Donaldson M 2025 (2)](#donaldson-m-2025-2)
 
 ## Evidence

@@ -52,7 +52,6 @@ This is a conceptual policy paper drawing on the literature and international po
 
 ## Related Claims
 - [Roughly 30 percent of U.S. students (15 to 16 million) lacked adequate internet or device access in late 2020, with rural, Native American, Black, and Latino students disproportionately affected](homework-gap-scale-2020.md) — related
-- Lack of home computer and broadband access hinders FAFSA completion policy implementation, particularly in rural and low-income areas — related
 - [Technology access problems during the COVID shift were more prevalent among minoritized students and students from lower-income households](covid-stem-tech-access-inequity.md) — related
 - [Higher education digital divides are acute at MSIs, HBCUs, and TCUs, which have stark capability deficits in hardware, software, and broadband](msi-hbcu-tcu-digital-capability-deficits.md) — related
 - [During spring 2020 remote instruction, internet connectivity and hardware/software problems interfered with course participation for large shares of undergraduates](remote-covid-technology-access-problems-widespread.md) — related
@@ -61,8 +60,6 @@ This is a conceptual policy paper drawing on the literature and international po
 - [Reliable Internet access was a larger barrier to remote and hybrid learning than device access, especially in urban areas](internet-access-larger-barrier-than-devices.md) — related
 - [Digital infrastructure readiness determines the scalability and effectiveness of AI systems in higher education, with disparities between high-income and low-income regions](infrastructure-readiness-determines-ai-scalability.md) — related
 - [Nursing students and faculty report concerns that AI use may weaken critical thinking, enable plagiarism and misinformation, and create unequal access](ai-concerns-critical-thinking-plagiarism-nursing.md) — related
-- AI's democratizing capacity is structurally contradictory: it amplifies existing capabilities rather than closing gaps between users — possibly the same claim (merge candidate)
-- Linguistic inequality in access to scientific knowledge limits science learning opportunities, particularly for students and teachers of low-resource languages such as Basque — related
 - [Teachers identify attendance, unreliable devices, prior academic gaps, and COVID-related disruption as compounding contextual barriers to persistence](contextual-barriers-persistence-theme.md) — related
 - [GenAI-mediated digital inequality in higher education extends beyond access to tool capability, skills, and pedagogical support](genai-digital-inequality-beyond-access.md) — related
 - [Infrastructure inequities — chronic bandwidth limitations, power outages, and device incompatibility — severely disrupt proctored assessments and exacerbate educational disadvantages in low-resource settings](infrastructure-inequities-disrupt-proctored-assessments.md) — a narrower finding that bears on this claim
@@ -73,7 +70,6 @@ This is a conceptual policy paper drawing on the literature and international po
 - [Individual internet penetration in rural Bangladesh (36.5%) is about half the urban rate (71.4%), which one case-study preprint argues puts cloud-dependent AI tools out of reach for rural learners](rural-urban-connectivity-exclusion-bangladesh.md) — a narrower finding that bears on this claim
 - [Digital access among adults on the margins is not a one-time event but an ongoing, contingent accomplishment requiring an assemblage of resources](digital-access-ongoing-accomplishment.md) — related
 - [Do-it-yourself digital learning alone can exacerbate digital inequalities because learners hit a wall requiring direct guided instruction](diy-digital-learning-hits-wall.md) — related
-- Canadian federal and provincial digital policies reflect a laissez-faire approach with near absence of consideration of affordability and digital skills for low-income adults — related
 - [Low-income households make significant sacrifices to maintain Internet access, which can account for almost 8% of monthly household expenses](low-income-households-sacrifice-internet.md) — related
 - [Without attention, educational innovations tend to exacerbate rather than reduce learning gaps between well-off and lower-resourced individuals](educational-innovations-exacerbate-learning-gaps-without-attention.md) — related
 - [Existing health equity frameworks often lack implementation guidance and treat equity as distributive rather than addressing how inequity is produced](equity-frameworks-lack-implementation-guidance.md) — related
@@ -101,10 +97,7 @@ This is a conceptual policy paper drawing on the literature and international po
 - [Contextual resource constraints in low- and middle-income settings may limit implementation of structured, feedback-intensive clinical teaching models](resource-constraints-limit-model-transferability.md) — related
 - [A formal oncology CBL programme delivered via videoconferencing may enhance learning opportunities for rural and remote trainees in Australia](videoconferenced-cbl-for-rural-trainees.md) — related
 - [Challenges of asynchronous e-learning include lack of real-time feedback, computer-skill gaps, and insufficiency for confidence and practical skills](asynchronous-elearning-challenges-nurses.md) — related
-- An information gap exists among secondary school teachers and students despite ICT provision claims — related
-- The study school faced contextual barriers to game-based learning: teacher shortage, low teacher pedagogic profile, minimal ICT infrastructure, remoteness, and overcrowding — a narrower finding that bears on this claim
 - [Internet and computer access problems limited participation in the online argumentation implementation](internet-access-limits-online-argumentation.md) — a narrower finding that bears on this claim
-- One analyzed article found that lack of access to technological resources in higher education limits academic success among the Latino-ethnic population — a narrower finding that bears on this claim
 - [Non-users of VM blamed lack of hardware devices, internet access, technical knowledge, and insufficient promotion by instructional personnel](vm-nonusers-obstacles-devices-promotion.md) — a narrower finding that bears on this claim
 - [Access to technology and hardware was not seen as a barrier to SBE readiness, with adequate access reported (mean 3.21)](technology-access-not-a-barrier-to-sbe-readiness.md) — related
 - [Institutional inequity and data governance gaps may widen existing disparities and compromise privacy without explicit safeguards](ai-formative-assessment-equity-data-governance-risk.md) — related
@@ -121,9 +114,11 @@ This is a conceptual policy paper drawing on the literature and international po
 - [Scalability and accessibility gaps persist: software systems struggle to reach under-resourced regions while robot systems face high hardware costs](tutoring-systems-scalability-gaps.md) — related
 - [Existing Minecraft-in-education research assumes infrastructure and teacher support unavailable in low-resource, multilingual, exam-oriented settings](minecraft-research-assumes-well-resourced-settings.md) — related
 - [Successful writing preparation in P&A often depends on K-12 foundations, mentor/institution choice, or self-direction, creating inequality](reliance-on-background-creates-writing-education-inequality.md) — related
-- Digital education carries stated potential advantages and disadvantages for health professions education — related
 - [Digital inequality and student data privacy concerns pose significant barriers to technology adoption in physical education](digital-divide-data-privacy-barriers-pe-technology.md) — related
 - [Master's students with elementary baseline digital skills showed the largest competence gains](elementary-baseline-students-largest-dc-gains.md) — related
 - [Uneven access to electricity, internet connectivity, and affordable devices constrains generative AI adoption in LMIC education, as illustrated by reported Honduran school infrastructure deficits](lmic-infrastructure-deficits-constrain-ai-adoption.md) — a narrower finding that bears on this claim
 - [Digital inequity during online-only teaching risks widening gaps of inequality for less affluent students](digital-divide-widens-inequality-online-crisis.md) — related
-- Immersive technologies are positioned as a means of addressing STEM disparities caused by lack of laboratories and exposure in low-density schools — related
+- [Rural participants attended 23% fewer live webinars than urban peers, indicating infrastructure-related inequity in virtual CPD access](rural-webinar-attendance-gap.md) — a narrower finding that bears on this claim
+- [Teachers adopted WhatsApp as a low-tech communication ally after Microsoft Teams proved unworkable in scenarios 3 and 4](whatsapp-ally-after-teams-unworkable.md) — a narrower finding that bears on this claim
+- [Access to quantum technologies confers power, so quantum computational participation raises social justice concerns about concentration among privileged groups](quantum-access-power-social-justice.md) — related
+- [The digital-access interaction was negative but imprecise (−0.182 SD per resource; 95% CI −0.370 to 0.005; n = 457), leaving equity effects by household digital resources unresolved](generative-tutoring-digital-access-interaction-unresolved.md) — a narrower finding that bears on this claim

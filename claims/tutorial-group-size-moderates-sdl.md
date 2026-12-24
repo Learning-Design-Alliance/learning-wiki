@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Tutorial group size moderates SDL gains in PBL: small and medium groups gained SDL, large groups declined"
-description: "Tutorial group size moderates SDL gains in PBL: small and medium groups gained SDL, large groups declined"
+title: "In one study, scores on a self-directed learning readiness questionnaire rose over a PBL course in groups of three and six and fell in groups of nine"
+description: "In one study, scores on a self-directed learning readiness questionnaire rose over a PBL course in groups of three and six and fell in groups of nine"
 id: tutorial-group-size-moderates-sdl
 status: review
 generated:
@@ -9,7 +9,6 @@ generated:
   at: 2026-10-19
 evidence_strength: moderate
 newest_evidence: 2008
-source_checked: 2026-12-05
 sources:
   - id: loyens-2008
     resource: "https://doi.org/10.1007/s10648-008-9082-7"
@@ -21,14 +20,14 @@ sources:
     rigour: 2
 ---
 
-# Tutorial group size moderates SDL gains in PBL: small and medium groups gained SDL, large groups declined
+# In one study, scores on a self-directed learning readiness questionnaire rose over a PBL course in groups of three and six and fell in groups of nine
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · review `r2` · `q3`
-> **Currency** · newest study 2008 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2008 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i?` Comparing groups of three, six, and nine students, the PBL course led to higher SDL in small and medium groups but lower SDL in large groups, with medium and large groups differing significantly. [→ Loyens 2008](#loyens-2008)
+`q3 i?` Comparing groups of three, six, and nine students, self-directed learning readiness scores rose from pretest to posttest in small and medium groups but fell in large groups, with medium and large groups differing significantly. [→ Loyens 2008](#loyens-2008)
 
 ## Evidence
 
@@ -54,6 +53,6 @@ Review reports Lohman and Finkelstein's pretest–posttest comparison of small, 
 - [No differences between student and staff tutors in focus on cooperation among group members](no-difference-tutor-cooperation-orientation.md) — related
 - [Project-based learning improves achievement](project-based-learning-improves-achievement.md) — related
 - [AI-supported PBL students reported higher computational thinking on a self-report scale than traditional-lecture students, controlling for pretest scores](ai-pbl-higher-posttest-computational-thinking.md) — related
-- [PBL and active learning activities promote SDL while lectures and tests deter it, though evidence is inconsistent](pbl-promotes-sdl-lectures-deter.md) — related
+- [A scoping review reports that PBL and active learning support self-directed learning while lectures and tests do not, though evidence is inconsistent](pbl-promotes-sdl-lectures-deter.md) — related
 - [Higher SDL ability is reported when students work in small groups with peers and an educator rather than one-on-one](small-groups-peers-educator-higher-sdl.md) — related
 - [Prior work found tutor-less PBL comparable to tutor-led PBL in effects on student learning, and earlier tutor-less large-class studies reported improved grades and perceived learning](prior-tutor-less-pbl-studies-positive-effects.md) — related

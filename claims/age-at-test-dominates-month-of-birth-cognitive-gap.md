@@ -48,5 +48,4 @@ The paper's headline finding from two complementary identification strategies ap
 - [Age and Developmental Stage](../learner-variables/age-and-developmental-stage.md) — predictor: learners who differ on it differ in outcomes
 
 ## Related Claims
-- [Children born just after the academic-year cut-off sit national achievement tests almost a year older, but show no significant difference in age at their age-8 IQ test](cut-off-raises-national-test-age-not-iq-test-age.md) — related
 - [Each month later a child is born after September raises the risk of a poor score at every Key Stage and of SEN, with the effect largest at KS1](month-of-birth-relative-to-september-graded-risk.md) — related

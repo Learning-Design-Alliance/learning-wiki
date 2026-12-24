@@ -46,5 +46,4 @@ Qualitative thematic analysis of 27 interviews with managers in Bahrain and Saud
 
 ## Related Claims
 - [Personality, managerial skills, and work ethics are the most frequently cited competency domains for healthcare middle managers](personality-managerial-skills-work-ethics-most-cited-middle-manager-competencies.md) — related
-- Stakeholders worry administrative and managerial skills have been de-emphasized despite instructional leadership being a clear focus — related
 - [Personality is identified as the most essential personal trait for successful middle managers, cited by 67% of respondents](personality-most-essential-personal-trait-middle-managers.md) — related

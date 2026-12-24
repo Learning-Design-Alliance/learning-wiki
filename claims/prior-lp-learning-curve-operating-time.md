@@ -47,5 +47,4 @@ Narrative background attribution: the article reports, citing Kramer et al., a d
 
 ## Related Claims
 - [Complication rates for laparoscopic pyloromyotomy decreased significantly after the first 35 procedures, indicating a learning curve of about 35 operations](lp-pyloromyotomy-learning-curve-35-procedures.md) — a narrower finding that bears on this claim
-- Laparoscopic pyloromyotomy had longer median operating time (40 vs 33 min) but shorter hospital stay (2 vs 3 days) than open pyloromyotomy — related
 - [Trainee-performed laparoscopic pyloromyotomy takes modestly longer than specialist-performed cases (median +5 minutes)](trainee-lp-longer-operative-time.md) — related

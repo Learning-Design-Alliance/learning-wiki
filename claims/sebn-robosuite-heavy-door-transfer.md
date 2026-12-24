@@ -45,4 +45,3 @@ Generalization study in the robosuite Door simulation: PPO policies trained for 
 ## Related Claims
 - [SEBN-guided curricula produce more robust policies that reach success more quickly than other curricula in continuous control and robotics environments](sebn-curricula-outperform-baselines-continuous-robotics.md) — a broader claim this one bears on
 - [SEBN-guided curriculum learning curves show much higher variance than other methods due to approximate candidate search](sebn-curriculum-higher-variance.md) — related
-- In DoorKey, SEBN-guided curriculum policies generalize better to an unseen 32x32 grid (93 percent success versus 82 percent without a curriculum) — related

@@ -44,9 +44,10 @@ The authors distil six transferable recommendations for educators adopting the a
 - [Extend AI-assisted grading with LLM ensembles, richer prompts, and full-length essays](extend-llm-grading-ensembles-richer-prompts-essays.md)
 - [Add human-in-the-loop capabilities so practitioners can edit or choose among LLM-generated tutoring script components](human-in-the-loop-cts-authoring-strategy.md)
 - [Implementation guidance for educators adopting GCI approaches in engineering courses](gci-implementation-guidance-strategy.md)
+- [Practical implementation sequence for instructors building a similar multi-tool introductory course](instructor-sequence-organize-access-to-faded-scaffold.md)
 
 ## Examples
 -
 
 ## Key Sources
-- Lili Chen, Gavin Buskes, Yuxin Ren and Chin Tong Leong. (2026). Feedback Without the Wait: Piloting a Generative AI Practice Platform in a Large Maths Class. 37th Annual Conference of the Australasian Association for Engineering Education, UNSW, Sydney. https://creativecommons.org/licenses/by-nc/4.0/
+- Lili Chen, Gavin Buskes, Yuxin Ren and Chin Tong Leong. (2026). Feedback Without the Wait: Piloting a Generative AI Practice Platform in a Large Maths Class. 37th Annual Conference of the Australasian Association for Engineering Education, UNSW, Sydney. [doi:10.48550/arXiv.2610.01262](https://doi.org/10.48550/arXiv.2610.01262)

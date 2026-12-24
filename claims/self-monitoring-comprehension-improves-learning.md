@@ -79,7 +79,7 @@ Low-achieving Nigerian senior-secondary students (n=127, four intact classes, tw
 | [Scheibel et al. 2023](https://doi.org/10.1177/01626434221085554) | q3 · quant-synthesis · r1 | i? | [Self Monitoring Improves On Task Behavior](self-monitoring-improves-on-task-behavior.md) (qualifies) |
 | [McDougall et al. 2015](https://doi.org/10.64546/jaasep.289) | q3 · quant-synthesis · r? | i? | [Self Monitoring Improves On Task Behavior](self-monitoring-improves-on-task-behavior.md) (qualifies) |
 | [Bellhäuser 2022](https://doi.org/10.3389/fpsyg.2022.813381) | q3 · causal · r2 | i? | [A daily learning diary alone (Group D) did not produce statistically significant pre-post ](learning-diary-alone-no-significant-srl-gains-online-math-prep-course.md) (qualifies) |
-| Lallé 2017 | q2 · associational · r1 | i? | [No behavioral measure of compliance with MetaTutor's stay-on-page and move-to-next-page pr](no-learning-effect-for-metacognitive-monitoring-prompts.md) (qualifies) |
+| Lallé 2017 | q2 · associational · r1 | i? | [In a 16-student dataset, behavioral measures of compliance with MetaTutor's stay-on-page and move-to-next-page prompts were not significantly related to learning gains](no-learning-effect-for-metacognitive-monitoring-prompts.md) (qualifies) |
 <!-- synthesis:end -->
 
 ## Discussion
@@ -113,7 +113,7 @@ Open questions for future evidence passes: whether the benefit of monitoring lie
 - [Self-questioning improves comprehension](self-questioning-improves-comprehension.md) — a narrower finding that bears on this claim
 - [Writing To Learn Improves Understanding](writing-to-learn-improves-understanding.md) — related
 - [In high-stakes homework settings, answer-first checking functions as a rational self-regulation strategy and diagnostic checkpoint rather than shortcutting](answer-first-checking-as-self-regulated-diagnostic-checkpoint.md) — a narrower finding that bears on this claim
-- [Definitions, checkpoints, and staged pacing improved conceptual clarity for novice programmers](checkpoints-and-definitions-improved-clarity.md) — a narrower finding that bears on this claim
+- [Two novice programmers said an AI tutor became clearer once it added checkpoints and paused between ideas, and they asked for brief definitions of new terms](checkpoints-and-definitions-improved-clarity.md) — a narrower finding that bears on this claim
 - [Qualitatively, Socratic prompts supported reflective monitoring while directive feedback was associated with overload and resistance](socratic-prompts-reflection-directive-overload-qualitative.md) — a narrower finding that bears on this claim
 - [Instructionally supported (prompted) journal writing outperforms unsupported journal writing on learning outcomes (Hedges's g = 0.78)](prompted-journal-writing-medium-large-effect.md) — a narrower finding that bears on this claim
 - [Without instructional support, learners show low cognitive strategy use and almost absent metacognitive strategies in journal writing, and realized strategy use correlates with learning outcomes](unsupported-journal-writing-low-strategy-use.md) — related

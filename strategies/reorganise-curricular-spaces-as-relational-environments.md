@@ -17,7 +17,7 @@ sources:
 # Reorganise existing curricular spaces such as physical education as relational learning environments structured around paired interaction
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 5 claims (3 for, 1 mixed, 1 against) · 1 study (1 causal), `q2` · 1 of 1 report an effect size · 5 claims rest on one study
+> **Evidence** · 4 claims (3 for, 1 against) · 1 study (1 causal), `q2` · 1 of 1 report an effect size · 4 claims rest on one study
 
 ## Description
 The article recommends that medical schools make use of curricular space that already exists rather than adding stand-alone teaching: "medical schools may identify locally available curricular spaces such as physical education, arts-based learning, communication skills, professional development or longitudinal small-group teaching and deliberately structure them around paired interaction, mutual responsiveness and collaborative task completion." A required physical education course served as a low-stigma, credit-bearing platform for partnered relational learning, integrating relational connection, emotional regulation and teamwork-oriented learning into the routine timetable.
@@ -45,7 +45,6 @@ The article recommends that medical schools make use of curricular space that al
 
 ## Claims
 
-- [Baseline teamwork perceptions and stress differed significantly across the three self-selected course groups, with marked sex imbalance between partnered dance and football](../claims/baseline-imbalance-selection-bias.md) [~W]
 - [The overall multivariate group-by-wave interaction did not reach significance, and interactions for depression, anxiety, stress, and teamwork perceptions were not statistically significant](../claims/null-interactions-distress-teamwork.md) [-W]
 - [The interpersonal trust group-by-wave interaction across partnered Latin dance, conventional Latin dance, and football was statistically significant after Holm adjustment, with a small effect size](../claims/partnered-dance-its-interaction-significant.md) [+W]
 - [Within the partnered Latin dance group, between-wave group-level means changed significantly on all five outcomes, whereas neither comparison group showed significant between-wave change](../claims/partnered-dance-within-group-wave-changes.md) [+W]

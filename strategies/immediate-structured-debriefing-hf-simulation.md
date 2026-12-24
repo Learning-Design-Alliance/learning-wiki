@@ -44,7 +44,7 @@ The review recommends that debriefing be treated as a critical phase of high-fid
 
 ## Claims
 
-- [High-fidelity simulation produces a large short-term benefit in neonatal resuscitation skill performance in single-arm pre-post studies (pooled SMD 1.34)](../claims/hf-simulation-large-skill-benefit-pre-post.md) [+W]
+- [Neonatal resuscitation skill performance was much higher right after high-fidelity simulation than before it in single-arm pre-post studies (pooled SMD 1.34)](../claims/hf-simulation-large-skill-benefit-pre-post.md) [+W]
 - [Long-term retention of high-fidelity simulation benefits is controversial: one RCT found no difference at 3 months while another found improvement after a median of 107 days](../claims/hf-simulation-retention-controversial.md) [~W]
 - [Improved performance in the simulation environment may not transfer to real-life clinical settings, with almost no studies assessing translated clinical performance](../claims/hf-simulation-transfer-untested.md) [~W]
 

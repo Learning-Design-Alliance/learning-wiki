@@ -43,8 +43,8 @@ Based on a preliminary study, the article recommends that participatory design m
 
 ## Claims
 
-- [Teacher–student disagreement diminished for co-designers and, in most cases, for the rest of the class](../claims/pd-disagreement-decreased-codesigners.md) [+W]
-- [Perceived-desired discrepancies decreased for co-designers but often increased or decreased less for the rest of the class](../claims/pd-discrepancy-negative-for-rest-of-class.md) [+W]
+- [Teacher–student disagreement about instruction fell more, or rose less, for co-designers and the rest of the class than for controls on some scales in three of six classes](../claims/pd-disagreement-decreased-codesigners.md) [+W]
+- [Perceived-desired discrepancies fell more than in controls for co-designers in one class, but for the rest of the class they rose more or fell less than in controls in four classes](../claims/pd-discrepancy-negative-for-rest-of-class.md) [+W]
 - [Student awareness of improvement differed sharply by role: most co-designers noticed improvement, most control students noticed none](../claims/pd-student-change-question-differences.md) [+W]
 - [Teachers who held participatory design meetings reported changes in educational practice far more frequently than control teachers](../claims/pd-teachers-reported-more-changes.md) [+W]
 

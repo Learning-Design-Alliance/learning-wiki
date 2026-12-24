@@ -46,7 +46,7 @@ Narrative review: the authors report, citing Gentner, Rattermann and Forbus (199
 
 ## Related Claims
 - [Source analogs from the same domain as the cue are retrieved far more readily than remote-domain analogs, and access difficulty is dissociable from post-access transfer](domain-similar-analogs-retrieved-more-readily.md) — related
-- [People solve semantically empty unnatural analogies by consciously re-representing the analogs and serially testing correspondences, a process qualitatively different from ACME's parallel constraint satisfaction](humans-re-represent-unnatural-analogies-serially.md) — related
+- [People appear to solve semantically empty unnatural analogies by consciously re-representing the analogs and serially testing correspondences, unlike ACME's parallel constraint satisfaction](humans-re-represent-unnatural-analogies-serially.md) — related
 - [Introductory students overlooked the similarity between isomorphic friction and tension problems: 28% correct on the friction problem versus 72% on the tension problem](isomorphic-friction-tension-overlooked-similarity.md) — related
 - [Even with an explicit instruction to make an analogy with a solved tension problem, only 35% of introductory physics students correctly solved the isomorphic friction problem.](explicit-analogy-instruction-insufficient-friction.md) — related
 - [Giving both problems of a car-on-incline isomorphic problem pair did not improve performance on the friction problem](ipp-friction-car-incline-no-transfer.md) — related

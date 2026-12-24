@@ -66,5 +66,5 @@ Finer-grain follow-up in the same analysis: Correct Rule adoption was ordered by
 ## Related Claims
 - [Children used systematic rules on water displacement problems, with rule advancement ordered by age and rules closely fitting performance](systematic-rule-use-water-displacement-ordering.md) — related
 - [Overall behavioral variability decreased from pretest to posttest, but patterns of variability change did not depend on instruction type](variability-decreases-instruction-independent.md) — related
-- [Asking children to explain both correct and incorrect answers promoted acquisition of the Correct Rule more than explaining only correct answers or explaining own answers](explain-correct-and-incorrect-answers-learning.md) — related
+- [Asking children to explain correct answers, alone or together with incorrect ones, promoted acquisition of the Correct Rule more than feedback alone; adding incorrect answers showed only a non-significant trend toward further gain](explain-correct-and-incorrect-answers-learning.md) — related
 - [Children asked to explain correct answers, with or without also explaining incorrect answers, were more likely to notice both variables and formulate a correct rule than children who only received feedback](explanation-conditions-component-processes.md) — related

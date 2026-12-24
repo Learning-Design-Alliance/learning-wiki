@@ -66,6 +66,5 @@ Hierarchical cluster analysis of the measure intercorrelation matrix produced fi
 
 ## Related Claims
 - [QCGE dimensions correlate weakly with each other except a moderate CE–CC correlation; nonverbal behaviors were not affected by task condition](qcge-dimensions-weak-intercorrelations-condition-null.md) — related
-- The study did not include students, so which comment types actually stimulate student reflection remains untested — related
 - [No difference found on the focus dimension between comments perceived as stimulating and not stimulating reflection](feedback-focus-dimension-no-difference.md) — related
 - [Teachers' self-reported AI literacy correlates only weakly with their objectively measured performance (r = 0.07–0.24)](weak-sr-ob-correlation-ai-literacy.md) — related

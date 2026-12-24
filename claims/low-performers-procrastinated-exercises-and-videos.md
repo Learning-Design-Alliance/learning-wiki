@@ -61,7 +61,6 @@ Subtracted epistemic network (Figure 8) comparing midterm high- and low-performi
 - [Students responded with polarised feedback to a redesigned technology-rich active-learning course, with almost a quarter disliking the flipped-video approach](polarised-student-feedback-technology-rich-active-learning-course.md) — related
 - [Self-reported preparation behaviors, especially watching tutorial videos, predict performance in the e-learning sessions](preparation-behaviors-predict-session-performance.md) — related
 - [Greater procrastination (more days to hand in tasks) was associated with lower final marks.](procrastination-associated-with-lower-marks.md) — related
-- Formative peer evaluation cycles improve student performance on final project components and course grades compared to summative-only peer evaluation. — related
 - [QMP reporting functionalities enabled the professor to monitor and timely detect students with performance problems](qmp-reporting-monitoring-performance-problems.md) — related
 - [Formative assessment and continuous feedback are prioritized over traditional offline final examinations in the evaluation phase](formative-assessment-over-final-exams-bmooc.md) — related
 - [Seminar-linked videos and earlier release timing are associated with higher video viewing, viewing index and question response, and lower non-access](seminar-status-and-early-release-drive-engagement.md) — related
@@ -77,3 +76,4 @@ Subtracted epistemic network (Figure 8) comparing midterm high- and low-performi
 - [Neuroticism, rebelliousness, and sensation seeking show only a weak connection with procrastination](weak-predictors-neuroticism-rebelliousness-sensation-seeking.md) — related
 - [Goal-setting participation, word count, and GAP predict taking scheduled exams on time, suggesting reduced procrastination](goal-setting-predicts-taking-exams-on-time.md) — related
 - [Online-only instruction is associated with more self-directed learning behaviors and greater reported time on course activities than flipped instruction](online-only-more-self-directed-learning.md) — related
+- [Whether nursing students had passed the first anatomy exam was not significantly associated with how much or when they later watched the course videos](video-usage-timing-no-significant-first-exam-association.md) — related

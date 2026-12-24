@@ -13,7 +13,7 @@ generated:
 # The Grid Model
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 5 claims (4 for, 1 mixed) · 2 studies (1 causal, 1 qualitative), `q2` · 0 of 2 report an effect size · 5 claims rest on one study
+> **Evidence** · 4 claims (3 for, 1 mixed) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 4 claims rest on one study
 
 ## Description
 A differentiated curriculum framework that organizes objectives, content, processes, and products through eleven depth-and-complexity indicators for use by educators in curriculum design.
@@ -28,7 +28,6 @@ A differentiated curriculum framework that organizes objectives, content, proces
 - [Grid Model curriculum raises task value post-test scores of public-school students relative to controls](../claims/grid-model-raises-task-value-public-schools.md) [+M]
 - [Grid Model curriculum raises self-efficacy post-test scores of public-school students relative to controls](../claims/grid-model-raises-self-efficacy-public-schools.md) [+M]
 - [Grid Model curriculum shows no significant post-test effect on external goal orientation, learning control belief, or test anxiety](../claims/grid-model-no-effect-external-control-anxiety.md) [~M]
-- [In interviews at five institutions, every interaction category and every project phase of the ownership model was identified in a majority of participant transcripts](../claims/ownership-model-maps-majority-transcripts.md) [+M]
 
 ## Related Products and Programmes
 -

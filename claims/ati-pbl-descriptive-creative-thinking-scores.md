@@ -56,3 +56,4 @@ Descriptive analysis of posttest scores in Table 1 from the two experimental cla
 - [ATI research using static aptitude measures has yielded remarkably sparse robust results](ati-static-measures-sparse-results.md) — a broader claim this one bears on
 - [Students' mathematical creative thinking ability is lowest on complex tasks requiring idea extension and linking facts to mathematical models](creative-thinking-lowest-on-complex-tasks.md) — related
 - [The storybook group's post-test descriptive statistics outperformed the control group's, with a higher mean and lower variability](storybook-group-descriptives-outperformed-control.md) — related
+- [Students taught with QR-supported PBL produced higher expert-rated creative performance on an individual task](pbl-qr-codes-raised-creative-performance.md) — related

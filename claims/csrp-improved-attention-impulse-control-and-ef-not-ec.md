@@ -86,4 +86,4 @@ Same ITT HLM analysis of the CSRP cluster-randomized trial: the treatment-contro
 - [Educator attitudes at baseline significantly predicted children's end-of-year self-regulation and change in self-regulation in control-group (routine practice) classrooms](educator-attitudes-predict-child-self-regulation-control.md) — related
 - [The RLPL games did not improve executive function skills in preprimary classrooms in Kenya relative to a wait-list control condition](rlpl-no-ef-gains-kenya-preprimary.md) — related
 - [Regression models controlling for a strong set of baseline covariates produce more accurate forecasts of long-run intervention effects than regression models without controls](baseline-covariates-improve-long-run-forecasts.md) — related
-- Executive regulation at baseline showed a moderate level of regulatory limitations in part of the sample, without severe difficulties — related
+- [Adding coaching and communities of practice to Pyramid Model training shows no significant effects on Head Start children's behavior problems, self-regulation or approaches to learning](pyramid-model-teacher-supports-no-significant-child-outcomes.md) — related

@@ -71,3 +71,4 @@ One-way MANOVA on the seven CLASS-Bio factors for the combined semesters in matc
 - [CURE students showed significantly greater Pre-to-Post gains in statistical reasoning on the SRBCI than matched traditional students](cure-srbci-statistical-reasoning-gains.md) — related
 - [Longitudinal CLASS-Bio administration showed biology majors' attitudes became more expert-like from first to fourth year, from 64.5% to 72% expert-like responses](class-bio-longitudinal-attitude-gain-hansen-birol.md) — related
 - [CURE students reported greater Pre-to-Post gains in research confidence across 14 skills than matched traditional students](cure-research-confidence-gains.md) — related
+- [After CURE courses about a third of students reported more confidence, but views of science mostly did not change and some shifted away from the course's goals](cure-selective-psychosocial-gains.md) — related

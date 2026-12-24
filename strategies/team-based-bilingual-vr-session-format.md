@@ -17,7 +17,7 @@ sources:
 # Team-based, bilingual VR training session format combining orientation, remote-facilitated simulation, and debriefing
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 5 claims (3 for, 2 mixed) · 2 studies (2 design), `q2` · 0 of 2 report an effect size · 5 claims rest on one study
+> **Evidence** · 4 claims (2 for, 2 mixed) · 1 study (1 design), `q2` · 0 of 1 report an effect size · 4 claims rest on one study
 
 ## Description
 The article's session recipe consists of four components: an introduction and orientation, a virtual environment orientation module, the simulation scenario with a remote instructor joining via the virtual environment, and a debriefing and feedback session. Sessions used "a group-based training approach with enhanced nursing representation, allowing nurses and allied health professionals to train alongside physicians", with approximately 25% of training delivered in English with Vietnamese translation and 75% in Vietnamese.
@@ -42,7 +42,6 @@ The article's session recipe consists of four components: an introduction and or
 - [Thematic analysis of open-ended feedback identified desires for greater scenario realism (36% of responses), more practice opportunities (23%), and improved technological infrastructure](../claims/qualitative-themes-scenario-realism-practice-infrastructure.md) [~W]
 - [Vietnamese participants reported higher recommendation and perceived realism rates and lower VR-related discomfort than a prior U.S. cohort, with no statistically significant between-cohort differences](../claims/vietnam-us-cohort-feedback-comparison-no-significant-differences.md) [+W]
 - [Usefulness ratings of VR neonatal resuscitation training did not differ significantly by professional role or by years of NICU experience](../claims/vr-usefulness-no-subgroup-differences-role-experience.md) [~W]
-- [Structured debriefings enabled all scenario participants to reflect on and discuss their performance with constructive instructor feedback](../claims/three-phase-debriefing-reflection-feedback.md) [+W]
 
 ## Related Patterns
 - [Prebrief-Enact-Debrief Simulation Session](../patterns/prebrief-enact-debrief-simulation-session.md): carries out the whole pattern

@@ -46,8 +46,8 @@ Logistic regression models for the 96 postdoctoral fellows in the randomized tri
 
 
 ## Related Claims
-- Faculty success rates in the coaching program exceeded national NIH benchmarks for R01-equivalent and K awards — related
 - [Extended coaching duration did not significantly improve faculty award outcomes after covariate adjustment, despite positive unadjusted associations](extended-coaching-duration-null-after-adjustment.md) — related
 - [Structured engagement of participants' scientific advisors in group coaching is associated with significantly higher odds of faculty receiving national grant awards, driven by NIH K awards](structured-sa-engagement-faculty-award-odds.md) — related
 - [Structured scientific advisor engagement, but not extended coaching dose, doubled faculty success odds among submitters of national proposals](structured-sa-engagement-faculty-success-rates.md) — related
 - [Grant submission rates did not differ by coaching arm, and were higher for faculty (73%) than postdocs (58%)](submission-rates-no-arm-differences.md) — related
+- [Postdoctoral fellows reported more frequent mentoring discussion than faculty, and URM participants discussed diversity issues more with mentors](mentoring-discussion-topic-patterns-baseline.md) — related

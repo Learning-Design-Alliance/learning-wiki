@@ -47,10 +47,7 @@ Quasi-experiment with 370 elementary students in Jakarta; experimental class use
 
 ## Related Claims
 - [The article claims FVR improves cultural literacy by enabling immersive, direct engagement with cultural environments](fvr-immersive-engagement-mechanism.md) — related
-- Students report very high satisfaction with the FVR application in cultural learning — related
-- Students report very high interest in cultural learning when using the FVR application — related
 - [Students who experienced the virtual field trip via a 3D HMD scored higher on a delayed posttest roughly three weeks later than 2D-video students](hmd-virtual-field-trip-better-delayed-retention.md) — related
-- Students rate their information access, learning ability, and attitudes through FVR as high to very high — related
 - [Middle-school students taking a virtual field trip via a 3D HMD report higher enjoyment than students taking the same trip as a 2D video](hmd-virtual-field-trip-higher-enjoyment-than-2d-video.md) — related
 - [Middle-school students taking a virtual field trip via a 3D HMD report higher interest than students taking the same trip as a 2D video](hmd-virtual-field-trip-higher-interest-than-2d-video.md) — related
 - [After a delayed post-test, IVR experience of a complex building yields significantly higher spatial recall of correctly placed features than real-world field trip or video walkthrough experience](ivr-outperforms-real-world-video-spatial-recall.md) — related

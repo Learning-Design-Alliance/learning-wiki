@@ -52,3 +52,4 @@ The review's discussion of motivation, attributing the observation to studies of
 - [No significant differences in evaluation were observed by participants' previous VR experience](no-differences-by-prior-vr-experience.md) — related
 - [Technological and scenic novelty sustained learners' situational interest across repeated VR lessons, contrary to the expectation that novelty fades](scenic-technological-novelty-sustains-interest.md) — reports the opposite
 - [VR is enjoyable and motivating for language learners, especially those initially uninterested or unconfident, though novelty effects are a caveat](vr-enjoyable-motivating-language-learners.md) — related
+- [Farmers who adapted to VR devices faster were reported to get better results from VR training than those who had difficulty adapting](technology-familiarity-moderates-vr-training-outcomes.md) — related

@@ -49,3 +49,4 @@ Pearson correlations in the 21-student pilot sample showed specific IC associate
 
 ## Related Claims
 - [Specific IC correlates strongly with general IC (r=0.56, P=.008), while their corresponding interaction-category subscales show low, nonsignificant correlations](specific-ic-correlates-with-general-ic.md) — related
+- [Prior 3D experience predicts VR clinical performance only after specific IC training, with a null association in untrained controls under a floor effect](prior-3d-experience-correlates-only-after-specific-training.md) — related

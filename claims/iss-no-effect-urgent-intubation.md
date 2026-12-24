@@ -47,4 +47,4 @@ Retrospective chi-square comparison of ward outcomes between Period 1 (2011–20
 ## Related Claims
 - [Unexpected cardiac arrest incidence decreased from 0.04% to 0.02% after regular in situ simulation, but the decrease was not statistically significant](iss-cardiac-arrest-decrease-not-significant.md) — related
 - [The incidence of any negative event during bronchoscopy fell from 62% to 41% from before to after in-situ simulation-based team training, in one pre-post study with no comparison group](in-situ-simulation-team-training-reduces-bronchoscopy-negative-events.md) — related
-- [Structured trauma resuscitation team training augmented by simulation improved teamwork domain ratings and reduced time to CT scanner, intubation, and operating room](simulation-augmented-team-training-improves-trauma-care-efficiency.md) — related
+- [After structured trauma resuscitation team training augmented by simulation, teamwork ratings were higher and times to CT scanner, intubation, and operating room were shorter than before](simulation-augmented-team-training-improves-trauma-care-efficiency.md) — related

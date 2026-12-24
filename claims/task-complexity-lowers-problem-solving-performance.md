@@ -48,4 +48,4 @@ Mixed ANOVA on performance percentages for the same 65 participants. The main ef
 - [Think-aloud self-monitoring did not interact with task complexity in its effect on problem-solving performance](no-interaction-self-monitoring-task-complexity-performance.md) — related
 - [The monitoring condition showed no significant main effect on mental effort or performance](no-main-effect-monitoring-condition-effort-performance.md) — related
 - [Task complexity increased perceived mental effort during problem-solving in both conditions](task-complexity-increases-mental-effort-both-conditions.md) — related
-- [Task complexity reduced self-assessment accuracy in the think-aloud condition only](task-complexity-reduces-self-assessment-accuracy.md) — related
+- [Think-aloud students judged their own performance less accurately on complex than on simple problems; accuracy was not measured in the control condition](task-complexity-reduces-self-assessment-accuracy.md) — related

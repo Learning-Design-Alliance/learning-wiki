@@ -38,12 +38,12 @@ Caro-Benito C, Jaen A, Bertran A, Fargas D, López-Sánchez M, Dalmau D, Monistr
 
 `q2 · i?` · `causal · r1`
 
-Hospital multivariate regression (Table 4); the unadjusted comparison was marginal (27.3 ± 2.7 vs 25.7 ± 4.4; p = 0.053 per the Results text); equivalence was not tested.
+Hospital multivariate regression (Table 4); the unadjusted comparison was marginal (video 36.6 ± 2.7 vs IVR 34.6 ± 4.4 in Table 2; p = 0.053 in the Results text, which misprints the means as 27.3 and 25.7); equivalence was not tested.
 
 > "no statistically significant differences were found between groups for the total scores in the Usefulness and Performance dimension"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The Results text and Table 2 disagree on the hospital Usefulness and Performance totals (27.3 vs 25.7 in the text, 36.6 vs 34.6 in the table; only the table fits the item means), and the age coefficient's 95% CI (−0.11 to 0.02) includes zero while p < 0.01 is printed.
 
 ## Related Claims
 - [In the hospital setting, video-based training received significantly higher Safety and Learning ratings than IVR after adjustment](hospital-video-higher-safety-learning-than-ivr.md) — related

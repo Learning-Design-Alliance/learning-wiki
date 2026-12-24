@@ -13,7 +13,7 @@ generated:
 # 20-item Spatial Imagination Test
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q3` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · no claims cited
 
 ## Description
 A 20-item test developed by Abu-Seif et al. to assess ninth-grade students’ geographic spatial imagination across mental rotation, spatial visualization, and spatial orientation.
@@ -23,7 +23,6 @@ A 20-item test developed by Abu-Seif et al. to assess ninth-grade students’ ge
 - **20-item Spatial Imagination Test covering mental rotation, spatial visualization, and spatial orientation**: The study’s instrument assesses “three specific dimensions of geographic spatial ability: Mental Rotation…, Spatial Visualization…, and Spatial Orientation.” It was reduced from 30 to 20 items after a pilot with 20 outside-sample students removed weak discriminators; difficulty coefficients ranged 0.35–0.78. Internal consistency yielded “a Cronbach’s Alpha of.656”, which the authors call modest but psychometrically acceptable for a multidimensional composite scale. Items include map rotation, country-shape, and perspective questions. (Abu-Seif RM et al. (2026))
 
 ### Claims
-- [Before intervention, ninth-grade students with right-hemisphere (holistic-visual) dominance scored significantly higher in spatial imagination than left-hemisphere-dominant (sequential-analytical) peers](../claims/pretest-spatial-gap-favors-visual-dominance.md) [+M]
 
 ## Related Products and Programmes
 -

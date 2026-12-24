@@ -50,4 +50,3 @@ Discussion summary of the regression and census findings across 456 US instituti
 - [Institutions with a high percentage of Pell grant recipients offer significantly fewer QIS courses](pell-grant-institutions-fewer-qis-courses.md) — a narrower finding that bears on this claim
 - [Master's-granting physics and astronomy institutions serve undergraduate populations with a substantially larger share of lower-income (Pell-eligible) students than Ph.D.-granting institutions](masters-institutions-serve-more-pell-eligible-undergraduates.md) — related
 - [At minority-serving institutions, quantum was always taught (100%), atomic was taught less often (73%), and relativity slightly more often (73%) than in the larger dataset](modern-physics-topics-at-minority-serving-institutions.md) — related
-- Required quantum course counts show the same trend at Minority Serving Institutions as in the larger dataset — related

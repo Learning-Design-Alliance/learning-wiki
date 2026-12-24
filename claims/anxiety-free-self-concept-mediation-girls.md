@@ -51,6 +51,4 @@ In the mediation models of the cross-sectional study, "Anxiety-free self-concept
 - [Total and intellectual self-concept mediate the association between all sedentary time patterns and academic performance in girls](self-concept-mediation-sedentary-academic-girls.md) — related
 - [Short sedentary bouts (1–4 minutes) are associated with higher academic performance in adolescent boys and girls](short-sedentary-bouts-associated-higher-academic-performance.md) — related
 - [A greater number of breaks in sedentary time is associated with higher academic performance in adolescents](more-sedentary-breaks-associated-higher-academic-performance.md) — related
-- Sedentary time patterns correlate with self-concept domains most consistently among girls — related
 - [Long sedentary bouts of 30 minutes or more are associated with lower academic performance in both adolescent boys and girls](long-sedentary-bouts-30min-associated-lower-academic-performance.md) — related
-- Total sedentary time was not associated with academic performance, unlike sedentary time patterns — related

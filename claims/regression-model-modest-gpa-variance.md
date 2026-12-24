@@ -46,9 +46,7 @@ Omnibus test of the six-predictor multiple linear regression on continuous GPA i
 
 ## Related Claims
 - [Higher behavioral symptoms of disordered eating are associated with lower GPA among Saudi university students, while cognitive eating concerns are not](behavioral-eating-symptoms-lower-gpa.md) — related
-- Enrolment in a medical specialty significantly predicts higher GPA among Saudi university students — a narrower finding that bears on this claim
 - [Depressive symptoms are highly prevalent (50.7% clinically significant) among Saudi university students but do not independently predict GPA](depression-prevalent-not-gpa-predictor.md) — related
-- Regression models combining demographics, lifestyle, and fitness explain 23.7% to 58.0% of variance in academic performance — a broader claim this one bears on
 - [Physical activity, anxiety, and depression scores are not independent predictors of GPA category after demographic adjustment](pars3-gad7-phq9-not-independent-gpa-predictors.md) — related
 - [Saudi university students who comply with WHO physical activity guidelines are over twice as likely to achieve a high GPA (≥3.75) than those who do not](pa-guideline-compliance-high-gpa-saudi-students.md) — related
 - [Age and teaching course predict resistance to change only trivially, with an insignificant regression model fit](age-course-regression-insignificant-fit.md) — related

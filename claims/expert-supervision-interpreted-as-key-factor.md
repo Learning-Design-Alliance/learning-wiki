@@ -43,7 +43,7 @@ Authors' interpretation in the Discussion of their pre-post quasi-experimental s
 > "They also reinforce the idea that expert supervision enhances learning and fosters the development of key competencies for future professional practice."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The text calls five effects large by Cohen's benchmarks, but Table 4 prints d = 0.45 to 0.78 for them, all below 0.8.
 
 ## Related Claims
 - [Third-year psychology students' self-reports improved significantly on nine of ten competencies from before to after a supervised simulated-patient accompaniment program](supervised-simulated-patient-program-improved-nine-competencies.md) — a narrower finding that bears on this claim

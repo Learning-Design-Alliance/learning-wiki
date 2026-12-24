@@ -42,7 +42,7 @@ Random-effects meta-analysis of 10 randomized controlled trials pooling 856 unde
 > "A meta-analysis of 10 studies comprising 856 students was used to assess the impact of gamified learning on skill performance. The pooled analysis demonstrated a large effect size with a standardized mean difference of 1.64 (95% CI [0.96, 2.32], p<.001)."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The flipped-classroom subgroup prints SMD = 1.62, 95% CI [0.18, 3.43] but the text says the interval crosses zero; 1.62 is the midpoint of [-0.18, 3.43], so a minus sign was probably dropped.
 
 ## Related Claims
 - [Gamified clinical skill learning produces a large positive effect on knowledge acquisition in undergraduate nursing students](gamified-learning-large-knowledge-gains-nursing.md) — related
@@ -55,5 +55,5 @@ Random-effects meta-analysis of 10 randomized controlled trials pooling 856 unde
 - [IVR simulation does not significantly improve nursing students' skill performance](ivr-no-significant-skill-performance-effect.md) — related
 - [Gamified instruction improved standardized test scores among high school students](gamified-instruction-improved-standardized-test-scores.md) — related
 - [Virtual simulation improves skills demonstration (clinical performance show-how) compared with control groups](virtual-simulation-improves-skills-demonstration.md) — related
-- [Completing the gamified virtual dental clinic produces statistically significant knowledge score increases in both undergraduate and postgraduate dental learners (P < 0.001).](gvdc-knowledge-gains-both-groups.md) — a narrower finding that bears on this claim
+- [Knowledge scores were significantly higher after than before completing a gamified virtual dental clinic in both undergraduate and postgraduate dental learners (P < 0.001), with no comparison group](gvdc-knowledge-gains-both-groups.md) — a narrower finding that bears on this claim
 - [Gamified flipped classroom significantly improved nursing students' fundamental skills knowledge across all timepoints](gamified-fc-improves-skills-knowledge.md) — related

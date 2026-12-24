@@ -45,10 +45,8 @@ Coding analysis of 399 Metacognition and 271 V&W GRF submissions using the rubri
 
 
 ## Related Claims
-- No statistically significant differences in coded statement frequencies between first-year Metacognition students and sophomore Vibrations & Waves students — related
 - [The Guided Reflection Form elicited at least one narrative, growth, or action statement in nearly all student reflections](grf-elicits-narrative-growth-action-statements.md) — related
 - [Student reflections focused on out-of-class academic work and time management, with resilience rarely addressed](grf-reflection-content-time-management-dominant.md) — related
-- Achievement statements were extremely rare in student reflections and were dropped from analysis — related
 - [Students' skill selection on the online form aligned with author skill codes for about 72% of growth and 71% of action statements](grf-skill-selection-fidelity.md) — related
 - [Unguided and partially guided journals are considerably richer in statement-type diversity than classroom GRFs](journals-richer-than-grfs.md) — related
 - [LIWC analysis gives each GRF coding category a distinct linguistic fingerprint across Analytical Thinking, Authenticity, and Emotional Tone](liwc-distinct-fingerprints-coding-categories.md) — related

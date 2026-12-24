@@ -64,3 +64,4 @@ Parallel linear mixed model for EDA peaks per minute in the same randomized expe
 - [VR elicits higher overall affective arousal than AR, with EDA showing a significant technology main effect and both media showing a rise-then-fall phase pattern](vr-higher-eda-arousal.md) — related
 - [Physiological stress markers (SCL and nsSCR) increased significantly from baseline during VR emergency scenarios, peaking in the repetition phase](eda-stress-markers-elevated-vr-emergency-training.md) — related
 - [EDA peaks correlate moderately with objective knowledge gains, while HR fluctuation is unrelated to higher-order scenario performance](eda-peaks-correlate-knowledge-gain.md) — related
+- [Eye-tracking loss, putatively reflecting spontaneous blinking, increases significantly under high cognitive load in IVR](eye-tracking-loss-elevated-under-mental-high.md) — related

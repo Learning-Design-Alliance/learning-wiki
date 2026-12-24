@@ -1,7 +1,7 @@
 ---
 type: claim
-title: A proposed counseling program reduced mind wandering among students of the experimental group compared to the control group at post-test
-description: A proposed counseling program reduced mind wandering among students of the experimental group compared to the control group at post-test
+title: "University students who took a seven-session counseling program reported significantly less mind wandering at post-test than a control group in a quasi-experiment"
+description: "University students who took a seven-session counseling program reported significantly less mind wandering at post-test than a control group in a quasi-experiment"
 id: counseling-program-reduces-mind-wandering-versus-control
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 1
 ---
 
-# A proposed counseling program reduced mind wandering among students of the experimental group compared to the control group at post-test
+# University students who took a seven-session counseling program reported significantly less mind wandering at post-test than a control group in a quasi-experiment
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2` · `i3` large
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i3` Post-test mind wandering scores were significantly lower in the experimental group than in the control group, with eta squared of 0.28 for the overall scale. [→ Alotaibi MHM 2026](#alotaibi-mhm-2026)
+`q2 i3` Post-test self-reported mind wandering scores were significantly lower in the experimental group than in the control group, with eta squared of 0.28 for the overall scale. [→ Alotaibi MHM 2026](#alotaibi-mhm-2026)
 
 ## Evidence
 

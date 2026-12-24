@@ -11,8 +11,8 @@ evidence_strength: weak
 newest_evidence: 2026
 sources:
   - id: ofek-levy-2026
-    resource: "https://www.google.com/search?q=%22From+Prompt+to+Embodied+Simulation%22"
-    title: "Ofek Levy, Joshua Glazer, Noah D. Finkelstein, and Yossi Ben-Zion. (2026). From Prompt to Embodied Simulation: Using Generative AI to Create AR Physics Learning Tools. https://www.google.com/search?q=%22From+Prompt+to+Embodied+Simulation%22"
+    resource: "https://doi.org/10.48550/arXiv.2607.24709"
+    title: "Ofek Levy, Joshua Glazer, Noah D. Finkelstein, and Yossi Ben-Zion. (2026). From Prompt to Embodied Simulation: Using Generative AI to Create AR Physics Learning Tools. [doi:10.48550/arXiv.2607.24709](https://doi.org/10.48550/arXiv.2607.24709)"
     author: Ofek Levy, Joshua Glazer, Noah D. Finkelstein, and Yossi Ben-Zion
     q: 2
     i: "?"
@@ -34,7 +34,7 @@ sources:
 
 ### Ofek Levy 2026
 
-Ofek Levy, Joshua Glazer, Noah D. Finkelstein, and Yossi Ben-Zion. (2026). From Prompt to Embodied Simulation: Using Generative AI to Create AR Physics Learning Tools. https://www.google.com/search?q=%22From+Prompt+to+Embodied+Simulation%22
+Ofek Levy, Joshua Glazer, Noah D. Finkelstein, and Yossi Ben-Zion. (2026). From Prompt to Embodied Simulation: Using Generative AI to Create AR Physics Learning Tools. [doi:10.48550/arXiv.2607.24709](https://doi.org/10.48550/arXiv.2607.24709)
 
 `q2 · i?` · `design · r2`
 
@@ -46,7 +46,6 @@ Pilot attitude survey in a class of 29 second-year medical imaging majors in an 
 
 
 ## Related Claims
-- The article argues that for quantities represented spatially, such as amplitude and wavelength, the hand itself moving in space may be a more natural control than a slider or input box — a broader claim this one bears on
 - [In the pilot, 93% of students found controlling the wave in the air natural and 86% reported feeling more engaged and focused than in regular learning](ar-gesture-control-felt-natural-and-increased-engagement-pilot.md) — related
 - [Mentored inquiry with staged mechanistic sensemaking supports the transition from intuitive to formal equation reasoning](mentored-inquiry-supports-transition-from-intuitive-to-formal-equation-reasoning.md) — related
 - [Wavelength (and analogously voltage) is a difficult concept for learners: most show no improvement and some regress, even under systematic inquiry](wavelength-voltage-hard-to-learn-simulations.md) — related

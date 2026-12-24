@@ -49,6 +49,6 @@ Thematic analysis of the 10 post-intervention interviews. The article concludes 
 - [Digital Literacy](../learner-variables/digital-literacy.md) — predictor: learners who differ on it differ in outcomes
 
 ## Related Claims
-- [AI hallucinations, digital literacy gaps, and cultural biases underscored risks of over-reliance and superficial engagement](gai-risks-over-reliance-superficial-engagement.md) — related
+- [Undergraduates using ChatGPT reported unreliable output, difficulty understanding the tool and one-sided answers, which the authors read as risks of over-reliance and superficial engagement](gai-risks-over-reliance-superficial-engagement.md) — related
 - [Students perceive LLM chatbots as useful for learning but requiring critical use, reporting hallucinations, overconfidence, and dependency risks](students-view-llms-useful-but-requiring-critical-use.md) — related
 - [Students experienced chatbot-integrated IDLE as more interactive, engaging, and personalized than traditional out-of-class resources](chatbot-idle-interactivity-personalization-experience.md) — related

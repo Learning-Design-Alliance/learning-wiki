@@ -43,7 +43,7 @@ Authors' conclusion: novices 'can make a reasonably good draft of a simulator tr
 > "the subjects in these evaluation studies are novices, but they can make a reasonably good draft of a simulator training program without major problems when they work seriously on the design task with the MASTER-TPD method and the accompanying support"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: abstract only
 
 ## Related Claims
 

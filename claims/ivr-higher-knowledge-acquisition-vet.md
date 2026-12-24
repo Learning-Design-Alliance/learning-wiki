@@ -46,10 +46,10 @@ Quasi-experimental field study of 141 first-year retail apprentices in eight cla
 
 
 ## Related Claims
-- [IVR-based instruction yields a significantly larger increase in domain-specific knowledge than paper-based instruction in retail vocational apprenticeship](ivr-larger-knowledge-gain-retail-vet.md) — possibly the same claim (merge candidate)
+- [Retail apprentices in classes taught with IVR gained more domain-specific knowledge than those in classes taught with paper-based tasks](ivr-larger-knowledge-gain-retail-vet.md) — possibly the same claim (merge candidate)
 - [Motion sickness symptoms experienced during IVR lessons show no significant link to domain-specific posttest performance](motion-sickness-no-link-posttest.md) — related
 - [AR-based instruction increases computer hardware course achievement compared to print materials in vocational education](ar-increases-vet-hardware-achievement.md) — related
-- [IVR-based lessons produce moderate motion sickness symptoms, with means below the scale midpoint across three measurement points](moderate-motion-sickness-ivr-lessons.md) — related
+- [Retail trainees reported moderate motion sickness symptoms after IVR lessons, with means below the scale midpoint at all three measurement points](moderate-motion-sickness-ivr-lessons.md) — related
 - [IVR-based instruction raises transfer-related self-efficacy more than traditional teaching in vocational retail lessons](ivr-raises-transfer-related-self-efficacy.md) — related
 - [Fifth-graders learning science in IVR with embedded SRL support outperformed the non-SRL group on posttest water-concept knowledge](srl-ivr-posttest-outperformed-nsrl.md) — related
 - [Prior evidence suggests IVR training can outperform video demonstration for surgical skill acquisition, though in a different procedural domain](ivr-outperforms-video-for-skill-acquisition-background.md) — related

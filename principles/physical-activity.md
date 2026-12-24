@@ -26,7 +26,7 @@ sources:
 # Physical Activity
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 56 claims (29 for, 24 mixed, 3 against) · 43 studies (18 causal, 11 quant-synthesis, 8 review, 3 qualitative, 1 associational, 1 design, 1 theoretical), `q1`–`q4` · 9 of 43 report an effect size · 50 claims rest on one study
+> **Evidence** · 56 claims (29 for, 24 mixed, 3 against) · 43 studies (18 causal, 11 quant-synthesis, 8 review, 3 qualitative, 1 associational, 1 design, 1 theoretical), `q1`–`q4` · 8 of 43 report an effect size · 50 claims rest on one study
 
 ## Conditional relationship
 
@@ -150,7 +150,7 @@ Claims this page cited before it was rewritten as a conditional model, and other
 - [On-task behavior increased immediately after a 25-minute recess in a small uncontrolled pre-post study](../claims/on-task-behavior-increases-after-recess.md) [+W] — attached 2026-11-01 from Howie Erin K. et al. (2023), which proposed "Daily recess duration may beneficially exceed the CDC-recommended 20 minutes when split into shorter periods"; tests this page's relationship.
 - [Group work, the most common physically activating method, often produces only minimal movement](../claims/group-work-minimal-physical-activation.md) [+W] — attached 2026-11-08 from Rupp Robert et al. (2025), which proposed "Design physically active university teaching as stealth health: synchronise physical activity with learning rather than interrupting it".
 - [The juggling-math program significantly increased children's enjoyment of math lessons compared with the sedentary math program](../claims/juggling-math-increased-enjoyment.md) [~W] — attached 2026-11-08 from van den Berg V. et al. (2019), which proposed "Use children's enjoyment of physically active learning as the starting point for structurally incorporating physical activity in classrooms".
-- [Twenty weeks of classroom PA breaks did not significantly improve children's updating or inhibition regardless of cognitive engagement or exertion level](../claims/pa-breaks-no-updating-inhibition-gains.md) [~M] — attached 2026-11-09 from Egger Fabienne et al. (2019), which proposed "Design classroom PA breaks to combine physical exertion with high cognitive engagement rather than relying on pure aerobic activity".
+- [Children's updating and inhibition did not differ after 20 weeks of three types of classroom PA breaks varying in cognitive engagement and exertion](../claims/pa-breaks-no-updating-inhibition-gains.md) [~M] — attached 2026-11-09 from Egger Fabienne et al. (2019), which proposed "Design classroom PA breaks to combine physical exertion with high cognitive engagement rather than relying on pure aerobic activity".
 - [Staff consider feasible PA programmes to be short (1–5, up to 10 minutes), classroom-based, teacher-delivered, and provided in ready-to-use materials](../claims/feasible-pa-short-classroom-ready-to-use.md) [+W] — attached 2026-11-09 from van den Berg V. et al. (2017), which proposed "Classroom-based short PA breaks with ready-to-use materials".
 - [Teachers prefer PA breaks during or between lessons over PA integrated with academic content, viewing PA as a way to restore attention rather than a way to learn](../claims/pa-breaks-preferred-over-integration.md) [+W] — attached 2026-11-09 from van den Berg V. et al. (2017), which proposed "Classroom-based short PA breaks with ready-to-use materials".
 - [Teachers implemented on average 98% of juggling-math lessons and 99% of control math lessons over the 5-week program](../claims/juggling-math-high-implementation-rates.md) [+W] — attached 2026-11-10 from van den Berg V. et al. (2019), which proposed "School-based physical activity programs should fit teachers' preferences by not costing academic lesson time and requiring little or no preparation".
@@ -164,8 +164,8 @@ Claims this page cited before it was rewritten as a conditional model, and other
 
 ## Claims
 
-- [In two reviewed studies, CB-PA improvements in attention measures were moderated by other variables such as cognitive engagement and timing](../claims/cbpa-effects-moderated-cognitive-engagement-timing.md) [~W]
-- [Classroom-based physical activity interventions improve attention and/or on-task behavior in most reviewed studies of schoolchildren aged 4–18](../claims/cbpa-improves-attention-on-task-schoolchildren.md) [+W]
+- [In two studies in one review, any attention benefit of classroom-based physical activity depended on other variables, such as cognitive engagement or timing](../claims/cbpa-effects-moderated-cognitive-engagement-timing.md) [~W]
+- [In most reviewed studies (16 of 20), attention and/or on-task behavior was significantly better after classroom-based physical activity in students aged 7–16](../claims/cbpa-improves-attention-on-task-schoolchildren.md) [+W]
 - [No significant differences in attention or working memory were found between intervention and control groups at either follow-up](../claims/no-attention-working-memory-effects-social-media-training.md) [-W]
 - [In a randomized three-arm trial, medication but not physical exercise or neurofeedback was related to improved response inhibition and reduced theta power in children with ADHD](../claims/medication-not-exercise-improved-response-inhibition-janssen.md) [-W]
 - [In the highest-quality reviewed study, classroom MVPA was negatively associated with students being off task or inattentive (β = −0.17; p = 0.042)](../claims/mvpa-negatively-associated-off-task-carlson.md) [+W]
@@ -184,7 +184,7 @@ Claims this page cited before it was rewritten as a conditional model, and other
 - [Increased physical activity does not negatively affect academic performance, but academic performance is not caused solely by increased physical activity](../claims/pa-does-not-harm-academic-performance-not-sole-cause.md) [~W]
 - [Whether PA itself causes the positive mathematics effects remains unclear, with engagement, attention from adults and innovative teaching proposed as alternative explanations](../claims/pa-math-causality-alternative-explanations.md) [~W]
 - [Across 29 controlled studies, positive overall effects of school-based PA on mathematics performance appear in 45% of studies and neutral effects in 52%, with only one negative subgroup result](../claims/pa-interventions-45-percent-positive-math.md) [~W]
-- [Classroom-based physical activity interventions did not affect children's overall physical activity levels in meta-analysis (SMD = 0.40, CI crossing zero)](../claims/classroom-physical-activity-no-effect-overall-pa.md) [~W]
+- [Classroom-based physical activity interventions showed no statistically significant pooled effect on children's physical activity levels (SMD = 0.40, CI crossing zero)](../claims/classroom-physical-activity-no-effect-overall-pa.md) [~W]
 - [The prior RCT found no treatment effects on recess social interactions or academic skills](../claims/schoolmax-no-effect-recess-academic-outcomes.md) [-M]
 - [During jumping task based on CPS lessons, 44% of experimental-class students were rated strongly active and 29% active by observers](../claims/observation-student-activity-jumping-task-cps.md) [~W]
 
@@ -198,12 +198,14 @@ Claims this page cited before it was rewritten as a conditional model, and other
 - [Clear Structure](clear-structure.md) — a predictable place for the break between lesson segments.
 
 ## Examples
+
 - **Short movement breaks**: Learners stand, stretch, walk, or reset between dense instructional segments.
 - **Walk-and-talk discussion**: Pairs discuss a prompt while moving, then return to record insights.
 - **Optional movement stations**: Learners choose a physically active way to reset before resuming work.
 - **Embodied concept routines**: Learners use gesture or movement to represent a process, sequence, or relation.
 - Strategies applying this principle: [Physical Activity Breaks](../strategies/physical-activity-breaks.md), [Classroom Physical Activity Breaks](../strategies/classroom-physical-activity-breaks.md), [Physical Activity & Recess](../strategies/physical-activity-recess.md), [GoNoodle: Physical Activity & Movement Breaks](../strategies/gonoodle-physical-activity-movement-breaks.md).
 - A programme: [Playworks](../products/playworks.md) (organised active recess with full-time coaches).
+- [Use active breaks during school recess as a delivery setting for physical literacy development](../strategies/active-breaks-recess-delivery-strategy.md)
 
 ## Key Sources
 - Opprezzo, M., & Schwartz, D. L. (2014). Give your ideas some legs: The positive effect of walking on creative thinking. *Journal of Experimental Psychology: Learning, Memory, and Cognition, 40*(4), 1142-1152. [https://doi.org/10.1037/a0036577](https://doi.org/10.1037/a0036577)

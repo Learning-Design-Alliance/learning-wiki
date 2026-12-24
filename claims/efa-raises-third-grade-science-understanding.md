@@ -46,5 +46,5 @@ Multilevel regression analysis of the cluster-randomized trial, students nested 
 
 ## Related Claims
 - [Across the whole sample, teacher-guided inquiry instruction on floating and sinking strongly reduced misconceptions and moderately to strongly increased intermediate and scientific conceptions](floating-sinking-instruction-misconception-reduction-gains.md) — related
-- [In one nonequivalent-groups study of pre-school prospective teachers, the group taught with formative assessment embedded in explicit-reflective instruction scored higher on post-test NOS and SK than the group taught with explicit-reflective instruction alone](formative-assessment-embedded-explicit-reflective-higher-posttest-nos-sks.md) — related
+- [In one nonequivalent-groups study of pre-school prospective teachers, the group taught with formative assessment embedded in explicit-reflective instruction scored higher on post-test rating scales of their views of the nature of science and scientific knowledge than the group taught with explicit-reflective instruction alone](formative-assessment-embedded-explicit-reflective-higher-posttest-nos-sks.md) — related
 - [Cognitive activation and supportive climate positively moderate the effect of embedded formative assessment on science understanding](process-quality-moderates-efa-effectiveness.md) — related

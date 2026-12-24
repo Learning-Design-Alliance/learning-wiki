@@ -9,7 +9,7 @@ generated:
   at: 2026-09-28
 evidence_strength: weak
 newest_evidence: 1997
-source_checked: 2026-11-05
+source_checked: 2026-12-23
 sources:
   - id: neiburg-1997
     resource: "https://eric.ed.gov/?id=ED417613"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · theoretical `r1` · `q1`
-> **Currency** · newest study 1997 · checked against its sources 2026-11-05 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 1997 · checked against its sources 2026-12-23 (automated, 1 of 1 entry) · not reviewed by a person
 > **Evidence quality** · No study behind this claim is a peer-reviewed article with a DOI: it rests on an ERIC document (a report, conference paper or thesis). It is kept because 4 design pages cite it; treat it as a lead to check, not an established finding.
 
 <!-- title before 2026-10-15: Oral language competence predicts subsequent reading achievement -->
@@ -72,7 +72,6 @@ The article reports, citing Sticht's paper "Listening and Reading," that written
 
 ## Related Claims
 - [Joint Book Reading Predicts Literacy Success](joint-book-reading-predicts-literacy-success.md) — related
-- Listening proficiency transfers to other language skills, including reading and writing, in second language learners — related
 - [Sticht's Law holds that reading skill cannot exceed listening skill](sticht-law-reading-cannot-exceed-listening.md) — a narrower finding that bears on this claim
 - [The author of a 1997 conference paper reports finding no research supporting reverse transfer of skills from literacy to oral language](reverse-transfer-literacy-to-oral-unsupported.md) — related
 - [Teachers' ratings on 16 English-readiness KEA items at kindergarten entry predicted Hispanic/Latino children's English literacy achievement almost 6 years later](kea-english-readiness-ratings-predict-literacy-six-years.md) — related

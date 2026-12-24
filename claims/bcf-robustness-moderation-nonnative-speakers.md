@@ -61,7 +61,7 @@ Same BCF analysis for the native-speaker subgroup: it "estimated a posterior pro
 > "Next, BCF estimated a posterior probability of .48 (or hardly any shift from a prior probability of .50) for the Student Purpose × Note Condition interaction within the subgroup of native English speakers."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The main effect of the purpose intervention is printed as SMD = −0.050 with 95% CI [−.171, 0.271], an interval centred on +0.050; the sign of the estimate is probably a misprint. The size (negligible) is unaffected.
 
 ## Learner Variables
 - [English-Learner Status](../learner-variables/english-learner-status.md) — moderator: an instructional effect differs with it

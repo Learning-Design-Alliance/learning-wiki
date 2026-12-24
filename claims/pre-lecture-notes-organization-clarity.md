@@ -54,5 +54,4 @@ Thematic analysis of five interviews found pre-lecture notes ensured "the lectur
 - [Students become passive note-takers when multimedia courseware dominates college English classes](multimedia-courseware-passive-students.md) — related
 - [K-12 flipped classrooms combine instructional videos with varied pre-class activities (reading, note-taking, online exercises) and in-class activities (brief review, individual practice, small-group work, presentations)](k12-flipped-learning-activities-inventory.md) — related
 - [Students learn from applying material to new problems rather than from lectures or reading (authors' teaching experience)](students-learn-by-applying-bnin-exercises.md) — related
-- [Video-based pre-reading activities in Format B were interpreted by the authors as a powerful tool for activating students' schema and improving comprehension](video-prereading-schema-activation-interpretation.md) — related
-- [Most students perceive CCM-FC as helpful for understanding, organizing, and reviewing course content, though some report practical and collaborative challenges](ccm-fc-student-perceptions-qualitative.md) — related
+- [About two thirds of students would use collaborative concept mapping in flipped classes again, while others cited workload and group arrangements](ccm-fc-student-perceptions-qualitative.md) — related

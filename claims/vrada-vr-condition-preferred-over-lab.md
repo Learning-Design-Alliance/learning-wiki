@@ -46,8 +46,7 @@ Single-session feasibility studies (VR2a, 30 students; VR2b, 27 MCI patients) co
 
 ## Related Claims
 - [Most participants prefer VR for investigative interview training, with 76% rating it the most realistic environment](participants-prefer-vr-most-realistic.md) — related
-- [VRADA achieved usability scores above the acceptability threshold and high acceptability in both students and older people with MCI](vrada-high-usability-acceptability.md) — related
-- [Perceived adverse effects of the VRADA dual-task VR training were minimal, indicating satisfactory tolerability](vrada-tolerability-minimal-adverse-effects.md) — related
+- [Nausea, dizziness or other physical symptoms during VRADA dual-task VR training were reported by 7% of older people with MCI but 38% of university students](vrada-tolerability-minimal-adverse-effects.md) — related
 - [Participants preferred the VR condition over the paper condition despite the VR task being more difficult](vr-preferred-over-paper-mci-dementia.md) — related
 - [No significant effect of condition, diagnosis or apathy on additional time played after the experiment](no-additional-time-differences.md) — related
 - [Apathetic participants showed a significantly stronger preference for the VR condition over the paper condition than non-apathetic participants](apathetic-stronger-vr-interest-preference.md) — related

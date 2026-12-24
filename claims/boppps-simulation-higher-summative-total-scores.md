@@ -49,10 +49,11 @@ Controlled comparison of 38 experimental versus 38 control students in a randomi
 ## Related Claims
 - [Formative assessment scores did not differ significantly between the BOPPPS-simulation and traditional groups](boppps-formative-assessment-null-difference.md) — related
 - [BOPPPS with virtual simulation yields significantly higher total internship performance scores than traditional teaching (d = 3.12)](boppps-virtual-simulation-higher-internship-performance.md) — related
-- [BOPPPS-based blended teaching produces significantly higher overall course scores than traditional lecture-based teaching](boppps-higher-overall-course-scores.md) — related
+- [In one nonrandomised study, students in a BOPPPS-based blended class had significantly higher overall course scores than students in a traditional lecture-based class](boppps-higher-overall-course-scores.md) — related
 - [In one nonrandomised quasi-experiment, a BOPPPS-based blended teaching class scored significantly higher on final examination and process assessment than a traditional lecture-based class](boppps-higher-final-exam-process-assessment.md) — related
 - [Blended MOOC-virtual simulation teaching produces higher Structured Clinical Skills Assessment scores than traditional teaching](mooc-virtual-simulation-higher-clinical-skills-assessment-scores.md) — related
 - [The HIS-based BOPPPS teaching model group scored significantly higher than the traditional teaching group on case reading and total end-of-term exam scores in both semesters](boppps-his-higher-case-reading-total-scores.md) — related
 - [VR group's total teaching quality score was significantly higher than the control group's](vr-group-higher-total-teaching-quality-score.md) — related
 - [No significant difference in summative assessment scores between groups in either year](cleims-summative-assessment-null.md) — related
 - [Formative OSCE-based training yields higher overall summative OSCE performance on the RA diagnostic strategy than lecture-based training in sixth-year medical students](formative-osce-higher-summative-osce-ra.md) — related
+- [Medical students trained with formative OSCE-based simulation scored higher across all five summative OSCE communication domains than students receiving traditional lecture instruction (pilot, non-randomised)](osce-simulation-higher-communication-domain-scores.md) — related

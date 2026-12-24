@@ -64,5 +64,4 @@ Concordance analysis in the same cohort: "171/208 (82.2%)" of referred neonates 
 
 
 ## Related Claims
-- TBAs' subjective \"extremely sick\" severity ratings strongly predicted neonatal death among referred infants in the LUNESP intervention arm — related
 - [Prior community-based studies in Pakistan and elsewhere support the feasibility of training community health workers to administer emergency medications, including a 24% decrease in maternal mortality with TBA-administered misoprostol](chw-medication-administration-feasibility-evidence.md) — a broader claim this one bears on

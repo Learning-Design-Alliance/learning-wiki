@@ -45,5 +45,4 @@ Secondary content analysis of the students' Best Authentic Self exercises, under
 
 
 ## Related Claims
-- Learning-stories research indicates meaningful learning involves felt ownership of knowledge, emotional integration, generativity, real-life context, interaction with others' learning, and transformed self-perceptions — related
 - [Meaningful L2 learning is achieved through a conducive environment and authentic tasks and materials](authentic-tasks-meaningful-l2-learning.md) — related

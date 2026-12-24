@@ -55,4 +55,4 @@ A Case "represents part of a fabula that implicitly reflects an authorial vision
 -
 
 ## Key Sources
-- Edgar Santos, Claudia Ribeiro, Manuel Fradinho, João Pereira. (2010). Digital Storytelling for Competence Development in Games. https://scholar.google.com/scholar?q=Digital+Storytelling+for+Competence+Development+in+Games
+- Edgar Santos, Claudia Ribeiro, Manuel Fradinho, João Pereira. (2010). Digital Storytelling for Competence Development in Games. [doi:10.1007/978-3-642-20539-2_5](https://doi.org/10.1007/978-3-642-20539-2_5)

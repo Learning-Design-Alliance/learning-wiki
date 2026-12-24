@@ -1,7 +1,7 @@
 ---
 type: claim
-title: CLIL applications helped an initially disadvantaged experimental group become statistically similar to the control group in English test scores
-description: CLIL applications helped an initially disadvantaged experimental group become statistically similar to the control group in English test scores
+title: "Nursing students taught with CLIL activities started behind a comparison group in English and no longer differed significantly from it at post-test, though both groups gained similar amounts"
+description: "Nursing students taught with CLIL activities started behind a comparison group in English and no longer differed significantly from it at post-test, though both groups gained similar amounts"
 id: clil-experimental-group-levels-with-control-posttest
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 1
 ---
 
-# CLIL applications helped an initially disadvantaged experimental group become statistically similar to the control group in English test scores
+# Nursing students taught with CLIL activities started behind a comparison group in English and no longer differed significantly from it at post-test, though both groups gained similar amounts
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
 > **Currency** · newest study 2018 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` At pretest the control group's mean was significantly higher than the experimental group's, but after the CLIL strategy the experimental group improved and became statistically similar to the control group. [→ Carolina Salamanca & Sara I Montoya 2018](#carolina-salamanca-sara-i-montoya-2018)
+`q2 i?` At pretest the control group's mean was significantly higher than the experimental group's, but at posttest, after the CLIL activities, the difference was no longer significant; both groups gained significantly and by similar amounts (22.09 and 20.47 points). [→ Carolina Salamanca & Sara I Montoya 2018](#carolina-salamanca-sara-i-montoya-2018)
 
 ## Evidence
 
@@ -42,13 +42,10 @@ Quasi-experimental non-equivalent control group study with 33 experimental and 3
 > "the mean of the control group was significantly higher than the mean of the experimental group, and after applying the CLIL strategy, it was observed an improvement of the experimental group, becoming statistically the same as the mean of the control group."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Table 3 has misprints: df of 2 and 9 where 32 and 29 are expected, and the control row repeats the post-test mean difference and confidence interval from Table 2; the text also swaps the two groups' post-test means.
 
 ## Related Claims
 - [Item-level gains differed by group: the experimental group improved significantly on items E and F while the control group did not, and vice versa for items A and C](clil-item-level-gain-differences-by-group.md) — related
-- Both experimental and control groups improved significantly from pretest to posttest over the four-month period — related
-- [Experimental-group students received 610 more minutes of English exposure than control-group students through the CLIL applications](clil-extra-610-minutes-exposure.md) — related
-- Before implementation, treatment students performed significantly below control students on the standardized reading test — a narrower finding that bears on this claim
 - [CLIL and non-CLIL groups were homogeneous in language and content knowledge at pretest](clil-and-non-clil-groups-homogeneous-at-pretest.md) — reports the opposite
 - [CLIL groups started with higher marks before CLIL introduction, making the later convergence likely coincidental](clil-group-higher-baseline-marks.md) — related
 - [Teaching mathematics in English using CLIL improved pupils' motivation and reduced fear of the subject.](clil-maths-motivation-fear-reduction.md) — related

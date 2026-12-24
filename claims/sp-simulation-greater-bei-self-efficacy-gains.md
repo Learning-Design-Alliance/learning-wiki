@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Standardized-patient simulation education produces greater increases in basic epidemiological investigation self-efficacy than table-top case analysis among aircraft quarantine officials
-description: Standardized-patient simulation education produces greater increases in basic epidemiological investigation self-efficacy than table-top case analysis among aircraft quarantine officials
+title: "Aircraft quarantine officials given standardized-patient simulation education reported greater gains in basic epidemiological investigation self-efficacy than those given table-top case analysis"
+description: "Aircraft quarantine officials given standardized-patient simulation education reported greater gains in basic epidemiological investigation self-efficacy than those given table-top case analysis"
 id: sp-simulation-greater-bei-self-efficacy-gains
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 2
 ---
 
-# Standardized-patient simulation education produces greater increases in basic epidemiological investigation self-efficacy than table-top case analysis among aircraft quarantine officials
+# Aircraft quarantine officials given standardized-patient simulation education reported greater gains in basic epidemiological investigation self-efficacy than those given table-top case analysis
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2`
@@ -46,4 +46,4 @@ Between-group independent t-test on change scores from the quasi-experimental st
 
 
 ## Related Claims
-- [Standardized-patient simulation education produces greater increases in self-reported basic epidemiological investigation clinical performance ability than table-top case analysis among aircraft quarantine officials](sp-simulation-greater-bei-clinical-performance-gains.md) — related
+- [Aircraft quarantine officials given standardized-patient simulation education reported greater gains in basic epidemiological investigation clinical performance ability than those given table-top case analysis](sp-simulation-greater-bei-clinical-performance-gains.md) — related

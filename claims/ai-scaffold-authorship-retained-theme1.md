@@ -62,7 +62,7 @@ Descriptive analysis of the structured reflection instrument (Table 4): AI impro
 > "Structured reflection items from the experimental group (n = 31) indicated that students perceived AI as helpful for improving both organizational quality and language accuracy, while reporting relatively moderate levels of reliance on AI output and high rates of output verification prior to incorporation into their writing."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Printed statistics are implausible, though not impossible: control-group self-ratings changed by M = 0.05 (SD 0.21) on a 20-100 scale over 11 weeks, alpha = 0.99, r = 0.94 between self-rated critical thinking and essay scores; the methods say raters were blind while the limitations say scoring was not blinded.
 
 ## Related Claims
 - [PGR students rejected GenAI generation of research ideas, original arguments, or whole papers as violating authorship norms, while accepting surface-level support](genai-authorship-boundary-rejected-substitution.md) — related
@@ -72,7 +72,7 @@ Descriptive analysis of the structured reflection instrument (Table 4): AI impro
 - [Students framed AI as replacement rather than scaffolding in 48 of 49 essays](replacement-frame-near-universal-in-essays.md) — reports the opposite
 - [GenAI functions as productive self-scaffolding when students retain executive control, and becomes unproductive when reasoning is outsourced](genai-self-scaffold-versus-outsourcing.md) — related
 - [Hybridization of authorship blends human and AI-generated content, often without learners' explicit awareness of the boundary, normalizing formulaic rhetorical structures](hybridization-of-authorship-argumentation.md) — related
-- [Experimental-group students detected AI errors and enacted verification and ethical self-regulation as routine practices](verification-routines-ethical-self-regulation.md) — related
+- [Experimental-group students reported detecting AI errors, checking AI claims against other sources and setting ethical limits on their AI use](verification-routines-ethical-self-regulation.md) — related
 - [ChatGPT-assisted students reported substantially lower ownership of their submitted code across self-attributed ownership, psychological ownership, and authorship attribution](chatgpt-lower-code-ownership.md) — related
 - [Minority of undergraduate health science students reported using GenAI for reflective writing, mostly to support rather than replace reflection](minority-health-students-genai-reflective-writing.md) — a narrower finding that bears on this claim
 - [AI ghostwriter effect: users do not claim ownership of AI-generated texts yet fail to publicly acknowledge the AI's contribution](ai-ghostwriter-effect-nonacknowledgment.md) — reports the opposite

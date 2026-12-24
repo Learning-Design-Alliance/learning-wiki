@@ -47,3 +47,4 @@ The article reports a comparison study of the TARDIS project, in which young peo
 ## Related Claims
 - [Young children with limited vocabulary express metacognitive knowledge through behavioral and nonverbal expressions as well as verbalizations](nonverbal-behavioral-metacognitive-expressions.md) — related
 - [Kindergartners struggle to give verbal causal explanations, but model-based tasks let most of them express causal ideas](model-tasks-overcome-verbal-explanation-limits.md) — related
+- [Players showed verbal social behaviour in the cooperative Volcano minigame (31 observations) but none in the Igloo minigame](exergame-behavioral-observations-collaboration.md) — related

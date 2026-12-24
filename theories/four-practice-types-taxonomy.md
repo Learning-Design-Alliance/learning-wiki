@@ -39,7 +39,7 @@ Drawing on Ericsson and Pool (2016) and Ericsson (2020), the article presents a 
 ### Claims
 
 - [Accumulated deliberate practice is associated with performance, explaining a domain-dependent share of its variance: about a quarter in games, 4% in education and under 1% in professions](../claims/deliberate-practice-improves-performance.md) [+W]
-- [Deliberate practice can expand short-term memory capacity beyond the conventional seven-item limit](../claims/deliberate-practice-expands-memory-capacity.md) [+W]
+- [A dissertation retells Ericsson's digit-recall experiment, in which deliberate practice let a subject recall far more than seven digits](../claims/deliberate-practice-expands-memory-capacity.md) [+W]
 - [Historical increases in peak performance contradict fixed innate upper limits](../claims/historical-improvements-reject-immutable-limits.md) [+W]
 
 ## Related Theories

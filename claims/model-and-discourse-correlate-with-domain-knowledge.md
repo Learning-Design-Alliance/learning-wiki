@@ -53,3 +53,4 @@ Correlational analysis (RQ2) among domain knowledge, discourse scores, and model
 - [Qualitative analysis identified three mediating processes in KBM: discourse-driven idea improvement, analytics-supported meta-reflection, and model construction for system refinement](kbm-three-mediating-processes.md) — related
 - [Identifying interconnections and feedback is the most universally reported systems thinking aspect, proposed by all 27 reviewed manuscripts](st3-feedback-universal-across-st-literature.md) — related
 - [Student model sophistication increased significantly across successive iterations during the KBM unit](kbm-model-sophistication-iterated-gains.md) — related
+- [The intervention group showed larger gains in systems thinking than the control group](catalytic-communication-systems-thinking-gains.md) — related

@@ -70,3 +70,4 @@ Same three-wave design; at the third measurement point "students could make up f
 - [Reading skills improved over the nine-week summer vacation and continued to improve nine weeks after school restarted](reading-gain-nine-week-summer-vacation.md) — related
 - [Summer loss is not uniform across subjects: math computation and spelling show consistent losses while math reasoning and reading comprehension do not](summer-loss-subject-differences-vote-count.md) — related
 - [Achievement test scores decline over summer vacation by about one month on a grade-level equivalent scale, or one tenth of a standard deviation relative to spring test scores](summer-loss-one-month-grade-level-equivalent.md) — a broader claim this one bears on
+- [Treated students did not lose ground over the summer and gained slightly in reading, while control students' mathematics scores slipped by about 0.09 SD](summer-program-compensated-learning-loss.md) — related

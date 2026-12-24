@@ -42,7 +42,7 @@ The review reports, citing Baylor and Kim (2004), a study of Caucasian and Afric
 > "college students (Caucasian and African-American) who worked with agents of the same ethnicity as their own perceived the agents as more credible, more engaging, and more affable than did students who worked with agents of different ethnicity."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: abstract only
 
 ## Related Claims
 

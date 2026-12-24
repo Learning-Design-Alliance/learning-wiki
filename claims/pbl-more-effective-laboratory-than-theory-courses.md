@@ -47,5 +47,5 @@ Subgroup meta-analysis of examination scores by course type. The laboratory cour
 ## Related Claims
 - [PBL yields higher course examination scores than LBL in introductory Chinese undergraduate medical courses](pbl-higher-examination-scores-chinese-medical-courses.md) — related
 - [PBL produces higher examination scores than LBL in undergraduate pharmacology education (SMD = 2.03)](pbl-higher-examination-scores-pharmacology.md) — related
-- [PBL improves radiology skill (film reading) scores more strongly than theoretical scores (pooled SMD = 2.10)](pbl-higher-skill-scores-chinese-radiology.md) — related
+- [Chinese radiology students taught with PBL score higher on film-reading skill tests than traditionally taught students (pooled SMD = 2.10, non-randomised studies)](pbl-higher-skill-scores-chinese-radiology.md) — related
 - [PBL shows a larger effect in laboratory courses than in theory courses](pbl-larger-effect-laboratory-than-theory-courses.md) — possibly the same claim (merge candidate)

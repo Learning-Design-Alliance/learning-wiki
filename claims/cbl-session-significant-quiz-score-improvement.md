@@ -46,5 +46,5 @@ Pre/post quiz comparison using a Wilcoxon signed rank test among 51 prematricula
 
 ## Related Claims
 - [A case-based learning module on pediatric bacterial meningitis produced statistically significant pre/post knowledge gains in postgraduate learners](cbl-pediatric-meningitis-knowledge-gains.md) — related
-- [Post-course knowledge quiz scores rose from pre-course to post-course in nuclear medicine residents after a flipped classroom combined with case-based learning, in one uncontrolled pre-post study](flipped-classroom-cbl-improves-nuclear-medicine-resident-quiz-scores.md) — related
+- [Knowledge quiz scores rose from pre-course to post-course in residents rotating through a nuclear medicine department after a flipped classroom combined with case-based learning, in one uncontrolled pre-post study](flipped-classroom-cbl-improves-nuclear-medicine-resident-quiz-scores.md) — related
 - [Findings on team-based learning versus alternatives are mixed in a minority of studies: no score difference for flipped modules in emergency medicine residents and better individual than group quiz performance](tbl-mixed-contradictory-findings.md) — related

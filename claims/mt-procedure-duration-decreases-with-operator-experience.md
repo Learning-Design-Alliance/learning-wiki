@@ -65,8 +65,6 @@ Spline-based linear mixed-effects sensitivity analysis allowing a flexible learn
 
 ## Related Claims
 - [Beginner interventional neuroradiologists performed anterior-circulation mechanical thrombectomy independently with outcomes comparable to intermediate and expert operators](mt-beginners-safe-independent-practice-anterior-circulation.md) — related
-- Other procedural metrics (door-to-groin time, passes, first-pass success, mTICI, recanalization) showed no significant association with increasing operator experience — related
-- Beginners had shorter door-to-groin-puncture times than both intermediate and expert operators, attributed to system-level rather than operator factors — related
 - [Console time decreased substantially with increasing surgical experience, with an estimated reduction of 33.2 min over the first 14 procedures](console-time-decreases-with-experience-versius.md) — a broader claim this one bears on
 - [Surgical experience is an independent predictor of shorter operative time in laparoscopic radical prostatectomy, though it explains only part of the variance](surgical-experience-independent-predictor-operative-time.md) — a broader claim this one bears on
 - [Operative time in laparoscopic radical prostatectomy reaches a proficiency plateau after the 61st case in this series](lrp-operative-time-plateau-case-61.md) — a broader claim this one bears on

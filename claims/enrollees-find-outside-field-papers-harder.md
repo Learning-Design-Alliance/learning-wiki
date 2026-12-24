@@ -48,5 +48,4 @@ Survey of the NTHU AC class on comfort reading papers outside one's field: 8/10 
 - [Enrollees are significantly more comfortable using VoxCharta than volunteers](enrollees-more-comfortable-voxcharta-than-volunteers.md) — related
 - [Enrollees report higher commitment in attending AC than audiences, with a significant omnibus difference among learner types](enrollees-more-committed-attending-ac-than-audiences.md) — related
 - [Participants tend to discuss papers in their research fields and find topics outside their field difficult to understand](participants-discuss-own-field-find-outside-topics-difficult.md) — related
-- All learner types reported that AC objectives were met with high overall satisfaction — related
 - [The average number of papers read per week increased after attending AC for enrollees and volunteers](papers-read-increased-after-ac.md) — related

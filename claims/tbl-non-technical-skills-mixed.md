@@ -74,7 +74,6 @@ Umbrella review synthesis: three reviews reported improved communication skills;
 - [In Chinese neurology education, TBL alone or combined with other methods is associated with improved self-study ability, communication skills, and teamwork ability versus LBL](tbl-improves-self-study-communication-teamwork.md) — related
 - [TBL significantly improves teamwork skills compared with PBL (SMD = 1.18)](tbl-improves-teamwork-skills-versus-pbl.md) — related
 - [TBL significantly improves communication skills while PBL does not](tbl-significant-pbl-not-communication.md) — related
-- Students perceived PBL as providing significant benefits to presentation skills, teamwork, leadership and ability to use IT — related
 - [SBS-trained students show higher non-technical skills (ANTS) overall, driven by teamwork and situation awareness but not task management or decision-making](sbs-higher-ants-teamwork-situation-awareness.md) — related
 - [Case-based learning is perceived to improve communication skills, with most students reporting moderate to significant improvement](cbl-communication-skill-improvement-perceived.md) — related
 - [Non-technical competencies such as communication, teamwork, and decision-making are frequently neglected in RT competency assessment](non-technical-competencies-neglected-rt-assessment.md) — related
@@ -83,3 +82,5 @@ Umbrella review synthesis: three reviews reported improved communication skills;
 - [Self-rated perceived benefits of TBL rose significantly from pre-test to post-test on all items except two teamwork-value items that were highly rated at both time points, in one group with no comparison group](tbl-benefits-improved-except-teamwork-value-items.md) — related
 - [Non-technical skills improved significantly in mixed-experience teams in an exploratory analysis, a finding the authors say requires confirmation with an adequate sample size](nts-improvement-mixed-experience-teams.md) — related
 - [Students completing both PBL and TBL report mixed positive and negative perceptions of each format, valuing TBL's immediate feedback and teamwork and PBL's personalized facilitation](mixed-student-perceptions-tbl-pbl.md) — related
+- [After the gamification programme, self-perceived communication, teamwork, leadership and decision making, and analytical thinking were rated higher than before it, while four other transversal competencies did not differ significantly](physiotherapy-olympic-games-transversal-selective-gains.md) — related
+- [Students described collaborative teamwork and an initial-challenge-then-confidence growth trajectory in the redesigned course](teamwork-and-challenge-growth-themes-obe-course.md) — related

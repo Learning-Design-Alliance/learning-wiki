@@ -45,6 +45,5 @@ Shortest-path kernel comparison of the three groups' Markov chains, reported in 
 
 
 ## Related Claims
-- About half the cohort completes all first-year requirements, 20.3% pass minimally, and 30.5% fail and are de-registered — related
 - [Successful students' exam-period Markov chains show the lowest graph complexity, with failing students' chains the highest](successful-students-lowest-markov-complexity.md) — related
 - [The six clusters differ substantially in academic performance: Final Grade ANOVA η² = 0.770, with C0 exceeding C1 by 40.17 exam-score points](cluster-performance-anova-tukey.md) — related

@@ -48,6 +48,4 @@ Correlational analysis of the two 5-point Likert questions in Survey 1 (2023, 71
 - [Former Masterclass participants report that the event influenced their later choice of physics or a related subject](imc-influenced-physics-choice-35-percent.md) — related
 - [Among fans, influence of IMC on career decision shows a hint of anti-correlation with pre-existing ambition, with ambivalent respondents nudged towards particle physics](imc-anticorrelation-ambition-influence-fans.md) — possibly the same claim (merge candidate)
 - [The authors conclude Masterclasses have a nudging effect on participants open to a scientific career and function as cultural transfer beyond particle physics](imc-nudging-effect-and-cultural-transfer.md) — a broader claim this one bears on
-- Most surveyed young HEP practitioners report being influenced by Masterclasses towards particle physics, including six who had no prior ambition — related
-- In a streamlined ATLAS Z-path masterclass, three of four ASP students became newly interested in pursuing particle physics in graduate school after analyzing ATLAS data — related
 - [Nudging interventions in education often have positive effects on education-related decisions](nudging-education-often-positive-effects.md) — a broader claim this one bears on

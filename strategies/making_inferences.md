@@ -67,6 +67,7 @@ Inference-making is a teachable skill, not merely a byproduct of reading volume:
 - [Three-step procedure for adding linking changes to scientific texts](three-step-linking-text-procedure.md)
 - [Teach vocabulary through contextual-clue inference strategies rather than mechanical grammar questions](contextual-clue-vocabulary-inference-strategy.md)
 - [Use critical reading of scientific references after investigation to help students analyze data and draw conclusions](critical-reading-after-investigation-strategy.md)
+- [Pair TTS accommodation with explicit inference instruction and vocabulary support](tts-paired-with-inference-instruction-strategy.md)
 
 ## Examples
 - In a story where a character is repeatedly late and unprepared, learners infer disorganization from the accumulated details plus their own experience — then must cite which details warrant the conclusion.

@@ -45,7 +45,6 @@ Child-manikin scenario in the same cross-sectional simulation study (52 vs 52). 
 
 
 ## Related Claims
-- Anesthetists report more past-year pediatric ETI experience than pediatricians, but neonatal ETI exposure does not differ significantly — related
 - [On all neonatal ETI outcomes other than success rate, anesthetists significantly outperform pediatricians](neonatal-eti-secondary-outcomes-favor-anesthetists.md) — related
 - [Pediatricians and anesthetists do not differ significantly in successful neonatal ETI rate in a simulated setting](neonatal-eti-success-rate-no-significant-difference.md) — related
 - [Self-perceived ETI competence is miscalibrated in both specialties: pediatricians overestimate and anesthetists underestimate their neonatal ETI ability](self-perceived-competence-miscalibration-eti.md) — related

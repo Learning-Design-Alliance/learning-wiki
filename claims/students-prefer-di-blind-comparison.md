@@ -46,5 +46,4 @@ Descriptive analysis of a four-item researcher-developed blind comparison questi
 
 
 ## Related Claims
-- Learners wanted more simulation lessons in future (91.2% agreeing or strongly agreeing) and 78.1% reported no difficulty manipulating the simulation — related
 - [Pre-service teachers choose strategies, methods, and techniques mainly for fit with objective content and for promoting active student participation](reasons-for-choosing-strategies-methods-techniques.md) — related

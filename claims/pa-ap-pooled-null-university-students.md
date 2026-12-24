@@ -45,11 +45,10 @@ Random-effects meta-analysis of four included studies (total 1952 participants) 
 
 
 ## Related Claims
-- Pooled association between physical activity and stress in university students is near-zero and non-significant (r = −0.05) with considerable heterogeneity — related
 - [Pooled association between stress and academic performance in university students is small, negative, and non-significant (r = −0.18)](stress-ap-pooled-small-negative-university-students.md) — related
 - [Physically active classrooms produce a small improvement in academic performance compared with traditional sedentary classrooms](active-classrooms-small-academic-gain.md) — related
 - [Classroom-based physical activity showed no statistically significant pooled effect on cognitive function in primary school children (SMD = 0.33, CI crossing zero)](classroom-physical-activity-no-effect-cognitive-function.md) — related
-- [Classroom-based physical activity interventions did not affect children's overall physical activity levels in meta-analysis (SMD = 0.40, CI crossing zero)](classroom-physical-activity-no-effect-overall-pa.md) — related
+- [Classroom-based physical activity interventions showed no statistically significant pooled effect on children's physical activity levels (SMD = 0.40, CI crossing zero)](classroom-physical-activity-no-effect-overall-pa.md) — related
 - [Classroom-based physical activity shows no improvement in academic achievement when measured with national standardised tests (pooled SMD = −1.13, CI crossing zero)](no-achievement-gain-standardised-tests.md) — related
 - [School-based physical activity shows no significant effect on reading comprehension achievement](school-based-physical-activity-no-effect-reading-comprehension.md) — related
 - [Only one included study examined the tridirectional PA–stress–AP relationship, finding stress mediated the PA–AP relation](tridirectional-relationship-single-study-mediation.md) — related

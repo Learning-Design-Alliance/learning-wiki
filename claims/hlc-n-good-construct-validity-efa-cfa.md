@@ -71,5 +71,5 @@ Confirmatory factor analysis on the independent validation subsample of 393 nurs
 - [EFA identifies a two-factor structure (recognition and management) explaining 66.62% of item variance](gp-depression-scale-two-factor-structure-66-62-variance.md) — related
 - [Factor analysis of GLBCC implementation identified four factors from ten retained variables](glbcc-four-implementation-factors.md) — related
 - [Q-factor analysis of 42 Taiwanese family medicine outpatients identifies 5 distinct patient perspectives on physicians' health literacy competencies, explaining 50.88% of total variance](q-factor-five-patient-perspectives-health-literacy.md) — related
-- Factor analysis identified three distinct change patterns due to P.A.C.E. training, together explaining 79.8% of the variation — related
 - [Confirmatory factor analysis supported the five-factor structure of the 20-item competency survey, with all factor loadings between 0.72 and 0.88](ipbl-competency-survey-cfa-validation.md) — related
+- The six-factor CIMLQ shows good structural validity in a Chinese engineering sample (cumulative variance explained 66.13%, CFI = 0.944, RMSEA = 0.045) — related

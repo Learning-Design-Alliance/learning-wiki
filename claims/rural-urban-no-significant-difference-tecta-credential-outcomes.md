@@ -65,7 +65,6 @@ Cumulative link mixed modeling of highest credential earned among TECTA entrants
 
 ## Related Claims
 - [Black TECTA participants took 7.4 more months on average to earn a CDA after orientation than white participants](black-tecta-participants-longer-cda-completion-time.md) — related
-- TECTA credential attainment concentrated below the bachelor's level, with only 1.8% of participants completing a bachelor's degree or higher — related
 - [Black TECTA participants were 30.8% less likely than white counterparts to obtain further credentials after their initial orientation](black-tecta-participants-less-likely-further-credentials.md) — related
 - [Rural TECTA participants faced distinct barriers including travel burden, limited stipends, inconvenient class timing, technology access, and unclear registration](rural-childcare-structural-barriers-tecta-participation.md) — related
 - [Mentoring experiences did not differ statistically significantly across districts with different poverty, achievement, or rurality levels](mentoring-did-not-vary-by-district-characteristics.md) — related
@@ -73,3 +72,4 @@ Cumulative link mixed modeling of highest credential earned among TECTA entrants
 - [Rural youth report less access to internship opportunities than urban peers (38% vs. 55%)](rural-youth-internship-access-gap-38-vs-55.md) — reports the opposite
 - [PD knowledge gains varied by district type but not school level: suburban participants improved significantly while urban and rural participants and all three school levels did not](cybersecurity-pd-gains-district-type-school-level.md) — related
 - [No statistically significant difference in nurses' VP-case CPD scores between urban and rural workplaces across all four illness areas](no-urban-rural-difference-vp-case-scores.md) — related
+- [Rural participants attended 23% fewer live webinars than urban peers, indicating infrastructure-related inequity in virtual CPD access](rural-webinar-attendance-gap.md) — related

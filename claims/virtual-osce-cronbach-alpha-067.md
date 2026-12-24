@@ -50,6 +50,7 @@ Psychometric analysis of checklist and global ratings from 27 third-year medical
 - [Overall OSCE internal consistency is acceptable but varies widely across stations](osce-internal-consistency-varies-across-stations.md) — related
 - [Cronbach's alpha values for OSCE scores vary widely across studies, ranging from 0.43 to 0.93, with most studies not reaching good internal consistency](osce-cronbach-alpha-wide-variability.md) — a broader claim this one bears on
 - [OSCE designs with 5-10 stations achieve good internal consistency (Cronbach's alpha = 0.83), outperforming designs with fewer than 5 or more than 10 stations](osce-5-10-stations-optimal-reliability.md) — related
-- [OSCEs used with physical therapy students show weak internal consistency, with a pooled Cronbach's alpha of 0.55 below the acceptable range](pt-osce-pooled-cronbach-alpha-weak.md) — related
+- [OSCEs used with physical therapy students show moderate internal consistency, with a pooled Cronbach's alpha of 0.55, slightly below the acceptable range](pt-osce-pooled-cronbach-alpha-weak.md) — related
 - [When station number varies widely, duration time per station is not a major factor affecting OSCE internal consistency](osce-duration-not-major-factor-when-station-number-varies.md) — related
 - [Across items within stations, Likert scales show higher mean alpha than checklist scales](osce-likert-higher-alpha-across-items.md) — related
+- [Total v-OSCE internal consistency via Cronbach's alpha is 0.66, and all stations except the electrocardiogram station correlate significantly with total score](vosce-cronbach-alpha-ecg-station-exception.md) — related

@@ -50,5 +50,3 @@ Experiment with random assignment: 59 gifted 7th graders at one school were "div
 ## Related Claims
 - [A Six Hats Model training program significantly improves academic achievement in Arabic among gifted seventh-grade students](six-hats-training-improves-arabic-achievement-gifted.md) — related
 - [Female gifted students slightly outperformed males on creative thinking posttests in both groups, with no group-by-gender interaction](six-hats-gender-difference-females-creative-thinking.md) — related
-- The web-assisted six thinking hats intervention significantly increased students' attitudes towards computers compared to the control group. — related
-- A six-hats-based training program produces larger achievement gains in Islamic concepts than usual teaching among university students — related

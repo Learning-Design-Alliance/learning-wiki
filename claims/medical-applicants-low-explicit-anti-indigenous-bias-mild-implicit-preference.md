@@ -48,5 +48,4 @@ Cross-sectional survey of 595 applicant respondents (32.4% response rate) at one
 ## Related Claims
 - [Applicants offered admission and matriculants showed lower explicit anti-Indigenous bias than unsuccessful applicants, with matriculants also showing no median implicit preference](admitted-applicants-lower-anti-indigenous-bias-than-unsuccessful.md) — related
 - [Cisgender men and white applicants showed greater explicit and implicit anti-Indigenous bias than cisgender women and BIPOC applicants](demographic-differences-anti-indigenous-bias-applicants.md) — related
-- Undergraduate math students showed greater explicit and implicit anti-Indigenous bias than medical school applicants — possibly the same claim (merge candidate)
 - [No difference in explicit or implicit anti-Indigenous bias between applicants who were and were not offered an interview](no-bias-difference-interviewed-versus-not-interviewed-applicants.md) — related

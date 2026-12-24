@@ -47,3 +47,4 @@ Path analysis of the five repeated measurements in the 208-student sample, testi
 ## Related Claims
 - [Students' cognitive engagement increases significantly and gradually across a one-day PBL event rather than in a wave-like pattern](engagement-increases-gradually-pbl-day.md) — related
 - [Social support explains 14% of variance in self-efficacy and, with self-efficacy, 26% in learning engagement; the full model explains 47% of variance in academic performance](variance-explained-structural-model-social-support.md) — related
+- [Self-reported engagement predicted performance on both posttests, explaining 7–11% of variance on day 1 and 6–17% on day 2](engagement-predicts-4f-performance.md) — related

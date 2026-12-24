@@ -69,3 +69,4 @@ Post-test global satisfaction ratings (1-5) per module in the same study: teamwo
 - [Nursing students reported high satisfaction and usability for the clinical-skills app, with all respondents satisfied and recommending it](nursing-app-high-satisfaction-usability.md) — related
 - [Participants were highly satisfied with the online oncogenetics module, with satisfaction item scores of at least 4.1 and a global score of 7.9](high-satisfaction-online-genetics-cpd-module.md) — related
 - [Post-course systems thinking correlated moderately with patient safety knowledge and satisfaction with the e-learning modules](systems-thinking-correlates-elpas-outcomes.md) — related
+- [Primary-education student-teachers were less satisfied with the app than both Sport Science groups, and rated its usability and playfulness lower than one of them](primary-teachers-lower-app-usability-playfulness.md) — related

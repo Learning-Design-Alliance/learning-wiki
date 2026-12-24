@@ -59,6 +59,7 @@ The authors recommend integrating simulation into interprofessional curricula, c
 - [Incorporate CRM training early into existing EM residency curricula using a low-resource simulation course to encourage continued deliberate practice](early-crm-training-existing-curricula-strategy.md)
 - [Implement interprofessional simulation trainings and internships as longitudinal programs within the curricula of all involved health professions](longitudinal-interprofessional-simulation-curricula.md)
 - [Integrate student-centred global health and disaster preparedness courses into undergraduate medical curricula at both pre-clinical and clinical stages](integrate-global-health-disaster-preparedness-curricula.md)
+- [Embed psychosocial dynamics and interprofessional collaboration in future CTG IVR designs to enhance ecological validity](psychosocial-embedding-future-ivr-ctg-design.md)
 
 ## Examples
 -

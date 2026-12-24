@@ -43,7 +43,7 @@ Independent-samples t-test in the Risk Management and Insurance course's quasi-e
 > "students in the CL intervention group (M = 3.43; SD = 0.60) reported higher levels of personal and social development outcomes ( t = −2.41, p = 0.018, and d = 0.52) than the control group (M = 3.06; SD = 0.84)"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Printed d = 0.78 for Engineering student–teacher relationships cannot be right: means 2.45 (SD 0.88) vs 2.16 (SD 0.81) give about 0.34, p = .111; it repeats the Management value.
 
 ## Related Claims
 - [In the Management course, students in CL intervention groups reported significantly greater active and cooperative learning than lecture-based control students (d = 0.70)](cl-higher-active-cooperative-learning-management-ethiopia.md) — related

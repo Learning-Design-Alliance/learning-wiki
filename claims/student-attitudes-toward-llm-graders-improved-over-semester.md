@@ -70,4 +70,3 @@ Same end-of-semester survey: 'students strongly felt it would be unacceptable no
 - [Experimental-group students' attitudes toward collaboration became more positive after a wiki-supported CSCL intervention in Lyceum Literature teaching](cscl-wiki-improves-collaboration-attitudes-pre-post.md) — a broader claim this one bears on
 - [Control-group students' attitudes towards geography declined significantly over the six weeks while experimental-group attitudes rose](control-group-attitude-declined.md) — a broader claim this one bears on
 - [Students' BSDS attitudes toward marginalized target groups become more positive from pretest to posttest and remain stable at a delayed posttest](bsd-scores-improve-and-stable-over-time.md) — a broader claim this one bears on
-- Chinese college EFL learners held strongly favorable attitudes toward a multimedia vocabulary application, with more than 80% reacting positively — related

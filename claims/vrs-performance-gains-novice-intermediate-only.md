@@ -51,7 +51,7 @@ Review reports on one included study (Thomsen): significant improvement of OSACS
 
 - [An expertise reversal pattern: AR provides substantial benefits to novices with diminishing returns for experienced surgeons](ar-expertise-reversal-effect.md) — related
 - [Adjunctive VR classroom training produces higher validated robotic skills scores than self-directed simulator learning alone in novice trainees](vr-classroom-training-higher-rosats-novices.md) — related
-- [Virtual reality simulation training is associated with safer cataract surgery outcomes than supervised surgical training on actual patients alone](vrs-safer-than-supervised-cataract-training.md) — related
+- [Across separate studies, complication rates were lower after virtual reality simulation training than in supervised cataract surgery training on patients](vrs-safer-than-supervised-cataract-training.md) — related
 - [The EyeSi Surgical Simulator can differentiate VRS novices from experts, providing construct validity evidence](eyesi-differentiates-novices-from-experts-vrs.md)
 - [Repeated simulator attempts improve VRS performance, with expert groups showing no further improvement](vrs-simulator-performance-curves-improve.md) — possibly the same claim (merge candidate)
 - [No significant difference in rubric scores between intermediate and expert providers in simulated WFWB procedures](no-difference-intermediate-expert-wfwb-scores.md) — related
@@ -60,3 +60,4 @@ Review reports on one included study (Thomsen): significant improvement of OSACS
 - [The review reports VR simulation steepens the learning curve, but studies disagree on whether experienced surgeons or novices improve faster](vr-learning-curve-experience-level-disagreement.md) — related
 - [On the simulator's first exercise, expert and intermediate surgeons completed the trajectory faster than inexperienced interns and novices](experts-intermediates-faster-exercise1.md) — related
 - [Virtual reality simulators showed construct validity by differentiating technical skill levels from novice to expert clinicians](virtual-reality-construct-validity-skill-levels.md) — related
+- [Novice dancers gained more in expert-rated performance than advanced dancers after virtual reality practice of a simple pop routine](novices-gained-more-than-advanced-dancers-vr-pop-dance.md) — related

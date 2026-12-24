@@ -47,6 +47,8 @@ This strategy replaces face-to-face theoretical teaching with structured digital
 ## Related Strategies
 
 - [Blended Learning](blended_learning.md)
+- [Replace part of an active face-to-face course with asynchronous e-learning followed by a shorter socioconstructivist face-to-face session when teaching capacity is constrained](blended-shortening-socioconstructivist-f2f-strategy.md)
+- [Use e-learning preparation within a blended-learning flipped classroom, retaining hands-on training under direct instructor supervision](elearning-flipped-classroom-blended-strategy.md)
 
 ## Examples
 -

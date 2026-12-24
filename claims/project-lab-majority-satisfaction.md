@@ -49,5 +49,4 @@ Qualitative thematic coding (open, axial, selective) of 55 student reflection es
 - [Experimental-group students reported enjoying learning Newton's Laws through game-based projects and wanted the method used in other lessons](pbl-game-student-enjoyment-interviews.md) — related
 - [Students in project-based lab teams most often described functional team dynamics, though self-formed friend teams were not always functional](project-team-dynamics-functional.md) — related
 - [Residents reported very high satisfaction with the team-based simulation course (96.3 ± 3.7 of 100)](high-resident-satisfaction-simulation.md) — related
-- Students found learning with the computer models fun, interesting and extending beyond the syllabus, and expressed appreciation — related
 - [Student-proposed course projects turn out to be the most successful projects](student-proposed-projects-most-successful.md) — related

@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Online digital storytelling improved Grade 7 EFL learners' comprehension of authentic listening materials more than conventional instruction"
-description: "Online digital storytelling improved Grade 7 EFL learners' comprehension of authentic listening materials more than conventional instruction"
+title: "Grade 7 EFL learners in an online digital storytelling class scored higher on authentic listening comprehension than a class given conventional instruction"
+description: "Grade 7 EFL learners in an online digital storytelling class scored higher on authentic listening comprehension than a class given conventional instruction"
 id: odst-authentic-listening-comprehension-gains
 status: review
 generated:
@@ -28,7 +28,7 @@ sources:
     rigour: 2
 ---
 
-# Online digital storytelling improved Grade 7 EFL learners' comprehension of authentic listening materials more than conventional instruction
+# Grade 7 EFL learners in an online digital storytelling class scored higher on authentic listening comprehension than a class given conventional instruction
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r1`–`r2` · `q2` · `i3` large
@@ -62,13 +62,13 @@ Descriptive statistics (Table 1) showed the ODST class rising from M = 14.20 to 
 > "but the ODST class showed a marked increase at posttest (M = 21.80, SD = 2.70), whereas the control class showed only a modest gain (M = 15.40, SD = 3.20)."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The listening ANCOVA prints F(1, 55) = 16.45 with an adjusted difference of 6.40, 95% CI [4.85, 7.95]; that interval implies an F near 69, and the posttest means and SDs (21.80 vs 15.40, SDs about 3) imply a d above 2. The printed statistics disagree with each other, so the F and partial eta squared may be wrong.
 
 ## Learner Variables
 - [Oral Language](../learner-variables/oral-language.md) — outcome: measured as an outcome of the instruction studied
 
 ## Related Claims
-- [ODST yielded significantly higher post-intervention behavioral, emotional, and cognitive engagement than conventional instruction](odst-engagement-dimensions-gains.md) — related
+- [Grade 7 EFL learners in an online digital storytelling class reported higher behavioral, emotional and cognitive engagement than a class given conventional instruction](odst-engagement-dimensions-gains.md) — related
 - [Interviewed ODST students attributed improved comprehension and persistence to multimodal scaffolds and narrative features, while control students described audio-only tasks as fast, monotonous, and discouraging](odst-interview-perception-themes.md) — related
 - [Within the ODST group, gains in listening comprehension were positively associated with increases in overall engagement (r = .47)](odst-listening-engagement-gain-correlation.md) — related
 - [Traditional classroom listening instruction produced significantly higher post-test achievement than online learning after one month](traditional-classroom-outperformed-online-listening-post-test.md) — reports the opposite

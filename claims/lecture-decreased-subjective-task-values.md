@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Lecture-based instruction significantly decreased medical students' subjective task values on every subscale"
-description: "Lecture-based instruction significantly decreased medical students' subjective task values on every subscale"
+title: "Medical students' self-reported subjective task values fell significantly on every subscale after an online lecture, within the lecture group of a quasi-experiment"
+description: "Medical students' self-reported subjective task values fell significantly on every subscale after an online lecture, within the lecture group of a quasi-experiment"
 id: lecture-decreased-subjective-task-values
 status: review
 generated:
@@ -28,7 +28,7 @@ sources:
     rigour: 2
 ---
 
-# Lecture-based instruction significantly decreased medical students' subjective task values on every subscale
+# Medical students' self-reported subjective task values fell significantly on every subscale after an online lecture, within the lecture group of a quasi-experiment
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r1`–`r2` · `q3`

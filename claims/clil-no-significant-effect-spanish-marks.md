@@ -48,5 +48,4 @@ Longitudinal variance analysis of school marks from 13 experimental and 44 contr
 - [CLIL participation shows no significant effect on primary students' Galician-language subject marks](clil-no-significant-effect-galician-marks.md) — related
 - [Correlation between CLIL exposure and evaluations over time is very low for both subjects](low-correlation-clil-evaluations-over-time.md) — related
 - [CLIL groups started with higher marks before CLIL introduction, making the later convergence likely coincidental](clil-group-higher-baseline-marks.md) — related
-- School marks differ significantly across academic years and, for Spanish, across educational levels — related
 - [CLIL instruction produced significantly more positive attitudes toward language learning than traditional instruction](clil-produced-more-positive-attitudes-toward-language-learning.md) — reports the opposite

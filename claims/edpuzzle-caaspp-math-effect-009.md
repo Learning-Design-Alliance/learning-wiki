@@ -48,4 +48,3 @@ A randomized study with school-level assignment examined Edpuzzle Original math 
 - [Edpuzzle Original math videos raise Renaissance Star Math scores and fall-to-spring growth (effect size +0.11)](edpuzzle-star-math-effect-011.md) — related
 - [Dosage relationship: more assigned Edpuzzle videos associated with larger gains](edpuzzle-dosage-more-videos-larger-gains.md) — related
 - [Edpuzzle qualifies for a Promising evidence rating based on one school-level randomized study](edpuzzle-promising-evidence-rating.md) — related
-- JUMP Math raised math achievement with an effect size of +0.23 on Woodcock math tests in rural Ontario schools — related

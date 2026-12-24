@@ -66,10 +66,7 @@ A national U.S. Department of Education survey found "1 in 4 public school teach
 
 ## Related Claims
 - [Golden State Teacher Grant recipients reported the scholarship made teaching financially feasible and led them to plan longer stays in high-need schools](gstg-made-teaching-financially-feasible.md) — a narrower finding that bears on this claim
-- Ohio does not invest in scholarships or loan forgiveness programs targeting students of color for teaching — a narrower finding that bears on this claim
-- The report recommends four policy strategies: competitive equitable compensation, targeted supply in shortage fields, improved retention, and a national teacher labor market — related
 - [The 2024 reduction of the maximum GSTG award from $20,000 to $10,000 left recipients with more unmet need, greater loan reliance, and more work during preparation](gstg-reduced-award-lessens-impact.md) — related
-- North Carolina's educator-diversity policy record is mixed, with strongest performance on data, GYO programs, and induction and weakest on financial and leadership supports — related
 - [NIH Undergraduate Scholarship Program scholars progress toward biomedical research careers at substantially higher rates than finalists who were not awarded scholarships](nih-ugsp-scholars-outpace-non-awarded-finalists.md) — a narrower finding that bears on this claim
 - [Participation in NIH loan repayment programs is associated with longer stays at the NIH and in research careers](loan-repayment-participation-longer-research-stays.md) — a narrower finding that bears on this claim
 - [The NIH Undergraduate Scholarship Program appears to be operating as intended, with scholars achieving career milestones at high rates](nih-ugsp-operating-as-intended-career-milestones.md) — a narrower finding that bears on this claim
@@ -78,3 +75,4 @@ A national U.S. Department of Education survey found "1 in 4 public school teach
 - [Grow Your Own program graduates remain in teaching longer than typical beginning teachers and teach in high-need schools at high rates](grow-your-own-graduates-retain-in-high-need-schools.md) — a narrower finding that bears on this claim
 - [NIH spends millions of dollars annually on scholarships for disadvantaged undergraduate science students](nih-spends-millions-annually-ugsp-scholarships.md) — a narrower finding that bears on this claim
 - [Simulation-based learning may serve as a springboard for surgical speciality recruitment by encouraging students to consider surgical careers](sbl-career-recruitment-springboard.md) — related
+- [A hypothetical offer of financial aid raises belief that a graduate degree improves job prospects, but not expected salary, loan need or return on investment](hypothetical-aid-offer-raises-job-prospect-belief-not-salary-or-return.md) — related

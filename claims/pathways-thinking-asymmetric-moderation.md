@@ -62,4 +62,3 @@ Same PLS-SEM model, challenge-pathway moderation. The interaction was "positivel
 ## Related Claims
 - [Inconsistency relates to creative process engagement through opposing indirect pathways: negative via hindrance appraisal and positive via challenge appraisal](dual-indirect-pathways-to-creative-engagement.md) — related
 - [Art students in a high-inconsistency scenario report stronger challenge and hindrance appraisals than those in a low-inconsistency scenario](high-inconsistency-scenario-raises-both-appraisals.md) — related
-- Perceived GAI advocacy–practice inconsistency is positively associated with both hindrance and challenge appraisal in students' actual experiences — related

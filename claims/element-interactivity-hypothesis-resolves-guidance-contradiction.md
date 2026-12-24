@@ -45,4 +45,3 @@ Theoretical argument in the thesis introduction motivating five experiments in g
 
 
 ## Related Claims
-- The thesis hypothesises that with increasing expertise the worked example effect may be eliminated or reversed while the generation effect remains robust — related

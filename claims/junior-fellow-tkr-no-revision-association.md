@@ -47,6 +47,5 @@ Fully adjusted FPM (Model 4) subcategorising trainee cases by specific training 
 ## Related Claims
 - [The level of scrubbed consultant supervision of trainee-performed TKR shows no association with the risk of all-cause revision](scrubbed-supervision-no-association-revision-risk.md) — related
 - [Adjusted flexible parametric survival modelling indicates a small increased risk of early all-cause revision for trainee-performed TKR up to, but not exceeding, 4 years follow-up](trainee-tkr-small-early-revision-risk-increase.md) — related
-- The early excess revision risk in trainee-performed TKR is marginally associated with aseptic loosening/lysis, infection, and progression of OA, but not with instability or unexplained pain — related
 - [Trainee-performed total knee replacements achieve unadjusted all-cause revision outcomes comparable to consultant-performed TKRs, with implant survivorship within the ODEP A* benchmark](trainee-tkr-comparable-unadjusted-revision-outcomes.md) — related
 - [All-cause reoperation risk did not differ significantly between trainee- and consultant-performed Oxford UKR, with one intra-operative complication overall](no-reoperation-risk-difference-trainee-consultant-ukr.md) — related

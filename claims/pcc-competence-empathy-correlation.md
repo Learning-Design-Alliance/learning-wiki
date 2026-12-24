@@ -50,5 +50,4 @@ Pearson correlation analysis in the same cross-sectional survey (n = 437). The a
 ## Related Claims
 - [Empathy, low job burnout, humanistic nursing training, and personnel-agency employment status predict surgical nurses' perioperative PCC competence, together explaining 59.2% of variance](four-factors-predict-surgical-nurse-pcc-competence.md) — related
 - [NM competence is positively correlated with total empathy score (r=0.229), with no correlation found with the four personality trait dimensions](nm-competence-correlates-empathy-not-personality.md) — related
-- All NEBPPR subscales correlate positively with PCC competency subscales and total scores, strongest for NEBPPR Total and PCC Total — related
 - [Simulation-based learning is associated with statistically significant improvements in self-efficacy, engagement (vigor, absorption, total), and empathy (compassionate care, total) among undergraduate physiotherapy students, with small effect sizes](sbl-improves-self-efficacy-engagement-empathy-pt-students.md) — related

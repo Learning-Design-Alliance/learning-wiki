@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Interactive dialogue with the AI tool, available only in some sites, promoted deeper engagement and student agency during revision
-description: Interactive dialogue with the AI tool, available only in some sites, promoted deeper engagement and student agency during revision
+title: "Some students and teachers described an interactive AI dialogue feature, available at three of five schools, as supporting engagement and agency during revision"
+description: "Some students and teachers described an interactive AI dialogue feature, available at three of five schools, as supporting engagement and agency during revision"
 id: interactive-genai-dialogue-promotes-engagement
 status: review
 generated:
@@ -9,7 +9,6 @@ generated:
   at: 2026-10-10
 evidence_strength: weak
 newest_evidence: 2026
-source_checked: 2026-12-05
 sources:
   - id: raigul-zheldibayeva-2026
     resource: "https://doi.org/10.48550/arxiv.2605.17055"
@@ -21,14 +20,14 @@ sources:
     rigour: 3
 ---
 
-# Interactive dialogue with the AI tool, available only in some sites, promoted deeper engagement and student agency during revision
+# Some students and teachers described an interactive AI dialogue feature, available at three of five schools, as supporting engagement and agency during revision
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · qualitative `r3` · `q2`
-> **Currency** · newest study 2026 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` When the conversational feature was available and visible, students asked follow-up questions and engaged in iterative feedback-revision cycles. [→ Raigul Zheldibayeva 2026](#raigul-zheldibayeva-2026)
+`q2 i?` When the conversational feature was available and visible, some students asked follow-up questions and described iterative feedback-revision cycles; only a few students across the schools explicitly praised the interactivity. [→ Raigul Zheldibayeva 2026](#raigul-zheldibayeva-2026)
 
 ## Evidence
 
@@ -66,3 +65,4 @@ Cross-site finding from focus groups, surveys, and School C observations; the in
 - [Uptake of AI assistance in peer feedback was low, with just 9% of AI suggestions leading to revisions](low-uptake-ai-assistance-peer-feedback.md) — related
 - [Feedback content steers student inquiry: highlighted rubric components are far more likely to be discussed in follow-up questions](highlighted-feedback-steers-student-inquiry.md) — related
 - [Personalized learning experiences lead to increased student engagement, motivation, and deeper understanding of the material](personalized-learning-experiences-lead-to-increased-engagement-motivation-and-understanding.md) — related
+- [Experimental-group students revised far more often (4.7 vs 1.8 iterations per assignment) and 67.3% of revisions addressed syntactic features highlighted by the automated feedback](revision-behavior-automated-feedback-engagement.md) — related

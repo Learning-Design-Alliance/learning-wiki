@@ -9,6 +9,7 @@ id: sel-benefits-persist-follow-up
 aliases: [sel-long-term-sustained-effects]
 evidence_strength:
 newest_evidence: 2026
+source_checked: 2026-12-23
 sources:
   - id: taylor-et-al-2017
     resource: "https://doi.org/10.1111/cdev.12864"
@@ -42,7 +43,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 3 studies · 1 causal `r2`, 1 quant-synthesis `r?`, 1 review `r2` · `q3`–`q4` · `i1` small
-> **Currency** · newest study 2026 · 2 of 3 entries checked against their sources (automated) · not reviewed by a person
+> **Currency** · newest study 2026 · checked against its sources 2026-12-23 (automated, 3 of 3 entries) · not reviewed by a person
 
 Students who participate in social-emotional learning (SEL) programs retain gains in skills, attitudes, and behavior after the program ends, rather than showing only immediate post-intervention effects.
 
@@ -111,16 +112,12 @@ Open questions: how large effects remain beyond the typical 1–2 year follow-up
 - [SEL can be improved by both short-term targeted interventions and longer-term strategies to improve school contextual factors](sel-improvable-short-and-long-term.md) — related
 - [Research on summer programs addresses their implementation, design, and efficacy for literacy, math, and social-emotional learning outcomes](summer-programs-research-implementation-design-efficacy.md) — related
 - [Teachers used Forms to support social-emotional learning through daily well-being check-ins and anonymous voice](forms-sel-checkins-anonymity.md) — a narrower finding that bears on this claim
-- Implementing specific SEL curricula can improve academic performance, including learning to read — related
 - [Students reported statistically significant pre-post improvements in attitudes about learning after the summer ed-tech programs](summer-edtech-attitude-gains-significant.md) — a narrower finding that bears on this claim
 - [Social and emotional competence can be enhanced through explicit instruction, teaching practices, and curriculum integration](sel-classroom-approaches-three-types.md) — related
-- Decades of research show SEL benefits student well-being, academic performance, attendance, graduation rates, and future success — a broader claim this one bears on
-- Emotions form a critical piece of how, what, when, and why people learn, so education should leverage the emotional aspects of learning — related
 - [The evidence base for school mindfulness interventions is promising but too variable for definitive practice recommendations](mbi-evidence-base-variability-limitation.md) — related
 - [NBA Math Hoops students scored significantly lower than controls on a composite SEL measure (−0.21 SD), though remaining at moderately high levels](nba-math-hoops-lower-composite-sel.md) — related
 - [Schoolwide SEL programs are associated with long-term achievement gains, with multiple meta-analyses estimating an 11-percentile-point gain on average for participating students](schoolwide-sel-meta-analytic-11-percentile-achievement-gain.md) — related
 - [Schools adopting a whole child approach are reported to see improved attendance, engagement, health, and academic performance](whole-child-approach-improved-outcomes.md) — related
-- Compared with non-participants, nearly 24% more students who participated in schoolwide SEL programs exhibited increased pro-social behaviors and reported decreased distress — related
 - [Program and delivery characteristics moderate SEL effects: implementation quality, duration, skill practice, and delivery agent](sel-effects-moderators-implementation-delivery.md) — related
 - [A 2017 meta-analysis found SEL program participation associated with a 6% increase in high school and an 11% increase in college graduation rates](sel-meta-analysis-graduation-increases.md) — related
 - [Social and emotional learning programs promote competencies, reduce behavior problems, and improve engagement and achievement, with sustained longer-term benefits](sel-programs-improve-behavior-engagement-achievement.md) — a broader claim this one bears on
@@ -142,14 +139,11 @@ Open questions: how large effects remain beyond the typical 1–2 year follow-up
 - [SEL programs implemented well show positive impacts on targeted skills and academic outcomes, including meta-analytic support](sel-programs-academic-outcomes.md) — related
 - [A prior meta-analysis suggested primary school classroom management programs had a small, statistically significant effect on most outcomes, with stronger effects for interventions focused on social-emotional development and teacher development](korpershoek-2016-classroom-management-programs-small-effects.md) — related
 - [No included study reported long-term follow-up, leaving durability of OSS effects unclear](oss-no-long-term-follow-up.md) — related
-- Longitudinal program evaluation strategies were described in only three studies — related
 - [Interventions also produce a small pooled effect on academic emotion regulation itself (d = 0.14)](academic-emotion-intervention-pooled-effect-emotion.md) — related
 - [EBP attitude change depends on measurement timing: immediate post-test measures show no difference while longer-term measures show improvement](ebp-attitude-change-timing-longer-term.md) — related
 - [The SACD consortium evaluation of seven elementary SEL programs found no differences between intervention and control groups over three years](sacd-consortium-null-effects.md) — reports the opposite
-- [Universal school-based SEL programs produce statistically significant positive effects on social-emotional and related outcomes, per two comprehensive meta-analyses](sel-meta-analyses-significant-positive-effects.md) — a broader claim this one bears on
-- Apparent variation in SEL program impacts may be an artifact of imprecise program targets misaligned with too-general outcome measures — related
+- [Students in universal school-based SEL programs had significantly better social-emotional and related outcomes than non-participants, per two comprehensive meta-analyses that included non-randomised studies](sel-meta-analyses-significant-positive-effects.md) — a broader claim this one bears on
 - [Only three reviewed SEL studies measured classroom-level outcomes, and effects on CLASS-measured classroom environments ranged from moderate to large](sel-classroom-level-class-effects.md) — related
-- The zero-to-two responsive stimulation intervention shows sustained impacts on social skills and behavior problems into the preschool period despite severe disadvantage — a narrower finding that bears on this claim
 - [The REDI preschool SEL enrichment reduced high school behavior problems (d = 0.27) and emotional symptoms (d = 0.41) 14 years later in an RCT of Head Start classrooms.](redi-preschool-sel-reduced-high-school-symptoms.md) — a narrower finding that bears on this claim
 - [Energy/fatigue and emotional well-being declined significantly between the beginning and end of the school year, with no school-type differences in QOL](qol-decline-energy-emotional-wellbeing.md) — related
 - [Sustained participation in well-executed out-of-school-time experiences improves academic achievement and social-developmental outcomes, especially for groups underrepresented in science](ost-participation-improves-outcomes-underrepresented.md) — a narrower finding that bears on this claim
@@ -172,3 +166,8 @@ Open questions: how large effects remain beyond the typical 1–2 year follow-up
 - [SEL program effects persist at follow-up (ES = 0.27), but conduct problems show no significant follow-up effect](japanese-sel-follow-up-effects.md) — possibly the same claim (merge candidate)
 - [The SEL intervention did not significantly improve positive identity or any other developmental asset or well-being category except social competencies](sel-intervention-no-positive-identity-gain.md) — reports the opposite
 - [Training-related improvements were retained at post-training follow-ups, which were reported in 8/13 articles ranging from 4 days to 7 months](cbat-retention-of-learning-follow-ups.md) — a narrower finding that bears on this claim
+- [A 12-session school-based social-emotional learning program reduces emotional dysregulation in female students with Specific Learning Disorders](sel-program-reduces-emotional-dysregulation-sld-female-students.md) — a narrower finding that bears on this claim
+- [A 12-session school-based social-emotional learning program reduces psychological distress in female students with Specific Learning Disorders](sel-program-reduces-psychological-distress-sld-female-students.md) — a narrower finding that bears on this claim
+- [A subset of students in an AI remote learning trial scored higher on academic performance, emotional regulation and learning motivation four weeks after the programme than at its end](four-week-follow-up-sustainability.md) — a narrower finding that bears on this claim
+- [Post-intervention outcomes were sustained at the six-month follow-up within the intervention group, except co-regulation teaching.](ror-gains-sustained-six-month-followup.md) — related
+- [Sustainability for Well-Being participation was associated with increased empathy (+18.4%), cooperation (+24.3%) and social responsibility (+26.5%) in primary school students](esd-socio-emotional-competency-gains.md) — a narrower finding that bears on this claim

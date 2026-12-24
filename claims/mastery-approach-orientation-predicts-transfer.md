@@ -49,3 +49,4 @@ Binary logistic regression on the 52 worked-example participants in the laborato
 
 ## Related Claims
 - [Invention activities moderate the effect of mastery-approach orientation on transfer: orientation strongly predicts transfer for tell-and-practice students (odds ×4.8 per unit) but barely for invention students (odds ×1.09)](invention-moderates-mastery-orientation-transfer-effect.md) — related
+- [The advantage of learning goals over problem-solving goals before instruction appears for students with mid to high mastery-goal orientation](learning-goals-before-instruction-benefit-mastery-oriented-students.md) — related

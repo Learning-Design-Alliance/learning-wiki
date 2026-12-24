@@ -45,8 +45,6 @@ Organizational-level path estimates from a multilevel structural equation model 
 
 
 ## Related Claims
-- Organizational-level factors account for about 3.4% of variance in faculty's behavioral intention toward online teaching — related
-- Leadership was not significantly related to faculty's perceived usefulness of online teaching — related
 - [Leadership and teaching quality monitoring are positively related to faculty's behavioral intention for online teaching, while strategic planning is not](leadership-tqm-behavioral-intention.md) — related
 - [Perceived usefulness strongly predicts faculty's behavioral intention and mediates the influence of teaching quality monitoring, with marginal mediation for strategic planning and leadership](perceived-usefulness-mediation-behavioral-intention.md) — related
 - [Teaching quality monitoring had the strongest association with faculty acceptance of online teaching, directly influencing both perceived usefulness and behavioral intention](teaching-quality-monitoring-strongest-acceptance-factor.md) — related

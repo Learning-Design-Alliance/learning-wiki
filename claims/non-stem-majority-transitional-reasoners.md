@@ -49,9 +49,7 @@ Classification of non-STEM students (N = 109) into concrete operational, transit
 ## Related Claims
 - [Non-STEM majors in conceptual physics and astronomy courses score significantly lower pre-instruction on the LCTSR than STEM majors](non-stem-lower-lctsr-pre-scores-than-stem.md) — related
 - [Non-STEM students show the poorest performance on proportional reasoning (25%) and score 30% on hypothetico-deductive reasoning items](non-stem-weak-proportional-hypothetico-deductive-reasoning.md) — related
-- Kolb's inventory successfully differentiated group learning styles by students' subject majors — related
 - [In physics-based courses for non-science majors taught with active-engagement pedagogy, normalized gains were 0.38–0.42 on content tests but 0.06 on a scientific-reasoning test](reformed-pedagogy-content-gains-but-no-reasoning-gains.md) — related
 - [Substantial content-knowledge gains are achievable for non-science majors in courses built on research-verified, active-engagement curricula](active-engagement-content-gains-non-majors.md) — related
 - [Non-science majors average an abysmal 38% on LCTSR questions testing hypothetico-deductive reasoning](non-majors-hypothetico-deductive-lctsr-38.md) — related
-- Average Lawson scientific reasoning level of the local student population was significantly lower than reported for USA, China and India — related
 - [Preinstruction scientific reasoning level is correlated with probability of passing introductory physics](reasoning-level-correlates-with-passing-intro-physics.md) — related

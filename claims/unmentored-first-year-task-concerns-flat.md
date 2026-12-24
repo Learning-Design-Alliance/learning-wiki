@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "First-year teachers without mentors declined in self and impact concerns but task concerns stayed at 50%"
-description: "First-year teachers without mentors declined in self and impact concerns but task concerns stayed at 50%"
+title: "First-year teachers without mentors showed fewer self concerns and more impact concerns over the year, while task concerns stayed at 50%"
+description: "First-year teachers without mentors showed fewer self concerns and more impact concerns over the year, while task concerns stayed at 50%"
 id: unmentored-first-year-task-concerns-flat
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 1
 ---
 
-# First-year teachers without mentors declined in self and impact concerns but task concerns stayed at 50%
+# First-year teachers without mentors showed fewer self concerns and more impact concerns over the year, while task concerns stayed at 50%
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
@@ -43,12 +43,9 @@ Panel data from the same longitudinal study, for the 8 first-year teachers witho
 > "First-year teachers without mentors also decreased in concern for "self" (from 50% in intervlw one to 25% in interview three) but did not decline in concern for "task" issues from the first to the third interviews (50% in both interviews)"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: printed counts do not agree: the discussion gives 7 of 19 unmentored and 4 of 20 mentored teachers at the impact level in the last interview, but Tables 4 to 6 give 8 and 5
 
 ## Related Claims
-- Discipline concerns declined for all four teacher groups over the school year — related
-- First-year teachers with mentors declined in self and task concerns and increased impact concerns over the school year — related
 - [Not all educators develop impact concerns even when colleagues do; concern change cannot be forced by an outside agent](not-all-educators-develop-impact-concerns.md) — related
 - [Teacher concern development is better characterized as progression and retreat than linear stage movement](teacher-concern-progression-and-retreat.md) — related
-- [Teachers without mentors reached the impact level more often than mentored teachers, raising the question that mentoring may inhibit development](mentors-may-inhibit-concern-development.md) — related
-- Teachers raise big-picture concerns about GenAI including surveillance, over-reliance, reduced teacher collaboration, job replacement, and training needs — related
+- [In a small volunteer study, unmentored teachers voiced impact concerns by the end of the year more often than mentored ones, but only among teachers returning to the job, not first-year teachers](mentors-may-inhibit-concern-development.md) — related

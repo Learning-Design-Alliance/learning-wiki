@@ -1,6 +1,6 @@
 ---
 type: claim
-title: Performance criteria, easier-level text, and more repeated readings are associated with greater fluency gains, with stated limits on maintenance and generalization
+title: "Easier-level text and more repeated readings are associated with greater fluency gains, with stated limits on generalization; a performance criterion is recommended on thin evidence"
 description: Performance criteria, easier-level text, and more repeated readings are associated with greater fluency gains, with stated limits on maintenance and generalization
 id: rr-moderators-criterion-text-difficulty
 status: review
@@ -9,6 +9,7 @@ generated:
   at: 2026-12-13
 evidence_strength: mixed
 newest_evidence: 2017
+source_checked: 2026-12-23
 sources:
   - id: stevens-2017
     resource: "https://doi.org/10.1177/0022219416638028"
@@ -36,15 +37,15 @@ sources:
     rigour: 1
 ---
 
-# Performance criteria, easier-level text, and more repeated readings are associated with greater fluency gains, with stated limits on maintenance and generalization
+# Easier-level text and more repeated readings are associated with greater fluency gains, with stated limits on generalization; a performance criterion is recommended on thin evidence
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (3 entries) · review `r3` · `q2`
-> **Currency** · newest study 2017 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2017 · checked against its sources 2026-12-23 (automated, 3 of 3 entries) · not reviewed by a person
 > **Design limits** · Stevens 2017 (3): the comparison group also received the intervention (read from the study by two models, 2026-12-13)
 
 ## Subclaims
-`q2 i?` Setting a performance criterion was associated with greater gains in rate, accuracy, and comprehension than RR with no criterion, but a higher criterion did not differentially affect WCPM decrement over time. [→ Stevens 2017](#stevens-2017)
+`q2 i?` The review concludes that setting a performance criterion helps, but the one study it cites (three students) compared a low with a high criterion on words read correctly per minute, so it does not test having a criterion against having none; a higher criterion did not differentially affect WCPM decrement over time. [→ Stevens 2017](#stevens-2017)
 `q2 i?` Using easier level text produced greater gains in comprehension, accuracy, and rate for most students, but results may depend on individual needs. [→ Stevens 2017 (2)](#stevens-2017-2)
 `q2 i?` Increasing the number of repeated readings yielded greater reading rates but did not differentially affect generalization of rate to high-content-overlap passages. [→ Stevens 2017 (3)](#stevens-2017-3)
 
@@ -56,7 +57,7 @@ Stevens, Elizabeth A., Walker, Melodee A., & Vaughn, Sharon. (2017). The Effects
 
 `q2 · i?` · `review · r3`
 
-Synthesis finding from an alternating-treatment study (Kubina et al., 2008; N = 3, n = 2 LD) comparing RR to low (123 WCPM) versus high (200 WCPM) criteria. The review reports the criterion "was associated with greater gains in rate, accuracy, and comprehension than RR with no criterion"; no effect size printed.
+Synthesis finding from an alternating-treatment study (Kubina et al., 2008; N = 3, n = 2 LD) comparing RR to low (123 WCPM) versus high (200 WCPM) criteria. The review reports the criterion "was associated with greater gains in rate, accuracy, and comprehension than RR with no criterion"; no effect size printed. As the review describes that study, it compared a low with a high criterion and had no condition without one, so the comparison with "no criterion" is not something it tested.
 
 > "Consistent with the Chard et al. (2002) findings, setting a performance criterion was associated with greater gains in rate, accuracy, and comprehension than RR with no criterion (Kubina et al., 2008)."
 
@@ -93,3 +94,5 @@ Alternating-treatment study (Ardoin et al., 2009; N = 4, n = 1 LD) comparing thr
 - [A meta-analysis of 18 repeated reading studies found moderate mean fluency gains and smaller comprehension gains, with adult implementation, speed cueing, and three to four readings as effective components](therrien-meta-analysis-repeated-reading-components.md) — related
 - [A multicomponent peer-mediated intervention (PALS: repeated reading with error correction, summarizing, and predicting) produced a large effect on comprehension questions for students with LD](pals-multicomponent-comprehension-gains.md) — related
 - [Automatic word recognition frees resources for comprehension](automatic-word-recognition-frees-resources-for-comprehension.md) — related
+- [Automaticity gains from repeated reading generalize and are maintained on untrained texts with large effect sizes](rr-automaticity-gains-generalize-untrained-texts.md) — related
+- [Reading automaticity (CWPM) rose from pre-test to post-test on trained texts after an adapted repeated reading intervention in one group of adolescents with intellectual disability without a comparison group](rr-intervention-increases-cwpm-trained-texts-id.md) — related

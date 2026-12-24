@@ -53,7 +53,6 @@ In the experimental group, the Simulator Sickness Questionnaire was completed be
 - [No significant safety issues arose in VR-IWS use; one young participant reported minor dizziness in one session only](vr-iws-no-significant-safety-issues.md) — related
 - [Trainee teachers who receive voice training with VR classroom simulations show greater improvement in communication self-efficacy in noise than those receiving an information session only](vr-voice-training-greater-self-efficacy-gains-than-information-only.md) — related
 - [Adverse effects of IVR simulation in nursing education are generally mild visual and vestibular symptoms](ivr-adverse-effects-mild-visual-vestibular.md) — related
-- Reviews of eduXR experiences reveal human interface issues, motion sickness, and problems with interaction affordances — reports the opposite
 - [SVVR training is well tolerated, with only mild discomfort and no discontinuation due to adverse effects](svvr-training-well-tolerated-mild-discomfort.md) — related
 - [VR participants report more technical issues and cybersickness symptoms than slideshow participants](vr-technical-issues-cybersickness.md) — reports the opposite
 - [Simulator sickness was low (median SSQ 1.9) with no serious adverse events](ncpr-vr-low-simulator-sickness.md) — related
@@ -75,3 +74,9 @@ In the experimental group, the Simulator Sickness Questionnaire was completed be
 - [Immersive VR is highly feasible for young adults with Down syndrome, with mild and short-lived cybersickness](vr-feasibility-down-syndrome-mild-cybersickness.md) — related
 - [Feasibility results motivate three practical safeguards for community VR deployment: motion-sensitivity prescreening, gradual exposure, and on-site support](three-safeguards-community-vr-deployment-older-adults.md) — related
 - [Cybersickness was low among VR completers, but motion-sickness and technical exclusions were non-trivial and qualify the safety profile](vrsq-low-completers-attrition-limits-feasibility.md) — related
+- [Simulator Sickness Questionnaire scores decreased significantly over 24 weekly VR sessions, with the largest decrease on the oculomotor subscale](ssq-simulator-sickness-decreases-repeated-vr-exposure.md) — related
+- [A minority of pupils permanently discontinued headset use because of discomfort in IVR lessons](ivr-discomfort-discontinuation.md) — related
+- [No participant abandoned the 6-month VR program and no adverse events or discomfort were reported](vr-program-high-adherence-no-adverse-events.md) — related
+- [Most healthy students report absent or slight sickness symptoms after about 30 minutes of seated VR memory tasks designed without self-motion](seated-vr-memory-tasks-without-self-motion-few-self-reported-sickness-symptoms.md) — related
+- [Audio and visual format did not significantly change simulator sickness or most presence ratings in a virtual classroom; only experienced realism differed](virtual-classroom-format-presence-sickness-null.md) — related
+- [Self-reported simulator sickness does not differ between outdoor and indoor virtual wheelchair driving or between experienced and first-time users](wheelchair-simulator-sickness-no-difference-outdoor-indoor-or-experience.md) — related

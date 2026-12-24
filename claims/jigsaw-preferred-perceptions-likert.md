@@ -46,5 +46,4 @@ Structured online feedback questionnaire via Microsoft Forms after the intervent
 
 ## Related Claims
 - [Student-generated flip flashcards were valued as a self-paced revision aid despite lower post-test scores, and learners saw the two methods as complementary](flashcards-valued-revision-aid-complementary.md) — related
-- [Jigsaw learning produced significantly higher immediate total post-test scores than student-generated flip flashcard learning among Phase I MBBS students](jigsaw-beats-student-flashcards-immediate-posttest-mbbs.md) — related
-- [The jigsaw and flip flashcard groups were comparable in baseline academic performance before the intervention](comparable-baseline-formative-scores-groups.md) — related
+- [Phase I MBBS students taught by jigsaw scored significantly higher on an immediate post-test than students who made and used their own flip flashcards](jigsaw-beats-student-flashcards-immediate-posttest-mbbs.md) — related

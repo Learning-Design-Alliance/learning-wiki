@@ -46,8 +46,6 @@ Unadjusted cross-classification of residency program quintiles with practice-sta
 
 ## Related Claims
 - [Higher program-standardized residency competency ratings are associated with lower annual antibiotic prescribing rates in early primary care practice](competency-ratings-lower-antibiotic-prescribing.md) — related
-- Only 23.4% of internal medicine physicians report referring patients with suspected dental infections directly to a dentist without prescribing antibiotics or antiseptic mouthwash — related
 - [Antibiotic prescribing increases with each year since residency graduation despite overall secular declines](prescribing-increases-years-since-graduation.md) — related
 - [Graduates of residency programs in the highest unadjusted prescribing quintile prescribe substantially more antibiotics than graduates of lowest-quintile programs](residency-program-quintile-prescribing-differences.md) — related
 - [Residency programs account for more prescribing variance than individual competency ratings, but competency ratings improve model fit](variance-components-program-vs-competency.md) — related
-- Male sex, non–US medical school graduation, and DO degree are associated with higher adjusted antibiotic prescribing rates — related

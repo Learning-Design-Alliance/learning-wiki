@@ -47,7 +47,6 @@ Results from a typical introductory calculus-based lab course at a large public 
 
 ## Related Claims
 
-- Asking questions is a valued scientific practice: all 23 experts agreed it is a key aspect of scientific research — related
 - [Distinguishing classroom and research contexts in survey questions was a key outcome of student validation interviews](context-clarification-validation-interviews.md)
 - [E-CLASS statements were validated through 42 student interviews and expert responses from 23 faculty and instructors](eclass-validated-interviews-experts.md)
 - [Faculty-signaled classroom climate relates to engagement: courses where instructors treat no question as too elementary and own responsibility for student success show more engaged students](faculty-climate-signals-engage-students.md) — related

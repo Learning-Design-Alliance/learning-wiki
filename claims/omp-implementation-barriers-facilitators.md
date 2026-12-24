@@ -54,7 +54,6 @@ Qualitative content analysis of the interviews generated the main category 'Barr
 - [Clear role assignment, training resources, and advisory support facilitated CA-supported continuous improvement and reduced faculty workload perceptions](clear-roles-and-training-support-ca-implementation.md) — related
 - [After an OMP workshop, tutors' self-rated tutoring competence and frequency of giving feedback on what was not done well increased significantly](omp-workshop-increases-self-rated-competence.md) — related
 - [Five barriers hinder implementation of physically active university teaching: uncertainty, lack of space, lack of time, students' unwillingness to move, and organisational social norms](five-barriers-physically-active-teaching.md) — related
-- Time constraints, lack of financial resources and health system organisation were identified as major barriers to guideline implementation — related
 - [Workplace awareness of the training topic, own-time scheduling, and continuing medical education accreditation points facilitate uptake of a digital communication training](facilitators-awareness-accreditation-points.md) — related
 - [Nurses wanted more opportunity to learn how colleagues manage Teach-Back and more visual reminders to maintain use](nurses-wanted-peer-learning-and-visual-reminders.md) — related
 - [Physicians most frequently identified health education as the element they want to start or increase in their practice](physicians-want-increased-health-education.md) — related
@@ -62,4 +61,4 @@ Qualitative content analysis of the interviews generated the main category 'Barr
 - [Students occasionally reminded of the lab course's auxiliary materials reported using them more, and finding them helpful, than a non-randomly formed comparison group; passing was not measured](reminders-increase-auxiliary-material-use.md) — related
 - [Supervision by more experienced physicians facilitates transfer of learned communication skills to practice, but could not be included in the developed course](clinical-supervision-skills-transfer-not-included.md) — related
 - [Time was a key parental barrier to implementing physical literacy activities at home, with facilitators including simple, inclusive activities and minimal equipment](playshop-home-implementation-barriers-facilitators.md) — related
-- [Low uptake and brief use of e-learning materials limit their measured impact, and can be enhanced by reminders, protected study time and support mechanisms](elearning-uptake-barriers-and-enhancers.md) — related
+- [Low uptake and brief use of e-learning may explain its lack of measured benefit; prior studies suggest reminders, protected study time and faculty support raise use](elearning-uptake-barriers-and-enhancers.md) — related

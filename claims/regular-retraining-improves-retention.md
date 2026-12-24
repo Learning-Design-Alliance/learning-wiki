@@ -43,7 +43,6 @@ Within-group paired comparisons in the same trial showed significant pre-to-post
 
 
 ## Related Claims
-- [Medical caregivers show evidence of knowledge attrition before retraining despite prior certification and regular caregiving work](caregiver-knowledge-attrition-pre-retraining.md) — related
 - [The integrated Teach-Back + KWL + loose-leaf retraining program yields significantly higher post-training theoretical knowledge scores than conventional lecture-based instruction (both p < 0.05)](teach-back-kwl-higher-theoretical-knowledge.md) — related
 - [The integrated Teach-Back + KWL + loose-leaf retraining program yields significantly higher post-training operational skill scores than conventional lecture-based instruction (p < 0.05)](teach-back-kwl-higher-operational-skills.md) — related
 - [CPR skills deteriorate within three to six months without frequent practice or retraining](cpr-skills-decay-3-6-months.md) — related

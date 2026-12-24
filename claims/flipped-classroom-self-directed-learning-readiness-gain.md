@@ -52,6 +52,6 @@ GEE analysis of SDLRS pre/post scores in the same 485-student quasi-experiment; 
 - [A flipped classroom approach produces greater improvement than traditional teaching in the self-modification metacognition subscale of nursing students](flipped-classroom-self-modification-metacognition-gain.md) — related
 - [The self-awareness metacognition subscale improved more in the traditionally taught control group than in the flipped classroom group](self-awareness-gain-greater-in-control-group.md) — related
 - [Students found the flipped classroom approach more motivating because it allowed greater differentiation of instruction](flipped-classroom-motivating-differentiation.md) — related
-- [Self-control showed a significant difference between the flipped-classroom and control groups in the review's reported Jahromi et al. subscale analysis (SMD = −0.79)](fc-self-control-significant-difference-jahromi.md) — related
 - [Integrated model produces greater gains in self-directed learning readiness, with significant group-by-time interaction on SDLRS total scores](flipped-mini-cex-sdlrs-gains.md) — related
 - [The integrated group achieved higher post-training self-directed learning readiness than the conventional group](integrated-higher-sdlrs.md) — related
+- [BOPPPS + flipped classroom training raises self-directed learning readiness (SDLRS total and all three subscales) in gastroenterology residents](boppps-flipped-sdlrs-self-directed-learning.md) — related

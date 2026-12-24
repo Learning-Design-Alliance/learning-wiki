@@ -50,3 +50,4 @@ Theoretical commentary on the habit loop's harmony component. The authors note t
 - [School jazz bands exemplify the IDC loops of interest, creativity, and habit in a participatory group context](jazz-band-exemplifies-idc-loops.md) — related
 - [Preferred emphasis between the two Amico modes differed by context: Italian participants emphasized reflective dialogue while Chinese participants emphasized relational harmony, with AmicoMio valued for technical reliability](amico-cross-context-mode-preferences-differ.md) — related
 - [Individual and distributed/situated cognition accounts are theoretically continuous, differing in the scale of dynamics of interest](cognition-accounts-continuous-across-scales.md) — related
+- [The authors argue that reporting colleagues' misconduct, a duty in a Western professionalism charter, conflicts with Confucian social norms in China](peer-reporting-of-misconduct-culturally-contested-professionalism-item-china.md) — related

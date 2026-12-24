@@ -52,3 +52,4 @@ Prospective single-center observational study of 30 consecutively included anest
 - [Debriefing quality was equivalent across study groups as rated by residents on the DASH instrument](dash-ratings-similar-across-debriefing-groups.md) — related
 - [Hint-based prompts raise ChatGPT scoring agreement with human experts to 98–100%, while no-hint prompts are unstable (Q2 precision 0.42)](hint-prompts-raise-llm-scoring-agreement.md) — related
 - [Human scoring and feedback for HDR takes about 11 minutes 30 seconds per learner, while GPT-based scoring and feedback is nearly instant](hdr-human-scoring-time-burden.md) — related
+- [Instructor qualitative feedback found ChatGPT strong in objectives and structured debriefing but deficient in consistent provision of dynamic vital signs](chatgpt-vital-signs-provision-deficiency.md) — related

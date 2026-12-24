@@ -1,7 +1,7 @@
 ---
 type: claim
-title: The 4C learning model produces higher critical thinking skill scores than lecture-and-presentation teaching in a philosophy of science course
-description: The 4C learning model produces higher critical thinking skill scores than lecture-and-presentation teaching in a philosophy of science course
+title: "A university class taught with the 4C learning model scored higher on a critical thinking essay test than a class taught with lectures and presentations in a philosophy of science course"
+description: "A university class taught with the 4C learning model scored higher on a critical thinking essay test than a class taught with lectures and presentations in a philosophy of science course"
 id: 4c-model-higher-critical-thinking-philosophy-of-science
 status: review
 generated:
@@ -9,7 +9,6 @@ generated:
   at: 2026-12-06
 evidence_strength: moderate
 newest_evidence: 2021
-source_checked: 2026-12-06
 sources:
   - id: supena-2021
     resource: "https://doi.org/10.29333/iji.2021.14351a"
@@ -29,11 +28,11 @@ sources:
     rigour: 2
 ---
 
-# The 4C learning model produces higher critical thinking skill scores than lecture-and-presentation teaching in a philosophy of science course
+# A university class taught with the 4C learning model scored higher on a critical thinking essay test than a class taught with lectures and presentations in a philosophy of science course
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r1`–`r2` · `q2`
-> **Currency** · newest study 2021 · checked against its sources 2026-12-06 (automated, 2 of 2 entries) · not reviewed by a person
+> **Currency** · newest study 2021 · not yet checked against its sources · not reviewed by a person
 > **Design limits** · Supena 2021: groups were assigned but students were analysed as independent · Supena 2021 (2): groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-06)
 
 ## Subclaims
@@ -62,12 +61,12 @@ Descriptive distribution of essay-test critical thinking scores (Table 3): "The 
 > "The biggest frequency of control group is in the interval of 61-68 with a total of 10. While the biggest frequency of experimental group is in the interval of 77-84 with a total of 16."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The abstract and conclusion report a 2x3 two-way ANOVA on cognitive, psychomotor and affective outcomes and on academic capability, but the methods and results describe only a t-test on a critical thinking essay; no data for the ANOVA results are printed.
 
 ## Related Claims
 - [The 4C model's influence on cognitive-domain outcomes was not statistically significant](4c-cognitive-domain-not-significant.md) — related
 - [The 4C group outperformed the lecture group on five of six critical thinking aspects, but the lecture group scored higher on interpretation](4c-critical-thinking-aspect-pattern.md) — a narrower finding that bears on this claim
-- [The 4C learning model influenced students' psychomotor and affective learning outcomes](4c-influences-psychomotor-affective-outcomes.md) — related
+- [Psychomotor and affective learning outcomes were reported to differ significantly between a class taught with the 4C model and a class taught with lectures](4c-influences-psychomotor-affective-outcomes.md) — related
 - [Non-traditional teaching methods significantly improve critical thinking dispositions in nursing students compared to control groups](non-traditional-methods-improve-ct-dispositions.md) — a broader claim this one bears on
 - [Concept mapping outperformed lecture instruction for first-year nursing students' critical review skills in one study, but showed no significant advantage over lecture for junior nursing students in another](concept-mapping-versus-lecture-critical-review-mixed.md) — related
 - [Teaching philosophy for children increased critical thinking disposition scores among female first-grade junior high students](p4c-increased-critical-thinking-khash-girls.md) — related

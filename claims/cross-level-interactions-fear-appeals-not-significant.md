@@ -46,6 +46,4 @@ Supplementary exploratory analysis testing whether within-level relations were a
 
 ## Related Claims
 - [Class-aggregated fear appeals show no concurrent or time-lagged relations with challenge or threat evaluations](between-level-fear-appeals-unrelated-to-evaluations.md) — related
-- Gender and year group are associated with fear appeal appraisals and baseline academic self-efficacy — related
 - [Teachers use more frequent fear appeals in lower-achieving mathematics classes](teachers-use-fear-appeals-more-in-lower-achieving-classes.md) — related
-- Prior academic self-efficacy and attainment value do not cross-predict each other over the school year — related

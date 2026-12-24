@@ -1,7 +1,7 @@
 ---
 type: claim
-title: An in-situ simulated patient environment improved knowledge and attitude scores across all professional groups
-description: An in-situ simulated patient environment improved knowledge and attitude scores across all professional groups
+title: "Healthcare workers' knowledge and attitude scores were higher after an in-situ simulated patient environment than before it in every professional group, in a pre-post evaluation with no comparison group"
+description: "Healthcare workers' knowledge and attitude scores were higher after an in-situ simulated patient environment than before it in every professional group, in a pre-post evaluation with no comparison group"
 id: in-situ-simulated-patient-environment-improved-knowledge-attitude
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 2
 ---
 
-# An in-situ simulated patient environment improved knowledge and attitude scores across all professional groups
+# Healthcare workers' knowledge and attitude scores were higher after an in-situ simulated patient environment than before it in every professional group, in a pre-post evaluation with no comparison group
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · review `r2` · `q2`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` In a comparative educational evaluation with 50 healthcare workers, knowledge/attitude scores improved significantly from pre- to post-intervention for all professional groups, with reported mean increases from 33.44 to 47.50 among doctors and epidemiologists, 38.70 to 49.35 among nurses, and 15.45 to 35.45 among other healthcare workers. [→ Delbene Lara 2026](#delbene-lara-2026)
+`q2 i?` In a pre-post evaluation of 50 healthcare workers with no comparison group, knowledge/attitude scores were significantly higher after the intervention than before it for all professional groups, with reported mean increases from 33.44 to 47.50 among doctors and epidemiologists, 38.70 to 49.35 among nurses, and 15.45 to 35.45 among other healthcare workers. [→ Delbene Lara 2026](#delbene-lara-2026)
 
 ## Evidence
 
@@ -42,7 +42,7 @@ Comparative educational evaluation study with pre–post self-assessment (Babu e
 > "Knowledge/attitude scores improved significantly from pre‐ to post‐intervention for all professional groups with very high statistical significance (paired t‐test p < 0.001). Reported mean scores increased from 33.44 to 47.50 among doctors and epidemiologists, from 38.70 to 49.35 among nurses, and from 15.45 to 35.45 among other healthcare workers (all p < 0.001)."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The review prints telemedicine posttest 8.20 ± 1.34 (n = 44) and in-person 8.69 ± 1.22 (n = 914) with p = 1.0 for the difference; those figures give p of about .02, so the p value looks wrong.
 
 ## Related Claims
 - [Significant improvements in confidence, performance, management, communication, anxiety and knowledge scores were reported following ISS, but four controlled comparisons found no significant difference versus control or comparison training](iss-ntos-outcomes-mixed-controlled-comparisons.md) — related

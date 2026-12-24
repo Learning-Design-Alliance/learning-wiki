@@ -37,7 +37,7 @@ Rania Abdelghani, Peter Kaiser, and Kou Murayama. (2026). Regulating the AI Tuto
 
 `q2 · i?` · `associational · r2`
 
-Preliminary AI-reported descriptive results from the forethought phase of the classroom study, in which 98 Grade-9 students selected learning goals before chatting. The article reports these as descriptive percentages with no inferential test, quoting that choices were "strongly learning-oriented".
+Preliminary descriptive results from the forethought phase of the classroom study, in which 98 Grade-9 students selected learning goals before chatting. The article reports these as descriptive percentages with no inferential test, quoting that choices were "strongly learning-oriented".
 
 > "students selected on average4.66of 8 goals, suggesting broad rather than focused intentions. Choices were strongly learning-oriented: step-by- step examples (82.9%), tips and strategies (80.3%), practice problems (71.1%), concept explanations (69.7%), and checking understanding (69.7%). Only11.8% selected “just give me the final solutions”"
 
@@ -54,3 +54,4 @@ Preliminary AI-reported descriptive results from the forethought phase of the cl
 - [The intervention increases students' intention to choose complex tasks and shifts goal orientation toward learning goals](intervention-increases-complex-task-intention-and-learning-goals.md) — related
 - [The prototype offers more comprehensive support to diverse learners than existing AI tutors such as Quizlet's Q-Chat](prototype-more-comprehensive-than-qchat.md) — related
 - [Thematic analysis of reflection chats identified four LLM support behaviors: positive affirmations, expanding on answers, offering guidance, and encouraging reflection](llm-reflection-interaction-themes.md) — related
+- [Student-GPT-5 dialogue episodes shifted from predominantly procedural answer-making requests in discussion sessions to more sensemaking-oriented interactions on the end-of-term assignment.](dialogue-episodes-shift-answer-making-to-sensemaking.md) — related

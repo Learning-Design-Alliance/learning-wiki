@@ -53,7 +53,6 @@ Pearson correlation analysis (Table 3) of MAWSQ, W-GCTA, and writing test scores
 ## Related Claims
 - [Metacognition is significantly and positively related to EFL students' academic writing performance (Model 1)](metacognition-positively-related-efl-academic-writing.md) — a narrower finding that bears on this claim
 - [Metacognition is significantly and positively associated with EFL students' critical thinking skills (Model 2)](metacognition-positively-associated-critical-thinking.md) — a narrower finding that bears on this claim
-- L1 and L2 writing metacognitive strategy subcategories are strongly and positively correlated — related
 - [Metacognitive strategies directly and positively predict writing performance in both L1 and L2 task-situated writing](metacognitive-strategies-predict-l1-l2-writing-performance.md) — related
 - [Metacognitive strategies and prior coding experience significantly predict CT profile membership, with metacognition contributing more strongly](metacognition-coding-experience-predict-ct-profile.md) — related
 - [AI task scaffolding is positively associated with critical thinking and technical problem-solving among AI-using university students](ai-task-scaffolding-positive-higher-order-outcomes.md) — related
@@ -64,3 +63,4 @@ Pearson correlation analysis (Table 3) of MAWSQ, W-GCTA, and writing test scores
 - [Critical thinking is teachable in L2 classes, and longer integration periods may yield stronger outcomes](ct-teachable-in-l2.md) — related
 - [Learning attitude, metacognition, and critical thinking were strongly positively correlated among nursing students](attitude-metacognition-critical-thinking-correlated.md) — related
 - [The positive effect of creative thinking on critical thinking is stronger at higher levels of metacognitive thinking](gai-metacognition-simple-slopes.md) — related
+- [Scientific thinking and critical thinking skills correlate positively with each other and with school grades in fifth-grade primary students](sct-crt-positive-correlation-school-grades.md) — related

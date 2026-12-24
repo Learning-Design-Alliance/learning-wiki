@@ -46,5 +46,4 @@ The article's report of the Ellen and Madden (1990) experiment, which manipulate
 
 ## Related Claims
 - [Attitudes, subjective norms, and perceived behavioral control predict intentions, with multiple correlations averaging .71](tpb-three-predictors-intention-average-r-71.md) — a broader claim this one bears on
-- GenAI use is positively associated with attitude, subjective norm, perceived behavioral control, and behavioral intention toward GenAI-assisted learning — related
 - [Attitude and subjective norm, but not self-efficacy or TPACK, significantly predicted pre-service teachers' behavioral intention to use digital incremental scaffolds](attitude-and-subjective-norm-predict-scaffold-intention.md) — related

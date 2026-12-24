@@ -42,7 +42,7 @@ Because single-session blending reduced perceived authenticity, the authors reco
 
 - [Perceived authenticity correlated positively with molecular biology knowledge gain and six-week retention in the overall sample, but not with laboratory safety knowledge gain](../claims/authenticity-correlates-with-molecular-biology-gain.md) [+W]
 - [Perceived authenticity differed significantly across the four interventions, with the wet lab group differing from every other group and the blended group also differing from regular teaching](../claims/perceived-authenticity-differs-across-lab-formats.md) [+W]
-- [Only the wet lab group significantly outperformed regular teaching in molecular biology knowledge at post-test](../claims/wet-lab-beats-regular-teaching-molecular-biology.md) [-W]
+- [Only the wet lab group had significantly higher molecular biology knowledge than the regular teaching group in post hoc comparisons across the three test points](../claims/wet-lab-beats-regular-teaching-molecular-biology.md) [-W]
 
 ## Related Strategies
 

@@ -46,5 +46,5 @@ Discussion-section assertion in the same mixed-methods quasi-experimental study,
 
 ## Related Claims
 - [Across the synthesized corpus, 34 studies reported affective gains while 17 found statistically significant listening or fluency improvements and 21 reported no fluency outcomes](fluency-outcomes-uneven-reporting.md) — a broader claim this one bears on
-- [Teachers observed that cooperative learning boosted participation, confidence, and motivation, including among weak and shy students](cooperative-learning-teacher-observations-participation-confidence.md) — related
+- [The teacher of a cooperative-learning geometry class reported more participation, effort and confidence, including among weak and shy students](cooperative-learning-teacher-observations-participation-confidence.md) — related
 - [Teachers of the YouTube-integrated classes reported strong exposure to natural language use and boosted student morale and motivation](youtube-efl-teacher-reported-authentic-exposure-motivation.md) — related

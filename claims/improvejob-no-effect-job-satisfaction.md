@@ -46,7 +46,6 @@ Intention-to-treat multilevel regression in the cluster-randomised IMPROVEjob tr
 
 ## Related Claims
 - [Greater sense of community and higher age significantly influenced the change in job satisfaction](sense-of-community-predicts-job-satisfaction-change.md) — related
-- The COVID-19 pandemic was the main barrier to implementing intervention content in general practices — related
 - [The IMPROVEjob workshops were highly accepted, with the highest ratings given by practice leaders](improvejob-workshops-high-acceptance-leaders.md) — related
 - [Mean job satisfaction increased among practice leaders but decreased among practice assistants from baseline to follow-up](leaders-job-satisfaction-increased-assistants-decreased.md) — related
 - [Dementia Care Mapping shows no significant advantage over care as usual in improving job satisfaction and person‐centred care skills of intellectual disability care staff](dcm-no-effect-staff-job-satisfaction-care-skills.md) — related

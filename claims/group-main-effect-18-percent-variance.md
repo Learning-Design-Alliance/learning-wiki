@@ -46,8 +46,6 @@ Primary effect test from the two-way ANOVA for mixed measures comparing the conc
 
 ## Related Claims
 - [Concept-cartoon-based teaching significantly increased seventh graders' critical thinking scores within the experimental group](concept-cartoons-increase-cct-x-experimental-group.md) — related
-- Concept cartoon© teaching produced a statistically significant posttest score advantage over traditional teaching in fourth-grade science — related
-- The teacher implementing concept cartoons© supported discussion but took over the design of verification procedures, preventing students from attaining answers by their own cognitive activities — related
 - [Existing teaching methods produced no significant change and a descriptive decline in control group critical thinking scores](existing-methods-no-significant-cct-x-change.md) — related
 - [The group-by-measurement interaction in CCT-X scores significantly favoured the concept cartoon group](group-measurement-interaction-favours-cartoons.md) — related
 - [No significant overall change in CCT-X scores from pre-test to post-test regardless of group](measurement-main-effect-not-significant.md) — related
@@ -56,3 +54,4 @@ Primary effect test from the two-way ANOVA for mixed measures comparing the conc
 - [A training program based on mathematical problem-solving strategies produced significantly higher overall critical thinking post-test scores among seventh-grade male students](anova-confirms-posttest-difference.md) — related
 - [Implementing controversial religious issues in learning improves students' critical thinking skills in higher education](controversial-religious-issues-improve-critical-thinking.md) — related
 - [Critical thinking skills differed significantly among the inquiry, inquiry-creative, and traditional teaching groups (ANOVA)](anova-significant-ct-difference-three-groups.md) — related
+- [Post-test critical thinking scores differed significantly by group type with a large effect size favoring the workshop groups](anova-posttest-group-differences-large-effect.md) — related

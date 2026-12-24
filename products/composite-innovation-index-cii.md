@@ -13,7 +13,7 @@ generated:
 # Composite Innovation Index (CII)
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 2 claims (2 for) · 1 study (1 causal), `q1` · 0 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 The Composite Innovation Index is an eight-indicator questionnaire-based assessment developed by Zidani et al. to measure students' innovation-related skills on a five-point composite scale.
@@ -22,8 +22,6 @@ The Composite Innovation Index is an eight-indicator questionnaire-based assessm
 <!-- A programme's own frameworks, tools, indicators and instruments, as its sources describe them -->
 
 ### Claims
-- [Cronbach's alpha for the CII was statistically unstable at N = 8, and full psychometric validation (CFA, SEM) requires a substantially larger sample](../claims/cii-cronbach-alpha-unstable-n8.md) [+W]
-- [Final-year Moroccan technical high school students working with an AlphaBot2 educational robot scored 4.195 out of 5 on the Composite Innovation Index under the unconstrained condition, with the highest scores in autonomy and critical thinking](../claims/alphabot2-innovation-cii-condition-a-scores.md) [+M]
 
 ## Related Products and Programmes
 -

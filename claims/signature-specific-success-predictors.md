@@ -48,5 +48,4 @@ Correlational analysis across signatures (Fig 3b, 3c) using Pearson correlations
 - [K-means clustering of admissions data yields four student signatures distinguished mainly by uGPA level and trajectory](four-medical-student-signatures-clustering.md) — related
 - [Prediction accuracy improves in three of four signatures but not for the risers signature](prediction-improves-three-signatures-not-risers.md) — related
 - [Adding signature classification as a feature improves success prediction accuracy from 36.8% to 44.2% on the test group](signature-improves-success-prediction-accuracy.md) — related
-- Preadmission academic variables correlate moderately with preclerkship and USMLE Step 1 performance, and the two outcomes correlate strongly with each other (r = 0.75) — related
 - [Improvers and statics significantly underperform and solids and risers significantly outperform on USMLE Step 1](usmle-step1-differences-across-signatures.md) — a narrower finding that bears on this claim

@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Game enjoyment mediates the effects of game time and risky alcohol decisions on intention to drink less and drinking refusal self-efficacy
-description: Game enjoyment mediates the effects of game time and risky alcohol decisions on intention to drink less and drinking refusal self-efficacy
+title: "In a one-group study, game enjoyment statistically mediated the associations of game time and risky alcohol decisions with intention to drink less and drinking refusal self-efficacy"
+description: "In a one-group study, game enjoyment statistically mediated the associations of game time and risky alcohol decisions with intention to drink less and drinking refusal self-efficacy"
 id: enjoyment-medies-in-game-factors
 status: review
 generated:
@@ -20,15 +20,15 @@ sources:
     rigour: 1
 ---
 
-# Game enjoyment mediates the effects of game time and risky alcohol decisions on intention to drink less and drinking refusal self-efficacy
+# In a one-group study, game enjoyment statistically mediated the associations of game time and risky alcohol decisions with intention to drink less and drinking refusal self-efficacy
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
 > **Currency** · newest study 2020 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Enjoyment significantly mediated the effect of game time on both postgame outcomes (product of coefficients 13.28 for intention to drink less, 11.98 for drinking refusal self-efficacy, P<.001), supporting H6. [→ Hong T 2020](#hong-t-2020)
-`q2 i?` Enjoyment significantly mediated the effect of risky alcohol decisions on both postgame outcomes (product of coefficients −7.78 for intention to drink less, 7.02 for drinking refusal self-efficacy, P<.001), supporting H7. [→ Hong T 2020](#hong-t-2020)
+`q2 i?` Enjoyment significantly mediated the association of game time with both postgame outcomes (product of coefficients 13.28 for intention to drink less, 11.98 for drinking refusal self-efficacy, P<.001), supporting H6. [→ Hong T 2020](#hong-t-2020)
+`q2 i?` Enjoyment significantly mediated the association of risky alcohol decisions with both postgame outcomes (product of coefficients −7.78 for intention to drink less, 7.02 for drinking refusal self-efficacy, P<.001), supporting H7. [→ Hong T 2020](#hong-t-2020)
 
 ## Evidence
 

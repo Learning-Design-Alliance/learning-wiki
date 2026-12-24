@@ -50,4 +50,3 @@ Post-hoc tests following a significant Friedman test of score gain by physical l
 
 ## Related Claims
 - [Vocabulary score gain did not vary significantly between VR lessons](score-gain-no-variance-between-lessons.md) — related
-- Spatial presence differed by cultural background but not by age group or learning environment, with no significant post-hoc group differences — related

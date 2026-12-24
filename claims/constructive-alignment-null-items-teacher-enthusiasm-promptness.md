@@ -45,4 +45,4 @@ Independent-samples t-tests on the 16-item Course Experience Questionnaire found
 
 
 ## Related Claims
-- [Implementing constructive alignment in a scientific MIS course significantly improved students' course experience scores across most questionnaire items](constructive-alignment-improves-course-experience-mis.md) — a broader claim this one bears on
+- [Students in a constructively aligned management information systems course rated their course experience higher than the previous, traditionally taught cohort on 14 of 16 questionnaire items](constructive-alignment-improves-course-experience-mis.md) — a broader claim this one bears on

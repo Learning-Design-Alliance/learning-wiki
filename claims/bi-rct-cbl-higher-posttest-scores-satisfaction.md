@@ -47,21 +47,18 @@ Randomised controlled trial (Bi et al., 2019) in which 80 first-year postgraduat
 
 
 ## Related Claims
-- Only three studies met eligibility criteria for case-based learning in postgraduate medical oncology, totalling 111 participants, indicating a paucity of data in this field — related
 - [Findings from other postgraduate specialties suggest PBL and CBL improve performance, knowledge and confidence, but overall RCT quality in this field is deemed unsatisfactory](other-postgraduate-specialty-reviews-pbl-cbl-quality-unsatisfactory.md) — related
 - [A simulated oncology MDT case-based learning session significantly improved trainee confidence, with a mean increase of 2 points on a 10-point scale (p < 0.01)](simulated-mdt-cbl-improves-trainee-confidence.md) — related
-- All eligible postgraduate CBL studies had serious methodological flaws identified by CASP appraisal, limiting the validity and reliability of their conclusions — related
 - [Case-based learning is viewed positively by practicing doctors, with all eligible postgraduate studies reporting favourable perceptions](cbl-viewed-positively-practicing-doctors.md) — related
 - [Context-based learning has a statistically significant positive overall effect on academic achievement (g=0.970) compared to traditional lecture-based instruction](cbl-positive-overall-effect-academic-achievement.md) — related
 - [Context-based learning has a statistically significant positive overall effect on learning retention (g=0.791) compared to traditional lecture-based instruction](cbl-positive-overall-effect-learning-retention.md) — related
 - [A formal oncology CBL programme delivered via videoconferencing may enhance learning opportunities for rural and remote trainees in Australia](videoconferenced-cbl-for-rural-trainees.md) — related
 - [Student preference for CBL, PBL or TBL over traditional teaching was reported in 15 of 22 studies (68.1%), but only two studies used a controlled comparison with lecture](preference-over-lecture-15-studies-only-two-controlled.md) — related
-- [TBL in medical ethics education improves knowledge retention compared to lectures](tbl-improves-ethics-knowledge-retention.md) — related
+- [In one medical ethics clerkship study, TBL groups outscored lecture groups at 1 and 2 years, although end-of-clerkship scores did not differ significantly](tbl-improves-ethics-knowledge-retention.md) — related
 - [AI-powered PBL/CBL outperforms traditional lectures for knowledge acquisition, but shows no significant advantage over AI-free PBL/CBL](ai-pbl-cbl-knowledge-subgroups.md) — related
-- In a randomised crossover trial, simulation training produced a 22% absolute increase in scores for assessing critically unwell patients versus didactic lectures — related
 - [An EBP-structured case conference produced significantly higher post-intervention EBP knowledge scores than a weekly didactic lecture among final-year medical students](case-conference-beat-didactic-lecture-ebp-knowledge.md) — related
 - [Physicians learning via the model-based e-learning program scored significantly higher on the posttest than physicians receiving lecture-based teaching](ecme-posttest-higher-than-lecture.md) — a narrower finding that bears on this claim
-- [Case-based learning prevented the increase in surface approach to learning observed across the semester in the non-CBL group](cbl-prevents-surface-approach-increase-biochemistry.md) — related
+- [Self-reported surface approach to learning rose across the semester in a non-CBL group but showed a negligible increase in a case-based learning group](cbl-prevents-surface-approach-increase-biochemistry.md) — related
 - [PBL-CBL teaching increases resident satisfaction compared with traditional lecture-based teaching](pbl-cbl-increases-resident-satisfaction.md) — related
 - [RAT was preferred over PowerPoint-based lectures across all nine comparative pedagogical domains, ranging from 55.3% (self-paced learning) to 84.0% (curriculum integration)](rat-preferred-over-powerpoint-all-nine-domains.md) — related
 - [Residents taught with CBL plus 3D reconstruction report higher satisfaction than residents taught with traditional lectures across all five survey domains](cbl-3d-reconstruction-higher-satisfaction-liver-ultrasound.md) — related
@@ -93,7 +90,6 @@ Randomised controlled trial (Bi et al., 2019) in which 80 first-year postgraduat
 - [Blended learning produced higher knowledge gain than traditional lecture in an evidence-based medicine course for medical postgraduates](blended-learning-higher-knowledge-gain-ebm-course.md) — related
 - [Satisfaction with practical teaching was significantly higher in the combined CBL and clinical pathway group (4.80 ± 0.61) than in the traditional teaching group (3.69 ± 0.82)](cbl-clinical-pathway-higher-satisfaction.md) — related
 - [Replacing the first PbL group meeting with a written internet chat does not worsen summative exam results compared with conventional on-site PbL](bpbl-chat-first-session-no-exam-difference.md) — related
-- PBL combined with situational simulation teaching yields higher nursing practice satisfaction scores than conventional teaching — related
 - [Rubric-graded PowerPoint team presentations in all three biology courses showed learning gains in knowledge integration and synthesis](mbcl-presentations-show-deep-learning-gains.md) — related
 - [Blended GC-plus-traditional teaching produced non-inferior learning satisfaction and academic achievement compared with traditional teaching, with no significant between-group differences in progress](blended-gc-non-inferior-outcomes.md) — related
 - [Blended ALS training with e-learning produced knowledge post-test scores statistically equivalent to traditional face-to-face training](blended-als-knowledge-posttest-equivalent.md) — related
@@ -110,3 +106,5 @@ Randomised controlled trial (Bi et al., 2019) in which 80 first-year postgraduat
 - [The flipped classroom advantage is not observed in randomised controlled trials, non-USA countries, nursing and other health disciplines, or 2013–2014 publication years](fc-advantage-absent-rct-nonusa-nursing.md) — related
 - [Undergraduate oncology teaching at the University of Granada is delivered on a system-by-system basis, which the authors link to difficulties learning general principles of pathobiology](granada-oncology-teaching-system-by-system.md) — related
 - [Medical undergraduates taught with flipped classroom plus 3D virtual anatomy simulation scored significantly higher on an end-of-rotation theoretical knowledge examination than peers taught by lecture-based teaching](flipped-3d-simulation-higher-neuraxial-theoretical-scores.md) — related
+- [Remote MDT teaching raises theoretical knowledge scores in urology postgraduate trainees relative to conventional teaching](remote-mdt-higher-theoretical-knowledge-urology.md) — related
+- [Within the two participating classes, first-year vocational students receiving CBL-AI had higher posttest digital literacy scores than students receiving traditional teaching](cbl-ai-higher-posttest-digital-literacy-vocational.md) — related

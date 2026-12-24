@@ -45,4 +45,3 @@ Correlational analysis within the study group relating objective test performanc
 
 
 ## Related Claims
-- Most students who performed the VR cricothyrotomy subjectively reported improved speed, improved procedure, and transfer of theoretical knowledge — related

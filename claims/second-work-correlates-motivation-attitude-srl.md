@@ -42,8 +42,7 @@ Pearson correlation analysis of the experimental group's data (Table 11) in the 
 > "there was no significant correlation between the first work performance and learning performance, learning motivation, learning attitude, self-regulated performance, reflection, and meta-cognition tendency; there was, however, a significant correlation between the second work performance and learning motivation (r = 0.44, p < 0.05), learning attitude (r = 0.43, p < 0.05), and self-regulated performance (r = 0.45, p < 0.05)."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Table 11 prints a correlation of 3.44, which is impossible (probably .344), and its SRL correlation with second website performance is .416 where the text says 0.45.
 
 ## Related Claims
-- In the control group, first and second website performance correlated with learning motivation but not with the other measures — related
 - [Chatbot-guided feedback SRL produced a significant interaction between feedback method and website design performance over time, with the groups differing only on the second website](srl-cgf-website-design-progress-interaction.md) — related

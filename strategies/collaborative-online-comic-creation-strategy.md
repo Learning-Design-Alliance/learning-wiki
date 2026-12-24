@@ -46,7 +46,7 @@ The article recommends that collaborative learning, especially CSCL, should be a
 - [Collaborative online comic creation improved Mandarin vocabulary performance significantly more than individual online comic creation or paper-based comic creation](../claims/collaborative-online-comics-improve-mandarin-vocabulary.md) [+W]
 - [Students reported that internet connection instability and limited time were barriers to creating online comics](../claims/internet-and-time-barriers-online-comics.md) [~W]
 - [Students had no significant improvement in Mandarin vocabulary performance in the control group or the individual comics group](../claims/no-significant-improvement-control-and-individual-groups.md) [+W]
-- [A mobile multimedia learning system improved EFL students' posttest performance, and cooperative tasks outperformed individual tasks](../claims/mmls-outperformed-conventional-efl.md) [+W]
+- [EFL students using a mobile multimedia learning system outperformed conventionally taught students at posttest, and students did better on cooperative than on individual tasks](../claims/mmls-outperformed-conventional-efl.md) [+W]
 
 ## Related Strategies
 - 

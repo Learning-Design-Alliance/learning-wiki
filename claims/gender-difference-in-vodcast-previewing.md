@@ -46,6 +46,4 @@ Secondary analysis of survey viewing data by sex using an unpaired t-test. A sta
 
 ## Related Claims
 - [Only 15% of students previewed all nine vodcasts before lectures, with 77% viewing at least one.](low-vodcast-preview-uptake-gem-students.md) — related
-- Male pre-service teachers provided more total feedback than females in this study, contrary to previous research — related
-- Female students give a higher average global satisfaction rating to e-learning courses than male students — related
 - [The majority of students perceived vodcasts as improving understanding of lecture material both as preview and revision tools.](positive-student-perceptions-of-vodcasts-preview-and-revision.md) — related

@@ -47,6 +47,7 @@ Derived from learners' reflective accounts in the study's thematic analysis (RQ4
 - [Implement an AI-Peer-Teacher hybrid integrated feedback model staged across drafting, revision, and polishing phases](ai-peer-teacher-hybrid-feedback-model.md)
 - [Scaffolded AI integration with teacher training and reflective tasks to reduce over-reliance](scaffolded-ai-integration-teacher-training-reflective-tasks.md)
 - [Grade AI-dialogue assignments on evidence of sustained dialogue, and explicitly teach students to answer the AI's questions](grade-ai-assignments-on-dialogue.md)
+- [Train teachers to formulate discussion-provoking task assignments and provide dialogic feedback](train-teachers-dialogic-task-assignments.md)
 
 ## Examples
 -

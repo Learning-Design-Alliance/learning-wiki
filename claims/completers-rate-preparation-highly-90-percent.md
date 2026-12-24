@@ -45,7 +45,6 @@ Analysis of CTC program completer survey responses from almost 60,000 completers
 
 
 ## Related Claims
-- Cooperating teachers and employers rated preparation somewhat less positively than completers, with 82% and 68% high ratings respectively — related
 - [Student teachers who perceived their mentors modeled effective instruction and provided coaching, feedback, and job assistance felt better prepared, and domain-specific coaching was related to higher first-year REACH ratings](cps-mentor-coaching-and-modeling-associated-with-preparedness-and-effectiveness.md) — related
 - [Clinical support (communication, observation, feedback) is strongly related to perceived preparation effectiveness, yet 43% of preservice completers reported less than the required 600 hours of student teaching](clinical-support-related-to-preparedness-600-hours.md) — related
 - [California administrator induction is rated effective by over 90% of completers, with at least 85% reporting strong preparation on every CPSEL leadership skill](induction-rated-effective-cpsel-preparation.md) — related
@@ -53,3 +52,4 @@ Analysis of CTC program completer survey responses from almost 60,000 completers
 - [Participants rated the liver model positively and 93% deemed it helpful preparation for clinical practice](participants-rate-liver-model-helpful.md) — related
 - [Students responded very positively to the course's content arrangement, with progression as the guiding design principle](progression-principle-well-received.md) — related
 - [Instructors rate current instructional methods weakest for student engagement and workforce preparation](instructors-rate-engagement-workforce-prep-weakest.md) — related
+- 87.5% of surveyed students judged the course very effective in addressing research and design challenges, and 72.5% always received timely instructor feedback — related

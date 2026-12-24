@@ -45,8 +45,6 @@ Descriptive analysis of 5-point Likert questionnaire responses collected from se
 
 
 ## Related Claims
-- Six of seven students found the VR environment interactive and collaborative and recommended future MHW use, and most agreed it could be a game changer in pharmacology education — related
 - [Qualitative theme: students attributed high engagement and better retention of pharmacology concepts to the immersive, distraction-free MHW environment and its interactive tools](mhw-tbl-engagement-retention-theme.md) — related
 - [Qualitative theme: real-time sharing of digital resources in MHW enhanced peer collaboration and communication compared with classroom TBL](mhw-tbl-collaboration-theme.md) — related
-- Mean Likert ratings across engagement, collaboration, conceptual understanding, and satisfaction criteria were approximately 4.00 on the 5-point scale — related
 - [The virtual learning resource was feasible and perceived as more engaging than traditional teaching in a 12-student pilot](vr-resource-feasibility-pilot-engagement.md) — related

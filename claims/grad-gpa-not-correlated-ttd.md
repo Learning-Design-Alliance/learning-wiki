@@ -47,6 +47,5 @@ Pearson correlation analysis of graduate GPA against time to degree in the same 
 ## Related Claims
 - [Admissions committee scores do not predict PhD time to degree for any demographic group analyzed](admissions-scores-not-correlated-time-to-degree.md) — related
 - [Quantitative GRE percentiles negatively correlate with PhD time to degree for all students, females, and international students](gre-quant-percentiles-correlated-ttd.md) — related
-- Undergraduate GPA correlates with time to degree only for domestic students — related
 - [GRE scores correlate with time to degree in opposite directions for international and URM students](gre-scores-ttd-demographic-specific.md) — related
 - [GRE scores and undergraduate GPA do not predict PhD candidacy exam outcomes](gre-scores-gpa-no-candidacy-prediction.md) — related

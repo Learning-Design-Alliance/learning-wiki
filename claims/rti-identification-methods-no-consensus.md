@@ -45,7 +45,7 @@ Systematic review of 31 empirical studies (2010–2020) on RtI in reading; the i
 
 
 ## Related Claims
-- [Different responsiveness-determination approaches (status vs. slope, criteria, domains, cut points) identify different students as adequate and inadequate responders, with little or no overlap](rti-responsiveness-criteria-disagree.md) — related
+- [Different ways of determining response to intervention (status vs. slope, criteria, domains, cut points) are likely to identify different students as adequate and inadequate responders, and there may be little or no overlap](rti-responsiveness-criteria-disagree.md) — related
 - [Definitions of developmental dyscalculia vary widely across studies, with diagnostic cutoffs ranging from below the 3rd to below the 25th percentile](dd-diagnostic-cutoff-variation.md) — related
 - [The pattern of SCD weaknesses is consistent across identification criteria, but criteria identify widely differing proportions of children](scd-pattern-robust-across-identification-criteria.md) — related
 - [At follow-up, more comparison-group students remained below reading cutoffs than RtI-group students on individual trajectories](fewer-rti-students-below-cutoff-followup.md) — related

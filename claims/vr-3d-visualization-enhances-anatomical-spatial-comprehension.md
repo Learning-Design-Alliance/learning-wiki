@@ -55,4 +55,3 @@ The authors' discussion-section assertion contrasting VR education with traditio
 - [Students using the 3D model reported higher confidence, greater ability to visualize spatial relationships, and greater enjoyment than textbook-image students](3d-model-higher-confidence-visualization-enjoyment.md) — a narrower finding that bears on this claim
 - [AR and 2D methods boosted knowledge similarly, but the 3D AR method drew greater satisfaction and student preference (Lopez et al.)](lopez-ar-similar-knowledge-higher-satisfaction.md) — related
 - [Residents across all training years showed high acceptance of 3D training and supported its early introduction in residency](high-acceptance-of-3d-training-residents.md) — related
-- AI-enhanced VR platforms offer immersive learning environments in three-dimensional space — a broader claim this one bears on

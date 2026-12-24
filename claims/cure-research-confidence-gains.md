@@ -71,3 +71,6 @@ Per-skill analyses of Pre-Post confidence changes on a 5-point Likert scale show
 - [Only CURE students showed progress in views of science as creative and process based](cure-only-gains-creative-process-views-nature-of-science.md) — related
 - [Students report similar lab-skill confidence gains from CURE/ALLURE and traditional laboratory courses](similar-lab-skill-confidence-gains-cure-traditional-lab.md) — reports the opposite
 - [The SUR CURE produced significantly larger gains in targeted knowledge than traditional labs at both a 4-year and a 2-year institution](sur-cure-targeted-knowledge-gains.md) — related
+- [After CURE courses about a third of students reported more confidence, but views of science mostly did not change and some shifted away from the course's goals](cure-selective-psychosocial-gains.md) — related
+- [Scientific practice skills scores rose significantly from pre-test to post-test among CURE participants in one single-group pre-post study](cure-significant-scientific-practice-skill-gains.md) — related
+- [Students' self-rated career adaptability (CAAS) did not change significantly from before to after a CURE course](cure-no-career-adaptability-gains.md) — related

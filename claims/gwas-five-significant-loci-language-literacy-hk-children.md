@@ -50,7 +50,6 @@ Genome-wide association analysis of 34 literacy/language phenotypes in a Hong Ko
 ## Related Claims
 - [Gene-based tests identify associations including KCNC1 with pure-tone phonological composite, GTF3C1 with Chinese vocabulary measures, and CATSPERD with English word reading](gene-based-magma-associations-kcnc1-gtf3c1.md) — a narrower finding that bears on this claim
 - [Hong Kong sample phenotypes show genetic dependence with GenLang reading traits, with 42 of 170 trait pairs reaching nominal significance and 22 reaching FDR < 0.1, mostly with word reading](genlang-genetic-overlap-hk-phenotypes.md) — related
-- The most significant single-variant association is rs6905617 with English Lexical Decision (p = 3.29E-09), located near MANEA and MANEA-AS1 — a narrower finding that bears on this claim
 - [Top SNPs and genes from prior dyslexia and Chinese reading GWAS show significant overlap with the Hong Kong sample's phenotypes, especially Chinese vocabulary breadth](genetic-overlap-doust-wang-hk-sample.md) — related
 - [Transcriptome-wide analyses link genetically predicted expression of DUS3L and HSD3B7 to English literacy phenotypes and SEMA6C to Chinese vocabulary breadth](twas-dus3l-hsd3b7-sema6c-literacy.md) — related
 - [Polygenic risk scores for educational attainment and cognitive performance show the most consistent associations with language traits, and these associations are stronger for English than Chinese literacy phenotypes](prs-ea-cp-stronger-english-than-chinese.md) — related

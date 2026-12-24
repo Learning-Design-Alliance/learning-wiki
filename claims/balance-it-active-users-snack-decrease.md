@@ -49,5 +49,4 @@ Exploratory linear regression comparing self-reported active users (n=29) with t
 - [Active users of Balance It showed a stronger increase in active transport than the control group in exploratory analysis](balance-it-active-users-active-transport-increase.md) — related
 - [Snacking on vegetables and fruits is associated with higher subjective academic achievement, though the association is weaker than other dietary factors](fruit-vegetable-snacks-higher-saas.md) — related
 - [High intake of lemonade, sugar-sweetened soft drinks and salty snacks is associated with decreased odds of high academic achievement, mainly in girls](unhealthy-beverage-snack-intake-associated-lower-achievement.md) — related
-- Breakfast, scheduled eating, snacks, fruit, mate, energy drinks, and vitamin C show no significant association with grades — related
 - [The Balance It serious self-regulation game showed no significant intervention-versus-control effects on dietary intake or physical activity after multiple-testing correction](balance-it-no-significant-group-effects-diet-pa.md) — related

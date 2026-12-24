@@ -66,7 +66,6 @@ Gain comparison on the intentions descriptor of reasoned action between experime
 ## Related Claims
 - [Students' perceived program benefits correlate with trained reasoned-action descriptors, especially intentions](program-self-reports-correlate-descriptors.md) — related
 - [Open parental communication styles positively correlate with social responsibility factors and reasoned-action descriptors](open-parental-style-correlates-responsibility.md) — related
-- Males in the program scored higher than females on being well-mannered, friendly and tidy — related
 - [E-learning intervention significantly decreased positive attitude, subjective norms, smoker prototype, intention, and behavioral willingness toward water pipe smoking](e-learning-decreased-pwm-constructs-wp-smoking.md) — related
 - [After two rounds of VR training, the experimental group shows greater improvements in knowledge, attitudes, self-efficacy, and intention than controls](vr-training-round2-four-outcomes.md) — related
 - [Higher-baseline nurses (exposure B) did not improve significantly across domains after training but showed gains in beliefs-attitudes (MD=6.30), while the control group declined descriptively in science (MD=−0.86)](exposure-b-beat-gain-control-science-decline.md) — related

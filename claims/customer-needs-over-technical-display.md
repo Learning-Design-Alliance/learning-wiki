@@ -45,4 +45,3 @@ Case study from the course in which a customer wanted a fidget cube whose lights
 
 
 ## Related Claims
-- Requests for solutions to problems already addressed by cheap existing products were common, with 7 of 64 pitches for remote light switches — related

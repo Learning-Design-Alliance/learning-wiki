@@ -52,4 +52,4 @@ Semi-structured focus groups with four teachers after the workshops found unanim
 - [Prior single-exposure IVR studies show mixed cognitive outcomes: affective gains without cognitive benefits (Parong & Mayer) and short-lived retention gains (Christopoulos)](ivr-single-exposure-mixed-cognitive-outcomes.md) — related
 - [The virtual learning resource was feasible and perceived as more engaging than traditional teaching in a 12-student pilot](vr-resource-feasibility-pilot-engagement.md) — related
 - [Students reported the VR headset added little over the 360-video viewed on a phone, citing setup effort and cost as barriers.](headset-added-little-over-360-video.md) — related
-- [Students in the multi-sensory VR condition reported higher engagement than traditionally instructed students, without excessive cognitive load](vr-multisensory-engagement-cognitive-load.md) — related
+- [Students in the multi-sensory VR condition had higher engagement scores than traditionally instructed students, without excessive perceived cognitive load](vr-multisensory-engagement-cognitive-load.md) — related

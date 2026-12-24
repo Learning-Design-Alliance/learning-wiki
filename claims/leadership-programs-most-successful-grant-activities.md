@@ -56,8 +56,6 @@ Respondent-perception findings from interviews and site visits across grantee si
 - [Limited school staff time is a crucial obstacle impeding cross-sector collaboration](limited-staff-time-obstacle-collaboration.md) — related
 - [Teacher-level cross-sector collaboration remained low across grantee sites, in part because many collaborative activities targeted school leaders rather than teachers](teacher-level-collaboration-remained-low-activities-targeted-leaders.md) — related
 - [Time constraints, student attendance, and slow central-office approval of Statements of Work were the major implementation barriers reported by coordinators, principals, and vendors](coc-implementation-barriers-time-attendance-sow.md) — related
-- School leaders developing maker learning programs cite lack of unity around goals, a small research base, lack of academic integration models, and no planning frameworks as key challenges — related
-- District leadership testified that the partnership's research deliverables were useful and that the collaboration yielded long-term benefits — related
 - [Colorado uses a local-first, state-supported model in which districts and local providers initiate cross-sector work and state policy scales successful innovations](colorado-local-first-state-supported-model.md) — related
 - [Teams that narrowed the first problem and ran small Plan-Do-Study-Act tests before scaling saw themselves as more effective improvers](small-pdsa-cycles-narrow-first-problem.md) — related
 - [Close collaboration between principal preparation programs and districts is associated with more coordinated candidate preparation](program-district-collaboration-coherent-principal-preparation.md) — related
@@ -73,7 +71,6 @@ Respondent-perception findings from interviews and site visits across grantee si
 - [Leveraging pre-existing networks or hubs may support greater potential for long-term sustainability of cross-sector reform](preexisting-networks-support-sustainability.md) — related
 - [Intensive training and residency programs for school leaders helped facilitate sharing of best practices, but some schools had not progressed to implementing the shared practices](leader-training-residency-facilitated-practice-sharing-but-implementation-lagged.md) — related
 - [United States case: a grassroots network sustained and scaled active-learning innovations through leadership and networks rather than research, but remained at second-order change](remake-learning-network-scaled-without-research.md) — related
-- The Children's University intervention was feasible to run with school-leader support, but seven schools withdrew citing performance-target pressures and limited time — related
 - [Staff perception of REACT as research rather than a clinical initiative impeded long-term uptake](react-perceived-as-research-impeded-uptake.md) — related
-- Program leadership responded to shared findings by requesting follow-up meetings to discuss feasibility of prospective action items — related
 - [Volunteer-based EDI work proved hard to sustain: the planned MDN 'playbook' of EDI practices was abandoned for lack of time, and the network pivoted to monthly-meeting and Slack knowledge sharing](mdn-volunteer-burden-playbook-abandoned.md) — related
+- [Centralized gifted education achieves institutional coherence but standardized testing may narrow the operational definition of giftedness](centralized-model-coherence-testing-constraint.md) — related

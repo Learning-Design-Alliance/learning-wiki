@@ -46,7 +46,7 @@ RCT training-period comparison (Table 2): mean hours in module 12.7 vs 11.3 (p<0
 ## Related Claims
 - [Students using competition widgets predict their own post-test scores significantly more accurately, indicating better self-awareness](competition-widgets-better-self-prediction.md) — related
 - [Competition widgets in e-learning quiz modules produce significantly higher post-test and follow-up test scores than modules without competition](competition-widgets-higher-post-followup-scores.md) — related
-- [Competition-widget users show better overall learning efficiency (improvement per hour and per test across total study time)](competition-better-total-learning-efficiency.md) — related
+- [Quiz modules with competition widgets gave more improvement per hour of total study time, but less improvement per practice test taken](competition-better-total-learning-efficiency.md) — related
 - [Competition-widget users report significantly higher motivation and stronger competitive drive, with equal enjoyment and relevance ratings](competition-widgets-higher-motivation-ratings.md) — related
 - [Quiz-module learning gains show diminishing returns after about 17 tests, with no obvious difference between competition and non-competition groups before that point](quiz-diminishing-returns-after-17-tests.md) — related
 - [The competitive Game Show increased students' tutoring engagement relative to baseline](game-show-increases-tutoring-engagement.md) — related

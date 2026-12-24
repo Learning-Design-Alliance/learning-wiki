@@ -65,10 +65,7 @@ Narrative review reporting a null finding from Norris (2009): "no significant ch
 
 ## Related Claims
 - [Increasing high school GPA by 0.4 points has a larger impact on four-year college graduation than increasing ACT by 2 points for CPS students of all academic qualifications](gpa-increase-outperforms-act-for-college-graduation.md) — related
-- Chicago graduation rates improved 17 percentage points (57 to 74 percent) between 2006 and 2015 while the ACT average rose from 17.6 to 18.5 — related
-- Ninth-grade GPAs rose steadily in CPS from 2006 to 2013 alongside improvements in test scores, attendance, and behavior — related
 - [Frequent RJ use by teachers shows preliminary indications of reducing the racial discipline gap, though disparities persist](rj-reduces-racial-discipline-gap-preliminary.md) — related
 - [Comprehensive community school interventions show positive impacts on student outcomes including attendance, achievement, graduation, and reduced achievement gaps](community-schools-comprehensive-positive-impact.md) — related
-- Participants' average semester GPA rose from 3.05 to 3.22 during the coaching semester, though most students did not attribute grade changes to coaching — related
 - [RJ implementation is associated with improved attendance, including lower chronic absenteeism relative to non-RJ schools](rj-implementation-associated-with-improved-attendance.md) — related
-- [Effects of coaching on academic performance outcomes are mixed, with benefits for exam remediation but non-significant effects on GPA and exam scores](coaching-academic-performance-mixed.md) — related
+- [Evidence on coaching and academic performance is mixed: most learners passed a repeat exam after coaching in an uncontrolled study, but comparisons in two other studies found no significant differences in GPA or exam scores](coaching-academic-performance-mixed.md) — related

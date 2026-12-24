@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "A trade-off exists between acceptability of the human-AI interface and its effectiveness at reducing overreliance: participants preferred and trusted the designs that reduced overreliance the most the least"
-description: "A trade-off exists between acceptability of the human-AI interface and its effectiveness at reducing overreliance: participants preferred and trusted the designs that reduced overreliance the most the least"
+title: "Participants who trusted and preferred the AI interface more made fewer correct decisions when the AI was wrong, which the authors read as a trade-off between acceptability and effectiveness"
+description: "Participants who trusted and preferred the AI interface more made fewer correct decisions when the AI was wrong, which the authors read as a trade-off between acceptability and effectiveness"
 id: acceptability-effectiveness-tradeoff-cognitive-forcing
 status: review
 generated:
@@ -17,7 +17,7 @@ sources:
     rigour: 2
 ---
 
-# A trade-off exists between acceptability of the human-AI interface and its effectiveness at reducing overreliance: participants preferred and trusted the designs that reduced overreliance the most the least
+# Participants who trusted and preferred the AI interface more made fewer correct decisions when the AI was wrong, which the authors read as a trade-off between acceptability and effectiveness
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`

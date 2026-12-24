@@ -62,3 +62,5 @@ Randomized comparison of 118 undergraduates (experimental n = 60, control n = 58
 - [Final examination performance did not differ between conditions, placing a boundary at the pathway from prompting skill to achievement](final-exam-null-difference.md) — reports the opposite
 - [Integrating the Medical Cloud Dictionary with PBL yielded significantly higher overall module scores than traditional PBL](mcd-pbl-higher-overall-scores.md) — related
 - [Nursing interns receiving CBL combined with scenario simulation had higher post-internship clinical skills scores than those receiving conventional teaching](cbl-ss-higher-clinical-skills-nursing-interns.md) — related
+- [The two classes scored comparably on the pre-graduation theoretical final examination](osbc-theory-exam-no-difference.md) — related
+- [Within the two participating classes, first-year vocational students receiving CBL-AI had higher posttest digital literacy scores than students receiving traditional teaching](cbl-ai-higher-posttest-digital-literacy-vocational.md) — related

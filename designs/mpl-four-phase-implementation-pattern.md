@@ -53,4 +53,4 @@ The article's MPL approach redesigns and tests a multi-course project in a four-
 -
 
 ## Key Sources
-- Khandakar, A., Chowdhury, M. E. H., Khalid, M. S., and Zorba, N. (2020). Case study of Innovative Teaching Practices and their Impact for Electrical Engineering Courses during COVID-19 Pandemic. https://scholar.google.com/scholar?q=Case+study+of+Innovative+Teaching+Practices+and+their+Impact+for+Electrical+Engineering+Courses+during+COVID-19+Pandemic
+- Khandakar, A., Chowdhury, M. E. H., Khalid, M. S., and Zorba, N. (2020). Case study of Innovative Teaching Practices and their Impact for Electrical Engineering Courses during COVID-19 Pandemic. [doi:10.48550/arXiv.2107.00746](https://doi.org/10.48550/arXiv.2107.00746)

@@ -65,6 +65,3 @@ Experiment 2, alternation opponent: win-stay (r = -0.356, p = 0.015) and lose-sh
 
 ## Related Claims
 - [Humans can readily abandon operant win-stay/lose-shift outcome-action associations when a loss-maximization goal requires the reversed strategies](flexible-abandonment-of-win-stay-lose-shift.md) — a broader claim this one bears on
-- Behavioural consistency shows a double dissociation: actions following wins are more consistent during win maximization, and actions following losses are more consistent during loss maximization — related
-- In win maximization, performance is more consistent following wins than losses in both repetition- and alternation-exploitable opponents — related
-- Win-stay/lose-shift associations are not privileged: consistency sometimes favours win-shift, and reaction times show no outcome-by-action interaction — related

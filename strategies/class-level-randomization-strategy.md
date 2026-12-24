@@ -41,6 +41,8 @@ When instructional methods must be delivered to intact classes, the article rand
 - [Future simulation research should use rigorous designs, standardized tools, and transparent reporting](strategy-rigorous-simulation-research-design.md)
 - [Conduct well-blinded randomized controlled trials of high-fidelity computer-based simulations, including evaluations at behaviour and results levels and of affective-domain outcomes](robust-rct-high-fidelity-orthodontic-simulation-research.md)
 - [Use size-matched randomized designs with baseline testing to isolate immersion effects in VR anatomy studies](size-matched-randomized-designs-vr-anatomy-studies.md)
+- [Design future school-based movement studies as cluster-randomized trials with blinded, standardized outcome assessment and documented fidelity](cluster-randomized-fidelity-design-strategy.md)
+- [Deploy virtual simulation with equal objectives, blinded scoring, and classroom-aware sensitivity analyses when comparing against conventional instruction](quasi-experimental-platform-deployment-strategy.md)
 
 ## Examples
 -

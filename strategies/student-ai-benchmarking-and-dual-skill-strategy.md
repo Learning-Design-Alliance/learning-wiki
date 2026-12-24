@@ -55,4 +55,4 @@ A student-facing recommendation set: learn to solve problems both without AI too
 -
 
 ## Key Sources
-- Tanuj Kumar and Mikhail A. Kats. (2023). ChatGPT-4 with Code Interpreter can be used to solve introductory college-level vector calculus and electromagnetism problems. https://scholar.google.com/scholar?q=ChatGPT-4+with+Code+Interpreter+can+be+used+to+solve+introductory+college-level+vector+calculus+and+electromagnetism+problems
+- Tanuj Kumar and Mikhail A. Kats. (2023). ChatGPT-4 with Code Interpreter can be used to solve introductory college-level vector calculus and electromagnetism problems. [doi:10.1119/5.0182627](https://doi.org/10.1119/5.0182627)

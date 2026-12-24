@@ -69,5 +69,4 @@ The same Experiment 1 recall analysis found that "high-knowledge participants gi
 - [Adult readers who read a high-coherence text answered multiple-choice questions more accurately than readers of a low-coherence text, and high-knowledge readers outperformed low-knowledge readers](high-coherence-text-greater-multiple-choice-accuracy.md) — related
 - [Participants with more knowledge about the topic, whether from prior knowledge or pretraining, spent more time processing the low-coherence text](knowledge-increases-processing-time-low-coherence-text.md) — related
 - [Participants spent more time per word reading the low-coherence text than the high-coherence text](low-coherence-text-longer-reading-times.md) — related
-- [The retention-interval main effect shows forgetting occurred over one week in both experiments](one-week-forgetting-main-effect-both-experiments.md) — related
 - [Coherence textual changes improve tenth graders' main-idea performance on a scientific text](coherence-changes-improve-main-ideas.md) — related

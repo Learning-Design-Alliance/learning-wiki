@@ -1,7 +1,7 @@
 ---
 type: claim
-title: The intervention significantly increased both engagement dimensions (vigor and dedication) only in the intervened group
-description: The intervention significantly increased both engagement dimensions (vigor and dedication) only in the intervened group
+title: "Self-reported engagement (vigor and dedication) rose only among students who chose a cognitive-behavioral pre-exam anxiety programme, not in two non-randomised comparison groups"
+description: "Self-reported engagement (vigor and dedication) rose only among students who chose a cognitive-behavioral pre-exam anxiety programme, not in two non-randomised comparison groups"
 id: cbt-intervention-increases-engagement-vigor-dedication
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 1
 ---
 
-# The intervention significantly increased both engagement dimensions (vigor and dedication) only in the intervened group
+# Self-reported engagement (vigor and dedication) rose only among students who chose a cognitive-behavioral pre-exam anxiety programme, not in two non-randomised comparison groups
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q3` · `i3` large
@@ -45,7 +45,6 @@ Univariate tests in the three-group quasi-experiment (N = 71) showed vigor rose 
 
 
 ## Related Claims
-- [At baseline the intervened and stressed control groups were comparable on all outcome variables, while the healthy control group scored more favorably](baseline-comparability-intervened-stressed-groups.md) — related
 - [Burnout (exhaustion and cynicism) decreased in both the intervened group and the stressed control group, but not the healthy control group](burnout-decreased-in-intervened-and-stressed-controls.md) — related
 - [Third- and fourth-year physiotherapy students showed consistent significant improvements across most self-efficacy, engagement, and empathy dimensions after simulation-based learning, with effect sizes approaching medium magnitude in fourth-year students](sbl-improves-outcomes-advanced-year-students.md) — related
 - [Higher self-regulation is associated with higher engagement and lower burnout in university students](self-regulation-engagement-burnout.md) — related

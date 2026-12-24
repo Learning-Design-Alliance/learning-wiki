@@ -41,7 +41,7 @@ The article recommends incorporating explicit literacy aspects and socio-scienti
 ## Claims
 
 - [The SSI-context-based SOIE strategy significantly improves university students' chemical literacy compared with expository teaching](../claims/soie-ssi-improves-chemical-literacy.md) [+W]
-- [Inquiry learning using SSI context produced a significant simultaneous difference in students' SHOM and chemical literacy versus the scientific-approach control (MANOVA p = 0.000, 32.3% effective contribution)](../claims/ssi-inquiry-manova-omnibus-significant.md) [+M]
+- [Students taught by inquiry with socio-scientific issues differed significantly from a scientific-approach class on habits of mind and chemical literacy taken together (MANOVA p = 0.000, 32.3% effective contribution)](../claims/ssi-inquiry-manova-omnibus-significant.md) [+M]
 
 ## Related Strategies
 

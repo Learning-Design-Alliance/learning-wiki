@@ -42,10 +42,8 @@ Quasi-experimental comparison of online (n = 104) and hybrid (n = 203) sections 
 > "students receiving only online instruction were as successful as students receiving hybrid classroom instruction"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The printed F-values and p-values are Levene-type tests of equal variances (the article says each 'measured the difference between hybrid and online variances'), not tests of the means. t recomputed from the printed means and standard errors gives the same conclusions: weekly about 2.1, second major about 3.2, final about 0.7, overall about 1.4.
 
 ## Related Claims
 - [No significant difference in final examination scores between online and hybrid students](no-significant-difference-final-examination.md) — possibly the same claim (merge candidate)
-- No statistically significant differences among the three sections on mid-term exam, online journal entries, or combined totals — related
-- No statistically significant differences in common activities shared between web-facilitated and hybrid or hybrid and online sections — related
 - [Hybrid students significantly outperformed online students on the second major assignment](hybrid-outperform-second-major-assignment.md) — reports the opposite

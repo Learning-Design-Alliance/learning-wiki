@@ -47,4 +47,4 @@ The chapter reports, citing Candia et al. (2019), an experimental game-theory st
 ## Related Claims
 - [Class schedule, gender, and prior achievement moderated outcomes: TTH sections and higher high school GPA predicted better results, with gender effects differing by measure](schedule-gpa-gender-moderators-college-algebra.md) — related
 - [Students perceive peer interaction—companionship, support as a social buffer, and cooperation toward shared goals—as a key element of fun in learning](peer-interaction-fun-element.md) — related
-- [Teachers observed that cooperative learning boosted participation, confidence, and motivation, including among weak and shy students](cooperative-learning-teacher-observations-participation-confidence.md) — related
+- [The teacher of a cooperative-learning geometry class reported more participation, effort and confidence, including among weak and shy students](cooperative-learning-teacher-observations-participation-confidence.md) — related

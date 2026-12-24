@@ -49,10 +49,10 @@ Longitudinal comparison of first versus last responses among 21 students who sub
 - [LSAS scores on simulation days did not differ significantly from baseline (p = 0.30)](lsas-simulation-days-not-different-baseline.md) — related
 - [State anxiety on simulation days was moderate for most students (mean 48.93 ± 10.75; 63.6% in the moderate range)](moderate-state-anxiety-simulation-days.md) — related
 - [Repeated clinical exposure reduces fear and develops professional self-efficacy in nursing students managing delirium](repeated-exposure-builds-delirium-self-efficacy.md) — reports the opposite
-- Simulation exposure produced no detectable change in clinical trials career interest — related
 - [First encounters with delirium produce intense fear, professional inadequacy, and empathy-based emotional burden in nursing students](delirium-first-encounter-emotional-burden.md) — related
 - [Mean clinical skill anxiety scores declined progressively with year of study](csa-declines-with-year-of-study.md) — reports the opposite
 - [Post-course state anxiety did not differ between cohorts](post-course-stai-s-similar-across-cohorts.md) — related
 - [State anxiety before simulation did not correlate significantly with self-reported simulation effectiveness in fifth-year medical students](no-significant-correlation-stai-simulation-effectiveness.md) — related
 - [Students' first exposure to simulation elicits higher post-scenario state-anxiety than their second exposure](first-simulation-exposure-higher-state-anxiety.md) — reports the opposite
 - [Self-reported simulation stress was lower on the second simulation day, suggesting desensitization with repeated exposure](stress-decreases-second-simulation.md) — reports the opposite
+- [Midwifery students reported lower state anxiety after a peer-assisted episiotomy repair simulation than before it (34.41 to 30.48), in a study with no control group](peer-simulation-reduced-state-anxiety-midwifery.md) — related

@@ -45,7 +45,6 @@ One-way ANOVA (IBM SPSS Statistics Version 29) on attempts to pass each Versius 
 
 
 ## Related Claims
-- Trainee-level performance varied significantly, with the ST4 trainee passing tasks in fewer attempts than the ST7 and ST8 trainees — related
 - [The suture-and-knot console exercise was the only task not completed by all participants, with difficulties attributed to the lack of tactile and haptic feedback](knot-tying-exercise-haptic-feedback-limitation.md) — related
 - [Approximately 86.61% of trainees prioritize suturing and knot-tying practice as the most critical simulator training component](suturing-knot-tying-most-critical-component.md) — related
 - [Knot Tying showed the lowest and most variable expert scores on FRS VR, likely due to poor interaction fidelity](frs-vr-knot-tying-poor-interaction-fidelity.md) — related

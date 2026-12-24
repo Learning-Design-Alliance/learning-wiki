@@ -45,4 +45,3 @@ Log-based analysis of a lesson common to all courses, reported in the feedback s
 
 
 ## Related Claims
-- Correct answer rates in the Kahoot! quiz exceeded 50% for all questions except one (28.8%) — related

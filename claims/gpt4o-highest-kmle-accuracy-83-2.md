@@ -61,3 +61,4 @@ Automated API-based evaluation of three LLMs on 942 KMLE questions (2022–2024)
 - [GPT-4 and Claude-2.1 outperform engineering faculty on a closed-book mechanics conceptual exam, while human faculty retain an edge in Continuum Mechanics](gpt4-claude-outperform-mechanics-faculty-except-continuum-mechanics.md) — related
 - [LLM accuracy was higher on older exam years, which the authors attribute to the rising difficulty of the national examination from 2022 to 2024](llm-accuracy-declines-with-newer-exam-years.md) — related
 - [In a two-model pilot, subject-matter experts judged Claude 3.5 Sonnet's question formulation superior to GPT-4o's](claude-preferred-over-gpt4o-pilot.md) — reports the opposite
+- [All four evaluated LLMs surpassed the 60% passing threshold on the TMLSE, with accuracy improving across model generations](llms-surpass-tmlse-passing-threshold.md) — related

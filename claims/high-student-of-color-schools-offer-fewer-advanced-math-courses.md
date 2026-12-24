@@ -50,10 +50,7 @@ Analysis of 2017-18 CRDC data comparing course offerings in the top and bottom q
 
 ## Related Claims
 - [U.S. high schools with high enrollments of students from low-income families are less likely to offer advanced mathematics courses than low-poverty schools](high-poverty-schools-offer-fewer-advanced-math-courses.md) — related
-- U.S. high schools with high enrollments of students from low-income families are less likely to offer advanced science courses than low-poverty schools — related
 - [U.S. high schools with high student of color enrollment are less likely to offer advanced science courses than schools with low student of color enrollment](high-student-of-color-schools-offer-fewer-advanced-science-courses.md) — related
 - [State-level disparities in advanced course access are large, with New York showing a 54-percentage-point Calculus gap between low- and high-student-of-color-enrollment schools](state-disparities-advanced-course-access-new-york.md) — a narrower finding that bears on this claim
 - [Washington State's automatic-enrollment academic acceleration policy is associated with more equitable advanced course offerings, reversing the typical gap](washington-automatic-enrollment-equity-course-access.md) — reports the opposite
-- Massachusetts high schools with majority-Black or majority-Latino enrollment are much less likely to offer any AP course than majority-White schools — related
-- Florida shows more equitable advanced course offerings between high- and low-poverty schools, attributed by others to statewide opportunity efforts begun in the early 2000s — related
 - [Students attending high-poverty US high schools are significantly less likely to have the option to take calculus, and schools with high Black and Latino enrollment offer it less often](high-poverty-schools-less-calculus-access.md) — related

@@ -46,4 +46,4 @@ Covariate effect from the adjusted linear mixed-effects models in the RCT (N = 5
 
 ## Related Claims
 - [Adding a virtual patient simulation to standard nursing training produces significantly greater improvement in confidence in asking about IPV than standard training alone](vp-simulation-greater-confidence-asking-about-ipv.md) — related
-- [Objective IPV knowledge scores are consistently higher in the VP group, driven by a significant main group effect rather than a differential improvement rate](vp-group-consistently-higher-objective-knowledge.md) — related
+- [Objective IPV knowledge scores were higher in the VP group at every wave, including before VP training, with no significantly greater gain than in the control group](vp-group-consistently-higher-objective-knowledge.md) — related

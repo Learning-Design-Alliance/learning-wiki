@@ -24,7 +24,7 @@ sources:
     title: "Yang, L., Liu, H., Li, S., Jia, R., Xiao, Y., Chen, G., & Lu, L. (2026). Evaluating Scaffolding-Oriented Multi-Agent Large Language Model System for Clinical Interview Training. https://arxiv.org/abs/2609.10939. [doi:10.48550/arxiv.2609.10939](https://doi.org/10.48550/arxiv.2609.10939)"
     author: "Yang, L., Liu, H., Li, S., Jia, R., Xiao, Y., Chen, G., & Lu, L."
     q: 3
-    i: 3
+    i: "?"
     kind: causal
     rigour: 2
 ---
@@ -32,12 +32,12 @@ sources:
 # The largest OSCE-domain improvement from multi-agent scaffolding was in communication performance
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study (2 entries) · causal `r2` · `q3` · `i2`–`i3`
+> **Evidence** · 1 study (2 entries) · causal `r2` · `q3` · `i2` medium
 > **Currency** · newest study 2026 · checked against its sources 2026-10-20 (automated, 2 of 2 entries) · not reviewed by a person
 
 ## Subclaims
 `q3 i2` The multi-agent group scored higher than the control group on the OSCE communication domain (3.53 vs 2.64 on a 1–5 scale), a large effect. [→ Yang 2026](#yang-2026)
-`q3 i3` Regression associated multi-agent assignment with a 0.90-point increase in the OSCE communication score, while history-taking completeness did not reach significance. [→ Yang 2026 (2)](#yang-2026-2)
+`q3 i?` Regression associated multi-agent assignment with a 0.90-point increase in the OSCE communication score, while history-taking completeness did not reach significance. [→ Yang 2026 (2)](#yang-2026-2)
 
 ## Evidence
 
@@ -55,7 +55,7 @@ OSCE domain-score analysis of the randomized exam comparison found the most pron
 
 Yang, L., Liu, H., Li, S., Jia, R., Xiao, Y., Chen, G., & Lu, L. (2026). Evaluating Scaffolding-Oriented Multi-Agent Large Language Model System for Clinical Interview Training. https://arxiv.org/abs/2609.10939. [doi:10.48550/arxiv.2609.10939](https://doi.org/10.48550/arxiv.2609.10939)
 
-`q3 · i3` · `causal · r2`
+`q3 · i?` · `causal · r2`
 
 Regression analysis of the same randomized exam data yielded a 0.90-point communication increase (β = 0.90; 95% CI, 0.41 to 1.39; P = 4.50 × 10−4). History-taking completeness showed a weaker positive association that "did not reach conventional statistical significance(β = 0.34; 95% CI,− 0.05 to 0.73; P = 0.091)"; clinical reasoning differences were described as small.
 

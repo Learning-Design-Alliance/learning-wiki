@@ -45,6 +45,5 @@ Correlational analysis within the same study reported "the significant positive 
 
 
 ## Related Claims
-- All bivariate correlations among motivation, MOOC engagement, academic performance and both empathy types were significant and positive — related
 - [Pre-service primary teachers' science teaching self-efficacy beliefs correlate weakly but positively with their ability to determine suitable taxonomy, strategy, and method-techniques](self-efficacy-weakly-correlates-objective-aligned-instructional-planning.md) — related
 - [The Application domain of Bloom's taxonomy showed no statistically significant improvement following concept mapping–based instruction](cm-application-domain-no-significant-gain.md) — related

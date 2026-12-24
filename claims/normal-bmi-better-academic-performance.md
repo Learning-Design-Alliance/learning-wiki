@@ -46,11 +46,8 @@ Cross-sectional study of 350 students; adjusted logistic regression on GPA. The 
 
 ## Related Claims
 - [Good mindfulness is strongly associated with better academic performance among Thai secondary students](mindfulness-associated-academic-performance-thai-secondary.md) — related
-- Normal BMI is associated with approximately four times higher academic performance compared with underweight among Ethiopian primary school students — related
 - [Fitness associations with academic achievement are attenuated or disappear after adjustment for BMI and cardiorespiratory fitness, indicating inter-dependence](fitness-academic-associations-interdependent-bmi-crf.md) — related
-- In the adjusted model, height-for-age (HAZ) nutritional status did not statistically predict academic performance among urban primary school children in northern Ethiopia — related
 - [Lower BMI, higher healthy diet score, and better sleep quality are associated with high language performance in girls but not boys](bmi-diet-sleep-quality-girls-language-performance.md) — reports the opposite
-- Female gender, normal waist circumference and good mindfulness predict normal BMI — related
 - [Age, BMI, and median working time showed no significant association with qualification rates](age-bmi-working-time-null-qualification.md) — reports the opposite
 - [Underweight girls showed no statistically significant academic differences from normal-weight girls at any time point or over time](underweight-no-significant-academic-differences.md) — reports the opposite
 - [Underweight children were significantly less likely to score high academic performance than their normal-weight counterparts](underweight-associated-with-low-academic-performance.md) — related

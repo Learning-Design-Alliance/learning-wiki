@@ -47,4 +47,3 @@ Theoretical argument in the comparison section, not a tested result. The article
 
 ## Related Claims
 - [The proposed method identifies unfair items with positive item-total correlations that the traditional method misses, supported by expert judgments](method-finds-unfair-items-positive-correlation.md) — related
-- Teaching influences which items are identified as unfair: three lecturer groups agree on items 5, 25, and 28 but differ on others — related

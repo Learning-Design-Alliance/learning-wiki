@@ -49,5 +49,4 @@ GEE comparison of adverse event rates across periods, with 15, 236, and 135 obse
 - [No statistically significant differences in adverse maternal or neonatal outcomes between pre- and post-intervention periods](no-significant-change-adverse-outcomes-twin-birth-training.md) — related
 - [A train-the-trainer, mono-professional simulation-based obstetric training program did not change the combined maternal and perinatal mortality rate in a low-resource referral hospital](mono-professional-obstetric-simulation-no-combined-mortality-change.md) — related
 - [The training program did not change vacuum extraction rates, cesarean section rates, or Weighted Adverse Outcome Scores](no-change-secondary-obstetric-outcomes.md) — related
-- Hospitals in the Appropriate Delivery Project pilot showed a significant, sustained increase in the percentage of vaginal deliveries across the three observation periods — related
 - [Multidisciplinary obstetric simulation team training with human factors components is associated with reduced maternal mortality and obstetric adverse outcomes](obstetric-simulation-team-training-outcomes-review.md) — related

@@ -45,6 +45,5 @@ Authors' interpretation of the pilot with master's students at the University of
 
 
 ## Related Claims
-- 100% of participants found the clinical assessment tools useful and 90% would use them again — related
 - [80% of pilot participants considered the CAI more complete than other nutritional applications](cai-more-complete-than-other-nutrition-software.md) — related
 - [Pilot participants rated the CAI highly usable and effective for nutritional assessment learning](cai-pilot-high-usability-effectiveness-ratings.md) — related

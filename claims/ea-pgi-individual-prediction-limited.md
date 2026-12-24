@@ -47,7 +47,6 @@ Descriptive analysis of European-ancestry Add Health and HRS prediction samples 
 
 ## Related Claims
 - [Decile extremes differ by more than 1.2 SD (GPS) and 1.5 SD (SES) in age-16 achievement, but individual distributions overlap substantially](decile-extremes-differences-with-overlap.md) — related
-- College completion prevalence differs hugely between the top and bottom deciles of the polygenic score distribution (60% versus 10%) — related
 - [A genome-wide polygenic index for educational attainment explains 12–16% of EduYears variance in European-ancestry holdout samples](ea-pgi-explains-12-16-percent-variance.md) — related
 - [Polygenic scores based on the Lee et al. (2018) GWAS show a meta-analytic association of ρ = 0.27 with educational attainment](pgs-educational-attainment-rho-27-meta.md) — related
 - [Controlling for parental EA PGIs roughly halves the EA PGI's association with EA and most other phenotypes](within-family-direct-effects-halve-ea-pgi-association.md) — related

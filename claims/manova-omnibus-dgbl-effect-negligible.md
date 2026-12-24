@@ -47,7 +47,6 @@ MANOVA on the two dependent variables (SHME and SME scores) in the quasi-experim
 ## Related Claims
 - [A serious digital game produced no statistically significant effect on secondary students' animal science competence, as measured by a swine health and management examination, compared with lecture and discussion](dgbl-no-significant-effect-animal-science-competence.md) — related
 - [Victim age (adult vs. child) did not significantly affect public perceptions in this vignette experiment, contrary to prior findings](victim-age-no-effect-perceptions-vignette.md) — related
-- MANOVA with repeated measures showed significant main effects of test-time and a significant group-learning-by-test-time interaction on mathematics achievement — related
 - [Experiential learning and direct instruction produce no statistically significant difference in secondary agriculture students' ARCS motivation](experiential-vs-direct-instruction-no-motivation-difference.md) — related
 - [Initial representational competences do not differ across feedback-strategy clusters](competences-do-not-predict-mer-strategy.md) — related
 - [Digital game-based learning benefited primary education most, with a large effect (ES = 0.835) significantly exceeding secondary and higher education](primary-education-largest-dgbl-effect.md) — related
@@ -55,3 +54,5 @@ MANOVA on the two dependent variables (SHME and SME scores) in the quasi-experim
 - [Power Point game has a significant simultaneous effect on students' learning motivation and English achievement in MANOVA](powerpoint-game-simultaneous-effect-manova.md) — related
 - [The time-of-day × treatment interaction on game performance is non-significant, indicating the format and time-of-day effects operated independently](cl-tod-treatment-interaction-non-significant.md) — related
 - [The overall multivariate group-by-wave interaction did not reach significance, and interactions for depression, anxiety, stress, and teamwork perceptions were not statistically significant](null-interactions-distress-teamwork.md) — related
+- [Mixed ANOVA found no significant interaction between serious game and session and no significant main effects for session or group](no-interaction-or-main-effects-serious-game-session.md) — related
+- [A mnemonic class and two conventional first-grade classes differed in letter recognition accuracy and speed taken together, and the differences did not change significantly between Weeks 10 and 18](rm-manova-omnibus-group-effect-letter-recognition.md) — related

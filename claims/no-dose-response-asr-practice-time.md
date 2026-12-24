@@ -33,7 +33,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 2 studies · 1 causal `r2`, 1 quant-synthesis `r2` · `q2`–`q3` · `i2` medium · n=15 studies (38 effect sizes)
-> **Currency** · newest study 2024 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2024 · 1 of 2 entries checked against their sources (automated) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Self-reported practice frequency and session length were not associated with observable improvement in pronunciation. [→ Dillon 2023](#dillon-2023)
@@ -62,6 +62,7 @@ A meta-analysis of 15 studies (2008–2021, 38 effect sizes) comparing ESL/EFL l
 > "The pooled effect size was medium (g = 0.69), and the confidence interval was not across zero (95% CI = [0.31, 1.08])."
 
 ## Discussion
+Problems in the article itself, found on checking this page against it: Table 4 prints a partial eta squared of 0.83 for F(1,57) = 5.176, which gives about 0.08; the wiki entry already says so and codes it i?.
 
 Ngo et al. (2024) qualify this claim. The claim concerns practice frequency and session length within one four-week programme; the synthesis compares programmes of different total length across studies and finds that one to four weeks produced a negligible pooled effect while longer programmes produced medium to large ones. So the absence of a dose-response within a short programme is consistent with the pooled evidence, but it should not be read as evidence that the amount of ASR practice does not matter.
 
@@ -70,7 +71,7 @@ Ngo et al. (2024) qualify this claim. The claim concerns practice frequency and 
 - [Simulation Based Education With Deliberate Practice Improves Clinical Skill Acquisition](simulation-based-education-with-deliberate-practice-improves-clinical-outcomes.md) — the general claim this finding bears on, with the studies behind it
 
 - [CAPT software shows promising results for segmental pronunciation, while prosodic features and fluency still require further research and development](capt-strong-segmentals-weak-prosody.md) — the general claim this finding bears on, with the studies behind it
-- [ASR transcription serves as a diagnostic tool identifying individual learners' pronunciation errors, with function words most commonly mispronounced](asr-diagnostic-identification-pronunciation-errors.md) — related
+- [ASR transcripts flagged individual Korean learners' pronunciation errors, which the authors suggest could make ASR a diagnostic tool; errors with function words were most common](asr-diagnostic-identification-pronunciation-errors.md) — related
 - [Guided ASR practice improves overall pronunciation accuracy of Korean EFL learners more than ordinary classroom pronunciation practice alone](asr-guided-practice-improves-overall-pronunciation-accuracy.md) — related
 - [Guided ASR practice did not produce statistically significant improvement in any specific pronunciation error type, with some errors unimproved or regressed](asr-specific-error-types-no-significant-gains.md) — related
 - [Students responded positively to ASR pronunciation training and the Rainbow passage, but were mixed on technical aspects of recording and voice typing](positive-student-response-asr-pronunciation-training.md) — related
@@ -78,6 +79,4 @@ Ngo et al. (2024) qualify this claim. The claim concerns practice frequency and 
 - [No association between amount of teacher training coursework and classroom effectiveness](no-association-coursework-amount-effectiveness.md) — related
 - [Interaction volume during AI-supported practice sessions did not differ significantly across conditions, supporting comparability of practice exposure](practice-exposure-comparable-across-conditions.md) — related
 - [Profy practice shows larger observed pronunciation-intelligibility improvement than elicited imitation, with non-overlapping pre/post confidence intervals](profy-intelligibility-gain-over-elicited-imitation.md) — related
-- The Korean meta-analysis's overall effect (.80) differs from Flower et al.'s (2007) near-zero finding, attributed to age, combined formats, and longer duration — related
-- DynEd's effects are greater in the first year of daily use than in the second year of three-day-per-week use — related
 - [The distributed practice effect appears to depend on task type and task complexity as well as the interval between sessions](distributed-practice-effect-depends-on-task-type-complexity.md) — related

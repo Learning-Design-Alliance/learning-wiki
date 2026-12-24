@@ -13,7 +13,7 @@ generated:
 # Gamified virtual dental clinic (GVDC)
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 5 claims (5 for) · 2 studies (2 causal), `q2`–`q3` · 0 of 2 report an effect size · 5 claims rest on one study
+> **Evidence** · 4 claims (4 for) · 2 studies (2 causal), `q2`–`q3` · 0 of 2 report an effect size · 4 claims rest on one study
 
 ## Description
 The Gamified virtual dental clinic (GVDC) is an asynchronous browser-based 360-degree virtual-tour learning tool developed by Peanchitlertkajorn et al. for teaching dental practice management to undergraduate and postgraduate dental learners.
@@ -23,10 +23,9 @@ The Gamified virtual dental clinic (GVDC) is an asynchronous browser-based 360-d
 
 ### Claims
 
-- [Completing the gamified virtual dental clinic produces statistically significant knowledge score increases in both undergraduate and postgraduate dental learners (P < 0.001).](../claims/gvdc-knowledge-gains-both-groups.md) [+M]
+- [Knowledge scores were significantly higher after than before completing a gamified virtual dental clinic in both undergraduate and postgraduate dental learners (P < 0.001), with no comparison group](../claims/gvdc-knowledge-gains-both-groups.md) [+M]
 - [Both undergraduate and postgraduate participants rated the GVDC positively on usefulness, ease of use, and enjoyment, with no statistically significant differences between groups (P > 0.05).](../claims/gvdc-positive-perceptions-no-group-differences.md) [+M]
 - [Postgraduate entrants started with higher pre-knowledge than undergraduates (P = 0.041), but post-intervention scores and score improvements did not differ significantly between the groups.](../claims/gvdc-pg-pre-higher-post-equivalent.md) [+M]
-- [Undergraduates rated perceived enjoyment most positively while postgraduates rated it least positive, with learning-process enjoyability the lowest-rated single item among postgraduates.](../claims/gvdc-enjoyment-divergence-ug-pg.md) [+M]
 - [In a randomized controlled trial, dental hygiene students using the 3D object-based VR tool (3DOVR-DR) rated overall user experience significantly higher than students using a 360° VR video](../claims/3dovr-dr-higher-user-experience-than-360-video-rct.md) [+W]
 
 ## Related Products and Programmes

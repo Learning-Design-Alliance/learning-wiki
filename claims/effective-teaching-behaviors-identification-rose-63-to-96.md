@@ -47,3 +47,4 @@ Qualitative open-ended question answered by the same student cohorts; pre-post i
 ## Related Claims
 - [After a residents-as-teachers workshop, medical students rated the overall quality of anesthesiology resident teaching significantly higher (2.98 ± 0.53 pre vs. 3.40 ± 0.46 post, p < 0.001)](rat-workshop-improves-perceived-teaching-quality-anesthesiology.md) — related
 - [Overall teaching skills scores rose from pre-test to post-test after performance feedback, in one uncontrolled pre-post study among student teachers working with students with MDVI](performance-feedback-improves-teaching-skills-mdvi-student-teachers.md) — a broader claim this one bears on
+- [After an 18-week gerontology course, far fewer students describe attitudinal learning than describe cognitive or practical learning](gerontology-course-students-report-less-affective-than-cognitive-learning.md) — related

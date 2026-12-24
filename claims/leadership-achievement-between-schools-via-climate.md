@@ -47,14 +47,11 @@ Between-school SEM panels predicting school-adjusted EPAS gains (standardized co
 
 - [Principals' instructional leadership practices are linked to improved student outcomes, largely through their support for teachers](instructional-leadership-linked-student-outcomes.md) — the general claim this finding bears on, with the studies behind it
 - [Principal effects on student achievement are largely indirect, mediated through school organizational processes](principal-effects-indirect-through-organizational-processes.md) — a broader claim this one bears on
-- School learning climate is the only process through which high school leadership accounts for differences across schools in instructional quality and achievement — related
 - [Within schools, principal leadership relates to individual teachers' instruction through multiple pathways, with the strongest via program quality (professional development and coherence)](leadership-instruction-within-schools-program-quality.md) — related
 - [Building a strong learning climate by supporting and guiding teacher collaboration around common goals is highlighted as a key finding](learning-climate-teacher-collaboration-common-goals.md) — related
 - [Principal support for Grow predicts teacher Grow use above and beyond teacher demographics and technology factors](principal-support-predicts-teacher-grow-use.md) — related
 - [Within schools, principal leadership shows a negative direct relationship with classroom academic demands net of mediating factors](within-school-direct-negative-leadership-academic-demand.md) — related
 - [Teachers' Grow use is strongly influenced by technology professional development, their own use of technology, and principal support for Grow](tech-pd-own-use-influence-grow.md) — related
 - [School engagement mediates the relationship between campus climate and academic achievement among historically marginalized adolescents](school-engagement-mediation-campus-climate-achievement.md) — related
-- Effectiveness of principal leadership behaviors has a significant positive influence on student achievement — related
-- Effectiveness of principal leadership behaviors has a significant positive influence on teacher performance in five Tenggarong senior high schools — related
 - [Student-related school climate, principal leadership behaviors, public posting of achievement data, tracking by administrative authorities, and pedagogical/curricular differentiation are not significantly related to IT integration](non-significant-predictors-it-integration.md) — related
 - [School leadership practices show a small but significant mean association with student outcomes (r = .14)](leadership-practices-small-mean-effect-r14-student-outcomes.md) — related

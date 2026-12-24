@@ -57,4 +57,3 @@ Small usability study with six teachers experienced in short-answer grading (fou
 - [The scale is quickly completed, averaging 4 min, which the authors report as good acceptability](gp-depression-scale-acceptability-4-min-completion.md) — related
 - [Teachers with limited VSAQ experience reviewed each VSAQ in about two minutes and deemed the time acceptable](vsaq-review-time-two-minutes.md) — related
 - [Median task-completion time was 2.47 minutes for instructors and 1.07 minutes for trainees per QR-code-based recording task](short-task-completion-times-qr-attendance.md) — related
-- [Task completion times averaged 33.3 minutes for academics across 20 tasks and 26.6 minutes for students across 19 tasks.](task-completion-times-both-groups.md) — related

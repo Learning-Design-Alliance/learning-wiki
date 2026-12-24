@@ -52,6 +52,7 @@ This strategy blends a procedure-specific educational video (produced by the sam
 
 - [Pre-recorded Instructional Video](pre-recorded_instructional_video.md)
 - [Adopt hierarchical hybrid teaching in vocational education: prioritize hands-on training with step-by-step instructional videos, and use industry-standard operational videos with virtual simulation for complicated tasks](hierarchical-hybrid-teaching-vocational-skills.md)
+- [Offer educators flexibility in choosing video, live demonstration, or hybrid methods for preclinical crown preparation training](flexible-choice-video-live-hybrid-crown-prep.md)
 
 ## Examples
 -

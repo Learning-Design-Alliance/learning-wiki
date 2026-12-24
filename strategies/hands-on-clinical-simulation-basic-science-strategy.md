@@ -47,7 +47,7 @@ The article suggests that incorporating simulation into basic science curricula 
 - [Students report higher satisfaction and more positive emotional responses with simulation-based teaching than with traditional practical instruction](../claims/simulation-higher-satisfaction-positive-emotions.md) [+W]
 - [Simulation-based teaching produces higher post-intervention technical skill scores and success rates for blood-sampling procedures than traditional teaching](../claims/simulation-higher-technical-skills-success-rates.md) [+W]
 - [Students perceive simulation practice as a protective factor that enhances confidence, safety, and readiness for real procedures](../claims/simulation-perceived-protective-factor-confidence.md) [+W]
-- [The closer training content is to authentic clinical scenarios, the smoother its translation into practice](../claims/contextualized-teaching-facilitates-transfer.md) [+W]
+- [Specialty nurses and their trainers reported that the closer training content is to authentic clinical scenarios, the smoother its translation into practice](../claims/contextualized-teaching-facilitates-transfer.md) [+W]
 
 ## Related Patterns
 - [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out Practice

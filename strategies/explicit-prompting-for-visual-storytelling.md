@@ -56,4 +56,4 @@ The article recommends explicit prompting at several points in the visual-storyt
 -
 
 ## Key Sources
-- M. Madden, P.W.H. Chung, C.W. Dawson. (2007). The Effect of a Computer-Based Cartooning Tool On Children's Cartoons and Written Stories. Loughborough University Institutional Repository. http://creativecommons.org/licenses/by-nc-nd/2.5/
+- M. Madden, P.W.H. Chung, C.W. Dawson. (2007). The Effect of a Computer-Based Cartooning Tool On Children's Cartoons and Written Stories. Loughborough University Institutional Repository. [doi:10.1016/j.compedu.2007.09.008](https://doi.org/10.1016/j.compedu.2007.09.008)

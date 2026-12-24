@@ -50,6 +50,7 @@ The article recommends innovative and accessible teaching methods for physicians
 - [Advance clinical reasoning learning in VPs by providing large VP pools with selectable complexity, adaptive context and time pressure, and flexible feedback and activity recommendation](vp-advancement-strategy-adaptive-context-feedback.md)
 - [Combine brief practice-based physician training with community service engagement and systematic referral feedback](combine-training-with-community-service-linkage.md)
 - [Offer low-threshold, accessible didactics training and early teaching involvement to promote physicians' teaching-related self-efficacy](didactics-training-promote-physician-self-efficacy-strategy.md)
+- [Extend time for training during patient visits and align educational methods and duration with each subject and specialty](align-icu-educational-methods-with-subject-and-specialty.md)
 
 ## Examples
 -

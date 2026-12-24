@@ -46,6 +46,7 @@ The article's findings "provide tips for teachers to integrate chatbots into cla
 ## Related Strategies
 
 - [Strengthen the teacher's role as a guide supporting children and adolescents in their relationships with chatbots](teacher-guide-in-bot-relationships-strategy.md)
+- [Integrate drill-and-practice chatbots into teacher-educator morphology instruction](integrate-drill-chatbots-morphology-instruction-strategy.md)
 
 ## Examples
 -

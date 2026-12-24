@@ -45,7 +45,6 @@ Synthesis finding across studies including Sali (2014), Al Masaeed (2016), Bilgi
 
 
 ## Related Claims
-- Observation of CLIL science lessons showed meaningful language use, teacher scaffolding, code-switching, and development of both social and academic language — related
 - [L1-induced errors persist in advanced learners and risk fossilization if learners rely on compensatory communication strategies](l1-interference-errors-fossilization-risk.md) — related
 - [BICS and CALP intersect developmentally but are not identical or reducible one to the other](bics-calp-intersect-not-identical.md) — related
 - [The article reports that L1 proficiency level is posited to predict L2 proficiency (developmental interdependence)](l1-proficiency-predicts-l2-proficiency-interdependence.md) — related

@@ -46,5 +46,4 @@ Authors' observation from a cursory review of the RCB and research education lit
 
 
 ## Related Claims
-- Research education is a mainstay, individual-level strategy within multidimensional research capacity building initiatives in health settings — related
 - [Outcome evaluation of research education programs concentrated at lower levels of the modified Kirkpatrick typology, with few objective or organisational outcomes](research-education-evaluation-lower-kirkpatrick-levels.md) — related

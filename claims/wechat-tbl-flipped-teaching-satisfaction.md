@@ -49,3 +49,4 @@ Chi-square analysis of the post-course teaching-satisfaction questionnaire compl
 - [Students in the blended PBL-CBL-seminar group report higher teaching-mode evaluation, internship-effect self-evaluation, and satisfaction than LBL students](blended-group-higher-questionnaire-satisfaction.md) — related
 - [Overall teaching satisfaction is higher under SBAR plus mini-CEX, but two satisfaction dimensions show no between-group difference](sbar-minicex-teaching-satisfaction-mixed.md) — related
 - [The ARCS + BOPPPS blended learning model achieves higher attainment rates for knowledge, skills, and professionalism objectives and greater overall teaching satisfaction](arcs-boppps-blended-model-higher-objective-attainment-and-satisfaction.md) — related
+- [CBL and traditional groups did not differ significantly on clarity of learning objectives, satisfaction with teaching quality, or overall course satisfaction](cbl-no-difference-satisfaction-items.md) — reports the opposite

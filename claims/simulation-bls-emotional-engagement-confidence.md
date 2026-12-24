@@ -48,7 +48,7 @@ Qualitative thematic finding from five focus group discussions with 40 nursing s
 
 ## Related Claims
 - [The placement acted as a safe space fostering self-efficacy, intellectual humility, and uncertainty tolerance](anatomy-ems-safe-space-personal-development.md) — related
-- [Learners valued safe, repeatable, nonjudgmental AI practice environments that reduced anxiety and bridged the theory-practice gap](ai-simulation-safe-practice-environments.md) — possibly the same claim (merge candidate)
+- [In qualitative studies, learners valued safe, repeatable, nonjudgmental AI practice environments and said they felt less anxious and better able to bridge theory and practice](ai-simulation-safe-practice-environments.md) — possibly the same claim (merge candidate)
 - [Students report that progressive simulation practice builds handover confidence by reducing anxiety](progressive-simulation-practice-builds-confidence.md) — related
 - [The vast majority of nursing students report positive emotional experiences in virtual simulation teaching, including excitement, reduced psychological burden, and boosted confidence](vs-positive-emotional-experiences.md) — related
 - [Students' narratives frame simulations ambivalently: anxiety and performance insecurity coexist with perceived safe space for learning from mistakes](ambivalent-narratives-simulation-anxiety-safe-space.md) — related
@@ -74,3 +74,4 @@ Qualitative thematic finding from five focus group discussions with 40 nursing s
 - [AI-supported tutoring and simulation environments develop nursing students' clinical self-efficacy by providing psychologically safe, risk-free practice settings](ai-learning-environments-build-self-efficacy.md) — related
 - [Virtual patient simulations enhance nursing students' critical thinking and clinical reasoning by enabling independent high-stakes clinical judgments in safe scenarios](virtual-simulations-enhance-clinical-reasoning.md) — related
 - [Clinical simulation training increases student nurses' self-confidence to work in teams](simulation-confidence-teamwork.md) — related
+- [Students perceive AI simulations as transforming clinical skills training by enabling low-pressure repeated practice](ai-simulations-transform-skills-training-perceived.md) — related

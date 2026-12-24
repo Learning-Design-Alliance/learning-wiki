@@ -57,6 +57,7 @@ The article's educational implication is that GenAI use in advanced laboratories
 - [Calibrated disclosure templates scaled to risk of the permitted use](calibrated-disclosure-templates-genai.md)
 - [Provide explicit instruction in AI prompting and information verification alongside AI integration in laboratory courses](explicit-ai-prompting-verification-instruction.md)
 - [Provide explicit instructional boundary cues, process-oriented assessment, and peer modeling of verification to frame responsible GenAI use](boundary-cues-and-peer-modeling-for-genai-use.md)
+- [Structure GenAI use in lesson-design courses as constrained decision support with required verification and calibration checkpoints](genai-constrained-decision-support-checkpoints.md)
 
 ## Examples
 -

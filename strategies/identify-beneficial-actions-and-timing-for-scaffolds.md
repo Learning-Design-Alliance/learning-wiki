@@ -39,7 +39,7 @@ The article recommends analyzing which concrete suggested actions benefit learni
 
 ## Claims
 
-- [In the generalized condition, compliance with several suggested actions was associated with higher essay scores, with one exception: note-taking after the last scaffold was associated with lower essay scores.](../claims/compliance-suggested-actions-essay-scores-mixed.md) [+W]
+- [In the generalized condition, executing several suggested actions tended to go with higher essay scores in exploratory tests, with one exception: note-taking after the last scaffold was associated with lower essay scores](../claims/compliance-suggested-actions-essay-scores-mixed.md) [+W]
 
 ## Related Patterns
 - [Motivational Scaffolding](../patterns/motivational-scaffolding.md): carries out Scaffold the task

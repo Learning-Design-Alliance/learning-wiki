@@ -9,7 +9,7 @@ generated:
   at: 2026-09-27
 evidence_strength: moderate
 newest_evidence: 2024
-source_checked: 2026-11-05
+source_checked: 2026-12-23
 recheck_by: 2027
 sources:
   - id: wolkowitz-2024
@@ -26,7 +26,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r2` · `q2`
-> **Currency** · newest study 2024 · checked against its sources 2026-11-05 (automated, 1 of 1 entry) · not reviewed by a person · recheck by 2027: tool and model accuracy changes quickly
+> **Currency** · newest study 2024 · checked against its sources 2026-12-23 (automated, 1 of 1 entry) · not reviewed by a person · recheck by 2027: tool and model accuracy changes quickly
 > **Evidence quality** · No study behind this claim is a peer-reviewed article with a DOI: it rests on a source with no registered publication record (a web page, book or unpublished report). It is kept because 2 design pages cite it; treat it as a lead to check, not an established finding.
 
 ## Subclaims
@@ -49,7 +49,7 @@ Comparison of LL-DC, PS-DC, and W-DC estimates computed at every possible intege
 ## Related Claims
 
 - [Criterion-referenced tests require empirically-based construct validation studies](criterion-referenced-tests-need-construct-validation.md) — the general claim this finding bears on, with the studies behind it
-- [The greatest differences among the three DC estimates occur when the cut score is set at the mode of a skewed score distribution](dc-estimate-differences-largest-at-mode.md) — related
+- [The greatest differences among the three DC estimates occur when the cut score is set at or near the mode of a skewed score distribution](dc-estimate-differences-largest-at-mode.md) — related
 - [DC estimates tend to be lowest when the cut score is set at the peak of the score distribution, where inconsistent decisions are most likely](dc-lowest-at-score-distribution-peak.md) — related
 - [For skewed datasets, W-DC and LL-DC produce similar and preferred estimates, while PS-DC diverges at high-frequency scores](dc-methods-skewed-data-w-dc-ll-dc-preferred.md) — related
 - [Applied to GED data, the simulation method yields consistency estimates similar to the split-half approach and accuracy estimates for the overall rule](ged-simulation-classification-accuracy-estimates.md) — related

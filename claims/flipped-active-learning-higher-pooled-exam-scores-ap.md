@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Flipped classroom combined with active-learning activities yields higher pooled exam scores than flipped classroom with minimal discussion in introductory A&P"
-description: "Flipped classroom combined with active-learning activities yields higher pooled exam scores than flipped classroom with minimal discussion in introductory A&P"
+title: "In introductory A&P, a flipped section with active-learning activities had higher pooled exam scores than a flipped section with minimal discussion"
+description: "In introductory A&P, a flipped section with active-learning activities had higher pooled exam scores than a flipped section with minimal discussion"
 id: flipped-active-learning-higher-pooled-exam-scores-ap
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 1
 ---
 
-# Flipped classroom combined with active-learning activities yields higher pooled exam scores than flipped classroom with minimal discussion in introductory A&P
+# In introductory A&P, a flipped section with active-learning activities had higher pooled exam scores than a flipped section with minimal discussion
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
@@ -42,7 +42,7 @@ Quasi-experimental comparison of pooled grades on three multiple-choice exams be
 > "Students’ performance was significantly better in the treatment group for all combining data of the three exams [Mean ± SE; 76.8 ± 1.89 in the treatment group vs 67.8 ± 1.88 in the control group, p<0.001]."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The easy-question mean for the treatment group is printed as 6.79 ± 1.3 (SE); with that SE the difference from 6.19 ± 0.18 could not reach p < 0.05, so it is probably a misprint for 0.13. The abstract gives the pooled treatment mean as 76.93, the results as 76.8.
 
 ## Related Claims
 - [Exam-score advantage of active learning held on exams one and two but not on exam three](active-learning-exam-advantage-varies-by-exam.md) — a narrower finding that bears on this claim
@@ -53,8 +53,6 @@ Quasi-experimental comparison of pooled grades on three multiple-choice exams be
 - [Flipped classrooms yield higher skill scores than traditional lectures in Chinese clinical practice students (pooled SMD = 7.91)](flipped-classroom-higher-skill-scores-clinical-practice.md) — related
 - [Flipped classrooms yield higher theoretical knowledge scores than traditional lectures in Chinese clinical practice students (pooled SMD = 8.33)](flipped-classroom-higher-theoretical-scores-clinical-practice.md) — related
 - [Pre-service teachers taught with flipped learning scored significantly higher than lecture-taught peers on the first, second and final exams, but not on final grade](flipped-learning-higher-exam-scores-preservice-teachers.md) — related
-- Students taught a week about discussions scored significantly higher on the first exam than control students, with the advantage gone by the second exam — related
-- Active learning instruction produced significantly higher overall final exam scores than traditional lecture instruction in a preparatory-year writing and research course — related
 - [Flipped classroom students achieve significantly higher post-test knowledge scores than lecture-based students in practical gastrointestinal anatomy (Cohen's d = 0.87)](flipped-classroom-higher-posttest-gi-anatomy.md) — related
 - [International students studying CBL in a second language and unaccustomed to active learning show poorer knowledge gains than domestic peers](cbl-international-students-second-language-poorer-gains.md) — related
 - [Scaffolding instruction produces significantly higher learning achievement than traditional instruction in undergraduate emergency language courses.](scaffolding-higher-achievement-emergency-language.md) — related
@@ -65,5 +63,6 @@ Quasi-experimental comparison of pooled grades on three multiple-choice exams be
 - [Flipped classroom in dental materials science yields student satisfaction but no significant knowledge advantage over traditional lectures](flipped-classroom-dental-materials-satisfaction-no-knowledge-difference.md) — related
 - [Flipped classroom combined with a human anatomy web-based learning system produced higher post-quiz anatomy scores than traditional classroom teaching in medical freshmen](flipped-classroom-web-system-higher-anatomy-post-quiz.md) — related
 - [A hands-on Gram stain workshop yields significantly higher overall quiz scores than discussion or lecture in first-year medical students](gram-stain-workshop-higher-quiz-score.md) — a narrower finding that bears on this claim
-- [Flipped classroom teaching significantly improves medical students' physiology final exam scores compared with traditional lecture teaching](fc-improves-physiology-exam-scores.md) — related
+- [A medical class taught physiology with a flipped classroom scored higher on the final exam than a comparison class taught with traditional lectures](fc-improves-physiology-exam-scores.md) — related
 - [Inverted classroom students scored slightly higher on pathophysiology quizzes and final exams than traditional lecture-based students, but the differences were not statistically significant](inverted-classroom-pathophysiology-scores-not-significant.md) — related
+- [Plant taxonomy students in a smart-platform-supported flipped classroom scored higher on the practical exam than the previous year's lecture cohort (d = 0.50), a larger difference than on the theory exam](flipped-classroom-practical-exam-advantage-plant-taxonomy.md) — related

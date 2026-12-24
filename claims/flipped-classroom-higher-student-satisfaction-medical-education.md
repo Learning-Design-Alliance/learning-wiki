@@ -9,12 +9,12 @@ generated:
   at: 2026-10-31
 evidence_strength: moderate
 newest_evidence: 2025
-source_checked: 2026-12-05
+source_checked: 2026-12-23
 sources:
-  - id: de-azevedo-cardoso-t-2025
+  - id: spaic-et-al-2025
     resource: "https://doi.org/10.2196/60757"
-    title: "de Azevedo Cardoso T, Aung H H, Yeh W-Y, Ozdamli F, Ignjatovic A, Spaic D, Bukumiric Z, Rajovic N, Markovic K, Savic M, Milin-Lazovic J, Grubor N, Milic N, Stanisavljevic D, Despotovic A, Bokonjic D, Vladicic Masic J, Janicijevic V, Masic S, Milic N. (2025). The Flipped Classroom in Medical Education: Systematic Review and Meta-Analysis. Journal of Medical Internet Research. https://doi.org/10.2196/60757"
-    author: de Azevedo Cardoso T, Aung H H, Yeh W-Y, Ozdamli F, Ignjatovic A, Spaic D, Bukumiric Z, Rajovic N, Markovic K, Savic M, Milin-Lazovic J, Grubor N, Milic N, Stanisavljevic D, Despotovic A, Bokonjic D, Vladicic Masic J, Janicijevic V, Masic S, Milic N.
+    title: "Spaic, D., Bukumiric, Z., Rajovic, N., Markovic, K., Savic, M., Milin-Lazovic, J., Grubor, N., Milic, N., Stanisavljevic, D., Despotovic, A., Bokonjic, D., Vladicic Masic, J., Janicijevic, V., Masic, S., & Milic, N. (2025). The Flipped Classroom in Medical Education: Systematic Review and Meta-Analysis. Journal of Medical Internet Research. https://doi.org/10.2196/60757"
+    author: "Spaic, D., Bukumiric, Z., Rajovic, N., Markovic, K., Savic, M., Milin-Lazovic, J., Grubor, N., Milic, N., Stanisavljevic, D., Despotovic, A., Bokonjic, D., Vladicic Masic, J., Janicijevic, V., Masic, S., & Milic, N."
     q: 3
     i: 2
     kind: quant-synthesis
@@ -25,16 +25,16 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · quant-synthesis `r2` · `q3` · `i2` medium
-> **Currency** · newest study 2025 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2025 · checked against its sources 2026-12-23 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
-`q3 i2` Across 27 observational and randomised studies with 5,842 participants, students in flipped classrooms reported significantly higher satisfaction than students taught traditionally (SMD 0.82, 95% CI 0.45-1.19, P<.001; RCTs alone 0.69), but heterogeneity was very high (I² = 97.8%) and the trim-and-fill adjustment for publication bias attenuated the estimate to SMD 0.07 (95% CI −0.40 to 0.54; P = .76). [→ de Azevedo Cardoso T 2025](#de-azevedo-cardoso-t-2025)
+`q3 i2` Across 27 observational and randomised studies with 5,842 participants, students in flipped classrooms reported significantly higher satisfaction than students taught traditionally (SMD 0.82, 95% CI 0.45-1.19, P<.001; RCTs alone 0.69), but heterogeneity was very high (I² = 97.8%) and the trim-and-fill adjustment for publication bias attenuated the estimate to SMD 0.07 (95% CI −0.40 to 0.54; P = .76). [→ Spaic et al. 2025](#spaic-et-al-2025)
 
 ## Evidence
 
-### de Azevedo Cardoso T 2025
+### Spaic et al. 2025
 
-de Azevedo Cardoso T, Aung H H, Yeh W-Y, Ozdamli F, Ignjatovic A, Spaic D, Bukumiric Z, Rajovic N, Markovic K, Savic M, Milin-Lazovic J, Grubor N, Milic N, Stanisavljevic D, Despotovic A, Bokonjic D, Vladicic Masic J, Janicijevic V, Masic S, Milic N. (2025). The Flipped Classroom in Medical Education: Systematic Review and Meta-Analysis. Journal of Medical Internet Research. https://doi.org/10.2196/60757
+Spaic, D., Bukumiric, Z., Rajovic, N., Markovic, K., Savic, M., Milin-Lazovic, J., Grubor, N., Milic, N., Stanisavljevic, D., Despotovic, A., Bokonjic, D., Vladicic Masic, J., Janicijevic, V., Masic, S., & Milic, N. (2025). The Flipped Classroom in Medical Education: Systematic Review and Meta-Analysis. Journal of Medical Internet Research. https://doi.org/10.2196/60757
 
 `q3 · i2` · `quant-synthesis · r2`
 
@@ -55,12 +55,10 @@ Meta-analysis of 27 studies (5,842 participants) reporting student satisfaction 
 - [Flipped classroom significantly improves theoretical exam scores over lecture-based learning in Chinese undergraduate preventive medicine courses (pooled SMD 0.99)](fc-theoretical-exam-smd-099-preventive-medicine.md) — related
 - [Flipped classrooms yield higher skill scores than traditional lectures in Chinese clinical practice students (pooled SMD = 7.91)](flipped-classroom-higher-skill-scores-clinical-practice.md) — related
 - [Evidence on flipped-classroom effectiveness is inconsistent across disciplines, with some studies showing no gains in satisfaction, motivation, or exam results](flipped-classroom-evidence-inconsistent.md) — related
-- [Flipped classroom combined with active-learning activities yields higher pooled exam scores than flipped classroom with minimal discussion in introductory A&P](flipped-active-learning-higher-pooled-exam-scores-ap.md) — related
-- [Flipped classroom instruction produced higher instructional material motivation scores than traditional instruction](flipped-classroom-higher-motivation-imms.md) — related
-- Physicians in Internet-based CPR CME report significantly higher satisfaction than physicians in traditional classroom lecture — related
+- [In introductory A&P, a flipped section with active-learning activities had higher pooled exam scores than a flipped section with minimal discussion](flipped-active-learning-higher-pooled-exam-scores-ap.md) — related
+- [Students in a flipped classroom group rated their instructional material motivation higher than a traditionally taught group, in a quasi-experiment](flipped-classroom-higher-motivation-imms.md) — related
 - [Flipped classroom residents score higher on clinical skills assessment than traditional classroom residents (89.23 ± 2.71 vs. 86.11 ± 3.59, p = 0.001)](fc-higher-clinical-skills-scores-gastroenterology.md) — related
-- [Over 96% of flipped classroom residents express satisfaction, but 32.1% report increased time demands and 28.6% report greater self-presentation pressure](fc-satisfaction-and-implementation-challenges.md) — a narrower finding that bears on this claim
-- [Post-course knowledge quiz scores rose from pre-course to post-course in nuclear medicine residents after a flipped classroom combined with case-based learning, in one uncontrolled pre-post study](flipped-classroom-cbl-improves-nuclear-medicine-resident-quiz-scores.md) — related
+- [Knowledge quiz scores rose from pre-course to post-course in residents rotating through a nuclear medicine department after a flipped classroom combined with case-based learning, in one uncontrolled pre-post study](flipped-classroom-cbl-improves-nuclear-medicine-resident-quiz-scores.md) — related
 - [Students rated the flipped classroom more positively than the traditional classroom, but the satisfaction difference was not statistically significant](fc-satisfaction-higher-not-significant.md) — reports the opposite
 - [Residents in the integrated-teaching group report higher overall satisfaction with instructors, driven by skill training and bedside teaching](integrated-teaching-higher-instructor-satisfaction.md) — related
 - [Flipped classroom residents reported significantly higher overall satisfaction with teaching than lecture-based residents](fc-higher-overall-teaching-satisfaction.md) — a narrower finding that bears on this claim

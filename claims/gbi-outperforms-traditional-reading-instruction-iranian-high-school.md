@@ -42,10 +42,9 @@ Quasi-experimental comparison of 40 experimental and 40 control participants aft
 > "According to Table 5, in the posttest, the mean score of the participants in the experimental group is 67.50 and in the control group is 60.42, showing a mean difference of 7.08 which seems to be significant."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Table 4 prints a mean paired difference of -1.53750 with a 95% interval of -20.99 to -9.75; the means (52.12, 67.50) give -15.375, so this looks like a misplaced decimal. The text also reports the posttest significance as .000 where Table 6 prints .027.
 
 ## Related Claims
-- Iranian intermediate EFL learners taught reading with CALL software scored significantly higher on reading comprehension than learners taught the same texts from printed pages — related
 - [Instruction through Telegram groups produces significantly higher intermediate EFL reading comprehension post-test scores than traditional classroom instruction](telegram-group-instruction-improves-reading-comprehension-posttest.md) — related
 - [Teacher-student interactive semantic mapping produced higher EFL reading comprehension posttest scores than teacher-initiated and student-mediated semantic mapping](interactive-semantic-mapping-outperforms-teacher-initiated-and-student-mediated.md) — related
 - [Telegram-group instruction yields significantly larger reading comprehension gain scores than traditional classroom instruction, with a printed effect size of .50](telegram-group-instruction-larger-reading-gain-scores.md) — related
@@ -59,11 +58,10 @@ Quasi-experimental comparison of 40 experimental and 40 control participants aft
 - [Comic reading materials improve EFL reading comprehension more than general texts and pictures](comic-materials-improve-efl-reading-comprehension.md) — related
 - [Task-based reading instruction produces significantly higher reading post-test scores than traditional reading instruction for intermediate Iranian EFL learners](tblt-reading-outperforms-traditional-instruction-iranian-efl.md) — related
 - [EFL learners taught reading comprehension with animation films outperformed traditionally taught controls on a posttest](animation-films-improve-efl-reading-comprehension-posttest.md) — related
-- Eleventh-grade students taught literature with the discourse analysis method showed larger pretest-to-posttest gains in reading comprehension than the traditionally taught control group — related
 - [Reading strategies training improves literal reading comprehension of elementary-proficiency EFL vocational students relative to conventional teaching](strategies-training-improves-literal-comprehension-efl.md) — related
 - [Elementary EFL learners taught through web-based instruction significantly outperform traditionally taught learners in reading comprehension](web-based-instruction-outperforms-traditional-reading.md) — related
 - [Flipped model of instruction has a significant positive effect on Iranian EFL learners' reading comprehension](flipped-instruction-improves-efl-reading-comprehension.md) — related
-- Nine of ten scored treatment-group participants performed at high-intermediate or advanced ESL reading comprehension levels on the TABE-CLAS-E posttest — related
 - [Supplementary textbook use (Khate Sefid) improves reading comprehension of Iranian female high school EFL learners compared with the national textbook alone](khate-sefid-supplementary-textbook-improves-reading-comprehension.md) — related
-- [Learning-oriented assessment significantly improves Iranian EFL learners' reading comprehension compared with traditional assessment (d = 1.26)](loa-improves-efl-reading-comprehension-iran.md) — related
-- [Google Translate-supported instruction improves Thai EFL Grade 10 students' English reading fluency more than traditional instruction](google-translate-improves-efl-reading-fluency.md) — related
+- [An intact class of Iranian EFL learners taught with learning-oriented assessment scored higher on reading comprehension than a class given traditional assessment (d = 1.26)](loa-improves-efl-reading-comprehension-iran.md) — related
+- [Thai EFL Grade 10 students taught with Google Translate support scored higher on post-test English reading fluency than traditionally taught students, in a non-randomised comparison](google-translate-improves-efl-reading-fluency.md) — related
+- [High school EFL students using a Text CNN reading tool alongside usual teaching had a higher mean reading comprehension score afterwards than students taught by usual methods alone](text-cnn-reading-tool-higher-mean-reading-comprehension.md) — related

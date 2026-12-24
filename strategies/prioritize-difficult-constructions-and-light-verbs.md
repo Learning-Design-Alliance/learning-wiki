@@ -42,6 +42,7 @@ The article derives two instructional recommendations from its findings for EFL 
 ## Related Strategies
 
 - [Select FFI type strategically based on grammatical complexity and learner proficiency rather than using a one-size-fits-all approach](strategic-selection-of-ffi-by-complexity-and-proficiency.md)
+- [Design digital grammar practice as an extension of construction-based instruction rather than a replacement for grammar teaching](digital-practice-extension-of-constructional-instruction.md)
 
 ## Examples
 -

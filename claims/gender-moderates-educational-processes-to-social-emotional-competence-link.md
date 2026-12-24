@@ -64,7 +64,6 @@ Simple slope tests probing the gender interaction. The association between educa
 - [Gender moderates the direct effect of parental beliefs and interests on children's social–emotional competence but not the direct effect of structural family characteristics](gender-moderates-direct-effect-of-parental-beliefs-not-structural-characteristics.md) — related
 - [Fathers' initial growth mindset predicted girls' later growth mindset but not boys', a gender-moderated path](paternal-mindset-predicts-girls-not-boys.md) — related
 - [Child gender at kindergarten entry predicts initial functioning: boys show more conflict and inattention/impulsivity, girls more closeness and school engagement](gender-predicts-relationships-and-behavior-at-entry.md) — related
-- Gender was not significantly correlated with social–emotional competence in this sample, though it functioned as a moderator — related
 - [Girls outperform boys on effortful control, teacher-rated social competence, and achievement in this sample](sex-differences-ec-social-achievement.md) — related
 - [The homework management–homework behavior link is stronger for girls than for boys](homework-management-behavior-link-stronger-girls.md) — a narrower finding that bears on this claim
 - [ACE-outcome associations did not differ between girls and boys](no-gender-differences-ace-associations.md) — reports the opposite
@@ -73,7 +72,6 @@ Simple slope tests probing the gender interaction. The association between educa
 - [Educational processes fully mediate the effects of structural family characteristics and parental beliefs and interests on children's social–emotional competence](educational-processes-fully-mediate-home-environment-effects-on-social-emotional-competence.md) — related
 - [Gains in emotion knowledge during preschool mediate the association between preschool relationships and kindergarten achievement](emotion-knowledge-gains-mediate-relationships-achievement.md) — related
 - [The association between school discipline and social-emotional self-control is stronger for older students](social-emotional-self-control-age-moderation.md) — related
-- Adolescent girls report higher self-reported social competences than boys in vocational high school — related
 - [Indirect effects from emotional regulation and parent-child relationship to later worries through online learning self-efficacy are significantly stronger for girls than boys](indirect-effects-stronger-girls.md) — a narrower finding that bears on this claim
 - [The negative association between online learning self-efficacy and later worries is significantly stronger for girls than for boys](ose-worries-stronger-for-girls.md) — a narrower finding that bears on this claim
 - [SEL competency associations with reading are invariant by sex, but associations of Self-Awareness and Self-Management with numeracy are significantly stronger for boys than girls](sel-numeracy-associations-stronger-boys.md) — related
@@ -84,3 +82,4 @@ Simple slope tests probing the gender interaction. The association between educa
 - [No significant differences were found in parents' and educators' interactive behavior with boys versus girls](no-significant-differences-by-child-gender.md) — related
 - [Among boys, low family SES was associated with a negative home environment and had a direct negative impact on mental health, which was associated with misbehaviour](low-ses-pathways-boys-home-environment-mental-health.md) — related
 - [Gender moderated PATHS effects on emotional knowledge: girls benefited, boys did not](paths-girls-emotional-knowledge-moderation.md) — a narrower finding that bears on this claim
+- [Classroom management did not significantly predict kindergarten children's later teacher-rated social-emotional competence; its slope was positive in STEM and negative in control classrooms, but the difference fell short of significance (p = 0.051)](classroom-management-context-dependent-sec.md) — related

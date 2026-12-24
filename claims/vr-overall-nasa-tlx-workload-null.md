@@ -42,7 +42,7 @@ In the same quasi-experimental study (VR n = 40 vs. lecture n = 40), "the overal
 > "but the overall NASA-TLX workload index was not significantly different between the two groups (M = 49.65vs. 52.17, p = .184)"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: abstract only
 
 ## Related Claims
 - [VR-trained participants perform with lower NASA-TLX workload than controls (40.04 ± 10.55 vs. 48.2 ± 9.88)](dvss-vr-training-lower-nasa-tlx-workload.md) — reports the opposite

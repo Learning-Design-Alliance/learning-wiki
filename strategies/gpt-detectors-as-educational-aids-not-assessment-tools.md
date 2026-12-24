@@ -47,7 +47,7 @@ The article proposes "their use as educational aids rather than assessment tools
 - [AI-content detection tools achieve only marginally higher success than human reviewers, around 80% versus 78.4%](../claims/ai-detection-only-marginally-better-than-humans.md) [+M]
 - [AI-text detectors misclassify authentic TOEFL essays by non-native English speakers at a mean false-positive rate of 61.3% across seven detectors, far more often than native-speaker essays](../claims/detector-61-3-percent-false-positives-non-native-toefl.md) [+M]
 - [AI-detection tools produce inequitable outcomes, disadvantaging non-native English speakers through false positives](../claims/ai-detection-tools-inequitable-false-positives.md) [+M]
-- [False accusation risk varies widely across detection tools, from zero for half the tools to half of all positive classifications for GPT Zero](../claims/ai-detector-false-accusation-risk.md) [+M]
+- [False accusation risk varies widely across AI-text detection tools: eight of fourteen flagged no human-written documents, while GPT Zero flagged half of them](../claims/ai-detector-false-accusation-risk.md) [+M]
 
 ## Related Strategies
 

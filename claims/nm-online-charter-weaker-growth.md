@@ -46,8 +46,6 @@ Matched VCR analysis of 2,414 online charter student observations in reading and
 
 ## Related Claims
 - [New Mexico charter school students make similar one-year growth in reading and math as their traditional public school virtual twins](nm-charter-overall-growth-similar-to-tps.md) — reports the opposite
-- New Mexico charter schools' relative performance improved across CREDO's 2009, 2013, and 2019 studies, though the comparison is only suggestive — related
-- New Mexico charter students' reading advantage emerges in the third year of enrollment, while math growth does not differ by years enrolled — related
 - [Online charter students in New Mexico gain significantly less than brick-and-mortar charter students, offsetting brick-and-mortar reading gains in the aggregate](nm-online-behind-brick-and-mortar.md) — related
 - [Online charter school students show substantially weaker growth than both TPS peers and brick-and-mortar charter students in reading and math](sc-online-charter-students-weaker-growth.md) — related
 - [Idaho online charter students show weaker math growth than TPS VCRs and lag brick-and-mortar charter students in both subjects](idaho-online-charter-learning-deficits.md) — related

@@ -54,10 +54,10 @@ Focus group finding interpreted through social positioning theory: balancing the
 - [Junior nurses hesitate to seek guidance from senior colleagues and physicians about medication procedures, creating error risk](junior-nurse-communication-hesitation-medication-errors.md) — related
 - [Students were initially hesitant about student-led interactive sessions, with tutorial attendance 5% lower than traditional lecture delivery before engagement rose](initial-student-hesitancy-pbl-sessions.md) — related
 - [Instructors identified debriefing as critical to training success but felt anxious about their debriefing expertise, especially across hierarchies](instructor-debriefing-anxiety-hierarchy.md) — related
-- Recruiting experienced reviewers is increasingly difficult while junior researchers are more willing, motivating a balanced senior-junior reviewer mix — related
 - [Interview and dialogue formats were reported as desirable, with positive learner feedback for a junior doctor questioning a senior physician](interview-format-positive-feedback.md) — related
 - [Access to clinical supervision was identified as necessary for clinicians to build confidence and embed self-management facilitation skills after brief training](clinical-supervision-embeds-self-management-skills.md) — related
 - [Less experienced teachers' talk about process is almost exclusively in the initiation-response-feedback (IRF) format, limiting social-regulatory group dynamics](irf-dominates-novice-teacher-process-talk.md) — related
 - [Junior students feel insecure about deficient anatomical knowledge before clerkships, while senior students can put these feelings in perspective](student-insecurity-anatomical-knowledge.md) — related
 - [Primary school teachers often feel insecure about teaching science subjects because these are outside their training](primary-teachers-insecure-teaching-science.md) — related
 - [Formative interviews identified contribution anxiety, navigation barriers, material-connection difficulty, and unmet reflection needs in pre-class asynchronous discussion](pre-class-discussion-contribution-anxiety-challenges.md) — related
+- [Qualitative data indicate structured peer interactions supported students' shift from speaking hesitation to confidence in group discussions](tbl-qualitative-interactional-confidence.md) — related

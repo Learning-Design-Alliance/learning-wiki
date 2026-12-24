@@ -58,9 +58,11 @@ Self-questioning is one of the most consistently supported comprehension strateg
 5. **Close the loop:** revisit the best questions after the listening ends, using them to structure review or a follow-up [Check-In](../elements/check-in.md).
 
 ## Related Strategies
+
 - [Active Listening](../strategies/active-listening.md) — the broader listening posture this strategy operationalizes
 - [Activating Prior Knowledge](../strategies/activating-prior-knowledge.md) — front-loading background knowledge makes substantive question generation possible
 - [Reciprocal Teaching](../elements/reciprocal-teaching.md) — question generation is one of its four core strategies, alongside predicting, clarifying, and summarizing
+- [Watch, summarize and question a skills video in a gamified space](watch-summarize-question-skills-video-gamified-space.md)
 
 ## Examples
 - **Listening comprehension in language classes:** the instructor plays a podcast segment, pausing every 2–3 minutes; learners write questions in the target language, which doubles as output practice.

@@ -15,7 +15,7 @@ grain_size: unit
 # Epistemic Games
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 20 claims (7 for, 13 mixed) · 18 studies (4 quant-synthesis, 4 qualitative, 3 review, 3 theoretical, 2 design, 1 causal, 1 associational), `q1`–`q4` · 4 of 18 report an effect size · 18 claims rest on one study
+> **Evidence** · 19 claims (6 for, 13 mixed) · 17 studies (4 quant-synthesis, 4 qualitative, 3 theoretical, 2 review, 2 design, 1 causal, 1 associational), `q1`–`q4` · 4 of 17 report an effect size · 17 claims rest on one study
 
 ## Description and scope
 
@@ -138,7 +138,6 @@ This pattern is scoped to learning one profession's way of deciding through a gu
 
 ## Claims
 
-- [AI-driven case simulations in ambulatory settings support diagnostic reasoning and anticipatory thinking in nursing education](../claims/ai-ambulatory-case-simulations-diagnostic-reasoning.md) [+W]
 - [Students' spatial positions in the simulator display their understanding of bridge work roles, and instructors use these positions as a basis for embedded assessment and correction](../claims/spatial-positions-display-work-role-understanding.md) [+W]
 - [Role-playing in a ship simulator constitutes an activity context whose ephemeral resources can collapse](../claims/role-play-activity-context-simulator.md) [~W]
 - [Specific game features scaffold scientific thinking in ways the authors claim are non-existent in most inquiry-based learning environments](../claims/ar-game-features-scaffold-argumentation.md) [~W]
@@ -159,6 +158,7 @@ This pattern is scoped to learning one profession's way of deciding through a gu
 - [Statecraft X](../products/statecraft-x.md)
 - [Collaborative expert-role design combining experiments, simulations and theory around a research game](../designs/eqm-collaborative-expert-role-design.md)
 - [Amnesia](../products/amnesia.md)
+- [Adopt three low-resource moves from ENGR128: explicit team roles, sequenced fictional-to-real clients, and narrative layered onto existing project-based and community-based structures](../strategies/narrative-pedagogy-practitioner-recommendations.md)
 
 ## Key Sources
 - Shaffer, D. W., Squire, K. R., Halverson, R., & Gee, J. P. (2005). Video games and the future of learning. In R. West (Ed.), *Foundations of Learning and Instructional Design Technology*. EdTech Books. [https://edtechbooks.org/lidtfoundations/video_games_and_the_future_of_learning](https://edtechbooks.org/lidtfoundations/video_games_and_the_future_of_learning)

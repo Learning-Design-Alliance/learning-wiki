@@ -49,3 +49,4 @@ Authors' observation from the content analysis of 1,540 postings across both gro
 - [Cognitive engagement levels of replying postings were consistently higher in the feedback group than the control group](feedback-higher-cognitive-engagement-replying-postings.md) — related
 - [In decision-tree and random-forest models, academic word list count, word count, and Flesch-Kincaid grade level were among the most important features for predicting cognitive engagement in discussion posts; an SVM ranked different features first](awl-count-word-count-feature-importance-engagement.md) — related
 - [Facilitating feedback did not significantly change the quantity of discussion postings](feedback-no-significant-difference-posting-quantity.md) — related
+- [On Day 2 the chatbot-facilitated group exceeded the control group in posts, replies, and word count, all at p < .001](gpt-facilitator-day2-engagement-gains.md) — related

@@ -158,14 +158,11 @@ The review's synthesis of experimental tests of the meshing hypothesis, includin
 - [More stylistic information processing makes individuals' viewpoints narrower and more rigid, reducing ability to adopt opposite styles](stylistic-cognitive-rigidity-reduces-adoption-of-opposites.md) — related
 - [Gardner holds intelligences are not interchangeable, so one intelligence cannot substitute for another in learning a domain](intelligences-not-interchangeable.md) — a narrower finding that bears on this claim
 - [Larger class size linked to poorer student and teacher performance (review attribution)](larger-class-size-poorer-performance.md) — related
-- A large psychometric data review supports a hierarchical model of intelligence headed by g, which MI theory does not fit — related
 - [Intellectual style is a way of directing intelligence, not a level of it](style-distinct-from-intelligence-level.md) — related
-- A century of psychometric data consistently shows performances on intellectual tests are correlated, which MI must account for — related
 - [MI theory lacks empirical theory-testing research supporting its intelligences as autonomous faculties](mi-lacks-empirical-theory-testing.md) — related
 - [Not all students would benefit from improving the same competencies, suggesting an individualized approach to education may be preferable to a one-size-fits-all approach](heterogeneous-competency-benefits-individualized-education.md) — related
 - [Preferences for visualizing predictions with metaphors were a matter of personal choice, with students wanting to choose their own metaphor](metaphor-preference-personal-choice.md) — related
 - [Learning styles have been used in education for classifying students by their preferences for taking in, processing, and demonstrating information](learning-styles-classify-student-preferences.md) — related
-- The range of multiplatform activity types and multiple representations of NGSS-aligned concepts engaged students with different learning preferences and abilities — reports the opposite
 - [Cultural research found Australian Aborigines strong in spatial-visual processing and preferring informal learning strategies](aboriginal-spatial-visual-informal-learning.md) — related
 - [Accommodator learners gained significantly more in the VR (guided exploration) mode than in VR (non-guided exploration) or Non VR modes](accommodators-gain-most-vr-guided-exploration.md) — reports the opposite
 - [Assimilator learners gained significantly more in the VR (guided exploration) mode than in VR (non-guided exploration) or Non VR modes](assimilators-gain-most-vr-guided-exploration.md) — reports the opposite
@@ -185,10 +182,6 @@ The review's synthesis of experimental tests of the meshing hypothesis, includin
 - [The effect of learning-styles-tailored instruction on academic achievement does not differ significantly by learning style model](achievement-effect-independent-of-learning-style-model.md) — reports the opposite
 - [The included studies did not test the learning-style-by-instructional-method interaction, so the achievement gains cannot be attributed to matching instruction to styles](learning-styles-studies-lack-style-method-interaction-test.md) — a narrower finding that bears on this claim
 - [The review could not conclude whether creative projects affect metacognition outcomes because no included study used validated metacognition inventories](metacognition-not-formally-assessed-creative-projects.md) — related
-- Auditory learners are the highest scorers under both teaching styles but gain no significant benefit from the experiment format — a narrower finding that bears on this claim
-- The experimental class was dominated by sequential (85%), visual (77.5%) and dependent (77.5%) learning-style preferences, and group heterogeneity helped sequential learners absorb holistic reading strategies — related
-- In an adaptive e-learning system, students whose actual learning mode matches their profile achieve higher test scores than mismatched students — reports the opposite
-- In a non-adaptive e-learning system, students whose learning mode matches the presentation mode achieve higher test scores than mismatched students — reports the opposite
 - [Using learning styles for differentiated instruction is problematic and not advisable to spend much teaching time on](learning-styles-problematic-for-di.md) — a narrower finding that bears on this claim
 - [Learning gains from InkSurvey-based formative assessment were achieved by students of all learning styles, not only visual or kinesthetic learners](inksurvey-gains-across-learning-styles.md) — related
 - [No single MBTI preference combination is best: each learning style has strengths and weaknesses, challenging the reduction of learning potential to a single dimension such as intelligence](no-best-learning-style-combination.md) — related
@@ -205,4 +198,4 @@ The review's synthesis of experimental tests of the meshing hypothesis, includin
 - [Learning style preference does not show the crossover interaction with listening versus reading aptitude predicted by the meshing hypothesis](no-crossover-style-aptitude-interaction.md) — a narrower finding that bears on this claim
 - [Matching instruction (audiobook vs. e-text) to learners' auditory or visual word style preference does not improve immediate comprehension](style-instruction-match-no-comprehension-benefit.md) — a narrower finding that bears on this claim
 - [Individual differences in acoustic preference did not moderate the effect of auditory adjuncts in Experiment 1](acoustic-preference-no-moderation.md) — a narrower finding that bears on this claim
-- [The study's design cannot support the learning-styles meshing hypothesis: the higher gain of students choosing manipulative activities is interpreted as a dose-response effect](meshing-hypothesis-not-tested-dose-response-interpretation.md) — a narrower finding that bears on this claim
+- [Learning preference did not moderate the delivery-modality effect: no interaction between modality and kinesthetic-only versus other preferences](vark-does-not-moderate-modality-effect.md) — a narrower finding that bears on this claim

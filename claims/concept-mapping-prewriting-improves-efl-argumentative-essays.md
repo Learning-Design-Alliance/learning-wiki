@@ -49,16 +49,11 @@ Paired t-test on pre-test versus post-test mean scores of the 19-student experim
 
 ## Related Claims
 - [The control group receiving textbook-only instruction showed no significant pre-to-post differences on any of the five writing aspects](control-group-no-significant-writing-gains.md) — a narrower finding that bears on this claim
-- The experimental group improved most in the point of view aspect, rising from a mean of 6.06 to 7.50 — a narrower finding that bears on this claim
 - [Supplementary exercises targeting outlining, coherence, and unity developed experimental-group students' writing skills to some extent in a controlled pre/post-test experiment](supplementary-exercises-improve-organized-efl-writing.md) — related
-- Drama-based instruction produced statistically significant gains on all five writing aspects: thesis statement, unity, completeness and coherence, wording and cohesion, and organization — related
 - [Teaching the textual metafunction significantly improved Iranian EFL learners' essay coherence and cohesion ratings compared with essay-writing instruction alone](textual-metafunction-instruction-improves-efl-writing.md) — related
 - [In one uncontrolled pre-post study, tertiary students' argumentative essay writing scores in EFL writing classes rose significantly from pre-test to post-test after reflective blogfolios](reflective-blogfolios-improved-argumentative-writing.md) — related
 - [The experimental and control groups did not differ significantly in writing scores at pre-test, supporting attribution of post-test differences to the instructional methods](groups-equivalent-at-pretest-writing.md) — related
 - [EFL students trained to use a rubric as an instructional tool outperformed control students on compare-and-contrast essay writing](rubric-instruction-improves-efl-writing-performance.md) — related
 - [Pre-task planning, whether individual or collaborative, with or without teacher feedback, improves structural organization and clarity of argumentative essays relative to no planning](pre-task-planning-improves-essay-organization.md) — related
-- Seventh-graders using the CWB online interactive writing system significantly outperform the paper-and-pencil control group in text organization and structure on the post-test — related
-- Online-based writing instruction produces equivalent overall essay performance gains compared to classroom-based instruction for ESL students — related
-- Students reported positive perceptions of VISAR, particularly for visual reasoning and argument-structure features — related
 - [EFL learners taught writing with explicit CT instruction significantly outperformed writing-only learners on CT skills in argumentative essays](ct-infusion-writing-outperforms-writing-only.md) — related
 - [Flipped writing instruction produced significantly higher overall quality of argumentative essays than traditional instruction among Iranian EFL learners](flipped-classroom-better-argumentative-essay-quality.md) — related

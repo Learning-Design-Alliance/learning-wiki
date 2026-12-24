@@ -1,7 +1,7 @@
 ---
 type: claim
-title: A five-week narrow internal instructional self-talk intervention improved serve, groundstroke, and volley performance of young beginner tennis players, who outperformed controls at final assessment
-description: A five-week narrow internal instructional self-talk intervention improved serve, groundstroke, and volley performance of young beginner tennis players, who outperformed controls at final assessment
+title: "Young beginner tennis players who practised a five-week narrow internal instructional self-talk plan gained more on serve, groundstroke, and volley than players at another academy who trained without it"
+description: "Young beginner tennis players who practised a five-week narrow internal instructional self-talk plan gained more on serve, groundstroke, and volley than players at another academy who trained without it"
 id: self-talk-improves-tennis-strokes-rally
 status: review
 generated:
@@ -28,7 +28,7 @@ sources:
     rigour: 2
 ---
 
-# A five-week narrow internal instructional self-talk intervention improved serve, groundstroke, and volley performance of young beginner tennis players, who outperformed controls at final assessment
+# Young beginner tennis players who practised a five-week narrow internal instructional self-talk plan gained more on serve, groundstroke, and volley than players at another academy who trained without it
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r2` · `q2` · `i3` large
@@ -62,9 +62,10 @@ Pairwise comparisons in the same repeated measures analysis reported the interve
 > "in the final assessment, the performance of the intervention group was superior to that of the control group for all strokes, serve (p < 0.001), groundstroke (p < 0.001), and volley (p < 0.001)."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Printed p < 0.001 for the final serve and groundstroke group differences does not fit Table 1: the means and SDs with n = 25 per group give about t = 2.16 (p = .04) and t = 2.57 (p = .01).
 
 ## Related Claims
 - [The authors interpret the rally improvement as indirect evidence that instructional self-talk facilitates shifting of attention between sequential stimuli](self-talk-attention-shifting-interpretation.md) — related
 - [The self-talk intervention group achieved significantly better overall performance on the complex multi-stroke tennis rally than the control group](self-talk-improves-overall-rally-performance.md) — related
 - [Experts' complex movements are flexibly controlled via mental basic action concepts stored in long-term memory, as shown with tennis serves](bacs-long-term-memory-experts.md) — a broader claim this one bears on
+- [Practising with strategic instructional self-talk improves novices' golf putting more than the same practice without self-talk](self-talk-improves-golf-putting-novices.md) — related

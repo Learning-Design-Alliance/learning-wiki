@@ -47,7 +47,7 @@ Renkl, A., Atkinson, R.K. & Große, C.S. (2004). How Fading Worked Solution Step
 
 `q2 · i?` · `causal · r?`
 
-The article's abstract states the central finding of the two computer-based experiments: fading worked solution steps is "effective to successivelyfade out worked solution steps" relative to the traditional example-problem pairs method used in cognitive-load research. No effect size is printed in the available text.
+The article's abstract opens with this as its starting point, not as a result of its own two experiments, which examined the learning processes behind it: fading worked solution steps is "effective to successivelyfade out worked solution steps" relative to the traditional example-problem pairs method used in cognitive-load research. No effect size is printed in the available text.
 
 > "In order to facilitate the transition fromlearning from worked examples in earlier stagesof skill acquisition to problem solving inlater stages, it is effective to successivelyfade out worked solution steps – in comparisonto the traditional method of employingexample-problem pairs"
 
@@ -64,11 +64,11 @@ The authors predicted that fading would beat example–problem pairs. Totals for
 ## Studies bearing on this claim
 
 <!-- synthesis:start -->
-*How should learners move from studying examples to solving problems alone?* This table gathers the studies behind this claim and the 6 narrower claims that bear on it: **6 distinct studies** (4 causal, 2 review), `q2`–`q3`, 0 of 6 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+*How should learners move from studying examples to solving problems alone?* This table gathers the studies behind this claim and the 5 narrower claims that bear on it: **6 distinct studies** (4 causal, 2 review), `q2`–`q3`, 0 of 6 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
 
 | Study | Design | Effect as recorded | Bears on this claim through |
 |---|---|---|---|
-| [Renkl 2004](https://doi.org/10.1023/b:truc.0000021815.74806.f6) | q2 · causal · r? | i? | this claim; [Learners learned most about those principles that were faded](learners-learn-most-about-faded-principles.md) (supports); [The position of faded worked solution steps did not influence learning outcomes in Experim](faded-step-position-no-learning-outcome-effect.md) (qualifies); [Faded steps were hypothesized to trigger specific self-explanation activities, tested via ](faded-steps-hypothesized-trigger-self-explanations.md) (qualifies) |
+| [Renkl 2004](https://doi.org/10.1023/b:truc.0000021815.74806.f6) | q2 · causal · r? | i? | this claim; [Learners learned most about those principles that were faded](learners-learn-most-about-faded-principles.md) (supports); [The position of faded worked solution steps did not influence learning outcomes in Experim](faded-step-position-no-learning-outcome-effect.md) (qualifies) |
 | [Reisslein et al. 2006](https://doi.org/10.1016/j.learninstruc.2006.02.008) | q3 · causal · r2 | i? | this claim |
 | [Atkinson, Renkl & Merrill 2003](https://doi.org/10.1037/0022-0663.95.4.774) | q3 · causal · r? | i? | [Backward fading and principle prompts supported transfer in probability learning](fading-and-principle-prompts-improve-probability-transfer.md) (supports) |
 | [van de Pol et al. 2010](https://doi.org/10.1007/s10648-010-9127-6) | q3 · review · r2 | i? | [Fading support promotes the transfer of responsibility from instructor to learner.](fading-support-promotes-transfer-of-responsibility.md) (supports) |
@@ -77,6 +77,7 @@ The authors predicted that fading would beat example–problem pairs. Totals for
 <!-- synthesis:end -->
 
 ## Discussion
+Problems in the article itself, found on checking this page against it: abstract only
 
 **Not replicated in one circuit-analysis study.** Reisslein et al. (2006) contrast their null result with earlier studies in elementary probability, which found an advantage for backward fading on near and far transfer without more study time. They suggest that fading may have happened too quickly for learners with low prior knowledge, which their study did not test. Near-transfer scores were close to the maximum in every condition.
 
@@ -88,7 +89,6 @@ The authors predicted that fading would beat example–problem pairs. Totals for
 - [Example–problem pairs and examples-only are more effective than problem–example pairs for novices, with no significant difference between the first two](example-problem-ordering-novices.md) — related
 - [Adaptive fading of worked examples based on current skill level produced better learning outcomes than fixed fading or tutored problem solving](adaptive-fading-worked-examples-benefits.md) — related
 - [Learners learned most about those principles that were faded](learners-learn-most-about-faded-principles.md) — a narrower finding that bears on this claim
-- [Faded steps were hypothesized to trigger specific self-explanation activities, tested via think-aloud protocols in Experiment 2](faded-steps-hypothesized-trigger-self-explanations.md) — related
 - [The position of faded worked solution steps did not influence learning outcomes in Experiment 1](faded-step-position-no-learning-outcome-effect.md) — related
 - [Fading-out prompts yield more cognitive strategy use and higher learning outcomes than permanent prompts](fading-out-prompts-beat-permanent-prompts.md) — related
 - [Adaptively fading worked-out examples yields higher delayed transfer than fixed fading or pure tutored problem solving in a lab study](adaptive-fading-lab-delayed-transfer-advantage.md) — related

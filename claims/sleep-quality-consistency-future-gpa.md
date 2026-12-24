@@ -48,7 +48,4 @@ Correlational analysis of consistency of daily self-reported sleep quality (0-10
 - [Sleep](../learner-variables/sleep.md) — predictor: learners who differ on it differ in outcomes
 
 ## Related Claims
-- Nighttime sleep awakening frequency is negatively correlated with future GPA in college students, but not with current-semester GPA — related
 - [Self-reported daytime wakefulness is positively correlated with both current and future GPA](self-reported-wakefulness-correlates-gpa.md) — reports the opposite
-- Current and future GPA are highly stable across the college years (r = 0.758) — related
-- Nighttime sleep awakening frequency accounts for unique variance in future GPA beyond current GPA — related

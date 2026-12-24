@@ -46,6 +46,5 @@ This is the article's theoretical rationale in the Background, an author argumen
 
 ## Related Claims
 - [The PITSTOP suicide cluster randomized trial is designed to test full-staff TtT-e training against implementation as usual across 43 departments and 936 professionals](pitstop-cluster-rct-design-43-departments.md) — related
-- Theoretical or pedagogical foundations of research education programs were inconsistently reported, with some programs naming theories such as self-efficacy theory and Roger's Diffusion of Innovation — related
 - [Existing translational medicine educational programs provide foundational and functional skills training but remain limited in diffusion and long-term mentorship](existing-tm-programs-limited-diffusion-mentorship.md) — related
-- [Intensive three-year professional development changed Leader Teachers' practice dramatically, but peer diffusion of reform was uneven](leader-teacher-diffusion-uneven.md) — related
+- [Leader Teachers’ practice changed dramatically over three years of intensive professional development, but spread of the reform to colleagues was uneven](leader-teacher-diffusion-uneven.md) — related

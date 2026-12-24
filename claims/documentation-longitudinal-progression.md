@@ -45,7 +45,6 @@ Content analysis found documentation themes concentrated in specific courses. Th
 
 
 ## Related Claims
-- Clinical Practice is the curricular area with the most communication competency quotes (n = 156), while foundational areas show fewer references — related
 - [Emotionally sensitive communication and interpersonal relationship skills are the least represented themes with limited systematic longitudinal development](emotional-competencies-least-represented.md) — related
 - [Teamwork and interprofessional communication is the most frequently represented communication competency theme in the formal curriculum, comprising 46.9% of identified quotes](teamwork-most-frequent-communication-theme.md) — related
 - [Intrapersonal and interpersonal competencies are widely represented across curricula whereas organizational-level competencies appear in relatively few studies](mlm-organizational-competencies-underrepresented.md) — related

@@ -71,7 +71,6 @@ A meta-analysis of 52 studies (125 effects) of whole-classroom reading-strategy 
 - [Cognitive apprenticeship](../theories/cognitive-apprenticeship.md) — modeling and coaching strategies within domain work.
 - [Expertise reversal effect](../theories/expertise-reversal-effect.md) — optimal scaffolding, including contextualization, shifts with expertise.
 - [Reading Strategy Instruction Improves Comprehension](reading-strategy-instruction-improves-comprehension.md) — related
-- Synthesis and Evaluation subtests measure general mental ability rather than knowledge for lower grades or unfamiliar content — related
 - [Integrating literacy and science within authentic real-world experiences can produce greater learning in both areas than teaching either separately](integrated-literacy-science-greater-learning-than-separate.md) — reports the opposite
 - [Multiple-strategy comprehension training appears to produce better comprehension than single-strategy training](multiple-strategy-training-better-comprehension-than-single-strategy.md) — related
 - [Optimal task design determined in laboratory studies may depend on learners' level of effort-by-allocation](task-design-depends-on-effort-allocation.md) — related
@@ -79,6 +78,5 @@ A meta-analysis of 52 studies (125 effects) of whole-classroom reading-strategy 
 - [Self-questioning improves comprehension](self-questioning-improves-comprehension.md) — related
 - [Strategy Instruction Needs Conditional Knowledge](strategy-instruction-needs-conditional-knowledge.md) — related
 - [Integrated instruction significantly improves content knowledge of taught science and social studies material (g = 0.89), but not on standardized knowledge measures](integrated-instruction-content-knowledge-g-089.md) — related
-- In the aggregate sample, IC effects on standardized outcomes appear in only one content area exam — related
 - [Effect size is moderated by content domain, being especially weak in humanities and language learning](ere-moderated-by-content-domain.md) — related
 - [Effects of active methodologies are design-dependent, with stronger gains under authentic tasks, explicit scaffolding, and aligned assessment, and a documented risk of cognitive overload](active-methodologies-design-dependent-effects.md) — reports the opposite

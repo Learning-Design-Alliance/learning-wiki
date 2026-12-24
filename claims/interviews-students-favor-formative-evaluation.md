@@ -46,10 +46,7 @@ End-of-semester interviews with 20 randomly chosen experimental-group students (
 
 ## Related Claims
 - [Formative evaluation was associated with increased interest, confidence and study time among adult ESL students](formative-evaluation-increases-adult-interest-confidence.md) — related
-- Students and teachers expressed predominantly positive opinions about the guides and activities, with time pressure the main teacher criticism — related
-- In interviews, 100% of experimental students said AR gave better understanding and 72% valued working with tablets, while 8% cited technical problems — related
 - [Most experimental-group students liked the digital-storytelling mathematics courses and wanted the application to continue](students-liked-digital-storytelling-math-courses.md) — related
-- [The multimedia tool was reported to motivate students and support positive attitudes toward the course](mbio-motivates-and-positive-attitudes.md) — related
 - [Teaching mathematics in English using CLIL improved pupils' motivation and reduced fear of the subject.](clil-maths-motivation-fear-reduction.md) — related
 - [VSG students reported predominantly positive views of the game, with technical glitches the most common criticism](vsg-student-opinions-positive-with-technical-glitches.md) — related
 - [Qualitative interviews indicated the gamified group reported more positive attitudes towards English class after the intervention](amonglish-positive-emotions-qualitative.md) — related

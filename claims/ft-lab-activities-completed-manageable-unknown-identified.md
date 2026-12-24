@@ -47,4 +47,4 @@ Observational implementation report across a graduate bootcamp (16 students) and
 
 ## Related Claims
 - [AI-supported lab manual design increased students' confidence in experimental design in an upper-division analytical chemistry laboratory course](ai-lab-manual-design-increased-confidence-experimental-design.md) — related
-- [Students' documented modeling completeness varied across three lab activities with differing degrees of scaffolding, with more scaffolded activities resulting in more thorough engagement with the modeling process](scaffolding-levels-affect-documented-modeling-completeness.md) — related
+- [Documented completion of a modeling cycle varied across three lab activities with differing scaffolding (74%, 53% and 68%), and in the least scaffolded one no student iterated on their model](scaffolding-levels-affect-documented-modeling-completeness.md) — related

@@ -9,7 +9,7 @@ generated:
   at: 2026-10-10
 evidence_strength: moderate
 newest_evidence: 2026
-source_checked: 2026-12-22
+source_checked: 2026-12-23
 sources:
   - id: yao-x-c-and-fan-l-2026
     title: Yao X-C and Fan L 2026
@@ -23,7 +23,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2`
-> **Currency** · newest study 2026 · checked against its sources 2026-12-22 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2026 · checked against its sources 2026-12-23 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Mixed-effects models with student random intercepts yielded significant Group × Cycle interactions for diagnostic accuracy (F(2,188.4) = 3.57, p = 0.030), comprehension (F(2,188.3) = 3.18, p = 0.044), revision quality (F(2,188.6) = 4.02, p = 0.019), and self-assessment accuracy (F(2,187.9) = 10.31, p < 0.001). [→ Yao X-C and Fan L 2026](#yao-x-c-and-fan-l-2026)
@@ -37,7 +37,7 @@ Yao X-C and Fan L (2026) From automated scoring to learning diagnosis: a mechani
 
 `q2 · i?` · `causal · r2`
 
-Linear mixed-effects models with Group, Cycle, and Group × Cycle fixed effects and a student-level random intercept on 288 cycle-level observations. Four "Group × Cycle interactions" were significant, indicating that the groups followed different trajectories across cycles. The group differences widened steadily for revision quality (g = 1.39, 1.50, 1.86) and self-assessment accuracy (g = 0.32, 0.80, 1.50), but not for diagnostic accuracy (contrasts 0.106, 0.102, 0.156) or comprehension (0.41, 0.62, 0.56).
+Linear mixed-effects models with Group, Cycle, and Group × Cycle fixed effects and a student-level random intercept on 288 cycle-level observations. Four "Group × Cycle interactions" were significant, indicating that the groups followed different trajectories across cycles. The group differences widened steadily for revision quality (g = 1.39, 1.50, 1.86) and self-assessment accuracy (g = 0.32, 0.80, 1.50), but not for diagnostic accuracy (raw contrasts 0.106, 0.102, 0.156). For comprehension the raw contrast rose and then levelled (0.41, 0.62, 0.56) while the standardised difference kept rising (g = 1.04, 1.33, 1.36).
 
 > "Mixed-eﬀects models yielded Group × Cycle interactions for diagnostic accuracy,F(2,188.4) = 3.57, p = 0.030; feedback comprehension, F(2,188.3) = 3.18, p = 0.044; revision quality, F(2,188.6) = 4.02, p = 0.019; and self-assessment accuracy, F(2,187.9) = 10.31, p < 0.001."
 
@@ -59,5 +59,5 @@ The same mixed-effects analysis found no significant Group × Cycle interaction 
 
 - [Assessment for learning improves achievement](assessment-for-learning-improves-achievement.md) — the general claim this finding bears on, with the studies behind it
 - [Feedback comprehension showed the strongest bivariate association with revision quality, and indirect associations through actionability and comprehension remained positive after adjustment](comprehension-strongest-link-revision-quality.md) — related
-- [The Diagnostic Review class scored higher on diagnostic accuracy, actionability, comprehension, revision quality, and self-assessment accuracy across all three cycles](diagnostic-review-higher-process-indicators.md) — related
+- [The Diagnostic Review class had higher AI-teacher diagnostic agreement, feedback actionability, feedback comprehension and revision quality than the Control class in all three cycles, and higher self-assessment accuracy in cycles 2 and 3 only](diagnostic-review-higher-process-indicators.md) — related
 - [High-acceptance groups made more effective use of AI feedback during revision, resulting in higher accuracy scores](high-acceptance-groups-effective-ai-feedback-use-higher-accuracy.md) — related

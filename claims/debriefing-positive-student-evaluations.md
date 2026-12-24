@@ -64,14 +64,13 @@ Same questionnaire survey. "88.23% of students liked the relaxed and lively clas
 
 
 ## Related Claims
-- Qualitative interviews identify five themes: learning interest, self-directed learning, communication and humanistic care, clinical thinking, and improvement suggestions — related
 - [A simulation-based group showed stronger emotional and clinical preparedness and knowledge-to-practice conversion than a seminar-based comparison group](sble-group-stronger-than-seminar-eol-preparedness.md) — related
-- [Learners valued safe, repeatable, nonjudgmental AI practice environments that reduced anxiety and bridged the theory-practice gap](ai-simulation-safe-practice-environments.md) — related
+- [In qualitative studies, learners valued safe, repeatable, nonjudgmental AI practice environments and said they felt less anxious and better able to bridge theory and practice](ai-simulation-safe-practice-environments.md) — related
 - [Structured PEARLS debriefing is associated with higher theoretical exam scores in surgical nursing simulation education](debriefing-higher-theoretical-exam-scores-surgical-nursing.md) — related
 - [Simulation-based handoff training with a structured communication tool enhanced nurse anesthesia students' perceived confidence in team communication and patient safety interventions.](sim-handoff-training-increased-perceived-team-communication-safety-confidence.md) — related
 - [Students expressed intentions to implement communication strategies and recognised the importance of physician-patient communication](reflections-intentions-implement-communication-importance.md) — related
-- Nursing students rated knowledge mastery, classroom atmosphere, and communication and collaboration as the top three aspects of learning satisfaction in the in-class flipped classroom — related
 - [86%–94% of students reported that experiential learning helped them apply theoretical knowledge to practical applications](el-application-theory-practice-gains-86-94-percent.md) — related
 - [Implementing a structured PRD tool is feasible in acute clinical areas, with debriefs averaging 14.2 minutes](prd-feasible-short-debriefs-acute-care.md) — related
 - [Over 90% of the nursing students expressed satisfaction with the narrative writing-reflection method](over-90-percent-student-satisfaction-narrative-reflection.md) — related
 - [Experimental-group students' reflective journals associate case-based discussions and situational simulations with understanding humanistic care and professional ethics](7e-ipe-ent-reflective-feedback-values.md) — related
+- [Nursing students in classes using AI-script simulation with structured debriefing scored modestly higher on a theory knowledge test than lecture classes](ai-script-simulation-3c-debriefing-nursing-knowledge-test-modestly-higher.md) — related

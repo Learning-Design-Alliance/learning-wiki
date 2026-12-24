@@ -48,4 +48,4 @@ Paired-samples t test on BMS Rating Scale total discrepancy scores for the 32 wa
 - [Delayed CSC coaching significantly improved waitlist control teachers' standardized behavior management strategy counts (d = .42)](csc-coaching-improved-behavior-management-counts.md) — related
 - [CSC coaching produced no statistically significant improvement in standardized instructional strategy counts](csc-coaching-no-significant-instructional-count-gains.md) — related
 - [CSC coaching significantly reduced teachers' need for change in instructional practices (IS discrepancy scores, d = .88)](csc-reduced-instructional-discrepancy-scores.md) — related
-- Teachers rated the CSC coaching as highly satisfactory (TCES total M = 89.92) — related
+- [Preschool teachers receiving coaching and communities of practice report faster growth in classroom management self-efficacy than waitlist teachers](pyramid-model-coaching-teacher-self-reported-efficacy-growth.md) — related

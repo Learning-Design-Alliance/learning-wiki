@@ -42,10 +42,9 @@ Mann-Whitney U tests on questionnaire items and on quantified interest scores (F
 > "However, flipped-classroom students did not show more satisfaction (P = 0.610) or preference (P = 0.253) for the flipped classroom method."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Ocular trauma post-test statistics disagree with each other: means and SDs 16.91 ± 1.67 vs 14.92 ± 1.01 give t of about 6 and d = 1.44, but the printed t = 2.64 (df = 74), P = 0.01 implies d of about 0.6. The i3 code rests on the printed 1.44. The article also has a published erratum (Med Educ Online 2017, 22(1), 1406198).
 
 ## Related Claims
 - [Flipped-classroom students scored significantly higher than lecture-based students on ocular trauma post-test questions in an ophthalmology clerkship](flipped-classroom-higher-ocular-trauma-posttest.md) — related
 - [Students approved the flipped classroom and lecture-based learning to a similar extent](equal-student-approval-flipped-lbl.md) — possibly the same claim (merge candidate)
 - [Students in both the flipped classroom and jigsaw groups reported high satisfaction and preferred these active methods over lecture-based teaching](high-satisfaction-fc-and-jigsaw.md) — reports the opposite
-- [Over 96% of flipped classroom residents express satisfaction, but 32.1% report increased time demands and 28.6% report greater self-presentation pressure](fc-satisfaction-and-implementation-challenges.md) — related

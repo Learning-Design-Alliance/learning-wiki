@@ -40,7 +40,8 @@ The article's implementable recipe is a scheduled game-play program: the experim
 - creativity
 
 ## Related Strategies
-- 
+
+- [Schedule three 30-minute open digital game sessions per week in kindergarten curricula and extend virtual creativity through parent–child story creation](three-30-min-weekly-creative-game-sessions.md)
 
 ## Examples
 -

@@ -42,7 +42,7 @@ Tukey-adjusted pairwise comparisons from the trial's ANOVA showed "a significant
 > "However, a significant decreasing pattern was observed between the video and VR groups (15.87 vs 17.70 points; P = .02) and between the video and face-to-face groups (15.87 vs 17.57 points; P = .03)."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Printed 95% CI for the noninferiority difference (−1.41 to –1.67 around −0.133) cannot be right; the upper bound is evidently +1.67, which still supports noninferiority.
 
 ## Related Claims
 - [ANOVA showed a significant difference in learning effectiveness among the VR, face-to-face, and video training methods](anova-ppe-training-effectiveness-difference.md) — possibly the same claim (merge candidate)

@@ -52,4 +52,3 @@ Qualitative descriptive component using Braun and Clarke's 6-phase reflexive the
 - [Interviewed students reported empathy development through role-playing and enhanced cooperation awareness and skills](larp-qualitative-empathy-cooperation-themes.md) — related
 - [Semistructured interviews with student navigators identified three themes: increased empathy and understanding of patients' lives, improved clinical skills, and interpersonal enrichment](flip-interview-three-themes-empathy-skills-enrichment.md) — related
 - [EFL learners perceive AI-mediated instruction as engaging, personalized, anxiety-reducing, and empowering for autonomous learning](learner-perceptions-ai-engagement-personalization.md) — related
-- Qualitative interviews identify five themes: learning interest, self-directed learning, communication and humanistic care, clinical thinking, and improvement suggestions — related

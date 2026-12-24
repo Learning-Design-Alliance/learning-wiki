@@ -45,7 +45,5 @@ Mathematics RL fine-tuning experiment (Section 3.5, Table 4) using success rates
 
 
 ## Related Claims
-- SEC-2D, with one arm per problem-type × difficulty combination, outperforms random curricula and stabilizes multi-task RL fine-tuning across three reasoning domains — related
-- SEC's advantage over random curricula is smaller for stronger base models but re-emerges when task difficulty increases — related
 - [SEC improves OOD generalization of RL fine-tuned LLMs over random and difficulty-ordered curricula across planning, inductive reasoning, and mathematics tasks](sec-improves-ood-generalization-over-random-curriculum.md) — related
 - [LLM-assigned difficulty labels fail to predict empirical item difficulty in classroom retrieval practice (ρ=0.06), as do co-generated Bloom levels (ρ=0.02)](llm-difficulty-labels-fail-to-predict-empirical-item-difficulty.md) — related

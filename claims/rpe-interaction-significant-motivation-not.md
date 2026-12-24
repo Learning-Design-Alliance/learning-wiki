@@ -66,8 +66,10 @@ Figure-based observation in Results: "Fig 1(I) shows that the RPE scores were si
 ## Related Claims
 - [Mental fatigue impaired specific basketball tactical elements (ball reversal, dribble penetration, on-ball and off-ball screens) at post-test](mental-fatigue-impaired-tactical-elements-post-test.md) — related
 - [The three PA break conditions were successfully differentiated on physical exertion and perceived cognitive engagement, with equal pleasure across groups](pa-break-manipulation-check-validated.md) — related
-- [Twenty weeks of classroom PA breaks did not significantly improve children's updating or inhibition regardless of cognitive engagement or exertion level](pa-breaks-no-updating-inhibition-gains.md) — related
+- [Children's updating and inhibition did not differ after 20 weeks of three types of classroom PA breaks varying in cognitive engagement and exertion](pa-breaks-no-updating-inhibition-gains.md) — related
 - [A 30-minute incongruent Stroop task successfully induced mental fatigue in basketball players](stroop-induced-mental-fatigue-successfully.md) — related
 - [Mindfulness training preserved attention focus and shift and raised mindfulness state scores under mental fatigue](mindfulness-preserved-attention-and-mindfulness-state.md) — related
 - [Internal load showed a dissociated pattern under constraints-led training: perceived fatigue fell significantly more while average heart rate and session-RPE did not differ](internal-load-dissociation-fatigue.md) — related
 - [Ratings of perceived exertion showed no significant main effects of time, group, or time × group across the intervention](rpe-no-significant-effects.md) — reports the opposite
+- [Affective valence, perceived recovery, and perceived exertion did not differ between the 3 vs. 3 and 6 vs. 6 formats](no-format-differences-valence-recovery-exertion.md) — related
+- [Children with CP or ABI rated their mental and physical fatigue slightly higher after immersive AR exergame sessions than before, with no significant difference between the two games](ar-exergame-small-fatigue-increase-cp-abi.md) — related

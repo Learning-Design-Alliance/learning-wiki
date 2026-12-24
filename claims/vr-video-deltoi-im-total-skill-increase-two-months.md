@@ -42,10 +42,10 @@ Single-group pretest–posttest study of 89 senior nursing students; scores were
 > "Overall, the total skill scores indicated a significant increase in students’ IM competencies after the training (Z = -8.138, p < 0.001)."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Table 2 item 8 cannot be right: 0.40 ± .30 to 0.48 ± .85 is printed with Z = -4.379, P < 0.001. Satisfaction is also given as both 84.3% and 97.8%.
 
 ## Related Claims
 - [Statistically significant rises in scores for critical safety-related procedural steps such as hand hygiene, patient identification, and allergy assessment, from pre-test to post-test in one single-group study](vr-safety-steps-significant-improvements.md) — a narrower finding that bears on this claim
-- [Nursing students reported high satisfaction and acceptance of 360-degree VR, with 97.8% satisfied and 88.8% willing to repeat the experience](vr-high-satisfaction-acceptance-nursing-students.md) — related
 - [Glove-wearing and needle-withdrawal steps showed no statistically significant change, reflecting near-ceiling baseline safety competencies sustained through the 2-month interval](vr-gloves-needle-withdrawal-ceiling-sustained.md) — related
 - [An intravenous injection VR simulator program improved nursing students' knowledge, acceptance, and motivation](ivr-injection-vr-simulator-nursing-knowledge.md) — related
+- [Second-year physiotherapy students' overall critical thinking (HSRT-N) scores rose from before to after six weeks of co-designing 360-degree clinical virtual environments, with no comparison group](hsrt-overall-improved-360-codesign.md) — related

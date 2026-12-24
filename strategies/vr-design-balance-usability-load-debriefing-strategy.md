@@ -82,9 +82,11 @@ The authors recommend that future VR simulations "incorporate prebriefing, intui
 - [Support novice users in VR heritage learning with clear structure, simple interaction patterns, and age-appropriate guidance](novice-vr-support-clear-structure-strategy.md)
 - [Add an active sandbox familiarisation phase before formal VR scenarios](sandbox-familiarisation-before-formal-vr-scenarios.md)
 - [Selectively deploy VR for topics where immersive visualization adds clear instructional value, with teachers central to implementation](selective-teacher-guided-vr-deployment-strategy.md)
+- [Design accompanying measures such as gradual immersion progressions or adaptive systems regulating cognitive load in real time](gradual-immersion-adaptive-cognitive-load-regulation-vr.md)
+- [Incorporate ergonomic modifications such as adjustable tablet mounts, hands-free supports and repositioning breaks during intradialytic tablet-based training](ergonomic-modifications-intradialytic-tablet-training.md)
 
 ## Examples
 -
 
 ## Key Sources
-- Chartash David, Jones Geraint, Mergen Marvin, Sanverdi Mustafa, Sharma Vanshika, Park Sohee, Voinescu Alexandra, Jacobs Chris. (2026). Medical Students’ Experiences With Virtual Reality Simulation Training: Qualitative Study. JMIR Medical Education. https://doi.org/10.2196/74301
+- Sharma, V., Park, S., Voinescu, A., & Jacobs, C. (2026). Medical Students’ Experiences With Virtual Reality Simulation Training: Qualitative Study. JMIR Medical Education. https://doi.org/10.2196/74301

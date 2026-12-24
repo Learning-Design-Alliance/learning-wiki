@@ -44,7 +44,7 @@ Bonferroni post-hoc comparison within the same repeated-measures ANOVA of 30 stu
 
 ## Related Claims
 - [No significant difference between post and one-month follow-up cognitive achievement scores, both significantly higher than pretest](cognitive-gains-retained-one-month-online.md) — possibly the same claim (merge candidate)
-- [QR-code-supported cooperative learning significantly improved cognitive achievement from pre- to post-test, with a large repeated-measures effect, in a higher-education sport-technology course](qr-cooperative-learning-cognitive-gains.md) — related
+- [Students scored higher on a cognitive test after a semester course taught with QR-code-supported cooperative learning than before it, with no comparison group](qr-cooperative-learning-cognitive-gains.md) — related
 - [Phonemic awareness improvements from AVG training are maintained at a 6-month follow-up](avg-phonemic-awareness-gain-6month-maintenance.md) — related
 - [The G-Jump group maintained and slightly improved its mean score from post-test to two-week follow-up, showing better short-term retention than the other groups](gjump-sustained-retention-follow-up.md) — related
 - [Reading intervention effects decline from a moderate dw = 0.37 at posttest to a small dw = 0.22 at follow-up (M = 11.17 months)](reading-intervention-effects-decline-posttest-to-followup.md) — related

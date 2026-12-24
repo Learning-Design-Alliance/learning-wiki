@@ -61,5 +61,4 @@ Survey of 10 anatomy educators at Curtin University using the validated System U
 - [Stressjam receives a high usability rating on the System Usability Scale](stressjam-high-sus-usability.md) — related
 - [vIS receives a higher average SUS usability score (76) than 2D video (72) and text manual (62)](vis-sus-score-76-higher-than-comparisons.md) — related
 - [System usability was above average in all cue conditions except the avatar condition, with volumetric playback rated highest](sus-above-average-except-avatar.md) — related
-- [Users rated the gesture-learning totem as highly usable, with a System Usability Scale median of 82.5, above the threshold of 68](sus-median-82-5-gesture-totem.md) — related
 - [The VR system's usability fell below the commonly cited acceptability threshold of 68](vr-medication-system-usability-below-threshold.md) — related

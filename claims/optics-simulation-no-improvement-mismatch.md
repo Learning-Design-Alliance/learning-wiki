@@ -49,3 +49,4 @@ Study II: 20 students completed a 9-question optics pre/post assessment around a
 - [Despite school ray-optics training, most students misconceive lens image formation, imagining the lens as a valve letting light through](lens-image-formation-valve-misconception.md) — related
 - [Only 9% of surveyed students reported sufficient prior knowledge of the image-formation topics covered by the exhibit](holographic-exhibit-low-prior-knowledge-9-percent.md) — related
 - [58% of students answered a conceptual converging-lens exam question correctly, close to the lab-final average](58-percent-correct-lens-exam-question.md) — related
+- [Students taught bio-inspired optics with the LENS activity scored significantly higher after it than before](lens-activity-significant-gain-score-increase.md) — related

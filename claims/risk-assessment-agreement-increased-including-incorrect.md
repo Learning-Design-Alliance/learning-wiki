@@ -47,6 +47,5 @@ Pre-post risk-rating task (1–10 scales) on clinical pictures with and without 
 
 ## Related Claims
 - [The intervention increased students' self-assessed confidence in dealing with oral diseases](pbl-case-increases-self-assessed-oral-confidence.md) — related
-- Chronic inflammation secondary to obesity is associated with an increased risk of periodontal disease — related
 - [The intervention strengthened students' perceptions of the importance of dental-medical collaboration](pbl-case-strengthens-collaboration-perceptions.md) — related
 - [A PBL oral-health case significantly increased 5th-year medical students' periodontitis knowledge, albeit on a low level](pbl-oral-health-case-increases-knowledge.md) — related

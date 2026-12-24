@@ -49,21 +49,17 @@ A linear mixed-effects model for confidence as the dependent variable found male
 
 ## Related Claims
 - [After gamified security training, female students gave more positive confidence and format-preference ratings than male students (descriptive survey percentages, no inferential test)](gender-differences-gamified-security-training.md) — reports the opposite
-- Learning achievement in game-based learning shows no significant difference between males and females — a broader claim this one bears on
-- Both male and female students gained from games-based instruction, though the gain was higher for males — related
 - [Maths anxiety predicted STEM career choice in males but not females, although the sex difference itself was not statistically significant](maths-anxiety-stem-choice-male-only.md) — related
 - [The article infers male students performed better than female students using WBI, although its reported gender comparison was not statistically significant](wbi-gender-difference-inference-unsupported.md) — related
-- Female students assign significantly higher ratings than male students to specific e-learning aspects, including planning, presential sessions, content, self-evaluation, tutor contribution and illustrations — related
-- Solving practical cases influences female students' global satisfaction but not male students', despite similar ratings of that aspect — related
 - [Female student teachers score significantly higher on performance goal orientation than male students, with no gender differences on the other dimensions](gender-performance-goal-orientation-females-higher.md) — related
 - [Female students report higher stress than male students during hands-on artificial-tooth training, despite comparable performance](female-higher-stress-hands-on-training.md) — related
 - [Male students' self-assessment of communication is statistically higher than female students' self-assessment](male-students-higher-self-assessment.md) — related
 - [Female students rated their perceived competence higher than male students while external ratings did not differ](female-fyms-higher-perceived-competence.md) — reports the opposite
 - [Males scored significantly higher than females on the gamified test (Cohen d=0.52), but the gender difference was no longer significant after controlling for video game experience](gba-gender-difference-explained-by-video-game-experience.md) — related
 - [Prior experience, gender, age, and preferred orientation showed no significant influence on the learning curve, though men benefited more from training in clinical yield](no-experience-influence-on-learning-curve-male-benefit.md) — related
-- Performance metrics did not differ by sex, self-identified hobbies, or correlate with age, caffeine, or sleep — related
 - [Female students significantly outperform male students on practical skills at 4 months and on communication ratings regardless of group](gender-differences-osce-scores.md) — related
 - [Sex, prior training in healthcare and place of study showed no significant influence on OSCE performance](no-sex-prior-training-study-place-effect-osce.md) — related
 - [Male students report higher self-efficacy than female students despite similar simulator performance](gender-self-efficacy-gap-simulator.md) — possibly the same claim (merge candidate)
 - [Orient-COVID's benefit did not vary significantly with participant sex, age, university grades, or prior COVID-19 case experience](orient-covid-factor-analysis-nulls.md) — related
 - [Male and female engineering students differ in self-efficacy and perceived difficulty despite equivalent exam performance](gender-belief-gap-without-performance-gap-engineering-cs1.md) — related
+- [Female medical students initially self-assess dermatological knowledge and diagnostic skills significantly lower than male students despite comparable objective performance](female-students-initially-lower-dermatology-self-assessment.md) — a narrower finding that bears on this claim

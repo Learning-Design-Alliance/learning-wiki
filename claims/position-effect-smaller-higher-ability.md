@@ -15,7 +15,7 @@ sources:
     title: "Debeer, D., & Janssen, R. (2013). Modeling Item-Position Effects Within an IRT Framework. Journal of Educational Measurement, 50(2), 164-185. https://onlinelibrary.wiley.com/journal/17453984"
     author: "Debeer, D., & Janssen, R."
     q: 3
-    i: 2
+    i: 1
     kind: associational
     rigour: 2
 ---
@@ -23,11 +23,11 @@ sources:
 # Test takers with higher ability tended to have smaller item-position effects
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · associational `r2` · `q3` · `i2` medium
+> **Evidence** · 1 study · associational `r2` · `q3` · `i1` small
 > **Currency** · newest study 2013 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i2` In the listening comprehension test, the correlation between the position dimension and the latent trait was negative (r = -.21), indicating a smaller position effect for higher-ability students. [→ Debeer 2013](#debeer-2013)
+`q3 i1` In the listening comprehension test, the correlation between the position dimension and the latent trait was negative (r = -.21), indicating a smaller position effect for higher-ability students. [→ Debeer 2013](#debeer-2013)
 
 ## Evidence
 
@@ -35,7 +35,7 @@ sources:
 
 Debeer, D., & Janssen, R. (2013). Modeling Item-Position Effects Within an IRT Framework. Journal of Educational Measurement, 50(2), 164-185. https://onlinelibrary.wiley.com/journal/17453984
 
-`q3 · i2` · `associational · r2`
+`q3 · i1` · `associational · r2`
 
 In the listening comprehension application, the covariance between the random position dimension and the latent trait differed significantly from zero, "which corresponds to a small negative correlation (*r* = – .21)"; the printed correlation is r = -.21, indicating a smaller position effect for higher-ability students.
 

@@ -50,6 +50,5 @@ LMM on saccade amplitude in the within-subject eye-tracking experiment; the E2R 
 - [Reading time does not differ significantly between the Easy-to-Read format and the other text formats](e2r-reading-time-null.md) — related
 - [High-proficiency Tibetan readers showed larger saccade amplitudes, fewer fixations, and shorter total reading time than low-proficiency readers](tibetan-proficiency-main-effect-eye-movements.md) — related
 - [Hard-to-read format elevates fixation count relative to control, but E2R differences are not significant](hard-to-read-elevates-fixation-count-not-e2r.md) — related
-- [Interword spacing facilitates Tibetan sentence reading, and the facilitative effect increases as spacing size increases](spacing-facilitates-tibetan-reading-increasing-with-size.md) — related
-- [Reading behavior improves with trial order independent of text format](trial-order-effect-reading-measures.md) — related
+- [Full-width interword spacing gave Tibetan readers shorter fixations and longer saccades, but did not shorten total sentence reading time](spacing-facilitates-tibetan-reading-increasing-with-size.md) — related
 - [Experts make shorter saccades than non-experts, contrary to the enlarged-perceptual-span hypothesis](experts-shorter-saccade-amplitudes.md) — related

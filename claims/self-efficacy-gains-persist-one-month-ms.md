@@ -49,3 +49,4 @@ One-month follow-up measurement in the RCT, during which the researcher answered
 - [Knowledge and self-efficacy scores remained stable, while attitude scores slightly decreased from post-test to two-month follow-up among medical interns in one uncontrolled pre-post study](knowledge-self-efficacy-attitude-retention.md) — related
 - [TMTD produces greater improvement in self-efficacy than the regular lecture method in MS patients](tmtd-superior-to-lecture-for-ms-self-efficacy.md) — related
 - [Digital interventions show sustained improvements in performance and retention, with confidence and diagnostic ability remaining elevated four months post-intervention in some studies](digital-learning-knowledge-retention-four-months.md) — related
+- [QI knowledge and attitude scores were higher one month after the workshop than before it, in one uncontrolled pre-post study](qi-workshop-gains-persist-one-month.md) — related

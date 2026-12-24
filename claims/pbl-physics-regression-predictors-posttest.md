@@ -61,7 +61,7 @@ Predictor-level results from the same regression model. The article reports that
 > "The analysis indicated that both initial academic performance and student engagement signiﬁcantly predicted post-test scores. Moreover, the PBL intervention itself was a signiﬁcant predictor, suggesting that students with higher initial engagement levels beneﬁted more from the intervention (Table 3)."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Printed statistics do not agree with each other: mean gains of 19.9 (SD 9.2) and 6.6 (SD 8.3) with n = 75 give paired t of about 18.7 and 6.9, not 12.35 and 4.56, and the MANOVA F values (4.50 to 6.89) are far too small for the printed effect sizes (0.12 to 0.20) with 150 students.
 
 ## Related Claims
 - [A regression model combining self-regulation, engagement and self-efficacy explains 36% of variance in perceived academic success](three-predictors-explain-36-percent-variance-academic-success.md) — related
@@ -69,3 +69,4 @@ Predictor-level results from the same regression model. The article reports that
 - [A reduced set of non-cognitive factors alone explains 17–25% of the variance in university GPA across three years of a degree](noncognitive-factors-explain-17-25-percent-gpa-variance-three-years.md) — related
 - [A three-predictor regression model (Source, APTTD, positive emotion) explains 32% of variance in group project grades](regression-model-32-percent-variance-grades.md) — related
 - [The frequency of students' help-seeking bugs strongly predicts lower post-test performance, but meta-cognitive success adds no significant variance beyond cognitive success](help-seeking-bug-rate-correlates-lower-posttest.md) — related
+- [Project performance and learning engagement predicted perceived career relevance in regression](project-performance-engagement-predict-career-relevance.md) — related

@@ -46,4 +46,4 @@ Thematic analysis of perceptions of nursing professionals found students appreci
 
 ## Related Claims
 - [Students most strongly agreed preceptors modelled professionalism (85.2%) and helped them with problems (82.9%), and least agreed preceptors expressed concern about their lives outside work (31.8%)](ctbi-item-extremes-role-modelling-versus-personal-concern.md) — related
-- [The closer training content is to authentic clinical scenarios, the smoother its translation into practice](contextualized-teaching-facilitates-transfer.md) — related
+- [Specialty nurses and their trainers reported that the closer training content is to authentic clinical scenarios, the smoother its translation into practice](contextualized-teaching-facilitates-transfer.md) — related

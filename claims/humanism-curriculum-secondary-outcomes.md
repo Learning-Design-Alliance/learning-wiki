@@ -64,8 +64,9 @@ Comprehensive educational assessment scores after training in both cohorts: comm
 
 
 ## Related Claims
-- [The association between the humanism-centered approach and higher humanistic competence remains significant after adjustment for baseline characteristics](adjusted-regression-humanism-hpas-hsp.md) — related
-- [Emergency medicine trainees receiving a medical humanism–centered curriculum show higher posttraining humanistic competence than conventionally trained peers](humanism-centered-curriculum-higher-hpas-hsp-em-trainees.md) — related
+- [The association between the humanism-centered approach and higher questionnaire-rated humanistic competence remains significant after adjustment for baseline characteristics](adjusted-regression-humanism-hpas-hsp.md) — related
+- [Emergency medicine trainees who received a medical humanism–centered curriculum score higher on a humanistic-competence questionnaire after training than an earlier conventionally trained cohort](humanism-centered-curriculum-higher-hpas-hsp-em-trainees.md) — related
 - [Innovative andragogical strategies — simulation, narrative medicine, reflective writing — enhance empathy, compassion, and communication skills in medical students](innovative-teaching-practices-soft-skills-medical-students.md) — a broader claim this one bears on
 - [AI-SP training was associated with higher simulated clinical interview scores in information collection, communication, and diagnostic reasoning, but not empathy](ai-sp-interview-performance-empathy-null.md) — related
 - [The humanism-centered approach is associated with greater HPAS-HSP improvement across most trainee subgroups, with no significant difference in the very small doctoral subgroup](humanism-subgroup-analyses-hpas.md) — related
+- [Adult learners' peer-rated professional knowledge, communication skills, and empathy rose from mid- to post-course in a youth-elder co-learning course with no comparison group](peer-evaluated-gains-youth-elder-co-learning.md) — related

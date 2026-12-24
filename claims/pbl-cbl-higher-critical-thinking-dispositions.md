@@ -49,7 +49,6 @@ Anonymous questionnaire based on the California Critical Thinking Disposition In
 - [Critical Thinking](../learner-variables/critical-thinking.md) — outcome: measured as an outcome of the instruction studied
 
 ## Related Claims
-- No significant differences in critical thinking dispositions were found among PBL, B-PBL, and traditional lecture groups at pretest or posttest — reports the opposite
 - [CCTDI subscale improvements favour non-traditional methods on six of seven dispositions, with maturity not reaching significance](cctdi-subscales-favour-non-traditional-methods.md) — a broader claim this one bears on
 - [All critical thinking subscales except inquisitiveness improved after DBSS; inquisitiveness showed no significant change](dbss-cctdi-subscales-except-inquisitiveness-improve.md) — related
 - [HOTS-oriented teaching improves disposition towards critical thinking subscales including truth-seeking, open-mindedness, self-confidence, and maturity](hots-teaching-improves-ct-dispositions.md) — related
@@ -80,5 +79,5 @@ Anonymous questionnaire based on the California Critical Thinking Disposition In
 - [The DeepSeek-enhanced scenario-based MDT intervention group achieved significantly higher total CCTDI critical-thinking disposition scores than the CBL control group](deepseek-scenario-mdt-higher-cctdi-total.md) — related
 - [A 14-week community-pharmacy PBL intervention was associated with a significantly different pattern of change in critical thinking disposition than lecture-based instruction, with a large time-by-group interaction](pbl-critical-thinking-disposition-interaction-pharmacy.md) — related
 - [Critical thinking disposition scores were higher in the integrated 7E group than in the traditional teaching group after the 4-week internship](7e-ipe-ent-critical-thinking-higher.md) — related
-- [Both training groups improved over 12 months in theoretical knowledge, critical-thinking disposition, and core competence, with significant time effects and no group differences](both-groups-improved-over-time-all-outcomes.md) — related
-- [BOPPPS-PBL produced large within-group gains in critical-thinking disposition, significantly larger than LBL for truthseeking, analysis ability and inquisitiveness](boppps-pbl-critical-thinking-gains.md) — related
+- [Both training groups improved over 12 months in theoretical knowledge and in questionnaire-rated critical-thinking disposition and core competence, with significant time effects and no group differences](both-groups-improved-over-time-all-outcomes.md) — related
+- [Self-rated critical-thinking disposition rose within the BOPPPS-PBL group, with small but significantly larger gains than lecture-based learning in truthseeking, analysis ability and inquisitiveness](boppps-pbl-critical-thinking-gains.md) — related

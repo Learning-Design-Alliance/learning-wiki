@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Interview-based thematic analysis supports high user acceptance of WETA across all four core UTAUT constructs, led by performance expectancy
-description: Interview-based thematic analysis supports high user acceptance of WETA across all four core UTAUT constructs, led by performance expectancy
+title: "In interviews, six WETA students spoke most often about its usefulness for their writing, and less often about ease of use, peer and teacher support, and technical conditions"
+description: "In interviews, six WETA students spoke most often about its usefulness for their writing, and less often about ease of use, peer and teacher support, and technical conditions"
 id: weta-utaut-user-acceptance-performance-expectancy-dominant
 status: review
 generated:
@@ -24,7 +24,7 @@ sources:
     rigour: 2
 ---
 
-# Interview-based thematic analysis supports high user acceptance of WETA across all four core UTAUT constructs, led by performance expectancy
+# In interviews, six WETA students spoke most often about its usefulness for their writing, and less often about ease of use, peer and teacher support, and technical conditions
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 2 studies · 2 causal `r2` · `q2`
@@ -32,8 +32,8 @@ sources:
 > **Design limits** · Suo C 2026: no comparison group · Suo C 2026 (2): no comparison group (read from the study by two models, 2026-12-23)
 
 ## Subclaims
-`q2 i?` Performance expectancy was the dominant driver of user acceptance, with 46 coding nodes from student interviews, the highest frequency across all constructs. [→ Suo C 2026](#suo-c-2026)
-`q2 i?` Effort expectancy, social influence and facilitating conditions each generated substantial interview coding (17, 15 and 12 nodes respectively), supporting acceptance across all constructs. [→ Suo C 2026 (2)](#suo-c-2026-2)
+`q2 i?` Performance expectancy (feedback and correction, language development, resources, structure) was mentioned most, with 46 coding nodes from student interviews; the counts show number of mentions, not strength of acceptance. [→ Suo C 2026](#suo-c-2026)
+`q2 i?` Effort expectancy, social influence and facilitating conditions were mentioned less often (17, 15 and 12 nodes respectively). [→ Suo C 2026 (2)](#suo-c-2026-2)
 
 ## Evidence
 
@@ -58,9 +58,8 @@ Descriptive mapping of localized UTAUT constructs in Section 3.4.7; the article 
 > "student-reported nodes for the four primary constructs were high (Performance Expectancy: 46; Effort Expectancy: 17; Social Influence: 15; Facilitating Conditions: 12), with Behavioral Intention supported by 12 nodes"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Printed statistics are inconsistent: the WETA class's adjusted total mean (6.134) is the grand mean of the two groups, not an adjusted mean, and does not fit F = 143; the control Lexical Resources posttest is 5.33 in Table 1 and 5.53 in Table 6.
 
 ## Related Claims
-- [Students reported behavioral intention to continue using WETA, driven synergistically by the four UTAUT constructs](weta-sustained-use-intention.md) — related
 - [UTAUT2 constructs were validated for VR simulation, with access expectancy added as a new driver and gender eliminated as a modifier](utaut2-validation-access-expectancy-added-gender-eliminated.md) — related
 - [In a Vietnamese EFL sample, all six Meta-UTAUT hypotheses on MALL adoption were accepted with p-values below 0.05](meta-utaut-hypotheses-accepted-mall-efl.md) — related

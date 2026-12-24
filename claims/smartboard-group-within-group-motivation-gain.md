@@ -48,3 +48,5 @@ Within-group t-test comparing the experimental group's pre- and post-treatment q
 - [Seven weeks of Smartboard instruction produced significantly higher post-treatment motivation than traditional whiteboard instruction in Saudi preparatory-year EFL learners](smartboard-raises-efl-motivation-saudi-pyp.md) — related
 - [Smartboard teaching raised overall motivation, integrative orientation, instrumental orientation and linguistic self-confidence, but not self-efficacy beliefs or ought-to L2 self](smartboard-motivation-subcomponents-mixed.md) — related
 - [The experimental group's distribution across motivational levels shifted toward higher levels from pre-test to post-test while the control group's did not](experimental-group-level-shift-motivational-component.md) — related
+- [Ought-to L2 Self motivation did not change significantly in the DSTNCA group](dstnca-ought-to-self-no-change.md) — related
+- [Self-reported motivation and native cultural awareness rose over eight weeks in both the DSTNCA and the conventionally taught classes, with larger pre-post changes in the DSTNCA classes on most scales](dstnca-prepost-significant-gains.md) — related

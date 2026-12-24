@@ -65,5 +65,3 @@ Same survey analysis for neonatal emergencies; the article also reports no diffe
 
 ## Related Claims
 - [Self-perceived competence is heterogeneous across pediatric scenarios, with high confidence for seizures, anaphylaxis, and hypoglycemia but markedly lower confidence for neonatal care, pediatric polytrauma, and resuscitation](heterogeneous-self-perceived-competence-pediatric-scenarios.md) — related
-- Italian paediatric residents receive very little simulation-based medical training, with 88% reporting under 5 hours in the 2015–2016 academic year — related
-- Italian paediatric residents show very high interest in SBMT and perceive benefits for decision-making, technical skills and non-technical skills — related

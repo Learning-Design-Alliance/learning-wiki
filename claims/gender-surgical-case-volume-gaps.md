@@ -46,13 +46,11 @@ The review reports, citing Gong et al. and a systematic review, that female trai
 
 
 ## Related Claims
-- Published research on differential attainment in postgraduate surgical assessment is dominated by quantitative, gender-focused studies from the USA and UK — related
 - [Gender differences appear in progression outcomes and workplace-based assessments, including ARCP outcomes, milestone ratings, feedback language and granted autonomy, with direction varying by specialty and rater](gender-progression-workplace-assessment-gaps.md) — related
 - [Evidence on gender gaps in surgical examination pass rates is mixed, with lower female MRCS pass rates in some UK studies but no differences in several other examinations](gender-exam-pass-rate-gaps-mixed.md) — related
 - [Technical skill assessments show mixed gender effects, with initial task differences disappearing after training and no evidence that stereotype threat impairs female performance](technical-skills-gender-mixed-training-erases-gaps.md) — related
 - [Male surgical novices had significantly greater anthropometric measurements than female novices](male-novices-greater-anthropometric-measurements.md) — related
 - [Most trainees never performed several procedures: 90% skipped intraosseous access, 88.5% skipped paracentesis](most-trainees-skip-rare-procedures.md) — related
-- Female surgeons trained longer on simulators while male surgeons had performed more cataract surgeries — a narrower finding that bears on this claim
 - [Female trainees report more perceived anxiety, longer operating times and reduced confidence after a surgical hiatus](female-trainees-greater-perceived-decay-and-confidence-loss.md) — related
 - [Surgical aspiration significantly sped skill acquisition among male students but showed no significant impact among female students](aspiration-effect-male-only-female-null.md) — related
 - [Gender affects non-dominant completion time, significant only in the novice group](gender-nd-completion-time-novice-only.md) — related

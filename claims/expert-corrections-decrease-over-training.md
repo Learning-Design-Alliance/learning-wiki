@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Expert corrections decrease over training trials, indicating augmented feedback promotes independent performance
-description: Expert corrections decrease over training trials, indicating augmented feedback promotes independent performance
+title: "Expert corrections decreased over ten VR training trials in both augmented-feedback groups"
+description: "Expert corrections decreased over ten VR training trials in both augmented-feedback groups"
 id: expert-corrections-decrease-over-training
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 2
 ---
 
-# Expert corrections decrease over training trials, indicating augmented feedback promotes independent performance
+# Expert corrections decreased over ten VR training trials in both augmented-feedback groups
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3` · `i3` large
@@ -48,4 +48,4 @@ Flavien Lebrun, Cassandre Simon, Assia Boukezzi, Samir Otmane, Amine Chellali. (
 - [Expert-provided augmented feedback (visual or visual-haptic) during VR training improves tool trajectory quality from pre-test to post-test significantly more than no feedback](expert-augmented-feedback-improves-vr-trajectory-learning.md) — related
 - [During VR training, feedback modality has a large main effect on trajectory quality and crossed obstacles, with feedback groups outperforming the control group throughout](feedback-modality-main-effect-training-performance.md) — related
 - [Task completion time for nail insertion decreased significantly across simulation runs and remained stable during retention](ar-simulator-insertion-time-decrease-retention.md) — related
-- [Visual-haptic feedback slows task completion: the visual-haptic group performed the task significantly slower than the control and visual groups during training](visual-haptic-feedback-slows-completion.md) — related
+- [The visual-haptic feedback group completed the VR task more slowly than the control and visual groups during training, a gap the authors trace mainly to a difference already present before training](visual-haptic-feedback-slows-completion.md) — related

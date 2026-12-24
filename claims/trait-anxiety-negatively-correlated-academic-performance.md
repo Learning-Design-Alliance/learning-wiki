@@ -53,4 +53,3 @@ Spearman correlation (Table 4) between the academic performance coefficient and 
 - [Test anxiety is negatively correlated with academic performance measures such as USMLE scores and academic grades](test-anxiety-negative-correlation-performance-medical-students.md) — related
 - [Anxiety and loneliness show moderate negative correlations with GPA among physiotherapy students](anxiety-loneliness-moderate-negative-gpa-correlations-physiotherapy.md) — related
 - [Trait anxiety is only weakly associated with final national ranking in a high-stakes medical examination.](trait-anxiety-weakly-associated-with-ranking.md) — reports the opposite
-- Lower academic performance in medical students is associated with previous use of tobacco, marijuana, amphetamines or ecstasy, and hypnotics or sedatives — related

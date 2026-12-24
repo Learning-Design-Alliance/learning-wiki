@@ -51,6 +51,7 @@ The study applied the integrated text and picture comprehension (ITPC) model to 
 
 - [Scaffold cross-representational integration by sequencing discussion of pictures with concepts from the text before ordering them](scaffold-text-visual-integration-sequencing.md)
 - [Pictures (Pre-Reading)](pictures-pre-reading.md)
+- [Ask users to perform several sketching tasks before the main VR sketching task](several-practice-tasks-before-main-vr-sketch.md)
 
 ## Examples
 -

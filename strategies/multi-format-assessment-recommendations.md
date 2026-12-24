@@ -59,6 +59,7 @@ The article recommends that instructors "design assessments that include multipl
 - [Include more open-ended items in classroom measurement and evaluation to reduce students' difficulty with that format](include-more-open-ended-items-in-assessment.md)
 - [Process MTF results by plotting fully correct response rates overlaid with per-statement correct endorsement fractions to diagnose where struggling students need support](mtf-endorsement-plot-processing-strategy.md)
 - [Use multiple prompts across several writing types in accountability writing assessments](strategy-multiple-prompts-writing-types-accountability.md)
+- [Integrate structured digital formative multiple-choice resources as low-stakes complements that prompt repeated interaction without immediately disclosing correct answers](structured-formative-h5p-complement-strategy.md)
 
 ## Examples
 -

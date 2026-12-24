@@ -47,5 +47,4 @@ Latent profile analysis of six RIASEC interest scales in a sample of 358 Grade 9
 ## Related Claims
 - [Differentiated and nondifferentiated interest structures were examined for associations with educational track choices and career image specificity](interest-structure-track-choice-associations.md) — related
 - [About 40.8% of Grade 9 students have a nondifferentiated vocational interest structure while 59.2% have a differentiated structure](nondifferentiated-interest-structure-proportion.md) — related
-- Interest profiles combine homogeneous and heterogeneous patterns across the six dimensions — a broader claim this one bears on
 - [Latent profile analyses of interest dimensions best support two nearly identical sets of six profiles at both time points](lpa-six-interest-profiles-two-time-points.md) — related

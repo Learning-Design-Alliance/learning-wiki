@@ -50,3 +50,4 @@ Self-assessment used seven knowledge and seven skills items on 100 mm visual ana
 - [Virtual patient preparation improves adherence to temporal demands of PBLS before and after hands-on training](vp-preparation-temporal-demands.md) — related
 - [VP preparation improves procedural quality scores before training, but the difference is no longer significant after equal hands-on training](vp-procedural-quality-mixed-after-training.md) — related
 - [Between-group knowledge differences favoring the intervention group grew from non-significant at pre-test to significant at post-test and retention](between-group-knowledge-difference-grew-over-time.md) — related
+- [Subjective confidence rose more and declined less in the digital mnemonic group, converging descriptively with behavioral speed and accuracy measures](confidence-converges-with-retrieval-behavior.md) — related

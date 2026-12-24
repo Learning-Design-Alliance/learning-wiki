@@ -46,6 +46,6 @@ Secondary component outcome from the mixed-effects analysis; the unadjusted test
 ## Related Claims
 - [First-year students' engagement advantage for differentiated instruction reached nominal significance but did not survive correction for multiple comparisons](di-engagement-first-year-nominal-not-robust.md) — related
 - [Social-situation interpretation improved more in the gamified condition than in the active comparison condition](gamified-situation-interpretation-dhh.md) — related
-- [The gamified intervention improved emotion recognition more than the active comparison condition](gamified-emotion-recognition-dhh.md) — related
-- [A 12-week gamified digital programme produced greater gains in social-cognitive composite performance than an active non-digital programme for deaf and hard-of-hearing primary-school children](gamified-intervention-social-cognitive-composite-dhh.md) — a broader claim this one bears on
+- [Deaf and hard-of-hearing children in classes using a gamified digital programme gained more in emotion recognition than children in active comparison classes](gamified-emotion-recognition-dhh.md) — related
+- [Deaf and hard-of-hearing primary-school children in a 12-week gamified digital programme gained more on a social-cognitive composite than children in an active non-digital programme, in a non-randomised comparison](gamified-intervention-social-cognitive-composite-dhh.md) — a broader claim this one bears on
 - [No clear between-group difference in observed everyday social behaviour was detected after the gamified intervention](gamified-observed-behaviour-null-dhh.md) — related

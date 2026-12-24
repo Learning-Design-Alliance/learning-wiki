@@ -64,11 +64,7 @@ Observational analysis of website-use logs among the 2051 subscribers who comple
 
 
 ## Related Claims
-- Real-world subscribers of a commercial web-based weight loss program show high subscription retention of 97% at 12 weeks and 77% at 52 weeks — related
-- Only 64% of intervention-group respondents used the Web-based Healthy Weight Assistant at least once, and only 3% used it as often as intended — related
 - [Among 12 week subscribers, meal skipping and eating to ease emotional upset increase nonusage risk, while exercising 2+ days per week, eating breakfast, and being aged 45-65 decrease it](twelve-week-nonusage-predictors-meal-skipping-emotional-eating-exercise.md) — related
-- Among 52 week subscribers, eating breakfast is associated with reduced nonusage risk while drinking tea or coffee with sugar increases it — related
 - [Users of the HWA were healthier and more knowledgeable about healthy behavior than nonusers at baseline, and differed in insight into their behavior](users-healthier-more-knowledgeable-than-nonusers.md) — related
-- Exploratory analyses found that only nonusers' dietary behavior rose significantly from pre-test to post-test, while only users' physical activity behavior rose significantly from pre-test to post-test — related
 - [Attrition was high between screening and group assignment but quite low once participants began the 8-week intervention](remote-intervention-attrition-pattern.md) — related
 - [Adding Web-based VR skills training to a commercial online weight management programme produced greater weight loss at 6 months, with no significant difference at 3 months](vr-adjunct-greater-six-month-weight-loss.md) — related

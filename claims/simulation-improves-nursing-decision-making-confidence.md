@@ -47,12 +47,11 @@ Systematic review of 15 studies (2010–2025) on clinical simulation in nursing 
 ## Related Claims
 - [Simulation type–outcome alignment: high-fidelity formats favour judgment and decision-making, VR and games favour empathy and reflection](simulation-type-outcome-alignment.md) — related
 - [In an RCT of ICU nurses summarised by a scoping review, the simulation-based education group improved within-group in knowledge, confidence and competence but did not differ from the video-only control at 6 weeks](sbe-icu-within-group-gains-no-between-group.md) — related
-- [AI-enhanced simulation in high-acuity nursing training improves clinical confidence and emergency preparedness](ai-simulation-improves-clinical-confidence-nursing.md) — related
 - [Simulation-based education compared to patient-based clinical teaching alone shows a large pooled advantage in objectively assessed outcomes in undergraduate nursing students](sbe-vs-clinical-pooled-smd-0-96.md) — related
 - [The effect of high-fidelity simulation on practising nurses' self-confidence is inconclusive, varying by study design](hfs-self-confidence-inconclusive-design-dependent.md) — related
-- Very high majorities of students rated high-fidelity simulation as enhancing learning, clinical reasoning, decision-making, and value — related
 - [Simulation's impact on student reflection remains inconclusive due to limited evidence](simulation-reflection-inconclusive-limited-evidence.md) — related
 - [Simulation training in critical care during COVID-19 enhanced knowledge and confidence more than theoretical and clinical training alone](simulation-critical-care-covid-knowledge-confidence.md) — related
 - [The review's authors interpret structured pre-briefing as supporting nursing students' metacognition, clinical judgment, and meaningful simulation learning](structured-pre-briefing-supports-clinical-judgment.md) — a narrower finding that bears on this claim
 - [Simulation-based handoff training with a structured communication tool enhanced nurse anesthesia students' perceived confidence in clinical decision-making and empowerment.](sim-handoff-training-increased-perceived-decision-making-confidence.md) — a narrower finding that bears on this claim
 - [VR simulation training fostered active engagement and a greater sense of preparedness for clinical practice among medical students](vr-training-fostered-engagement-preparedness.md) — related
+- [Simulated patient simulation is associated with greater perceived empowerment for clinical decisions and more reported opportunity to practise decision-making](sp-decision-making-confidence-and-practice-opportunity.md) — a narrower finding that bears on this claim

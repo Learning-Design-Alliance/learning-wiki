@@ -12,7 +12,7 @@ generated:
 # MISCA model (Message, Implementation, Student Characteristics, Context, Agents)
 
 > **Research Method** · [All research methods](index.md)
-> **Evidence** · 2 claims (2 for) · 2 studies (1 causal, 1 review), `q2`–`q3` · 1 of 2 report an effect size · 2 claims rest on one study
+> **Evidence** · 2 claims (2 for) · 3 studies (1 causal, 1 review, 1 theoretical), `q2`–`q3` · 1 of 3 report an effect size · 1 claim rests on one study
 
 ## Description
 The review adopts the MISCA (Message, Implementation, Student Characteristics, Context, Agents) model proposed by Panadero and Lipnevich (2022), which integrates five common components for classifying feedback practices: Content, Function, Student Characteristics, Presentation, and Source. The article states that "The model shows the complexity of feedback process and provides a theoretical framework for understanding and evaluating the key components that influence feedback practices." Student Characteristics is placed at the center of the model as "the unique component that influences the other four." The review uses these five components as the deductive coding scheme for analyzing online peer feedback studies.

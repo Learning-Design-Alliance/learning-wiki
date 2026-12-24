@@ -11,8 +11,8 @@ evidence_strength: weak
 newest_evidence: 2026
 sources:
   - id: ofek-levy-2026
-    resource: "https://www.google.com/search?q=%22From+Prompt+to+Embodied+Simulation%22"
-    title: "Ofek Levy, Joshua Glazer, Noah D. Finkelstein, and Yossi Ben-Zion. (2026). From Prompt to Embodied Simulation: Using Generative AI to Create AR Physics Learning Tools. https://www.google.com/search?q=%22From+Prompt+to+Embodied+Simulation%22"
+    resource: "https://doi.org/10.48550/arXiv.2607.24709"
+    title: "Ofek Levy, Joshua Glazer, Noah D. Finkelstein, and Yossi Ben-Zion. (2026). From Prompt to Embodied Simulation: Using Generative AI to Create AR Physics Learning Tools. [doi:10.48550/arXiv.2607.24709](https://doi.org/10.48550/arXiv.2607.24709)"
     author: Ofek Levy, Joshua Glazer, Noah D. Finkelstein, and Yossi Ben-Zion
     q: 2
     i: "?"
@@ -33,7 +33,7 @@ sources:
 
 ### Ofek Levy 2026
 
-Ofek Levy, Joshua Glazer, Noah D. Finkelstein, and Yossi Ben-Zion. (2026). From Prompt to Embodied Simulation: Using Generative AI to Create AR Physics Learning Tools. https://www.google.com/search?q=%22From+Prompt+to+Embodied+Simulation%22
+Ofek Levy, Joshua Glazer, Noah D. Finkelstein, and Yossi Ben-Zion. (2026). From Prompt to Embodied Simulation: Using Generative AI to Create AR Physics Learning Tools. [doi:10.48550/arXiv.2607.24709](https://doi.org/10.48550/arXiv.2607.24709)
 
 `q2 · i?` · `design · r2`
 
@@ -45,9 +45,7 @@ Same pilot attitude survey of 29 students; the article reports these two percent
 
 
 ## Related Claims
-- Open answers in the pilot cluster into three themes: feeling the wave through one's own body, the learning curve of hand tracking, and the experience leaving a mental trace students expect to use at the exam — related
 - [In Pilot District 3, majorities of students agreed that Compact Writing Assignments gave them topic choice and that autonomy and varied expression formats improved engagement and writing quality](compact-writing-assignments-student-choice-engagement.md) — related
 - [In a pilot with 29 introductory radiation physics students, students reported that the pinch-and-spread gesture helped them feel wavelength and amplitude, with amplitude receiving the highest mean rating of 4.59](ar-pinch-gesture-students-feel-wavelength-amplitude-pilot.md) — related
-- [Participants rated SOPHIE 2.0 as engaging, easy to use, and clinically relevant in a self-service format](sophie2-high-perceived-usability-and-value.md) — related
 - [Mentored inquiry with staged mechanistic sensemaking supports the transition from intuitive to formal equation reasoning](mentored-inquiry-supports-transition-from-intuitive-to-formal-equation-reasoning.md) — related
 - [93% of students rated usability and control as important to their learning](usability-and-control-rated-important-by-93-percent.md) — related

@@ -55,6 +55,7 @@ The article recommends delivering concise, evidence-based, interactive online le
 - [Targeted continuing professional development and specialist shadowing to address cognitive errors in oral cancer recognition](targeted-cpd-oral-cancer-recognition.md)
 - [Deliver dedicated lymphoedema lectures and clinical exposure sessions, including cancer-context teaching by oncologists or nurse consultants](lymphoedema-lectures-clinical-exposure-strategy.md)
 - [Improve the teaching quality of online content delivery and use video strategies such as interactive elements and cognitive-load management](improve-recorded-lecture-quality-and-video-strategies.md)
+- [Delivering a leadership course to busy residents as offline half-hour educational podcasts with follow-up and oral pop quizzes](offline-podcast-leadership-course-strategy.md)
 
 ## Examples
 -

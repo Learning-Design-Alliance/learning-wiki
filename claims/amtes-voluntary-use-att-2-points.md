@@ -54,3 +54,4 @@ Retrospective cohort study of the 2024-2025 Diagnostics course (N=478) with 1:1 
 - [The AMTES score associates more strongly with the OSCE history-content subscore than with the communication block](amtes-content-vs-communication-association.md) — related
 - [Women scored higher than men on both the OSCE and the platform predictor, with no detectable difference in prediction slope](amtes-sex-differences-osce-prediction.md) — related
 - [The AMTES–OSCE association does not depend on including the complaint-matched training-case score](amtes-association-not-complaint-matched.md) — related
+- [Intervention-cohort students scored 8.00 points higher on the common final examination (Hedges’ g = 1.19), with pass rates at 100% in both cohorts](building-materials-reform-final-exam-gain.md) — related

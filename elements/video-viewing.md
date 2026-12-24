@@ -13,7 +13,7 @@ generated:
 # Guided Video Viewing
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 18 claims (12 for, 5 mixed, 1 against) · 14 studies (8 causal, 3 associational, 1 review, 1 qualitative, 1 design), `q1`–`q3` · 2 of 14 report an effect size · 18 claims rest on one study
+> **Evidence** · 20 claims (13 for, 6 mixed, 1 against) · 15 studies (10 causal, 3 associational, 1 review, 1 qualitative), `q1`–`q3` · 3 of 15 report an effect size · 20 claims rest on one study
 
 ## Description
 
@@ -76,13 +76,16 @@ In practice, learners watch together in class or individually on their own devic
 - [Distractor analysis shows hidden conceptual learning](../claims/distractor-analysis-hidden-conceptual-learning.md) [+M]: in a 21-student study, errors fell significantly from Predict to Observe and again after augmented-video instruction.
 - [Video rated more helpful than presentation](../claims/video-rated-more-helpful-than-presentation.md) [+M]: 20 participants rated video-based self-directed material as more helpful than presentation-based material.
 - [Visual input seen as helping comprehension](../claims/visual-input-helps-comprehension-perceptions.md) [+W]: most questionnaire respondents said visual input was very or very much useful for understanding speakers.
-- [Generated textbook videos easier to follow](../claims/generated-textbook-videos-easier-to-follow-than-plain-text.md) [+W]: in a demonstration, participants responded positively and found the video explanations easier to follow than plain text. The feedback was qualitative only.
+- Generated textbook videos easier to follow [+W]: in a demonstration, participants responded positively and found the video explanations easier to follow than plain text. The feedback was qualitative only.
 - [Just-in-time viewing on assessment day](../claims/just-in-time-video-viewing-assessment-day.md) [~M]: learners with open access watched the videos several times, most often on the first and last days. This shows that viewing is self-timed, not that it is good or bad.
 - [FastPerson halves viewing time](../claims/fastperson-halves-viewing-time-no-quiz-loss.md) [~M]: summarized viewing cut viewing time by 53% with no statistically significant quiz difference, but equivalence was not tested.
 - [Video slowed PBL pace](../claims/vp-pbl-video-slows-pace.md) [-M]: perceived slower pace of sessions (see Constraints).
 - [Coverage declines after preview](../claims/coverage-declines-after-preview-reviews-beat-second-demos.md) [~M]: learners watched less of later videos (see Constraints).
 - [Students focus on concrete content](../claims/students-focus-on-concrete-assignment-content-in-videos.md) [~M]: attention within videos was uneven (see Constraints).
 - [Modeling example design affects training success](../claims/modeling-example-design-affects-training-success.md) [~M]: the form of the video example mattered (see Constraints).
+- [Saudi female EFL students taught with captioned film clips showed greater incidental learning of lexical collocations than a control group](../claims/captioned-film-clips-improve-incidental-collocation-learning.md) [+M] — attached 2026-12-23 from Maha F. Alfahad (2025), which proposed "Captioned film clips as incidental collocation-learning input"; tests this page's relationship.
+- [Saudi female EFL students perceived captioned films as practical vocabulary-learning tools providing authentic language exposure and motivation](../claims/students-perceive-films-practical-authentic-motivating.md) [+W] — attached 2026-12-23 from Maha F. Alfahad (2025), which proposed "Captioned film clips as incidental collocation-learning input".
+- [Pairs of students watching a recorded tutoring session together show gains between those of interactive tutoring and solo watching, without differing significantly from either](../claims/paired-vicarious-observation-intermediate-gains-autotutor.md) [~M] — attached 2026-12-23 from Craig et al. (2004), which proposed "Recorded tutoring dialog for vicarious learners"; tests this page's relationship.
 
 ## Related Elements
 

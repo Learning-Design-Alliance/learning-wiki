@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "The 5E+AI teaching model significantly improved medical students' medical knowledge test scores compared with lecture-based instruction"
-description: "The 5E+AI teaching model significantly improved medical students' medical knowledge test scores compared with lecture-based instruction"
+title: "Medical students taught with the 5E+AI model scored significantly higher on a medical knowledge test than the previous semester's lecture-taught cohort"
+description: "Medical students taught with the 5E+AI model scored significantly higher on a medical knowledge test than the previous semester's lecture-taught cohort"
 id: 5e-ai-model-improved-medical-knowledge-test-scores
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 2
 ---
 
-# The 5E+AI teaching model significantly improved medical students' medical knowledge test scores compared with lecture-based instruction
+# Medical students taught with the 5E+AI model scored significantly higher on a medical knowledge test than the previous semester's lecture-taught cohort
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2`
@@ -45,8 +45,8 @@ Between-group comparison in the same quasi-experiment using a 10-question knowle
 
 
 ## Related Claims
-- [The 5E+AI teaching model significantly improved medical students' classroom participation scores compared with lecture-based instruction](5e-ai-model-improved-participation-scores-medical-students.md) — related
-- [The 5E+AI teaching model significantly improved medical students' science communication project scores compared with lecture-based instruction](5e-ai-model-improved-science-communication-project-scores.md) — related
+- [Medical students taught with the 5E+AI model had significantly higher classroom participation scores than the previous semester's lecture-taught cohort](5e-ai-model-improved-participation-scores-medical-students.md) — related
+- [Medical students taught with the 5E+AI model scored significantly higher on science communication projects than the previous semester's lecture-taught cohort](5e-ai-model-improved-science-communication-project-scores.md) — related
 - [Students taught with the 5E+AI model reported significantly higher learning interest, self-perceived communication competence, and course satisfaction](5e-ai-model-improved-self-report-questionnaire-dimensions.md) — related
 - [In one nonrandomised quasi-experiment, a BOPPPS-based blended teaching class scored significantly higher on final examination and process assessment than a traditional lecture-based class](boppps-higher-final-exam-process-assessment.md) — related
 - [Experimental-group students scored significantly higher than controls on the first (midterm) exam](srl-lms-higher-midterm-exam-score.md) — related

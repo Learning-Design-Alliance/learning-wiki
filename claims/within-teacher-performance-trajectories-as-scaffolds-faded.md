@@ -9,7 +9,7 @@ generated:
   at: 2026-10-18
 evidence_strength: moderate
 newest_evidence: 2019
-source_checked: 2026-12-22
+source_checked: 2026-12-23
 sources:
   - id: martin-2019
     resource: "https://doi.org/10.1007/s11251-018-9474-0"
@@ -33,7 +33,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · design `r2` · `q2`
-> **Currency** · newest study 2019 · checked against its sources 2026-12-22 (automated, 2 of 2 entries) · not reviewed by a person
+> **Currency** · newest study 2019 · checked against its sources 2026-12-23 (automated, 2 of 2 entries) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Mrs. Lewis's students improved from High to Medium support, then returned to initial performance at Low support, with no High–Low difference. [→ Martin 2019](#martin-2019)
@@ -62,7 +62,7 @@ Repeated-measures t-tests across scaffolding levels for Mr. Green's class (n = 4
 > "However, his students’ performance declined significantly as support faded from Medium to Low (t(43) = 10.31, p < .001), resulting in a significant decline in performance across the entire unit (t(43) = 6.19, p < .001)."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Minor print errors: F(1,46) = 7.24 is given as p < .001 (it is about .01), and the handover and static-support tests carry identical statistics (F(1,46) = 4.58, p = .038).
 
 ## Related Claims
 

@@ -46,6 +46,5 @@ Mann–Whitney U comparison between the Bush School intervention and waitlist co
 
 ## Related Claims
 - [A 10-week Bush School nature play intervention improved Year One students' mathematics scores relative to a waitlist control](bush-school-mathematics-gains.md) — related
-- No significant differences in TADI language scores existed between groups at pre-test, supporting baseline equivalence — related
 - [Classroom concentration after Bush School showed no significant overall change, with a marginal gender difference in trajectories](bush-school-concentration-no-change-gender-pattern.md) — related
-- Experimental and control groups did not differ significantly on the ESP reading pretest — related
+- [A 10-week Bush School nature play intervention was associated with significant pre–post mathematics gains and a significant post-intervention between-group difference in Year One students, while reading showed no between-group difference](bush-school-math-gains-quasi-experiment.md) — possibly the same claim (merge candidate)

@@ -39,10 +39,10 @@ The article recommends that universities and teacher education programs "priorit
 
 ## Claims
 
-- [Chinese EFL teachers who completed the AI-GBP module showed significantly higher overall AI literacy than a generic AI literacy control group after pre-test scores were controlled](../claims/aigbp-larger-overall-ai-literacy-gains-ancova.md) [+W]
-- [AI-GBP produced a strong multivariate effect on the three AI literacy subconstructs, with the largest gain in critical appraisal and only modest gain in technical understanding](../claims/aigbp-subconstruct-mancova-critical-appraisal-largest.md) [+W]
+- [Chinese EFL teachers who completed the AI-GBP module rated their overall AI literacy significantly higher than a generic AI literacy control group after pre-test scores were controlled](../claims/aigbp-larger-overall-ai-literacy-gains-ancova.md) [+W]
+- [AI-GBP produced a strong multivariate effect on teachers' self-ratings of three AI literacy subconstructs, largest for critical appraisal and modest for technical understanding](../claims/aigbp-subconstruct-mancova-critical-appraisal-largest.md) [+W]
 - [Interviewed EFL teachers identified AI \"agreeableness\" — a tendency to confirm users' assumptions — and grew cautious about unguided AI feedback use](../claims/efl-teachers-identify-ai-agreeableness.md) [+W]
-- [Teachers developed conceptual awareness of generative AI's probabilistic modeling and shifted from viewing AI as a static black box](../claims/teachers-conceptual-awareness-genai-probabilistic-modeling.md) [+W]
+- [Interviewed teachers described a growing awareness of generative AI's probabilistic modeling and a shift from viewing AI as a static black box](../claims/teachers-conceptual-awareness-genai-probabilistic-modeling.md) [+W]
 
 ## Related Strategies
 

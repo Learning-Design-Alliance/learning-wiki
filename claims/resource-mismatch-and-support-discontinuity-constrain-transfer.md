@@ -62,7 +62,6 @@ Barrier subtheme from manager and trainee interviews; participants also cited eq
 - [Infrastructure, connectivity or limited access is the most frequent barrier (45.2%) to digitally supported teacher education](infrastructure-access-main-barrier-digitally-supported-teacher-education.md) — related
 - [Interviewed teachers cite poor AI output quality and risks to students' cognitive engagement as main obstacles, and subject-specific use cases as their top professional-development need](teacher-interviews-obstacles-and-pd-needs.md) — related
 - [Adventure programs can be designed to teach participants a transferable empowerment process, not only deliver an intervention](adventure-programs-teach-empowerment-process.md) — related
-- Few countries have defined teacher AI competencies or national AI training programmes for teachers — related
 - [Training outcomes extend from individual clinical care to teaching, quality improvement, and specialty development roles](transfer-extends-to-specialty-development-roles.md) — related
 - [Hippocampal malleability from resource-demand mismatch implies students benefit most from challenges matched to individual capacity](hippocampal-plasticity-mismatch-individual-capacity.md) — related
 - [Professional development participation is mainly a matter of individual teacher initiative, with the teachers most in need of development least likely to pursue it](professional-development-individual-initiative-pattern.md) — related
@@ -70,7 +69,6 @@ Barrier subtheme from manager and trainee interviews; participants also cited eq
 - [A dynamic adaptive reward mechanism in Comtella regulated online community contributions sustainably at an instructor-predefined level](comtella-adaptive-incentive-regulation.md) — related
 - [Teachers Feel Confident to Teach AI but Many Not in the Short-Term Without Specific Training](teachers-confident-but-need-training.md) — related
 - [Teacher training need and access difficulties are the main reported barriers to using assistive technology with students with disabilities](at-barriers-teacher-training-access.md) — related
-- Three barriers impede replication, meta-analysis, and large-scale impact research: funding, researcher incentives, and instrument sharing — related
 - [Teachers support interdisciplinary curriculum integration but identify resource limitations, not curricular constraints, as the main barrier](e-textile-steam-integration-attitudes-barriers.md) — related
 - [MISTT analysis revealed mismatches in teacher identity expectations which may hinder effective technology integration](mistt-identity-expectation-mismatches-hinder-technology-integration.md) — related
 - [Some teachers declined to use the VCL citing organisational difficulties and curriculum fit](teachers-declined-vcl-organisational-curriculum.md) — a narrower finding that bears on this claim
@@ -85,7 +83,6 @@ Barrier subtheme from manager and trainee interviews; participants also cited eq
 - [Reported barriers to simulation effectiveness include insufficient debriefing, lack of repeated exposure, and inadequate faculty development](simulation-barriers-debriefing-faculty.md) — related
 - [Common barriers to pressure injury prevention include staff shortages, high workload, limited resources, and insufficient institutional support.](systemic-barriers-pi-prevention.md) — related
 - [Integrative SDL frameworks combining individual motivation with structured organizational support yielded the best outcomes in fostering lifelong learning among healthcare professionals](integrative-sdl-frameworks-best-outcomes.md) — related
-- Research education is a mainstay, individual-level strategy within multidimensional research capacity building initiatives in health settings — related
 - [Applying PBL widely in Chinese pediatric medical education is constrained by time demands, student knowledge-structure difficulties, and faculty and financial resources](pbl-adoption-barriers-chinese-pediatric-education.md) — related
 - [Barriers and facilitators to SDL in CPD occur at five levels: individual, program, technological, environmental, and workplace/organizational](sdl-cpd-five-barrier-facilitator-levels.md) — related
 - [Time constraints are the most frequently cited physician barrier to SDL engagement, within the environmental context and resources domain](time-constraints-top-physician-sdl-barrier.md) — related
@@ -94,12 +91,10 @@ Barrier subtheme from manager and trainee interviews; participants also cited eq
 - [Increased instructional time, access to material resources, and spatial reorganisation appear to have increased teachers' confidence and motivation](time-space-reorganisation-teacher-confidence.md) — related
 - [Teachers' lack of ICT knowledge and skills is reported as a major obstacle to ICT implementation, pointing to the need for further teacher training](teacher-ict-knowledge-gap-obstacle.md) — related
 - [Faculty overwhelmingly value active learning but report structural barriers to implementing it.](active-learning-valued-but-barriers-exist.md) — a narrower finding that bears on this claim
-- Lack of guidance and inadequate professional development at the macro-level hinders curricular change implementation — related
 - [The report hypothesizes transfer incentives affect achievement through team performance, collaboration, and resource reallocation pathways](tti-logic-model-pathways.md) — related
 - [Workload was the number one challenge to effective teaching identified by faculty (341 comments).](workload-top-faculty-teaching-challenge.md) — related
 - [Teachers experienced a responsibility-capacity paradox: they view emotional support as core to their role yet feel structurally limited by workload, low mental health literacy and lack of training](responsibility-capacity-paradox-teachers.md) — related
 - [Diet and nutrition education within dental and dental hygiene schools is often fragmented and incomplete](diet-nutrition-education-fragmented-incomplete.md) — a narrower finding that bears on this claim
-- Patient-related, technical and organisational challenges hindered clinical LUS integration — related
 - [Most SMA training resources target researchers and physicians rather than hands-on assessment training for allied health professionals, and mentorship opportunities are lacking](sma-training-targets-physicians-not-allied-health.md) — related
 - [Release time to lead SBE integration (mean 1.53) and fiscal resources for developing physical learning spaces (mean 1.98) received the lowest scores within resource readiness](scors-release-time-and-fiscal-resources-lowest.md) — related
 - [Student engagement with preparation resources builds confidence and is associated with improved engagement, participation and knowledge in CBL](cbl-student-preparation-improves-engagement-knowledge.md) — related
@@ -127,9 +122,7 @@ Barrier subtheme from manager and trainee interviews; participants also cited eq
 - [Facilitators report CBL carries a heavy time commitment relative to didactic teaching, with concerns about excessive workload](cbl-facilitator-time-commitment-concerns.md) — related
 - [Organisational factors, including insufficient allocated time and incomplete teams, hindered effective EVT simulation training](organisational-barriers-evt-simulation.md) — a narrower finding that bears on this claim
 - [Manager development training courses face challenges including theory-orientation, unknown effectiveness, and inadequate content](development-course-effectiveness-unknown-challenges.md) — related
-- Poor educator knowledge, unfavorable attitudes, and lack of careful planning impede PBL — related
 - [Time constraints were the main barrier to the intervention, while facilitator feedback and hospital leadership commitment sustained provider motivation](eenc-time-barrier-feedback-leadership-enablers.md) — related
-- Nurse educators report high workload and insufficient time as barriers to PBL implementation — related
 - [Students become peer teachers for intrinsic and extrinsic reasons, with time, logistics and lack of confidence as common barriers](peer-teacher-motivators-and-barriers.md) — related
 - [Participants identify inadequate skills-laboratory time and space, and recommend simulation centres in training institutions and simulation corners in health facilities](sbe-infrastructure-simulation-centres-corners.md) — related
 - [Trainees propose five strategy areas for improving SDL: mindset, goal setting, teaching methods, communication and institutional support](trainee-proposed-sdl-improvement-strategies.md) — related
@@ -155,7 +148,6 @@ Barrier subtheme from manager and trainee interviews; participants also cited eq
 - [Implementing and sustaining PBL poses financial, physical, human-resource and organizational challenges, particularly in low-income countries](pbl-implementation-cost-challenges-low-income.md) — related
 - [Workplace-based peer support for clinical teachers is an acceptable and effective faculty development strategy, based on a review of 34 papers](peer-support-acceptable-effective-faculty-development-review.md) — related
 - [Barriers to improving CAM knowledge were financial cost, time constraints, scarce credible psychology-aware educators, and limited institutional support](cam-education-barriers-cost-time-credibility.md) — related
-- Time constraints, lack of financial resources and health system organisation were identified as major barriers to guideline implementation — related
 - [Nurse mentors identified knowledge gaps, resource shortages, staff hierarchy, and poor patient relationships as barriers to high-quality PE/E care in Bihar](mentor-identified-barriers-pe-e-care-bihar.md) — related
 - [Barriers to EBP learning included discontinuous information literacy content, limited educator awareness of EBP strategies, and challenging collaborations](barriers-il-discontinuity-collaboration-ebp-nursing.md) — related
 - [Faculty members reportedly lose practice competence over time, motivating continuous professional development](faculty-lose-practice-competence-cpd-needed.md) — related
@@ -180,22 +172,18 @@ Barrier subtheme from manager and trainee interviews; participants also cited eq
 - [Students identified the palliative care course competencies, supportive qualified nurses and supportive family caregivers as facilitators of learning transfer](palliative-transfer-facilitators.md) — related
 - [Teachers identify lack of teaching time within a packed curriculum as the main barrier to delivering physically active VFTs](teachers-time-barrier-active-vfts.md) — related
 - [Time, perceived value and lack of incentives are key challenges to faculty evaluating the intrinsic roles](time-value-incentive-challenges.md) — related
-- Polled MICA members who discontinued VW use most often cited lack of time, with avatar stigma and user-experience quality as additional factors — a narrower finding that bears on this claim
 - [Undergraduates new to research lack jargon comprehension, knowledge of research practices, and familiarity with the technical literature, and limited mentor interaction time constrains immersion](undergraduate-research-readiness-barriers.md) — related
 - [It is difficult to change what science teachers do in their classrooms; multiple barriers impede adoption of HPS in science teaching](barriers-to-teacher-adoption-of-hps.md) — related
 - [Environmental barriers and supports across policy, practice, attitude, and knowledge/skill domains affect communicative competence](environmental-barriers-supports-aac-competence.md) — related
 - [In the Runes Department, faculty professed beliefs supporting active learning were not matched by their reported teaching practices](runes-belief-practice-discontinuity.md) — related
 - [The author identifies five barriers to teaching climate change: knowledge pollution, inter/transdisciplinarity, psychological barriers, onto-epistemological barriers, and faculty/institutional barriers](five-barriers-climate-pedagogy.md) — related
 - [Lack of methodical support and low teacher awareness of computer modeling hinder students' competence formation](low-teacher-awareness-cmods-hinders-competence.md) — related
-- 85% of German physics teachers participated in at least one professional development program within two years, but non-participants report organizational barriers and disappointing experiences — related
 - [The representation matters facilitator persona needs autonomy support: funding, institutional buy-in, and infrastructure for informal physics](tracy-representation-matters-needs.md) — related
 - [In-service teachers implementing STEAM face challenges including lack of planning time, inadequate school structure, and difficulty assessing STEAM achievements](shernoff-2017-steam-teacher-challenges.md) — related
 - [Institutional barriers — inadequate training in innovative pedagogies, high course loads, resistance to change, and lacking resources — impede pedagogical modeling in Ghanaian teacher education](institutional-barriers-pedagogical-modeling-ghana.md) — related
 - [Teachers reportedly lack training and competencies in planning and reflecting inclusive science lessons](teachers-lack-training-inclusive-science-planning.md) — related
 - [Teachers cite a lack of professional development, especially infrequent or untailed training, as a major barrier to digital integration](lack-tailored-pd-barrier-digital-integration.md) — related
 - [Existing Minecraft-in-education research assumes infrastructure and teacher support unavailable in low-resource, multilingual, exam-oriented settings](minecraft-research-assumes-well-resourced-settings.md) — related
-- Experts identified workload, training and cost as key barriers, and funding, clear policy documents and regulatory requirements as key enablers, for implementing ECEC physical activity policy — related
-- Most clinicians caring for febrile children lack paediatric-specific training, and resource gaps including diagnostics, equipment, staffing, and medications impede assessment and treatment — related
 - [Implementing peer review with audit and feedback without embedded researchers proved not feasible in Dutch primary care](peer-review-audit-feedback-implementation-infeasible.md) — related
 - [Supervision by more experienced physicians facilitates transfer of learned communication skills to practice, but could not be included in the developed course](clinical-supervision-skills-transfer-not-included.md) — related
 - [The near-peer teaching course was feasible in a resource-constrained setting without disturbing ward routine, and was well accepted by students, tutors and clinicians](near-peer-course-feasible-accepted.md) — related
@@ -216,10 +204,14 @@ Barrier subtheme from manager and trainee interviews; participants also cited eq
 - [Time constraints are among the most frequently cited barriers to CPD implementation](cpd-time-constraints-barrier.md) — related
 - [Interviews attributed successful skills transfer to scaffolds (mentorship, collaborative problem-solving environment, autonomy, guided checklists) and failed transfer to constraints (unfamiliarity with game rules, limited time, lack of practice, established cognitive patterns)](csg-transfer-scaffolds-constraints-interviews.md) — related
 - [Adoption of active methodologies faces workload, large-class, schedule, and assessment-alignment barriers, and effective implementation depends on teacher training and ongoing support](active-methodologies-barriers-and-teacher-training.md) — related
-- [Low uptake and brief use of e-learning materials limit their measured impact, and can be enhanced by reminders, protected study time and support mechanisms](elearning-uptake-barriers-and-enhancers.md) — a narrower finding that bears on this claim
+- [Low uptake and brief use of e-learning may explain its lack of measured benefit; prior studies suggest reminders, protected study time and faculty support raise use](elearning-uptake-barriers-and-enhancers.md) — a narrower finding that bears on this claim
 - [High workload, inadequate staffing, and insufficient practical refresher training were the most frequently reported major barriers to ARDS care delivery](ards-implementation-barriers-workload-staffing-refresher-training.md) — related
 - [Barriers to GbL integration are primarily institutional while enablers are primarily individual](institutional-barriers-individual-enablers-gbl.md) — related
 - [Organizational constraints (resource availability, workload, time) are key barriers to implementing NIV training programs](organizational-barriers-niv-training-implementation.md) — related
 - [Lack of structured continuing education, limited opportunities to train colleagues, and absence of remuneration hinder wound care nurse specialists' professional competence development](wcns-training-skill-development-challenges.md) — related
 - [Registered nurses in a Finnish wound care specialization program report that workload and resource limitations impede their advancement as wound care nurse specialists](wcns-workload-resource-limitations-challenge.md) — related
 - [Participants reported heavy clinical workloads, supply chain deficiencies and difficulty following English-only materials when applying and sustaining new skills](lrp-sustainability-barriers-nepal.md) — related
+- [Chinese faculty who do not use PBL most often cite habitual pedagogical dependence and insufficient instructional resources (each 76.19%) as reasons for not adopting it](teacher-non-adoption-barriers-pbl-china.md) — related
+- [A systematic review identifies cultural misconceptions about play, limited infrastructure, and insufficient teacher training as the primary barriers to gamification integration in developing countries](gamification-barriers-developing-countries-review.md) — related
+- [Gamification implementation diverges by context: well-resourced, autonomous systems deploy structured platforms and training, while resource-constrained systems confine it to isolated low-cost teacher-led adaptations](gamification-implementation-contextual-disparity.md) — related
+- [Participants reported that heavy clinical workloads, limited convenience, and static materials are barriers in the existing CPD system and expressed demand for technology-enabled online learning](cpd-barriers-demand-for-technology-enabled-learning.md) — related

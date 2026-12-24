@@ -9,6 +9,7 @@ generated:
   at: 2026-09-25
 evidence_strength: mixed
 newest_evidence: 2018
+source_checked: 2026-12-23
 sources:
   - id: ariel-2018
     resource: "https://doi.org/10.1037/xap0000133"
@@ -32,7 +33,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r2` · `q3`
-> **Currency** · newest study 2018 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2018 · checked against its sources 2026-12-23 (automated, 2 of 2 entries) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` Cumulative attempted recall did not differ between groups in either Experiment 2 session, unlike Experiment 1. [→ Ariel 2018](#ariel-2018)
@@ -61,6 +62,7 @@ In both experiments, instructed students did not apply the three-recall criterio
 > "students failed to recall all items to the criterion specified by the strategy instructions (i.e., recall every translation correctly 3 times) in both sessions of the experiment. Why students failed to use this strategy consistently for all items is unclear."
 
 ## Discussion
+Problems in the article itself, found on checking this page against it: Experiment 2 cumulative recall contradicts itself: the text says the instructed group recalled more unique items during learning (significant in the transfer session, d = 0.61), but Table 2 prints lower final values for it than for control (.73 vs .81; .92 vs .94).
 
 ## Related Claims
 

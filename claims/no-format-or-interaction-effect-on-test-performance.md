@@ -43,7 +43,7 @@ Two-way ANOVA results table for test performance in the trial: learning format m
 > "Learning format 0.11 1 0.11 0.02 0.88 Competitiveness 35.45 1 35.45 8.06 0.01 Non-competitive > competitive 0.06 Learning format × competitiveness 0.49 1 0.49 0.112 0.74"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The prose reports the competitiveness effect on test scores as F(1,138) = 35.45, p = 0.01; Table 4 shows 35.45 is the sum of squares and F is 8.06.
 
 ## Related Claims
 - [Practice question format (VSAQ vs MCQ) shows no significant main effect on final retention test performance in a real-life health science course](no-practice-format-effect-on-retention-vsaq-mcq.md) — related

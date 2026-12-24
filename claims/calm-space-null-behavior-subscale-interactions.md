@@ -88,5 +88,5 @@ For peer relationship problems, a significant main Group effect emerged, "F(1,83
 - [The course produced no significant change in child well-being as measured by the SDQ, with small non-significant declines in hyperactivity and total problems](koppouders-no-significant-child-wellbeing-change.md) — related
 - [Teacher-rated prosocial behavior improved for CalmSpace children relative to waitlist controls](calm-space-prosocial-behavior-improvement.md) — related
 - [The intervention reduces behavioral problems (SDQ) in an exploratory secondary analysis](soroban-intervention-reduces-behavioral-problems-sdq.md) — related
-- [The intervention reduces emotional symptoms (SDQ) in an exploratory secondary analysis](soroban-intervention-reduces-emotional-symptoms-sdq.md) — reports the opposite
-- [The intervention reduces peer relationship problems (SDQ) in an exploratory secondary analysis](soroban-intervention-reduces-peer-relationship-problems-sdq.md) — reports the opposite
+- [Teacher-rated emotional symptoms (SDQ) fell more in the motor-games and soroban group than in controls but stayed higher at post-test (exploratory)](soroban-intervention-reduces-emotional-symptoms-sdq.md) — reports the opposite
+- [Teacher-rated peer relationship problems (SDQ) fell more in the motor-games and soroban group than in controls but stayed higher at post-test (exploratory)](soroban-intervention-reduces-peer-relationship-problems-sdq.md) — reports the opposite

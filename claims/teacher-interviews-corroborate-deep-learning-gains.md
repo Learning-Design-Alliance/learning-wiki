@@ -51,8 +51,6 @@ Qualitative component of the concurrent mixed-methods design: semi-structured in
 ## Related Claims
 - [An adaptive AI-based STEM instructional program produced statistically significant differences favoring the experimental group across all deep learning dimensions in sixth-grade science](adaptive-ai-stem-deep-learning-gains-sixth-grade.md) — related
 - [Inquiry Based Teaching Improves Science Achievement](inquiry-based-teaching-improves-science-achievement.md) — a broader claim this one bears on
-- [Students reported that the virtual-lab lesson made learning fun, helped them figure out concepts themselves, and supported thinking like real scientists](students-report-simulation-lesson-fun-and-concept-figuring.md) — related
-- Qualitative educator interviews corroborate and explain the quantitative path findings — a broader claim this one bears on
 - [Interviewed students at below-average, average, and above-average levels showed improved understanding of condensation after the intervention](pdeode-interviews-improved-understanding-three-levels.md) — related
 - [Teachers report AI tools enhance students' higher-order scientific skills including experimental design, inquiry, hypothesis testing, and argumentation](ai-enhances-higher-order-scientific-skills.md) — a broader claim this one bears on
 - [Teachers reported that simulations, adaptive feedback, and hands-on STEM activities supported students' conceptual understanding and engagement with scientific problem solving](simulations-adaptive-feedback-support-engagement.md) — related
@@ -65,3 +63,5 @@ Qualitative component of the concurrent mixed-methods design: semi-structured in
 - [Emphasizing scientific modeling as a shared practice helps students achieve an integrated understanding across physics and biology](modeling-shared-practice-bridges-physics-biology.md) — related
 - [All six scientific creativity indicators rose from pre-test to post-test in every group, with n-gains above 0.47 (medium category) and unusual use reaching high n-gain (0.72), in one uncontrolled pre-post study](ccl-phet-indicator-level-gains.md) — related
 - [The CCL model integrated with PhET simulation is practical, implemented in all five phases with very practical and reliable categories across all four groups](ccl-phet-practicality-all-phases.md) — related
+- [Students taught with the Progressive Inquiry Model and a chatbot scored higher than a traditionally taught group on all four deep understanding dimensions, with 17% (application) to 44% (interpretation) of variance associated with group](pim-chatbot-dimension-effect-sizes.md) — related
+- [Qualitative teacher observations corroborated the quantitative gains, including greater persistence, independence, and transfer to unfamiliar tasks](bilimquest-qualitative-teacher-observations.md) — related

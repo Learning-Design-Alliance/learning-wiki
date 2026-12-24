@@ -44,7 +44,7 @@ Randomized controlled trial of 118 students completing the post-test (96 the fol
 
 
 ## Related Claims
-- [Competition-widget users show better overall learning efficiency (improvement per hour and per test across total study time)](competition-better-total-learning-efficiency.md) — related
+- [Quiz modules with competition widgets gave more improvement per hour of total study time, but less improvement per practice test taken](competition-better-total-learning-efficiency.md) — related
 - [Students using competition widgets predict their own post-test scores significantly more accurately, indicating better self-awareness](competition-widgets-better-self-prediction.md) — related
 - [Competition-widget users report significantly higher motivation and stronger competitive drive, with equal enjoyment and relevance ratings](competition-widgets-higher-motivation-ratings.md) — related
 - [Competition-widget modules increase engagement: more time in the training module and more tests taken, with less self-reported outside study time](competition-widgets-increase-module-engagement.md) — related

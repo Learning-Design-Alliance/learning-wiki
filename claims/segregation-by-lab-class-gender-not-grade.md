@@ -45,6 +45,5 @@ Segregation Z-score analysis (Figure 5) of Infomap groups using a Kullback-Leibl
 
 
 ## Related Claims
-- The fraction of completely new links in early student interaction networks decreases over the first weeks of study — related
 - [Achievement gaps (gender, racial, class year, math background) were smaller at the end of the course than before it, based on a pre-test/post-test comparison within the course](course-tended-to-reduce-achievement-gaps.md) — related
 - [Students with minoritized identities earned lower overall lab grades regardless of group formation: women lower than men, URM students lower than non-URM, and first-generation students lower than continuing-generation](demographic-disparities-overall-lab-grades.md) — related

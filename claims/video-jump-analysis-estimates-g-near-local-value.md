@@ -47,12 +47,9 @@ Numerical analysis of videotaped vertical jump data shown in figure 2, with velo
 
 ## Related Claims
 
-- Using video analysis data to set model parameters yields a more precise model than trial-and-error model building — related
 - [Overlaying mass times calculated acceleration with net force from force plates provides a compelling visual connection to Newton's Second Law](ma-overlay-net-force-visual-connection-second-law.md) — related
-- Students can derive an accurate gravitational acceleration value from Tracker's parabola fit of a falling-ball video — related
-- [Two-force-plate recording revealed individual left-right impulse asymmetries in student jumps while total takeoff and landing impulses remained comparable](two-force-plate-impulse-asymmetry-student-project.md) — related
 - [The constant-friction AI video yields a fitted friction coefficient (µ ≈ 0.169) consistent with literature values for wood on smooth or waxed surfaces](ai-video-constant-friction-recovers-plausible-mu.md)
-- [Initial findings suggest video modeling pedagogy is suitable for active and deep learning through predicting, observing and explaining](video-modeling-suits-active-deep-learning.md) — a broader claim this one bears on
+- [A workshop paper argues, without reporting data, that video modeling with Tracker suits active and deep learning because students predict, observe and explain](video-modeling-suits-active-deep-learning.md) — a broader claim this one bears on
 - [Students measuring a freely falling Doppler source obtain the gravitational acceleration g within 10% accuracy from a linear fit of Doppler-shifted frequencies](free-fall-doppler-g-within-10-percent.md) — related
 - [Teachers reported improved mathematical and graphical understanding of motion and judged video modeling suitable for active and deep learning](teachers-report-improved-understanding-video-modeling.md) — related
 - [Tracker video analysis lets students infer kinematics quantities from real video, yielding values consistent with gravitational acceleration](tracker-video-analysis-infers-kinematics-values.md) — a broader claim this one bears on
@@ -61,3 +58,4 @@ Numerical analysis of videotaped vertical jump data shown in figure 2, with velo
 - [Constructing timelike geodesics on a spacetime sector model shows that free-fall geodesics produce the expected up-and-down motion in space](sector-model-timelike-geodesics-free-fall.md) — related
 - [Not explicitly defining the system boundary leads to double-counting errors such as erroneously deriving v = √(4gh) for a falling apple](undefined-system-boundary-double-counting-error.md) — related
 - [Student free-fall measurements with conventional clocks frequently yield poor g-values, leading many students to reject their data](free-fall-clock-measurement-poor-g-values.md) — reports the opposite
+- Audience members' median sketch-tool estimate of a falling beach ball's slope (−1.31 m/s²) closely matched the curve's measured slope (−1.39 m/s²) in a live number poll with graph-measuring tools — related

@@ -57,4 +57,4 @@ The article recommends fostering internalization of norms and regulations by sup
 -
 
 ## Key Sources
-- Vansteenkiste, M., & Ryan, R. M. (2012). On Psychological Growth and Vulnerability: Basic Psychological Need Satisfaction and Need Frustration as a Unifying Principle. https://scholar.google.com/scholar?q=On+Psychological+Growth+and+Vulnerability
+- Vansteenkiste, M., & Ryan, R. M. (2012). On Psychological Growth and Vulnerability: Basic Psychological Need Satisfaction and Need Frustration as a Unifying Principle. [doi:10.1037/a0032359](https://doi.org/10.1037/a0032359)

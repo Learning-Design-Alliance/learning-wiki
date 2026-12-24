@@ -48,6 +48,6 @@ Student self-report data from the first conceptual questionnaire question admini
 - [A remote filmed projectile-launch experiment with questionnaires significantly aided knowledge acquisition and motivation among first-year engineering students](remote-projectile-experiment-aided-knowledge-motivation.md) — related
 - [Virtual laboratories match physical laboratories on conceptual mastery, with domain-specific advantages and disadvantages](virtual-matches-physical-conceptual-mastery.md) — reports the opposite
 - [COVID-19 school closures highlighted the need to understand promising remote learning strategies when no classroom alternatives exist](covid-closures-highlight-remote-learning-strategy-need.md) — related
-- About half of students said the lab let them explore physics phenomena studied at school, and two thirds rated its capacity to engage students as good — related
 - [Staying motivated was the most pervasive challenge of learning remotely, and students missed instructor feedback, peer collaboration, and hands-on experiences](motivation-and-lost-interaction-challenges-remote.md) — related
 - [Combining real and virtual laboratories outperforms either single modality in physics learning outcomes](combined-real-virtual-labs-outperform-single-modes.md) — reports the opposite
+- Students' responses to RADEC-based learning with the virtual laboratory were highly positive, with 71% reporting the Read stage aided comprehension and 68% reporting they could conclude phenomena from the virtual laboratory. — related

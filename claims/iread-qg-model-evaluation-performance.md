@@ -50,3 +50,4 @@ Human evaluation with 15 annotators rating 32 model-generated questions from fiv
 - [Fine-tuned 8B LLMs generate K-2 stories with difficulty-related metric scores statistically significantly different from (mostly better than) zero-shot GPT-4o and Llama 3.3 70B](finetuned-8b-llms-beat-zero-shot-large-models-on-difficulty-metrics.md) — related
 - [GPT-4 context descriptions improve story-matched 3D model generation quality from 3.2 to 4.6 out of 5](gpt4-descriptions-improve-3d-model-context-match.md) — related
 - [GPT-4 outperforms GPT-3.5 and LLaMA 2 in generating legal stories and educational questions](gpt4-outperforms-story-question-generation.md) — related
+- [Multi-agent workflows with a curation step scored slightly higher than single-prompt baselines on GPT-4 ratings of generated mathematics questions, mostly on difficulty matching and answerability](multi-agent-workflows-improve-generated-math-question-quality.md) — related

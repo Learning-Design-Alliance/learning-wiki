@@ -42,7 +42,7 @@ The review reports Ong et al.'s use of a validated Script Concordance Test for n
 > "In a neuroanatomical localization seminar, the SCT scores of TBL participants were significantly higher than those who participated in interactive lectures. In neurological emergencies seminar, the SCT scores of TBL participants were similar to those of participants who attended interactive lectures."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The article contradicts itself on the 34 satisfaction studies: the results say 21 had a comparator and 13 had none, the discussion says more than half had no comparator.
 
 ## Related Claims
 - [Non-technical skill outcomes of TBL are mixed, with positive findings for communication, decision-making, self-study and emotional intelligence](tbl-non-technical-skills-mixed.md) — related

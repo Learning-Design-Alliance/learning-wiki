@@ -68,10 +68,8 @@ On the hedonic quality dimension of the UEQ-S, the iVR methodology scored higher
 - [UEQ-S user-experience ratings were positive across tasks except one hedonic item on Task 1, with pragmatic qualities rated higher than hedonic](nev-ueq-positive-except-task1-hedonic.md) — related
 - [A qualitative study with 14 students found very positive perceived task-difficulty and user-experience assessments for the Nemo+nev environment](nev-study-positive-task-difficulty-ux.md) — related
 - [Perceived usefulness and realism are the most common UX dimensions assessed, with less experienced users rating usefulness more positively](ux-usefulness-realism-dominant-dimensions.md) — related
-- Students report high satisfaction with CAMI, finding it more interesting and easier to understand than traditional instruction — reports the opposite
 - [The digital application received substantially higher usability (SUS) and user experience (UEQ) ratings than the analogue training condition](orthotrainer-higher-usability-and-ux.md) — related
 - [On the UEQ-S, HFS was rated more supportive, easy, efficient, and clear than VR, while both modalities scored above 5 on all usability items](ueq-s-usability-group-differences.md) — related
 - [VR learning produced higher hedonic-quality and overall user-experience ratings than slideshow learning](vr-higher-hedonic-user-experience.md) — related
 - [Physically trained participants rated the training task significantly easier and the training environment significantly easier to use than virtually trained participants, with no difference in perceived realism or helpfulness](exit-ratings-difficulty-ease-use.md) — related
-- [An experimental user study was carried out to measure user experience (UX) in immersive virtual learning environments in higher education](ux-user-study-immersive-vle.md) — related
-- [IVR usability was rated around 9 out of 10, with slightly higher scores in primary care than the hospital](ivr-usability-around-nine-higher-primary-care.md) — related
+- [Students rated the iVR experience higher than the video on heuristic evaluation overall (p = 0.01), except for perceived ease of use, which did not differ.](ivr-heuristic-evaluation-favors-ivr-except-ease-of-use.md) — related

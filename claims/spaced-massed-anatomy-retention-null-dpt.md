@@ -64,8 +64,6 @@ ANCOVA on improvement factor in the same two-cohort prospective study, with cova
 
 
 ## Related Claims
-- Improvement factor showed no correlation with sex, age, non-traditional status, accelerated degree participation, or undergraduate GPA — related
-- The spaced and massed cohorts differed significantly in age, numbers of non-traditional students, and years between undergraduate and DPT anatomy — related
 - [Massed instruction may potentiate learning in certain circumstances, particularly those involving motor learning](massed-learning-motor-learning-circumstances.md) — related
 - [Spacing out retrieval practice produces better long-term retention than massing it](spaced-retrieval-outperforms-restudy.md) — a broader claim this one bears on
 - [Spaced Practice Improves Retention](spaced-practice-improves-retention.md) — a broader claim this one bears on

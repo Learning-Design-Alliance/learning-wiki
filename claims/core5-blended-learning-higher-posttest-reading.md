@@ -45,9 +45,6 @@ Quasi-experimental ANCOVA with 2217 treatment and 1504 control students in kinde
 
 
 ## Related Claims
-- Before implementation, treatment students performed significantly below control students on the standardized reading test — related
 - [The blended learning treatment effect on reading scores did not differ as a function of grade](core5-treatment-effect-uniform-across-grades.md) — related
 - [A treatment school serving 80% free/reduced-price lunch students showed reading gains nearly identical to the whole treatment group](core5-promising-effects-low-ses-students.md) — related
-- All three instructional groups improved from pretest to posttest, with the blended learning group showing the highest mean gain score — related
-- The experimental and control groups differed significantly in reading performance before the treatment — related
 - [Core5 use as a Tier 1 supplement produced a small, statistically significant improvement in MAP Growth Reading scores among elementary students with reading or language-based disabilities](core5-map-gains-reading-disabilities.md) — related

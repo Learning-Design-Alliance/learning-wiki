@@ -79,6 +79,6 @@ Two-item NASA-TLX workload assessment in the same study. The authors conclude th
 - [Platform usability was rated high marginal (SUS 64.04) with no age-group difference, and chatbot usability was poor for older adults](epa-coach-usability-sus-cuq-ratings.md) — related
 - [Flex receives lower usability ratings and higher frustration and mental demand than dVRK and laparoscopy](flex-lower-usability-higher-workload.md) — related
 - [vIS receives a higher average SUS usability score (76) than 2D video (72) and text manual (62)](vis-sus-score-76-higher-than-comparisons.md) — related
-- [SUS scores that remain marginal can still accompany a statistically significant difference between two system versions](marginal-sus-significant-difference-caveat.md) — related
+- [A redesign can score significantly higher on usability than the old version and still fall short of an acceptable score](marginal-sus-significant-difference-caveat.md) — related
 - [Redesigning an online learning platform significantly increased overall System Usability Scale scores from 42 to 78](redesign-sus-42-to-78.md) — related
-- Web analytics of Platform 1 over one year revealed a 72.64% bounce rate and average engagement under 39 seconds, exceeding usability concerns — related
+- [After an interface redesign, an AI learning platform was rated more usable (SUS 62 to 80) and less cognitively demanding, though task success fell slightly from 100% to 96%](ue2-airaf-improvements-after-redesign.md) — related

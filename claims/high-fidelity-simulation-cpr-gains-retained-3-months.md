@@ -43,7 +43,7 @@ Review's retention-period synthesis: in Aqel et al. (first-year nursing students
 > "In the fifth study in which retention of knowledge was evaluated, carried out by Aqel et al. [17], it was observed that after 3 months the improvement in results for knowledge and skills in the group that received the high-fidelity simulation remained."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The review contradicts itself on Roppolo et al. [9]: the results text says voice advisory manikin groups had significantly better skills, Table 3 says the only significant skill difference favoured the traditional group.
 
 ## Related Claims
 - [CPR skills deteriorate within three to six months without frequent practice or retraining](cpr-skills-decay-3-6-months.md) — related
@@ -51,7 +51,6 @@ Review's retention-period synthesis: in Aqel et al. (first-year nursing students
 - [Simulation Based Education Improves Outcomes](simulation-based-education-improves-outcomes.md) — a broader claim this one bears on
 - [HF simulation shows no significant benefit for satisfaction, confidence, or teamwork behaviors, and no long-term knowledge retention benefit](hf-simulation-null-secondary-outcomes.md) — reports the opposite
 - [Knowledge scores were higher one month after CATM training than immediately after training in one group, in both periods](catm-knowledge-retention-one-month.md) — a narrower finding that bears on this claim
-- Nigerian secondary school students retain statistically significant CPR skills six weeks after conventional CPR training — a narrower finding that bears on this claim
 - [SVVR training produces greater gains in nurses' delirium care knowledge than noninteractive video education immediately after training and at 1-month follow-up](svvr-greater-delirium-knowledge-gains-than-video.md) — related
 - [Knowledge gains from a one-day simulation curriculum persist at three months among pre-health students who completed follow-up.](simulation-knowledge-retention-three-months.md) — related
 - [Nurses trained with simulation showed higher skill retention at 3 months than nurses trained with video-based instruction (exploratory)](simulation-higher-skill-retention-nurses-exploratory.md) — related

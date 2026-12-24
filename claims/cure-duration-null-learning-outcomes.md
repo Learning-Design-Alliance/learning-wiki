@@ -111,3 +111,4 @@ Chi-square test of one-year retention, counting students who had graduated as re
 - [Students in externally collaborative CUREs (ec-CUREs) show greater gains in experimental design ability than students in single-institution CUREs or no-CURE courses](ec-cure-edat-experimental-design-gains.md) — related
 - [Effects on science attitudes were mixed: ec-CURE and no-CURE students unexpectedly reported more positive attitudes toward science than CURE students](ec-cure-attitudes-mixed.md) — related
 - [ec-CURE students report higher STEM importance than no-CURE students, while STEM support and career interest differences are not significant](ec-cure-stem-importance-higher.md) — related
+- [Scientific practice skills scores rose significantly from pre-test to post-test among CURE participants in one single-group pre-post study](cure-significant-scientific-practice-skill-gains.md) — related

@@ -9,7 +9,7 @@ generated:
   at: 2026-10-10
 evidence_strength: moderate
 newest_evidence: 2026
-source_checked: 2026-11-21
+source_checked: 2026-12-23
 sources:
   - id: kazuki-kawamura-2026
     resource: "https://doi.org/10.48550/arxiv.2608.08990"
@@ -33,7 +33,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 2 studies · 1 causal `r1`, 1 design `r2` · `q2`
-> **Currency** · newest study 2026 · checked against its sources 2026-11-21 (automated, 2 of 2 entries) · not reviewed by a person
+> **Currency** · newest study 2026 · checked against its sources 2026-12-23 (automated, 2 of 2 entries) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` In experiments with 40 participants watching educational videos, FastPerson achieved an average 53% reduction in viewing time with no statistically significant difference in quiz scores compared with normal playback. [→ Kazuki Kawamura 2026](#kazuki-kawamura-2026)
@@ -69,7 +69,6 @@ User-experience ratings from the same 40-participant experiment: a large majorit
 
 ## Related Claims
 - [AIxSpeed phoneme-level adaptive playback yields higher listenability ratings than constant-speed playback at matched average speed](aixspeed-adaptive-playback-higher-listenability.md) — related
-- An adaptive strategy combining intra-subtest item selection with inter-subtest branching halves achievement test battery length with no loss in measurement quality — related
 - [Watching a novel lecture at 1.5× speed showed no significant difference in immediate quiz performance compared with 1.0× speed for the transducers video](one-point-five-speed-no-significant-difference-transducers-quiz.md) — related
 - [Learners with low L2 proficiency (under 700 TOEIC) answer comprehension quizzes more correctly with the adaptive playback speed system than without it](system-improves-comprehension-low-proficiency.md) — related
 - [Slow video presentation speed yields higher game performance scores for medium and high complexity basketball tactical content, but not for low complexity content](slow-speed-improves-game-performance-complex-content.md) — related

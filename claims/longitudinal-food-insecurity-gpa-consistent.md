@@ -48,4 +48,3 @@ The review's discussion of the single longitudinal study included (Raskind et al
 - [Food insecurity is linked to broader academic disruptions beyond grades, including poor concentration, absenteeism, lost credit hours, and delayed degree completion](food-insecurity-academic-disruption-broader-outcomes.md) — related
 - [Food insecurity is negatively associated with academic performance among higher education students in 43 of 47 studies across nine countries](food-insecurity-negative-association-academic-performance.md) — a broader claim this one bears on
 - [Food insecurity prevalence among higher education students averages 44.03% and consistently exceeds national estimates](food-insecurity-prevalence-44-percent-students.md) — related
-- Four studies found no significant association between food insecurity and academic performance, plausibly explained by non-standard measurement tools and restricted sampling — related

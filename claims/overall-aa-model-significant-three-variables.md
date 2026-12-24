@@ -55,6 +55,4 @@ The Overall AA regression model in 177 students: the article reports each additi
 - [Inhibition/interference, working memory and processing speed correlate with adolescent academic achievement, while cognitive flexibility and social skills do not](ef-domains-associated-adolescent-academic-achievement.md) — related
 - [Physical activity is positively associated with academic achievement in all tested models except English, where no relationship appears](physical-activity-positive-achievement-except-english.md) — possibly the same claim (merge candidate)
 - [Academic achievement and executive functioning correlate positively with gender, serotonin and physical activity score, and negatively with age, BMI and salivary cortisol](achievement-correlates-gender-serotonin-pa-negative-age-bmi-cortisol.md) — related
-- Girls outperform boys in academic achievement and executive functioning across all three physical activity groups in this sample — related
-- The association between physical activity and academic performance in Spanish adolescents reversed from positive before the Covid-19 pandemic to negative 1-year into it — related
 - [Academic performance was insignificantly correlated with physical activity pattern (r = 0.010, p = 0.876) in this sample.](physical-activity-correlation-gpa-insignificant.md) — reports the opposite

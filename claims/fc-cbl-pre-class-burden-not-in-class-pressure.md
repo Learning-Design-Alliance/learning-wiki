@@ -65,11 +65,10 @@ Authors' interpretation (type e): the absence of raised in-class pressure may re
 
 ## Related Claims
 - [Students taught with flipped classroom combined with case-based learning scored higher on post-class quizzes than lecture-based classroom students in undergraduate pathology](fc-cbl-higher-post-quiz-scores-pathology.md) — related
-- [Over 96% of flipped classroom residents express satisfaction, but 32.1% report increased time demands and 28.6% report greater self-presentation pressure](fc-satisfaction-and-implementation-challenges.md) — related
 - [Trainees report high satisfaction with flipped classroom combined with CBL but flag pre-class time burden](flipped-classroom-cbl-satisfaction-pre-class-time-burden.md) — related
 - [ChatGPT-guided PBL shifted study time toward pre-class preparation without increasing total learning time](chatgpt-pbl-shifts-study-time-total-unchanged.md) — related
 - [CBL/FC students are more satisfied with classes than LBT students without spending more preparation time](cbl-fc-satisfaction-without-extra-burden.md) — reports the opposite
 - [Flipped classroom shifts study time toward pre-class preparation and away from post-class review, with no difference in total studying time](fc-study-time-reallocation-total-equal.md) — related
-- [The micro-video flipped classroom model imposes substantially increased preparation time and pressure on both teachers and students](micro-video-flipped-classroom-preparation-burden.md) — related
-- [Pre-class self-study in the inverted classroom increased the learning burden for a substantial minority of students](inverted-classroom-increased-learning-burden.md) — related
+- [The authors report that the micro-video flipped classroom demands more preparation time from teachers and students and puts them under more pressure (not measured)](micro-video-flipped-classroom-preparation-burden.md) — related
+- [A substantial minority of inverted-classroom students (39 of 98) reported that self-study before class increased their learning burden](inverted-classroom-increased-learning-burden.md) — related
 - [FC-SNAPPS did not increase satisfaction with preceptor competence or learning burden relative to lecture-based teaching](fc-snapps-no-difference-instructor-competence-burden.md) — related

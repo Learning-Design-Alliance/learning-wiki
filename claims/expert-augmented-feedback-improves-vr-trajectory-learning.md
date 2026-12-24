@@ -47,6 +47,8 @@ Controlled mixed-design experiment with 27 participants in three groups (visual,
 ## Related Claims
 - [Adding haptic feedback to visual feedback does not significantly improve VR skill learning compared to visual feedback alone](haptic-adds-no-learning-benefit-over-visual.md) — related
 - [During VR training, feedback modality has a large main effect on trajectory quality and crossed obstacles, with feedback groups outperforming the control group throughout](feedback-modality-main-effect-training-performance.md) — related
-- [Expert corrections decrease over training trials, indicating augmented feedback promotes independent performance](expert-corrections-decrease-over-training.md) — related
-- [Visual-haptic feedback slows task completion: the visual-haptic group performed the task significantly slower than the control and visual groups during training](visual-haptic-feedback-slows-completion.md) — related
+- [Expert corrections decreased over ten VR training trials in both augmented-feedback groups](expert-corrections-decrease-over-training.md) — related
+- [The visual-haptic feedback group completed the VR task more slowly than the control and visual groups during training, a gap the authors trace mainly to a difference already present before training](visual-haptic-feedback-slows-completion.md) — related
 - [Task performance on the seated exercises improved across the three VR prototypes as interactions were simplified and visual feedback added](vr-dementia-task-performance-improved.md) — related
+- [Adding audio feedback to a haptic-visual MR pulse palpation environment significantly improves task performance on pulse-change sensitivity, pulse-rate error, and classification accuracy in novices](audio-feedback-improves-mr-pulse-palpation-performance.md) — related
+- [Digital tools literacy improved significantly over the three test stages (η2p = 0.59), with a significant Time × Year interaction](digital-tools-literacy-gain.md) — a narrower finding that bears on this claim

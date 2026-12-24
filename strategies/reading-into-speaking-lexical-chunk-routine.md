@@ -40,9 +40,9 @@ Across eighteen study sessions, experimental participants worked through units o
 
 ## Claims
 
-- [Speaking fluency scores rose from pre-test to post-test, with a statistically significant difference, among intermediate Saudi EFL learners in one single-group pre-post study of explicit lexical chunk instruction](../claims/lexical-chunk-instruction-prepost-fluency-gain.md) [+M]
+- [Speaking fluency scores rose significantly from pre-test to post-test among intermediate Saudi EFL learners given explicit lexical chunk instruction, a gain the author does not attribute securely to the instruction](../claims/lexical-chunk-instruction-prepost-fluency-gain.md) [+M]
 - [Lexical chunks instruction significantly improved the speaking fluency of Iranian EFL intermediate learners compared with a control group](../claims/lexical-chunks-instruction-improves-efl-speaking-fluency.md) [+M]
-- [Post-test speaking fluency did not differ significantly between the lexical-chunk experimental group and the control group](../claims/no-significant-posttest-fluency-difference.md) [-M]
+- [Post-test speaking fluency was reported as not significantly different between the lexical-chunk group and the control group, although the printed means and SDs do not fit that result](../claims/no-significant-posttest-fluency-difference.md) [-M]
 
 ## Related Strategies
 

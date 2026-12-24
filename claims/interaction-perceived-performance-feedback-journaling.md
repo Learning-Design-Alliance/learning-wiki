@@ -46,4 +46,4 @@ Two-way repeated-measures ANOVA (Results, Table 7) testing H2-b in the randomize
 
 ## Related Claims
 - [Feedback-enhanced reflective journaling produced higher post-test perceived performance beliefs than journaling alone](feedback-enhanced-journaling-perceived-performance-taekwondo.md) — possibly the same claim (merge candidate)
-- [Feedback-enhanced reflective journaling produced higher post-test self-regulation than reflective journaling alone among Taekwondo athletes](feedback-enhanced-journaling-self-regulation-taekwondo.md) — related
+- [Feedback-enhanced reflective journaling produced higher post-test self-reported self-regulation than reflective journaling alone among Taekwondo athletes](feedback-enhanced-journaling-self-regulation-taekwondo.md) — related

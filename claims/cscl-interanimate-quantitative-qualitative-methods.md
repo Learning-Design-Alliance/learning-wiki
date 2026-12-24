@@ -46,14 +46,11 @@ The editorial's interpretive conclusion (type e) drawn from three methodology ar
 
 
 ## Related Claims
-- Clarà and Mauri propose that multi-vocality in CSCL can be healthy if findings are brought into communication, identifying three dimensions along which content-analysis studies can be related — possibly the same claim (merge candidate)
 - [Intersubjective understanding can be achieved through inter-animation of persistently opposed perspectives without convergence](intersubjectivity-amid-persistently-opposed-perspectives.md) — related
 - [The editorial reports that a mixed methods study of 42 participant pairs found partly contradictory and partly complementary results on physiological synchrony and collaborative learning](physiological-synchrony-collaborative-learning-mixed-methods.md) — related
-- Quantitative results of the floor-control experiment were uninterpretable without qualitative log analysis — related
-- Analyses of the CSCL literature show statistical measures at the individual unit of analysis dominate published CSCL research despite calls for group-level analysis — related
 - [Participants identified communication across paradigms, not the absence of a single paradigm, as CSCL's main challenge](cross-paradigm-communication-the-main-cscl-challenge.md) — related
 - [Exploratory analyses find evidence for a relation between aspects of the collaborative process and knowledge convergence](process-aspects-relate-to-knowledge-convergence-exploratory.md) — related
-- The editorial calls for empirically grounded analysis combining Rabardel's theory with design-based research data to study mutual shaping of CSCL software and group cognition — related
 - [CSCL workshop participants concluded that building a single shared CSCL paradigm was neither feasible nor desirable, favoring maintained paradigm diversity](cscl-paradigm-building-deemed-infeasible-2025-workshop.md) — related
 - [The ISM roadmap identifies interdependencies without quantifying their strength, a stated limitation](ism-roadmap-strength-unquantified-limitation.md) — related
 - [Triangulating presence measurement across sentiment analysis, physiological, and behavioral methods is recommended over questionnaires alone](presence-measurement-triangulation.md) — a narrower finding that bears on this claim
+- Triangulated evidence from tests, observation and formative products converged for all three competency clusters — related

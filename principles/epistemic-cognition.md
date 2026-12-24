@@ -40,7 +40,7 @@ sources:
 # Epistemic Cognition
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 41 claims (24 for, 15 mixed, 2 against) · 49 studies (20 causal, 6 review, 6 qualitative, 6 theoretical, 5 quant-synthesis, 4 associational, 2 design), `q1`–`q4` · 5 of 49 report an effect size · 33 claims rest on one study
+> **Evidence** · 39 claims (22 for, 15 mixed, 2 against) · 48 studies (19 causal, 6 review, 6 qualitative, 6 theoretical, 5 quant-synthesis, 4 associational, 2 design), `q1`–`q4` · 7 of 48 report an effect size · 31 claims rest on one study
 
 ## Conditional relationship
 
@@ -146,9 +146,7 @@ Re-read against the model on 2026-10-19. Of the thirteen claims listed here then
 - [Using the given criteria, students identified deficiencies in ChatGPT’s answers on clarity, correctness, appropriateness, and precision for a grade-7 energy-and-power task](../claims/criteria-reveal-chatgpt-didactic-deficiencies.md) [~W] — attached 2026-11-20 from Farahnaz Sadidi et al. (2024), which proposed "Integrate criterion-based evaluation of AI-generated content into teacher training programs to foster critical thinking and media literacy"; tests this page's relationship.
 - [Alternative explanations of Jan's tutorial difficulties — math facility, informal-reasoning skill, checking skill, formal expectations, and confidence — cannot account for her behavior without epistemology](../claims/epistemology-refutes-alternative-explanations.md) [+W] — attached 2026-11-22 from Lising et al. (2005), which proposed "Curriculum materials and teaching become more effective when they explicitly attend to students' epistemologies".
 - [A student's epistemological wall between formal and everyday reasoning is associated with between-type reconciliation in only 13% of opportunities versus 46% within type](../claims/epistemology-wall-between-type-reconciliation.md) [+W] — attached 2026-11-22 from Lising et al. (2005), which proposed "Curriculum materials and teaching become more effective when they explicitly attend to students' epistemologies".
-- [Explaining scientific argumentation criteria made experimental students use more thought experiments, more alternative ideas, and produce more qualified arguments](../claims/argument-criteria-instruction-improves-argument-quality.md) [+W] — attached 2026-12-11 from Rohayati et al. (2023), which proposed "Use epistemic-belief role division and argumentation-criteria instruction as a scaffold for critical discussion"; tests this page's relationship.
-- [Evaluativist students had significantly better scientific argumentation skills than absolutist students and a higher chance of solving problems correctly](../claims/evaluativist-higher-problem-solving-chance-than-absolutist.md) [+W] — attached 2026-12-11 from Rohayati et al. (2023), which proposed "Use epistemic-belief role division and argumentation-criteria instruction as a scaffold for critical discussion".
-- [Evaluativism increases in a condition-specific pattern: without sensitization the general approach yields the larger increase, with sensitization only the infusion approach fosters evaluativism, via a disordinal interaction](../claims/evaluativism-increase-condition-specific.md) [+W] — attached 2026-12-12 from Eric Klopp et al. (2022), which proposed "Tailor epistemological-change interventions to the specific targeted belief, since no single configuration reduces absolutism and multiplicism while raising evaluativism"; tests this page's relationship.
+- [Evaluativism rose more with the infusion than the general approach when students had an epistemological sensitization; without it the two approaches did not differ significantly](../claims/evaluativism-increase-condition-specific.md) [+W] — attached 2026-12-12 from Eric Klopp et al. (2022), which proposed "Tailor epistemological-change interventions to the specific targeted belief, since no single configuration reduces absolutism and multiplicism while raising evaluativism"; tests this page's relationship.
 
 ## Objective and learner-valued goal
 
@@ -175,7 +173,7 @@ A shift in the reasons learners write, a better verdict on new material, durabil
 - [Prior epistemic thinking frameworks were insufficient for addressing educational problems because they described epistemic thinking as broad beliefs or perspectives rather than situated practices](../claims/prior-epistemic-frameworks-insufficient-situated-practices.md) [+W]
 - [Explicit video-based instruction nearly doubled students' relevant justifications of overall credibility evaluations relative to control](../claims/video-explicit-instruction-justifying-credibility.md) [+W]
 - [Discernment favoring expert over layperson videos is predicted by justification by authority, openness to revising one's viewpoint, age, and negatively by personal justification](../claims/discernment-score-expert-layperson-predictors.md) [~W]
-- [An elective EBM course for pharmacy students improved pre-post course scores from 8.6/15 to 13.7/15, with preceptors and students reporting improved literature critique and interpretation confidence](../claims/pharmacy-elective-course-gains-and-preceptor-views.md) [+W]
+- [Pharmacy students' course scores rose from 8.6/15 before an elective EBM course to 13.7/15 after it, and preceptors and students reported better literature critique and interpretation confidence](../claims/pharmacy-elective-course-gains-and-preceptor-views.md) [+W]
 - [Ordinary physics courses produce negative or zero shifts in students' expert-like beliefs, while model-building and explicit belief-development courses produce positive shifts](../claims/physics-instruction-belief-shifts-meta-analysis.md) [+W]
 
 ## Related Principles

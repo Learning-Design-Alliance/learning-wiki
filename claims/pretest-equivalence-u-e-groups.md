@@ -46,18 +46,10 @@ Baseline comparison in the quasi-experiment with non-equivalent groups (pretest 
 
 ## Related Claims
 - [No significant difference between U-learning and E-learning groups in the referencing stage of formative research](no-difference-referencing-stage.md) — related
-- The experimental and control groups did not differ significantly in programming knowledge at pretest — related
-- The three groups were equivalent on EPT pre-test scores before the intervention — related
-- [Experimental and control groups did not differ significantly on pre-test NOS or SK scores](pretest-equivalence-noss-sks-groups.md) — related
-- Experimental and control groups were statistically equivalent on religious-concepts pretest before the intervention — related
 - [Experimental and control groups were equivalent in vocabulary before the glossing treatment](gloss-study-groups-equivalent-at-pretest.md) — related
 - [Experimental and control groups did not differ significantly in pre-test science achievement before the intervention](7e-study-pretest-equivalence.md) — related
-- The TIP and educational games groups were equivalent in prior literacy knowledge at pre-test — related
 - [The three groups were statistically equivalent in transformational geometry achievement before instruction](pretest-equivalence-three-groups-tg.md) — related
 - [The music and non-music groups did not differ significantly on the mathematics achievement pretest](music-math-pretest-equivalence-achievement.md) — related
-- The experiment and control groups were equivalent on the triangles achievement test before instruction — related
 - [Knowledge mastery in the informative component was equivalent between groups at the first stage but significantly higher in the experimental group at the second and third stages](informative-component-stage-differences.md) — related
 - [The two test forms used as pre- and post-tests were statistically equivalent, with mean pre-test scores of 44% ±9.2% and 43% ±12%](equivalent-test-forms-pretest-scores.md) — related
-- The experimental and control groups differed significantly on pre-test scores before instruction — reports the opposite
 - [The formative assessment intervention did not improve mathematics learning progress relative to control](fa-intervention-no-achievement-effect.md) — related
-- [Pre-test vocabulary knowledge did not differ significantly between the meaning-first and form-first groups, with a small pooled effect size of 0.26](pretest-equivalence-small-effect-vocabulary-groups.md) — related

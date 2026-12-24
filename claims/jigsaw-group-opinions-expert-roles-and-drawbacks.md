@@ -9,7 +9,7 @@ generated:
   at: 2026-11-01
 evidence_strength: weak
 newest_evidence: 2017
-source_checked: 2026-12-02
+source_checked: 2026-12-23
 sources:
   - id: ataman-karacop-2017
     resource: "https://eric.ed.gov/?id=EJ1133003"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q1`
-> **Currency** · newest study 2017 · checked against its sources 2026-12-02 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2017 · checked against its sources 2026-12-23 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q1 i?` Jigsaw group student teachers most frequently complained about the high number of experiments (f=9) and lack of time (f=5), while also reporting benefits of having an expert for each topic. [→ Ataman Karacop 2017](#ataman-karacop-2017)
@@ -45,10 +45,9 @@ While conducting the experiments, the professors should have helped us more.    
 We got bored as we conducted some of the experiments in the previous laboratory courses.    5"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The ANCOVA in Table 2 gives the group effect 2 degrees of freedom for two groups, yet the text reports F(1,45) = 62.947. That F does not test the difference between the two adjusted means; the printed means and error term suggest a much smaller, still significant, F of about 20.
 
 ## Related Claims
-- Control group students valued laboratory group work but also reported boredom with the number and simplicity of experiments — related
 - [Jigsaw group students reported mostly positive opinions, most commonly easier experiments, exchange of ideas, and shorter experiment duration](jigsaw-positive-student-opinions.md) — related
 - [Teacher candidates expressed mostly positive opinions of place-based lessons, citing retention of information most often, with time and cost as main drawbacks](student-opinions-place-based-retention-time-cost.md) — related
 - [Students most frequently cited increased course success as the jigsaw technique's main advantage](student-reported-jigsaw-advantages-success-and-cooperation.md) — related
@@ -59,3 +58,4 @@ We got bored as we conducted some of the experiments in the previous laboratory 
 - [The main drawbacks teachers identified were the limited number of students who can participate at once and a too-passive role for some participants](vr-lab-visit-capacity-and-passivity-drawbacks.md) — related
 - [Only two groups presented their discussion results, and most groups did not receive whole-class feedback; the authors noted that this did not align with ideal Jigsaw and PBL theory, in one single-group pre-post study](two-groups-only-presented-time-limit.md) — related
 - [A small number of MF + CBL students did not favour the model because it was more time consuming and energy consuming than self-study](mf-cbl-time-energy-dissatisfaction.md) — related
+- [Students and teachers valued assigned roles in reading discussions, mostly in the first lessons, but found teacher feedback on the group work too thin](students-teachers-evaluated-tele-positively.md) — related

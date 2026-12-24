@@ -43,11 +43,11 @@ Meta-analytic structural equation modeling of pooled correlational matrices (k =
 > "We found that (1) all skills were significantly and independently associated with word reading with the meaning-based pathways (MA and vocabulary) playing a more salient role than code-based pathways (OA and PA)"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: abstract only
 
 ## Related Claims
 - [Developmentally, the association of code-based strategies with Chinese word reading decreases while that of meaning-based strategies (morphological awareness and vocabulary) increases](developmental-shift-code-based-to-meaning-based-word-reading.md) — related
 - [RAN is more strongly associated with word reading fluency than with accuracy, whereas phonological awareness shows the converse pattern](ran-fluency-pa-accuracy-task-moderation.md) — related
 - [Phonological awareness, rapid automatized naming, and orthographic awareness are negatively associated with dyslexia in multivariate logistic regression](phonological-ran-orthographic-deficits-associated-dyslexia.md) — related
-- In Chinese children aged 10-12, oral word reading efficiency is positively correlated with cortical thickness in the LSTG, LITG, LSMG and RSTG — related
 - [Five independent loci reach genome-wide significance for language/literacy phenotypes including Chinese vocabulary, character and word reading, rapid digit naming, and English lexical decision in Hong Kong Chinese bilingual children](gwas-five-significant-loci-language-literacy-hk-children.md) — related
+- [Mean rapid-naming response time shows no statistically significant relationship with phonological awareness scores in Urdu-speaking children with Down syndrome](ran-response-time-no-relationship-pa-ds-urdu.md) — related

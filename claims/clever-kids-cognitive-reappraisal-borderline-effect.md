@@ -50,3 +50,5 @@ Mixed-model analysis of child-reported Emotion Regulation Questionnaire for Chil
 - [Clever Kids attendance reduces perceived difficulties in emotion regulation in children with dyslexia, maintained at three-month follow-up](clever-kids-reduces-emotion-regulation-difficulties.md) — related
 - [Clever Kids attendance reduces non-productive coping in children with dyslexia, with reductions maintained at three-month follow-up](clever-kids-reduces-non-productive-coping-dyslexia.md) — related
 - [Clever Kids attendance improves academic and social self-esteem in children with dyslexia, maintained at follow-up; global and behavioural self-esteem interactions were non-significant](clever-kids-improves-academic-social-self-esteem.md) — related
+- [Pre-service primary teachers who took the ERTL course reported using reappraisal more afterwards, while a non-randomised comparison group showed no significant change](ertl-increased-reappraisal.md) — related
+- [The cognitive reappraisal intervention failed to reduce test anxiety or improve performance relative to placebo across institutions](reappraisal-intervention-failed-replication.md) — related

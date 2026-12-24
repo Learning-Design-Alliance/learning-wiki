@@ -42,10 +42,10 @@ Paired samples t-test for the control class of the same quasi-experiment, taught
 > "While the 95% confidence interval for the average control group -5.832 to 0.25 with a value of sig (2tailed) 0.070 > 0.00 can be interpreted that there is no significant increase in student learning outcomes for the control group."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Control N-gain is printed as 0.2 (text) and 0.02 (Table 10), and the printed means give about 0.11. The experimental paired t-test has df = 62 for a stated N of 69. The text says students were randomly assigned, but the two arms were different schools.
 
 ## Related Claims
-- [VR contextual media significantly improved grade X history learning outcomes from pretest to post-test in the experimental class](vr-media-improved-history-learning-outcomes-quasi-experiment.md) — related
+- [Grade X history scores rose significantly from pretest to post-test in the class taught with VR contextual media, while the change in a smaller comparison class from another school was not significant](vr-media-improved-history-learning-outcomes-quasi-experiment.md) — related
 - [Multimedia application is more effective than conventional media for sixth-semester students' listening comprehension, per a t-test comparison](multimedia-more-effective-than-conventional-media-listening.md) — related
 - [Learning physics with the interactive Motion and Vector Analysis software produced higher conceptual understanding than traditional instruction in a quasi-experiment with XI-grade students](interactive-motion-vector-software-improves-conceptual-understanding.md) — related
 - [Students taught Elementary Algebra with e-books showed significantly higher mathematical critical thinking gains than students taught with conventional textbooks](ebooks-higher-critical-thinking-gain-than-textbooks.md) — related

@@ -52,3 +52,4 @@ The review reports the Steinberger et al drive-simulator study with two groups o
 - [Sleep deprivation is associated with reduced psychomotor vigilance, impaired reaction time, and greater perceived workload and stress in astronauts](sleep-deprivation-impairst-astronaut-performance.md) — related
 - [Low-cost group incentive schemes motivated young drivers to use a safe driving app, but the effect may have been temporary](group-incentives-safe-driving-app-uptake.md) — related
 - [Behaviour change apps are frequently abandoned, with boredom and loss of motivation commonly reported as reasons](mhealth-apps-abandonment-boredom-motivation.md) — related
+- [Students using a gamified chatbot reported less boredom and a better fit with their learning style than students using it without gamification, but did not like it significantly more](gamified-chatbot-satisfaction-reduced-boredom.md) — related

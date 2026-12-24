@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "The show increased the 'helpful' perception of science and engineering for both boys and girls"
-description: "The show increased the 'helpful' perception of science and engineering for both boys and girls"
+title: "Boys and girls used 'helpful' and 'important' more often to describe scientists and engineers after a role model show than before it"
+description: "Boys and girls used 'helpful' and 'important' more often to describe scientists and engineers after a role model show than before it"
 id: show-increased-helpful-perception
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 1
 ---
 
-# The show increased the 'helpful' perception of science and engineering for both boys and girls
+# Boys and girls used 'helpful' and 'important' more often to describe scientists and engineers after a role model show than before it
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` The show increased the 'helpful'/'important' perception of scientists for both genders, with a larger change in girls' responses from a lower starting point. [→ Sadler 2026](#sadler-2026)
+`q2 i?` 'Helpful'/'important' words for scientists were more common after the show than before it for both genders, with a larger change in girls' responses from a lower starting point. [→ Sadler 2026](#sadler-2026)
 
 ## Evidence
 
@@ -45,7 +45,7 @@ Table 5 word-group analysis: 'helpful/important' words rose from 2.92% to 5.79% 
 
 
 ## Related Claims
-- [The role model show increased positive words and reduced negative words used to describe scientists](show-increased-positive-scientist-words.md) — related
-- [The show reduced 'crazy', 'nerdy' and 'evil' stereotypes of scientists, with a larger reduction among girls](show-reduced-nerdy-crazy-evil-stereotypes.md) — related
+- [Children used more positive and fewer negative words to describe scientists after a role model show than before it](show-increased-positive-scientist-words.md) — related
+- ['Crazy', 'nerdy' and 'evil' words for scientists were less common after a role model show than before it, with a larger drop among girls](show-reduced-nerdy-crazy-evil-stereotypes.md) — related
 - [Girls started with lower interest in science than boys but gained significantly more, resulting in equal post-intervention interest](girls-lower-initial-interest-higher-gain.md) — related
-- [The show reduced the 'clever' perception of scientists for girls and boys, with a greater reduction among girls](show-reduced-clever-perception.md) — related
+- ['Clever' words for scientists were less common after a role model show than before it, with a larger drop among girls](show-reduced-clever-perception.md) — related

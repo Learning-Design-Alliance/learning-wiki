@@ -73,6 +73,6 @@ Same chi-squared mosaic-plot analysis, low-proficiency group pattern: significan
 - [Low-proficiency EFL undergraduates report feeling more competent in English tasks through ChatGPT-assisted writing feedback, conversational practice, and translation support](chatgpt-competence-experience-efl-undergraduates.md) — related
 - [Module users showed a different response-frequency pattern: more correct responses but also more extreme over- and under-diagnoses](chi2-response-frequency-pattern-module.md) — related
 - [Higher English proficiency was associated with more confident and successful interaction in paired tasks](proficiency-positively-related-to-interaction.md) — related
-- Learning emerges under interacting individual, environmental and task constraints — a broader claim this one bears on
 - [High and low achievers in the game-based chatbot environment showed significantly different behavior distributions, with high achievers using more systematic strategies and low achievers relying on immediate feedback and external help](high-low-achiever-behavior-patterns-game-chatbot.md) — related
 - [Chatbot interaction effects differ by learner proficiency, so lessons must be differentiated by level](chatbot-effects-differ-by-proficiency-level.md) — possibly the same claim (merge candidate)
+- [Chatbot-assisted students showed larger gains or engagement with more frequent interaction, instant feedback and more professional task contexts](three-moderators-chatbot-intervention-effect.md) — related

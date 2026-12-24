@@ -64,8 +64,3 @@ Enrollment analysis of the California State University system, which historicall
 
 
 ## Related Claims
-- Estimated teacher hires increased 43% between 2013–14 and 2017–18, outpacing growth in credential issuance — related
-- New California credentials stagnated at about 11,500 per year while estimated annual hires exceeded 20,000, so demand far outpaced supply — related
-- TRGP-funded residents made up between 20 and 40 percent of all California residents between 2020-21 and 2022-23, and about 11 percent of teacher preparation completers self-identified as residency-prepared in 2022-23 — related
-- Annual output in Instructional Science rose markedly from around 2008, peaked at about 55 documents in the early 2010s, then declined to roughly 30–40 papers annually — related
-- Teacher preparation enrollments in California declined more than 75% between 2001–02 and 2013–14 — related

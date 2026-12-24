@@ -64,8 +64,9 @@ Adjusted regression results from the same survey; the article notes the occupati
 
 
 ## Related Claims
-- Lower HBV knowledge scores were associated with poorer personal and local preventive practices — related
 - [Providers in rural Health Districts had higher odds of good partograph knowledge than those in urban-rural districts](rural-district-higher-odds-partograph-knowledge.md) — related
 - [Male students and students from rural areas give lower evaluations of and are less satisfied with ongoing online education than female and urban students](gender-area-gaps-online-education-perceptions.md) — related
 - [Physicians and nurses had significantly higher odds of high knowledge-based BLS competency than technicians and other clinical staff.](physicians-nurses-higher-bls-competency-than-technicians.md) — related
 - [Only 31% of surveyed health workers knew the recommended tests for monitoring chronic HBV infection and screening for liver cancer](hbv-monitoring-test-knowledge-low.md) — related
+- [Urban CHWs scored significantly higher than rural CHWs after adjustment](urban-location-predicts-chw-knowledge.md) — related
+- [Higher educational attainment is positively associated with CHW knowledge scores after adjustment](education-predicts-chw-knowledge.md) — related

@@ -9,7 +9,7 @@ generated:
   at: 2026-10-12
 evidence_strength: weak
 newest_evidence: 2026
-source_checked: 2026-12-22
+source_checked: 2026-12-23
 sources:
   - id: linus-brunnström-lisa-palmqvist-2026
     resource: "https://doi.org/10.1080/02602938.2026.2731261"
@@ -33,7 +33,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · theoretical `r2` · `q1`
-> **Currency** · newest study 2026 · checked against its sources 2026-12-22 (automated, 2 of 2 entries) · not reviewed by a person
+> **Currency** · newest study 2026 · checked against its sources 2026-12-23 (automated, 2 of 2 entries) · not reviewed by a person
 
 ## Subclaims
 `q1 i?` At nearly every step the default output was too broad or too complex, and the learner had to intervene with meta-level prompts such as 'simplify' and 'make it approachable' before responses became pedagogically useful. [→ Linus Brunnström & Lisa Palmqvist 2026](#linus-brunnstrom-lisa-palmqvist-2026)
@@ -71,4 +71,4 @@ The authors' summary of the conversational trajectory: the three-step loop (set 
 - [Engineering students come to view mastering GenAI as crucial as other engineering skills, driven by labour-market expectations, alongside widespread uncertainty about over-reliance](genai-mastery-new-learning-objective-engineering.md) — related
 - [Higher-quality prompt engineering skills predict the quality of LLM output in goal-directed use of generative AI tools](prompt-engineering-skill-predicts-llm-output-quality.md) — related
 - [Prompting a learning disability shifts feedback toward word- and sentence-level remediation, simplified vocabulary, and lowered expectations](learning-disability-feedback-lowered-expectations.md) — related
-- [Meta-learning tasks increased university students' use of self-regulatory strategies when studying (review-reported)](meta-learning-tasks-increased-self-regulatory-strategies.md) — related
+- [University students given meta-learning tasks increased their use of self-regulatory strategies when studying (review-reported)](meta-learning-tasks-increased-self-regulatory-strategies.md) — related

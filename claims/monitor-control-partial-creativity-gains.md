@@ -47,5 +47,5 @@ Control participants used the same «Surfaces of the second order» program on o
 ## Related Claims
 - [Short-term work in highly immersive VR (vive helmets) produced significant pre-post creativity gains on Johnson, Torrance and Rorschach measures](immersive-vr-creativity-gains.md) — related
 - [Higher immersiveness of even short didactic VR programs promotes greater changes in creativity than less immersive presentation](higher-immersiveness-greater-creativity-change.md) — a broader claim this one bears on
-- The control group showed no meaningful pretest-to-posttest change in creativity scores — reports the opposite
 - [In a low-immersion didactic VR environment, no statistically significant changes in tone, excitement or well-being were found](low-immersion-vr-no-mental-state-changes.md) — related
+- [Self-rated mental-state changes after didactic VR were smaller in separate groups using monitors than in the group using Vive headsets](vr-immersion-dose-mental-state-change.md) — a broader claim this one bears on

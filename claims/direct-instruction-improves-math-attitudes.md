@@ -42,9 +42,8 @@ ANCOVA on the author-developed 20-item attitudes to mathematics scale, controlli
 > "Table 4 indicates statistical significant differences (F =95.13) among participant performances on attitudes to mathematics posttest, which is statistically significant at (α<0.05). Results demonstrate that mean scores were higher (M=31.07) for experimental than for control ( M=18.37) group members."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Post-test means disagree: Table 1 prints 40.73 and 22.70 for achievement but the ANCOVA text gives 36.33 and 18.30; Table 3 prints 34.47 and 22.77 for attitudes but the text gives 31.07 and 18.37. Both groups' means fall together, which covariate adjustment cannot do with near-equal pre-tests.
 
 ## Related Claims
 - [Direct instruction strategy improves basic mathematics achievement of 4th- and 5th-grade students with learning difficulties compared with traditional teaching](direct-instruction-improves-math-achievement-learning-difficulties.md) — related
-- [Creative drama instruction produces significantly more positive attitudes towards social studies than traditional instruction when pre-test attitudes are controlled](creative-drama-improves-attitude-towards-social-studies.md) — related
-- Values-education activities significantly improved 4th-grade students' attitudes toward being healthy compared to regular instruction — related
+- [Fourth graders taught with creative drama reported more positive attitudes towards social studies than traditionally taught classes, after adjusting for pre-test attitudes](creative-drama-improves-attitude-towards-social-studies.md) — related

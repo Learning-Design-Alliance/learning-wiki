@@ -45,9 +45,7 @@ Descriptive results from a facility-based descriptive cross-sectional survey of 
 
 
 ## Related Claims
-- Only 112 (44.4%) of acute care nurses had good practice regarding care of patients with ACS, while 140 (55.6%) had poor practice — related
 - [Nurses who attended in-service training on ACS had almost two times higher odds of good practice than those who did not attend (AOR=1.902)](in-service-training-associated-good-acs-practice.md) — related
-- Nurses with a master's degree had almost four times higher odds of good practice regarding ACS care than nurses with a bachelor degree (AOR=4.258) — related
 - [Nurses with a master's degree were significantly more likely to have good knowledge of ACS than Bachelor degree holders (AOR=3.801)](masters-degree-associated-good-acs-knowledge.md) — related
 - [Acute care nurses with a clinical practice guideline in their working department were about eleven times more likely to have adequate knowledge of ACS than nurses without guidelines](clinical-guidelines-presence-associated-acs-knowledge.md) — related
 - [The study found no statistically significant association between work experience and nursing practice in the care of patients with ACS](no-association-work-experience-acs-practice.md) — related

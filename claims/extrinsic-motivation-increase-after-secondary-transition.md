@@ -25,7 +25,7 @@ sources:
 > **Currency** · newest study 2021 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i?` Students' extrinsic motivation increased at the entrance of secondary education among all students, with no significant condition, time, or interaction effects reported in the discussion. [→ Beekman K 2021](#beekman-k-2021)
+`q3 i?` Students' extrinsic motivation increased at the entrance of secondary education among all students, with no significant condition or condition × time effect; Table 6 marks the time effect as significant, although the discussion says none was found. [→ Beekman K 2021](#beekman-k-2021)
 
 ## Evidence
 
@@ -35,12 +35,12 @@ Beekman K, Joosten-Ten Brinke D and Boshuizen E (2021) Sustainability of Develop
 
 `q3 · i?` · `causal · r2`
 
-Multilevel analysis of extrinsic motivation across pretest, posttest, and follow-up in the three-condition longitudinal study (580 follow-up respondents); per the discussion, "extrinsic motivation increased at the entrance of secondary education among all students" and no significant condition, time, or interaction effects were found.
+Multilevel analysis of extrinsic motivation across pretest, posttest, and follow-up in the three-condition longitudinal study (580 follow-up respondents); per the discussion, "extrinsic motivation increased at the entrance of secondary education among all students" and no significant condition or interaction effects were found; the discussion also denies a time effect, but Table 6 marks time as significant (F = 11.70).
 
 > "Students' extrinsic motivation increased at the entrance of secondary education among all students. No signiﬁcant effects were found for condition, time, and interactions between condition and time."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Table 6 marks F = 0.65 (time, self-regulation) as p < 0.05, which is impossible, and the text contradicts the table on time effects for external regulation and extrinsic motivation. The condition and condition × time results the claims rest on are consistent.
 
 ## Related Claims
 - [Formative assessment intervention effects on intrinsic motivation emerged by posttest and showed no decrease after the transition to secondary education](formative-assessment-intrinsic-motivation-gains-persist-transition.md) — related

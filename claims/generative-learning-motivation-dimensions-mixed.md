@@ -27,8 +27,8 @@ sources:
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i3` Significant effects favoring the generative group appeared for self-efficacy (η² = 0.234), active learning strategies (η² = 0.207), and value of learning (η² = 0.156). [→ Fatema Al-Ghafiriya 2026](#fatema-al-ghafiriya-2026)
-`q2 i2` Effects also favored the generative group for performance goals (η² = 0.266) and stimulating learning environment (η² = 0.113). [→ Fatema Al-Ghafiriya 2026](#fatema-al-ghafiriya-2026)
+`q2 i3` Significant effects favoring the generative group appeared for self-efficacy (η² = 0.234), active learning strategies (η² = 0.207), value of learning (η² = 0.156), and performance goals (η² = 0.266). [→ Fatema Al-Ghafiriya 2026](#fatema-al-ghafiriya-2026)
+`q2 i2` A moderate effect also favored the generative group for stimulating learning environment (η² = 0.113). [→ Fatema Al-Ghafiriya 2026](#fatema-al-ghafiriya-2026)
 
 ## Evidence
 

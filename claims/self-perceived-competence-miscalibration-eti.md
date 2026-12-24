@@ -46,7 +46,6 @@ Comparison of survey self-perceived capability with observer-assessed manikin pe
 
 ## Related Claims
 - [Pediatricians and anesthetists do not differ significantly in successful neonatal ETI rate in a simulated setting](neonatal-eti-success-rate-no-significant-difference.md) — related
-- Anesthetists report more past-year pediatric ETI experience than pediatricians, but neonatal ETI exposure does not differ significantly — related
 - [On all neonatal ETI outcomes other than success rate, anesthetists significantly outperform pediatricians](neonatal-eti-secondary-outcomes-favor-anesthetists.md) — related
 - [For pediatric ETI on a child manikin, all outcomes are significantly better for anesthetists than pediatricians](pediatric-eti-outcomes-favor-anesthetists.md) — related
 - [The article reports that 50–60 real-life ETI procedures are needed for a 90% success rate and that skills decay without frequent use](eti-skill-acquisition-exposure-threshold.md) — related

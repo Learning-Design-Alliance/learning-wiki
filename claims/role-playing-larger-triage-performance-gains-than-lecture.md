@@ -46,8 +46,8 @@ Quasi‐experimental pre‐test–posttest study of 46 third-year nursing studen
 
 ## Related Claims
 - [Both role playing and lecture significantly increased nursing students' knowledge and attitude within their own groups](both-methods-increase-triage-knowledge-attitude-within-group.md) — related
-- [KTAS education using role-playing improves nursing students' triage performance ability more than lecture-based education](role-playing-improves-triage-performance-ability.md) — possibly the same claim (merge candidate)
+- [Nursing students taught triage (KTAS) through role-playing gained more on a written case-based test of triage level decisions than a non-equivalent control group taught by lecture](role-playing-improves-triage-performance-ability.md) — possibly the same claim (merge candidate)
 - [Role playing outperformed lecture on START triage priority, positioning and consciousness level components](role-playing-start-component-gains-significant.md) — a narrower finding that bears on this claim
 - [Knowledge and attitude gains from START triage training showed no significant difference between role playing and lecture groups](triage-knowledge-attitude-gains-no-between-group-difference.md) — related
-- [KTAS education using role-playing improves nursing students' triage knowledge more than lecture-based triage education](role-playing-improves-triage-knowledge-over-lecture.md) — related
-- [Role-playing KTAS education does not improve overall triage competency more than lectures, but improves its expert assessment and communication sub-factors](role-playing-no-overall-triage-competency-gain.md) — related
+- [Nursing students taught triage (KTAS) through role-playing gained more on a triage knowledge test than a non-equivalent control group taught by lecture](role-playing-improves-triage-knowledge-over-lecture.md) — related
+- [Nursing students taught triage through role-playing did not differ significantly from a lecture group in questionnaire-rated overall triage competency, but their expert assessment and communication ratings rose more](role-playing-no-overall-triage-competency-gain.md) — related

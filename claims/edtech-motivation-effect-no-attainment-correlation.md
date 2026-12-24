@@ -66,5 +66,4 @@ Correlational analysis linking the motivation building block to attainment withi
 ## Related Claims
 - [EdTech's direct effect on student attitudes is small and non-significant (d = 0.1308), but attitudes correlate significantly with attainment (r = 0.694)](edtech-attitudes-non-significant-but-correlate-attainment.md) — related
 - [School-based EdTech interventions show a moderate positive pooled effect on student attainment (d = 0.4), with high heterogeneity across studies](edtech-pooled-effect-attainment-d-0-4.md) — related
-- ARPS scores are positively and significantly correlated with all four RIMMS motivation dimensions — related
 - [Pedagogical agents have a small, statistically significant positive effect on learners' broadly defined 'motivation' (g = 0.20)](pa-small-significant-effect-broad-motivation.md) — related

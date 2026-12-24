@@ -51,7 +51,6 @@ Repeated measures ANOVA in a two-arm randomized controlled trial of 41 trainee t
 - [Immersive VR simulation increased self-efficacy and intrinsic motivation more than a conventional safety manual in laboratory safety training](immersive-vr-boosted-self-efficacy-intrinsic-motivation.md) — related
 - [Immersion in the virtual classroom did not induce unwanted negative side effects (cybersickness)](vr-immersion-no-cybersickness.md) — related
 - [VR-based safety training enhances self-efficacy more effectively than traditional lecture-based training](vr-safety-training-enhances-self-efficacy.md) — related
-- The e-learning group reported significantly higher motivation to learn than the lecture-based group — related
 - [The experimental group showed increased motivation and improved communication skills after citation-based lessons, while the control group remained virtually unchanged](citation-lessons-motivation-communication-gains.md) — related
 - [The VR group rated class evaluation, simulation design evaluation, and practice immersion significantly higher than the e-book control group](vr-group-higher-secondary-outcomes-dka-simulation.md) — a narrower finding that bears on this claim
 - [DMIS students rated course content and self-efficacy higher than controls after laboratory lectures](dmis-higher-course-content-self-efficacy-ratings.md) — related
@@ -64,3 +63,4 @@ Repeated measures ANOVA in a two-arm randomized controlled trial of 41 trainee t
 - [Immediate and specific feedback in immersive VR significantly improved EFL learners' performance compared to no such feedback](immediate-specific-feedback-immersive-vr-improves-performance.md) — related
 - [Greater training extent and receiving training were associated with better self-rated preparation, but not with self-efficacy or teaching-skills preparation](training-extent-preparation-associations.md) — related
 - [VR-based OSH training produced significantly larger knowledge gains than lecture intervention among electrical workers](vr-training-larger-knowledge-gains-than-lecture-electrical-workers.md) — related
+- [Student pilots who rehearse in a 45-minute instructor-led VR session receive higher marks on their first real flight than those given a classroom session](vr-rehearsal-higher-first-real-flight-marks-than-classroom.md) — related

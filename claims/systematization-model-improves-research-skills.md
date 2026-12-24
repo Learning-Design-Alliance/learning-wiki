@@ -25,7 +25,7 @@ sources:
 > **Currency** · newest study 2023 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` In a quasi-experimental pre-test/post-test study of 289 education students, applying the four-component systematization model produced significantly higher post-test research skills (Wilcoxon asymptotic significance 0.000) (self-reported). [→ Guerra Ayala MJ 2023](#guerra-ayala-mj-2023)
+`q2 i?` In a single-group pre-test/post-test study of 289 education students, self-rated research skills were significantly higher after the four-component systematization model was applied (Wilcoxon asymptotic significance 0.000); there was no control group. [→ Guerra Ayala MJ 2023](#guerra-ayala-mj-2023)
 
 ## Evidence
 
@@ -35,7 +35,7 @@ Guerra Ayala MJ, Reynosa Navarro E, Durand Gómez EL, Acero Apaza YR, Florez Luc
 
 `q2 · i?` · `causal · r1`
 
-Quasi-experiment with pre-test and post-test on 289 education students over seven academic cycles at a Peruvian pedagogical institute; Wilcoxon signed-ranks found "differences with higher positive ranges in the post-test in 167 of 84 of the negative ranks", asymptotic significance 0.000.
+Single-group pre-test and post-test study, with no control group, of 289 education students over seven academic cycles at a Peruvian pedagogical institute; Wilcoxon signed-ranks found "differences with higher positive ranges in the post-test in 167 of 84 of the negative ranks", asymptotic significance 0.000.
 
 > "These components developed research skills, with differences with higher positive ranges in the post-test in 167 of 84 of the negative ranks (Table 8) and with an asymptotic significance of 0.000 (Table 9)."
 
@@ -44,4 +44,4 @@ Quasi-experiment with pre-test and post-test on 289 education students over seve
 
 ## Related Claims
 - Four Component Practice Systematization Model
-- [Level of pre-professional practice systematization is positively correlated with research skills among Peruvian higher-education students](systematization-correlates-research-skills.md) — related
+- [Peruvian higher-education students who reported more systematization of their pre-professional practice also rated their own research skills higher](systematization-correlates-research-skills.md) — related

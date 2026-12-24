@@ -49,6 +49,7 @@ The article recommends three integration routes: extracurricular reading clubs w
 - [Use art-based sharing, short reviews, interviews, and Book Wheels when students each read different books](individually-chosen-reading-group-activities.md)
 - [Pair an action-based silent reading method with instruction in literary appreciation and extensive reading](complement-action-reading-with-literary-appreciation.md)
 - [Use extracurricular activities such as learners' conferences and seminars to overcome lesson-time limits for biographies](extracurricular-activities-for-biography-study.md)
+- [Recommendations: target weak CRSE dimensions (difficulty, research) and low reading-culture habits through clubs, research activities, group/project work and post-reading questioning](reading-culture-crse-support-recommendations.md)
 
 ## Examples
 -

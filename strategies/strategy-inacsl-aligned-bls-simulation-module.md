@@ -17,7 +17,7 @@ sources:
 # Align simulation-based BLS training with INACSL guidelines including interactive lectures, skill demonstrations, high-fidelity manikin practice, scenarios, and GAS-model structured debriefing
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 5 claims (5 for) · 2 studies (1 qualitative, 1 design), `q2` · 0 of 2 report an effect size · 5 claims rest on one study
+> **Evidence** · 4 claims (4 for) · 1 study (1 qualitative), `q2` · 0 of 1 report an effect size · 4 claims rest on one study
 
 ## Description
 The article describes a structured simulation-based BLS training module "aligned with INACSL guidelines" that included "interactive lectures, skill demonstrations, hands-on practice using high-fidelity manikins, and simulation scenarios." Each simulation session was followed by structured debriefing based on the GAS Model (Gather, Analyse and Summarise), facilitated by trained nursing faculty. Students in groups of eight repeated and observed training on days 15, 30, 45 and 60 from day 1.
@@ -41,7 +41,6 @@ The article describes a structured simulation-based BLS training module "aligned
 - [Simulation-based BLS training evokes strong emotional engagement and builds nursing students' confidence through repeated practice in a safe, mistake-tolerant environment](../claims/simulation-bls-emotional-engagement-confidence.md) [+W]
 - [Facilitator role and quality of structured debriefing are critical determinants of nursing students' satisfaction with simulation-based BLS training](../claims/simulation-bls-facilitator-debriefing-quality.md) [+W]
 - [Nursing students perceive simulation-based BLS scenarios as realistic and clinically relevant, which enhances their understanding of BLS procedures and readiness for emergencies](../claims/simulation-bls-perceived-realism-clinical-relevance.md) [+W]
-- [Structured debriefings enabled all scenario participants to reflect on and discuss their performance with constructive instructor feedback](../claims/three-phase-debriefing-reflection-feedback.md) [+W]
 - [Peer observation anxiety, limited practice time, and large group sizes are perceived barriers to optimal learning in simulation-based BLS training](../claims/simulation-bls-perceived-barriers.md) [+W]
 
 ## Related Strategies

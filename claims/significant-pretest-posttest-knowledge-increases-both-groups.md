@@ -45,4 +45,4 @@ Within-group paired comparisons in the quasi-experiment of 50 electrical workers
 
 
 ## Related Claims
--
+- [Cadets' navigational knowledge scores rose from a pretest mean of 13.00 to a posttest mean of 25.00 after onboard navigational training aboard a university training vessel, in one uncontrolled pre-post study](onboard-training-navigational-knowledge-significant-increase.md) — related

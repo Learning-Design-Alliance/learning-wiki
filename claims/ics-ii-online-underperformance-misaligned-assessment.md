@@ -1,7 +1,7 @@
 ---
 type: claim
-title: The one course where the online cohort underperformed had misaligned assessment and unclear expectations
-description: The one course where the online cohort underperformed had misaligned assessment and unclear expectations
+title: "In the one course where the online cohort earned fewer A grades, some students said the assessment did not match the course materials and the expectations were unclear"
+description: "In the one course where the online cohort earned fewer A grades, some students said the assessment did not match the course materials and the expectations were unclear"
 id: ics-ii-online-underperformance-misaligned-assessment
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 2
 ---
 
-# The one course where the online cohort underperformed had misaligned assessment and unclear expectations
+# In the one course where the online cohort earned fewer A grades, some students said the assessment did not match the course materials and the expectations were unclear
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2`
 > **Currency** · newest study 2021 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` In Integrated Case-based Seminars (ICS II), the online cohort was less likely to receive an A grade; students reported assessment was not aligned with course materials and expectations were unclear. [→ Meixun Zheng 2021](#meixun-zheng-2021)
+`q2 i?` In Integrated Case-based Seminars (ICS II), the online cohort was less likely to receive an A grade; some students commented that assessment was not aligned with course materials and expectations were unclear. [→ Meixun Zheng 2021](#meixun-zheng-2021)
 
 ## Evidence
 

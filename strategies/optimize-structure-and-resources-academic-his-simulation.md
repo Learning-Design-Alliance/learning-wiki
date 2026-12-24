@@ -61,6 +61,7 @@ Based on student feedback from both groups, the authors recommend reallocating c
 - [Optimize the medical English course by adding application class hours and rehabilitation-specific materials](optimize-medical-english-add-application-practice-hours.md)
 - [Reallocate course hours based on evaluation results: reduce classical dynamics, expand BOA, add state-to-state reaction content](hour-reallocation-based-on-evaluation-results.md)
 - [Expand simulation duration, scenario variety, and timing relative to clinical practice based on learner feedback](expand-simulation-duration-and-scenarios-strategy.md)
+- [Adopt interactive multi-guideline knowledge graph platforms with case simulations in CAP curricula, adding progressively complex cases](kg-platform-case-simulation-strategy.md)
 
 ## Examples
 -

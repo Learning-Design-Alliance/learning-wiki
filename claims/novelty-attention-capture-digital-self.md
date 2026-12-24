@@ -43,7 +43,7 @@ Semi-structured interviews analyzed by collaborative inductive coding. Participa
 
 
 ## Related Claims
-- Students found the tablet PC lesson difficult to attend to and doubted they would remember its content, while rating it as innovative — related
 - [Students allocated roughly equal attention to the graph and the molecular model, both above chance, while attending little to the equations](equal-attention-model-graph-low-equations.md) — related
 - [Infant look-away follows a U-shaped pattern of information content, consistent with maintaining intermediate rates of information absorption (Goldilocks effect)](infant-goldilocks-look-away-u-shaped.md) — related
 - [Large arrays exceed young children's attentional resources, preventing optimal allocation to relevant items](large-arrays-exceed-childrens-attentional-resources.md) — related
+- [College students report that surroundings they find personally interesting, such as nearby talk or familiar music, draw their attention away from reading](readers-say-personally-interesting-surroundings-draw-attention-from-reading.md) — related

@@ -67,4 +67,3 @@ Session main effect from the same two-way ANOVA of restlessness, F(2,127) = 4.18
 - [Increasing the frequency of teachers' story read-aloud with word-meaning explanations yields greater word-learning gains for EFL fourth graders, but gains stagnate after the third session](read-aloud-frequency-word-learning-gains-efl.md) — related
 - [Low-proficiency children showed a significant drop in picture identification scores from the third to the fourth session](low-proficiency-fourth-session-drop.md) — related
 - [Child-instructor neural synchrony during interaction is higher in scaffolding storytelling than in passive story-listening](higher-child-instructor-synchrony-scaffolding.md) — related
-- [The IES group scored marginally significantly higher than the Read-Aloud group on expressive target vocabulary (group effect, not a gain difference)](ies-marginal-expressive-vocabulary-advantage.md) — related

@@ -52,3 +52,5 @@ Secondary-metric analysis (RQ1, Table 1) of ACC and RMSE across the nine benchma
 - [In ablations, temporal smoothness works best on the imputation branch, and the full TSDR variant achieves the best AUC and ACC on all six backbones](tsdr-ablation-smoothness-on-imputation-branch.md) — related
 - [TSDR's AUC gains are largest on open-ended platforms and limited on EdNet, whose mandatory bundle completion policy constrains selection bias](tsdr-gain-magnitude-depends-on-collection-mechanism.md) — related
 - [GRATE outperforms state-of-the-art knowledge tracing baselines in student performance prediction on three real-world datasets](grate-outperforms-kt-baselines-performance-prediction.md) — related
+- [AUC does not detect miscalibrated predictions, so it is unsuitable as the only metric for skill models that drive mastery decisions](auc-ignores-calibration-student-skill-models.md) — related
+- [RMSE and log-likelihood mostly pick the same best student model, while AUC often picks a different one, in simulated data](rmse-log-likelihood-agree-best-student-model.md) — related

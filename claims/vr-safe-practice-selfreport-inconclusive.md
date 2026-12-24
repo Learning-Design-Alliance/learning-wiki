@@ -15,7 +15,7 @@ sources:
     title: "Nguyen TPL, Tran LTK, Nguyen CV, Lee IR, Huynh HTP. (2026). Virtual reality-based training for safe medication administration among nursing students: a randomized wait-list crossover trial. BMC Medical Education. https://doi.org/10.1186/s12909-026-10866-8"
     author: Nguyen TPL, Tran LTK, Nguyen CV, Lee IR, Huynh HTP
     q: 3
-    i: 2
+    i: 1
     kind: causal
     rigour: 2
 ---
@@ -23,11 +23,11 @@ sources:
 # Self-reported safe medication practice changed over time but the time-by-group interaction was not significant
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r2` · `q3` · `i2` medium
+> **Evidence** · 1 study · causal `r2` · `q3` · `i1` small
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i2` Self-reported safe medication practice scores changed significantly over time (partial η² = 0.065) in the trial, but the time-by-group interaction was not statistically significant, so change was not clearly attributable to VR timing. [→ Nguyen TPL 2026](#nguyen-tpl-2026)
+`q3 i1` Self-reported safe medication practice scores changed significantly over time (partial η² = 0.065) in the trial, but the time-by-group interaction was not statistically significant (p = 0.259, partial η² = 0.023), so change was not clearly attributable to VR timing. [→ Nguyen TPL 2026](#nguyen-tpl-2026)
 
 ## Evidence
 
@@ -35,7 +35,7 @@ sources:
 
 Nguyen TPL, Tran LTK, Nguyen CV, Lee IR, Huynh HTP. (2026). Virtual reality-based training for safe medication administration among nursing students: a randomized wait-list crossover trial. BMC Medical Education. https://doi.org/10.1186/s12909-026-10866-8
 
-`q3 · i2` · `causal · r2`
+`q3 · i1` · `causal · r2`
 
 Repeated-measures ANOVA in the same randomized wait-list crossover trial using the 28-item Patient Safety Assessment in Medication Administration (alpha 0.94). Group A increased T0 to T1 (8.72, 95% CI 0.56 to 16.88, p = 0.032); Group B showed no significant change at any point.
 

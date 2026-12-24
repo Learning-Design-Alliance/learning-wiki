@@ -68,7 +68,7 @@ Qualitative questionnaire administered after the training sessions: the burr-on-
 ## Related Claims
 - [Eye-tracking-based VR feedback with simulated ED interruptions was feasible to implement in a pilot trial](eye-tracking-vr-feedback-feasibility-pilot.md) — related
 - [Physicians expressed a strong desire for immediate real-time procedural feedback with structured debriefing](physicians-desire-real-time-structured-cvc-feedback.md) — related
-- [Formative participants preferred post-session debriefing over in-session interruption, with timing treated as contingent on error severity](feedback-timing-post-session-debrief-preference.md) — related
+- [Several medical students preferred a debrief after an AI patient consultation over in-session interruption, except where an error is severe or safety-critical](feedback-timing-post-session-debrief-preference.md) — related
 - [Task-level performance on the 3D Stapes Trainer varied by surgical step, with down-fracturing, fenestration and prosthesis placement scoring highest and chain mobility assessment and crimping rated worst](3dst-task-level-osats-variability.md) — related
 - [Participants rated the 3D Stapes Trainer most useful for developing the visuomotor coordination needed for endoscopic stapes surgery, with stapedotomy hole creation and prosthesis placement judged most reproducible versus cadaver](3dst-visuomotor-coordination-usefulness.md) — related
 - [ENT residents rate the SAPIENS 3D-printed temporal bone models as closely resembling human temporal bone anatomy and dissection (Mowry scores 53.2 and 55.4 of 61)](sapiens-mowry-scores-closely-resemble-human-temporal-bone.md) — related

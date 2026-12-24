@@ -44,7 +44,7 @@ In the same RCT, the L2-stage port implantation catheterization success rate was
 > "The experimental group achieved a significantly higher catheterization success rate (96.0% [48/50]) compared to the control group (80.0% [40/50], P = 0.012)."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Several chi-square values do not follow from the printed counts: 49/50 vs 43/50 gives about 4.9 (P = .027), not 6.742 (P = .009); 47/50 vs 41/50 gives about 3.4 (P = .065), not 4.769 (P = .029).
 
 ## Related Claims
 - [Stepwise CBME training significantly improves ultrasound-guided biopsy pathological concordance rate compared to conventional training](stepwise-cbme-improves-biopsy-concordance.md) — related

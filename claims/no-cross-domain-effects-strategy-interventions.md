@@ -67,5 +67,5 @@ Repeated-measures ANOVA comparing the reading intervention and BAU groups on ari
 - [Operations and Place Value](../learner-variables/operations-and-place-value.md) — outcome: measured as an outcome of the instruction studied
 
 ## Related Claims
-- [A calculation strategy intervention improved calculation fluency on multi-digit, derived-fact problems in children with comorbid fluency problems](calculation-intervention-improves-calculation-fluency-comorbid.md) — related
+- [Children with comorbid fluency problems given a calculation strategy intervention gained more in calculation fluency than children given usual support or a reading intervention](calculation-intervention-improves-calculation-fluency-comorbid.md) — related
 - [A reading strategy intervention focusing on sublexical and contextual cues did not improve text or sentence reading fluency in children with comorbid fluency problems](reading-strategy-intervention-no-reading-fluency-effect.md) — related

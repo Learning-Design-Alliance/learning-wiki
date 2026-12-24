@@ -48,3 +48,4 @@ Lecturer assessments on a mini-clinical evaluation exercise sheet (9-point scale
 - [Virtual standardized patient interview comprehensiveness rose across successive SP consultations in the AI-assisted group, in one uncontrolled pre-post study](virtual-sp-interview-comprehensiveness-increases-sp1-sp3.md) — reports the opposite
 - [Turn-taking and verbal dominance do not significantly differ between early and advanced medical students in a short standardized simulated consultation](turn-taking-verbal-dominance-no-semester-difference.md) — related
 - [AISP consultation performance was statistically noninferior to the students' subsequent vCSA performance in identical domains](aisp-assessment-noninferior-to-vcsa.md) — related
+- [In exercise 2, student success showed no significant association with simulation type in any of the ten tasks](no-task-success-difference-exercise2.md) — related

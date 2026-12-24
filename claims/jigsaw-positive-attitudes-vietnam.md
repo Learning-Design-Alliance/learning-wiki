@@ -45,5 +45,4 @@ Attitude questionnaire completed by all 40 treatment-group students after the tr
 
 
 ## Related Claims
-- [Jigsaw cooperative learning produces more positive student attitudes toward learning than traditional lecture-based instruction in Vietnamese higher education.](jigsaw-learning-positive-attitudes-vietnamese-higher-ed.md) — related
-- [Permanent group membership over a six-week course may cause students to lose motivation, and rotating group members is recommended.](permanent-groups-reduce-motivation-rotation-recommended.md) — a narrower finding that bears on this claim
+- [A few students in a six-week jigsaw course disliked staying in the same group, and the authors suggest rotating group membership](permanent-groups-reduce-motivation-rotation-recommended.md) — a narrower finding that bears on this claim

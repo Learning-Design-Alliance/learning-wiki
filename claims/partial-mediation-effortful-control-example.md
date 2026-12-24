@@ -57,3 +57,4 @@ A worked hypothetical illustration (not real or simulated data) of a randomized 
 - [Trust in AI and academic self-efficacy serially mediate the literacy-to-continued-use association (literacy → trust → self-efficacy → use)](serial-mediation-literacy-trust-efficacy-use.md) — related
 - [Using the AIED-U system yielded a positive indirect effect on learning gains through a reduction in the effort teachers reported](aied-u-positive-indirect-effect-via-effort-reduction.md) — related
 - [Child rate of communication partially mediates the effect of EMT on total problem behaviors](communication-rate-partially-mediates-emt-total-problems.md) — a narrower finding that bears on this claim
+- [Self-rated embodied learning statistically accounted for part of the link between haptic simulations and retention of thermodynamics concepts](embodied-learning-partially-mediates-modality-retention.md) — a narrower finding that bears on this claim

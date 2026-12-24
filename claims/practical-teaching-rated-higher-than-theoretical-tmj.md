@@ -45,5 +45,5 @@ Paired within-subject comparison of evaluation scores (arithmetic mean of six Li
 
 
 ## Related Claims
-- [Most dental students prefer an integrated approach combining theoretical and practical teaching as both the most effective and ideal approach for TMJ topics](integrated-approach-preferred-tmj-topics.md) — related
-- [No significant Method × Sequence interaction or main effects in a 2×2 mixed ANOVA of TMJ teaching evaluation scores](mixed-anova-method-sequence-interaction-null-tmj.md) — related
+- [Most dental students said they prefer an integrated approach combining theoretical and practical teaching for TMJ topics, though no integrated condition was tested](integrated-approach-preferred-tmj-topics.md) — related
+- [Teaching TMJ topics theory-first or practice-first made no significant difference to dental students' ratings of the two teaching methods](mixed-anova-method-sequence-interaction-null-tmj.md) — related

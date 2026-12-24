@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Instructional condition significantly affects posttest CT dispositions in inquiry-based writing, with multimodal GenAI outperforming text-based GenAI and no-GenAI control
-description: Instructional condition significantly affects posttest CT dispositions in inquiry-based writing, with multimodal GenAI outperforming text-based GenAI and no-GenAI control
+title: "In inquiry-based writing, the class using multimodal GenAI had higher self-reported CT dispositions at posttest than the text-based GenAI and no-GenAI classes, adjusting for pretest"
+description: "In inquiry-based writing, the class using multimodal GenAI had higher self-reported CT dispositions at posttest than the text-based GenAI and no-GenAI classes, adjusting for pretest"
 id: multimodal-genai-ct-dispositions-main-effect
 status: review
 generated:
@@ -24,7 +24,7 @@ sources:
     rigour: 2
 ---
 
-# Instructional condition significantly affects posttest CT dispositions in inquiry-based writing, with multimodal GenAI outperforming text-based GenAI and no-GenAI control
+# In inquiry-based writing, the class using multimodal GenAI had higher self-reported CT dispositions at posttest than the text-based GenAI and no-GenAI classes, adjusting for pretest
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 2 studies · 2 causal `r2` · `q2` · `i1`–`i3`
@@ -32,7 +32,7 @@ sources:
 > **Design limits** · He Y 2026: groups were assigned but students were analysed as independent · He Y 2026 (2): groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-23)
 
 ## Subclaims
-`q2 i3` Condition had a significant main effect on posttest CT dispositions (partial η² = .356). [→ He Y 2026](#he-y-2026)
+`q2 i3` Posttest self-reported CT dispositions differed significantly by condition (partial η² = .356). [→ He Y 2026](#he-y-2026)
 `q2 i1` Multimodal GenAI significantly outperformed text-based GenAI (d = 0.34) and control (d = 0.68); text-based outperformed control (d = 0.39). [→ He Y 2026 (2)](#he-y-2026-2)
 
 ## Evidence
@@ -61,9 +61,8 @@ Bonferroni-corrected post hoc pairwise comparisons following the significant ANC
 
 
 ## Related Claims
-- [Instructional condition significantly affects posttest academic writing quality, with a larger modality effect for writing quality (d = 0.46) than for CT dispositions (d = 0.34)](multimodal-genai-writing-quality-main-effect.md) — related
-- [The GenAI modality effect on CT dispositions is uneven across subdimensions, reaching Bonferroni-corrected significance only for openness and analytical thinking](ct-subdimension-multimodal-advantage-openness-analytical.md) — a narrower finding that bears on this claim
-- [The two GenAI conditions did not differ significantly in interaction volume, with all usage-metric effect sizes small](genai-usage-metrics-no-significant-difference.md) — related
+- [Posttest academic writing quality differed across multimodal GenAI, text-based GenAI and no-GenAI classes, with a larger multimodal-over-text difference for writing quality (d = 0.46) than for self-reported CT dispositions (d = 0.34)](multimodal-genai-writing-quality-main-effect.md) — related
+- [Across multimodal GenAI, text-based GenAI and no-GenAI classes, differences in self-reported CT dispositions were largest for openness and analytical thinking, with the multimodal class highest](ct-subdimension-multimodal-advantage-openness-analytical.md) — a narrower finding that bears on this claim
 - [AI-supported PBL students reported higher computational thinking on a self-report scale than traditional-lecture students, controlling for pretest scores](ai-pbl-higher-posttest-computational-thinking.md) — related
 - [The multimodal advantage in writing quality is strongest for evidence use and analytical depth, and weaker for argument structure and coherence](writing-subdimensions-evidence-use-analytical-depth.md) — related
 - [Experimental group's CT scores rose significantly from pretest to posttest after CT-infused writing instruction](eg-prepost-significant-gain.md) — related

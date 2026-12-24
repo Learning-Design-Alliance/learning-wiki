@@ -45,7 +45,5 @@ Derivation result under the model: in the usual fallible case the contour line "
 
 
 ## Related Claims
-- The regression equation is a special case of the relation line when one variable is measured without error, and the relation formula is not to be used for prediction — related
 - [The mean of the array of scores on one scale associated with a given score on another fallible measure tends to be nearer the overall mean than the truly corresponding value is, so the regression line does not show true correspondence](otis-1922-array-means-regress-toward-mean.md) — related
-- For two tests of the same trait with unequal reliabilities, the line of true correspondence is y = (σY/σX)√(rYY/rXX)·x, measured from the respective means — related
 - [Arguments for using multiple cutting scores are theoretically inapplicable when the selection measures are fallible](multiple-cutting-scores-inapplicable-fallible-measures.md) — related

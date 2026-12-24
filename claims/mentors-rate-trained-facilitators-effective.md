@@ -45,5 +45,4 @@ Post-training electronic surveys of mentors who participated in RMT sessions led
 
 
 ## Related Claims
-- [Train-the-trainer workshops for research mentor training produce significant retrospective gains in facilitator confidence](train-the-trainer-confidence-gains-rmt.md) — related
-- [Attendees rate the streamlined train-the-trainer workshop highly satisfactory](ft-workshop-satisfaction-ratings.md) — related
+- [Attendees at train-the-trainer workshops for research mentor training retrospectively rated their facilitation confidence higher after the workshop than before it](train-the-trainer-confidence-gains-rmt.md) — related

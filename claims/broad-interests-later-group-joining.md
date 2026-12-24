@@ -47,7 +47,6 @@ Cross-sectional comparison of interview participants sorted by highest interest 
 ## Related Claims
 - [Students who entered graduate school knowing the exact research they wanted tended to commit to a research group early](exact-research-certainty-early-joining.md) — related
 - [Two characteristic types of physics PhD students are at higher risk of leaving their programs: broad-interest students who struggle to find a group, and students who join early on interest alone and encounter negative mentoring](two-high-risk-student-types-group-search.md) — related
-- Two physics PhD students had drastically different experiences joining a research group in graduate school — related
 - [A first-generation student's search was delayed by missing norms knowledge, conflicting departmental guidance, and funding-based rejections](conflicting-guidance-and-funding-rejections-delayed-group-search.md) — related
 - [Nearly half of physics PhD students in the sample committed to a research group during or before their first semester of graduate school](half-phd-students-commit-group-first-semester-or-before.md) — related
 - [Physics PhD students enter graduate school with widely varying certainty about their research interests, spanning broad interests to knowing exact research](interest-certainty-spectrum-phd-students.md) — related

@@ -9,12 +9,12 @@ generated:
   at: 2026-11-04
 evidence_strength: moderate
 newest_evidence: 2026
-source_checked: 2026-12-22
+source_checked: 2026-12-23
 sources:
-  - id: li-p-2026
+  - id: pei-et-al-2026
     resource: "https://doi.org/10.2196/77728"
-    title: "Li P, Taoyu J, Yaxin L, Xiao-li P, Muzi L, Haoying D. (2026). Evaluation of the Bridge-in, Objective, Preassessment, Participatory Learning, Postassessment, and Summary–Based Instructional Model in Disaster Nursing: Quasi-Experimental Study. JMIR Medical Education. https://doi.org/10.2196/77728"
-    author: Li P, Taoyu J, Yaxin L, Xiao-li P, Muzi L, Haoying D.
+    title: "Pei, L., Jia, T., Liu, Y., Pang, X.-l., Li, M., & Dou, H. (2026). Evaluation of the Bridge-in, Objective, Preassessment, Participatory Learning, Postassessment, and Summary–Based Instructional Model in Disaster Nursing: Quasi-Experimental Study. JMIR Medical Education. https://doi.org/10.2196/77728"
+    author: "Pei, L., Jia, T., Liu, Y., Pang, X.-l., Li, M., & Dou, H."
     q: 2
     i: "?"
     kind: causal
@@ -25,16 +25,16 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
-> **Currency** · newest study 2026 · checked against its sources 2026-12-22 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2026 · checked against its sources 2026-12-23 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Gains on a self-reported competency questionnaire were significantly higher in the BOPPPS elective section than in non-enrolled students who received no disaster-nursing instruction (mean rank 48.79 vs 29.76, Padj=.009), but not significantly higher than in the lecture-taught section of the same elective (mean rank 38.32, Padj=.34). The significant contrast sets the whole elective, with its Chaoxing blended delivery, against no instruction, so it cannot be credited to BOPPPS itself; groups were self-selected course sessions and a convenience sample, analysed as 77 independent students. [→ Li P 2026](#li-p-2026)
+`q2 i?` Gains on a self-reported competency questionnaire were significantly higher in the BOPPPS elective section than in non-enrolled students who received no disaster-nursing instruction (mean rank 48.79 vs 29.76, Padj=.009), but not significantly higher than in the lecture-taught section of the same elective (mean rank 38.32, Padj=.34). The significant contrast sets the whole elective, with its Chaoxing blended delivery, against no instruction, so it cannot be credited to BOPPPS itself; groups were self-selected course sessions and a convenience sample, analysed as 77 independent students. [→ Pei et al. 2026](#pei-et-al-2026)
 
 ## Evidence
 
-### Li P 2026
+### Pei et al. 2026
 
-Li P, Taoyu J, Yaxin L, Xiao-li P, Muzi L, Haoying D. (2026). Evaluation of the Bridge-in, Objective, Preassessment, Participatory Learning, Postassessment, and Summary–Based Instructional Model in Disaster Nursing: Quasi-Experimental Study. JMIR Medical Education. https://doi.org/10.2196/77728
+Pei, L., Jia, T., Liu, Y., Pang, X.-l., Li, M., & Dou, H. (2026). Evaluation of the Bridge-in, Objective, Preassessment, Participatory Learning, Postassessment, and Summary–Based Instructional Model in Disaster Nursing: Quasi-Experimental Study. JMIR Medical Education. https://doi.org/10.2196/77728
 
 `q2 · i?` · `causal · r1`
 

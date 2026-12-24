@@ -48,6 +48,4 @@ Anonymous online 30th-anniversary alumni survey, distributed via social media ov
 ## Related Claims
 - [Alumni most commonly reported gains in knowledge and understanding of space (87%), social confidence (83%) and teamwork (71%), with networking the most-cited career benefit](ssuk-skills-knowledge-social-confidence-teamwork.md) — related
 - [Female alumni reported a more positive impact of SSUK on higher education, careers and skills than male alumni](ssuk-greater-impact-female-alumni.md) — related
-- SSUK strongly encouraged alumni to pursue physics-related degrees, with 61% of respondents studying physics-related subjects versus 4.1% of UK students nationally — related
-- SSUK alumni are well represented in STEM and space careers, and 75% of alumni in STEM said SSUK encouraged them to do outreach — related
 - [SSUK added value to higher education choices regardless of school background, with non-selectively schooled alumni reporting slightly higher benefit](ssuk-adds-value-regardless-school-background.md) — related

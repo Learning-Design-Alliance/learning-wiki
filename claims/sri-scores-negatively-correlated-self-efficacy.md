@@ -48,4 +48,3 @@ Spearman correlation analysis in the cross-sectional survey (n = 170) using the 
 - [Academic self-efficacy correlated positively with academic performance among undergraduate science students](gase-self-efficacy-spearman-academic-performance.md) — related
 - [84.5% of undergraduate science students experienced seasonal respiratory illness during the semester, averaging 3.8 occurrences and 22 cumulative days](sri-prevalence-undergraduate-science-students.md) — related
 - [Higher seasonal respiratory illness scores correlated with lower ranked academic performance](sri-scores-negatively-correlated-academic-performance.md) — related
-- Higher seasonal respiratory illness scores correlated with more perceived class absences due to illness — related

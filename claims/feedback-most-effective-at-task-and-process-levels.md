@@ -112,7 +112,7 @@ A meta-analysis of 607 effect sizes (23,663 observations) of feedback interventi
 | [Henderlong & Lepper 2002](https://doi.org/10.1037/0033-2909.128.5.774) | q3 · review · r? | i? | [Praise for intelligence, rather than for effort, after success undermines children's motiv](feedback-praise-reduces-learning.md) (supports) |
 | Halpern 2007 | q3 · review · r2 | i? | [Praise for intelligence, rather than for effort, after success undermines children's motiv](feedback-praise-reduces-learning.md) (supports) |
 | [Mendonça PC 2026](https://doi.org/10.3389/feduc.2026.1934069) | q3 · associational · r1 | i? | [Perceived usefulness of response-level LLM feedback is most strongly associated with actio](usefulness-associated-actionability-accuracy.md) (supports) |
-| Guided Self-Analyses Early Childhood Education Program: Teaching Young Children. Overview 1970 | q1 · design · r1 | i? | [Knowledge gained by self-analysis is more likely to produce constructive change in teachin](self-analysis-knowledge-drives-teacher-change.md) (qualifies) |
+| Guided Self-Analyses Early Childhood Education Program: Teaching Young Children. Overview 1970 | q1 · design · r1 | i? | [A 1970 teacher self-analysis programme argues, without data, that knowledge gained by self-analysis is more likely to produce constructive change in teaching than insights given by an observer](self-analysis-knowledge-drives-teacher-change.md) (qualifies) |
 <!-- synthesis:end -->
 
 ## Discussion
@@ -180,3 +180,4 @@ Open questions: how the four levels interact in real classrooms (e.g., whether p
 - [Praising comment orientation is moderately positively associated with quantitative competency ratings (β = 0.46)](praise-orientation-positive-rating-association.md) — related
 - [Positive feedback is most effective when honest, attributing success to effort and strategy, reinforcing improvement, delivered privately, and with explicit achievable criteria](effective-positive-feedback-conditions.md) — a narrower finding that bears on this claim
 - [Feedback moderates homework effects: strong versus weak effects depending on whether feedback is given](homework-effects-moderated-by-feedback.md) — related
+- [Feedback is most effective at the task, process, and self-regulation levels and least effective as general praise](feedback-effective-task-process-self-regulation-levels.md) — a narrower finding that bears on this claim

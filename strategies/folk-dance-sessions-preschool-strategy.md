@@ -44,6 +44,7 @@ A strategy of adding structured folk dance training to the preschool schedule, i
 ## Related Strategies
 
 - [Structured Music and Dance Activities](structured_music_and_dance_activities.md)
+- [Integrate structured 12-week dance programs combining traditional and children's dances into preschool curricula as a model for regular physical activity](structured-dance-preschool-motor-competence-strategy.md)
 
 ## Examples
 -

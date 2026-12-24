@@ -43,7 +43,8 @@ The article's intervention recipe pairs a theoretical phase of six two-hour bi-w
 - [Spices Model Six Continua](../products/spices-model.md)
 
 ## Related Strategies
-- 
+
+- [Explore more structured implementation models — weekly teaching themes, staged scenario release, faculty-led debriefing, and curriculum integration — to support consistent engagement](structured-implementation-models-ai-consultation.md)
 
 ## Examples
 -

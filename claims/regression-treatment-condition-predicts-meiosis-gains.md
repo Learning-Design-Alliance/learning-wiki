@@ -71,4 +71,4 @@ In the initial model, "no significant explanatory effects from the student demog
 - [Students who used the VCell meiosis online-learning module as their only instruction scored significantly higher on a meiosis assessment than students who received traditional lecture alone (d = 0.40)](vcell-meiosis-module-outperforms-lecture.md) — a broader claim this one bears on
 - [Normalized learning gains showed no significant RL-versus-control difference in either study, though low pretest students again showed larger NLG in the RL condition](nlg-no-significant-difference.md) — reports the opposite
 - [Hidden-variable correlations with normalized gain are small relative to the effect of interactive engagement](hidden-variables-small-versus-ie-effect.md) — related
-- [Gender and prior VR experience did not significantly moderate outcomes in the engineering cohort](gender-prior-vr-nonsignificant-moderators.md) — related
+- [Gender and prior VR experience did not significantly add to the prediction of motivation in the engineering cohort](gender-prior-vr-nonsignificant-moderators.md) — related

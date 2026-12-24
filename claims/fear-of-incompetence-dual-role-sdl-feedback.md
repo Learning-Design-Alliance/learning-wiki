@@ -10,10 +10,10 @@ generated:
 evidence_strength: weak
 newest_evidence: 2018
 sources:
-  - id: dahn-j-2018
+  - id: jeong-d-2018
     resource: "https://doi.org/10.1097/ACM.0000000000002237"
-    title: "Dahn J, Presseau J, ElChamaa R, Naumann DN, Mascaro C, Luconi F, Smith KM, Kitto S. (2018). Barriers and Facilitators to Self-Directed Learning in Continuing Professional Development for Physicians in Canada: A Scoping Review. Academic Medicine. https://doi.org/10.1097/ACM.0000000000002237"
-    author: Dahn J, Presseau J, ElChamaa R, Naumann DN, Mascaro C, Luconi F, Smith KM, Kitto S.
+    title: "Jeong D, Presseau J, ElChamaa R, Naumann DN, Mascaro C, Luconi F, Smith KM, Kitto S. (2018). Barriers and Facilitators to Self-Directed Learning in Continuing Professional Development for Physicians in Canada: A Scoping Review. Academic Medicine. https://doi.org/10.1097/ACM.0000000000002237"
+    author: Jeong D, Presseau J, ElChamaa R, Naumann DN, Mascaro C, Luconi F, Smith KM, Kitto S.
     q: 2
     i: "?"
     kind: review
@@ -27,13 +27,13 @@ sources:
 > **Currency** · newest study 2018 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` In the emotions domain, fear of appearing incompetent or not knowledgeable hindered physicians' asking for feedback, yet some physicians reported it as motivational for engaging in SDL. [→ Dahn J 2018](#dahn-j-2018)
+`q2 i?` In the emotions domain, fear of appearing incompetent or not knowledgeable hindered physicians' asking for feedback, yet some physicians reported it as motivational for engaging in SDL. [→ Jeong D 2018](#jeong-d-2018)
 
 ## Evidence
 
-### Dahn J 2018
+### Jeong D 2018
 
-Dahn J, Presseau J, ElChamaa R, Naumann DN, Mascaro C, Luconi F, Smith KM, Kitto S. (2018). Barriers and Facilitators to Self-Directed Learning in Continuing Professional Development for Physicians in Canada: A Scoping Review. Academic Medicine. https://doi.org/10.1097/ACM.0000000000002237
+Jeong D, Presseau J, ElChamaa R, Naumann DN, Mascaro C, Luconi F, Smith KM, Kitto S. (2018). Barriers and Facilitators to Self-Directed Learning in Continuing Professional Development for Physicians in Canada: A Scoping Review. Academic Medicine. https://doi.org/10.1097/ACM.0000000000002237
 
 `q2 · i?` · `review · r2`
 
@@ -42,7 +42,7 @@ The review reports, citing Eva et al's study of responsiveness to feedback, this
 > "They found that the fear of appearing incompetent or not knowledgeable was a factor that acted both as a barrier and a facilitator to the behavior of the learner"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The citation reverses the first author's name: the article is by Dahn Jeong (Jeong D), not Dahn J.
 
 ## Related Claims
 - [Teamwork, collaborative work, interactivity, and networking are the most frequently reported physician facilitators of SDL, while medicine's on-the-job learning culture is the most cited social-influences barrier](social-influences-teamwork-facilitates-sdl.md) — related

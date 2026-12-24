@@ -48,7 +48,5 @@ Random effects meta-analysis with RVE of 36 studies and 285 effect sizes. The RV
 - [App effects on literacy (g = 0.35) and math (g = 0.29) are comparable](apps-comparable-literacy-math-effects.md) — related
 - [Educational apps produce effects about 0.17 SD higher on constrained than unconstrained skills](apps-larger-effects-constrained-skills.md) — related
 - [App effects are larger in studies of preschool children than kindergarten to Grade 3 children](apps-larger-effects-preschool-than-k3.md) — related
-- Studies using researcher-developed outcomes yield effects about 0.42 SD larger than studies using standardized outcomes — related
-- Rigorous effectiveness research on literacy instruction for adult ESL learners was nearly absent prior to this study — related
 - [Low-achieving children showed much stronger learning gains when using the math apps, though this observation is weakly secured](low-achievers-stronger-gains-math-apps-weak-observation.md) — related
 - [Training with four digital learning app games improved preschoolers' mathematical competence gains compared to a control group](app-training-improves-tema3-gains-preschoolers.md) — a narrower finding that bears on this claim

@@ -45,10 +45,7 @@ Observational data from three instructors teaching in VR with LumiNote, drawing 
 
 
 ## Related Claims
-- Practitioners hold near-universal commitments to human oversight and critical evaluation of AI outputs — a broader claim this one bears on
-- Interviewed students adopted an iterative upload–review–revise workflow and perceived the AI feedback as fair and highly useful, though some disregarded recommendations conflicting with their design intent — related
 - [Authenticity and realism are the most frequent failure modes in initial LLM-personalized math problems, and a single refinement iteration substantially reduces failures](single-refinement-iteration-reduces-personalization-failures.md) — related
-- The article identifies four open directions: human-teacher agreement, pedagogical impact, LLM pipeline refinement, and selective feedback uptake — related
 - [AI-supported project-based learning at YCHS produced authentic student-designed products through iterative prompting and refinement](ai-supported-pbl-authentic-student-products.md) — related
 - [Instructors reported that FORAP packaging reduced the initial effort to adopt and adapt PjBL activities, based on anecdotal feedback](forap-packaging-reduced-instructor-adoption-effort.md) — related
 - [Learners selectively filtered and adopted AI-generated feedback while maintaining pedagogical agency](learners-selectively-filter-ai-feedback-agency.md) — related
@@ -61,5 +58,5 @@ Observational data from three instructors teaching in VR with LumiNote, drawing 
 - [Learners attempt to share personal values with LLM-generated learning materials as they would with human instructors, raising design questions about AI versus human disclosure](sharing-personal-values-with-llm-materials.md) — related
 - [Instructors were open to AI grading assistance but emphasized maintaining human control over key parts of the grading workflow](ai-suitable-standardized-not-subjective-grading.md) — a narrower finding that bears on this claim
 - [LLM-generated resources frequently failed expert acceptance, suggesting LLMs may overlook intended learning outcomes when tailoring resources](llm-generated-resources-fail-expert-acceptance.md) — related
-- [Teachers developed conceptual awareness of generative AI's probabilistic modeling and shifted from viewing AI as a static black box](teachers-conceptual-awareness-genai-probabilistic-modeling.md) — related
+- [Interviewed teachers described a growing awareness of generative AI's probabilistic modeling and a shift from viewing AI as a static black box](teachers-conceptual-awareness-genai-probabilistic-modeling.md) — related
 - [The authors recommend a hybrid AI-human framework in which AI drafts MCQs and experts review, refine and validate them](hybrid-ai-human-mcq-workflow-recommendation.md) — related

@@ -66,7 +66,6 @@ Paired samples t tests for the experimental group's sub-dimension scores; the qu
 ## Related Claims
 - [The current curriculum produced significant gains on positive and general self-efficacy but no significant difference on geometry knowledge use and negative self-efficacy sub-dimensions](control-curriculum-mixed-self-efficacy-gains.md) — related
 - [Creative drama-supported problem-based learning produced higher post-test geometry self-efficacy than the current curriculum in a 6-week quasi-experiment with 42 fifth graders](creative-drama-pbl-higher-geometry-self-efficacy-posttest.md) — related
-- Experimental and control groups were equivalent in geometry self-efficacy before the intervention, with no significant pre-test differences on any sub-dimension — related
 - [Five-day-per-week PBL problem-finding sessions structured around scenarios were the core activity across the experimental units](pbl-session-scenario-structure-element.md) — related
 - [All three instruction groups (creative drama, computer-based, standard curriculum) showed statistically significant pre-test to post-test achievement gains](all-three-it-methods-improved-pre-post-scores.md) — related
 - [The control group showed no significant pre-to-post change on any learning self-efficacy dimension](control-group-no-self-efficacy-change.md) — related

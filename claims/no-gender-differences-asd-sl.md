@@ -46,5 +46,4 @@ t-tests for independent samples on pretest and posttest ASD scores by gender; th
 
 ## Related Claims
 - [Posttest attitude differences between experimental and control groups did not vary by gender](mesnevi-values-education-no-gender-difference.md) — related
-- [No significant gender differences in News English learning performance were found in either group at pretest or post-test](no-gender-difference-in-news-english-performance.md) — related
-- [A service-learning project in Environmental Education yielded significant pretest–posttest differences on all attitude items and dimensions, with large effect sizes in Environment, Economy, and Education](sl-project-improves-asd-all-dimensions.md) — related
+- [Preservice teachers' self-reported attitudes towards sustainable development were higher after a service-learning project than before it, most of all on the environment dimension](sl-project-improves-asd-all-dimensions.md) — related

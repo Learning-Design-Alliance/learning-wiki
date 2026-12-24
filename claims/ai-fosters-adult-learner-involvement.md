@@ -54,7 +54,7 @@ Thematic analysis of semi-structured interviews with 20 adult learners, prompted
 - [Adult learners perceive AI collaborative workspaces as fostering equitable participation and shared responsibility in group problem-solving](ai-workspaces-equitable-collaborative-problem-solving.md) — a narrower finding that bears on this claim
 - [Interest in AI for feedback in higher education is driven by workload reduction and feedback timeliness amid massification](ai-feedback-interest-workload-timeliness.md) — related
 - [AI-driven methodologies in chemistry laboratory classes foster deeper understanding of chemical phenomena while raising questions about human intuition and creativity](ai-lab-methodologies-deeper-understanding-questions-intuition.md) — related
-- [Learner engagement was strengthened when the AI tutor adapted to learners' pace and prior knowledge](ai-tutor-pace-adaptation-strengthened-engagement.md) — related
+- [Two K-12 beginners said an AI programming tutor kept them engaged because it adapted to their pace and prior knowledge](ai-tutor-pace-adaptation-strengthened-engagement.md) — related
 - [AI-enhanced assessment tools are reported to facilitate adaptive testing, real-time learner support, and data-driven insights](ai-tools-adaptive-testing-realtime-support-insights.md) — related
 - [Scenarios depict AI systems monitoring and scaffolding students' socially shared regulation of learning during collaborative lessons](ai-monitors-socially-shared-regulation-scenarios.md) — related
 - [AI-powered multimodal approaches tracking emotional and physiological responses increase student engagement and motivation in collaborative learning](ai-multimodal-monitoring-increases-engagement.md) — related
@@ -77,3 +77,5 @@ Thematic analysis of semi-structured interviews with 20 adult learners, prompted
 - [Self-directed engagement with LLM-generated skill content fosters positive, engaged responses, including preference for content that leaves room for autonomous thinking](self-direction-fosters-engaged-responses.md) — related
 - [Students perceive the Lightbulb Agent's proactive prompts as warm encouragement that activates disengaged group members](lightbulb-agent-prompts-activate-disengaged-members.md) — a narrower finding that bears on this claim
 - [Active methodologies increase student motivation and engagement, with durability contingent on guided autonomy, meaningful tasks, and regular low-stakes feedback](active-methodologies-motivation-engagement-gains.md) — related
+- [Non-AI collaborative case work was perceived as fostering intellectual autonomy, deeper analysis, empathy and emotional engagement](non-ai-case-work-fosters-autonomy-empathy.md) — related
+- [Systematic review identifies AI-supported learning designs structured through activation, demonstration, application, problem-centred learning, and integration](ai-supported-learning-design-five-principles-weng-chiu.md) — related

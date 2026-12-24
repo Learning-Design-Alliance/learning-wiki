@@ -51,3 +51,6 @@ The review reports Kornell and Metcalfe's (2006) experiments in which participan
 - [Younger and older adults select study items in an easy-to-difficult order, consistent with the region of proximal learning model](rpl-easy-to-difficult-selection-both-ages.md) — related
 - [Older adults restudy easy and medium items more than younger adults, and lower memory self-efficacy correlates with avoiding difficult items](older-adults-restudy-easy-items-self-efficacy.md) — related
 - [When already-learned items are eliminated, people choose the easiest remaining items, supporting the region-of-proximal-learning framework over discrepancy reduction](choose-easiest-unlearned-items-first.md) — related
+- [When learners may restudy only half the items, they choose those they do not know and skip those they do](learners-choose-unknown-items-decline-known-items-for-restudy.md) — a narrower finding that bears on this claim
+- [Choosing among items they have just failed on a test, learners restudy those they judge closer to being learned](learners-restudy-items-judged-closer-to-learned.md) — related
+- [Among items they do not yet know, learners choose easier items earlier and more often than difficult ones](learners-study-easiest-unknown-items-first.md) — related

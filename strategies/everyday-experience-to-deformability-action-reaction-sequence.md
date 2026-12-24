@@ -49,7 +49,8 @@ An instructional sequence for introductory physics that is "intentionally inform
 - [Students cannot distinguish Newton's second from third law, treating any equal-and-opposite force pair as a third-law pair](../claims/second-third-law-confusion.md) [-W]
 
 ## Related Strategies
-- 
+
+- [Cognitively guided physics lesson with an advance organiser](cognitively-guided-physics-lesson-advance-organiser.md)
 
 ## Examples
 -

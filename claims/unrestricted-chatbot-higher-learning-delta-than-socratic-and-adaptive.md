@@ -9,7 +9,7 @@ generated:
   at: 2026-10-11
 evidence_strength: moderate
 newest_evidence: 2026
-source_checked: 2026-11-05
+source_checked: 2026-12-23
 sources:
   - id: alexandre-clin-deffarges-2026
     resource: "https://doi.org/10.48550/arxiv.2609.00584"
@@ -33,7 +33,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r2` · `q2` · `i3` large
-> **Currency** · newest study 2026 · checked against its sources 2026-11-05 (automated, 2 of 2 entries) · not reviewed by a person
+> **Currency** · newest study 2026 · checked against its sources 2026-12-23 (automated, 2 of 2 entries) · not reviewed by a person
 
 ## Subclaims
 `q2 i3` The unrestricted chatbot condition produced significantly higher learning delta than the Socratic condition (d = 0.80) and the adaptive condition (d = 0.85), against the authors' hypothesis H1. [→ Alexandre Clin Deffarges 2026](#alexandre-clin-deffarges-2026)
@@ -80,7 +80,7 @@ Linear mixed model on all 500 per-question learning-delta change scores with par
 ## Related Claims
 
 - [Intelligent tutoring systems improve achievement over non-individualised instruction](adaptive-learning-improves-outcomes.md) — the general claim this finding bears on, with the studies behind it
-- [In one group with no comparison group, mean per-question learning delta in the adaptive mode rose progressively across the session, from Δ = 3.16 on Q1 to Δ = 19.97 on Q9](adaptive-mode-per-question-delta-increase-warm-up.md) — related
+- [In the EEG-adaptive mode, mean learning gain per question rose from Δ = 3.16 on Q1 to Δ = 19.97 on Q9, which the authors read as a warm-up effect of an unfamiliar system](adaptive-mode-per-question-delta-increase-warm-up.md) — related
 - [No significant difference in perceived learning across the three modes (p = .845), despite the unrestricted mode's nearly double objective learning delta](no-perceived-learning-difference-across-modes.md) — related
 - [Socratic-mode participants progressively disengaged from the chatbot: message counts declined after question 5 and EEG engagement fell to its lowest value at question 10](socratic-mode-progressive-disengagement.md) — related
 - [Socratic participants required nearly twice as many attempts to reach the 80% mastery threshold as Full participants (d = -2.01), and 58% of the exercises of Socratic participants who abandoned the dialogue mid-way never reached the threshold](socratic-more-attempts-many-never-reach-mastery.md) — related
@@ -92,7 +92,10 @@ Linear mixed model on all 500 per-question learning-delta change scores with par
 - [Socratic dialogue by a skilled but inefficient teaching assistant underperformed: lengthy, unsummarized checkpoints may leave students without clear understanding](socratic-dialogue-needs-efficiency-and-summaries.md) — related
 - [Prompt-literacy guidance was associated with higher transcript-coded rule-following compliance than unrestricted LLM access, mainly in process-over-answer and stepwise-hint behaviors](guided-llm-training-raises-rule-following-compliance.md) — related
 - [Human-tutoring transcript analysis informed BEETLE II tactics, including defaulting to the full answer after three unsuccessful elicitation attempts](tutor-tactics-three-attempt-bottom-out.md) — related
-- Students using the redesigned tutor achieved significantly higher post-test scores than control students, controlling for pre-test scores — related
 - [No significant between-group differences in pre-test, post-test, or improvement (delta) performance scores across the three training mixes](no-between-group-delta-differences-pt-cl-mixes.md) — reports the opposite
 - [Intelligent tutoring systems show generally positive effects on learning, whereas naive chatbots delivering pre-digested answers limit reflection and critical engagement](pedagogically-aligned-ai-enhances-outcomes.md) — reports the opposite
 - [Direction of effects varies by AI role: tutor/mentor systems favored AI in 5 of 6 studies (83%) and feedback generators in 8 of 10 (80%), versus simulation-only in 1 of 5 (20%)](ai-vp-effect-varies-by-ai-role.md) — related
+- [Socratic tutoring raised situational interest and judgments of learning relative to explanation-only conditions](socratic-tutoring-raises-interest-and-jol.md) — reports the opposite
+- [Students' perceived ease of use of the Socratic agent decreased significantly while trust did not decline](socratic-agent-ease-of-use-decreased.md) — related
+- [Socratic LLM tutoring improved learning on practice-aligned transfer questions by 0.24 SD relative to explanation-only feedback conditions](socratic-tutoring-practice-aligned-transfer-benefit.md) — related
+- [Prospective biology teachers in a section using an AI Socratic tutor reached higher overall argumentation quality than a section using peer discussion, in a non-randomised comparison](genai-socratic-tutor-higher-argumentation-quality.md) — related

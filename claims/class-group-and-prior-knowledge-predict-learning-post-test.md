@@ -68,3 +68,5 @@ The same ANCOVA tested a priori-selected predictors; none besides class group an
 - [Structured guidance strategies (G1, G3, G4) reduce unrelated student queries to an LLM tutor, while example-based instruction increases them](structured-guidance-reduces-unrelated-llm-queries.md) — related
 - [Guidance strategies G1, G2 and G4 reduce verbatim copy-pasting of assignment questions to the LLM, while G3 increases rephrasing](guidance-reduces-verbatim-question-copying.md) — related
 - [The combined intervention of peer-facilitated learning and distributed pair programming does not outperform other conditions](combined-intervention-no-added-benefit.md) — related
+- [Beyond the pre-test score and the class group, neither gender nor the other cognitive and affective predictors tested significantly affected the conceptual learning post-test](mde-no-predictor-interactions-learning.md) — reports the opposite
+- [A marginally significant indication of a possible positive MDETs effect on the post mathematics grade (F(1, 102) = 2.9, p = 0.09, ht2 = 0.03)](mde-math-grade-marginal-positive-effect.md) — related

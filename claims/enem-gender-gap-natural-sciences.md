@@ -65,7 +65,6 @@ Figure 5 analysis dividing 2013 scores into ten equal decile groups and female p
 
 
 ## Related Claims
-- Brazilian high-school graduating students answer on average only about one third of Enem Natural Sciences items correctly, with the mean slowly decreasing from 2009 to 2014 — related
 - [Sex gaps in ENEM performance are larger than ethnic gaps: males score higher in mathematics and females higher in writing across income levels](enem-sex-gaps-larger-than-ethnic-gaps.md) — related
 - [Three-parameter IRT item curves fitted with the R mirt package reproduced Inep-provided ENEM scores with correlations above 0,995 in all studied years](irt-mirt-enem-score-validation.md) — related
 - [Some Enem Natural Sciences items violate the monotonic increase postulated by the 3PL IRT model, raising unidimensionality concerns](enem-items-violate-irt-monotonicity.md) — related

@@ -1,7 +1,7 @@
 ---
 type: claim
-title: OBE-based hybrid teaching produced substantially higher written examination scores than traditional instruction, with all three reform classes outperforming the control class
-description: OBE-based hybrid teaching produced substantially higher written examination scores than traditional instruction, with all three reform classes outperforming the control class
+title: "Three cohorts taught with OBE-based hybrid teaching each scored higher on the written environmental health examination than an earlier cohort taught traditionally"
+description: "Three cohorts taught with OBE-based hybrid teaching each scored higher on the written environmental health examination than an earlier cohort taught traditionally"
 id: obe-hybrid-higher-written-exam-scores
 status: review
 generated:
@@ -24,7 +24,7 @@ sources:
     rigour: 1
 ---
 
-# OBE-based hybrid teaching produced substantially higher written examination scores than traditional instruction, with all three reform classes outperforming the control class
+# Three cohorts taught with OBE-based hybrid teaching each scored higher on the written environmental health examination than an earlier cohort taught traditionally
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 2 studies · 2 causal `r1` · `q2`
@@ -61,8 +61,8 @@ One-way ANOVA across the four classes on written scores, F = 42.247, p < 0.001, 
 
 
 ## Related Claims
-- Within the hybrid cohorts, the Class of 2020 achieved the highest total scores, which the authors link to iterative curriculum improvement under OBE — related
-- [OBE-based hybrid online-offline teaching produced higher total course scores than traditional face-to-face instruction in environmental health](obe-hybrid-higher-total-scores-environmental-health.md) — related
+- [Preventive medicine cohorts taught with OBE-based hybrid online-offline teaching had higher total course scores in environmental health than an earlier cohort taught face to face](obe-hybrid-higher-total-scores-environmental-health.md) — related
 - [BOPPPS-flipped classroom reform is linked to significantly higher final examination scores and a distribution shift toward higher grade intervals](boppps-flipped-higher-final-exam-scores.md) — related
-- [Hybrid teaching produced significantly higher subjective-question scores, which the authors interpret as evidence of gains in knowledge application and comprehensive analytical skills](subjective-scores-higher-hybrid.md) — related
+- [Cohorts taught with OBE-based hybrid teaching scored higher on subjective exam questions than an earlier traditionally taught cohort, which the authors read as better knowledge application](subjective-scores-higher-hybrid.md) — related
 - [In one nonrandomised quasi-experiment, a BOPPPS-based blended teaching class scored significantly higher on final examination and process assessment than a traditional lecture-based class](boppps-higher-final-exam-process-assessment.md) — related
+- [OBE intervention cohort scored significantly higher on the final exam than a historical lecture-based control cohort, especially on application-oriented questions](obe-cohort-higher-final-exam-scores.md) — related

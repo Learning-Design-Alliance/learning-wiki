@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Mindful-condition students rated the pedagogical agent as more supportive and more concerned about their well-being on single items
-description: Mindful-condition students rated the pedagogical agent as more supportive and more concerned about their well-being on single items
+title: "Mindful-condition students rated the pedagogical agent as more supportive and more concerned about their well-being on two single items, though the full support, warmth and competence scales did not differ significantly"
+description: "Mindful-condition students rated the pedagogical agent as more supportive and more concerned about their well-being on two single items, though the full support, warmth and competence scales did not differ significantly"
 id: mindful-agent-single-item-support
 status: review
 generated:
@@ -28,7 +28,7 @@ sources:
     rigour: 2
 ---
 
-# Mindful-condition students rated the pedagogical agent as more supportive and more concerned about their well-being on single items
+# Mindful-condition students rated the pedagogical agent as more supportive and more concerned about their well-being on two single items, though the full support, warmth and competence scales did not differ significantly
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r1`–`r2` · `q3`
@@ -48,7 +48,7 @@ Rief, V., Hladký, M., Yoo, M., Heel, S., Sato, S., Nagashima, T. (2026). Beyond
 
 `q3 · i?` · `causal · r1`
 
-Single-item analyses of the self-composed pedagogical-agent questionnaires (Cronbach's alpha 0.88-0.94) in the 42-student experiment: the socio-emotional support item was significantly higher in the Mindful condition (W=167.0, p=.028); no effect size was printed.
+Single-item analyses of the self-composed pedagogical-agent questionnaires (Cronbach's alpha 0.88-0.94) in the 42-student experiment. The full support, warmth and competence scales did not differ significantly between conditions, but the socio-emotional support item was significantly higher in the Mindful condition (W=167.0, p=.028); no effect size was printed.
 
 > "revealing that the item "I feel supported by Matt" (socio-emotional support questionnaire) was significantly higher rated in the Mindful condition (W=167.0, p=.028)"
 
@@ -66,6 +66,5 @@ The warmth questionnaire item about concern for well-being was also rated signif
 
 
 ## Related Claims
-- Students' beliefs about the cognitive, motivational and affective dimensions of their teacher's functioning load on a single factor — related
 - [Adding a second writing agent increased reported cognitive load, and writing confidence did not increase monotonically with support, with the Single condition reporting the lowest confidence](second-agent-increases-cognitive-load-writing.md) — related
 - [The mindfulness interventions did not significantly change anticipatory or executive state-MA relative to cognitive support alone](no-condition-difference-state-ma.md) — related

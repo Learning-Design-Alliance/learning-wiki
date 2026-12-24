@@ -106,7 +106,7 @@ Claims that bear on this pattern and that the model above does not yet use. Each
 - [Strategy Instruction Improves Academic Performance](../claims/strategy-instruction-improves-academic-performance.md) [+S]
 - [Metacognitive Strategies Improve Learning](../claims/metacognitive-strategies-improve-learning.md) [~S]
 - [Secondary students' essay-writing trace data reveal three SRL strategies, with Read first, write next the most common](../claims/secondary-essay-three-srl-strategies.md) [~M]
-- [Self-regulation based reading education significantly increases 5th graders' use of reading strategies relative to the current program](../claims/srl-reading-education-improves-reading-strategies.md) [+M]
+- [Self-regulation based reading education significantly increases 5th graders' self-reported awareness and use of reading strategies relative to the current program](../claims/srl-reading-education-improves-reading-strategies.md) [+M]
 - [Self-regulation based strategic reading education produces significantly higher reading comprehension post-test scores than the current program in 5th grade students](../claims/srl-reading-education-improves-comprehension.md) [+M]
 - [The strategy intervention improved third graders' adaptive use of strategies relative to untreated classmates](../claims/intervention-improved-adaptive-use-versus-classmates.md) [+M]
 - [Strategy training produced significantly greater gains in elaborating the main ideas of the text](../claims/bielaczyc-1995-main-idea-elaboration-gains.md) [+M]
@@ -122,6 +122,8 @@ Claims that bear on this pattern and that the model above does not yet use. Each
 - [Grade 3 SRSD + attention program (SETA and 2P2EAcaba! mnemonics with daily breathing meditation)](../designs/srsd-attention-program-breathing-meditation.md)
 - [Genre-teaching routine combining memorable experiences with SRSD elements including the IPEELL mnemonic](../designs/srsd-memorable-experiences-genre-routine.md)
 - [Grade 3 SRSD + transcription program (SETA and 2P2EAcaba! mnemonics with implicit-spelling copying activities)](../designs/srsd-transcription-program-seta-2p2eacaba.md)
+- [Genre-based strategy instruction (Strategy for Teaching Strategies, STS) as an organizing framework for yearlong writing curricula](../designs/sts-genre-based-strategy-instruction-framework.md)
+- [Linked debating and SRSD argument-writing units](../designs/linked-debate-and-srsd-argument-writing-units.md)
 
 ## Key Sources
 - Dignath, C., & Büttner, G. (2008). Components of fostering self-regulated learning among students. A meta-analysis on intervention studies at primary and secondary school level. *Metacognition and Learning, 3*(3), 231–264. [doi:10.1007/s11409-008-9029-x](https://doi.org/10.1007/s11409-008-9029-x)

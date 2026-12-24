@@ -46,7 +46,6 @@ Secondary outcome from the randomized trial's debrief survey on a 5-point Likert
 
 ## Related Claims
 - [SOPHIE participants report higher confidence in communication skills than controls](sophie-higher-confidence-vs-reading.md) — related
-- [Participants rated SOPHIE 2.0 as engaging, easy to use, and clinically relevant in a self-service format](sophie2-high-perceived-usability-and-value.md) — related
 - [Both the SOPHIE and control groups improved significantly on all measured communication metrics after their second standardized patient interaction, but the SOPHIE arm showed markedly larger gains](both-arms-improved-sophie-markedly-larger.md) — related
 - [SOPHIE training produces greater pre-to-post improvement in Empathize communication skill than a reading module](sophie-greater-empathize-improvement-vs-reading.md) — related
 - [SOPHIE training produces greater pre-to-post improvement in Empower communication skill than a reading module](sophie-greater-empower-improvement-vs-reading.md) — related

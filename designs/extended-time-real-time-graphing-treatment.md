@@ -56,4 +56,4 @@ The article's null result and stated limitation motivate allocating extended tim
 -
 
 ## Key Sources
-- Stanley Sobolewski, Brandon Vought, Kathryn Hagood. (2018). Effect of Robot-Kinematic Activity on CLASS And TUG-K Scores of Non-Science Majors. https://scholar.google.com/scholar?q=Effect+of+Robot-Kinematic+Activity+on+CLASS+and+TUG-K+Scores+of+Non-Science+Majors
+- Stanley Sobolewski, Brandon Vought, Kathryn Hagood. (2018). Effect of Robot-Kinematic Activity on CLASS And TUG-K Scores of Non-Science Majors. [doi:10.48550/arxiv.2008.05283](https://doi.org/10.48550/arxiv.2008.05283)

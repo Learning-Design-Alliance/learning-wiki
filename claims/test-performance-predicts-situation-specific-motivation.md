@@ -67,7 +67,6 @@ At the student level of the same cross-classified models, students' average perf
 - [Academic Self-Concept](../learner-variables/academic-self-concept.md) — outcome: instruction changes it
 
 ## Related Claims
-- Variance in beginning STEM students' test-specific motivation and performance during a math test is primarily between-student, with smaller content-level and residual situation-specific components — related
 - [Test performance, but not test-specific motivational beliefs, predicts end-of-term exam performance in math-intensive STEM courses](math-test-performance-predicts-end-of-term-stem-exam.md) — related
 - [Person × Situation interactions: prior achievement amplifies performance effects on motivation, gender moderates the performance–self-concept link, and difficulty effects depend on prior math exposure](person-situation-interactions-situated-motivation-math.md) — related
 - [Higher high-school math grades and advanced math course-taking predict higher test-specific motivation even after controlling for test performance](prior-math-achievement-predicts-test-specific-motivation-beyond-performance.md) — related

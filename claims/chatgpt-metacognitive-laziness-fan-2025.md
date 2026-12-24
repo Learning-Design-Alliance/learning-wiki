@@ -58,8 +58,7 @@ A conceptual framework paper (a five-stage AI-literacy continuum, with a design-
 - [AI's direct impact on SRL concentrates on metacognitive and cognitive aspects while motivation remains underexplored](ai-srl-impact-metacognitive-cognitive-motivation-underexplored.md) — related
 - [Personalized ChatGPT-supported feedback in an augmented-reality quantum physics laboratory improved learning outcomes and directed visual attention](chatgpt-ar-lab-feedback-improves-outcomes.md) — related
 - [Product-outcome studies report GenAI-related gains on product-quality measures but do not assess durable, transferable learning](genai-product-outcome-gains-superficial.md) — related
-- [Learning outcomes differ by how students use AI: augmentation and mixed users show gains in both sessions, while automation users' Session One essay advantage is absent from their unaided essays](genai-outcomes-differ-by-use-type.md) — related
-- Novice programmers' GenAI use produces a widening gap in outcomes by metacognitive skill (attributed to Prather et al.) — related
+- [Outcomes differed by how students chose to use AI: augmentation and mixed users scored above controls right after learning, while automation users' essay advantage was absent from their unaided essays a week later](genai-outcomes-differ-by-use-type.md) — related
 - [Frequent generative AI use for essay writing can foster metacognitive laziness, reducing intrinsic motivation and learning autonomy](genai-metacognitive-laziness-and-autonomy.md) — possibly the same claim (merge candidate)
 - [The review reports AI-driven personalization improves student engagement and learning outcomes, and virtual teaching assistants support diverse learning needs](ai-personalized-learning-reported-benefits.md) — related
 - [Reflective strategies such as cognitive forcing, pre-commitment, and uncertainty communication reduce overreliance on AI and improve decision quality, but have been evaluated only as short-term single-session interventions](reflective-strategies-short-term-only-evidence.md) — related
@@ -85,7 +84,6 @@ A conceptual framework paper (a five-stage AI-literacy continuum, with a design-
 - [Adult learners identify metacognition and crafting diverse, high-quality questions at different cognitive levels as crucial supports for learner-AI cognitive interaction](metacognition-question-crafting-ai-cognitive-interaction.md) — related
 - [Adding goal-monitoring prompts to a scripted conversational agent's weekly goal-setting raised undergraduates' self-reported goal attainment over reflection-only and goal-setting-only conditions](scripted-agent-delivers-srl-support.md) — related
 - [GenAI chatbot yielded immediate essay score gains but no gains in intrinsic motivation or longer-term knowledge outcomes](genai-immediate-gains-no-motivation-longterm.md) — possibly the same claim (merge candidate)
-- The divergence between attendance and anxiety effects may reflect increased school exposure, which improves attendance quickly but may raise anxiety short-term — a narrower finding that bears on this claim
 - [Motivation and self-efficacy showed no impact on source-based essay scores in preliminary analyses](motivation-self-efficacy-no-impact-source-based-essays.md) — related
 - [NeuroChat produced no significant difference in short-term learning outcomes (quiz and essay scores) compared to the control chatbot](neurochat-no-learning-outcome-difference.md) — related
 - [VISAR use was associated with short-term metacognitive engagement in noticing and evaluating alignment with writing goals](visar-short-term-metacognitive-engagement.md) — related
@@ -94,3 +92,4 @@ A conceptual framework paper (a five-stage AI-literacy continuum, with a design-
 - [Pedagogical agent communication enhances learning through intrapersonal processes of motivation, self-regulation, self-efficacy, and metacognition](pa-communication-intrapersonal-processes.md) — related
 - [Chatbot usage improves tenth-grade students' knowledge quality in physics self-study](chatbot-usage-improves-physics-knowledge-quality.md) — related
 - [The SRL training did not improve essay performance, domain-knowledge gains, or learning transfer relative to the control training](srl-training-no-outcome-benefits-adolescents.md) — related
+- [Self-rated cognitive engagement rose with AI chatbot-assisted instruction but was higher among students given standard instruction](cognitive-engagement-higher-under-standard-instruction.md) — related

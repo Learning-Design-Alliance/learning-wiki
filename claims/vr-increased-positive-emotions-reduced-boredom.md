@@ -50,3 +50,4 @@ Post-module questionnaires measured perceived emotions after each platform's mod
 - [Reviewed interventions produced positive effects on fun with boredom reduction in 10/45 studies and on perceived usefulness in several others](fun-boredom-usefulness-effects.md) — related
 - [Questionnaires showed no significant social presence difference between VR and VC, while interviews suggested VR's heightened interactivity may be offset by not seeing others' real appearances](vr-social-presence-questionnaire-null-interview-nuance.md) — related
 - [Desktop-based VR social platforms did not notably impact long-term knowledge retention in online synchronous learning](vr-social-platforms-no-longterm-retention-effect.md) — related
+- [A VR-based transformative experience elicits larger increases in self-transcendent positive emotions (awe and hope) than an audio-based TE in young adults](vr-te-increases-awe-and-hope.md) — related

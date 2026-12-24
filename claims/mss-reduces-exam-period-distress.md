@@ -15,7 +15,7 @@ sources:
     title: "Galante Julieta, Dufour Géraldine, Vainre Maris, Wagner Adam P, Stochl Jan, Benton Alice, Lathia Neal, Howarth Emma, Jones Peter B. (2018). A mindfulness-based intervention to increase resilience to stress in university students (the Mindful Student Study): a pragmatic randomised controlled trial. The Lancet Public Health. https://doi.org/10.1016/s2468-2667(17)30231-1)30231-1"
     author: Galante Julieta, Dufour Géraldine, Vainre Maris, Wagner Adam P, Stochl Jan, Benton Alice, Lathia Neal, Howarth Emma, Jones Peter B.
     q: 4
-    i: "?"
+    i: 2
     kind: causal
     rigour: 3
 ---
@@ -23,11 +23,11 @@ sources:
 # An 8 week mindfulness course for university students (MSS) reduced psychological distress during the examination period compared with support as usual, with a moderate effect size
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r3` · `q4`
+> **Evidence** · 1 study · causal `r3` · `q4` · `i2` medium
 > **Currency** · newest study 2018 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q4 i?` In the intention-to-treat analysis, examination-period distress scores were on average 0·44 SDs lower in the MSS group than in the support as usual group, which the article calls a moderate effect size; no standardised effect-size statistic in d/g/r form is printed in the Results text for this finding. [→ Galante Julieta 2018](#galante-julieta-2018)
+`q4 i2` In the intention-to-treat analysis, examination-period distress scores were on average 0·44 SDs lower in the MSS group than in the support as usual group, which the article calls a moderate effect size. [→ Galante Julieta 2018](#galante-julieta-2018)
 
 ## Evidence
 
@@ -35,14 +35,14 @@ sources:
 
 Galante Julieta, Dufour Géraldine, Vainre Maris, Wagner Adam P, Stochl Jan, Benton Alice, Lathia Neal, Howarth Emma, Jones Peter B. (2018). A mindfulness-based intervention to increase resilience to stress in university students (the Mindful Student Study): a pragmatic randomised controlled trial. The Lancet Public Health. https://doi.org/10.1016/s2468-2667(17)30231-1)30231-1
 
-`q4 · i?` · `causal · r3`
+`q4 · i2` · `causal · r3`
 
 Primary intention-to-treat outcome of a pragmatic randomised controlled trial at the University of Cambridge, analysed by regression modelling of imputed data with baseline scores, sex, age and timing covariates. Examination-period distress was lower in the MSS group by "an average of 0·44 SDs", which the authors call "a moderate effect size"; the abstract reports this as β –0·44 (95% CI –0·60 to –0·29; p<0·0001).
 
 > "In standardised terms, this difference is an average of 0·44 SDs (95% CI 0·60–0·29; p<0·0001)—a moderate effect size (appendix p 14)"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The abstract prints the exam-period adjusted mean difference as -0.14 (p=0.001); Table 3 and the Results give -0.25 for that outcome and -0.14 for post-intervention. The wiki claims use neither figure.
 
 ## Related Claims
 - [Students assigned to MSS were slightly more likely to obtain first-class or third-class examination grades, a mixed finding the authors view with caution](mss-exam-grades-nonlinear-first-third-class.md) — related

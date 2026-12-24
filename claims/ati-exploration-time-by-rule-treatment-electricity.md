@@ -67,5 +67,5 @@ The article's summary of Shute and Towle (2003) reports the group-level contrast
 - [Time and Continuity](../learner-variables/time-and-continuity.md) — moderator: an instructional effect differs with it
 
 ## Related Claims
-- [Instruction before exploration yields immediate MVC-strategy advantages in the first exploration task, driven by shorter exploration time](instruction-first-immediate-mvc-strategy-task1.md) — related
+- [Instruction before exploration shortened time spent in the first exploration task, but did not significantly improve the quantity, quality or efficiency of students' multivariable causality strategy](instruction-first-immediate-mvc-strategy-task1.md) — related
 - [Hypothesized ATI effects of individualized explanations based on typical mistakes were not supported; exploratory benefits emerged for high-resource vocational-school students](individualized-explanations-ati-hypotheses-not-supported.md) — related

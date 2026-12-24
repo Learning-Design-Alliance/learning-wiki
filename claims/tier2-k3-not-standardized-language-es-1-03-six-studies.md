@@ -83,10 +83,7 @@ Random-effects meta-analysis of only six studies with not-standardized language/
 
 ## Related Claims
 
-- Tier 2 type reading interventions in grades K-3 show a moderate positive effect on not-standardized measures of foundational reading skills (mean ES = 0.62 across 33 studies). — related
-- Tier 2 type reading interventions in grades K-3 show a small to moderate positive effect on standardized language/comprehension measures (mean ES = 0.38 across 31 studies). — related
 - [ITS evaluation results depend strongly on test type: effects are large on locally developed tests (ES = 0.73) and small on standardized tests (ES = 0.13)](test-type-moderates-its-effects.md) — related
-- Tier 2 type reading interventions in grades K-3 show a moderate positive effect on standardized measures of foundational reading skills (mean ES = 0.49 across 63 studies). — related
 - [Tier 2 type interventions show a small-to-moderate positive effect on standardized language/comprehension measures (mean ES = 0.38)](tier2-standardized-language-comprehension-effect.md) — related
 - [Tier 2 type interventions show a moderate positive effect on not-standardized foundational reading skill measures (mean ES = 0.62)](tier2-nonstandardized-foundational-skills-effect.md) — related
 - [Tier 2 type reading interventions in grades K-3 show a moderate positive effect on standardized measures of foundational reading skills (mean ES = 0.49)](tier2-standardized-foundational-skills-effect.md) — related

@@ -56,10 +56,8 @@ Systematic review of 30 studies (2020–2025) identified via PRISMA screening of
 - [Adaptive learning systems report academic performance gains of 15–25% and engagement increases of up to 40%](adaptive-learning-gains-15-25-percent.md) — related
 - [Pilot studies in computing-related majors report measurable improvements in student engagement, self-efficacy, and learning outcomes](pilot-studies-measurable-improvements-engagement-self-efficacy.md) — related
 - [AI tools such as chatbots, intelligent tutoring systems, and early alert systems are identified as having potential to serve marginalized students, contingent on ethical governance and infrastructure](ai-tools-potential-marginalized-students-contingent-safeguards.md) — related
-- Teachers have far more power to shape what happens to students than investors or scouts, partly through their opinions of each child — related
 - [Chatbot support for goal setting and social presence in fully online activities was evaluated through behavioral engagement from conversation records plus perceptions and interviews](chatbot-engagement-conversation-records-evaluation.md) — a narrower finding that bears on this claim
-- Investigating factors that influence learners' online interaction and engagement is framed as crucial for e-learning success — a broader claim this one bears on
 - [Information quality, system quality, instructor attitude, assessment diversity, and learner interaction predict satisfaction](five-determinants-of-elearning-satisfaction.md) — related
-- In a pilot study of student-centered guest lecturing, most online graduate students reported positive satisfaction and perceived engagement with the approach — related
 - [Learners' divergent learning preferences and cognitive styles shaped their evaluations of adaptive versus structured AI tutor styles](ai-tutor-style-learning-preference-divergence.md) — related
-- [AI tools support learner autonomy and self-directed learning, though nine studies report reduced cognitive engagement](ai-supports-learner-autonomy-review.md) — related
+- [In a review of AI in STEM education, 19 of 28 studies on learner autonomy highlight AI's potential to support self-directed learning, while nine raise concerns about reduced cognitive engagement](ai-supports-learner-autonomy-review.md) — related
+- [Improved LMS perception without changed engagement suggests behavioral change requires addressing workload, infrastructure, and the learning environment](perception-engagement-discrepancy-requires-external-factors.md) — related

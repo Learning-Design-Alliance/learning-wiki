@@ -42,7 +42,7 @@ Hierarchical regression on motivation from the randomized experiment's questionn
 > "Model 2 (+ Perceived Interaction Control): ΔR2 = 0.09, ΔF(1,90) = 7.12, p = 0.009, total R2 = 0.60."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Printed statistics conflict: motivation is 4.10 vs 3.20 in the text but 3.79 vs 2.78 in Table 1; the printed change-in-R2 values do not give the printed F values (0.09 with total R2 0.60 on 1,90 df gives about 20, not 7.12); Table 3 and Table 2 disagree with the text on the predictors and correlations; and perceived interaction control has no score for the control group although the regression uses all 93 students.
 
 ## Related Claims
 - [Presence explains additional variance in posttest interest in VR for learning beyond pretest interest and group](presence-predicts-posttest-vr-interest.md) — related

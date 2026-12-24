@@ -1,7 +1,7 @@
 ---
 type: claim
-title: The method of loci shows strong evidence for a large effect on immediate serial recall compared with rehearsal in adult populations (pooled d = 0.88)
-description: The method of loci shows strong evidence for a large effect on immediate serial recall compared with rehearsal in adult populations (pooled d = 0.88)
+title: "A meta-analysis found a large pooled effect of the method of loci on immediate serial recall compared with rehearsal in adults (d = 0.88), but with strong publication bias and small-study effects"
+description: "A meta-analysis found a large pooled effect of the method of loci on immediate serial recall compared with rehearsal in adults (d = 0.88), but with strong publication bias and small-study effects"
 id: mol-large-effect-immediate-serial-recall-adults
 status: review
 generated:
@@ -36,7 +36,7 @@ sources:
     rigour: 2
 ---
 
-# The method of loci shows strong evidence for a large effect on immediate serial recall compared with rehearsal in adult populations (pooled d = 0.88)
+# A meta-analysis found a large pooled effect of the method of loci on immediate serial recall compared with rehearsal in adults (d = 0.88), but with strong publication bias and small-study effects
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (3 entries) · quant-synthesis `r2`–`r3` · `q2`–`q3` · `i2`–`i3`
@@ -45,7 +45,7 @@ sources:
 ## Subclaims
 `q3 i3` MoL shows strong evidence for a large effect on immediate serial recall compared with rehearsal in adult populations (pooled d = 0.88, BF = 161.94). [→ Ondřej 2025](#ondrej-2025)
 `q2 i2` A previous meta-analysis of the MoL research history estimated a moderate pooled effect (d = 0.65) but did not assess RCT risk of bias with RoB 2. [→ Ondřej 2025 (2)](#ondrej-2025-2)
-`q3 i?` The main meta-analysis included only 13 effect sizes for immediate serial recall versus rehearsal, because differing calculation formulas across studies reduced estimate accuracy. [→ Ondřej 2025 (3)](#ondrej-2025-3)
+`q3 i?` The meta-analysis of young adults included only 13 effect sizes for immediate serial recall versus rehearsal and found a small effect (d = 0.42), because differing calculation formulas across studies reduced estimate accuracy. [→ Ondřej 2025 (3)](#ondrej-2025-3)
 
 ## Evidence
 
@@ -55,7 +55,7 @@ Ondřej, J. (2025). The method of loci in the context of psychological research:
 
 `q3 · i3` · `quant-synthesis · r2`
 
-RoBMAPSMA Bayesian meta-analysis reported in the review's synthesis of adult MoL studies. The review reports "a large effect on immediate serial recall compared with rehearsal", d = 0.88, 95% CI [0.47, 1.25], P(M|data) = 0.994, BF = 161.94.
+RoBMAPSMA Bayesian meta-analysis reported in the review's synthesis of adult MoL studies. The review reports "a large effect on immediate serial recall compared with rehearsal", d = 0.88, 95% CI [0.47, 1.25], P(M|data) = 0.994, BF = 161.94. The estimate combines young adults, young subgroups and older adults (whose data are pre-post), and the review reports very high heterogeneity, very strong evidence of publication bias and a bias-adjusted PET estimate near zero (d = 0.04), and urges caution.
 
 > "The MoL showed strong evidence for a large effect on immediate serial recall compared with rehearsal (d = 0.88, 95% CI [0.47, 1.25], P(M|data) = 0.994, BF = 161.94) in adult populations."
 

@@ -90,3 +90,4 @@ Results for the five image-based questions (3 electrocardiograms, 2 CT scans), K
 - [Most models had higher accuracy on simple questions (medical knowledge, lower-order, positive) than on complex ones, with Llama showing the reverse pattern](simple-vs-complex-question-accuracy-pattern.md) — related
 - [Concept-improvement revisions raised VP dialogue accuracy to 81.1% (typed) and 85.2% (spoken)](vp-dialogue-accuracy-increase-after-revision.md) — related
 - [ChatGPT group's advantage on the orthopedics test holds for A1, A2, and A3/4 questions but not for case analysis questions](chatgpt-gains-by-question-type-mixed.md) — related
+- [Image-based TMLSE items were more challenging than text-based items, with GPT-5.2 achieving the highest image-based accuracy of 73.3%](image-based-items-challenge-llms-gpt-5-2-best.md) — related

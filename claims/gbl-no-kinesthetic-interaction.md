@@ -43,9 +43,10 @@ Mixed measures ANOVA (Table 5) for the kinesthetic domain in the randomized tria
 > "No significant group × time interaction was identified for the kinesthetic domain (F = 0.000, p = 1.000, η2p = 0.000), indicating that changes over time did not differ between groups."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Table 5 cannot be right against Tables 2 and 3: auditory scores rose by about 0.06 in both groups and ended at 3.29 vs 3.28 (p = 1.000), yet the auditory interaction is F = 32.852, partial eta squared 0.230; kinesthetic scores rose 0.16 vs about 0.02, yet that interaction is F = 0.000. The partial eta squared values also imply about 110 error degrees of freedom, not the 92 that 94 students give.
 
 ## Related Claims
-- [Significant group × time interactions favor the GBL intervention for visual, tactile, and auditory learning strategy domains](gbl-group-time-interactions-visual-tactile-auditory.md) — related
-- [Game-based learning intervention produces higher post-intervention visual and kinesthetic learning strategy scores than standard curriculum in physiotherapy students](gbl-higher-visual-kinesthetic-posttest-scores.md) — reports the opposite
+- [Self-reported visual and tactile learning strategy scores rose more with added game-based learning than with the standard curriculum alone; the auditory interaction the article reports does not match its group means](gbl-group-time-interactions-visual-tactile-auditory.md) — related
+- [Adding game-based learning sessions to the standard curriculum produces higher self-reported visual and kinesthetic learning strategy scores than the standard curriculum alone in physiotherapy students](gbl-higher-visual-kinesthetic-posttest-scores.md) — reports the opposite
 - [Within-group learning strategy scores increase in all domains in the GBL group but show no significant change in the control group](gbl-within-group-learning-strategy-increases.md) — related
+- [Visual-motor integration did not differ between CHIN-SKIP and control groups and showed no group × time interaction](chin-skip-no-vmi-group-effect.md) — related

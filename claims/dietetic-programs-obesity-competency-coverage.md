@@ -47,6 +47,5 @@ Cross-sectional online survey of 36 U.S. dietetic supervised practice directors 
 
 ## Related Claims
 - [Only about one third of dietetic supervised practice directors rate their graduates 'very prepared' to provide nutrition care for patients with obesity](dietetic-directors-graduates-not-very-prepared-obesity-care.md) — related
-- Dietetic supervised practice directors most frequently rate 'perform effectively in an interprofessional team' and 'discuss obesity in a non-judgmental manner' as very important competencies — related
 - [Competencies covering non-modifiable causes of obesity (genetics/epigenetics, pathophysiology, inequities) receive little to no coverage in 47%, 36%, and 36% of programs respectively](non-modifiable-cause-competencies-little-coverage.md) — related
 - [More than 40% of dietetic supervised practice directors report obesity education is not a formal program objective](obesity-education-not-formal-objective-42-percent.md) — related

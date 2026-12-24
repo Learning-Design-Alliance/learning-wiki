@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Dark mode is reported to enhance focus, reduce digital fatigue, and improve comfort in productivity and educational tasks for children
-description: Dark mode is reported to enhance focus, reduce digital fatigue, and improve comfort in productivity and educational tasks for children
+title: "A narrative review suggests dark mode has potential to enhance focus, reduce digital fatigue, and improve comfort for children, without reporting measured effects"
+description: "A narrative review suggests dark mode has potential to enhance focus, reduce digital fatigue, and improve comfort for children, without reporting measured effects"
 id: dark-mode-enhances-focus-educational-tasks
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: "?"
 ---
 
-# Dark mode is reported to enhance focus, reduce digital fatigue, and improve comfort in productivity and educational tasks for children
+# A narrative review suggests dark mode has potential to enhance focus, reduce digital fatigue, and improve comfort for children, without reporting measured effects
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · review `r?` · `q1`
@@ -42,8 +42,6 @@ A narrative synthesis paper drawing on human-computer interaction, developmental
 > "The findings highlight dark mode's potential to enhance focus, reduce digital fatigue, and improve comfort in productivity and educational tasks, while underscoring the need for age-specific adaptations to ensure accessibility, engagement, and long-term usability."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: abstract only
 
 ## Related Claims
-- [Dark mode is reported to weigh reduced blue light exposure against decreased visibility and possible adverse impacts on children's creativity and mood](dark-mode-blue-light-visibility-mood-tradeoff.md) — reports the opposite
-- [Dark color schemes are reported to influence children's mood, focus, and long-term usability through interplay with cognitive development](dark-schemes-influence-children-mood-focus-usability.md) — a broader claim this one bears on

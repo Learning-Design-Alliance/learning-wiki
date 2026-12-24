@@ -47,4 +47,3 @@ Same cross-sectional survey (n = 451). Table 1 reports 363 participants (80.5%) 
 ## Related Claims
 - [OSCE benefit correlates with career development impact score (r = 0.410) while overall OSPE benefit shows a strong correlation (r = 0.748)](osce-ospe-benefit-career-correlations.md) — related
 - [Medical students rate OSPE as beneficial for medical education and career development (mean 3.55, SD 0.56)](ospe-perceived-beneficial-medical-students.md) — related
-- Belief that OSPEs improve clinical skills correlates with OSPE and OSCE benefit scores but not with career development impact — related

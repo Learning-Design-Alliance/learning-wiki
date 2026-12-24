@@ -46,10 +46,7 @@ Frequency analysis of EPA development methodologies across the included studies 
 
 ## Related Claims
 - [Global entrustment scales and standardised rubrics dominate EPA assessment, but validation of assessment tools is reported in only a small minority of studies](epa-assessment-tools-validation-gap.md) — related
-- EPA studies concentrate on implementation, with development and assessment secondary — related
 - [Workplace observation by faculty is the dominant EPA implementation and assessment method, and logistical difficulties and faculty development issues are leading implementation barriers](epa-implementation-workplace-observation-logistical-barriers.md) — related
-- Most EPA research focuses on early phases of development and implementation, with few randomised controlled trials — related
 - [EPA development and review processes require key stakeholder engagement in nutrition and dietetics education.](epa-development-requires-key-stakeholder-engagement.md) — related
 - [Iterative revision of EPAs based on feedback was undertaken in two included studies.](iterative-revision-of-epas-from-feedback.md) — related
-- Expert consensus-based methodologies, such as a modified Delphi process, were commonly used to develop robotic hysterectomy performance metrics. — related
 - [Royal College Entrustable Professional Activities de-emphasize ECG compared with PoCUS, with one ECG milestone versus nine for PoCUS](ecg-deemphasized-in-epas-versus-pocus.md) — related

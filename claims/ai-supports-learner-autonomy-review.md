@@ -1,7 +1,7 @@
 ---
 type: claim
-title: AI tools support learner autonomy and self-directed learning, though nine studies report reduced cognitive engagement
-description: AI tools support learner autonomy and self-directed learning, though nine studies report reduced cognitive engagement
+title: "In a review of AI in STEM education, 19 of 28 studies on learner autonomy highlight AI's potential to support self-directed learning, while nine raise concerns about reduced cognitive engagement"
+description: "In a review of AI in STEM education, 19 of 28 studies on learner autonomy highlight AI's potential to support self-directed learning, while nine raise concerns about reduced cognitive engagement"
 id: ai-supports-learner-autonomy-review
 status: review
 generated:
@@ -28,7 +28,7 @@ sources:
     rigour: 2
 ---
 
-# AI tools support learner autonomy and self-directed learning, though nine studies report reduced cognitive engagement
+# In a review of AI in STEM education, 19 of 28 studies on learner autonomy highlight AI's potential to support self-directed learning, while nine raise concerns about reduced cognitive engagement
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · review `r2` · `q3`

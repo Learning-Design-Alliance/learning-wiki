@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Integrating Borton's reflective model into routine morning reports is associated with a significant increase in overall reflective thinking among medical residents and interns"
-description: "Integrating Borton's reflective model into routine morning reports is associated with a significant increase in overall reflective thinking among medical residents and interns"
+title: "Self-reported overall reflective thinking scores rose among medical residents and interns after Borton's reflective model was integrated into routine morning reports, in one single-group pre-post study"
+description: "Self-reported overall reflective thinking scores rose among medical residents and interns after Borton's reflective model was integrated into routine morning reports, in one single-group pre-post study"
 id: borton-morning-report-reflective-thinking-increase
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 1
 ---
 
-# Integrating Borton's reflective model into routine morning reports is associated with a significant increase in overall reflective thinking among medical residents and interns
+# Self-reported overall reflective thinking scores rose among medical residents and interns after Borton's reflective model was integrated into routine morning reports, in one single-group pre-post study
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q3` · `i3` large
@@ -28,7 +28,7 @@ sources:
 > **Design limits** · Hoda Ahmari Tehran 2026: the intervention came bundled with another change (read from the study by two models, 2026-12-23)
 
 ## Subclaims
-`q3 i3` Overall reflective thinking scores changed significantly across the four assessment points, with the largest change after the reflection-based intervention (partial η² = 0.411). [→ Hoda Ahmari Tehran 2026](#hoda-ahmari-tehran-2026)
+`q3 i3` Self-reported overall reflective thinking scores changed significantly across the four assessment points, with the largest change after the reflection-based intervention (partial η² = 0.411). [→ Hoda Ahmari Tehran 2026](#hoda-ahmari-tehran-2026)
 
 ## Evidence
 
@@ -38,16 +38,16 @@ Hoda Ahmari Tehran, Abolfazl Sakhai Manesh, Jamshid Vafaeimanesh, Rasoul Shajari
 
 `q3 · i3` · `causal · r1`
 
-Repeated-measures ANOVA across four assessments in the overall cohort of 72 trainees. The quote fragment "significant changes in overall reflective thinking" carries F = 49.59, p < 0.001, partial η² = 0.411; total scores rose from 28.95 ± 1.36 at baseline to 34.25 ± 3.64 at T4.
+Repeated-measures ANOVA across four assessments in the overall cohort of 72 trainees, one group with no comparison group, measured with Kember's self-report questionnaire. The quote fragment "significant changes in overall reflective thinking" carries F = 49.59, p < 0.001, partial η² = 0.411; total scores rose from 28.95 ± 1.36 at baseline to 34.25 ± 3.64 at T4.
 
 > "Repeated-measures ANOVA demonstrated significant changes in overall reflective thinking across the four assessment points (F = 49.59, p < 0.001, partial η² = 0.411)."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Table 2's totals do not equal the sums of their subscales (reflective thinking at T4 34.25 against a sum of 32.29; PSI at T4 67.27 against 63.63), and the text says habitual action changed least although its printed effect (0.289) is second largest and understanding's (0.166) is smallest.
 
 ## Related Claims
 - [Self-rated Problem-Solving Inventory scores decreased significantly across four assessment points after integrating Borton's reflective model into routine morning reports, in one single-group pre-post study](borton-morning-report-psi-decrease.md) — related
 - [Outcomes were stable across baseline, observation and conventional morning report phases, with significant changes appearing only after the reflection-based phase](temporal-pattern-change-only-after-reflection-phase.md) — related
-- [Reflective-thinking changes were domain-specific: all four Kember domains changed significantly, with the largest change in Critical Reflection and the smallest in Habitual Action](domain-specific-reflective-thinking-changes.md) — a narrower finding that bears on this claim
+- [Self-reported reflective thinking changed in all four Kember domains in one group with no comparison group: Understanding, Reflection and Critical Reflection rose, and Habitual Action fell](domain-specific-reflective-thinking-changes.md) — a narrower finding that bears on this claim
 - [Self-rated PSI subdomains changed significantly across four assessment points in one group with no comparison group, with the largest change in problem-solving confidence](psi-subdomain-changes-confidence-control.md) — related
 - [At post-intervention, higher reflective thinking was negatively correlated with PSI scores, indicating an association with better perceived problem-solving ability](reflective-thinking-psi-negative-correlation.md) — related

@@ -31,7 +31,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 2 studies · 2 causal `r2`–`r3` · `q3` · `i0` negligible
-> **Currency** · newest study 2015 · 1 of 2 entries checked against their sources (automated) · not reviewed by a person
+> **Currency** · newest study 2015 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
 
@@ -49,7 +49,7 @@ Sun DL, Harris N, Walther G, Baiocchi M (2015) Peer Assessment Enhances Student 
 
 `q3 · i0` · `causal · r2`
 
-Matched randomized crossover RCT in a large introductory statistics course; 299 students analyzed for quiz scores after excluding non-compliers. Peer assessment yielded "Cohen's d = .115, t(298) = 2.92, p = .002" versus control students graded by instructors. The authors call it a modest increase that "can be practically important" (about 2 to 3 percentage points on an exam in their course).
+Matched randomized crossover RCT in a large introductory statistics course; 299 students analyzed for quiz scores after excluding non-compliers. Peer assessment yielded "Cohen's d = .115, t(298) = 2.92, p = .002" versus control students graded by instructors. The authors say a modest increase in average score "can be practically important"; they translate the final-exam effect (d = .122) to about 2 to 3 percentage points in their course.
 
 > "The students who participated in peer assessment during a given unit performed significantly better on the unit quizzes (Cohen's d = .115, t(298) = 2.92, p = .002), as compared with students who did not."
 
@@ -86,7 +86,7 @@ Crossover RCT in a large introductory statistics class using within-student comp
 - [Chatbot outreach showed suggestive effects on assignment completion in Microeconomics but no effects on assignments in Government](chatbot-assignment-completion-course-specific.md) — related
 - [A significant but negligible benefit of peer assessment (d = .122) persisted to the final exam in one college statistics course](peer-assessment-gains-persist-to-final-exam.md) — related
 - [Clicker participation and homework completion each significantly predict performance on isomorphic exam questions, with no synergistic interaction](clicker-participation-and-homework-completion-predict-exam-performance.md) — related
-- [Any clicker participation outperforms absence on exam questions, but the lowest quartile sees no significant benefit](any-clicker-pattern-beats-absence-except-lowest-quartile.md) — related
+- [Overall, students with any clicker vote pattern scored higher on related exam questions than absent students, but by quartile only answering both votes correctly was significantly better, and only for the second and fourth quartiles](any-clicker-pattern-beats-absence-except-lowest-quartile.md) — related
 - [Evidence on whether initial short-answer questions produce more learning than initial multiple-choice questions is mixed, with recent studies finding little or no difference](short-answer-versus-multiple-choice-retrieval-practice-evidence-is-mixed.md) — related
 - [Critical reflection during peer evaluation of peer presentations does not significantly improve quiz performance in a physics senior seminar](critical-reflection-peer-evaluation-no-quiz-gain.md) — related
 - [Questions revised using generative students' signals received significantly higher scores in a classroom experiment](generative-students-revised-question-score-increase.md) — related

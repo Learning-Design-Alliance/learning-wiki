@@ -45,6 +45,5 @@ Simulation experiments on five Atari domains (Pong, Freeway, Seaquest, Enduro, Q
 
 
 ## Related Claims
-- Advice reuse (SUA-AIR and AIR) yields a statistically significant performance boost over non-reuse advising agents in Freeway and Pong, and late-training gains in Q*bert — related
 - [Uncertainty-driven advice collection changes when advice is requested from the teacher, spreading requests across training rather than consuming the budget early](uncertainty-driven-advising-changes-advice-schedule.md) — related
 - [SUA-AIR does not statistically outperform the AIR baseline; adding dual uncertainties is inconclusive as an improvement](sua-air-not-significantly-better-than-air.md) — related

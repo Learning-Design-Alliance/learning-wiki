@@ -51,6 +51,7 @@ The article's curriculum-reform recommendations (Table 6) call to "Prioritise sk
 ## Related Strategies
 
 - [Integrate LGBT health systematically across undergraduate and postgraduate curricula using multi-modal interactive methods and validated competence assessment](longitudinal-multimodal-lgbt-curriculum-integration-strategy.md)
+- [Treat attitudinal readiness as a launchpad and pivot SEM instruction from awareness raising to competence building](attitude-launchpad-competence-building.md)
 
 ## Examples
 -

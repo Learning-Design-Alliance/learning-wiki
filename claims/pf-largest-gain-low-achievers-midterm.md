@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Low-achieving students gained the most from PF on the midterm, scoring about eight points higher than AL peers
-description: Low-achieving students gained the most from PF on the midterm, scoring about eight points higher than AL peers
+title: "The PF section's midterm advantage over active learning was largest among low-achieving students, at about eight points"
+description: "The PF section's midterm advantage over active learning was largest among low-achieving students, at about eight points"
 id: pf-largest-gain-low-achievers-midterm
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 2
 ---
 
-# Low-achieving students gained the most from PF on the midterm, scoring about eight points higher than AL peers
+# The PF section's midterm advantage over active learning was largest among low-achieving students, at about eight points
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
@@ -46,6 +46,6 @@ Ternary ability split by Midterm 1 (Low N = 194); Table 2 prints b = 8.28, 95% C
 
 ## Related Claims
 - [PF students outperformed AL students on condition-topic midterm items by nearly five percentage points after controlling for prior performance](pf-beats-al-midterm-biology.md) — a broader claim this one bears on
-- [PF still showed a positive, significant effect for combined medium- and high-achieving students on the midterm](pf-effect-med-high-combined.md) — related
-- [PF benefit for low-performing students persisted marginally on the final exam while effects for medium and high achievers were non-significant](pf-final-exam-ability-split.md) — related
+- [Medium- and high-achieving students in the PF section, taken together, also scored higher on the midterm topics than their AL peers](pf-effect-med-high-combined.md) — related
+- [On the final exam, low-performing students in the PF section scored almost seven points higher than AL peers, a difference that fell short of significance (p = .060), with no significant differences for medium or high achievers](pf-final-exam-ability-split.md) — related
 - [Daily assessments improved final exam performance on five of eight topics](daily-assessments-improved-final-exam-topics.md) — related

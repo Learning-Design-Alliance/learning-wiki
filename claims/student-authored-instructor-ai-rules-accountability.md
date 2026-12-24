@@ -9,6 +9,7 @@ generated:
   at: 2026-10-11
 evidence_strength: weak
 newest_evidence: 2026
+source_checked: 2026-12-23
 sources:
   - id: yusuf-pisan-2026
     resource: "https://doi.org/10.48550/arxiv.2608.05175"
@@ -32,7 +33,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · design `r2` · `q1`
-> **Currency** · newest study 2026 · 1 of 2 entries checked against their sources (automated) · not reviewed by a person
+> **Currency** · newest study 2026 · checked against its sources 2026-12-23 (automated, 2 of 2 entries) · not reviewed by a person
 
 ## Subclaims
 `q1 i?` Handing students the task of articulating the rules under which AI is used, even a scaffolded task, produced a concrete accountability framework, and submitting to student-endorsed rules changed how AI was discussed in the room. [→ Yusuf Pisan 2026](#yusuf-pisan-2026)
@@ -71,6 +72,5 @@ Provenance analysis of the exercise: the Gemini-generated assignment instructed 
 - [Under GenAI power dynamics, many instructors updated teaching practices to retain authority and promote student accountability](instructors-update-practices-to-retain-authority-accountability.md) — related
 - [Practitioner governance activity in Australian Group of Eight institutions outpaces what the published GenAI literature has documented, while Indonesian participants report less formal scaffolding](governance-practice-outpaces-genai-scholarship.md) — related
 - [A proposed three-part process-evidence submission (deliverable, AI interaction logs, video reflection) shifts displacement upstream rather than eliminating it](three-part-process-evidence-submission.md) — related
-- Student surveys show widespread AI use, desire for instructor guidance, and 'checking correctness' as a frequent use — related
 - [Institutions have expanded student access to generative AI tools faster than they have developed policies, guidance, and shared learning goals for their use](ai-access-outpaced-guidance.md) — a broader claim this one bears on
 - [Course design and participatory structures can impact a student's sense of relevance with lasting effects after the course](course-design-participatory-structures-impact-relevance-nicole.md) — related

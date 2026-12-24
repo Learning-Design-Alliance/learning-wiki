@@ -48,6 +48,7 @@ The paper assigns institutions minimum responsibilities for enabling AI-mediated
 - [Deploy AI as an auxiliary tool supplemented by structured measures including transparent auditing of algorithmic bias and data-processing privacy protocols](ai-auxiliary-tool-structured-safeguards-strategy.md)
 - [Establish ethical safeguards and debrief participants when piloting LLM tools with learners](ethical-safeguards-debrief-llm-pilots.md)
 - [Responsible-AI design choices: subgroup calibration checks, teacher override dashboard, and no live generative AI in student-facing feedback](responsible-ai-design-choices-aimas8.md)
+- [Address privacy, data governance, and LMS integration conditions when deploying learning analytics dashboards](lad-deployment-privacy-governance-strategy.md)
 
 ## Examples
 -

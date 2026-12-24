@@ -58,11 +58,9 @@ Reliability and validity analysis of the 34-item scale on Sample two (N = 342). 
 - [Exploratory factor analysis supports a five-factor GAA-LS structure explaining 67.82% of variance](gaa-ls-five-factor-efa-structure.md) — related
 - [Existing online SRL questionnaires show reliability problems, with most having at least one scale outside the acceptable Cronbach's alpha range](existing-online-srl-scales-reliability-issues.md) — related
 - [AITAQS dimension reliabilities fall within 0.721–0.745 Cronbach's α, exceeding acceptability thresholds, with all CR values above 0.7 though some AVE values fall below 0.5.](aitaqs-reliability-alpha-cr-ave.md) — related
-- EFA of the CONNECT instrument identifies seven transversal-skill components — related
 - [The DIGISOC instrument was developed through a literature review, dimension and item construction, and validity and reliability assessment](digisoc-development-process.md) — related
 - [The 23-item SETSES shows acceptable reliability and convergent validity, with partial discriminant validity (mastery experiences not distinct from vicarious information)](setses-validity-reliability-23-item.md) — related
 - [All eight SAICS dimensions showed high internal consistency (Cronbach's alpha ≥ 0.89), high factor loadings (0.76–0.96), and convergent validity (inter-dimension correlations r > 0.34)](saics-reliability-convergent-validity.md) — related
-- The self-assessment questionnaire measuring cognition, skill, and attitude showed good validity and reliability in this sample — related
 - [The three measurement instruments show acceptable reliability and validity in this sample](measurement-model-cfa-reliability-validity.md) — related
 - [Convergent validity supported by CR and AVE values](hspncs-convergent-validity-cr-ave.md) — related
 - [Composite reliability was adequate for both factors of the MID competency scale](mid-competency-instrument-composite-reliability.md) — related
@@ -79,3 +77,8 @@ Reliability and validity analysis of the 34-item scale on Sample two (N = 342). 
 - [The ten-item interferometry test showed acceptable reliability: average α = 0.675 with post-test discriminations within accepted limits except item 10 in fall 2016](interferometry-test-alpha-0-675-reliability.md) — related
 - [The German collective orientation questionnaire is reliable and applicable to fourth-year medical students](co-questionnaire-applicable-fourth-year-medical-students.md) — related
 - [The study's 50-item learning self-efficacy scale showed high reliability (Cronbach's α > 0.8) and acceptable validity](self-efficacy-scale-reliability-validity.md) — related
+- CIMLQ reliability, convergent and discriminant validity were strong (Cronbach's α 0.835–0.891 by dimension, AVE 0.510–0.624, HTMT all below 0.85) — related
+- The study's environmental knowledge, affect, and behavior instruments showed excellent internal consistency — related
+- All four MUPWAM scales show satisfactory internal consistency (α 0.82–0.94) with adequate convergent validity — related
+- SECEL subscales show good reliability, convergent validity, and discriminant validity — related
+- Triangulated evidence from tests, observation and formative products converged for all three competency clusters — related

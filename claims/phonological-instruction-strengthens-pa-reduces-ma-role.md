@@ -42,7 +42,7 @@ Moderator analysis of literacy-instruction context within the meta-analytic stru
 > "contexts involving phonological instruction were associated with a stronger role of PA but a reduced role of MA in word reading"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: abstract only
 
 ## Learner Variables
 - [Morphological Awareness](../learner-variables/morphological-awareness.md) — predictor: learners who differ on it differ in outcomes

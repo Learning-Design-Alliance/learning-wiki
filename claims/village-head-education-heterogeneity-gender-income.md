@@ -48,7 +48,5 @@ Heterogeneity analysis (Table 7, Models 24-28) splitting the 1,720-observation s
 - [Socioeconomic Status](../learner-variables/socioeconomic-status.md) — moderator: an instructional effect differs by group
 
 ## Related Claims
-- Public goods provision and village living-environment management mediate the association between village heads' education and adolescent academic performance — related
 - [Village heads with a university degree show a larger positive association with adolescent academic performance than those with high school education, while junior-high-or-below education shows a negative association](village-head-degree-gradient-academic-performance.md) — related
-- The positive association between village heads' education and adolescent academic performance remains significant in two-stage least squares estimates using county- and provincial-level mean education instruments — related
 - [Village heads' educational level is significantly positively associated with rural adolescents' academic performance in OLS models](village-head-education-adolescent-academic-performance-ols.md) — a broader claim this one bears on

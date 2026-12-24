@@ -48,7 +48,7 @@ Qualitative thematic finding from focus group discussions with 40 undergraduate 
 ## Related Claims
 - [Facilitator role and quality of structured debriefing are critical determinants of nursing students' satisfaction with simulation-based BLS training](simulation-bls-facilitator-debriefing-quality.md) — related
 - [Open-ended reflections most often highlighted realism of the simulation (51.5%), the simulation patient's role (32.0%), and interprofessional collaboration (20.6%)](mcleims-open-ended-themes.md) — related
-- [The closer training content is to authentic clinical scenarios, the smoother its translation into practice](contextualized-teaching-facilitates-transfer.md) — a broader claim this one bears on
+- [Specialty nurses and their trainers reported that the closer training content is to authentic clinical scenarios, the smoother its translation into practice](contextualized-teaching-facilitates-transfer.md) — a broader claim this one bears on
 - [Students perceived community care simulation scenarios as realistic and valuable for applying theory, clinical reasoning and communication](ccs-perceived-strengths-realism-reasoning-communication.md) — related
 - [Participants most cited improved teamwork and exposure to rare clinical scenarios as key benefits](simulation-participants-valued-teamwork-and-rare-scenario-exposure.md) — related
 - [House officers attribute the effectiveness of psychiatric emergency simulation to realistic immersive scenarios, equipment practice, and peer learning in a safe environment](qualitative-realism-immersion-peer-learning-feedback.md) — related
@@ -58,7 +58,6 @@ Qualitative thematic finding from focus group discussions with 40 undergraduate 
 - [Realistic simulation gave students insight into future professional responsibilities, communication and teamworking, and asking for help](simulation-realism-professional-responsibility-insight.md) — related
 - [Dental students strongly prefer manikins for realistic clinical scenarios and report more confidence after manikin training](manikins-preferred-realism-confidence.md) — related
 - [In-depth interviews identified clinical relevance, case-based scenarios, models, visualization, and facilitator interaction as key perceived strengths of the simulation-based intervention](interview-themes-simulation-strengths.md) — related
-- Most students reported that the system's realistic simulation and unlimited practice helped them, and most preferred the offline haptic section for three-dimensional adjustment and real-time feedback — related
 - [Students valued the workshop's realism, real-time SP feedback, and paired-observer support in narrative feedback](students-valued-realism-and-feedback.md) — related
 - [Stakeholders desire open-skills simulators with high fidelity, haptic feedback, realistic tissue behaviour and complex inbuilt scenarios](desired-open-skills-simulator-features-fidelity-haptics.md) — related
 - [The authors conclude that clinical simulation helps nursing students increase their confidence and satisfaction for facing real clinical scenarios](simulation-increases-confidence-satisfaction-authors-conclusion.md) — related
@@ -74,3 +73,6 @@ Qualitative thematic finding from focus group discussions with 40 undergraduate 
 - [Experimental-group students' reflective journals associate case-based discussions and situational simulations with understanding humanistic care and professional ethics](7e-ipe-ent-reflective-feedback-values.md) — related
 - [AR/VR hand hygiene training triggers the learning mechanisms of repeated practice, task realism, feedback and reminding, and interactivity](ar-vr-learning-mechanisms-hand-hygiene.md) — related
 - [Patients reported that playing the VR game gave them insight into their own behavior, their triggers, and the behavior of others](vr-game-fostered-self-reflection-insight.md) — related
+- [Qualitative interviews highlighted the VR street view component as added value: it let therapists observe the adolescent's real-life situation and let adolescents revisit places they could not physically access.](vr-street-view-added-value-forensic-therapy.md) — related
+- [Students reported deeper procedural understanding through contextual problem-solving, connecting nursing procedures to clinical reasoning and patient safety](medifa-contextual-procedural-understanding.md) — related
+- [Trainees who see VR leadership scenarios as more relevant also tend to see the training as more useful](vr-leadership-training-perceived-usefulness-correlates-with-scenario-relevance.md) — related

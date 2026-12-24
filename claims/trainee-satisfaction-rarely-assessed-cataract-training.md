@@ -46,4 +46,4 @@ Review-level finding across the 18 included studies: trainee satisfaction was ra
 
 ## Related Claims
 - [Only a minority of included SBST programs tailored training to pre-existing skill levels or explicitly assessed learner motivation](dp-sbst-tailoring-and-motivation-rarely-assessed.md) — related
-- [Virtual reality simulation training is associated with safer cataract surgery outcomes than supervised surgical training on actual patients alone](vrs-safer-than-supervised-cataract-training.md) — related
+- [Across separate studies, complication rates were lower after virtual reality simulation training than in supervised cataract surgery training on patients](vrs-safer-than-supervised-cataract-training.md) — related

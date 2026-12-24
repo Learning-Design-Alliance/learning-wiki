@@ -61,7 +61,7 @@ Fixed-coefficient estimates for the EQ-i model (Table 4). The intervention-type 
 > "All other things being equal, we would expect the EQ-i total post-test score of a student in the control group to be − 3.16 points lower than a student in the experimental group."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Table 2 prints paired effect sizes that cannot be right (d = .13 for t = -14.52 with n = 93; d = .12 for t = -9.83); no claim uses them.
 
 ## Related Claims
 - [Multilevel modelling shows intervention type significantly predicts MSCEIT post-test score, with control students expected to score 534.89 points lower](multilevel-msceit-intervention-effect-significant.md) — related

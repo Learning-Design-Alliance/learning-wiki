@@ -56,3 +56,5 @@ Follow-up measurement during a supervision visit 10 months after course completi
 - [Knowledge gains from the online oncogenetics module persisted and further increased at 6-month retention testing](online-genetics-cpd-sustained-knowledge-retention.md) — related
 - [Effects of computer-tailored interventions peak at 4-12 months post baseline and decline significantly after intervention completion](tailored-effects-peak-4-12-months-then-decline.md) — related
 - [Knowledge scores were higher at one-month follow-up than pretest after microlearning, with no significant difference from immediate posttest in one single-group pre-post study](microlearning-knowledge-retained-one-month.md) — related
+- [Knowledge gains from the 4-week SEMc were partly retained at one-month follow-up: scores stayed above baseline (d = 0.91) but fell from the immediate post-test (d = -0.75)](semc-knowledge-one-month-retention.md) — related
+- [One week after virtual reality dance practice ended, average performance stayed close to its end-of-training level without further practice](vr-pop-dance-performance-one-week-retention.md) — related

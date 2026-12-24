@@ -9,6 +9,7 @@ generated:
   at: 2026-12-11
 evidence_strength: moderate
 newest_evidence: 2024
+source_checked: 2026-12-23
 sources:
   - id: wang-t-2024
     resource: "https://doi.org/10.1097/MD.0000000000037947"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q3`
-> **Currency** · newest study 2024 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2024 · checked against its sources 2026-12-23 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` Operation time in the blended group (84.79 ± 28.450 seconds) was significantly shorter than in the traditional teaching group (114.23 ± 35.607 seconds; t = −2.383, P < .05). [→ Wang T 2024](#wang-t-2024)
@@ -49,3 +50,5 @@ In the same randomized study, operation durations required to locate positions i
 - [Debridement operation time was significantly shorter for students taught with the virtual simulation platform than with a MOOC](virtual-simulation-shorter-debridement-operation-time.md) — related
 - [BOPPPS with virtual simulation yields significantly higher total internship performance scores than traditional teaching (d = 3.12)](boppps-virtual-simulation-higher-internship-performance.md) — related
 - [Blended MOOC-virtual simulation teaching produces higher Structured Clinical Skills Assessment scores than traditional teaching](mooc-virtual-simulation-higher-clinical-skills-assessment-scores.md) — related
+- [NICU nurses trained in stoma care with SPOC + BOPPPS scored higher on a blinded practical skills test than nurses taught by traditional lectures (F = 17.257, P < 0.001)](spoc-boppps-higher-practical-skills-nicu-stoma.md) — related
+- [NICU nurses trained in stoma care with SPOC + BOPPPS reported higher self-efficacy in clinical assessment, relationships and education, and teamwork than lecture-taught nurses](spoc-boppps-self-efficacy-three-dimensions.md) — related

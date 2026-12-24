@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Experimental-group children significantly improved in maintaining stable attention for more than 10 minutes while controls did not
-description: Experimental-group children significantly improved in maintaining stable attention for more than 10 minutes while controls did not
+title: "Teacher-rated sustained attention rose in the game group and not in the control group, but the groups did not differ after adjusting for pretest"
+description: "Teacher-rated sustained attention rose in the game group and not in the control group, but the groups did not differ after adjusting for pretest"
 id: game-intervention-sustained-attention-gain
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 1
 ---
 
-# Experimental-group children significantly improved in maintaining stable attention for more than 10 minutes while controls did not
+# Teacher-rated sustained attention rose in the game group and not in the control group, but the groups did not differ after adjusting for pretest
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q3`
@@ -28,7 +28,7 @@ sources:
 > **Design limits** · Ing-Chau Chang 2026: groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-23)
 
 ## Subclaims
-`q3 i?` Within the experimental group, the ability to maintain stable and sustained attention for more than 10 minutes improved significantly from pretest to posttest (t59=−3.35, P=.002), whereas the control group showed no significant changes on any social dimension. [→ Ing-Chau Chang 2026](#ing-chau-chang-2026)
+`q3 i?` Within the experimental group, the ability to maintain stable and sustained attention for more than 10 minutes improved significantly from pretest to posttest (t59=−3.35, P=.002), whereas the control group showed no significant changes on any social dimension; adjusted for pretest, the groups did not differ on this item (P=.85). [→ Ing-Chau Chang 2026](#ing-chau-chang-2026)
 
 ## Evidence
 
@@ -38,12 +38,12 @@ Ing-Chau Chang, Chin-En Yen. (2026). Computer Games on the Development of Physic
 
 `q3 · i?` · `causal · r1`
 
-Paired-samples t tests of pre-post change within each group on the social interaction items in the quasi-experiment. Only the attention item reached significance in the experimental group (t59=−3.35, P=.002); no control-group item changed significantly.
+Paired-samples t tests of pre-post change within each group on the social interaction items in the quasi-experiment. Only the attention item reached significance in the experimental group (t59=−3.35, P=.002); no control-group item changed significantly. The ANCOVA found no group difference on the attention item (F1,58=0.04, P=.85).
 
 > "The children in the experimental group showed a statistically significant improvement in their ability to maintain stable and sustained attention for more than 10 minutes (t59=−3.35, P=.002), whereas the control group exhibited no statistically significant differences"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Printed statistics are inconsistent: motor items are rated 1 to 4, yet the total 'mean' is 4.17 to 4.33 while every item mean is below 4; F(1,58) = 8.15 is printed with P<.001 (it gives about .006); within-group t tests print 59 degrees of freedom for groups of 41 and 20.
 
 ## Learner Variables
 - [Attention](../learner-variables/attention.md) — outcome: measured as an outcome of the instruction studied

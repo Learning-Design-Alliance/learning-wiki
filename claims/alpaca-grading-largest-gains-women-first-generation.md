@@ -53,4 +53,3 @@ Comparative analysis of institutional grade data from PHSX 211: 635 students acr
 - [DFW rates decreased for every student cohort after ALPaCA implementation, with the most significant decreases for women and first-generation students](alpaca-dfw-rates-decreased-cohorts.md) — related
 - [After ALPaCA implementation the fraction of students earning A grades rose from 30% to 50% and A-or-B grades from 68% to 75%, consistent with Carroll's mastery-learning model](alpaca-grade-distribution-shift.md) — related
 - [ALPaCA grading weakened the dependence of course grade on ACT math score](alpaca-weakened-act-math-dependence.md) — related
-- Students reacted positively to ALPaCA objective-based grading in end-of-semester free-response surveys — related

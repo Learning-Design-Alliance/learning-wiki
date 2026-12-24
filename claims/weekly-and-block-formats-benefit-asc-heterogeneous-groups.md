@@ -48,5 +48,5 @@ Authors' interpretation reported in the abstract of the quasi-experimental study
 - [Academic Self-Concept](../learner-variables/academic-self-concept.md) — outcome: measured as an outcome of the instruction studied
 
 ## Related Claims
-- [Course format and major field of study can have an impact on the development of pre-service teachers' professional knowledge](course-format-and-major-impact-ck-development.md) — related
-- [Course participation significantly increases biology-, chemistry-, physics- and technology-related academic self-concepts of pre-service primary teachers](interdisciplinary-course-asc-increases-four-domains.md) — related
+- [Pre-service primary teachers in a four-day block version of a science-and-technology course gained more content knowledge in the short term than those in the weekly version, and gains differed by major only within the block version](course-format-and-major-impact-ck-development.md) — related
+- [Pre-service primary teachers who took an interdisciplinary course showed larger rises in biology-, chemistry-, physics- and technology-related academic self-concept than a non-participating group](interdisciplinary-course-asc-increases-four-domains.md) — related

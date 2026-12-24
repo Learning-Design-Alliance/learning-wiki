@@ -46,5 +46,4 @@ Bayesian analysis of the five-week RCT at University of Wisconsin-Madison with 9
 
 ## Related Claims
 - [Strategic thinking instruction outperformed explicit financial education in producing optimal intertemporal choices](strategic-thinking-outperformed-financial-education-intertemporal-choice.md) — related
-- Students in all three treatment conditions selected the delayed payment more often than chance — related
 - [No statistically meaningful difference in optimal intertemporal choice between explicit financial education and analytical methods](no-difference-financial-education-analytical-methods-intertemporal.md) — related

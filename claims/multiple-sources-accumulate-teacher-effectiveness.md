@@ -46,10 +46,8 @@ The abstract lists this among the questions the edited volume addresses, indicat
 
 ## Related Claims
 - [The volume addresses criteria for evaluating growth models and how outputs from growth models should be utilized](growth-model-evaluation-criteria-questions.md) — related
-- The paper clarifies confusion about the use of value-added information in teacher evaluation — related
 - [Empirical Bayes shrinkage could be used to address bias in proxy pre-test value-added estimates](empirical-bayes-shrinkage-for-proxy-pretest-bias.md) — related
 - [Proxy pre-test value-added estimates show bias, but may still carry information about teacher effectiveness](proxy-pretest-estimates-biased-but-informative.md) — related
 - [Bias, not precision loss, drives the difference in proxy pre-test value-added estimates](proxy-pretest-difference-driven-by-bias-not-precision.md) — related
 - [The Teacher Team Method and Full Roster Method produce similar estimates of teacher value added](teacher-team-and-full-roster-methods-produce-similar-estimates.md) — related
 - [The lower a test's score ceiling, the more teacher value-added estimates shrink toward the average teacher, because ceiling scores contain imprecise information about achievement](lower-ceilings-shrink-value-added-toward-average.md) — related
-- Snedden argues school reports should inform the public, but available educational statistics cannot answer questions about the relative value of different studies — related

@@ -46,3 +46,4 @@ Deidentified essays coded by two raters with rubrics; item frequencies compared 
 
 ## Related Claims
 - [Students who complete active-learning exercises in cooperative groups significantly outperform students who complete the same exercises individually on higher-level essay questions.](cooperative-groups-outperform-individual-on-essay-questions.md) — a broader claim this one bears on
+- [Experimental students outperform control students by 35–40 percentage points on facet-based items probing comparison and operational manipulation of the sum](dmr-facet-item-itemlevel-advantage.md) — related

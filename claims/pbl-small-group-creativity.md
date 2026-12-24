@@ -1,7 +1,7 @@
 ---
 type: claim
-title: PBL in small groups supports creativity through openness to new ideas, handling problems from different angles, and imagining various solutions
-description: PBL in small groups supports creativity through openness to new ideas, handling problems from different angles, and imagining various solutions
+title: "PBL pre-service teachers reported being open to new ideas, handling problems from different angles and imagining various solutions, which the author links to small-group work"
+description: "PBL pre-service teachers reported being open to new ideas, handling problems from different angles and imagining various solutions, which the author links to small-group work"
 id: pbl-small-group-creativity
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 2
 ---
 
-# PBL in small groups supports creativity through openness to new ideas, handling problems from different angles, and imagining various solutions
+# PBL pre-service teachers reported being open to new ideas, handling problems from different angles and imagining various solutions, which the author links to small-group work
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2`
@@ -42,7 +42,7 @@ The creativity theme emerged from interviews with six PBL group participants. Th
 > "In the present study, the “ creativity” theme is one of the most interesting results"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The groups are called randomly assigned, yet their pre-test means were 0.40 (PBL) and 13.09 (lecture), p<0.001, which random assignment of 127 students would hardly produce.
 
 ## Related Claims
 - [PBL group pre-service teachers report challenging, creative, cognitive, affective, and group-related positive learning keys](pbl-positive-learning-keys-qualitative.md) — a broader claim this one bears on
@@ -52,4 +52,3 @@ The creativity theme emerged from interviews with six PBL group participants. Th
 - [Well-defined tasks and accessible materials support shared creative influence in group work](well-defined-tasks-and-accessible-materials-support-shared-creative-influence.md) — related
 - [Major student-driven creative projects are widely used in complex systems coursework and were reported as successful and popular with students](student-led-creative-projects-widespread-successful.md) — related
 - [In a scenario-based task on the Minkowskian metric, students displayed two distinct strategies: creative use of school algebra/geometry versus intuition and imagination grounded in popular myths](two-student-strategies-minkowski-scenario.md) — related
-- Student groups in an ED-based physics lab generated a wide variety of solution approaches, with catapult/trebuchet launches most popular, followed by drones and ziplines — a narrower finding that bears on this claim

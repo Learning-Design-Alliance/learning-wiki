@@ -49,12 +49,11 @@ Cross-sectional survey of 192 students (132 women, 60 men) disaggregated by gend
 
 ## Related Claims
 - [Self-reported coping strategies were not associated with better national ranking among French final-year medical students.](coping-strategies-not-associated-with-ranking.md) — related
-- Students with very low trait anxiety report more sport, less benzodiazepine use and less psychological follow-up than those with high/very high trait anxiety. — related
 - [The TSST-G stress induction increased negative affect and cortisol relative to control](tsst-g-manipulation-check-affect-cortisol.md) — related
 - [Female students report significantly higher trait anxiety than male students](female-students-higher-trait-anxiety.md) — related
 - [Female participants significantly outperformed male participants in total scores, specimen preparation, and microscopic examination](sex-differences-competency-hainan.md) — related
 - [Women report greater stress and lower confidence than men in managing endodontic emergencies](women-more-stressed-less-confident-endodontic-emergencies.md) — related
 - [Men rate their emergency surgical self-competence significantly higher than women across indication, laparoscopic and open surgery items](gender-differences-emergency-surgery-self-assessed-competence.md) — related
-- No significant gender differences in self-efficacy, optimism, resilience, perceived stress or GPA among medical undergraduates — related
 - [Women report higher trait test anxiety than men at the start of an introductory biology course](women-report-higher-trait-test-anxiety-than-men-intro-biology.md) — related
 - [Most students with high negative affectivity denied receiving psychological or psychiatric follow-up, and most who did receive it started during or after the pandemic](most-students-lack-mental-health-follow-up-post-covid.md) — related
+- [Women report higher test anxiety than men among undergraduates taking part in a serious-game study, a group difference not tied to the game](undergraduate-women-report-higher-test-anxiety-serious-game-study.md) — related

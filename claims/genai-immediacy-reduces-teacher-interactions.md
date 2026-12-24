@@ -49,7 +49,6 @@ Authors' conclusion to the teacher-role theme of the interview study. A student 
 - [In interviews with 25 engineering students at one Swedish university, students described GenAI as acceptable when it stimulates reflection and directly copying its outputs as cheating, and one used its fallibility as a prompt to double-check](genai-ethics-reflection-versus-copying-boundaries.md) — related
 - [Conflicting student and teacher rules for GenAI produce adaptive counter-norms and student calls for teachers to refine assignments rather than impose unenforceable restrictions](genai-rule-conflicts-counter-norms-assessment.md) — related
 - [Engineering students come to view mastering GenAI as crucial as other engineering skills, driven by labour-market expectations, alongside widespread uncertainty about over-reliance](genai-mastery-new-learning-objective-engineering.md) — related
-- The review found AI was effective for improving basic problem-solving but required teacher mediation to handle more complex mathematical tasks — related
 - [Most students (87.6%) prefer attempting to solve problems independently before seeking support, managing uncertainty privately before engaging formal support](students-prefer-independent-problem-solving-first.md) — related
 - [Teachers largely perceive GenAI as semi-autonomous and prefer to retain full control over their teaching](teachers-perceive-genai-semi-autonomous-retain-control.md) — related
 - [GenAI compresses traditional sysadmin expertise pathways by shortcutting hands-on practice, mentorship, and iterative problem solving](genai-compresses-sysadmin-expertise-pathways.md) — related
@@ -69,3 +68,4 @@ Authors' conclusion to the teacher-role theme of the interview study. A student 
 - [Professional identity, working culture, and a habit of problem-solving on patients’ behalf made implementing self-management approaches difficult for some clinicians](professional-identity-barrier-self-management-facilitation.md) — related
 - [The authors observed a qualitative shift toward self-driven, on-the-spot data analysis during experimentation after introducing computation](on-the-spot-data-analysis-engagement.md) — related
 - [ChatGPT-4o and ChatGPT o1 complemented each other in TA-led sessions, with 4o supporting routine tasks and o1 excelling at complex reasoning](chatgpt-4o-o1-complementary-roles.md) — related
+- [Students perceived GenAI as reducing stress through four roles: task alignment, immediate feedback, autonomy support, and reduced cognitive load](genai-four-stress-reduction-roles.md) — related

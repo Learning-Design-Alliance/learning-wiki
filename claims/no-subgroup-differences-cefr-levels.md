@@ -55,3 +55,4 @@ Sub-group comparisons (Tables 5–8) using independent samples t tests after mer
 - [Most students in the multicultural fourth-grade class achieved B1 on the baseline Italian proficiency test while a smaller group performed at A2+ and one at A1+](b1-majority-baseline-italian-proficiency.md) — related
 - [Students' CEFR level distribution shifted upward between pre-test and post-test, with fewer students at Pre-A1 to A2 and more at B1 to C1](youtube-efl-cefr-level-shifts-16-weeks.md) — related
 - [Learning gains from dialogue-based CALL diminish with higher learner proficiency; effects established for A1 and A2 learners only](gains-diminish-higher-proficiency.md) — related
+- [Turkish A1–A2 learners given high image-coherence words with pictures rated their word knowledge higher after four weeks than learners given a different, low-coherence textbook word list](clip-high-coherence-words-outperform-control-turkish-vocabulary.md) — related

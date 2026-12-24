@@ -49,8 +49,6 @@ Partial Spearman correlation analyses controlling for age, sex, and group member
 - [Social Awareness and Relationship Skills](../learner-variables/social-awareness-and-relationship-skills.md) — predictor: learners who differ on it differ in outcomes
 
 ## Related Claims
-- Exploratory source-level EEG analyses identify exploratory between-group differences in oscillatory activity during facial-expression processing, which should not be interpreted as specific neural markers of empathy. — related
 - [Low-achieving adolescents in school reinforcement programmes show significantly lower cognitive empathy than adequately performing controls, with the difference limited to the cognitive component of the Basic Empathy Scale.](lap-lower-cognitive-empathy-than-controls.md) — related
-- No associations between oscillatory activity and facial emotion recognition or empathy-related measures remained statistically significant after FDR correction. — reports the opposite
 - [Facial emotion recognition accuracy does not differ significantly between low-achieving and control adolescents, though accuracy varies strongly across emotion categories.](no-fer-accuracy-group-difference.md) — related
 - [In a one-group pre-post study, students' emotional control and regulation (d = 0.38) and emotional empathy (d = 0.60) rose after a cooperative-learning unit in physical education, but emotional recognition did not; with no control group the rises cannot be attributed to the intervention](cooperative-learning-increases-emotional-control-empathy.md) — related

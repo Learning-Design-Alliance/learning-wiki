@@ -46,8 +46,6 @@ Descriptive survey analysis (Table 4) of reasons given by non-users among 426 re
 
 
 ## Related Claims
-- Dutch GPs use the Epley manoeuvre and Brandt-Daroff exercises at roughly half rates while only a small group applies vestibular rehabilitation — related
-- Adjusting for the overrepresentation of GP trainers suggests lower population-level use: about 52% for each repositioning manoeuvre and 4.5% for VR — related
 - [Saudi physical therapy interns show low VR assessment-test knowledge learned in both academic and internship phases](low-vr-test-knowledge-academic-internship.md) — related
 - [Few interns had a formal university VR curriculum, and informal sources dominated VR learning; learned tests and maneuvers differed by phase](vr-learning-sources-and-learned-tests.md) — related
 - [Saudi physical therapy interns show low VR treatment-maneuver knowledge in both academic and internship phases](low-vr-treatment-knowledge-academic-internship.md) — related

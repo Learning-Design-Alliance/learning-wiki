@@ -45,8 +45,8 @@ The authors' conclusion about the two-year quasi-experiment: "students of all co
 
 
 ## Related Claims
-- [Two years of SRL instruction increased classical Chinese reading strategy use more than teacher-centered instruction, with no additional benefit from out-of-class eLearning](srl-instruction-strategy-use-classical-chinese.md) — related
-- [SRL instruction raised students' self-efficacy and intrinsic motivation in classical Chinese reading while teacher-centered instruction did not](srl-instruction-raises-reading-motivation.md) — related
+- [Students given two years of SRL instruction reported larger increases in classical Chinese reading strategy use than a teacher-centered group, with no additional gain where out-of-class eLearning was added](srl-instruction-strategy-use-classical-chinese.md) — related
+- [Students given SRL instruction reported gains in self-efficacy and intrinsic motivation for classical Chinese reading while a teacher-centered group did not; the groups’ changes differed significantly only for self-efficacy](srl-instruction-raises-reading-motivation.md) — related
 - [The two-year program feasibly implemented all TSAE SRL instructional principles in regular Chinese lessons, with the largest perceived change in student autonomy](tsae-principles-feasible-regular-lessons.md) — related
 - [Neither treatment nor typical-practice students with severe reading difficulties demonstrated significant standard-score growth over the 13-week study](no-significant-growth-severe-adolescent-readers-either-condition.md) — related
 - [In grade 10 expository-text classrooms, neither treatment, gender, nor school type significantly affected reading comprehension](grade10-expository-no-significant-effects.md) — related

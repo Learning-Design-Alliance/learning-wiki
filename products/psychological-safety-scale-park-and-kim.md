@@ -22,7 +22,7 @@ A 14-item, four-domain, 5-point Likert scale used to measure perceived psycholog
 <!-- A programme's own frameworks, tools, indicators and instruments, as its sources describe them -->
 
 ### Claims
-- [VR simulation training increases emergency nurses' psychological safety during handoff training more than a traditional drill, while control-group psychological safety declined](../claims/vr-training-psychological-safety-handoff.md) [+M]
+- [Emergency nurses trained with VR simulation reported higher psychological safety after handoff training than nurses trained with a traditional drill](../claims/vr-training-psychological-safety-handoff.md) [+M]
 - [After training, nurses taught with VR scored higher than drill-trained nurses on dealing with uncertainty, being exposed and being unsupported, but not on interpersonal risk](../claims/vr-psychological-safety-domain-level-effects.md) [+M]
 
 ## Related Products and Programmes

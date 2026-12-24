@@ -37,7 +37,7 @@ Dietrichson, J., Bhatnagar, R., Filges, T., & Vembye, M. H. (2026). On the Mecha
 
 `q3 · i?` · `quant-synthesis · r?`
 
-Meta-regression tests of hypotheses derived from the skill decay mechanism, using 677 effect sizes from 42 studies of school interventions for at-risk students. The result contradicts the prediction that raw scores decline on identical test items after intervention ends.
+Meta-regression test of a hypothesis derived from the skill decay mechanism, using the 111 effect sizes from 16 studies (of 677 from 42 in the review) that reported raw scores on identical test items at post-test and follow-up. The result contradicts the prediction that raw scores decline on identical test items after intervention ends.
 
 > "Among skill-based mechanisms, we found evidence against the treatment group forgetting the skills they acquired in the intervention."
 

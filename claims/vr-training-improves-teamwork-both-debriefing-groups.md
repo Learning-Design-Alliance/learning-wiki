@@ -52,3 +52,4 @@ Randomised pilot trial: 12 interprofessional doctor-nurse dyads trained in four 
 - [Self-guided and facilitator-guided debriefing showed no significant difference in paediatric emergency performance outcomes](no-performance-difference-between-debriefing-methods.md) — related
 - [Time to critical actions improved significantly only in the self-guided debriefing group](time-to-critical-actions-improved-self-guided-only.md) — related
 - [ABCDE adherence rose significantly from baseline to follow-up within both debriefing groups in pre-test–post-test comparisons following immersive VR paediatric emergency training](vr-training-improves-abcde-adherence.md) — related
+- [Of five social dimensions, teamwork and collaboration rose most and peer interaction least across an immersive VR module, in one group with no comparison group](teamwork-largest-self-reported-gain-immersive-vr-module-one-group.md) — related

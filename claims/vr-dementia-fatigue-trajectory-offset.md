@@ -42,8 +42,9 @@ System-logged movement analysis comparing each repetition's hand trajectory to t
 > "Pearson's correlation coefficient (r) was calculated between the offset of the trajectory and the number of repetitions revealing a positive strong correlation between the two variables r(6) = 0.534, p = 0.001."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Printed statistics conflict: r(6) = 0.534 cannot have p = 0.001, nor r(6) = 0.118 p = 0.069, at 6 degrees of freedom; and the test values for the two exercises in the text are swapped or differ from Tables 2 and 4.
 
 ## Related Claims
 - [Medical students' time, number of movements and path length changed from the first to the tenth normal-anatomy laparoscopic cholecystectomy repetition, measured within one group before comparative testing](learning-effect-ten-normal-anatomy-repetitions.md) — related
 - [All evaluated performance criteria on the camera navigation exercise show high pairwise Pearson correlation, with p below 0.001 for all paired correlations](endotrainer-criteria-high-correlation.md) — related
+- [In VR protective-equipment training, trainees whose movement paths vary more take longer to finish](more-movement-in-vr-ppe-training-goes-with-longer-completion-time.md) — related

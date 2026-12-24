@@ -28,4 +28,4 @@ A 10-item Greek-language Likert questionnaire developed by Anna-Maria Velentza e
 - [Combined TRUST and Panorama Teacher and Staff Survey instrument](combined-trust-and-panorama-teacher-and-staff-survey-instrument.md)
 
 ## Key Sources
-- Anna-Maria Velentza, Konstantina Nikou, Anne-Gwenn Bosser, Nikolaos Fachantidis. (2026). What Robots Do Matters More Than What They Look Like: Task Context Shapes Trust in Educational HRI. https://www.google.com/search?q=%22What+Robots+Do+Matters+More+Than+What+They+Look+Like%22
+- Anna-Maria Velentza, Konstantina Nikou, Anne-Gwenn Bosser, Nikolaos Fachantidis. (2026). What Robots Do Matters More Than What They Look Like: Task Context Shapes Trust in Educational HRI. [doi:10.1109/ro-man72286.2026.11714558](https://doi.org/10.1109/ro-man72286.2026.11714558)

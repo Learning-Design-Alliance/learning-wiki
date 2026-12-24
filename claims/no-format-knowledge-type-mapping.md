@@ -68,7 +68,7 @@ ANCOVA on procedural knowledge (max 10, covariates math grade and time-on-task) 
 ## Related Claims
 - [Representational format produced no significant differences in conceptual or situational knowledge](no-format-effect-conceptual-situational-knowledge.md) — related
 - [The Text + Arithmetic format specifically improved procedural knowledge (executing action sequences to solve problems)](text-arithmetic-improved-procedural-knowledge.md) — reports the opposite
-- [Collaborative learners outperform individuals on intuitive knowledge, indicating collaboration rather than representation construction drives the advantage](collaboration-enhances-intuitive-knowledge.md) — related
+- [Collaborative learners scored higher on intuitive knowledge than individual learners from a separate experiment, whether or not they constructed a representation](collaboration-enhances-intuitive-knowledge.md) — related
 - [Situational knowledge is fostered by collaboration, tool format, and tool-use, with arithmetical format outperforming textual](situational-knowledge-setting-format-tooluse.md) — reports the opposite
 - [Quantitative experimental results on representational formats left the role of representations in dyad discussion unexplained](representational-format-study-unexplained-dyad-role.md) — related
 - [Concept mapping improves learning over most comparison conditions by a moderate average amount, but not over time-matched retrieval practice](concept-mapping-improves-learning.md) — reports the opposite

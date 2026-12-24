@@ -45,5 +45,4 @@ The review's per-field success-rate calculation over the 43 studies, clustered i
 
 
 ## Related Claims
-- Teaching quality ratings differ by discipline, with Humanities faculty rated highest and Engineering lowest — related
 - [MOOC video styles cluster by discipline: humanities/arts favor speaker-centric, science/engineering favor board-centric](mooc-video-styles-discipline-clusters.md) — related

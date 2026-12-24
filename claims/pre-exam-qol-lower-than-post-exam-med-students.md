@@ -46,10 +46,8 @@ Prospective paired assessment of 78 fourth-year medical students using the Sinha
 
 
 ## Related Claims
-- Serum TSH correlates negatively and ferritin positively with quality of life before examinations — related
 - [Higher-performing students (pass with a class) had significantly higher quality-of-life scores in every domain than simple-pass students](better-performers-higher-qol-domains.md) — related
 - [Students who passed the examination had significantly higher baseline quality-of-life scores in every WHOQOL-BREF domain than referred students](baseline-qol-higher-in-pass-students.md) — related
-- Students show a relative hyperthyroid shift before examinations: lower TSH and higher free T4 pre-exam — related
-- Serum ferritin is significantly lower before examinations and roughly doubles afterwards — related
 - [Girls had significantly higher anxiety and lower quality of life than boys across all SF-36 domains at both time points](girls-higher-anxiety-lower-qol.md) — related
 - [Mean anxiety decreased slightly before state exams without a statistically significant change in overall anxiety level between time points](anxiety-unchanged-before-state-exams.md) — related
+- [Overall quality of life increased from pre-test to post-test after the same curriculum-integrated course, in one uncontrolled pre-post study (d = 0.30)](curriculum-integrated-course-increased-overall-quality-of-life.md) — related

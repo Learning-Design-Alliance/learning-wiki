@@ -17,7 +17,7 @@ sources:
 # Embed repeated formative DOPS assessments with structured feedback and radar-chart visualisation inside each module of a modularised clinical curriculum
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 7 claims (7 for) · 1 study (1 causal), `q3` · 1 of 1 report an effect size · 7 claims rest on one study
+> **Evidence** · 6 claims (6 for) · 1 study (1 causal), `q3` · 1 of 1 report an effect size · 6 claims rest on one study
 
 ## Description
 The article's programme links modular content (MES) to repeated formative assessment (DOPS) within each module cycle: teaching, demonstration, supervised practice, two formative DOPS assessments, structured feedback, resident goal-setting, and a module-end quiz and spot test before progression. The article describes that "teaching, assessment, feedback, reflection, and improvement were connected within one cycle", with a radar chart used to "visualise the resident’s performance profile across the nine dimensions".
@@ -42,7 +42,6 @@ The article's programme links modular content (MES) to repeated formative assess
 ## Claims
 
 - [At end of rotation the experimental group's lowest DOPS dimension was communication and informed consent, which was nonetheless significantly higher than in the control group](../claims/dops-dimension-profile-communication-lowest-but-exceeds-control.md) [+W]
-- [The competency attainment rate was higher in the integrated MES and DOPS group (95.0% vs. 70.0%) than in the control group](../claims/mes-dops-competency-attainment-rate-95-versus-70.md) [+W]
 - [Experimental-group residents rated the largest satisfaction difference on feedback effectiveness, scoring DOPS feedback and radar charts favourably](../claims/mes-dops-feedback-effectiveness-satisfaction-advantage.md) [+W]
 - [Within the experimental group, longitudinal assessments from baseline through mid-rotation to post-rotation showed progressive improvement across theoretical, practical, and DOPS scores](../claims/mes-dops-longitudinal-within-group-improvement.md) [+W]
 - [Residents in the integrated MES and DOPS programme scored higher on the 100-point practical examination than residents receiving traditional apprenticeship training](../claims/mes-dops-programme-higher-practical-examination-score.md) [+W]

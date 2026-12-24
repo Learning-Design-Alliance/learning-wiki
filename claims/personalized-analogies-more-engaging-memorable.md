@@ -26,7 +26,7 @@ sources:
 > **Currency** · no dated study recorded · checked against its sources 2026-10-20 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
-`q2 i?` When personalization landed, participants described a qualitative shift in how memorable or intuitive the concept became, sometimes persisting beyond the session. [→ engagement](#engagement)
+`q2 i?` When personalization landed, participants described a qualitative shift in how memorable or intuitive the concept became; one said they might keep thinking of linked lists that way. [→ engagement](#engagement)
 
 ## Evidence
 
@@ -36,7 +36,7 @@ Seth Bernstein and Naaz Sibia. 2026. Flawed but Memorable: Student Critical Rece
 
 `q2 · i?` · `qualitative · r3`
 
-RQ3 interview findings from ten CS2-completing participants. The article reports that when personalization landed, participants described "a qualitative shift in how memorable or intuitive a concept became," citing P6's durable rethinking of linked lists and P8's changed stance toward analogies.
+RQ3 interview findings from ten CS2-completing participants. The article reports that when personalization landed, participants described "a qualitative shift in how memorable or intuitive a concept became," citing P6, who said they "might in future think about" linked lists through the analogy, and P8's changed stance toward analogies.
 
 > "When personalization "landed," participants described a qualitative shift in how memorable or intuitive a concept became, consistent with Hallal et al.'s [26] finding that AI-generated analogies increase perceived engagement."
 

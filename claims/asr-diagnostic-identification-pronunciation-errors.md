@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "ASR transcription serves as a diagnostic tool identifying individual learners' pronunciation errors, with function words most commonly mispronounced"
-description: "ASR transcription serves as a diagnostic tool identifying individual learners' pronunciation errors, with function words most commonly mispronounced"
+title: "ASR transcripts flagged individual Korean learners' pronunciation errors, which the authors suggest could make ASR a diagnostic tool; errors with function words were most common"
+description: "ASR transcripts flagged individual Korean learners' pronunciation errors, which the authors suggest could make ASR a diagnostic tool; errors with function words were most common"
 id: asr-diagnostic-identification-pronunciation-errors
 status: review
 generated:
@@ -29,7 +29,7 @@ sources:
     rigour: 2
 ---
 
-# ASR transcription serves as a diagnostic tool identifying individual learners' pronunciation errors, with function words most commonly mispronounced
+# ASR transcripts flagged individual Korean learners' pronunciation errors, which the authors suggest could make ASR a diagnostic tool; errors with function words were most common
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r2` · `q2`
@@ -62,7 +62,7 @@ Error analysis of pre/post transcriptions found "errors with function words (i.e
 > "Our study found that errors with function words (i.e., "a," "the," "these," and "its") were the most commonly mispronounced."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Table 4 prints a partial eta squared of 0.83 for F(1,57) = 5.176, which gives about 0.08; the wiki entry already says so and codes it i?.
 
 ## Related Claims
 - [Guided ASR practice did not produce statistically significant improvement in any specific pronunciation error type, with some errors unimproved or regressed](asr-specific-error-types-no-significant-gains.md) — related

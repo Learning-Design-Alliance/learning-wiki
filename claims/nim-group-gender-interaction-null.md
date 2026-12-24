@@ -48,8 +48,6 @@ Row of the Two Way ANOVA table (Table 5) for the interaction term in the same 40
 - [Gender](../learner-variables/gender.md) — moderator: an instructional effect differs by group
 
 ## Related Claims
-- No statistically significant interaction between instructional method and gender on scientific concepts acquisition — related
-- No statistically significant group-by-gender interaction on science achievement — related
 - [No significant interaction between teaching method and gender on Arabic oral skills achievement](vtm-method-gender-interaction-null.md) — related
 - [Students with learning disabilities trained with the Neurological Impress Method showed significantly greater post-test reading fluency than a no-treatment control group](nim-improves-reading-fluency-learning-disabilities.md) — related
 - [In a Neurological Impress Method study, boys with learning disabilities outscored girls on post-test reading fluency in both the NIM and control groups, and the study did not show that NIM's effect differed by gender](nim-reading-fluency-gender-difference.md) — related

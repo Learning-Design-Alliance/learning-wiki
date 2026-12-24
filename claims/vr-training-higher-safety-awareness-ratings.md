@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Students' ratings for medical safety awareness and radiation protection rose significantly from pre-test to post-test after VR-based training in one single-group pre-post study with no comparison group (r=0.856)"
-description: "Students' ratings for medical safety awareness and radiation protection rose significantly from pre-test to post-test after VR-based training in one single-group pre-post study with no comparison group (r=0.856)"
+title: "Students rated their medical safety awareness and radiation protection higher after VR-based training than after conventional training, which all of them completed first (r=0.856)"
+description: "Students rated their medical safety awareness and radiation protection higher after VR-based training than after conventional training, which all of them completed first (r=0.856)"
 id: vr-training-higher-safety-awareness-ratings
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 1
 ---
 
-# Students' ratings for medical safety awareness and radiation protection rose significantly from pre-test to post-test after VR-based training in one single-group pre-post study with no comparison group (r=0.856)
+# Students rated their medical safety awareness and radiation protection higher after VR-based training than after conventional training, which all of them completed first (r=0.856)
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2` · `i3` large
@@ -28,7 +28,7 @@ sources:
 > **Design limits** · Kakimoto Akihiro 2026: the intervention came bundled with another change (read from the study by two models, 2026-10-25)
 
 ## Subclaims
-`q2 i3` Students' ratings for medical safety awareness and radiation protection rose from pre-test (mean 3.07, SD 0.57) to post-test (mean 4.35, SD 0.46) after VR-based training, in one single-group pre-post study with no comparison group, r=0.856, P<.001. [→ Kakimoto Akihiro 2026](#kakimoto-akihiro-2026)
+`q2 i3` Students' ratings for medical safety awareness and radiation protection were higher after VR-based training (mean 4.35, SD 0.46) than after conventional training (mean 3.07, SD 0.57), which all 20 students completed first, r=0.856, P<.001. [→ Kakimoto Akihiro 2026](#kakimoto-akihiro-2026)
 
 ## Evidence
 
@@ -38,7 +38,7 @@ Kakimoto Akihiro, Fujise Daisuke, Watanabe Shota, Otaka Yutaka, Minemoto Sakura,
 
 `q2 · i3` · `causal · r1`
 
-Primary outcome domain D in the within-participants comparison of 20 students; Wilcoxon signed-rank test significant at the Bonferroni-adjusted threshold (α=.0071) with effect size r=0.856. Secondary item D3 (distance, shielding, time principles) rose from 2.95 to 4.55 (r=0.800).
+Primary outcome domain D in the within-participants comparison of 20 students; Wilcoxon signed-rank test significant at the Bonferroni-adjusted threshold (α=.0071) with effect size r=0.856. Secondary item D3 (distance, shielding, time principles) was rated 2.95 after conventional and 4.55 after VR-based training (r=0.800).
 
 > "The (D) medical safety awareness and radiation protection domain yielded mean scores of 3.07 (SD 0.57) for conventional training and 4.35 (SD 0.46) for VR-based training."
 
@@ -47,10 +47,10 @@ Primary outcome domain D in the within-participants comparison of 20 students; W
 
 ## Related Claims
 - [Conventional training received significantly higher ratings for perceived realism and immersion than VR-based training (r=0.774)](conventional-training-higher-realism-immersion.md) — related
-- [Qualitative analysis found radiation became perceptible in VR for all participants, while all reported operability differences favoring conventional training](qualitative-themes-visualization-versus-operability.md) — related
+- [In open-ended responses, all 20 students said radiation became perceptible in VR, and all 20 described operability differences between VR and conventional training](qualitative-themes-visualization-versus-operability.md) — related
 - [VR-based training with radiation field visualization received significantly higher ratings for radiation understanding and visualization than conventional training (r=0.878)](vr-radiation-visualization-higher-understanding-ratings.md) — related
-- [In one group measured before and after, learning satisfaction and self-evaluation ratings were significantly higher after VR-based training than after conventional training](vr-training-higher-satisfaction-self-evaluation.md) — related
-- [No significant differences between VR-based and conventional training in operational understanding, technical skills, or system usability](no-difference-operational-skills-usability.md) — related
+- [Students rated learning satisfaction and self-evaluation significantly higher after VR-based training than after conventional training, which all of them completed first](vr-training-higher-satisfaction-self-evaluation.md) — related
+- [Students' self-ratings of operational understanding, technical skills and system usability did not differ significantly between VR-based and conventional training](no-difference-operational-skills-usability.md) — related
 - [Immersive VR simulation increased self-efficacy and intrinsic motivation more than a conventional safety manual in laboratory safety training](immersive-vr-boosted-self-efficacy-intrinsic-motivation.md) — related
 - [Immersive technologies such as virtual reality should reinforce, not substitute, the original educational action](vr-reinforcement-not-substitute.md) — related
 - [Increased perceptual fidelity fails to reliably improve serious game learning outcomes (the fidelity fallacy)](fidelity-fallacy-serious-games.md) — related

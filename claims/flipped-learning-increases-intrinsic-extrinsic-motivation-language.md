@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Flipped learning increases both intrinsic and extrinsic learning motivation compared with traditional teaching in high school language learning
-description: Flipped learning increases both intrinsic and extrinsic learning motivation compared with traditional teaching in high school language learning
+title: "High school students taught language with flipped learning reported higher intrinsic and extrinsic learning motivation than students taught traditionally"
+description: "High school students taught language with flipped learning reported higher intrinsic and extrinsic learning motivation than students taught traditionally"
 id: flipped-learning-increases-intrinsic-extrinsic-motivation-language
 status: review
 generated:
@@ -18,7 +18,7 @@ sources:
     rigour: 1
 ---
 
-# Flipped learning increases both intrinsic and extrinsic learning motivation compared with traditional teaching in high school language learning
+# High school students taught language with flipped learning reported higher intrinsic and extrinsic learning motivation than students taught traditionally
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
@@ -36,12 +36,12 @@ Chou C-P, Chen K-W and Hung C-J (2021) A Study on Flipped Learning Concerning Le
 
 `q2 · i?` · `causal · r1`
 
-Differential analysis (ANOVA) of the experimental study with 386 Taiwanese high school students. Flipped learning showed "a higher level of intrinsic orientation than traditional teaching (3.64)" (flipped 4.33), F = 18.627, p = 0.000; extrinsic F = 25.439, p = 0.000 (4.18 vs 3.77). Means are reported without a standardised effect size, so no impact value is assigned.
+Differential analysis (ANOVA) of 7-point questionnaire ratings from the study with 386 Taiwanese high school students; the article does not say how students were assigned to groups or how large each group was. Flipped learning showed "a higher level of intrinsic orientation than traditional teaching (3.64)" (flipped 4.33), F = 18.627, p = 0.000; extrinsic F = 25.439, p = 0.000 (4.18 vs 3.77). Means are reported without a standardised effect size, so no impact value is assigned.
 
 > "the diﬀerence of ﬂipped learning in learning motivation reveals a signiﬁcant diﬀerence of ﬂipped learning in intrinsic orientation, where ﬂipped learning (4.33) shows a higher level of intrinsic orientation than traditional teaching (3.64) and similarly, ﬂipped learning (4.18) shows a higher level of extrinsic orientation than traditional teaching (3.77)"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Regression statistics do not fit the stated sample: with 386 students and two predictors, R2 = 0.263 implies adjusted R2 of about 0.259 and F of about 68, not the printed 0.248 and 27.162; the other two models show the same mismatch.
 
 ## Related Claims
 - [Both intrinsic and extrinsic dimensions of academic motivation increased significantly in the flipped-jigsaw group (p = 0.003 and p = 0.031)](flipped-jigsaw-intrinsic-extrinsic-dimensions-increased.md) — related

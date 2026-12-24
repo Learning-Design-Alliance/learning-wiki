@@ -45,5 +45,3 @@ Audience analysis of the 98 archive projects (Figure 3; Source Data Tables 1-2).
 
 
 ## Related Claims
-- Pitch is the most commonly used auditory dimension in astronomy sonification, while uncertainties are generally not represented and little extensive testing of sound mappings has occurred — related
-- Public engagement (about 36%) and research (about 26%) are the most common primary goals of astronomy sonification projects; accessibility is primary for only 13% — related

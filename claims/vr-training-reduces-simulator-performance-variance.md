@@ -46,3 +46,4 @@ Levene's test comparisons of pretest versus posttest variance in the same before
 
 ## Related Claims
 - [VR simulator performance of interventional radiologists improved significantly from pretest to posttest on all outcome measures in both test cases, except contrast volume in case 1](vr-simulator-performance-improves-after-thrombectomy-training.md) — related
+- [RZX learners showed significantly lower posttest-score variance than conventional self-directed learners, indicating more consistent learning outcomes](rzx-lower-posttest-score-variance.md) — related

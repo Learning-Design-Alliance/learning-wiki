@@ -45,7 +45,6 @@ The article argues from its synthesis that GenAI can facilitate teaching by gene
 
 ## Related Claims
 - [Practitioners near-universally reject AI as a replacement for instructor expertise while affirming its supportive, collaborative role](rejection-of-ai-replacing-instructor-expertise.md) — a narrower finding that bears on this claim
-- Human guidance remains essential for ethical grounding when integrating AI with situated learning, including resisting complacency toward generative AI outputs — related
 - [GenAI's immediate answers reduce engineering students' teacher-student interactions for generalizable tasks, while teachers remain preferred for complex problem-solving](genai-immediacy-reduces-teacher-interactions.md) — related
 - [Sysadmins shift from producing solutions to evaluating, correcting, and refining GenAI output, which still requires human expertise](sysadmin-expertise-shifts-to-validating-genai-output.md) — related
 - [Generative AI-generated hints can be as effective as human-generated hints for mathematics performance, but ensuring accuracy requires validation procedures that discard a substantial share of generated hints](genai-hints-effective-but-require-validation.md) — related
@@ -58,3 +57,4 @@ The article argues from its synthesis that GenAI can facilitate teaching by gene
 - [Dashboard-monitoring is a newly observed orchestration type in which the teacher uses real-time AI dashboards to grasp student status and adjust lesson direction and pace (14 of 46 episodes)](dashboard-monitoring-orchestration-type.md) — related
 - [Teachers proactively made pedagogical and cultural adjustments to the CAL curriculum, which the authors link to a shift toward a proactive, confident position](teacher-curriculum-adjustments-foster-ownership.md) — related
 - [Instructors reported role transformation toward facilitation, shifted assessment toward performance-based formats, and identified professional development and integrity needs](instructor-adaptation-themes-genai.md) — related
+- [Students perceived instructors as shifting from repeated procedural demonstration toward questioning, clarification and reflective guidance](medifa-instructor-interaction-shift.md) — a narrower finding that bears on this claim

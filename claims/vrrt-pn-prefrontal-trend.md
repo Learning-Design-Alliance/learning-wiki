@@ -48,3 +48,4 @@ ERP analysis of prefrontal pN in the RCT. The omnibus interaction reached only a
 - [Five weeks of VR reaction training shortens cognitive-task response time in young healthy adults](vrrt-improves-cognitive-response-time.md) — related
 - [Five weeks of VR reaction training shortens sprint reaction time in young healthy adults](vrrt-improves-sprint-reaction-time.md) — related
 - [VR reaction training increases the Bereitschaftspotential, an index of motor preparation, in the experimental group only](vrrt-increases-bp-motor-preparation.md) — related
+- [VR pursuit training in the Helix-Arena produced a significantly greater pre-to-post reaction-time improvement than PC training on the TAP attention-shift invalid-instructor subtest in healthy adults](helix-vr-attention-shift-invalid-instructor-improvement.md) — related

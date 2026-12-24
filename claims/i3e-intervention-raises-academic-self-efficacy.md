@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "I3E intervention raises nursing interns' academic self-efficacy, including learning ability and learning behaviour subdomains"
-description: "I3E intervention raises nursing interns' academic self-efficacy, including learning ability and learning behaviour subdomains"
+title: "Nursing interns taught with the I3E program reported higher academic self-efficacy, including learning ability and learning behaviour, than an earlier cohort taught conventionally"
+description: "Nursing interns taught with the I3E program reported higher academic self-efficacy, including learning ability and learning behaviour, than an earlier cohort taught conventionally"
 id: i3e-intervention-raises-academic-self-efficacy
 status: review
 generated:
@@ -28,7 +28,7 @@ sources:
     rigour: 2
 ---
 
-# I3E intervention raises nursing interns' academic self-efficacy, including learning ability and learning behaviour subdomains
+# Nursing interns taught with the I3E program reported higher academic self-efficacy, including learning ability and learning behaviour, than an earlier cohort taught conventionally
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r2` · `q2`
@@ -67,4 +67,4 @@ Same quasi-experiment, subdomain analyses in Table 1: learning ability leaving 4
 - [Game-based learning in a mental health nursing internship significantly improves nursing students' academic self-efficacy, with large within-group effects sustained at one-month follow-up](gbl-improves-academic-self-efficacy-nursing.md) — related
 - [Self-directed learning ability scores were significantly higher across all five SRSSDL dimensions in the integrated 7E group than in the control group](7e-ipe-ent-self-directed-learning-higher.md) — related
 - [Self-directed learning subscale scores—self-monitoring, motivation, self-control, and self-confidence—rose significantly from pre-test to post-test in one group with no comparison group after collaborative learning, with all pre-post effect sizes classified as large](collaborative-learning-raises-all-four-sdl-subscales.md) — related
-- [I3E implementation improves clinical preceptors' teaching self-efficacy across course preparation, teaching behaviours, and evaluation techniques](i3e-intervention-raises-preceptor-teaching-self-efficacy.md) — related
+- [Ten clinical preceptors' self-rated teaching self-efficacy was higher after I3E implementation than before it for course preparation, teaching behaviours, and teaching evaluation, with no comparison group](i3e-intervention-raises-preceptor-teaching-self-efficacy.md) — related

@@ -46,3 +46,4 @@ Descriptive statistics from the paired-samples analysis of 39 respondents' prete
 
 ## Related Claims
 - [Collaborating the Jigsaw cooperative model with problem-based learning is followed by significantly higher critical-thinking test scores in VHS accounting students](jigsaw-pbl-collaboration-critical-thinking-gain.md) — possibly the same claim (merge candidate)
+- [Nine students' self-rated productive thinking rose from a mean of 39.44 to 71.78 after an AI-based program, with no comparison group](ai-program-total-productive-thinking-gain-pilot.md) — related

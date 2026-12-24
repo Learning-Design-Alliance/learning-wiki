@@ -42,7 +42,7 @@ Mixed-design repeated-measures ANOVA of adapted FFMQ scores in the four-group RC
 > "the time × group interaction was significant [F(3,76) = 134.173, p <0.001, ηp 2 = 0.842], indicating that changes in mindfulness over time differed significantly across training groups"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Table 2 is internally inconsistent: LF/HF is printed as two to three times the ratio of the printed LF and HF means (CT post-test 31.83 against 1646.86/168.63, about 9.8; RFB 23.47 against about 9.4), so the HRV ratio results cannot be right as printed; the shooting results are unaffected.
 
 ## Related Claims
 - [MAIC training significantly enhanced elite adolescent athletes' mindfulness, with elevated levels persisting at follow-up though declining from post-training levels](maic-enhances-mindfulness-adolescent-athletes.md) — related

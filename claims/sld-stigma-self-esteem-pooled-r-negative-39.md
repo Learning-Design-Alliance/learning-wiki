@@ -70,3 +70,4 @@ Meta-analysis using robust variance estimation with a random-effects model poole
 - [Associations between SLD stigma and academic performance are small, less robust, and based on very few studies](sld-stigma-academic-outcomes-small-few-studies.md) — related
 - [Greater SLD stigma is generally associated with less optimal psychological adjustment, though most outcomes could not be meta-analyzed](sld-stigma-psychological-adjustment-heterogeneous.md) — a broader claim this one bears on
 - [General self-esteem is negatively associated with habitual academic self-handicapping (r = .34)](self-esteem-negative-antecedent-self-handicapping.md) — related
+- [Students with higher self-esteem and self-efficacy report lower test anxiety](self-esteem-self-efficacy-inverse-test-anxiety-meta.md) — related

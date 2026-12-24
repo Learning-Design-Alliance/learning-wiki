@@ -65,6 +65,4 @@ Same regression model's overall fit. "6.1% of the variance in the total score of
 
 ## Related Claims
 - [No significant univariate relationship existed between nurses' demographic characteristics and total QR-code acceptance score](no-univariate-demographic-acceptance-relationship.md) — related
-- Nurses' acceptance of QR codes as a workplace microlearning tool was at a moderate level (M = 66.08, SD = 16.62) — related
 - [Acceptance scores are broadly held across learner characteristics, with frequency of use the only significant and weak predictor](acceptance-frequency-of-use-weak-predictor.md) — related
-- Among TAM3 acceptance constructs, only actual use of the QR codes was at a poor level while all other constructs were moderate — related

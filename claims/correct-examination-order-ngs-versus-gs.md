@@ -46,7 +46,6 @@ Survey item on frequency of anterior segment and IOP assessment before pupil dil
 
 
 ## Related Claims
-- One-third of surveyed ophthalmologists do not perform gonioscopy even for patients anatomically predisposed to angle closure, and over one-third had seen acute attacks after dilation — related
 - [Only 29.2% of non-glaucoma-specialist ophthalmologists report high confidence in gonioscopy, and that confidence correlates with perceived residency training but not years of experience](ngs-gonioscopy-confidence-tied-to-training-not-experience.md) — related
 - [Low frequency of performing gonioscopy correlates with low confidence, but not with practice setting or years of experience among non-glaucoma specialists](gonioscopy-use-correlates-with-confidence-not-setting.md) — related
 - [41.9% of surveyed ophthalmologists reported occasional-to-no gonioscopy training during residency, and glaucoma specialists rated their residency training as less adequate than non-specialists](residency-gonioscopy-training-inadequate.md) — related

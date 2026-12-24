@@ -45,7 +45,6 @@ Per-practice alignment analysis (Table 6) comparing each instructor's interview-
 
 
 ## Related Claims
-- Instructor reflection on assessment increased steadily during the reform, emerging as an a posteriori interview category — related
 - [By year 3, instructors' estimates of their active-learning use became significantly related to their actual observed use; years 1 and 2 showed no relationship](feedback-aligns-estimated-with-actual-active-learning.md) — related
 - [Over the reform, instructors expanded their definitions of active learning to include student interaction and knowledge construction](instructor-definitions-of-active-learning-broadened.md) — related
 - [Faculty use of active learning increased significantly over 3 years of curricular reform, reaching an average of 39% of class time in year 3](reform-increases-active-learning-use-over-three-years.md) — related

@@ -46,7 +46,6 @@ Authors' interpretive synthesis in the discussion, attributing transferability c
 
 
 ## Related Claims
-- The evidence base on clinical teaching models is limited by methodological weaknesses, descriptive orientation, and poor representation of low-resource settings — a broader claim this one bears on
 - [A JBI-guided scoping review identified eight structured clinical teaching models for healthcare trainees published between 2000 and 2025, from 26 included articles](eight-clinical-teaching-models-mapped.md) — related
 - [Structural barriers — fragmented health systems, insufficient reimbursement and workforce shortages — constrain integration of psychological care in diabetes services](structural-barriers-psychological-care-integration.md) — related
 - [Resource mismatch, missing incentives, and discontinuous post-training support constrain the sustainability of training transfer](resource-mismatch-and-support-discontinuity-constrain-transfer.md) — related
@@ -59,8 +58,6 @@ Authors' interpretive synthesis in the discussion, attributing transferability c
 - [Applying PBL widely in Chinese pediatric medical education is constrained by time demands, student knowledge-structure difficulties, and faculty and financial resources](pbl-adoption-barriers-chinese-pediatric-education.md) — a narrower finding that bears on this claim
 - [Virtual patient effectiveness was demonstrated in both high-income and low- and middle-income countries, supporting global applicability](vp-global-applicability-hic-lmic.md) — reports the opposite
 - [Time constraints, patient expectations, and lack of relevant evidence are widely reported barriers to EBM in general practice](barriers-to-ebm-in-general-practice.md) — related
-- Teachers' teaching approaches were constrained by university entrance exam pressure and laboratory resource shortages — a narrower finding that bears on this claim
-- Patient-related, technical and organisational challenges hindered clinical LUS integration — a narrower finding that bears on this claim
 - [Institutional support and opportunities to teach were identified as key facilitators, while time constraints were the primary barrier to sustained skill application](facilitators-and-barriers-to-sustained-teaching-skills.md) — related
 - [Missed CVC training opportunities were attributed to time constraints, variable patient volume, and inconsistent access to equipment and funding](cvc-training-opportunities-limited-time-volume-equipment.md) — a narrower finding that bears on this claim
 - [Contextual constraints — time pressure, facilitator variability, limited clinical exposure and lack of visual aids — moderate CBL effectiveness in resource-limited settings](cbl-constrained-by-resource-limited-context.md) — a narrower finding that bears on this claim
@@ -68,9 +65,10 @@ Authors' interpretive synthesis in the discussion, attributing transferability c
 - [Knowledge and confidence improvements did not differ significantly by country income level, with LIC-LMIC participants gaining comparably to HIC-UMIC participants](rush-mooc-income-group-equivalence.md) — related
 - [KFQ-based TBL cases push students toward choosing wisely and committing to decisions as a parallel to real-life patient care](kfq-tbl-choosing-wisely-commitment-decisions.md) — related
 - [Implementing and sustaining PBL poses financial, physical, human-resource and organizational challenges, particularly in low-income countries](pbl-implementation-cost-challenges-low-income.md) — related
-- Time constraints, lack of financial resources and health system organisation were identified as major barriers to guideline implementation — related
 - [Participants identified infrastructure and resource shortages as a barrier to accommodating growing student numbers](infrastructure-shortage-barrier-growing-nursing-intakes.md) — related
 - [Knowledge learned in the fellowship was not always transferable to daily practice due to the practice environment, patient population and social-structural barriers](knowledge-transfer-limited-by-practice-environment.md) — a narrower finding that bears on this claim
 - [Money, time and space limitations hindered implementation of addiction medicine fellowships](money-time-space-limitations-hindered-implementation.md) — a narrower finding that bears on this claim
 - [Existing Minecraft-in-education research assumes infrastructure and teacher support unavailable in low-resource, multilingual, exam-oriented settings](minecraft-research-assumes-well-resourced-settings.md) — related
 - [Evidence on IVR in health sciences education is limited from low- and middle-income countries, and few studies evaluate long-term retention or transfer to clinical practice](ivr-lmic-and-retention-transfer-evidence-gaps.md) — related
+- [A systematic review identifies cultural misconceptions about play, limited infrastructure, and insufficient teacher training as the primary barriers to gamification integration in developing countries](gamification-barriers-developing-countries-review.md) — related
+- [Gamification implementation diverges by context: well-resourced, autonomous systems deploy structured platforms and training, while resource-constrained systems confine it to isolated low-cost teacher-led adaptations](gamification-implementation-contextual-disparity.md) — related

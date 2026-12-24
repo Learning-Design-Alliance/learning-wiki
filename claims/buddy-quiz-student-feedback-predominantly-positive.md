@@ -45,6 +45,5 @@ Anonymous questionnaire feedback from Section Y (14 students), collected after 2
 
 
 ## Related Claims
-- The Buddy Quiz was deployed twice weekly-scale in two Physics First sections without curving grades — related
 - [Undergraduate physics students react highly positively to the IF-AT format](students-highly-positive-reaction-to-if-at.md) — related
 - [Buddies and Buddy Leaders evaluated the SBS scheme very positively, with all 28 survey respondents agreeing sessions were an effective way to learn in a non-threatening environment](sbs-evaluation-survey-overwhelmingly-positive.md) — related

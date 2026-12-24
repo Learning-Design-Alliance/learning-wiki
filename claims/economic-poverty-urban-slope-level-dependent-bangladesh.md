@@ -45,5 +45,4 @@ Interaction models in Table 3 and Figure 7 testing urban × economic poverty acr
 
 
 ## Related Claims
-- Urban schools achieve significantly higher than rural schools, but their achievement declines more steeply as local educational poverty rises — reports the opposite
 - [Rural achievement is less sensitive to local educational poverty than urban achievement, which the author attributes to a scarcity effect of role models](rural-achievement-less-sensitive-educational-poverty.md) — related

@@ -50,4 +50,3 @@ A self-reported questionnaire with open-ended questions gathered low-achievers' 
 ## Related Claims
 - [CMMCALL program improved low-achievers' academic performance in grammar and reading comprehension](cmmcall-improved-low-achievers-performance.md) — related
 - [Low-achievers reported improved understanding of specific tense forms after using CMMCALL](cmmcall-tense-understanding-reports.md) — a narrower finding that bears on this claim
-- Experimental-group students held predominantly positive attitudes toward using the animated sitcom for grammar learning — related

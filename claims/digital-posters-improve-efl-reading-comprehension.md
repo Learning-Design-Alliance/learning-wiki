@@ -47,4 +47,3 @@ Pretest-posttest control-group experiment with 33 third-year EFL students at FOE
 
 ## Related Claims
 - [Digital-poster production improved EFL college students' engagement more than regular instruction over 12 weeks](digital-posters-improve-efl-engagement.md) — related
-- [Posttest scoring by three judges showed high inter-judge reliability across all four poster dimensions](posttest-judge-reliability-kendall-w.md) — related

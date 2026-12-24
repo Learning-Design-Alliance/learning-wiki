@@ -45,7 +45,7 @@ When choosing digital tools for secondary mathematics and science, select tools 
 - [Intelligent tutoring systems and simulations such as dynamic mathematical tools are significantly more beneficial than hypermedia systems](../claims/its-simulations-beat-hypermedia.md) [+M]
 - [Intelligent tutoring systems are a mature, technologically sophisticated implementation of AI-driven personalized learning with mostly positive outcomes in programming, mathematics, and STEM](../claims/its-mature-implementation-personalized-learning.md) [+W]
 - [Adaptive educational hypermedia systems are reported effective at tailoring instruction for heterogeneous groups in higher education and K-12](../claims/aeh-effective-tailoring-heterogeneous-groups.md) [~W]
-- [Learner engagement was strengthened when the AI tutor adapted to learners' pace and prior knowledge](../claims/ai-tutor-pace-adaptation-strengthened-engagement.md) [+W]
+- [Two K-12 beginners said an AI programming tutor kept them engaged because it adapted to their pace and prior knowledge](../claims/ai-tutor-pace-adaptation-strengthened-engagement.md) [+W]
 - [Intelligent tutoring systems have been shown to improve upon typical classroom instruction](../claims/its-improve-upon-typical-classroom-instruction.md) [+W]
 - [Provision of teacher training on digital tool use significantly moderates the effect of digital tools on learning](../claims/teacher-training-moderates-digital-tool-effect.md) [~W]
 

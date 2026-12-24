@@ -47,7 +47,7 @@ The overview authors prepared plain language summaries for 37 teaching strategie
 ## Related Claims
 - [Retrieval practice improves long-term retention](retrieval-practice-improves-retention.md) — related
 - [No testing effect was found for acquiring problem-solving skills through worked example study across eight experiments](testing-effect-absent-worked-example-study.md) — reports the opposite
-- [Across eight delayed-test comparisons, testing showed a small numerical advantage over restudy, but confidence intervals were wide and the combined effect imprecise](small-scale-meta-analysis-testing-restudy-imprecise.md) — related
+- [Across eight delayed-test comparisons, testing after worked examples showed only a small, non-significant advantage over restudy (d = 0.19, p = .076)](small-scale-meta-analysis-testing-restudy-imprecise.md) — related
 - [Quizzing outperforms no/filler activity, fewer-question testing and restudying, with a larger advantage over no/filler activity (low reexposure) than over restudying (high reexposure); against other elaborative strategies its advantage is small and not significant.](quizzing-beats-restudying-and-elaborative-controls.md) — related
 - [Testing benefits retention over a conservative restudy control, establishing the testing effect as robust](testing-effect-robust-versus-restudy-control.md) — related
 - [Practice testing outperforms no-activity controls and restudy, with format and feedback moderators](practice-testing-superior-to-restudy.md) — related

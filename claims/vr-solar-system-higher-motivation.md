@@ -61,9 +61,10 @@ Baseline motivation equivalence in the same quasi-experiment: pre-test motivatio
 > "The students’ mean pre-test motivation scores were M = 3.18 (SD = 0.46) for the experimental group (n = 23) and M = 3.15 (SD = 0.49) for the control group (n = 23). This baseline gap was again non-significant, t(44) = 0.22, p = 0.82"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Printed statistics do not agree. Motivation: adjusted means 4.36 and 3.57 (SE 0.05 each, n = 23 each) imply F of about 125 and a group sum of squares of about 7, but the table prints F = 31.75, a group sum of squares of 1.75 and a corrected total of only 5.79. Achievement: the total and corrected total sums of squares imply a grand mean of about 73.6, while the adjusted means average 77.7. The baseline achievement t should be about -0.51, not -0.24.
 
 ## Related Claims
 - [TIBLEP students achieved significantly higher adjusted post-test achievement than traditionally taught students, F(1, 180) = 133.83, p < .001, partial η2 = .426](tiblep-higher-achievement-ancova.md) — related
 - [Sixth-graders taught the Solar System through immersive VR attained significantly higher adjusted post-test achievement than students taught the same content traditionally, controlling for pre-test scores](vr-solar-system-higher-adjusted-achievement.md) — related
-- [After the VR sessions, students reported very positive perceptions of VR, with subdimension means from 4.18 to 4.45 on a five-point scale and most students agreeing it was useful, enjoyable, easy to use, and engaging](vr-solar-system-student-perceptions-positive.md) — related
+- [Nursing students taught anatomy with immersive VR reported higher situational motivation than those taught traditionally (η²=0.256)](vr-simulation-increases-anatomy-motivation-nursing.md) — related
+- [Sixth graders taught with an immersive VR whale fall simulation score higher on declarative knowledge, environmental awareness and willingness to engage than those taught traditionally](immersive-vr-whale-fall-lesson-raises-sixth-grade-marine-knowledge-awareness-engagement-willingness.md) — related

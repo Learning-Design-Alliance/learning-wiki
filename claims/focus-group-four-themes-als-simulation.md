@@ -46,7 +46,6 @@ Qualitative content analysis of online focus group interviews with 11 students (
 
 ## Related Claims
 - [Focus-group interviews of HMSS course students yielded three main themes: learner-centeredness, competencies, and career development](hmss-focus-group-three-themes.md) — related
-- Student interviews yielded three themes: emotions, feelings of being a doctor, and interactions with simulated participants — related
 - [Interviews with intervention-group interns yield 9 core themes in four clusters about how situational simulation with CBL supported learning](qualitative-nine-themes-four-clusters-simulation-cbl.md) — related
 - [Focus groups identify structured practice, limited emotional realism, and recommendations for case variety and curriculum integration](aisp-focus-group-three-themes.md) — related
 - [Focus group interviews identified four user-experience themes: individualized learning, clinical reasoning engagement, educational applicability, and areas for improvement](vega-focus-group-four-themes.md) — related

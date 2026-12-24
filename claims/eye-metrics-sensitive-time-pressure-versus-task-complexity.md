@@ -47,7 +47,7 @@ Kamarumtham, K. I. bin, Win, T. K., Ishida, T., & Murai, K. (2026). Eye Tracking
 
 `q2 · i?` · `review · r2`
 
-The review reports, citing exploratory mental-workload studies [21], [11] with student participants performing maritime interface tasks, that workload metrics "varied depending on the inducing factors, such as time pressure or task complexity."
+The review reports, citing exploratory mental-workload studies [21] (a screen-based target-identification task) and [11] (marine pilots), that workload metrics "varied depending on the inducing factors, such as time pressure or task complexity." It also notes one study [33] in which both task complexity and time pressure significantly affected fixation duration and backtrack counts.
 
 > "Blink rate and duration, fixation rate and duration, and saccade rate and duration were primarily sensitive to time pressure [21], whereas pupil dilation, fixation rate, and saccade rate responded to task complexity [11, 21]."
 
@@ -67,3 +67,4 @@ The review reports this as a challenge in eye-metric interpretation (§3.5.2, ci
 ## Related Claims
 - [Fixation parameters correlate with correctness-based task difficulty whereas blink parameters do not](fixation-not-blink-parameters-track-correctness-difficulty.md) — related
 - [Blink parameters did not differentiate task difficulty; blink frequency rose over the session, likely reflecting visual fatigue](blink-parameters-not-difficulty-indicators.md) — related
+- [Eye-tracking loss, putatively reflecting spontaneous blinking, increases significantly under high cognitive load in IVR](eye-tracking-loss-elevated-under-mental-high.md) — related

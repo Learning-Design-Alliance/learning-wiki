@@ -43,7 +43,7 @@ Visual analysis of Ali's session-level percentages: flat 0% baseline across six 
 > "His performance kept going up step by step, with 60% in sessions 24 and 25, and then he got 80% in session 26 and stayed there in sessions 27 and 28."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The printed scores cannot come from the stated measure: five questions scored 0 or 1 can only give multiples of 20%, but the article reports 10%, 30%, 50% and 90% for single sessions.
 
 ## Related Claims
 - [GenAI-based visual instruction improved reading comprehension performance of all three Saudi students with dyslexia in a multiple-probe single-case design](genai-visual-instruction-improves-dyslexia-reading-comprehension.md) — a broader claim this one bears on

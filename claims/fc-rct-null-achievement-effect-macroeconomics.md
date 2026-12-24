@@ -47,4 +47,3 @@ RCT estimate of the total effect of the flipped-classroom intervention on the st
 ## Related Claims
 - [Teacher-specific treatment effects of flipped classroom vary substantially, with only a few teachers' effects statistically distinguishable from zero](teacher-specific-treatment-effects-vary-flipped-classroom.md) — related
 - [Flipped classroom tutorials produced a positive but statistically insignificant average effect on both pass rate and final exam grades in undergraduate macroeconomics](flipped-classroom-null-average-effect-macroeconomics.md) — related
-- [Metaverse-enhanced learning produced 15% higher average final exam scores than traditional digital methods in a randomized controlled trial](metaverse-15-percent-higher-exam-scores.md) — related

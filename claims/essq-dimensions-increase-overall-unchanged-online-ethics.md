@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Two ethical sensitivity dimensions (working with interpersonal and group differences; identifying the consequences of actions and options) increase from baseline to post-program, while the overall ESSQ score does not change significantly
-description: Two ethical sensitivity dimensions (working with interpersonal and group differences; identifying the consequences of actions and options) increase from baseline to post-program, while the overall ESSQ score does not...
+title: "Two self-rated ethical sensitivity dimensions (working with interpersonal and group differences; identifying the consequences of actions and options) were higher after an online ethics program than before it, while the overall ESSQ score did not change significantly"
+description: "Two self-rated ethical sensitivity dimensions (working with interpersonal and group differences; identifying the consequences of actions and options) were higher after an online ethics program than before it, while the overall ESSQ score did not change significantly"
 id: essq-dimensions-increase-overall-unchanged-online-ethics
 status: review
 generated:
@@ -28,14 +28,14 @@ sources:
     rigour: 1
 ---
 
-# Two ethical sensitivity dimensions (working with interpersonal and group differences; identifying the consequences of actions and options) increase from baseline to post-program, while the overall ESSQ score does not change significantly
+# Two self-rated ethical sensitivity dimensions (working with interpersonal and group differences; identifying the consequences of actions and options) were higher after an online ethics program than before it, while the overall ESSQ score did not change significantly
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r1` · `q3` · `i1` small
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i1` Working with interpersonal and group differences increased from T1 to T3 (pairwise P = .017, dz = 0.29), and identifying the consequences of actions and options increased (pairwise P = .005, dz = 0.33). [→ Marques-Sule E 2026](#marques-sule-e-2026)
+`q3 i1` Self-ratings of working with interpersonal and group differences increased from T1 to T3 (pairwise P = .017, dz = 0.29), and identifying the consequences of actions and options increased (pairwise P = .005, dz = 0.33). [→ Marques-Sule E 2026](#marques-sule-e-2026)
 `q3 i?` The overall Ethical Sensitivity Scale Questionnaire score did not change significantly across the three assessment points (P = .101). [→ Marques-Sule E 2026 (2)](#marques-sule-e-2026-2)
 
 ## Evidence

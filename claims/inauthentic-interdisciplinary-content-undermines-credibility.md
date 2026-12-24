@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Physics professors report that inauthentic interdisciplinary content reads as pandering and reduces course credibility and student engagement
-description: Physics professors report that inauthentic interdisciplinary content reads as pandering and reduces course credibility and student engagement
+title: "One physics professor reported that students saw through inauthentic biology content in a non-major physics course as pandering, which cost the class credibility"
+description: "One physics professor reported that students saw through inauthentic biology content in a non-major physics course as pandering, which cost the class credibility"
 id: inauthentic-interdisciplinary-content-undermines-credibility
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 3
 ---
 
-# Physics professors report that inauthentic interdisciplinary content reads as pandering and reduces course credibility and student engagement
+# One physics professor reported that students saw through inauthentic biology content in a non-major physics course as pandering, which cost the class credibility
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · qualitative `r3` · `q2`

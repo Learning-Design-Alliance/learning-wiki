@@ -48,4 +48,4 @@ The article recommends that future studies evaluate and assess the applicability
 -
 
 ## Key Sources
-- Widiastuti, I. & Budiyanto, C. W. (2018). Applying an Experiential Learning Cycle with the Aid of Finite Element Analysis in Engineering Education. Journal of Turkish Science Education.
+- Widiastuti, I. & Budiyanto, C. W. (2018). Applying an Experiential Learning Cycle with the Aid of Finite Element Analysis in Engineering Education. Journal of Turkish Science Education. https://eric.ed.gov/?id=EJ1313777

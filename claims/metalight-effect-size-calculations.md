@@ -48,5 +48,5 @@ The article describes MetaLight's analytical functionality in the Results and di
 ## Related Claims
 - [E-learning shows no statistically significant effect on nurses' pressure injury classification skills when scored as a binary outcome (pooled OR 1.75, p = 0.08)](elearning-no-significant-effect-classification-binary-outcome.md) — related
 - [Students in traditional lecture STEM courses are 1.5 times more likely to fail than students in active-learning courses](lecturing-increases-stem-failure-rates.md) — related
-- [Probability of failing is higher under traditional methodology](traditional-methodology-higher-failure-probability.md) — related
+- [Failing is more common under traditional teaching than under the flipped classroom](traditional-methodology-higher-failure-probability.md) — related
 - [Teachers' weekly OUA dashboard usage is associated with higher odds of students passing their course](oua-usage-predicts-pass.md) — related

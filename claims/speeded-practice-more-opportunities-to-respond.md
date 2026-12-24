@@ -45,7 +45,6 @@ Implementation analysis with the third cohort, coding practice portions of an ea
 
 
 ## Related Claims
-- [Tutoring implementation fidelity was high and statistically comparable across the two practice conditions](high-comparable-fidelity-across-practice-conditions.md) — related
 - [Speeded practice outperforms nonspeeded practice on arithmetic and 2-digit calculations, with comparable effects on number knowledge and word problems](speeded-vs-nonspeeded-practice-outcome-dependent.md) — related
 - [Speeded strategic practice outperforms nonspeeded practice on arithmetic (ES = 0.44) but not on transfer outcomes](speeded-practice-arithmetic-advantage-es-044.md) — related
 - [Children with lower pretest working memory benefited more from non-speeded practice relative to control on third-grade number sets](lower-working-memory-nonspeeded-benefit-grade-3.md) — related

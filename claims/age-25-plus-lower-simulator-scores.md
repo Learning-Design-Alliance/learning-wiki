@@ -51,7 +51,5 @@ Multivariate regression on the 40-student RCT's scores (Table 2) found "The only
 - [Nurses aged 51–60 and those with more than 10 years of experience had significantly better nutritional knowledge than the youngest reference groups in multivariable regression](age-experience-predict-nutrition-knowledge.md) — related
 - [Older age is associated with higher probability of adequate academic performance among medical students in Lima](older-age-higher-adequate-performance-medical-students.md) — reports the opposite
 - [Formative clinical examination score and male gender predicted BSRE performance in multivariable regression](formative-exam-and-gender-predict-bsre.md) — related
-- Age, gender, and academic year predict academic achievement in pharmacology alongside perceptions — reports the opposite
 - [Older ICU nurses score higher on PED knowledge, attitude, and total KAP](age-positively-associated-ped-kap.md) — related
-- Students aged 25–29 years had higher odds of good academic performance than students aged 20–24 years — reports the opposite
 - [Socio-demographic predictors of UMAT score change on re-sitting: gains predicted by male gender and NZ origin, and reduced by longer interval, older age and non-English language background](umat-score-change-predictors.md) — related

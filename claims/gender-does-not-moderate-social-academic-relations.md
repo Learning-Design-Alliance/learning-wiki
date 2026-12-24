@@ -55,7 +55,6 @@ Nine HLM interaction analyses regressing each academic outcome onto one social p
 - [Gender, achievement-measure objectivity, and education stage did not moderate the burnout–achievement relationship](no-moderation-gender-objectivity-stage.md)
 - [ACE-outcome associations did not differ between girls and boys](no-gender-differences-ace-associations.md) — related
 - [Gender moderates the link between educational processes and children's social–emotional competence, with stronger associations for girls than boys](gender-moderates-educational-processes-to-social-emotional-competence-link.md) — related
-- Gender was not significantly correlated with social–emotional competence in this sample, though it functioned as a moderator — related
 - [Data collection year does not significantly predict the digital reading-comprehension association, though it becomes significant when an outlier is included](data-collection-year-moderation-mixed.md) — related
 - [Gender and academic level do not moderate the perfectionism–academic achievement relationships](gender-academic-level-not-moderators.md) — related
 - [Fitness variables show significant correlations with academic achievement and executive function, with consistently higher coefficients in girls than boys](fitness-correlations-aa-ef-higher-girls.md) — related

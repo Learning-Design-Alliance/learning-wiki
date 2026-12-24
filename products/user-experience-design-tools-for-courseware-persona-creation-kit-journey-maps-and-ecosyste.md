@@ -33,4 +33,4 @@ WestEd's freely available suite of participant-data-informed tools helps postsec
 ## Key Sources
 - Higgin, T., Holl-Cross, C., Moorjani, A., & Edwards, A., with Cornfield, O., Eisen, S., Hosie, L., McNamara, H., Ray, D., & Tsinnajinnie, B. (2025). Faculty and student perspectives on gateway math courses and courseware. WestEd. https://www.wested.org
 - Adrian Madsen, Sarah B. McKagan, Eleanor C. Sayre, Mathew "Sandy" Martinuk, Alexander Bell. (2012). Personas as a Powerful Methodology to Design Targeted Professional Development Resources. https://www.perusersguide.org
-- Tra Huynh, Adrian M. Madsen, and Eleanor C. Sayre. (2019). Undergraduate Researcher Personas. https://scholar.google.com/scholar?q=%22Undergraduate+Researcher+Personas%22
+- Tra Huynh, Adrian M. Madsen, and Eleanor C. Sayre. (2019). Undergraduate Researcher Personas. [doi:10.22318/icls2020.1557](https://doi.org/10.22318/icls2020.1557)

@@ -9,7 +9,7 @@ generated:
   at: 2026-09-25
 evidence_strength: weak
 newest_evidence: 1970
-source_checked: 2026-11-05
+source_checked: 2026-12-23
 sources:
   - id: nitko-1970
     resource: "https://eric.ed.gov/?id=ED047010"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · theoretical `r2` · `q2`
-> **Currency** · newest study 1970 · checked against its sources 2026-11-05 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 1970 · checked against its sources 2026-12-23 (automated, 1 of 1 entry) · not reviewed by a person
 > **Evidence quality** · No study behind this claim is a peer-reviewed article with a DOI: it rests on an ERIC document (a report, conference paper or thesis). It is kept because 3 design pages cite it; treat it as a lead to check, not an established finding.
 
 ## Subclaims
@@ -54,10 +54,7 @@ Theoretical argument in the section on norm-referenced scores from criterion-ref
 - [Norm-referenced mental-age and IQ metrics distract investigators from the structural and hierarchical aspects of developing abilities](norm-referenced-metrics-hide-structural-development.md) — related
 - [The article argues for shifting from the definition of validity to the concept of effectiveness for classroom assessment score use](shift-from-validity-to-effectiveness.md) — related
 - [Content alignment between a test and its content domain represents key evidence for validating test score inferences](alignment-key-validation-evidence-score-inferences.md) — related
-- Coaches cautioned that AI-generated feedback should be used formatively rather than for summative assessment because of AI's probabilistic nature — related
 - [Screening assessments vary in design, administration, and risk definitions such that there is no truly common definition of risk across assessments](no-common-definition-of-risk-across-screeners.md) — related
-- Item discrimination screening removed eight items using a critical-ratio criterion above 3 — related
-- Critical thinking is rarely defined in HCI research about AI, with fundamental construct and criterion validity challenges — a narrower finding that bears on this claim
 - [The pretest and posttest demonstrated significant criterion-referenced validity against the Oxford Placement Test](pretest-posttest-criterion-referenced-validity-opt.md) — related
 - [Students receive about half of items correct regardless of ability, maximizing test information](half-items-correct-regardless-of-ability.md) — related
 - [Traditional norm-referenced item statistics are inappropriate for criterion-referenced assessments](norm-referenced-item-statistics-inappropriate-criterion-referenced.md) — related

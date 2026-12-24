@@ -67,8 +67,7 @@ Review synthesis across four disciplines; Table 2 prints retention interval β =
 - [Long-Term Memory](../learner-variables/long-term-memory.md) — outcome: instruction changes it
 
 ## Related Claims
-- [Shorter retention intervals predict higher quiz grades, and the spacing benefit holds even at short retention intervals](retention-interval-no-spacing-interaction.md) — related
+- [Shorter retention intervals predict higher quiz grades, and the positive association between spacing and quiz grades did not vary significantly with retention interval](retention-interval-no-spacing-interaction.md) — related
 - [Basic science knowledge scores decline with increasing years post-graduation](basic-science-scores-decline-years-post-graduation.md) — related
 - [Children retain self-derived knowledge over a one-week delay in classroom settings, with performance increasing from Session 1 to Session 2](retention-self-derived-knowledge-one-week.md) — related
 - [Rehearsal significantly optimises retention of basic science knowledge among medical practitioners](rehearsal-optimises-basic-science-retention-practitioners.md) — related
-- Discipline-level predictors differed: gender predicted anatomy scores, graduate type predicted physiology, social sciences and biochemistry scores — related

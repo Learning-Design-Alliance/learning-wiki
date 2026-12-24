@@ -8,20 +8,20 @@ generated:
   by: "process:wiki-ingest"
   at: 2026-12-10
 evidence_strength: moderate
-newest_evidence: 2010
+newest_evidence: 2012
 sources:
-  - id: shafto-et-al-2010
-    resource: "https://scholar.google.com/scholar?q=Epistemic+trust+modeling+childrens+reasoning+about+others+knowledge+and+intent"
-    title: "Patrick Shafto, Baxter Eaves, Danielle J. Navarro, & Andrew Perfors. (2010). Epistemic trust: Modeling children's reasoning about others' knowledge and intent. https://scholar.google.com/scholar?q=Epistemic+trust+modeling+childrens+reasoning+about+others+knowledge+and+intent"
-    author: "Patrick Shafto, Baxter Eaves, Danielle J. Navarro, & Andrew Perfors"
+  - id: shafto-et-al-2012
+    resource: "https://doi.org/10.1111/j.1467-7687.2012.01135.x"
+    title: "Shafto, P., Eaves, B., Navarro, D. J., & Perfors, A. (2012). Epistemic trust: modeling children’s reasoning about others’ knowledge and intent. *Developmental Science, 15*(3), 436-447. [doi:10.1111/j.1467-7687.2012.01135.x](https://doi.org/10.1111/j.1467-7687.2012.01135.x)"
+    author: "Shafto, P., Eaves, B., Navarro, D. J., & Perfors, A."
     q: 1
     i: "?"
     kind: theoretical
     rigour: 3
-  - id: shafto-et-al-2010-2
-    resource: "https://scholar.google.com/scholar?q=Epistemic+trust+modeling+childrens+reasoning+about+others+knowledge+and+intent"
-    title: "Patrick Shafto, Baxter Eaves, Danielle J. Navarro, & Andrew Perfors. (2010). Epistemic trust: Modeling children's reasoning about others' knowledge and intent. https://scholar.google.com/scholar?q=Epistemic+trust+modeling+childrens+reasoning+about+others+knowledge+and+intent"
-    author: "Patrick Shafto, Baxter Eaves, Danielle J. Navarro, & Andrew Perfors"
+  - id: shafto-et-al-2012-2
+    resource: "https://doi.org/10.1111/j.1467-7687.2012.01135.x"
+    title: "Shafto, P., Eaves, B., Navarro, D. J., & Perfors, A. (2012). Epistemic trust: modeling children’s reasoning about others’ knowledge and intent. *Developmental Science, 15*(3), 436-447. [doi:10.1111/j.1467-7687.2012.01135.x](https://doi.org/10.1111/j.1467-7687.2012.01135.x)"
+    author: "Shafto, P., Eaves, B., Navarro, D. J., & Perfors, A."
     q: 1
     i: "?"
     kind: theoretical
@@ -32,17 +32,17 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · theoretical `r3` · `q1`
-> **Currency** · newest study 2010 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2012 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q1 i?` Across the four modeled studies the model provides a close fit to children's behavior (r = 0.82). [→ Shafto et al. 2010](#shafto-et-al-2010)
-`q1 i?` Neither inferences about knowledge nor inferences about helpful intent alone can account for the empirical results. [→ Shafto et al. 2010 (2)](#shafto-et-al-2010-2)
+`q1 i?` Across the four modeled studies the model provides a close fit to children's behavior (r = 0.82). [→ Shafto et al. 2012](#shafto-et-al-2012)
+`q1 i?` Neither inferences about knowledge nor inferences about helpful intent alone can account for the empirical results. [→ Shafto et al. 2012 (2)](#shafto-et-al-2012-2)
 
 ## Evidence
 
-### Shafto et al. 2010
+### Shafto et al. 2012
 
-Patrick Shafto, Baxter Eaves, Danielle J. Navarro, & Andrew Perfors. (2010). Epistemic trust: Modeling children's reasoning about others' knowledge and intent. https://scholar.google.com/scholar?q=Epistemic+trust+modeling+childrens+reasoning+about+others+knowledge+and+intent
+Shafto, P., Eaves, B., Navarro, D. J., & Perfors, A. (2012). Epistemic trust: modeling children’s reasoning about others’ knowledge and intent. *Developmental Science, 15*(3), 436-447. [doi:10.1111/j.1467-7687.2012.01135.x](https://doi.org/10.1111/j.1467-7687.2012.01135.x)
 
 `q1 · i?` · `theoretical · r3`
 
@@ -50,9 +50,9 @@ Modeling results section: evaluated across the four sets of modeled experiments,
 
 > "Overall, across the four sets of results, the model provides a close ﬁt to children’s behavior (r = 0.82)."
 
-### Shafto et al. 2010 (2)
+### Shafto et al. 2012 (2)
 
-Patrick Shafto, Baxter Eaves, Danielle J. Navarro, & Andrew Perfors. (2010). Epistemic trust: Modeling children's reasoning about others' knowledge and intent. https://scholar.google.com/scholar?q=Epistemic+trust+modeling+childrens+reasoning+about+others+knowledge+and+intent
+Shafto, P., Eaves, B., Navarro, D. J., & Perfors, A. (2012). Epistemic trust: modeling children’s reasoning about others’ knowledge and intent. *Developmental Science, 15*(3), 436-447. [doi:10.1111/j.1467-7687.2012.01135.x](https://doi.org/10.1111/j.1467-7687.2012.01135.x)
 
 `q1 · i?` · `theoretical · r3`
 

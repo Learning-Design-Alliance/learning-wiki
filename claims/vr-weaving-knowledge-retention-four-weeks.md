@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Knowledge retention remains at 85.2% four weeks after VR-based weaving training, versus 69.4% for controls"
-description: "Knowledge retention remains at 85.2% four weeks after VR-based weaving training, versus 69.4% for controls"
+title: "Knowledge retention was 85.2% at four weeks among VR-taught weaving learners, versus 69.4% for orally taught learners"
+description: "Knowledge retention was 85.2% at four weeks among VR-taught weaving learners, versus 69.4% for orally taught learners"
 id: vr-weaving-knowledge-retention-four-weeks
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 1
 ---
 
-# Knowledge retention remains at 85.2% four weeks after VR-based weaving training, versus 69.4% for controls
+# Knowledge retention was 85.2% at four weeks among VR-taught weaving learners, versus 69.4% for orally taught learners
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q3`
@@ -37,12 +37,12 @@ Ting Guo and Velu Perumal. (2026). Research on the Reconstruction of Ancient Wea
 
 `q3 · i?` · `causal · r1`
 
-Retention is a delayed outcome measure reported in Table 2 of the four-week comparative study, assessed periodically every week with the four-week figure printed. The quote shows retention "remained at 85.2%". Table 2 lists the control group at 69.4%, p < 0.01, ±8.3. No effect size printed.
+Retention is reported in Table 2 of the four-week comparative study, which was assessed every week; the article does not say whether the four weeks are counted from the end of training. The quote shows retention "remained at 85.2%". Table 2 lists the control group at 69.4%, p < 0.01, ±8.3. No effect size printed.
 
 > "After four weeks, the knowledge retention rate remained at 85.2%, demonstrating that the VR system effectively improved learning efficiency and the depth of knowledge internalization."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Table 3 does not reproduce the printed totals: 1,103 of 1,200 is 91.9%, not 91.5%, and the five units' recommendation rates average about 94%, not 96.2%.
 
 ## Related Claims
 - [VR-trained learners reach a 92.3% operational accuracy rate in weaving tasks, 13.7 percentage points above orally taught controls](vr-weaving-higher-operational-accuracy.md) — related

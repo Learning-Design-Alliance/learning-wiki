@@ -42,7 +42,7 @@ Mixed ANOVA in the single-blind RCT of 48 preschoolers. Go/No-Go Group × Time i
 > "Errors decreased from 4.47 ± 4.38 to 1.00 ± 0.88 in the experimental group (Δ = −77.6%) and from 5.07 ± 3.31 to 4.72 ± 2.55 in the control group (Δ = −6.8%), with a large post-test between-group effect (Hedges’ g = −1.78)."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The BVMT-R memory results (eta squared 0.937, g = 5.14, exactly zero change in every control child) are called implausible by the authors themselves; no claim rests on them, except that the ANCOVA claim's 'every outcome' includes them.
 
 ## Related Claims
-- [PPA program produced favorable pre-to-post changes in mathematical, linguistic, and social competence (school readiness)](ppa-school-readiness-domain-gains.md) — related
+- [PPA program produced larger pre-to-post gains than regular physical education in curriculum-based mathematical and linguistic scores and in teacher-rated social competence (school readiness)](ppa-school-readiness-domain-gains.md) — related

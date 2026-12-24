@@ -88,4 +88,5 @@ Mann-Whitney U tests comparing performance change scores of high- vs low-arousal
 - [Feedback condition had no effect on physiological or subjective arousal during VR training](no-feedback-effect-on-arousal-vr-training.md) — related
 - [HRV time-domain metrics (SDNN, RMSSD, AVNN) decrease significantly during surgical procedures under stress](hrv-time-metrics-decrease-under-surgical-stress.md) — related
 - [Heart rate and heart rate variability analysis is the most used physiological stress monitoring tool in surgical educational environments](hr-hrv-most-used-surgical-stress-monitoring.md) — related
-- A moderate negative correlation between SBP change from before to during VR immersion and knowledge gain suggests lower physiological arousal may accompany stronger learning (exploratory) — related
+- [Heart-rate variability (SDNN and RMSSD) was lower with an immersive headset than with a desktop display, which the authors read as higher physiological stress](hrv-immersivity-sdnn-rmssd.md) — related
+- [GenAI users showed higher RMSSD during writing, indicating lower stress-related physiological arousal than search-engine users](genai-lower-stress-arousal-rmssd.md) — related

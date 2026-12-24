@@ -13,7 +13,7 @@ generated:
 # CodeSaya
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 3 claims (3 for) · 1 study (1 associational), `q2` · 0 of 1 report an effect size · 3 claims rest on one study
+> **Evidence** · 2 claims (2 for) · 1 study (1 associational), `q2` · 0 of 1 report an effect size · 2 claims rest on one study
 
 ## Description
 CodeSaya is an internet-based learning website for computer programming languages used by university students and provided by its developers as an online programming-learning medium.
@@ -24,8 +24,7 @@ CodeSaya is an internet-based learning website for computer programming language
 
 ### Claims
 
-- [The CodeSaya programming learning site scored 72.1 on the SUS among familiar users and 70 among unfamiliar users](../claims/codesaya-sus-scores-familiar-unfamiliar.md) [+M]
-- [CodeSaya's SUS rating corresponds to grade B (Good), indicating the site meets usability criteria](../claims/codesaya-sus-grade-b-good-usability-criteria.md) [+M]
+- [Students who had used the CodeSaya programming site for two months rated its usability 72.1 on the SUS, and students who had used it for two weeks rated it 70](../claims/codesaya-sus-scores-familiar-unfamiliar.md) [+M]
 - [SUS scores from familiar users were only slightly higher than those from unfamiliar users](../claims/familiar-users-rated-codesaya-slightly-higher.md) [+W]
 
 ## Related Products and Programmes

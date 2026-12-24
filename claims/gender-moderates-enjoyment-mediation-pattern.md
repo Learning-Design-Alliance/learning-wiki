@@ -46,5 +46,4 @@ Chi-square difference test between unconstrained and constrained multi-group SEM
 
 ## Related Claims
 - [School motivation significantly positively predicts learning engagement, and learning engagement significantly positively predicts academic achievement](motivation-predicts-engagement-engagement-predicts-achievement.md) — related
-- Main structural paths remain substantively unchanged after controlling for gender, major, and AI tool use frequency — related
 - [The motivation–self-efficacy–innovation model holds invariantly across gender, career stage, and academic discipline](sem-model-invariant-across-demographics.md) — related

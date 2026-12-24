@@ -9,7 +9,7 @@ generated:
   at: 2026-10-11
 evidence_strength: moderate
 newest_evidence: 2026
-source_checked: 2026-12-04
+source_checked: 2026-12-23
 sources:
   - id: ren-s-2026
     title: Ren S 2026
@@ -23,7 +23,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
-> **Currency** · newest study 2026 · checked against its sources 2026-12-04 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2026 · checked against its sources 2026-12-23 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` Acceptance of incorrect ChatGPT recommendations was 62.4% under open support versus 39.7% under reflection, with reflection substantially reducing the odds of accepting incorrect advice (OR = 0.40). [→ Ren S 2026](#ren-s-2026)
@@ -41,6 +41,7 @@ Trial-level logistic mixed-effects model with participant and task random interc
 > "A logistic mixed-eﬀectsmodelconﬁrmedthisdiﬀerence (β =− 0.92, SE = 0.18, z =− 5.11, p < 0.001, odds ratio = 0.40, 95% CI [0.28, 0.56]), indicating that reﬂection substantially reduced the odds of accepting incorrect AI advice."
 
 ## Discussion
+Problems in the article itself, found on checking this page against it: Printed statistics do not fit together. (1) Table 3's behavioural reliance (0.59 open, 0.47 reflection, defined as the share of all AI trials where the final answer matched ChatGPT) cannot hold with 62.4% acceptance of incorrect advice and 72.4% final accuracy when ChatGPT was right on 66.3% of trials: that accuracy needs about 90% agreement with correct advice, so reliance near 0.8. (2) Signed discrepancies are differences of z-scores standardised across the two AI groups, so equal-sized groups must average to zero, but the printed means are -0.22 and -0.02.
 
 ## Related Claims
 
@@ -63,7 +64,7 @@ Trial-level logistic mixed-effects model with participant and task random interc
 - [Disaggregating decisions in the interface alone did not reduce wholesale acceptance; requiring an articulation of reasoning was the effective ingredient](disaggregation-alone-does-not-improve-critical-uptake.md) — related
 - [Requiring written justification reduces acceptance of flawed AI writing suggestions (65% to 41%) without reducing acceptance of sound suggestions (81% vs. 86%)](written-justification-reduces-flawed-suggestion-acceptance.md) — related
 - [Non-clinical adults, like children, are generally open to communicated knowledge and use cues to decide whom to trust](adults-open-communicated-knowledge-cues.md) — related
-- [A trade-off exists between acceptability of the human-AI interface and its effectiveness at reducing overreliance: participants preferred and trusted the designs that reduced overreliance the most the least](acceptability-effectiveness-tradeoff-cognitive-forcing.md) — related
+- [Participants who trusted and preferred the AI interface more made fewer correct decisions when the AI was wrong, which the authors read as a trade-off between acceptability and effectiveness](acceptability-effectiveness-tradeoff-cognitive-forcing.md) — related
 - [Cognitive forcing functions significantly reduced overreliance on AI compared to simple explainable AI approaches when AI predictions were incorrect](cognitive-forcing-reduces-overreliance-on-ai.md) — related
 - [AI-literacy training does not fully protect physicians from automation bias when given erroneous AI suggestions](automation-bias-persists-despite-ai-literacy-training.md) — related
 - [Independent-first participants were less likely to completely reproduce a misleading AI recommendation in their final plan and rationale](less-complete-reproduction-misleading-advice.md) — related

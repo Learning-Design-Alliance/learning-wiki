@@ -64,8 +64,8 @@ Theoretical design conjecture ME3, grounded in the theory of mechanistic reasoni
 
 
 ## Related Claims
-- [Tasks cuing the presence of a real-world context are more likely to invoke students' everyday and curricular knowledge and to generate and connect diverse ideas](real-world-context-cues-everyday-and-curricular-knowledge.md) — related
-- [Tasks that together cue real-world contexts, mechanistic explanation, multiple representations, and physical interpretation of mathematics increase the likelihood of student sensemaking in physics](task-features-increase-likelihood-sensemaking-physics.md) — a broader claim this one bears on
+- [Tasks cuing a real-world context are conjectured, on theoretical grounds, to be more likely to invoke students' everyday and curricular knowledge and to lead them to generate and connect diverse ideas](real-world-context-cues-everyday-and-curricular-knowledge.md) — related
+- [A theoretical argument holds that tasks which together cue real-world contexts, mechanistic explanation, multiple representations, and physical interpretation of mathematics increase the likelihood of student sensemaking in physics](task-features-increase-likelihood-sensemaking-physics.md) — a broader claim this one bears on
 - [Inquiry-based physics discussion supported peer co-construction of mechanistic explanations, distributing authority of knowledge and language among students](third-space-distributes-authority-among-students.md) — related
 - [Both IPLS and non-IPLS students struggled to articulate mechanistic explanations for the negative pressure in tree xylem](both-groups-struggle-negative-pressure-explanation.md) — related
 - [Tasks cuing students to extract physical implications from mathematical expressions facilitate generation and connection of ideas and seeking coherence between them](physical-interpretation-of-mathematics-facilitates-sensemaking.md) — related

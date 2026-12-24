@@ -46,4 +46,3 @@ Independent samples t-tests comparing pre-entry scores by school type. Independe
 
 
 ## Related Claims
-- Graduate entrants to 4-year courses differ in profile from 5-year entrants: older, less likely to be from Asian communities, lower HESA tariff, higher UKCAT and GAMSAT scores — related

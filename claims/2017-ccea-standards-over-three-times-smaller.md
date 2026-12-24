@@ -45,7 +45,6 @@ Document comparison of the two CCE-A standards versions, reported in the Results
 
 
 ## Related Claims
-- Key-word frequency shifts between the 2009 and 2017 CCE-A standards indicate a move toward contemporary mainstream healthcare language, including increases in evidence-based, patient-centred and collaboration terms — related
 - [The 2017 CCE-A graduate competencies add 18 criteria aligned with contemporary patient-centred healthcare, including boundaries, sexual orientation, self-management and red flags](ccea-2017-18-additions-patient-centred-care.md) — related
 - [Both the 2009 and 2017 CCE-A competency standards remain silent on a definition of chiropractic and on vitalism and subluxation](ccea-standards-silent-vitalism-definition.md) — related
 - [The 2017 CCE-A competencies omit several clinically relevant expectations carried in 2009, including mental health screening, discussing cost of care, re-evaluation at each visit and appropriate discharge](ccea-2017-omissions-mental-health-cost-discharge.md) — related

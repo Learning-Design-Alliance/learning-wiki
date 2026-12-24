@@ -67,6 +67,4 @@ Scheffe post-hoc analysis of motivation means (Table 10); the article also repor
 ## Related Claims
 - [Nigerian secondary students taught physics with computer-assisted STAD and LTM cooperative strategies achieved significantly higher posttest scores than students taught with individualized computer instruction](cai-stad-ltm-outperform-ici-physics-achievement.md) — related
 - [All three groups gained from pretest to posttest, with the computer-assisted STAD group showing the highest mean gain score in physics achievement](stad-highest-mean-gain-achievement.md) — related
-- No significant achievement difference between male and female students taught physics with computer-assisted Learning Together — related
-- Secondary students exposed to CAI in either individualised or cooperative settings outperformed students taught biology by conventional classroom instruction — related
 - [Control groups taught with traditional instruction showed no statistically significant change in beliefs about physics and learning physics in either country](stem-pjbl-control-no-belief-change.md) — related

@@ -43,10 +43,8 @@ Directionality sensitivity analysis on the student sample. The reversed model 'w
 
 
 ## Related Claims
-- The five-factor measurement representation (PNT, LOU, ACS, SRL, CT) showed unusually close fit, replicated in a held-out subsample, and the constructs did not collapse into one general tendency — related
 - [The PNT–LOU association remains positive after adjustment for guidance clarity, demographic covariates, institution exclusion, and ordinal estimation](pnt-lou-association-robustness-adjustments.md) — related
 - [Perceived teacher-referenced GenAI normative tension is positively associated with self-reported learning-oriented GenAI use among Chinese university students](pnt-lou-positive-association-chinese-universities.md) — related
-- The reciprocal EF–ER model fits only marginally better than a forward-only model, so model preference rests on theory as much as fit — related
 - [The six-path specification was structurally incomplete: exploratory direct paths from PNT to ACS, SRL, and CT improved fit beyond the hypothesised model](six-path-model-structurally-incomplete-exploratory-pnt-paths.md) — related
 - [Time-reversed analysis of simulated data suggests a decreasing rather than increasing effect of self-concept on achievement, yielding inconsistent conclusions from the same data](time-reversed-model-suggests-decreasing-self-concept-effect.md) — related
 - [The RI-CCLPM-C indicates a positive self-concept effect on achievement even when data are generated without any direct effects between self-concept and achievement](ri-cclpm-c-positive-effect-without-causal-datagenerating-process.md) — related

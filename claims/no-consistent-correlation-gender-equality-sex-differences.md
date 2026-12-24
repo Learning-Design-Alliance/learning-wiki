@@ -54,7 +54,6 @@ Correlational analysis (Table 3) of sex differences in mathematics and reading a
 - [The gender gap in reading is three times bigger than the gender gap in math](reading-gender-gap-three-times-math-gap.md) — related
 - [The mathematics sex difference is practically non-existent among low performers and largest among high performers, where boys outnumber girls up to 2.7:1 above the 99th percentile](math-sex-difference-concentrated-at-high-end.md) — related
 - [Sex differences in mathematics tend to be somewhat larger in more gender-equal countries (GGGI coefficient B = 0.921, p = .051), controlling for region](gender-equality-paradox-mathematics-meta-analysis.md) — reports the opposite
-- Country-level gender inequality is significantly negatively correlated with academic achievement across three PISA cycles, regardless of gender and subject — related
 - [Countries whose languages are gendered show larger average gender gaps in mathematics achievement than genderless or gender-neutral language countries](gendered-languages-pisa-maths-gap-correlation.md) — related
 - [The importance of achievement predictors varies with national development in four distinct patterns, with subjective factors most variable](four-patterns-global-variation-achievement-factors.md) — related
 - [Mathematics anxiety increases with age during childhood, and country-level anxiety is not consistently related to national mathematics achievement](math-anxiety-increases-with-age-country-patterns.md) — related

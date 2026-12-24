@@ -61,8 +61,8 @@ NVivo co-occurrence analysis of the qualitative corpus in the same cohort; the a
 > "NVivo analysis identified a 47% increase in references to adaptation, tailoring and personalisation."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Table 4 gives 89%, 90% and 82% agreement for n = 14, which 14 respondents cannot produce, and the 12 interview groups of 6 to 8 do not fit a cohort of 14. No claim uses these figures.
 
 ## Related Claims
 - [Students in a scaffolded LLM-collaboration course improved significantly on initial argument quality, prompt engineering, and response to AI feedback from the first to the fifth assignment](argumentative-writing-gains-scaffolded-llm-assignments.md) — related
-- [Students' AI workflows shifted toward guided, step-by-step use and more sophisticated prompting and critical evaluation over the semester](ai-workflows-shifted-toward-guided-use.md) — related
+- [Students' written descriptions of their AI use mentioned guided step-by-step workflows, deliberate prompt constraints and skepticism about AI output more often at the end of the semester than at the start](ai-workflows-shifted-toward-guided-use.md) — related

@@ -31,5 +31,5 @@ A 30-minute composite elementary-school achievement test assembled from eight st
 - [Kingsbury pictorial primary scale, Pintner combined mental-educational survey test, and Pressey seventh-grade attainment scale](kingsbury-pictorial-primary-scale-pintner-combined-mental-educational-survey-test-and-pres.md)
 
 ## Key Sources
-- Pintner, R., and Marshall, H. (1920). A Combined Mental-Educational Survey. The Journal of Educational Psychology. https://www.google.com/search?q=A+Combined+Mental-Educational+Survey+Pintner+Marshall
+- Pintner, R., and Marshall, H. (1920). A Combined Mental-Educational Survey. The Journal of Educational Psychology. [doi:10.1037/h0072103](https://doi.org/10.1037/h0072103)
 - Rudolf Pintner and Florence Fitzgerald. (1918). An Educational Survey Test. The Journal of Educational Psychology. https://psycnet.apa.org/journal/edu

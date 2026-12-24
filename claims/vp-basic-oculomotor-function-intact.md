@@ -46,6 +46,4 @@ Multivariate ANOVA on basic oculomotor measures in the control conditions of bot
 
 ## Related Claims
 - [Within the very preterm sample, more erroneous antisaccades correlate with more inattention and lower IQ, but not significantly with academic performance](erroneous-antisaccades-correlate-inattention-iq.md) — related
-- Very preterm born adolescents show larger antisaccade costs than full-term peers in saccade latency, landing error, and proportion of correct saccades — related
-- Very preterm and full-term born adolescents are not differently affected by an onset distractor in the oculomotor capture task — related
 - [Antisaccade performance mediates the association between very preterm birth and inattention, intelligence, and academic performance](antisaccade-performance-mediates-vp-outcomes.md) — related

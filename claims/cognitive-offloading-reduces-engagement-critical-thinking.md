@@ -11,14 +11,16 @@ evidence_strength: weak
 newest_evidence: 2026
 sources:
   - id: shan-li-2026
-    title: "Shan Li, Juan Zheng. (2026). Generativism: Toward a Learning Theory for the Age of Generative Artificial Intelligence. (No DOI or URL: the ORCID link recorded at ingest was malformed, and no record was found on Crossref or DataCite, 2026-10-15.)"
+    resource: "https://doi.org/10.48550/arxiv.2606.12441"
+    title: "Shan Li, Juan Zheng. (2026). Generativism: Toward a Learning Theory for the Age of Generative Artificial Intelligence. https://doi.org/10.48550/arxiv.2606.12441"
     author: Shan Li, Juan Zheng
     q: 2
     i: "?"
     kind: theoretical
     rigour: 3
   - id: shan-li-2026-2
-    title: "Shan Li, Juan Zheng. (2026). Generativism: Toward a Learning Theory for the Age of Generative Artificial Intelligence. (No DOI or URL: the ORCID link recorded at ingest was malformed, and no record was found on Crossref or DataCite, 2026-10-15.)"
+    resource: "https://doi.org/10.48550/arxiv.2606.12441"
+    title: "Shan Li, Juan Zheng. (2026). Generativism: Toward a Learning Theory for the Age of Generative Artificial Intelligence. https://doi.org/10.48550/arxiv.2606.12441"
     author: Shan Li, Juan Zheng
     q: 2
     i: "?"
@@ -41,7 +43,7 @@ sources:
 
 ### Shan Li 2026
 
-Shan Li, Juan Zheng. (2026). Generativism: Toward a Learning Theory for the Age of Generative Artificial Intelligence. (No DOI or URL: the ORCID link recorded at ingest was malformed, and no record was found on Crossref or DataCite, 2026-10-15.)
+Shan Li, Juan Zheng. (2026). Generativism: Toward a Learning Theory for the Age of Generative Artificial Intelligence. https://doi.org/10.48550/arxiv.2606.12441
 
 `q2 · i?` · `theoretical · r3`
 
@@ -51,7 +53,7 @@ The article reports, citing Gerlich (2025), a significant negative correlation b
 
 ### Shan Li 2026 (2)
 
-Shan Li, Juan Zheng. (2026). Generativism: Toward a Learning Theory for the Age of Generative Artificial Intelligence. (No DOI or URL: the ORCID link recorded at ingest was malformed, and no record was found on Crossref or DataCite, 2026-10-15.)
+Shan Li, Juan Zheng. (2026). Generativism: Toward a Learning Theory for the Age of Generative Artificial Intelligence. https://doi.org/10.48550/arxiv.2606.12441
 
 `q2 · i?` · `causal · r?`
 
@@ -71,7 +73,6 @@ The article reports, citing Stadler et al. (2024), a comparison of university st
 - [The review reports some evidence that over-dependence on AI contributes to cognitive offloading and decreased independent reasoning, while guided AI use can be helpful](ai-overdependence-cognitive-offloading-guided-use-helpful.md) — related
 - [Cross-sectional studies associate dependence-oriented conversational-AI scores with fatigue, lower critical thinking, procrastination, cognitive failures, and poorer well-being](cross-sectional-dependence-scores-correlate-fatigue-critical-thinking-wellbeing.md) — related
 - [Unstructured LLM use risks cognitive offloading that displaces effortful thought and weakens argument construction](unstructured-llm-use-cognitive-offloading.md) — related
-- ACM DL search results for critical thinking rose from 25 in 2000 to more than 1500 in 2025, with 78% also mentioning AI — related
 - [Effort regulation negatively predicts, and general academic help seeking positively predicts, reported AI dependency; time management is non-significant](effort-regulation-buffers-help-seeking-predicts-ai-dependency.md) — related
 - [Students using Google produce higher-quality justifications in their final recommendations than students using ChatGPT 3.5](web-search-higher-quality-justifications-than-llm.md) — a narrower finding that bears on this claim
 - [Of 178 reference sources produced by AI dialogue systems, 69 lacked a DOI and 28 could not be found via Google search and had no existing DOI](ai-confabulated-references-178-sample.md) — related
@@ -85,3 +86,5 @@ The article reports, citing Stadler et al. (2024), a comparison of university st
 - [The authors report interactive testing lowers critical thinking and formal notation while increasing motivation and cognitive development](interactive-testing-lowers-critical-thinking-raises-motivation.md) — related
 - [Gesturing facilitates thinking by offloading cognition and providing kinesthetic information that can change predictions](gesturing-facilitates-idea-construction.md) — related
 - [High dependence on AI correlates with lower critical-thinking performance, mediated by cognitive offloading, and AI tools that minimize cognitive struggle risk weakening critical thinking](ai-cognitive-offloading-lower-critical-thinking.md) — possibly the same claim (merge candidate)
+- [Critical-thinking and emotional-education scores predict ethical judgment less strongly among students who rely more on emotional information (interaction βs −0.13 and −0.16)](eip-negative-moderation-intervention.md) — related
+- [AI dependence showed a negative association with critical thinking in first-year Peruvian students](ai-dependence-critical-thinking-negative.md) — a narrower finding that bears on this claim

@@ -1,7 +1,7 @@
 ---
 type: claim
-title: The effect of gamification on IDE usage was large at the first two time-points and small at the remaining ones, only marginally significant at time-point five
-description: The effect of gamification on IDE usage was large at the first two time-points and small at the remaining ones, only marginally significant at time-point five
+title: "Gamified cohorts' lead in IDE usage over an earlier non-gamified cohort was large at the first two time-points and small at the remaining ones, only marginally significant at time-point five"
+description: "Gamified cohorts' lead in IDE usage over an earlier non-gamified cohort was large at the first two time-points and small at the remaining ones, only marginally significant at time-point five"
 id: gamification-ide-usage-effect-varies-over-time
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 2
 ---
 
-# The effect of gamification on IDE usage was large at the first two time-points and small at the remaining ones, only marginally significant at time-point five
+# Gamified cohorts' lead in IDE usage over an earlier non-gamified cohort was large at the first two time-points and small at the remaining ones, only marginally significant at time-point five
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2`
@@ -45,6 +45,6 @@ Yuen-Welch post-hoc tests comparing conditions on IDE usage at each time-point: 
 
 
 ## Related Claims
-- [The effect of gamification on attempts changed over time: moderate-to-large at time-points one and two, insignificant at three to five, small-to-moderate at six and seven](gamification-attempts-effect-varies-over-time.md) — related
-- [The effect of gamification decreased after four weeks for all behavioral measures, with the decline ending sooner for attempts than for system access and IDE usage, supporting the novelty effect](gamification-novelty-effect-decrease-after-four-weeks.md) — a broader claim this one bears on
-- [The effect of gamification on system access was large and statistically significant at all seven time-points, despite a decrease at time-point four](gamification-system-access-effect-varies-over-time.md) — related
+- [Gamified cohorts' lead in problem attempts over an earlier non-gamified cohort changed over time: moderate to large at time-points one and two, not significant at three to five, small to moderate at six and seven](gamification-attempts-effect-varies-over-time.md) — related
+- [Gamified cohorts' lead over an earlier non-gamified cohort shrank after four weeks on all behavioral measures, for less time on attempts than on system access and IDE usage, which the authors read as a novelty effect](gamification-novelty-effect-decrease-after-four-weeks.md) — a broader claim this one bears on
+- [Gamified cohorts' lead in system access over an earlier non-gamified cohort was large and statistically significant at all seven time-points, despite a decrease at time-point four](gamification-system-access-effect-varies-over-time.md) — related

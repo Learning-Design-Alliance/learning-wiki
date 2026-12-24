@@ -26,7 +26,7 @@ sources:
 # Error Analysis
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 26 claims (18 for, 7 mixed, 1 against) · 30 studies (15 causal, 5 theoretical, 4 quant-synthesis, 3 review, 2 associational, 1 qualitative), `q1`–`q4` · 8 of 30 report an effect size · 20 claims rest on one study
+> **Evidence** · 26 claims (18 for, 7 mixed, 1 against) · 30 studies (15 causal, 5 theoretical, 4 quant-synthesis, 3 review, 2 associational, 1 qualitative), `q1`–`q4` · 7 of 30 report an effect size · 20 claims rest on one study
 
 ## Conditional relationship
 
@@ -120,7 +120,7 @@ The earlier page also cited the erroneous-examples claim `[-M]` for novice overl
 - [Erroneous examples produce significantly higher delayed-test learning gains than problem solving for decimal learning](../claims/erroneous-examples-delayed-learning-gain-decimals.md) [+W] — attached 2026-10-16 from Bruce M. McLaren et al. (2015), which proposed "Pair erroneous examples with correctness feedback so students cannot proceed with incorrect solutions"; tests this page's relationship.
 - [Written self-diagnosis interventions reduce the gap between low and high prior-knowledge students on a subsequent transfer problem](../claims/self-diagnosis-reduces-prior-knowledge-gap.md) [+W] — attached 2026-11-18 from Mason et al. (2012), which proposed "Reward students for written self-diagnoses of their quiz mistakes so that problem solving becomes a learning opportunity"; tests this page's relationship.
 - [Introductory physics students given a diagnosis rubric and solution outline during in-class self-diagnosis performed significantly better on a subsequent isomorphic midterm problem than a control group](../claims/rubric-outline-self-diagnosis-better-midterm-physics.md) [+W] — attached 2026-11-18 from E. Yerushalmi et al. (2008), which proposed "Teach students how to diagnose their own mistakes, since struggling with minimal support during in-class self-diagnosis can trigger additional out-of-class self-diagnosis"; tests this page's relationship.
-- [Error analysis-based learning produced a statistically significant improvement in seventh-grade students' proportional reasoning post-test scores, with a large effect](../claims/error-analysis-proportional-reasoning-gain.md) [+M] — attached 2026-12-10 from Khasawneh AA et al. (2022), which proposed "Proportion unit rebuilt around activities combining correct solutions and erroneous examples"; tests this page's relationship.
+- [Seventh graders in a class taught proportion through error analysis scored higher on the proportional reasoning post-test than a parallel class taught without it, a large difference](../claims/error-analysis-proportional-reasoning-gain.md) [+M] — attached 2026-12-10 from Khasawneh AA et al. (2022), which proposed "Proportion unit rebuilt around activities combining correct solutions and erroneous examples"; tests this page's relationship.
 - [Highlighting the specific error enhanced near transfer for low-prior-knowledge learners but not for high-prior-knowledge learners, and did not foster far transfer](../claims/error-highlighting-helps-low-prior-knowledge-near-transfer.md) [+M] — attached 2026-12-12 from Große et al. (2007), which proposed "Highlight the specific error in incorrect worked examples for learners with low prior knowledge".
 
 ## Objective and learner-valued goal
@@ -140,11 +140,11 @@ Correct procedures, conceptual understanding, recall of a correction and comfort
 - [Student errors on underestimated fraction items reflect systematic misconception patterns rather than random error](../claims/fraction-errors-systematic-misconception-patterns.md) [+W]
 - [The delayed erroneous-examples advantage replicated at one school but was not statistically significant at the other](../claims/delayed-advantage-mixed-across-schools.md) [+W]
 - [Children's ability to discriminate between correct and incorrect answers did not change over training regardless of group](../claims/discrimination-unchanged-after-training.md) [-W]
-- [Erroneous examples were beneficial only in combination with elaborated feedback, not with corrective feedback alone](../claims/errex-beneficial-only-with-elaborated-feedback.md) [~W]
+- [In clinical-scenario studies by one research group, erroneous examples were beneficial only in combination with elaborated feedback, not with corrective feedback alone](../claims/errex-beneficial-only-with-elaborated-feedback.md) [~W]
 - [The delayed erroneous-examples benefit holds for both low and high prior knowledge students](../claims/erroneous-examples-benefit-both-prior-knowledge-levels.md) [+W]
 - [In the acquisition of negative knowledge, erroneous examples outperformed correct examples](../claims/errex-negative-knowledge-advantage.md) [+W]
-- [Learning with erroneous examples often imposed higher cognitive load than correct examples or problem-solving](../claims/errex-higher-cognitive-load.md) [~W]
-- [Erroneous examples show no general learning benefit over correct examples in most comparisons, but outperform them for negative knowledge in some studies](../claims/errexs-vs-correx-mixed-benefit.md) [~W]
+- [Erroneous examples generally imposed higher cognitive load than correct examples, while comparisons with problem-solving were contradictory](../claims/errex-higher-cognitive-load.md) [~W]
+- [Erroneous examples outperformed correct examples in 9 of 21 comparisons and did not differ in 11, with advantages for outcomes such as negative knowledge](../claims/errexs-vs-correx-mixed-benefit.md) [~W]
 - [Prior knowledge moderates the effectiveness of erroneous and contrasting erroneous examples, with low-prior-knowledge learners benefiting in several studies but findings contradictory](../claims/prior-knowledge-moderates-errex-effectiveness.md) [~W]
 
 ## Related Principles
@@ -211,4 +211,4 @@ Error analysis works when mistakes are treated as information rather than only a
 
 -->
 - [Errors should be distinguished from mistakes, and analysis proceeds through recognition, description, and explanation stages](../claims/error-versus-mistake-analysis-procedure.md) [+W]
-- [Error correction supports learning when it requires substantive cognitive work such as explanation and reconstruction](../claims/error-correction-effort-supports-learning.md) [+W]
+- [Error correction may support learning when it requires substantive cognitive work such as explanation and reconstruction](../claims/error-correction-effort-supports-learning.md) [+W]

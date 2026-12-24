@@ -47,5 +47,4 @@ Cross-sectional online survey (June–August 2022) of the Finnish OH specialist 
 
 ## Related Claims
 - [OH physicians rate individual employee-level mental health skills (work ability evaluation, return-to-work, vocational rehabilitation) higher than workplace-level proactive competencies](individual-level-skills-rated-higher-than-workplace-level.md) — related
-- Trainee physicians' self-assessed mental health competence shows no statistically significant association with time in training, though perceived competence appears to decrease after 7 years — related
 - [Trainer physicians' self-assessed mental health competence decreases slowly over time as a trainer](trainer-competence-decreases-over-time.md) — related

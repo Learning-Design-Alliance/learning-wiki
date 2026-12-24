@@ -23,7 +23,7 @@ A Likert-type questionnaire for assessing undergraduate students' cognitive, psy
 - **Evaluation framework of learning effectiveness integrating Bloom's cognitive, affective, and psychomotor domains into six measurable variables**: The article proposes an evaluation framework that integrates the three Bloom domains into six questionnaire variables: knowledge mastery and skills application (KNO), self-learning (SELF), utilization of learning resources (UTI), collaborative learning (COL), expression and communication (EXP), and attitude and affectivity (ATT). It was built "based on the evaluation framework" as a Likert-type questionnaire and validated by exploratory and confirmatory factor analysis (total Cronbach's alpha 0.813; six factors, cumulative variance 77.834%). It allows comparing learning performance across dimensions between instructional conditions. (Zhao L et al. (2021))
 
 ### Claims
-- [Flipped learning students rated significantly higher than lecture-centered peers on all six learning-performance sub-dimensions across Bloom's three domains](../claims/flipped-learning-significant-all-six-subdimensions.md) [+M]
+- [Flipped learning students rated their own learning performance significantly higher than lecture-centered peers did on all six questionnaire sub-dimensions](../claims/flipped-learning-significant-all-six-subdimensions.md) [+M]
 
 ## Related Products and Programmes
 -

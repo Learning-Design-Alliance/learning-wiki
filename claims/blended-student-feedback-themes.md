@@ -42,9 +42,10 @@ Thematic analysis with MAXQDA 2022 of free-text feedback; two researchers coded 
 > "Students in the blended-learning group proposed extending the course duration to provide additional practice opportunities and expanding the anatomical scope to include the neck, heart, leg veins, and pelvic organs."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The knowledge comparison prints p = 0.35, but its means, SDs and group sizes give p of about 0.63 two-sided; the conclusion (no significant difference) is unchanged.
 
 ## Related Claims
 - [Students most valued the safe simulated learning environment, hands-on practice, and learning EFAST indications in the curriculum](simulated-environment-valued-efast-training.md) — related
 - [Open-ended feedback themes highlighted course quality, instructor teaching, hands-on experience, and requests for advanced and refresher sessions](pocus-course-feedback-themes.md) — related
 - [Thematic analysis of open-ended responses identified four themes: enhanced skill development and safe learning environment, bridging theory with practice, barriers, and looking ahead](four-themes-sbl-oral-radiology-qualitative.md) — related
+- [Interns' qualitative feedback recommended adding practice questions in SLLE format, an online platform, blended learning, and extended time for complex topics](intern-feedback-recommends-more-practice-questions-and-blended-learning.md) — related

@@ -64,5 +64,4 @@ Cross-sectional study of 252 office workers (Ingledew & Markland, 2008) in Table
 
 
 ## Related Claims
-- [After game-based tennis teaching, the experimental group showed significantly better motivation evaluation variables than the control group, with active input (introjected regulation) most significant](sports-gamification-eg-motivation-better-than-cg.md) — related
-- Intrinsic motivation to achievement correlates positively with weight and height, and demotivation correlates positively with fat mass — related
+- [After game-based tennis teaching, the experimental group reported higher motivation than the control group on a questionnaire, most clearly for active input (introjected regulation)](sports-gamification-eg-motivation-better-than-cg.md) — related

@@ -9,7 +9,7 @@ generated:
   at: 2026-09-27
 evidence_strength: weak
 newest_evidence: 2010
-source_checked: 2026-12-22
+source_checked: 2026-12-23
 sources:
   - id: bill-vanpatten-2010
     resource: "https://doi.org/10.6018/ijes/2010/1/113951"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · theoretical `r2` · `q2`
-> **Currency** · newest study 2010 · checked against its sources 2026-12-22 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2010 · checked against its sources 2026-12-23 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` In on-line processing research comparing native and mid-level non-native Spanish speakers, learners showed sensitivity to untaught syntactic violations but not to subject-verb agreement violations they had explicitly learned and practiced. [→ Bill VanPatten 2010](#bill-vanpatten-2010)
@@ -54,5 +54,4 @@ The single-author argumentative essay briefly reports results from separate fort
 - [A 2010 narrative review reports that even very advanced L2 learners read more slowly than native speakers and miss subtle anaphoric interpretation distinctions](l2-skill-never-fully-native-like.md) — related
 - [Syntactic rather than semantic processing of input is essential for correcting incomprehensible output](syntactic-processing-corrects-incomprehensible-output.md) — related
 - [Explicitly learned L2 rules can be automatized through systematic practice after a metalinguistic criterion is reached](explicit-rules-automatizable-through-practice.md) — reports the opposite
-- No single rule was professed to be known by half the university students despite all having been taught the rules the previous winter — related
 - [X-Word Grammar students improved significantly more on subject-verb agreement, borderline on tense, and not significantly on aspect/verb forms](xword-significant-subject-verb-agreement-gain.md) — related

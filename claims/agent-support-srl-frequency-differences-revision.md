@@ -37,7 +37,7 @@ Fan, Y., Tang, L., Le, H., Shen, K., Tan, S., Zhao, Y., Shen, Y., Li, X., & Gase
 
 `q3 · i?` · `causal · r2`
 
-Kruskal-Wallis comparison of trace-parsed SRL process frequencies between treatment groups and the control group in the randomised lab experiment, shown in Figure 3 for both learning stages. No significant frequency differences appeared in stage 1; differences emerged in the revising stage.
+Kruskal-Wallis comparison of trace-parsed SRL process frequencies between treatment groups and the control group in the randomised lab experiment, shown in Figure 3 for both learning stages. In stage 1 there was basically no significant difference, except slightly less Orientation in the checklist group than in the control group; clear differences emerged in the revising stage.
 
 > "during the revising, learners in the AI, HE and CL groups engaged more extensively in the processes of Elaboration and Organisation , which primarily involve writing activities, compared to those in the CN group. Conversely, learners in the AI and HE groups participated less in reading."
 

@@ -48,4 +48,4 @@ Hierarchical linear modeling results for attitude constructs (self-efficacy, per
 - [Student scores increase from pre- to post-survey on all outcome constructs, with ceiling effects on self-efficacy and perceived agency](pre-post-gains-all-constructs-ceiling.md) — related
 - [Rotating roles has no effect statistically distinguishable from zero on any attitudinal outcome](rotating-roles-null-effect.md) — related
 - [Splitting roles shows the strongest negative effect on attitudes, statistically significant for self-efficacy, perceived agency, and recognition](splitting-roles-negative-attitudes.md) — related
-- [Students with disabilities or relational fragilities developed self-efficacy and self-esteem through recognition in responsible Baskin roles](baskin-self-efficacy-fragile-students.md) — related
+- [Several students with disabilities or relational fragilities described feeling more capable and valued through responsible roles in a Baskin programme](baskin-self-efficacy-fragile-students.md) — related

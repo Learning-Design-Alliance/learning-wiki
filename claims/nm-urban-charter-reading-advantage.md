@@ -46,11 +46,7 @@ Matched VCR analysis by NCES locale (Figure 8) for brick-and-mortar charters onl
 
 ## Related Claims
 - [New Mexico charter school students make similar one-year growth in reading and math as their traditional public school virtual twins](nm-charter-overall-growth-similar-to-tps.md) — related
-- New Mexico charter schools' relative performance improved across CREDO's 2009, 2013, and 2019 studies, though the comparison is only suggestive — related
-- New Mexico charter students' reading advantage emerges in the third year of enrollment, while math growth does not differ by years enrolled — related
 - [Charter school impacts differ sharply by locale: urban charters show stronger reading growth while suburban and town charters show weaker growth in both subjects](pa-charter-impact-by-locale.md) — related
-- New Mexico charter elementary and middle school students show reading surpluses over TPS virtual twins, while high and multi-level charter students grow similarly — related
-- No real district–charter difference in benchmark shares, but urban, virtual and high schools show lower shares — related
 - [Three of nine Washington charter schools showed significantly stronger academic progress than local district options in both reading and math](wa-charter-school-level-variation-three-of-nine.md) — related
 - [Washington charter students' overall annual reading and math gains do not differ statistically from matched TPS peers](wa-charter-overall-gains-no-significant-difference.md) — related
 - [Absences reduce achievement similarly in urban, rural, and suburban schools, and disproportionately harm low-income students in rural as well as urban districts](absences-harm-all-school-locales.md) — related

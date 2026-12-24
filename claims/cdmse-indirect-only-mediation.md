@@ -35,7 +35,7 @@ Wu S (2026) An experimental study on the mediating roles of career decision-maki
 
 `q3 · i?` · `causal · r2`
 
-Bias-corrected bootstrap (5000 resamples) indirect-effect tests in the PP-LGCM of the randomized trial; the article prints an indirect coefficient of 0.151 [0.077, 0.238] but no standardized effect size, so impact is uncoded. The direct intervention effect c' = 0.13 was not significant [95% CI (−0.05, 0.31), p = 0.153], an "indirect only pattern" per the article.
+Bias-corrected bootstrap (5000 resamples) indirect-effect tests in the PP-LGCM of the randomized trial; the article prints a standardized indirect coefficient of 0.151 [0.077, 0.238] but no effect size for the difference between conditions, so impact is uncoded. The direct intervention effect c' = 0.13 was not significant [95% CI (−0.05, 0.31), p = 0.153], an "indirect only pattern" per the article, which had about 30% power for a direct effect of this size.
 
 > "Boththeforwardindirecteﬀect on employment outcomes, 0.151, 95% CI [0.077, 0.238], and the reverse indirect pathway to endpoint AAC, 0.118, 95% CI [0.055, 0.197], excluded 0"
 
@@ -43,5 +43,5 @@ Bias-corrected bootstrap (5000 resamples) indirect-effect tests in the PP-LGCM o
 
 
 ## Related Claims
-- [AAC growth predicted CDMSE growth and CDMSE growth predicted later AAC, forming spiral feedback](aac-cdmse-spiral-feedback.md) — related
-- [The two training components interacted positively on CDMSE and employment choice intention but negatively on AAC, consistent with a ceiling effect](mclt-catt-interaction-synergy-ceiling.md) — related
+- [Growth in students' self-rated algorithmic awareness (AAC) predicted growth in career decision self-efficacy (CDMSE), which in turn predicted later AAC, a pattern consistent with spiral feedback](aac-cdmse-spiral-feedback.md) — related
+- [The two training components interacted positively on self-rated CDMSE and employment choice intention but negatively on self-rated AAC, consistent with a ceiling effect](mclt-catt-interaction-synergy-ceiling.md) — related

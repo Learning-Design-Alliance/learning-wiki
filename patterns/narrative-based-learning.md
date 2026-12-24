@@ -14,7 +14,7 @@ grain_size: unit
 # Narrative-Based Learning
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 30 claims (13 for, 13 mixed, 4 against) · 18 studies (9 causal, 4 qualitative, 3 design, 1 quant-synthesis, 1 theoretical), `q1`–`q3` · 3 of 18 report an effect size · 30 claims rest on one study
+> **Evidence** · 27 claims (13 for, 11 mixed, 3 against) · 17 studies (9 causal, 3 qualitative, 3 design, 1 quant-synthesis, 1 theoretical), `q1`–`q3` · 3 of 17 report an effect size · 27 claims rest on one study
 
 ## Description and scope
 
@@ -46,7 +46,7 @@ Doses are untested proposals for a unit of roughly three to five sessions. Adjus
 
 | Observation | Discriminating probe | Proposed action, with its uncertainty |
 |---|---|---|
-| A story is vivid but contains no target concept | Ask the author what each character and event stands for. | Add the character-to-concept table and the analysis prompts. [One student's first comic-strip narrative](../claims/no-electricity-ideas-in-first-narrative.md) [-W] mentioned no electricity ideas at all; when probed, she said she had thought of the figures as two people rather than as charges. One case, so the base rate is unknown. |
+| A story is vivid but contains no target concept | Ask the author what each character and event stands for. | Add the character-to-concept table and the analysis prompts. An untested proposal. |
 | Narratives mirror the exemplar closely | Compare with the exemplar; ask the author to change one element and say what changes in the concept. | Vary the exemplar between attempts or fade the template earlier. Copying may reflect a template that is too tight or shared understanding. An untested proposal. |
 | Critique comments are only about drawing or writing style | Tally critique comments by criterion. | Put concept accuracy first in the rubric and require each reviewer to name the concept a scene conveys. [A peer comment changed one student's drawing](../claims/peer-comments-shaped-visual-narratives.md) [+W] in one small group, so comments can change a narrative, but the claim does not say whether the concept became more accurate. |
 | Narratives look strong but the individual follow-up is weak | Compare the individual answer to a new case with the narrative. | Treat the narrative as an observation of that artefact only. Add explicit explanation and another individual check. [A narrative-to-graph study with seven students](../claims/narrative-graphic-actions-not-achieved.md) [-W] reports the central conceptual action only moderately achieved by two students after eight weeks of tutorial-based instruction. |
@@ -73,7 +73,7 @@ Ask for three facts when the brief omits them: **what the learners already know 
 | If the brief says… | Then change… | Basis |
 |---|---|---|
 | `novice` learners with little prior instruction on the concepts | Give the exemplar, a fully worked concept mapping and the analysis step before any authoring; use the tight template at attempt 1, fade slowly, and read the first narratives for concept content before moving on. | untested proposal |
-| The brief gives no information on what learners already understand | Use the character-to-concept note at the first attempt and read it before deciding how fast to fade support. | [First narrative with no electricity ideas](../claims/no-electricity-ideas-in-first-narrative.md) [-W], one student's case only |
+| The brief gives no information on what learners already understand | Use the character-to-concept note at the first attempt and read it before deciding how fast to fade support. | untested proposal |
 | The goal is `concept` transfer to new cases | Keep narrative and add an individual new-case question after the debrief. | [Higher transfer with narrative instruction](../claims/narrative-instruction-higher-transfer-biology.md) [+M] |
 | The goal is recall of facts or definitions | Do not use the unit for this; use direct explanation and retrieval. | [No recall or understanding difference](../claims/narrative-expository-no-recall-understanding-difference.md) [-M] |
 | The cohort is mostly students with a STEM background | Shorten the authoring phase, put the canonical statement early in the debrief and check how learners react. | [Mechanisms moderated by educational background](../claims/learning-mechanisms-moderated-by-educational-background.md) [~M] |
@@ -102,14 +102,12 @@ This pattern is scoped to a unit in which the story is a means of interpreting c
 ## Further evidence, not yet read against this model
 
 Claims that bear on this pattern and that the model above does not yet use. Each marker's direction is the writer's reading and its strength is capped by the claim's recorded evidence.
-- [Narrative theory instruction improved students' thematic concept scores for poster design](../claims/narrative-theory-improved-thematic-concept-scores.md) [+M]
-- [Narrative theory instruction improved students' image creativity scores for poster design](../claims/narrative-theory-improved-image-creativity-scores.md) [+M]
-- [Narrative theory instruction improved students' visual aesthetic scores for poster design](../claims/narrative-theory-improved-visual-aesthetic-scores.md) [+M]
+- [Students taught with narrative theory scored higher on thematic concept in poster design than a matched group taught by the case method](../claims/narrative-theory-improved-thematic-concept-scores.md) [+M]
+- [Students taught with narrative theory scored higher on image creativity in poster design than a matched group taught by the case method](../claims/narrative-theory-improved-image-creativity-scores.md) [+M]
+- [Students taught with narrative theory scored higher on visual aesthetics in poster design than a matched group taught by the case method](../claims/narrative-theory-improved-visual-aesthetic-scores.md) [+M]
 - [Some control group students without narrative instruction solved design problems by imitating famous designers' works](../claims/control-students-imitated-famous-designers-works.md) [+W]
-- [Treatment contributed most to posttest scores under narrative feedback (about 85.5%), with similar contributions for realistic video (69.47%) and e-learning modules (69.23%)](../claims/treatment-contribution-to-posttest-scores.md) [~M]
 - [Interviewed ODST students attributed improved comprehension and persistence to multimodal scaffolds and narrative features, while control students described audio-only tasks as fast, monotonous, and discouraging](../claims/odst-interview-perception-themes.md) [+M]
 - [Students reported that the narrated cases created a perception of reality and supported learning the story organization](../claims/mobile-vp-qualitative-realism-story-organization.md) [+M]
-- [Rehearsal narrative collisions around the concept of force catalyzed the physicist-performer to rethink processes of teaching and learning](../claims/narrative-collisions-rethink-teaching-force-concept.md) [~W]
 - [More than half of students gave satisfactory answers to an essay question on the value of telling the story under exam pressure](../claims/essay-question-story-value-satisfactory-answers.md) [~W]
 - [The Guided Reflection Form elicited at least one narrative, growth, or action statement in nearly all student reflections](../claims/grf-elicits-narrative-growth-action-statements.md) [~M]
 - [Studying model concept maps after worked/completion example pairs yields higher post-test conceptual knowledge than self-explaining or concept map completion in novice physiotherapy students](../claims/concept-map-study-higher-posttest-conceptual-knowledge.md) [~M]

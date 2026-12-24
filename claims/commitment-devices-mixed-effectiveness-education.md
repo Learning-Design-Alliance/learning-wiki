@@ -42,7 +42,7 @@ The review's synthesis of deadline experiments: Ariely and Wertenbroch (2002) fo
 > "While there seems to be a clear demand for such devices, they do not always improve performance."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: abstract only
 
 ## Related Claims
 - [In examination weeks, students revisited prior topics and used exercises, whose deadlines had passed, as formative practice for the exams](exam-weeks-exercises-as-formative-practice.md) — related

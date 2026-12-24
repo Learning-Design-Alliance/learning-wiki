@@ -56,8 +56,8 @@ Quasi-experimental posttest-only comparison of two experimental classes, one tau
 - [Empirical patterns of the expertise reversal effect fit those found in Aptitude Treatment Interaction studies initiated in the mid-60s](expertise-reversal-fits-ati-patterns.md) — related
 - [Hypothesized ATI effects of individualized explanations based on typical mistakes were not supported; exploratory benefits emerged for high-resource vocational-school students](individualized-explanations-ati-hypotheses-not-supported.md) — related
 - [Grasping virtual objects benefits low language aptitude learners but not high language aptitude learners relative to audiovisual baseline](grasping-benefits-low-aptitude-not-high-aptitude-learners.md) — related
-- Senior secondary students taught with CRAIS achieved significantly higher mathematics posttest scores than students taught with modified conventional teaching strategy — related
 - [Grade-ten students taught with problem-based learning achieved higher mathematics critical thinking scores than students taught with conventional learning](pbl-higher-critical-thinking-than-conventional.md) — related
 - [Students taught with C-K theory-based lesson plans achieved higher creativity scores than those taught with regular lesson plans](ck-theory-lesson-plans-higher-creativity-scores.md) — related
 - [Students' mathematical creative thinking ability is lowest on complex tasks requiring idea extension and linking facts to mathematical models](creative-thinking-lowest-on-complex-tasks.md) — related
 - [PBL combined with computer simulation significantly improves students’ creative thinking skills compared with PBL only and conventional instruction](pbl-simulation-improves-creative-thinking-physics.md) — related
+- [Students taught with QR-supported PBL produced higher expert-rated creative performance on an individual task](pbl-qr-codes-raised-creative-performance.md) — related

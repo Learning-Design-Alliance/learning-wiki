@@ -45,5 +45,4 @@ Interpretative microgenetic case study of a pair of middle school students (ages
 
 
 ## Related Claims
-- Uncertainty types across the three reasoning domains were found to interrelate in students' citizen science activity — related
 - [Working with statistically messy authentic data in citizen science gave middle school students a window into scientists' world and intense experience with scientific reasoning](messy-radon-data-window-into-scientists-world.md) — related

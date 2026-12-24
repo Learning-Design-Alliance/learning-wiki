@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Direct comparisons find simulated patients as effective as real patients for CST outcomes
-description: Direct comparisons find simulated patients as effective as real patients for CST outcomes
+title: "Two direct comparisons found no significant difference between simulated and real patients in communication skills training outcomes"
+description: "Two direct comparisons found no significant difference between simulated and real patients in communication skills training outcomes"
 id: sp-equivalent-to-real-patients-cst
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 3
 ---
 
-# Direct comparisons find simulated patients as effective as real patients for CST outcomes
+# Two direct comparisons found no significant difference between simulated and real patients in communication skills training outcomes
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · review `r3` · `q2`

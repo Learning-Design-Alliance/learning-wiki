@@ -45,5 +45,5 @@ Primary outcome of the two-arm cluster RCT in 20 elementary schools (952 Leaders
 
 
 ## Related Claims
-- [Learning to Lead student Leaders' self-reported wellbeing improved significantly versus control (d = 0.07)](l2l-leader-wellbeing-improved.md) — related
+- [Learning to Lead student Leaders' self-reported wellbeing declined less than control Leaders' over the program (d = 0.07)](l2l-leader-wellbeing-improved.md) — related
 - [Learning to Lead produced no statistically significant effects on Leaders' self-reported leadership ability or leadership self-efficacy](l2l-no-effects-leader-self-evaluations.md) — related

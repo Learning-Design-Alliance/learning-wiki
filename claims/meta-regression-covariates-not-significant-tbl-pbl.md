@@ -47,13 +47,12 @@ Meta-regression analysis across the ten included studies exploring sources of he
 ## Related Claims
 
 - [Meta-regression finds intervention methods, duration, and participant type do not explain the heterogeneity in TBL effects](meta-regression-variables-fail-explain-heterogeneity.md) — related
-- [TBL effects on theoretical knowledge and practical skills are larger in interventions lasting more than 4 weeks](tbl-effect-larger-interventions-over-four-weeks.md) — related
+- [TBL effects on practical skills are larger in interventions lasting more than 4 weeks, but effects on theoretical knowledge are about the same](tbl-effect-larger-interventions-over-four-weeks.md) — related
 - [Publication type, course type, educational level, and experimental duration did not significantly moderate the effect of context-based learning on academic achievement](cbl-achievement-non-significant-moderators.md) — related
 - [Subgroup analyses by intervention duration and region reduce heterogeneity only for interventions longer than six months and Western countries, without significant PBL differences in any subgroup](pbl-subgroup-duration-region-heterogeneity.md) — related
 - [Student expertise level and course type explain heterogeneity in PBL+LBL versus LBL effects](expertise-and-course-type-heterogeneity-pbl-lbl.md)
-- [Randomization, education classification, and gender diversity partially explain the heterogeneity of TBL effects](heterogeneity-sources-tbl-meta-regression.md) — related
+- [In a meta-analysis of team-based learning in China, randomization and students' program level significantly explained part of the variation in effects, with smaller effects in randomized studies; gender was only a potential source](heterogeneity-sources-tbl-meta-regression.md) — related
 - [Intervention effect sizes on mathematics are negatively associated with participants' age and intervention duration, while intervention type does not explain heterogeneity](pa-math-effect-modifiers-age-duration.md) — related
-- FCN advanced training programs are heterogeneous across countries, ranging from a 10-day UK prescriber program to a one-year graduate course in China — related
 - [Learner level and discipline moderate synchronous learning effects, with graduate/professional learners and the education discipline showing larger affective effect sizes](learner-level-discipline-moderate-sol.md) — related
 - [Grade level, instrument type, intervention length, and country did not significantly moderate mathematics game-based learning effects](gbl-math-null-moderators-grade-instrument-length-country.md) — related
 - [Educational level, discipline type, intervention duration, and inquiry skill dimension show no significant overall moderating effects on the virtual-versus-physical effect](no-significant-moderators-ve-pe.md) — related

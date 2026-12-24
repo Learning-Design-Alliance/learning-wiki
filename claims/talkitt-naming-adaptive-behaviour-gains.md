@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Talkitt, an AI-based augmentative communication app, showed significant improvements in naming and adaptive behaviour in 23 students with Down syndrome over six months
-description: Talkitt, an AI-based augmentative communication app, showed significant improvements in naming and adaptive behaviour in 23 students with Down syndrome over six months
+title: "Naming and adaptive behaviour scores rose over six months of daily use of Talkitt, an AI-based augmentative communication app, in 23 children and young people with Down syndrome (no control group)"
+description: "Naming and adaptive behaviour scores rose over six months of daily use of Talkitt, an AI-based augmentative communication app, in 23 children and young people with Down syndrome (no control group)"
 id: talkitt-naming-adaptive-behaviour-gains
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 1
 ---
 
-# Talkitt, an AI-based augmentative communication app, showed significant improvements in naming and adaptive behaviour in 23 students with Down syndrome over six months
+# Naming and adaptive behaviour scores rose over six months of daily use of Talkitt, an AI-based augmentative communication app, in 23 children and young people with Down syndrome (no control group)
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · quant-synthesis `r1` · `q2` · `i3` large

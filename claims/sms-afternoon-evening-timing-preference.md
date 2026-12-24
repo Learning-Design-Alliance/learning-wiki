@@ -46,5 +46,4 @@ Timing question in the year-one survey of the 13 participants. The article repor
 
 ## Related Claims
 - [Students preferred short SMS exercises answerable immediately without reference materials](sms-short-immediate-exercises-preferred.md) — related
-- Not all students responded to every SMS message, with students citing lack of time, though code-word returns were later collected via e-mail — related
 - [Most EFL students found SMS-based mini-lessons engaging](sms-mini-lessons-engaging-efl.md) — related

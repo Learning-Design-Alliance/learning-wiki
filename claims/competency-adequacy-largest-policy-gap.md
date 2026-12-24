@@ -46,7 +46,3 @@ Policy gap analysis rescaling readiness indicators and the competency barrier to
 
 
 ## Related Claims
-- Persistent research gaps in AI-integrated business education concern curriculum coherence, educator readiness, and assessment validity — related
-- No barrier is necessary and no barrier configuration is sufficient for low AI readiness (fsQCA null result) — related
-- Ukrainian education managers' personal AI readiness significantly exceeds their perceived system readiness (d = 0.73) — related
-- Regulatory absence and digital competency gaps are the most prevalent barriers to AI adoption among Ukrainian education managers — related

@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Peer teachers reported mixed apprehension about the teaching requirement and discomfort assessing junior students, while feeling comfortable teaching them
-description: Peer teachers reported mixed apprehension about the teaching requirement and discomfort assessing junior students, while feeling comfortable teaching them
+title: "Peer teachers reported mixed initial apprehension about the teaching requirement and mixed comfort with assessing junior students, while feeling comfortable teaching them"
+description: "Peer teachers reported mixed initial apprehension about the teaching requirement and mixed comfort with assessing junior students, while feeling comfortable teaching them"
 id: mixed-apprehension-assessment-discomfort-peer-teachers
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 1
 ---
 
-# Peer teachers reported mixed apprehension about the teaching requirement and discomfort assessing junior students, while feeling comfortable teaching them
+# Peer teachers reported mixed initial apprehension about the teaching requirement and mixed comfort with assessing junior students, while feeling comfortable teaching them
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · associational `r1` · `q2`

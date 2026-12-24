@@ -47,4 +47,3 @@ Preliminary survey results from the internal 2024 exhibition evaluation, cross-t
 
 ## Related Claims
 - [Perceived adaptedness of exhibition content peaks at the High School/Apprenticeship level (93.5%) and is lowest for primary school visitors](adaptedness-peaks-high-school-apprenticeship-lowest-primary.md) — related
-- Over 80% of surveyed visitors rate the Science Gateway exhibition content as very well or well adapted — related

@@ -46,5 +46,4 @@ Analysis linking each behavioral pattern to model type (original vs. copied) amo
 
 ## Related Claims
 - [Behavioral patterns evolve over time: Construction dominates learners' first models while Exploration becomes more frequent in later models](modeling-behavior-patterns-evolve-over-time.md) — related
-- Markov chain analysis yields nine finer-grained behavioral clusters that map predominantly onto the three broader behavior types — related
 - [Self-directed online learners' modeling behaviors cluster into three patterns—Observation, Construction, and Exploration—differing in engagement level](three-behavioral-patterns-self-directed-modeling.md) — a broader claim this one bears on

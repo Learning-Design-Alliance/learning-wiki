@@ -12,8 +12,8 @@ newest_evidence: 1916
 recheck_by: 1919
 sources:
   - id: bingham-1916
-    resource: "https://www.google.com/search?q=%22Some+Norms+of+Dartmouth+Freshmen%22+Bingham+1916"
-    title: "Bingham, W. V. (1916). Some Norms of Dartmouth Freshmen. The Journal of Educational Psychology, VII(3), 129-142. https://www.google.com/search?q=%22Some+Norms+of+Dartmouth+Freshmen%22+Bingham+1916"
+    resource: "https://doi.org/10.1037/h0074102"
+    title: "Bingham, W. V. (1916). Some Norms of Dartmouth Freshmen. The Journal of Educational Psychology, VII(3), 129-142. [doi:10.1037/h0074102](https://doi.org/10.1037/h0074102)"
     author: Bingham, W. V.
     q: 2
     i: "?"
@@ -34,7 +34,7 @@ sources:
 
 ### Bingham 1916
 
-Bingham, W. V. (1916). Some Norms of Dartmouth Freshmen. The Journal of Educational Psychology, VII(3), 129-142. https://www.google.com/search?q=%22Some+Norms+of+Dartmouth+Freshmen%22+Bingham+1916
+Bingham, W. V. (1916). Some Norms of Dartmouth Freshmen. The Journal of Educational Psychology, VII(3), 129-142. [doi:10.1037/h0074102](https://doi.org/10.1037/h0074102)
 
 `q2 · i?` · `associational · r1`
 
@@ -46,4 +46,3 @@ Procedural report from the test-description section. Two other subtests were lik
 
 
 ## Related Claims
-- [Scores were significantly higher within groups 5 and 10 on the first delayed posttest of productive form than on the immediate posttest, and several participants reported looking up the collocations after the immediate posttests, in a pre-post study with no comparison group](delayed-posttests-invalidated-awareness.md) — a narrower finding that bears on this claim

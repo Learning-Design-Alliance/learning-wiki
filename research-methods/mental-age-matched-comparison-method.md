@@ -28,5 +28,5 @@ The author argues that comparing feeble-minded children with normal children of 
 -
 
 ## Key Sources
-- Woodrow, H. (1915). Practice and transference in normal and feeble-minded children. The Journal of Educational Psychology. https://scholar.google.com/scholar?q=%22Practice+and+Transference+in+Normal+and+Feeble-Minded+Children%22
+- Woodrow, H. (1917). Practice and transference in normal and feeble-minded children. *Journal of Educational Psychology, 8*(2), 85-96. [doi:10.1037/h0071045](https://doi.org/10.1037/h0071045)
 - Chapman, J. Crosby and Dale, A. Barbara. (1921). A Further Criterion for the Selection of Mental Test Elements. The Journal of Educational Psychology. https://archive.org/search?query=A+Further+Criterion+for+the+Selection+of+Mental+Test+Elements

@@ -61,7 +61,7 @@ The same subgroup comparison showed greater improvement for the prior-experience
 > "the difference in the mean improvement of self-efficacy scores in "Understand the types of T-tests" (3.95 ± 3.05 vs. 4.98 ± 3.40; p = 0.006)"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: RW5 quiz gains by prior research experience (14.55% and 9.27%) are both below the printed overall RW5 gain (17.49%), which cannot be right if the two subgroups make up the sample.
 
 ## Related Claims
 - [Self-efficacy improved significantly across all 16 measured research-skill domains after the virtual workshop series, with the largest gains in statistical analysis items](virtual-rw-self-efficacy-improvement-16-domains.md) — a broader claim this one bears on

@@ -46,9 +46,8 @@ Same pre-test/post-test quasi-experiment, self-esteem subscale of the Rogers and
 
 ## Related Claims
 - [A 7-month exercise intervention programme significantly increased adolescent psychosocial adjustment scores from pre-test to post-test in the experimental group](7-month-exercise-intervention-increased-psychosocial-adjustment.md) — a broader claim this one bears on
-- The 7-month exercise intervention significantly decreased somatic, personality and social anxiety among experimental-group adolescents — related
-- The 7-month exercise intervention significantly increased adolescent evaluation-by-others scores from pre-test to post-test — related
 - [Self-esteem, measured by the BASE scale, improved significantly more in the intervention group than controls](steps-for-life-self-esteem-improvement.md) — related
 - [Emotional comfort, internality and dominance scores did not change significantly after the 7-month exercise intervention](exercise-intervention-no-change-emotional-comfort-internality-dominance.md) — related
 - [A 6-month school-based leadership training and service learning programme did not significantly improve overall self-esteem or self-efficacy among secondary school adolescents](leadership-training-programme-no-overall-self-esteem-self-efficacy-gain.md) — related
 - [Anxiety moderated the programme's effect on self-esteem: low- and medium-anxiety adolescents improved, high-anxiety adolescents did not.](anxiety-moderates-emotic-self-esteem-effect.md) — related
+- [Self-reported self-esteem fell significantly in high-ability students without an enrichment program and did not change significantly in those with it](self-esteem-fell-high-ability-comparison-not-enrichment-group.md) — related

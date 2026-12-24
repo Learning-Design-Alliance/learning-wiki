@@ -57,3 +57,4 @@ Linear mixed model with random intercept and random slope for learning rate, fit
 - [The intervention produced a smaller, condition × time interaction on fraction magnitude comparison, with the experimental group's gain only marginal](magnitude-comparison-interaction-study2.md) — related
 - [App training produced significant pre/post gains in number line estimation in both experimental groups while the control group's mean slightly decreased](app-training-number-line-estimation-gains.md) — related
 - [Playing the Number Trace fraction game improved participants' conceptual fraction knowledge regardless of scaffolding condition](number-trace-improved-fraction-knowledge.md) — related
+- [Number-line training gains in estimation accuracy are specific to the experimental group, whose PAE fell about 32% while controls remained stable](pae-reduction-experimental-only.md) — related

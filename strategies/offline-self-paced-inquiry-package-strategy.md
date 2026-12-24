@@ -55,6 +55,7 @@ The article recommends technology-enhanced inquiry learning "not merely as acces
 - [Deploy the offline tutor via smartphone apps and Raspberry Pi community knowledge hubs](offline-deployment-smartphone-raspberry-pi.md)
 - [Address technology access disparities with offline or low-tech alternatives when implementing gamified learning](offline-low-tech-alternatives-for-technology-access-disparities.md)
 - [Integrate AI-formative tools state-wide and deploy offline-capable Edge AI servers](statewide-ai-formative-integration-edge-servers.md)
+- [Deploy low-cost and offline-adaptive AI learning models to maintain equitable access in low-connectivity rural classrooms](offline-adaptive-ai-models-rural-access-strategy.md)
 
 ## Examples
 -

@@ -46,7 +46,6 @@ Procedural phase analysis dividing TLDG into regional lymph node dissections and
 
 ## Related Claims
 - [Total operation time is significantly longer for trainee surgeons than trainers in TLDG](trainee-tldg-longer-operation-time.md) — related
-- Regional lymph node dissection times are longer for trainees than trainers except along the lesser curvature — related
 - [Trainee learning curve for TLDG plateaus after five cases, though a gap with trainers remains](trainee-tldg-learning-curve-plateau-five-cases.md) — related
 - [Trainee-performed total laparoscopic distal gastrectomy shows postoperative complication rates similar to trainer-performed surgery](trainee-tldg-complications-similar-to-trainers.md) — related
 - [Operative times of both trainer and trainee decreased significantly from the first 10 to the last 10 cases of the observation period (both p < 0.001)](mie-operative-time-decreased-first-vs-last-10-cases.md) — related

@@ -42,9 +42,9 @@ Authors' discussion of the CUVE perceived-violence questionnaire results: "viole
 > "By contrast, violence decreased in the EG-GE, but not to a statistically significant extent. More emphasis on this aspect would be needed in order to obtain an improvement in this variable."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The text gives p < 0.001 for the between-group differences in school climate and prosocial behaviour, but Tables 6 and 7 print 0.003 and 0.016; it also gives the sample's mean age as 15.97 in the abstract and 15.28 in the methods, and counts 151 boys although the per-group female percentages imply more girls than boys.
 
 ## Related Claims
-- [TPSR improved self-determined motivation in both experimental groups and satisfaction of basic psychological needs in the whole-context group](tpsr-improves-self-determined-motivation-needs.md) — related
+- [Self-reported self-determined motivation rose in both TPSR groups, and basic need satisfaction rose in the whole-context group, but the motivation change did not differ significantly from the control group's](tpsr-improves-self-determined-motivation-needs.md) — related
 - [Improvements in academic outcomes can be a causal factor for decreased violence and greater school safety, rather than safety driving learning](academic-improvements-causal-for-school-safety.md) — related
 - [Follow-up effects mirror posttest conclusions, with knowledge effects growing and perpetration showing a small significant decrease](tdv-followup-effects-pattern.md) — related

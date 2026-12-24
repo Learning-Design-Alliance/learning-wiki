@@ -49,4 +49,4 @@ A language-precision strategy for teaching interferometer resolution, where the 
 -
 
 ## Key Sources
-- Colin S. Wallace, Chase Hatcher, Timothy G. Chambers, Seth D. Hornstein, Julia Kamenetzky, and Edward E. Prather. (2019). A New Lecture-Tutorial for Teaching Interferometry to Astro 101 Students. https://scholar.google.com/scholar?q=A+New+Lecture-Tutorial+for+Teaching+Interferometry+to+Astro+101+Students
+- Colin S. Wallace, Chase Hatcher, Timothy G. Chambers, Seth D. Hornstein, Julia Kamenetzky, and Edward E. Prather. (2019). A New Lecture-Tutorial for Teaching Interferometry to Astro 101 Students. [doi:10.48550/arXiv.2001.10527](https://doi.org/10.48550/arXiv.2001.10527)

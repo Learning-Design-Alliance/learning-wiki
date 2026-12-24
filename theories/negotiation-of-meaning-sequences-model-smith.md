@@ -40,8 +40,8 @@ The study's analytic framework codes chat interaction into negotiation of meanin
 
 - [Subtitled Videos Increase Negotiation Of Meaning Online Tbll](../claims/subtitled-videos-increase-negotiation-of-meaning-online-tbll.md) [+M]
 - [Content-related problems trigger most negotiation routines, and syntactic triggers are absent from text chat where turns are short](../claims/content-triggers-dominate-syntactic-triggers-absent-text-chat.md) [+W]
-- [Videoconferencing was conducive to more negotiation of meaning than text chat and discussion board, measured as proportion of negotiated turns](../claims/videoconferencing-more-negotiated-turns-than-chat-and-board.md) [+W]
-- [Completing meaning-focused tasks through CMC fosters negotiated interactions in all three modes (discussion board, text chat, videoconferencing)](../claims/cmc-meaning-focused-tasks-foster-negotiated-interactions.md) [+W]
+- [Videoconferencing sessions contained a higher proportion of negotiated turns than text chat or discussion board interactions](../claims/videoconferencing-more-negotiated-turns-than-chat-and-board.md) [+W]
+- [Learners completing meaning-focused tasks through CMC negotiated meaning in all three modes (discussion board, text chat, videoconferencing)](../claims/cmc-meaning-focused-tasks-foster-negotiated-interactions.md) [+W]
 
 ## Related Theories
 

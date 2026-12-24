@@ -52,4 +52,3 @@ Successive-step linear regression analyses (Table 3) in the cross-sectional stud
 - [Physical fitness measures correlate with selective attention and concentration in adolescents, with VO2max showing moderate correlations](fitness-correlates-attention-concentration-adolescents.md) — related
 - [Cardiorespiratory fitness (VO2max) is the physical fitness measure most strongly correlated with cognitive functioning in adolescents](vo2max-best-correlated-cognition.md) — related
 - [Omissions, commissions and variation index of the d2 test are not related to any physical fitness variable](d2-error-measures-unrelated-to-fitness.md) — related
-- Pre-adolescents in the higher-fitness cluster show higher academic performance than those in the lower-fitness cluster — a narrower finding that bears on this claim

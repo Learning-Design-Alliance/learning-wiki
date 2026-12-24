@@ -47,6 +47,5 @@ The article describes, citing Rosenthal and Jacobson (1968), teachers told that 
 ## Related Claims
 - [Teacher expectation effects are conditional: some teachers exhibit markedly different behavior and opportunities based on perceived student ability while others do not](teacher-expectation-effects-conditional-brophy-good.md) — related
 - [Using demographic variables as predictors risks reinforcing biases embedded in training labels, including self-fulfilling prophecies](demographic-predictors-reinforce-training-label-bias.md) — related
-- [The perception that language minority students bring language disadvantages and knowledge deficiencies from home has too often led to lowered academic expectations for them.](deficit-view-of-minority-households-lowers-academic-expectations.md) — related
 - [In the expectations meta-analysis, the amount of feedback agents provided had only a meager relation to performance (r = .07) whereas the climate agents created had a strong one (r = .36)](agent-feedback-amount-weak-climate-strong-performance.md) — related
 - [Rosenthal and Jacobson's classroom experiment found manipulated teacher expectations raised late-bloomer students' IQ scores](pygmalion-classroom-experiment-iq-gains.md) — possibly the same claim (merge candidate)

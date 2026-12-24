@@ -45,9 +45,6 @@ Structured lesson observations in intervention schools assessed dosage relative 
 
 
 ## Related Claims
-- Very few interviewed staff reported learners receiving the intended two 15-minute sessions a week, and they named timetabling and absence as barriers — related
-- Implementation of the FLL intervention varied widely, with some schools delivering fewer weeks and some omitting the linked English literacy component — related
-- Implementation of the LRS was variable, with many teachers not meeting weekly usage targets — related
 - [Program activities were delivered as intended 80% of the time, but key messages were omitted in 40% of observed sessions](hl-fidelity-key-messages-suboptimal.md) — related
 - [PATHS was implemented with high fidelity, quality, responsiveness and reach but roughly half the recommended lesson dosage](paths-implementation-high-fidelity-low-dosage.md) — possibly the same claim (merge candidate)
 - [Most reviewed SEM interventions fell short of recommended large-unit teaching hours and used low weekly frequency](sem-interventions-insufficient-frequency.md) — related

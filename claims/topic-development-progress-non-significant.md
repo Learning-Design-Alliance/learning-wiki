@@ -47,4 +47,3 @@ Post-treatment Student's t-test on topic development progress for experimental (
 ## Related Claims
 - [Post-treatment progress in organising and linking ideas was significantly greater for the simulation group, with a large effect size](simulation-improves-organising-linking-ideas.md) — related
 - [Mid-term exam scores favored the experimental group (79.8 ± 7.0 vs 71.5 ± 7.3, mean difference 8.3, P < 0.001) with baseline prerequisite scores equivalent between groups](ai-kg-midterm-and-baseline-equivalence.md) — related
-- [Experimental and control groups did not differ significantly on pre-test NOS or SK scores](pretest-equivalence-noss-sks-groups.md) — related

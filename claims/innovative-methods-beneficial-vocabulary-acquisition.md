@@ -48,11 +48,8 @@ Authors' interpretation in the Discussion section, not a separately tested compa
 ## Related Claims
 - [Digital game-based learning supports long-term retention of second-language vocabulary](dgbl-long-term-vocabulary-retention.md) — related
 - [The authors propose, without testing it here, that competitive environments may provide clear goals, structures, and rewards that foster engagement, particularly for students less familiar with such environments](competitive-environments-clear-goals-engagement-interpretation.md) — related
-- Creative drama method has a very large positive effect on Social Studies course achievement in favor of experimental groups (random-effects d = 1.171) — related
 - [Creative drama-based learning has a large positive effect on academic success in Turkish language instruction (REM ES = 1.712)](creative-drama-large-effect-turkish.md) — related
-- The very large effect found here is consistent with prior meta-analyses of creative drama, which report medium-to-huge positive effects on achievement — related
 - [Practice defined as meaningful language use plus effortful practice of difficult features is beneficial and even essential for second language acquisition](meaningful-effortful-practice-beneficial-essential-l2.md) — related
-- [Thematic analysis of 14 studies of student views found creative drama produced influential outcomes across cognitive, creative/critical-thinking, learning-environment, and social-affective domains, along with negative aspects](creative-drama-thematic-outcomes-domains.md) — related
-- Educational computer games are effective for vocabulary acquisition in foreign language learning, per a systematic review of six studies — related
-- [In the creative drama group, students interacted more intensely, listened more diligently, and showed more harmonious and enthusiastic behavior than in the comparison groups](creative-drama-group-more-interaction-enthusiasm.md) — related
+- [In 14 studies of student views, students described benefits of creative drama for cognition, creative and critical thinking, the learning environment, and social-affective growth, along with drawbacks such as confusion and time cost](creative-drama-thematic-outcomes-domains.md) — related
+- [The author's impression was that students in the creative drama group interacted, listened and cooperated more, and with more enthusiasm, than the comparison groups; none of this was measured](creative-drama-group-more-interaction-enthusiasm.md) — related
 - [Russian second-language students on the Digital SUSU platform rated vocabulary tasks most beneficial and writing tasks least preferred](susu-student-feedback-task-type-preferences.md) — related

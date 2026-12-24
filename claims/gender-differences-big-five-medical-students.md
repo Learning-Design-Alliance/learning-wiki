@@ -46,6 +46,5 @@ Independent samples t-tests in the 1019-student cohort showed female students sc
 
 
 ## Related Claims
-- Female Spanish undergraduates score higher than male students on conscientiousness, neuroticism and agreeableness, with no significant sex difference in extraversion or openness — a broader claim this one bears on
 - [Adolescent girls scored higher than boys on conscientiousness, openness, emotion management, and neuroticism](gender-differences-big-five-em-adolescents.md) — related
 - [Sex differences across personality and behavioural measures are small (ES = .01 to .09), with the largest for neuroticism, and no sex difference in examination performance](small-sex-differences-personality-achievement.md) — related

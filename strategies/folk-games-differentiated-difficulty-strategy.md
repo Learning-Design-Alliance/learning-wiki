@@ -48,6 +48,7 @@ Because surveys showed girls were more proficient than boys with scissors and so
 ## Related Strategies
 
 - [Guide peer cooperation so children assist each other in fine motor operations](folk-games-peer-cooperation-strategy.md)
+- [Differentiate equipment, task complexity, and activity rules so children with lower initial motor competence get appropriate practice in inclusive lessons](differentiate-equipment-task-rules-motor-practice.md)
 
 ## Examples
 -

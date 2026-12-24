@@ -45,4 +45,3 @@ Descriptive statement from the How to Read This Book section: the authors state 
 
 
 ## Related Claims
-- Among 16 graduate students solving a plasma physics homework problem, obtaining the compact form of the dielectric function perfectly correlated with correctly solving for its roots — related

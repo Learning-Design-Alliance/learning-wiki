@@ -42,9 +42,8 @@ Outcome from the same randomised study at the Medical University of Vienna, in w
 > "The 3D group outperformed the control group not only in topographical understanding by 16% (p<0.0001), but also in theoretical understanding by 7% (p<0.003)."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: abstract only
 
 ## Related Claims
 - [Women in the 3D animation group gained most, by 19% over the video-only control group (p<0.0001).](3d-animation-largest-gain-among-women.md) — related
 - [Medical students taught with 3D animations plus surgical videos outperformed video-only peers in topographical understanding by 16% (p<0.0001).](3d-animation-topographical-understanding-gain.md) — related
-- [Teaching ophthalmic surgery with conventional surgical videos alone has led to poor understanding among medical students.](conventional-surgical-videos-poor-understanding.md) — related

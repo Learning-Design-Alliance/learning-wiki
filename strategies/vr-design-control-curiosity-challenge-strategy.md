@@ -60,6 +60,7 @@ The article's practical guidelines for VR teaching systems: designers should cre
 
 - [Support both VR and desktop platforms and add tutorial elements to reduce VR control difficulty](dual-platform-vr-desktop-with-tutorials.md)
 - [CAMIL-informed design guidelines for deploying immersive VR in instruction](ivr-design-guidelines-camil.md)
+- [Match VR modality to task type: IVR for short interactive presence-rich exercises, DVR for extended or cognitively demanding practice](match-vr-modality-to-task-type-ivr-short-dvr-extended.md)
 
 ## Examples
 -

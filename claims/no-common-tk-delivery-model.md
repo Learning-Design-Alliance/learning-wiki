@@ -46,5 +46,3 @@ Grouped responses to a multiple-select survey item on TK service delivery models
 
 ## Related Claims
 - [Nearly half of California's UPK classrooms were stand-alone TK classes, but small LEAs were far less able to offer stand-alone TK than medium and large LEAs](upk-classroom-models-stand-alone-size-gradient.md) — related
-- Stand-alone TK classrooms increased to 77% of TK classrooms in 2023–24 while TK–kindergarten combination classes fell to 20% — reports the opposite
-- More than a quarter of California LEAs offered no classroom language model for multilingual TK students, and 38% of those LEAs serve populations where a third or more students are English learners — related

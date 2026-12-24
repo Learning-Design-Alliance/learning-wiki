@@ -77,7 +77,6 @@ The key findings report that youth with an IEP are "more likely than in the past
 
 - [Youth with an IEP are more likely than youth without an IEP to struggle academically, yet less likely to receive some forms of school-based support](iep-youth-academic-struggle-less-support.md) — related
 - [Youth with an IEP became more engaged in school and extracurricular activities over the past decade, with little change in grade retention, suspensions, and expulsions](iep-youth-increased-school-engagement-2003-2012.md) — related
-- Over the past decade (2003–2012), high school youth with an IEP became more engaged in school and extracurricular activities — related
 - [From 2003 to 2012, youth with disabilities showed greater school engagement and support use but became less likely to participate in some key transition activities](engagement-up-transition-activities-down-2003-2012.md) — related
 - [Participation in key transition activities, including discussing transition plans with school staff and student employment during high school, declined over the decade](iep-youth-transition-activities-declined.md) — related
 - [NLTS 2012 is the third in a series of federally sponsored studies of youth with disabilities under IDEA](nlts-2012-third-in-series-idea-youth.md) — related

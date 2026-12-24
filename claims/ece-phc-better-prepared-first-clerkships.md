@@ -52,4 +52,3 @@ Focus group study of 60 Indonesian preclinical students: 30 partly trained in PH
 - [Early clinical experience in primary health care centers particularly improves students' confidence, clinical reasoning, and interpersonal communication.](ece-phc-improves-confidence-reasoning-communication.md) — related
 - [Skills-laboratory-only students report that manikin-based practice differs substantially from performing procedures on real patients.](manikin-patient-gap-procedural-skills.md) — related
 - [Students' free-text expectations at baseline centered on wanting better preparation, especially for treatment planning and first patient contact](baseline-comments-wish-better-preparation.md) — related
-- Confidence in community emergency plan participation was below 50% in both modalities — related

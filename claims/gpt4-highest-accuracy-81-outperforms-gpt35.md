@@ -98,3 +98,4 @@ Subgroup analysis by LLM type across the 36 included studies (GPT-4 n=30, GPT-3.
 - [Pairwise Mann-Whitney tests found a significant accuracy difference only between Google Bard and Microsoft Bing, with a medium effect](bard-bing-accuracy-difference-medium-effect.md) — related
 - [Kruskal-Wallis tests revealed significant differences in completeness and accuracy among ChatGPT, Google Bard, and Microsoft Bing](kruskal-wallis-difference-among-chatbots.md) — related
 - [Microsoft Bing ranked first among the three chatbots in correct answers, followed by ChatGPT and Google Bard](bing-ranked-first-accuracy.md) — related
+- [All four evaluated LLMs surpassed the 60% passing threshold on the TMLSE, with accuracy improving across model generations](llms-surpass-tmlse-passing-threshold.md) — related

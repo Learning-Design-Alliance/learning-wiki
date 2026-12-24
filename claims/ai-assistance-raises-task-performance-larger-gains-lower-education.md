@@ -57,10 +57,11 @@ Intent-to-treat estimates from the preregistered randomized experiment (1,174 co
 - [AI Interaction Competence, not GPA or prior knowledge, is the decisive moderator of LLM-assisted learning gains](aic-moderates-llm-learning-gains.md) — related
 - [LLM-assisted self-study yields higher post-intervention exam performance than traditional resources among early-career knowledge workers](llm-self-study-beats-traditional-resources-exam-performance.md) — related
 - [Students show large immediate pre-to-post knowledge gains within a single LLM-supported learning session](large-immediate-gains-llm-supported-session.md) — related
-- [Over four months and four sessions, LLM-group participants performed worse than Brain-only participants at neural, linguistic, and scoring levels](llm-group-worse-neural-linguistic-scoring-four-sessions.md) — reports the opposite
+- [The authors conclude that over four sessions LLM-group essay writers performed worse than Brain-only writers at neural, linguistic and scoring levels, though the LLM group swapped tools in session 4](llm-group-worse-neural-linguistic-scoring-four-sessions.md) — reports the opposite
 - [AI assistance reduces task completion time in both education groups, the only outcome without an equalizing pattern](ai-reduces-completion-time-no-equalizing-pattern.md) — related
 - [The spacing incentive benefits lower-GPA students more, nearly equalizing exam performance across prior GPA levels](counting-days-benefits-lower-gpa-students.md) — related
 - [In two laboratory experiments, LLM access during learning shows no statistically significant effect on overall learning outcomes in Python coding](llm-access-no-significant-effect-lab-learning.md) — related
 - [LLM access widens the gap between students with low and high prior knowledge, increasing inequality in education](llms-widen-prior-knowledge-gap.md) — reports the opposite
 - [Personalized sequencing gains are larger for beginners and for students in lower-tier schools](sequencing-gains-larger-for-beginners-and-lower-tier-schools.md) — related
 - [Cognitive forcing interventions benefited participants high in Need for Cognition more than those low in Need for Cognition, creating intervention-generated inequalities](nfc-moderates-cognitive-forcing-effectiveness.md) — related
+- [Assignment to a six-week teacher-guided generative tutoring package raised overall assessment scores by 0.310 SD in resource-limited urban Nigerian secondary schools](generative-tutoring-package-overall-assessment-gain-nigeria.md) — related

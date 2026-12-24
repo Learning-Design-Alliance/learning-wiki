@@ -47,5 +47,5 @@ Independent-samples t-test comparing two intact classes (n = 30 each) after a 12
 ## Related Claims
 - [Cognitive learning gains from pre-test to post-test were statistically significant only in the flipped classroom group, not in the traditional classroom group](cl-fcm-cognitive-gain-within-group-only.md) — related
 - [Students taught with a flipped classroom model in live online classes show significantly higher delayed post-test retention than traditionally taught peers](fcm-loc-higher-delayed-retention.md) — related
-- [Flipped classroom instruction produced higher achievement posttest scores than traditional instruction in an instructional technologies course for pre-service mathematics teachers](flipped-classroom-higher-achievement-preservice-math.md) — a broader claim this one bears on
+- [Pre-service mathematics teachers in a flipped instructional technologies course scored higher on the achievement posttest than a traditionally taught group, in a quasi-experiment](flipped-classroom-higher-achievement-preservice-math.md) — a broader claim this one bears on
 - [Undergraduate music theory students taught with the flipped classroom module achieved significantly higher post-test musical element skills scores than traditional-classroom peers](cl-fcm-post-skills-advantage.md) — related

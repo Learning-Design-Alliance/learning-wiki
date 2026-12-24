@@ -51,3 +51,4 @@ The article reports a systematic literature review (Arnold et al., 2025) of ET t
 - [Deep learning models (LSTM, GRU, transformer) achieve high and comparable accuracy (0.90–0.93) on physiological exam-outcome prediction](deep-learning-models-comparable-accuracy-physiological-exam-prediction.md) — related
 - [CNN models almost always outperform LSTM models for argument component classification in classroom discussions, with character-level LSTMs near random chance](cnn-outperforms-lstm-argument-component-classification.md) — related
 - [TF-IDF encoded text with a random forest classifier outperformed several strong baselines including LSTM, HAN, CNN and RCNN](tfidf-random-forest-beats-strong-baselines.md) — related
+- [On one educational reading dataset, a Text CNN classified texts more accurately than BERT, LSTM, GRU, SVM and Naive Bayes models](text-cnn-vs-bert-lstm-reading-text-classification-accuracy.md) — related

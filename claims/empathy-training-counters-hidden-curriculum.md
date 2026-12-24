@@ -54,3 +54,4 @@ Authors' interpretation in the Discussion, citing prior literature that medical 
 - [Residents did not report significant decreases in anxiety or improvements in management of emotions after PERCS-ICU](percs-icu-no-anxiety-or-emotion-management-gains.md) — related
 - [Residents rated PERCS-ICU as very useful and high-quality, rated the case scenario as very realistic, and all would recommend the course](percs-icu-high-satisfaction-ratings.md) — related
 - [Automation bias and metric gaming may create a hidden curriculum in which machine-measurable performance is mistaken for professional competence](automation-bias-metric-gaming-hidden-curriculum.md) — related
+- [Residents' mean knowledge scores improved significantly after the ICU training course](icu-rotation-training-improved-resident-scores.md) — related

@@ -45,5 +45,4 @@ Cross-sectional comparison of SE-12 sum scores across professions in the 292-cli
 
 
 ## Related Claims
-- [VR-based nurse-physician communication team training produced communication performance and interprofessional-attitude gains similar to live simulation](vr-noninferior-live-simulation-team-communication.md) — related
-- The three competency profiles diverge significantly in professional identity (F = 24.11, η2 = 0.17), supporting external validity of the profiles. — related
+- [VR-based nurse-physician team training led to communication performance similar to live simulation, with similar gains in interprofessional attitudes](vr-noninferior-live-simulation-team-communication.md) — related

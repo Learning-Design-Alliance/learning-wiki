@@ -17,7 +17,7 @@ sources:
 # Deploy low-cost smartphone-based VR with structured teacher guidance as a scalable, equitable route to improving STEM learning in resource-limited rural schools
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 3 claims (3 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 3 claims rest on one study
+> **Evidence** · 2 claims (2 for) · 1 study (1 causal), `q3` · 1 of 1 report an effect size · 2 claims rest on one study
 
 ## Description
 The article recommends implementing STEM learning through low-cost smartphone-based VR where laboratories and hands-on exposure are scarce, on the grounds that "low-cost smartphone based VR is a scalable, equitable, and pedagogical effective intervention in improving STEM education in resource limited rural environments". The recipe is: deliver curriculum-based VR simulations on simple smartphone viewers, facilitate them with structured teacher guidance, and add guided reflection exercises, addressing rural disparities that stem from a lack of laboratories and means of exposure.
@@ -45,8 +45,7 @@ The article recommends implementing STEM learning through low-cost smartphone-ba
 ## Claims
 
 - [Smartphone-based VR instruction raises STEM achievement, transfer of learning, and four-week retention over traditional instruction in rural secondary schools](../claims/smartphone-vr-achievement-transfer-retention-rural-stem.md) [+M]
-- [VR-group students show more positive attitudes to STEM and greater engagement than control-group students](../claims/smartphone-vr-stem-attitudes-engagement.md) [+M]
-- [The intervention paired curriculum-based VR simulations on simple smartphone viewers with structured teacher guidance and guided reflection exercises](../claims/smartphone-vr-structured-teacher-guidance-reflection-design.md) [+M]
+- [Rural secondary students taught with smartphone-based VR report more positive attitudes to STEM and greater engagement than students taught traditionally](../claims/smartphone-vr-stem-attitudes-engagement.md) [+M]
 
 ## Related Strategies
 
@@ -60,4 +59,4 @@ The article recommends implementing STEM learning through low-cost smartphone-ba
 -
 
 ## Key Sources
-- Manimozhi, K., & Enok Joel, T. (2026). Smartphone-Based Virtual Reality for STEM Education in Rural Secondary Schools: A Cluster Randomized Controlled Trial. https://www.google.com/search?q=%22Smartphone-Based+Virtual+Reality%22+STEM+Education+Rural+Schools+Manimozhi+Enok+Joel
+- Manimozhi, K., & Enok Joel, T. (2026). Smartphone-Based Virtual Reality for STEM Education in Rural Secondary Schools: A Cluster Randomized Controlled Trial. *Shanlax International Journal of Arts, Science and Humanities, 13*(S3-Mar). [doi:10.34293/sijash.v13iS3-Mar.10496](https://doi.org/10.34293/sijash.v13iS3-Mar.10496)

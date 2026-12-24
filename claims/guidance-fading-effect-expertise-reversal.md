@@ -52,3 +52,4 @@ Narrative review describing the guidance-fading effect as a compound effect that
 - [Minimal guidance is less effective for novices than explicit instruction](minimal-guidance-less-effective-for-novices.md) — related
 - [Worked examples reduce unnecessary search for novices.](worked-examples-reduce-novice-search.md) — related
 - [Example-first conditions outperformed problem-first conditions on an immediate circuit test](worked-example-problem-sequences.md) — related
+- [The article attributes the VR group's lower novice performance to extraneous cognitive load from interface learning and unconstrained perspective switching](vr-extraneous-cognitive-load-novices.md) — a narrower finding that bears on this claim

@@ -13,7 +13,7 @@ generated:
 # Normalizing Struggle
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 12 claims (8 for, 2 mixed, 2 against) · 28 studies (11 causal, 8 quant-synthesis, 6 review, 3 theoretical), `q2`–`q4` · 8 of 28 report an effect size
+> **Evidence** · 12 claims (8 for, 2 mixed, 2 against) · 28 studies (11 causal, 8 quant-synthesis, 6 review, 3 theoretical), `q1`–`q4` · 7 of 28 report an effect size
 
 ## Description
 Normalizing struggle is the deliberate framing of difficulty, error, and failure as a natural and productive feature of learning rather than a signal of low ability. Teachers enact it by sharing their own problem-solving failures, highlighting and debriefing moments when students get "stuck," and establishing norms that reward persistence and strategy revision. The goal is to keep learners productively engaged with challenging material instead of retreating from it.

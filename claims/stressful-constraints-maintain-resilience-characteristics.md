@@ -50,8 +50,6 @@ Quasi-experimental repeated-measures study with two independent groups measured 
 - [Stressful-constraints training reduced concentration disruption from pre to post and follow-up, whereas concentration disruption increased significantly in the control group](stressful-constraints-reduce-concentration-disruption.md) — related
 - [Stressful-constraints training showed a nearly significant protective interaction for precompetitive anxiety, with no significant time effect in the experimental group](stressful-constraints-anxiety-nearly-significant.md) — related
 - [A stressful-constraints program reduced worry from preintervention to postintervention, with no significant further change at follow-up](stressful-constraints-reduce-worry.md) — related
-- [The intervention improved both task and social dimensions of group cohesion](tactical-team-building-improves-group-cohesion.md) — related
-- [Within the treatment group, perceived stress dropped significantly from pre-test to post-test, with no significant further change from post-test to follow-up](ree-within-group-stress-change-sustained.md) — related
-- [The stress reduction achieved by the REE program was maintained at 3-month follow-up, with treatment-group scores remaining far below control-group scores](ree-stress-reduction-maintained-followup.md) — related
+- [Footballers whose team did team building within tactical training rated task and social cohesion more favorably by follow-up than a comparison team](tactical-team-building-improves-group-cohesion.md) — related
 - [Resilience changed differently over time by group: the mentoring group increased while the control group significantly decreased](mentoring-resilience-interaction-case-up-control-down.md) — related
 - [No Time × Treatment interaction effect on resilience or perceived competence in flipped learning with versus without teacher feedback](no-time-treatment-interaction-fl-soft-skills.md) — reports the opposite

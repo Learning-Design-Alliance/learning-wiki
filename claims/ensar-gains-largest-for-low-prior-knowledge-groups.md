@@ -84,7 +84,6 @@ The same deployment analysis says the group with the most prior knowledge tends 
 
 
 ## Related Claims
-- Equal practice increases rather than reduces initial ability differences in addition within the same grade — reports the opposite
 - [Students with the lowest pretest scores showed the largest gains, with binned gains decreasing from 0.33 (0–3 correct) to 0.18 (4–6) to 0.05 (7–9)](lowest-pretest-scorers-largest-gains.md) — a broader claim this one bears on
 - [After ENSAR-based sessions with the Qureka! Box, seven groups' grades on a 10-point assessment rose by an average of 3.91 points, in an uncontrolled pre/post comparison](qureka-box-ensar-average-grade-increase-3-91-points.md) — a broader claim this one bears on
 - [Effect sizes for inquiry-based biology labs appear greatest in introductory courses and course-based research experiences, with the largest gains in disciplinary content knowledge](inquiry-lab-effect-sizes-greatest-introductory-research.md) — related

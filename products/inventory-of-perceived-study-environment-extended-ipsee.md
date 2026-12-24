@@ -24,7 +24,7 @@ A 56-item student questionnaire, with a parallel teacher version, developed by K
 
 ### Claims
 
-- [Participatory redesign produced significantly more positive perception effects on instruction aspects relevant to the formulated improvements than on irrelevant ones](../claims/pd-relevant-scales-more-positive-effects.md) [+W]
+- [With participatory redesign, significant differences from controls were more often positive on the aspects of instruction targeted by the improvements than on other aspects](../claims/pd-relevant-scales-more-positive-effects.md) [+W]
 
 ## Related Products and Programmes
 -

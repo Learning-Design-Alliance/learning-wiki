@@ -42,7 +42,7 @@ FLIPPY learning-experience subscale comparison between the FT control group and 
 > "For perceived learning experience only Q 1.5 (acquisition of new knowledge) was significantly higher in CG than IG (p = 0.013; r = 0.47, according to Cohen’s conventions for r, values of 0.47 represent medium effects)"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The printed effect sizes do not fit the printed p values at n = 138: Rosenthal's r = Z/√N, so p = 0.013 gives r of about 0.21, not 0.47, and p = 0.012 about 0.21, not 0.55. The i3 codes on these claims rest on the printed r values.
 
 ## Related Claims
 - [ICM students reported higher active participation and motivation, but frontal-teaching students scored higher on deepening content outside class](icm-active-participation-mixed-outside-class.md) — related
@@ -51,4 +51,4 @@ FLIPPY learning-experience subscale comparison between the FT control group and 
 - [ICM students rated time flexibility and overall flexibility significantly higher than frontal-teaching students](icm-higher-flexibility-ratings-dental.md) — related
 - [No significant changes in study interest or learning strategies were observed between ICM and frontal teaching over 12 weeks](icm-no-change-study-interest-learning-strategies.md) — related
 - [ICM students rated the teacher significantly higher on encouraging critical engagement, questions and student-centred learning](icm-higher-teacher-ratings-dental.md) — related
-- [ICM students became more open to innovative and digital teaching methods and valued combining digital and face-to-face teaching](icm-openness-digital-teaching-methods.md) — related
+- [ICM students' ratings of the importance of in-person teaching changed over twelve weeks, which the authors read as growing openness to digital formats](icm-openness-digital-teaching-methods.md) — related

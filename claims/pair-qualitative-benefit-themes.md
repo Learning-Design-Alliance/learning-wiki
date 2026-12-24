@@ -67,6 +67,4 @@ Same thematic analysis: a metacognitive theme in which "crafting effective AI pr
 - [Most students used ChatGPT to support procedural steps or clarify concepts, while a smaller group used it to verify their work and demonstrated critical thinking by correcting AI errors](supporting-versus-verifying-ai-use.md) — related
 - [Students' perceived ease in generating explanations reflects disciplinary knowledge, agency to customize explanations, and personal attributes](themes-perceived-ease-analogy-generation.md) — related
 - [Student self-explanations of GPPs center on task decomposition, rule understanding, and reduced difficulty, with a minority reporting the structure as disruptive](gpp-self-explanation-themes.md) — related
-- [Perceived conceptual clarity was strongly associated with perceived helpfulness of AI-replicated practice problems](pair-clarity-replication-helpfulness-correlation.md) — related
 - [High-achieving students describe selective AI use for clarification, summarisation, and workflow support while verifying outputs and keeping them subordinate to their own judgment](qualitative-selective-verification-intensive-use.md) — related
-- Experts credit ChatGPT and DeepSeek with explaining complex concepts and personalizing assistance — related

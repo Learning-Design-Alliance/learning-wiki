@@ -66,4 +66,3 @@ The same teacher survey's frequency data on seven RP methods 'indicate that meth
 - [Paramedics and advanced paramedics rate practical, hands-on CPC activities as most relevant and passive individual activities as least relevant](practical-cpc-activities-preferred-over-passive.md) — related
 - [Participants rated the EBP course highly on materials, methods, relevance, clarity and applicability, with course duration rated lowest](ebp-course-high-satisfaction-ratings.md) — related
 - [Students rate the SBE ophthalmology workshop highly on relevance, clarity, facilitation, and applicability to future clinical practice](sbe-ophthalmology-workshop-feedback-ratings.md) — related
-- Students rated near-peer lectures and small-group seminars highly on relevance, delivery and tutor knowledge — related

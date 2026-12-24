@@ -35,7 +35,7 @@ sources:
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q1 i2` Correlations showed moderate positive associations between self-efficacy (r=0.367) and overall MSLQ score (r=0.342) with OSCE improvement, and stratification showed higher motivational scores associated with greater OSCE improvement in the experimental group. [→ Huang Chih-Shan; Tang Kung-Pei; Wu Ming-Shun 2026](#huang-chih-shan-tang-kung-pei-wu-ming-shun-2026)
+`q1 i2` In the synchronous remote group (n=46), overall MSLQ score correlated moderately with OSCE improvement (r=0.342); the article also reports r=0.367 for self-efficacy, and stratification showed higher motivational scores associated with greater OSCE improvement in the experimental group. [→ Huang Chih-Shan; Tang Kung-Pei; Wu Ming-Shun 2026](#huang-chih-shan-tang-kung-pei-wu-ming-shun-2026)
 `q1 i?` No significant differences in knowledge improvement or OSCE performance were observed between high- and low-TAM groups (P>.99 and P=.88). [→ Huang Chih-Shan; Tang Kung-Pei; Wu Ming-Shun 2026 (2)](#huang-chih-shan-tang-kung-pei-wu-ming-shun-2026-2)
 
 ## Evidence

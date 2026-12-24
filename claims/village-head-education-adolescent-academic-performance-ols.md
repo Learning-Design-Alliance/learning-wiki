@@ -45,8 +45,5 @@ Cross-sectional OLS analysis of 2014 CFPS data on 1,720 rural adolescents aged 1
 
 
 ## Related Claims
-- Parents' educational expectations mediate the association between village heads' education and adolescent academic performance — related
-- Public goods provision and village living-environment management mediate the association between village heads' education and adolescent academic performance — a narrower finding that bears on this claim
 - [Village heads with a university degree show a larger positive association with adolescent academic performance than those with high school education, while junior-high-or-below education shows a negative association](village-head-degree-gradient-academic-performance.md) — a narrower finding that bears on this claim
-- The positive association between village heads' education and adolescent academic performance remains significant in two-stage least squares estimates using county- and provincial-level mean education instruments — related
 - [The association between village heads' education and adolescent academic performance is stronger for girls and low-income families and is not significant for middle-income families](village-head-education-heterogeneity-gender-income.md) — a narrower finding that bears on this claim

@@ -49,7 +49,6 @@ Supplementary linear regressions on the same sample; Table 6 prints non-signific
 - [Personality Traits](../learner-variables/personality-traits.md) — predictor: learners who differ on it differ in outcomes
 
 ## Related Claims
-- Latent profile analysis of Chilean university students' grit, self-control, belonging, and college motives supports a four-profile solution differentiated mainly by self-control and motives rather than grit or belonging — related
 - [Positive academic mindsets increase perseverance and academic behaviors, yielding higher grades; negative mindsets produce a self-defeating cycle](mindsets-increase-perseverance-behaviors-grades.md) — related
 - [A CCSR research review concludes that four academic mindsets (belonging, growth beliefs, self-efficacy and value) increase perseverance and improve academic behaviors](four-academic-mindsets-increase-perseverance-and-behaviors.md) — related
 - [Math mindsets and academic grit correlate substantially with primary math achievement](mindset-grit-math-achievement-correlations.md) — reports the opposite
@@ -65,3 +64,4 @@ Supplementary linear regressions on the same sample; Table 6 prints non-signific
 - [Academic motivation significantly and positively predicts sustainable learning (β = 0.205)](acm-positive-predicts-sustainable-learning.md) — related
 - [Profiles predicted 12th-grade science and English scores, with low grit significantly correlated with both](profiles-predict-grade12-science-english.md) — related
 - [Reflective goal-setting produced no significant growth in self-regulated learning, grit, resilience, engagement, or well-being, and did not mediate the performance effects](no-mediation-srl-grit-resilience-engagement.md) — related
+- [Engagement shows the strongest pooled correlation with college persistence among belonging, self-efficacy, and engagement (r = 0.396)](engagement-strongest-pooled-correlation-persistence.md) — related

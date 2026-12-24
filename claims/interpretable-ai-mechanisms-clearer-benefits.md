@@ -46,8 +46,5 @@ The review's RQ2 synthesis states that "interpretable, well-specified AI mechani
 
 ## Related Claims
 - [Only the well-specified text-only prompt produced a correct quantitative result from o4-mini, while underspecified prompts led to numerical errors and misleading final results](prompt-specificity-shapes-lrm-physics-solution-correctness.md) — related
-- Rejecting well-specified prompts cost control students performance but not workshop students — related
-- A two-hour AI literacy workshop made middle-school students less likely to accept underspecified suggested prompts — related
-- Workshop students' correctness judgments of LLM responses were more sensitive to prompt specification — related
 - [The WM model is criticised as underspecified in its component interactions, limiting its predictive power](wm-model-underspecified-components-criticism.md) — a narrower finding that bears on this claim
 - [Multimodal prompts caused o4-mini to skip numerical integration and produce only qualitative final responses despite recovering much of the analytical structure](multimodal-prompts-cause-skipped-numerical-integration.md) — a narrower finding that bears on this claim

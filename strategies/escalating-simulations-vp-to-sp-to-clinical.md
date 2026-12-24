@@ -42,7 +42,7 @@ A sequencing recommendation for simulation-based clinical skills training: posit
 
 - [The VP group showed a greater increase than the control group in ability to correctly diagnose the sub-diagnostic distress case, a difference that approached significance (P = .054)](../claims/vp-greater-subdiagnostic-distress-diagnosis-gain.md) [+W]
 - [Participants who experienced both modalities rated live standardized patients (3.55) and virtual patients (3.50) equally effective, with no significant difference between the two](../claims/vp-sp-equal-rated-effectiveness-cme.md) [~W]
-- [Pre-post diagnostic ability was equivalent between groups for the acute stress disorder and bereavement cases, and neither group improved significantly on the PTSD case](../claims/vp-sp-equivalent-diagnostic-ability-live-cases.md) [~W]
+- [Swapping two of four live standardized patients for virtual ones made no significant difference to diagnostic gains on the two cases both groups saw live, and neither group improved on the PTSD case](../claims/vp-sp-equivalent-diagnostic-ability-live-cases.md) [~W]
 - [In a randomized CME workshop trial, pre-post changes in comfort, reluctance, and preparedness to respond and screen were similar between live-SP and mixed VP/SP groups, with preparedness to care approaching significance favoring the VP group](../claims/vp-sp-equivalent-prepost-attitude-change.md) [~W]
 
 ## Related Strategies
@@ -53,6 +53,7 @@ A sequencing recommendation for simulation-based clinical skills training: posit
 - [Use a staged approach to simulated patient practice: start with peer role-play for comfort and feedback, then progress to standardised patients](staged-peer-then-sp-practice-strategy.md)
 - [Scaffolded curricular progression: peer-designed collaborative simulation early, transitioning to individual encounters with professional standardized patients and then real patients](scaffolded-collaborative-to-individual-simulation-progression.md)
 - [Use simulated patients in the early study period and integrate real patients gradually as communication skills develop](sp-early-rp-gradual-integration-strategy.md)
+- [Practise medical interviews with an AI patient first, then move to human standardized patients](staged-medical-interview-practice-ai-patient-then-human-standardized-patient.md)
 
 ## Examples
 -

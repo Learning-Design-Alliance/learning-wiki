@@ -45,6 +45,5 @@ Quantitative phase of the mixed-methods study: 61 GP registrars (74% response ra
 
 
 ## Related Claims
-- Discipline-level predictors differed: gender predicted anatomy scores, graduate type predicted physiology, social sciences and biochemistry scores — related
 - [Basic science retention varies by discipline, with anatomy retained best and microbiology lowest](retention-varies-by-discipline-anatomy-microbiology.md) — reports the opposite
 - [Perceived clinical relevance of a basic science discipline did not equate to knowledge retention, and AMGs outperformed IMGs in most disciplines](relevance-does-not-equate-retention-triangulation.md) — related

@@ -42,11 +42,11 @@ The article recommends teachers use A-5E-STEM rather than 5E-STEM, attending to 
 
 ## Claims
 
-- [Teaching science using the A-5E-STEM model yielded higher learning achievements than 5E-STEM and conventional didactic methods](../claims/a5e-stem-greater-achievement-than-5e-stem-and-didactic.md) [+W]
+- [A sixth-grade class taught with the A-5E-STEM model scored higher on a science unit posttest than classes taught with 5E-STEM or conventional didactic methods](../claims/a5e-stem-greater-achievement-than-5e-stem-and-didactic.md) [+W]
 - [Students taught with A-5E-STEM rated their higher-order thinking (collaboration tendency, critical thinking awareness, problem-solving tendency) higher than students taught with 5E-STEM or conventional didactic methods](../claims/a5e-stem-greater-higher-order-thinking-skills.md) [+W]
-- [A-5E-STEM teaching produced greater learning attention than 5E-STEM, which exceeded conventional didactic methods](../claims/a5e-stem-greater-learning-attention.md) [+W]
+- [A class taught with A-5E-STEM reported greater learning attention than a 5E-STEM class, which reported more than a conventional didactic class](../claims/a5e-stem-greater-learning-attention.md) [+W]
 - [A class taught with A-5E-STEM reported greater learning interest than classes taught with 5E-STEM and conventional didactic methods across cognitive attention, learning emotion, and thinking activity](../claims/a5e-stem-greater-learning-interest.md) [+W]
-- [A-5E-STEM raised learning relevance, confidence, and satisfaction, whereas 5E-STEM did not differ from conventional didactic methods](../claims/a5e-stem-relevance-confidence-satisfaction-5e-stem-null.md) [+W]
+- [A class taught with A-5E-STEM reported greater learning relevance, confidence and satisfaction than 5E-STEM and conventional didactic classes, which did not differ from each other](../claims/a5e-stem-relevance-confidence-satisfaction-5e-stem-null.md) [+W]
 
 ## Related Patterns
 - [5E Instructional Model](../patterns/5e-instructional-model.md): carries out the whole pattern

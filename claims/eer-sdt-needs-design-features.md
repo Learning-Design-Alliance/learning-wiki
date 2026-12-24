@@ -59,7 +59,6 @@ The review synthesizes how Abdul Rahim et al. (2022) and Cantwell et al. (2022) 
 - [A perspective piece argues that well-designed games can promote persistence in practice and high-quality engagement, and speculates that where basic needs are met, outsourcing cognitive effort to LLMs may become less tempting](well-designed-games-foster-practice-and-intrinsic-motivation.md) — a broader claim this one bears on
 - [Teams that coordinate, communicate, and document intermediate results solve EER problems more successfully](eer-structured-teams-solve-better.md) — related
 - [HET's three principles conceptually align with SDT's autonomy support, structure, and involvement](het-sdt-teaching-practices-converge.md) — related
-- Self-determination theory grew incrementally by adding mini-theories as evidence accumulated — related
 - [E-learning fosters learner autonomy and self-directed learning by enabling students to control pace, time, and content](elearning-fosters-learner-autonomy-self-direction.md) — related
 - [The article attributes Sim + LBL's effectiveness to cognitive and motivational processes consistent with Self-Determination Theory](sdt-explanation-sim-lbl-effectiveness.md) — related
 - [Game based learning activities meet four player-activity requirements—students' goals, autonomy, competence, and relatedness—to foster autonomous motivation](four-requirements-autonomous-motivation-dgbl.md) — related
@@ -69,6 +68,6 @@ The review synthesizes how Abdul Rahim et al. (2022) and Cantwell et al. (2022) 
 - [Self-determination theory needs of competence, relatedness, and autonomy drive participants' motivation to engage in DBER](sdt-needs-drive-dber-motivation.md) — related
 - [A systematic review of 15 HCI papers applying SDT to behaviour change technologies identified 50 SDT-grounded design suggestions](sdt-bct-review-50-design-suggestions.md) — related
 - [HCI researchers sometimes employ SDT-related design features by association, without measures verifying that the features support the intended construct](sdt-features-by-association-without-measures.md) — related
-- [Autonomy support, interactivity, and competition each positively influenced psychological ownership in gamified ESG courses](esg-gamification-affordances-foster-ownership.md) — related
+- [In gamified ESG courses, students who rated autonomy support, interactivity and competition higher also reported more psychological ownership](esg-gamification-affordances-foster-ownership.md) — related
 - [Gamified VR environments enhance extrinsic motivation while AR fosters intrinsic and socially supported motivation in ESL learners](gamified-vr-extrinsic-ar-intrinsic-motivation-esl.md) — related
-- [Students and teacher reported that Gen-AI integrated reading supported autonomy, competence, and relatedness needs underlying intrinsic motivation](gen-ai-reading-sdt-needs-mechanisms.md) — related
+- [Students and their teacher described more interest, understanding, and personalized guidance in Gen-AI integrated reading, which the authors interpret as support for autonomy, competence, and relatedness](gen-ai-reading-sdt-needs-mechanisms.md) — related

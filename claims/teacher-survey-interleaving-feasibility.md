@@ -66,7 +66,7 @@ The three seventh-grade mathematics teachers in the study described on [Interlea
 
 ## Related Claims
 - [Interleaving category examples improves inductive category learning for visual and mathematical materials, but not for expository texts or word categories](interleaving-improves-inductive-learning.md) — related
-- [Learners overwhelmingly judge blocking more effective than interleaving even when their test performance favors interleaving](metacognitive-illusion-blocking-interleaving.md) — related
+- [About two thirds of learners judged blocking more effective than interleaving, although blocking gave worse or no better test performance](metacognitive-illusion-blocking-interleaving.md) — related
 - [Retrieval practice and spaced retrieval improve achievement and retention by medium amounts, while interleaving helps category learning only for some materials and blocking beats it for words](desirable-difficulties-enhance-learning.md) — related
 - [Stakeholder reflections judged the ten-week, 30-minute-session facts intervention feasible within the elementary schedule, with moderate-to-high student engagement](facts-intervention-feasibility-reflections.md) — related
 - [Some students perceived the weekly situated learning assignments as time-consuming and overly challenging](situated-learning-assignments-perceived-time-consuming-challenging.md) — related
@@ -75,3 +75,5 @@ The three seventh-grade mathematics teachers in the study described on [Interlea
 - [A greater dose of interleaved mathematics practice produces higher final-test scores than blocked practice across more than a dozen randomized controlled studies](interleaved-practice-higher-delayed-test-scores-rcts.md) — related
 - [Recent studies have each found a spacing effect in mathematics classrooms, extending an effect established mostly with laboratory verbal materials](spacing-effect-mathematics-classrooms.md) — related
 - [Teachers in an interleaving trial largely endorsed interleaved practice, though most reported that problems are easier within blocks](teachers-endorse-interleaved-practice-feasibility.md) — possibly the same claim (merge candidate)
+- [All six instructors perceived the active-learning episodes as productive and would use them again, but only two found implementation straightforward](instructors-productive-intend-reuse-not-straightforward.md) — related
+- [Four of six instructors doubted that an inexperienced instructor could implement active-learning elements effectively without training, and none said no training was needed](instructors-say-minimum-training-necessary.md) — related

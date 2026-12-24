@@ -66,4 +66,3 @@ Implementation report of IMT's summer 2025 tapeout of a student-designed fully c
 ## Related Claims
 - [A DTU Master's course centered on a shared student tapeout had twenty students in six groups contribute a submitted 10 mm² design in SkyWater 130 nm](dtu-intro-chip-design-student-tapeout.md) — related
 - [Two Edu4Chip summer schools provided short-format entry points into chip design, reaching 45 and 51 participants from European universities](summer-schools-chip-design-entry-points.md) — related
-- GUIDE units have been assembled into multiple deployed course instances and a hackathon with reported enrollments — related

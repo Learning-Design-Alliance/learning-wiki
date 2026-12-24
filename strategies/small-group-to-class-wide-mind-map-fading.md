@@ -17,7 +17,7 @@ sources:
 # Progress from small-group domain-specific mind maps to class-wide integration to fade scaffolding
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 4 claims (4 for) · 1 study (1 design), `q2` · 0 of 1 report an effect size · 4 claims rest on one study
+> **Evidence** · 3 claims (3 for) · 1 study (1 design), `q2` · 0 of 1 report an effect size · 3 claims rest on one study
 
 ## Description
 An implementable two-step recipe: each group reads assigned articles and builds a domain-specific mind map, then presents and integrates it into a class-wide map. The article describes this as demonstrating "fading scaffolding as peer and instructor feedback during integration builds student independence," moving learners from supported inquiry toward independent synthesis.
@@ -43,7 +43,6 @@ An implementable two-step recipe: each group reads assigned articles and builds 
 
 - [Class-wide mind map integration boosted students' confidence to share ideas (83% agree or strongly agree)](../claims/class-wide-map-integration-confidence.md) [+W]
 - [Students report the exercise enhanced creative problem-solving (80% agree or strongly agree)](../claims/pbl-enhanced-problem-solving-perceptions.md) [+W]
-- [Students valued teacher guidance (90%) and recommended continuation of the activity (93%)](../claims/pbl-scaffolding-teacher-guidance-continuation.md) [+W]
 - [Postgraduate immunology students report that small-group mind maps encouraged idea sharing (87% agree or strongly agree)](../claims/pbl-small-group-mind-maps-idea-sharing-immunology.md) [+W]
 
 ## Related Strategies

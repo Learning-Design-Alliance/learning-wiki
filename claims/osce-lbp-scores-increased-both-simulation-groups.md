@@ -42,7 +42,7 @@ Physiotherapy students from two Colombian universities were randomised to simula
 > "Students who had been trained with the SP and RP simulation approach displayed highly significant results in the OCSE-LBP performance. Table 2 shows that in both RP and SP, the final score increased, 0.66 and 0.59, respectively."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The text labels 0.01 a p-value in 'p-value 0.01, 95%CI -0.21 to 0.23'; Table 2 shows it is the adjusted difference between groups.
 
 ## Related Claims
 - [Simulated-patient and role-playing simulations were neither superior to one another on OSCE-LBP outcomes](sp-and-rp-simulation-equivalent-osce-lbp.md) — related

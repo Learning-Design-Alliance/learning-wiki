@@ -52,3 +52,4 @@ Single-group pre-post study of 13 physiotherapists trained via E-SOLAS; pre-post
 - [Physiotherapists inexperienced with telehealth became confident and able to deliver remote care after training, though technological challenges persisted](telehealth-confidence-after-training.md) — related
 - [Self-rated knowledge, skills, and confidence improved across all domains and were sustained at 3 months](pr-training-self-rated-gains-sustained-3-months.md) — related
 - [Exercise capacity assessment, exercise prescription, and patient education showed the most clinically meaningful shifts](pr-training-largest-gains-core-delivery-competencies.md) — related
+- [After a blended stroke rehabilitation CPD programme, physiotherapists rated their knowledge and skills higher than before, particularly for interventions requiring minimal or no equipment](blended-cpd-improved-self-perceived-knowledge-low-equipment-interventions.md) — related

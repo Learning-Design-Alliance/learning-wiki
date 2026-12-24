@@ -1,7 +1,7 @@
 ---
 type: claim
-title: A non-digital token-based classroom game increased engagement (completed math exercises) in third-grade intervention students over 2 weeks, while the control group showed no significant change
-description: A non-digital token-based classroom game increased engagement (completed math exercises) in third-grade intervention students over 2 weeks, while the control group showed no significant change
+title: "Third graders completed more math exercises after 2 weeks of a token-based classroom game, while the control classes showed no significant change"
+description: "Third graders completed more math exercises after 2 weeks of a token-based classroom game, while the control classes showed no significant change"
 id: token-game-increased-engagement-elementary-math
 status: review
 generated:
@@ -9,7 +9,6 @@ generated:
   at: 2026-12-11
 evidence_strength: moderate
 newest_evidence: 2023
-source_checked: 2026-12-11
 sources:
   - id: eckert-m-2023
     resource: "https://doi.org/10.3389/fpsyg.2023.1077406"
@@ -37,11 +36,11 @@ sources:
     rigour: 1
 ---
 
-# A non-digital token-based classroom game increased engagement (completed math exercises) in third-grade intervention students over 2 weeks, while the control group showed no significant change
+# Third graders completed more math exercises after 2 weeks of a token-based classroom game, while the control classes showed no significant change
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (3 entries) · causal `r1`–`r2` · `q2`
-> **Currency** · newest study 2023 · checked against its sources 2026-12-11 (automated, 3 of 3 entries) · not reviewed by a person
+> **Currency** · newest study 2023 · not yet checked against its sources · not reviewed by a person
 > **Design limits** · Eckert M 2023: groups were assigned but students were analysed as independent · Eckert M 2023 (2): groups were assigned but students were analysed as independent · Eckert M 2023 (3): groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-11)
 
 ## Subclaims

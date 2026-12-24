@@ -98,6 +98,8 @@ In the evaluated trial, intervention teachers received a layered support package
 - [Two-day didactic training plus webinars and monthly consultation delivered by program developers to support CAI implementation](teachtown-training-consultation-strategy.md)
 - [Sustain program gains by providing teachers additional training or coaching to embed program language after formal lessons end](ongoing-teacher-coaching-embed-program-language.md)
 - [Support Head Start teachers with manualized enrichment curricula plus weekly mentoring to raise implementation fidelity of research-based practices](manualized-curriculum-with-weekly-mentoring-fidelity-strategy.md)
+- [Design and implement science-teacher professional development as a structured sequence of initial workshops, ongoing learning communities, facilitator feedback, and instructional materials](structured-science-pd-design-sequence.md)
+- [Pair teacher workshops with ongoing in-school mentoring during implementation of the embodied–digital module](teacher-workshops-in-school-mentoring.md)
 
 ## Examples
 -

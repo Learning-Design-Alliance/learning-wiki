@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "After two units with a help-seeking tutor, students read hints longer and judged help-seeking dilemmas better once support ended, but their lower hint use was only marginal"
-description: Improved help-seeking skills transfer to new domain content after the metacognitive support is no longer in effect, but only after extended support across two units
+title: "After two units with bundled help-seeking support, students in the supported classes read hints longer and judged help-seeking dilemmas better than comparison classes, but their lower hint use was only marginal"
+description: "After two units with bundled help-seeking support, students in the supported classes read hints longer and judged help-seeking dilemmas better than comparison classes, but their lower hint use was only marginal"
 id: help-seeking-transfer-after-extended-support
 status: review
 generated:
@@ -9,7 +9,6 @@ generated:
   at: 2026-12-05
 evidence_strength: moderate
 newest_evidence: 2011
-source_checked: 2026-12-22
 sources:
   - id: roll-2011
     resource: "https://doi.org/10.1016/j.learninstruc.2010.07.004"
@@ -37,16 +36,16 @@ sources:
     rigour: 2
 ---
 
-# After two units with a help-seeking tutor, students read hints longer and judged help-seeking dilemmas better once support ended, but their lower hint use was only marginal
+# After two units with bundled help-seeking support, students in the supported classes read hints longer and judged help-seeking dilemmas better than comparison classes, but their lower hint use was only marginal
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (3 entries) · causal `r2` · `q3` · `i2`–`i3`
-> **Currency** · newest study 2011 · checked against its sources 2026-12-22 (automated, 3 of 3 entries) · not reviewed by a person
+> **Currency** · newest study 2011 · not yet checked against its sources · not reviewed by a person
 > **Design limits** · Roll 2011: groups were assigned but students were analysed as independent · Roll 2011 (2): the intervention came bundled with another change; groups were assigned but students were analysed as independent · Roll 2011 (3): the intervention came bundled with another change; groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-05)
 
 ## Subclaims
 `q3 i3` In Month 4, after support ended, Help students took longer reading hints than Control (12 vs. 8 seconds, d = 0.90); no difference appeared in Month 2. [→ Roll 2011](#roll-2011)
-`q3 i2` Help students scored higher on the hypothetical dilemmas assessment after the intervention (0.36 vs. -0.04, d = 0.75). [→ Roll 2011 (2)](#roll-2011-2)
+`q3 i2` Help students scored higher on the hypothetical dilemmas assessment given between Months 3 and 4, after the second supported unit (0.36 vs. -0.04, d = 0.75). [→ Roll 2011 (2)](#roll-2011-2)
 `q3 i2` Mean hint level transfer to unsupported Month 4 was only marginal (2.2 vs. 2.6, p = .06). [→ Roll 2011 (3)](#roll-2011-3)
 
 ## Evidence
@@ -57,7 +56,7 @@ Roll, I., Aleven, V., McLaren, B. M., & Koedinger, K. R. (2011). Improving stude
 
 `q3 · i3` · `causal · r2`
 
-Study 2 transfer analysis during unsupported Months 2 and 4: hint reading time differed only in Month 4 (12 vs. 8 seconds, d = 0.90); no Month 2 difference.
+Study 2 (four classes assigned to conditions in consultation with teachers, not at random) transfer analysis during unsupported Months 2 and 4: hint reading time differed only in Month 4 (12 vs. 8 seconds, d = 0.90); no Month 2 difference.
 
 > "However, a difference in hint reading time was found after the second unit with the Help Tutor, with students in the Help condition taking more time than students in the Control condition, that is, in Month 4 mean time was 12 versus 8 seconds, t(44) = 3.0, p < .01, Cohen's d = 0.90."
 
@@ -87,6 +86,6 @@ Study 2 mean hint level transfer: not carried over to Month 2; marginally signif
 ## Related Claims
 - [Metacognitive help-seeking feedback did not improve domain-level learning gains in either study](help-seeking-feedback-no-domain-gain.md) — related
 - [Students' help-seeking error frequencies correlate strongly across different Cognitive Tutor units and cohorts (r = 0.89)](help-seeking-errors-stable-across-units.md) — related
-- [Comprehensive help-seeking support in Study 2 reduced faulty hint requests and hint levels while in effect](study2-comprehensive-support-reduces-hint-errors.md) — related
+- [While comprehensive help-seeking support was in effect in Study 2, students in the supported classes made fewer faulty hint requests and asked for lower hint levels than comparison classes](study2-comprehensive-support-reduces-hint-errors.md) — related
 - [Help Tutor metacognitive instruction produced no domain-level geometry learning gains and no lasting help-seeking procedural knowledge](help-tutor-no-domain-learning-gains.md) — reports the opposite
 - [Feedback on help seeking produced a lasting improvement in how deliberately students used on-demand help, even after feedback was removed](help-tutor-feedback-lasting-help-seeking-improvement.md) — a broader claim this one bears on

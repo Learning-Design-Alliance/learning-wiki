@@ -51,3 +51,4 @@ Qualitative interview study of three Midwestern K-3 teachers using the redesigne
 - [Teachers valued leveled articles on shared topics as supporting a cohesive classroom experience across reading levels](leveled-articles-shared-topics-cohesion.md) — related
 - [Teachers who tried ReadWorks features reported high intent to assign more and higher-level articles (89% and 82%)](readworks-features-raise-teacher-assignment-ambitions.md) — related
 - [Student teachers unanimously valued the multi-criteria analysis approach for clarifying their teaching decisions, while noting it is not a decision-making algorithm](st-positive-multicriteria-approach.md) — related
+- [Students valued organizational features consistently, with the calendar universally recognized as the most useful feature](calendar-most-useful-feature-tiria.md) — related

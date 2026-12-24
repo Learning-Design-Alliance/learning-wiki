@@ -37,7 +37,7 @@ Ruhland Stefanie, Lange Klaus W. (2021). Effect of classroom-based physical acti
 
 `q3 · i?` · `associational · r1`
 
-Longitudinal observational analysis within the review (Szabo-Reed et al., 2017; n = 633, mean age 7.6 years, two 10-min PA lessons/day, 5 days/week for 3 years); "The percent of time spent in MVPA was significantly associated with the percent of time on task (p < 0.01)". Only a p-value printed; no effect size.
+Three-year intervention study with a control group, as reported in the review (Szabo-Reed et al., 2017; n = 633, mean age 7.6 years, two 10-min PA lessons/day, 5 days/week for 3 years); "The percent of time spent in MVPA was significantly associated with the percent of time on task (p < 0.01)". Only a p-value printed; no effect size.
 
 > "The percent of time spent in MVPA was significantly associated with the percent of time on task (p < 0.01)"
 
@@ -46,7 +46,7 @@ Longitudinal observational analysis within the review (Szabo-Reed et al., 2017; 
 
 ## Related Claims
 - [CB-PA interventions show no significant improvement in attention or on-task behavior in two of the twenty reviewed studies](cbpa-null-results-two-studies.md) — reports the opposite
-- [In two reviewed studies, CB-PA improvements in attention measures were moderated by other variables such as cognitive engagement and timing](cbpa-effects-moderated-cognitive-engagement-timing.md) — related
+- [In two studies in one review, any attention benefit of classroom-based physical activity depended on other variables, such as cognitive engagement or timing](cbpa-effects-moderated-cognitive-engagement-timing.md) — related
 - [Classroom physical activity increases children's on-task behaviour, with no consistent gain on attention or other cognitive tests](classroom-physical-activity-improves-attention.md) — a broader claim this one bears on
 - [In the highest-quality reviewed study, classroom MVPA was negatively associated with students being off task or inattentive (β = −0.17; p = 0.042)](mvpa-negatively-associated-off-task-carlson.md) — related
 - [Learning to Lead student Leaders spent significantly more time on-task in observed classroom lessons (d = 0.14)](l2l-leader-time-on-task-improved.md) — related

@@ -32,11 +32,11 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · review `r2` · `q2`
-> **Currency** · newest study 2023 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2023 · 1 of 2 entries checked against their sources (automated) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Moderation analyses indicate higher implementation quality relates to more significant outcomes, and the most effective secondary programs were longer, included insight building and problem-solving, provided in-session skill practice, and involved the entire school staff. [→ Greenberg 2023](#greenberg-2023)
-`q2 i?` In preschool meta-analyses, effects were stronger for family and school interventions and weaker when provided by a classroom teacher alone. [→ Greenberg 2023 (2)](#greenberg-2023-2)
+`q2 i?` In preschool meta-analyses, effects were stronger when programs involved family and school interventions and weaker when provided by a classroom teacher. [→ Greenberg 2023 (2)](#greenberg-2023-2)
 
 ## Evidence
 
@@ -67,14 +67,12 @@ Narrative summary of the Luo et al. meta-analysis of 33 preschool studies (ages 
 - [Universal school-based SEL programs improve students' behaviour, with a small and, in recent randomised trials, negligible effect on academic achievement](sel-programs-improve-behavior-and-achievement.md) — related
 - [SEL programs improve social emotional skills](sel-programs-improve-social-emotional-skills.md) — related
 - [Social-emotional learning benefits persist at follow-up](sel-benefits-persist-follow-up.md) — related
-- The review identifies a trend linking AI intervention duration to effect size: longer interventions spanning weeks or months yield larger effect sizes than shorter ones — a narrower finding that bears on this claim
 - [Most reviewed SEL studies did not test diversity characteristics as moderators, and those that did found inconsistent moderation effects](sel-moderation-tests-rare-inconsistent.md) — related
 - [Programme characteristics — longer duration, higher frequency, teacher delivery and older students — were tentatively associated with more significant well-being effects](meditation-programme-characteristics-moderators.md) — a narrower finding that bears on this claim
 - [In an interim 2011 meta-regression, implementation quality, shorter program duration and community-based delivery were associated with larger dropout-program effects; the final review confirmed only implementation quality](implementation-duration-community-moderators.md) — related
 - [Too few studies exist to draw robust conclusions on moderating factors (age, gender, screen size, dosage, SAMR-based activities) or on whether benefits persist beyond the post-test](mobile-device-moderators-insufficient-evidence.md) — related
 - [Sample characteristics (immigrant/minority status, L2 status, age) show no significant moderator effects, and several program and delivery features are also nonsignificant](flp-nonsignificant-moderators.md) — reports the opposite
 - [Example-based instructional activities yield larger effects when delivered jointly by ICT and teachers than by teachers alone](examples-joint-ict-teacher-delivery-larger-effects.md) — a narrower finding that bears on this claim
-- No coded study characteristics moderated the emotion–political learning associations in Bayesian regularized meta-analysis — related
 - [Descriptively, larger effects were associated with control groups, secondary-level teachers, indicated samples, cognitive-behavioural content, teacher-specific adaptation, group format, school delivery, and programs over one week](teacher-program-characteristics-descriptive-effects.md) — related
 - [SEL programs implemented well show positive impacts on targeted skills and academic outcomes, including meta-analytic support](sel-programs-academic-outcomes.md) — related
 - [Longer total intervention time is associated with greater learning gains, especially for low achievers](longer-time-on-task-greater-gains.md) — related

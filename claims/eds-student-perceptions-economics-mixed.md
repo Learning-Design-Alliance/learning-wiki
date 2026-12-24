@@ -83,6 +83,5 @@ Same survey, both groups after exchanging teaching methods: "61% of the students
 
 
 ## Related Claims
-- [Students in the PBL-DeepSeek group report high satisfaction and would continue using the approach, but a minority worry about AI accuracy](deepseek-pbl-satisfaction-and-accuracy-concerns.md) — related
 - [All experimental-group students reported the virtual simulation platform was very helpful for learning, and more than 90% liked the teaching method](virtual-simulation-pulpotomy-positive-student-feedback.md) — related
 - [Group interviews found that films kept students' attention better than lecture and helped them remember the concepts illustrated in the films](student-interviews-films-aid-attention-and-memory.md) — related

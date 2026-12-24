@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Peer competition and focus on the activity were the most highly rated engagement aspects of gamified TP ARS games, with most flow-related prompts endorsed by at least 85% of respondents."
-description: "Peer competition and focus on the activity were the most highly rated engagement aspects of gamified TP ARS games, with most flow-related prompts endorsed by at least 85% of respondents."
+title: "Medical students rated friendly peer competition and focus on the activity highest among the engagement features of gamified TurningPoint games, and focus on the prize lowest"
+description: "Medical students rated friendly peer competition and focus on the activity highest among the engagement features of gamified TurningPoint games, and focus on the prize lowest"
 id: peer-competition-focus-top-engagement-aspects
 status: review
 generated:
@@ -28,7 +28,7 @@ sources:
     rigour: 1
 ---
 
-# Peer competition and focus on the activity were the most highly rated engagement aspects of gamified TP ARS games, with most flow-related prompts endorsed by at least 85% of respondents.
+# Medical students rated friendly peer competition and focus on the activity highest among the engagement features of gamified TurningPoint games, and focus on the prize lowest
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · associational `r1` · `q3`
@@ -64,7 +64,6 @@ Same survey's engagement category: the prize-focus item was the lowest-rated, at
 
 
 ## Related Claims
-- [First-year medical students largely perceived gamified TurningPoint ARS games as engaging and as an effective learning tool in medical microbiology lectures.](gamified-ars-games-engaging-learning-medical-students.md) — a broader claim this one bears on
 - [Variety of gamified TP interactions ranked in the top three for both engagement and learning, with 91% finding the variety engaging.](variety-of-tp-interactions-top-rated.md) — a narrower finding that bears on this claim
 - [A large majority of students perceived the gamified review activities as useful, motivating, and enjoyable](students-perceive-gamification-useful-motivating-enjoyable.md) — related
 - [Students preferred competitive TP environments, with 53% selecting individual competition with one clicker per student as the environment in which they learned best.](students-prefer-individual-competition-tp.md) — a narrower finding that bears on this claim
@@ -78,5 +77,7 @@ Same survey's engagement category: the prize-focus item was the lowest-rated, at
 - [CRUSH participants reported positive perceptions of gamification and unanimously found the hands-on ultrasound games enjoyable](crush-participants-positive-gamification-perceptions.md) — related
 - [Students rated crossword puzzles highly: 82.86% strongly agreed they were enjoyable and 85.71% strongly felt they enhanced learning through recreation](students-rate-crosswords-useful-enjoyable.md) — related
 - [Most students in the game-based groups reported the digital game approach was fun, effective, interesting, and confidence-building, with EG2 students citing peer interaction and competition](student-perceptions-dgbl-interviews.md) — related
-- [Most surveyed students in one elective evidence-based-medicine course rejected competition in the gamified e-learning programme (31 of 42)](students-rejected-competition-mc-duell.md) — reports the opposite
+- [Before using a competitive quiz game, most surveyed students in one elective evidence-based-medicine course said they did not enjoy competing with fellow students (31 of 42)](students-rejected-competition-mc-duell.md) — reports the opposite
 - [Students invested minimal weekly time in the competitive quiz game](mc-duell-minimal-time-investment.md) — reports the opposite
+- [Learners who used Kahoot rated it as more engaging than worksheets, and as enjoyable and motivating](kahoot-high-engagement-enjoyment-attitudes.md) — related
+- Students strongly preferred game-based learning over traditional methods, with 94.4% strongly agreeing the activities were more interactive and 61.1% finding all games equally engaging — related

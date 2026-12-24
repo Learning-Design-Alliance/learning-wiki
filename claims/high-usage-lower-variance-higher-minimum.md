@@ -42,7 +42,6 @@ Regression and descriptive comparison of students grouped by total utterances (b
 
 
 ## Related Claims
-- Higher GenAI usage clusters report greater perceived difficulty, lower self-assessed understanding, and different trust in AI-generated code — reports the opposite
 - [Voluntary StatBot use was highly uneven and deadline-driven, with about 27% of students never using the chatbot](uneven-zero-inflated-statbot-usage-patterns.md) — related
 - [Self-reported LLM usage frequency shows Holm-corrected associations with all five baseline AI perception outcomes, strongest for complex-task trust, accuracy trust, and critical-thinking risk](usage-frequency-associates-all-five-baseline-ai-perceptions.md) — related
 - [GenAI/LLM modalities provide the strongest evidence for cognitive and communication outcomes, while chatbots show weak independent effects](genai-llm-strongest-evidence-cognitive-communication.md) — related
@@ -71,3 +70,5 @@ Regression and descriptive comparison of students grouped by total utterances (b
 - [ChatGPT usage did not statistically significantly affect midterm exam results in the novice programming course](chatgpt-no-midterm-score-difference.md) — related
 - [Chatbot usage improves tenth-grade students' knowledge quality in physics self-study](chatbot-usage-improves-physics-knowledge-quality.md) — related
 - [Habitual everyday AI-chatbot use was positively associated with the number of exams taken and passed, but not with course grades](everyday-ai-use-more-exams-not-better-grades.md) — related
+- [Chatbot-assisted students showed larger gains or engagement with more frequent interaction, instant feedback and more professional task contexts](three-moderators-chatbot-intervention-effect.md) — related
+- [In the standard AI condition only, infrequent chatbot users reported lower User Adoption and Learning Management ratings than frequent users, while no significant frequency-related comparison was reported for VCC](rare-chatbot-users-lower-ratings-standard-ai.md) — related

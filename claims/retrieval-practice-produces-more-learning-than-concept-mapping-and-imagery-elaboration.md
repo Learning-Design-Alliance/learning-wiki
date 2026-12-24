@@ -9,7 +9,7 @@ generated:
   at: 2026-09-24
 evidence_strength: weak
 newest_evidence: 2017
-source_checked: 2026-11-05
+source_checked: 2026-12-23
 sources:
   - id: karpicke-2017
     resource: "https://doi.org/10.1016/B978-0-12-809324-5.21055-9"
@@ -33,7 +33,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · review `r2`–`r3` · `q2`
-> **Currency** · newest study 2017 · checked against its sources 2026-11-05 (automated, 2 of 2 entries) · not reviewed by a person
+> **Currency** · newest study 2017 · checked against its sources 2026-12-23 (automated, 2 of 2 entries) · not reviewed by a person
 <!-- deprecated title (2026-10-05, overstated its evidence): Retrieval practice produces more learning than elaborative study techniques, including concept mapping and imagery-based strategies such as the keyword mnemonic -->
 
 ## Subclaims
@@ -63,6 +63,7 @@ The chapter reports, second-hand, a series of vocabulary-learning experiments by
 > "In a series of experiments, Karpicke and Smith (2012) had students learn vocabulary words and showed advantages of repeated retrieval practice over elaborative imagery strategies, including the keyword mnemonic ( Atkinson, 1975) and a mediator-generation strategy ( Pyc and Rawson, 2010 )."
 
 ## Discussion
+Problems in the article itself, found on checking this page against it: src_001.txt is cut off at about 120,000 characters, partway through section 2.27.6.2, so the sections behind classroom-quizzing-improves-exam-performance-across-grades-and-content, students-report-classroom-retrieval-practice-helps-learning-and-reduces-exam-nervousness, whether-element-interactivity-limits-retrieval-practice-effects-is-contested and two entries of retrieval-practice-benefits-extend-to-nonverbal-spatial-and-differently-structured-text-materials could not be read; those were checked only against the sentences the pages quote.
 
 Both entries are one review chapter's summaries of its author's own earlier experiments, so the page's evidence is second-hand: no sample size, design detail or effect size for Karpicke and Blunt (2011) or Karpicke and Smith (2012) is recorded. Adding those primary articles, and later studies that compared retrieval with concept mapping under other conditions (the chapter itself points to Lechuga et al. 2015), would let the claim be coded on its own evidence. Whether concept mapping helps on its own is a separate question; see [concept mapping](concept-mapping-improves-learning.md).
 
@@ -87,7 +88,7 @@ Both entries are one review chapter's summaries of its author's own earlier expe
 - [Bolding keywords directs attention and modestly benefits retention in extended study, but testing provides a larger benefit](bolding-directs-attention-modest-benefit.md) — a narrower finding that bears on this claim
 - [Retrieval practice's advantage over alternative learning strategies in classrooms is unresolved, with studies using stronger controls less conclusive](retrieval-practice-vs-alternative-strategies-unresolved.md) — related
 - [Six weeks of method-of-loci training improves 20-minute free recall more than active and passive control conditions](mnemonic-training-improves-20min-recall.md) — related
-- [Keyword-mediated retrieval was more effective than other retrieval routes for correct recall (Experiment 2)](keyword-mediated-retrieval-more-effective.md) — related
+- [Final-test responses reported as keyword-mediated were correct more often than those reported through other retrieval routes (Experiment 2)](keyword-mediated-retrieval-more-effective.md) — related
 - [Students with LD and EBD remembered more new vocabulary definitions under an imposed (teacher-provided) keyword mnemonic, and creating their own keywords was challenging](keyword-mnemonic-imposed-vs-induced.md) — related
 - [Mnemonic instruction improves recall of science facts in students with learning disabilities compared with questioning, free-study, and non-mnemonic instruction](mnemonic-instruction-science-facts-recall-ld.md) — related
 - [Experimental group students' use of semantic mapping and the keyword method increased from low use before training to medium use after training](semantic-mapping-keyword-use-increase-after-training.md) — related

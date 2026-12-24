@@ -45,9 +45,7 @@ This is the authors' discussion-section interpretation (type e), not a separatel
 
 
 ## Related Claims
-- PBL-taught learners showed significantly higher vocabulary retention on delayed post-tests in all modules except module 3 — related
 - [The PBL advantage over the conventional method held for modules with more adjectives but not for the noun-heavy modules 3 and 5 on recall](pbl-recall-advantage-moderated-by-word-class.md) — related
 - [Authentic problem-based vocabulary tasks improve two-week retention of vocabulary compared with conventional input-based tasks](pbl-tasks-improve-vocabulary-retention-efl.md) — related
 - [Authentic problem-based vocabulary tasks improve immediate vocabulary recall of intermediate Iranian EFL learners compared with conventional input-based tasks](pbl-tasks-improve-vocabulary-recall-efl.md) — related
-- Spanish B1 learners taught equivocal words through joke-telling retained more vocabulary on a two-week delayed post-test than learners taught the same items conventionally — related
 - [The PBL group demonstrated stronger application of budgeting vocabulary to real-world scenarios than the SBL group, per the authors' interpretation](pbl-stronger-vocabulary-application-interpretation.md) — related

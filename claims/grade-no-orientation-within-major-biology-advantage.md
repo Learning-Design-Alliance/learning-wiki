@@ -47,4 +47,3 @@ Course GPA cross-tabulation of learning orientation by major (Table V, n = 218).
 ## Related Claims
 - [Biology majors earned substantially better course grades than Health Science majors, a difference upheld within every learning orientation](biology-majors-outperform-health-majors-course-grade.md) — a narrower finding that bears on this claim
 - [Course grades stratify by orientation in favor of framework orientation, but the difference is statistically significant in S14 only and the trend is tentative across semesters](framework-orientation-higher-course-grades-tentative.md) — related
-- Biology majors performed significantly better than health science majors in course grade in the S15 semester but not in S14, with a combined-semesters advantage for biology — related

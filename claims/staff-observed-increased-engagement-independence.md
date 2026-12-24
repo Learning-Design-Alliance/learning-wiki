@@ -48,9 +48,9 @@ Focus group interviews with 3 staff members who supervised the project. Staff no
 - [Communication Skills](../learner-variables/communication-skills.md) — outcome: instruction changes it
 
 ## Related Claims
-- AI interaction mode (Tutor, Collaborator, Solver) significantly influences high school students' observed behavior during problem-solving — related
 - [Three recurring AI failure modes arose in this project-based learning context: plausible-but-incorrect code, missing specialized knowledge, and limited long-term context](three-ai-failure-modes-project-based-learning.md) — related
 - [AI tools can enhance short-term task performance while undermining durable learning (the learning-performance paradox)](gpt4-access-harms-learning-after-withdrawal.md) — related
 - [Deeper co-leadership emerges when staff support lets partners progressively take on responsibility, but recedes when staff carry the process](calibrated-support-co-leadership.md) — related
 - [Students gave positive feedback on the MKID laboratory course, which became the primary student-led initiative in the new laboratory course](positive-student-feedback-mkid-course-student-led.md) — related
 - [During the activity students improved group communication, exercised creativity in problem-solving, and took ownership of the collective investigative process.](nos-activity-communication-creativity-ownership.md) — related
+- [Classroom observations showed experimental-group students' tension and urgency during escape-game puzzle-solving was generally accompanied by continued task engagement and group collaboration rather than withdrawal](eeg-anxiety-with-continued-engagement-observation.md) — related

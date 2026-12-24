@@ -49,4 +49,4 @@ The article recommends that the rhythmic guide in penmanship instruction be care
 -
 
 ## Key Sources
-- West, P. V. (1918). The Relation of Rhythm to the Handwriting Movement. The Journal of Educational Psychology. https://scholar.google.com/scholar?q=%22The+Relation+of+Rhythm+to+the+Handwriting+Movement%22
+- West, P. V. (1922). The Relation of Rhythm to the Handwriting Movement. *Journal of Educational Psychology, 13*(7), 438-444. [doi:10.1037/h0072569](https://doi.org/10.1037/h0072569)

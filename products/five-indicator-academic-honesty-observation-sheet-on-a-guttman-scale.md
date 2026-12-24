@@ -22,7 +22,7 @@ A dichotomous yes-no observation sheet developed by Sugiarti et al. for assessin
 <!-- A programme's own frameworks, tools, indicators and instruments, as its sources describe them -->
 
 ### Claims
-- [Doing own tasks and drawing conclusions reached sufficient categories under CDL, but exam-related honesty behaviors remained poor in all classes](../claims/exam-honesty-behaviors-remained-poor.md) [+M]
+- [Under contextual-based discovery learning, exam-related honesty stayed weaker than doing one’s own tasks and drawing one’s own conclusions, ranging from poor to good across schools](../claims/exam-honesty-behaviors-remained-poor.md) [+M]
 
 ## Related Products and Programmes
 -

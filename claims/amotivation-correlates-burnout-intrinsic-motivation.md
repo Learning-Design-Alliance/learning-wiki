@@ -53,3 +53,4 @@ Pearson correlation analysis (Table 3) among motivation, burnout, and performanc
 - [ER difficulties are positively associated with each burnout dimension: cynicism, emotional exhaustion, and lack of efficacy](er-difficulties-burnout-dimensions.md) — related
 - [Teacher burnout shows small-to-medium associations with lower quality student motivation, with cynicism linked to lower autonomous motivation](teacher-burnout-lower-quality-motivation-review.md) — related
 - [Autonomous motivation is associated with better affective outcomes, while amotivation is associated with worse ones](autonomous-motivation-affective-outcomes.md) — a broader claim this one bears on
+- [AI use correlates similarly with intrinsic motivation (r = 0.38) and with extrinsic motivation and self-efficacy (r = 0.39)](ai-use-both-motivation-dimensions-similarly.md) — related

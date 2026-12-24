@@ -45,10 +45,7 @@ Career-age composition analysis across four career stages (junior, early-career,
 
 
 ## Related Claims
-- AI-assisted teams have a higher probability of producing top-5%-FWCI publications than human-written teams — related
-- Research teams using AI-assisted writing have a lower average career age than human-written teams — possibly the same claim (merge candidate)
 - [The negative association between AI-assisted writing and team age is strongest among the youngest teams](ai-writing-age-effect-strongest-junior-teams.md) — related
-- Teams using AI-assisted writing are smaller-sized, with the association stronger for Nature publications — related
 - [AI-related guilt decreases with career stage, with early-career academics reporting the highest guilt](ai-guilt-decreases-with-career-stage.md) — related
 - [In LLM-assisted team formation, class standing strongly drives assignments: seniors are far less likely than freshmen to be assigned to Interface Design relative to Core Development](llm-team-formation-class-standing-effect.md) — related
 - [Academics' identity reconstruction through technology integration varies across career stages](career-stage-differences-identity-reconstruction-technology.md) — related

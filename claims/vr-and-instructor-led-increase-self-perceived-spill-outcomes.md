@@ -94,3 +94,4 @@ First-phase changes in Cohort 2 (n = 20) after VR simulation-based training, fro
 - [Simulation training in VR or HFS significantly improves medical interns' self-reported confidence in managing oxygen desaturation](vr-hfs-desaturation-confidence-gain.md) — related
 - [A tailored SIMBA programme significantly increases LEDs' self-reported confidence in managing acute medical scenarios, with greater gains in simulated than non-simulated cases](simba-boosts-led-confidence-acute-care.md) — related
 - [First-year pharmacy students show significant knowledge gains after a VR-based IPPE orientation, improving from a pre-test average of 1.94 to a post-test average of 3.51 out of 6](vr-ippe-knowledge-gain-pre-post.md) — related
+- [Peers rated simulated mental health interventions significantly higher than the instructor and students' self-assessments, whose scores did not differ significantly from each other](peer-evaluations-higher-than-instructor-self.md) — related

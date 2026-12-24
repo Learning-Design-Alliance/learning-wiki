@@ -46,10 +46,11 @@ Paired t-tests within each of the two 50-student groups in the quasi-experiment.
 
 ## Related Claims
 - [Both groups improved significantly from pre- to post-test, with a larger within-group gain in the flipped classroom group (d = 1.87 vs. d = 0.86)](within-group-gains-larger-flipped-group.md) — possibly the same claim (merge candidate)
-- Both the flipped-learning group and the lecture-based control group showed statistically significant within-group gains from pre-test to post-test — possibly the same claim (merge candidate)
 - [Within-group knowledge gains from pre-test to post-test are statistically significant in both the intervention and control groups](within-group-knowledge-gains-both-groups-immunohematology.md) — possibly the same claim (merge candidate)
 - [Both flipped and traditional patient safety training significantly improved self-reported competency within groups](both-groups-prepost-competency-improvement.md) — related
 - [Both SWH treatment and comparison groups showed significant pre-to-post growth in ITBS science scores, with larger mean gains in the treatment group](swh-within-group-prepost-gains-swd.md) — related
 - [Both groups improved significantly from pre-test to post-test, but the treatment group's mean gain (32.95) exceeded the control group's (14.09)](disney-nlp-gain-difference.md) — related
 - [Both MyDispense online simulation and traditional classroom learning produce significant within-group knowledge gains](significant-within-group-knowledge-gains-both-groups.md) — related
-- [Both instructional models produced statistically significant within-group score gains from pre-test to post-test](both-models-significant-within-group-gains.md) — related
+- [Medical students' clinical-vignette test scores rose significantly from pre-test to post-test under both the flipped classroom and the traditional lecture](both-models-significant-within-group-gains.md) — related
+- [Knowledge score improved significantly only in the flipped classroom group (p = 0.034, Cohen's d = 1)](knowledge-gain-only-flipped-classroom.md) — related
+- [The flipped classroom group showed significant within-group increases in ECG competency across all time points from pre-intervention to one month](flipped-group-within-group-gains-all-timepoints.md) — related

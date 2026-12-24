@@ -48,4 +48,3 @@ Bootstrapped multiple mediational model (10,000 bootstrap samples, PROCESS macro
 - [Sleep quality index correlates negatively with Mediterranean diet adherence, self-efficacy and average academic grade](sleep-quality-index-negative-correlations.md) — related
 - [Sleep quality and Mediterranean diet adherence each relate to nursing students' self-efficacy](sleep-and-diet-predict-self-efficacy.md) — related
 - [Good sleepers obtain significantly higher average academic grades than poor sleepers among nursing students](good-sleepers-higher-grades-nursing-students.md) — related
-- Adherence to the Mediterranean diet differs between students with higher and lower average grades, though the text and table disagree on direction — related

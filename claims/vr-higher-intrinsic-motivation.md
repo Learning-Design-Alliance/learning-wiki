@@ -42,7 +42,7 @@ In the quasi-experimental pre-post control group study, the VR group "outperform
 > "and intrinsic motivation scores"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: abstract only
 
 ## Learner Variables
 - [Motivation](../learner-variables/motivation.md) — outcome: measured as an outcome of the instruction studied
@@ -52,3 +52,4 @@ In the quasi-experimental pre-post control group study, the VR group "outperform
 - [A virtual tour of a manufacturing plant increased students' intrinsic motivation compared to a slide-based control condition](vt-increases-intrinsic-motivation-business-production.md) — related
 - [VR-based learning significantly raises intrinsic motivation of librarian students on all three IMI subscales compared to text-based learning](vr-raises-intrinsic-motivation-librarian-students.md) — related
 - [Self-rated intrinsic motivation scores rose from pretest to posttest after VR training in one uncontrolled pre-post study (d=0.61), and presence correlated strongly with posttraining intrinsic motivation (r=.62)](vr-training-increased-intrinsic-motivation.md) — related
+- [Students taught with a virtual drone system rated their intrinsic motivation higher than students taught with slides and maps, with no significant difference in overall motivation or cognitive load](virtual-drone-system-motivation-cognitive-load-satisfaction.md) — related

@@ -9,6 +9,7 @@ generated:
   at: 2026-09-27
 evidence_strength: weak
 newest_evidence: 2005
+source_checked: 2026-12-23
 recheck_by: 2008
 sources:
   - id: mcglonn-nelson-2005
@@ -25,7 +26,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · theoretical `r2` · `q2`
-> **Currency** · newest study 2005 · not yet checked against its sources · not reviewed by a person · **overdue for a recheck since 2008**: tool and model accuracy changes quickly
+> **Currency** · newest study 2005 · checked against its sources 2026-12-23 (automated, 1 of 1 entry) · not reviewed by a person · **overdue for a recheck since 2008**: tool and model accuracy changes quickly
 
 ## Subclaims
 `q2 i?` Norm-referenced tests and quantified descriptions are the most widely used identification tools, yet none can fully determine a student's learning potential. [→ McGlonn-Nelson 2005](#mcglonn-nelson-2005)
@@ -50,8 +51,8 @@ Literature review section reporting, citing Johnsen (1997) and Kanevsky (1995), 
 | Study | Design | Effect as recorded | Bears on this claim through |
 |---|---|---|---|
 | [McGlonn-Nelson 2005](https://doi.org/10.4219/jsge-2005-391) | q2 · theoretical · r2 | i? | this claim |
-| Sex and Race Differences on Standardized Tests: Oversight Hearings before the Subcommittee on Civil and Constitutional Rights of the Committee on the Judiciary 1989 | q2 · theoretical · r1 | i? | [SAT scores underpredict the academic performance of high school girls, who average lower s](sat-underpredicts-girls-performance.md) (supports); [Women admitted to MIT with lower SAT math scores perform as well as men in freshman math c](mit-lower-sat-math-scores-equal-performance.md) (supports); [Testimony at a 1987 congressional hearing reported that the Johns Hopkins talent search, w](test-scores-gate-gifted-program-entry.md) (qualifies) |
-| Gifted and talented students at risk for underachievement 2008 | q2 · review · r1 | i? | [Culturally and linguistically diverse students are underrepresented in gifted identificati](gifted-underrepresentation-diverse-students.md) (qualifies) |
+| Sex and Race Differences on Standardized Tests: Oversight Hearings before the Subcommittee on Civil and Constitutional Rights of the Committee on the Judiciary 1989 | q2 · theoretical · r1 | i? | [Testimony at a 1987 congressional hearing argued that the SAT underpredicts girls' academi](sat-underpredicts-girls-performance.md) (supports); [Testimony at a 1987 congressional hearing reported that women MIT admitted with lower SAT ](mit-lower-sat-math-scores-equal-performance.md) (supports); [Testimony at a 1987 congressional hearing reported that the Johns Hopkins talent search, w](test-scores-gate-gifted-program-entry.md) (qualifies) |
+| Gifted and talented students at risk for underachievement 2008 | q2 · review · r1 | i? | [Culturally and linguistically diverse students, except Asian students, are underrepresente](gifted-underrepresentation-diverse-students.md) (qualifies) |
 <!-- synthesis:end -->
 
 ## Discussion
@@ -60,7 +61,7 @@ Literature review section reporting, citing Johnsen (1997) and Kanevsky (1995), 
 ## Related Claims
 - [Norm-referenced mental-age and IQ metrics distract investigators from the structural and hierarchical aspects of developing abilities](norm-referenced-metrics-hide-structural-development.md) — related
 - [An essay extending sociocultural theory to gifted education, citing Ford (2003), attributes the underrepresentation of culturally and linguistically diverse students in gifted education to identification measures biased toward another cultural background](culturally-diverse-underrepresentation-biased-measures.md) — related
-- [Culturally and linguistically diverse students are underrepresented in gifted identification nationwide](gifted-underrepresentation-diverse-students.md) — related
+- [Culturally and linguistically diverse students, except Asian students, are underrepresented in gifted identification nationwide](gifted-underrepresentation-diverse-students.md) — related
 - [Testimony at a 1987 congressional hearing reported that the Johns Hopkins talent search, which used SAT scores to decide summer-program invitations, was inviting over 2,500 boys but only 1,081 girls although equal numbers took the test](test-scores-gate-gifted-program-entry.md) — related
-- [Women admitted to MIT with lower SAT math scores perform as well as men in freshman math classes](mit-lower-sat-math-scores-equal-performance.md) — related
-- [SAT scores underpredict the academic performance of high school girls, who average lower scores than boys despite higher grades](sat-underpredicts-girls-performance.md) — related
+- [Testimony at a 1987 congressional hearing reported that women MIT admitted with lower SAT math scores did as well as men in freshman math classes](mit-lower-sat-math-scores-equal-performance.md) — related
+- [Testimony at a 1987 congressional hearing argued that the SAT underpredicts girls' academic performance, citing averages 61 points below boys' despite higher grades](sat-underpredicts-girls-performance.md) — related

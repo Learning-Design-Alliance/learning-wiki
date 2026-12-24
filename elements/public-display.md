@@ -25,7 +25,7 @@ Public display is the element in which learner work is made visible to a wider a
 <!-- Claims bearing on this element, each a link to a claim page followed by its evidence tag, e.g. [+M] -->
 - [Authentic Audiences Improve Student Work](../claims/authentic-audiences-improve-student-work.md) [+M]
 - [Renewable assignments such as student-created quiz questions transcend classroom boundaries and can ameliorate economic injustice](../claims/renewable-assignments-economic-justice.md) [+W]
-- [Public capstone ePortfolio showcases gave students an authentic audience and renewed energy and focus for integrative work](../claims/public-capstone-epportfolio-showcase-audience-effect.md) [+W]
+- [In one capstone, the authors report that public ePortfolio showcases gave students an authentic audience and renewed energy and focus for integrative work](../claims/public-capstone-epportfolio-showcase-audience-effect.md) [+W]
 
 ## Related Elements
 - [Public Product](public-product.md)

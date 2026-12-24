@@ -65,4 +65,3 @@ Same student survey correlation analysis. The article reports "Spearman r = −0
 
 ## Related Claims
 - [Higher self-reported LLM use was associated with a lower likelihood of reporting that grades accurately reflect learning (Spearman r = -0.52, p = 0.031)](higher-llm-users-distrust-grades-as-learning-metric.md) — related
-- Students who reported higher LLM use for graded assignments also reported higher LLM use for learning concepts (Spearman r = 0.52, p = 0.033) — related

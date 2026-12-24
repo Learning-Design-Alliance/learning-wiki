@@ -65,5 +65,3 @@ Sample-size descriptives across the reviewed studies: "The mean sample size was 
 
 
 ## Related Claims
-- Evolution is the most investigated topic and text-reading the most common intervention type in biology conceptual change research — related
-- Effect sizes of biology conceptual change interventions were strongly influenced by sample size and publication bias — related

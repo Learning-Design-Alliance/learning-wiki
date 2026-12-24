@@ -43,7 +43,7 @@ First-order variable comparisons within the intervention group using the article
 
 
 ## Related Claims
-- [TGfU-SE improved responsibility more than TGfU on effort, self-direction, helping others and following class rules, but not on respect for others or cooperation](tgfu-se-responsibility-mixed-components.md) — related
+- [Junior high classes taught with TGfU-SE reported more effort, self-direction, helping others and following class rules than classes taught with TGfU alone, but not more respect for others or cooperation](tgfu-se-responsibility-mixed-components.md) — related
 - [Personal responsibility improved significantly from pre- to post-test in the TPSR intervention group (t = 0.85, p = 0.04)](tpsr-pr-dimension-significant-gain.md) — related
 - [A social responsibility education program significantly improves the respect component among football sports school students](sr-program-improves-respect-sports-school.md) — related
 - [TPSR students started with significantly lower personal responsibility than controls but the gap disappeared by post-test](tpsr-personal-responsibility-gap-closed.md) — related

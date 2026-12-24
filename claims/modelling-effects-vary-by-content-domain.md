@@ -45,4 +45,3 @@ Content-domain moderator analysis across algebra, calculus, probability and stat
 
 
 ## Related Claims
-- Effect sizes differ significantly by course, with the highest effects in science learning, English, and computer courses and the lowest in religion. — related

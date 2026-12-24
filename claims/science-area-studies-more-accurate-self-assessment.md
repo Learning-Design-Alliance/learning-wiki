@@ -45,4 +45,3 @@ Meta-analytic finding on broad area of study: 'studies within the area of scienc
 
 
 ## Related Claims
-- Math and science are well-structured domains whose formal tasks make them favorable application areas for AIED technology — related

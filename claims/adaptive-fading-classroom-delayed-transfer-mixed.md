@@ -67,5 +67,4 @@ Pairwise comparison in the same classroom delayed posttest analysis, excluding t
 - [Adaptively fading worked-out examples yields higher delayed transfer than fixed fading or pure tutored problem solving in a lab study](adaptive-fading-lab-delayed-transfer-advantage.md) — related
 - [Adaptive fading of worked examples based on current skill level produced better learning outcomes than fixed fading or tutored problem solving](adaptive-fading-worked-examples-benefits.md) — a broader claim this one bears on
 - [Adaptive fading of worked examples did not increase time on posttests or tutor time](adaptive-fading-no-extra-time-cost.md) — related
-- [Fixed and adaptive fading conditions received a comparable overall number of worked-out example steps](fading-conditions-similar-worked-step-counts.md) — related
 - [Adaptively fading worked-out examples yields higher immediate transfer than fixed fading or pure tutored problem solving in a lab study](adaptive-fading-lab-immediate-transfer-advantage.md) — related

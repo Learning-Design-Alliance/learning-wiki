@@ -65,4 +65,3 @@ One-way ANOVA of the intercostal puncture test, in which a chest tube/stylet con
 
 ## Related Claims
 - [Bone sawing performance did not differ significantly across embalming solutions, on either MES force ratings or mechanical load measurements](bone-sawing-no-solution-differences.md) — related
-- Tissue fluid content differed sharply by solution: ICL-embalmed tissue lost the most fluid and SRF-embalmed tissue the least in dehydration testing — related

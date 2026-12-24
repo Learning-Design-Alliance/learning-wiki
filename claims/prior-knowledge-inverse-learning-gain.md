@@ -62,7 +62,7 @@ Separate OLS regressions of prior knowledge on knowledge gain per modality: VR g
 > "The regression model for the VR group explained 90.6% variability (R² = 0.906), meaning existing knowledge accounted for 90.6% of the variance in learning outcomes, which suggests a highly consistent relationship between these two factors."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Table 3's standard deviations for the declarative and procedural percentages (1.03% to 2.95%) cannot be SDs: the printed t of 2.0974 only follows if they are variances. The text says only pre-learning total score predicted a post-learning outcome, but Table 7 shows pre-learning declarative score also did (p < 0.01).
 
 ## Related Claims
 - [GPA is strongly positively correlated with knowledge gain across all three teaching methods (r = 0.708)](gpa-strong-positive-correlation-knowledge-gain.md) — related

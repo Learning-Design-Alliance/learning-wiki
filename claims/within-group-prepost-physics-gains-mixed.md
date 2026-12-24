@@ -19,7 +19,7 @@ sources:
   - id: jiménez-gamboa-d-2026-2
     title: Jiménez-Gamboa D 2026 (2)
     q: 3
-    i: 3
+    i: 2
     kind: causal
     rigour: 1
 ---
@@ -27,12 +27,12 @@ sources:
 # Within the experimental group, physics scores rose from pretest to posttest, with a statistically significant change and a large effect; within the control group, the change was not statistically significant
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 2 studies · 2 causal `r1`–`r2` · `q3` · `i3` large
+> **Evidence** · 2 studies · 2 causal `r1`–`r2` · `q3` · `i2`–`i3`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
 `q3 i3` The experimental group's pretest–posttest change was statistically significant (r = .873, large). [→ Jiménez-Gamboa D 2026](#jimenez-gamboa-d-2026)
-`q3 i3` The control group's pretest–posttest change was not statistically significant (r = .435). [→ Jiménez-Gamboa D 2026 (2)](#jimenez-gamboa-d-2026-2)
+`q3 i2` The control group's pretest–posttest change was not statistically significant (r = .435, moderate). [→ Jiménez-Gamboa D 2026 (2)](#jimenez-gamboa-d-2026-2)
 
 ## Evidence
 
@@ -50,7 +50,7 @@ Wilcoxon signed-rank test on paired pretest–posttest scores in the experimenta
 
 Jiménez-Gamboa D, Morales-Urrutia E and Núñez-Naranjo A (2026) Integrating universal design for learning into STEAM-based physics teaching: impact on accessibility, student engagement, and learning outcomes. Front. Educ. 11:1945882. https://doi.org/10.3389/feduc.2026.1945882
 
-`q3 · i3` · `causal · r1`
+`q3 · i2` · `causal · r1`
 
 Wilcoxon signed-rank test on paired pretest–posttest scores in the control class (n = 20) of the same quasi-experimental study; the article prints r = .435, labeled moderate, though the change was not statistically significant.
 
@@ -63,3 +63,5 @@ Wilcoxon signed-rank test on paired pretest–posttest scores in the control cla
 - [Within the VR experimental group, pretest-to-posttest scores improved significantly (Z = –2.564, p = .010)](vr-group-significant-within-group-gain.md) — related
 - [Personalized quiz generation produced significant pretest-to-posttest gains within the experimental group, while the two groups did not differ significantly on the posttest](personalized-quiz-pre-post-gains-not-posttest-group-difference.md) — related
 - [Within-group score changes across pre-test, post-test and retention test were significant in both pretested groups, with larger variance explained in the experimental group](7e-within-group-gains-anova.md) — related
+- [Within-group pretest–posttest improvement was statistically significant in the PBL–STEAM–UDL group but not in the ERCA-with-UDL control group](within-group-significant-exp-not-control.md) — possibly the same claim (merge candidate)
+- [Rubric scores rose significantly from pretest to posttest in all five competency dimensions under both PBL and conventional instruction](within-group-gains-both-instructional-approaches.md) — related

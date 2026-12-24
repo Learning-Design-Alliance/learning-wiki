@@ -50,6 +50,5 @@ Bivariate analysis of factors associated with ChatGPT usage (n = 551) found "old
 ## Related Claims
 - [ChatGPT usage scores were higher in Egypt than in Iraq, Jordan, Kuwait, and Lebanon in multivariable analysis](egypt-highest-chatgpt-usage-country-differences.md) — related
 - [Students with very good or good GPA reported significantly higher ChatGPT usage than students with excellent GPA](lower-gpa-higher-chatgpt-usage.md) — related
-- TAME-ChatGPT construct scores indicated a generally positive attitude towards ChatGPT and its use in the study sample — related
 - [Perceived risk of using ChatGPT is negatively associated with both use frequency and intention to use among undergraduates](perceived-risk-negative-chatgpt-use-frequency-intention.md) — related
 - [Frequency of ChatGPT usage is positively correlated with improvement in ADAS response accuracy among ChatGPT-trained participants](chatgpt-familiarity-correlates-with-adas-accuracy.md) — related

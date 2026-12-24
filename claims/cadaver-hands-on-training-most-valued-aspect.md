@@ -45,7 +45,4 @@ Post-course satisfaction questionnaire; respondents identified "Cadaveric hands-
 
 
 ## Related Claims
-- All respondents reported that the cadaver-based cervical spine course met their expectations — related
-- Confidence in managing surgical complications increased in 68.4% of respondents at six-month follow-up — related
-- 84.6% of respondents planned to modify their surgical technique based on the course experience — related
 - [A minority of students report challenges integrating expert perspectives and desire more hands-on practice during initial MDT-CDIO implementation](mdt-cdio-implementation-challenges-hands-on-time.md) — related

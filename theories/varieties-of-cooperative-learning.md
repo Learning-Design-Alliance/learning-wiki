@@ -40,7 +40,7 @@ The bulletin organizes the main cooperative learning methods: Circles of Learnin
 
 ### Claims
 
-- [Conceptual change strategies in cooperative groups reduced misconceptions in community college chemistry, but poor group leadership undermined discussion](../claims/cooperative-conceptual-change-chemistry-misconceptions.md) [+M]
+- [In one community college chemistry study, sections using conceptual change strategies in cooperative groups had fewer misconceptions at posttest than comparison sections, but poor group leadership undermined discussion](../claims/cooperative-conceptual-change-chemistry-misconceptions.md) [+M]
 - [Cooperative learning shows benefits for gifted and high-ability students, though long-term evidence is lacking](../claims/cooperative-learning-gifted-students.md) [+M]
 - [Science-classroom studies of cooperative learning show mixed results, with several null or negative comparisons](../claims/cooperative-learning-science-studies-mixed.md) [~M]
 - [Meta-analyses by Johnson and Johnson find cooperative learning promotes higher achievement than competition or individual work across ages, subjects, and tasks](../claims/cooperative-learning-higher-achievement-than-competitive-individualistic.md) [+M]

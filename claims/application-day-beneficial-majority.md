@@ -45,6 +45,4 @@ Student course-evaluation feedback on the application day feature of the course;
 
 
 ## Related Claims
-- Majorities of surveyed students believed the modules helped their examination performance and preparedness — related
-- Most students did not fully understand staging and grading until the attendance-phase case discussions, and 79.6% invested more than one day of self-study — related
 - [Website analytics showed module traffic spiking in the 1-3 days before examinations and around laboratory sessions](analytics-traffic-spikes-exams-labs.md) — related

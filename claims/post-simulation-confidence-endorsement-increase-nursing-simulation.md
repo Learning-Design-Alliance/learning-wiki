@@ -42,7 +42,7 @@ Within-participant paired analysis in a nonrandomized one-group pre–post study
 > "The signed‐rank test used 155 nonzero differences and yielded W = 3762, |Z| = 4.099, p < 0.001. The rank‐biserial correlation was 0.378 (95% bootstrap CI 0.204–0.543)."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The article gives two different data-collection periods (1 October to 30 December 2025 in the design section, 1 March to 15 May 2026 in the ethics section), and the ethics approval letter (10 February 2026) postdates the first. The printed statistics are consistent.
 
 ## Related Claims
 - [Self-rated CVC competence increased across all 8 domains after technology-enhanced multimodal training (within-resident, uncontrolled)](self-rated-cvc-competence-increased-multimodal-training.md) — related
@@ -53,3 +53,4 @@ Within-participant paired analysis in a nonrandomized one-group pre–post study
 - [Self-reported confidence and preparedness rose significantly from pre-test to post-test among newly appointed ENT ST3 registrars after a two-day ENT bootcamp, in one uncontrolled pre-post study](ent-bootcamp-increases-st3-confidence-preparedness.md) — related
 - [Final-year medical students' self-reported confidence in diagnosing and managing medical emergencies and in using the ALS algorithm rose from pre-test to post-test after a pre-foundation high-fidelity simulation course, in one uncontrolled pre-post study](pfa-simulation-increases-emergency-confidence.md) — related
 - [Among nonzero questionnaire-score differences, increases outnumbered decreases from pre-test to post-test in one group with no comparison group](sign-test-sensitivity-confidence-increases.md) — related
+- [Self-efficacy (SESS) scores did not differ significantly between or within the high-fidelity and simulation laboratory groups](sess-self-efficacy-no-difference.md) — related

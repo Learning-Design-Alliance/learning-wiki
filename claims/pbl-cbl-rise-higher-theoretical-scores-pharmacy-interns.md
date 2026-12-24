@@ -42,10 +42,10 @@ Randomized controlled trial of 59 clinical pharmacy interns (control n = 29, obs
 > "Following the internship, students in the observation group demonstrated significantly higher scores in both theoretical knowledge and clinical practice assessments compared with those in the control group."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Table 2 prints a lower post-internship literature-reading score for the PBL-CBL-RISE group than for controls (72.75 against 78.93, P < 0.001); the article never mentions it and concludes the model was better throughout.
 
 ## Related Claims
-- [PBL-CBL-RISE interns outperformed controls across all five comprehensive competency dimensions, with teamwork improvement the most modest](pbl-cbl-rise-five-competency-dimensions.md) — related
+- [Instructors and peers rated PBL-CBL-RISE interns higher than controls on all five competency dimensions, with the smallest gap in teamwork](pbl-cbl-rise-five-competency-dimensions.md) — related
 - [PBL-CBL-RISE integrated teaching raised post-internship practical assessment scores significantly higher than traditional instruction](pbl-cbl-rise-higher-practical-scores-pharmacy-interns.md) — related
 - [Integrated model raises satisfaction, clinical thinking, practical skill self-ratings and engagement, with no difference in resource utilization](microskills-cptm-questionnaire-engagement.md) — related
 - [Integrated clinical pathway and case-based teaching yields higher post-training theoretical examination scores than traditional teaching in endocrinology residency](clinical-pathway-cbt-higher-theoretical-scores.md) — related

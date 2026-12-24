@@ -45,7 +45,7 @@ In the TEACH-UP randomized comparison of gamified vs standard Moodle course arms
 
 
 ## Related Claims
-- [Gamification shifted educators' relative teaching orientation toward student-focused over teacher-focused (CCSF−ITTF index)](gamification-shifted-orientation-index-ccsf-ittf.md) — related
-- [Both teaching self-efficacy and student-focused orientation increased over the course, but the curriculum's contribution could not be isolated](pre-post-gains-without-between-arm-isolation.md) — related
+- [Gamification shifted educators' self-reported teaching orientation toward student-focused over teacher-focused (CCSF−ITTF index)](gamification-shifted-orientation-index-ccsf-ittf.md) — related
+- [Both self-reported teaching self-efficacy and student-focused orientation were higher after the course than before, but the curriculum's contribution could not be isolated](pre-post-gains-without-between-arm-isolation.md) — related
 - [Moodle activity-view rates did not differ between the gamified and standard course arms](gamification-no-activity-view-rate-difference.md) — related
 - [Adding gamification to an asynchronous faculty development course did not improve post-course teaching self-efficacy relative to a content-equivalent standard course](gamification-no-self-efficacy-gain-faculty-development.md) — related

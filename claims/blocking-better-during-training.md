@@ -49,5 +49,5 @@ During-treatment accuracy analysis of the same 115-participant randomized experi
 - [Interleaved practice improves transfer to fraction division, an advantage the authors attribute to interference in the blocked addition-to-multiplication condition](interleaving-transfer-fraction-division.md) — reports the opposite
 - [Interleaved fraction addition and multiplication practice produces better learning than conventional blocked addition-to-multiplication practice](interleaving-fraction-operations-beats-blocked-order.md) — reports the opposite
 - [Interleaved practice yields better auscultation performance than blocked practice in nursing students' diagnostic training](interleaved-practice-better-auscultation-than-blocked.md) — reports the opposite
-- [Learners overwhelmingly judge blocking more effective than interleaving even when their test performance favors interleaving](metacognitive-illusion-blocking-interleaving.md) — related
+- [About two thirds of learners judged blocking more effective than interleaving, although blocking gave worse or no better test performance](metacognitive-illusion-blocking-interleaving.md) — related
 - [Blocking yields better study-phase categorization performance than interleaving regardless of category structure](blocking-better-study-phase-performance.md) — possibly the same claim (merge candidate)

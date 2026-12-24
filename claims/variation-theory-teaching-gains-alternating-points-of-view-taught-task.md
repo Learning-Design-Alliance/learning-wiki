@@ -47,6 +47,5 @@ Two-group (treatment n = 39, control n = 53) × 2 time mixed-design ANOVA on the
 ## Related Claims
 
 - [Variation-theory-based teaching significantly improves students' alternation of points of view on novel, untaught societal issues (transfer), with smaller effects than on the taught task](variation-theory-transfer-novel-issues.md)
-- Randomization check found no significant pre-intervention differences between treatment and control groups on pre-test or 8th-grade merit rating — related
 - [The teaching effect on trained radicals was larger than the transfer effect on untaught radicals](teaching-effect-exceeds-transfer-effect-cloze.md) — related
-- [A 90-minute \"old-for-new\" semantic radical teaching session improves CFL learners' inference of unfamiliar characters containing taught radicals](semantic-radical-teaching-trained-inference-gain.md) — a narrower finding that bears on this claim
+- [After a 90-minute "old-for-new" semantic radical lesson, CFL learners inferred unfamiliar characters containing the taught radicals more accurately than before it, while a control group did not change significantly](semantic-radical-teaching-trained-inference-gain.md) — a narrower finding that bears on this claim

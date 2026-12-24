@@ -9,7 +9,7 @@ generated:
   at: 2026-10-10
 evidence_strength: weak
 newest_evidence: 2026
-source_checked: 2026-11-05
+source_checked: 2026-12-23
 sources:
   - id: margaret-ellis-2026
     resource: "https://doi.org/10.48550/arxiv.2606.30908"
@@ -33,7 +33,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · qualitative `r2`–`r3` · `q2`
-> **Currency** · newest study 2026 · checked against its sources 2026-11-05 (automated, 2 of 2 entries) · not reviewed by a person
+> **Currency** · newest study 2026 · checked against its sources 2026-12-23 (automated, 2 of 2 entries) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` In the Week 13 advice-to-future-students reflections, students predominantly recommended office hours and commented on how helpful the TAs were, while recommending LLMs for assistance tasks like test cases or documentation. [→ Margaret Ellis 2026](#margaret-ellis-2026)
@@ -65,6 +65,6 @@ Same Week 13 advice analysis: students also explicitly recommended trying proble
 
 
 ## Related Claims
-- [Office hours attendance and Piazza posting declined over prior semesters and rose in Fall 2025 when LLMs and retakes were allowed](help-seeking-decline-then-rise-dura-semester.md) — related
+- [In one CS2 course, office hours visits fell over prior semesters and partly recovered in Fall 2025, when LLMs and test retakes were allowed, while Piazza posting stayed near its low](help-seeking-decline-then-rise-dura-semester.md) — related
 - [Students' LLM use in CS2 fell into three themes: understanding, assisting code writing, and writing code, with only a few using LLMs to write code](cs2-student-llm-use-three-themes.md) — related
 - [Student reflections identify speed and scaffolding as the dominant theme, with verification burden, overreliance worries, and prompt precision also prevalent](reflection-themes-copilot-comment-workflow.md) — related

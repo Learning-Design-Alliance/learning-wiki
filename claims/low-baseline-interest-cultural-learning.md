@@ -46,4 +46,3 @@ Pre-treatment questionnaire administered to all classes on interest in cultural 
 
 
 ## Related Claims
-- Students report very high interest in cultural learning when using the FVR application — related

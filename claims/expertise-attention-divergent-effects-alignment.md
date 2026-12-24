@@ -70,5 +70,3 @@ The LingANT regression (linguistic plus alerting abilities) was not predictive f
 - [Reading accuracy correlates positively with model-brain alignment in language ROIs, and alignment in left PTG and AG predicts out-of-sample reading accuracy](alignment-predicts-reading-accuracy-language-rois.md) — related
 - [GPT-2 contextual embeddings predict brain responses comparably in L1 and L2 readers across widespread brain regions](comparable-model-brain-alignment-l1-l2.md) — related
 - [Language dominance interacts with vocabulary size and alerting ability in predicting model-brain alignment in L2 readers](language-dominance-interacts-expertise-l2-alignment.md) — a narrower finding that bears on this claim
-- Contextual embeddings uniquely contribute to model-brain alignment in frontoparietal and frontotemporal regions for both L1 and L2 readers — related
-- Univariate brain activation differs between L1 and L2 readers even though model-brain alignment is comparable — related

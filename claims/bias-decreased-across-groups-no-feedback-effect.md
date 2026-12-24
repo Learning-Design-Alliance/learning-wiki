@@ -57,7 +57,6 @@ Conditional linear mixed model on absolute monitoring accuracy showed measuremen
 - [Children became significantly less overconfident from kindergarten to 2nd grade but remained overconfident at both time points](monitoring-overconfidence-declines-but-persists-into-grade-2.md) — related
 - [Metacognitive monitoring bias and precision modulate when students stop studying relative to their goals](comsa-metacognitive-monitoring-stopping.md) — related
 - [Trained ninth-graders became more critical toward less reliable links than controls, with the effect persisting three weeks for the least reliable (bad) links](sourcing-intervention-lower-ratings-less-reliable-links.md) — related
-- Measured climate science knowledge significantly decreased pre- to post-intervention in all three groups, including controls — related
-- Interest and self-concept measures decrease between pre- and post-tests regardless of intervention, making a control group essential for interpretation — a narrower finding that bears on this claim
 - [In Study 1, GenAI feedback shifted monitoring bias from overestimation toward underestimation without improving absolute monitoring accuracy](genai-feedback-monitoring-bias-underestimation.md) — reports the opposite
 - [Math performance improved from pretest to posttest in all conditions, with no condition differences in progression](math-gains-all-conditions-no-condition-differences.md) — related
+- [AI-supported and non-AI-supported conditions did not differ significantly in calibration bias or absolute calibration error, despite the performance difference](no-condition-difference-cognitive-calibration.md) — related

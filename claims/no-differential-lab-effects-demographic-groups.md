@@ -50,3 +50,5 @@ Exploratory estimated marginal means analysis (Fig. 5) from the hierarchical mod
 - [Under listwise deletion, PEPPER students scored significantly lower than SALT students on the PLIC](plic-negative-effect-listwise-deletion.md) — reports the opposite
 - [In an upper-division TBL biochemistry course, student gender, historically marginalized status, and generational status did not statistically explain differences in exam performance.](tbl-demographics-not-explain-exam-performance.md) — related
 - [Students not majoring in biology or biochemistry showed significantly stronger growth in collaboration skills and marginally stronger growth in experimental design skills.](pathways-over-time-non-bio-majors-collaboration-gains.md) — related
+- [No statistically significant difference between SALT and PEPPER in the share of memos coded Felt like a scientist](felt-like-scientist-no-condition-difference.md) — related
+- [The authors’ prior study found no differences in lab performance metrics between SALT and PEPPER](salt-pepper-no-performance-difference.md) — related

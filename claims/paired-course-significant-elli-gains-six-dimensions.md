@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Under-prepared students in a paired reading-plus-content course model made statistically significant pre-to-post gains on six of seven ELLI lifelong learning dimensions, with Learning Relationships the exception
-description: Under-prepared students in a paired reading-plus-content course model made statistically significant pre-to-post gains on six of seven ELLI lifelong learning dimensions, with Learning Relationships the exception
+title: "Under-prepared students in a paired reading-plus-content course reported significant pre-to-post gains on six of seven ELLI lifelong learning dimensions (a self-report inventory), with Learning Relationships the exception"
+description: "Under-prepared students in a paired reading-plus-content course reported significant pre-to-post gains on six of seven ELLI lifelong learning dimensions (a self-report inventory), with Learning Relationships the exception"
 id: paired-course-significant-elli-gains-six-dimensions
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 1
 ---
 
-# Under-prepared students in a paired reading-plus-content course model made statistically significant pre-to-post gains on six of seven ELLI lifelong learning dimensions, with Learning Relationships the exception
+# Under-prepared students in a paired reading-plus-content course reported significant pre-to-post gains on six of seven ELLI lifelong learning dimensions (a self-report inventory), with Learning Relationships the exception
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
 > **Currency** · newest study 2015 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Students receiving explicit lifelong learning instruction in the paired course model made statistically significant gains in all ELLI areas except Learning Relationships. [→ Shaffer 2015](#shaffer-2015)
+`q2 i?` Students receiving explicit lifelong learning instruction in the paired course model made statistically significant pre-to-post gains in all areas of the self-report ELLI inventory except Learning Relationships. [→ Shaffer 2015](#shaffer-2015)
 
 ## Evidence
 
@@ -42,7 +42,6 @@ Paired-samples t-tests on pre/post ELLI scores for the 15-student treatment grou
 > "students in the study group who participated in the paired course model and who received explicit instruction in lifelong learning made stat istically significant gains in all areas of lifelong learning except Learning Relationships"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The results say the groups did not differ at the start, but Table 1 prints p = 0.02 for Resilience (61.67 against 48.82), and the printed df (35, 18, 15) imply 19 and 16 or 18 students where the text says 18 and 15.
 
 ## Related Claims
-- [Control students taking only the content course, with no explicit lifelong learning instruction, made no statistically significant ELLI gains pre-to-post](control-group-no-significant-elli-gains.md) — related

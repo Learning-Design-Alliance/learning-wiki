@@ -42,12 +42,11 @@ Repeated-measures GLM ANOVA in the same n = 41 completers: HP‐CSS perceived co
 > "HP‐CSS 84.49 (8.71) 90.68 (6.34) 89.32 (5.71) 14.05 1.60 0.000 0.26 −6.20*** 1.37 −4.83**"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The attitude result is printed two ways: the text gives F = 0.51, p = 0.60 and Table 2 gives F = 0.86, p = 0.43. The table's footnote also prints its significance stars as p > 0.05, p > 0.005 and p > 0.001.
 
 ## Related Claims
-- [Dropout Higher Baseline Self Efficacy Communication Skills](dropout-higher-baseline-self-efficacy-communication-skills.md)
-- [Standardised patient simulation improved SE‐12 communication self-efficacy, maintained at 6 months](sp-simulation-self-efficacy-improved-maintained-6-months.md) — related
+- [After standardised patient simulation, nursing students' self-rated communication self-efficacy (SE‐12) rose from pre-test to post-test and remained higher at 6 months, in a single-group pre-post study](sp-simulation-self-efficacy-improved-maintained-6-months.md) — related
 - [Students reported moderate-to-high transfer of simulation-learned communication skills to clinical practice at 6 months](sp-simulation-skills-transfer-clinical-practice-8-17.md) — related
 - [No improvement in attitude towards communication after the simulation programme](alicante-sp-simulation-no-attitude-improvement.md) — related
 - [Nursing students' communication self-efficacy rose significantly from pre-test to post-test after a standardised patient simulation programme for chronicity and end-of-life scenarios, in one uncontrolled pre-post study](sp-simulation-improves-communication-self-efficacy-nursing.md) — related
-- [BRCS resilience improved gradually up to 6 months after the simulation programme](sp-simulation-resilience-gradual-improvement-6-months.md) — related
+- [Nursing students' self-rated resilience (BRCS) rose gradually up to 6 months after a standardised patient simulation programme, in a single-group pre-post study](sp-simulation-resilience-gradual-improvement-6-months.md) — related

@@ -38,12 +38,12 @@ Ola Adlan, Derek Stewart, Youmna Ahmed, Muna Al-Ismail, Heba Al-Omary and Zachar
 
 `q2 · i?` · `associational · r?`
 
-The review reports on a Dutch prospective longitudinal SDT study of pharmacists' motivation for continuing education using an adapted questionnaire. It found motivation "decreases over time" and that the current CE system may not adequately fulfill needs for autonomy and competence. No effect size is printed.
+The review reports on a Dutch prospective longitudinal SDT study of pharmacists' motivation for continuing education using an adapted questionnaire. It found motivation "decreases over time", which the review links to traditional CE not meeting professional development needs. A separate cross-sectional study found that high motivation does not necessarily translate into higher participation, suggesting that the current CE system may not adequately fulfill needs for autonomy and competence. No effect size is printed.
 
 > "A study applying SDT indicated that health professionals’ motivation to participate in CPD activities decreases over time, and high motivation does not always lead to increased participation in CPD activities"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The review gives 74% vs. 42% as implementation rates in Table 3 but as intentions in its text; the claim follows the table.
 
 ## Learner Variables
 - [Motivation](../learner-variables/motivation.md) — predictor: learners who differ on it differ in outcomes

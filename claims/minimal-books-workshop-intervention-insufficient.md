@@ -45,9 +45,7 @@ In the cluster-randomized trial, Comparison schools received "10 books distribut
 
 
 ## Related Claims
-- Classroom quality in government-funded Chilean preschool classrooms is low, with minimal levels on all three CLASS dimensions — related
-- The UBC professional development program significantly improved prekindergarten classroom quality after the first year, with the largest effect on Emotional Support — related
 - [Coaching and expert support appeared in 30 of 35 studies, with coached classrooms showing larger gains in a randomized trial](pd-coaching-expert-support-gains.md) — a broader claim this one bears on
 - [Most partner professional development relied on traditional short-term workshops with little classroom-level intensive assistance](probation-support-relies-on-traditional-workshops.md) — related
 - [CARE for Teachers improved the emotional support domain of observed classroom interaction quality (CLASS)](care-teachers-improves-classroom-emotional-support.md) — related
-- [Short-term 'learning by doing' without timely feedback was insufficient to promote significant critical thinking development](learning-by-doing-insufficient-without-feedback.md) — related
+- [Design students in a short workshop without AI tools showed no significant gain in self-rated critical thinking dispositions, which the authors read as a need for timely feedback](learning-by-doing-insufficient-without-feedback.md) — related

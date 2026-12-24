@@ -65,9 +65,9 @@ Telephone interviews with 13 parents and 4 stakeholder gatekeepers three months 
 
 ## Related Claims
 - [A serious game version of a parents’ sex and relationships communication programme is acceptable to parents on both cognitive and emotional dimensions](serious-game-acceptable-parents-sr-communication.md) — related
-- GenAI use is positively associated with attitude, subjective norm, perceived behavioral control, and behavioral intention toward GenAI-assisted learning — related
 - [Perceived usefulness and perceived ease of use of GenAI tools significantly predict teachers' attitudes and behavioural intention](usefulness-ease-predict-attitude-intention-genai.md) — related
 - [Intentions rather than attitudes alone predict behaviour when people have control over performance](intentions-predict-behaviour-better-than-attitudes.md) — related
 - [The peer-exemplar intervention did not significantly change students' service intention during the intervention period](peer-exemplars-no-service-intention-effect.md) — related
 - [For reflective practice, only subjective norms improved; attitudes and intentions did not change significantly in the intervention group](reflection-only-subjective-norms-improved.md) — related
 - [Dengue preventive attitudes improved over time but did not differ between board game and lecture groups (non-significant group-by-time interaction)](dengue-attitudes-improved-similarly-both-groups.md) — related
+- [No other Theory of Planned Behaviour construct changed significantly from before to after the professionalism workshops](proper-other-constructs-non-significant.md) — related

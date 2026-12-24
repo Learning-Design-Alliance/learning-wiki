@@ -39,8 +39,8 @@ The article recommends a screening approach in which an initial reading screen i
 ## Claims
 
 - [End-of-Grade-1 oral reading fluency status predicts later reading comprehension better than growth slope, though slope added to first-grade screening accuracy in one study](../claims/orf-status-beats-slope-for-prediction.md) [+W]
-- [Different responsiveness-determination approaches (status vs. slope, criteria, domains, cut points) identify different students as adequate and inadequate responders, with little or no overlap](../claims/rti-responsiveness-criteria-disagree.md) [+W]
-- [Early screening benchmark status predicts later performance: most beginning-of-year at-risk students stay at risk, and meeting benchmarks by end of grade 1 is associated with much higher grade 3 MCAS odds](../claims/massachusetts-early-benchmark-status-predicts-later-mcas.md) [+W]
+- [Different ways of determining response to intervention (status vs. slope, criteria, domains, cut points) are likely to identify different students as adequate and inadequate responders, and there may be little or no overlap](../claims/rti-responsiveness-criteria-disagree.md) [+W]
+- [Early screening status predicts later performance: more than half of students at risk at the beginning of the year stay at risk, and among students at risk at the start of grade 1, those who meet benchmarks by the end of grade 1 are at least 1.3 times as likely to meet grade 3 MCAS expectations as those who meet them later](../claims/massachusetts-early-benchmark-status-predicts-later-mcas.md) [+W]
 - [The percentage of students who stay at risk across time periods increases across grade levels K–3](../claims/staying-at-risk-increases-with-grade-level.md) [+W]
 
 ## Related Patterns
@@ -52,6 +52,7 @@ The article recommends a screening approach in which an initial reading screen i
 - [Multi-Tiered System of Supports (MTSS)](multi-tiered-system-of-supports-mtss.md)
 - [Use multiple evidence sources alongside benchmark scores when identifying students for intensive intervention](combine-screening-benchmarks-with-other-risk-factors.md)
 - [Provide preventative first-grade Tier 2 intervention in groups of three to four, 4-5 days per week for 20-30 weeks](first-grade-tier2-sufficient-intensity-specification.md)
+- [Systematic intermediate follow-up screening of children near the TOCA-RR cut-off point](intermediate-followup-screening-near-cutoff.md)
 
 ## Examples
 -

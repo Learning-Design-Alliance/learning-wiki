@@ -49,4 +49,3 @@ Chi-square test of multiple-choice Q1 responses against an even distribution acr
 - [A Bell test virtual laboratory activity enabled over 80% of surveyed general education students to report benefiting from the virtual laboratory (χ² test did not reject H02)](qlab-bell-test-over-80-percent-benefit.md) — related
 - [Majorities of surveyed students reported the virtual laboratory deepened their understanding of the lectures, with satisfaction rates of 50%, 85.71%, and 81.25% across three semesters](qlab-understanding-satisfaction-rates.md) — a narrower finding that bears on this claim
 - [Chi-square analysis finds no significant difference between virtual and in-person ALG cohorts on education, participation, or teamwork](no-significant-difference-virtual-in-person-alg-cohorts.md) — related
-- Comparison of Class 2025 with Classes 2023 and 2024 showed no significant differences in any survey responses — related

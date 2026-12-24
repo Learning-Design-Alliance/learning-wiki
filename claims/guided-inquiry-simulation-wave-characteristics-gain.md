@@ -52,3 +52,4 @@ Study II: 21 students completed a 10-question wave characteristics pre/post asse
 - [Undergraduates using an exploratory wave simulation outperformed a traditional-laboratory control group on retention of the medium-speed relationship eleven weeks later](exploratory-simulation-retention-outperforms-traditional-lab.md) — related
 - [Students overwhelmingly report that the simulations influenced their post-test answer choices](student-feedback-simulations-influenced-answers.md) — related
 - [PhET simulation-based learning of oscillations and waves promoted higher motivation and better academic performance than traditional active methods without simulations in Secondary Education](phet-simulations-secondary-physics-motivation-performance.md) — related
+- [Students taught bio-inspired optics with the LENS activity scored significantly higher after it than before](lens-activity-significant-gain-score-increase.md) — related

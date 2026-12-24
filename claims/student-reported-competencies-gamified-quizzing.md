@@ -51,7 +51,7 @@ Thematic analysis of open-ended questionnaire responses, coded independently by 
 
 ## Related Claims
 - [Faculty focus groups identified perceived benefits in teamwork, time management, communication, critical thinking, active learning, and confidence, alongside drawbacks](faculty-focus-group-gamification-themes.md) — related
-- [Participating in game jams develops 4C skills (critical thinking, creativity, communication, collaboration) in adolescent students, though skill gains are difficult to verify](game-jams-develop-4c-skills.md) — related
+- [Adolescents in three game jams reported stronger critical thinking, creativity, communication and collaboration, though the gains are difficult to verify](game-jams-develop-4c-skills.md) — related
 - [Teams and teamwork is the most frequently developed IPEC core competency in interprofessional education, identified in 65 instances across 62 studies](ipe-teams-teamwork-most-frequent-competency.md) — a broader claim this one bears on
 - [Students most frequently named collaborative teamwork as the best aspect of escape room teaching, and suggested more briefing, smaller groups and more playing time](escape-room-teamwork-best-aspect.md) — related
 - [Educational escape rooms are reported to improve critical thinking, clinical reasoning, teamwork, communication, and soft skills in healthcare students](escape-rooms-improve-healthcare-student-outcomes.md) — related
@@ -59,11 +59,11 @@ Thematic analysis of open-ended questionnaire responses, coded independently by 
 - [Team-based Kahoot® quizzes yield significantly higher quiz scores than individual play in histology teaching sessions](team-based-kahoot-quiz-scores-higher-than-individual.md) — related
 - [Peer leaders attribute critical thinking change to interacting with others, utilizing different approaches to learning, and problem solving](peer-leaders-attributed-ct-factors-three-themes.md) — related
 - [Anonymous peer review supports perceived competence: students perceived improved work quality, critical thinking and workplace skills, with noted difficulties](anonymous-peer-review-perceived-competence.md) — related
-- Team leaders report gains in skills, confidence, and interest in astronomy among participants — related
 - [STEM education is the most frequently documented educational proposal for developing future-work skills, promoting critical thinking, teamwork, and creativity](stem-education-proposal-future-skills.md) — related
 - [Students attending ASSC reported collaboration and teamwork, including leading collaborative activities, as a dominant acquired skill](assc-collaboration-teamwork-skill.md) — related
-- Students' open-ended reports most frequently cited collaboration and teamwork, perseverance and intrinsic motivation, and community and global citizenship as program learnings — related
 - [Students reported positive perceptions of HistoRM across the learning content, game, and learning experience domains](historm-positive-student-perceptions.md) — related
 - [Teachers rated peer feedback's contribution to competence development highest for teamwork (M = 4.9), followed by critical reflective thinking and communication (M = 4.80)](peer-feedback-highest-agreement-teamwork-nursing-teachers.md) — related
 - [Qualitative analysis found students attributed increased motivation, interest and teaching self-confidence to the gamified course](qualitative-gamification-motivation-confidence.md) — related
-- Student interviews reported increased interest, participation, confidence, and perceived critical thinking gains across subjects — related
+- [Students described collaborative teamwork and an initial-challenge-then-confidence growth trajectory in the redesigned course](teamwork-and-challenge-growth-themes-obe-course.md) — related
+- [Pharmacy students rate teamwork lower in an online discussion seminar with breakout rooms than in an in-person team quiz game](online-breakout-seminar-teamwork-rated-lower-than-in-person-game.md) — related
+- [Pharmacy students rate a team quiz-game seminar higher for engagement and teamwork than an open-ended discussion seminar](students-rate-team-quiz-game-seminar-more-engaging-than-discussion.md) — related

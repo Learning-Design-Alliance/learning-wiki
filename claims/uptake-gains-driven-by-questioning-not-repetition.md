@@ -68,3 +68,5 @@ ITT results on the repetition and talk-time outcomes (Panel A of Table 4) show n
 - [Response to automated feedback is heterogeneous: returning and non-U.S. instructors increase uptake roughly three to four times more than their counterparts](heterogeneous-response-automated-teacher-feedback.md) — related
 - [Instructional changes from automated feedback emerge with delay, peaking in week 3 of the five-week course](feedback-effects-emerge-by-week-three.md) — related
 - [Dialogic discourse moves (uptake, focusing questions, student reasoning) correlate positively with teachers' value-added scores](dialogic-moves-correlate-value-added.md) — related
+- [Automated feedback to tutors did not change tutor talk time, which averaged 91.5% in the control group, across any condition](tutor-feedback-no-talk-time-change.md) — related
+- [Automated post-session feedback on talk moves increased volunteer tutors' eliciting of learner ideas, uptake of learner contributions, and learner reasoning by 8–15% in small-group SAT tutoring](tutor-feedback-raises-eliciting-uptake-reasoning.md) — related

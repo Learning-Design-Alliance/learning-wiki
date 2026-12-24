@@ -50,9 +50,9 @@ Sensitivity analysis by children's weight status, possible only for mathematics-
 ## Related Claims
 - [Objectively measured physical activity shows no significant association with academic achievement in children with overweight/obesity](physical-activity-no-association-academic-achievement.md) — related
 - [Obesity is associated with lower maths attainment in adolescent girls, while the evidence for preschool-aged girls and for boys is null or mixed](obesity-associated-lower-maths-adolescent-girls.md) — related
-- Unfit boys with obesity and unfit overweight girls have significantly lower odds of high academic achievement than fit, normal-weight peers — related
 - [Overweight and obesity are associated with lower odds of high achievement, but not significantly once socio-cognitive factors are added](overweight-obesity-achievement-mixed.md) — related
 - [Fitness associations with academic achievement are attenuated or disappear after adjustment for BMI and cardiorespiratory fitness, indicating inter-dependence](fitness-academic-associations-interdependent-bmi-crf.md) — related
 - [Higher odds of better academic achievement were not significant for fit normal-weight girls compared with unfit girls with obesity](fit-normal-girls-vs-unfit-obese-girls-null.md) — related
 - [Motor skill plus cognitively engaging PA shows only small, non-significant pooled effects against traditional PE (0.21) and academic instruction (0.18), with weight-status moderating the S13 comparison](motor-skill-cognitive-pa-small-effects-vs-pe.md) — related
 - [The enriched-PE advantage in ball skills is amplified by overweight status and by medium-to-high weekend outdoor play](ball-skills-effect-moderated-by-weight-and-outdoor-play.md) — related
+- [MQ physical fitness training reduces BMI in obese 7–8-year-old children compared with regular school physical education](mq-training-reduces-bmi-obese-children.md) — related

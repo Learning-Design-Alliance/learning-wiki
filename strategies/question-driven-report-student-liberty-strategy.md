@@ -17,7 +17,7 @@ sources:
 # Question-driven lab report that lets students decide which measurements to perform
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 2 claims (2 for) · 2 studies (1 review, 1 design), `q1`–`q2` · 0 of 2 report an effect size · 2 claims rest on one study
+> **Evidence** · 1 claim (1 for) · 1 study (1 review), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
 
 ## Description
 Instead of giving assembly instructions, the authors' report asks questions on the Physics involved, and students figure out which measurements are needed to answer them. Students are given much liberty on the conduct of the project and are free to spend more or less time on the different parts. The authors state that student reports analyzing differences between measurements and manufacturer specifications "ensures that the experiment has been well understood."
@@ -40,7 +40,6 @@ Instead of giving assembly instructions, the authors' report asks questions on t
 
 ## Claims
 
-- [Students reported that the virtual-lab lesson made learning fun, helped them figure out concepts themselves, and supported thinking like real scientists](../claims/students-report-simulation-lesson-fun-and-concept-figuring.md) [+W]
 - [Effective small-group work in physics produces co-construction of knowledge: students can figure out answers together that they would not figure out alone](../claims/peer-co-construction-of-knowledge-physics.md) [+W]
 
 ## Related Strategies

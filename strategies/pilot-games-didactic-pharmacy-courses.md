@@ -17,7 +17,7 @@ sources:
 # Pilot instructional educational games in didactic pharmacy courses and research their outcomes
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 6 claims (6 for) · 2 studies (2 causal), `q2` · 0 of 2 report an effect size · 5 claims rest on one study
+> **Evidence** · 3 claims (3 for) · 2 studies (2 causal), `q2` · 0 of 2 report an effect size · 2 claims rest on one study
 
 ## Description
 The authors recommend extending instructional educational games beyond experiential courses: "Further research in this context is suggested to determine the impact of instructional educational games on the outcomes of didactic courses, and thus determine generalizability of the results." They position games as an added pedagogical method for preceptors and faculty, one that can "render concepts simpler to teach and comprehend".
@@ -39,12 +39,9 @@ The authors recommend extending instructional educational games beyond experient
 
 ## Claims
 
-- [Control group showed no significant pre-to-post gain on the Pharmaceutical Care domain](../claims/control-group-d2-no-prepost-gain.md) [+W]
 - [Both the experimental and control groups improved significantly from pretest to posttest on total course average](../claims/course-prepost-gains-both-groups-ppe.md) [+W]
 - [Educational games raise posttest averages across all four competency domains of the pharmacy practice experience course](../claims/gbl-higher-competency-domain-averages.md) [+W]
-- [Pharmacy students who participated in instructional educational games achieved significantly higher total posttest course averages than control students (Beta = 7.695)](../claims/gamification-higher-posttest-total-average-ppe.md) [+W]
-- [Higher GPA is associated with higher total posttest course average (Beta = 10.949)](../claims/gpa-associated-posttest-average-ppe.md) [+W]
-- [Students in the games group reported positive attitudes toward gamification's benefit, motivation, and engagement](../claims/positive-student-attitudes-gamification-ppe.md) [+W]
+- [Pharmacy students who volunteered for instructional educational games had significantly higher total posttest course averages than students who opted out (Beta = 7.695)](../claims/gamification-higher-posttest-total-average-ppe.md) [+W]
 
 ## Related Strategies
 

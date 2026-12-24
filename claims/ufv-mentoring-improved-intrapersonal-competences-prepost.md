@@ -9,6 +9,7 @@ generated:
   at: 2026-12-11
 evidence_strength: moderate
 newest_evidence: 2023
+source_checked: 2026-12-23
 sources:
   - id: crespí-p-and-lópez-j-2023
     resource: "https://doi.org/10.3389/feduc.2023.1231399"
@@ -40,7 +41,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (3 entries) · causal `r1` · `q2` · `i3` large
-> **Currency** · newest study 2023 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2023 · checked against its sources 2026-12-23 (automated, 3 of 3 entries) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Students improved their level of intrapersonal competences overall, in each dimension and in each of the associated competences, between pre-test and post-test. [→ Crespí P and López J 2023](#crespi-p-and-lopez-j-2023)
@@ -83,9 +84,8 @@ The discussion ranks the pre/post changes, noting "self-awareness (mean differen
 
 
 ## Related Claims
-- Post-test competence differences between faculties were significant only for some competences and small in size, while every faculty improved — related
 - [POL is followed by significant increases in self-perceived intrapersonal entrepreneurial competences (self-awareness, self-reliance, achievement orientation, proactivity)](pol-increases-intrapersonal-entrepreneurial-competences.md) — related
 - [No significant gender differences in post-test intrapersonal competences after the mentoring program](ufv-mentoring-no-gender-differences.md) — related
 - [First-year students' self-perceived development of transversal competences associated with entrepreneurship rose from pre-test to post-test after working with the POL methodology, in one single-group pre-post study with no comparison group](pol-increases-transversal-entrepreneurial-competences.md) — related
 - [Students perceived the mentoring program as strongly impacting their integral formation, most often naming self-awareness, self-acceptance and search for meaning in life as most developed](ufv-mentoring-student-perceived-impact-interviews.md) — related
-- [Intrapersonal self-perception improves significantly in four faculties including Health Sciences, Experimental Sciences, Law/Business/Government and Medicine](faculty-intrapersonal-significant-gains.md) — a narrower finding that bears on this claim
+- [Students' self-rated intrapersonal competence was higher after a year-long accompaniment course than before it in four of seven faculties, with no comparison group](faculty-intrapersonal-significant-gains.md) — a narrower finding that bears on this claim

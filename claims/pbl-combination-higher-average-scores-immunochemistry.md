@@ -46,5 +46,4 @@ Kruskal-Wallis nonparametric analysis of final-exam average scores across Grades
 
 ## Related Claims
 - [Combining PBL with traditional teaching was associated with significantly higher excellent rates and pass rates on the Immunochemistry final exam than the traditional expository model alone](pbl-combination-higher-excellent-pass-rates-immunochemistry.md) — related
-- Within the PBL cohorts the score distribution shifted between 2019 and 2020, with a higher proportion of Grade 2019 students in the 70–79 band and a higher proportion of Grade 2020 students in the 60–69 band — related
 - [Students in the PBL cohorts reported improved logical thinking, self-expression, independent problem-solving, enriched knowledge structure and enhanced teamwork in the teaching-evaluation questionnaire](pbl-questionnaire-ability-improvements-immunochemistry.md) — related

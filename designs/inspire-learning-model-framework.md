@@ -17,7 +17,7 @@ sources:
 # The INSPIRE learning model: a seven-syntax instructional framework integrating conceptual-procedural e-modules, guided inquiry-based learning, and deep learning principles
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 3 claims (3 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 3 claims rest on one study
+> **Evidence** · 2 claims (2 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 2 claims rest on one study
 
 ## Description
 The INSPIRE model is an instructional framework for biology whose acronym encodes its seven syntaxes: "Identifying Basic Concepts, Nurturing Problem, Setting Up Hypothesis, Planning Investigation, Investigating Empirical Evidence, Reasoning and Concluding, and Ending with Reflection". It integrates conceptual-procedural e-modules, guided inquiry-based learning (GIBL), and deep learning principles into one sequence. What distinguishes it from conventional guided inquiry is the systematic integration of conceptual reinforcement through e-modules, structured inquiry activity, and explicit reflection within the learning syntax. The article tested its effectiveness for Environmental Change learning in Grade 10 biology.
@@ -42,7 +42,6 @@ The INSPIRE model is an instructional framework for biology whose acronym encode
 ### Claims
 - [Inspire Higher Problem Solving Posttest](../claims/inspire-higher-problem-solving-posttest.md) [+M]
 - [Inspire Higher Concept Mastery Posttest](../claims/inspire-higher-concept-mastery-posttest.md) [+M]
-- [Inspire Seven Syntaxes Implemented As Intended](../claims/inspire-seven-syntaxes-implemented-as-intended.md) [+M]
 
 ## Patterns Used
 - [Staged Inquiry Cycle](../patterns/staged-inquiry-cycle.md): running Grade 10 biology lessons as a staged guided-inquiry sequence from a nurtured problem through hypothesis setting, planned investigation, and empirical evidence gathering to reasoning and concluding, reinforced by e-modules and closed with reflection

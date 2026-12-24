@@ -48,5 +48,4 @@ Questionnaire survey of all 31 UK medical schools' curriculum directors, with a 
 ## Related Claims
 - [Five UK medical schools include no specific physical activity teaching while four teach PA in all five curriculum years](five-schools-no-pa-teaching-four-all-five-years.md) — related
 - [UK medical schools devote on average only 4.2 hours to physical activity teaching across the entire curriculum, negligible compared with 109 hours for pharmacology](pa-teaching-4-2-hours-vs-109-pharmacology.md) — related
-- The modules containing physical activity teaching vary greatly between UK medical schools — related
 - [Integrated curricula make physical activity teaching difficult to quantify, though some integrated schools can provide detailed breakdowns](integrated-curricula-pa-teaching-hard-to-quantify.md) — related

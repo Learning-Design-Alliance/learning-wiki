@@ -54,3 +54,4 @@ Longitudinal analyses following the same children from Grade 2 to Grade 3 tested
 - [Working memory mediates the indirect effects of anxiety on math performance](wm-mediates-anxiety-effect-on-math.md) — related
 - [The prevalent direction of the Grade 3 anxiety-performance link runs from math anxiety to performance, not the reverse](math-anxiety-to-performance-directionality.md) — related
 - [Math anxiety is present and relates to math performance already in early primary school (Grades 2-3)](math-anxiety-arises-early-primary-school.md) — a broader claim this one bears on
+- [Whether low math achievement leads to math anxiety or the reverse is unresolved, with longitudinal modelling favouring earlier low achievement](low-math-achievement-precedes-math-anxiety-longitudinal.md) — reports the opposite

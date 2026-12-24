@@ -49,8 +49,6 @@ Qualitative collection of written comments from end-of-semester course evaluatio
 - [Introductory accounting students who completed a group-based IF-AT scratch-off card review scored significantly higher on midterm objective exams than students in lecture-review control sections](if-at-scratch-off-review-improves-midterm-scores.md) — related
 - [Undergraduate physics students react highly positively to the IF-AT format](students-highly-positive-reaction-to-if-at.md) — related
 - [Offering voluntary multiple-choice questions was associated with overwhelmingly positive student evaluation comments each semester](voluntary-mcqs-positive-student-evaluation-comments.md) — related
-- In the first course offering, students rated overall course quality 6.05/7.00 and instructor quality 6.89/7.00, and all open-ended comments were positive — related
 - [Student feedback on the story-writing activity was overwhelmingly negative in both semesters despite high effort](story-writing-negative-feedback.md) — related
 - [All student comments on the course's design elements were positive in final-exam reflections and course evaluations](positive-student-reflections-course-design-elements.md) — a broader claim this one bears on
-- Students reacted positively to ALPaCA objective-based grading in end-of-semester free-response surveys — related
 - [Interactive symbol-card Q&A sessions were used to foster active participation in accelerator physics lectures](symbol-card-qa-accelerator-lectures.md) — related

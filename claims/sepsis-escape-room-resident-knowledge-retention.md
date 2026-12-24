@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "A sepsis-themed educational escape room improved residents' knowledge scores with retention at three months"
-description: "A sepsis-themed educational escape room improved residents' knowledge scores with retention at three months"
+title: "Pediatric nursing and medical residents' knowledge scores were higher after a sepsis-themed escape room than before it, and stayed higher three months later, in one group with no comparison group reported"
+description: "Pediatric nursing and medical residents' knowledge scores were higher after a sepsis-themed escape room than before it, and stayed higher three months later, in one group with no comparison group reported"
 id: sepsis-escape-room-resident-knowledge-retention
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 2
 ---
 
-# A sepsis-themed educational escape room improved residents' knowledge scores with retention at three months
+# Pediatric nursing and medical residents' knowledge scores were higher after a sepsis-themed escape room than before it, and stayed higher three months later, in one group with no comparison group reported
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · review `r2` · `q2`
@@ -45,7 +45,6 @@ The review reports a prospective observational investigation of 48 pediatric nur
 
 
 ## Related Claims
-- [A virtual escape room improved EM residents' knowledge more than a lecture, but motivation advantages varied by site](virtual-escape-room-versus-lecture-resident-knowledge.md) — related
-- [Escape room-based teaching produces significant knowledge gain (Cohen's d = 1.29) among undergraduate medical students on a pre-post assessment](escape-room-knowledge-gain-medical.md) — related
-- [Knowledge retention from escape rooms versus lectures remains untested, and the study's design carries stated limitations](escape-room-retention-untested-limitations.md) — related
+- [EM residents' knowledge rose after a virtual escape room but not significantly after a lecture on the same topics, and motivation favoured the escape room at only one of two sites](virtual-escape-room-versus-lecture-resident-knowledge.md) — related
+- [Undergraduate medical students scored higher on a knowledge test after an interdisciplinary escape room than before it (Cohen's d = 1.29, one group, no comparison group)](escape-room-knowledge-gain-medical.md) — related
 - [Paediatric radiology escape room knowledge gains were sustained at a two-week follow-up in the review's included study](liu-pediatric-radiology-sustained-retention.md) — related

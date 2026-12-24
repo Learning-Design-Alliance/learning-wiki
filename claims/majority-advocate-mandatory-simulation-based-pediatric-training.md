@@ -48,4 +48,3 @@ Potential for enhancement survey section with multiple answers possible, display
 ## Related Claims
 - [Self-perceived competence is heterogeneous across pediatric scenarios, with high confidence for seizures, anaphylaxis, and hypoglycemia but markedly lower confidence for neonatal care, pediatric polytrauma, and resuscitation](heterogeneous-self-perceived-competence-pediatric-scenarios.md) — related
 - [Knowledge for handling pediatric emergencies is primarily acquired during initial qualification training and clinical exposure, with limited engagement in ongoing pediatric-specific training](knowledge-acquired-during-initial-training-and-clinical-exposure.md) — related
-- Since 2021, advanced life support is no longer a mandatory requirement of the UK Foundation Programme, and preparedness now depends on local opportunity rather than a national threshold. — related

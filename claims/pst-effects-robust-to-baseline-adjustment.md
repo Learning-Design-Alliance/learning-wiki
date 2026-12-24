@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Intervention effects on self-defense capacity remained robust after baseline-adjusted ANCOVA
-description: Intervention effects on self-defense capacity remained robust after baseline-adjusted ANCOVA
+title: "Gains in perceived self-defense capacity after psychological skills training remained significant after baseline-adjusted ANCOVA in elite female wrestlers"
+description: "Gains in perceived self-defense capacity after psychological skills training remained significant after baseline-adjusted ANCOVA in elite female wrestlers"
 id: pst-effects-robust-to-baseline-adjustment
 status: review
 generated:
@@ -18,14 +18,14 @@ sources:
     rigour: 2
 ---
 
-# Intervention effects on self-defense capacity remained robust after baseline-adjusted ANCOVA
+# Gains in perceived self-defense capacity after psychological skills training remained significant after baseline-adjusted ANCOVA in elite female wrestlers
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3` · `i3` large
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i3` After adjusting for baseline imbalances, adjusted post-test scores remained significantly higher in the PST group than the control group for SP and DP. [→ Tutal V 2026](#tutal-v-2026)
+`q3 i3` After adjusting for baseline imbalances, adjusted post-test ratings of perceived capacity remained significantly higher in the PST group than the control group for simple (SP) and dangerous (DP) attacks. [→ Tutal V 2026](#tutal-v-2026)
 
 ## Evidence
 
@@ -47,3 +47,4 @@ Supplementary baseline-adjusted ANCOVA in the randomized trial, with pre-interve
 - [ANCOVA adjustment for baseline imbalance left significant post-test group differences on every outcome but did not remove design concerns](ppa-ancova-adjusted-robustness.md) — related
 - [An 8-week PST program increased perceived self-defense capacity against dangerous physical attacks (DP) relative to routine training](pst-increases-perceived-dangerous-self-defense-wrestlers.md) — related
 - [Regression confirms robust intervention effect after covariate adjustment (B=3.924)](llm-vsp-regression-robust-effect.md) — related
+- [ANCOVA adjusting for baseline imbalance shows a large group effect favoring PhET instruction, with partial η² = 0.546](ancova-group-effect-phet-functions.md) — related

@@ -42,6 +42,7 @@ Crowdsourcing, fuelled by platforms such as Amazon's Mechanical Turk, can draw o
 
 - [Use simulated learners to scale up formative evaluation and component validation, without replacing summative studies](simulated-learners-evaluation-strategy.md)
 - [Crowdsourced study pipeline with quality control for investigating pedagogies at scale](turker-learning-study-pipeline.md)
+- [Use crowdsourced usability testing as a resource-efficient, statistically validated alternative to traditional testing when evaluating LMS platforms](crowdsourced-usability-testing-for-lms-evaluation-strategy.md)
 
 ## Examples
 -

@@ -52,12 +52,10 @@ Interview comments from participants in a small study of Spaceteam ESL as a clas
 - [Fluency showed a trend toward significance for the treatment group between pre- and post-tests (p=.055), suggesting digital game pressure may push learners to speak faster](pan-fluency-trend-toward-significance.md) — related
 - [Playing Spaceteam ESL as a warm-up produced no significant difference in fluency improvement between treatment and control groups over time](spaceteam-esl-no-significant-group-difference-fluency.md) — related
 - [EFL students report that games reduce speaking stress and improve speaking skills](games-reduce-speaking-stress-improve-skills.md) — related
-- Videogame play in class fostered peer competition, peer support, and student attention and immersion — related
 - [AI reduces foreign language anxiety and strengthens self-efficacy and self-confidence, supporting the Affective Foundation Pathway](ai-reduces-fl-anxiety-private-practice.md) — related
 - [Play rehearsal and performance were perceived as the most exciting and enjoyable RSA stages, building confidence in speaking English](rsa-acting-confidence-enjoyment.md) — related
-- Pair interaction reportedly reduces anxiety and increases confidence and motivation — related
 - [Clinical instructors perceive SBE role-play as mitigating language barriers when teaching international students from non-English-speaking countries](sbe-language-barrier-mitigation.md) — related
 - [Registered game-play data showed goal accomplishment was more likely when players were motivated and less likely when they lacked time or experienced location as a barrier](balance-it-goal-accomplishment-predictors.md) — related
 - [Students reported feeling less stressed and more involved in the assisted active learning sequence, and suggested complementing it with regular instruction](student-interviews-less-stress-more-involved.md) — related
-- Interviewed students reported heightened motivation, an active atmosphere, essential teacher guidance, and perceived reading and soft-skill gains, alongside competitive pressure — related
 - [Foreign language knowledge influences attention and engagement in digital collaborative environments](foreign-language-knowledge-engagement.md) — related
+- [Learners perceived the Siri and CAPE integration as motivating and an effective tool for speaking development](siri-cape-learners-perceive-motivation-speaking-gains.md) — related

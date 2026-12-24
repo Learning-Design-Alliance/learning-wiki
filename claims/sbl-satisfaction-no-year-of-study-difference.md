@@ -45,6 +45,5 @@ Comparison of satisfaction and challenge scores by year of education among 84 ma
 
 
 ## Related Claims
-- A small but statistically significant gender difference in SBL satisfaction scores favored female students (p=0.001) — related
 - [Post-simulation satisfaction, self-confidence, and perceptions of educational practices differ significantly by academic year, with higher values among students in more advanced years and large effect sizes](sbl-satisfaction-confidence-increase-with-academic-year.md) — reports the opposite
 - [Performance improvements after simulation-based learning were statistically significant for both male and female students across all assessment domains](sbl-improvements-consistent-across-genders.md) — related

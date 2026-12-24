@@ -46,9 +46,6 @@ Self-reported structured feedback from all 150 students using a pre-validated Li
 
 ## Related Claims
 - [Both conventional tutorials and the jigsaw peer learning module significantly improved first-year medical students' pre-to-post test scores](plm-and-ct-both-improve-pre-post-scores.md) — related
-- [Student perceptions of peer instruction were generally favorable.](pi-favorable-student-perceptions.md) — related
 - [The jigsaw peer learning module produced a larger score improvement than conventional tutorials, about 10% higher and statistically significant](plm-gain-exceeds-ct-gain.md) — related
-- Most students endorse the service learning model and would recommend it for future students — related
 - [Learners rated the microlearning-based pharmacovigilance e-learning modules very highly, with over 90% selecting 'excellent' or 'good'](over-90-percent-rated-modules-excellent-or-good.md) — related
-- Interns evaluate the 5-day intensive curriculum very positively, with most endorsing continuation and expansion — related
 - [Students taught with the Power Point game report very good perceptions of its effectiveness, with percentages of 90.6, 89.3 and 93.1 across three vocabulary-related aspects](powerpoint-game-very-good-student-perception.md) — related

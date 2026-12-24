@@ -47,7 +47,6 @@ Authors' interpretation in the discussion, not a tested result: the programme "w
 ## Related Claims
 - [A six-step stakeholder prioritisation process narrowed 370 UKFP competencies to 12 competency areas for a national simulation curriculum](six-step-prioritisation-370-to-12-competencies.md) — related
 - [Leveraging pre-existing networks or hubs may support greater potential for long-term sustainability of cross-sector reform](preexisting-networks-support-sustainability.md) — related
-- Private practice clinicians report high willingness to pay for PR training when linked to funding rebates — related
 - [Interviewees identified leadership prioritization, staff buy-in, and investments in staffing, training, partnerships, and funding as facilitators of trauma-engaged implementation](leadership-buy-in-investments-facilitate-trauma-engaged-implementation.md) — related
 - [Grounding curriculum development in conceptual frameworks and a systematic process (Kern) enabled scholarly dissemination of a pediatrics curriculum beyond the authors' institution](kern-framework-scholarly-dissemination-pediatrics-curriculum.md) — related
 - [Demonstrated clinician performance and client outcomes from the pilot and subsequent cohorts led to recurring state legislative funding for statewide dissemination of evidence-based treatments](outcomes-evidence-led-legislative-funding.md) — related

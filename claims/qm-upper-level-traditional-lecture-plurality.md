@@ -49,4 +49,3 @@ Survey of 76 upper-level QM instructors asked to select teaching methodology fro
 - [The most used pedagogical resources in surveyed upper-level QM courses are in-class group work, pre-class readings, and simulations](qm-pedagogical-resources-top-three.md) — related
 - [After traditional lecture-based instruction, upper-level undergraduate QM students performed poorly on all pretest questions about the free electron gas](poor-pretest-performance-free-electron-gas-traditional-instruction.md) — related
 - [Instructors' major concern is students' conceptual difficulties in QM, which one instructor viewed as avoidable in many situations if inaccurate descriptions are not taught](qm-instructors-conceptual-difficulties-primary-concern.md) — related
-- Instructors agree that the primary goals of an upper-division QM course are learning the postulates and formalism and applying the formalism to solve diverse problems — related

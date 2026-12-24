@@ -52,6 +52,8 @@ A staged procedure for adapting an educational assessment instrument to a new cu
 - [Translate and culturally adapt an assessment instrument following the ISPOR Task Force process with originator approval](ispor-translation-cultural-adaptation-strategy.md)
 - [Multi-stage instrument development combining a systematic review, Delphi expert rounds and teacher consultation](ecaq-multi-stage-item-development-strategy.md)
 - [Use eDelphi studies with expert panels to establish consensus on definitions of emergent learning design constructs](edelphi-consensus-emergent-constructs.md)
+- [Dual-phase pre-effectiveness validation: Modified Delphi content validation followed by school-based pilot feasibility testing](dual-phase-delphi-plus-feasibility-pilot-strategy.md)
+- [Five-phase child-centered cross-cultural adaptation process combining translation, expert review, focus group, pilot testing, and psychometric analysis](five-phase-cross-cultural-adaptation-process.md)
 
 ## Examples
 -

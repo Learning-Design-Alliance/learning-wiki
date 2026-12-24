@@ -50,7 +50,6 @@ Qualitative case study of Jennie, who never spoke one-on-one with a teacher or c
 - [Even students with stellar qualifications and strong plans can fail to enroll after career uncertainty, incomplete financial aid paperwork, and no extended adult conversation about college combine to make choice feel too risky](combined-barriers-summer-melt-marco.md) — possibly the same claim (merge candidate)
 - [Despite strong academic qualifications, IB DP students often have limited access to the social capital needed to navigate college course selection and access faculty support](ib-dp-students-limited-social-capital.md) — related
 - [Nearly two-thirds of graduates from academically advanced programs graduate with access to a selective or very selective four-year college](cps-advanced-programs-two-thirds-selective-qualified.md) — related
-- One-fifth of students in academically advanced programs do not apply to any four-year college — related
 - [Even highly qualified students need strong parental support combined with structured school support to conduct an effective college search and enroll in a matched college](parental-and-structured-school-support-college-search.md) — related
 - [Even the top students in a school can go almost unnoticed by adults in college planning, missing steering to selective colleges and relying on luck to find a good fit](top-students-unnoticed-college-planning.md) — related
 - [IB DP students report feeling prepared to succeed and excel in college coursework, crediting the IB DP with teaching the specific skills and behaviors college demands](ib-dp-students-feel-prepared-and-excel.md) — related
@@ -58,7 +57,4 @@ Qualitative case study of Jennie, who never spoke one-on-one with a teacher or c
 - [Becoming too focused on a single college option left a highly qualified student with no fallback when that option fell through, and she did not enroll in college](single-option-focus-summer-melt-risk.md) — related
 - [Most interviewed CPS seniors describe senior year as unchallenging and easier than previous years](seniors-describe-senior-year-unchallenging.md) — related
 - [Information barriers disadvantage low-income students in the college transition: bright low-income students miss selective colleges, and mailed information packages raise application and enrollment](college-information-barriers-low-income-students.md) — related
-- The summer between high school graduation and college start is a vulnerable period in which students intending to enroll fail to matriculate (summer melt) — related
-- Financial and informational barriers dominate students' summers and can force them to reopen college decisions — a broader claim this one bears on
-- Estevan made concrete plans to pursue a science career, including honor roll, IB enrollment, scholarships, and college — related
 - [First-generation Native Hawaiian students face financial barriers that can interrupt college persistence, including dropping out over unpaid funding](financial-barriers-native-hawaiian-astronomy-students.md) — related

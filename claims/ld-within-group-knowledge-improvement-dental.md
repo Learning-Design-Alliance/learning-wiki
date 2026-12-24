@@ -50,3 +50,4 @@ Paired within-group analysis of the LD group's pre- and postprocedural questionn
 - [Both groups improved significantly from pre- to post-test, with a larger within-group gain in the flipped classroom group (d = 1.87 vs. d = 0.86)](within-group-gains-larger-flipped-group.md) — related
 - [All three teaching methods (live, flipped video, interactive flipped) produced statistically significant pre-to-post knowledge gains in a single dental lecture](three-methods-significant-pre-post-gains-dental-lecture.md) — related
 - [Delirium knowledge questionnaire scores rose from pre-test to post-test in both the live-scene and video groups, with large pre-post effect sizes](live-scene-and-video-groups-improve-delirium-knowledge-large-es.md) — related
+- [All three groups improved significantly from pre-test to post-test, with large within-group effects.](within-group-prepost-gains-all-groups.md) — a narrower finding that bears on this claim

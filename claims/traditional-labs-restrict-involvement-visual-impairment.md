@@ -42,12 +42,11 @@ Problem-framing statement of the systematic review of 18 publications on accessi
 > "Due to their dependence on visual cues, traditional laboratory settings provide difficulties and restrict full involvement."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: abstract only
 
 ## Learner Variables
 - [Access](../learner-variables/access.md) — moderator: an instructional effect differs with it
 
 ## Related Claims
 - [Adaptive laboratory equipment such as 3D models and speech-activated gadgets greatly enhances self-directed learning among students with visual impairments](adaptive-lab-equipment-enhances-self-directed-learning.md) — related
-- [A systematic review of 18 research publications identifies accessibility solutions for science laboratories serving students with visual impairments](systematic-review-18-publications-lab-accessibility-solutions.md) — related
 - [Spatial audio cues with gaze-based selection and configurable contrast improve XR accessibility for visually impaired and neurodivergent learners (as reported by cited 2025 studies)](spatial-audio-gaze-configurable-contrast-xr-accessibility.md) — related

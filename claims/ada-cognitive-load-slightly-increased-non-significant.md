@@ -56,7 +56,7 @@ Mann-Whitney U comparison of post-intervention cognitive load in the cluster-ran
 - [Learning performance improved over time and differed by group, but ADA showed no significant group-by-time interaction advantage over conventional materials](ada-no-significant-performance-interaction.md) — related
 - [Training on AI interaction strategies slightly increases cognitive load during AI-assisted design](ai-interaction-training-slightly-increases-cognitive-load.md) — related
 - [Instructional videos and AI chatbots show complementary rather than redundant functions for science learning](videos-and-ai-chatbots-complementary-functions.md) — related
-- [Chatbot-guided feedback SRL improved university students' meta-cognition tendency and self-regulated learning more than conventional SRL](srl-cgf-improves-metacognition-and-srl.md) — related
+- [University students in a class using self-regulated learning with chatbot-guided feedback rated their meta-cognition tendency and self-regulated learning higher than a class using conventional self-regulated learning](srl-cgf-improves-metacognition-and-srl.md) — related
 - [Learning with AI-generated explanations lowers both intrinsic and extrinsic cognitive load compared with textbook materials](ai-explanations-lower-cognitive-load.md) — related
 - [Dashboard use increases test anxiety and mental load but not mental effort](srl-lad-increases-anxiety-mental-load.md) — related
 - [Both AI chatbot and tiered support significantly reduce intrinsic and extraneous cognitive load compared with static textbook-style support in ninth-grade physics problem solving](chatbot-tiered-support-reduce-cognitive-load-vs-textbook-physics.md) — reports the opposite
@@ -66,3 +66,4 @@ Mann-Whitney U comparison of post-intervention cognitive load in the cluster-ran
 - [Extrinsic cognitive load is significantly lower for students doing smartphone-based experimental exercises than for those doing paper–pencil tests, while intrinsic and germane loads are similar](smartphone-exercises-lower-extrinsic-load.md) — related
 - [In-service personnel using an adaptive microlearning system reported significantly lower cognitive load than those using a conventional microlearning system](aml-lower-cognitive-load-than-cml.md) — related
 - [Using the iLearnTech AI chatbot significantly reduces junior secondary students' cognitive load compared with traditional instruction](chatbot-reduces-cognitive-load-jss.md) — related
+- [Fourth-graders taught narrative writing with a deep learning-based chatbot had lower cognitive load scores than peers taught conventionally](chatbot-reduces-cognitive-load-narrative-writing.md) — reports the opposite

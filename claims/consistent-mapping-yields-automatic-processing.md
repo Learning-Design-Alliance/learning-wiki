@@ -49,3 +49,4 @@ The review reports, citing Schneider & Shiffrin (1977), a series of studies in w
 
 ## Related Claims
 - [Automatic word recognition frees resources for comprehension](automatic-word-recognition-frees-resources-for-comprehension.md) — a broader claim this one bears on
+- [Improved visual design of medication labels may help nurses recognise drug names and search more efficiently, a scoping review reports](visual-design-may-aid-drug-name-recognition-nurses-review.md) — related

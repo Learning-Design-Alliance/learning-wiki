@@ -45,8 +45,3 @@ Equivalence check at semester start using cumulative GPAs from the university in
 
 
 ## Related Claims
-- Course achievement statistically predicts students' cumulative GPA, leading the authors to predict GPA gains if blended flipped learning continued to graduation — related
-- No statistically significant difference in GPA between the Jigsaw and control groups before treatment — related
-- Baseline academic achievement was homogeneous between the flipped and semi-traditional groups before the experiment — related
-- [The jigsaw and flip flashcard groups were comparable in baseline academic performance before the intervention](comparable-baseline-formative-scores-groups.md) — related
-- [Baseline pretest scores did not differ significantly between the experimental and control groups](proteus-study-baseline-pretest-equivalence.md) — related

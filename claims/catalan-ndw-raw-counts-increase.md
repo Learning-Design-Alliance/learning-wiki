@@ -48,4 +48,4 @@ Model B, a linear mixed-effects model of raw counts of NDW in Catalan in the clu
 ## Related Claims
 - [Gains in Catalan lexical diversity were driven by greater language productivity: when TNW was controlled, the experimental group's rate of lexical diversity decreased](catalan-ndw-length-controlled-gains-productivity-driven.md) — related
 - [A nine-session multimodal narrative intervention delivered in Catalan significantly increased preschoolers' Catalan language productivity (TNW) relative to controls](catalan-tnw-gains-mmn-narrative-intervention.md) — related
-- [The intervention produced no significant change in Spanish narrative productivity or lexical diversity, indicating the Catalan gains were language-specific](spanish-output-unchanged-language-specific-gains.md) — related
+- [No significant change in Spanish narrative productivity or lexical diversity was detected after the Catalan intervention, but the tests had very low power (7–13%)](spanish-output-unchanged-language-specific-gains.md) — related

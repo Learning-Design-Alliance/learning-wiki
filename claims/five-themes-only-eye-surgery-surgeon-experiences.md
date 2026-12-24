@@ -47,5 +47,3 @@ Qualitative thematic analysis of audio-recorded, semistructured interviews with 
 ## Related Claims
 - [Senior surgeons perceive that current ophthalmology training provides insufficient exposure to high-stakes cases, with falling case numbers and shortened training years leaving trainees unprepared for only eye surgery](unmet-training-needs-ophthalmology-high-stakes.md) — a narrower finding that bears on this claim
 - [Surgeons emphasise mentorship as central to becoming a successful only eye surgeon, but cite lack of formal recognition of mentoring and time commitment as barriers](mentorship-value-only-eye-surgery.md) — a narrower finding that bears on this claim
-- Surgeons report using preoperative, intraoperative and postoperative risk-reduction strategies for only eye surgery, including optimal instrument sets, mental visualisation, experienced second surgeons, and closer follow-up — a narrower finding that bears on this claim
-- Surgeons who have lost an only eye describe lasting personal responsibility and blame, and perceive a lack of formal support pathways, with lack of time a barrier to seeking help — a narrower finding that bears on this claim

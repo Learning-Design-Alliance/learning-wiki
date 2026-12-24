@@ -50,3 +50,4 @@ The between-subjects experiment compared example–problem–example–problem w
 - [Example-based sequences outperform problem-only practice for novices, and fading support is argued to aid transfer](worked-examples-with-practice-improve-transfer.md) — the general claim this finding bears on, with the studies behind it
 
 - [Four-arm novice circuit contrast](worked-example-problem-sequences.md)
+- [Training objects identical to those in the transfer test, learned by trial and error, give no detectable transfer advantage over generic objects](stimulus-correspondence-no-detectable-transfer-advantage-vr-search.md) — related

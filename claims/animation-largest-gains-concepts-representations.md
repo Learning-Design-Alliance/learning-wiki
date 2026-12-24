@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Animation-supported instruction's effect was most pronounced on internal connections, especially connection among concepts (d = 1.70) and connection among representations (d = 1.45)."
-description: "Animation-supported instruction's effect was most pronounced on internal connections, especially connection among concepts (d = 1.70) and connection among representations (d = 1.45)."
+title: "In the animation-supported group, pretest-to-posttest gains were largest for internal connections (d = 1.89), including connections among concepts (d = 1.70) and among representations (d = 1.45)"
+description: "In the animation-supported group, pretest-to-posttest gains were largest for internal connections (d = 1.89), including connections among concepts (d = 1.70) and among representations (d = 1.45)"
 id: animation-largest-gains-concepts-representations
 status: review
 generated:
@@ -28,7 +28,7 @@ sources:
     rigour: "?"
 ---
 
-# Animation-supported instruction's effect was most pronounced on internal connections, especially connection among concepts (d = 1.70) and connection among representations (d = 1.45).
+# In the animation-supported group, pretest-to-posttest gains were largest for internal connections (d = 1.89), including connections among concepts (d = 1.70) and among representations (d = 1.45)
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r1` · `q2` · `i2`–`i3`
@@ -66,5 +66,5 @@ Authors' stated interpretation of the smallest experimental-group effects, which
 
 ## Related Claims
 - [The experimental group's MCST scores rose from low to high achievement from pretest to posttest within the animation condition (d = 2.05).](animation-group-pretest-posttest-gain-very-large.md) — related
-- [Animation-supported instruction significantly improved pre-service teachers' overall mathematical connection skills compared with conventional teaching (ANCOVA η² = .360).](animation-instruction-improves-mathematical-connection-skills.md) — a broader claim this one bears on
-- [Conventional teaching produced smaller and less consistent improvements than animation-supported instruction across most connection dimensions.](control-group-smaller-inconsistent-gains.md) — related
+- [Pre-service teachers taught with animation-supported instruction scored higher on mathematical connection skills than those taught conventionally, after adjusting for pretest (η² = .360)](animation-instruction-improves-mathematical-connection-skills.md) — a broader claim this one bears on
+- [Students taught conventionally showed smaller and less consistent pretest-to-posttest gains than students taught with animation-supported instruction across most connection dimensions](control-group-smaller-inconsistent-gains.md) — related

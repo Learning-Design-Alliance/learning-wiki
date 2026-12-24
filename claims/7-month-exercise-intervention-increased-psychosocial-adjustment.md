@@ -46,11 +46,11 @@ Pre-test/post-test quasi-experiment in one Lithuanian secondary school; experime
 
 ## Related Claims
 - [The 7-month exercise intervention significantly increased adolescent self-esteem scores from pre-test to post-test](exercise-intervention-increased-adolescent-self-esteem.md) — a narrower finding that bears on this claim
-- The 7-month exercise intervention significantly increased adolescent evaluation-by-others scores from pre-test to post-test — a narrower finding that bears on this claim
-- The 7-month exercise intervention significantly decreased somatic, personality and social anxiety among experimental-group adolescents — a narrower finding that bears on this claim
 - [Emotional comfort, internality and dominance scores did not change significantly after the 7-month exercise intervention](exercise-intervention-no-change-emotional-comfort-internality-dominance.md) — related
 - [Self-esteem, measured by the BASE scale, improved significantly more in the intervention group than controls](steps-for-life-self-esteem-improvement.md) — a narrower finding that bears on this claim
 - [Yoga and regular PE classes both improved body image and mood with no significant difference between groups (review reports Halliwell et al., 2018)](yoga-versus-pe-body-image-null-difference.md) — related
 - [A sport education model physical education programme significantly reduced adolescents' negative affect, with a medium effect size](sport-education-programme-reduced-negative-affect.md) — related
 - [Anxiety moderated the programme's effect on self-esteem: low- and medium-anxiety adolescents improved, high-anxiety adolescents did not.](anxiety-moderates-emotic-self-esteem-effect.md) — related
 - [After baseline adjustment, several mood-state differences favored the experimental group, but anxiety–tension showed no difference and confusion–perplexity was higher in the experimental group](ancova-adjusted-mood-differences-mixed.md) — related
+- [Adolescents with depressive and anxiety disorders reported higher total coping scores after a nurse-led psychosocial intervention than before it (single group, no control)](nursing-intervention-coping-score-improvement.md) — a narrower finding that bears on this claim
+- [Adolescents with excess body weight report higher self-efficacy, self-esteem and well-being after eight weeks of extra VR or in-person sports classes than after regular physical education alone](extra-sports-classes-self-reported-self-efficacy-adolescents.md) — related

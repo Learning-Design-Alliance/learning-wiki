@@ -47,4 +47,4 @@ Post-test between-group analysis of a control-group pretest-posttest experiment 
 ## Related Claims
 - [Physics-STAR tutoring reduced time spent on information-based questions relative to the other two tutoring methods](physics-star-reduced-information-question-time.md) — related
 - [All three tutoring methods produced comparable post-test gains on conceptual and computational physics questions](tutoring-methods-comparable-conceptual-computational.md) — related
-- [Qualitative transcript analysis showed the KBD robot used Socratic questioning, slide-grounded sourced claims, and explained feedback far more often, while the control robot produced false statements and never cited sources](kbd-manipulation-check-behavioral-differences-transcripts.md) — related
+- [In three coded transcripts per condition, a robot tutor with knowledge-based design asked more Socratic questions and tied most claims to the slides, while the control robot made ten false statements and cited no sources](kbd-manipulation-check-behavioral-differences-transcripts.md) — related

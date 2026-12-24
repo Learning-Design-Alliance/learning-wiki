@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Extracurricular involvement and adult mentorship are associated with reversal of gifted underachievement
-description: Extracurricular involvement and adult mentorship are associated with reversal of gifted underachievement
+title: "Gifted students in extracurricular activities are typically not underachievers, and gifted students who reversed underachievement often credit an adult's influence"
+description: "Gifted students in extracurricular activities are typically not underachievers, and gifted students who reversed underachievement often credit an adult's influence"
 id: extracurriculars-mentoring-reverse-underachievement
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 1
 ---
 
-# Extracurricular involvement and adult mentorship are associated with reversal of gifted underachievement
+# Gifted students in extracurricular activities are typically not underachievers, and gifted students who reversed underachievement often credit an adult's influence
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · review `r1` · `q2`
@@ -43,11 +43,9 @@ The brief reports, citing prior studies, that "Gifted students who have reversed
 > "Gifted students who are involved in extracurricular activities typically are not underachievers (Colangelo et al., 1993; Reis et al., 1995)."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The brief compares groups' enrolment shares (17.8%, 17.1%) with 3.1-4.3% called shares of identified gifted students; these look like each group's own identification rate, so the size of the gap should be checked against NCES (2007) before it is quoted.
 
 ## Related Claims
 - [Parent involvement is associated with higher academic achievement in meta-analyses of mostly correlational studies](parent-involvement-improves-achievement.md) — related
-- Mentorship timing has divergent effects on LC101 persistence: post-application mentorship increases course completion odds while pre-application mentorship decreases persistence across both phases — related
 - [Contextual themes (extracurricular activities, environmental/school safety) are associated with school belonging](contextual-themes-school-belonging.md) — related
-- Conspicuous talent does not reliably succeed on its own; success requires physical energy and willpower that gifted individuals often lack — related
 - [High-quality mentorship is associated with lower odds of being stalled in academic rank (OR 0.28), while never having had a mentor raises the odds (OR 3.38)](high-quality-mentorship-less-stalled-in-rank.md) — related

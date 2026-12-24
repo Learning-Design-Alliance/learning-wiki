@@ -45,7 +45,6 @@ Semi-experimental two-group study of 97 third graders (47 experimental, 50 contr
 
 
 ## Related Claims
-- Blended learning produced higher post-achievement in third-grade science than traditional teaching, explaining 16.9% of variance — related
 - [Blackboard-based blended teaching produced significantly higher academic achievement than traditional teaching, with η² = 0.75](blackboard-blended-teaching-achievement-eta-075.md) — related
 - [Project-based learning produces significantly higher academic achievement than traditional teaching, explaining 24% of the variance in achievement](pbl-raises-achievement-24-percent-variance.md) — related
-- [Technology-oriented differentiated instruction raises third-graders' motivation to learn science more than regular instruction](technology-oriented-di-raises-third-grade-science-motivation.md) — related
+- [Third-graders taught science with technology-oriented differentiated instruction were rated higher on motivation to learn science than a regularly taught group](technology-oriented-di-raises-third-grade-science-motivation.md) — related

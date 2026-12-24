@@ -59,6 +59,5 @@ Inductive qualitative analysis of five academic staff interviews (20–30 minute
 - [Questionnaire surveys favor PBL over LBL for theoretical knowledge mastery, clinical diagnostic thinking, teamwork, problem solving, document consultation, learning interest, and learning efficiency](pbl-questionnaire-advantages-chinese-srt.md) — related
 - [PBL interns report higher self-efficacy, instructional satisfaction, and perceived critical-thinking improvement than lecture-taught interns](pbl-self-evaluated-learning-gains-esophageal.md) — related
 - [Student self-ratings exceeded instructor expectations in four competency domains but fell short in professional knowledge-skills and teamwork](self-ratings-versus-instructor-expectations-gap.md) — related
-- Students and tutors positively welcomed the blended PBL course and used PBL strategies to resolve implementation issues — related
 - [Anonymous peer review supports perceived competence: students perceived improved work quality, critical thinking and workplace skills, with noted difficulties](anonymous-peer-review-perceived-competence.md) — related
 - [Teachers in the BOPPPS-PBL group reported higher self-efficacy for questioning, assessment, alternative strategies and fostering critical thinking](boppps-pbl-teacher-self-efficacy.md) — related

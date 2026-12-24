@@ -46,4 +46,3 @@ Node-importance analysis of the IKPN using eigenvector centrality E, which showe
 
 ## Related Claims
 - [KPNs of NCEE physics examinations are scale-free, strongly assortative, and mostly small-world networks](kpn-topological-properties.md) — related
-- ENEM 2009-2011 Physics content distribution privileges electromagnetism, waves and thermal physics over mechanics — related

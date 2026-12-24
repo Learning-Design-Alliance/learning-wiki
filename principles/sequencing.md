@@ -48,7 +48,7 @@ sources:
 # Sequencing
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 73 claims (45 for, 27 mixed, 1 against) · 61 studies (32 causal, 11 theoretical, 10 review, 3 associational, 2 quant-synthesis, 2 design, 1 qualitative), `q1`–`q4` · 9 of 61 report an effect size · 68 claims rest on one study
+> **Evidence** · 73 claims (45 for, 27 mixed, 1 against) · 61 studies (32 causal, 11 theoretical, 10 review, 3 associational, 2 quant-synthesis, 2 design, 1 qualitative), `q1`–`q4` · 8 of 61 report an effect size · 68 claims rest on one study
 
 ## Conditional relationship
 
@@ -262,6 +262,7 @@ Performance during practice, unaided performance at the end of the unit, delayed
 - [Reverse 'application to definition' path: start from societal concepts and reveal the physics quantities behind them](../strategies/application-to-definition-reverse-path.md)
 - [Design in-class activities so students struggle with a problem before the mini-lecture that shows how an expert organizes it](../strategies/struggle-before-mini-lecture-strategy.md)
 - [Teach Taylor series kinematics in the introductory calculus sequence to leverage prior physics knowledge and motivate Taylor series](../strategies/taylor-series-kinematics-in-calculus-sequence.md)
+- [Teach the VR controls first, then turn practice to memorizing the procedure](../strategies/teach-vr-controls-first-then-practise-memorizing-procedure-sequence.md)
 
 ## Key Sources
 - Reigeluth, C. M. (1979). In search of a better way to organize instruction: The elaboration theory. *Journal of Instructional Development, 2*(3), 8-15. [doi:10.1007/bf02984374](https://doi.org/10.1007/bf02984374)

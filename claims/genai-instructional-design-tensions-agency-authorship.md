@@ -46,11 +46,9 @@ Thematic synthesis finding from the review's AI-augmented instructional design t
 
 ## Related Claims
 - [Guided reflection embedded in self-assessment supports commencing students to engage responsibly and confidently with GenAI while maintaining academic integrity](guided-reflection-self-assessment-responsible-genai-engagement.md) — related
-- Human guidance remains essential for ethical grounding when integrating AI with situated learning, including resisting complacency toward generative AI outputs — related
 - [Student experiences with GenAI in design thinking fall into four themes: perceived benefits, ethical concerns, hesitance and acceptance, and critical validation](genai-design-thinking-four-themes.md) — related
 - [Student reflections revealed tensions between efficiency and academic integrity, and uncertainty about institutional expectations of GenAI use](tensions-efficiency-integrity-uncertain-expectations.md) — related
 - [Engineering faculty report reluctant engagement with GenAI, concerns about cognitive offloading, and frustration with uncoordinated institutional policy](faculty-reluctant-engagement-genai.md) — related
-- Teachers find ChatGPT a creative, fast, iterative brainstorming partner that adds specific numbers and details when posing math questions from photos — related
 - [Pedagogically scaffolded generative AI in design thinking education augments rather than replaces human judgment](genai-scaffolded-augments-human-judgment-design-thinking.md) — related
 - [Teachers sought to preserve student thinking and authorship by bounding chatbot answer-giving and maintaining teacher control over scope](teachers-preserve-student-thinking-bound-answer-giving.md) — related
 - [Oral assessments are recommended as a strategy to maintain academic integrity against AI use](oral-assessments-academic-integrity-ai.md) — related
@@ -61,3 +59,4 @@ Thematic synthesis finding from the review's AI-augmented instructional design t
 - [Technology integration functioned as both an enabler and a disruptor of academics' professional identities](technology-dual-role-enabler-disruptor-identity.md) — related
 - [MISTT analysis revealed mismatches in teacher identity expectations which may hinder effective technology integration](mistt-identity-expectation-mismatches-hinder-technology-integration.md) — related
 - [Course-by-course and per-instructor GenAI decision-making produces mixed messages for students and fragmented expectations across a program](per-course-genai-decisions-fragmented-expectations.md) — related
+- [Student-teacher groups reported that ChatGPT made work more efficient and technology-focused, while some described less peer-to-peer idea-building and less creativity](ai-collaboration-tensions.md) — a narrower finding that bears on this claim

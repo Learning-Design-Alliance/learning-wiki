@@ -45,5 +45,4 @@ PLS-SEM bootstrap analysis of the 425-respondent survey tested both mediation pa
 
 ## Related Claims
 - [Pathways thinking strengthens the inconsistency–challenge appraisal link and the positive conditional indirect effect, but does not significantly weaken the hindrance pathway](pathways-thinking-asymmetric-moderation.md) — related
-- Perceived GAI advocacy–practice inconsistency is positively associated with both hindrance and challenge appraisal in students' actual experiences — related
 - [Art students in a high-inconsistency scenario report stronger challenge and hindrance appraisals than those in a low-inconsistency scenario](high-inconsistency-scenario-raises-both-appraisals.md) — related

@@ -1,7 +1,7 @@
 ---
 type: claim
-title: The aerobic program promotes more positive global self-concept in preschoolers (medium effect)
-description: The aerobic program promotes more positive global self-concept in preschoolers (medium effect)
+title: "Preschoolers in a kindergarten with an aerobic morning-run program gained more in self-reported global self-concept than children in a comparison kindergarten (medium difference)"
+description: "Preschoolers in a kindergarten with an aerobic morning-run program gained more in self-reported global self-concept than children in a comparison kindergarten (medium difference)"
 id: aerobic-morning-run-raises-total-self-concept-preschoolers
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 1
 ---
 
-# The aerobic program promotes more positive global self-concept in preschoolers (medium effect)
+# Preschoolers in a kindergarten with an aerobic morning-run program gained more in self-reported global self-concept than children in a comparison kindergarten (medium difference)
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2` · `i2` medium
@@ -28,7 +28,7 @@ sources:
 > **Design limits** · Zhao L 2026: the intervention came bundled with another change; groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-23)
 
 ## Subclaims
-`q2 i2` Total self-concept showed a significant Time × Group interaction (partial η² = 0.128, medium effect), with the experimental group improving significantly more than the control group. [→ Zhao L 2026](#zhao-l-2026)
+`q2 i2` Self-reported total self-concept showed a significant Time × Group interaction (partial η² = 0.128, medium effect), with the experimental group improving significantly more than the control group. [→ Zhao L 2026](#zhao-l-2026)
 
 ## Evidence
 
@@ -43,9 +43,9 @@ RM-ANOVA on 60 preschoolers' total self-concept scores from the 22-item Preschoo
 > "a significant interaction was found for the total self-concept score (F = 5.580, df = 1, p = .023, partial η² = 0.128, medium effect)"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The article says 60 children with no dropouts, but its F and partial eta squared values imply about 44 children in the fitness analyses and 40 in the self-concept analyses; several printed Cohen's d values do not follow from their means and SDs (20-m shuttle run gives about 1.2, not 0.91).
 
 ## Related Claims
-- [The aerobic program significantly increases preschoolers' perceived teacher acceptance beyond natural development (large effect)](aerobic-morning-run-increases-teacher-acceptance-preschoolers.md) — related
-- [A purely aerobic running program does not improve preschoolers' perceived cognitive competence](aerobic-morning-run-null-cognitive-competence-self-concept.md) — related
+- [Preschoolers in a kindergarten with a teacher-led aerobic morning-run program gained more in self-reported teacher acceptance than children in a comparison kindergarten](aerobic-morning-run-increases-teacher-acceptance-preschoolers.md) — related
+- [Preschoolers in a purely aerobic running program did not gain significantly more in perceived cognitive competence than children in a comparison kindergarten](aerobic-morning-run-null-cognitive-competence-self-concept.md) — related
 - [Cardiorespiratory endurance and bilateral hopping significantly predict preschoolers' total self-concept (exploratory regression)](fitness-predictors-preschool-self-concept-regression.md) — related

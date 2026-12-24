@@ -47,6 +47,5 @@ One-way ANOVA across the four communities (Table 2): value efficacy F=26.550, sk
 
 ## Related Claims
 - [AIGC literacy (using and evaluating) differs significantly across communities, with science-dominant students outperforming humanities and social sciences peers](community-differences-aigc-literacy.md) — related
-- Within-community homogeneity holds for skill and usage efficacy and both AIGC literacy dimensions, but value efficacy diverges within communities 3 and 4 — related
 - [Motivational efficacy partially mediates the negative effect of moving from science to humanities communities on Using AIGC, with skill efficacy the largest indirect path](mediation-community-using-aigc.md) — related
-- Curriculum-similarity network analysis of 31 Nanjing University departments identifies four disciplinary communities with sequentially decreasing degree centrality — related
+- [No disciplinary differences emerged in any trust dimension across administrative/economics, humanities, and scientific majors](no-disciplinary-differences-trust-ai-content.md) — reports the opposite

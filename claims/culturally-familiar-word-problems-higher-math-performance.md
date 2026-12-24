@@ -38,14 +38,14 @@ Simon Ntumi, Saba Nixon Adzifome, Theophilus Nyamekye & Foster Kwame Vedor (2026
 
 `q3 · i3` · `causal · r2`
 
-Quasi-experimental between-subjects study of 160 multilingual Ghanaian students solving culturally familiar or unfamiliar word problems; independent samples t-tests showed the familiar group "scored significantly higher in mathematics performance (M = 7.21, SD = 1.64)" with d = 0.89.
+Quasi-experimental between-subjects study of 160 multilingual Ghanaian students solving culturally familiar or unfamiliar word problems; independent samples t-tests showed the familiar group "scored significantly higher in mathematics performance (M = 7.21, SD = 1.64)" with d = 0.89. These are the abstract's figures; Table 4 of the same article prints different ones for the maths test (M = 18.35 vs 14.70, t(158) = 6.08, d = 0.96). Assignment to condition was by class.
 
 > "students exposed to culturally familiar tasks scored significantly higher in mathematics performance (M = 7.21, SD = 1.64) than those in the control group (M = 5.83, SD = 1.59), with t(158) = 5.66, p < 0.001, d = 0.89"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Abstract and results contradict each other: performance M 7.21 vs 5.83, d=.89 (abstract) against 18.35 vs 14.70, d=.96 (Table 4); interaction F=4.31 favouring high-proficiency students (abstract) against F=8.31 favouring low-proficiency students (Table 5). Error df of 71 and 74 in the regression and MANOVA do not fit n=160.
 
 ## Related Claims
 - [Students in the culturally familiar context reported higher engagement, clarity and confidence and lower cognitive load than unfamiliar-context peers](familiar-contexts-lower-cognitive-load-higher-clarity.md) — related
-- [Cultural familiarity of word problems predicts higher engagement, lower anxiety, and greater perceived relevance of tasks](cultural-familiarity-predicts-engagement-anxiety-relevance.md) — related
-- [Language proficiency moderates the cultural familiarity effect, with benefits amplified among students with higher language skills](language-proficiency-moderates-cultural-familiarity-effect.md) — related
+- [Culturally familiar word problems predict higher self-reported engagement, lower self-reported anxiety and greater perceived relevance](cultural-familiarity-predicts-engagement-anxiety-relevance.md) — related
+- [The benefit of culturally familiar word problems varied with language proficiency, but the article contradicts itself on which students gained more](language-proficiency-moderates-cultural-familiarity-effect.md) — related

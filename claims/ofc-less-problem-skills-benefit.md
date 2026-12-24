@@ -1,7 +1,7 @@
 ---
 type: claim
-title: OFC students found the course significantly less beneficial for helping develop their problem skills than the TD group
-description: OFC students found the course significantly less beneficial for helping develop their problem skills than the TD group
+title: "Medical students in an online flipped classroom were less likely than traditionally taught students to say the course helped their problem-solving skills, though not significantly after correction for multiple tests"
+description: "Medical students in an online flipped classroom were less likely than traditionally taught students to say the course helped their problem-solving skills, though not significantly after correction for multiple tests"
 id: ofc-less-problem-skills-benefit
 status: review
 generated:
@@ -18,14 +18,14 @@ sources:
     rigour: 1
 ---
 
-# OFC students found the course significantly less beneficial for helping develop their problem skills than the TD group
+# Medical students in an online flipped classroom were less likely than traditionally taught students to say the course helped their problem-solving skills, though not significantly after correction for multiple tests
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
 > **Currency** · newest study 2023 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` On the Generic Skills scale, OFC students rated the course significantly less beneficial for developing problem skills (Q2, P = 0.048). [→ Ní Gabhann-Dromgoole J 2023](#ni-gabhann-dromgoole-j-2023)
+`q2 i?` On the Generic Skills scale, fewer OFC respondents (50% of 28) than TD respondents (74% of 23) agreed the course helped develop their problem-solving skills (Q2, uncorrected P = 0.048; Bonferroni-corrected P = 0.999). [→ Ní Gabhann-Dromgoole J 2023](#ni-gabhann-dromgoole-j-2023)
 
 ## Evidence
 
@@ -43,6 +43,6 @@ CEQ36 survey of TD versus OFC students on the ophthalmology module. On the Gener
 
 
 ## Related Claims
-- [Faculty perceived the OFC approach supported improvements in student problem solving skills, analytic skills and ability to tackle unfamiliar problems](faculty-perceived-ofc-skill-improvements.md) — related
+- [Two or three of five faculty agreed more with statements about problem-solving, analytic and unfamiliar-problem skills for the online flipped classroom than for face-to-face teaching, with no statistical evidence of a difference](faculty-perceived-ofc-skill-improvements.md) — related
 - [OFC students felt they had little choice in the way they were assessed, compared to traditional delivery students](ofc-little-choice-in-assessment.md) — related
-- [Online flipped classroom students reported the approach did not motivate students to do their best or provide adequate feedback, compared to traditional delivery students](ofc-lower-staff-motivation-feedback-satisfaction.md) — related
+- [Medical students in an online flipped classroom were less likely than traditionally taught students to say staff motivated them or gave helpful feedback, though not significantly after correction for multiple tests](ofc-lower-staff-motivation-feedback-satisfaction.md) — related

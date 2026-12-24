@@ -46,4 +46,3 @@ Group-variable comparison of the 42 Montessori-schooled and 45 traditionally sch
 
 
 ## Related Claims
-- Montessori- and traditionally-enrolled children in this sample were demographically matched on age, gender, fluid intelligence, and SES — possibly the same claim (merge candidate)

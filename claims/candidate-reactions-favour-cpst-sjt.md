@@ -37,7 +37,7 @@ Koczwara, A., Patterson, F., Zibarras, L. D., Kerrin, M., Irish, B. & Wilkinson,
 
 `q3 · i?` · `associational · r2`
 
-Candidate evaluation questionnaire based on procedural justice theory completed by 249 candidates (96% response rate) immediately after test administration; results shown in Table 4.
+Candidate evaluation questionnaire based on procedural justice theory completed by 249 pilot candidates (96% response rate) for the NVMA and 195 for the CATB, set beside feedback from 2947 candidates in the live 2009 process for the CPST and SJT (Table 4), so the tests were rated by different groups.
 
 > "Overall results show that the CPST received the most favourable feedback, followed by the SJT. Candidates did not react favourably to the NVMA, mainly as a result of perceptions of low job relevance and insufﬁcient opportunity to demon- strate ability."
 

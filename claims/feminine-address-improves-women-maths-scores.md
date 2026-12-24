@@ -74,4 +74,4 @@ OLS regression (Model 1) on native Hebrew speakers born in Israel shows the male
 - [On a task stereotypically associated with women's strengths (empathy reading comprehension), women perform better when addressed in the masculine](masculine-address-helps-women-on-female-stereotyped-task.md) — related
 - [The effect of feminine address on women's maths scores is stronger among those who acquired Hebrew early in childhood](hebrew-acquisition-age-moderates-address-effect.md) — a narrower finding that bears on this claim
 - [Women scored about 33 SAT-M points lower than men who took the same math course and received the same grade](women-33-sat-points-lower-matched-course-grade.md) — related
-- [Women admitted to MIT with lower SAT math scores perform as well as men in freshman math classes](mit-lower-sat-math-scores-equal-performance.md) — related
+- [Testimony at a 1987 congressional hearing reported that women MIT admitted with lower SAT math scores did as well as men in freshman math classes](mit-lower-sat-math-scores-equal-performance.md) — related

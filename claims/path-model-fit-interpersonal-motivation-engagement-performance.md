@@ -47,5 +47,4 @@ SEM verification of the hypothesized causal model in the 363-student sample, wit
 ## Related Claims
 - [The hypothesized sequential mediation model fits better than parallel, single-mediator, and reverse-causality alternatives](sequential-model-better-fit-alternatives.md) — related
 - [Health-related quality of life indirectly improves academic success via intrinsic motivation alone and via burnout plus intrinsic motivation serially](hrqol-indirect-effects-via-burnout-intrinsic-motivation.md) — related
-- A partial mediation model fits the TEM–sentiment–motivation data better than a full mediation model — related
 - [Attitude partially mediates the relationship between knowledge and practice in structural equation modelling](attitude-partially-mediates-knowledge-practice.md) — related

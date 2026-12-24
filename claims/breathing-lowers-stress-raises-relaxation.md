@@ -88,3 +88,4 @@ Thayer tension, activation and deactivation subscales showed no group difference
 - [Five minutes of relaxing breathing, with or without cardiac biofeedback, improves overall performance during high-fidelity simulation of critical care situations](relaxing-breathing-improves-simulation-overall-performance.md) — related
 - [Simulation training does not significantly reduce anxiety or stress relative to theoretical instruction alone, though both improved within the simulation group](simulation-no-between-group-anxiety-stress-reduction.md) — related
 - [Relaxing breathing interventions did not change non-technical skills (Ottawa GRS) performance in simulation](breathing-no-effect-non-technical-skills.md) — related
+- [The SAM environment significantly increases medical students' subjective stress during 5-minute lay resuscitation](sam-environment-raises-subjective-stress-during-resuscitation.md) — related

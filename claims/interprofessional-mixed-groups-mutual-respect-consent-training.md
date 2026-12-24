@@ -50,7 +50,7 @@ Theme from the same focus group thematic analysis with intervention participants
 
 ## Related Claims
 - [Specialty nurses and their managers describe clear role positioning and multidisciplinary support as facilitating training transfer](organizational-empowerment-enables-transfer.md) — related
-- [The closer training content is to authentic clinical scenarios, the smoother its translation into practice](contextualized-teaching-facilitates-transfer.md) — related
+- [Specialty nurses and their trainers reported that the closer training content is to authentic clinical scenarios, the smoother its translation into practice](contextualized-teaching-facilitates-transfer.md) — related
 - [Interacting repeatedly across convenings built trust that enabled districts to give and receive critiques of one another's plans](repeated-convenings-trust-enables-critique.md) — related
 - [Focus group participants described role-play as transformative for conceptual clarity and confidence in consent-taking](role-play-transformative-consent-clarity-confidence.md) — related
 - [Four relational components—positive feedback, rapport, mutual respect, and reciprocal trust—form the relational framework of coaching](four-relational-components-coaching-partnership.md) — related
@@ -82,7 +82,6 @@ Theme from the same focus group thematic analysis with intervention participants
 - [Management and clinical staff prioritise different aspects of ED simulation training](clinician-management-priority-split-sbt.md) — related
 - [Anaesthesia personnel experience interprofessional in situ SBTT as a contributor to enhancing anaesthesia practice and transfer of learning](in-situ-sbtt-contributor-enhance-anaesthesia-practice.md) — related
 - [Free-text responses showed appreciation for training that was timely, hands-on, and interprofessional, alongside logistical and organizational limitations](qualitative-themes-jit-simulation-value-and-limitations.md) — related
-- Interdisciplinary communication between medical departments is perceived as essential, particularly in the ICU where multiple specialties cooperate — related
 - [Participants believe leadership training for trauma resuscitation should be multidisciplinary and interprofessional, involving emergency physicians, trauma surgeons, and nurses](interprofessional-trauma-leadership-training.md) — related
 - [Managers describe a mutual responsibility between managers and nurses for continued learning](mutual-responsibility-continued-learning-managers-nurses.md) — related
 - [Collaborative practice with other professions develops students' values/ethics competency of mutual respect and shared values](ipe-develops-values-ethics-competency.md) — related
@@ -94,13 +93,13 @@ Theme from the same focus group thematic analysis with intervention participants
 - [Training was perceived to establish shared understanding, responsibility, and leadership during PPH emergencies, including mobilized response to calls for help](shared-understanding-leadership-pph-teamwork.md) — related
 - [Both ISS and OSS participants reported improved interprofessional communication, collaboration and teamwork skills and new understanding of other team members' roles](iss-oss-improve-teamwork-and-role-understanding.md) — related
 - [Participants reported intending to provide better, more communicative end-of-life care and to avoid poor communication after training](teolc-practice-intention-themes.md) — related
-- Free-text comments in the Japanese SPRAT cluster into seven themes of strengths and weaknesses — related
 - [Interviewed students frequently reported that outreach developed communication skills, with leadership and teamwork mentioned by nearly 50% and 35% of interviews respectively](outreach-interview-communication-teamwork-skills.md) — related
 - [Mixed teams of preservice and inservice teachers were appreciated by all participants, though inservice teachers saw added value in inservice-only grouping](sattaa-mixed-teacher-teams-feedback.md) — a narrower finding that bears on this claim
-- [The authors report that the textbook effectively led Buddhist college students to develop mutual respect, friendship, and caring](multicultural-textbook-fostered-mutual-respect-friendship-caring.md) — related
 - [IPE increases job satisfaction among emergency department nurses and physicians](ipe-increases-job-satisfaction-emergency-department-nurses-physicians.md) — related
 - [Communication is identified as a core preparedness attribute shaping patient trust, clinical confidence, and interprofessional collaboration](communication-core-preparedness-attribute.md) — related
 - [Simulation temporarily reconfigures social and professional roles, enabling junior learners to practice explicit communication, leadership, and collaboration](simulation-social-reconfiguration-collaborative-learning.md) — related
 - [High-fidelity simulation improves team collaboration, communication and leadership in pediatric emergency scenarios](hfs-teamwork-communication-narrative-synthesis.md) — related
-- [Three interconnection patterns among primary elements: goal–communication reciprocity, role clarity as foundation, and mutual respect mediating structural elements](collaboration-element-interconnections.md) — related
+- [Three interconnection patterns among collaboration elements: goal–communication reciprocity, role clarity as foundation, and mutual respect mediating structural elements](collaboration-element-interconnections.md) — related
 - [Fifteen core collaboration elements emerged from open coding, with three primary elements appearing in over 80% of studies](fifteen-collaboration-elements-three-tiers.md) — related
+- [Students described collaborative homework as shared conceptual work, perspective-taking, and manageable coordination costs](collaborative-homework-qualitative-themes.md) — related
+- [Interviewed emergency nurses said they practised repeatedly without consumables and tried different team roles during virtual reality trauma training](nurses-report-vr-trauma-training-repeatable-practice-multiple-roles.md) — related

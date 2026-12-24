@@ -42,7 +42,7 @@ The article's closing recommendation for practice is to combine media rather tha
 - [VR simulation produces larger increments in self-efficacy in classroom management than a video viewing task](../claims/vr-higher-self-efficacy-than-video-classroom-management.md) [+W]
 - [VR simulation produces larger increments in triggered interest in classroom management than a video viewing task among student teachers](../claims/vr-higher-triggered-interest-than-video-classroom-management.md) [+W]
 - [VR induces higher extraneous cognitive load than video, and extraneous load is negatively associated with self-efficacy](../claims/vr-higher-extraneous-cognitive-load-than-video.md) [-W]
-- [Video viewing tasks also improve student teachers' triggered interest and self-efficacy in classroom management, though less than VR](../claims/video-also-improves-interest-and-self-efficacy.md) [+W]
+- [Student teachers' triggered interest and self-efficacy in classroom management also rose from pretest to posttest with a video task, by less than with VR](../claims/video-also-improves-interest-and-self-efficacy.md) [+W]
 
 ## Related Strategies
 
@@ -54,6 +54,7 @@ The article's closing recommendation for practice is to combine media rather tha
 - [Integrate e-learning as a supplement to rather than replacement of traditional teaching (blended learning)](blend-elearning-as-supplement-to-traditional-teaching.md)
 - [Integrate simulation technologies with traditional teaching through blended approaches tailored to specific clinical tasks](blended-simulation-integration-orthodontic-curricula.md)
 - [Use 3D game-based simulation in blended learning environments alongside traditional teaching](blended-use-of-3d-game-simulation-nursing.md)
+- [Adopt VR as a supplement and consolidation course alongside iCST, potentially blended with medium-sized iCST to reduce facilitator load](vr-supplement-consolidation-blended-strategy.md)
 
 ## Examples
 -

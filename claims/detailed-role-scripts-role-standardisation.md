@@ -67,5 +67,5 @@ In the rehearsal work, SP performances were refined iteratively and colleagues s
 ## Related Claims
 - [Joint team-based training during single-port transition clarifies role-specific constraints and improves collaborative problem-solving](joint-sp-team-training-shared-mental-models.md) — related
 - [Well-trained laypersons cope comparably with SP requirements in ACP facilitator training, and openness to death and dying is central to SP eligibility](sp-eligibility-laypersons-comparable-actors.md) — related
-- [Direct comparisons find simulated patients as effective as real patients for CST outcomes](sp-equivalent-to-real-patients-cst.md) — related
+- [Two direct comparisons found no significant difference between simulated and real patients in communication skills training outcomes](sp-equivalent-to-real-patients-cst.md) — related
 - [Studies of simulated patient-based CST report positive effects on trainee confidence and communication performance](sp-cst-positive-effects-confidence-performance.md) — related

@@ -9,7 +9,7 @@ generated:
   at: 2026-11-01
 evidence_strength: moderate
 newest_evidence: 2017
-source_checked: 2026-12-22
+source_checked: 2026-12-23
 sources:
   - id: prtljaga-2017
     resource: "https://doi.org/10.17810/2015.63"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
-> **Currency** · newest study 2017 · checked against its sources 2026-12-22 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2017 · checked against its sources 2026-12-23 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` On the final knowledge test section measuring application of knowledge, a statistically significant difference favored the experimental group (p=0.000). [→ Prtljaga 2017](#prtljaga-2017)
@@ -43,10 +43,9 @@ Covariance analysis of the final test's application section (Table 6: group F= 5
 > "there exists a statistically significant difference between the experimental and control group (p=0.000 on a significance scale of 0.05)."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The sample counts do not add up: 150 learners at the start, 120 analysed, but only twenty described as excluded.
 
 ## Related Claims
 - [Project-method learners significantly outperformed control learners on the final test's reproduction-level questions](project-method-reproduction-level-final-test.md) — related
 - [Project-method learners significantly outperformed control learners on the final test's understanding-level questions](project-method-understanding-level-final-test.md) — related
 - [On the initial test's application section the experimental and control groups did not differ significantly](project-method-application-initial-null.md) — related
-- Seventh-grade students taught statistics through project-based learning achieved higher learning outcomes than students taught with conventional learning — a broader claim this one bears on

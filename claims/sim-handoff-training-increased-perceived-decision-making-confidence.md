@@ -64,10 +64,8 @@ Same SET-M post-simulation survey. The article reports "94%, N = 15" strongly ag
 
 
 ## Related Claims
-- The handoff simulation project mapped to multiple AACN 2021 DNP Essentials Sub-Competencies. — related
 - [Simulation-based handoff training with a structured communication tool enhanced nurse anesthesia students' perceived confidence in team communication and patient safety interventions.](sim-handoff-training-increased-perceived-team-communication-safety-confidence.md) — related
 - [Student confidence in patient communication showed more variability than confidence in provider-to-provider communication after the handoff simulation.](sim-handoff-training-patient-communication-confidence-variability.md) — related
-- Very high majorities of students rated high-fidelity simulation as enhancing learning, clinical reasoning, decision-making, and value — a broader claim this one bears on
 - [Simulation-based education improves nursing students' clinical decision-making, judgment, and self-confidence](simulation-improves-nursing-decision-making-confidence.md) — a broader claim this one bears on
 - [Simulation type–outcome alignment: high-fidelity formats favour judgment and decision-making, VR and games favour empathy and reflection](simulation-type-outcome-alignment.md) — related
 - [Students recommended offering the handoff simulation earlier in the curriculum, before or at the beginning of clinical rotations.](students-recommend-earlier-handoff-simulation-placement.md) — related
@@ -81,3 +79,4 @@ Same SET-M post-simulation survey. The article reports "94%, N = 15" strongly ag
 - [Managers perceive that nurses need confidence in their practical role before they can lead, distribute and prioritise work](confidence-before-leadership-nurses.md) — related
 - [A majority of students self-report confidence in CPR skills despite measured performance deficiencies after BLS training](cpr-self-confidence-exceeds-performance.md) — related
 - [Clinical simulation allows student nurses to gain self-confidence to perform community work](simulation-confidence-community-work.md) — related
+- [Simulated patient simulation is associated with greater perceived empowerment for clinical decisions and more reported opportunity to practise decision-making](sp-decision-making-confidence-and-practice-opportunity.md) — related

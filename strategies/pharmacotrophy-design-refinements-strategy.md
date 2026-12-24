@@ -17,7 +17,7 @@ sources:
 # Refine competition-based tournaments by adding group-stage matches, spaced post-event quizzes, student question-writing and collaborative formats
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 6 claims (6 for) · 1 study (1 causal), `q2` · 1 of 1 report an effect size · 6 claims rest on one study
+> **Evidence** · 5 claims (5 for) · 1 study (1 causal), `q2` · 1 of 1 report an effect size · 5 claims rest on one study
 
 ## Description
 The authors propose organisational refinements to competition-based learning tournaments grounded in their experience and cited research. They suggest that “a revised could involve increasing group stage matches and reducing knockout stage”, that “involving students in question development could promote experiential learning”, that collaboration “should be encouraged through collaborative questions”, and that offering Kahoot! questions after the event could support spaced education. They also propose presenting questions in an amphitheatre format with teams answering collectively to preserve anonymity.
@@ -40,10 +40,9 @@ The authors propose organisational refinements to competition-based learning tou
 ## Claims
 
 - [Tournament participants and non-participants showed similar pharmacology levels in the year before the tournament](../claims/pharmacotrophy-baseline-equivalence.md) [+W]
-- [Participant satisfaction with the tournament was overwhelmingly high in both editions](../claims/pharmacotrophy-high-satisfaction.md) [+W]
 - [Participation in the Pharmacotrophy tournament was associated with 20.1% higher pharmacology exam marks than non-participants, with comparable overall academic levels](../claims/pharmacotrophy-higher-pharmacology-marks.md) [+W]
 - [Question interest correlated negatively with difficulty for students but positively for teachers](../claims/pharmacotrophy-interest-difficulty-divergence.md) [+W]
-- [Students who progressed furthest in the tournament achieved higher pharmacology marks than the rest of the class](../claims/pharmacotrophy-progression-pharmacology-marks.md) [+W]
+- [Tournament participants who reached the quarter-finals or later scored higher on pharmacology questions than non-participants, but not significantly higher than participants eliminated in the group stage](../claims/pharmacotrophy-progression-pharmacology-marks.md) [+W]
 - [Perceived difficulty of online question types differed, with puzzle questions rated significantly more difficult than other formats](../claims/pharmacotrophy-question-difficulty-puzzles.md) [+W]
 
 ## Related Strategies

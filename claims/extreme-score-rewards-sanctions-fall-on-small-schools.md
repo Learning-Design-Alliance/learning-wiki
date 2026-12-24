@@ -42,7 +42,7 @@ The abstract reports this distributional implication of the authors' evaluation 
 > "For instance, rewards or sanctions for schools with scores at either extreme primarily affect small schools and provide weak incentives to large ones."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: abstract only
 
 ## Related Claims
 - [Percent meeting standards is an imprecise metric whose cut-score concentration produced the Era 2 misconception that Chicago taught basic skills better than high-level skills](percent-meeting-standards-imprecise-metric.md) — a broader claim this one bears on

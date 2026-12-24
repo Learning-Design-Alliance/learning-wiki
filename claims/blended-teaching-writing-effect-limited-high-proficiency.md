@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Blended teaching’s effect on writing is limited and irregular: significant at the 10th–50th percentiles but not at the 75th and 90th"
-description: "Blended teaching’s effect on writing is limited and irregular: significant at the 10th–50th percentiles but not at the 75th and 90th"
+title: "The writing advantage of students in blended teaching was small and irregular: significant at the 10th–50th percentiles but not at the 75th and 90th"
+description: "The writing advantage of students in blended teaching was small and irregular: significant at the 10th–50th percentiles but not at the 75th and 90th"
 id: blended-teaching-writing-effect-limited-high-proficiency
 status: review
 generated:
@@ -28,14 +28,14 @@ sources:
     rigour: 2
 ---
 
-# Blended teaching’s effect on writing is limited and irregular: significant at the 10th–50th percentiles but not at the 75th and 90th
+# The writing advantage of students in blended teaching was small and irregular: significant at the 10th–50th percentiles but not at the 75th and 90th
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r2` · `q2`
 > **Currency** · newest study 2024 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Blended teaching significantly improves writing at low and medium-low levels but fails to reach statistical significance at intermediate, medium-high and high levels. [→ Tao Y 2024](#tao-y-2024)
+`q2 i?` Students in blended teaching scored significantly higher on writing at the 10th, 25th and 50th percentiles (7.0%, 1.5% and 3.3%) but not at the 75th or 90th. [→ Tao Y 2024](#tao-y-2024)
 `q2 i?` Across the full interval, the writing effect follows an inverted U, surpassing the average level between the 40th and 75th percentiles. [→ Tao Y 2024 (2)](#tao-y-2024-2)
 
 ## Evidence
@@ -64,6 +64,6 @@ The Figure 2D distribution curve for writing shows "an inverted “U” trend," 
 
 
 ## Related Claims
-- [The effect of blended teaching diminishes as learners’ language proficiency increases, with the largest gains in the lowest quantile](blended-teaching-effect-declines-with-proficiency.md) — related
-- [Blended teaching shows a range effect: learners at intermediate proficiency and below benefit more, with the overall-effect curve falling below average beyond the 49th percentile](blended-teaching-range-effect-49th-percentile.md) — related
-- [Blended teaching’s gains differ by skill: reading benefits most (11.7%), listening next (10.0%), and writing least (4.4%)](blended-teaching-skill-differential-reading-listening-writing.md) — related
+- [The overall English score advantage of students in blended teaching over traditionally taught students was largest at the low end of the score distribution and smaller at higher quantiles](blended-teaching-effect-declines-with-proficiency.md) — related
+- [The overall score advantage of blended over traditional teaching was above average for learners up to about the 49th percentile and below average beyond it](blended-teaching-range-effect-49th-percentile.md) — related
+- [Students in blended teaching outscored traditionally taught students most in reading (11.7%), then listening (10.0%), and least in writing (4.4%)](blended-teaching-skill-differential-reading-listening-writing.md) — related

@@ -46,8 +46,6 @@ Ordered logistic regression of 430 fourth graders from the FLEX baseline. The ar
 
 ## Related Claims
 - [English language learner status, IEP enrollment, parental education, sex, and BMI z-score are associated with math and English achievement in this sample](ell-iep-education-achievement-associations.md) — related
-- Fruit intake may act as a marker of overall sweet consumption, possibly explaining its inverse association with English scores — related
 - [Greater intake of less healthful food groups (sweet snacks, salty snacks, sugar-sweetened beverages) is associated with lower math and English standardized test scores in lower-income schoolchildren](less-healthful-food-groups-lower-mcas-scores.md) — a broader claim this one bears on
-- Breakfast, scheduled eating, snacks, fruit, mate, energy drinks, and vitamin C show no significant association with grades — reports the opposite
 - [High intake of fruit and berries is associated with increased odds of high academic achievement in girls and boys, and high vegetable intake in girls](fruit-berries-vegetable-intake-associated-academic-achievement.md) — reports the opposite
 - [Snacking on vegetables and fruits is associated with higher subjective academic achievement, though the association is weaker than other dietary factors](fruit-vegetable-snacks-higher-saas.md) — related

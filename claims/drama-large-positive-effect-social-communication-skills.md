@@ -9,6 +9,7 @@ generated:
   at: 2026-11-03
 evidence_strength: moderate
 newest_evidence: 2020
+source_checked: 2026-12-23
 sources:
   - id: batdi-2020
     resource: "https://doi.org/10.46328/ijres.v6i3.962"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · quant-synthesis `r2` · `q3`
-> **Currency** · newest study 2020 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2020 · checked against its sources 2026-12-23 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` Across 24 studies analyzed with a random effects model, drama method showed a positive and large effect (g = 0.93) on social communication skills. [→ Batdi 2020](#batdi-2020)
@@ -42,7 +43,7 @@ Meta-analysis of 24 studies (2 articles, 19 MA theses, 3 Ph.D. dissertations) us
 > "The effect size was 0.93, positive and large according to Cohen‟s (1992) classification, and therefore, it can be remarked that drama method had a positive effect on social communication skills."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The text gives the pooled effect's z of 6.022 a p of 0.50, which cannot be right for that z; Table 2 suggests 0.50 is the p value of the homogeneity test.
 
 ## Learner Variables
 - [Communication Skills](../learner-variables/communication-skills.md) — outcome: instruction changes it

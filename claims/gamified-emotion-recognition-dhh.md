@@ -1,7 +1,7 @@
 ---
 type: claim
-title: The gamified intervention improved emotion recognition more than the active comparison condition
-description: The gamified intervention improved emotion recognition more than the active comparison condition
+title: "Deaf and hard-of-hearing children in classes using a gamified digital programme gained more in emotion recognition than children in active comparison classes"
+description: "Deaf and hard-of-hearing children in classes using a gamified digital programme gained more in emotion recognition than children in active comparison classes"
 id: gamified-emotion-recognition-dhh
 status: review
 generated:
@@ -18,7 +18,7 @@ sources:
     rigour: 2
 ---
 
-# The gamified intervention improved emotion recognition more than the active comparison condition
+# Deaf and hard-of-hearing children in classes using a gamified digital programme gained more in emotion recognition than children in active comparison classes
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2` · `i2` medium
@@ -48,6 +48,7 @@ Secondary component outcome from the same mixed-effects analysis of 120 children
 
 ## Related Claims
 - [The social decision-making advantage in the gamified condition was positive but did not remain significant after multiplicity correction](gamified-decision-making-inconclusive-dhh.md) — related
-- [The gamified intervention significantly improved recognition of gifts (F(3,156.0) = 4.46, p = .005), with posttest effects favoring the experimental condition over all three comparisons](gamified-intervention-recognition-of-gifts-significant.md) — related
-- [A 12-week gamified digital programme produced greater gains in social-cognitive composite performance than an active non-digital programme for deaf and hard-of-hearing primary-school children](gamified-intervention-social-cognitive-composite-dhh.md) — a broader claim this one bears on
+- [Self-reported recognition of gifts rose more in a gamified session than in non-randomized training, infographic and no-treatment groups](gamified-intervention-recognition-of-gifts-significant.md) — related
+- [Deaf and hard-of-hearing primary-school children in a 12-week gamified digital programme gained more on a social-cognitive composite than children in an active non-digital programme, in a non-randomised comparison](gamified-intervention-social-cognitive-composite-dhh.md) — a broader claim this one bears on
 - [No clear between-group difference in observed everyday social behaviour was detected after the gamified intervention](gamified-observed-behaviour-null-dhh.md) — related
+- [Trainee teachers of gifted children who designed didactic chatbots rated their emotional intelligence higher afterwards than a comparison group doing other digital activities](chatbot-designing-raises-teacher-emotional-intelligence.md) — related

@@ -49,6 +49,7 @@ The report recommends that sustainable SEL requires supportive infrastructures a
 - [Train teaching staff in SEL tools and abilities as a preventive route to student mental health](sel-teacher-training-prevention-strategy.md)
 - [Share digital curriculum content with parents and train all school professionals on related socio-emotional competencies to support generalization](share-sel-digital-content-parents-school-professionals.md)
 - [Use classroom teachers rather than mental health professionals as instructors for school-based mental health prevention programs](teacher-led-school-mental-health-instructors.md)
+- [Integrate SEL programs and teacher training into special education curricula for students with SLD](integrate-sel-and-teacher-training-special-education-sld.md)
 
 ## Examples
 -

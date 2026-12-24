@@ -48,4 +48,3 @@ Independent samples t test of post-test general self-efficacy means of the exper
 - [The current curriculum produced significant gains on positive and general self-efficacy but no significant difference on geometry knowledge use and negative self-efficacy sub-dimensions](control-curriculum-mixed-self-efficacy-gains.md) — related
 - [Students taught with creative drama-supported PBL showed significant pre-test to post-test gains on every sub-dimension of geometry self-efficacy](experimental-group-pre-post-self-efficacy-gains.md) — related
 - [Five-day-per-week PBL problem-finding sessions structured around scenarios were the core activity across the experimental units](pbl-session-scenario-structure-element.md) — related
-- Experimental and control groups were equivalent in geometry self-efficacy before the intervention, with no significant pre-test differences on any sub-dimension — related

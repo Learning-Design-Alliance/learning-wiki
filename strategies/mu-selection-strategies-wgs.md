@@ -48,4 +48,4 @@ The article distinguishes three conceptual adjustment strategies for selecting t
 -
 
 ## Key Sources
-- Rauf A, Backhaus J, Hammer S, König S. (2026). Comparing the Weighted Gain Score and a Rasch-Based Approach for Estimating Learning Outcomes in Medical Education: Quantitative Study. JMIR Medical Education. https://doi.org/10.2196/75516
+- Aliyev, R., Backhaus, J., Hammer, S., & König, S. (2026). Comparing the Weighted Gain Score and a Rasch-Based Approach for Estimating Learning Outcomes in Medical Education: Quantitative Study. JMIR Medical Education. https://doi.org/10.2196/75516

@@ -49,3 +49,5 @@ Negative binomial mixed-effects modeling of Moodle activity-view logs with rando
 - [Gamification favored a student-focused teaching orientation on the ATI-CCSF subscale in medical educators](gamification-favored-ati-ccsf-orientation.md) — related
 - [Peer-rated microteaching performance showed no statistically significant difference between gamified and standard arms](gamification-no-microteaching-difference.md) — related
 - [Gamification did not change self-reported online engagement (OSE) in asynchronous faculty development](gamification-no-ose-engagement-difference.md) — related
+- [Students in a gamified Moodle-based ESP course reported significantly stronger motivation to participate in all course activities than control-group students](gamified-esp-motivation-participate.md) — reports the opposite
+- [Students in a gamified Moodle-based ESP course reported significantly higher engagement and enjoyment than students in a non-gamified format](gamified-esp-higher-engagement-enjoyment.md) — related

@@ -45,7 +45,8 @@ Because follow-up scores declined from the immediate post-test even while remain
 - [Several prescription-quality indicator scores, including date of birth, allergy record, pharmaceutical form, route of administration, and non-pharmacological recommendations, were significantly higher at post-test than at pre-test in one single-group pre-post study with no comparison group](../claims/prescription-indicator-improvements-qualipresc.md) [+W]
 
 ## Related Strategies
-- 
+
+- [Schedule periodic reinforcement after gamified teaching to counter learning decay](periodic-reinforcement-after-gamified-teaching.md)
 
 ## Examples
 -

@@ -51,3 +51,4 @@ OLS interaction model pooling experimental and control participants (Equation 1)
 - [Students from higher-ranked universities and with stronger prior knowledge are more likely to adopt proactive and critical AI engagement](learner-profiles-predict-proactive-ai-engagement.md) — related
 - [GPA and prior topic knowledge do not moderate the performance effect of LLM-assisted self-study](gpa-prior-knowledge-do-not-moderate-llm-gains.md) — related
 - [Exploratory analysis found no significant moderation of learning by prior knowledge, with a possible low-prior-knowledge advantage of proactive tutoring reported only as a hypothesis](exploratory-prior-knowledge-moderation-not-significant.md) — related
+- [In the bar-exam trial, the AI Cosmos advantage over a vanilla LLM was positive in direction in every prior-knowledge and AI-literacy stratum, with no significant difference in perceived workload](ai-cosmos-advantage-not-volume-or-workload.md) — related

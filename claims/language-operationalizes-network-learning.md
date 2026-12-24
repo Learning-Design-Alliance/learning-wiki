@@ -48,7 +48,4 @@ Theoretical claim from the conclusion, argued via the architectonic tradition: d
 - [Connectivism is an iteration of architectonic/constructivist thought rather than a new theory of learning](connectivism-iteration-of-architectonics.md) — related
 - [Dialogue underpins networked learning: thinking in networks means thinking through collaborative dialogue](dialogue-underpins-networked-learning.md) — related
 - [Hypertextuality extends intertextuality into the digital world, foreshadowing connectivism](hypertextuality-digitizes-intertextuality.md) — related
-- Knowledge development as social collaboration: ZPD and collective activity systems support CSL learning networks — related
 - [If writing and thinking are forms of conversation, collaborative learning is an extension of social constructionism into the composition classroom](collaborative-learning-is-an-extension-of-social-constructionism-into-composition.md) — related
-- DL2F aligns with social and cognitive constructivist theories of learning — related
-- Artifacts and their interconnected structure operationalize collective knowledge processes in large-scale Wikipedia analysis — related

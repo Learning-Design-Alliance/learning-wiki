@@ -47,4 +47,3 @@ Inductive coding of the submitted questions identified CAM as a distinct perceiv
 
 ## Related Claims
 - [Over 70% of prioritised GP questions relate to staying up-to-date with evidence or being informed about new tests, treatments and complementary and alternative therapies](seventy-percent-gp-questions-currency-new-tests-cam.md) — related
-- Treatment questions are the most common category of clinical questions Australian GPs prioritise for answering, followed by diagnosis and epidemiology — related

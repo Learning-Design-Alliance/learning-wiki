@@ -65,7 +65,7 @@ The review reports countervailing and null discipline findings: one study found 
 
 ## Related Claims
 - [Student factors — older age, personality traits, intrinsic motivation and self-efficacy — are associated with deeper approaches to learning](student-factors-deep-approach.md) — related
-- Arts and humanities is the most frequent subject domain in peer assessment research, with natural sciences, education, and health and welfare next — related
 - [The path from psychological quality to professional recognition is stronger in applied disciplines (Social Sciences, Engineering) than in theoretical disciplines (Humanities, Natural Sciences)](discipline-moderates-quality-to-recognition-path.md) — related
 - [Students judge infographics most useful in natural science courses and least useful in social science courses](infographics-usefulness-varies-by-discipline.md) — related
 - [The nature and quality of assessment instruments used influences the type of learning that takes place, per the University of Eswatini study](eswatini-assessment-instruments-shape-learning-type.md) — related
+- [Student-perceived integration is weak overall and varies significantly by discipline, with humanities students reporting higher perceived integration than engineering and business peers](disciplinary-variation-student-perceived-integration.md) — related

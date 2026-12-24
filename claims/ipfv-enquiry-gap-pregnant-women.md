@@ -45,7 +45,6 @@ Practice items from the survey of 25 regional GPs. The enquiry gap between "79% 
 
 
 ## Related Claims
-- GPs hold favourable attitudes towards asking about IPV/FV but only one quarter believe patients can make appropriate choices, with registrars more likely to agree — related
 - [Regional GPs show knowledge gaps on separation injury risk, gender inequality as a driver, and local referral resources](gp-knowledge-gaps-separation-risk-referral-resources.md) — related
 - [Postgraduate IPV/FV training is associated with higher GP confidence in risk assessment, sign identification and safety planning, but not referral confidence](pgt-training-higher-gp-confidence-ipfv.md) — related
 - [Regional and rural GPs report lowest confidence in safety planning and referrals, with half or fewer confident in identifying IPV/FV by history, signs and symptoms](rural-gp-low-confidence-safety-planning-referrals.md) — related

@@ -47,4 +47,3 @@ Student t-test comparison of practice setting in the cross-sectional survey (n =
 ## Related Claims
 - [Orthopedic nurses' osteoporosis knowledge and attitude scores fall in the moderate range and are described as not satisfactory](nurse-osteoporosis-knowledge-moderate-not-satisfactory.md) — related
 - [Hospital-type differences vary by RSIPAS subscale: general-hospital nurses higher on self-efficacy and attitudes, psychiatric nurses higher on perceived feasibility, with no difference on behaviors](rsipas-subscale-hospital-differences.md) — related
-- Nurses' osteoporosis knowledge and attitude scores are positively and significantly correlated, while correlations with years of practice are not significant — related

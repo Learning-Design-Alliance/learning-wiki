@@ -46,7 +46,6 @@ Nonrandomized controlled trial comparing 50 IAVSE elective students with 52 trad
 
 
 ## Related Claims
-- Voluntary enrollment in the IAVSE course rose from 20 students in 2017 to 30 students in 2018, attributed by the authors to peer recommendation — related
 - [Students who took the IAVSE course achieved higher fourth-year medical imaging theory, practical testing, and total scores than the control group](iavse-higher-medical-imaging-scores.md) — related
 - [Experimental-group students rated the IAVSE course significantly higher than the control group rated traditional instruction across seven Likert-scale pedagogical dimensions](iavse-higher-likert-feedback.md) — related
 - [VR-based anatomy teaching moderately improves learners' examination scores compared with traditional or 2D digital methods](vr-anatomy-teaching-improves-test-scores.md) — a broader claim this one bears on
@@ -59,3 +58,4 @@ Nonrandomized controlled trial comparing 50 IAVSE elective students with 52 trad
 - [In a randomized controlled trial, residents trained on the virtual laboratory platform achieved higher total composite scores than residents receiving traditional instruction](virtual-lab-higher-total-score-rct.md) — related
 - [Students in a VR lab with an attentional guidance mechanism achieve higher academic performance than students in a VR lab without it](vr-attentional-guidance-higher-academic-performance.md) — related
 - [VR-based laboratory simulations of body acceleration improved university students' physics learning outcomes compared with traditional lab activities](vr-simulations-improve-body-acceleration-outcomes.md) — a narrower finding that bears on this claim
+- [Undergraduate sports-science students receiving VR-supported sports training achieved significantly higher post-test learning outcomes than control students receiving traditional instruction (d = 1.28).](vr-sports-training-higher-learning-outcomes.md) — related

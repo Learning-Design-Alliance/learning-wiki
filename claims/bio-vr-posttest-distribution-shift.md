@@ -55,3 +55,8 @@ Performance classification of post-test results on the 10-point test (weak/poor 
 - [A far larger share of simulation-cohort students reached the good knowledge category after training compared with the control cohort](knowledge-category-shift-simulation-vs-control.md) — related
 - [The RFPETM group had a far larger proportion of students rated excellent (69.77%) on final scores than the TPETM group (4.62%)](rfpetm-excellent-final-score-proportion-69-77-percent.md) — related
 - [Score distributions narrowed and shifted upward after the VR intervention, with the posttest concentrated between 15 and 17 points versus 8 to 12 at pretest](vr-haptic-distribution-shift-narrowing.md) — related
+- [Grade distributions differed between nursing cohorts with and without short anatomy videos, with fewer very low grades and more grades of 6.1–8.0 in the video cohorts](grade-distribution-shift-educational-pills.md) — related
+- [A larger proportion of VR-group students (89%) than lecture-group students (62%) achieved good post-test knowledge (≥ 9/12)](vr-group-larger-proportion-good-knowledge-89-vs-62.md) — related
+- [Students shifted from lower achievement levels at pretest to higher achievement levels at posttest in research competencies.](achievement-level-shift-pre-post.md) — related
+- [Far more experimental-group students reached high normalized gain (41% vs 8%), and fewer fell in the low category (10% vs 28%).](n-gain-high-category-radec-virtual-lab.md) — related
+- [Intervention-cohort students scored 4.67 points higher on the experimental grade (Hedges’ g = 1.28), concentrated in the 80–89 ‘good’ band](building-materials-reform-experimental-grade-gain.md) — related

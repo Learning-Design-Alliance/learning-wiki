@@ -68,6 +68,7 @@ Pre-class exposure frees class time for the interactive, generative processing t
 - [Flipped classroom: pre-class self-paced preparation followed by interactive problem-solving sessions](flipped-classroom-icu-overload-limiting.md)
 - [Flipped-classroom histology session structure: pre-class electronic content followed by in-person group problem-based microscopy with the instructor as facilitator](flipped-histology-session-structure-strategy.md)
 - [Combine dialogued expository classes, laboratory practicals, guided discussion groups, seminars and debates in the Statistics discipline](statistics-discipline-methodology-mix.md)
+- [Pair flipped pre-class videos with structured in-class collaborative techniques (station, jigsaw, creative drama, concept mapping, project-based learning)](flipped-preclass-video-in-class-collaborative-techniques.md)
 
 ## Related Elements
 - [Assigned Readings](../elements/assigned-readings.md) — an alternative or supplement to video for first exposure

@@ -10,18 +10,18 @@ generated:
 evidence_strength: moderate
 newest_evidence: 2026
 sources:
-  - id: steenstra-ivan-2026
+  - id: gayan-et-al-2026
     resource: "https://doi.org/10.2196/78701"
-    title: "Steenstra Ivan, Flanagan Octavia, Benni Jyoti M, Schreckenbach Teresa, Gayan Mondeep MS, Shrivastava Sandeep MS, Sonowal Kiran MS, Gogoi Amilee MD, Goswami Hrishikesh MS, Pathak Prasenjit MS, Kumar Bhawesh MS. (2026). Standardized Patient vs Video Demonstration for Teaching Psychomotor Skills in Spinal Injury Management to Undergraduate Medical Students: Prospective Interventional Comparative Study. JMIR Formative Research. https://doi.org/10.2196/78701"
-    author: Steenstra Ivan, Flanagan Octavia, Benni Jyoti M, Schreckenbach Teresa, Gayan Mondeep MS, Shrivastava Sandeep MS, Sonowal Kiran MS, Gogoi Amilee MD, Goswami Hrishikesh MS, Pathak Prasenjit MS, Kumar Bhawesh MS
+    title: "Gayan, M., Shrivastava, S., Sonowal, K., Gogoi, A., Goswami, H., Pathak, P., & Kumar, B. (2026). Standardized Patient vs Video Demonstration for Teaching Psychomotor Skills in Spinal Injury Management to Undergraduate Medical Students: Prospective Interventional Comparative Study. JMIR Formative Research. https://doi.org/10.2196/78701"
+    author: "Gayan, M., Shrivastava, S., Sonowal, K., Gogoi, A., Goswami, H., Pathak, P., & Kumar, B."
     q: 3
     i: "?"
     kind: causal
     rigour: 1
-  - id: steenstra-ivan-2026-2
+  - id: gayan-et-al-2026-2
     resource: "https://doi.org/10.2196/78701"
-    title: "Steenstra Ivan, Flanagan Octavia, Benni Jyoti M, Schreckenbach Teresa, Gayan Mondeep MS, Shrivastava Sandeep MS, Sonowal Kiran MS, Gogoi Amilee MD, Goswami Hrishikesh MS, Pathak Prasenjit MS, Kumar Bhawesh MS. (2026). Standardized Patient vs Video Demonstration for Teaching Psychomotor Skills in Spinal Injury Management to Undergraduate Medical Students: Prospective Interventional Comparative Study. JMIR Formative Research. https://doi.org/10.2196/78701"
-    author: Steenstra Ivan, Flanagan Octavia, Benni Jyoti M, Schreckenbach Teresa, Gayan Mondeep MS, Shrivastava Sandeep MS, Sonowal Kiran MS, Gogoi Amilee MD, Goswami Hrishikesh MS, Pathak Prasenjit MS, Kumar Bhawesh MS
+    title: "Gayan, M., Shrivastava, S., Sonowal, K., Gogoi, A., Goswami, H., Pathak, P., & Kumar, B. (2026). Standardized Patient vs Video Demonstration for Teaching Psychomotor Skills in Spinal Injury Management to Undergraduate Medical Students: Prospective Interventional Comparative Study. JMIR Formative Research. https://doi.org/10.2196/78701"
+    author: "Gayan, M., Shrivastava, S., Sonowal, K., Gogoi, A., Goswami, H., Pathak, P., & Kumar, B."
     q: 3
     i: "?"
     kind: causal
@@ -35,14 +35,14 @@ sources:
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i?` Within both the VD group (3.43 to 5.23) and the SP group (3.50 to 5.53), pretest-to-posttest improvement was statistically significant (P<.001 in each). [→ Steenstra Ivan 2026](#steenstra-ivan-2026)
-`q3 i?` The difference in posttest scores between the VD group (5.23) and SP group (5.53) was not statistically significant (P=.35). [→ Steenstra Ivan 2026 (2)](#steenstra-ivan-2026-2)
+`q3 i?` Within both the VD group (3.43 to 5.23) and the SP group (3.50 to 5.53), pretest-to-posttest improvement was statistically significant (P<.001 in each). [→ Gayan et al. 2026](#gayan-et-al-2026)
+`q3 i?` The difference in posttest scores between the VD group (5.23) and SP group (5.53) was not statistically significant (P=.35). [→ Gayan et al. 2026 (2)](#gayan-et-al-2026-2)
 
 ## Evidence
 
-### Steenstra Ivan 2026
+### Gayan et al. 2026
 
-Steenstra Ivan, Flanagan Octavia, Benni Jyoti M, Schreckenbach Teresa, Gayan Mondeep MS, Shrivastava Sandeep MS, Sonowal Kiran MS, Gogoi Amilee MD, Goswami Hrishikesh MS, Pathak Prasenjit MS, Kumar Bhawesh MS. (2026). Standardized Patient vs Video Demonstration for Teaching Psychomotor Skills in Spinal Injury Management to Undergraduate Medical Students: Prospective Interventional Comparative Study. JMIR Formative Research. https://doi.org/10.2196/78701
+Gayan, M., Shrivastava, S., Sonowal, K., Gogoi, A., Goswami, H., Pathak, P., & Kumar, B. (2026). Standardized Patient vs Video Demonstration for Teaching Psychomotor Skills in Spinal Injury Management to Undergraduate Medical Students: Prospective Interventional Comparative Study. JMIR Formative Research. https://doi.org/10.2196/78701
 
 `q3 · i?` · `causal · r1`
 
@@ -50,9 +50,9 @@ Paired 2-sided t tests on peer-validated pretest and immediate posttest question
 
 > "Within the VD group, the mean pretest score was 3.43 and the mean posttest score was 5.23, representing a statistically significant improvement (P<.001). Similarly, within the SP group, the mean pretest score was 3.50 and the mean posttest score was 5.53, which is also statistically significant (P<.001)."
 
-### Steenstra Ivan 2026 (2)
+### Gayan et al. 2026 (2)
 
-Steenstra Ivan, Flanagan Octavia, Benni Jyoti M, Schreckenbach Teresa, Gayan Mondeep MS, Shrivastava Sandeep MS, Sonowal Kiran MS, Gogoi Amilee MD, Goswami Hrishikesh MS, Pathak Prasenjit MS, Kumar Bhawesh MS. (2026). Standardized Patient vs Video Demonstration for Teaching Psychomotor Skills in Spinal Injury Management to Undergraduate Medical Students: Prospective Interventional Comparative Study. JMIR Formative Research. https://doi.org/10.2196/78701
+Gayan, M., Shrivastava, S., Sonowal, K., Gogoi, A., Goswami, H., Pathak, P., & Kumar, B. (2026). Standardized Patient vs Video Demonstration for Teaching Psychomotor Skills in Spinal Injury Management to Undergraduate Medical Students: Prospective Interventional Comparative Study. JMIR Formative Research. https://doi.org/10.2196/78701
 
 `q3 · i?` · `causal · r1`
 
@@ -72,3 +72,4 @@ Unpaired comparison of posttest knowledge scores between the two arms found no s
 - [Scores in all three experimental groups rose significantly from pretest to posttest, with gains between 25% and 35%](proof-blocks-within-group-induction-gains.md) — related
 - [Both lecture and VRBSG instruction produced significant pretest-to-posttest knowledge gains about the approach to coma](both-methods-significant-prepost-gains-coma.md) — related
 - [Both groups improved significantly from pretest to posttest, with no significant baseline difference between groups](grs-pretest-no-difference-both-improved.md) — related
+- [First-year medical students scored higher on a 10-item test of PRA methods after a day of PRA training than before it (3.47 to 8.80), in one group with no comparison](pratham-pretest-posttest-knowledge-gain.md) — related

@@ -68,5 +68,4 @@ Tukey's post hoc test on knowledge scores in the same three-group quasi-experime
 - [Both microlearning and webinars significantly increase EMTs' knowledge of cardiac arrhythmia diagnosis and treatment over three measurement periods](microlearning-and-webinar-increase-emt-knowledge.md) — related
 - [Microlearning produces more durable self-efficacy gains than webinars in EMTs at one-month follow-up](microlearning-more-durable-self-efficacy-than-webinar.md) — related
 - [A tele-education program (online lecture plus one month of WhatsApp microlearning) improved internal medicine residents' knowledge of inpatient hyperglycemia compared with no intervention](teleeducation-improved-resident-hospital-hyperglycemia-knowledge.md) — related
-- [Microlearning-based training produced higher post-test cognitive achievement in electronic visual note-taking than traditional instruction (moderate effect d = 0.75)](microlearning-higher-cognitive-achievement-note-taking.md) — related
-- Repeated-measures ANOVA confirmed knowledge differed across the three time points of the microlearning intervention — related
+- [Female college students taught electronic visual note-taking by microlearning scored higher on a post-test of knowledge than students taught traditionally (d = 0.75)](microlearning-higher-cognitive-achievement-note-taking.md) — related

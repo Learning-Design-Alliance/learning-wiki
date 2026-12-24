@@ -1,7 +1,7 @@
 ---
 type: claim
-title: For practical skills examination scores in TACE teaching, PBL combined with TBL ranked best, followed by PBL alone
-description: For practical skills examination scores in TACE teaching, PBL combined with TBL ranked best, followed by PBL alone
+title: "For practical skills examination scores in TACE teaching, PBL combined with TBL ranked best, followed by PBL alone, with PBL plus TBL tested in only one study"
+description: "For practical skills examination scores in TACE teaching, PBL combined with TBL ranked best, followed by PBL alone, with PBL plus TBL tested in only one study"
 id: pbl-tbl-best-practical-skills-scores-tace
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 2
 ---
 
-# For practical skills examination scores in TACE teaching, PBL combined with TBL ranked best, followed by PBL alone
+# For practical skills examination scores in TACE teaching, PBL combined with TBL ranked best, followed by PBL alone, with PBL plus TBL tested in only one study
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · quant-synthesis `r2` · `q2`
@@ -37,17 +37,17 @@ Yan Jingxin, Wen Yonghao, Liu Xinlian, Deng Manjun, Ye Bin, Li Ting, Wang Huanwe
 
 `q2 · i?` · `quant-synthesis · r2`
 
-Bayesian network meta-analysis of practical skills examination scores reported in 6 studies, with 6 comparisons across 5 interventions; no significant publication bias was found and no effect sizes are printed.
+Bayesian network meta-analysis of practical skills examination scores reported in 6 studies, with 6 comparisons across 5 interventions; no significant publication bias was found and no effect sizes are printed. PBL with TBL was tested in a single observational study (43 vs 43 students, against lectures), and the authors' overall conclusion names PBL with CBL as the most effective combination.
 
 > "PBL in combination with TBL showed the best improvement in the practical skills examination scores, followed by PBL (Figure S2)."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Results text ranks PBL+TBL first on theory, practical skills, interest and efficiency, but the abstract, discussion and conclusion name PBL+CBL as most effective on all of them.
 
 ## Related Claims
 - [For knowledge understanding degree and clinical practice capacity in TACE teaching, PBL combined with CBL ranked best, followed by PBL alone](pbl-cbl-best-knowledge-understanding-practice-capacity-tace.md) — related
 - [In TACE clinical teaching in China, combining PBL and CBL shows more effectiveness than other compared teaching methods across nine measured outcomes](pbl-cbl-combination-most-effective-tace-teaching.md) — related
-- [For learning interest and learning efficiency in TACE teaching, PBL combined with TBL ranked best, followed by PBL combined with CBL](pbl-tbl-best-learning-interest-efficiency-tace.md) — related
+- [For questionnaire-rated learning interest and efficiency in TACE teaching, PBL combined with TBL ranked best, followed by PBL combined with CBL, with PBL plus TBL tested in only one study](pbl-tbl-best-learning-interest-efficiency-tace.md) — related
 - [For theoretical knowledge examination scores in TACE teaching, PBL combined with TBL ranked best, followed by PBL combined with CBL](pbl-tbl-best-theoretical-knowledge-scores-tace.md) — related
 - [For literature reading ability in TACE teaching, PBL combined with CBL ranked best, followed by PBL alone](pbl-cbl-best-literature-reading-ability-tace.md) — related
 - [For clinical thinking capacity in TACE teaching, PBL combined with CBL ranked best, followed by CBL alone](pbl-cbl-best-clinical-thinking-capacity-tace.md) — related

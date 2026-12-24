@@ -47,4 +47,3 @@ Focus group theme on program transparency. A participant reported pre-arrival in
 
 ## Related Claims
 - [Interviews confirm students use AI across all four challenge domains throughout the migration timeline, including for academic communication support](interviews-confirm-cross-domain-ai-usage.md) — related
-- First-year Physics Ph.D. students described the overall physics department culture as supportive and cooperative — related

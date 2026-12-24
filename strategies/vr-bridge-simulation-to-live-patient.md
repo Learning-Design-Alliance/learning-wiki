@@ -51,6 +51,7 @@ The authors recommend implementing the application "via a stepwise simulation-to
 - [Evaluate multifaceted training packages combining manikins, computer simulation, expert patients and clinical supervision for pelvic examination competency](multifaceted-pelvic-examination-training-package-strategy.md)
 - [Sequence co-regulated VR practice before instructor-regulated live-tissue training to allow productive struggle](productive-struggle-before-instruction-surgery.md)
 - [Use virtual patients as the first rung in escalating simulations from computer-based to live SP to actual clinical encounters](escalating-simulations-vp-to-sp-to-clinical.md)
+- [Practise medical interviews with an AI patient first, then move to human standardized patients](staged-medical-interview-practice-ai-patient-then-human-standardized-patient.md)
 
 ## Examples
 -

@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Teacher–student disagreement diminished for co-designers and, in most cases, for the rest of the class
-description: Teacher–student disagreement diminished for co-designers and, in most cases, for the rest of the class
+title: "Teacher–student disagreement about instruction fell more, or rose less, for co-designers and the rest of the class than for controls on some scales in three of six classes"
+description: "Teacher–student disagreement about instruction fell more, or rose less, for co-designers and the rest of the class than for controls on some scales in three of six classes"
 id: pd-disagreement-decreased-codesigners
 status: review
 generated:
@@ -28,7 +28,7 @@ sources:
     rigour: 2
 ---
 
-# Teacher–student disagreement diminished for co-designers and, in most cases, for the rest of the class
+# Teacher–student disagreement about instruction fell more, or rose less, for co-designers and the rest of the class than for controls on some scales in three of six classes
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r1`–`r2` · `q2`
@@ -36,7 +36,7 @@ sources:
 > **Design limits** · Karin D. Könings 2010: groups were assigned but students were analysed as independent (read from the study by two models, 2026-10-25)
 
 ## Subclaims
-`q2 i?` The gap between teachers' and students' perceptions narrowed more in experimental groups than controls in classes 3, 4, and 5. [→ Karin D. Könings 2010](#karin-d-konings-2010)
+`q2 i?` On one targeted scale per class, the gap between teachers' and students' perceptions narrowed more in experimental groups than controls in classes 3 and 4 and widened less in class 5; in class 2 it widened more. [→ Karin D. Könings 2010](#karin-d-konings-2010)
 
 ## Evidence
 
@@ -46,7 +46,7 @@ Karin D. Könings, Saskia Brand-Gruwel, Jeroen J. G. van Merriënboer. (2010). P
 
 `q2 · i?` · `causal · r1`
 
-Per-class ANOVAs on teacher–student disagreement scores showed larger decreases for co-designers and the rest of the class than controls in classes 3, 4, and 5. No effect size printed in this summary sentence; impact null.
+Per-class ANOVAs on teacher–student disagreement scores favoured co-designers and the rest of the class over non-randomised controls on one scale each in classes 3, 4 and 5; in class 5 this was a smaller increase, not a decrease (Table 6). F and eta-squared values are tabulated per class and scale; no overall effect size is given.
 
 > "Teacher–student disagreement decreased more for the co-designers and the rest of the class than for the control group (classes 3, 4, and 5)."
 
@@ -68,4 +68,4 @@ The class 2 exception on student autonomy arose because the teacher's perception
 - [Co-designers' perceptions improved in some classes but unexpectedly decreased more than controls in others](pd-codesigner-perceptions-mixed.md)
 - [Teachers who held participatory design meetings reported changes in educational practice far more frequently than control teachers](pd-teachers-reported-more-changes.md)
 - [Student awareness of improvement differed sharply by role: most co-designers noticed improvement, most control students noticed none](pd-student-change-question-differences.md) — related
-- [Perceived-desired discrepancies decreased for co-designers but often increased or decreased less for the rest of the class](pd-discrepancy-negative-for-rest-of-class.md) — reports the opposite
+- [Perceived-desired discrepancies fell more than in controls for co-designers in one class, but for the rest of the class they rose more or fell less than in controls in four classes](pd-discrepancy-negative-for-rest-of-class.md) — reports the opposite

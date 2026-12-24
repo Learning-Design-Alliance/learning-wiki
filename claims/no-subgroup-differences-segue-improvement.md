@@ -52,4 +52,5 @@ Exploratory subgroup analyses in the same pilot cohort, with subgroup sizes of 9
 - [Accuracy, confidence, and overconfidence do not differ significantly between basic knowledge and clinical questions](no-question-type-differences-llm-endodontic-performance.md) — related
 - [Intervention efficacy did not differ by child sex or age, while camp residence showed mixed subgroup patterns](wlr-subgroup-sex-age-null-camp-mixed.md) — related
 - [Exploratory subgroup analyses show no evidence of differential learning effects across age, gender, or professional background](foamed-subgroups-no-differential-effects.md) — related
-- [No significant differences between anesthesiology and emergency medicine residents on any outcome measure, suggesting generalizability across specialties](no-specialty-differences-retention-outcomes.md) — related
+- [No significant differences were found between anesthesiology and emergency medicine residents in cricothyroidotomy success rates, performance times, retention indices or self-confidence](no-specialty-differences-retention-outcomes.md) — related
+- [The matched-education advantage was not significant within any single subgroup by trainee sex, years of doctor experience or education program; whether it differs between subgroups was not tested](wm-matched-education-subgroup-nulls.md) — related

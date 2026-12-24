@@ -46,8 +46,8 @@ Impressions survey across four semesters (participation 85–100%) scored feelin
 
 ## Related Claims
 - [Students ranked lectures with storytelling among the most helpful learning resources and mentioned the story positively in evaluations](storytelling-ranked-top-learning-resource.md) — related
-- Students perceived their understanding of metabolism as significantly improved over the semester — related
 - [Control-group students' attitudes towards geography declined significantly over the six weeks while experimental-group attitudes rose](control-group-attitude-declined.md) — related
 - [Scores on two functional-knowledge final exam questions were significantly higher after the story, but a multipart ATP question showed no significant change](functional-knowledge-exam-questions-mixed.md) — related
 - [Short stories as classroom tools improved motivation toward L2 reading for most but not all EFL students](short-stories-mixed-motivation-efl-reading.md) — related
 - [Overall cumulative final exam scores showed no significant difference before versus after implementing the story](final-exam-overall-no-significant-difference.md) — related
+- [Among postgraduate students, self-reported perceived stress scores decreased from pre-test to post-test over one semester after a curriculum-integrated well-being course (d = 0.59), in one uncontrolled pre-post study](curriculum-integrated-course-reduced-perceived-stress-postgraduates.md) — related

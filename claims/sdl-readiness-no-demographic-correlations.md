@@ -46,7 +46,6 @@ The review reports, citing Ghiyasvandian and Chakkaravarthy, that nurses showed 
 
 
 ## Related Claims
-- Background variables: gender, school socio-economic status, and prior acquaintance with students showed no significant differences in experiences, while number of children and seniority correlated positively with positive and negatively with negative experiences. — related
 - [Age, gender, developmental status, SES, and sample region do not significantly moderate the inhibitory control–mathematical ability correlation](no-demographic-moderation-inhibitory-control-math.md) — related
 - [Age, gender, class level and voluntary programme choice do not significantly predict job search anxiety in the adjusted model](demographics-null-predictors-job-search-anxiety.md) — related
 - [Academic year, marital status, working status, and financial status show no significant association with knowledge level](no-association-demographics-knowledge-syria.md) — related
@@ -54,23 +53,19 @@ The review reports, citing Ghiyasvandian and Chakkaravarthy, that nurses showed 
 - [Knowledge, academic self-efficacy, and self-directed learning readiness are positively correlated](knowledge-self-efficacy-sdlr-positive-correlations.md) — related
 - [Emotional intelligence correlates positively with self-directed learning among nursing students (r = 0.63)](ei-sdl-positive-correlation-nursing-students.md) — related
 - [Age and gender did not significantly predict academic self-efficacy in the structural model](age-gender-null-predictors-ase.md) — related
-- Work experience, but not gender, education, or job category, significantly predicts organizational maturity — related
 - [Gender, marital status, living status, and chronic disease show no significant association with older volunteers' competency needs](null-demographic-factors-older-volunteer-needs.md) — related
-- No significant baseline differences in engagement, positive emotions, or academic emotions by most demographic variables — related
 - [Marital status and time for family commitment show significant associations with competency, while gender, educational level and working hours do not](marital-family-time-significant-gender-education-not.md) — related
-- Demographic covariates (gender, age, birthplace, student cadre status, voluntary career choice) show no significant association with theoretical, practical, SRSSDL or CTDI-CV outcomes — related
 - [Higher GPA, unmarried status and more positively perceived orientation programs are associated with higher readiness for practice](gpa-marital-status-orientation-predict-readiness.md) — related
 - [Age, gender, job position, and hospital type did not significantly predict nurses' warfarin-related knowledge scores](demographics-not-significant-warfarin-knowledge-predictors.md) — related
 - [SDL readiness shows no significant differences by gender, living condition, or presence of a doctor in the immediate family](no-sdl-differences-gender-living-family-doctor.md) — related
 - [Age, marital status, educational level, and professional title did not significantly affect PCC competence in the multiple regression](demographics-nonsignificant-in-regression.md) — related
-- Academic success shows no statistically significant association with gender, marital status, GPA, academic year, residence status, or income adequacy — related
 - [Students’ learning outcomes did not differ significantly in their pre-test-to-post-test changes by gender, age, admission type, or residency status across the two teaching methods in one study without a comparison group](background-characteristics-not-moderating-e-learning-outcomes.md) — related
 - [Perceived stress was not significantly related to any measured student, instructor or clinical-environment characteristic](no-significant-stress-characteristic-relationships.md) — related
 - [Academic achievement rises with educational level but is not significantly related to age or marital status](gpa-increases-educational-level-nursing.md) — related
 - [No significant relationships were observed between demographic characteristics and self-handicapping or its subscale scores](no-demographic-relationships-self-handicapping.md) — related
 - [Years of rescue experience were not significantly correlated with baseline hypothermia knowledge in either group (professionals R = 0.10, p = 0.493; volunteers R = 0.06, p = 0.521).](experience-uncorrelated-with-baseline-hypothermia-knowledge.md) — related
 - [The three study groups showed no significant baseline differences in clinical competence or socio-demographic and job characteristics](baseline-equivalence-three-groups.md) — related
-- Covariates age and work location showed no significant relationship with baseline confidence or knowledge — related
 - [None of the studied background variables (age group, sex, sexual orientation, marital status, IPV survivor status) significantly relate to changes in IPV self-efficacy](no-background-variable-effect-on-ipv-se-change.md) — related
 - [Gender (feminine) correlated significantly with perceived level of linguistic communication, while age showed no significant correlations](gender-age-correlates-papua-attitudes.md) — related
-- Baseline professional competency did not differ significantly between groups; age was the only baseline variable that differed and was adjusted as a covariate — related
+- [Higher CGPA, older age, and off-campus residence were significantly associated with higher knowledge and academic self-confidence scores](cgpa-age-residence-associated-with-outcomes-nursing-research.md) — reports the opposite
+- [Gender and educational background showed no significant effects on emotions or self-efficacy as covariates](no-gender-background-covariate-effects.md) — related

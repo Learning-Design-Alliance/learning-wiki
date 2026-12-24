@@ -46,6 +46,4 @@ Within-race logistic regression models (Table 4) with predicted probabilities pl
 
 ## Related Claims
 - [Foster care entry during early infancy or toddlerhood is associated with higher odds of grade 3 basic-or-above reading skills among CPS-involved infants](early-foster-care-entry-higher-reading-odds.md) — related
-- Reading and absenteeism associations persist when the comparison group is restricted to children receiving in-home CPS case services — related
 - [Foster care entry at any point before age 5 is associated with lower odds of grade 3 chronic absenteeism](foster-care-entry-lower-chronic-absenteeism.md) — related
-- Large racial disparities in grade 3 academic outcomes exist within this CPS-involved infant cohort — related

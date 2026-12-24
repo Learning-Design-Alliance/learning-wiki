@@ -45,6 +45,6 @@ Authors' interpretive (e) account in the Discussion of design differences: direc
 
 
 ## Related Claims
-- [Incidental vocabulary gains show retention problems, with losses over time moderated by feedback timing and topic interest](incidental-vocabulary-retention-problems.md) — related
+- [Findings on how well incidental vocabulary gains last are mixed, with delayed feedback and interesting topics linked to better retention](incidental-vocabulary-retention-problems.md) — related
 - [Students experience interaction differently across formats: synchronous immediate feedback versus asynchronous delayed, more reflective questioning](sync-immediate-feedback-async-reflection-theme.md) — related
 - [A review reports that in three cued-recall studies pretesting helps paired-associate learning only when correct-answer feedback is immediate, but helps trivia-fact learning even when feedback is delayed up to 24 hours](feedback-timing-moderates-pretesting.md) — related

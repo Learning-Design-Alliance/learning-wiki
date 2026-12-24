@@ -65,7 +65,7 @@ Same group-level ANOVA, length-inconsistent problems: percent correct rose "from
 
 ## Related Claims
 - [Preschoolers answered addition and subtraction transformation problems correctly more often than null transformation problems, and the gap widened during training](addition-subtraction-easier-than-null-transformation.md) — related
-- [Asking children to explain both correct and incorrect answers promoted acquisition of the Correct Rule more than explaining only correct answers or explaining own answers](explain-correct-and-incorrect-answers-learning.md) — related
+- [Asking children to explain correct answers, alone or together with incorrect ones, promoted acquisition of the Correct Rule more than feedback alone; adding incorrect answers showed only a non-significant trend toward further gain](explain-correct-and-incorrect-answers-learning.md) — related
 - [Children asked to explain the experimenter's reasoning advanced transformational explanations far more often than children asked to explain their own reasoning](transformational-explanations-explain-experimenter-group.md) — related
 - [Explaining one's own potentially incorrect ideas can reduce learning, while explaining known-correct content supports it](explaining-own-incorrect-ideas-reduces-learning.md) — related
 - [On length-consistent conservation problems, accuracy did not differ by training condition and declined over sessions](no-group-effect-length-consistent-decline.md) — related

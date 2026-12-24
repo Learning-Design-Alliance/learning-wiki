@@ -55,7 +55,6 @@ Subgroup meta-analyses of flipped-classroom design features (Table 3 and text). 
 - [Flipped classrooms are associated with higher learner satisfaction in medical education (pooled SMD = 0.69), with residents showing larger improvement than undergraduates (SMD 1.69 vs 0.37)](flipped-classroom-learner-satisfaction-residents.md) — related
 - [Flipped classroom effects are larger when instructors use quizzes at the start of in-class sessions](in-class-quiz-moderator-flipped-classroom-effect.md) — related
 - [The flipped classroom has two components: direct video instruction outside class and active face-to-face learning inside class](flipped-classroom-two-components.md) — related
-- [Before-class online quizzes were used to increase the likelihood that students came prepared and to launch class discussion](pre-class-quizzes-launch-discussion.md) — related
 - [Videos under 5 minutes have higher audience retention and higher response rates to embedded questions in a flipped undergraduate medical classroom](videos-under-5-minutes-higher-retention-and-question-response.md) — related
 - [Effect sizes for quiz and final exam scores were largest for the flipped physical classroom blended learning group](effect-size-largest-fpcr-bl.md) — related
 - [Viewers prefer educational videos longer than 15 minutes and want learning objectives at the start with quiz questions at the end](viewers-prefer-longer-videos-with-objectives-and-quiz.md) — related
@@ -66,3 +65,4 @@ Subgroup meta-analyses of flipped-classroom design features (Table 3 and text). 
 - [Interviewed deaf students confirmed the quantitative findings and reported preferring video-based learning over traditional face-to-face instruction](interviews-confirm-video-preference-deaf.md) — related
 - [Inverted classroom students scored slightly higher on pathophysiology quizzes and final exams than traditional lecture-based students, but the differences were not statistically significant](inverted-classroom-pathophysiology-scores-not-significant.md) — related
 - [Blended learning is associated with higher course-specific theoretical knowledge test performance than traditional face-to-face teaching (SMD = 1.30, very low certainty)](blended-learning-test-performance-smd-1-30.md) — related
+- [Plant taxonomy students in a smart-platform-supported flipped classroom scored higher on the practical exam than the previous year's lecture cohort (d = 0.50), a larger difference than on the theory exam](flipped-classroom-practical-exam-advantage-plant-taxonomy.md) — related

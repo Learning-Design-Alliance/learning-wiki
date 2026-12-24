@@ -48,5 +48,4 @@ Explained-variance analysis in the Generation R cohort relating parental educati
 - [Socioeconomic Status](../learner-variables/socioeconomic-status.md) — predictor: outcomes differ by group: a gap reflecting circumstances and treatment, not a cause
 
 ## Related Claims
-- Child intelligence partially mediates the association between parental education and child school achievement, accounting for about 42% of it — related
 - [When previous academic achievement is controlled, intelligence predicts only later reading comprehension and age-10 mathematics, and WMC predicts nothing additionally](precursors-reduce-iq-wmc-prediction.md) — related

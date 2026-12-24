@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Playing Blue Yeti significantly improved immediate improper-integral test scores among first-year computer science students, with Cohen’s d = 0.78
-description: Playing Blue Yeti significantly improved immediate improper-integral test scores among first-year computer science students, with Cohen’s d = 0.78
+title: "First-year computing students scored higher on an improper-integral test right after playing Blue Yeti than right before, with no comparison group (Cohen's d = 0.78)"
+description: "First-year computing students scored higher on an improper-integral test right after playing Blue Yeti than right before, with no comparison group (Cohen's d = 0.78)"
 id: blue-yeti-short-term-effectiveness-improper-integrals
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 2
 ---
 
-# Playing Blue Yeti significantly improved immediate improper-integral test scores among first-year computer science students, with Cohen’s d = 0.78
+# First-year computing students scored higher on an improper-integral test right after playing Blue Yeti than right before, with no comparison group (Cohen's d = 0.78)
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2` · `i2` medium
@@ -37,7 +37,7 @@ Szilágyi, S., Palencsár, E., Körei, A., and Török, Z. (2025). Examining the
 
 `q2 · i2` · `causal · r2`
 
-Quasi-experimental pre- and post-test study of first-year computer science students; a paired t-test compared multiple-choice test scores immediately before and after the Blue Yeti gameplay session. The article reports “a statistically significant difference between the means of the pre-test and post-test” and that “Cohen’s d of 0.78 suggests a large effect size”.
+Quasi-experimental pre- and post-test study of first-year computer science students; a paired t-test compared multiple-choice test scores immediately before and after the Blue Yeti gameplay session. The article reports “a statistically significant difference between the means of the pre-test and post-test” and that “Cohen’s d of 0.78 suggests a large effect size”; 11 of the 31 students scored lower afterwards, and no control group took these tests.
 
 > "suggesting that there is a statistically significant difference between the means of the pre-test and post-test. Additionally, Cohen’s d of 0.78 suggests a large effect size (Cohen, 1988)."
 
@@ -46,5 +46,4 @@ Quasi-experimental pre- and post-test study of first-year computer science stude
 
 ## Related Claims
 - [Blue Yeti Medium Term Midterm Outperformance](blue-yeti-medium-term-midterm-outperformance.md)
-- Experimental-group students reported a very high level of agreement with the effectiveness of game-based learning after playing Blue Yeti — related
 - [Within the experimental group, first-year students' determinant calculation scores rose from 4.38 on the pre-test to 5.82 on the post-test after a single game-based learning session, with effect size r of 0.63](determinant-gbl-short-term-score-improvement.md) — related

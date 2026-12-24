@@ -46,8 +46,6 @@ Null multivariable finding from the cross-sectional survey of 252 nurses: no sta
 
 ## Related Claims
 - [Acute care nurses with a clinical practice guideline in their working department were about eleven times more likely to have adequate knowledge of ACS than nurses without guidelines](clinical-guidelines-presence-associated-acs-knowledge.md) — related
-- Nurses with a master's degree had almost four times higher odds of good practice regarding ACS care than nurses with a bachelor degree (AOR=4.258) — related
-- Only 112 (44.4%) of acute care nurses had good practice regarding care of patients with ACS, while 140 (55.6%) had poor practice — related
 - [Nurses who attended in-service training on ACS had almost two times higher odds of good practice than those who did not attend (AOR=1.902)](in-service-training-associated-good-acs-practice.md) — related
 - [Nurses with a master's degree were significantly more likely to have good knowledge of ACS than Bachelor degree holders (AOR=3.801)](masters-degree-associated-good-acs-knowledge.md) — related
 - [Among acute care nurses in three Addis Ababa tertiary hospitals, 131 (52%) had good knowledge and 121 (48%) had poor knowledge regarding the care of ACS](nurses-acs-knowledge-suboptimal-addis-ababa.md) — related

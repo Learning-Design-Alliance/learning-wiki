@@ -51,6 +51,5 @@ Pre-intervention comparisons among the 28 general practitioners (9 CR, 9 PBL, 10
 - [Demographic characteristics (age, gender, education, institution type, tenure) show no statistically significant difference in new nurse managers' competence scores](demographics-no-competence-difference-nurse-managers.md) — related
 - [SDL readiness among nurses shows no significant correlation with age, gender, academic status, or marital status](sdl-readiness-no-demographic-correlations.md) — related
 - [Univariable differences across competency profiles concentrate in career-stage and psychological variables, while sex, education and specialist nurse status show no significant differences](profile-differences-career-stage-psychological-variables.md) — related
-- No significant baseline differences in engagement, positive emotions, or academic emotions by most demographic variables — related
 - [Demographic moderators (child gender, parent gender, ethnicity, sample type, socio-economic status) show limited moderating effects on the self-efficacy–partnership association](limited-demographic-moderators.md) — related
 - [Program participants showed no sociodemographic differences from controls but worse initial teacher-reported adjustment](la-classe-enchantee-worse-initial-teacher-reported-adjustment.md) — related

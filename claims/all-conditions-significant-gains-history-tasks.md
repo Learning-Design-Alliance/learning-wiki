@@ -66,7 +66,6 @@ Prior-knowledge check: the three conditions were statistically comparable at pre
 
 ## Related Claims
 - [No significant differences between conditions on the retention test, and scores of the Visual and Timeline conditions decreased significantly from post-test to retention](timeline-effect-disappears-at-retention.md) — related
-- [Experimental and control groups did not differ significantly on pre-test NOS or SK scores](pretest-equivalence-noss-sks-groups.md) — related
 - [Co-constructing visual-textual representations without timeline integration did not significantly raise post-test scores over textual representations](visual-textual-no-significant-gain-over-text.md) — related
 - [Lessons using contrasts between critical aspects produced greater long-term retention than the other lessons in each learning study cycle, though not significantly so in individual experiments](contrast-lessons-greater-long-term-retention.md) — related
 - [Both instructional conditions produced statistically significant pre-test to post-test gains in NOS and SK views, with larger effect sizes in the experimental group](both-conditions-significant-prepost-gains-larger-experimental-effect-sizes.md) — related
@@ -74,10 +73,8 @@ Prior-knowledge check: the three conditions were statistically comparable at pre
 - [The Timeline condition's advantage was concentrated in time-related test items and disappeared in the long run](timeline-advantage-driven-by-time-related-items.md) — related
 - [Domain-specific knowledge gains from the learning session were large but comparable across the three experimental conditions](knowledge-gains-comparable-across-prompt-conditions.md) — related
 - [Revisions to visuals had no effect on post-lesson test scores, though prior knowledge predicted performance](revised-visuals-no-learning-effect.md) — related
-- Participants in the four visualization conditions did not differ significantly in prior knowledge about Pergamon — related
 - [Every group of college freshmen learned significantly from each educational film as measured by pre-test to post-test gains](every-group-learned-significantly-from-each-film.md) — related
 - [All conditions achieved significant knowledge gains with no condition, gender, or interaction effects](knowledge-gains-identical-across-conditions.md) — related
 - [Representational scripting produced no individual learning gains: overall post-test scores did not exceed pre-test scores](no-individual-learning-gains.md) — reports the opposite
 - [Unpretested groups showed no significant difference between their own post-test and retention test scores](7e-unpretested-posttest-retention-stability.md) — related
 - [The balanced knowledge acquisition policy achieved more even task distribution across learning goals than free collaboration](balanced-knowledge-policy-task-distribution.md) — related
-- High prior readiness was not required for achievement gains with learning objects, contrary to earlier findings — related

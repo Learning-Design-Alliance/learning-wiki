@@ -66,5 +66,4 @@ Repeated measures ANOVA post-hoc analysis for group A2 (second semester), which 
 
 ## Related Claims
 - [First-year physics students' perceived stress rises during the first four to five lecture weeks, stays elevated until exams, and falls below starting levels afterward](physics-first-year-stress-trajectory.md) — related
-- Perceived stress trajectories do not differ between two cohorts of first-semester physics students — related
 - [The stress-management intervention (IVSM) reduced perceived stress relative to control mainly in the second (summer) semester, not in the first](stress-management-intervention-effects-limited-to-summer-semester.md) — related

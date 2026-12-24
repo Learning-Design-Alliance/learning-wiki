@@ -49,4 +49,3 @@ Post-course evaluation feedback gathered from 31 of the 40 students who attended
 - [Students rated the lidyef2018 program highly on a 5-point evaluation survey, with an overall score of 4.09±0.77](lidyef2018-evaluation-survey-4-09.md) — related
 - [Participants rated the one-day workshop highly, with overall satisfaction averaging 4.78 out of 5](pa-workshop-satisfaction-478-of-5.md) — related
 - [Participants rated the POCUS course near the maximum on all evaluation measures, exceeding the pre-set satisfaction threshold](pocus-course-high-satisfaction-ratings.md) — related
-- Residents rated the simulation session highly (4.29 presentation, 4.41 content) and gave positive qualitative feedback — related

@@ -64,11 +64,10 @@ Table 12 reports effect sizes by approach: ABMI d = 1.334 (k = 4), EG d = 1.280 
 
 
 ## Related Claims
-- Application period, publication type, database, grade level, scale used, school starting age, country and sample size do not significantly moderate the effect of student-centred methods on mathematics achievement — related
-- Student-centred strategies, methods and techniques produce a moderate-to-high overall effect on primary school students' mathematics achievement compared to traditional teaching (ES = 0.787, random-effects model) — related
 - [Instructional method does not significantly moderate Gen-AI's effect on HOT, though project-based learning shows the largest subgroup effect (ES = 0.717) and lecture-based instruction a small non-significant effect (ES = 0.396)](genai-instructional-method-moderator.md) — related
 - [RME combined with mathematical software yields larger effects than RME alone or RME with other methods](rme-plus-math-software-larger-effect.md) — related
 - [The effect of cooperative learning on mathematics achievement differs significantly by implemented technique, with multiple intelligence-assisted and STAD techniques largest](cooperative-technique-moderator-significant-stad-mi.md) — related
 - [The effect of games on mathematics achievement does not differ significantly by learning domain](game-math-effect-no-difference-learning-domain.md) — related
 - [Student-centred approaches (problem-based learning, guided inquiry, cooperative learning) outperformed teacher-centred methods in the reviewed studies](student-centred-methods-outperform-teacher-centred.md) — related
 - [Game type moderates the effect of game-based learning on cognitive development, with puzzle games showing a larger effect than other game types](puzzle-games-larger-cognitive-effect-moderator.md) — related
+- [Cooperative learning meta-analysis documents significant positive effects across affective, cognitive, physical, and social learning domains](cooperative-learning-multidomain-meta-effects.md) — a broader claim this one bears on

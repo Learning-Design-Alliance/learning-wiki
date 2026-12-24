@@ -76,6 +76,6 @@ The same adjusted models found no association of screen viewing measures with ex
 - [TV viewing and internet use are each negatively associated with GCSE points, while homework and reading are each positively associated](individual-screen-behaviours-gcse-associations.md) — related
 - [Each additional hour of self-reported screen time at 14.5y is associated with 9.3 fewer GCSE points at 16y](screen-time-negative-gcse-points.md) — related
 - [Children meeting the screen time guideline spent more time reading and less time watching television than those not meeting it, suggesting screen time displaces literacy-supporting activities](screen-time-displaces-reading-literacy.md) — a narrower finding that bears on this claim
-- Spending more than 2 hours per day on screen media was significantly associated with poor academic performance among Hargeisa adolescents — related
 - [Screen time and television viewing are associated with poorer cognition and academic achievement in children, whereas sedentary behaviors such as reading and drawing may improve them](screen-time-versus-reading-sedentary-cognition.md) — a broader claim this one bears on
 - [Higher TV viewing is associated with less homework, studying and leisure reading, which may decrease academic achievement in children and youth](tv-viewing-homework-academic-achievement.md) — related
+- [Longer screen use and background television go with weaker child language skills, while educational programs and co-viewing go with stronger ones](screen-quality-coviewing-versus-duration-child-language.md) — related

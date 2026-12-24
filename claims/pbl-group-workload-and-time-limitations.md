@@ -46,7 +46,6 @@ Qualitative comments from a few respondents in the perception questionnaire, rep
 
 ## Related Claims
 - [Experimental group students valued expert roles and group knowledge exchange but reported boredom, lack of time and uneven member preparation](jigsaw-group-opinions-expert-roles-and-drawbacks.md) — related
-- Nurse educators report high workload and insufficient time as barriers to PBL implementation — related
 - [Undergraduate dental students perceive peer collaboration and facilitator guidance as key enablers of agency, while uneven participation and inconsistent facilitation are barriers](pbl-peer-facilitator-enablers-barriers.md) — related
 - [Students formed self-initiated peer groups for peer-to-peer teaching and collaborative pamphlet writing, which reduced workload and supported learning](collaborative-peer-teaching-pamphlet-strategies.md) — related
 - [Only two groups presented their discussion results, and most groups did not receive whole-class feedback; the authors noted that this did not align with ideal Jigsaw and PBL theory, in one single-group pre-post study](two-groups-only-presented-time-limit.md) — related

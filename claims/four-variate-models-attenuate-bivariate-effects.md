@@ -42,12 +42,12 @@ Four-variate reciprocal-effects models including control, value, emotion, and ac
 > "Testing the relations between appraisals, emotion, and math achievement simultaneously in the same model resulted in loss of significance for some of the bivariate reciprocal effects described above."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: indirect effects of achievement on anger (.018) and boredom (.023) are printed positive with confidence intervals entirely below zero: minus signs are missing
 
 ## Related Claims
 - [Prior perceived control in math positively predicts subsequent enjoyment and negatively predicts subsequent anger and boredom, with no significant reverse effects](control-appraisals-predict-subsequent-math-emotions.md) — related
 - [Prior perceived value of math positively predicts subsequent enjoyment and negatively predicts subsequent anger and boredom, with value effects on enjoyment and boredom significant only from Time 1 to 2](value-appraisals-predict-subsequent-math-emotions.md) — related
-- [Enjoyment, anger, and boredom show fully reciprocal relations with math achievement across three waves](math-emotions-achievement-reciprocal.md) — related
+- [Enjoyment, anger, and boredom show reciprocal relations with math achievement across three waves in bivariate models, but emotions no longer predict achievement once perceived competence is included](math-emotions-achievement-reciprocal.md) — related
 - [When enjoyment, boredom, and anxiety are modeled simultaneously, anxiety exerts the strongest predictive power for mathematics achievement](anxiety-strongest-predictor-when-emotions-modeled-together.md) — a narrower finding that bears on this claim
 - [Anxiety negatively predicts subsequent mathematics test performance in primary school students when emotions are modeled simultaneously](anxiety-negative-predicts-math-performance-primary.md) — related
 - [Boredom and anxiety have negative reciprocal effects with math grades over time](boredom-anxiety-grades-negative-reciprocal.md) — related

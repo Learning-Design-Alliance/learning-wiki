@@ -46,10 +46,7 @@ Content analysis of two focus group interviews with 10 students, coded by three 
 
 ## Related Claims
 - [Students report that daily-life WebQuest tasks made learning fun and that group work strengthened solutions and motivation](student-opinions-webquest-daily-life-groupwork.md) — related
-- Test-group students showed high motivation and interest toward the interdisciplinary project in qualitative interviews — related
-- [Students reported that the virtual-lab lesson made learning fun, helped them figure out concepts themselves, and supported thinking like real scientists](students-report-simulation-lesson-fun-and-concept-figuring.md) — related
 - [Students' views on the animated 5E activities clustered around active learning, motivation and enjoyment, with time demands as the main disadvantage](student-views-animated-5e-advantages.md) — related
-- Focus group interviews identified accurate weak-point localization (12 of 12 students), clearer cross-chapter connections (10 students), and time-saving intelligent Q&A (8 students) as core positive themes — related
 - [Content analysis of experimental-group journals identifies increased motivation, enhanced conceptual understanding, and interest-curiosity as primary themes of gamified learning experiences](journal-themes-motivation-understanding-curiosity.md) — related
 - [Interview participants identified unsuitable teaching approaches, low engagement, and boredom as the main weaknesses of virtual education](virtual-education-weakness-engagement-boredom.md) — related
 - [Focus group interviews found the e-learning material's effectiveness was influenced by its story and characters and by consistency with interviewees' daily interests](ebm-elearning-effectiveness-story-characters-daily-interests.md) — related
@@ -58,3 +55,4 @@ Content analysis of two focus group interviews with 10 students, coded by three 
 - [Grade 12 students who experienced SLI reported that the approach increased their motivation for learning chemistry.](sli-increases-student-motivation-chemistry.md) — related
 - [Focus group participants reported deep rather than rote learning and conceptual clarity after building the models](fgd-deep-learning-clarity-concepts.md) — related
 - [Focus group participants reported the virtual tour felt game-like and immersive and helped them understand the manufacturing process](vt-focus-group-motivation-immersion-comprehension.md) — related
+- [Students in history-integrated lessons report increased interest, enjoyment, engagement and confidence](history-lessons-motivational-dispositions.md) — related

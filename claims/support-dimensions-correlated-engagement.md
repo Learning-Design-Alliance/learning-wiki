@@ -50,8 +50,6 @@ Bivariate correlational analysis of survey variables in the full sample (Table 1
 
 ## Related Claims
 - [Adolescents' experiences of culturally relevant school support fall into four latent profiles varying across teacher support, cultural competence promotion, and critical consciousness socialization](four-culturally-relevant-school-support-profiles.md) — related
-- The four support profiles are characterized by distinct relative levels: one profile is low on all dimensions, and one profile is high on all three dimensions — related
 - [Following school-wide Double Check professional development, all teachers reported improved culturally responsive teaching self-efficacy, multicultural efficacy, behavior management self-efficacy, and lower stress](double-check-pd-improves-teacher-efficacy-prepost.md) — related
 - [Positive teacher–student relationships are associated with greater student engagement and, more weakly, with achievement](teacher-student-relationships-improve-engagement.md) — a broader claim this one bears on
 - [Ethnoracially minoritized youth were more likely than White youth to be in the low-support and moderate-devoid-critical profiles than in the high general, cultural, & critical support profile](minoritized-youth-less-likely-highest-support-profile.md) — related
-- Most adolescents (83%) experience moderate-to-high culturally relevant school support, with few experiencing very low or very high levels — related

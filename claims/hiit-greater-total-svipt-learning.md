@@ -47,5 +47,4 @@ Independent-samples t-test on a single total learning metric per participant in 
 ## Related Claims
 - [A preceding HIIT bout enhances skill acquisition on a novel visuomotor task relative to an active control, with group differences emerging from Block 4 of practice](hiit-priming-enhances-motor-skill-acquisition.md) — possibly the same claim (merge candidate)
 - [HIIT did not selectively influence online or offline learning subcomponents relative to active control](no-selective-hiit-effect-online-offline.md) — related
-- The HIIT and active control exercise conditions were physiologically distinct, confirming the intended exercise manipulation — related
 - [The HIIT benefit on skill learning is driven primarily by improved accuracy, shown by a Group × Block interaction for force error](hiit-skill-gains-driven-by-accuracy.md) — related

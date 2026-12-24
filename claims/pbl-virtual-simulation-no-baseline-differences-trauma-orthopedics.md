@@ -49,7 +49,7 @@ Baseline comparison in the same assessor-blinded RCT of 50 clinical medical stud
 - [In the same RCT, PBL combined with virtual simulation received significantly higher student evaluations of teaching effectiveness (17.72 ± 1.24 vs. 12.72 ± 1.02, p < 0.01) and teaching satisfaction (86.96 ± 6.46 vs. 70.24 ± 8.71, p < 0.05)](pbl-virtual-simulation-higher-satisfaction-trauma-orthopedics.md) — related
 - [In an RCT of trauma orthopedic teaching, PBL combined with virtual simulation produced significantly higher written examination scores than lecture-based teaching (88.48 ± 4.02 vs. 77.04 ± 5.31, p < 0.01)](pbl-virtual-simulation-higher-written-exam-trauma-orthopedics.md) — related
 - [PBL significantly improves clinical skill scores compared with lecture-based learning in medical education](pbl-improves-clinical-skill-scores-versus-lbl.md) — related
-- [PBL combined with virtual simulation improved theoretical knowledge and practical skills in clinical biochemistry](pbl-virtual-simulation-improves-theory-and-skills.md) — related
+- [Students taught with PBL plus virtual simulation scored higher in clinical biochemistry theory and practical skills than a non-randomised group taught by lectures and traditional labs](pbl-virtual-simulation-improves-theory-and-skills.md) — related
 - [CBL is the highest-ranked strategy for enhancing medical students' theoretical test scores, with CBL, PBL, SBL and FC each significantly outperforming LBL](cbl-highest-ranked-theoretical-test-scores-nma.md) — related
 - [Effects of PBL+LBL differ between practical and theoretical courses for some outcomes](pbl-lbl-subgroup-practical-theoretical-courses.md) — related
 - [Flipped classroom instruction is associated with higher final knowledge scores than traditional instruction in medical education (SMD 0.90).](flipped-classroom-higher-knowledge-scores-medical-education.md) — related
@@ -63,7 +63,6 @@ Baseline comparison in the same assessor-blinded RCT of 50 clinical medical stud
 - [Improvement in the low-exposure skill vaginal delivery assistance was significantly greater than improvement in IUD removal, with all five core skills improving significantly](simulation-gains-largest-low-exposure-procedures.md) — related
 - [Theoretical exam scores did not differ between conventional, digital-only, and hybrid instructional groups](theoretical-exam-scores-similar-three-instructional-models.md) — related
 - [The DwGJ and control groups did not differ in admission theoretical or skill examination scores at baseline](dwgj-trial-baseline-equivalence-admission-scores.md) — possibly the same claim (merge candidate)
-- Baseline characteristics (age, sex, pre-rotation theoretical scores) did not differ significantly between the PBL and lecture cohorts — related
 - [No significant difference between teaching models in theoretical examination scores](ltm-theoretical-exam-no-difference.md) — related
 - [Before extreme scores are removed, total exam scores do not differ significantly between CBL+MOC and traditional CBL groups](cbl-moc-total-score-not-significant-before-exclusion.md) — related
 - [Written examination scores improved substantially after simulation-based learning, with the largest effect size of the three assessment components](sbl-improves-written-exam-scores-pediatrics.md) — related
@@ -73,18 +72,15 @@ Baseline comparison in the same assessor-blinded RCT of 50 clinical medical stud
 - [ChatGPT-assisted and video-only groups show no significant difference in theoretical knowledge test scores before operational learning](no-group-difference-theoretical-knowledge-pretest.md) — a narrower finding that bears on this claim
 - [Baseline clinical skill performance did not differ between the randomized groups, while baseline knowledge did and was controlled in the analysis](baseline-differences-knowledge-controlled-skill-equivalent.md) — reports the opposite
 - [CBL-PBL training yields substantially higher professional knowledge test scores than LBL](cbl-pbl-higher-professional-knowledge-test-scores.md) — related
-- No statistically significant difference in pre-course theoretical test scores between the virtual simulation and MOOC groups — a narrower finding that bears on this claim
 - [Final NRP test scores did not differ significantly between lecture-then-simulation and simulation-then-lecture training orders](nrp-final-scores-no-order-difference.md) — related
-- PBL combined with situational simulation teaching yields higher job competency questionnaire scores than conventional teaching, from equivalent baselines — related
 - [First theoretical examination scores showed no significant difference across the four training groups before intervention](baseline-theoretical-scores-equivalent-across-groups.md) — related
 - [SBS & CBL trainees earned significantly higher professional knowledge and surgical skills examination grades than LBL & CBL trainees after training](sbs-cbl-higher-examination-grades.md) — related
 - [No baseline difference among the four groups on the first theoretical examination](no-baseline-difference-first-theory-exam.md) — related
 - [Trauma card-based group training produces no significant difference in triage improvement compared with direct instruction](trauma-cards-no-difference-versus-direct-instruction.md) — related
 - [Final examination performance did not differ between conditions, placing a boundary at the pathway from prompting skill to achievement](final-exam-null-difference.md) — related
-- The experimental and control groups differed significantly on pre-test scores before instruction — reports the opposite
 - [Before training, the experimental and control groups did not differ significantly on the baseline theoretical examination](virtual-simulation-pulpotomy-baseline-equivalence.md) — a narrower finding that bears on this claim
 - [Knowledge acquisition ability did not differ significantly between the PBL-CBL and LBL groups](no-difference-knowledge-acquisition-ability-icd.md) — related
 - [Theoretical examination scores did not differ significantly between the segmented and traditional teaching groups, before or after training](segmented-teaching-no-theoretical-score-difference.md) — related
 - [Both conventional and conventional-plus-VR teaching significantly improve written and practical examination scores from baseline](both-teaching-modes-improve-pelvic-exam-scores.md) — related
 - [No significant difference between VR-assisted and conventional teaching groups on written examination scores](no-written-exam-difference-vr-vs-conventional.md) — related
-- The VR and 2D video groups did not differ significantly in baseline knowledge before the intervention — a narrower finding that bears on this claim
+- [No statistically significant difference in final skill operation scores between the PDCA-CBL group and the traditional-teaching group](pdca-cbl-no-skill-operation-difference-exit-exam.md) — related

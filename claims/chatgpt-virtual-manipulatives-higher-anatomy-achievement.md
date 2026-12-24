@@ -62,8 +62,6 @@ LCD post hoc results (Table 2) show SML+AI outscored C by 5.49 points (p = 0.018
 - [The SML+AI group showed significantly higher 5-month retention of anatomical knowledge than the control and SML groups](chatgpt-virtual-manipulatives-higher-retention.md) — related
 - [Cognitive load did not differ significantly between the C, SML, and SML+AI groups, though the SML+AI group's load decreased descriptively](chatgpt-virtual-manipulatives-cognitive-load-no-group-difference.md) — related
 - [Students in the SML+AI group viewed the environment as usable and adopted ChatGPT as a study companion, but criticized its medical terminology, inconsistent answers, and the manipulatives' content depth](student-perceptions-ai-virtual-manipulative-anatomy.md) — related
-- Combining analogy-based simulation with laboratory activities produces significantly higher corrected post-test achievement in simple electricity than either environment alone — related
-- Undergraduate students taught IUPAC nomenclature of organic chemistry through an e-content package scored significantly higher on the post-test than students taught by conventional methods — related
 - [Mobile learning applications improve undergraduate academic achievement compared with traditional lecture-based instruction](mobile-learning-improves-achievement-quasi-experiment.md) — a broader claim this one bears on
 - [Seventh-graders taught the 'Systems of the Human Body' unit with the simulation method scored significantly higher on the post-test than peers taught by traditional lecture](simulation-method-higher-posttest-human-body-unit.md) — related
 - [Adding a virtual simulation teaching platform to traditional teaching improves medical undergraduates' anatomical knowledge of gastrointestinal diseases](virtual-simulation-platform-improves-anatomical-knowledge.md) — related
@@ -73,4 +71,4 @@ LCD post hoc results (Table 2) show SML+AI outscored C by 5.49 points (p = 0.018
 - [Posttest academic achievement differed significantly among real laboratory, virtual laboratory, and lecture-only instructional groups](vlabs-posttest-group-differences.md) — related
 - [No statistically significant difference in posttest achievement between the real laboratory and virtual laboratory groups](vlabs-real-vs-virtual-null.md) — related
 - [Students using an AI-enhanced virtual laboratory achieved significantly superior post-test knowledge scores compared to traditional laboratory students](ai-virtual-lab-superior-knowledge-scores.md) — related
-- [Mobile AI-powered ChatGPT post-lesson review significantly enhances academic achievement in an assessment and evaluation course](chatgpt-mobile-review-achievement-gain.md) — related
+- [Pre-service teachers who reviewed lessons with ChatGPT on mobile devices scored higher on a course test than a class that reviewed with the teacher](chatgpt-mobile-review-achievement-gain.md) — related

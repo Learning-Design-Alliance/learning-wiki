@@ -70,3 +70,4 @@ In the third role play, despite structured instructions, the chatbot answered "Y
 - [Coherence is the weakest Dialogue Authenticity Scale dimension for LLM-based virtual patients, compromised by limited inferential reasoning and role-constraint violations](coherence-weakest-dimension-limited-inferential-reasoning.md) — related
 - [Students perceived the GPT-based virtual patient encounters as realistic and easy to converse with](ai-virtual-patient-perceived-realistic.md) — related
 - [LLM integration into virtual patient scenarios enables realistic, context-sensitive medical interviews in a metaverse environment](llm-virtual-patient-realistic-interviews.md) — related
+- [In exploratory scripted testing, version 3 did not break character, did not comply with inappropriate requests, and responded to each risk disclosure with a safety message](version-3-exploratory-safety-behavior.md) — related

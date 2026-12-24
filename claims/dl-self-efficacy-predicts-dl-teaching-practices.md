@@ -52,5 +52,3 @@ PLS-SEM path analysis (200 teachers, questionnaire data) reported in Results §4
 - [Teachers' self-innovativeness significantly affects DL self-efficacy and DL teaching practices both directly and indirectly via accountability and self-efficacy](self-innovativeness-drives-dl-efficacy-and-practices.md) — related
 - [Work experience positively affects teachers' self-innovativeness but negatively affects their DL self-efficacy, with DL teaching practices not differing by experience](experience-raises-self-innovativeness-lowers-dl-efficacy.md) — related
 - [A DL professional development course improved teachers' DL teaching practices and DL self-efficacy but had no effect on their self-innovativeness](pd-course-improves-practices-not-innovativeness.md) — related
-- Teachers' self-innovativeness has a significant positive effect on their accountability among Israeli teachers during COVID-19 distance teaching — related
-- SEM shows software interface and content design positively and directly influence learning attitude and self-awareness learning results, and learning attitude influences results — related

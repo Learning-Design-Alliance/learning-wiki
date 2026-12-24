@@ -48,7 +48,6 @@ Thematic analysis of semi-structured group interviews with the four GenARch team
 ## Related Claims
 - [The perceived value of GenAI and XR varied across design stages: GenAI suited early exploratory prototyping, XR once a 3D artifact existed for spatial evaluation](phase-dependent-genai-xr-value-design-stages.md) — possibly the same claim (merge candidate)
 - [Interviews indicated flipped learning supported studio readiness while the GenAI module served as a supplementary tool for early-stage visual ideation](interviews-flipped-readiness-genai-supplementary.md) — related
-- A bespoke GenAI image workflow most robustly expanded architecture students' creative search space, while less uniformly supporting refinement of final design decisions — related
 - [Students reported challenges with generated-model scale fidelity, shared attention in multi-user XR, motion comfort, and control over generation](genarch-challenges-scale-shared-attention-control.md) — related
 - [Teachers' tool preferences are stage-dependent, with pre-gen valued for ideation, mid-gen for structuring, post-gen for finalization, motivating hybrid workflows](stage-dependent-preferences-hybrid-workflows.md) — related
 - [Students rated the flipped-learning component highest and the GenAI module lower, with GenAI rated stronger for ideation than for time saving or direct output use](genai-rated-for-ideation-not-time-saving.md) — related
@@ -58,3 +57,4 @@ Thematic analysis of semi-structured group interviews with the four GenARch team
 - [Students used AI for dynamic brainstorming and ideation, progressing from overcoming writer's block to refining style and rhetorical goals](ai-dynamic-brainstorming-ideation.md) — related
 - [Theorists use analogies to generate new project ideas and to overcome conceptual challenges](theorists-analogies-generate-ideas-overcome-challenges.md) — related
 - [Students found GenAI-generated storyboards unhelpful and returned to traditional pen-and-paper sketching](genai-storyboards-unhelpful-return-sketching.md) — reports the opposite
+- [Architecture majors viewing architectural scenes tend to look more at structural elements, while non-majors look more at signboards and human figures](architecture-majors-look-at-structure-nonmajors-at-signs-and-figures.md) — related

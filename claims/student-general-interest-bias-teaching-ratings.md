@@ -46,6 +46,5 @@ Confounder analysis in the mixed-effects regression of the bedside teaching stud
 
 ## Related Claims
 - [Neither teaching motivation nor teaching self-efficacy is directly associated with students' ratings of teaching quality in bedside teaching](no-direct-motivation-self-efficacy-effect-on-teaching-quality.md) — related
-- Teaching quality ratings differ by discipline, with Humanities faculty rated highest and Engineering lowest — related
 - [MDT-CBL produced the greatest increase in learning interest versus lecture-based learning, but 3D-PBL was the only top-ranked option with high-quality evidence](mdt-cbl-greatest-learning-interest-gains.md) — related
 - [Satisfaction with the digital course correlates moderately with practical test scores and independently predicts them in regression (β = 0.28)](satisfaction-correlates-practical-performance.md) — related

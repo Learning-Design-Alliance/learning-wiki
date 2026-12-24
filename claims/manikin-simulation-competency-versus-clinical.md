@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Manikin-based simulation produced equal or superior competency outcomes versus traditional clinical practice, except in the Patient Safety domain
-description: Manikin-based simulation produced equal or superior competency outcomes versus traditional clinical practice, except in the Patient Safety domain
+title: "Manikin-simulation students scored higher than a traditional clinical group in communication and several other competency domains, with no significant difference in Patient Safety"
+description: "Manikin-simulation students scored higher than a traditional clinical group in communication and several other competency domains, with no significant difference in Patient Safety"
 id: manikin-simulation-competency-versus-clinical
 status: review
 generated:
@@ -21,14 +21,14 @@ sources:
     rigour: 2
 ---
 
-# Manikin-based simulation produced equal or superior competency outcomes versus traditional clinical practice, except in the Patient Safety domain
+# Manikin-simulation students scored higher than a traditional clinical group in communication and several other competency domains, with no significant difference in Patient Safety
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · review `r2` · `q2` · `i2` medium
 > **Currency** · newest study 2026 · checked against its sources 2026-10-31 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
-`q2 i2` In one included quasi-experimental study (Haerlin et al. 2023, n=193), manikin-based simulation students scored significantly higher than the traditional clinical group in communication (effect size=0.52; P=.04), but no significant differences appeared in the Patient Safety domain. [→ González-Sanz A 2026](#gonzalez-sanz-a-2026)
+`q2 i2` In one included quasi-experimental study (Haerlin et al. 2023, n=193), manikin-based simulation students scored significantly higher than a non-randomised traditional clinical group in several competency domains, including communication (effect size=0.52; P=.04), but no significant differences appeared in the Patient Safety domain. [→ González-Sanz A 2026](#gonzalez-sanz-a-2026)
 
 ## Evidence
 

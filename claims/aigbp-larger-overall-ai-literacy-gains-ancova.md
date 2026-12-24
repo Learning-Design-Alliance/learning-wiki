@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Chinese EFL teachers who completed the AI-GBP module showed significantly higher overall AI literacy than a generic AI literacy control group after pre-test scores were controlled
-description: Chinese EFL teachers who completed the AI-GBP module showed significantly higher overall AI literacy than a generic AI literacy control group after pre-test scores were controlled
+title: "Chinese EFL teachers who completed the AI-GBP module rated their overall AI literacy significantly higher than a generic AI literacy control group after pre-test scores were controlled"
+description: "Chinese EFL teachers who completed the AI-GBP module rated their overall AI literacy significantly higher than a generic AI literacy control group after pre-test scores were controlled"
 id: aigbp-larger-overall-ai-literacy-gains-ancova
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 2
 ---
 
-# Chinese EFL teachers who completed the AI-GBP module showed significantly higher overall AI literacy than a generic AI literacy control group after pre-test scores were controlled
+# Chinese EFL teachers who completed the AI-GBP module rated their overall AI literacy significantly higher than a generic AI literacy control group after pre-test scores were controlled
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3` · `i3` large
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i3` After an eight-week AI-GBP module, teachers' overall AI literacy (SNAIL) was significantly higher than the control group's, controlling for pre-test scores, with a large adjusted group effect. [→ Yuan Zhang and Mohd Ali Samsudin 2026](#yuan-zhang-and-mohd-ali-samsudin-2026)
+`q3 i3` After an eight-week AI-GBP module, teachers' self-rated overall AI literacy (SNAIL) was significantly higher than the control group's, controlling for pre-test scores, with a large adjusted group effect. [→ Yuan Zhang and Mohd Ali Samsudin 2026](#yuan-zhang-and-mohd-ali-samsudin-2026)
 
 ## Evidence
 
@@ -45,6 +45,6 @@ ANCOVA on post-test SNAIL scores in a quasi-experimental comparison of 64 Chines
 
 
 ## Related Claims
-- [AI-GBP produced a strong multivariate effect on the three AI literacy subconstructs, with the largest gain in critical appraisal and only modest gain in technical understanding](aigbp-subconstruct-mancova-critical-appraisal-largest.md) — related
+- [AI-GBP produced a strong multivariate effect on teachers' self-ratings of three AI literacy subconstructs, largest for critical appraisal and modest for technical understanding](aigbp-subconstruct-mancova-critical-appraisal-largest.md) — related
 - [A five-week out-of-curriculum AI literacy training raised pre-service physics teachers' post-test AI literacy scores relative to busy-as-usual controls](ai-literacy-training-raises-pre-service-physics-teacher-ai-literacy.md) — related
-- [A 16-week blended AI-literacy intervention raised high-level information culture attainment among pre-service teachers from 8.0% to 34.9%, with a large effect versus an equal-hours control group](ai-literacy-intervention-large-gains-high-level.md) — related
+- [Pre-service teachers in a 16-week blended AI-literacy course scored higher on an information culture assessment than classes given equal hours of traditional research-methods teaching (d = 0.99), and the share at the high level rose from 8.0% to 34.9% against 7.2% to 10.0%](ai-literacy-intervention-large-gains-high-level.md) — related

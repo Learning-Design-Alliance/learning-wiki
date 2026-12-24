@@ -37,7 +37,7 @@ sources:
 
 ## Subclaims
 `q2 i?` After the GBL program, post-test ANOVA yielded statistically significant differences between the control group and the experimental groups in all classroom climate variables, in favor of the experimental groups. [→ Rodríguez-Ferrer JM 2023](#rodriguez-ferrer-jm-2023)
-`q2 i2` Partial eta squared effect sizes for the classroom climate differences ranged from moderate (0.02–0.09) to strong (>0.09). [→ Rodríguez-Ferrer JM 2023 (2)](#rodriguez-ferrer-jm-2023-2)
+`q2 i2` Partial eta squared for the classroom climate differences ranged from 0.015 (order climate) to 0.29 (satisfaction) in Table 5. [→ Rodríguez-Ferrer JM 2023 (2)](#rodriguez-ferrer-jm-2023-2)
 
 ## Evidence
 
@@ -57,14 +57,16 @@ Rodríguez-Ferrer JM, Manzano-León A, Fernández-Jiménez C, Luque de la Rosa A
 
 `q2 · i2` · `causal · r2`
 
-Same post-intervention ANOVA analysis; the article reports partial eta squared effect sizes that "ranged from moderate (0.02–0.09) to strong sizes (>0.09)" for the classroom climate differences favoring the experimental groups.
+Same post-intervention ANOVA analysis; the article reports partial eta squared effect sizes that "ranged from moderate (0.02–0.09) to strong sizes (>0.09)" for the classroom climate differences favoring the experimental groups; Table 5 prints 0.015 for order climate, below that range, up to 0.29 for satisfaction climate.
 
 > "Another way to reinforce this statement is to observe the eﬀect sizes found in the statistical analysis, reported by partial eta squared (η2 p), which ranged from moderate (0.02–0.09) to strong sizes (>0.09)."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Article is internally inconsistent: the text says the two game groups did not differ on any variable, but Table 5 lists Exp1-Exp2 differences on affective motivation and motivation behavior; the disengagement row (F = 5.365, partial eta squared 0.069) does not fit its own F; Table 3 labels the cooperative-only group 'Competitive'.
 
 ## Related Claims
-- [Cooperative-only versus mixed cooperative-and-competitive game mechanics showed no statistically significant difference in classroom climate or engagement outcomes](game-mechanics-no-differential-effect.md) — related
-- [A 12-session game-based learning program improves secondary students' engagement, including reducing disengagement, in socially deprived communities](gbl-improves-engagement-znts.md) — related
+- [Cooperative-only and mixed cooperative-and-competitive games did not differ significantly on classroom climate; the article's results for engagement are inconsistent](game-mechanics-no-differential-effect.md) — related
+- [A 12-session game-based learning program raised secondary students' self-reported engagement and lowered self-reported disengagement, compared with control classes in socially deprived communities](gbl-improves-engagement-znts.md) — related
 - [Classroom climate significantly improved for treatment classrooms and decreased in control classrooms according to both teachers and students.](rd-program-improved-classroom-climate.md) — related
+- [Post-intervention t-tests found no significant differences between comic-workshop and control groups in Learning for all students, Classroom climate, or Collaborative learning (d = 0.36–0.50), with too little power to detect moderate effects](post-test-null-dimensions-underpowered.md) — related
+- [Within the experimental group, perceptions improved significantly pre to post in Learning for all students, Classroom climate, and total score (Wilcoxon test)](wilcoxon-prepost-gains-experimental-group.md) — related

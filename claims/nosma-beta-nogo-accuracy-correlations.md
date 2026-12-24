@@ -46,9 +46,5 @@ EEG beta power from R SMA used as seed with a No-Go accuracy regressor controlli
 
 
 ## Related Claims
-- Baseball experts outperform controls on a surrogate pitch Go/No-Go task in overall accuracy, No-Go and Go accuracy, and reaction time — related
-- Baseball experts show higher post-task resting-state functional connectivity between bilateral SMA and left insula than controls — related
-- Post-task SMA connectivity with right-lateralized regions varies positively with Go/No-Go accuracy controlling for expertise, and negatively with cerebellum and parahippocampal gyrus — related
 - [Functional connectivity after correct versus incorrect responses differs by pedagogy: ACC–hippocampus in traditional students after correct trials, ACC–frontal connectivity in Montessori students after incorrect trials](pedagogy-acc-connectivity-error-monitoring.md) — related
 - [Interpersonal feedback induced higher interpersonal neural synchronization in superior frontal gyrus and inferior parietal cortex channels than control conditions](if-increases-ins-sfg-ipc.md) — related
-- Experts and controls differ in post-task correlations between SMA alpha power and BOLD signal, interpreted as variability in modulatory attention — related

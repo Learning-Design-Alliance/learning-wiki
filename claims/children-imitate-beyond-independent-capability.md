@@ -9,7 +9,6 @@ generated:
   at: 2026-09-25
 evidence_strength: weak
 newest_evidence: 1997
-source_checked: 2026-11-05
 sources:
   - id: seng-1997
     resource: "https://eric.ed.gov/?id=ED416957"
@@ -25,11 +24,11 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · theoretical `r2` · `q1`
-> **Currency** · newest study 1997 · checked against its sources 2026-11-05 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 1997 · not yet checked against its sources · not reviewed by a person
 > **Evidence quality** · No study behind this claim is a peer-reviewed article with a DOI: it rests on an ERIC document (a report, conference paper or thesis). It is kept because 4 design pages cite it; treat it as a lead to check, not an established finding.
 
 ## Subclaims
-`q1 i?` Children can imitate a series of actions far beyond the boundaries of their own possibilities, though not infinitely, which is what makes teaching effective. [→ Seng 1997](#seng-1997)
+`q1 i?` Children can imitate a series of actions far beyond the boundaries of their own possibilities, though not infinitely, and can, to a point, profit from instruction (Vygotsky's argument, as this review reports it). [→ Seng 1997](#seng-1997)
 
 ## Evidence
 
@@ -49,6 +48,4 @@ Theoretical argument reported in this review paper, attributed to Vygotsky via v
 ## Related Claims
 - [In one extreme case, two sixth-graders with a choice-rich, ungraded STEAM infrastructure extended a game-design challenge into a year-long self-directed project well beyond its designed scope](choice-rich-infrastructure-supports-productive-deviation-and-learning.md) — related
 - [In pretend play the child behaves beyond her average age and daily behaviour](pretend-play-child-head-taller.md) — related
-- Challenging tasks within the child's capability promote maximum cognitive growth, per the account presented — related
-- Haggerty's preliminary experiments found orang-outangs, unlike a chimpanzee, could learn stick-tool food retrieval, with imitation playing a greater role than among lower species — related
 - [Sharing multiple sample e-textile projects and sample code appeared to limit children's creativity, with final artifacts imitating the samples](sample-projects-limit-creativity.md) — related

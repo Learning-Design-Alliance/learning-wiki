@@ -49,5 +49,4 @@ Bland–Altman analysis (limits of agreement set as the 95% confidence interval 
 ## Related Claims
 - [Pass/fail levels based on both automated performance metrics and surgical gestures fully distinguish novice from experienced robotic surgeons in simulated RARP, with 100% sensitivity and specificity](apm-and-gestures-fully-distinguish-novices-experienced-simulated-rarp.md) — reports the opposite
 - [APM and surgical gesture assessment show moderate agreement in simulated RARP, with an overall ICC of 0.70 (95% CI 0.34–0.88)](apm-gestures-moderate-agreement-icc-070.md) — related
-- APM and surgical gesture assessment methods are, as of now, only available to a limited extent in the clinical setting — related
 - [Gesture usage correlates with DART technical skills scores, with retraction proportion negatively associated with total DART score](gestures-correlate-dart-scores.md) — related

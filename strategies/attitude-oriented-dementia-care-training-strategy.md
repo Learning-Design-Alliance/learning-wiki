@@ -45,6 +45,7 @@ The article recommends that staff training move beyond knowledge transmission to
 ## Related Strategies
 
 - [Strengthen dementia-specific certification through scenario-based modules, workplace assessment, and continuing education](dementia-specific-certification-reform-strategy.md)
+- [Localize dementia care competency indicators through culturally based development rather than adopting foreign frameworks directly](culturally-localized-dementia-competency-development.md)
 
 ## Examples
 -

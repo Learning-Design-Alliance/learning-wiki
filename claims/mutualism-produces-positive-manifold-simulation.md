@@ -46,3 +46,4 @@ Simulation of the g scenario (Scenario 2), in which resources Ki were sampled fr
 
 ## Related Claims
 - [In the mutualism model, individual differences in cognitive performance are predicted by the weighted sum of resource parameters K rather than by a common factor](mutualism-individual-differences-weighted-sum-of-k.md) — related
+- Latent components correlated strongly with the corresponding speech parameters, with originality loading highest on the lexical-semantic originality factor (r = 0.87) — related

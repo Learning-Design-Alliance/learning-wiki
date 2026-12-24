@@ -56,3 +56,4 @@ ENA network modeling of coded open-ended survey responses from 37 computing-fiel
 - [Peer mentorship helps women in physics engage with their physics community and fosters a sense of belonging](peer-mentorship-belonging-physics-community.md) — related
 - [Public recognition of STEM accomplishments without personal interest in STEM may not meaningfully nurture STEM identity](recognition-without-interest-insufficient-for-stem-identity.md) — related
 - [Psychosocial outcomes (interest, belonging, preparedness, self-efficacy, networking) were measured by few programs and mostly reported positively, with one self-efficacy decrease](bridge-psychosocial-outcomes-review.md) — related
+- [After a 30-minute session on mentoring, nursing faculty rated their desire to mentor and mentorship's value as support higher than before, while perceived time burden did not change significantly](item-level-wtm-gains-time-burden-null.md) — related

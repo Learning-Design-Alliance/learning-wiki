@@ -79,5 +79,4 @@ Simple main effects follow-up from the same ANCOVA study reported in the Results
 - [Mobile learning applications improve undergraduate academic achievement compared with traditional lecture-based instruction](mobile-learning-improves-achievement-quasi-experiment.md) — related
 - [Mean student test scores rose from pretest 62.46 to posttest 81.21 after using the PBL-based civic education material](pbl-civic-pretest-posttest-gain.md) — related
 - [AI-supported PBL students scored significantly higher on academic achievement than traditional PBL students](ai-supported-pbl-achievement-effect.md) — related
-- [AI-assisted assessment produced higher web design and development achievement scores than traditional assessment after controlling for pretest achievement and gender](aaam-higher-wdd-achievement.md) — related
-- [The instructional advantage of AI-assisted assessment held for both female and male students on cognitive load and achievement](aaam-simple-main-effects-gender.md) — related
+- [Mathematical reasoning scores of 47 slow learners in inclusive classrooms rose after an AI-embedded robotic learning programme with adaptive scaffolding (single group, no control)](ai-robotic-learning-improves-math-reasoning-slow-learners.md) — related

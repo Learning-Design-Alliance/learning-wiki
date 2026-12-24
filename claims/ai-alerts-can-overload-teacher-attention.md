@@ -9,6 +9,7 @@ generated:
   at: 2026-10-11
 evidence_strength: moderate
 newest_evidence: 2026
+source_checked: 2026-12-23
 sources:
   - id: hansol-lee-2026
     resource: "https://doi.org/10.1186/s40561-026-00461-1"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · review `r3` · `q2`
-> **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2026 · checked against its sources 2026-12-23 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Real-time alerts about critical moments helped teachers understand multiple groups' progress, but could overload attention or disrupt natural observation flow in some cases. [→ Hansol Lee 2026](#hansol-lee-2026)
@@ -55,3 +56,4 @@ The review reports, citing Swidan et al. (2019), a dual effect of real-time aler
 - [The review reports that a real-time reading analytics system helped teachers adapt their teaching to students' needs](real-time-analytics-helped-teachers-adapt.md) — related
 - [Feedback devices improved pediatric resuscitation quality but increased subjective workload and shifted visual attention away from the patient](feedback-devices-increase-workload-shift-attention.md) — related
 - [Focus group participants identified attention switches and cognitive overload from caption designs as key disruptions, with needs depending on situation and learner](focus-group-caption-disruption-requirements.md) — related
+- [College students report that surroundings they find personally interesting, such as nearby talk or familiar music, draw their attention away from reading](readers-say-personally-interesting-surroundings-draw-attention-from-reading.md) — related

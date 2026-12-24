@@ -46,6 +46,5 @@ Fabrication result in the Results section: a PVA sacrificial vascular model coat
 
 
 ## Related Claims
-- Blister-like dilations can be placed at different sites — the trunk, the root of the branch, or the left branch — on the same anatomical vascular model — related
 - [3D printing from patient angiography datasets reproduces vascular branches as small as 1 mm in diameter as sacrificial PVA models](printed-vascular-branches-small-as-1mm.md) — related
 - [Existing aneurysm clipping training methods are heterogeneous and do not realistically simulate the complete microsurgical workflow](simulation-methods-incomplete-microsurgical-workflow.md) — related

@@ -45,6 +45,6 @@ Between-subjects comparison in user study 1 with 40 analyzed participants random
 
 
 ## Related Claims
-- [First-person view was superior for uppercarriage task learning in the exercise phase](fpv-better-uppercarriage-task-vr-simulator.md) — related
-- [Hybrid mixed perspective (FPV plus external display and miniature model) received the highest subjective control and planning ratings](mixed-perspective-highest-subjective-ratings.md) — related
-- [TPV did not reduce motion sickness and was less preferred than FPV despite higher global usefulness ratings for FPV](tpv-no-sickness-reduction-lower-preference.md) — related
+- [First-person view gave better uppercarriage performance than third-person view during VR practice, but not in the later test](fpv-better-uppercarriage-task-vr-simulator.md) — related
+- [Users rated a mixed perspective (first-person view plus external display and miniature model) higher for control than either single view, though it was always tried last](mixed-perspective-highest-subjective-ratings.md) — related
+- [Third-person view did not reduce motion sickness and was rated less useful overall than first-person view in a VR excavator simulator](tpv-no-sickness-reduction-lower-preference.md) — related

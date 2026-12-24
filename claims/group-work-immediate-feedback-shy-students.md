@@ -42,12 +42,13 @@ Authors' observational interpretation from the discussion section, not a separat
 > "This activity worked especially well for shy students who might be reluctant to ask their questions in class. They felt more comfortable to ask their questions or give their comments while their instructor was circulating in the class."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The easy-question mean for the treatment group is printed as 6.79 ± 1.3 (SE); with that SE the difference from 6.19 ± 0.18 could not reach p < 0.05, so it is probably a misprint for 0.13. The abstract gives the pooled treatment mean as 76.93, the results as 76.8.
 
 ## Related Claims
 - [Group-level scaffolding training increases teacher process support and student participation](group-level-scaffolding-training-increases-teacher-process-support-and-student-participation.md) — related
 - [Human tutoring has a medium effect over no tutoring, and in one small study students learned as well when tutors only prompted them as when tutors also explained and gave feedback](tutoring-effectiveness-comes-from-scaffolding-and-feedback.md) — related
-- [Teachers observed that cooperative learning boosted participation, confidence, and motivation, including among weak and shy students](cooperative-learning-teacher-observations-participation-confidence.md) — related
+- [The teacher of a cooperative-learning geometry class reported more participation, effort and confidence, including among weak and shy students](cooperative-learning-teacher-observations-participation-confidence.md) — related
 - [Online chat and polls encouraged students, including shy students, to express misconceptions without fear of disrupting the class](chat-and-polls-encourage-misconception-expression.md) — related
 - [Two of three high-attendance, medium-achievement students would not ask the tutor for help because they were shy](hm-group-shyness-avoided-tutor-help.md) — related
 - [Anonymity in online classes allowed shy students, usually female, to interact more](online-anonymity-enabled-shy-female-students.md) — related
+- [Authors report deeper student engagement with immediate, interactive feedback from Poll Everywhere's dashboard in inquiry-based science, but print no engagement measure](poll-everywhere-feedback-deepened-engagement.md) — related

@@ -66,5 +66,4 @@ Semi-structured focus group interviews with five resident groups (n = 39) and th
 ## Related Claims
 - [Acceptability of the newly developed D-UPS skills training program is high among both residents (92%) and program directors (87%)](d-ups-program-high-acceptability.md) — related
 - [Structured scheduling, use of peer teaching and high fidelity models are the design characteristics that increase acceptability of urological practical skills training programs](design-characteristics-increase-skills-training-acceptability.md) — related
-- Program director motivation is an expected implementation difficulty, with significantly more residents than program directors anticipating this problem — related
 - [Residents prefer to practice certain procedures on simulation models first, especially in endourology and laparoscopy](residents-prefer-simulation-first-endourology.md) — related

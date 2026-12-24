@@ -48,6 +48,5 @@ Participant feedback from the fully online iteration, which matched the positive
 - [All surveyed teachers reported significant or very significant student learning outcomes and would recommend the project](airbit-teacher-reported-outcomes.md) — related
 - [Teachers evaluated the e-learning resource's utility very positively, with 97% reporting they would recommend it to others](elearning-resource-utility-rated-positively.md) — related
 - [Teachers report high satisfaction and willingness to recommend We Have Skills!](whs-high-social-validity-satisfaction.md) — related
-- [Participant satisfaction with the tournament was overwhelmingly high in both editions](pharmacotrophy-high-satisfaction.md) — related
 - [Transitioning SATTAA to fully online delivery diversified the astrophysics facilitation team nationally and internationally](sattaa-online-shift-diversified-facilitation-team.md) — related
 - [Teachers who had been involved with the Online Self-Training Program evaluated it as effective in accordance with the established criteria](online-self-training-program-rated-effective-by-teachers.md) — related

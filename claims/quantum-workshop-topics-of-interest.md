@@ -65,7 +65,4 @@ Survey item on relevance for participants' day-to-day business (Fig. 10); report
 
 
 ## Related Claims
-- Participants identified lack of knowledge and technical complexity as the predominant challenges to implementing quantum computing in existing IT systems — related
-- Quantum algorithms were the area of interest chosen by the most participants, followed by quantum machine learning and quantum cryptography — related
-- Half of detailed-survey respondents rated themselves as beginners, and quantum machine learning was the most popular topic (20 of 28 votes) — related
 - [Participants reported being generally more versed in linear algebra and Python whilst being new to quantum computing](participants-more-versed-python-linear-algebra-than-quantum.md) — related

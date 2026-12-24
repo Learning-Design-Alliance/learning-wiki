@@ -46,4 +46,4 @@ All 12 residents offered improvement suggestions in the interviews, spanning cur
 
 ## Related Claims
 - [Residents perceive supervision as optimal when it has sufficient time, frequency, availability, evidence-based explicit decisions, trustworthiness, and psychological safety](optimal-supervision-resident-perceptions.md) — related
-- [The closer training content is to authentic clinical scenarios, the smoother its translation into practice](contextualized-teaching-facilitates-transfer.md) — related
+- [Specialty nurses and their trainers reported that the closer training content is to authentic clinical scenarios, the smoother its translation into practice](contextualized-teaching-facilitates-transfer.md) — related

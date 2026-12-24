@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Learners valued safe, repeatable, nonjudgmental AI practice environments that reduced anxiety and bridged the theory-practice gap
-description: Learners valued safe, repeatable, nonjudgmental AI practice environments that reduced anxiety and bridged the theory-practice gap
+title: "In qualitative studies, learners valued safe, repeatable, nonjudgmental AI practice environments and said they felt less anxious and better able to bridge theory and practice"
+description: "In qualitative studies, learners valued safe, repeatable, nonjudgmental AI practice environments and said they felt less anxious and better able to bridge theory and practice"
 id: ai-simulation-safe-practice-environments
 status: review
 generated:
@@ -9,7 +9,6 @@ generated:
   at: 2026-10-12
 evidence_strength: moderate
 newest_evidence: 2026
-source_checked: 2026-12-04
 sources:
   - id: jiang-hongzhan-2026
     resource: "https://doi.org/10.2196/95167"
@@ -21,11 +20,11 @@ sources:
     rigour: 3
 ---
 
-# Learners valued safe, repeatable, nonjudgmental AI practice environments that reduced anxiety and bridged the theory-practice gap
+# In qualitative studies, learners valued safe, repeatable, nonjudgmental AI practice environments and said they felt less anxious and better able to bridge theory and practice
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · review `r3` · `q2`
-> **Currency** · newest study 2026 · checked against its sources 2026-12-04 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Qualitative findings across 11 studies show learners valued safe, repeatable, low-pressure practice environments and reported enhanced confidence and reduced anxiety. [→ Jiang Hongzhan 2026](#jiang-hongzhan-2026)
@@ -49,7 +48,6 @@ Thematic analysis of qualitative data from 11 studies (focus groups, think-aloud
 - [Academic Anxiety](../learner-variables/academic-anxiety.md) — outcome: instruction changes it
 
 ## Related Claims
-- [AI-enhanced simulation in high-acuity nursing training improves clinical confidence and emergency preparedness](ai-simulation-improves-clinical-confidence-nursing.md) — related
 - [AI reduces foreign language anxiety and strengthens self-efficacy and self-confidence, supporting the Affective Foundation Pathway](ai-reduces-fl-anxiety-private-practice.md) — related
 - [The AI's nonjudgmental conversational tone and adaptive prompting fostered risk-taking and productive struggle in a psychologically safe environment](nonjudgmental-ai-tone-risk-taking.md) — related
 - [In one qualitative study of interviews and open-ended questionnaires, science teachers report that AI tools let students experience risky or inaccessible phenomena and practise virtually before real lab work](ai-enables-authentic-contextualized-science-experiences.md) — related
@@ -128,7 +126,6 @@ Thematic analysis of qualitative data from 11 studies (focus groups, think-aloud
 - [Blended learning has the potential to improve healthcare learners' clinical competencies and bridge the gap between theory and practice](blended-learning-bridges-theory-practice-clinical-competencies.md) — related
 - [Simulation training helps nursing students integrate theory with practice, gain clinical confidence, and discover undeveloped skills through debriefing feedback](simulation-training-benefits-integration-confidence-debriefing.md) — related
 - [Nursing students want VR-based simulation to offer difficulty-phased scenarios, immediate game-like feedback, emergency and rare cases, and communication practice](student-needs-vr-simulation-scenarios-feedback-communication.md) — related
-- All participants agreed the VR simulation would benefit their future clinical practice, and several valued the safe learning environment for attempting risky communication. — related
 - [The authors argue early simulation-based basic-skills training may mitigate hazardous trial-and-error learning on patients](early-skills-training-patient-safety-argument.md) — related
 - [Learners reported valuing teamwork, confidence, and a safe learning space, while requesting improved debriefing content and more procedural skills training](simulation-survey-themes-nepal.md) — related
 - [Students perceive the VP as a motivating, easy-to-use tool that permits error-making without consequences and supports structured reasoning](vp-perceived-motivating-safe-for-errors.md) — related
@@ -153,10 +150,13 @@ Thematic analysis of qualitative data from 11 studies (focus groups, think-aloud
 - [Peer and near-peer teaching positively influences peer learners, permits a deeper approach to learning, and reduces learner anxiety](near-peer-teaching-deeper-learning-reduced-anxiety.md) — related
 - [Focus group participants described VR as realistic, interactive and immersive, enabling safe practice and learning from mistakes, but noted haptics limitations and distraction for VR novices](qualitative-vr-safe-practice-haptics-limits.md) — related
 - [Students, recent graduates, and educators emphasize different aspects of preparedness, with graduates highlighting a theory–practice gap](stakeholder-groups-differ-in-preparedness-emphasis.md) — related
-- Students most frequently report practising active listening (49%) and motivational techniques (48%) in the AI-simulated patient exercise — related
 - [Competent and proficient nurses report a theory–practice gap and advocate contextualized interactive teaching based on real clinical cases](competent-nurses-contextualized-interactive-teaching.md) — related
 - [Qualitative findings identify a gap between theoretical instruction and clinical practice, with students seeking experiential and simulation-based learning](cl-theory-practice-gap-qualitative-pi.md) — related
 - [Feedback separated from ASSESSMENT, as in coaching clearly distinguished from evaluation, fosters psychological safety and openness about weaknesses](feedback-without-assessment-fosters-psychological-safety.md) — related
 - [High-school students perceived VR public-speaking training as more useful and beneficial for their future oral presentations than classroom rehearsal](students-rate-vr-training-more-useful.md) — related
 - [Repeated VR-simulated interviews with personality-differentiated virtual agents significantly reduce interview anxiety in shy college students across training sessions](vr-agent-interview-training-reduces-anxiety-shy-students.md) — a narrower finding that bears on this claim
-- [Review finds VR supports social-skills practice for students with autism in safe, predictable, and sensory-controllable environments](vr-safe-social-practice-asd.md) — related
+- [VR environments can offer students with autism safe, predictable and sensory-controllable conditions for practising social interaction, according to earlier work cited in a review](vr-safe-social-practice-asd.md) — related
+- [More students practising with an AI chatbot than conventionally taught students reported increased motivation to learn a foreign language (78% vs 42%)](ai-chatbot-confidence-active-participation.md) — a narrower finding that bears on this claim
+- [Students perceive AI simulations as transforming clinical skills training by enabling low-pressure repeated practice](ai-simulations-transform-skills-training-perceived.md) — possibly the same claim (merge candidate)
+- [In interviews, students taught Chinese with AI support described more active, reflective and relaxed participation than students in a traditionally taught class described](ai-classroom-engagement-experience-themes.md) — a narrower finding that bears on this claim
+- [Students did not engage with the intervention uniformly: some reported initial difficulty with structured reflection and persistent hesitation despite the simulated environment](uneven-engagement-3c-reflection.md) — related

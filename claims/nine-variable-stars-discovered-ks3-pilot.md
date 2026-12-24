@@ -46,5 +46,4 @@ Programme report of the London pilot clubs at Hammersmith and UCL Academies. The
 
 
 ## Related Claims
-- Pupil discoveries spanned multiple variable star types, including a delta Scuti star with the shortest period of the project at 1.82 hours — a narrower finding that bears on this claim
 - [Informal student feedback was positive, with pupils reporting increased interest in astronomy and feeling like real astronomers](positive-informal-student-feedback-pilot.md) — related

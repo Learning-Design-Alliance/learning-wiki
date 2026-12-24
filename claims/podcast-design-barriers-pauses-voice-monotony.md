@@ -43,14 +43,13 @@ Qualitative Framework Analysis of four FGDs (three at Centre 1, one at Centre 2;
 > "the continuous, uninterrupted audio format was identified as a source of cognitive fatigue. Participants requested deliberate pauses after case scenarios and between question-answer segments to facilitate active retrieval. AI voice monotony was noted as a barrier to sustained attention."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Table 7 prints the adjusted Centre 2 coefficient (5.22, SE 1.82, 95% CI 1.62 to 8.82) with p = 0.005, but the text and discussion give p = 0.485 for it and build the mediation finding on that; the text's p value cannot be right.
 
 ## Related Claims
 - [Medical students' MCQ scores rose significantly from pre-test to immediate post-test at both study centres after AI-generated revision podcasts, in a one-group pre-post study](ai-revision-podcasts-immediate-learning-gains-medical-students.md) — related
 - [Topic-wise gains were heterogeneous, with some topics showing no meaningful change](podcast-topic-wise-gain-heterogeneity.md) — related
-- Grounded theory analysis of 1,054 university students identifies five dimensions of AI fatigue, each with two indicators — related
 - [Reviewer free-text comments identified synthetic voice, slide–narration reveal timing, and slide layout as the main remaining quality issues](bespoke-free-text-voice-reveal-layout-issues.md) — related
-- [Podcast gains extend beyond recall to higher-order application and analysis items at both centres](podcast-gains-higher-order-domains.md) — related
+- [Medical students' scores on application and analysis items, as well as recall, rose from before to after AI revision podcasts at both centres, in a one-group pre-post study](podcast-gains-higher-order-domains.md) — related
 - [Successful low-prior-knowledge inquiry learners managed cognitive load by exploring simple circuits first and pausing during learning](cognitive-load-management-in-inquiry-simulation-learning.md) — related
 - [Students requested richer content and improved audio, video and download quality when asked to suggest podcast improvements](podcast-improvement-suggestions-content-and-quality.md) — related
 - [Students value the ability to pause, rewind and replay video podcasts to suit their own pace](podcast-control-pause-replay-valued.md) — related

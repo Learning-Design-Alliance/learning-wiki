@@ -92,6 +92,5 @@ Spearman correlation between SUS score and skill-test completion-time mean diffe
 - [Older students report statistically higher simulation design and educational practice scores than younger students](older-students-higher-sds-epq-scores.md) — related
 - [The TV-based home telehealth technology was easy to learn and use, with a mean System Usability Scale score of 94.4](high-usability-tv-based-rehab-technology.md) — related
 - [Pilot participants rated the CAI highly usable and effective for nutritional assessment learning](cai-pilot-high-usability-effectiveness-ratings.md) — related
-- Web analytics of Platform 1 over one year revealed a 72.64% bounce rate and average engagement under 39 seconds, exceeding usability concerns — related
-- [SUS scores that remain marginal can still accompany a statistically significant difference between two system versions](marginal-sus-significant-difference-caveat.md) — related
-- [Experimental-group learners reported generally positive perceptions of the chatbot across usability, learning, and pedagogy, with speech recognition identified as the main weakness](arabibot-positive-perceptions-speech-recognition-weakness.md) — reports the opposite
+- [A redesign can score significantly higher on usability than the old version and still fall short of an acceptable score](marginal-sus-significant-difference-caveat.md) — related
+- [Younger participants reported higher acceptability and realism for the simulator than older participants in this pilot](younger-participants-higher-acceptability-realism.md) — related

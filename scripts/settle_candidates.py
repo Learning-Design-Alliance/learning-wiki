@@ -275,7 +275,7 @@ def claim_info(slug: str) -> dict | None:
         synth = False
         try:
             import yaml
-            fm = yaml.safe_load("\n".join(fm_lines)) or {}
+            fm = yaml.load("\n".join(fm_lines), Loader=getattr(yaml, "CSafeLoader", yaml.SafeLoader)) or {}
             for s in fm.get("sources") or []:
                 q = s.get("q")
                 if s.get("kind") in ("quant-synthesis", "review") and isinstance(q, int) and q >= 3:

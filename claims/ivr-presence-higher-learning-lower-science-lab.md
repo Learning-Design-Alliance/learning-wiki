@@ -45,8 +45,7 @@ The review reports this university science-laboratory experiment second-hand fro
 > "With that experiment, higher presence (d = 1.30) correlated with lower learning (d = 0.80 in magnitude) and higher cognitive load. Thus, presence will not serve as a proxy for learning."
 
 ## Discussion
-
-
+Problems in the article itself, found on checking this page against it: The abstract gives g = 0.461 for the university science-laboratory experiment, while the body and Table 1 give presence d = 1.30 and poorer learning d = 0.80 for it.
 
 ## Related Claims
 
@@ -58,3 +57,4 @@ The review reports this university science-laboratory experiment second-hand fro
 - [Immersion principle: people do not necessarily learn better in 3D immersive virtual reality than with a corresponding 2D desktop presentation (d = -0.10 across 9 tests)](immersion-principle-no-vr-benefit.md) — a broader claim this one bears on
 - [Prior work found symmetric VR collaboration yielded higher presence, immersion and lower intrinsic cognitive load than asymmetric, with equal learning effectiveness](symmetric-vs-asymmetric-vr-cl-presence-cognitive-load.md) — related
 - [Prior single-exposure IVR studies show mixed cognitive outcomes: affective gains without cognitive benefits (Parong & Mayer) and short-lived retention gains (Christopoulos)](ivr-single-exposure-mixed-cognitive-outcomes.md) — related
+- [Target and surrounding-environment representation (billboard vs 3D) do not significantly affect overall task performance, overall cognitive load, extraneous load, presence, or cybersickness in IVR visual search](billboard-vs-3d-null-effects-ivr-search.md) — related

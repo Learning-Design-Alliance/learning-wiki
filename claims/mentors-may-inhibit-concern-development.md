@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Teachers without mentors reached the impact level more often than mentored teachers, raising the question that mentoring may inhibit development
-description: Teachers without mentors reached the impact level more often than mentored teachers, raising the question that mentoring may inhibit development
+title: "In a small volunteer study, unmentored teachers voiced impact concerns by the end of the year more often than mentored ones, but only among teachers returning to the job, not first-year teachers"
+description: "In a small volunteer study, unmentored teachers voiced impact concerns by the end of the year more often than mentored ones, but only among teachers returning to the job, not first-year teachers"
 id: mentors-may-inhibit-concern-development
 status: review
 generated:
@@ -9,7 +9,6 @@ generated:
   at: 2026-09-26
 evidence_strength: weak
 newest_evidence: 1990
-source_checked: 2026-11-05
 sources:
   - id: olsen-1990
     resource: "https://eric.ed.gov/?id=ED323188"
@@ -21,15 +20,15 @@ sources:
     rigour: 1
 ---
 
-# Teachers without mentors reached the impact level more often than mentored teachers, raising the question that mentoring may inhibit development
+# In a small volunteer study, unmentored teachers voiced impact concerns by the end of the year more often than mentored ones, but only among teachers returning to the job, not first-year teachers
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · associational `r1` · `q2`
-> **Currency** · newest study 1990 · checked against its sources 2026-11-05 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 1990 · not yet checked against its sources · not reviewed by a person
 > **Evidence quality** · No study behind this claim is a peer-reviewed article with a DOI: it rests on an ERIC document (a report, conference paper or thesis). It is kept because 3 design pages cite it; treat it as a lead to check, not an established finding.
 
 ## Subclaims
-`q2 i?` Seven of nineteen teachers without mentors (37%) reached the impact level in the third interview versus four of twenty teachers with mentors (20%), leading the authors to question whether mentors inhibited mentee development. [→ Olsen 1990](#olsen-1990)
+`q2 i?` Seven of nineteen teachers without mentors (37%) reached the impact level in the third interview versus four of twenty teachers with mentors (20%), leading the authors to question whether mentors inhibited mentee development. The gap came from reentry teachers (55% without mentors vs 17% with); among first-year teachers it was 25% without vs 29% with. [→ Olsen 1990](#olsen-1990)
 
 ## Evidence
 
@@ -39,25 +38,18 @@ Olsen, Dwayne G.; Heyse, Kathy L. (1990). Development and Concerns of First-year
 
 `q2 · i?` · `associational · r1`
 
-Discussion-section comparison across the study's four volunteer groups, contrasting mentored and unmentored teachers' final-interview concern levels. The authors quote Fuller and Bown's conclusion that the research question must be what kinds of interventions by what interveners elicit what responses from which subjects.
+Discussion-section comparison across the study's four volunteer groups, contrasting mentored and unmentored teachers' final-interview concern levels. Some unmentored teachers had declined a mentor and some had informal ones, and the group tables give 8 of 19 and 5 of 20 rather than the 7 and 4 printed in the discussion. The authors quote Fuller and Bown's conclusion that the research question must be what kinds of interventions by what interveners elicit what responses from which subjects.
 
 > "the question of whether the mentors inhibited the development of their mentees must be raised since seven of nineteen teachers without mentors (37%) reached the "impact" level in the third interview while cnly four of twenty first-year and reentry teachers with mentors (20%) identified "impact" concerns"
 
 ## Discussion
+Problems in the article itself, found on checking this page against it: printed counts do not agree: the discussion gives 7 of 19 unmentored and 4 of 20 mentored teachers at the impact level in the last interview, but Tables 4 to 6 give 8 and 5
 
 ## Related Claims
 
 - [Teachers' concerns follow a developmental trend from lower to higher stages during curriculum implementation](stages-of-concern-developmental-trend.md) — the general claim this finding bears on, with the studies behind it
-- Discipline concerns declined for all four teacher groups over the school year — related
-- Mentors' roles and practices differ by program context: local guides versus educational companions — related
-- First-year teachers with mentors declined in self and task concerns and increased impact concerns over the school year — related
-- Reentry teachers without mentors made the greatest progress through Fuller's stages; reentry teachers with mentors developed very limitedly — a narrower finding that bears on this claim
 - [Teacher concern development is better characterized as progression and retreat than linear stage movement](teacher-concern-progression-and-retreat.md) — related
-- Previous knowledge and management experiences can inhibit new teachers' learning of new classroom management models — related
-- [First-year teachers without mentors declined in self and impact concerns but task concerns stayed at 50%](unmentored-first-year-task-concerns-flat.md) — related
-- People come first: places, policies, and programs should be altered when they inhibit people's development — related
-- Teachers raise big-picture concerns about GenAI including surveillance, over-reliance, reduced teacher collaboration, job replacement, and training needs — related
-- The New Teacher Support Program reaches fewer than 10 percent of beginning teachers, far below the statewide mentoring program that reached all beginning teachers in the 1990s — related
+- [First-year teachers without mentors showed fewer self concerns and more impact concerns over the year, while task concerns stayed at 50%](unmentored-first-year-task-concerns-flat.md) — related
 - [High-quality induction and mentoring programs are reported to reduce new-teacher attrition, and early-career teachers without coaching are reported twice as likely to leave](mentoring-coaching-reduce-teacher-attrition.md) — reports the opposite
 - [Individual teachers' concern profiles vary widely and can diverge from group trends during implementation](individual-concern-profiles-vary-widely.md) — related
 - [Mentors from marginalised groups are asked to perform disproportionally more mentoring than scholars from privileged backgrounds](minority-mentors-disproportionate-mentoring-load.md) — related

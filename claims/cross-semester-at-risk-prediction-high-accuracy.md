@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Predictive models trained on one semester's offering of a course identified at-risk students in the subsequent semester with high prediction accuracy"
-description: "Predictive models trained on one semester's offering of a course identified at-risk students in the subsequent semester with high prediction accuracy"
+title: "At-risk prediction models trained on one semester of a course did significantly worse on the next semester (AUC 0.72 and 0.78) than models trained within it, and caught fewer than half of the students who failed"
+description: "At-risk prediction models trained on one semester of a course did significantly worse on the next semester (AUC 0.72 and 0.78) than models trained within it, and caught fewer than half of the students who failed"
 id: cross-semester-at-risk-prediction-high-accuracy
 status: review
 generated:
@@ -21,14 +21,14 @@ sources:
     rigour: 2
 ---
 
-# Predictive models trained on one semester's offering of a course identified at-risk students in the subsequent semester with high prediction accuracy
+# At-risk prediction models trained on one semester of a course did significantly worse on the next semester (AUC 0.72 and 0.78) than models trained within it, and caught fewer than half of the students who failed
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r2` · `q2`
 > **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person · recheck by 2028: tool and model accuracy changes quickly
 
 ## Subclaims
-`q2 i?` Random-forest models trained on trace and academic data from a prior semester achieved AUC scores above 0.8 when applied to identify at-risk students in a new cohort. [→ Wei Dai 2025](#wei-dai-2025)
+`q2 i?` Random-forest models trained on a prior semester's trace and academic data reached AUC 0.72 (weeks 0–4) and 0.78 (weeks 0–7) on a new cohort, against 0.96 for models trained within that semester, and correctly flagged 35% and 45% of the students who failed. [→ Wei Dai 2025](#wei-dai-2025)
 
 ## Evidence
 
@@ -38,17 +38,17 @@ Wei Dai, Jionghao Lin, Flora Ji-Yoon Jin, Yi-Shan Tsai, Namrata Srivastava, Pier
 
 `q2 · i?` · `design · r2`
 
-Post-hoc evaluation of random-forest models trained on week 0–4 and week 0–7 data from the 2022 source semester and applied without retraining to the 2023 target semester of the same course. The article reports "a high prediction accuracy (with AUC scores above 0.8)" on the new cohort; no effect size is printed.
+Post-hoc evaluation of random-forest models trained on week 0–4 and week 0–7 data from the 2022 source semester and applied without retraining to the 2023 target semester of the same course. The abstract reports AUC scores above 0.8 on the new cohort, but the results text says above 0.7 and Tables 3 and 4 print 0.72 and 0.78, with accuracy 0.82 and 0.84 and a true negative rate (the share of failing students identified as at risk) of 0.35 and 0.45. Same-semester models were significantly better on every metric.
 
 > "our predictive models demonstrated a high prediction accuracy (with AUC scores above 0.8) when applied to a new cohort of students"
 
 ## Discussion
+Problems in the article itself, found on checking this page against it: The abstract says cross-semester AUC scores were above 0.8, but Tables 3 and 4 print 0.72 and 0.78 and the results text says above 0.7; the models identified only 35% and 45% of failing students.
 
 ## Related Claims
 
 - [Attendance, behavior, and course performance (the ABC indicators) reliably predict which secondary students are at risk of dropping out](abc-early-warning-indicators-predict-dropout.md) — the general claim this finding bears on, with the studies behind it
 - [Random-forest models trained on a prior semester showed significantly lower AUC when tested on a new semester's data without retraining](cross-semester-auc-decline-without-retraining.md) — reports the opposite
-- Early-semester LMS interaction data predicts AI-assisted cheating risk in the final exam, with Logistic Regression achieving AUC = 0.763 under LOOCV — related
 - [Students not on track for college enrollment and persistence can be classified with about 90 percent accuracy using a small set of predictors](college-offtrack-classified-90-percent-accuracy.md) — related
 - [Random forest algorithms yielded the best classification performance in K–8 MMLA studies comparing multiple machine learning models](mmla-k8-random-forest-best-performance.md) — related
 - [A CatBoost classifier using only pre-enrollment achievement measures predicts dropout with an AUC of 0.774 and average precision of 0.847 on a held-out 2017 cohort.](catboost-preenrollment-dropout-prediction-auc-0774.md) — related

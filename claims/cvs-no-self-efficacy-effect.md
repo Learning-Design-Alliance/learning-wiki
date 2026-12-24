@@ -51,3 +51,5 @@ In the RCT, self-efficacy was measured after the intervention with a Portuguese 
 - [In a nonrandomized cohort, nursing interns taught with SFHC scored higher on learning self-efficacy after the intervention than interns taught traditionally](sfhc-improved-nursing-self-efficacy.md) — related
 - [Clinical virtual simulation improves nursing students' knowledge retention and clinical reasoning immediately after a lesson and 2 months later](cvs-improves-knowledge-retention-nursing.md) — related
 - [Partial replacement with simulation training shows no significant effect on first-year nursing students' general self-efficacy](simulation-partial-replacement-no-self-efficacy-effect.md) — related
+- [Improvements in coping self-efficacy and professionalism perceptions could not be attributed to either single tutorial: between-group differences were not statistically significant](no-between-group-difference-single-tutorials.md) — related
+- [Coping self-efficacy scores increased significantly within groups after the first tutorial (survey 2) and remained elevated at survey 3, with no carryover effect](single-tutorials-within-group-ceses-increase.md) — related

@@ -1,7 +1,7 @@
 ---
 type: claim
-title: The program group showed greater baseline-adjusted improvements than controls in response inhibition, reaction time, planning/problem-solving, and working-memory outcomes
-description: The program group showed greater baseline-adjusted improvements than controls in response inhibition, reaction time, planning/problem-solving, and working-memory outcomes
+title: "Children in the \"11 for Health\" class had better baseline-adjusted scores than a standard PE class on response inhibition, reaction time, working memory and most planning measures"
+description: "Children in the \"11 for Health\" class had better baseline-adjusted scores than a standard PE class on response inhibition, reaction time, working memory and most planning measures"
 id: 11-for-health-executive-function-gains
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 1
 ---
 
-# The program group showed greater baseline-adjusted improvements than controls in response inhibition, reaction time, planning/problem-solving, and working-memory outcomes
+# Children in the "11 for Health" class had better baseline-adjusted scores than a standard PE class on response inhibition, reaction time, working memory and most planning measures
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2` · `i3` large
@@ -28,7 +28,7 @@ sources:
 > **Design limits** · Ali Mert Şendil 2026: groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-23)
 
 ## Subclaims
-`q2 i3` Significant group effects were found for all executive-function outcomes, with the training group showing higher Go and NoGo accuracy, lower Go reaction time, better Tower of Hanoi performance, and higher Corsi span (ηp2 = 0.21–0.79). [→ Ali Mert Şendil 2026](#ali-mert-sendil-2026)
+`q2 i3` Significant group effects were found for all executive-function outcomes, with the training group showing higher Go and NoGo accuracy, lower Go reaction time, fewer moves, shorter total time and shorter first-move latency on the Tower of Hanoi (but slower time per move), and higher Corsi span (ηp2 = 0.21–0.79). [→ Ali Mert Şendil 2026](#ali-mert-sendil-2026)
 
 ## Evidence
 
@@ -51,3 +51,4 @@ ANCOVA models (post-test covariate-adjusted) for executive-function outcomes in 
 - [Structured soccer sessions improved attention, working memory, planning, and inhibition in children relative to sedentary controls](soccer-intervention-cognitive-gains-children.md) — related
 - [A 9-month afterschool physical activity program improved cardiorespiratory fitness and the cognitive control of working memory, with ERP evidence of more effective cognitive control](kamijo-afterschool-fitness-working-memory.md) — related
 - [Training-group gains extended to higher-order planning as measured by the Tower of Hanoi, beyond core EF components typically examined in football-based PA research](tower-of-hanoi-planning-gains-football-program.md) — possibly the same claim (merge candidate)
+- [ADMIN improved executive function skills beyond business-as-usual, with only the experimental group improving significantly on inhibition](admin-improves-executive-functions.md) — related

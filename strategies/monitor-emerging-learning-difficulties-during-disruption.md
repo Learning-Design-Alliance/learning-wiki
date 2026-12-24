@@ -52,6 +52,7 @@ The authors recommend that school- and community-based programs "prioritize targ
 - [Use multiple evidence sources alongside benchmark scores when identifying students for intensive intervention](combine-screening-benchmarks-with-other-risk-factors.md)
 - [Prioritise children vulnerable to falling behind in early and middle grades for educational interventions](prioritise-children-vulnerable-early-middle-grades.md)
 - [Keep communication skills training flexible and responsive to each physician's evolving learning goals and prior skills](flexible-training-individual-learning-goals.md)
+- [Monitor self-efficacy during training to identify learners at risk of not acquiring EOB operation skills](monitor-self-efficacy-cutoff-39-identify-at-risk-learners.md)
 
 ## Examples
 -

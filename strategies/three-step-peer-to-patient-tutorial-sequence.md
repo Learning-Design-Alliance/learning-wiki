@@ -53,6 +53,7 @@ An implementable tutorial recipe for clinical skills teaching: for each examinat
 - [Structure simulation training in four sequential phases: video instruction, expert demonstration, supervised practice, and formative feedback](four-phase-ldsrs-simulation-training-protocol.md)
 - [Mental Training session recipe: video instruction, brief practice, individual mental map, subvocal visualization](mental-training-session-recipe-strategy.md)
 - [Deliver a single near-peer-led OSCE-style tutorial with demonstration, hands-on practice, and logical organisation as an adjunct to faculty-led musculoskeletal teaching](near-peer-osce-tutorial-strategy.md)
+- [Improve single-session resilience and professionalism tutorials via interactive small-group methods, meaningful reflection topics, patient-centric content and better scheduling](ppi-tutorial-improvement-recommendations.md)
 
 ## Examples
 -

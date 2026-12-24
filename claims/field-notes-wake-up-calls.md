@@ -46,7 +46,6 @@ From the wake-up calls section: two teachers who had repeated conflicts with dis
 
 
 ## Related Claims
-- Learning objects clearly lifted forward during a lesson resulted in pupils' learning, even when not the intended learning object — related
-- [Teachers' spontaneous in-the-moment reactions draw on internalised earlier values rather than the curriculum's constitutive values](spontaneous-reactions-draw-on-internalised-values.md) — related
+- [One teacher said that in-the-moment reactions draw on deeply internalised values from upbringing rather than on professional learning, which the author reads as values of last resort](spontaneous-reactions-draw-on-internalised-values.md) — related
 - [Pragmatic values of keeping order counteracted the democratic values teachers were mandated to realise](pragmatic-values-counteract-democratic-values.md) — related
 - [Teachers draw intervention boundaries by visibility, academic-versus-relational character, and a safety override, not by perceived harm](teachers-jurisdiction-tests-visibility-academic-safety.md) — related

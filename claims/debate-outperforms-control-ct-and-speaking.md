@@ -69,10 +69,10 @@ Independent sample t-test comparing speaking posttests of the debate group (mean
 ## Related Claims
 - [WSDC debate instruction significantly improved tenth-grade EFL students' critical thinking achievement within the experimental group](wsdc-debate-improves-efl-critical-thinking.md) — a narrower finding that bears on this claim
 - [WSDC debate instruction significantly improved tenth-grade EFL students' speaking skill achievement within the experimental group](wsdc-debate-improves-efl-speaking-skill.md) — a narrower finding that bears on this claim
-- A debate model in yellow book learning can increase students' critical thinking skills relative to conventional learning models — related
 - [ESP university students taught with the 6+1 trait writing model had a higher critical thinking post-test mean than control-group peers, with no between-group test reported](six-plus-one-trait-model-critical-thinking-posttest-advantage.md) — related
 - [Posttest speaking and writing achievement was significantly higher for students taught through short stories than for control-group students](short-stories-posttest-mean-difference.md) — related
 - [Instructing critical thinking through debate significantly improves EFL learners' critical thinking skills compared to lecturing](debate-improves-efl-critical-thinking-skills.md) — related
 - [Instructing critical thinking through debate significantly improves EFL learners' reading comprehension compared to lecturing](debate-improves-efl-reading-comprehension.md) — related
 - [Think-Pair-Share instruction produces significantly higher eleventh-grade EFL speaking performance than conventional teacher-centered instruction in this study context](tps-improves-efl-speaking-performance-sman5-palu.md) — related
 - [The experimental class rated its critical thinking significantly higher than the control class on the final Critical Thinking Skills Scale (η² = 0.80)](experimental-outperformed-control-final-test.md) — related
+- [Second-year literature students taught with integrated reflective–collaborative instruction significantly outperform traditional-instruction peers on both critical thinking and literary appreciation posttests](reflective-collaborative-outperforms-lecture-literature.md) — related

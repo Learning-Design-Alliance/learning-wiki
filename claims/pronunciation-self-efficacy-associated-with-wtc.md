@@ -61,7 +61,6 @@ Direct path estimated in the same CB-SEM path analysis with bias-corrected boots
 - [English pronunciation self-efficacy partially mediates the association between GenAI-based pronunciation feedback perceptions and willingness to communicate, with the indirect effect accounting for 69.9% of the total effect](epse-partially-mediate-genai-feedback-wtc.md) — related
 - [GenAI feedback perceptions, pronunciation self-efficacy, and WTC are all positively intercorrelated, and learners report positive feedback perceptions and moderate self-efficacy and WTC](genai-epse-wtc-positive-correlations-descriptives.md) — a broader claim this one bears on
 - [Chinese EFL learners' positive perceptions of GenAI-based pronunciation feedback are positively associated with their English pronunciation self-efficacy](genai-pronunciation-feedback-associated-with-pronunciation-self-efficacy.md) — related
-- Individual WTC variables (confidence, motivation, perceived performance, anxiety) correlate positively with overall WTC throughout interpersonal audio discussion activities — related
 - [Motivation correlates positively and significantly with L2 willingness to communicate among Turkish EFL preparatory students](motivation-correlates-with-l2-wtc-turkish-efl.md) — related
 - [Studies directly measuring WTC consistently report positive effects of AI on EFL learners' WTC across tool types, contexts, and age groups](ai-directly-enhances-efl-wtc.md) — related
 - [Turkish EFL preparatory students were somewhat willing to communicate in English](turkish-efl-students-somewhat-willing-communicate.md) — related
@@ -73,3 +72,4 @@ Direct path estimated in the same CB-SEM path analysis with bias-corrected boots
 - [Culture-based activities increase student willingness to participate](culture-activities-increase-participation.md) — related
 - [Self-efficacy strongly and positively predicts Chinese EFL learners’ classroom engagement](self-efficacy-predicts-efl-classroom-engagement.md) — related
 - [Past English learning performance is positively related to self-efficacy among management students](past-english-performance-positively-predicts-self-efficacy.md) — related
+- [Among adults who had only read about a VR learning activity, expected comfort correlated strongly with stated willingness to take part, with social and physical comfort carrying the unique associations](expected-comfort-predicts-willingness.md) — related

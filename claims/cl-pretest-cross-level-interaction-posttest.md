@@ -9,7 +9,7 @@ generated:
   at: 2026-11-03
 evidence_strength: moderate
 newest_evidence: 2018
-source_checked: 2026-11-05
+source_checked: 2026-12-23
 sources:
   - id: opitz-et-al-2018
     resource: "https://eric.ed.gov/?id=EJ1179942"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
-> **Currency** · newest study 2018 · checked against its sources 2026-11-05 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2018 · checked against its sources 2026-12-23 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` In the CL condition, posttest computation performance was influenced to a significantly higher degree by the pretest score than in the CG condition (b = 0.63, p = .003). [→ Opitz et al. 2018](#opitz-et-al-2018)
@@ -50,10 +50,10 @@ Cross-level interaction in Model 2 of the multilevel regression for posttest sco
 - [A 10-week structured intervention including cooperative learning produced no statistically significant main effects on non-counting computation competence of grade-2 persistent counters relative to a control group at posttest](structured-cooperative-intervention-no-main-effect-posttest.md) — related
 - [Prior knowledge significantly predicted algebra posttest scores and learning gains, with high-prior-knowledge students scoring higher and low-prior-knowledge students gaining more](prior-knowledge-moderates-algebra-outcomes.md) — related
 - [Cooperative learning benefits higher-achieving students more on competency tests](cooperative-learning-benefits-higher-achievers.md) — reports the opposite
-- Pretest computation score was a large predictor of posttest computation competence, indicating high continuity in performance — related
 - [Exploratory analyses suggest moderation by prior understanding: the prior understanding × treatment condition interaction only tended toward significance, and for students with low pretest scores the control group proved less inclusive](prior-understanding-moderates-condition-effects-exploratory.md) — related
 - [Aptitude-by-treatment interaction favored the haptic MR condition for titration-specific knowledge among students with average or higher prior knowledge](ati-haptic-titration-prior-knowledge.md) — related
 - [Pretest scores strongly predicted posttest performance and there was no expertise-reversal effect of context](no-expertise-reversal-context.md) — related
 - [Students' posttest knowledge differed between groups despite equivalent pretests](students-posttest-difference-equivalent-pretest.md) — related
 - [Students with low metacognitive skills benefit significantly more from the cooperative polling feedback treatment than students with high metacognitive skills](low-metacognition-students-benefit-more-cooperative-treatment.md) — related
 - [Pretest argumentation competence significantly predicts posttest argumentation competence after the intervention (Matthew effect).](prior-argumentation-competence-predicts-posttest.md) — related
+- Baseline civic competence strongly predicted post-intervention civic competence — related

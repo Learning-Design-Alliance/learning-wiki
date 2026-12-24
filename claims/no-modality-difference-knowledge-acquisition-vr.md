@@ -42,10 +42,10 @@ ANCOVA on posttest scores with pretest as covariate in the same randomized two-g
 > "However, H 0 is not rejected for differences between conditions, F(1, 133) = 2.997, p = 0.086, partial η 2 = 0.022, indicating no significant difference in performance between the immersive and desktop modalities."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The learning-gain statistic (F = 31.420, partial eta squared 0.191) is the pretest covariate in Table 6, not a pre-to-post change. The cognitive-load F of 17.875 cannot follow from group means of 4.27 and 4.36.
 
 ## Related Claims
-- [Interaction with a VR learning object produces significant knowledge acquisition in university students, regardless of modality](vr-learning-object-significant-knowledge-gains.md) — related
+- [University students were reported to gain knowledge after one session with a VR learning object, immersive or desktop, with no untreated group for comparison](vr-learning-object-significant-knowledge-gains.md) — related
 - [IVR presentation did not outperform desktop VR on semantic knowledge acquisition in a randomized experiment with a virtual Sistine Chapel environment](ivr-no-advantage-semantic-knowledge.md) — related
 - [IVR presentation did not outperform desktop VR on spatial knowledge acquisition despite more accurate spatial representation](ivr-no-advantage-spatial-knowledge.md) — related
 - [Media presentation alone did not directly affect enjoyment or semantic knowledge performance](no-direct-media-effect-enjoyment-semantic.md) — related
@@ -53,3 +53,4 @@ ANCOVA on posttest scores with pretest as covariate in the same randomized two-g
 - [Both the desktop and immersive VR conditions improved significantly in theory-test performance from pretest to posttest](vr-flight-sim-both-conditions-improved.md) — related
 - [Undergraduate aeronautical engineering students in an immersive VR flight-simulation condition achieved higher posttest theory scores than students in an instructionally equivalent desktop condition](vr-flight-sim-higher-posttest-theory.md) — reports the opposite
 - [The immersive VR condition showed larger pretest-to-posttest learning gains on the 30-point theory test than the desktop condition, with a moderate effect size](vr-flight-sim-larger-gains.md) — reports the opposite
+- [Chemistry undergraduates using VR molecular modelling show larger gains on spatial reasoning tests than a group taught with lectures, model kits and desktop software](chemistry-undergraduates-vr-molecular-modelling-larger-spatial-test-gains-than-kits-and-desktop.md) — related

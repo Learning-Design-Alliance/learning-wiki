@@ -55,8 +55,6 @@ The review's thematic synthesis of 28 studies concludes that "Common risks inclu
 - [Human-AI relationship concerns persist across all CAI generations while academic integrity and data privacy are emerging ethical concerns](cai-ethical-concerns-human-ai-relationship-persistent.md) — related
 - [The most reported risks of AI tools in science and chemistry education are ethical issues, including gender and racial bias, hallucinations, copyright infringement, and plagiarism](ethical-issues-most-reported-ai-risk.md) — related
 - [Integrating AI in collaborative learning raises challenges including algorithmic bias, over-reliance on technology, and teacher training needs](ai-collaborative-learning-challenges-bias-overreliance.md) — related
-- Only a small fraction of AIEd research addresses ethical implications, challenges and risks — related
 - [Ethics, privacy, bias, over-reliance, accuracy, usability and cost are key challenges AI use poses for learner satisfaction and engagement](ai-challenges-engagement-satisfaction.md) — related
 - [AI integration in online learning raises interconnected challenges of academic integrity, equity and bias, ethics and privacy, and institutional policy gaps](ai-online-learning-challenges-integrity-equity-privacy-policy.md) — related
-- Persistent research gaps in AI-integrated business education concern curriculum coherence, educator readiness, and assessment validity — related
-- No included ITS study considered AI ethics, and the review calls for longer interventions, larger and more diverse samples, and ethical investigation — related
+- [Instructors reported mixed preparedness to assess AI-assisted work and prominent fairness, transparency, and bias concerns](instructor-preparedness-fairness-concerns-ai-assessment.md) — related

@@ -67,10 +67,10 @@ Score-level analysis of mid-range responses (Results): "all but one of the 6×4�
 
 ## Related Claims
 - [Task Specific Adaptation Conditions Mid Range Degradation](task-specific-adaptation-conditions-mid-range-degradation.md)
-- The second human expert showed the highest and most stable agreement with the gold-standard rater, with no mid-range degradation across the response quality spectrum — related
 - [On fully correct responses, the GPT few-shot models outperformed the fine-tuned models, averaging less than one category distance from the gold score](gpt-outperforms-finetuned-on-fully-correct-responses.md) — a narrower finding that bears on this claim
 - [Claude's few-shot scoring behaved erratically across items: best few-shot model on Item 1 but by far the worst model on Item 2](claude-erratic-few-shot-performance-across-items.md) — related
 - [MLS-WEPs improved the quality of written explanations, with larger gains in fully correct explanations and reduced blank and concept-irrelevant responses](mls-weps-improved-explanation-quality.md) — related
 - [Stopping algorithm performance is weaker for middle placement categories (labels 4 and 5)](weaker-stopping-performance-middle-labels.md) — possibly the same claim (merge candidate)
 - [Grade discrepancies span about half a grade for excellent candidates but two to three grades for weaker candidates](grade-discrepancy-half-grade-versus-two-three-grades.md) — related
 - [Probabilistic surprise question accuracy collapses in the mid-range of the confidence spectrum (54.5% for 40%–60% answers) but reaches 89.9% at the extremes](probabilistic-sq-midrange-coin-flip-accuracy.md) — a narrower finding that bears on this claim
+- [GPT-4 agreement with human graders on pharmacy exam answers ranges from moderate to excellent depending on the item type](gpt-4-grading-agreement-varies-by-exam-item-type.md) — related

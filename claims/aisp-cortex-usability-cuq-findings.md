@@ -58,3 +58,4 @@ Usability was assessed post-intervention using the validated 16-item Chatbot Usa
 - [Joint-display integration showed strong convergence on acceptability but partial divergence on usability, where the 4.13/5 rating contrasted with concerns about slow video uploads](medifeeding-joint-display-convergence-usability-divergence.md) — related
 - [LLM-based chatbots receive significantly higher usability ratings than predefined chatbots in a VR cultural heritage game](llm-chatbot-higher-usability-vr-heritage.md) — related
 - [Students rated the chatbot highly for cultural content learning, engagement and usability, but only 48% were positive about using it for foreign-language learning](chatbot-learner-experience-ratings.md) — related
+- Students using Vantage reported high self-reported critical thinking engagement and usability, but were divided on enjoyment and on the quality of AI teammates — related

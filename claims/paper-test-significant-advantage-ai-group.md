@@ -46,8 +46,8 @@ Randomized experiment in an operations research course; the paper test was admin
 
 ## Related Claims
 - [The AI-permitted group outperformed the offline group on both midterms, but on the final exam the offline group outperformed the AI group with no statistically significant difference.](ai-group-midterm-outperformance-final-null.md) — related
-- Linear regression of midterm and final exam scores on paper-test scores explained little variance, corroborating the SRD finding, with variance inflation factors close to 1. — related
 - [Sum of Ranking Differences analysis supported Hypothesis 2: paper-test rankings aligned with other test scores for the offline group, but for the AI group only the first midterm aligned and the second midterm ranked students nearly in the opposite way.](srd-alignment-offline-group-genuine-learning.md) — related
 - [Binomial modeling of the 50-question offline paper test indicates students knew at most 40% of the material and realistically closer to 20% or lower, with knowledge levels down at least 20 percentage points.](paper-test-knowledge-near-random-guessing.md) — related
 - [A diagnostic test of seven randomly chosen True/False questions per concept category makes random guessing across a category less than one per cent likely](seven-tf-questions-per-category-guessing-below-one-percent.md) — related
 - [Students received significantly higher homework scores during GenAI-evaluation periods, but this advantage did not transfer to downstream exams](genai-homework-advantage-no-transfer.md) — related
+- [The treatment advantage held in direction at every randomized site, but only one site reached significance on its own](vantage-effect-consistent-across-sites.md) — related

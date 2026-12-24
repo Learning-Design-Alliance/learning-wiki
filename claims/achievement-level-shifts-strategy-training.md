@@ -47,4 +47,4 @@ Descriptive analysis of post-test achievement bands on the Formulating Test (hig
 ## Related Claims
 - [The Formulate hypothesis skill showed a low initial level and no practical improvement after IBSE implementation](formulate-hypothesis-no-practical-improvement.md) — related
 - [A greater percentage of KITS children than services-as-usual children moved into the low-risk category for reading difficulties on DIBELS and CAPT benchmarks over the summer.](kits-benchmark-risk-category-shifts.md) — related
-- [Strategy-based instruction in Finding Relationships, Using Variables, Drawing Diagrams and Simplification significantly improves tenth-graders' formulating skills compared with normal instruction](strategy-training-improves-formulating-skills.md) — a broader claim this one bears on
+- [Tenth graders taught four problem-formulating strategies (finding relationships, using variables, drawing diagrams, simplification) scored higher on a formulating test than a class given normal instruction (d = 0.876)](strategy-training-improves-formulating-skills.md) — a broader claim this one bears on

@@ -23,7 +23,7 @@ LuluRad is a publicly available iOS and Android app that provides gamified chest
 - **LuluRad Pneumothorax gamified mobile app for chest radiograph training**: LuluRad is a publicly available smartphone app for iOS and Android that functions as an interactive, gamified CXR training tool. It "presents 20 anonymized CXRs and requires learners to decide whether a pneumothorax is present or not", giving instant feedback with colored highlights, sounds, a marked pneumothorax margin or smiley icon, and a continuous score counter. In the trial it was used independently at home and raised accuracy and sensitivity compared with script self-study. (Jacob Jalil Hassan et al. (2026))
 
 ### Claims
-- [App-based gamified training increased medical students' pneumothorax detection accuracy and sensitivity from pre- to post-test](../claims/lulurad-app-improves-accuracy-sensitivity-within-group.md) [+M]
+- [Medical students' pneumothorax detection accuracy and sensitivity were higher after brief training with a gamified app than before it](../claims/lulurad-app-improves-accuracy-sensitivity-within-group.md) [+M]
 - [App-based learning produced significantly greater pre/post gains in accuracy and sensitivity than script-based learning](../claims/app-versus-script-change-accuracy-sensitivity.md) [+M]
 
 ## Related Products and Programmes

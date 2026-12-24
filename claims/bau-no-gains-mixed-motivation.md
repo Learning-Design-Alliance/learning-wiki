@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Business-as-usual instruction produced no scientific literacy gains and mixed motivation outcomes, including significant motivation decreases in grade 11
-description: Business-as-usual instruction produced no scientific literacy gains and mixed motivation outcomes, including significant motivation decreases in grade 11
+title: "Students in business-as-usual chemistry classes showed no pre-post gains in self-reported scientific literacy and mixed motivation changes, including significant decreases in grade 11"
+description: "Students in business-as-usual chemistry classes showed no pre-post gains in self-reported scientific literacy and mixed motivation changes, including significant decreases in grade 11"
 id: bau-no-gains-mixed-motivation
 status: review
 generated:
@@ -28,14 +28,14 @@ sources:
     rigour: 2
 ---
 
-# Business-as-usual instruction produced no scientific literacy gains and mixed motivation outcomes, including significant motivation decreases in grade 11
+# Students in business-as-usual chemistry classes showed no pre-post gains in self-reported scientific literacy and mixed motivation changes, including significant decreases in grade 11
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r1`–`r2` · `q2`
 > **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` BAU students showed no pre-post scientific literacy gains, and some significant decreases were noted. [→ Eleni A. Kyza and Yiannis Georgiou 2025](#eleni-a-kyza-and-yiannis-georgiou-2025)
+`q2 i?` BAU students showed no pre-post gains on the self-report scientific literacy questionnaire, and some significant decreases were noted. [→ Eleni A. Kyza and Yiannis Georgiou 2025](#eleni-a-kyza-and-yiannis-georgiou-2025)
 `q2 i?` In the grade 11 BAU intervention, students' Active learning strategies and Performance goals motivation decreased significantly. [→ Eleni A. Kyza and Yiannis Georgiou 2025 (2)](#eleni-a-kyza-and-yiannis-georgiou-2025-2)
 
 ## Evidence
@@ -65,4 +65,4 @@ Wilcoxon signed-rank analysis of SMTSL motivation in the grade 11 BAU interventi
 
 ## Related Claims
 - [SSIBL students' gains on a self-report scientific literacy questionnaire were larger than business-as-usual students' across all three chemistry groups](ssibl-outperformed-bau-scientific-literacy-gains.md) — related
-- [Redesigned SSIBL chemistry curricula produced statistically significant pre-to-post scientific literacy gains in all three learning modules](ssibl-curriculum-scientific-literacy-gains.md) — related
+- [Students' self-reported scientific literacy rose significantly from pretest to posttest in all three redesigned SSIBL chemistry modules](ssibl-curriculum-scientific-literacy-gains.md) — related

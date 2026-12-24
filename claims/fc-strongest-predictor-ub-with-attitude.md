@@ -47,5 +47,4 @@ OSMASEM path analysis of the 21-study pooled correlations. In Model 1, "FC emerg
 ## Related Claims
 - [Extending UTAUT with attitude does not enhance explanatory power: all three extended models underperformed the original UTAUT model](attitude-extension-no-explanatory-gain.md) — related
 - [In extended UTAUT models, attitude is a significant positive predictor of both behavioral intention and use behavior](attitude-significant-predictor-bi-ub-utaut.md) — related
-- Performance expectancy remains the best predictor of behavioral intention in the attitude-extended UTAUT model when attitude predicts use behavior — related
 - [In Model 3 with all possible relationships, a new direct effect of facilitating conditions on behavioral intention emerges (β= .111)](fc-to-bi-new-effect-model3.md) — related

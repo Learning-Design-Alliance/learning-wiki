@@ -71,3 +71,5 @@ Nonparametric between-group tests (used because sub-scale distributions were non
 - [Mind mapping produced no significant changes in critical thinking as measured by HSRT total scores and subscores](mind-mapping-no-hsrt-critical-thinking-change.md) — related
 - [The 4C group outperformed the lecture group on five of six critical thinking aspects, but the lecture group scored higher on interpretation](4c-critical-thinking-aspect-pattern.md) — related
 - [The training program improved four of five critical thinking subtests (identifying assumptions, interpretation, discussion, deduction) but not the conclusion subtest](subtest-gains-except-conclusion.md) — related
+- [HSRT-N subscale scores for evaluation, explanation and induction showed no statistically significant change over the six-week co-design activity](hsrt-null-subcales-evaluation-explanation-induction.md) — related
+- [Scores on all six critical thinking indicators (analysis, interpretation, conclusion, evaluation, explanation, self-regulation) were higher after a STEM-AR/VR unit than before it, by small to medium amounts](stem-arvr-gains-all-six-ct-indicators.md) — related

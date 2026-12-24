@@ -45,7 +45,6 @@ Three regression analyses (one per time-point) predicting child performance duri
 
 
 ## Related Claims
-- Maternal contingency during infant play is consistent across toys at 12 months but shows no consistency over time — related
 - [Maternal contingent interventions led to children's successful actions at 12 and 18 months but not at 24 months, while children's success led to contingent withdrawal of support at every time-point](sequential-contingency-success-bidirectional.md) — related
 - [Children of consistently contingent mothers (30%+ contingent at all three time-points) scored higher on grasping, delay and cognitive measures than children of inconsistently contingent mothers](consistent-contingency-group-child-outcomes.md) — related
 - [Children with low initial effortful control showed rising trajectories to above the mean only when their mothers were consistently contingent](low-effortful-control-trajectories-contingent-mothers.md) — related

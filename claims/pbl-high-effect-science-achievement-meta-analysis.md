@@ -46,11 +46,10 @@ Experiment-effectiveness meta-analysis of 55 datasets from experimental control-
 
 ## Related Claims
 - [Problem-based learning shows a large positive pooled effect on academic achievement (REM ES = 1.560), with heterogeneous study effects](pbl-large-positive-effect-academic-achievement.md) — related
-- [PBL has a large and positive effect (ES = .871) on secondary students’ achievement in science compared with conventional teaching](pbl-large-positive-effect-secondary-science-achievement.md) — a narrower finding that bears on this claim
+- [Secondary students taught with PBL score higher in science achievement than conventionally taught students (pooled ES = .871, from quasi-experiments)](pbl-large-positive-effect-secondary-science-achievement.md) — a narrower finding that bears on this claim
 - [PBL effect sizes on science achievement do not differ significantly across instructional variations of PBL](pbl-effect-similar-across-instructional-variations.md) — related
-- [Effect sizes of PBL on science achievement differ significantly by publication type, with conference proceedings showing a negative effect](pbl-effect-differs-by-publication-type.md) — related
+- [Effect sizes of PBL on science achievement differ significantly by publication type, with no gain shown in the two conference papers](pbl-effect-differs-by-publication-type.md) — related
 - [PBL effect sizes on science achievement do not differ significantly across educational levels](pbl-effect-similar-across-educational-levels.md) — related
-- The constructivist learning approach has a strong positive overall effect on students' academic achievement compared to traditional teaching methods (ES = 1.156). — a broader claim this one bears on
 - [PBL effect sizes on science achievement do not differ significantly across physics, chemistry, and biology](pbl-effect-similar-across-science-subjects.md) — related
 - [A meta-analysis cited by the review reports PBL has a medium to large positive effect on students' academic achievement compared with traditional teaching](pbl-academic-achievement-medium-large-effect.md) — related
 - [Constructivist learning approaches show a large random-effects effect size on academic achievement compared with traditional teaching (ES = 1.0753)](constructivist-approach-achievement-es-1-0753.md) — related

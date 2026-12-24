@@ -57,3 +57,4 @@ Intention-to-treat linear mixed effects analysis of the pilot cluster-randomised
 - [Gains from end of training to 24–60 months post-training were statistically marginal for both trained and comparison teams](lethho-post-training-sustainability-marginal.md) — related
 - [At endline, the partial intervention group significantly outperformed the control and full groups on the care-of-newborn composite outcome](partial-group-outperformed-care-of-newborn-composite.md) — related
 - [Educators who received training plus 3-monthly mentoring had significantly higher observed teaching skills at endline than controls who received training alone](mentored-educators-teaching-skills-higher-endline.md) — related
+- [After the course, SEMc students scored higher than non-randomised controls on a knowledge test (d = 2.15) and rated their own skills (d = 2.66) and confidence (d = 1.42) higher](semc-post-test-between-group-superiority.md) — related

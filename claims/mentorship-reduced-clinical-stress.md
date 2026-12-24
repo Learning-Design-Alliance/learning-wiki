@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Mentorship reduced clinical stress in two included studies versus traditional faculty-led methods
-description: Mentorship reduced clinical stress in two included studies versus traditional faculty-led methods
+title: "Two included studies, one of them non-randomised, reported lower self-rated clinical stress with mentorship than with traditional faculty-led methods"
+description: "Two included studies, one of them non-randomised, reported lower self-rated clinical stress with mentorship than with traditional faculty-led methods"
 id: mentorship-reduced-clinical-stress
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 3
 ---
 
-# Mentorship reduced clinical stress in two included studies versus traditional faculty-led methods
+# Two included studies, one of them non-randomised, reported lower self-rated clinical stress with mentorship than with traditional faculty-led methods
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · review `r3` · `q3`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i?` Two studies documented significant reductions in clinical stress for mentorship groups compared with traditional faculty-led programs. [→ Dezhgam N 2026](#dezhgam-n-2026)
+`q3 i?` Two studies, one randomised trial and one non-randomised crossover study, reported significantly lower questionnaire scores for clinical stress in mentorship groups than in traditional faculty-led programs. [→ Dezhgam N 2026](#dezhgam-n-2026)
 
 ## Evidence
 
@@ -42,10 +42,9 @@ Scoping-review synthesis reporting the clinical-stress theme (frequency effect s
 > "Some studies also documented reductions in clinical stress [34, 39], whereas the effects on anxiety, depression, and sterile dressing performance were comparable to those of traditional faculty-led methods [37, 39]."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Table 4 labels sterile dressing performance not significant but prints P = 0.011, and scores "academic progress" with a situational motivation scale.
 
 ## Related Claims
-- [Mentorship was reported to improve academic progress, satisfaction with clinical education, learning-environment quality, and self-confidence versus traditional faculty-led instruction](mentorship-benefits-academic-progress-satisfaction-environment-confidence.md) — related
+- [Single studies in a review reported higher student ratings of motivation (labelled academic progress), clinical-education satisfaction, learning environment and self-confidence with mentorship than with faculty-led instruction](mentorship-benefits-academic-progress-satisfaction-environment-confidence.md) — related
 - [Peer mentoring reduced stress levels of operating room students compared with traditional clinical training](peer-mentoring-reduces-stress-or-students.md) — related
 - [Peer mentoring did not significantly reduce anxiety or depression in operating room students](peer-mentoring-no-anxiety-depression-reduction-or-students.md) — related
-- [Mentorship interventions in the included studies most frequently targeted perioperative competence (23.07%) and clinical stress (15.38%), mapped across ten key themes](mentorship-ten-themes-frequency-effect-sizes.md) — related

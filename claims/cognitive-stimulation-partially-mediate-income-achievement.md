@@ -46,7 +46,6 @@ Product-of-coefficients test in the main latent change score model; the article 
 
 ## Related Claims
 - [The cognitive-stimulation mediation pathway is domain-specific: the stimulation–achievement association held for literacy but not numeracy](stimulation-achievement-link-literacy-not-numeracy.md) — related
-- Cognitive stimulation in the home marginally mediates the association between SES and VVS activation during cued attention — related
 - [Within-family increases in household income predict concurrent gains in academic achievement from Grade 1 to Grade 5, beyond baseline performance](income-gains-predict-academic-growth-french-cohort.md) — related
 - [Within-family income gains predict increases in cognitive stimulation, indicating cognitive stimulation is malleable rather than a stable between-family difference](income-gains-predict-cognitive-stimulation-increase.md) — related
 - [Increases in cognitive stimulation predict relative academic growth from Grade 1 to Grade 5](cognitive-stimulation-change-predicts-academic-growth.md) — related

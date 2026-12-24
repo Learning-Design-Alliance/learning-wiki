@@ -45,4 +45,3 @@ Program report of the ABSITE Daily social-media platform's usage statistics from
 
 
 ## Related Claims
-- In a participant survey, 100% of ABSITE Daily users found the platform helpful and 95% were likely to use it in future ABSITE preparation — related

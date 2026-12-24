@@ -46,7 +46,8 @@ Quasi-experiment with 30 medical students in clinical training, 15 per group, us
 
 ## Related Claims
 - [Interaction time per procedure does not differ significantly between controller and hand-tracking input across all seven VR intubation procedures](interaction-time-no-difference-vr-procedures.md) — related
-- [No statistically significant difference in usability between the Oculus Quest controller and Oculus Quest hand tracking, despite a large printed effect size (Stage 2, n=13)](quest-controller-vs-hand-tracking-sus-null.md) — related
+- [No statistically significant difference in usability ratings between the Oculus Quest controller and Oculus Quest hand tracking in a 13-participant study with 51% statistical power](quest-controller-vs-hand-tracking-sus-null.md) — related
 - [USEQ usefulness, ease of use, ease of learning, and satisfaction do not differ between controller and hand-tracking input](useq-no-difference-vr-intubation-input.md) — related
 - [Physical VR controllers (HTC Vive, Valve Index) received higher usability scores than Microsoft HoloLens 1 hand gesticulation in a virtual direct ophthalmoscopy examination (Stage 1, n=5)](vr-controllers-higher-sus-than-hololens-gesticulation-do.md) — related
 - [Physical VR controllers required lower task workload than Microsoft HoloLens 1 hand gesticulation in the virtual DO examination (Stage 1)](controllers-lower-rtlx-workload-than-gesticulation.md) — related
+- [VR joystick and VR hand-tracking versions of the Tower of London do not differ significantly in solving time or time per movement](vr-joystick-hand-tracking-no-difference-tower-of-london.md) — related

@@ -45,4 +45,3 @@ Logistic regression analysis shown in Table 5 of the cross-sectional survey. The
 
 
 ## Related Claims
-- Forty-seven percent of surveyed Namibian nursing students self-reported being clinically competent while 53% reported not being competent. — related

@@ -46,18 +46,15 @@ Table 8 comparison of average scores shows the control group began higher (43.91
 
 ## Related Claims
 - [Applying critical thinking aspects on the module makes an effective contribution of 64% to students' academic achievement enhancement](cta-module-64-percent-contribution.md) — related
-- Form Four students taught statistical reasoning with Fathom outperformed control-group students on posttest statistical reasoning scores after controlling for pretest — related
 - [Class X students taught geography principles with the make a match model scored higher on the post-test than students taught with the conventional model](make-a-match-higher-posttest-geography-principles.md) — related
 - [Using a module containing critical thinking aspects produces significantly higher academic achievement than the commonly used school module in 8th-grade human circulatory system learning](cta-module-higher-academic-achievement-circulatory.md) — related
 - [The CTa module reduces the academic achievement gap between students compared with the commonly used module](cta-module-lower-achievement-gap.md) — related
 - [Both groups improved from pre-test to post-test on both topic tests, with the experimental group's Test 2 post-test mean exceeding the control group's](pre-post-improvement-both-groups-physics-tests.md) — related
 - [Across all four measured HOTS skills, the experimental group's posttest means exceeded the control group's, and pretest-posttest values were significantly linear](experiment-group-higher-means-all-skills.md) — related
 - [Students taught with activity-based posters scored significantly higher on a retention test 21 days after the post-test than the control group](activity-based-posters-higher-retention-21-days.md) — related
-- CPS sections showed larger pre-posttest gains than the control group despite lower pretest preparedness — related
 - [Experimental group also scored higher than control group on post-test academic achievement](experimental-higher-achievement-posttest.md) — related
-- [Narrative theory instruction improved students' visual aesthetic scores for poster design](narrative-theory-improved-visual-aesthetic-scores.md) — related
+- [Students taught with narrative theory scored higher on visual aesthetics in poster design than a matched group taught by the case method](narrative-theory-improved-visual-aesthetic-scores.md) — related
 - [Overall, the experimental group's posttest average was significantly higher than the control group's despite both groups declining from pretest to posttest.](wikipedia-corpus-overall-posttest-significant-advantage.md) — related
-- Active learning students outperformed traditional-instruction students on each of the 14 individual writing and research skills, with an average 10.5-point higher score — related
 - [Both the situated learning group and the traditional instruction group improved significantly from pre-test to post-test in vocational English vocabulary](both-groups-significant-pretest-posttest-gains-vocational-english.md) — related
 - [The experimental group started with lower pre-test scores but achieved a higher average than the control group in the post-test](qmp-lower-pretest-higher-posttest-descriptive.md) — related
 - [English academic performance scores rose significantly from pre-test to post-test, with a large effect size (d = 0.93), in one group with no comparison group](intervention-improves-english-performance-large-effect.md) — related
@@ -75,7 +72,7 @@ Table 8 comparison of average scores shows the control group began higher (43.91
 - [Experimental-group post-test scores were higher on each socioscientific decision-making aspect (describing, developing, evaluating) than the control group](pbl-module-per-aspect-posttest-higher.md) — related
 - [GIL students' posttest explanatory writing mean (71.14) exceeded the PBL group's (64.31)](gil-posttest-mean-exceeds-pbl-explanatory-writing.md) — related
 - [Both groups improved significantly from pre-test to post-test, but the treatment group's mean gain (32.95) exceeded the control group's (14.09)](disney-nlp-gain-difference.md) — related
-- [Online PBL produced larger pre-to-post test-score gains than traditional online teaching in a practical Chinese course for engineering students](online-pbl-higher-test-gains-chinese-engineering.md) — related
+- [In a practical Chinese course for engineering students, test scores rose significantly from pre-test to post-test with online PBL (+8.27) but not with traditional online teaching (+2.775); the difference in gains was not tested](online-pbl-higher-test-gains-chinese-engineering.md) — related
 - [The experimental group's post-test mean (6.41) exceeded its pre-test mean (2.28), while the control group moved only from 2.22 to 3.47](dst-flipped-posttest-mean-gain-descriptive.md) — related
 - [Both the experimental and control groups improved significantly from pretest to posttest on total course average](course-prepost-gains-both-groups-ppe.md) — related
 - [Posttest scores exceeded pretest scores on all printed descriptive statistics (mean 15.27 to 17.36, median 15.50 to 18.00, minimum 8 to 11, maximum 19 to 20)](pretest-posttest-descriptives-5e-pasco.md) — related
@@ -87,4 +84,9 @@ Table 8 comparison of average scores shows the control group began higher (43.91
 - [The experimental group's average learning gain (M = 21.32, SD = 26.80) was descriptively larger than the control group's (M = 7.03, SD = 19.60)](descriptive-learning-gain-comparison.md) — related
 - [All 16 students in the STEM PjBL group improved from pre-test to post-test (median gain 27 points), whereas in the control group 14 of 16 improved (median gain 4.5 points)](pjbl-optics-individual-gain-distribution.md) — related
 - [Experimental post-test scores exceed regional normative data with large effect sizes](post-test-exceeds-regional-norms-large-effects.md) — related
-- Classes 11B and 11V were selected as experimental and control groups because their pretest means differed by only 0.4 percentage points — related
+- [Experimental-group students significantly outperformed control-group students on post-test academic achievement](integrated-strategies-post-test-achievement-advantage.md) — related
+- [Nautical cadets' learning-outcome scores rose significantly from pre-test to post-test after contextualized PBL in spherical trigonometry, in a one-group pre-post study](pbl-spherical-trigonometry-outcome-increase.md) — a narrower finding that bears on this claim
+- [N-Gain difference between groups is statistically significant (d = 1.23) despite a very small absolute gain in the experimental group (N-gain mean = 0.02)](algebra-ngain-significant-but-small-absolute-gain.md) — related
+- [Knowledge scores rose more in FAI-D than in FAI-MP from pre-test to post-test, with FAI-MP scoring higher pre-test and FAI-D higher post-test, in one group with no comparison group](fai-d-gains-exceed-fai-mp-in-gamified-clinical-case-game.md) — related
+- [Percentage-score gains did not differ significantly between the digital-practice group and the control group, with a descriptively larger but unreliable digital gain](digital-vs-control-gain-difference-nonsignificant.md) — related
+- [Unadjusted post-test scores were higher in the metaverse group (d = 0.59) while pre-test scores did not differ between the self-selected groups](unadjusted-posttest-difference-pretest-equivalence.md) — related

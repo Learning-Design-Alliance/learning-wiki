@@ -90,11 +90,13 @@ The article reports, citing Zhai et al., that frequent chatbot interaction for a
 - [Advanced learners may benefit from learner-controlled selection of learning tasks and levels of generality](learner-control-advanced-learners-flexibility.md) — related
 - [AI over-reliance can produce inversion effects, reducing cognitive processing depth and learning outcomes](ai-inversion-effects-overreliance-reduce-learning.md) — a narrower finding that bears on this claim
 - [GenAI chatbot yielded immediate essay score gains but no gains in intrinsic motivation or longer-term knowledge outcomes](genai-immediate-gains-no-motivation-longterm.md) — related
-- Lack of autonomous learning habits hinders success in fully online writing instruction — related
 - [In Experiment 2, fully learner-controlled on-demand AI feedback significantly enhanced performance for high-achieving students (d = 0.378) without harming autonomy](learner-controlled-help-helps-high-achievers.md) — related
 - [GenAI raised learners' confidence more than live tutoring while producing the worst learning outcomes, which the authors interpret as a metacognition failure extending to advanced CS courses](genai-confidence-outcome-mismatch-metacognition-cs2.md) — related
 - [AI-enhanced gamification yields more consistent and sustainable educational outcomes than standalone gamification, though efficacy depends on instructional design quality](ai-gamification-outperforms-standalone.md) — related
 - [High-stakes examinations reduce intrinsic motivation and harm student self-regulation](high-stakes-exams-reduce-intrinsic-motivation.md) — related
 - [ChatGPT-based writing instruction improved learners' writing skills and motivation, and in one program teacher self-efficacy, relative to controls](chatgpt-instruction-improves-writing-skills-motivation.md) — reports the opposite
 - [Chatbots facilitate argumentative writing as writing peers, but logical-fallacy training may reduce writing self-efficacy and is less effective than website learning](chatbot-writing-peers-mixed-writing-outcomes.md) — related
-- [Mobile AI-powered ChatGPT post-lesson review fosters increased motivation, perceived learning, and trust](chatgpt-mobile-review-motivation-trust.md) — related
+- [Pre-service teachers who reviewed lessons with ChatGPT on mobile devices rated their motivation, perceived learning and trust higher than a class that reviewed with the teacher](chatgpt-mobile-review-motivation-trust.md) — related
+- [University students given chatbot-assisted support did moderately better on academic writing quality, organization and argument logic than a control group](chatbot-support-improves-academic-writing-quality.md) — related
+- [Students who wrote a timed essay with an AI chatbot scored well above students writing without one, after adjusting for pretest scores (partial η² = .435)](ai-chatbot-assistance-large-ancova-effect-writing.md) — related
+- [Students using AI-based chatbots report higher motivation, confidence, and classroom engagement, attributed to interactive and immediate feedback](chatbot-efl-motivation-engagement.md) — reports the opposite

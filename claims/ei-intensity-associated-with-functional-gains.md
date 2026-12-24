@@ -46,4 +46,3 @@ Adjusted linear regression estimating the association between change in COS subs
 
 ## Related Claims
 - [Discipline-specific intensity associations: developmental intervention with social-emotional gains and speech therapy with adaptive function gains](ei-discipline-specific-functional-gain-associations.md) — a narrower finding that bears on this claim
-- EI service intensity was low in the safety-net cohort, with a median of 2.7 hours per month across all services — related

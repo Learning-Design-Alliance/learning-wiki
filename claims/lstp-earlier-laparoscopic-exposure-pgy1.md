@@ -45,6 +45,5 @@ Distribution of laparoscopic procedures per residency year in the cohort compari
 
 
 ## Related Claims
-- Primary-surgeon procedure volume progressed across residency years, with 22.1% in PGY1, 36.3% in PGY2 and 41.6% in PGY3 — related
 - [Residents trained with a laparoscopic simulated training program performed more total abdominal procedures as primary surgeons (384 vs 319, p=0.04)](lstp-more-total-abdominal-procedures.md) — related
 - [LSTP-trained residents performed more laparoscopic procedures (183 vs 148) with no significant difference in open procedures](lstp-more-laparoscopic-not-open-procedures.md) — related

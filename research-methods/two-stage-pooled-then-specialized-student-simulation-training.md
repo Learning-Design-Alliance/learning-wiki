@@ -25,7 +25,7 @@ StudentSim overcomes sparse per-student data with a two-stage pipeline. Stage 1 
 
 - [Across chess, L2 writing, and math, trained StudentSim simulators outperform every reference baseline on behavioral fidelity (F)](../claims/studentsim-outperforms-baselines-behavioral-fidelity.md) [+M]
 - [Across all three domains, trained StudentSim simulators outperform every baseline on guidance responsiveness (R), with the largest gap on open-ended guidance modes](../claims/studentsim-outperforms-baselines-guidance-responsiveness.md) [+M]
-- [A 4B per-student simulator solves a held-out Socratic-guidance chess case where prompted GPT-5.4 fails, indicating multi-turn training adds guidance-following capability beyond hint copying](../claims/studentsim-socratic-case-beats-prompted-frontier-llm.md) [+W]
+- [In one held-out chess position, a 4B per-student simulator followed Socratic guidance to the best move where prompted GPT-5.4 did not, a single case its authors read as evidence for multi-turn training](../claims/studentsim-socratic-case-beats-prompted-frontier-llm.md) [+W]
 
 ## Related Research Methods
 -

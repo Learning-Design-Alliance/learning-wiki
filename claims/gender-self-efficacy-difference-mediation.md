@@ -68,7 +68,6 @@ Bootstrap mediation in the Study 3 experiment: "the indirect effect of gender on
 - [Female students report significantly higher trait anxiety than male students](female-students-higher-trait-anxiety.md) — related
 - [Men show significantly lower autonomous regulation than women among adult learners](gender-difference-autonomous-regulation-adults.md) — related
 - [Girls show less confidence and interest in math and science from early adolescence, and a strong math/science self-concept predicts course choice and performance for both genders](girls-confidence-interest-gap-self-concept-predicts-choices.md) — a broader claim this one bears on
-- No significant gender differences in self-efficacy, optimism, resilience, perceived stress or GPA among medical undergraduates — reports the opposite
 - [Learning strategies relate to test anxiety: persistence positively, environmental structuring negatively, time management not significantly, and women report higher test anxiety](learning-strategies-test-anxiety-effects.md) — related
 - [First-year students in a department subject to flexible in-curriculum numerus clausus report lower mastery goals than students in a department without numerus clausus, mediated by self-efficacy (Study 1)](numerus-clausus-department-lower-mastery-goals-study1.md) — related
 - [The detrimental effect of numerus clausus on learning was significant among female students but not among male students (Study 3)](numerus-clausus-learning-gender-interaction.md) — related
@@ -76,3 +75,4 @@ Bootstrap mediation in the Study 3 experiment: "the indirect effect of gender on
 - [Medical students who perceive a numerus clausus policy in their department report lower mastery goals than those who do not, mediated by self-efficacy (Study 2)](perceived-numerus-clausus-medical-students-mastery-goals.md) — related
 - [Women reported lower self-efficacy and higher test anxiety than men in an active-learning introductory physics course](women-lower-self-efficacy-higher-test-anxiety.md) — related
 - [Perceived usefulness of feedback was unexpectedly unrelated to self-efficacy and to achievement](usefulness-unrelated-to-self-efficacy-and-achievement.md) — related
+- [Female participants report higher epistemic expansion than male participants after a transformative experience](gender-difference-epistemic-expansion-te.md) — related

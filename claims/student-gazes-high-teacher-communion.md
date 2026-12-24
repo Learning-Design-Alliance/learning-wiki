@@ -69,3 +69,4 @@ Two-way within-subject ANOVA across the pooled gaze data of three teachers and 4
 - [The relation between eye contact and teacher interpersonal behavior differed between teachers: Joanne's agency effect was opposite and Lily's communion effect was non-significant](teacher-differences-gaze-interpersonal.md) — related
 - [Teacher gazes at student faces and teacher-started eye contacts occur during high teacher agency, and teacher-started eye contacts are shorter when agency is higher](teacher-gazes-high-agency.md) — related
 - [Pairwise synchrony is highest with the face-to-face eye-contact partner, and mutual closeness predicts synchrony only for adjacent face-to-face pairs](eye-contact-partner-highest-synchrony.md) — related
+- [Proximity of visual distractors in VR significantly affects gaze duration on the distractor, with closer distractors gazed at longer](visual-distractor-proximity-affects-gaze-duration.md) — related

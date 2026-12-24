@@ -39,7 +39,7 @@ The article defines blended learning as an approach that "combines traditional l
 
 ### Claims
 
-- [Blended learning or flipped classroom models may combine e-learning and traditional modalities](../claims/blended-flipped-classroom-anaesthesia.md) [+W]
+- [A review suggests putting theory in self-paced e-learning before hands-on practical training in anaesthesia education](../claims/blended-flipped-classroom-anaesthesia.md) [+W]
 
 ## Related Designs
 

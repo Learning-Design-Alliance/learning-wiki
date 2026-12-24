@@ -47,7 +47,6 @@ Cross-sectional comparison of cluster properties from the K-means analysis of 17
 ## Related Claims
 - [The COLT questionnaire, originally designed for undergraduate medical education in the Netherlands, is a valid instrument for measuring teaching conceptions in a postgraduate clinical setting after removing six items](colt-valid-postgraduate-clinical-setting.md) — related
 - [Clinical faculty initially describe effective teaching in transmission terms but prefer apprenticeship and nurturing perspectives when introduced to them through vignettes](faculty-prefer-apprenticeship-nurturing-when-introduced.md) — related
-- Fifty-one percent of surveyed postgraduate clinical teachers belong to a teacher-centered (transmission) cluster, with three distinct teacher profiles identified — related
 - [Professional learning experiences shift teachers' beliefs away from traditional views toward practice-based science and increase implementation confidence, with gains leveling off after initial workshops](openscied-pd-shifts-teacher-beliefs-confidence.md) — related
 - [Teachers oriented towards students and changing students' conceptions are associated with students reporting deeper approaches to learning](teacher-orientation-deep-approaches.md) — related
 - [After training, better professional vision and reasoning are correlated with more learning-centered conception changes and fewer misconceptions](posttest-correlations-vision-conceptions.md) — related

@@ -47,6 +47,7 @@ Intent-to-treat estimates (Panel A of Table 4) from the same randomized trial. T
 ## Related Claims
 - [Feedback-driven uptake gains are driven by increased questioning, not repetition or reduced talk time](uptake-gains-driven-by-questioning-not-repetition.md) — related
 - [Response to automated feedback is heterogeneous: returning and non-U.S. instructors increase uptake roughly three to four times more than their counterparts](heterogeneous-response-automated-teacher-feedback.md) — related
-- [Instructors’ checking of automated feedback is suggestively linked to higher student assignment completion and course satisfaction](automated-feedback-student-completion-satisfaction.md) — related
+- [Instructors' checking of automated feedback is suggestively linked to higher completion of one of two student assignments and more survey responses, but not to higher course ratings](automated-feedback-student-completion-satisfaction.md) — related
 - [Instructional changes from automated feedback emerge with delay, peaking in week 3 of the five-week course](feedback-effects-emerge-by-week-three.md) — related
 - [Weekly email reminders roughly quadruple instructors’ likelihood of checking automated feedback in an online course](email-reminders-increase-checking-automated-teacher-feedback.md) — related
+- [Automated post-session feedback on talk moves increased volunteer tutors' eliciting of learner ideas, uptake of learner contributions, and learner reasoning by 8–15% in small-group SAT tutoring](tutor-feedback-raises-eliciting-uptake-reasoning.md) — related

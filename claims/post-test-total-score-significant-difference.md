@@ -42,7 +42,7 @@ Row of Table 3, the post-test comparison between experimental (n = 30) and contr
 > "Total 3.99 ± 0.43 3.46± 0.62 3.422 0.001**"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Table 3 cannot be right as printed: the experimental group's total (3.99) is above every one of its six sub-scores (3.86 to 3.98) and does not fit a 0-53 scale; self-regulation 3.92 (0.52) vs 3.53 (0.70) with n = 30 each gives t = 2.45, not 3.400; the total gives t = 3.85, not 3.422; pre-test interpretation gives t = -0.99, not -0.360.
 
 ## Related Claims
 -

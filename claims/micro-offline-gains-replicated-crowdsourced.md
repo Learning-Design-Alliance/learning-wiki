@@ -125,7 +125,5 @@ Behavioral experiment in which 27 healthy humans trained on a sequential key-pre
 - [General skill learning appears to occur during rest periods, but fatigue release cannot be excluded as an explanation](general-skill-learning-offline-fatigue-caveat.md) — related
 - [A preceding bout of HIIT exercise produced no detectable difference in micro-consolidation of an implicit motor sequence learned in close temporal proximity to exercise](hiit-does-not-modify-micro-consolidation.md) — related
 - [Early learning of an implicit motor sequence is accounted for by micro-offline gains during brief rest periods rather than by gains during active practice](implicit-sequence-micro-offline-gains.md) — possibly the same claim (merge candidate)
-- The magnitude of micro-online and micro-offline gains is strongly related across participants (r = -0.96 between subjects) — related
 - [Total early learning on Day 1 exceeded overnight offline improvement, and the two were uncorrelated](early-learning-exceeds-overnight-gains-uncorrelated.md) — related
-- Low beta-band (16–22 Hz) oscillatory activity in a predominantly contralateral frontoparietal network during rest inversely predicts micro-offline gains — related
 - [Replay rates of the trained sequence during inter-practice rest predict the magnitude of individual rapid wakeful skill consolidation](replay-rate-predicts-micro-offline-gains.md) — related

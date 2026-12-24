@@ -46,10 +46,10 @@ The review's synthesis of task/metric consensus across validity studies: absence
 
 
 ## Related Claims
-- [Two randomized trials of dVSS or dV-Trainer training to proficiency found no significant differences between trained and control groups on operative performance](rcts-no-significant-difference-vr-trained-versus-controls.md) — related
+- [Two randomized trials found no significant difference in operative performance between surgeons or students trained on a robotic VR simulator and controls, who had no further training in one trial and trained on the real robot in the other](rcts-no-significant-difference-vr-trained-versus-controls.md) — related
 - [Dry lab training on the da Vinci Surgical System was the most common training modality in robotic surgery training studies](da-vinci-dry-lab-most-common-training-modality.md) — related
 - [In a randomized pilot study, three groups (da Vinci simulator training, computer-based cognitive training, no training) showed no significant differences in da Vinci task performance between test 1 and test 2](no-significant-group-differences-robotic-task-time-ct-pilot.md) — related
-- [In a non-randomized trial, surgeons trained to proficiency on the da Vinci Skills Simulator outperformed controls in operative time and estimated blood loss, with no significant difference in GOALS scores](culligan-simulator-training-outperformed-controls-time-ebl.md) — related
+- [In a non-randomized trial, robot-naive surgeons trained on the da Vinci Skills Simulator and in a pig laboratory outperformed four robot-credentialed surgeons in operative time and estimated blood loss, with no significant difference in GOALS scores](culligan-simulator-training-outperformed-controls-time-ebl.md) — related
 - [Dry-lab training promotes technical skill development more than VR training](dry-lab-training-exceeds-vr-robotic-skills.md) — related
 - [VR-training group outperforms controls on dVSS simulator objective scores for most tasks](dvss-objective-scores-training-group-outperforms.md) — related
 - [ANOVA on da Vinci task time at test 2 (exercise 3) revealed a significant difference, with the cognitive training group slower than the simulator and control groups](anova-t2-exercise3-group2-slower.md) — related

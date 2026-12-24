@@ -45,6 +45,5 @@ Go Zone analysis of participant sorting and rating (Table 2 lists the quadrant 4
 
 
 ## Related Claims
-- Stakeholders rate forty of one hundred brainstormed statements as highly relevant for inclusive and effective NbSP course design for allied health professionals — related
 - [Stakeholders rate VR-based activities and environmental careers as the least important and least feasible NbSP teaching content, while rating direct nature experience highest](vr-and-environmental-careers-least-prioritized-nbsp.md) — a narrower finding that bears on this claim
 - [Stakeholder statements cluster into seven themes for NbSP pedagogy, with highest congruence in nature self-development and nature-connection clusters](seven-stakeholder-clusters-nbsp-pedagogy.md) — a broader claim this one bears on

@@ -31,7 +31,7 @@ sources:
 # Clear Structure
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 41 claims (26 for, 13 mixed, 2 against) · 44 studies (14 causal, 9 quant-synthesis, 7 review, 6 qualitative, 4 theoretical, 3 associational, 1 design), `q1`–`q4` · 9 of 44 report an effect size · 32 claims rest on one study
+> **Evidence** · 42 claims (27 for, 13 mixed, 2 against) · 45 studies (15 causal, 9 quant-synthesis, 7 review, 6 qualitative, 4 theoretical, 3 associational, 1 design), `q1`–`q4` · 10 of 45 report an effect size · 33 claims rest on one study
 
 ## Conditional relationship
 
@@ -101,12 +101,13 @@ Claims this page cited before it was rewritten as a conditional model. Each was 
 - [Process goals lead to better skill acquisition for novices than outcome goals.](../claims/process-goals-outperform-outcome-goals-for-novices.md) [+M] — not settled: the text available could not confirm the entries (abstract); read 2026-10-15: what a goal names (the process or the result), not how material is organized.
 - [A teacher's appropriation of the engineering design process reframed restrictive STEM narratives in her teaching and personal life](../claims/teacher-appropriation-of-edp-reframes-restrictive-stem-narratives.md) [+W]
 - [Instructional Clarity Main Effect Concept Achievement](../claims/instructional-clarity-main-effect-concept-achievement.md) [+M]
-- [Clarity and concept structure interact for defining and applying concepts, each accounting for about 40-44% of variance](../claims/clarity-concept-structure-interaction.md) [+M]
+- [Clarity and concept structure interact for defining and applying concepts, with the interaction reported to account for 41-44% of score variance](../claims/clarity-concept-structure-interaction.md) [+M]
 - [Students accurately perceive differences between clear and unclear lessons regardless of concept structure](../claims/students-perceive-lesson-clarity.md) [+W]
 - [In the scanned textbooks, statistics terms such as cluster and outlier are defined vaguely before any examples, and more formal criteria are never developed](../claims/vague-statistics-definitions-never-formalized.md) [+W]
 - [Under structured pre-session planning, students across four repeatedly taught groups reported no significant differences in perceptions of structure and organization](../claims/pre-session-planning-consistent-structure-perceptions.md) [~W] — attached 2026-11-05 from Alotiby Amna (2025), which proposed "Use structured pre-session planning to maintain teaching consistency across repeated delivery of identical sessions".
 - [Average introductory physics unit test scores were 79% under the efficient question-group design versus 76% under the traditional format](../claims/efficient-design-unit-test-scores-76-to-79.md) [+W] — attached 2026-11-18 from Benjamin O. Tayo (2018), which proposed "One question on a single central topic per test page"; tests this page's relationship.
 - [Advance organizers facilitated retention of unfamiliar but meaningful verbal material in college students](../claims/advance-organizers-retention-college-students.md) [+W] — attached 2026-12-12 from Ausubel (1960), which proposed "Introduce relevant subsuming concepts before learners encounter unfamiliar but meaningful verbal material"; tests this page's relationship.
+- [The linear collapsed-topics layout is associated with higher perceived UX and UI usability than the grid layout in a mandatory Moodle course](../claims/ctf-higher-perceived-usability-than-grid.md) [+W] — attached 2026-12-23 from Nathan D et al. (2026), which proposed "Use clear, linear, structured LMS layouts for mandatory or content-heavy courses, treating layout as a pedagogical design decision".
 
 ## Objective and learner-valued goal
 
@@ -122,7 +123,7 @@ A gain on an immediate test, a change in what is recalled, delayed retention, tr
 
 ## Claims
 
-- [The signaling effect holds only for abstract animation representations: signaling significantly improved achievement over written text with abstract animation but not with concrete animation](../claims/signaling-effect-abstract-only.md) [~W]
+- [In one middle-school quasi-experiment, signaling written text went with higher achievement with abstract animation (d = .35), while the difference with concrete animation did not reach significance (p = .074)](../claims/signaling-effect-abstract-only.md) [~W]
 - [Students responded most positively to projects that felt authentic and were organized in a clear sequence with manageable milestones](../claims/student-engagement-authenticity-clear-sequence.md) [+W]
 - [Under unclear presentation, a more complex concept structure lessens students' ability to identify concepts](../claims/unclear-presentation-complex-structure-penalty.md) [+W]
 - [Maker Education Assessment Principles Practices Framework](../theories/maker-education-assessment-principles-practices-framework.md) [+M]
@@ -432,7 +433,7 @@ Instructional clarity is "a cluster of instructor behaviors that contains an app
 
 - [Positive Clarity Moves Correlate Achievement](../claims/positive-clarity-moves-correlate-achievement.md) [+M]
 - [Instructional Clarity Main Effect Concept Achievement](../claims/instructional-clarity-main-effect-concept-achievement.md) [+M]
-- [Clarity and concept structure interact for defining and applying concepts, each accounting for about 40-44% of variance](../claims/clarity-concept-structure-interaction.md) [+M]
+- [Clarity and concept structure interact for defining and applying concepts, with the interaction reported to account for 41-44% of score variance](../claims/clarity-concept-structure-interaction.md) [+M]
 - [Clarity matters less as concept structure becomes simpler: no significant clear-vs-unclear difference for constant successive lessons](../claims/clarity-less-relevant-simpler-structures.md) [~W]
 - [A clear variable coordinate lesson produced higher achievement than an unclear lesson with the same concept structure on all five measures](../claims/clear-variable-coordinate-beats-unclear.md) [+W]
 - [Students accurately perceive differences between clear and unclear lessons regardless of concept structure](../claims/students-perceive-lesson-clarity.md) [+W]

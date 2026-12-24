@@ -80,9 +80,7 @@ Paired-sample test of the experimental class (n=21) comparing pre-test (3.795) a
 ## Related Claims
 - [Early-stage IDC growth shows simplification, linearity, and dogmatism, with focal points shifting from format to content to technology across rounds](novice-idc-growth-simplification-linearity-dogmatism.md) — related
 - [Lesson-plan quality grows steadily across three iterative design rounds, but no product reaches the excellent grade](iterative-design-steady-growth-no-excellent.md) — related
-- The three-dimension instructional design competence model fits the empirical data acceptably in CFA — related
 - [Instructional design competence of pre-service teachers comprises knowledge, ability, and personal attributes dimensions](idc-competence-three-dimensions-validated.md) — related
-- Ability in instructional design carries the highest second-order factor loading, followed by knowledge and personal attributes — related
 - [In-service mathematics teachers in the online TPACK program shifted from teacher-centered to valuing student-centered instructional strategies for teaching with technologies](online-tpack-program-shift-student-centered-strategies.md) — related
 - [Course-based emphasis on reframing and stakeholder inquiry shifts pre-service teachers toward informed-designer stances](course-emphasis-on-reframing-shifts-teachers-toward-designerly-stances.md) — related
 - [Netherlands case: design-based TPACK interventions improved student teachers' TPACK and were sustained, but scaling was delayed by leadership decision structures](netherlands-tpack-interventions-sustained-scaling-delayed.md) — related
@@ -92,3 +90,6 @@ Paired-sample test of the experimental class (n=21) comparing pre-test (3.795) a
 - [Structured AI training improved higher-order lesson planning (AI Technology Selection significant, Fit marginal), while both groups improved similarly on curriculum-goal alignment and instructional-strategy dimensions](lesson-plan-ai-technology-selection-gains.md) — related
 - [Pre-service PE teachers using MoE-Trans-MOPPO for 8 weeks score higher on lesson-plan scientificity and structural integrity than control peers](moe-trans-moppo-higher-lesson-plan-scientificity.md) — related
 - [MoE-Trans-MOPPO reduces lesson-plan preparation time and subjective cognitive load in pre-service PE teachers](moe-trans-moppo-reduces-preparation-time-cognitive-load.md) — related
+- [Lesson planning skills rose significantly from pre-test to post-test among pre-service teachers in the chatbot-pedagogy group, in a within-group pre-test–post-test comparison](chatbot-group-pre-post-lesson-planning-gain.md) — related
+- [After structured ADDIE-based professional development, teachers' instructional design competency and their rated lesson plan quality were higher than before, with no control group](addie-pd-prepost-gains-tacs-rubric.md) — related
+- Baseline instructional performance showed no statistically significant differences between the fuzzy logic and traditional aggregation groups — related

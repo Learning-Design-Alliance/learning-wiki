@@ -1,7 +1,7 @@
 ---
 type: claim
-title: PPA program produced favorable pre-to-post changes in mathematical, linguistic, and social competence (school readiness)
-description: PPA program produced favorable pre-to-post changes in mathematical, linguistic, and social competence (school readiness)
+title: "PPA program produced larger pre-to-post gains than regular physical education in curriculum-based mathematical and linguistic scores and in teacher-rated social competence (school readiness)"
+description: "PPA program produced larger pre-to-post gains than regular physical education in curriculum-based mathematical and linguistic scores and in teacher-rated social competence (school readiness)"
 id: ppa-school-readiness-domain-gains
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 2
 ---
 
-# PPA program produced favorable pre-to-post changes in mathematical, linguistic, and social competence (school readiness)
+# PPA program produced larger pre-to-post gains than regular physical education in curriculum-based mathematical and linguistic scores and in teacher-rated social competence (school readiness)
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2` · `i3` large
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i3` School-readiness interactions were significant for mathematical (η2p = 0.514; g = 1.95), linguistic (η2p = 0.385; g = 2.05), and social competence (η2p = 0.337; g = 1.31), favoring PPA over control. [→ Ben Chikha 2026](#ben-chikha-2026)
+`q3 i3` School-readiness interactions were significant for mathematical (η2p = 0.514; g = 1.95), linguistic (η2p = 0.385; g = 2.05), and teacher-rated social competence (η2p = 0.337; g = 1.31), favoring PPA over control. [→ Ben Chikha 2026](#ben-chikha-2026)
 
 ## Evidence
 
@@ -37,12 +37,12 @@ Ben Chikha, A., Eken, Ö., Arslanoğlu, B., Lousaif, R., Goumni, C., Bouallegui,
 
 `q2 · i3` · `causal · r2`
 
-Mixed ANOVA in the RCT using curriculum-based mathematical/linguistic indicators and teacher-rated QECS social competence, with printed Hedges’ g effect sizes of "g = 1.95", "g = 2.05", and "g = 1.31". The article notes mathematical competence showed a significant baseline imbalance favoring the control group (t(45.3) = 3.35, p = 0.002).
+Mixed ANOVA in the RCT using curriculum-based mathematical/linguistic indicators and teacher-rated QECS social competence, with printed Hedges’ g effect sizes of "g = 1.95", "g = 2.05", and "g = 1.31". The teachers who rated social competence knew the group allocation. The article notes mathematical competence showed a significant baseline imbalance favoring the control group (t(45.3) = 3.35, p = 0.002).
 
 > "the experimental group increased from 11.16 ± 3.27 to 20.16 ± 2.87 in mathematics (Δ = +80.7%; g = 1.95), from 15.11 ± 6.09 to 24.42 ± 3.04 in linguistic competence (Δ = +61.6%; g = 2.05), and from 198.42 ± 43.03 to 228.89 ± 12.61 in social competence (Δ = +15.4%; g = 1.31)"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The BVMT-R memory results (eta squared 0.937, g = 5.14, exactly zero change in every control child) are called implausible by the authors themselves; no claim rests on them, except that the ANCOVA claim's 'every outcome' includes them.
 
 ## Related Claims
 - [PPA program improved RCFT copy score (visuospatial organization/planning) relative to control](ppa-improved-rcft-copy-planning.md) — related

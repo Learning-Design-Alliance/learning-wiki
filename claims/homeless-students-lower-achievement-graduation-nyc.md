@@ -48,10 +48,7 @@ The report attributes these figures to a study of student homelessness in New Yo
 ## Related Claims
 - [Most students experiencing homelessness (78%) live doubled up with other families, a form of homelessness excluded from HUD housing assistance definitions](doubled-up-majority-homelessness.md) — related
 - [Students experiencing homelessness show lower academic proficiency than economically disadvantaged but stably housed peers in reading, mathematics, and science](homelessness-lower-academic-proficiency.md) — related
-- Homelessness is associated with substantially lower 4-year graduation rates (68% vs. 86% for all students) — related
-- Student homelessness disproportionately affects Black students, LGBT youth, English learners, and students with disabilities — related
 - [Students experiencing homelessness change schools at triple the rate of other students and are twice as likely to receive an out-of-school suspension](homeless-students-high-mobility-and-suspension.md) — related
 - [California students experiencing homelessness graduate at lower rates (69% vs. 83%) and enroll in college at lower rates (50% vs. 64%) than peers statewide](homeless-students-lower-graduation-college-going.md) — a narrower finding that bears on this claim
 - [An evaluation of the New York City community schools initiative found increased graduation rates, increased elementary and middle school mathematics achievement, and reductions in chronic absenteeism.](nyc-community-schools-evaluation-promising-results.md) — related
-- Students in foster care graduate from high school and enroll in college at substantially lower rates than their peers — related
 - [Students experiencing homelessness meet or exceed state achievement standards at far lower rates (29% ELA, 19% mathematics) than students statewide (48%, 37%)](homeless-students-lower-caaspp-achievement.md) — related

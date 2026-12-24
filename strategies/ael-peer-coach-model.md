@@ -49,6 +49,7 @@ The AEL delivery strategy centers on "the appointment of a peer coach (the AEL c
 - [Design professional development that is intensive, on-site, peer-based, responsive, and grounded in teachers' real classroom experiences](tefa-pd-design-strategy.md)
 - [Cultivate a supportive peer community among coordinators and connect them to county and state professional development to sustain the role](coordinator-peer-community-and-external-pd-access.md)
 - [Sustained teacher professional development with coaching and professional learning communities](sustained-pd-coaching-plc-teacher-training.md)
+- [Embedding physical literacy programming in early childhood education settings via provider training, curricular alignment and community partnerships](embedding-pl-programming-in-ece-settings-strategy.md)
 
 ## Examples
 -

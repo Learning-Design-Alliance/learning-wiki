@@ -54,3 +54,4 @@ Per-test mixed ANOVAs in the RCT found "No significant differences were found be
 - [Each structured 16-week exercise program produced significant pre-to-post improvements on multiple physical fitness tests in preschool children](structured-exercise-programs-prepost-fitness-improvements.md) — related
 - [Ball games and multiple activities groups achieved significantly lower 10 m shuttle run times than control, basic movements, and rhythm groups after intervention](bg-ma-10m-shuttle-run-advantage.md) — related
 - [The multisport group had significantly larger gains in sit-ups, bent-arm hang, and 4 × 10 m shuttle run performance than the control group](muscular-endurance-agility-larger-gains-msg.md) — related
+- [MQ training improves cardiovascular endurance and core strength measures (shuttle run, plank, 20 m backward run) relative to control](mq-training-improves-endurance-core-strength.md) — related

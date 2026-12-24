@@ -45,6 +45,4 @@ The same nine-year SET dataset shows "the work load of PHYS 170 is about one sta
 
 
 ## Related Claims
-- Student evaluations of Yale's first-semester introductory physics courses form statistically distinct clusters by course, even across instructors and teaching styles — related
-- PHYS 170 students view the course as challenging but not requiring excessive effort, with 85% spending 12 hours or less per week on physics outside class — related
 - [Nearly 70% of PHYS 170 students report increased belief in the relevance of physics to biology and medicine after taking the course](phys170-increased-relevance-belief.md) — related

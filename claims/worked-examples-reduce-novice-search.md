@@ -56,7 +56,7 @@ The claim is strongest for novices. Once learners already possess the underlying
 
 - [Cognitive Overload Degrades Learning](cognitive-overload-degrades-learning.md) — the general claim this finding bears on, with the studies behind it
 
-- [In one experiment with 256 undergraduates, computer-based lesson versions that included practice produced significantly higher posttest scores than versions without practice](practice-presence-raises-cbi-posttest-achievement.md) — the general claim this finding bears on, with the studies behind it
+- [In one experiment with 18 class sections (256 undergraduates), computer-based lesson versions that included practice with feedback produced significantly higher posttest scores than versions without practice](practice-presence-raises-cbi-posttest-achievement.md) — the general claim this finding bears on, with the studies behind it
 - [Example-based sequences outperform problem-only practice for novices, and fading support is argued to aid transfer](worked-examples-with-practice-improve-transfer.md)
 - [Worked-example guidance becomes less effective as learner expertise increases.](worked-examples-less-effective-with-expertise.md)
 - [Example–problem sequences reduce cognitive load and improve learning outcomes](worked-example-problem-sequences.md)
@@ -75,3 +75,4 @@ The claim is strongest for novices. Once learners already possess the underlying
 - [Worked examples reduce cognitive load and have been used successfully in mathematics, science, writing, and reading comprehension](rosenshine-worked-examples-reduce-cognitive-load.md) — a broader claim this one bears on
 - [Methods for novice learners need to differ from methods for more advanced learners (guidance-fading effect)](guidance-fading-effect-expertise-reversal.md) — related
 - [Novice students learn more from studying worked examples than from solving equivalent problems (worked-example effect)](worked-example-effect-novices.md) — related
+- [The authors argue that leaving students without a checklist for village walks supported independent exploration but may have increased cognitive load](pratham-unstructured-observation-tradeoff.md) — related

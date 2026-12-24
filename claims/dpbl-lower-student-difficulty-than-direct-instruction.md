@@ -43,11 +43,11 @@ Student-response evaluation comparing the direct instruction group (N = 140) and
 > "The findings indicated that the majo rity of students had high difficu lties in the direct instruction method ࢞4.71(.47). Whereas, ࢞1.99(.66) students had low difficulties in the DPBL teaching approach."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Table 1's age counts for the DPBL group (210 and 67) exceed the group's 136 students, so that row cannot be right.
 
 ## Related Claims
 - [Third-year Computer Networks students at an Indonesian university responded more positively to the DPBL teaching approach than to direct instruction](dpbl-more-positive-student-response-than-direct-instruction.md) — related
-- [DPBL students scored higher than direct instruction students on knowledge, creative thinking, and teamwork in a Computer Networks course](dpbl-outperformed-direct-instruction-outcomes.md) — related
+- [DPBL students scored higher than direct instruction students on questionnaire measures of knowledge, creative thinking, and teamwork in a Computer Networks course](dpbl-outperformed-direct-instruction-outcomes.md) — related
 - [The author proposes that students in flipped classes perceive less learning because they experience difficulty during class-time problem solving, whereas lecture students perceive understanding while following lectures](difficulty-in-class-lowers-perceived-learning.md) — related
 - [Medical students' satisfaction scores with DPBL exhibit marked variability ranging from 50 to 100%](dpbl-satisfaction-scores-marked-variability.md) — related
 - [Students reported that the DPBL approach improved knowledge, creative thinking and teamwork skills](dpbl-improves-knowledge-creative-thinking-teamwork.md) — related

@@ -121,10 +121,10 @@ Claims bearing on the page that the model above does not use as core evidence. E
 - [Field trip exposure positively affects students' proficiency on the standardized eighth-grade science exam](../claims/field-trips-small-positive-science-score-effects.md) [+M]: the same New York City field-trip study as the score claim above, on proficiency; not a second study.
 - [Field trip effects on science achievement are largest for Hispanic students and students qualifying for free or reduced-price lunch](../claims/field-trip-effects-largest-hispanic-frpl-students.md) [~M]: the same study's subgroup result, used in the field-trip row; no subgroup effect sizes printed.
 - [IDC's interest cycle requires educators to treat interests as launching points for deeper immersion, not static topics](../claims/interest-cycle-triggering-immersing-extending.md) [+W]: a theoretical commentary, used for step 2; no data.
-- [Grading practices can diminish interest, encourage easier paths, and reduce quality of thinking in maker education](../claims/grading-harms-maker-education-outcomes.md) [+W]: a literature-based argument citing Kohn second-hand; used for step 3.
+- [A paper on assessing maker education argues, citing Kohn, that grading can diminish interest, encourage easier paths and reduce quality of thinking](../claims/grading-harms-maker-education-outcomes.md) [+W]: a literature-based argument citing Kohn second-hand; used for step 3.
 - [In the Oztoc museum game-exhibit, learning occurs when visitors explain to each other, and a combination of physical blocks and screen-based representation is needed for deeper scientific and engineering practices](../claims/oztoc-physical-blocks-plus-screen-representation-deeper-practices.md) [+W]: a community report's summary of one exhibit's research; no data printed; used for step 5.
 - [Well-defined tasks and accessible materials support shared creative influence in group work](../claims/well-defined-tasks-and-accessible-materials-support-shared-creative-influence.md) [~M]: one group of four adolescents in a museum architecture workshop; used for the group row.
-- [Low-income US schools focus most on testing and have the fewest resources for interest-driven activities](../claims/low-income-schools-test-prep-crowds-out-interest-activities.md) [~W]: a theoretical commentary; context for the test-pressure row, no study.
+- [A commentary argues that low-income US communities often have the schools that focus most on testing and have the fewest resources for interest-driven activities](../claims/low-income-schools-test-prep-crowds-out-interest-activities.md) [~W]: a theoretical commentary; context for the test-pressure row, no study.
 
 ## Objective and learner-valued goal
 
@@ -163,6 +163,7 @@ Dwell time, voluntary return, self-extended projects, explained understanding at
 - [Visitor center interpretation built on the intersection of resource stories, visitor interests, and institutional mission](../designs/three-realms-visitor-center-interpretation.md)
 - [Split project work into hands-on and digital subgroups so participants follow their own interests](../strategies/hands-on-digital-subgroup-split.md)
 - [Guerrilla-STEM: an itinerant astro-animation exhibition with hands-on activities in unexpected public locations to engage audiences not a priori attracted to science](../strategies/guerrilla-stem-itinerant-astro-animation-exhibition.md)
+- [Link everyday human actions to a zoo animal's situation and offer graded next steps](../strategies/zoo-link-everyday-actions-to-animals-graded-next-steps.md)
 
 ## Key Sources
 - Ashton, S., Nelson, K. R., & Millward, L. (2018). Careers in museum learning: Making a difference in museums through instructional design. In R. West (Ed.), *Foundations of Learning and Instructional Design Technology*. EdTech Books. [https://edtechbooks.org/lidtfoundations/careers_in_museum_learning](https://edtechbooks.org/lidtfoundations/careers_in_museum_learning)

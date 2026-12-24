@@ -46,7 +46,6 @@ Design description of the proposed system (type d/e), not a tested result. The a
 
 ## Related Claims
 - [The proposed system determines the learner's learning style through a test and continuously updates the learner model during question answering](continuous-learner-model-updating-jackson-its.md) — possibly the same claim (merge candidate)
-- The proposed system adjusts tutoring method to a learner level graded as weak, slow learner, smart or genius and updates it from feedback during training — possibly the same claim (merge candidate)
 - [Non-intelligent E-learning systems applying one style to all learners are argued to reduce efficiency because learners differ](one-style-fits-all-reduces-efficiency-claim.md) — related
 - [Adaptive learning functions as the algorithmic engine that operationalizes personalized learning](adaptive-learning-engine-of-personalization.md) — a broader claim this one bears on
 - [The proposed mobile expert-system tutor delivers learning through a three-stage cycle of pre-test, learning concept and post-test adapted to learner characteristics](mobile-expert-tutor-three-stage-pretest-posttest-cycle.md) — related

@@ -46,7 +46,6 @@ Meta-synthesis finding across seven of twelve studies; instruction based on stud
 
 
 ## Related Claims
-- Authentic real-life SL placements build PSTs' pedagogical methods, relationship-building skills, and confidence with ELLs — related
-- [SL placements shift PSTs away from deficit-model thinking about ELLs](sl-shifts-psts-away-from-deficit-thinking.md) — related
-- [Service-learning placements with ELLs heighten preservice teachers' awareness of diverse learners](sl-with-ells-heightens-pst-awareness.md) — related
+- [In several qualitative studies, many preservice teachers moved away from deficit thinking about ELLs during service-learning placements, though one study found it reinforced](sl-shifts-psts-away-from-deficit-thinking.md) — related
+- [In 11 of 12 studies synthesised, preservice teachers showed greater awareness of diverse learners after service-learning placements with ELLs](sl-with-ells-heightens-pst-awareness.md) — related
 - [Reciprocity in SL requires meaningful relationships and hearing the voices of those served](sl-reciprocity-voices-of-served.md) — related

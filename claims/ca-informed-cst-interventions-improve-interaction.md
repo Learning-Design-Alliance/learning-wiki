@@ -85,7 +85,7 @@ The review reports evaluations of the Better Conversations with Aphasia package 
 ## Related Claims
 - [Studies of simulated patient-based CST report positive effects on trainee confidence and communication performance](sp-cst-positive-effects-confidence-performance.md) — a broader claim this one bears on
 - [Communication skills training programs improve clinician patient-centeredness, but training approaches are variable and long-term retention is untested](cst-programs-improve-patient-centeredness-short-term.md) — related
-- [Direct comparisons find simulated patients as effective as real patients for CST outcomes](sp-equivalent-to-real-patients-cst.md) — related
+- [Two direct comparisons found no significant difference between simulated and real patients in communication skills training outcomes](sp-equivalent-to-real-patients-cst.md) — related
 - [Training durations varied widely, most commonly 1–5 days/sessions (22%), ranging from one-off lectures to content embedded across four-year degrees](cst-duration-variation-one-to-five-days-common.md) — related
 - [CST improves GCRS communication domains of initiation, verbal communication, structuring, information provision and aiding understanding, but not building the relationship or incorporating the patient's perspective](cst-gcrs-domain-gains-selective.md) — related
 - [A 1-day e-learning programme improved empathic communication skills measured by a video-viewing test of a simulated patient among midwives and perinatal healthcare workers](elearning-improves-video-assessed-empathic-communication.md) — related

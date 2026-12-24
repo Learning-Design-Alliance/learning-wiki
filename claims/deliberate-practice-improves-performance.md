@@ -77,7 +77,7 @@ The article reports that the meta-analysis by Macnamara et al. (2014), echoed by
 | [Joshua Wedlock & Christopher Binnie 2025](https://doi.org/10.55593/ej.29115a5) | q2 · theoretical · r3 | i? | this claim |
 | Ericsson 2005 | q2 · review · r2 | i? | [Amount of accumulated deliberate practice distinguishes more from less accomplished musici](deliberate-practice-hours-differentiate-musicians.md) (supports) |
 | [Williams 2017](https://doi.org/10.14786/flr.v5i3.267) | q2 · review · r2 | i? | [Deliberate practice research is largely correlational with large unexplained variability i](deliberate-practice-correlational-limits.md) (qualifies) |
-| Do 2024 | q2 · causal · r1 | i? | [Deliberate practice interventions produce higher real estate licensing exam pass rates tha](deliberate-practice-raises-licensing-pass-rate.md) (supports) |
+| Do 2024 | q2 · causal · r1 | i? | [Real estate students who chose a deliberate-practice review course passed a sample licensing exam more often than those who chose the usual lecture review (71% vs 50%)](deliberate-practice-raises-licensing-pass-rate.md) (supports) |
 <!-- synthesis:end -->
 
 ## Discussion
@@ -111,18 +111,16 @@ The article reports that the meta-analysis by Macnamara et al. (2014), echoed by
 - [Amount of accumulated deliberate practice distinguishes more from less accomplished musicians](deliberate-practice-hours-differentiate-musicians.md) — related
 - [In the simulation, task complexity and task difficulty explain the majority of variance in the individual-learner WD statistic, with some effect of task specificity](task-complexity-and-difficulty-dominate-wd-variance.md) — related
 - [Simulation Based Education Improves Outcomes](simulation-based-education-improves-outcomes.md) — related
-- [Early training produces neural and physiological adaptations that can be misattributed to innate talent](early-training-adaptations-misread-as-talent.md) — a narrower finding that bears on this claim
+- [A review from the expert-performance perspective argues that early training produces neural and physiological adaptations that are mistaken for innate talent](early-training-adaptations-misread-as-talent.md) — a narrower finding that bears on this claim
 - [Historical increases in peak performance contradict fixed innate upper limits](historical-improvements-reject-immutable-limits.md) — related
 - [A review reports that relative-age effects tied to cohort cutoff dates bias selection into elite youth soccer and hockey](relative-age-effect-talent-selection-bias.md) — related
-- Variation in meta-analytic effect sizes stems from synthesists' methodological choices (inclusion criteria, data extraction, formulas, outlier handling) and from study quality — related
 - [The review reports that embedded analytics, timely feedback, and structured reflection strengthen conceptual consolidation and learning gains](analytics-feedback-reflection-strengthen-learning-gains.md) — related
-- Productive difficulty at the edge of mastery, with high expectations, fosters deeper learning — related
 - [Test scores measure accumulated knowledge at a moment in time, not innate student ability](test-scores-measure-opportunity-not-innate-ability.md) — related
 - [The framework's broader relevance rests on a shared learning structure of embodied skill, expert feedback, and self-monitoring, not direct equivalence across domains](shared-learning-structure-performance-domains.md) — related
 - [AI-assisted practice applications improved music students' performance outcomes, self-efficacy, and self-regulated learning](ai-practice-apps-improve-music-learning-outcomes.md) — related
 - [Whether EF gains are seen depends on the amount of time children spend doggedly practicing and pushing themselves to improve](repeated-practice-key-ef-gains.md) — related
 - [The association between musical training and school performance appears general and non-specific across subjects, with no evidence for special links to single domains](music-school-association-non-specific-no-special-links.md) — related
-- [Deliberate practice interventions produce higher real estate licensing exam pass rates than traditional study methods](deliberate-practice-raises-licensing-pass-rate.md) — related
+- [Real estate students who chose a deliberate-practice review course passed a sample licensing exam more often than those who chose the usual lecture review (71% vs 50%)](deliberate-practice-raises-licensing-pass-rate.md) — related
 - [Note-level singing correctness rises with practice repetition in a negatively accelerated curve, gaining about 7 percentage points over 30 repetitions](singing-accuracy-negatively-accurated-repetition-curve.md) — a narrower finding that bears on this claim
 - [Not every hour of study time is equally productive; the benefit of an additional hour depends on the student's position on their learning curve](comsa-study-hours-unequal-productivity.md) — related
 - [Memory improves with practice in the field where it is exercised](memory-improves-with-practice-in-exercised-field.md) — related

@@ -76,3 +76,4 @@ Adverse-event monitoring in the feasibility study covered participant-reported s
 - [Postural discomfort and visual fatigue remain nonnegative for 40-minute sessions but longer use could reduce comfort](discomfort-acceptable-40-minute-sessions-limit.md) — related
 - [Nearly 40% of students agreed the test was too long and caused fatigue, an atypical item that failed to load on either PCA component](item-nine-test-too-long-fatigue-atypical.md) — related
 - [The mixed reality device was well tolerated, with most participants reporting no symptoms](mr-device-well-tolerated-few-adverse-events.md) — related
+- [No participant abandoned the 6-month VR program and no adverse events or discomfort were reported](vr-program-high-adherence-no-adverse-events.md) — related

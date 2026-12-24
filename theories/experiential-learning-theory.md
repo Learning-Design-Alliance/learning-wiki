@@ -13,7 +13,7 @@ generated:
 # Experiential Learning Theory
 
 > **Theory** · [All theories](index.md)
-> **Evidence** · 32 claims (23 for, 8 mixed, 1 against) · 20 studies (9 causal, 5 qualitative, 2 review, 1 quant-synthesis, 1 associational, 1 design, 1 theoretical), `q1`–`q3` · 2 of 20 report an effect size · 32 claims rest on one study
+> **Evidence** · 33 claims (24 for, 8 mixed, 1 against) · 21 studies (9 causal, 6 qualitative, 2 review, 1 quant-synthesis, 1 associational, 1 design, 1 theoretical), `q1`–`q3` · 2 of 21 report an effect size · 33 claims rest on one study
 
 ## Description
 David Kolb's Experiential Learning Theory (ELT) is "a holistic model of the learning process and a multi-linear model of adult development" (Baker, Jensen, & Kolb, 2002, p. 51), rooted explicitly in Dewey, Kurt Lewin, and Piaget. It models learning as a four-stage cycle — concrete experience, reflective observation, abstract conceptualization, and active experimentation — organized around two underlying dialectical continuums: **apprehension** (concrete experience) versus **comprehension** (abstract conceptualization), and **intension** (reflective observation) versus **extension** (active experimentation). Kolb's central theoretical claim is that learning requires actively resolving the discomfort of whichever pole of each continuum a learner is *not* naturally comfortable with: "perception alone is not sufficient for learning; something must be done with it," and "transformation alone cannot represent learning, for there must be something to be transformed" (Baker, Jensen, & Kolb, pp. 56–67). This dialectical-resolution requirement is the theory's core explanatory mechanism, distinguishing it from a purely descriptive account of "learning by doing."
@@ -75,6 +75,7 @@ In response to the last two criticisms, some accounts propose a **revised experi
 - [In the Abstract Conceptualisation stage, digital simulation should enable students to practise analytical abilities and apply a knowledge-based approach to clinical reasoning](../claims/ds-abstract-conceptualisation-analytical-abilities.md) [+W] — attached 2026-12-17 from Bylund Ann et al. (2026), which proposed "A conceptual model of digital simulation design for person-centred, behaviour change-oriented clinical reasoning structured by Kolb's Experiential Learning Cycle".
 - [In the Active Experimentation stage, digital simulation should support formulating functional behavioural analyses and hypotheses, setting SMART goals, and generating individualised treatment plans in shared decision-making](../claims/ds-active-experimentation-fba-smart-goals-treatment-plans.md) [+W] — attached 2026-12-17 from Bylund Ann et al. (2026), which proposed "A conceptual model of digital simulation design for person-centred, behaviour change-oriented clinical reasoning structured by Kolb's Experiential Learning Cycle".
 - [Across all Experiential Learning Cycle stages, digital simulation should include supportive features — constructive feedback, flexible design and gamification — to support formative and adaptive learning and sustain motivation](../claims/ds-supportive-features-feedback-adaptive-gamification.md) [+W] — attached 2026-12-17 from Bylund Ann et al. (2026), which proposed "A conceptual model of digital simulation design for person-centred, behaviour change-oriented clinical reasoning structured by Kolb's Experiential Learning Cycle".
+- [Students reported that presence, interactivity, and real-time feedback in IVR transformed abstract CTG concepts into tangible understanding and triggered reflection](../claims/ivr-presence-interactivity-feedback-tangible-ctg-learning.md) [+W] — attached 2026-12-23 from Pao-Ju Chen (2026), which proposed "Kolb's Experiential Learning Theory as the design framework for IVR CTG interpretation training".
 
 ## Related Theories
 
@@ -110,6 +111,7 @@ In response to the last two criticisms, some accounts propose a **revised experi
 - [Use style-specific clinical teaching designs for the four Kolb learner types during internship](../strategies/style-specific-clinical-teaching-designs.md)
 - [Holistic Reflection Model (Bass et al., 2017): six measurable domains structuring reflective writing](../designs/bass-holistic-reflection-model-six-domains.md)
 - [Transferable STEAM-PE template: identify a signature technique, map it onto STEAM questions, and embed low-cost sensing in an experiential cycle](../strategies/signature-technique-steam-inquiry-template.md)
+- [Adapt the experiential networking cycle to flipped and blended designs by moving theoretical explanation to pre-class materials and combining virtual and physical practice](../strategies/flipped-blended-experiential-networking-strategy.md)
 
 ## Key Sources
 - Kolb, D. A. (1984). *Experiential learning: Experience as the source of learning and development*. Prentice-Hall.

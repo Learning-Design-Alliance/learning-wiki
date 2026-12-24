@@ -45,5 +45,3 @@ Participants ranked five main learning objectives (four from a prior Delphi stud
 
 
 ## Related Claims
-- Instructors perceive open forms of labwork and specific digital technologies (e.g., microcontrollers for experimental skills) as useful for reaching their learning objectives — related
-- Instructors show a generally positive attitude toward digital technologies in physics lab courses, measured with a psychometrically strong single-factor scale — related

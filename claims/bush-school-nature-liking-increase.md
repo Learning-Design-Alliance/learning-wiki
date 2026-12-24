@@ -49,3 +49,4 @@ Wilcoxon signed-rank analysis of intervention-group PNEW–B responses from post
 - [Children increasingly preferred Bush School over school across the program](bush-school-preferred-over-school.md) — related
 - [Perceived autonomy in choosing activities at Bush School declined at follow-up, particularly for girls](bush-school-perceived-autonomy-decline.md) — related
 - [Students' reported liking of talking with teachers doubled, with a significant increase for boys at follow-up](bush-school-teacher-relationship-increase.md) — related
+- [Bush School students reported more happiness in nature than waitlist students before the programme began and stayed high at follow-up, while the waitlist group rose to 72%; the group × time interaction does not show a gain from Bush School](nature-happiness-significant-effects-bush-school.md) — related

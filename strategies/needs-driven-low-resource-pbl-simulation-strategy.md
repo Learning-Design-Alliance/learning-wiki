@@ -43,7 +43,7 @@ This implementable recipe combines needs-driven problem construction with a deli
 ## Claims
 
 - [Anaphylactic shock management knowledge scores rose significantly from pre- to post-training in both the PBL-only and simulation-integrated PBL groups](../claims/both-groups-significant-pre-post-knowledge-gains.md) [+W]
-- [Simulation-integrated PBL produced greater improvement in appropriate oxygen use than PBL alone, while venous access gains were comparable](../claims/simulation-integrated-pbl-oxygen-use-improvement.md) [+W]
+- [After training, 44% of interns taught with simulation-integrated PBL answered the oxygen-use test item correctly against 22% taught with PBL alone, a difference that was not tested, while venous access items were similar](../claims/simulation-integrated-pbl-oxygen-use-improvement.md) [+W]
 - [Resource limitations, technical hurdles and time constraints were the primary reported barriers to implementing paediatric SBE](../claims/sbe-implementation-barriers-cost-faculty-maintenance.md) [~W]
 
 ## Related Strategies
@@ -53,6 +53,7 @@ This implementable recipe combines needs-driven problem construction with a deli
 - [Implement SST as pre-class self-study, a scenario simulation with role players and mannequin deterioration, debriefing, and post-class personalized feedback](sst-session-recipe-emergency-residents.md)
 - [Use a structured one-day simulation program combining pre-briefing, theoretical training, practical skills practice, scenario-based simulation, and video-based debriefing](structured-one-day-simulation-caregiver-training.md)
 - [Structure each in situ simulation session as short interprofessional scenario practice followed by extended structured debriefing](interprofessional-sbt-with-structured-debriefing-strategy.md)
+- [Implement low-cost AI video feedback with existing public-school resources in PE](low-cost-ai-video-feedback-strategy.md)
 
 ## Examples
 -

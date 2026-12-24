@@ -61,7 +61,7 @@ Same ANCOVA in the quasi-experiment: "the Pretest variable did not signiﬁcantl
 > "Conversely, the Pretest variable did not signiﬁcantly predict post-test scores, F(1,137) = 0.135, p = 0.714, which suggests that pretest scores did not make a meaningful contribution to explaining the variance in post-test scores once group assignment was taken into consideration."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Printed statistics cannot all be right: Table 1 sums of squares give a partial eta squared of 0.62 for group, not the printed 0.514; box-plot medians rise 8 points (60 to 68) in the brainstorming class while the discussion reports mean gains of 40.18 and 37.66; the gender ANCOVA has 37 students although the class had 73.
 
 ## Learner Variables
 - [Geometric Reasoning](../learner-variables/geometric-reasoning.md) — outcome: measured as an outcome of the instruction studied
@@ -76,3 +76,6 @@ Same ANCOVA in the quasi-experiment: "the Pretest variable did not signiﬁcantl
 - [First-grade students whose parents received numeracy training and delivered a home numeracy intervention made significantly larger GMADE Total Test gains than the control group](parent-home-numeracy-intervention-gains-vs-control.md) — related
 - [The treatment group also significantly outperformed a matched control group created to control for parental education](parent-home-numeracy-intervention-gains-vs-matched-control.md) — related
 - [Blended learning produced significantly higher EFL reading comprehension post-test scores than traditional face-to-face teaching among Libyan grade-nine students](blended-learning-improves-efl-reading-comprehension-posttest-libya.md) — related
+- [Kindergarteners taught with embodied mathematics modules scored significantly higher than a comparison kindergarten in geometry, but not in numeracy, at post-test](embodied-math-modules-geometry-advantage-numeracy-null.md) — related
+- [Kindergarteners taught with the revised 10 embodied mathematics teaching modules scored significantly higher in overall TEMA-SF mathematics at post-test than children taught with traditional modules](embodied-math-modules-posttest-total-score-advantage.md) — related
+- [After controlling for pretest scores, MB-SEPBL students achieved significantly higher posttest creative competency than conventional-instruction students (F(1, 177) = 334.75, p < .001, partial η² = .654)](mb-sepbl-ancova-posttest-effect.md) — related

@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Flipped classroom approaches do not significantly, consistently, or meaningfully improve medical student examination performance, despite positive student perceptions of learning gains
-description: Flipped classroom approaches do not significantly, consistently, or meaningfully improve medical student examination performance, despite positive student perceptions of learning gains
+title: "Flipped classroom approaches have not been shown to improve medical student examination performance consistently, despite positive student perceptions of learning gains"
+description: "Flipped classroom approaches have not been shown to improve medical student examination performance consistently, despite positive student perceptions of learning gains"
 id: fc-inconsistent-exam-performance-gains
 status: review
 generated:
@@ -28,7 +28,7 @@ sources:
     rigour: 2
 ---
 
-# Flipped classroom approaches do not significantly, consistently, or meaningfully improve medical student examination performance, despite positive student perceptions of learning gains
+# Flipped classroom approaches have not been shown to improve medical student examination performance consistently, despite positive student perceptions of learning gains
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · review `r2`–`r3` · `q2`
@@ -71,5 +71,4 @@ The review reports, citing the EBM studies it included, that Berlin tool scores 
 - [CBL/FC students report more positive perceptions of clinical skill gains than LBT students in both grades](cbl-fc-positive-skill-perceptions.md) — related
 - [After a flipped classroom and simulation-based internship, post-intervention self-perceived clinical skill scores were consistently higher across all domains (p < 0.001)](fc-simulation-internship-improved-self-perceived-clinical-skills.md) — related
 - [Open-ended feedback attributed perceived gains to eBook self-study and in-class case discussion, though some students found self-study difficult](fc-ebm-open-ended-feedback-ebook-case-discussion.md) — related
-- [Most flipped-classroom students perceived improved knowledge acquisition and learning abilities after the physiology course](fc-student-perceived-gains-physiology.md) — related
-- [Most students perceive CCM-FC as helpful for understanding, organizing, and reviewing course content, though some report practical and collaborative challenges](ccm-fc-student-perceptions-qualitative.md) — related
+- [About two thirds of students would use collaborative concept mapping in flipped classes again, while others cited workload and group arrangements](ccm-fc-student-perceptions-qualitative.md) — related

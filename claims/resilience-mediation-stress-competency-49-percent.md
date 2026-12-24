@@ -83,8 +83,6 @@ Robustness analysis across the six competency dimensions (Supplementary Tables S
 
 
 ## Related Claims
-- Chinese radiology residents' competency averages at ACGME milestone level 2, below the level-4 training-qualification standard — related
-- Work stress is negatively associated with resilience among Chinese radiology residents — related
 - [Work stress is negatively associated with competency among Chinese radiology residents](work-stress-negative-competency-radiology-residents.md) — related
 - [Resilience is positively associated with competency among Chinese radiology residents](resilience-positive-competency-radiology-residents.md) — related
 - [Resilience and work stress are significantly associated with competency, with interpersonal and communication skills showing the strongest associations](stress-resilience-competency-correlations-ics-strongest.md) — related

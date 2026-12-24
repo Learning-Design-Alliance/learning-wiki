@@ -9,7 +9,7 @@ generated:
   at: 2026-10-17
 evidence_strength: moderate
 newest_evidence: 2020
-source_checked: 2026-10-20
+source_checked: 2026-12-23
 sources:
   - id: emily-grossnickle-peterson-2020
     resource: "https://doi.org/10.1186/s41235-020-00239-0"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · associational `r2` · `q2` · `i1` small
-> **Currency** · newest study 2020 · checked against its sources 2026-10-20 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2020 · checked against its sources 2026-12-23 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i1` In multivariate regression, adolescent spatial activities significantly predicted Paper Folding scores (β = .15) while childhood activities did not. [→ Emily Grossnickle Peterson 2020](#emily-grossnickle-peterson-2020)

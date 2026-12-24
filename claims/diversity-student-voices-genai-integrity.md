@@ -68,10 +68,8 @@ The review reports Harrington et al. (2025) found that, despite identical instit
 - [Gender](../learner-variables/gender.md) — predictor: outcomes differ by group: a gap reflecting circumstances and treatment, not a cause
 
 ## Related Claims
-- Gender effects on self-regulated learning are mediated by culture, discipline, and age, with mixed direction across samples — related
 - [Male students report significantly higher overall technological self-efficacy than female students (p = 0.001)](overall-gender-gap-technological-confidence.md) — related
 - [Male Chinese HSS students reported higher perceived GenAI gains in independent thinking, creativity and motivation, with minimal gender difference in performance](genai-gender-differences-perceived-gains.md) — related
-- Research on student voices on academic integrity in GenAI use is nascent and methodologically immature, with most instruments self-developed and all reviewed studies cross-sectional — related
 - [Learning patterns relate to contextual factors including teaching strategies, perceptions of the learning environment, and discipline](learning-patterns-contextual-factors.md) — related
 - [Academic integrity and professional-development concerns about AI spanned all surveyed units, though interpreted differently, and several respondents raised equity concerns](integrity-equity-concerns-span-all-units.md) — related
 - [Perceived GenAI gains differ by discipline: arts and economics/management students report stronger cognitive and motivational gains than education and law students](genai-disciplinary-differences-hss.md) — related
@@ -79,7 +77,6 @@ The review reports Harrington et al. (2025) found that, despite identical instit
 - [Male students reported higher confidence in using VR simulation technology independently than female students](gender-gap-vr-confidence-orthodontics.md) — related
 - [Female students were more ethically sensitive than male students regardless of educational context group](females-more-ethically-sensitive.md) — related
 - [Student perceptions of AI technology may negatively influence satisfaction with synthetic voices](ai-perception-affects-satisfaction.md) — related
-- In this Chinese medical-student sample, gender did not produce negative bias against female teachers, in contrast to findings reported from Western higher education — related
 - [No demographic differences emerged in teachers' perceived benefits, concerns, or trust in AI-EdTech by age, gender, education, or subject](no-demographic-differences-teacher-trust-ai.md) — related
 - [Gender effects on reflective judgment are inconsistent: males scored higher on the RJI overall, but PRJI gender differences varied by age group](inconsistent-gender-effects-reflective-judgment.md) — related
-- [Gender, culture and religion affected children's experience with new technological devices, with three girls reluctant to use the tablet for cultural and religious reasons](gender-culture-religion-affect-children-device-experience.md) — related
+- [Two or three of 26 girls in a Palestinian school study hesitated to use a classroom tablet for religious and cultural reasons](gender-culture-religion-affect-children-device-experience.md) — related

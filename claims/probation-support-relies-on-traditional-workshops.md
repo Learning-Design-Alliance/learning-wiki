@@ -54,9 +54,9 @@ From the provider strategy analysis: partners' professional development consiste
 - [Instructional coaching provides individualized support adapted to teachers' needs and classroom contexts, in contrast to traditional professional development workshops](coaching-individualized-support-versus-workshops.md) — related
 - [Providers located low performance within schools and targeted the instructional unit of teachers, materials, and students](providers-target-instructional-unit-teachers-materials-students.md) — related
 - [Teachers tended to adopt district-provided tools, and single-application step-by-step training supported uptake of Forms](district-provided-tools-single-tool-training.md) — related
-- Teachers were dissatisfied with existing professional development and wanted workshops tailored to their needs, subjects, and knowledge level — related
 - [Professional learning, broadly defined to include teacher collaboration, coaching, and workshops, was the most important support strategy for instructional change](professional-learning-most-important-support.md) — related
 - [Teachers prefer professional learning led by their colleagues over training from outside consultants](teachers-prefer-colleague-led-professional-learning.md) — related
 - [Providing books and a single workshop without ongoing coaching did not improve prekindergarten classroom quality](minimal-books-workshop-intervention-insufficient.md) — related
 - [Caregivers trained via workshops and coaching acquire language facilitation strategies and maintain most of them at follow-up](caregivers-acquire-maintain-strategies.md) — related
 - [Short-duration training with casually employed, minimally prepared trainers could not equip teachers: TQI-SEP's 6-day trainer and 21-day teacher training](tqi-sep-short-training-inadequate.md) — a narrower finding that bears on this claim
+- [School clubs and projects led by coached teachers were rated higher after a professional development course, while projects in conventionally trained schools changed little](coached-cpd-school-non-formal-project-quality-vs-conventional.md) — related

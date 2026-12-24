@@ -44,7 +44,7 @@ The article organizes SRL interventions using a coding scheme with four primary 
 
 - [Srl Effect No Significant Moderator Differences](../claims/srl-effect-no-significant-moderator-differences.md) [+M]
 - [SRL interventions combining metacognitive, cognitive, and motivational components were most frequent and, per the authors, had the greatest impact](../claims/mixed-srl-strategy-interventions-greatest-impact.md) [+M]
-- [Self-regulated learning interventions have a moderate effect (0.65) on learning outcomes in online and blended environments](../claims/srl-interventions-moderate-effect-online-blended.md) [+M]
+- [In a meta-analysis of 15 intervention and association studies, self-regulated learning had a moderate pooled effect size (0.65) on learning outcomes in online and blended environments](../claims/srl-interventions-moderate-effect-online-blended.md) [+M]
 - [Publication bias is unlikely to explain the consistency of SRL intervention effect sizes](../claims/srl-meta-analysis-no-publication-bias.md) [+W]
 - [In a randomized trial of SRL interventions in an online mathematics preparation course, group and time interacted significantly on SRL knowledge, self-efficacy and the SRL overall score, with Group TDP (training + diary + peer feedback) showing the most prominent gains](../claims/srl-web-training-peer-feedback-group-by-time-interaction-online-math-prep.md) [+M]
 - [A daily learning diary alone (Group D) did not produce statistically significant pre-post gains on any measured outcome in an online mathematics preparation course](../claims/learning-diary-alone-no-significant-srl-gains-online-math-prep-course.md) [-W]

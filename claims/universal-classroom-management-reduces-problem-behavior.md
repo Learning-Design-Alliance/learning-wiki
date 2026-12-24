@@ -31,7 +31,7 @@ sources:
 
 `q3 i3` Participants in classroom management intervention conditions exhibited significantly less problem classroom behavior after intervention, with a random-effects mean classroom effect size of 0.80 (SE = 0.15, z = 5.44, p = .000) using ICC=.05 and .71 (SE = .13, z = 5.53, p = 0.00) using ICC=.10. [→ Oliver 2011](#oliver-2011)
 
-`q3 i3` In all 12 studies, students in treatment classrooms showed less disruptive, inappropriate, and aggressive behavior compared to untreated students in control classrooms with treatment as usual. [→ Oliver 2011](#oliver-2011)
+`q3 i3` Students in treatment classrooms generally showed less disruptive, inappropriate, and aggressive behavior than untreated students in control classrooms with treatment as usual; the review says this held in all 12 studies, but its effect sizes range from −0.05 to 1.74. [→ Oliver 2011](#oliver-2011)
 
 ## Evidence
 
@@ -70,8 +70,7 @@ The review's conclusion over the 12 included studies, most of which were randomi
 <!-- synthesis:end -->
 
 ## Discussion
-
-
+Problems in the article itself, found on checking this page against it: The conclusion that all 12 studies favoured treatment contradicts the printed effect-size range (-0.05 to 1.74). Qbetween = .07 (df 1) is printed with p = .54, the same p as for Q = .38; it would be about .79. In Table 2 the 'Other' SE (.29) does not match its z (6.36).
 
 ## Related Claims
 

@@ -48,7 +48,9 @@ Post-redesign webuse evaluation of the new Digilib Unsri prototype, reporting "p
 ## Related Claims
 - [An initial webuse survey of the Digilib Unsri website found user satisfaction of only 0.55 with moderate level of use](digilib-unsri-initial-webuse-satisfaction-055.md) — related
 - [A redesigned user-interface prototype for the UMN library website was rated by students as easier to use and easier to understand than the old version](umn-library-prototype-easier-than-old-version.md) — related
-- [The UMN library website had never previously been examined for usability, motivating new interface recommendations](umn-library-website-first-usability-examination.md) — related
-- [Applying User Centered Design to the MTsN 33 Jakarta e-learning website raised the average SUS score from 48.71 (Not Acceptable, Poor) to 82.00 (Acceptable, Excellent)](ucd-redesign-sus-improvement-mtsn33-elearning.md) — related
+- [A User Centered Design redesign of the MTsN 33 Jakarta e-learning website averaged 82.00 on the SUS, against 48.71 for the old site](ucd-redesign-sus-improvement-mtsn33-elearning.md) — related
 - [Redesigning an online learning platform significantly increased overall System Usability Scale scores from 42 to 78](redesign-sus-42-to-78.md) — related
-- [Heuristic evaluation and usability study findings were applied in an iterative redesign of an LIS library Web site to better serve its special academic library population](ucd-lis-site-iterative-redesign.md) — related
+- [Expert review of a library website before user testing led to clearer menu labels, a home link placed first and the same menu on every page](ucd-lis-site-iterative-redesign.md) — related
+- [Users rated the Open Library Telkom University interface prototype as more usable after a User-Centered Design redesign (SUS 79.5, Good) than the original interface (47.5, Poor)](open-library-sus-79-5-good-after-ucd-redesign.md) — related
+- [A redesigned prototype of a flight-attendant education website scored higher on usability than the existing site (effectiveness 94.29% vs 74.29%, efficiency 95.57% vs 74.19%, SUS 86 vs 59)](redesigned-prototype-improved-usability-scores.md) — related
+- [A self-regulated learning app prototype's overall UEQ-Short rating barely moved after redesign (2.55 to 2.575), being in the 'excellent' range at the end](ueq-short-excellent-overall-score-srl-platform.md) — related

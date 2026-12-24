@@ -48,7 +48,6 @@ Survey analysis of which videos students watched (multiple answers possible, n =
 ## Related Claims
 - [Desire to learn and curiosity, anywhere-anytime viewing, doing practice, and occupational relevance were the most prominent motivation-increasing factors](flipped-classroom-motivation-factors.md) — related
 - [Students learning venipuncture with a segmented-interactive video scored significantly higher on the technical component than students using a continuous video](segmented-interactive-video-technical-component-significant.md) — related
-- TiHoVideos reached 1,103,732 views between April 2012 and December 2017, mostly from Germany (45.3%) and mostly via computers (49.2%), with about 35,000 views per month by June 2018 — related
 - [A majority of veterinary students (54.2%) have watched videos on the university's TiHoVideos channel and rate them as very helpful learning tools (average 2.2 on a six-point Likert scale)](tihovideos-majority-viewed-rated-very-helpful.md) — related
 - [Subjective competence gains are highest for animal handling/restraint, peroral application and injection techniques and lowest for emergency management, surgery and laboratory skills](competence-gains-by-practical-area.md) — related
 - [Surveyed midwifery students wanted additional opportunities to practice injection manipulations and more informational resources on injection technique](midwifery-students-demand-injection-practice-resources.md) — related

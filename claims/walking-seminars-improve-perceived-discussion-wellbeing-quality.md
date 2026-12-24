@@ -53,3 +53,4 @@ Questionnaire sent to 176 students enrolled in the programme-integrating courses
 - [Teachers leading walking seminars reported perceptions roughly matching the students', with positive ratings for discussions, well-being and seminar quality](teachers-positive-perceptions-walking-seminars.md) — related
 - [Students' positive perceptions of walking seminars were independent of their general physical activity level and BMI](walking-seminar-perceptions-independent-of-activity-level.md) — related
 - [Splitting a seminar into small walking subgroups roughly triples each student's talking time compared with a whole-group indoor seminar](walking-subgroups-triple-talking-time.md) — related
+- [Higher-quality outdoor spaces, with varied and well-distributed resources, are associated with more sustained social proximity and less solitary behaviour](outdoor-quality-social-proximity.md) — related

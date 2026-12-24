@@ -47,7 +47,6 @@ Criterion-level descriptive analysis of the preclinical sample, detailed in Tabl
 
 ## Related Claims
 - [The technical quality of molar root canal treatment provided by undergraduate dental students is generally insufficient, with only 39.6% of treatments deemed sufficient](ug-student-molar-rct-quality-insufficient.md) — a broader claim this one bears on
-- There was no statistically significant difference in RCT quality or error prevalence between maxillary and mandibular molars — related
 - [65.9% of root canal fillings performed by third-year preclinical dental students on extracted teeth met predefined technical adequacy criteria](preclinical-root-canal-filling-adequacy-65-9-percent.md) — related
 - [The pre-pandemic Class of 2019 control did not perform best: the highest adequacy was observed in the Class of 2024 and the lowest in the Class of 2022](pre-pandemic-control-did-not-outperform-pandemic-cohorts.md) — related
 - [Adequacy of root canal treatments differed statistically significantly across graduation years (p = 0.049, Cramér's V = 0.156)](rct-adequacy-differs-across-graduation-cohorts.md) — related

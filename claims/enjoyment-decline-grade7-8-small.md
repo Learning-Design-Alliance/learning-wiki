@@ -53,3 +53,4 @@ Preliminary analysis of the longitudinal student sample (n = 1,541 with paired d
 - [Mathematics enjoyment decreases and boredom increases from first to third grade, while mean enjoyment stays fairly high and boredom low](enjoyment-decreases-boredom-increases-grades-1-3.md) — related
 - [Over six months, English vocabulary, relative monitoring accuracy and metacognitive control improved, and boredom increased, while enjoyment and anxiety showed no significant change](developmental-changes-l2-metacognition-emotions-t0-t1.md) — related
 - [Adolescents' mathematics interest declines curvilinearly from grades 5 to 9, decreasing steeply through grade 7 and then plateauing](math-interest-quadratic-decline-grades-5-9.md) — related
+- [Within-group change: expressive suppression rose in the control group while interest/enjoyment declined in the intervention group over the 4-month trial](football-fff-within-group-time-changes.md) — related

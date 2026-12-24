@@ -67,8 +67,6 @@ The synthesis reports, citing the Digital Education Council Global AI Faculty Su
 ## Related Claims
 - [Institutions have expanded student access to generative AI tools faster than they have developed policies, guidance, and shared learning goals for their use](ai-access-outpaced-guidance.md) — related
 - [Faculty concerns centered on academic integrity (80%) and over-reliance on AI by students or faculty (70%), and their most requested development topic was AI ethics and academic integrity (70%)](faculty-ai-concerns-integrity-ethics-training-demand.md) — related
-- Institutional barriers to AI integration — ethics concerns, insufficient training, policy gaps, and infrastructure limits — are widespread and co-occurring — related
-- Generative AI adoption among learners and workers is outpacing institutional policy readiness, creating a gap between behavior and policy — a broader claim this one bears on
 - [Academic integrity and professional-development concerns about AI spanned all surveyed units, though interpreted differently, and several respondents raised equity concerns](integrity-equity-concerns-span-all-units.md) — related
 - [Educator AI training and readiness remain limited, with only about half of teachers trained on AI and resistance increasing at higher grade levels](limited-educator-ai-training-resistance-by-grade.md) — related
 - [Teachers' low digital competence and lack of AI training frameworks are key barriers to GAI integration in K-12](teacher-digital-competence-barrier-gai-k12.md) — related
@@ -80,3 +78,4 @@ The synthesis reports, citing the Digital Education Council Global AI Faculty Su
 - [Teachers' self-reported confidence in using digital tools (68%) exceeds their regular classroom integration of digital tools (45%)](teacher-confidence-integration-gap-digital-tools.md) — related
 - [Early-CS instructors widely regulate AI use, cite student over-reliance as their top concern, and rate teaching pedagogical prompting as important for novices](instructors-support-teaching-pedagogical-prompting.md) — related
 - [Teacher readiness and AI training limitations are the most prevalent implementation challenge for AI-constructivist pedagogy in TVET](teacher-readiness-most-prevalent-implementation-challenge.md) — related
+- [Covert AI use is widespread: most students use AI for brainstorming but very few disclose it to teachers, leaving skill growth unobserved](covert-ai-use-disclosure-gap-undergraduates.md) — related

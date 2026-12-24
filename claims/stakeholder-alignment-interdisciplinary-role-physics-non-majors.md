@@ -45,7 +45,7 @@ Semi-structured interviews with six non-physics professors, 13 enrolled students
 
 
 ## Related Claims
-- [Physics professors report that inauthentic interdisciplinary content reads as pandering and reduces course credibility and student engagement](inauthentic-interdisciplinary-content-undermines-credibility.md) — related
+- [One physics professor reported that students saw through inauthentic biology content in a non-major physics course as pandering, which cost the class credibility](inauthentic-interdisciplinary-content-undermines-credibility.md) — related
 - [Physics professors emphasize a 'physics approach' and non-content skills while non-physics professors emphasize discipline-relevant physics content as the value of physics for non-majors](physics-approach-vs-discipline-content-stakeholder-emphasis.md) — related
 - [Students and non-physics professors want active interdisciplinary applications in the course, while physics professors identify risks in implementing such interdisciplinarity](stakeholder-divergence-interdisciplinary-teaching-implications.md) — related
 - [Students in a non-major physics course are largely uncertain about physics' interdisciplinary relationships yet articulate success in terms of interdisciplinary applications](student-uncertainty-interdisciplinary-relevance-physics.md) — related

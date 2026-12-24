@@ -107,6 +107,9 @@ The review's design recommendation is that educators should not seek to replace 
 - [Consider microlearning as a complementary instructional approach for updating specialized clinical knowledge](microlearning-as-complementary-clinical-update-strategy.md)
 - [Combine targeted formative OSCE simulation with complementary didactic and active-learning activities in a staged blended design](staged-simulation-plus-didactic-blend-strategy.md)
 - [Integrate virtual laboratories into biology lessons as a supplementary resource with teacher training and technical support](virtual-lab-supplementary-integration-strategy.md)
+- [Use gamification as a complement alongside lecture-based teaching in health professions courses](gamification-complement-to-conventional-teaching-strategy.md)
+- [Use gamified clinical case resolution with immediate feedback videos as a complementary tool for reinforcing previously acquired knowledge](gamified-clinical-case-feedback-video-strategy.md)
+- [Integrate gamified VR training as a complement to, not a replacement for, hands-on resuscitation training within existing curricula](vr-as-complement-in-resuscitation-curricula.md)
 
 ## Examples
 -

@@ -32,7 +32,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r1` · `q1`
-> **Currency** · newest study 2015 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2015 · 1 of 2 entries checked against their sources (automated) · not reviewed by a person
 
 ## Subclaims
 `q1 i?` Questionnaire and interview data showed 87% of students sometimes experienced translation difficulties depending on whether they understood the concept in the initial representation mode, and 76% still had difficulty selecting an intermodal representation. [→ Sinaga 2015](#sinaga-2015)
@@ -46,7 +46,7 @@ Sinaga, P., Suhandi, A., & Liliasari. (2015). The Effectiveness of Scaffolding D
 
 `q1 · i?` · `causal · r1`
 
-Questionnaire and interview data gathered after the translation stage. 87% of students reported difficulty depending on concept understanding; 76% reported difficulty selecting an intermodal representation. These are self-report percentages, not effect sizes.
+Questionnaire and interview data about translating between modes of representation; the article does not say when these answers were collected. 87% of students reported difficulty depending on concept understanding; 76% reported difficulty selecting an intermodal representation. These are self-report percentages, not effect sizes.
 
 > "almost all students (87%) stated that they sometimes experienced difficulties depending on whether they understood the concepts contained in the initial representation mode given"
 
@@ -67,7 +67,6 @@ Analysis of normalized gains by source representation mode in electromagnetism (
 - [Experimental class significantly outperformed control class in ability to write physics teaching materials on both topics](kruskal-wallis-significant-writing-difference.md) — related
 - [Multiple representation ability scores rose from pre-test to post-test in one group, with mixed gains: medium for waves and optics (d = 0.97) and low for electromagnetism (d = 0.80)](multiple-representation-mixed-gains-by-topic.md) — related
 - [Scores for translation among modes of representation rose from pre-test to post-test, with low normalized gains and large effect sizes on both topics, in one uncontrolled pre-post study](translation-among-modes-low-gain-large-effect.md) — related
-- Graphing difficulties cluster into graph construction, variable ordering, and data translation categories, with construction difficulties most frequent — related
 - [Student answers depend on the representational format and context of FMCE questions](fmce-representational-contextual-dependence.md) — related
 - [In interviews, students understood real-and-imaginary wave-function representations but the phase-color representation caused significant problems for most students](wave-function-representation-phase-color-problems.md) — related
 - [Some students who fail to write a differential equation can still represent the force descriptions mathematically, indicating difficulty moving from force to differential equation](difficulty-moving-from-force-to-differential-equation.md) — a narrower finding that bears on this claim

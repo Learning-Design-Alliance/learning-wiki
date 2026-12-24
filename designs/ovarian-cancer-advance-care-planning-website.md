@@ -17,7 +17,7 @@ sources:
 # Ovarian cancer advance care planning website with personalized Learning Library, advance directive tool, palliative care decision tool, and symptom tracking
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 2 claims (2 for) · 1 study (1 design), `q2` · 0 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · 1 claim (1 for) · 1 study (1 design), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
 
 ## Description
 A HIPAA-compliant educational website for women with ovarian cancer whose primary goal was increasing advance care planning by encouraging completion of an advance healthcare directive and consultation with palliative care. Its "Basic modules included a Learning Library with information on various topics personalized to the user's disease phase (newly diagnosed, remission, recurrent disease) and desired level of information; a tool guiding users through completing their own advance healthcare directive; a Palliative Care decision tool"; plus an Action Plan, Distress Thermometer, Journal, Discussion Forum, and a Question-for-your-Provider form. It was built on ASP.NET 4.0 with SQL Server 2008 and evaluated in a randomized clinical trial.
@@ -39,7 +39,6 @@ A HIPAA-compliant educational website for women with ovarian cancer whose primar
 - Understanding personalized cancer and treatment information and tracking emotional and cancer-related symptoms
 
 ### Claims
-- [Initial Review 63 Percent Lowest Categories](../claims/initial-review-63-percent-lowest-categories.md) [+M]
 - [Usability Score Improved 63 To 73](../claims/usability-score-improved-63-to-73.md) [+M]
 
 ## Sequence

@@ -88,4 +88,3 @@ In Model 3 the platform leadership coefficient "decreased from 0.379 in Model 2 
 - [Novice neurointerventional nurses showed suboptimal core competence, with a score rate of 67.87% and dimension score rates of 66.03%–69.89%](suboptimal-core-competence-neurointerventional-novice-nurses.md) — related
 - [Spiritual health is the strongest predictor of core competencies, explaining 42.9% of variance after controlling for demographic factors](spiritual-health-strongest-predictor-competencies-42-9-variance.md) — related
 - [Demographic and professional factors explain only 1.8% of variance in perceived competency, whereas internal psychological factors raise explained variance to 76.5%](psychological-factors-outperform-demographics-predicting-competency.md) — related
-- A 22-predictor multiple regression model significantly explained overall leadership competency among nurse managers in Riyadh — related

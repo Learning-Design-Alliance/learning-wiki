@@ -55,9 +55,7 @@ Correlation analysis of the full sample (Table 2) found the accuracy/consistency
 - [Selective attention (d2 test accuracy) showed no significant changes in either group over the 16-week intervention](d2-attention-no-significant-change.md) — related
 - [Higher percentage of body fat mass is associated with lower selective attention and concentration in pre-adolescents](body-fat-mass-negative-association-attention.md) — related
 - [Cardiorespiratory fitness is the physical fitness measure that best predicts selective attention, concentration, and academic performance in pre-adolescents](cardiorespiratory-fitness-best-predictor-attention-academic.md) — related
-- Maximum oxygen consumption correlates positively, and sprint and change-of-direction times negatively, with d2 attention measures, while omissions, commissions and variation index relate to no fitness variable — related
 - [The 20-week physical activity intervention had no statistically significant effect on selective attention, measured as concentration performance or error percentage](pa-intervention-no-effect-selective-attention.md) — related
 - [Students with better aerobic fitness present better-processed elements and smaller omission errors, and girls and older students show better cognitive functioning scores](better-fitness-better-attention-scores.md) — reports the opposite
 - [VO2max correlates with D2 attention scores in age-specific patterns, with large positive correlations at age 15](vo2max-d2-age-specific-correlations.md) — reports the opposite
-- Body fat percentage shows no significant association with performance in any tested cognitive domain or with academic performance — related
-- [Life Kinetik training significantly improves attention, concentration, psychomotor speed, and error rates on the d2 test relative to regular physical education](life-kinetik-d2-attention-improvements-mid.md) — related
+- [Boys with mild intellectual disability who added Life Kinetik training gained more on d2 test attention, concentration, speed and error measures than a non-randomised group with regular physical education only](life-kinetik-d2-attention-improvements-mid.md) — related

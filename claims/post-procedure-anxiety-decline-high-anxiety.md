@@ -49,4 +49,3 @@ Wilcoxon signed-rank within-group comparisons of pre- and post-procedural STAI-S
 - [Affect Regulation](../learner-variables/affect-regulation.md) — outcome: measured as an outcome of the instruction studied
 
 ## Related Claims
-- Female students are overrepresented in the high-anxiety group for mandibular procedures, but gender is not associated with performance differences — related

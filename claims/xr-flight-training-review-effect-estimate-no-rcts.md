@@ -81,4 +81,3 @@ Design limitation of the evidence base summarized by the adaptation: of the arti
 
 
 ## Related Claims
-- Extended reality in flight simulators is being introduced in the commercial and military aviation sectors — related

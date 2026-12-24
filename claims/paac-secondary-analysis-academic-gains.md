@@ -49,7 +49,6 @@ Secondary analysis of the 3-year cluster-randomized PAAC trial, assessing a rand
 - [The A + PAAC trial will test cognitive function, cardiovascular fitness, daily physical activity, BMI and attention-to-task as potential mediators of any achievement effect](a-paac-mediator-measures.md) — related
 - [In-classroom physical activity breaks significantly improve primary school children's spelling performance](icpab-improve-spelling.md) — related
 - [Integrating task-relevant physical activity into academic lessons improves achievement and health outcomes](integrated-pa-lessons-improve-achievement.md) — related
-- [Baseline WIAT-III scores in math, reading, and spelling were significantly higher in A+PAAC schools than control schools](apaac-baseline-achievement-higher-intervention.md) — related
 - [A+PAAC physically active academic lessons produced no significant improvement in academic achievement over 3 years compared with control](apaac-no-academic-achievement-effect-3-year-trial.md) — related
 - [PAAC schools showed significantly greater academic achievement improvements than control schools in reading, math, spelling, and composite WIAT-II scores](paac-improves-academic-achievement.md) — related
 - [PAAC children were more physically active across the day, on weekends, and in moderate-to-vigorous activity than control children](paac-increases-daily-physical-activity.md) — related

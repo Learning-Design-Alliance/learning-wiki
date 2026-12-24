@@ -54,4 +54,4 @@ The book proposes a game design framework in which the elements of a model deriv
 -
 
 ## Key Sources
-- Arachchilage, N. A. G. (2016). A game design framework to protect computer users against phishing attacks. Brunel University. https://www.google.com/search?q=Arachchilage+phishing+game+design+framework+book
+- Arachchilage, N. A. G. (2016). Serious Games for Cyber Security Education. arXiv. [doi:10.48550/arXiv.1610.09511](https://doi.org/10.48550/arXiv.1610.09511)

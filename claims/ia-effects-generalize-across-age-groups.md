@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "The IA curriculum's effects generalize across elementary and middle school populations in both randomized and quasi-experimental designs"
-description: "The IA curriculum's effects generalize across elementary and middle school populations in both randomized and quasi-experimental designs"
+title: "Self-reported gains with the IA curriculum pointed the same way in a randomised elementary study and a quasi-experimental middle school study, but anxiety and resilience were measured only in middle school"
+description: "Self-reported gains with the IA curriculum pointed the same way in a randomised elementary study and a quasi-experimental middle school study, but anxiety and resilience were measured only in middle school"
 id: ia-effects-generalize-across-age-groups
 status: review
 generated:
@@ -18,14 +18,14 @@ sources:
     rigour: 2
 ---
 
-# The IA curriculum's effects generalize across elementary and middle school populations in both randomized and quasi-experimental designs
+# Self-reported gains with the IA curriculum pointed the same way in a randomised elementary study and a quasi-experimental middle school study, but anxiety and resilience were measured only in middle school
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i?` Across a randomized trial (study 1) and a quasi-experimental study (study 2) spanning 277 students, the PBR curriculum produced consistent improvements across multiple self-regulation and mental health outcomes. [→ Tuohey S 2026](#tuohey-s-2026)
+`q3 i?` Across a randomized trial (study 1) and a quasi-experimental study (study 2) spanning 277 students, the authors report consistent self-reported improvements on several self-regulation items; anxiety and resilience were measured only in the middle school study, and no test of differences by age was reported. [→ Tuohey S 2026](#tuohey-s-2026)
 
 ## Evidence
 
@@ -40,13 +40,12 @@ Discussion synthesis of both studies: study 1 used individual-level randomizatio
 > "Across a randomized trial and quasi-experimental study spanning 277 students, the PBR curriculum produced consistent improvements in persistence, daily skill use, perceived control, home transfer, anxiety reduction, and adaptability."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Printed statistics do not agree: the CD-RISC-2 means in the IA group (5.12, SD 1.29, to 6.41, SD 1.18) imply d of about 1.0 and the GAD-2 means (2.31 to 1.62) about 0.5, but both are printed as d = 0.28 with t(70) of about 2.0; post hoc p values are one-tailed although the methods say two-tailed; and pooled F tests carry 233 error df for 277 students.
 
 ## Related Claims
-- [The IA curriculum increases students' daily use of mental skills relative to controls](ia-curriculum-increases-daily-skill-use.md) — a narrower finding that bears on this claim
-- [The IA curriculum increases students' perceived control during sport challenges relative to controls, with a small effect](ia-curriculum-increases-perceived-control-sport.md) — a narrower finding that bears on this claim
-- [The IA play-based curriculum increases elementary-to-middle-school students' persistence under challenge relative to an activity-matched control](ia-curriculum-increases-persistence-under-challenge.md) — a narrower finding that bears on this claim
-- [IA reduces anxiety symptoms in middle school students (GAD-2) relative to controls](ia-reduces-middle-school-anxiety-gad2.md) — a narrower finding that bears on this claim
-- [IA increases resilience adaptability in middle school students (CD-RISC-2) relative to controls, with a small post hoc effect](ia-increases-resilience-cd-risc-2.md) — a narrower finding that bears on this claim
-- [IA students transfer regulation skills to home settings, using them more often and perceiving them as more effective relative to controls](ia-skills-transfer-to-home-settings.md) — a narrower finding that bears on this claim
-- [The IA Survey is a nine-item self-report of self-regulation skill use with acceptable internal consistency but unconfirmed factor structure](ia-survey-measure-properties.md) — related
+- [Students taught the IA curriculum reported larger gains than controls in using breathing techniques on most days](ia-curriculum-increases-daily-skill-use.md) — a narrower finding that bears on this claim
+- [Students taught the IA curriculum reported larger gains than controls in perceived control during sport challenges, a small difference](ia-curriculum-increases-perceived-control-sport.md) — a narrower finding that bears on this claim
+- [Elementary and middle school students taught the play-based IA curriculum reported larger gains in persistence under challenge than controls given activity without the mental skills training](ia-curriculum-increases-persistence-under-challenge.md) — a narrower finding that bears on this claim
+- [Middle school athletes who received IA in team practice reported larger reductions in anxiety symptoms (GAD-2) than peers not selected for the team](ia-reduces-middle-school-anxiety-gad2.md) — a narrower finding that bears on this claim
+- [Middle school athletes who received IA in team practice reported larger gains in resilience (CD-RISC-2) than peers not selected for the team](ia-increases-resilience-cd-risc-2.md) — a narrower finding that bears on this claim
+- [Students taught the IA curriculum reported larger gains than controls on items about using and benefiting from regulation skills at home](ia-skills-transfer-to-home-settings.md) — a narrower finding that bears on this claim

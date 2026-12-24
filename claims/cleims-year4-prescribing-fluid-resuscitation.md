@@ -47,4 +47,4 @@ End of Year 4 week; Table 3 reports PS4 70.8 (71%) vs 62.7 (63%), P < 0.01 (43 v
 ## Related Claims
 - [Intervention teams initiated cardiac compressions 41 seconds faster than Control teams at the end of the first simulation week](cleims-resuscitation-compressions-year3.md) — related
 - [The second simulation week improved acquisition of new knowledge and clinical reasoning (MCQ4 and SCQ4)](cleims-year4-knowledge-reasoning-gains.md) — related
-- [Structured trauma resuscitation team training augmented by simulation improved teamwork domain ratings and reduced time to CT scanner, intubation, and operating room](simulation-augmented-team-training-improves-trauma-care-efficiency.md) — related
+- [After structured trauma resuscitation team training augmented by simulation, teamwork ratings were higher and times to CT scanner, intubation, and operating room were shorter than before](simulation-augmented-team-training-improves-trauma-care-efficiency.md) — related

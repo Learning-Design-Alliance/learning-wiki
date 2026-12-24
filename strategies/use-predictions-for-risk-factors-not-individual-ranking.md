@@ -52,4 +52,4 @@ The article recommends a bounded use of predictive models in education: because 
 -
 
 ## Key Sources
-- Liu Liu, Rui Dai. (2025). Explainable AI for Predicting and Understanding Mathematics Achievement: A Cross-National Analysis of PISA 2018. https://www.google.com/search?q=%22Explainable+AI+for+Predicting+and+Understanding+Mathematics+Achievement%22+PISA+2018
+- Liu Liu, Rui Dai. (2025). Explainable AI for Predicting and Understanding Mathematics Achievement: A Cross-National Analysis of PISA 2018. [doi:10.1186/s40536-026-00320-y](https://doi.org/10.1186/s40536-026-00320-y)

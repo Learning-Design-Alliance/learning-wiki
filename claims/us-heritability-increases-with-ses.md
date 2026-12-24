@@ -49,5 +49,3 @@ Figure 1 presents variance components implied by the US meta-analytic parameter 
 - [Socioeconomic Status](../learner-variables/socioeconomic-status.md) — moderator: an instructional effect differs by group
 
 ## Related Claims
-- Twin and adoption studies suggest that 50–80% of IQ variation is due to genetic differences, with the range reflecting population heritability — a broader claim this one bears on
-- Genetic and environmental variance components of educational achievement decrease with increasing parental SES — reports the opposite

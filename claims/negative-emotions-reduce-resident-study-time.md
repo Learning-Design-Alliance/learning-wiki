@@ -48,3 +48,6 @@ Randomized experiment with 60 first-year internal medicine residents at the Univ
 - [The emotional video version triggered significantly higher reported emotion levels than the neutral version](emotional-video-priming-manipulation-check.md) — related
 - [Residents in the negative-emotion condition recall significantly fewer concepts from a scientific text than controls](negative-emotions-impair-resident-recall.md) — related
 - [Negative emotions did not reduce residents' self-reported cognitive engagement with the learning task](negative-emotions-no-engagement-difference.md) — related
+- [Negative effects of mistreatment on learning extend to novice students who only witness the mistreatment of a more senior colleague](mistreatment-effect-extends-to-novice-observers.md) — related
+- [Novice medical students who watched mistreatment did not differ significantly from controls in study time or self-reported cognitive engagement](mistreatment-no-difference-engagement-study-time.md) — reports the opposite
+- [Vicarious exposure to mistreatment lowers novice medical students' free recall of a scientific text](vicarious-mistreatment-lowers-novice-recall.md) — related

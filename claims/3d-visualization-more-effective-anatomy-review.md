@@ -54,4 +54,3 @@ Systematic review (PRISMA) of articles published 2002 to mid-2017 comparing digi
 - [Immersion principle: people do not necessarily learn better in 3D immersive virtual reality than with a corresponding 2D desktop presentation (d = -0.10 across 9 tests)](immersion-principle-no-vr-benefit.md) — related
 - [VR-based medical education with interactive 3D visualization enhances spatial comprehension of anatomy](vr-3d-visualization-enhances-anatomical-spatial-comprehension.md) — related
 - [Meta-analysis finds a low to moderate, statistically non-significant mean effect (Hedge's g = 0.31) of high-immersion VR activities on post-compulsory students' learning performance](vr-high-immersion-post-compulsory-pooled-effect-g031.md) — related
-- Volume's geometry chapter reports no advantage for the 3D program on spatial visualization while concluding a positive result — related

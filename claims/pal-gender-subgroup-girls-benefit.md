@@ -64,7 +64,6 @@ Exploratory sub-group analysis of the numeracy outcome using the same Group-by-G
 
 
 ## Related Claims
-- The PAL pilot found no differences in literacy or numeracy attainment between intervention and control pupils at post-test — related
 - [The WWC Adolescent Literacy review rates PALS as having potentially positive effects on reading comprehension from one trial of students averaging 9.8 years old, with an effect size of 0.48 that is not statistically significant when adjusted for clustering](pals-potentially-positive-comprehension-effect-adolescent.md) — related
 - [Exploratory analyses found videos more beneficial for retention among boys than girls and among fifth graders more than sixth graders](modality-gender-grade-interactions.md) — related
 - [Teacher-targeted nudges showed significant negative interactions with child sex, with negative learning impacts for girls](teacher-only-nudge-negative-learning-girls.md) — related
@@ -76,4 +75,5 @@ Exploratory sub-group analysis of the numeracy outcome using the same Group-by-G
 - [In SPELL+HOME, boys benefited more than girls on second-grade text comprehension](spell-gender-moderation-spell-home-text-comprehension.md) — related
 - [No evidence of a heterogeneous nudge effect on application rates by target student status or gender](no-heterogeneity-text-nudge-gender-target-status.md) — related
 - [Intervention efficacy did not differ by child sex or age, while camp residence showed mixed subgroup patterns](wlr-subgroup-sex-age-null-camp-mixed.md) — related
-- [The SSIBL redesign was more beneficial for girls than boys, while some BAU comparisons favored boys](ssibl-gender-equity-gains.md) — related
+- [Girls' self-reported gains exceeded boys' on single scales in the grade 8 and grade 10 SSIBL classes but not in grade 11, while some BAU comparisons favored boys](ssibl-gender-equity-gains.md) — related
+- [No significant gender difference in reading competence after the second schoolyear among Icelandic children](no-gender-gap-icelandic-second-grade-literacy.md) — related

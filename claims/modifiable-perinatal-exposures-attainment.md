@@ -47,9 +47,6 @@ Adjusted GEE models from the national cohort. The quote reports the contrasting 
 ## Related Claims
 - [Smoking and snuffing are inversely associated with high academic achievement in both adolescent girls and boys](smoking-snuffing-inversely-associated-academic-achievement.md) — related
 - [Preterm comorbidities — necrotizing enterocolitis, retinopathy of prematurity, and bronchopulmonary dysplasia — are associated with higher odds of poor outcomes, while sepsis shows no association](preterm-comorbidities-attainment.md) — related
-- Exclusive breastfeeding doubled the odds of good academic performance — related
 - [Current smoking is associated with lower odds of high academic achievement among Lebanese adolescents](current-smoking-lower-academic-achievement.md) — related
 - [Both paternal and maternal smoking are independently associated with low academic performance, with maternal smoking showing the stronger association](parental-smoke-associated-low-academic-performance.md) — related
-- Children exclusively breastfed for 6 months had lower odds of being over-age for grade than those exclusively breastfed for less than 3 months in rural Malawi — related
 - [Modified formula groups showed no differences in the odds of receiving special educational needs support or of attaining five or more GCSEs at grade C or above](no-difference-sen-or-five-gcses-modified-formula.md) — related
-- School-based educational curricula targeting secondhand smoke avoidance among children aged 4 to 6 are scarce, with one Chinese exception reporting a 40.6% decrease in indoor exposure — related

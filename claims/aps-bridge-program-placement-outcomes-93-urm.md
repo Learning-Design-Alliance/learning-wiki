@@ -65,6 +65,5 @@ Cumulative placement count reported in the Summary and outcomes section. The art
 
 ## Related Claims
 - [Bridge Program Retention Rates 88 Percent](bridge-program-retention-rates-88-percent.md)
-- Students placed by the APS Bridge Program are 93% URM and 24% female, with the URM group composed of 64% Hispanic, 24% African American and 5% Native American students — possibly the same claim (merge candidate)
 - [The APS Bridge Program has placed over 100 students into Bridge or graduate programs in physics while retaining 88% of those placed, 28 percentage points above the 60% national average](aps-bridge-program-100-placed-88-retention.md) — reports the opposite
 - [Established bridge programs report high retention: Fisk-Vanderbilt at 80% and the University of Michigan's Imes-Moore applied physics program at 90%](fisk-vanderbilt-imes-moore-retention-rates.md) — related

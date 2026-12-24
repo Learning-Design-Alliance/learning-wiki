@@ -40,7 +40,7 @@ Multilevel analysis of self-efficacy (STPQ) across the three measurement occasio
 > "The interactions between conditions and Time 2 and conditions and Time 3 indicated no differences in self-eﬃcacy scores."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Table 6 marks F = 0.65 (time, self-regulation) as p < 0.05, which is impossible, and the text contradicts the table on time effects for external regulation and extrinsic motivation. The condition and condition × time results the claims rest on are consistent.
 
 ## Related Claims
 - [The formative assessment intervention did not affect students' external regulation after the transition to secondary education](formative-assessment-no-effect-external-regulation.md) — related

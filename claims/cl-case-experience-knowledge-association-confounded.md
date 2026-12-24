@@ -46,7 +46,6 @@ Kruskal–Wallis test of total knowledge scores across categories of completed e
 
 ## Related Claims
 - [Completed endodontic case experience predicted knowledge scores in multiple regression, while year of study was not retained in the final model](cl-regression-case-experience-predicts-knowledge.md) — related
-- Fifth-year dental students achieved higher total knowledge scores of contemporary endodontic materials and techniques than fourth-year students — related
 - [Fifth-year dental students achieved higher diagnostic accuracy than third-year students, suggesting clinical experience contributes to correct responses](clinical-experience-fifth-year-higher-accuracy-third-year.md) — related
 - [After multiple-testing adjustment, only the Biodentine–MTA knowledge item remained significantly associated with clinical case experience](cl-biodentine-mta-item-significant-after-adjustment.md) — related
 - [No significant association between knowledge of contemporary endodontics and students' intention to pursue endodontics as a specialty](cl-no-association-knowledge-specialty-preference.md) — related

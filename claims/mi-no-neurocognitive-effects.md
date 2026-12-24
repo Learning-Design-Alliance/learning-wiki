@@ -47,7 +47,7 @@ Aydan Niziplioğlu, Özgün Uysal, Nevin Ergun, Tüzün Fırat. (2026). Effects 
 
 `q3 · i?` · `causal · r2`
 
-CNSVS battery administered to all 30 participants at both time points (60 observations per outcome, none missing). Across NCI, memories, psychomotor speed, complex attention, and others, "Most cognitive domains showed no significant group, time, or group × time effects" (all p > 0.05).
+CNSVS battery administered to all 30 participants at both time points (60 observations per outcome, none missing). Across NCI, composite and visual memory, psychomotor speed, complex attention, and others, "Most cognitive domains showed no significant group, time, or group × time effects" (all p > 0.05).
 
 > "Most cognitive domains showed no significant group, time, or group × time effects."
 

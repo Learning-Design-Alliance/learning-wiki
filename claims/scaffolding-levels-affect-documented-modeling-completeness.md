@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Students' documented modeling completeness varied across three lab activities with differing degrees of scaffolding, with more scaffolded activities resulting in more thorough engagement with the modeling process"
-description: "Students' documented modeling completeness varied across three lab activities with differing degrees of scaffolding, with more scaffolded activities resulting in more thorough engagement with the modeling process"
+title: "Documented completion of a modeling cycle varied across three lab activities with differing scaffolding (74%, 53% and 68%), and in the least scaffolded one no student iterated on their model"
+description: "Documented completion of a modeling cycle varied across three lab activities with differing scaffolding (74%, 53% and 68%), and in the least scaffolded one no student iterated on their model"
 id: scaffolding-levels-affect-documented-modeling-completeness
 status: review
 generated:
@@ -36,7 +36,7 @@ sources:
     rigour: 3
 ---
 
-# Students' documented modeling completeness varied across three lab activities with differing degrees of scaffolding, with more scaffolded activities resulting in more thorough engagement with the modeling process
+# Documented completion of a modeling cycle varied across three lab activities with differing scaffolding (74%, 53% and 68%), and in the least scaffolded one no student iterated on their model
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (3 entries) · qualitative `r3` · `q2`
@@ -87,7 +87,7 @@ Notebook coding of the least scaffolded voltage-controlled electromagnet activit
 - [In the least scaffolded electromagnet activity, no student iterated on their model despite the opportunity, and most students judged their comparison to show sufficient agreement](electromagnet-no-iteration-most-agreement.md) — related
 - [Anecdotally, Maximally Scaffolded students finished lab activities much more quickly than Reduced Scaffolding students](ms-group-faster-lab-completion.md) — related
 - [In the photometer activity, students proposed a broader range of revisions than they performed, with performed revisions concentrated on the easiest-to-implement assumptions](photometer-proposals-broader-than-revisions.md) — related
-- [The comparison step was the least documented component of the modeling process, and students used unsophisticated criteria that did not distinguish good from poor agreement](comparison-step-least-documented-unsophisticated-criteria.md) — a narrower finding that bears on this claim
+- [In two of three lab activities the comparison step was the least documented component of the modeling process, and students used unsophisticated criteria that did not distinguish good from poor agreement](comparison-step-least-documented-unsophisticated-criteria.md) — a narrower finding that bears on this claim
 - [Students in a transformed electronics course whose lab guides explicitly prompted modeling identified the measurement-model discrepancy in a voltage-divider experiment more often than the previous year's traditional cohort](explicit-prompting-increases-discrepancy-identification.md) — related
 - [Students accepted the openBIS electronic lab notebook immediately and used it exclusively during the electronics practicum, even though its use was voluntary in the pilot phase.](eln-immediately-accepted-by-physics-students.md) — related
 - [Undergraduate students, most new to the Fourier transform, completed the three FT lab activities, found them manageable, and most correctly identified an unknown compound from a processed FID](ft-lab-activities-completed-manageable-unknown-identified.md) — related

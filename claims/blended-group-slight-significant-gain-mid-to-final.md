@@ -45,5 +45,3 @@ Within-group Wilcoxon Signed-Rank comparison of the experimental group's (n=22) 
 
 
 ## Related Claims
-- Undergraduate students taught SQL face-to-face performed significantly higher on the SQL Final Test than students taught with a blended learning method over a two-week experiment — related
-- The authors argue the two-week experiment was too short for participants to acquire SQL skills, explaining the blended group's lower performance — related

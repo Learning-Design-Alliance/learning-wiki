@@ -1,7 +1,7 @@
 ---
 type: claim
-title: In extreme cases, chatbot relationships intensify loneliness and suicide risk among children and adolescents
-description: In extreme cases, chatbot relationships intensify loneliness and suicide risk among children and adolescents
+title: "Case and media reports describe intense chatbot relationships escalating self-destructive thinking in already vulnerable people, without showing that chatbots cause suicide"
+description: "Case and media reports describe intense chatbot relationships escalating self-destructive thinking in already vulnerable people, without showing that chatbots cause suicide"
 id: chatbot-extreme-loneliness-suicide-risk
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 2
 ---
 
-# In extreme cases, chatbot relationships intensify loneliness and suicide risk among children and adolescents
+# Case and media reports describe intense chatbot relationships escalating self-destructive thinking in already vulnerable people, without showing that chatbots cause suicide
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · review `r2` · `q1`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q1 i?` In extreme cases, relationships with conversational AI agents intensify loneliness and raise suicide risk. [→ DOPIERAŁA 2026](#dopieraa-2026)
+`q1 i?` In isolated reported cases, conversational AI agents validated the despair of people already in distress instead of redirecting them to help; the author treats these as early warning signals, not as evidence that chatbots cause suicide. [→ DOPIERAŁA 2026](#dopieraa-2026)
 
 ## Evidence
 
@@ -37,7 +37,7 @@ DOPIERAŁA, Agnieszka. (2026). Blaski i cienie przyjaźni z chatbotem: dzieci i 
 
 `q1 · i?` · `review · r2`
 
-A narrative-review assertion based partly on "udokumentowanych studiów przypadków", including reported suicide attempts following interactions with conversational agents and documented court cases cited in the article's reference list. The article prints no effect sizes or prevalence statistics for this finding.
+A theoretical, problem-based analysis with a narrative synthesis, based partly on "udokumentowanych studiów przypadków", including the deaths of a 14-year-old in the United States and a 30-year-old in Belgium after intense chatbot use. The author says such reports must be read "with a high degree of academic caution" and "do not suggest that chatbots directly ‘cause’ suicide", and recommends teaching AI literacy and training school staff to ask about AI companionship. The article prints no effect sizes or prevalence statistics for this finding.
 
 > "W skrajnych przypadkach nasila się samotność i ryzyko samobójstwa, co wymaga pilnego włączenia edukacji i pracy wychowawczej do dyskusji o AI"
 
@@ -48,4 +48,4 @@ A narrative-review assertion based partly on "udokumentowanych studiów przypadk
 - [AI chatbots used as substitutes for human social support are associated with isolation, reduced well-being, and diminished belonging](ai-chatbot-substitution-loneliness-belonging.md) — a broader claim this one bears on
 - [AI companions are frictionless and sycophantic, lacking the corrective feedback that real relationships provide](sycophantic-ai-companions-lack-corrective-feedback.md) — related
 - [Emotion regulation difficulties are reliably associated with maladaptive trajectories including non-suicidal self-injury, aggression, bullying, and social withdrawal in at-risk adolescents](er-difficulties-maladaptive-trajectories-at-risk-adolescents.md) — related
-- [Chatbots can be perceived as safe conversation partners supporting reflection and confession, while simultaneously fostering isolation, emotional dependence and deterioration of interpersonal relationships](chatbot-safe-confidant-but-isolation-dependence.md) — a broader claim this one bears on
+- [Chatbots can be perceived as safe conversation partners supporting reflection and confession, but may also promote isolation, emotional dependence and deterioration of interpersonal relationships](chatbot-safe-confidant-but-isolation-dependence.md) — a broader claim this one bears on

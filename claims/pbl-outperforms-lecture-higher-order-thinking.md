@@ -51,6 +51,6 @@ Quasi-experimental comparison of problem-based learning against lecture-based le
 - [Problem-based learning lagged behind lecture-based learning in maintaining students' lower-order thinking skills](pbl-lags-lower-order-thinking-skills.md) — related
 - [Problem-based learning outperforms lecture-based learning in enhancing self-regulated learning of highly passive learners in a Financial Management class](pbl-outperforms-lecture-self-regulated-learning-passive-learners.md) — related
 - [Problem-based learning received positive acceptance from the class of highly passive learners](pbl-positive-class-acceptance.md) — related
-- [DPBL students scored higher than direct instruction students on knowledge, creative thinking, and teamwork in a Computer Networks course](dpbl-outperformed-direct-instruction-outcomes.md) — related
+- [DPBL students scored higher than direct instruction students on questionnaire measures of knowledge, creative thinking, and teamwork in a Computer Networks course](dpbl-outperformed-direct-instruction-outcomes.md) — related
 - [Discussion promotes more active thinking than lecture, though lecture is no worse for transmitting information](discussion-promotes-more-active-thought-than-lecture.md) — related
 - [Computer-Based Problem Solving produced significantly higher HOTS post-test scores than expository learning among prospective primary teachers](cbps-significant-hots-gain-prospective-teachers.md) — related

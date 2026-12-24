@@ -52,6 +52,7 @@ In the discussion the authors recommend redesigning VR language tasks so the lin
 - [Deliver neurocognitive training at low frequency within ecologically valid academic contexts rather than as isolated high-frequency sessions](low-frequency-nat-ecological-embedding-strategy.md)
 - [Meticulously design virtual learning environments to foster critical thinking while managing cognitive load](design-vr-environments-for-critical-thinking.md)
 - [Capitalize on VR's benefits for self-reflection within interpersonal settings, and carefully validate gamified translations of neurocognitive tasks before implementation](vr-self-reflection-and-validate-gamified-translation.md)
+- [VR search-and-find task for foreign vocabulary](vr-search-and-find-foreign-vocabulary.md)
 
 ## Examples
 -

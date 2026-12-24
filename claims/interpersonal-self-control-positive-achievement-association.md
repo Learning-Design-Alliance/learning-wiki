@@ -48,7 +48,6 @@ Supplementary linear regression on the 1,651-student sample relating each psycho
 - [Personality Traits](../learner-variables/personality-traits.md) — predictor: learners who differ on it differ in outcomes
 
 ## Related Claims
-- Latent profile analysis of Chilean university students' grit, self-control, belonging, and college motives supports a four-profile solution differentiated mainly by self-control and motives rather than grit or belonging — related
 - [Grit, sense of belonging, and motives for attending college showed no significant direct associations with academic achievement in this sample](grit-belonging-motives-no-achievement-association.md) — related
 - [Work self-control showed a small but significant negative association with academic achievement among Chilean university students](work-self-control-negative-achievement-association.md) — related
 - [Teacher reports predict student academic outcomes better than survey effort measures or performance tasks, though they are subject to similar biases](teacher-reports-outperform-survey-effort-predictors.md) — related

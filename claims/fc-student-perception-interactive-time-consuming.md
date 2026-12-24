@@ -66,7 +66,7 @@ Keyword coding of open-ended answers from 44 students, visualised as word clouds
 ## Related Claims
 - [Six months after flipped seminars, students retained more topic knowledge than conventionally taught students](fc-six-month-long-term-retention.md) — related
 - [Students perceived flipped learning as having a distinct set of affordances (flexible video access, preparation, interaction) and constraints (video length, lack of guidance while watching)](flipped-learning-affordances-constraints-perceptions.md) — related
-- [Some students found the guided-inquiry worksheet activities insufficiently thought-provoking and the data exchange troublesome](students-criticize-inquiry-worksheets-low-thinking.md) — related
+- [In feedback on a guided-inquiry simulation lesson, one student comment called the worksheet insufficiently thought-provoking and another called the data exchange troublesome](students-criticize-inquiry-worksheets-low-thinking.md) — related
 - [No significant difference in teacher–student interaction ratings between the flipped and conventional OCW classroom groups](no-interaction-difference-flipped-conventional-ocw.md) — related
 - [Students most frequently reported active participation, student-teacher interaction, flexibility, repetitive watching, and peer interaction as advantages of the flipped classroom](flipped-classroom-perceived-advantages.md) — related
 - [Flipped classroom seminars improved immediate topic-specific test performance in three of four pharmacology topics compared with conventional teaching](fc-immediate-test-gains-three-topics.md) — related
@@ -81,4 +81,4 @@ Keyword coding of open-ended answers from 44 students, visualised as word clouds
 - [The module proved appropriate as a standalone resource when senior students self-taught chosen topics in a flipped classroom format](qc-module-standalone-flipped-classroom.md) — related
 - [70% of students in the undergraduate algebra-based physics class expected the subject to consume most of their out-of-class time without yielding good grades](physics-time-grade-expectations.md) — related
 - [Teachers perceive flipped classroom implementation as beneficial for engagement, interaction and student-centered learning](fc-teacher-perceived-benefits.md) — related
-- [Most students perceive CCM-FC as helpful for understanding, organizing, and reviewing course content, though some report practical and collaborative challenges](ccm-fc-student-perceptions-qualitative.md) — related
+- [About two thirds of students would use collaborative concept mapping in flipped classes again, while others cited workload and group arrangements](ccm-fc-student-perceptions-qualitative.md) — related

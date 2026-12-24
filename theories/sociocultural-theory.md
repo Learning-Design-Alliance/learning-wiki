@@ -108,7 +108,7 @@ A related developmental mechanism is **private speech**: children's habit of tal
 - [Contingent scaffolding improves learning more than fixed or absent support.](../claims/contingent-scaffolding-improves-learning.md) [~M] — interaction is strongest when teachers or peers can respond adaptively rather than leaving sensemaking entirely unsupported
 - [Teachers report AI tools foster collaborative, socially constructed learning through shared data and critical negotiation of AI outputs](../claims/ai-fosters-collaborative-social-construction.md) [+W]
 - [Transition network analysis shows the chatbot's prompts and explanations structured the interaction while participants generated their own interpretations](../claims/tna-chatbot-prompts-structure-user-interpretation.md) [~W]
-- [Collaborative learners outperform individuals on intuitive knowledge, indicating collaboration rather than representation construction drives the advantage](../claims/collaboration-enhances-intuitive-knowledge.md) [+W]
+- [Collaborative learners scored higher on intuitive knowledge than individual learners from a separate experiment, whether or not they constructed a representation](../claims/collaboration-enhances-intuitive-knowledge.md) [+W]
 - [The quality of mutual models appears to depend more on the quality of interactions than on individual representational abilities](../claims/interaction-quality-drives-mutual-modelling.md) [+W]
 - [Cumulative, disputational, and exploratory talk types together mediated students' enactment of makerspace knowledge practices](../claims/talk-types-mediate-makerspace-knowledge-practices.md) [+W]
 - [Shared technology resources can act as positioning artifacts around which students negotiate power and status differentials in CSCL groups](../claims/technology-as-positioning-artifact-power-status.md) [~W]
@@ -192,6 +192,7 @@ A related developmental mechanism is **private speech**: children's habit of tal
 - [Multidisciplinary conceptual framework of child development, intercultural communication, and culturally sustaining pedagogy for robot-mediated interaction](../designs/multidisciplinary-framework-robot-mediated-interaction.md)
 - [Use group interaction, peer evaluation and shared productions in task-based grammar teaching](../strategies/group-interaction-peer-evaluation-task-based-grammar.md)
 - [Seven-task dynamic-norms intervention combining reading and writing tasks to scaffold parents' internalization of sportspersonship norms](../strategies/seven-task-dynamic-norms-intervention.md)
+- [Run interactive workshops integrating co-assessment, peer-assessment, and self-assessment with collaborative problem-solving](../strategies/interactive-workshops-multiaspect-assessment-strategy.md)
 
 ## Key Sources
 - Vygotsky, L. S. (1978). *Mind in society: The development of higher psychological processes*. Harvard University Press.
@@ -318,7 +319,7 @@ Social constructivism is strongest when learning depends on language, comparison
 - [Transition network analysis shows the chatbot's prompts and explanations structured the interaction while participants generated their own interpretations](../claims/tna-chatbot-prompts-structure-user-interpretation.md) [~W]
 - [Positive learning communities and collaborative social interaction drive learning](../claims/social-connection-and-collaboration-drive-learning.md) [+W]
 - [Co-regulation led to shared understandings with effective patient management as a result (Lajoie and Lu)](../claims/co-regulation-shared-understanding-patient-management.md) [+W]
-- [Collaborative learners outperform individuals on intuitive knowledge, indicating collaboration rather than representation construction drives the advantage](../claims/collaboration-enhances-intuitive-knowledge.md) [+W]
+- [Collaborative learners scored higher on intuitive knowledge than individual learners from a separate experiment, whether or not they constructed a representation](../claims/collaboration-enhances-intuitive-knowledge.md) [+W]
 - [The quality of mutual models appears to depend more on the quality of interactions than on individual representational abilities](../claims/interaction-quality-drives-mutual-modelling.md) [+W]
 - [Task-level and process-level prompts in support software mediate and alter students' group argumentation discourse practice and potentially their individual argumentation style](../claims/task-process-prompts-alter-argumentation-style.md) [~W]
 - [Cumulative, disputational, and exploratory talk types together mediated students' enactment of makerspace knowledge practices](../claims/talk-types-mediate-makerspace-knowledge-practices.md) [+W]

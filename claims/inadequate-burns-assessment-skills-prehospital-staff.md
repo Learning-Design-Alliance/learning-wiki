@@ -48,5 +48,4 @@ The review reports, from its included trauma-care assessment studies, a 198-part
 ## Related Claims
 - [Nursing and midwifery students show moderate knowledge (73.58%) of fluid monitoring in burn care, with Parkland formula calculation a marked weakness (28.4% correct)](nursing-students-moderate-knowledge-parkland-weakness.md) — related
 - [Most nursing and midwifery students had received no prior training in burn management or IV fluid resuscitation for burn patients](students-lacked-prior-burn-fluid-training.md) — related
-- Paramedics were the most frequent research participants in prehospital simulation studies, featured in 46% of participant reports — related
 - [Adding a serious game to standard burn training produces a large improvement in Mini-CEX total clinical competence scores relative to standard training alone](serious-game-burn-mini-cex-total-score.md) — related

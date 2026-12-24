@@ -106,6 +106,7 @@ Retrieval practice produces substantially larger and more durable learning gains
 - [Diagnose computation fluency with brief calculator-free quizzes, then provide practice or a math-for-physical-sciences course before the topic is needed](diagnose-remediate-math-automaticity-strategy.md)
 - [Implement flipped language classrooms with sufficient face-to-face time, learner pre-training, pre-class quizzes and practices, and first-language scaffolding for lower achievers](flipped-language-classroom-implementation-strategy.md)
 - [Embed effective strategies in classroom routines: low-stakes review quizzes, cumulative exams, study planners, and mixed math problem sets](classroom-routines-embed-effective-strategies.md)
+- [Integrate structured digital formative multiple-choice resources as low-stakes complements that prompt repeated interaction without immediately disclosing correct answers](structured-formative-h5p-complement-strategy.md)
 
 ## Examples
 - **[Retrieval Practice](https://www.retrievalpractice.org)** (Agarwal & Bain) — classroom guides and research summaries for implementing low stakes quizzing across K–12 subjects.

@@ -75,6 +75,7 @@ The chapter establishes six core principles (Table 3) to guide AI use in higher 
 - [Shift institutional professional development toward Pedagogical AI Orchestration and require human validation filters for AI feedback](pedagogical-ai-orchestration-training-and-guardrails.md)
 - [Institutional governance: clear academic integrity guidelines, transparent AI disclosure norms and responsible data governance](institutional-ai-governance-guidelines.md)
 - [Integrate generative AI chatbots into ESL/EFL as complementary mediators under teacher-led, instructionally planned, ethically governed practice](teacher-mediated-human-centered-chatbot-integration-strategy.md)
+- [Use AI chatbots as supportive pedagogical tools in teacher education under ethical, reflective, teacher-mediated practices](chatbot-supportive-teacher-mediated-strategy.md)
 
 ## Related Principles
 - 

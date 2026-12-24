@@ -47,9 +47,8 @@ Narrative summary from the review's Motivation section: two studies analyzing cu
 
 
 ## Related Claims
-- A systematic review identified 52 instruments assessing teachers' competence for inclusive teaching of autistic children, with 28 assessing knowledge, 26 beliefs, and 11 motivation — related
 - [Reviews of teachers' beliefs about autistic children reach contradictory conclusions, with one finding neutral-to-negative attitudes and others finding positive attitudes accompanied by major concerns](contradictory-review-findings-teacher-attitudes-autistic-children.md) — related
 - [Instruments show great heterogeneity in measurement quality, with validity or reliability information lacking in many cases](heterogeneous-measurement-quality-teacher-competence-instruments.md) — related
-- No instruments were found measuring teachers' self-regulation in relation to inclusive teaching of autistic children, a gap the review flags for future research — related
 - [Teachers' self-efficacy is connected to the effectiveness of inclusion implementation, with self-efficacy for inclusive curricula mattering more than self-efficacy for cooperation](teacher-self-efficacy-inclusion-implementation.md) — related
 - [In German physics education, low to no correlations were found between teachers' professional knowledge, instruction quality, and student achievement](german-theory-practice-gap-physics.md) — related
+- [Targeted professional development enhances teachers' theoretical knowledge and self-efficacy for inclusive practices, but effects on attitudes are mixed with small effect sizes for strongly held concerns](teacher-pd-boosts-inclusion-knowledge-self-efficacy.md) — related

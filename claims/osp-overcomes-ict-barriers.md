@@ -49,12 +49,10 @@ The article's authorial assertion about the OSP approach in Singapore practice, 
 ## Related Claims
 - [A Singapore teacher community has remixed 75 EJS models and lesson packages toward a national digital library](osp-community-remixed-75-ejs-models.md) — a narrower finding that bears on this claim
 - [Teacher-researchers in funds of knowledge work face difficulties, including helpless pessimism and heavy time demands; reflective after-school labs helped dispel the pessimism, and teachers judged the process worthwhile despite the strain.](teacher-researcher-difficulties-eased-by-reflective-labs.md) — related
-- Teachers face many barriers to integrating CT, but training can help — a narrower finding that bears on this claim
 - [A preliminary iPad case study confirmed the creative potential of the elderly and tablets' potential to overcome ICT adoption challenges](ipad-case-study-elderly-creative-collaboration.md) — related
 - [GenAI can help students overcome contextual constraints when eliciting feedback](genai-overcomes-eliciting-constraints.md) — related
 - [Older adults manifest more than twice as many user difficulties as younger users in ICT contexts](older-adults-twice-user-difficulties-ict.md) — related
 - [Front-loaded, isolated ICT courses in teacher education are criticised as ineffective for building broader digital capabilities](isolated-ict-courses-ineffective-critique.md) — related
 - [Many teachers encounter difficulties adapting or creating OSP simulations, citing lack of programming skills and time](osp-adoption-barriers-programming-time.md) — related
-- The Singapore OSP learning community comprises about 23 core members, of whom around 11 are very active — related
 - [Teachers in the Singapore OSP community appropriate Open Source Physics resources in three ways: create, adapt, and use](osp-teachers-create-adapt-use.md) — a narrower finding that bears on this claim
 - [Confidence, teaching style and overcoming barriers were the dominant creativity indicators in the student-rated SEM model](confidence-teaching-style-overcoming-barriers-dominant-creativity.md) — related

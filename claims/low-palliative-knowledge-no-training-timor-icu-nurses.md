@@ -49,8 +49,6 @@ Descriptive finding from the cross‐sectional survey of 107 ICU nurses, reporte
 - [Palliative care knowledge is positively and significantly associated with self‐efficacy among ICU nurses in Timor‐Leste](knowledge-selfefficacy-association-icu-timor-leste.md) — related
 - [Palliative care knowledge shows no direct association with palliative care practice among ICU nurses in Timor‐Leste](no-direct-knowledge-practice-association.md) — related
 - [Self‐efficacy is strongly and significantly associated with self‐reported palliative care practice among ICU nurses in Timor‐Leste](selfefficacy-practice-association-icu-timor-leste.md) — related
-- Wright map analysis indicated communicative palliative care practices were performed more frequently than practices requiring infrastructural support — related
-- Only 32% of Jordanian ICU nurses had received formal mental health training, and 79% felt they could be better prepared with additional education — related
 - [ICU nurses' palliative care core competency is at a lower-middle level, with a mean PCNCC total score of 58.96 (SD 21.56)](icu-nurses-palliative-core-competency-lower-middle-mean.md) — related
 - [B.S.-degree nurses show significantly higher odds of palliative care knowledge than diploma nurses (AOR = 3.01)](bs-degree-nurses-higher-palliative-knowledge-odds-aor-3-01.md) — related
 - [Self‐efficacy significantly mediates the relationship between palliative care knowledge and practice among ICU nurses in Timor‐Leste, with a significant indirect effect and a non‐significant total effect](selfefficacy-mediated-knowledge-practice-indirect-effect.md) — related

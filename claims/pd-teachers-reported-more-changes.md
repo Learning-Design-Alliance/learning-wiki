@@ -47,8 +47,8 @@ Change Question (CQ) analysis comparing teacher reports across conditions: all e
 
 ## Related Claims
 
-- [Teacher–student disagreement diminished for co-designers and, in most cases, for the rest of the class](pd-disagreement-decreased-codesigners.md)
-- [Perceived-desired discrepancies decreased for co-designers but often increased or decreased less for the rest of the class](pd-discrepancy-negative-for-rest-of-class.md)
-- [Participatory redesign produced significantly more positive perception effects on instruction aspects relevant to the formulated improvements than on irrelevant ones](pd-relevant-scales-more-positive-effects.md)
+- [Teacher–student disagreement about instruction fell more, or rose less, for co-designers and the rest of the class than for controls on some scales in three of six classes](pd-disagreement-decreased-codesigners.md)
+- [Perceived-desired discrepancies fell more than in controls for co-designers in one class, but for the rest of the class they rose more or fell less than in controls in four classes](pd-discrepancy-negative-for-rest-of-class.md)
+- [With participatory redesign, significant differences from controls were more often positive on the aspects of instruction targeted by the improvements than on other aspects](pd-relevant-scales-more-positive-effects.md)
 - [Student awareness of improvement differed sharply by role: most co-designers noticed improvement, most control students noticed none](pd-student-change-question-differences.md)
 - [School teachers reported that their students began to interact more in class and question the role of science after the robotics exhibition](cl-teacher-reported-student-interaction.md) — related

@@ -64,7 +64,6 @@ Same survey's peer-learning item: "Eighty percent of the respondents agreed or s
 
 
 ## Related Claims
-- [First-year medical students largely perceived gamified TurningPoint ARS games as engaging and as an effective learning tool in medical microbiology lectures.](gamified-ars-games-engaging-learning-medical-students.md) — a broader claim this one bears on
 - [After gamified TP games, students used the TP questions to focus on weak areas and to review the game, accessing them via lecture capture because questions were not distributed.](students-reuse-tp-questions-for-study.md) — related
-- [Peer competition and focus on the activity were the most highly rated engagement aspects of gamified TP ARS games, with most flow-related prompts endorsed by at least 85% of respondents.](peer-competition-focus-top-engagement-aspects.md) — related
+- [Medical students rated friendly peer competition and focus on the activity highest among the engagement features of gamified TurningPoint games, and focus on the prize lowest](peer-competition-focus-top-engagement-aspects.md) — related
 - [Variety of gamified TP interactions ranked in the top three for both engagement and learning, with 91% finding the variety engaging.](variety-of-tp-interactions-top-rated.md) — related

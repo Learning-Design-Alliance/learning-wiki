@@ -46,6 +46,4 @@ The article's own framing in its Discussion section: the framework's pedagogical
 
 
 ## Related Claims
-- The review proposes an evidence-based conceptual framework to guide design and practice of future LA-based feedback practices — related
-- GEM's impact on learner achievement is undetermined until empirically tested — related
 - [The article's evaluation of AI-generated personalized audiovisual environments is planned but untested: no pilot or user data exist yet](whisper-evaluation-theoretical-no-user-data.md) — related

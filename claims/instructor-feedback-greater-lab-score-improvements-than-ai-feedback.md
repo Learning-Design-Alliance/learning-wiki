@@ -57,3 +57,4 @@ Robust ANCOVA (OLS with HC3 robust standard errors) on 35 students (18 instructo
 - [In the AIEB module, AI tool access showed no statistically significant difference in exam marks versus control, alongside reduced score variability.](aieb-ai-tool-no-score-improvement.md) — related
 - [Negative affect toward received feedback did not differ significantly between the AI-assisted and self-generated feedback groups](no-significant-affect-difference-ai-peer-feedback.md) — related
 - [ChatGPT usage for practical assignments did not statistically significantly affect lab work scores in a first-year object-oriented programming course](chatgpt-no-lab-work-score-difference.md) — related
+- [Revised accessibility-audit assignment scores did not differ significantly between students given AI-generated and instructor feedback](ai-feedback-comparable-short-term-accessibility-assignment.md) — reports the opposite

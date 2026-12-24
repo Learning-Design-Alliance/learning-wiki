@@ -51,10 +51,7 @@ Independent t-test on immediate post-test scores of 45 non-English-major freshme
 - [Both SMS and dictionary groups gained higher mean scores on the delayed post-test than on the immediate post-test](both-groups-higher-delayed-posttest-means.md) — related
 - [The SMS group's vocabulary scores rose significantly from post-test to delayed post-test four weeks later](sms-group-significant-delayed-posttest-gain.md) — related
 - [Vocabulary taught via SMS is retained significantly better in the long term than vocabulary learned with a dictionary](sms-outperforms-dictionary-delayed-retention.md) — related
-- Chinese EFL students learning vocabulary via daily SMS messages outperformed a paper-based self-regulated group on the immediate posttest after a three-week intervention — reports the opposite
 - [No significant difference between SR-set and SU-set groups on the immediate short-term translation test, with the SR group descriptively slightly higher](no-significant-sr-su-difference-immediate-test.md) — related
-- First-year EFL students who did vocabulary exercises via SMS outperformed those doing paper-based exercises on a post-test — related
-- After one year, Access Program students significantly outperform public school students who had also qualified for the program on a diagnostic English test — related
 - [Using the Learner's terminological thesaurus and dictionary yields a statistically significant pooled advantage over regular instruction in lexical-skill outcomes](thesaurus-dictionary-pooled-advantage-lexical-competence.md) — related
 - [Nasiri and Shokrpour (2012) found non-intensive English course students significantly outperformed intensive course students](nasiri-shokrpour-non-intensive-outperformed-intensive.md) — related
 - [The SMS experimental group outperformed the control group on the post-test](sms-group-outperformed-control-post-test.md) — reports the opposite
@@ -62,3 +59,5 @@ Independent t-test on immediate post-test scores of 45 non-English-major freshme
 - [Immediately after zone 1 training, competence did not differ significantly between groups despite 100% vs 84% competence](zone0-iv-cpr-competence-immediate-nonsignificant.md) — related
 - [Multimodal input showed no significant advantage over monomodal input on the immediate vocabulary meaning post-test](multimodal-no-advantage-immediate-vocabulary-posttest.md) — related
 - [Quizizz-supported outside-classroom vocabulary practice produced no significant overall vocabulary test advantage over paper-based study](quizizz-overall-vocabulary-no-significant-difference.md) — related
+- [Both GenAI-supported instruction and strategic dictionary use produced significantly greater receptive vocabulary gains than regular instruction in upper elementary students over a four-week intervention](genai-and-dictionary-instruction-improve-receptive-vocabulary.md) — related
+- [Receptive vocabulary gains did not differ significantly between the AI-supported and dictionary-based intervention conditions](no-receptive-gain-difference-ai-vs-dictionary.md) — related

@@ -46,8 +46,6 @@ Discussion comparison with a study conducted more than 10 years earlier by pract
 
 ## Related Claims
 - [Many Spanish health professionals cannot identify the critical steps for correct inhalation with pMDI and DPI devices](copd-inhaler-critical-steps-knowledge-gaps-survey.md) — possibly the same claim (merge candidate)
-- Professionals' device-suitability judgments vary by inspiratory flow, coordination and exacerbation status, with wide dispersion across devices — related
-- Professionals rank previous experience, severity and patient preference as the main criteria for choosing a COPD inhaler — related
 - [The review literature reports that healthcare professionals' inhaler technique is correct in a minority of cases and has declined over time](minority-hcp-correct-inhaler-technique-review.md) — related
 - [About 71% of professionals always train patients in correct use of a newly prescribed inhaler, with training shared between nurses and physicians](inhaler-patient-training-practices-survey.md) — related
 - [Most professionals prefer reviewing inhalation technique over changing the device when patients report difficulties](review-technique-before-changing-device-preference.md) — related

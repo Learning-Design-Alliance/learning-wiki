@@ -27,7 +27,7 @@ sources:
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Reported implementation challenges for IVR in undergraduate health sciences education include cybersickness, limited haptic feedback, high costs and inconsistent outcome measures. [→ Ehlert K 2026](#ehlert-k-2026)
+`q2 i?` Reported implementation challenges for IVR in undergraduate health sciences education include technical faults (the barrier reported most often), cybersickness, limited haptic feedback, high costs and inconsistent outcome measures. [→ Ehlert K 2026](#ehlert-k-2026)
 
 ## Evidence
 
@@ -37,7 +37,7 @@ Ehlert K, Kunene N. (2026). Exploring the use of immersive virtual reality for h
 
 `q2 · i?` · `review · r2`
 
-Descriptive synthesis of the scoping review across the 39 included studies, which lists the challenges as reported. The review states that "Challenges included cybersickness, limited haptic feedback, high costs and inconsistent outcome measures." No frequencies are printed.
+Descriptive synthesis of the scoping review across the 39 included studies, which lists the challenges as reported. The review states that "Challenges included cybersickness, limited haptic feedback, high costs and inconsistent outcome measures." The full text adds that technical issues, from hardware malfunctions to software glitches, were the most frequently reported barrier, and that in most studies early usability problems and discomfort eased after a brief familiarisation period. No percentages are printed for the challenges, and the review did not appraise study quality.
 
 > "Challenges included cybersickness, limited haptic feedback, high costs and inconsistent outcome measures."
 
@@ -53,3 +53,4 @@ Descriptive synthesis of the scoping review across the 39 included studies, whic
 - [Medical students experienced strong immersion in VR simulation due to realistic environments, but reduced interactivity constrained authenticity](vr-immersion-strong-but-interactivity-limited.md) — related
 - [Neurosurgical simulation models across 18 included studies received favourable face validity ratings for visual realism, but haptic realism was a key limitation](neurosurgical-simulation-face-validity-visual-favourable-haptic-limited.md) — related
 - [VR use in anatomy learning can cause adverse effects and disorientation for some learners](vr-anatomy-adverse-effects-cybersickness.md) — a narrower finding that bears on this claim
+- [The article reports environmental distractions, limits in realism, and potential memory distortion as challenges to iVR-based heritage reconstruction warranting further study.](ivr-heritage-challenges-memory-distortion-limits.md) — a narrower finding that bears on this claim

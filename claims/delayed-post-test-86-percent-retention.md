@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Gains from the AI-literacy intervention were 86% retained at a three-month delayed post-test, with the between-group difference remaining significant (t = 6.82, p < 0.01)"
-description: "Gains from the AI-literacy intervention were 86% retained at a three-month delayed post-test, with the between-group difference remaining significant (t = 6.82, p < 0.01)"
+title: "Three months after an AI-literacy course, its students still scored above the comparison classes, and the share at the high level had slipped from 34.9% to 30.1%"
+description: "Three months after an AI-literacy course, its students still scored above the comparison classes, and the share at the high level had slipped from 34.9% to 30.1%"
 id: delayed-post-test-86-percent-retention
 status: review
 generated:
@@ -28,7 +28,7 @@ sources:
     rigour: 2
 ---
 
-# Gains from the AI-literacy intervention were 86% retained at a three-month delayed post-test, with the between-group difference remaining significant (t = 6.82, p < 0.01)
+# Three months after an AI-literacy course, its students still scored above the comparison classes, and the share at the high level had slipped from 34.9% to 30.1%
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r2` · `q2`
@@ -36,7 +36,7 @@ sources:
 > **Design limits** · Haytboyeva M 2026: the intervention came bundled with another change; groups were assigned but students were analysed as independent · Haytboyeva M 2026 (2): the intervention came bundled with another change; groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-23)
 
 ## Subclaims
-`q2 i?` The experimental group retained 86% of post-test gains at the delayed measurement point (high-level: 30.1% vs. 34.9% at post-test, a 4.8 percentage-point decrease). [→ Haytboyeva M 2026](#haytboyeva-m-2026)
+`q2 i?` At the delayed test 30.1% of the course group were at the high level, against 34.9% at post-test (a 4.8 percentage-point decrease) and 8.0% before the course; the article calls this 86% retention, which is the ratio of the two shares. [→ Haytboyeva M 2026](#haytboyeva-m-2026)
 `q2 i?` The between-group difference remained statistically significant at the delayed post-test. [→ Haytboyeva M 2026 (2)](#haytboyeva-m-2026-2)
 
 ## Evidence
@@ -47,7 +47,7 @@ Haytboyeva M, Shihova H and Saidmamatov O (2026). Integrating AI literacy into i
 
 `q2 · i?` · `causal · r2`
 
-Delayed post-test administered three months after the 16-week intervention to the same quasi-experimental groups (EG and CG each n = 249). The article reports "The experimental group retained 86% of post-test gains" and notes the decline is consistent with the Ebbinghaus forgetting curve; no effect size is printed for this finding.
+Delayed post-test administered three months after the 16-week intervention to the same quasi-experimental groups (EG and CG each n = 249). The article reports "The experimental group retained 86% of post-test gains" (30.1/34.9 is 86%; of the 26.9-point gain itself, 82% was kept) and notes the decline is consistent with the Ebbinghaus forgetting curve; no effect size is printed for this finding.
 
 > "The experimental group retained 86% of post-test gains at the delayed measurement point (high-level: 30.1% vs. 34.9% at post-test, a decrease of 4.8 percentage points)."
 
@@ -62,10 +62,10 @@ Between-group comparison at the delayed measurement point. The article prints on
 > "The between-group difference remained statistically significant: t = 6.82, p < 0.01."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The printed t values do not fit the printed means and SDs: 58.7 ± 17.8 vs 40.3 ± 19.2 with 249 per group gives t of about 11, not 7.64, and the delayed test gives about 10, not 6.82. The printed d = 0.99 does fit.
 
 ## Related Claims
-- [A 16-week blended AI-literacy intervention raised high-level information culture attainment among pre-service teachers from 8.0% to 34.9%, with a large effect versus an equal-hours control group](ai-literacy-intervention-large-gains-high-level.md) — related
+- [Pre-service teachers in a 16-week blended AI-literacy course scored higher on an information culture assessment than classes given equal hours of traditional research-methods teaching (d = 0.99), and the share at the high level rose from 8.0% to 34.9% against 7.2% to 10.0%](ai-literacy-intervention-large-gains-high-level.md) — related
 - [Knowledge gains persisted one month post-intervention despite a slight decline, remaining above pre-intervention levels](knowledge-gains-persisted-one-month-post-intervention.md) — a broader claim this one bears on
 - [Phase 1 participants retained their knowledge gains at a 4-week follow-up, with a slight nonsignificant decline from post-test.](venomventure-4week-retention.md) — related
 - [Technology-supported teaching produced higher learning retention four months later, while control-group retention fell below its pre-test level](technology-supported-teaching-higher-retention-four-months.md) — related
@@ -74,3 +74,5 @@ Between-group comparison at the delayed measurement point. The article prints on
 - [In one uncontrolled pre-post study, overall chest-compression performance was above baseline but below immediate post-training levels at three months](compression-skills-partial-retention-three-months.md) — related
 - [Gains from a one-week intensive second-language course held at a three-week follow-up with no structured practice afterwards, in a single-group pilot.](l2-fluency-gains-persist-weeks-without-practice.md) — related
 - [Anatomy knowledge acquired in C-IVAL is retained over two months, with no significant drop from immediate to delayed post-test](c-ival-two-month-retention.md) — related
+- [Four-week retention ordering favors AI Cosmos but is underpowered and inconclusive](ai-cosmos-four-week-retention-inconclusive.md) — related
+- [Judgment gains from the module are partially retained after four weeks, with roughly 60–63% of the immediate effect persisting](partial-four-week-retention-of-ai-judgment-gains.md) — related

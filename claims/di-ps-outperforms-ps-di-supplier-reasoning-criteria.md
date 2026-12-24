@@ -27,7 +27,7 @@ sources:
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i2` The DI-PS group significantly outperformed the PS-DI group in arguing for or against the specific suppliers, with large effect sizes on both reasoning criteria. [→ Sabrina Ludwig 2026](#sabrina-ludwig-2026)
+`q3 i2` The DI-PS group significantly outperformed the PS-DI group in arguing for or against the specific suppliers, with medium effect sizes on both reasoning criteria (the article calls them large); total problem-solving scores did not differ significantly (p = .08). [→ Sabrina Ludwig 2026](#sabrina-ludwig-2026)
 
 ## Evidence
 
@@ -42,7 +42,7 @@ T-tests on problem-solving performance sub-categories in the supplier selection 
 > "We found significant differences (p = .01 and p = .01, respectively) and large effect sizes (d = .60 and d = .64 respectively). This means that the DI-PS group significantly outperformed the PS-DI in arguing for or against the specific suppliers."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Printed statistics disagree: Table 6 gives the conceptual-knowledge interaction F = .73 with p = .04 (F that small gives p of about .4), and the DI-PS total scores (5.38 to 5.70) do not match the stated gain of 1.74.
 
 ## Related Claims
 - [PS-DI learners consulted the reference book on supplier selection procedure far more often than DI-PS learners (d = .83)](ps-di-more-reference-book-use.md) — related

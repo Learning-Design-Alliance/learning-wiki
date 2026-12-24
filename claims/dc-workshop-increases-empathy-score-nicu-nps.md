@@ -45,7 +45,6 @@ In the same RCT, two blinded content experts rated empathy on a 1-10 scale for e
 ## Related Claims
 - [Independent of workshop participation, some communication skills are used far more often than others in simulated difficult conversations](baseline-skill-frequency-variation-simulated-conversations.md) — related
 - [Participation in the simulation based Difficult Conversations Workshop increases neonatal NPs' use of communication skills in a simulated clinical encounter](dc-workshop-increases-communication-skills-nicu-nps.md) — related
-- Participants rated the Difficult Conversations Workshop very positively, between 5.8 and 6.0 on a 6.0 scale — related
 - [AI-SP training was associated with higher simulated clinical interview scores in information collection, communication, and diagnostic reasoning, but not empathy](ai-sp-interview-performance-empathy-null.md) — related
 - [Studies of simulated patient-based CST report positive effects on trainee confidence and communication performance](sp-cst-positive-effects-confidence-performance.md) — related
 - [Among individual communication skills, only asking parents open-ended questions was significantly higher after the workshop](only-open-ended-questions-individually-significant.md) — related

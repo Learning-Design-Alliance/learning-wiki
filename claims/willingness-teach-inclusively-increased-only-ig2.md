@@ -43,6 +43,5 @@ ANCOVA with a significant time effect [F (1.29) = 7.03, p = 0.013; η2 = 0.20] a
 
 
 ## Related Claims
-- [The cognitive component of attitudes toward inclusion increased significantly in all three groups, with the increase in IG 2 significantly higher than in IG 1 after controlling for pre-test differences](ig2-cognition-attitude-increase-exceeds-ig1.md) — related
-- [At pre-measurement the three groups already differed significantly on all attitude subscales and on self-efficacy, with IG 2 highest](pre-measurement-group-differences-attitudes.md) — related
+- [The cognitive component of attitudes toward inclusion rose in all three groups; the rise in IG 2 was larger than in IG 1 but did not differ from the control group's](ig2-cognition-attitude-increase-exceeds-ig1.md) — related
 - [The attitude 'promotion of academic competencies' increased significantly only in IG 2, the group combining theory with practical inclusive teaching experiences](promotion-academic-competencies-increased-only-ig2.md) — related

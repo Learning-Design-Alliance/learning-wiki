@@ -67,4 +67,3 @@ Argument in the Claim 2 section that mundane activities like making sandwiches, 
 ## Related Claims
 - [Verification bottleneck: as reliance on AI increases, accuracy in detecting AI errors decreases while confidence does not](verification-bottleneck-confidence-dissociation.md) — related
 - [Bottleneck dimensions are impure: aligned dimensions predict non-aligned concepts (AUC greater than 0.6), incomplete concept sets worsen leakage, and added latent dimensions fail to align](concept-entanglement-bottleneck-dimensions.md) — related
-- Wilson evaluates the six embodied cognition claims: four partially true, one deeply problematic, one best documented — related

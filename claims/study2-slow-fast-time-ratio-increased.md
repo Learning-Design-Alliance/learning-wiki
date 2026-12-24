@@ -87,4 +87,3 @@ Descriptive ratios from the same longitudinal school-records analysis; by fourth
 - [Time spent on homework is a poor predictor of achievement, and effective instruction can cut the slow-to-fast learner time ratio from about 6 to 1 to perhaps 3 to 1](homework-time-weak-predictor-ratio-reducible.md) — related
 - [The worst performance rule: slowest responses predict g-loaded measures better than fastest responses, but the effect is absent in a top-1% ability group](worst-performance-rule-reaction-time.md) — related
 - [Summer learning gains/losses vary dramatically across students, with summer SD-to-mean ratios (1.4–5.2 in ELA) far larger than school-year ratios](dramatic-variability-in-summer-learning-loss.md) — related
-- [Task completion times on EBA varied widely, with the login task slowest (37.5 s mean) and the applications-listing task fastest (9 s mean)](eba-task-completion-durations.md) — related

@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Aspiration change after the role model show differed by gender, with the largest shift being girls moving from 'no' to 'maybe'"
-description: "Aspiration change after the role model show differed by gender, with the largest shift being girls moving from 'no' to 'maybe'"
+title: "After a role model show, the most common change in STEM job aspirations was from 'no' to 'maybe', made by 53% of the girls and 46% of the boys who had said 'no'"
+description: "After a role model show, the most common change in STEM job aspirations was from 'no' to 'maybe', made by 53% of the girls and 46% of the boys who had said 'no'"
 id: gendered-aspiration-shift-no-to-maybe
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 1
 ---
 
-# Aspiration change after the role model show differed by gender, with the largest shift being girls moving from 'no' to 'maybe'
+# After a role model show, the most common change in STEM job aspirations was from 'no' to 'maybe', made by 53% of the girls and 46% of the boys who had said 'no'
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Among students who said 'no' pre-show, girls' movement to 'maybe' (53%) exceeded the most common overall shift pattern, with the greatest change seen among female students. [→ Sadler 2026](#sadler-2026)
+`q2 i?` Among students who said 'no' pre-show, moving to 'maybe' was the most common change, made by 53% of girls and 46% of boys; no test of the gender difference is reported. [→ Sadler 2026](#sadler-2026)
 `q2 i?` Slightly more female participants (approximately 60%) than males (55%) maintained their initial view after the show. [→ Sadler 2026](#sadler-2026)
 
 ## Evidence
@@ -48,5 +48,5 @@ Pre/post questionnaire analysis of same students' aspiration changes, tabulated 
 ## Related Claims
 - [Primary students' self-reported STEM career aspirations rose from pre-test to post-test after a role model-based science show, in one single-group pre-post study](science-show-increased-stem-career-aspirations.md) — a broader claim this one bears on
 - [Students tended to choose same-gender role models, an effect larger among female students](same-gender-role-model-selection.md) — related
-- [The show reduced the 'clever' perception of scientists for girls and boys, with a greater reduction among girls](show-reduced-clever-perception.md) — related
-- [The show reduced 'crazy', 'nerdy' and 'evil' stereotypes of scientists, with a larger reduction among girls](show-reduced-nerdy-crazy-evil-stereotypes.md) — related
+- ['Clever' words for scientists were less common after a role model show than before it, with a larger drop among girls](show-reduced-clever-perception.md) — related
+- ['Crazy', 'nerdy' and 'evil' words for scientists were less common after a role model show than before it, with a larger drop among girls](show-reduced-nerdy-crazy-evil-stereotypes.md) — related

@@ -43,7 +43,7 @@ The review recommends that "Utilization of recorded lectures, flipped classroom,
 - [Students most frequently reported active participation, student-teacher interaction, flexibility, repetitive watching, and peer interaction as advantages of the flipped classroom](../claims/flipped-classroom-perceived-advantages.md) [+W]
 - [PBL and flipped classrooms frequently show better post-test performance and knowledge retention than traditional methods](../claims/pbl-flipped-better-post-test-performance.md) [+W]
 - [Flipped classrooms yield higher theoretical knowledge scores than traditional lectures in Chinese clinical practice students (pooled SMD = 8.33)](../claims/flipped-classroom-higher-theoretical-scores-clinical-practice.md) [+W]
-- [Probability of failing is higher under traditional methodology](../claims/traditional-methodology-higher-failure-probability.md) [+M]
+- [Failing is more common under traditional teaching than under the flipped classroom](../claims/traditional-methodology-higher-failure-probability.md) [+M]
 
 ## Related Strategies
 

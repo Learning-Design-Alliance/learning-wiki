@@ -51,7 +51,7 @@ A real-time observational coding protocol in which coders watch video of small g
 - [Recurring-question marker for identifying sensemaking in qualitative data](recurring-question-marker-for-identifying-sensemaking-in-qualitative-data.md)
 
 ## Key Sources
-- Rachel E. Scherr and David Hammer. (2007). Student Behavior and Epistemological Framing: Examples from Collaborative Active-Learning Activities in Physics. Submitted to Cognition and Instruction. https://scholar.google.com/scholar?q=Student+Behavior+and+Epistemological+Framing
+- Rachel E. Scherr and David Hammer. (2007). Student Behavior and Epistemological Framing: Examples from Collaborative Active-Learning Activities in Physics. Submitted to Cognition and Instruction. [doi:10.22318/icls2008.2.303](https://doi.org/10.22318/icls2008.2.303)
 - Rachel E. Scherr and David Hammer. (2007). Student Behavior and Epistemological Framing: Examples from Collaborative Active-Learning Activities in Physics. Submitted to Cognition and Instruction. https://arxiv.org/abs/0711.0417
 - Thomas J. Bing and Edward F. Redish. (2008). Using Warrants As a Window to Epistemic Framing. PERC 2008. https://www.compadre.org/PER/
 - Martinuk, M. and Ives, J. (2011). Do Prescribed Prompts Prime Sensemaking During Group Problem Solving? Physics Education Research conference proceedings style manuscript, University of British Columbia. [doi:10.48550/arxiv.1111.5400](https://doi.org/10.48550/arxiv.1111.5400)

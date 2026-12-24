@@ -47,4 +47,3 @@ Pilot program report run in Ecuador, South Africa, and the United States after n
 ## Related Claims
 - [Students chose their own experiments, typically established multispectral topics such as plant health, water stress, and fruit ripeness](pimics-student-choice-experiments.md) — a narrower finding that bears on this claim
 - [Students attributed the program's community-building benefits to its relaxed, voluntary, low-stakes atmosphere, while the required time commitment was the biggest deterrent to participating again](phasrs-relaxed-atmosphere-community-time-cost.md) — related
-- Physics capacity development in Africa is constrained by lack of research facilities, low doctoral enrolment and graduates, low publication output, and few research institutes and industry opportunities. — related

@@ -31,7 +31,7 @@ MoFaCTS is an online drill-trial problem-authoring and deployment platform that 
 ### Claims
 - [Higher self-reported confusion predicts a much larger negative effect on future performance when learners answer more questions incorrectly](../claims/confusion-amplifies-negative-effect-of-incorrect-trials.md) [~W]
 - [No significant impact of frustration or boredom (or anxiousness, discouragement, distractedness) on practice performance was found](../claims/frustration-boredom-no-significant-impact.md) [~W]
-- [Unsuccessful retrieval attempts confer a smaller benefit to future performance than successful retrievals, whose advantage grows with item difficulty](../claims/unsuccessful-retrieval-smaller-benefit-than-successful.md) [+W]
+- [In a model of retrieval practice, earlier unsuccessful attempts predicted later success less strongly than earlier successful ones, and the gap was wider for short-answer and applied questions](../claims/unsuccessful-retrieval-smaller-benefit-than-successful.md) [+W]
 
 ## Related Products and Programmes
 -
@@ -67,7 +67,7 @@ MoFaCTS is the online drill-trial problem authoring and deployment platform thro
 
 - [Higher self-reported confusion predicts a much larger negative effect on future performance when learners answer more questions incorrectly](../claims/confusion-amplifies-negative-effect-of-incorrect-trials.md) [~W]
 - [No significant impact of frustration or boredom (or anxiousness, discouragement, distractedness) on practice performance was found](../claims/frustration-boredom-no-significant-impact.md) [~W]
-- [Unsuccessful retrieval attempts confer a smaller benefit to future performance than successful retrievals, whose advantage grows with item difficulty](../claims/unsuccessful-retrieval-smaller-benefit-than-successful.md) [+W]
+- [In a model of retrieval practice, earlier unsuccessful attempts predicted later success less strongly than earlier successful ones, and the gap was wider for short-answer and applied questions](../claims/unsuccessful-retrieval-smaller-benefit-than-successful.md) [+W]
 
 ## Related Elements
 - 

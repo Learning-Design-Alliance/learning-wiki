@@ -65,6 +65,5 @@ Meta-regression moderator analysis: intention measures showed r = 0.148, 95% CI 
 
 
 ## Related Claims
-- Most research on achievement goals and academic dishonesty relies on correlational designs, self-report dishonesty measures, and personal goal measures — related
 - [Performance goals show heterogeneous, near-zero average associations with academic dishonesty](performance-goals-heterogeneous-dishonesty.md) — related
 - [Work-avoidance goals show a small positive association with academic dishonesty](work-avoidance-goals-positive-dishonesty.md) — related

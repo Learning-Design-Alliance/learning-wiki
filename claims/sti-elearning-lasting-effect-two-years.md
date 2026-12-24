@@ -50,5 +50,5 @@ Cohort analysis comparing quickscan scores by time since completing the program 
 - [Knowledge gains declined significantly from post-training to 3-month follow-up while remaining above baseline](pr-knowledge-decline-at-3-months-above-baseline.md) — related
 - [Dementia supporters who completed a Kolb-based experiential learning program after training showed significant increases in motivation at every follow-up, while control-group motivation gains did not persist](kolb-experiential-program-sustains-supporter-motivation.md) — related
 - [Recent sepsis training was associated with higher confidence but not higher knowledge scores](recent-training-confidence-not-knowledge.md) — related
-- Participants also made 180 'unintended' changes in daily practice, relatively often concerning working conditions and attitude — related
 - [Participants who completed their most recent ultrasound course most recently showed a trend towards lower and more variable assessment scores](recent-course-completion-trend-lower-scores.md) — related
+- [Knowledge and attitude gains from the Dementia Foundations Program do not differ significantly across recruitment cohorts, though the attitude increase is attributed to trainee and community cohorts rather than experienced LTC workers](dementia-foundations-gains-no-cohort-differences.md) — related

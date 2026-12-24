@@ -45,7 +45,6 @@ Quasiexperimental nonrandomized control-group pretest-posttest study in GEOG 102
 
 
 ## Related Claims
-- The control group improved significantly in completion speed from pretest to posttest while the treatment group showed no significant speed improvement — related
 - [On higher-level application questions, percentage-correct growth was 15.0% in the simulation group versus 2.6% in the paper group](simulation-gains-higher-level-thinking-questions.md) — related
 - [The instruction-by-time interaction favoring the simulation group was only marginally significant (one-tailed p = 0.085, g2 = 0.05), and the main effect of instruction was not significant](interaction-marginally-significant-instruction-time.md) — related
 - [Students generally favored the interactive simulation over the paper-based method in attitudinal survey responses](students-favor-simulation-attitudinal-survey.md) — related
@@ -54,3 +53,4 @@ Quasiexperimental nonrandomized control-group pretest-posttest study in GEOG 102
 - [The incentivized group showed a large effect size (Cohen's d = 1.01) in pretest to posttest improvement](large-effect-size-incentivized-group-pre-post-improvement.md) — related
 - [The treatment group improved significantly from pre- to post-test while the control group did not show a significant effect](tg-significant-gain-cg-not-significant-htce.md) — related
 - [Accuracy rose significantly and reaction times accelerated significantly from pretest to retest across all three treatment conditions in one uncontrolled pre-post study](all-treatments-significant-gains.md) — related
+- [High school students who used an interactive simulation gained slightly more on an electrochemistry test than students doing paper exercises](simulation-improves-electrochemistry-gains.md) — a narrower finding that bears on this claim

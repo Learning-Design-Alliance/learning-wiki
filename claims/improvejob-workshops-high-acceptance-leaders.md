@@ -48,4 +48,3 @@ Follow-up evaluation of workshop elements by intervention participants on the st
 ## Related Claims
 - [The IMPROVEjob leadership intervention did not significantly improve job satisfaction in general practice teams](improvejob-no-effect-job-satisfaction.md) — related
 - [Mean job satisfaction increased among practice leaders but decreased among practice assistants from baseline to follow-up](leaders-job-satisfaction-increased-assistants-decreased.md) — related
-- Participants reported high satisfaction with the micro-feedback workshop, rating all 22 workshop feedback items at 4 or higher on a 5-point scale — related

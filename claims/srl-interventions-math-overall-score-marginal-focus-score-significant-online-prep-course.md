@@ -62,6 +62,7 @@ A second MANOVA replaced the overall score with a focus score on ten chapters ea
 > "The univariate ANOVA for the mathematics focus score in fact revealed a statistically significant interaction effect between group and time (see Table 2)."
 
 ## Discussion
+Problems in the article itself, found on checking this page against it: The time-investment contrast between Groups D and TD is printed as p = 0.02, but means of 28.23 h (SD 14.13, n 28) and 29.32 h (SD 17.79, n 40) differ by 1.09 h, which cannot be significant; C versus D (p < 0.01) is also not reproducible from the printed means and SDs.
 
 ## Related Claims
 
@@ -76,7 +77,7 @@ A second MANOVA replaced the overall score with a focus score on ten chapters ea
 - [Comprehension ratings diverge across training conditions over repeated passages, with a significant condition-by-trial interaction](comprehension-ratings-diverge-by-contextual-variability.md) — related
 - [Randomized A/B tests of interventions encouraging higher-level study increased lessons completed per level by more than 10% and increased overall studying activity](ab-tests-level-interventions-increase-lessons.md) — related
 - [The pooled effect of self-regulated learning does not differ significantly by course type, though mathematics shows the largest descriptive effect](srl-effect-no-course-type-difference.md) — related
-- [Self-regulated learning interventions have a moderate effect (0.65) on learning outcomes in online and blended environments](srl-interventions-moderate-effect-online-blended.md) — related
+- [In a meta-analysis of 15 intervention and association studies, self-regulated learning had a moderate pooled effect size (0.65) on learning outcomes in online and blended environments](srl-interventions-moderate-effect-online-blended.md) — related
 - [Measuring the impact of math instruction and interventions is key to improving students' overall math performance](measuring-math-impact-key-to-improving-performance.md) — related
 - [Self-management interventions significantly and positively impact academic outcomes (achievement and work completion) in single-case design studies](sm-interventions-improve-academic-outcomes-scd.md) — related
 - [In a randomised control study, university students in the combined condition (online SRL training with mobile-app diaries) improved more than participants in the other conditions](combined-srl-training-with-app-diaries-improved-more.md) — related
@@ -84,7 +85,6 @@ A second MANOVA replaced the overall score with a focus score on ten chapters ea
 - [HPL students learned as much as Scratch students, with equivalent improvement in both conditions](hpl-equivalent-learning-outcomes-scratch.md) — related
 - [Self-reported SRL questionnaire scores rose over a five-week goal-setting intervention in all conditions, with no differences between conditions](srl-skills-increase-all-conditions.md) — related
 - [Learning plans helped students as a framework and focus for learning, but effects were limited to setting a wide range of learning objectives and increased focus](learning-plans-effects-limited-goal-setting.md) — related
-- THEA score gains did not differ significantly across the five semester/year administrations of the FOCUS Intervention — related
 - [The group-by-exposure interaction was statistically significant for both mathematics and reading comprehension](hpsf-group-exposure-interaction-significant.md) — related
 - [Group×time interactions were significant for all four outcomes in two-way repeated measures ANOVA](snpcohs-group-time-interaction-significant.md) — related
 - [Training group and trial block interacted in producing linear estimation patterns, indicating different rates of learning across feedback conditions](group-by-block-interaction-linear-fit.md) — related
@@ -94,4 +94,5 @@ A second MANOVA replaced the overall score with a focus score on ten chapters ea
 - [Goal setting did not affect self-efficacy in mathematics for elementary students over eight weeks](goal-setting-no-effect-elementary-math-self-efficacy.md) — related
 - [Group-by-time interaction effects were statistically significant for all four outcome measures in repeated-measures ANOVA](flipped-simulation-group-time-interaction-significant.md) — related
 - [Correctly solved math exercises also increased significantly in the intervention group over 2 weeks while the control group showed no significant change](token-game-improved-math-correctness.md) — related
-- [Interactive online tools were more effective than traditional online tools for learning outcomes and self-assessment of higher education students studying mathematics and English](interactive-online-tools-more-effective-remote-regions.md) — related
+- [University students taught with interactive online tools scored higher on a combined results and self-rating index than students taught with traditional online tools](interactive-online-tools-more-effective-remote-regions.md) — related
+- [Mathematics achievement increased substantially during a semester-long AI-supported intervention, with the largest gains between the second and third measurement occasions](ai-supported-math-achievement-increase-plateau.md) — related

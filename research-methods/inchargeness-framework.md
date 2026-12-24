@@ -30,4 +30,4 @@ The inchargeness framework characterizes a participant's authority in driving co
 
 ## Key Sources
 - Huynh, T., Jambuge, A. P., Khong, H., Laverty, J. T., & Sayre, E. C. (2018). Positioning in groups: The roles of expertise and being in charge. Department of Physics, Kansas State University. https://www.isls.org
-- Sophia Jeon, Eleanor Sayre, N.G. Holmes. (2018). What do equitable physics lab groups look like in light of inchargeness? https://scholar.google.com/scholar?q=What+do+equitable+physics+lab+groups+look+like+in+light+of+inchargeness
+- Sophia Jeon, Eleanor Sayre, N.G. Holmes. (2018). What do equitable physics lab groups look like in light of inchargeness? [doi:10.48550/arxiv.2007.13014](https://doi.org/10.48550/arxiv.2007.13014)

@@ -45,5 +45,4 @@ Counts reported in the results section over 75 RESS-proctored thrombectomies: ch
 
 
 ## Related Claims
-- Trainees performing their first 15 independent thrombectomies with RESS support reported a high subjective sense of safety across all procedural steps — related
 - [The reported benefit and confidence gain of RESS support decay over consecutive thrombectomies, indicating increasing trainee autonomy](ress-benefit-decays-with-trainee-autonomy.md) — related

@@ -17,7 +17,7 @@ sources:
 # The P-A.I.R. framework: a four-step structured AI-use cycle of identify, explain, replicate, and reflect
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 2 claims (2 for) · 1 study (1 associational), `q2` · 1 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 P-A.I.R. is a structured pedagogical approach designed to transform AI use into an active learning cycle rather than an answer-generating tool. Its "central mechanism ... is problem replication": after prompting an AI system to explain a challenging concept and solve a target problem, the student requests new, similar practice problems, attempts them independently, and only then compares solutions with the AI. The iterative process of "identify, explain, replicate, reflect" is designed to promote retrieval practice and elaborative engagement. In the study it was introduced at the start of the semester with a standardized prompt, and students were encouraged, though not required, to apply it to challenging homework or practice quiz problems.
@@ -42,8 +42,6 @@ P-A.I.R. is a structured pedagogical approach designed to transform AI use into 
 - Metacognitive engagement
 
 ### Claims
-- [Pair Clarity Replication Helpfulness Correlation](../claims/pair-clarity-replication-helpfulness-correlation.md) [+M]
-- [Pair Perceived Conceptual Improvement](../claims/pair-perceived-conceptual-improvement.md) [+M]
 
 ## Sequence
 <!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->

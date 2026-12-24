@@ -46,9 +46,8 @@ Paired-samples t-test on the experimental group (n=55) in a pretest posttest qua
 
 
 ## Related Claims
-- Post-test comprehension scores did not differ significantly between the strategy-instruction and skill-based groups despite a higher experimental mean — related
 - [Team teaching produces significantly higher EFL eleventh-grade reading comprehension post-test scores than traditional single-teacher instruction](team-teaching-improves-efl-reading-comprehension.md) — related
-- [Explicit instruction of four reading comprehension strategies with short stories yields higher reading comprehension post-test scores than regular syllabus instruction in EFL preparatory students](explicit-strategy-instruction-short-stories-improve-efl-reading-comprehension.md) — related
+- [EFL preparatory students explicitly taught four reading comprehension strategies with short stories scored higher on a reading comprehension post-test than a non-randomised group following the regular syllabus, in a study with no pre-test](explicit-strategy-instruction-short-stories-improve-efl-reading-comprehension.md) — related
 - [Vocabulary pre-teaching and pre-questioning produce no statistically significant difference in Saudi EFL college students' reading comprehension scores](no-difference-vocabulary-preteaching-prequestioning-saudi-efl.md) — related
 - [Instructional strategy (Pre-question, genre-based, or combined) shows no significant main effect on science undergraduates' reading comprehension achievement](no-strategy-effect-reading-achievement-nigerian-undergraduates.md) — related
 - [Explicit morphology instruction raises EFL secondary students' reading comprehension more than regular EFL instruction alone](emi-raises-efl-reading-comprehension.md) — related
@@ -58,11 +57,10 @@ Paired-samples t-test on the experimental group (n=55) in a pretest posttest qua
 - [Training Saudi EFL college students in the 3-2-1 reading strategy for six weeks significantly improves their reading comprehension compared with no strategy training](3-2-1-strategy-improves-efl-reading-comprehension.md) — related
 - [Reading strategy instruction in L2 (English) produced significantly greater gains in English reading comprehension than regular instruction](l2-strategy-instruction-improves-english-reading-comprehension.md) — related
 - [Reading strategy training improved reading comprehension for non-English majors over a five-week experiment](strategy-training-improves-reading-comprehension-non-english-majors.md) — related
-- [Explicit instruction in reading strategies was essential to bring about increased use of reading strategies by experimental-group learners](explicit-instruction-increases-reading-strategy-use.md) — related
+- [Grade 11 ESL learners given explicit reading strategy instruction reported using some reading strategies more often than control-group learners](explicit-instruction-increases-reading-strategy-use.md) — related
 - [Grade 11 ESL learners who received explicit reading strategy instruction achieved statistically and practically significantly higher reading comprehension scores than control-group learners](strategy-instruction-improves-grade11-esl-reading-comprehension.md) — related
 - [Perceived reading strategy use positively affected reading comprehension among Grade 11 ESL learners](strategy-use-positively-affects-comprehension-grade11-esl.md) — related
 - [Explicit metacognitive strategy instruction increases ESL learners' use of monitoring and assessment strategies but not planning strategies](metacognitive-instruction-increases-monitoring-assessment-not-planning.md) — related
 - [Explicit metacognitive strategy instruction improves ESL reading comprehension performance](metacognitive-strategy-instruction-improves-esl-reading-comprehension.md) — a narrower finding that bears on this claim
 - [PBL instruction significantly improved EFL learners' English reading comprehension compared with traditional reading instruction](pbl-significantly-improves-efl-reading-comprehension-taiwan-university.md) — related
 - [Automated formative evaluations via QMP produced no statistically significant reading comprehension improvement compared to printed materials](qmp-automated-formative-evaluations-no-significant-reading-gains.md) — reports the opposite
-- Asymmetrical scaffolding significantly improved EFL learners' reading comprehension scores — related

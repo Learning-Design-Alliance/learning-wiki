@@ -46,7 +46,5 @@ The brief's third takeaway reports that "a day of school missed after a severe w
 
 
 ## Related Claims
-- No school is totally low-risk from weather-related disruptions — related
-- Many U.S. schools face major budget and infrastructure challenges related to severe weather — related
 - [Teachers need support to meet students' varied needs following weather-related disruptions](teachers-need-support-after-weather-disruptions.md) — related
 - [Existing research on missing school from summer breaks, weather closures, and absenteeism can inform projections of pandemic learning loss](missing-school-research-informs-covid-learning-loss-projections.md) — related

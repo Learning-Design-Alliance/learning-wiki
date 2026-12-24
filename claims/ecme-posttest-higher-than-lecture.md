@@ -49,8 +49,5 @@ Quasi-experiment with 60 general physicians and assistants randomly assigned to 
 - [Students taught with academic controversy lessons significantly outperformed students taught by traditional lecture on the TUCE overall post-test score in post-secondary macroeconomics](academic-controversy-outperforms-lecture-tuce-macroeconomics.md) — a broader claim this one bears on
 - [Class IX physical science students taught with the constructivist 7E model achieved significantly higher post-test and gain scores than students taught with traditional methods](7e-model-higher-science-achievement-secondary.md) — a broader claim this one bears on
 - Undergraduate students using a web-based ITS scored significantly higher on the post-test than students receiving traditional face-to-face instruction — related
-- Internet-based learning and traditional lecture produce no significant difference in CPR knowledge gains for physicians — related
-- Physicians learning CPR via IBL required substantially less time than the six-hour traditional lecture — related
-- Activity-based teaching produced significantly higher post-test achievement than traditional lecture instruction in a higher-secondary education course — related
 - [Physicians using the same e-learning achieve significantly higher post-test theory scores than students](physicians-higher-posttest-than-students.md) — related
 - [Mobile video online learning improved nursing staff's PPE learning achievement more than lecture-based teaching (d = 0.53)](mvola-improves-ppe-learning-achievement.md) — related

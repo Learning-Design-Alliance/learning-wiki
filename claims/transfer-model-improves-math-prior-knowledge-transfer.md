@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Transfer of mathematics knowledge-model instruction increased students' mathematics prior-knowledge transfer on the MPT post-test"
-description: "Transfer of mathematics knowledge-model instruction increased students' mathematics prior-knowledge transfer on the MPT post-test"
+title: "Eleventh-grade classes taught with the mathematics-transfer model scored higher on the Mathematics Prior Knowledge Test post-test than conventionally taught classes"
+description: "Eleventh-grade classes taught with the mathematics-transfer model scored higher on the Mathematics Prior Knowledge Test post-test than conventionally taught classes"
 id: transfer-model-improves-math-prior-knowledge-transfer
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 2
 ---
 
-# Transfer of mathematics knowledge-model instruction increased students' mathematics prior-knowledge transfer on the MPT post-test
+# Eleventh-grade classes taught with the mathematics-transfer model scored higher on the Mathematics Prior Knowledge Test post-test than conventionally taught classes
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2`
@@ -42,7 +42,7 @@ Independent-samples t-test on the Mathematics Prior Knowledge Test post-test in 
 > "Results showed that theTransfer of Learning Group (M=11.54, SD = 1.33) and the conventional Group (M=10.39, SD = 1.50) did differ significantly in the MPT [t (246) = 3.34, sig (p) = 0.001]"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The printed t values do not follow from the printed means, SDs and group sizes (125 and 123): the physics post-test should give t of about 8, not 4.19; the mathematics test about 6, not 3.34; level of sound intensity about 15, not 3.07; and Doppler effect about 28, not 4.12.
 
 ## Related Claims
-- [Transfer of mathematics knowledge-model instruction improved eleventh-grade students' physics problem-solving competency compared with conventional instruction](transfer-math-model-improves-physics-problem-solving.md) — related
+- [Eleventh-grade classes taught with the mathematics-transfer model scored higher on a physics problem-solving post-test than conventionally taught classes](transfer-math-model-improves-physics-problem-solving.md) — related

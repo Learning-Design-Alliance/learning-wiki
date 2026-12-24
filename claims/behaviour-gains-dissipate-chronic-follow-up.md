@@ -42,7 +42,7 @@ Narrative synthesis of the two included studies reporting longer-term follow-up 
 > "However, evidence in the few studies with longer term follow-up (2 out of 2 studies) suggest that this improvement may dissipate over time, with no difference between groups when chronic intervention effects on reported behaviour incidents were assessed"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Several printed intervals cannot be right: SMD = -1.13 (95% CI -0.72 to 0.46) for national standardised tests lies outside its own interval; the lower limit for progress monitoring tools is 0.22 in the abstract and -0.22 in the results; the lower limit for physical activity is -1.15 in the abstract and -0.15 in the results; and the passive-break coefficient B = 0.27 is printed with an interval of -0.35 to -0.18. The claims use the results-section values.
 
 ## Related Claims
 - [Classroom physical activity increases children's on-task behaviour, with no consistent gain on attention or other cognitive tests](classroom-physical-activity-improves-attention.md) — related

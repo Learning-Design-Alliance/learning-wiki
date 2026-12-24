@@ -60,11 +60,21 @@ Same perception ANOVA follow-up: "There was no signi ﬁcant difference in perce
 
 > "There was no signi ﬁcant difference in perceptions of clicker questions and standard lecture/discussion in the combined sample."
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*How do learners receive vote-and-discuss routines?* This table gathers the studies behind this claim and the 2 narrower claims that bear on it: **2 distinct studies** (1 causal, 1 qualitative), `q2`–`q3`, 1 of 2 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [Deborah K. Anderson 2023](https://doi.org/10.1128/jmbe.00151-22) | q3 · causal · r2 | i2; i? | this claim; [Students rate clicker questions and lecture as more helpful than the textbook](clickers-and-lecture-rated-above-textbook.md) (supports) |
+| Miller 2013 | q2 · qualitative · r2 | i? | [In one instructor's classes, students perceived clickers' greatest course impact as lesson](clickers-fun-variation-over-learning.md) (qualifies) |
+<!-- synthesis:end -->
+
 ## Discussion
 
 ## Related Claims
 
-- [Most pre-service elementary teachers believed clicker use assisted their learning and understanding of course material](clickers-perceived-learning-benefit.md) — the general claim this finding bears on, with the studies behind it
 - [Classroom quizzing delivered by clickers, computer software, or paper improves student performance on classroom exams in middle school and college courses](classroom-quizzing-improves-exam-performance-across-grades-and-content.md) — related
 - [Students report rarely reading their physics textbooks, with half claiming never to have used it in an entire semester](students-rarely-read-textbook.md) — related
 - [Students perceive LOCS and HOCS clicker questions as equally helpful, despite exam performance differences](students-perceive-clicker-levels-equally-helpful.md) — related

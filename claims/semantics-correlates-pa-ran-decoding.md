@@ -58,3 +58,4 @@ Pearson correlations among standardized measures in the n = 55 dyslexia sample (
 - [Only letter naming among rapid-naming measures showed significant correlation with reading and writing](letters-rapid-naming-significant-correlation-reading-writing.md) — related
 - [Word reading task measures of O-P and imageability reliance predict intervention gains beyond vocabulary, phonological awareness, rapid naming, and auditory attention](op-imageability-unique-predictors-of-gains.md) — related
 - [Preterm birth is associated with deficits in both higher-order reading comprehension and lower-order reading subskills of decoding and word identification, but not pseudoword decoding](preterm-reading-subskill-deficits.md) — related
+- [Mean rapid-naming response time shows no statistically significant relationship with phonological awareness scores in Urdu-speaking children with Down syndrome](ran-response-time-no-relationship-pa-ds-urdu.md) — related

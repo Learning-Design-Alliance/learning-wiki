@@ -65,5 +65,4 @@ Comparison of the blended group's pap smear performance with the 2019 face-to-fa
 
 ## Related Claims
 - [The 2021 online cohort's affective-domain history-taking scores were significantly better than the 2019 face-to-face cohort's (median 80% vs 70%, p < 0.05), and the blended group outperformed the e-learning group (p < 0.05)](online-cohort-affective-osce-beat-face-to-face.md) — related
-- Pap smear and obstetric examination OSCE scores showed a positive correlation (coefficient 0.539, p < 0.001) among blended-group students assessed onsite — related
 - [In the cognitive domain of the online tm-OSCE, the blended group outperformed the e-learning group (medians 87% vs 76%, p < 0.05)](blended-group-cognitive-beat-e-learning.md) — related

@@ -77,6 +77,7 @@ The program's professional development model combines an initial workshop with o
 - [Two-day didactic training plus webinars and monthly consultation delivered by program developers to support CAI implementation](teachtown-training-consultation-strategy.md)
 - [District-developed coaching system tailored to individual teachers' curriculum implementation](district-coaching-system-for-curriculum-implementation.md)
 - [Facility-based peer-to-peer practice with peer cards plus mentorship visits every 3 months after initial training](peer-card-practice-plus-3-month-mentorship-strategy.md)
+- [Extend professional development with structural follow-up: coaching, peer-learning groups, experiential learning, longer duration, and institutional embedding](structural-follow-up-for-lasting-pdp-impact.md)
 
 ## Examples
 -

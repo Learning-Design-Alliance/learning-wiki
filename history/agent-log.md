@@ -20,6 +20,86 @@ at the top, under this paragraph.
 - `contract_view.py`, `draft_contracts.py` and `find_page_syntheses.py` drop the line before reading a page's evidence, so no
   contract can quote it as a source.
 - **No line has been added.** Each needs a public release that prints the share.
+## 2026-12-23 · One header and footer across the wiki, the reports and the simulator
+
+- **The three sites share three files, byte for byte** (`scripts/lda_bar.py`, `branding/lda-bar.css`, `branding/lda-bar.js` here):
+  the mark and the site's name, then Reports, Simulator and Wiki, a GitHub icon and one theme button (system, light, dark), and the same footer bar
+  (maintainer: the sites should be "in alignment", with different treatments of the brand's colours "so they don't all feel like
+  the same page"). The wiki is lapis on lavender. Change them in all three repositories together.
+- Curated pages get the header in place of Material's (`docs_hooks/two_tier.py`, `_header`); long-tail pages, which had no
+  GitHub link or theme switch, get it from one cached script. The wiki now follows the reader's system unless they choose; a
+  reader who had chosen dark keeps it. The footer bar links Lazuli.
+
+## 2026-12-23 (later) · Pooled estimates page folded up; a preview no longer blocks the deploy
+
+- **`pooled-estimates.md` is a list of 45 closed rows under seven themes** (maintainer: "hard to navigate with the ultra long
+  scrolling lists"). A row says how many reviews and estimates there are and which way they point; an approach with more than ten
+  estimates opens to its outcomes first. The same 971 estimates and labels; links such as `#feedback` still open their section.
+- **Two deploys failed at 1,473 and 1,519 MB, and the wiki was not the cause**: each carried the full preview of an open pull request
+  (#735), a second copy of the site. The deploy now leaves out a preview that would take the site past 850 MB, and previews are built
+  with 200 long-tail pages a folder (`LONGTAIL_SAMPLE`, `build_longtail.sampled`).
+
+## 2026-12-23 · December refresh finished: batches c, d and e, and the prune
+
+- **918 more sources** (c 316, d 294, e 308; e was extracted by agents), read in three git worktrees beside batch b and merged with the
+  new `scripts/merge_batches.py`. Where a batch and the corrections above rewrote the same line of an older page, the corrected wording
+  stays, and links only the batch added are kept (1,250 bullets). With b and the earlier batches the month's queue of 2,178 sources is read.
+- **Load-bearing failures**: all 164 raised in c, d and e settled, about three in four by correcting the page.
+- **Tier B prune of the month's claims**: 2,576 new candidates read by agents, who would drop 523; the second model agreed on 181, of
+  which 108 were removed and 73 stay because a page added in the same month cites them (the reverse index was stale when they were listed).
+- **Site size**: 732 MB on the last deploy before these batches (141,700 pages), 741 MB with batch b; see the entry above for the
+  two deploys that failed after it.
+- 51 study-table specs no longer name removed claims.
+
+## 2026-12-23 · Corrections to published claims; leftovers of removed claims cleared
+
+- **The agents' corrections to pages already published** (the last four rows of the table below): about 2,150 claims corrected and
+  648 removed, their labels on citing pages updated. On 55 principle and pattern pages 104 sentences or table rows had rested on a
+  removed claim; each was read and either rests on its other claims, says it is an untested default, or is gone.
+- **40,737 bullets on 24,047 pages still stated removed claims as plain text.** `remove_pages.py` dropped a bullet only when it was
+  nothing but the link; "- [title](link) - related" lost its link and kept its words, in every pruning since October. They are cleared
+  and the tool now drops the whole bullet unless it also links a page that stays.
+- **About 750 citation lines that linked to a search page or a licence** now carry the work's own DOI or address, looked up one by one.
+  Three sources have none to give (a federal slide deck, a 1921 notices column, a conference talk) and carry no link.
+- Two contract views lost their only direct evidence for one action (`summative-assessment` check-scorers, `stress-inoculation-training`
+  multi-week follow-up); their expected status is now `extrapolated`.
+
+## 2026-12-23 · Claims checked against the full article by agents; two fetching errors fixed
+
+At the maintainer's request (agent quota to use by 2026-12-25), agents read the articles behind 12,392 claims in full or by
+section and gave each claim a verdict: faithful, correct it, or remove it. `scripts/check_claims_with_agents.py` makes the
+packets, applies the verdicts and imports their study-validity reads; every correction is made only where the quoted text is
+found in one unambiguous place. Agents are recorded as `claude/unspecified`. A long source was often read by section and
+search, not end to end.
+
+| Set | Articles | Claims | Faithful | Corrected | Removed |
+|---|---|---|---|---|---|
+| New in this refresh, written by the rented extractor (batches b, c, d) | 901 | 4,220 | 46% | 39% | 16% |
+| New in this refresh, written by agents (batch e, a sample) | 20 | 91 | 78% | 22% | 0 |
+| Published earlier this month (batches 1 to 4 and a) | 474 | 2,215 | 58% | 31% | 10% |
+| Behind principle and pattern pages, text in the container | 521 | 2,426 | 64% | 28% | 9% |
+| From the articles those pages cite most, refetched | 913 | 3,305 | 71% | 24% | 5% |
+| Read again after being written from an abstract page | 50 | 135 | 1% | 67% | 33% |
+
+The usual corrections: a before-after change in one group, or a difference between groups that were not randomised, written as
+an effect; a rating written as a tested skill; an effect size on the wrong contrast; an impact code with no printed effect
+size. The usual removals: baseline checks, participant counts, satisfaction with no comparison. **The batch's own judges had
+passed most of these**, so the check now runs between ingest and `--post-only`. An agent's note that an article's printed
+statistics cannot be right goes to `eval/source-validity/reader-notes.ndjson` and into the claim's Discussion; studies whose
+main result cannot stand were taken out.
+
+- **The fetcher read landing pages as articles.** On an OJS journal it followed the viewer link (`/article/view/12/34`), got
+  HTML, and kept the abstract page. It now follows the PDF the journal declares (`citation_pdf_url`). About 135 texts of the
+  219 suspects in this container were refetched in full. Older batches' texts are gone with their containers, so how many earlier sources were read this
+  way is unknown; an article whose quotations all come from its abstract is a suspect.
+- **JMIR's editors and reviewers were cited as authors** (25 articles, 160 pages): its PMC text lists them above the authors.
+  Those lines are now labelled, and the registry's authors are on every affected page.
+- **A container restart moved the proxy** at 17:30 and three batches failed every model call for half an hour while reporting
+  progress. After a restart, compare a batch's `HTTPS_PROXY` with the shell's (CLAUDE.md, Batches).
+- Batches ran side by side in git worktrees, one branch each, merged with `merge_main.py --ref`.
+- **Landing order.** Batch j-r2612-b (291 sources) lands with this entry; batches c, d and e, and the corrections to pages published
+  earlier, follow in their own pull requests. Of the 58 failures the load-bearing judge raised in b, 37 were page errors, now
+  corrected, and 21 were the judge's (a registry's authors or year it did not know, or another version of the text), dismissed with a reason.
 
 ## 2026-12-23 · First Tier B pruning; study-validity second reads by agents
 

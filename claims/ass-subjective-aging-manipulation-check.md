@@ -67,5 +67,4 @@ Post-test single-item subjective age in the same study (N = 40) "did not differ 
 - [Wearing an age simulation suit increased feelings of perceived obsolescence in middle-aged to young-old adults](ass-increased-obsolescence.md) — related
 - [Wearing an age simulation suit increased middle-aged to young-old adults' risk perception of age-associated impairments](ass-increased-risk-perception.md) — related
 - [Wearing an age simulation suit shifted middle-aged to young-old adults' aging-related cognitions toward more negative social-loss expectations and lower continuous-growth expectations](ass-negative-shift-aging-cognitions.md) — related
-- Middle-aged to young-old adults who performed worse in geriatric tests while wearing the age simulation suit reported higher technology acceptance afterwards — related
 - [Awareness of age-related change and general age stereotypes did not change after wearing an age simulation suit](ass-no-change-aarc-age-stereotypes.md) — related

@@ -46,7 +46,8 @@ Independent-samples t-tests on the percentage of coded dialogue categories showe
 
 
 ## Related Claims
-- [Practical creative problem-solving performance was significantly enhanced through interaction with the GAI chatbot](gai-chatbot-interaction-enhanced-cps-practical-performance.md) — related
+- [PhD students who developed a research proposal in dialogue with a generative AI chatbot wrote higher-rated proposals than those who discussed it with a peer](gai-chatbot-interaction-enhanced-cps-practical-performance.md) — related
 - [Students contributed significantly less subjective expression, prior-knowledge and coordination talk when interacting with the GAI chatbot than with peers](students-less-subjective-expression-chatbot-interaction.md) — related
 - [Cluster analysis of student-AI dialogue identifies three distinct collaboration profiles: Delegated Reasoning, Concerted Interpretation, and Delegated Elaboration](three-human-ai-cps-profiles-dr-ci-de.md) — related
 - [Human and AI discourse differ functionally: students lead invitations, connection, and regulation moves, while AI leads reasoning, coordination, and agreement](human-ai-discourse-functional-differences.md) — related
+- [In one example dialogue, a student group with GenAI chatbot feedback used it to regulate its problem solving and to share new ideas](micro-level-genai-feedback-regulation-sharing-dynamics.md) — related

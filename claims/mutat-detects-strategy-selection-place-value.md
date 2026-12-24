@@ -67,4 +67,3 @@ Descriptive analysis of Table 3 usage counts: about half the students (20) used 
 ## Related Claims
 - [MuTAT trace data can detect relative time efficiency of arithmetic strategies, with place-value faster on three of five questions](mutat-detects-strategy-efficiency-differences.md) — related
 - [Strategies inferred from MuTAT trace data appear consistent with strategies used on paper for examined students](strategy-consistency-across-mutat-and-paper.md) — related
-- Children completed MuTAT word problems quickly, averaging 38 seconds per question — related

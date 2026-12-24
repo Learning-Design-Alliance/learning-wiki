@@ -42,9 +42,9 @@ Null component of the primary outcome in the same quasi-experimental cohort. The
 > "Attendance 99.92 ± 0.55[99.81, 100.00] 99.96 ± 0.25[99.91, 100.00] 0.510"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Total semester performance cannot be right as printed: 89.73 lies outside its own 95% CI [88.00, 89.61] and 84.24 outside [84.47, 86.19], and the stated weights give about 81.4 and 76.6.
 
 ## Related Claims
-- [BOPPPS-based blended teaching yields higher academic self-efficacy than conventional lecture-based teaching, in both learning-ability and learning-behavior domains](boppps-blended-higher-academic-self-efficacy.md) — related
+- [Nursing students in BOPPPS-based blended classes reported higher academic self-efficacy than those in lecture-based classes, for both learning ability and learning behavior](boppps-blended-higher-academic-self-efficacy.md) — related
 - [Self-reported disaster nursing competency rose more in a BOPPPS-based blended disaster-nursing elective than with no disaster-nursing instruction, but not significantly more than in the same elective taught by lecture](boppps-blended-teaching-disaster-nursing-competency-gains.md) — related
-- [BOPPPS-based blended teaching yields higher learning engagement than conventional lecture-based teaching across vigor, dedication, and concentration](boppps-blended-higher-learning-engagement.md) — related
+- [Nursing students in BOPPPS-based blended classes reported higher learning engagement than those in lecture-based classes, across vigor, dedication and concentration](boppps-blended-higher-learning-engagement.md) — related

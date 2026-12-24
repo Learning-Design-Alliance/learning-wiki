@@ -51,3 +51,4 @@ Informal interviews with selected students from the experimental study, reported
 - [Reported benefits of asynchronous e-learning include cost-effectiveness, self-paced learning, flexibility, and immediate feedback](asynchronous-elearning-benefits-nurses.md) — related
 - [Students who preferred human tutor feedback cited face-to-face interaction, engagement, follow-up questions, and speaking practice](human-feedback-preference-face-to-face-reasons.md) — related
 - [Students preferred flexible recorded online sessions over face-to-face teaching after completing SATMAS](satmas-online-preference.md) — related
+- [Most of 12 Bangladeshi students prefer ChatGPT to Gemini for academic writing, citing ease of use, with Gemini less familiar and less available to them](students-prefer-chatgpt-over-gemini-familiar-conversational-interface-bangladesh.md) — related

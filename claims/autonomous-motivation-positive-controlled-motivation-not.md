@@ -71,7 +71,6 @@ Review synthesis of seven studies evaluating motivational variables among medica
 - [Extrinsic motivation was not significantly correlated with online learning outcomes in two of six studies](extrinsic-motivation-null-online.md) — related
 - [Task value, mastery-approach goal, and intrinsic motivation correlate with online learning outcomes in subsets of the reviewed studies](task-value-mastery-goal-correlate-online.md) — related
 - [After the intervention, academic motivation and its intrinsic and extrinsic dimensions were significantly higher in the flipped-jigsaw group than in the synchronous online group (ANCOVA p = 0.007, 0.038, 0.010)](ancova-flipped-jigsaw-higher-than-synchronous-online.md) — related
-- Learning motivation significantly and positively predicts the affection component of learning attitude — related
 - [Learning motivation significantly and positively predicts behavioral tendency, the attitude component it most strongly predicts in this study](motivation-predicts-behavioral-tendency.md) — related
 - [Learning motivation significantly and positively predicts the cognition component of learning attitude](motivation-predicts-cognition-component.md) — related
 - [Writing motivation was positively associated with writing performance in 29 of 32 studies, with associations generally weak to moderate](motivation-positively-associated-writing-performance.md) — a narrower finding that bears on this claim
@@ -79,3 +78,4 @@ Review synthesis of seven studies evaluating motivational variables among medica
 - [Autonomous motivation is positively associated with academic performance, engagement, and deep study strategies](autonomous-motivation-behavioural-outcomes.md) — possibly the same claim (merge candidate)
 - [Self-determined motivation is positively associated with cognitive outcomes including reflection and psychosocial beliefs](autonomous-motivation-cognitive-outcomes.md) — related
 - [In regressions, extrinsic self-oriented motives for going to college are negative predictors of meaningfulness of schoolwork and academic self-regulation](extrinsic-motives-negative-predictors.md) — a narrower finding that bears on this claim
+- [AI use correlates similarly with intrinsic motivation (r = 0.38) and with extrinsic motivation and self-efficacy (r = 0.39)](ai-use-both-motivation-dimensions-similarly.md) — related

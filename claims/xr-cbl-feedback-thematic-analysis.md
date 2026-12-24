@@ -47,17 +47,13 @@ Qualitative thematic analysis of open-ended survey responses from both cohorts t
 
 ## Related Claims
 - [Thematic analysis showed mixed perceptions and access challenges in the 2021 cohort versus more positive views and enhancement suggestions in the 2022 cohort](thematic-analysis-cohort-themes-3d-ims.md) — related
-- Students in both cohorts responded positively to the XR-CBL modules, with CO 2025 reporting higher satisfaction and perceived learning gains than CO 2024 despite identical module delivery — related
 - [Students strongly endorse online anatomical image repositories and quizzes as learning aids](student-satisfaction-anatomical-image-repository.md) — related
 - [The variety of learning activities offered each week, along with the engagement and clinical relevance of these, was the strongest theme raised by students in open-ended survey responses.](variety-of-learning-activities-strongest-student-theme.md) — related
 - [Students request clearer course organization, reminders, and more experiential practice opportunities while affirming overall satisfaction with the wellness courses](student-feedback-course-structure-improvements.md) — related
 - [Thematic analysis of open-ended feedback identified three cross-cutting themes, shifting from logistics/clarity in 2022 toward case-based stepwise practice in 2023](qualitative-themes-case-based-practice-shift.md) — related
 - [Students' open-ended feedback clustered around improvements including incorporating clinical context, clearer AI explanation logic, and interactive or comparative features](student-suggested-feedback-improvements.md) — related
-- Students specifically praised the app's original visual materials as pedagogically helpful and ethnically inclusive — related
 - [Qualitative feedback grouped enhancement suggestions into valued aspects, platform changes, and changes to the red flags training](qualitative-feedback-three-categories-red-flag-training.md) — related
 - [Attendees reported that interactive quizzes during the workshops reinforced their understanding of anatomy concepts](quizzes-reinforce-anatomy-understanding-perceived.md) — related
-- Students' top perceived advantage of AR was clearer, more intuitive and vivid presentation (56.14%) — related
-- The authors state no prior platform has superimposed MRI slices onto a 3D neuroanatomical model within a mobile app — related
 - [Two pilot-study students reported difficulty viewing small anatomical structures such as the pontine arteries](pilot-feedback-small-structure-visibility-difficulty.md) — related
 - [Resident feedback identifies expanded training scope, more practice time, and better scheduling as the top improvement requests](resident-feedback-curriculum-improvements.md) — related
 - [Free-text feedback on the US-PIVC course clusters around technical skills, improved confidence, clinical utility and future use, with praise for interactivity and repeated practice](us-pivc-course-feedback-themes.md) — related
@@ -77,5 +73,10 @@ Qualitative thematic analysis of open-ended survey responses from both cohorts t
 - [VR participants reported high satisfaction and praised hands-on interactivity, but were frustrated by weak knowledge reinforcement and initial control difficulties](vr-qualitative-satisfaction-frustration-firefighter-vrle.md) — related
 - [Participants perceived the VRLE as helpful, but reported technical concerns and visual strain](vrle-subjective-experience-feedback.md) — related
 - [Qualitative student reflections indicate that perceptions of attention, relevance, confidence, and satisfaction were enhanced by XR-immersive labs](xr-labs-reflections-arcs-enhanced.md) — related
-- [Most students perceive CCM-FC as helpful for understanding, organizing, and reviewing course content, though some report practical and collaborative challenges](ccm-fc-student-perceptions-qualitative.md) — related
+- [About two thirds of students would use collaborative concept mapping in flipped classes again, while others cited workload and group arrangements](ccm-fc-student-perceptions-qualitative.md) — related
 - [Thematic analysis of student feedback identified engagement and integration benefits of the three-step model alongside implementation barriers of digital practice time and equipment access](student-feedback-themes-three-step.md) — related
+- [In open comments, participants called VR-based emergency training more fun and engaging than static video, and asked for clearer buttons, a more natural voice and better pacing](heal-for-baby-qualitative-feedback.md) — related
+- [Students reported positive perceptions of the interactive materials and AI-generated feedback alongside usability concerns about navigation, icon clarity, and unclear assessment expectations](focus-group-usability-benefits-concerns.md) — related
+- [Content analysis of open-ended survey responses identified five recommendation categories, led by strengthening practical training (33%) and increasing digital-tools courses and workshops (22%), plus collaborative work formats, joint STEM projects and a unified digital platform](open-ended-recommendations-strengthen-continuity.md) — related
+- [Intervention residents valued the case-based format, peer teaching, and the gamified Escape the OR activity, but described the material as dense and requested more time](qualitative-feedback-jigsaw-workshop.md) — related
+- [Three interviewed students credited 3D visualization, interactivity and structured guidance in STEM-AR/VR learning with helping them think critically](tap-themes-visualization-interactivity-gains.md) — related

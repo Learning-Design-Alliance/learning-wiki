@@ -45,6 +45,6 @@ Theoretical argument in the Discussion, not a tested result: the authors argue t
 
 
 ## Related Claims
-- [PS-I effects vary by grade level: negative for 2nd–5th graders and increasing with age](psi-effect-increases-with-grade-level.md) — a narrower finding that bears on this claim
+- [PS-I effects vary by grade level: slightly negative for 2nd–5th graders (g = −0.09) and positive for older groups, though not rising steadily](psi-effect-increases-with-grade-level.md) — a narrower finding that bears on this claim
 - [Cognitive resources play a dual role in SR, both enabling self-regulatory processes and constraining how Learning Activities unfold](cognitive-resources-dual-role-enable-and-constrain-sr.md) — related
 - [Cool executive function measures show ascending age-related growth across adolescence, with a growth spurt around age 14–15](cool-ef-ascending-growth-adolescence.md) — related

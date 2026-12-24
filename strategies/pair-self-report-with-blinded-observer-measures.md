@@ -48,6 +48,7 @@ Because participant blinding was impossible and children knew their condition, t
 - [Future research should measure both explicit stereotypes and implicit bias toward students with learning problems](measure-explicit-and-implicit-teacher-bias.md)
 - [Match control games to the experimental intervention in fun, variety and novelty to preserve double blinding in cognitive training trials](match-control-games-for-blinding.md)
 - [Validate study-specific peer-interaction questionnaires before treating them as standardized instruments](validate-study-specific-peer-interaction-questionnaires.md)
+- [Combine student self-reports with parent and teacher ratings when assessing SEL outcomes](multi-informant-assessment-of-sel-outcomes.md)
 
 ## Examples
 -

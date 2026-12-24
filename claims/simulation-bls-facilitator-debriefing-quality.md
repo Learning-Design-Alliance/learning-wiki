@@ -47,7 +47,6 @@ Qualitative thematic finding from focus group discussions with 40 nursing studen
 
 
 ## Related Claims
-- [Structured debriefings enabled all scenario participants to reflect on and discuss their performance with constructive instructor feedback](three-phase-debriefing-reflection-feedback.md) — related
 - [All interviewed facilitators preferred video-assisted debriefing over verbal debriefing because video allowed precise, objective feedback that they felt participants accepted more readily across differences in hierarchy](facilitators-prefer-vad-objective-feedback.md) — related
 - [CHW trainees value structured preparation, pre-briefing, and immediate SP feedback in simulation-based MI training](chws-value-structure-preparation-and-feedback-in-mi-simulation-training.md) — related
 - [Students reported limitations of community care simulation in session timing, preparation, facilitator support, performance anxiety and limited participation](ccs-perceived-limitations-timing-preparation-anxiety.md) — related
@@ -68,17 +67,15 @@ Qualitative thematic finding from focus group discussions with 40 nursing studen
 - [Structured debriefing after simulation sessions enhances learning outcomes and improves clinical performance](structured-debriefing-enhances-sbt-outcomes.md) — related
 - [Nursing students valued the reflective DML debriefing over CRM-principles debriefing for euthanasia simulation](dml-debriefing-preferred-euthanasia-simulation.md) — related
 - [Trainers structure sessions by setting clear goals, forming small groups with clear roles, and using a whiteboard to summarize procedure logic](sbl-session-structuring-practices.md) — related
-- Students rate debriefing feedback as easy to understand, relevant, and constructive, and generally feel positive about debriefing — related
 - [Students perceive debriefing as meaningful when it is linked to simulation learning objectives and allows comparison of performance with outcomes](debriefing-linked-to-learning-outcomes-meaningful.md) — related
 - [Students report mixed perceptions of whether debriefers focus on errors rather than successes, with about a third perceiving an error focus](error-focus-in-debriefing-mixed-perceptions.md) — related
-- [Students valued the SBE process structure of pre-brief, simulation activity, and debrief, including feedback from supervisors and simulated patients](sbe-process-prebrief-simulation-debrief-valued.md) — related
+- [Postgraduate dental students valued the debrief step of simulation-based communication training for its feedback from supervisors and simulated patients and its group discussion](sbe-process-prebrief-simulation-debrief-valued.md) — related
 - [Most students prefer a single facilitator providing debriefing for the entire academic year over multiple facilitators](single-facilitator-preferred-whole-year.md) — related
 - [Anxiety during standardized-patient simulation can be managed by increasing simulation opportunities and providing sufficient debriefing time, according to the authors' interpretation.](debriefing-to-manage-sp-simulation-anxiety.md) — related
 - [Students report that an interprofessional facilitator team providing immediate feedback helped consolidate learning and promote clinical reasoning](interprofessional-facilitator-feedback-consolidates-learning.md) — related
 - [Instructors identified debriefing as critical to training success but felt anxious about their debriefing expertise, especially across hierarchies](instructor-debriefing-anxiety-hierarchy.md) — related
 - [Seven undergraduate nursing students reported improved reasoning competency and understanding of the reasoning flow after using the debriefing protocol](debriefing-protocol-feasibility-focus-groups.md) — related
 - [Five mechanisms supported learning in powerful SBE narratives: verisimilitude; feedback, debriefing and facilitation; observation of self and others; repetition of activities; and role-playing the patient](sbe-learning-mechanism-themes.md) — related
-- India field trial: 22 of 24 participants felt well-prepared to facilitate, with facilitator interaction, workshop structure, and quality improvement content rated most effective — related
 - [Simulation facilitators carried multiple roles of teaching, promoting reflection and assessing needs, unlike traditional needs assessment facilitators](simulation-facilitator-multiple-roles.md) — related
 - [Students reported very high satisfaction with the standardised patient interactions, valuing realism, SP feedback and debrief sessions](sp-workshop-high-satisfaction.md) — related
 - [The teacher played a vital role in the session's success by providing guidance, expert comments and a supportive environment](teacher-guidance-vital-holistic-feedback-session.md) — related
@@ -90,3 +87,4 @@ Qualitative thematic finding from focus group discussions with 40 nursing studen
 - [Trainee satisfaction is very high for both VR and role-playing BLS training, with minimal difference between them](high-satisfaction-vr-and-role-playing-bls-training.md) — related
 - [Peer-led and instructor-led groups showed no significant differences in knowledge, debriefing experience, satisfaction, or self-confidence after simulation](no-group-differences-debriefing-outcomes.md) — related
 - [Student-centred learning yields higher overall satisfaction, perceived facilitator expertise, and interaction quality than self-directed learning](scl-higher-satisfaction-facilitator-expertise.md) — related
+- [Instructor qualitative feedback found ChatGPT strong in objectives and structured debriefing but deficient in consistent provision of dynamic vital signs](chatgpt-vital-signs-provision-deficiency.md) — related

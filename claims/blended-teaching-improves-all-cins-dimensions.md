@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Blended teaching improved every CINS dimension, with the largest between-group difference in critical thinking and reasoning
-description: Blended teaching improved every CINS dimension, with the largest between-group difference in critical thinking and reasoning
+title: "Nursing students in blended teaching rated themselves higher on every CINS competence dimension than students in usual teaching, with the largest t value for critical thinking and reasoning"
+description: "Nursing students in blended teaching rated themselves higher on every CINS competence dimension than students in usual teaching, with the largest t value for critical thinking and reasoning"
 id: blended-teaching-improves-all-cins-dimensions
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 2
 ---
 
-# Blended teaching improved every CINS dimension, with the largest between-group difference in critical thinking and reasoning
+# Nursing students in blended teaching rated themselves higher on every CINS competence dimension than students in usual teaching, with the largest t value for critical thinking and reasoning
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
 > **Currency** · newest study 2022 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i?` All six CINS dimensions (clinical biomedical science, general clinical skills, critical thinking and reasoning, caring, ethics and accountability, lifelong learning) were higher in the experimental group after the course. [→ Jiayuan Zhang 2022](#jiayuan-zhang-2022)
+`q3 i?` All six CINS dimensions (clinical biomedical science, general clinical skills, critical thinking and reasoning, caring, ethics and accountability, lifelong learning) were self-rated higher in the experimental group after the course. [→ Jiayuan Zhang 2022](#jiayuan-zhang-2022)
 
 ## Evidence
 
@@ -42,7 +42,7 @@ Post-course CINS dimension comparisons in Table 1 of the RCT. Critical thinking 
 > "Critical thinking and reasoning 13.41 (1.19) 11.57 (1.63) 7.40 <0.01"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Table 2 prints the learning strategies row the wrong way round (experimental 47.60, control 49.28); the printed totals add up only if the two values are swapped, which agrees with the text. The article also names a paired t-test for two independent groups of 64 and 59.
 
 ## Related Claims
 - [BOPPPS-CBL raises Mini-CEX clinical competence scores in six of seven dimensions but not physical examination skills](boppps-cbl-mini-cex-six-dimensions-higher.md) — related

@@ -56,6 +56,7 @@ Based on its finding of convincing causal evidence that bullying victimization c
 - [Implement school-wide policy action to address weight-based teasing and bullying](school-wide-policy-weight-based-teasing.md)
 - [Develop customized anti-bullying intervention strategies according to the neurocognitive profile of students in each school](customized-interventions-student-neurocognitive-profiles.md)
 - [Context-specific school and community initiatives: awareness campaigns, stipends, counseling, gender-sensitive supports, and infrastructure improvement](haor-context-specific-education-initiatives.md)
+- [Prioritize efficacy-building instruction, anxiety-sensitive homework design, and anti-bullying policy in MENA intervention research](efficacy-homework-antibullying-priorities-mena.md)
 
 ## Examples
 -

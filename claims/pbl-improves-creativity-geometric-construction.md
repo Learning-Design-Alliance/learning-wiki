@@ -40,7 +40,7 @@ Quasi-experimental t-test comparison after the 15-week intervention; the control
 > "In terms of creativity, the mean score of the control group (M = 2.98, SD = 0.68) was significantly lower than that of the experimental group (M = 4.05, SD = 0.83). The t-value of 4.23* indicated a statistically significant difference (p < 0.05)."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Printed statistics cannot be right: with 49 experimental and 53 control students, the printed means and SDs give t of about 2.7 (critical thinking), 5.1 (problem-solving), 7.1 (creativity) and 6.4 (decision-making), not the printed 1.52, 2.86, 4.23 and 1.67; the 'non-significant' decision-making and critical-thinking results would be significant.
 
 ## Related Claims
 - [Students in a 15-week PBL geometry course rated their problem-solving gains significantly higher than students given traditional instruction](pbl-improves-problem-solving-geometric-construction.md) — related
@@ -52,3 +52,4 @@ Quasi-experimental t-test comparison after the 15-week intervention; the control
 - [Senior high school students taught with generative AI-supported instruction scored significantly higher on geometric reasoning and proof construction than students taught conventionally](genai-instruction-higher-geometry-proof-scores.md) — related
 - [Both instructional groups improved significantly from pre-test to post-test, with larger gains in the generative AI-supported group](genai-geometry-within-group-gains.md) — related
 - [Experimental students far more often constructed accurately labeled circular cake models (93.3% vs 33.3%), while creative problem-solving differences did not reach significance](ai-sbl-artifact-model-construction.md) — related
+- [Students taught with QR-supported PBL produced higher expert-rated creative performance on an individual task](pbl-qr-codes-raised-creative-performance.md) — related

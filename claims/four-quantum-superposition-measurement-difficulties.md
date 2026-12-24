@@ -45,7 +45,6 @@ The article's barrier-selection section identifies four recurrent difficulties f
 
 
 ## Related Claims
-- Teaching of complex quantum behavior — time dependence, superposition, and the measurement problem — is barely investigated at the secondary and lower undergraduate level — a broader claim this one bears on
 - [Maps based on relations between observables make explicit the eigenstate and commutation knowledge that textbooks underemphasize and students struggle to acquire](observable-relation-maps-eigenstate-difficulties.md) — related
 - [Graduate students often ignore whether the initial state is an eigenstate of the Hamiltonian when reasoning about time dependence of spin expectation values](students-ignore-stationary-state-condition-spin-expectation-values.md) — related
 - [Advanced undergraduate and graduate students frequently confuse vectors and directions in 3D physical space with state vectors and operators in Hilbert space](confounding-physical-space-hilbert-space-qm.md) — related

@@ -45,5 +45,4 @@ Within-group paired comparison in the intervention group (n = 35): NESS rose des
 
 
 ## Related Claims
-- CTDS systematicity correlated negatively with NESS nursing education stress at posttest (r = −0.385) — related
 - [A 14-week structured critical thinking course raised first-year nursing students' CTDS critical thinking disposition scores relative to a control elective group](ct-course-raises-ctds-nursing-students.md) — related

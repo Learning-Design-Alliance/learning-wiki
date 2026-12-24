@@ -42,15 +42,15 @@ In the discussion of the within-subject game study, the authors state "a boundar
 > "Crucially, our results show that there is a boundary condition for the effective utilization of the adaptation of difficulty. The strength of difficulty adaptation needs to surpass a certain threshold to influence motivational outcomes."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Task correctness is a proportion (level means 0.30 to 0.94), so the printed variance of 0.7 in basic levels is impossible; the F of 14 is computed from it.
 
 ## Learner Variables
 - [Interest](../learner-variables/interest.md) — outcome: instruction changes it
 
 ## Related Claims
 - [Major downward difficulty adaptation increases situational interest in game-based math learning, while major upward adaptation decreases it and minor adaptation has no effect](difficulty-adaptation-strength-direction-situational-interest.md) — related
-- [Only participants receiving major difficulty adaptation reported significant changes in perceived difficulty](difficulty-adaptation-perceived-difficulty-changes.md) — a narrower finding that bears on this claim
+- [Only learners given the largest difficulty adaptations reported significant changes in perceived difficulty, and the changes were small](difficulty-adaptation-perceived-difficulty-changes.md) — a narrower finding that bears on this claim
 - [Difficulty adaptation significantly changed task correctness according to the strength and direction of adaptation (manipulation check)](difficulty-adaptation-manipulation-check-task-correctness.md) — related
 - [Adaptive versus non-adaptive ITS condition showed no significant differences in mental effort, subjective difficulty, or enjoyment](adaptive-its-no-difference-cognitive-load-enjoyment.md) — related
 - [Conscientiousness exploratorily moderated the effect of ITS condition on subjective difficulty and enjoyment](conscientiousness-moderates-difficulty-enjoyment-adaptive-its.md) — related
-- [Difficulty adaptation significantly reduced the variance of task correctness and perceived difficulty across learners](adaptation-balances-outcome-variance-across-learners.md) — related
+- [Task correctness and perceived difficulty varied less across learners in difficulty-adapted game levels than in the basic levels before them](adaptation-balances-outcome-variance-across-learners.md) — related

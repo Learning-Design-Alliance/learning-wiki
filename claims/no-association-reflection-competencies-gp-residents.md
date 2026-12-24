@@ -46,5 +46,4 @@ Cross-sectional pilot in three French medical schools: 50 residents' reflective 
 
 ## Related Claims
 - [The 'Analysis and meaning making' reflection criterion showed a significant opposite association with PCE, HACC, EPICH and Prof competency levels](analysis-meaning-making-opposite-association.md) — related
-- Residents' overall reflection levels were low: 58% at thoughtful action, only 4% reaching critical reflection, with 40% showing transformative learning — related
 - [More residents were rated competent in lower than higher reflection levels, opposite to the hypothesis, for PCE (OR 0.11) and EPICH (OR 0.16)](opposite-association-reflection-competence-pce-epich.md) — related

@@ -56,6 +56,7 @@ The curriculum places simulator training as the first step so trainees can begin
 - [Sequence laparoscopic training from box trainers and simulators with preset proficiency benchmarks before cadaver training](simulator-benchmarks-before-cadaver-training.md)
 - [Structured stepwise endodontic curriculum: preclinical training, clinical observation, then supervised clinical practice](stepwise-endodontic-curriculum-preclinical-observation-practice.md)
 - [Deliver the initial CIED learning curve in metrics-based simulation to a proficiency benchmark before in vivo practice](simulation-first-learning-curve-cied-strategy.md)
+- [Four-phase ET-VR training initiation protocol: Description, Calibration, Tolerance Testing, Monitoring](four-phase-etvr-initiation-protocol.md)
 
 ## Examples
 -

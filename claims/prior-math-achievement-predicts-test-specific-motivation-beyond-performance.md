@@ -64,7 +64,6 @@ In the same Model 3 student-level analyses, attendance of advanced high-school m
 
 
 ## Related Claims
-- Variance in beginning STEM students' test-specific motivation and performance during a math test is primarily between-student, with smaller content-level and residual situation-specific components — related
 - [Test performance, but not test-specific motivational beliefs, predicts end-of-term exam performance in math-intensive STEM courses](math-test-performance-predicts-end-of-term-stem-exam.md) — related
 - [Person × Situation interactions: prior achievement amplifies performance effects on motivation, gender moderates the performance–self-concept link, and difficulty effects depend on prior math exposure](person-situation-interactions-situated-motivation-math.md) — related
 - [Students' situation-specific and average test performance predict their test-specific self-concept, intrinsic and utility values, and perceived costs](test-performance-predicts-situation-specific-motivation.md) — related

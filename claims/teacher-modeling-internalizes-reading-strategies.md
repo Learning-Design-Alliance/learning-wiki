@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Teacher modeling with worked examples helped EFL students internalize reading comprehension strategies
-description: Teacher modeling with worked examples helped EFL students internalize reading comprehension strategies
+title: "In questionnaire comments, some EFL students valued the teacher's worked examples of reading strategies, which the author read as supporting their internalization of the strategies"
+description: "In questionnaire comments, some EFL students valued the teacher's worked examples of reading strategies, which the author read as supporting their internalization of the strategies"
 id: teacher-modeling-internalizes-reading-strategies
 status: review
 generated:
@@ -9,7 +9,6 @@ generated:
   at: 2026-10-02
 evidence_strength: weak
 newest_evidence: 2025
-source_checked: 2026-12-04
 sources:
   - id: üstündağ-algın-2025
     resource: "https://doi.org/10.61871/mj.v49n4-2"
@@ -21,14 +20,14 @@ sources:
     rigour: "?"
 ---
 
-# Teacher modeling with worked examples helped EFL students internalize reading comprehension strategies
+# In questionnaire comments, some EFL students valued the teacher's worked examples of reading strategies, which the author read as supporting their internalization of the strategies
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · qualitative `r?` · `q1`
-> **Currency** · newest study 2025 · checked against its sources 2026-12-04 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q1 i?` Students' questionnaire reflections indicated that the teacher explaining and giving examples as a role model supported their internalization of the comprehension strategies. [→ Üstündağ-Algın 2025](#ustundag-algn-2025)
+`q1 i?` Some students' questionnaire comments praised the teacher's explaining and giving examples; the author interpreted this as modeling supporting their internalization of the comprehension strategies, which was not measured. [→ Üstündağ-Algın 2025](#ustundag-algn-2025)
 
 ## Evidence
 
@@ -43,6 +42,7 @@ Qualitative finding from the experimental group questionnaire in the Findings se
 > "the teacher giving examples as role models in the classroom paved the way for internalizing comprehension strategies"
 
 ## Discussion
+Problems in the article itself, found on checking this page against it: The Mann-Whitney result (U = 625, mean ranks 38 and 13, n = 25 each) means every experimental score beat every control score, and its p is printed as .05 although such a result gives p far below .001; the text also reports the mean ranks as mean achievement scores.
 
 ## Learner Variables
 - [Self-Regulation](../learner-variables/self-regulation.md) — outcome: instruction changes it
@@ -52,7 +52,5 @@ Qualitative finding from the experimental group questionnaire in the Findings se
 - [Reading Strategy Instruction Improves Comprehension](reading-strategy-instruction-improves-comprehension.md) — the general claim this finding bears on, with the studies behind it
 
 - [Example-based sequences outperform problem-only practice for novices, and fading support is argued to aid transfer](worked-examples-with-practice-improve-transfer.md) — the general claim this finding bears on, with the studies behind it
-- [All experimental group EFL students expressed positive perspectives on explicit instruction of reading comprehension strategies](efl-students-positive-views-explicit-strategy-instruction.md) — related
-- Experimental and control groups showed no significant pre-test difference in reading comprehension before treatment — related
-- [Explicit instruction of four reading comprehension strategies with short stories yields higher reading comprehension post-test scores than regular syllabus instruction in EFL preparatory students](explicit-strategy-instruction-short-stories-improve-efl-reading-comprehension.md) — related
+- [EFL preparatory students explicitly taught four reading comprehension strategies with short stories scored higher on a reading comprehension post-test than a non-randomised group following the regular syllabus, in a study with no pre-test](explicit-strategy-instruction-short-stories-improve-efl-reading-comprehension.md) — related
 - [Metacognitive strategy use correlates positively with EFL reading comprehension achievement (r = .54)](metacognitive-strategy-use-reading-achievement-correlation.md) — related

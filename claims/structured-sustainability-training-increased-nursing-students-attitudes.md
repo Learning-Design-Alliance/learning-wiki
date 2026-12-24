@@ -1,7 +1,7 @@
 ---
 type: claim
-title: A structured educational training program produced significantly higher total sustainability attitude scores among nursing students than the standard curriculum
-description: A structured educational training program produced significantly higher total sustainability attitude scores among nursing students than the standard curriculum
+title: "Nursing students who took a structured sustainability programme reported more positive sustainability attitudes at post-test than students on the standard curriculum, in a non-randomised comparison with no baseline"
+description: "Nursing students who took a structured sustainability programme reported more positive sustainability attitudes at post-test than students on the standard curriculum, in a non-randomised comparison with no baseline"
 id: structured-sustainability-training-increased-nursing-students-attitudes
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 2
 ---
 
-# A structured educational training program produced significantly higher total sustainability attitude scores among nursing students than the standard curriculum
+# Nursing students who took a structured sustainability programme reported more positive sustainability attitudes at post-test than students on the standard curriculum, in a non-randomised comparison with no baseline
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2` · `i3` large
@@ -37,13 +37,13 @@ Mirfat Mohamed Labib Elkashif, Doaa Mostafa Sheashaa, Mohamed Sayed Abdellatif, 
 
 `q2 · i3` · `causal · r2`
 
-Between-group comparison of post-intervention attitude scores in the quasi-experiment (120 vs 120 students). The intervention group's total attitude score was "38.25 ± 2.13" versus 24.45 ± 3.90, with "Cohen's d = 4.39, t = 34.002, p < 0.001".
+Between-group comparison of post-intervention attitude scores in the post-test-only quasi-experiment (120 vs 120 students, not randomised, no baseline). The intervention group's total attitude score was "38.25 ± 2.13" versus 24.45 ± 3.90, with "Cohen's d = 4.39, t = 34.002, p < 0.001".
 
 > "The total attitude score was 38.25 ± 2.13 in the study group versus 24.45 ± 3.90 in controls, with a very large effect size (Cohen's d = 4.39, t = 34.002, p < 0.001)."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Knowledge is described as scored 0-9 (one point per correct answer) with "good" at 7-9 points, but Table 5 reports total knowledge means of 39.40 and 27.53, which only fit a 9-45 sum of agreement ratings.
 
 ## Related Claims
-- [A structured educational training program produced significantly higher total sustainability knowledge scores among nursing students than the standard curriculum](structured-sustainability-training-increased-nursing-students-knowledge.md) — related
-- [A structured educational training program produced significantly higher self-reported sustainable behavior scores among nursing students than the standard curriculum](structured-sustainability-training-increased-self-reported-behaviors.md) — related
+- [Nursing students who took a structured sustainability programme agreed more strongly with sustainability knowledge statements at post-test than students on the standard curriculum, in a non-randomised comparison with no baseline](structured-sustainability-training-increased-nursing-students-knowledge.md) — related
+- [Nursing students who took a structured sustainability programme reported more sustainable behaviors at post-test than students on the standard curriculum, in a non-randomised comparison with no baseline](structured-sustainability-training-increased-self-reported-behaviors.md) — related

@@ -45,6 +45,5 @@ Quasi-experimental observational study of RTOP-observed physics lessons in Ugand
 
 
 ## Related Claims
-- Female teachers' physics classroom practices scored statistically significantly higher than male teachers' practices — related
 - [PBL-trained teachers reformed their teaching across RTOP items in the 3.78–3.97 range while control-group teachers scored below 2 except items 6 and 8](rtop-item-scores-pbl-versus-control.md) — a narrower finding that bears on this claim
 - [No significant difference in physics classroom practices between Government and Private schools](no-school-ownership-difference-rtop-uganda.md) — related

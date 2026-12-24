@@ -38,12 +38,12 @@ Yongsheng Pan, Wenqi Wang, Dong Zhang, Xiangui Bu, Qi Ling. (2026). Short-term e
 
 `q2 · i?` · `causal · r2`
 
-Null interaction results from the ANOVA analysis of eight outcome measures in the crossover teaching experiment (overhead-shot description p = 0.28, η² = 0.05; chest-pass description p = 0.07). No standardized effect size was printed for the null contrasts, so equivalence was not tested.
+Null interaction results from the ANOVA analysis of eight outcome measures in the crossover teaching experiment (overhead-shot description p = 0.28, η² = 0.05; chest-pass description p = 0.07, η² = 0.14; demonstration η² = 0.01 and 0.04). With 24 students the chest-pass description result is inconclusive, and equivalence was not tested.
 
 > "No significant interaction effects were observed for Demonstration or Description Scores in either technique."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Table 4 cannot be right as labelled: its chest-pass description mean (9.08 ± 1.72) exceeds the 9-point maximum and its overhead-shot demonstration mean (6.58) exceeds the 5-point maximum; the two skills appear swapped there, and Table 6 matches it only after swapping.
 
 ## Related Claims
 - [The peer teaching model produces significantly greater gains in basketball pedagogical key-point scores (SCK) than conventional teacher-led instruction for both overhead shooting and chest passing](peer-teaching-improves-sck-pedagogy-basketball.md) — related

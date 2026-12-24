@@ -60,9 +60,12 @@ Structured peer discussion of this kind is a form of [Active Learning](../princi
 6. Students individually write a final response, converting discussion into durable written reasoning.
 
 ## Related Strategies
+
 - [Think-Pair-Share](../patterns/think-pair-share.md) — the discussion web is essentially a think-pair-share with an argumentative graphic organizer and a fourth (square) stage
 - [Jigsaw](jigsaw.md) — an alternative cooperative structure when the goal is distributing content rather than weighing positions
 - [Reciprocal Teaching](../elements/reciprocal-teaching.md) — another structured discussion routine applied to text comprehension
+- [Use process-structured group discussions with visual scaffolds to foster dispositions for participation in SSI debates](process-structured-ssi-discussions-for-dispositions.md)
+- [Turn a debate into an argumentative text, or the reverse](turn-a-debate-into-an-argumentative-text.md)
 
 ## Examples
 - **Literature (secondary ELA):** After reading a short story, students web the question "Was the protagonist's final decision justified?" — pairs cite textual evidence for and against before the class synthesis.

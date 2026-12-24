@@ -43,11 +43,11 @@ Exploratory, non-preregistered Pearson correlations on change scores (Δ = ST �
 > "within the CVSMPM subgroup, technical improvement was positively correlated with shot-put distance (r = 0.505, p = 0.048), and in the PM subgroup, technical score was positively correlated with feeling scale during warm-up (r = 0.570, p = 0.006). No other correlation reached significance (p > 0.05)."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The subgroup correlations do not fit the stated n of about 20: r = 0.505 with p = 0.048 implies n of about 16, and r = 0.570 with p = 0.006 implies about 22.
 
 ## Related Claims
 - [Feeling-scale (affective) scores increased with large effects in the combined and music-only conditions relative to a control group whose affect deteriorated](preferred-music-feeling-scale-improvement.md) — related
-- [Combined VSM and preferred music during warm-up is associated with medium-to-large descriptive effect-size advantages over control in shot-put distance across a nine-week learning program](vsm-preferred-music-combined-shot-put-distance.md) — related
-- [Combined VSM and music, and VSM alone, produced larger technical-score gains than control at formative and summative assessments](vsm-technical-score-gains-vs-control.md) — related
+- [Combined VSM and preferred music during warm-up showed medium descriptive advantages over control in shot-put distance across a nine-week program, though the time × group interaction was not significant](vsm-preferred-music-combined-shot-put-distance.md) — related
+- [Classes given combined VSM and music, or VSM alone, showed larger technical-score gains than the control class at formative and summative assessments](vsm-technical-score-gains-vs-control.md) — related
 - [Situational motivation improved in the combined and music-only conditions versus control, with no motivational change in the control group](warm-up-strategies-situational-motivation-gains.md) — related
-- [All four groups improved physical and technical performance over the nine-week program, with control gains indicating substantial practice/familiarization effects](control-group-practice-familiarization-gains.md) — related
+- [All four groups improved physical and technical performance over the nine-week program; the very large technical gain even in the control group likely reflects practice or familiarization](control-group-practice-familiarization-gains.md) — related

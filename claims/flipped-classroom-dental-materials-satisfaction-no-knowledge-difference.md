@@ -69,7 +69,7 @@ Controlled before-and-after study (Binnie et al.) evaluating undergraduate denta
 - [Flipped classroom significantly improves theoretical exam scores over lecture-based learning in Chinese undergraduate preventive medicine courses (pooled SMD 0.99)](fc-theoretical-exam-smd-099-preventive-medicine.md) — related
 - [Flipped classroom significantly improves practical exam scores over lecture-based learning (pooled SMD 0.50)](fc-practical-exam-smd-050.md) — related
 - [Flipped classrooms are associated with higher theoretical knowledge scores than lecture-based teaching in medical education (pooled SMD = 1.26), with very high heterogeneity](flipped-classroom-theoretical-knowledge-medical-education.md) — related
-- [Flipped classroom combined with active-learning activities yields higher pooled exam scores than flipped classroom with minimal discussion in introductory A&P](flipped-active-learning-higher-pooled-exam-scores-ap.md) — related
+- [In introductory A&P, a flipped section with active-learning activities had higher pooled exam scores than a flipped section with minimal discussion](flipped-active-learning-higher-pooled-exam-scores-ap.md) — related
 - [Most reviewed studies found active learning improved satisfaction and knowledge acquisition and was superior to traditional lectures](active-learning-superior-lectures-dental-classroom.md) — a broader claim this one bears on
 - [Emerging teaching methods (PBL, CBL, FC) significantly improve dental students' exam scores compared to lecture-based learning](emerging-methods-improve-dental-exam-scores.md) — reports the opposite
 - [Group discussion (case-oriented small group discussion and Jigsaw) improves perceptions and retention versus lectures in dental materials science](group-discussion-jigsaw-dental-materials.md) — reports the opposite
@@ -79,3 +79,4 @@ Controlled before-and-after study (Binnie et al.) evaluating undergraduate denta
 - [K-12 flipped classrooms yield neutral or positive effects on student achievement compared with traditional classrooms, with no reported detrimental effect](k12-flipped-classroom-achievement-neutral-or-positive.md) — related
 - [Students in the flipped section reported higher satisfaction and perceived learning despite equivalent exam grades](flipped-section-higher-perceived-learning-satisfaction.md) — related
 - [Medical students typically indicate a preference for flipped classroom active learning environments over traditional lecture-based instruction](students-prefer-flipped-over-lecture.md) — related
+- [Plant taxonomy students in a smart-platform-supported flipped classroom scored slightly higher on the theory exam than the previous year's lecture cohort (d = 0.33)](flipped-classroom-theory-exam-advantage-plant-taxonomy.md) — related

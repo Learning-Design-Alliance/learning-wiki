@@ -60,5 +60,4 @@ Content analysis of online students' open-ended evaluation comments. "Ten studen
 
 
 ## Related Claims
-- Educators reported overall satisfaction of 3.44 on a 5-point Likert scale with switching to online mode — related
 - [Students rated the virtual surgical skills session highly, with a mean overall rating of 8.85 out of 10](virtual-session-high-satisfaction-rating.md) — related

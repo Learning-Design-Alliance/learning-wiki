@@ -46,5 +46,5 @@ Instructor observation and unsolicited reports from independent parties about th
 
 ## Related Claims
 - [Instructor observation of parcial resolutions found work that was generally ordered, included the corresponding graphs, and postponed numeric substitution to final stages of the solutions.](exam-resolutions-ordered-graphs-postponed-numerics.md) — related
-- [Interactive elements (worksheets and computer exercises) helped students better understand the lecture's content, with students scoring about two-thirds of the points on the worksheet-supported exam question versus usually well under half on similar questions](interactive-elements-improve-content-understanding-atomistic-modeling.md) — related
+- [Students in one small course reported that worksheets and computer exercises helped them understand the lecture's content, and they scored about two-thirds of the points on the worksheet-supported exam question versus usually well under half on similar questions](interactive-elements-improve-content-understanding-atomistic-modeling.md) — related
 - [In one first-year physics teacher-training course, students positively valued the Algoritmos-Rayuela strategy for ordering information, orienting the solution steps and making their work comprehensible to a third party.](algoritmos-rayuela-positively-valued-testimonies.md) — related

@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Hybrid teaching produced significantly higher subjective-question scores, which the authors interpret as evidence of gains in knowledge application and comprehensive analytical skills
-description: Hybrid teaching produced significantly higher subjective-question scores, which the authors interpret as evidence of gains in knowledge application and comprehensive analytical skills
+title: "Cohorts taught with OBE-based hybrid teaching scored higher on subjective exam questions than an earlier traditionally taught cohort, which the authors read as better knowledge application"
+description: "Cohorts taught with OBE-based hybrid teaching scored higher on subjective exam questions than an earlier traditionally taught cohort, which the authors read as better knowledge application"
 id: subjective-scores-higher-hybrid
 status: review
 generated:
@@ -24,7 +24,7 @@ sources:
     rigour: 1
 ---
 
-# Hybrid teaching produced significantly higher subjective-question scores, which the authors interpret as evidence of gains in knowledge application and comprehensive analytical skills
+# Cohorts taught with OBE-based hybrid teaching scored higher on subjective exam questions than an earlier traditionally taught cohort, which the authors read as better knowledge application
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 2 studies · 2 causal `r1` · `q2`
@@ -62,7 +62,8 @@ One-way ANOVA across the four classes on subjective scores, F = 70.254, p < 0.00
 
 ## Related Claims
 - [The collaborative learning group achieved significantly higher scores on comprehensive analytical exam questions, while basic knowledge question scores showed no significant difference](collaborative-model-higher-comprehensive-analytical-scores.md) — related
-- [OBE-based hybrid teaching produced substantially higher written examination scores than traditional instruction, with all three reform classes outperforming the control class](obe-hybrid-higher-written-exam-scores.md) — related
+- [Three cohorts taught with OBE-based hybrid teaching each scored higher on the written environmental health examination than an earlier cohort taught traditionally](obe-hybrid-higher-written-exam-scores.md) — related
 - [Postassessment theoretical knowledge, clinical skill and total scores were significantly higher in the hybrid BOPPPS group than in the traditional-teaching control group](boppps-gyn-postassessment-scores-higher.md) — related
 - [Strategy-trained students significantly outperformed control students on the posttest objective and subjective measures](strategy-training-posttest-group-differences.md) — related
 - [The ARCS + BOPPPS blended learning model significantly improves practical skills, innovative ability, and overall comprehensive competency but not theoretical knowledge](arcs-boppps-blended-model-improves-competencies-not-theoretical-knowledge.md) — related
+- [The experimental group scored higher than the control group on all four Text Linguistics mastery indicators, including comprehensive text analysis using AI (p < 0.001)](ai-group-higher-linguistics-mastery.md) — related

@@ -66,12 +66,12 @@ Interview finding from Theme 2, sub-theme 3: students reported simulation "enabl
 ## Related Claims
 - [Simulation-based BLS training evokes strong emotional engagement and builds nursing students' confidence through repeated practice in a safe, mistake-tolerant environment](simulation-bls-emotional-engagement-confidence.md) — a broader claim this one bears on
 - [Students perceive virtual simulation as creating equitable, low-pressure, psychologically safe environments that enable autonomy and confidence](virtual-simulation-low-pressure-psychological-safety.md) — related
-- [Learners valued safe, repeatable, nonjudgmental AI practice environments that reduced anxiety and bridged the theory-practice gap](ai-simulation-safe-practice-environments.md) — a broader claim this one bears on
+- [In qualitative studies, learners valued safe, repeatable, nonjudgmental AI practice environments and said they felt less anxious and better able to bridge theory and practice](ai-simulation-safe-practice-environments.md) — a broader claim this one bears on
 - [The vast majority of nursing students report positive emotional experiences in virtual simulation teaching, including excitement, reduced psychological burden, and boosted confidence](vs-positive-emotional-experiences.md) — related
 - [Virtual dissection tables allow students to practice procedures in a low-risk environment where errors can be recognized and virtually reverted without consequences](vdt-low-risk-error-recovery-practice.md) — related
 - [Rwandan medical students recommend integrating simulation into the curriculum with early procedural skills training to improve patient outcomes](students-recommend-curriculum-integration-early-simulation.md) — related
 - [LTT is valued for practising rare technical skills, especially haemorrhage control, that learners are not otherwise exposed to in clinical practice](ltt-valued-rare-haemorrhage-skills.md) — possibly the same claim (merge candidate)
 - [After using the low-cost laparoscopy simulator, 76.4% of medical students reported acquired confidence in performing video-surgical procedures, up from 2% initially feeling safe (p<0.0001)](low-cost-laparoscopy-simulator-increased-student-confidence.md) — related
-- Surgical educators and trainees hold an overwhelmingly positive attitude toward simulation as an adjunct to acquiring surgical skills — related
 - [Students perceived the gamified quizzes as a risk-free anonymous environment for practicing histology without fear of judgment](kahoot-risk-free-anonymous-practice-environment.md) — related
 - [A Safe Delivery mHealth application supports continuous learning about childbirth complications without interrupting health services](safe-delivery-mhealth-app-continuous-learning-rwanda.md) — related
+- [Students perceive AI simulations as transforming clinical skills training by enabling low-pressure repeated practice](ai-simulations-transform-skills-training-perceived.md) — related

@@ -16,7 +16,7 @@ sources:
     title: "Allison Mool · Jacob Schmid · Thomas Johnston · Kodi J. Smith McCoy · Zachary Patterson · Hannah Feldt · William Thomas · Emma Fenner · Kevin Lu · Raya Gandhi · Adam Western · Brendan Seabold · Daniel Vollmer · Roshan Nallaveettil · Anthony Fanelli · Logan Schmillen · Shelley Tischkau · Anna T. Cianciolo · Pinckney Benedict · Richard Selinfreund. (2026). Using Generative AI to Simulate Patient History-Taking in a Problem-Based Learning Tutorial: A Mixed-Methods Study. Technology, Knowledge and Learning. https://doi.org/10.1007/s10758-025-09929-4"
     author: Allison Mool · Jacob Schmid · Thomas Johnston · Kodi J. Smith McCoy · Zachary Patterson · Hannah Feldt · William Thomas · Emma Fenner · Kevin Lu · Raya Gandhi · Adam Western · Brendan Seabold · Daniel Vollmer · Roshan Nallaveettil · Anthony Fanelli · Logan Schmillen · Shelley Tischkau · Anna T. Cianciolo · Pinckney Benedict · Richard Selinfreund
     q: 2
-    i: "?"
+    i: 3
     kind: causal
     rigour: 1
 ---
@@ -24,11 +24,11 @@ sources:
 # GenAI-condition students rated their PBL tutorial significantly higher after the tutorial than they rated their previous ePBLM-based experiences, especially clinical accuracy
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r1` · `q2`
+> **Evidence** · 1 study · causal `r1` · `q2` · `i3` large
 > **Currency** · newest study 2026 · checked against its sources 2026-10-20 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
-`q2 i?` GenAI students' post-tutorial perception ratings rose significantly relative to their pre-tutorial ratings of ePBLM tutorials (beta = 5.77, p = .013), while ePBLM students' ratings did not change. [→ Allison Mool · Jacob Schmid · Thomas Johnston · Kodi J. Smith McCoy · Zachary Patterson · Hannah Feldt · William Thomas · Emma Fenner · Kevin Lu · Raya Gandhi · Adam Western · Brendan Seabold · Daniel Vollmer · Roshan Nallaveettil · Anthony Fanelli · Logan Schmillen · Shelley Tischkau · Anna T. Cianciolo · Pinckney Benedict · Richard Selinfreund 2026](#allison-mool-jacob-schmid-thomas-johnston-kodi-j-smith-mccoy-zachary-patterson-hannah-feldt-william-thomas-emma-fenner-kevin-lu-raya-gandhi-adam-western-brendan-seabold-daniel-vollmer-roshan-nallaveettil-anthony-fanelli-logan-schmillen-shelley-tischkau-anna-t-cianciolo-pinckney-benedict-richard-selinfreund-2026)
+`q2 i3` GenAI students' post-tutorial perception ratings rose significantly relative to their pre-tutorial ratings of ePBLM tutorials (beta = 5.77, p = .013), while ePBLM students' ratings did not change. [→ Allison Mool · Jacob Schmid · Thomas Johnston · Kodi J. Smith McCoy · Zachary Patterson · Hannah Feldt · William Thomas · Emma Fenner · Kevin Lu · Raya Gandhi · Adam Western · Brendan Seabold · Daniel Vollmer · Roshan Nallaveettil · Anthony Fanelli · Logan Schmillen · Shelley Tischkau · Anna T. Cianciolo · Pinckney Benedict · Richard Selinfreund 2026](#allison-mool-jacob-schmid-thomas-johnston-kodi-j-smith-mccoy-zachary-patterson-hannah-feldt-william-thomas-emma-fenner-kevin-lu-raya-gandhi-adam-western-brendan-seabold-daniel-vollmer-roshan-nallaveettil-anthony-fanelli-logan-schmillen-shelley-tischkau-anna-t-cianciolo-pinckney-benedict-richard-selinfreund-2026)
 
 ## Evidence
 
@@ -36,9 +36,9 @@ sources:
 
 Allison Mool · Jacob Schmid · Thomas Johnston · Kodi J. Smith McCoy · Zachary Patterson · Hannah Feldt · William Thomas · Emma Fenner · Kevin Lu · Raya Gandhi · Adam Western · Brendan Seabold · Daniel Vollmer · Roshan Nallaveettil · Anthony Fanelli · Logan Schmillen · Shelley Tischkau · Anna T. Cianciolo · Pinckney Benedict · Richard Selinfreund. (2026). Using Generative AI to Simulate Patient History-Taking in a Problem-Based Learning Tutorial: A Mixed-Methods Study. Technology, Knowledge and Learning. https://doi.org/10.1007/s10758-025-09929-4
 
-`q2 · i?` · `causal · r1`
+`q2 · i3` · `causal · r1`
 
-Regression analysis of the 8-item Learner Perceptions Survey completed by 26 second-year students (13 per condition) before and after the tutorial. The time-by-condition interaction favored genAI only; the article reports "beta = 5.77, 95% CI [1.27, 10.27], t(48) = 2.58, p = .013" with no standardized effect size.
+Regression analysis of the 8-item Learner Perceptions Survey completed by 26 second-year students (13 per condition) before and after the tutorial. The time-by-condition interaction favored genAI only; the article reports "beta = 5.77, 95% CI [1.27, 10.27], t(48) = 2.58, p = .013", with a standardized beta of 1.27 (95% CI [0.28, 2.27]).
 
 > "Linear regression modeling of the learner perceptions survey data (formula: survey_total ~ time * condition) revealed a significant effect of time (pre- vs. post-tutorial) for the genAI condition only [beta = 5.77, 95% CI [1.27, 10.27], t(48) = 2.58, p = .013"
 

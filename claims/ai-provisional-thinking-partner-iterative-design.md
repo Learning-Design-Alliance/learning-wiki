@@ -43,7 +43,7 @@ Qualitative strand findings on AI-supported learning design from lesson plans an
 > "AI became a starting point for thinking. I did not simply copy the outputs, but used them to improve and reshape my lesson design."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Table 2 contradicts the text: the table prints gains of 1.10 to 1.61 with d of 1.58 to 2.06 and p < .001, with "[insert]" left in the confidence-interval cells, while section 4.7 and the abstract report differences of -0.01 to 0.40, none significant. No quantitative result from this article should be used; the four claims here rest on its qualitative strand only.
 
 ## Related Claims
 - [AI-supported design iteration consists of generation, selection, evaluation, and revision rather than one-off generation](ai-iteration-generation-selection-evaluation-revision.md) — possibly the same claim (merge candidate)
@@ -56,3 +56,4 @@ Qualitative strand findings on AI-supported learning design from lesson plans an
 - [A single learner→teacher→evaluator iteration yields sufficiently accurate output; additional refinement iterations did not improve results](facet-single-iteration-sufficient.md) — related
 - [Professors framed GenAI as a source of knowledge whose reliability they personally vetted and whose output they assigned students to critically evaluate](genai-knowledge-source-vetting-critical-evaluation.md) — related
 - [Pre-service teachers struggled with prompt crafting, AI tool selection, and critical adaptation of AI-generated content](pst-prompt-critical-adaptation-challenges.md) — related
+- [Which AI tool pre-service teachers used was related to how they adapted lesson objectives and competences, with no significant difference for context, content, methods or assessment](ai-tool-type-related-to-adaptation-of-objectives-not-context-assessment.md) — related

@@ -112,8 +112,6 @@ Open questions for future enrichment: whether parent-delivered and professional-
 - [Parent involvement is associated with higher academic achievement in meta-analyses of mostly correlational studies](parent-involvement-improves-achievement.md) — related
 - [Dialogic Reading Improves Expressive Language](dialogic-reading-improves-language-outcomes.md) — related
 - [Parent-implemented dialogic reading showed no statistically significant differences from a group story-time comparison on any language measure (Crain-Thoreson & Dale, 1999)](crain-thoreson-dale-1999-parent-led-null-effects.md) — a narrower finding that bears on this claim
-- Calculating average effect sizes in meta-analyses involves methodological issues that warrant dedicated examination in research on children and families. — a broader claim this one bears on
-- ParentCorps improves parent involvement in early learning by teacher report but shows a smaller, non-significant effect by parent report — related
 - [Intervention dosage moderates child language outcomes: brief interventions under 60 minutes show no significant effect](book-sharing-dosage-moderates-language-outcomes.md) — related
 - [Group-based delivery is associated with more improvement in child language than individually delivered interventions](book-sharing-group-delivery-better-than-individual.md) — related
 - [A meta-analysis of 20 studies found a large effect (Hedges' g = 0.871) for CTA use in training design](cta-training-design-meta-analysis-large-effect.md) — related
@@ -123,10 +121,10 @@ Open questions for future enrichment: whether parent-delivered and professional-
 - [Children gain more from interventions administered by researchers or combined implementers than by parents](implementer-moderates-intervention-effect.md) — related
 - [Multi-stakeholder school interventions yielded broader and more durable outcomes than school-only models, though the pattern was not universal](multi-stakeholder-school-interventions-durable-outcomes.md) — related
 - [A brief multi-component communication intervention immediately improves initiated joint attention in preverbal preschoolers with autism](multicomponent-intervention-improves-joint-attention-post.md) — related
-- Parents in the intervention implemented reading strategies far more than control parents, who seldom used them spontaneously — related
 - [Computerized feedback (VocSyl) outperformed a pacing board and active control on multisyllabic speech outcomes in children with speech impairments including ASD](vocsyl-computerized-feedback-speech-productions.md) — related
 - [The review reports, citing Didehbani et al., that young adults with high-functioning autism showed significant increases on social cognitive measures after VR social cognition training](vr-social-cognition-training-autism-significant-gains.md) — related
 - [Protocol hypothesizes TeachTown will improve cognitive ability, language, school readiness, and social skills of students with autism](teachtown-student-outcome-hypotheses.md) — related
 - [Intervention programs designed to promote parents' involvement show weaker and sometimes negative effects in internally valid studies](involvement-interventions-weak-effects.md) — reports the opposite
 - [Treatment effect sizes do not differ significantly by who implements the intervention (clinician, parent, or school staff)](implementer-type-no-significant-difference-social-communication.md) — related
 - [The PEI psychoeducational intervention reduces child-related parenting stress more than JASPER, with a small effect](pei-reduces-child-domain-parenting-stress.md) — a narrower finding that bears on this claim
+- [Two bilingual student clinicians used naturalistic communication techniques with autistic preschoolers more often from before to after coaching, in single-group pre-post observations with no comparison group](coached-bilingual-student-clinicians-use-more-ndbi-techniques.md) — related

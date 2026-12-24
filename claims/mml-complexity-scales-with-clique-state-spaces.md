@@ -65,10 +65,7 @@ Boundary-condition statement from the Discussion, grounding the earlier observat
 
 ## Related Claims
 - [Full information MML estimation of the bi-factor model requires only two-dimensional integrations under more general conditions than the probit-link, multivariate-normal derivation of Gibbons and Hedeker](mml-bifactor-two-dimensional-integrals-general-conditions.md) — a narrower finding that bears on this claim
-- Junction-tree factorization reduces EM algorithm complexity for latent growth IRT models from exponential to linear in the number of measurement occasions — a narrower finding that bears on this claim
-- Bifactor and second-order structures within measurement occasions keep multidimensional growth IRT models computationally tractable — a narrower finding that bears on this claim
 - [Full information MML estimation of a multidimensional IRT model with a second-order dimension also requires only two-dimensional integrals](mml-second-order-dimension-two-dimensional-integrals.md) — a narrower finding that bears on this claim
-- Adding Markov structures for both general and specific dimensions over time yields a model that does not scale well with the number of measurement occasions — related
 - [Multidimensional IRT scores that account for latent variable covariances over time produce better recovery of growth parameters in longitudinal growth models than sum scores and other IRT approaches](multidimensional-irt-covariance-scores-better-growth-recovery.md) — related
 - [The integrated G4L approach combining graph-based modeling, database-driven tracking, and generative content creation successfully supported learner navigation and domain comprehension](g4l-integrated-approach-supports-navigation.md) — related
 - [The linearity bias heuristic enables robust alignment with low-dimensional embeddings on standard CPUs, lowering computational prerequisites](linearity-bias-lowers-computational-prerequisites.md) — related

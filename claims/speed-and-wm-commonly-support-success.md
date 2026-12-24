@@ -90,5 +90,4 @@ Regression of success on learning stability (longest correct streak normalized b
 - [Strategy type and strategy consistency relate distinctly to learning success in RB versus II tasks](strategy-consistency-success-distinct-by-task.md) — related
 - [Learners flexibly tailor their learning strategies to the task: strategies are mostly unrelated across RB and II tasks](strategies-flexibly-tailored-across-tasks.md) — related
 - [Strategy consistency is stable within individuals across RB and II tasks](strategy-consistency-stable-across-tasks.md) — related
-- Many studied instructional variables were unrelated to student achievement — related
 - [Inter-individual differences, in particular initial WM capacity, influence successful application of the WM training intervention](initial-wm-capacity-mediates-training-response.md) — related

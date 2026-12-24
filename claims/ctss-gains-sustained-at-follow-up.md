@@ -40,13 +40,14 @@ Paired Samples T-Test on the experimental group (n = 22) comparing post-test (M 
 > "it is determined that there is no statistically significant difference between the arithmetic mean of the final test scores of the experimental group students and the arithmetic mean of the follow-up test scores."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The printed degrees of freedom (20 and 40) do not fit the stated 22 students per class (21 and 42).
 
 ## Related Claims
-- [Seventh-graders' critical thinking skills scores rose significantly from pretest to posttest after advertising film-supported activities, in one uncontrolled pre-post study (η² = 0.84)](advertising-film-activities-raise-ctss-posttest.md) — a broader claim this one bears on
+- [Seventh-graders' self-rated critical thinking rose from pretest to posttest over 12 weeks of advertising film-supported activities (within-group η² = 0.84)](advertising-film-activities-raise-ctss-posttest.md) — a broader claim this one bears on
 - [Nursing students taught with Think-Pair-Show gained significantly more critical thinking over a 17-week course than students taught without it](tps-greater-ct-gain-nursing-students.md) — related
 - [Control-group students following the standard textbook curriculum showed no significant pretest-to-posttest change in self-rated critical thinking](control-group-no-ctss-gain.md) — related
 - [Cooperative learning with Think-Pair-Share and RoundTable was followed by larger critical thinking gains than traditional teaching in 4th graders, in a two-class quasi-experiment](tps-roundtable-cooperative-learning-critical-thinking-gains.md) — related
 - [Game-based learning in a mental health nursing internship significantly improves nursing students' self-directed learning, with large within-group effects sustained at one-month follow-up](gbl-improves-self-directed-learning-nursing.md) — related
 - [Experimental-group mean stress continued to decrease from post-test to follow-up, indicating a sustained CTI effect](cti-posttest-to-followup-continued-decrease.md) — related
 - [Collaborating the Jigsaw cooperative model with problem-based learning is followed by significantly higher critical-thinking test scores in VHS accounting students](jigsaw-pbl-collaboration-critical-thinking-gain.md) — related
+- [Within the experimental group, life skills and TechCheck-K scores did not change significantly between posttest and a three-week follow-up; the article states this does not constitute evidence of sustained effects](seep-three-week-follow-up-null.md) — related

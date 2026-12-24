@@ -50,4 +50,4 @@ Experiment 2 replicated Experiment 1 with a car braking system lesson; on the pr
 - [Treatment groups showed equivalent retention exceeding control, except the animation-only group, in the brake lesson](mayer-anderson-1992-retention-brakes.md) — related
 - [Students learning from an animation with concurrent narration outperform students learning with concurrent on-screen text on retention, transfer, and matching (Experiment 1)](narration-beats-on-screen-text-exp1.md) — related
 - [Component-model pre-training improved problem-solving transfer from narrated animations in Experiments 1 and 2](pretraining-transfer-benefit-brakes-experiments-1-2.md) — related
-- [All narration or animation treatments produced equivalent retention that exceeded a no-instruction control in the pump lesson](mayer-anderson-1992-retention-pumps.md) — related
+- [All narration or animation treatments exceeded a no-instruction control on retention in the pump lesson, with only one difference among the treatments](mayer-anderson-1992-retention-pumps.md) — related

@@ -50,4 +50,4 @@ The review recommends that voiced and voiceless instruction "be planned and syst
 -
 
 ## Key Sources
-- Aswar & Abdul Rahman R. (2021). Teaching Voiced and Voiceless Sounds in EFL Classrooms: A Conceptual Review of Challenges and Pedagogical Strategies. https://scholar.google.com/scholar?q=Teaching+Voiced+and+Voiceless+Sounds+in+EFL+Classrooms
+- Aswar, A., & Rahman R., A. (2026). Teaching Voiced and Voiceless Sounds in EFL Classrooms: A Conceptual Review of Challenges and Pedagogical Strategies. *Jurnal Ilmiah Multidisiplin Amsir, 4*(2), 204-213. [doi:10.62861/jimat.v4i2.1339](https://doi.org/10.62861/jimat.v4i2.1339)

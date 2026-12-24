@@ -52,6 +52,7 @@ Because planning and implementation was both the weakest-rated domain and the st
 - [Integrate mandatory, longitudinal mental health literacy, self-care and reflective practice curricula throughout medical education rather than as isolated end-of-programme options.](longitudinal-mental-health-curriculum-medical-education.md)
 - [Embed structured self-regulation and time management supports in higher education instruction, advising, and first-year curricula](embed-sr-tm-supports-higher-education.md)
 - [Embed critical pedagogy consistently, comprehensively, and longitudinally rather than as one-off brief experiences](embed-critical-pedagogy-longitudinally.md)
+- [Scaffold the creation of high-quality if-then plans by providing examples and feedback](scaffold-plan-creation-with-examples-and-feedback.md)
 
 ## Examples
 -

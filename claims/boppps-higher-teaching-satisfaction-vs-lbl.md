@@ -9,14 +9,13 @@ generated:
   at: 2026-12-01
 evidence_strength: moderate
 newest_evidence: 2022
-source_checked: 2026-12-22
 sources:
   - id: ma-x-2022
     resource: "https://doi.org/10.3389/fmed.2022.975229"
     title: "Ma X, Zeng D, Wang J, Xu K and Li L. (2022). Effectiveness of bridge-in, objective, pre-assessment, participatory learning, post-assessment, and summary teaching strategy in Chinese medical education: A systematic review and meta-analysis. Front. Med. 9:975229. https://doi.org/10.3389/fmed.2022.975229"
     author: Ma X, Zeng D, Wang J, Xu K and Li L.
     q: 3
-    i: 3
+    i: 2
     kind: quant-synthesis
     rigour: 3
 ---
@@ -24,11 +23,11 @@ sources:
 # BOPPPS teaching yields significantly higher teaching satisfaction than LBL (OR 3.64)
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · quant-synthesis `r3` · `q3` · `i3` large
-> **Currency** · newest study 2022 · checked against its sources 2026-12-22 (automated, 1 of 1 entry) · not reviewed by a person
+> **Evidence** · 1 study · quant-synthesis `r3` · `q3` · `i2` medium
+> **Currency** · newest study 2022 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i3` Students in the BOPPPS group report significantly higher teaching satisfaction than those in LBL (OR 3.64, 95% CI 2.97–4.46). [→ Ma X 2022](#ma-x-2022)
+`q3 i2` Students in the BOPPPS group report significantly higher teaching satisfaction than those in LBL (OR 3.64, 95% CI 2.97–4.46). [→ Ma X 2022](#ma-x-2022)
 
 ## Evidence
 
@@ -36,14 +35,14 @@ sources:
 
 Ma X, Zeng D, Wang J, Xu K and Li L. (2022). Effectiveness of bridge-in, objective, pre-assessment, participatory learning, post-assessment, and summary teaching strategy in Chinese medical education: A systematic review and meta-analysis. Front. Med. 9:975229. https://doi.org/10.3389/fmed.2022.975229
 
-`q3 · i3` · `quant-synthesis · r3`
+`q3 · i2` · `quant-synthesis · r3`
 
 Meta-analysis of 23 included studies (1,197 BOPPPS vs 1,198 LBL students) using a fixed-effects model because of lower heterogeneity (I2 = 24%). Teaching satisfaction, the secondary outcome, showed "a signiﬁcantly higher odds ratio in TS" with OR = 3.64 (95% CI 2.97–4.46, P < 0.0001).
 
 > "The meta-analysis in the BOPPPS group found a signiﬁcantly higher odds ratio in TS compared with that of the LBL teaching (OR: 3.64; 95%CI: 2.97–4.46; P < 0.0001)."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The text gives 2,305 BOPPPS students in all 41 studies, yet the knowledge analysis alone pools 2,568; Table 1 sums to 2,823, so the stated totals (2,305 and 5,042) omit the 518 in Liu et al. (34).
 
 ## Related Claims
 - [Blended BOPPPS teaching is associated with higher classroom satisfaction than LBL](blended-boppps-higher-satisfaction.md) — possibly the same claim (merge candidate)

@@ -36,7 +36,7 @@ sources:
 
 ## Subclaims
 `q2 i?` Of 1,126 instances of direct SRL promotion, the most frequent types were implicit strategy, metacognitive support, and metacognitive reflection (each around 30%), while only 3.4% involved explicit strategy promotion. [→ Vosniadou 2024](#vosniadou-2024)
-`q2 i?` Explicit strategy instruction, when it occurred, was mostly cognitive (85.5% of 38 instances) and domain-specific (81.6%). [→ Vosniadou 2024 (2)](#vosniadou-2024-2)
+`q2 i?` Explicit strategy instruction, when it occurred, was mostly cognitive (34 of 38 instances in the article's Table 8, 89.5%; its text prints 85.5%) and domain-specific (81.6%). [→ Vosniadou 2024 (2)](#vosniadou-2024-2)
 
 ## Evidence
 
@@ -61,7 +61,7 @@ Of the 38 explicit strategy instances coded, most targeted cognitive capabilitie
 > "Focusing on the teaching of explicit strategies we see that 85.5% of the total 38 instances observed referred to cognitive capabilities and 81.6% were domain-specific, an important difference from all other promotion types, which tended to be domain-general."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Two figures in the text contradict the tables: "29 out of the 78 tasks" should be 29 of 107 (Table 6: 78 tasks had no choice), and "85.5% of the total 38" explicit-strategy instances is 34 of 38, 89.5%, in Table 8. The quotations on the pages keep the article's wording.
 
 ## Related Claims
 - [Most direct SRL promotion targeted cognitive capabilities and rarely mentioned the benefit of strategy use](cognitive-capability-dominance-benefit-rarely-mentioned.md) — related
@@ -72,5 +72,4 @@ Of the 38 explicit strategy instances coded, most targeted cognitive capabilitie
 - [Teachers typically provide only little explicit support for SRL in their classrooms](teachers-provide-little-explicit-srl-support.md) — a broader claim this one bears on
 - [Explicit strategy instruction, unlike implicit strategy instruction, is associated with a gain in student performance](explicit-strategy-instruction-associated-with-performance-gain.md) — related
 - [Classroom observation studies show that teachers provide only little direct strategy instruction, with strategy suggestions occurring in a small percentage of observed intervals](teachers-provide-little-direct-strategy-instruction.md) — related
-- Included studies rarely articulated learning theories explicitly, yet their CAI activities aligned with contemporary theories of learning — related
 - [Classroom observations revealed uneven adherence to training, with repetition and chorus reading still dominating classes](observations-uneven-adherence-chorus-reading.md) — related

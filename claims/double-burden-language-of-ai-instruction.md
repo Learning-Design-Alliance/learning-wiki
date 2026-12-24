@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "English-delivered AI explanations impose a double cognitive burden: foreign-language content significantly reduced learning outcomes versus native-language instruction in controlled higher-education studies"
-description: "English-delivered AI explanations impose a double cognitive burden: foreign-language content significantly reduced learning outcomes versus native-language instruction in controlled higher-education studies"
+title: "Content taught only in a foreign language produced lower learning outcomes than native-language or bilingual instruction in two studies, which a preprint extends by argument to English-only AI tutors"
+description: "Content taught only in a foreign language produced lower learning outcomes than native-language or bilingual instruction in two studies, which a preprint extends by argument to English-only AI tutors"
 id: double-burden-language-of-ai-instruction
 status: review
 generated:
@@ -9,7 +9,6 @@ generated:
   at: 2026-10-11
 evidence_strength: moderate
 newest_evidence: 2026
-source_checked: 2026-11-05
 sources:
   - id: avijit-roy-2026
     resource: "https://doi.org/10.48550/arxiv.2608.12278"
@@ -29,11 +28,11 @@ sources:
     rigour: 2
 ---
 
-# English-delivered AI explanations impose a double cognitive burden: foreign-language content significantly reduced learning outcomes versus native-language instruction in controlled higher-education studies
+# Content taught only in a foreign language produced lower learning outcomes than native-language or bilingual instruction in two studies, which a preprint extends by argument to English-only AI tutors
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · review `r2` · `q3`
-> **Currency** · newest study 2026 · checked against its sources 2026-11-05 (automated, 2 of 2 entries) · not reviewed by a person
+> **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
 `q3 i?` Exposure to academic content in a foreign language without explicit language support significantly reduced both content and language learning outcomes compared to native-language instruction (Roussel et al., 294 students). [→ Avijit Roy 2026](#avijit-roy-2026)

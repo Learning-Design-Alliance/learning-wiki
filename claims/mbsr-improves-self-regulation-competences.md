@@ -58,8 +58,8 @@ Pilot non-randomised waitlist-controlled study of 32 self-selected German school
 - [MBSR training significantly reduces teacher strain, with large between-group effect sizes sustained at follow-up](mbsr-reduces-teacher-strain.md) — related
 - [Studies of emotional training of aspiring and practicing teachers report positive outcomes for dealing with emotions and reducing stress and burnout](teacher-emotional-training-studies-positive-outcomes.md) — a broader claim this one bears on
 - [Changes in mindfulness at post-test mediate training effects on self-regulation at 3-month follow-up](mindfulness-mediation-teacher-self-regulation.md) — related
-- CALM improved positive affect and distress tolerance — related
 - [The MBSR intervention prevented a significant drop in mindfulness, which declined significantly in controls](mbsr-maintained-mindfulness-six-months.md) — related
 - [Training effects differed across domains: the control group caught up with the intervention group on structure and checking-understanding items, while change in dealing with emotions was small or non-significant](domain-heterogeneous-training-effects-coaching-oncology.md) — related
 - [Qualitative teacher reports corroborate quantitative findings, describing increased emotional awareness, reduced reactivity, and use of mindfulness practices in daily life](qualitative-teacher-reports-emotion-regulation.md) — related
 - [The intervention did not significantly improve physical self-efficacy, though a medium effect size (d = 0.44) was observed in the small pilot sample](motion-recognition-intervention-pses-nonsignificant-medium-effect.md) — related
+- [Students in the REAL-MPC treatment group reported higher post-test resilience, self-efficacy, and self-awareness than a non-randomised control group](real-mpc-treatment-outperformed-control.md) — related

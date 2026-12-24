@@ -65,9 +65,6 @@ Multiple linear regression for the perceived knowledge‐and‐beliefs domain; a
 
 ## Related Claims
 - [More positive attitudes toward mental health care are associated with educational qualification, years as a qualified nurse and ICU experience](attitudes-predicted-by-education-nursing-and-icu-experience.md) — related
-- Only 32% of Jordanian ICU nurses had received formal mental health training, and 79% felt they could be better prepared with additional education — related
-- Jordanian ICU nurses report moderate self‐perceived knowledge, skills and attitudes toward mental health care (means 3.19–3.28 on a 5‐point scale) — related
-- Perceived knowledge, skills and attitudes toward mental health care are strongly positively correlated (r = 0.606–0.790) — related
 - [Higher education, specialised experience, recent training, and seniority are associated with better knowledge, attitudes, and practices.](education-training-seniority-better-kap.md) — a broader claim this one bears on
 - [Nurses begin with low baseline knowledge of diabetic foot care, and educational qualifications may moderate post-training knowledge gains](low-baseline-nurse-knowledge-moderated-by-qualification.md) — related
 - [Facilitators of nurses' diabetes knowledge acquisition include experience, refresher nutrition courses and NCD training](facilitators-nurse-diabetes-knowledge-ssa.md) — related
@@ -91,4 +88,3 @@ Multiple linear regression for the perceived knowledge‐and‐beliefs domain; a
 - [Only PTSD knowledge level predicted GPs' confidence in diagnosing and managing PTSD, with demographic factors not predictive](ptsd-knowledge-only-confidence-predictor.md) — related
 - [ONN competency scores differ significantly by nurse experience, training frequency, age, and education, with the largest difference for experience (d = 1.73)](onn-competency-differs-by-experience-training-age-education.md) — related
 - [Age, weekly pressure ulcer care volume, education participation, and self‐perceived adequacy predict ICU nurses' pressure ulcer self‐efficacy](predictors-of-nurse-pu-self-efficacy.md) — related
-- Primary care nurses with shorter professional experience self-report higher evidence-based practice knowledge and skills than more experienced nurses (p = 0.018 overall; Knowledge/Skills p = 0.023) — reports the opposite

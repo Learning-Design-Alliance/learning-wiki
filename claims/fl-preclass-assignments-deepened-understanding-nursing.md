@@ -50,8 +50,6 @@ Qualitative content analysis of semi-structured interviews with eight third-year
 - [Students perceived flipped learning group work as building communication confidence and collaborative understanding](fl-group-work-communication-confidence-nursing.md) — related
 - [Students perceived flipped learning as increasing learning independence, including resource-seeking and time management](fl-increased-learning-independence-nursing.md) — related
 - [Students reported implementation challenges with flipped learning: technical difficulties, workload, and deadlines](fl-implementation-challenges-technical-workload-deadlines.md) — related
-- Pre-service teachers reported coming to class prepared and completing assignments in class as the flipped classroom's main positive aspects — related
-- Iraqi EFL learners held predominantly positive attitudes toward flipped classroom instruction — related
 - [Students perceived flipped learning as having a distinct set of affordances (flexible video access, preparation, interaction) and constraints (video length, lack of guidance while watching)](flipped-learning-affordances-constraints-perceptions.md) — related
 - [The article reports that FL implementation success depends on pre-class material quality, student readiness, and instructor facilitation ability](fl-success-depends-on-materials-readiness-facilitation.md) — related
 - [Students exposed to the flipped classroom reported largely positive perceptions, with 84% finding pre-class materials helpful and 76% reporting improved understanding](student-perceptions-flipped-classroom-gondar.md) — related
@@ -60,3 +58,5 @@ Qualitative content analysis of semi-structured interviews with eight third-year
 - [The module proved appropriate as a standalone resource when senior students self-taught chosen topics in a flipped classroom format](qc-module-standalone-flipped-classroom.md) — related
 - [Teachers perceive flipped classroom implementation as beneficial for engagement, interaction and student-centered learning](fc-teacher-perceived-benefits.md) — related
 - [Interviewed students reported that CTCA pre-lesson indigenous-knowledge and video tasks gave them courage and aided understanding](students-perceive-ctca-prelesson-tasks-helpful.md) — related
+- [Interviewed blended-group students report three benefits: pre-lab micro-lectures aiding readiness, rotations deepening understanding, and clinical cases increasing motivation](blended-lab-interviews-readiness-rotations-cases.md) — related
+- [Interviewed graduate nursing students attribute gains in active learning and thinking to group tasks, discussion and evidence-based case work in an ARCS-designed course](nursing-students-credit-arcs-course-participation-and-case-tasks.md) — related

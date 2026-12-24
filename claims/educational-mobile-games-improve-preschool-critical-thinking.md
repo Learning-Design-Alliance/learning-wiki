@@ -61,7 +61,8 @@ Authors' conclusion drawn in the Findings section from Table 3 post-test compari
 > "Therefore, it is concluded that the experimental group’s post-test significantly affects the mean scores of interpretation, explanation, evaluation, inference, analysis, and self-regulation."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Table 3 cannot be right as printed: the experimental group's total (3.99) is above every one of its six sub-scores (3.86 to 3.98) and does not fit a 0-53 scale; self-regulation 3.92 (0.52) vs 3.53 (0.70) with n = 30 each gives t = 2.45, not 3.400; the total gives t = 3.85, not 3.422; pre-test interpretation gives t = -0.99, not -0.360.
 
 ## Related Claims
 - [The TMPT Program improves 5-6-year-old children's social problem-solving skills relative to a control group](tmpt-program-improves-preschool-social-problem-solving.md) — related
+- [Scores on all six critical thinking indicators (analysis, interpretation, conclusion, evaluation, explanation, self-regulation) were higher after a STEM-AR/VR unit than before it, by small to medium amounts](stem-arvr-gains-all-six-ct-indicators.md) — related

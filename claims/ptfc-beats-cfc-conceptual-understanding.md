@@ -50,24 +50,24 @@ Nonequivalent-groups pretest-posttest experiment with two intact freshman calcul
 
 | Study | Design | Effect as recorded | Bears on this claim through |
 |---|---|---|---|
-| [Ramadoni 2022](https://doi.org/10.47750/pegegog.12.03.17) | q2 · causal · r2 | i? | this claim; [Peer-teaching flipped classroom students show higher calculus self-efficacy than conventio](ptfc-beats-cfc-self-efficacy.md) (supports); [Prior achievement level affects calculus conceptual understanding, and PTFC outperforms CF](prior-achievement-affects-conceptual-understanding.md) (supports) |
+| [Ramadoni 2022](https://doi.org/10.47750/pegegog.12.03.17) | q2 · causal · r2 | i? | this claim; [Peer-teaching flipped classroom students show higher calculus self-efficacy than conventio](ptfc-beats-cfc-self-efficacy.md) (supports); [Calculus conceptual understanding differed by prior achievement level, and the peer-teaching flipped class scored higher than the conventional flipped class with no interaction](prior-achievement-affects-conceptual-understanding.md) (supports) |
 | [Liu YJ 2026](https://doi.org/10.1186/s12909-026-09608-7) | q2 · causal · r1 | i? | [The AI-enhanced flipped classroom improves comprehensive assessment and pre-class preparat](ai-flipped-boundary-deep-mastery.md) (qualifies); [The AI-enhanced flipped classroom yields significantly higher in-class response rates than](ai-flipped-classroom-higher-response-rate.md) (supports) |
 | [Long DY 2026](https://doi.org/10.3389/feduc.2025.1648661) | q2 · review · r2 | i? | [In one reviewed study, flipped classrooms using AI tools raised cognitive and emotional en](ai-flipped-classroom-behavioral-engagement-null.md) (qualifies) |
 <!-- synthesis:end -->
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Table 14 prints F(1,64)=11518.96 with p=.018 and partial eta squared .074 for the method effect on self-efficacy; these cannot all be right (.074 implies F of about 5.1). No claim quotes that F.
 
 ## Related Claims
-- [Prior achievement level affects calculus conceptual understanding, and PTFC outperforms CFC across achievement levels, with no interaction](prior-achievement-affects-conceptual-understanding.md) — related
+- [Calculus conceptual understanding differed by prior achievement level, and the peer-teaching flipped class scored higher than the conventional flipped class with no interaction](prior-achievement-affects-conceptual-understanding.md) — related
 - [Peer-teaching flipped classroom students show higher calculus self-efficacy than conventional flipped classroom students after controlling for pretest](ptfc-beats-cfc-self-efficacy.md) — related
 - [PTFC and CFC differ on general and future self-efficacy dimensions but not on grade-anxiety, in-class, or assignment dimensions](self-efficacy-dimension-differences-ptfc-cfc.md) — related
 - [Self-efficacy correlates positively with conceptual understanding in both flipped classroom methods](self-efficacy-correlates-conceptual-understanding.md) — related
 - [In one flipped calculus study, prior achievement level had no significant main effect on self-efficacy, although it interacted with teaching method](prior-achievement-null-self-efficacy.md) — related
-- [Senior high school majors' background affects calculus conceptual understanding and self-efficacy, with no method-by-major interaction](majors-background-affects-outcomes.md) — related
+- [Natural science graduates scored higher than other senior high school majors on calculus conceptual understanding and self-efficacy, whichever flipped method they were taught with](majors-background-affects-outcomes.md) — related
 - [In one flipped calculus study, teaching method (peer-teaching versus conventional flipped classroom) and prior achievement level interact on self-efficacy](method-achievement-interaction-self-efficacy.md) — related
 - [Students exposed to AI-generated responses achieved higher performance in solving quadratic equations than those taught through conventional teaching methods](ai-generated-responses-higher-quadratic-achievement.md) — related
 - [A clinical interviewing study investigated students' understanding of elementary calculus through tasks on integration and limits](orton-clinical-interviews-elementary-calculus.md) — related
 - [Flipped classroom teaching with structured interaction improves learning outcomes more than lecture-based teaching and a video-lecture control](structured-interaction-flipped-classroom-improves-learning.md) — related
 - [A blended/hybrid flipped calculus course with an FC Orientation module improved student learning performance and perceptions significantly over the traditional lecture format](spencer-2022-hybrid-fc-improved-performance.md) — related
-- [The flipped classroom approach significantly enhanced students' self-efficacy for weaving compared with traditional teacher-centred teaching](fc-enhances-weaving-self-efficacy.md) — related
+- [Students in a flipped-classroom weaving class rated their self-efficacy higher after the course than a class taught in the traditional teacher-centred way](fc-enhances-weaving-self-efficacy.md) — related

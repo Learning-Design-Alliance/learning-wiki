@@ -54,4 +54,4 @@ The article recommends sequencing writing support in distinct stages for young w
 -
 
 ## Key Sources
-- C.E. Holdich, P.W.H. Chung and R.G. Holdich. (2004). Improving children's written grammar and style: revising and editing with HARRY. Computers & Education, Vol 42, pp1-23. https://creativecommons.org/licenses/by-nc-nd/2.5/
+- C.E. Holdich, P.W.H. Chung and R.G. Holdich. (2004). Improving children's written grammar and style: revising and editing with HARRY. Computers & Education, Vol 42, pp1-23. [doi:10.1016/s0360-1315(03)00052-6](<https://doi.org/10.1016/s0360-1315(03)00052-6>)

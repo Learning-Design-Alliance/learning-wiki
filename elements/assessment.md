@@ -18,7 +18,7 @@ sources:
 # Assessment
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 53 claims (24 for, 26 mixed, 3 against) · 45 studies (11 causal, 9 design, 8 review, 7 associational, 6 quant-synthesis, 3 qualitative, 1 theoretical), `q1`–`q4` · 6 of 45 report an effect size · 51 claims rest on one study
+> **Evidence** · 53 claims (24 for, 26 mixed, 3 against) · 45 studies (10 causal, 9 design, 8 review, 8 associational, 6 quant-synthesis, 3 qualitative, 1 theoretical), `q1`–`q4` · 6 of 45 report an effect size · 51 claims rest on one study
 
 ## Description
 Assessment is the structured collection of evidence about learner understanding, performance, or progress for the purposes of feedback, decision making, grading, or revision.
@@ -72,8 +72,6 @@ Assessment is the structured collection of evidence about learner understanding,
 - [Few EBP intervention studies used high-quality instruments, and no high-quality instrument covers all five EBP steps](../claims/few-high-quality-ebp-instruments-used.md) [~W] — attached 2026-11-01 from Albarqouni Loai et al. (2018), which proposed "Six high-quality EBP assessment instruments (Fresno Test, Berlin Questionnaire, ACE tool, Taylor et al., Utrecht questionnaire, MacRae et al.)".
 - [Mini-CEX shows a positive effect of feedback and perceived positive educational impact, with most specialists recording strengths, improvement areas and agreed actions](../claims/mini-cex-positive-feedback-effect-educational-impact.md) [+W] — attached 2026-11-01 from Saedon H et al. (2012), which proposed "Mini-clinical evaluation exercise (mini-CEX) as a workplace based assessment method".
 - [Systematic review identifies 11 studies yielding 12 heterogeneous procedural assessment tools for medical students, none designed for final certification](../claims/systematic-review-12-procedural-assessment-tools-medical-students.md) [+W]
-- CBMs detected intervention gains that standardized test scores and teacher grades did not reach significance on [+W] — attached 2026-11-02 from Heather Erwin et al. (2012), which proposed "Curriculum-based measurements (CBMs) of reading and mathematics fluency".
-- [CLIL students scored high marks on teacher continuous assessment integrating language and mathematics elements](../claims/clil-teacher-continuous-assessment-high-marks.md) [~W]
 - [In an exploratory blinded comparison of five double-marked submissions, no statistically significant differences were detected between AI-generated and faculty-generated feedback across rated domains](../claims/blinded-comparison-no-significant-difference-ai-vs-faculty-feedback.md) [~W]
 - [Classic Mini-CEX systematically overlooks OHL communication practices in pediatric pneumonia education](../claims/mini-cex-blind-spot-ohl-communication.md) [-W]
 - [Faculty preparedness gaps and psychometric subjectivity are key barriers to implementing OHL-Mini-CEX](../claims/ohl-mini-cex-implementation-barriers.md) [~W]
@@ -105,6 +103,7 @@ Assessment is the structured collection of evidence about learner understanding,
 - [Individual WBA tools reach a generalisability coefficient of at least 0.80 with nine DOPS, eight mini-CEX, and nine MSF rounds](../claims/individual-wba-tools-g08-thresholds.md) [+W] — attached 2026-12-10 from Moonen-van Loon et al. (2013), which proposed "WBA toolbox of mini-CEX, DOPS and MSF in the resident portfolio".
 - [Combining WBA tools in a portfolio reaches a reliability coefficient of 0.80 with seven mini-CEX, eight DOPS, and one MSF round (six DOPS and five mini-CEX for the year-1 portfolio)](../claims/portfolio-composite-reliability-g08.md) [+W] — attached 2026-12-10 from Moonen-van Loon et al. (2013), which proposed "WBA toolbox of mini-CEX, DOPS and MSF in the resident portfolio".
 - [Self-directed learning and critical thinking disposition show no independent association with comprehensive end-of-rotation instructor evaluations](../claims/sdl-ct-not-associated-instructor-evaluation.md) [~W] — attached 2026-12-17 from Dai Caixia et al. (2026), which proposed "Set of five routine internship performance indicators spanning knowledge, skills, engagement, synthesis, and global appraisal".
+- [Item-level response profile distributions on concept-matched anchor questions did not differ significantly between Responders and Non-responders after FDR adjustment, with small effect sizes (Cramer's V = 0.06–0.11)](../claims/anchor-response-profiles-non-significant.md) [~W] — attached 2026-12-23 from Beyer-Soto A et al. (2026), which proposed "Concept-matched anchor-question design with LOCS/HOCS pairs and Null/Basic/Deep response profiles".
 
 ## The evidence by question
 - *Does using assessment evidence during instruction raise achievement compared with the usual teaching?* [Assessment for learning improves achievement](../claims/assessment-for-learning-improves-achievement.md) [+S]

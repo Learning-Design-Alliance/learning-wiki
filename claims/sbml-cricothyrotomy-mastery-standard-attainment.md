@@ -64,9 +64,8 @@ Posttest attempt counts among the 37 learners: "Twenty-eight out of 37 (76%) lea
 
 
 ## Related Claims
-- [Many senior surgeons lacked prior cricothyrotomy training and experience before the SBML curriculum](cricothyrotomy-prior-training-gap.md) — related
 - [In one uncontrolled pretest–posttest study, simulated cricothyrotomy checklist scores rose from a 70% median at pretest to 100% at posttest](sbml-cricothyrotomy-checklist-improvement.md) — related
 - [In one single-group pre-post study, all participating hospitalists reached the minimum passing standard immediately after one-on-one 60-minute SBML](sbml-immediate-mastery-hospitalists.md) — related
 - [Most credentialed hospitalists fail to meet minimum passing standards on LP and AP simulators at baseline](hospitalists-low-baseline-procedural-competence.md) — related
 - [In one uncontrolled pre-post study, only 40% of hospitalists achieved passing scores at a mean of 7 months after SBML (40% for LP and 40% for AP)](sbml-skill-decay-hospitalists-7-months.md) — related
-- [SBML reduced mean simulated cricothyrotomy completion time from 4:25 minutes at pretest to 3:10 minutes at posttest](sbml-cricothyrotomy-time-reduction.md) — related
+- [In one group with no comparison group, mean simulated cricothyrotomy completion time was 4:25 minutes before SBML and 3:10 minutes after](sbml-cricothyrotomy-time-reduction.md) — related

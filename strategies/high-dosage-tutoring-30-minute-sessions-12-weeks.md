@@ -42,6 +42,7 @@ The article's dosage model schedules tutoring "two to three times per week for 3
 
 - [Certify tutors before tutoring begins and provide professional development to supervising school staff](tutor-certification-and-staff-pd.md)
 - [Provide preventative first-grade Tier 2 intervention in groups of three to four, 4-5 days per week for 20-30 weeks](first-grade-tier2-sufficient-intensity-specification.md)
+- [Schedule three 30-minute open digital game sessions per week in kindergarten curricula and extend virtual creativity through parent–child story creation](three-30-min-weekly-creative-game-sessions.md)
 
 ## Examples
 -

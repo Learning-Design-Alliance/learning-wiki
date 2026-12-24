@@ -64,8 +64,8 @@ Post-test vocabulary comparison between the human- and automatic-prompting condi
 
 
 ## Related Claims
-- [Computer-delivered content-free prompts elicited effective self-explanations, with human and automatic prompting equally effective](computer-prompted-self-explanation-human-automatic-equivalent.md) — possibly the same claim (merge candidate)
-- [Content-free prompting increased typed self-explanations and both prompted groups improved their vocabularies](prompting-increases-typed-self-explanation-and-learning.md) — a narrower finding that bears on this claim
+- [College students gave self-explanations and learned under both human and automatic computer content-free prompting, with no difference between the two](computer-prompted-self-explanation-human-automatic-equivalent.md) — possibly the same claim (merge candidate)
+- [Prompted students typed more self-explanations than unprompted students in a separate experiment, and both prompted groups scored higher on vocabulary after the session than before](prompting-increases-typed-self-explanation-and-learning.md) — a narrower finding that bears on this claim
 - [LLM tutors can improve learning, but gains depend conditionally on pedagogical structure, engagement, comparison, and measurement horizon](conditional-yes-llm-tutors-improve-learning.md) — a broader claim this one bears on
 - [GAI-generated customized prompts in an ITS, supplemented with Wikipedia-based explanations, empirically boosted student performance significantly](korbit-customized-prompts-performance.md) — related
 - [Content-free prompting to self-explain produced larger learning gains for eighth graders reading a circulatory-system passage](content-free-prompted-self-explanation-gains-eighth-graders.md) — related

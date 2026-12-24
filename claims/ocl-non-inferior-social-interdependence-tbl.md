@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Perceived positive social interdependence improves significantly during team-based learning in both online and face-to-face environments, with no significant difference in overall gain between the two
-description: Perceived positive social interdependence improves significantly during team-based learning in both online and face-to-face environments, with no significant difference in overall gain between the two
+title: "Perceived positive social interdependence rose from before to after team-based learning classes both online and face to face, with no significant difference in overall gain between the two"
+description: "Perceived positive social interdependence rose from before to after team-based learning classes both online and face to face, with no significant difference in overall gain between the two"
 id: ocl-non-inferior-social-interdependence-tbl
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 2
 ---
 
-# Perceived positive social interdependence improves significantly during team-based learning in both online and face-to-face environments, with no significant difference in overall gain between the two
+# Perceived positive social interdependence rose from before to after team-based learning classes both online and face to face, with no significant difference in overall gain between the two
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
@@ -45,7 +45,7 @@ Randomized crossover questionnaire study of 75 evaluable SOCS responses per envi
 
 
 ## Related Claims
-- [Outcome interdependence improved significantly only in the online group, while boundary and means interdependence improved significantly in both environments](outcome-interdependence-improved-only-online.md) — a narrower finding that bears on this claim
+- [Perceived outcome interdependence rose significantly within the online group but not the face-to-face group, though the gains did not differ significantly between the two](outcome-interdependence-improved-only-online.md) — a narrower finding that bears on this claim
 - [Video-conferencing platforms make it difficult to observe and interact with other groups, isolating in-group from out-group online](online-inter-group-isolation-boundary.md) — related
 - [Four themes affect social interdependence in online collaborative learning: communication, task-sharing process, perception of other groups, and working facilities](four-themes-social-interdependence-ocl.md) — related
 - [Non-verbal communication is impaired online and students compensate with increased verbal communication](online-nonverbal-impairment-verbal-compensation.md) — related

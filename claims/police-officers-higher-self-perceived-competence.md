@@ -46,7 +46,5 @@ Occupation coefficients from the multiple linear regression models in the Swedis
 
 ## Related Claims
 - [Disability-specific IPV routines show a positive association with self-perceived competence in an isolated model, but no significant effect when all study variables are adjusted together](disability-specific-routines-mixed-effect-competence.md) — related
-- Sufficient employer support for supporting women with disabilities exposed to IPV is associated with higher service-provider self-perceived competence — related
-- Availability of general routines to support IPV victims is associated with higher service-provider self-perceived competence — related
 - [More hours of IPV-and-disability training are associated with higher self-perceived competence among service providers, with the highest competence among those with more than 20 hours of training](ipv-disability-training-hours-higher-self-perceived-competence.md) — related
 - [Service providers frequently meet women with disabilities exposed to IPV but rarely ask them directly about IPV, and many do not report any routine inquiry frequency](providers-rarely-ask-about-ipv.md) — related

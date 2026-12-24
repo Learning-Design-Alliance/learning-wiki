@@ -17,7 +17,7 @@ sources:
 # Deficit paradigm: minority underachievement explained by deficits the child brings to school
 
 > **Theory** · [All theories](index.md)
-> **Evidence** · 3 claims (3 against) · 2 studies (1 review, 1 qualitative), `q1`–`q2` · 0 of 2 report an effect size · 3 claims rest on one study
+> **Evidence** · 2 claims (2 against) · 2 studies (2 qualitative), `q1`–`q2` · 0 of 2 report an effect size · 2 claims rest on one study
 
 ## Description
 The Deficit paradigm, as the review describes it via Pianta and Walsh, locates minority underachievement in the child, who "comes to school with a deficit, whether biological, genetic, or cultural". The review credits it with enabling special education programs and Head Start-style interventions that provided learning environments, parent involvement, and health services, but judges it inadequate because it presents an "inaccurate and invidious view of non-dominant groups and their cultures".
@@ -38,9 +38,8 @@ The Deficit paradigm, as the review describes it via Pianta and Walsh, locates m
 
 ### Claims
 
-- [The perception that language minority students bring language disadvantages and knowledge deficiencies from home has too often led to lowered academic expectations for them.](../claims/deficit-view-of-minority-households-lowers-academic-expectations.md) [-W]
 - [Some SSWs hold deficit-based racial attitudes, conflating structural constraints with immigrant cultural values and misreading trauma responses](../claims/ssws-deficit-racial-attitudes.md) [-W]
-- [Teachers who took part in funds of knowledge household research came to view their minority students as competent and raised their expectations of them.](../claims/funds-of-knowledge-research-raises-teacher-expectations.md) [-W]
+- [Teachers who took part in funds of knowledge household research are reported to have come to view their minority students as competent and to have raised their expectations of them.](../claims/funds-of-knowledge-research-raises-teacher-expectations.md) [-W]
 
 ## Related Theories
 

@@ -55,6 +55,7 @@ The article recommends that educators and instructional designers create IVR env
 - [Design IVR lessons to leverage presence and agency while managing cognitive load and supporting self-regulation](camil-instructional-design-strategy.md)
 - [Pair game-based learning with explicit metacognitive scaffolding and structured teacher guidance when targeting learner autonomy](gbl-with-metacognitive-scaffolding-for-autonomy.md)
 - [Use SIT-IVR as a model for developing intelligent immersive e-learning environments in design education](sit-ivr-as-model-for-design-e-learning.md)
+- [Design accompanying measures such as gradual immersion progressions or adaptive systems regulating cognitive load in real time](gradual-immersion-adaptive-cognitive-load-regulation-vr.md)
 
 ## Examples
 -

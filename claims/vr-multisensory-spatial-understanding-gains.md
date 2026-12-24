@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Multi-sensory VR simulation improved spatial understanding and reconstruction accuracy substantially more than traditional instruction (Cohen's d = 0.91)"
-description: "Multi-sensory VR simulation improved spatial understanding and reconstruction accuracy substantially more than traditional instruction (Cohen's d = 0.91)"
+title: "Students taught with multi-sensory VR simulation gained more in spatial understanding and reconstruction accuracy than traditionally instructed students (Cohen's d = 0.91)"
+description: "Students taught with multi-sensory VR simulation gained more in spatial understanding and reconstruction accuracy than traditionally instructed students (Cohen's d = 0.91)"
 id: vr-multisensory-spatial-understanding-gains
 status: review
 generated:
@@ -28,7 +28,7 @@ sources:
     rigour: 1
 ---
 
-# Multi-sensory VR simulation improved spatial understanding and reconstruction accuracy substantially more than traditional instruction (Cohen's d = 0.91)
+# Students taught with multi-sensory VR simulation gained more in spatial understanding and reconstruction accuracy than traditionally instructed students (Cohen's d = 0.91)
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r1` · `q3` · `i3` large
@@ -62,10 +62,10 @@ Table 3 comparison of the two groups: VR reconstruction accuracy of 88.2% with m
 > "VR 88.2 0.12 0.91 Traditional 68.7 0.29 — The table 3 summarizes the accuracy of spatial reconstruction, mean positional errors, and the effect sizes measured between the various groups."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The article reports two different sets of results for the same outcomes: spatial gain 29.4% vs 9.8% (d = 0.91) in the Results and 31.6% vs 10.2% (d = 0.88) in the abstract and conclusion; perspective-taking 52.8 to 84.6 vs 54.3% to 82.7%; and the control gain G = 0.21 does not follow from its own means (0.24).
 
 ## Related Claims
-- [Students in the multi-sensory VR condition reported higher engagement than traditionally instructed students, without excessive cognitive load](vr-multisensory-engagement-cognitive-load.md) — related
+- [Students in the multi-sensory VR condition had higher engagement scores than traditionally instructed students, without excessive perceived cognitive load](vr-multisensory-engagement-cognitive-load.md) — related
 - [Stereoscopic 3D lecture was statistically non-inferior to 2D lecture on knowledge and rated better on spatial understanding and enjoyment (Kockro et al.)](kockro-3d-lecture-noninferior-rated-better.md) — related
 - [A 3D presentation of drug-receptor interactions significantly enhanced students' understanding compared with conventional 2D graphics in an included randomized controlled trial](3d-drug-receptor-presentation-enhanced-understanding.md) — related
 - [A randomized controlled trial found VR and conventional 2D approaches both improved orthognathic diagnosis and treatment planning understanding with no significant difference between groups](vr-versus-conventional-orthognathic-planning-no-difference.md) — related

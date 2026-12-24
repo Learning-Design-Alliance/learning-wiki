@@ -64,6 +64,7 @@ Simplifying language reduces extraneous cognitive load imposed by dense syntax a
 - [Activating Prior Knowledge](activating-prior-knowledge.md) — simplification works best when it lowers language load while prior knowledge supplies context
 - [Chunking](../principles/chunking.md) — structural simplification at the level of passages and sections
 - [Apply Webcredible content-writing recommendations (clear language, one idea per paragraph, front-loaded content, descriptive sub-headings and links, lists, left-aligned text) to improve website readability](webcredible-content-readability-recommendations.md)
+- [Triage novice task demands: reduce peripheral burdens while preserving core craft challenge rather than simplifying uniformly](triage-peripheral-demands-preserve-core-challenge.md)
 
 ## Examples
 - **Plain language guidelines (U.S. government, [plainlanguage.gov](https://www.plainlanguage.gov))** — systematic rewriting of public documents into short sentences and common vocabulary; the same techniques apply to instructional materials and assessment items.

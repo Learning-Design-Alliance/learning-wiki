@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Simulation-trained students showed higher mean scores across all four OSCE stations compared with clinically trained peers
-description: Simulation-trained students showed higher mean scores across all four OSCE stations compared with clinically trained peers
+title: "Simulation-trained students had higher mean scores on all four OSCE stations than clinically trained students at another university, significantly so on three of the four"
+description: "Simulation-trained students had higher mean scores on all four OSCE stations than clinically trained students at another university, significantly so on three of the four"
 id: sbt-higher-mean-scores-all-osce-stations
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 1
 ---
 
-# Simulation-trained students showed higher mean scores across all four OSCE stations compared with clinically trained peers
+# Simulation-trained students had higher mean scores on all four OSCE stations than clinically trained students at another university, significantly so on three of the four
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Across all four OSCE stations, higher mean scores were observed in the SBT group, with statistically significant differences in stations 2, 3, and 4 (all p < 0.001) favoring SBT. [→ Alyami Wadha 2026](#alyami-wadha-2026)
+`q2 i?` Across all four OSCE stations, higher mean scores were observed in the SBT group, with statistically significant differences in stations 2, 3, and 4 (all p < 0.001) favoring SBT; the difference on station 1 (instrument recognition) was not significant. [→ Alyami Wadha 2026](#alyami-wadha-2026)
 
 ## Evidence
 
@@ -53,5 +53,4 @@ Overall pattern across the four-station OSCE in the quasi-experimental cohort co
 - [Simulation training across medical and surgical scenarios yields significantly higher OSCE scores than didactic lectures across two year groups](simulation-higher-osce-scores-zhang.md) — a broader claim this one bears on
 - [OSCE gains were uneven across stations and disease modules: contouring station and cervical module differed significantly, plan-evaluation station and NPC/esophageal modules did not](osce-gains-uneven-stations-modules.md) — related
 - [Mean scores differed significantly among the three student groups in stations 2 and 7 of the virtual OSCE](virtual-osce-between-group-differences-stations-2-7.md) — related
-- Experimental group outperformed control group at specific individual OSCE stations — related
 - [Simulator scores show a significant effect of training level, driven by year 1 medical students scoring lower than all other groups](dka-simulator-training-level-effect.md) — related

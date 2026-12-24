@@ -36,7 +36,7 @@ sources:
 
 ## Subclaims
 `q4 i2` In the follow-up year, MQI Coaching improved observed instruction on Richness (0.73 SD), Working with Students (0.47 SD), and Common Core-Aligned Student Practices (0.61 SD). [→ Kraft 2019](#kraft-2019)
-`q4 i1` Under extreme differential-attrition bounding, lower-bound effects remain 0.37 SD for Richness and 0.34 SD for Common Core Practices, while Working with Students (0.24 SD) is no longer statistically significant. [→ Kraft 2019 (2)](#kraft-2019-2)
+`q4 i1` Under extreme differential-attrition bounding, lower-bound effects are marginally significant at 0.37 SD for Richness and 0.34 SD for Common Core Practices, while Working with Students (0.24 SD) is no longer statistically significant. [→ Kraft 2019 (2)](#kraft-2019-2)
 
 ## Evidence
 
@@ -66,6 +66,6 @@ Lower-bound estimates under extreme assumptions about coaching-induced different
 ## Related Claims
 - [Mqi Coaching Mid Or High Segment Probability](mqi-coaching-mid-or-high-segment-probability.md)
 - [MQI Coaching improved student-rated Ambitious Instruction in the implementation year, with no significant follow-up-year effect](mqi-coaching-ambitious-instruction-year1.md) — related
-- [Random assignment to MQI Coaching increased the likelihood that teachers taught math again in the follow-up year](mqi-coaching-increased-math-teaching-retention.md) — related
+- [Random assignment to MQI Coaching increased the likelihood that teachers taught math again in the follow-up year, an exploratory finding](mqi-coaching-increased-math-teaching-retention.md) — related
 - [In a randomized trial, MQI video-based coaching improved teachers' instruction on three MQI domains relative to control](mqi-coaching-randomized-trial-improved-instruction.md) — possibly the same claim (merge candidate)
 - [MQI Coaching increased teachers' use of MQI-related language in analyzing stock clips but did not change critiques or planned changes for their own lessons](mqi-coaching-mqi-language-calibration.md) — related

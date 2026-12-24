@@ -45,5 +45,4 @@ End-of-course Likert surveys (Kirkpatrick Level 1) with response rates of 77–9
 
 
 ## Related Claims
-- [PBL students gave positive feedback on the implementation of PBL in a nine-question Likert survey](pbl-positive-student-feedback-survey.md) — related
 - [Across all survey items, learners rated the CME modules highly, with median Likert scores of 4 and means above 4.0 for content quality, clarity, motivation, competence, and perceived educational value](espe-cme-high-likert-satisfaction.md) — related

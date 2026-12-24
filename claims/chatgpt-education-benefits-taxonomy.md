@@ -53,4 +53,3 @@ The review's benefits section is a ChatGPT-generated response the authors prompt
 - [Intelligent tutoring systems are a mature, technologically sophisticated implementation of AI-driven personalized learning with mostly positive outcomes in programming, mathematics, and STEM](its-mature-implementation-personalized-learning.md) — related
 - [A rapid review reports that ChatGPT in higher education can provide individualized instruction, prompt feedback, facilitated access to learning, and promoted student interaction](chatgpt-benefits-individualized-feedback-access-interaction.md) — related
 - [The review reports, citing Dwivedi et al. (2023), that ChatGPT provides students with an engaging and dynamic approach to learning](chatgpt-enhanced-student-engagement-review.md) — related
-- [AI tutors can reduce faculty grading time by more than 30% (review synthesis)](ai-tutors-reduce-grading-time-over-30-percent.md) — related

@@ -42,7 +42,7 @@ FLIPPY flexibility subscale comparison between the ICM intervention group and th
 > "IG students rated flexible learning times Q1.11 significantly higher (p = 0.005; r = 0.47, according to Cohen’s conventions for r, values of 0.47 represent medium effects) and achieved a significantly higher overall flexibility score (p = 0.028; r = 0.46"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The printed effect sizes do not fit the printed p values at n = 138: Rosenthal's r = Z/√N, so p = 0.013 gives r of about 0.21, not 0.47, and p = 0.012 about 0.21, not 0.55. The i3 codes on these claims rest on the printed r values.
 
 ## Related Claims
 - [Frontal-teaching students rated acquiring new knowledge higher than ICM students, while most other learning-experience items did not differ](ft-higher-new-knowledge-acquisition-rating.md) — related

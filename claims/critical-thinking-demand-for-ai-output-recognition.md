@@ -49,5 +49,3 @@ Competency theme 3.1 from the interviews: because AI output may show inconsisten
 - [Emergency nurses hold a cautious acceptance attitude toward human-machine collaboration and manually verify AI outputs](nurses-cautious-acceptance-verify-ai-outputs.md) — related
 - [Under human-machine collaboration, emergency nurses transform from experience-based executors to AI collaborative decision-makers](nurse-role-shift-executor-to-ai-collaborative-decision-maker.md) — related
 - [Nursing academics fear GenAI overreliance undermines critical thinking, knowledge translation and graduates' readiness for safe clinical practice](genai-overreliance-threatens-clinical-readiness.md) — related
-- Human-machine collaboration enhances the humanistic care role of emergency nurses — related
-- Emergency nurses report that human-machine collaboration reduces their work pressure and improves clinical work efficiency — related

@@ -48,10 +48,7 @@ In the 60-school cluster RCT (1,396 students), subgroup and school-characteristi
 ## Related Claims
 - [Exploratory subgroup and correlation analyses show mostly no significant differences in benefit or experience scores by child and family characteristics](aac-perceptions-null-subgroup-associations.md) — related
 - [In the 2013 RCT, subgroup findings for female students in grades 1–2 on the STAR Early Literacy Assessment were positive but not statistically significant, yet large enough to be considered substantively important](lli-star-female-subgroup-positive-nonsignificant.md) — related
-- The attendance impact of Future Forward is larger for Black students, male students, and students with low baseline attendance — related
 - [Offering FAST produced no meaningful, enduring effects on family functioning, family-school relationships, academic learning, or social-behavioral outcomes in a 60-school cluster RCT](fast-rct-no-meaningful-enduring-effects.md) — related
-- Subgroup analyses in education impact evaluations can also be based on participants' experiences, mediators, and outcomes measured after program implementation — related
-- Subgroup (moderator) analyses in education impact evaluations can be based on participant characteristics measured before the intervention is implemented — a broader claim this one bears on
 - [There was no clear pattern to the relationship between student, teacher, and school characteristics and the effectiveness of the interventions.](no-clear-pattern-characteristics-and-effectiveness.md) — related
 - [The interventions did not consistently benefit any baseline subgroup more than another](no-consistent-subgroup-benefit-reading-interventions.md) — related
 - [Platform treatment effects did not vary across demographic subgroups, suggesting equal benefit regardless of racial background](mastery-platform-effects-uniform-across-demographics.md) — related
@@ -62,6 +59,4 @@ In the 60-school cluster RCT (1,396 students), subgroup and school-characteristi
 - [Small isolated effects on family conflict (negative) and parent-teacher joining (positive) appeared but were not enduring and may be spurious](fast-isolated-small-effects-possibly-spurious.md) — related
 - [The intervention showed no meaningful differential effects for children facing socioeconomic disadvantage, EAL, SEN, or multiple overlapping challenges](tips-by-text-no-subgroup-differences.md) — related
 - [Structure-outcome relationships appear largely universal across grade levels](structure-benefits-appear-universal-across-grade-levels.md) — related
-- Teachers' confidence in their ability to implement the program is the only characteristic significantly and positively associated with student outcomes in the RCT — related
-- Educational impacts of Family Rewards for high school students differed by baseline academic proficiency, with no impacts for unprepared students and strong impacts for better-prepared students — related
 - [Problem Project scores show moderate positive correlations with final exam scores across all demographic subgroups](problem-project-correlates-with-final-exam.md) — related

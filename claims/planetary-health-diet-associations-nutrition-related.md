@@ -45,4 +45,3 @@ Categorization of open-ended precourse questionnaire responses (N=196, multiple 
 
 
 ## Related Claims
-- Topic modeling of open-ended responses revealed five themes centered on ChatGPT's simplicity, speed, and role as a support tool — related

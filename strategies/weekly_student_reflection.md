@@ -73,6 +73,7 @@ Weekly reflection operationalizes the self-regulation cycle of forethought, perf
 - [Weekly formative assignments: application cards after the first session and short written reflections after the second](hi-stem-weekly-application-cards-reflections.md)
 - [Lab guides with metacognitive scaffolding prompting paired reflection on experimental results](lab-guides-metacognitive-scaffolding-reflection.md)
 - [Weekly self-assessment, reflection and SKS-model feedback cycle within an e-portfolio](weekly-sks-reflection-feedback-cycle-eportfolio.md)
+- [Run P4C-based Turkish lessons as structured 12-session inquiry cycles with facilitator fidelity monitoring](p4c-lesson-cycle-strategy.md)
 
 ## Examples
 - **"Muddiest Point" weekly forms** — a classic Classroom Assessment Technique (Angelo & Cross): students name the least-clear idea of the week; the instructor opens the next class by addressing the most common muddles.

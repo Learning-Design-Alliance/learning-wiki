@@ -47,11 +47,11 @@ Repeated-measures mixed ANOVA with 158 first-year Dutch secondary students rando
 
 ## Related Claims
 - [Video-enhanced analytic rubrics did not significantly outperform text-based analytic rubrics on oral presentation performance, though a marginal trend favored video-enhanced rubrics](video-enhanced-no-significant-advantage-over-text-rubrics.md) — related
-- The authors expect VER groups to develop richer mental models, produce higher quality feedback and show increased complex skill performance, to be tested in four Dutch classrooms — related
 - [Oral presentation performance improved significantly over time, but only control-group students showed statistically significant growth between the two presentations](performance-growth-over-time-only-control-significant.md) — related
 - [An expert appraisal workshop of an early VER prototype by twenty international experts stressed the importance of annotation to connect rubric and video](expert-workshop-stressed-annotation-importance.md) — related
 - [Text-based rubrics alone provide insufficient contextual, dynamic and procedural information to support rich mental model development of complex skills](text-rubrics-lack-contextual-dynamic-procedural-information.md) — related
-- Before their first presentation, students in the two experimental groups did not differ in anxiety, preparedness, or motivation — related
 - [Experimental-group students rated their performance positively on self-evaluation forms but found the presentation phase most challenging due to anxiety](pbl-game-self-evaluation-presentation-anxiety.md) — related
 - [Experimental group outperformed control group on oral presentation of text](sct-tblt-oral-presentation-outperformed.md) — possibly the same claim (merge candidate)
 - [Using an analytic rubric lowers students' overall portfolio scores compared with a numeric rating scale](analytic-rubric-lowers-overall-scores.md) — related
+- [Pooled over three academic years, students using artistic expression tools scored significantly higher than control students on Idea, Presentation, Feasibility and Rating, but not on Design](artistic-expression-higher-scores-pooled-t-test.md) — related
+- [Rubric assessment showed a significantly higher proportion of advanced digital research products in the experimental group than in the control group (Cramer's V = .38)](advanced-digital-research-products-rubric-group-difference.md) — related

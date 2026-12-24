@@ -28,9 +28,9 @@ A simulation framework for comparing office-hours queue scheduling strategies wi
 - **Office-hours queue simulation framework combining survival-analysis patience modeling with Poisson arrivals**: A simulation framework for comparing office-hours queue scheduling strategies without live experimentation. It generates synthetic requests by sampling four features — request author, arrival time, tolerable wait time, and interaction time — independently: "we sampled and generated each feature independently". Tolerable wait time is drawn from a Kaplan-Meier survival function S(t) fitted to real cancellation data, arrivals follow a Poisson process with load-dependent rates, and interaction times are copied from real requests. Strategies are then compared on wait time, resolved requests, and helped students. (Z. Gao et al. (2024))
 
 ### Claims
-- [Under busy or normal queue load, the New Student First (NSF) strategy significantly increases the percentage of students who receive help compared with FCFS, LWF, and VLWF](../claims/nsf-strategy-increases-helped-students-busy-normal-queues.md) [+M]
-- [Choice of scheduling strategy does not significantly affect the number of resolved requests or students' overall wait time](../claims/scheduling-strategy-no-effect-resolved-requests-wait-time.md) [+M]
-- [The NSF advantage over FCFS appears only above an arrival-rate threshold (λ > 0.06); under relaxed queues no strategy makes a difference](../claims/arrival-rate-threshold-nsf-advantage.md) [~M]
+- [In a simulated office-hours queue, the New Student First strategy raises the percentage of students who receive help, over all three alternatives at busy load and over first-come-first-served at normal load](../claims/nsf-strategy-increases-helped-students-busy-normal-queues.md) [+M]
+- [In a simulated office-hours queue, the choice of scheduling strategy does not significantly affect the number of resolved requests or students' overall wait time](../claims/scheduling-strategy-no-effect-resolved-requests-wait-time.md) [+M]
+- [In a simulated office-hours queue, the New Student First advantage over first-come-first-served appears only above an arrival-rate threshold (λ > 0.06); in a relaxed queue no strategy makes a significant difference](../claims/arrival-rate-threshold-nsf-advantage.md) [~M]
 - [Code commit features before a help request show no correlation with interaction time, and commit-based scheduling strategies perform no better than FCFS](../claims/code-commit-features-no-correlation-interaction-time.md) [-M]
 
 ## Related Research Methods
@@ -67,7 +67,7 @@ A simulation framework for comparing office-hours queue scheduling strategies wi
 
 - [Nsf Strategy Increases Helped Students Busy Normal Queues](../claims/nsf-strategy-increases-helped-students-busy-normal-queues.md) [+M]
 - [Scheduling Strategy No Effect Resolved Requests Wait Time](../claims/scheduling-strategy-no-effect-resolved-requests-wait-time.md) [+M]
-- [The NSF advantage over FCFS appears only above an arrival-rate threshold (λ > 0.06); under relaxed queues no strategy makes a difference](../claims/arrival-rate-threshold-nsf-advantage.md) [~M]
+- [In a simulated office-hours queue, the New Student First advantage over first-come-first-served appears only above an arrival-rate threshold (λ > 0.06); in a relaxed queue no strategy makes a significant difference](../claims/arrival-rate-threshold-nsf-advantage.md) [~M]
 - [Code commit features before a help request show no correlation with interaction time, and commit-based scheduling strategies perform no better than FCFS](../claims/code-commit-features-no-correlation-interaction-time.md) [-M]
 
 ## Related Theories

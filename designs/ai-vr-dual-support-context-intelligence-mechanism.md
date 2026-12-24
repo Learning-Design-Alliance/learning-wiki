@@ -17,7 +17,7 @@ sources:
 # The Context × Intelligence dual-support mechanism: VR supplies contextualised experience while AI supplies personalised feedback and regulation support
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 2 claims (2 for) · 1 study (1 causal), `q3` · 0 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · 2 claims (2 for) · 1 study (1 causal), `q3` · 1 of 1 report an effect size · 2 claims rest on one study
 
 ## Description
 The article proposes an explanatory account grounded in Self-Determination Theory and Self-Regulated Learning theory in which VR and AI play complementary roles. VR offers a "Contextualized Space" for experiential learning, while AI acts as an "Intelligent Scaffold" for regulation and feedback. The article states that this "Context × Intelligence" dual-support mechanism ensures learners are "not only immersed in authentic scenarios but also guided by personalized strategies and emotional support", addressing standalone VR's lack of corrective feedback and standalone AI's lack of context.

@@ -66,6 +66,7 @@ Based on the model's findings, the authors recommend a set of institutional acti
 - [Policy and practice strategies for ethical, equitable integration of AI chatbots in schools](ai-chatbot-school-integration-policy-strategies.md)
 - [Train education stakeholders on benefits, limitations, and risks of AI tools and implement data-protection policies](responsible-ai-use-training-and-policies.md)
 - [Institutional governance: clear academic integrity guidelines, transparent AI disclosure norms and responsible data governance](institutional-ai-governance-guidelines.md)
+- [Mandatory first-year AI-literacy modules plus universal AI disclosure policy and institutional licences for premium AI models](mandatory-first-year-ai-literacy-and-disclosure-policy.md)
 
 ## Examples
 -

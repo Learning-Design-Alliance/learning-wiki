@@ -73,10 +73,10 @@ Descriptive participation data from the 255 invited treatment-group students acr
 - [Seeking tutoring and attending supplemental instruction sessions are associated with significantly higher academic engagement](tutoring-si-attendance-engage-stem-students.md) — related
 - [Offering SI costs about €385.88 per invited student (€154 when set-up costs are spread over subsequent quarters)](si-cost-per-student.md) — related
 - [Offering Supplemental Instruction raises first-year students' course grades (d = 0.26) in a randomized field experiment](si-offer-raises-grades-rct.md) — related
-- Most students would use CHLS regularly but only about a quarter saw it replacing private tutoring — related
 - [Participation in the Puzzle activity is higher when integrated into the regular academic schedule than when offered in ad hoc sessions](puzzle-participation-higher-in-regular-schedule.md) — related
 - [Attendance at interactive integration/feedback sessions was high when linked to course marks](high-attendance-marked-feedback-sessions.md) — related
 - [Offering supplemental instruction cost €385.88 per invited student in the trial quarter](si-cost-385-88-per-invited-student.md) — related
 - [Being offered supplemental instruction did not significantly change mental well-being](si-offer-no-effect-mental-wellbeing.md) — related
 - [Chatbot outreach increased supplemental instruction tutoring attendance by about two percentage points, mediating a small share of the grade effect](chatbot-increases-tutoring-attendance.md) — related
 - [The postcards increased attendance at multiple tutoring sessions by 6.5 percentage points, suggesting durable changes in study habits](postcards-increase-multiple-tutoring-sessions.md) — related
+- [Attendance was positively associated with achievement among treated students (0.041 SD per additional session), but attendance was not randomized so the association is not causal](attendance-achievement-association-generative-tutoring.md) — related

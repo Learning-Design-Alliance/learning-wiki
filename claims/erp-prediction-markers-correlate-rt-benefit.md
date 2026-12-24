@@ -45,12 +45,9 @@ Pearson correlation analyses in the 36-participant sample related ERP predictabi
 
 ## Related Claims
 - [Old high performers show larger CNV amplitudes than old middle and low performers, comparable to middle-aged and young adults](old-high-performers-larger-cnv-proactive-control.md) — related
-- Behavioral performance on the toddler Oddball task is uncorrelated with target P3 amplitudes and latencies — related
-- CNV and P2/N2 amplitudes are correlated in old high performers but not in other groups — related
 - [CNV and P3 scalp topographies show a frontal shift with increasing age during adolescence](frontal-shift-cnv-p3-topographies-adolescence.md) — related
 - [Predictability enhances P3 amplitude, CNV amplitude, and shortens target-P3 latency equally at all ages, indexing mature prediction encoding, preparation, and implementation](prediction-erp-markers-no-age-differences.md) — related
 - [Reaction-time benefit from predictive context is similar across ages 12–24, suggesting mature prediction abilities by age 12](prediction-rt-benefit-mature-by-age-12.md) — related
-- Instruction-related brain-state changes were not associated with behavioral improvements (null brain-behavior correlation) — reports the opposite
 - [Reaction times are faster for predictable targets, but the RT benefit of prediction diminishes with progressing age](rt-prediction-benefit-reduced-with-older-age.md) — related
 - [Higher-fit children exhibited larger P3 amplitude and shorter P3 latency with better task performance compared to lower-fit children](higher-fit-children-larger-p3-shorter-latency-hillman-2005.md) — related
 - [The intervention group exhibits larger initial CNV amplitude at post-test, with the group difference in pre–post change significant at the frontal site Fz](intervention-larger-frontal-icnv-posttest.md) — related

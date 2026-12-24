@@ -52,11 +52,12 @@ Dependent samples t-tests within the 20-student curriculum-based control group. 
 - [CREATE benefits transfer to a new task on all three creativity components: fluency, flexibility, and originality](create-transfer-effects-all-components.md) — related
 - [CREATE does not produce a significant immediate interaction effect on flexibility, though the experimental group improved pre-to-post](create-immediate-flexibility-null-interaction.md) — related
 - [CREACT groups outperformed control groups on all four TTCT subcomponents (fluency, flexibility, originality, elaboration)](creact-between-group-subcomponents-significant.md) — related
-- [CREATE meta-creative pedagogy produces a significant omnibus intervention effect on creative thinking components simultaneously in elementary students](create-omnibus-immediate-effect-creative-thinking.md) — related
+- [CREATE meta-creative pedagogy raised sixth-graders' fluency and originality on the immediate post-test, but not their flexibility](create-omnibus-immediate-effect-creative-thinking.md) — related
 - [Brainstorming instruction improved each creative-thinking skill — fluency, flexibility and originality — on the posttest](brainstorming-improves-fluency-flexibility-originality.md) — related
 - [Blended learning improves the flexibility skill of verbal creative thinking](blended-learning-improves-flexibility-skill.md) — related
 - [Blended learning improves the fluency skill of verbal creative thinking](blended-learning-improves-fluency-skill.md) — related
 - [A 13-week creativity course produced significant pre-post CEDA gains in fluidity, flexibility and usefulness but not originality among engineering students](ind8108-ceda-significant-gains-fluidity-flexibility-usefulness-not-originality.md) — related
 - [A digital–physical combined escape room significantly improved fifth graders' verbal creative thinking (overall, fluency, and flexibility) versus a control group, with no significant difference in originality](escape-room-improves-verbal-creative-thinking.md) — related
 - [All nine components of creative writing skills improved significantly in the experimental group, which was the only group to record significant improvement at post-test](creative-writing-nine-components-improved.md) — related
-- [The cyber–physical ball unit improved students' creativity fluency and flexibility relative to the control group](cps-ball-improves-creativity-fluency-flexibility.md) — related
+- [Students in the class taught with a cyber–physical ball scored higher than the comparison class on creative fluency and flexibility after the unit](cps-ball-improves-creativity-fluency-flexibility.md) — related
+- [Widening (creative-thinking) scores held steady over nine weeks of ecological dynamics-based physical education but fell under prescriptive teaching, a significant difference in change](ecological-dynamics-pe-improves-widening-creativity.md) — related

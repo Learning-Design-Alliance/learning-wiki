@@ -48,3 +48,4 @@ Task completion time analysis in the 30-participant within-subjects study; a Fri
 - [Volumetric playback significantly reduced mental workload, effort, and frustration compared with the avatar cue, but not compared with non-embodied cues](volumetric-reduced-workload-versus-avatar.md) — related
 - [Volumetric playback induced the highest co-presence and perceived message understanding among the four instruction cues in MR assembly training](volumetric-playback-highest-co-presence.md) — related
 - [Combining eye gaze with hand gestures reduced mental load but did not significantly speed task completion compared with either cue alone](combined-gaze-gesture-lower-mental-load-not-faster.md) — related
+- [Avatar editing was the highest cognitive-load task (median 7 of 9), and case-solving cognitive load was significantly lower in the second year](avatar-editing-highest-cognitive-load.md) — related

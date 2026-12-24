@@ -45,6 +45,5 @@ The same single-group pre-post quasi-experimental study measured objective knowl
 
 
 ## Related Claims
-- Healthcare providers report high satisfaction with an asynchronous virtual care CPD module — related
 - [Healthcare providers' confidence in virtual care delivery rose from pre-test to post-test after an asynchronous virtual care CPD module, in one uncontrolled pre-post study](virtual-care-cpd-module-improves-confidence.md) — related
 - [Integrating the AMA BPM Essentials module significantly improves healthcare students' BPM knowledge and self-reported confidence](ama-bpm-module-improves-student-knowledge-confidence.md) — a broader claim this one bears on

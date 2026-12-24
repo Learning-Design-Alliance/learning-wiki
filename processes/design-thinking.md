@@ -68,7 +68,7 @@ The same five moves are also used *with learners* — students empathizing with 
 ### Claims
 
 - [Students often do not know which questions to ask about college until it is too late, and want colleges to anticipate their information needs](../claims/students-unknow-questions-until-too-late.md) [~W]
-- [The prototyping exercise promoted exchange of ideas for HLC development and enhanced a shared image of the HLC among team members](../claims/prototyping-exercise-promotes-idea-exchange-shared-image.md) [+W]
+- [Design team members reported that a prototyping exercise promoted exchange of ideas for HLC development, and the workshop it was part of seemed to enhance a shared image of the HLC](../claims/prototyping-exercise-promotes-idea-exchange-shared-image.md) [+W]
 - [Subjects most often attributed their iteration to new insights or discovering that initial choices were not the best](../claims/subjects-attribute-iteration-to-new-insights.md) [~W]
 - [An informed design is likely to be of higher quality than a design based solely on implicit assumptions](../claims/informed-design-higher-quality-than-implicit-assumptions.md) [+W]
 - [First-level participant feedback found the iThinkSmart prototype engaging but flagged movement, navigation, graphics, and device-support issues for improvement](../claims/ithinksmart-prototype-feedback-themes.md) [+W]
@@ -79,7 +79,6 @@ The same five moves are also used *with learners* — students empathizing with 
 
 #### Contradicting
 - [Guidance becomes more necessary as task complexity and learner inexperience increase.](../claims/expertise-reversal-effect.md) [-S] — minimally guided design work overloads inexperienced designers the same way it overloads novice learners
-- Rapid prototyping methods can amplify novice designers' tendency to commit to a solution too early. [-W] — a risk of the prototype move specific to novice designers
 
 ## Design
 
@@ -117,6 +116,7 @@ The same five moves are also used *with learners* — students empathizing with 
 - **Stanford d.school K12 Lab** (https://dschool.stanford.edu) — publishes design challenge curricula and the compressed "wallet project" sprint
 - **IDEO Design Kit** (https://www.designkit.org) — the Field Guide to Human-Centered Design, used to structure empathy and prototyping work in education and community programmes
 - [Makerspace organized into color-coded stations matching the design thinking stages](../designs/dt-makerspace-four-stage-stations.md)
+- [Full-cycle Design Thinking process with two playtesting rounds for designing and refining a serious educational game](../strategies/design-thinking-five-phase-serious-game-process.md)
 
 ## Key Sources
 - Dym, C. L., Agogino, A. M., Eris, O., Frey, D. D., & Leifer, L. J. (2005). Engineering design thinking, teaching, and learning. *Journal of Engineering Education, 94*(1), 103–120. [doi:10.1002/j.2168-9830.2005.tb00832.x](https://doi.org/10.1002/j.2168-9830.2005.tb00832.x)

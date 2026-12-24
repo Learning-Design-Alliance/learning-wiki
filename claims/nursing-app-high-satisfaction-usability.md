@@ -45,19 +45,16 @@ Self-report satisfaction questionnaire completed by the 60 intervention-group st
 
 
 ## Related Claims
-- Students report satisfaction with simulation-based maternity sessions, agreeing simulation assisted understanding of clinical practice and should precede real practice — related
 - [Teachers report high satisfaction and willingness to recommend We Have Skills!](whs-high-social-validity-satisfaction.md) — related
 - [Participants were highly satisfied with the workshop and all would recommend it to colleagues](bronchoscopy-workshop-high-satisfaction.md) — related
 - [Over 96% of novice trainees agree simulator training should precede actual surgery for arthroscopy beginners, and over 94% would recommend arthroscopy simulator training to colleagues, with no disagreements in either group](novices-endorse-arthroscopy-simulator-training-before-surgery.md) — related
 - [Most trainees found the automated SHAP-based feedback easy to understand and were satisfied with the assessment, with GOALS scores rated most informative](automated-feedback-acceptability-questionnaire.md) — related
 - [DVRS students rated the simulator as user-friendly, with clear automatic scoring and timely, effective feedback](dvrs-students-rate-usability-and-feedback-positively.md) — related
 - [Final-year nursing students rated the Nik's story virtual simulation highly on usability, engagement, and impact on learning, and most would recommend its continued use](niks-story-high-usability-engagement-impact.md) — related
-- Students reported high satisfaction with SATMAS and would recommend it to peers — related
 - [Trainees report high satisfaction with simulation-based training and willingness to continue using simulators](trainees-satisfied-sbt-lapsim.md) — related
 - [Most trainees completing the e-module report high satisfaction and intend to alter their clinical practice](e-module-high-satisfaction-practice-intent.md) — related
 - [Participants report high satisfaction with the e-learning program, with most willing to recommend it to colleagues](elearning-abuse-program-high-satisfaction.md) — related
 - [Physicians rate the PallPan palliative care e-learning tool as highly feasible, satisfying, and useful for their work](pallpan-elearning-high-feasibility-ratings-physicians.md) — related
-- Participant satisfaction with the short course was high, with all 36 participants willing to recommend it — related
 - [The evaluation methodology was reported as easy to use, clear, and easy to replicate, with positive feedback from curriculum planners](methodology-feasibility-feedback.md) — related
 - [Students rated app-based revision as a useful curriculum addition and rated the MAS useful and user-friendly, with post-test catheterisation confidence non-significantly highest in the MAS group](positive-student-ratings-of-mas-revision.md) — related
 - [Students showed high satisfaction with and acceptance of the blended learning concept and NESTOR](high-student-acceptance-blended-learning-nestor.md) — related
@@ -69,3 +66,4 @@ Self-report satisfaction questionnaire completed by the 60 intervention-group st
 - [Students rated the ELPAS course as usable and were satisfied with all three modules](elpas-usability-satisfaction.md) — related
 - [First-year medical students accept app-based anonymous peer assessment in PBL, with over two-thirds agreeing to implementation and finding the app easy to use](peera-student-acceptance-pbl.md) — related
 - [Participants rate the AR childbirth simulator favorably on usability and educational value](positive-perception-ar-birth-simulator.md) — a narrower finding that bears on this claim
+- [Primary-education student-teachers were less satisfied with the app than both Sport Science groups, and rated its usability and playfulness lower than one of them](primary-teachers-lower-app-usability-playfulness.md) — related

@@ -13,7 +13,7 @@ generated:
 # Inferencing
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 69 claims (53 show a difference, 9 mixed, 7 no difference) · 46 studies (29 causal, 6 associational, 4 review, 3 design, 2 qualitative, 1 quant-synthesis, 1 theoretical), `q1`–`q4` · 11 of 46 report an effect size · 68 claims rest on one study
+> **Evidence** · 71 claims (54 show a difference, 9 mixed, 8 no difference) · 48 studies (31 causal, 6 associational, 4 review, 3 design, 2 qualitative, 1 quant-synthesis, 1 theoretical), `q1`–`q4` · 12 of 48 report an effect size · 70 claims rest on one study
 
 ## Description
 Inferencing is the work a reader does to supply meaning a text does not state outright: linking one sentence to another, connecting the text to what the reader already knows or has experienced, and adding what is learned to existing knowledge. It supports reading comprehension, and the Learner Variability Navigator notes that it develops with age, moving from inferences drawn from within the text towards deeper inferences that draw on the reader's own knowledge. It is usually assessed through comprehension questions that ask for information the text implies rather than states; LVN lists no dedicated measure for it.
@@ -72,13 +72,10 @@ It matters most in middle and high school, where subject-specific texts assume b
 - [Linguistic inferencing uniquely predicts all three components of children's scientific reasoning over and above visuospatial inferencing](../claims/linguistic-inferencing-predicts-all-scientific-reasoning-components.md) [+W] — learners who differ on it differ in outcomes
 - [Visuospatial inferencing relates to hypothesis validation and experimentation but not to generating conclusions when linguistic abilities are controlled](../claims/visuospatial-inferencing-stage-specific-scientific-reasoning.md) [~W] — learners who differ on it differ in outcomes
 - [Inference, but not theory of mind, is independently related to writing quality after accounting for transcription skills and working memory](../claims/inference-independently-related-to-writing-quality-grade-1.md) [+M] — learners who differ on it differ in outcomes
-- Comprehension gains appeared on main-idea and inference items but not on word-meaning-guessing items [+M] — instruction changes it
-- A significant interaction between intervention group and pre-test score suggests Rhythm for Reading was associated with worse outcomes for lower-ability pupils and better outcomes for higher-ability pupils [~M] — an instructional effect differs with it
 - [Story Friends produced no significant group effect on total story comprehension, but a significant group × time interaction emerged on inferential questions](../claims/story-friends-modest-comprehension-effects.md) [+M] — instruction changes it
 - [The prw group scored higher on six of seven inferential-comprehension sub-skills, but only the sequence sub-skill difference was statistically significant](../claims/prw-subskill-performance-mixed-significance.md) [~M] — instruction changes it
 - [The study rejects the null hypothesis that writing-based pre-reading tasks have no impact on sub-skills of inferential reading comprehension](../claims/prw-null-hypothesis-rejected.md) [+M] — instruction changes it
 - [iSTART training enhanced deep comprehension on a transfer task, shown by higher bridging inference scores](../claims/istart-transfer-bridging-inference-gains.md) [+M] — instruction changes it
-- Experimental-group students reported that the discourse analysis method improved their thinking skills, including analysis, synthesis, inference and critical thinking [+W] — instruction changes it
 - [The pre-inquiry class improved specific science process subskills — measuring, inferencing, controlling variables and generalization — but not observing, classifying or predicting](../claims/pre-inquiry-subskill-gains-measuring-inferencing.md) [+M] — instruction changes it
 - [Within the eco-hunt group, all six science process skill dimensions improved significantly, with classifying improving most (39.3%) and predicting least (9.2%)](../claims/sps-dimension-gains-classifying-most-predicting-least.md) [+M] — instruction changes it
 - [Reading strategies training also improves inferential reading comprehension of elementary-proficiency EFL vocational students](../claims/strategies-training-improves-inferential-comprehension-efl.md) [+M] — instruction changes it
@@ -108,6 +105,8 @@ It matters most in middle and high school, where subject-specific texts assume b
 - [CBLT significantly improves inferential reading comprehension relative to conventional instruction after controlling for pretest scores](../claims/cblt-improves-inferential-comprehension.md) [+M] — measured as an outcome of the instruction studied
 - [Within the CBLT group, literal and inferential comprehension improved significantly from pretest to posttest while critical comprehension did not](../claims/cblt-within-group-gains-mixed-across-levels.md) [+M] — measured as an outcome of the instruction studied
 - [Receptive knowledge of homonyms and inference skill with homonyms each predicted unique variance in children's reading comprehension](../claims/homonym-knowledge-inference-predict-reading-comprehension.md) [+W] — learners who differ on it differ in outcomes
+- [A Voscreen-taught EFL section outscored a traditionally taught section on literal, inferential and critical reading, with the largest differences at the inferential and critical levels](../claims/voscreen-reading-subskills-effects.md) [+M] — measured as an outcome of the instruction studied
+- [TTS gains are largest for literal recall and vocabulary questions and smallest for inferential questions, with no significant group × condition interaction for inference items](../claims/tts-gain-question-type-pattern.md) [-M] — measured as an outcome of the instruction studied
 
 ## Measures
 <!-- The Learner Variability Navigator lists no measures for this factor. -->

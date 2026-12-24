@@ -60,4 +60,3 @@ Pooled estimates from the multi-level meta-analysis of 33 randomized controlled 
 - [Skill learning is typically highly specific to the trained task, with little or no transfer even to very similar untrained tasks](specificity-of-skill-learning-limited-transfer.md) — related
 - [The gain in fluid intelligence is dosage-dependent: longer working-memory training yields larger Gf gains](gf-gain-dosage-dependent.md) — reports the opposite
 - [Training on an adaptive dual n-back working-memory task produces larger gains in fluid intelligence than retesting alone in healthy young adults](wm-training-transfers-to-fluid-intelligence.md) — reports the opposite
-- [Cognitive outcomes of physical activity and working memory interventions in individuals with intellectual disabilities are highly variable across the existing literature](cognitive-outcomes-id-interventions-variable-literature.md) — related

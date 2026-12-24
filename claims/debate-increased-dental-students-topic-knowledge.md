@@ -42,10 +42,9 @@ Pre-test/post-test evaluation of 60 11th-semester dental students in the Practic
 > "The average knowledge score of the students before the study was 42.5 (± 23.94) and after the intervention, it increased to 67.71 points (± 22.66), and this difference was statistically significant (P < 0.001, Fig. 1)."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The article's text reads the tutor scores as shares of students (93.1%, 88.5%), but Table 5 shows they are mean checklist scores rescaled to 0–100 (11.18 and 10.63 of 12).
 
 ## Related Claims
-- [95% of dental students agreed or strongly agreed that debate is better than class discussion on controversial topics and enhanced their skills for answering questions before a group](debate-satisfaction-dental-students-95-percent.md) — related
 - [Dental students' knowledge and confidence scores rose significantly from pre-course to post-course for didactic lecture-based and PBL items over a Head and Neck Anatomy course, in one single-group pre-post study](pbl-didactic-short-term-knowledge-confidence-gains.md) — related
 - [Dental students' BLS knowledge scores rose from pre-test to post-test after BLS retraining following a 2-year interval since initial training, in a one-group pre-post study](bls-retraining-increases-knowledge-dental-students.md) — related
 - [Dental undergraduates' ergonomic knowledge scores rose from pre-test to post-test after a microscope-based experiential ergonomics course, in one single-group pre-post study (p < 0.001 for all three knowledge items)](dom-experiential-course-improved-ergonomic-knowledge.md) — related

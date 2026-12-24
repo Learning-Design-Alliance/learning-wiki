@@ -1,7 +1,7 @@
 ---
 type: claim
-title: TBL provided academic staff with a more engaging and enjoyable teaching role, with the team-working, collaboration and networking element of TBL positively received over the absence of these opportunities with PBL.
-description: TBL provided academic staff with a more engaging and enjoyable teaching role, with the team-working, collaboration and networking element of TBL positively received over the absence of these opportunities with PBL.
+title: "In focus groups, academic staff described TBL as a more engaging and enjoyable teaching role than PBL, though one that took more effort"
+description: "In focus groups, academic staff described TBL as a more engaging and enjoyable teaching role than PBL, though one that took more effort"
 id: tbl-more-engaging-enjoyable-teaching-role-for-staff
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 2
 ---
 
-# TBL provided academic staff with a more engaging and enjoyable teaching role, with the team-working, collaboration and networking element of TBL positively received over the absence of these opportunities with PBL.
+# In focus groups, academic staff described TBL as a more engaging and enjoyable teaching role than PBL, though one that took more effort
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r2` · `q2`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` TBL provided academic staff with a more engaging and enjoyable teaching role, with the team-working, collaboration and networking element of TBL positively received over the absence of these opportunities with PBL. [→ Drovandi Aaron 2026](#drovandi-aaron-2026)
+`q2 i?` In focus groups, academic staff described a more engaging and enjoyable teaching role with TBL, with the team-working, collaboration and networking element of TBL positively received over the absence of these opportunities with PBL. [→ Drovandi Aaron 2026](#drovandi-aaron-2026)
 
 ## Evidence
 

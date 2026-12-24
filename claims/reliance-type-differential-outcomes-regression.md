@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Early reliance is associated with both academic benefit and negative impact, while cognitive reliance is associated with positive impact
-description: Early reliance is associated with both academic benefit and negative impact, while cognitive reliance is associated with positive impact
+title: "Early reliance on GenAI is associated with both self-reported academic benefit and self-reported negative impact, while cognitive reliance is associated with self-reported positive impact"
+description: "Early reliance on GenAI is associated with both self-reported academic benefit and self-reported negative impact, while cognitive reliance is associated with self-reported positive impact"
 id: reliance-type-differential-outcomes-regression
 status: review
 generated:
@@ -36,16 +36,16 @@ sources:
     rigour: 2
 ---
 
-# Early reliance is associated with both academic benefit and negative impact, while cognitive reliance is associated with positive impact
+# Early reliance on GenAI is associated with both self-reported academic benefit and self-reported negative impact, while cognitive reliance is associated with self-reported positive impact
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (3 entries) · associational `r2` · `q2`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Academic benefit was positively associated with early reliance (β=.301, p<.001) and academic task support (β=.294, p=.008). [→ Manikonda 2026](#manikonda-2026)
-`q2 i?` Negative impact was positively associated with early reliance (β=.402, p=.004) and attitudinal change (β=.386, p<.001). [→ Manikonda 2026 (2)](#manikonda-2026-2)
-`q2 i?` Positive impact was positively associated with cognitive reliance (β=.495, p<.001), academic task support (β=.242, p=.016), and confidence in GenAI reliability (β=.196, p=.020). [→ Manikonda 2026 (3)](#manikonda-2026-3)
+`q2 i?` Self-reported academic benefit was positively associated with early reliance (β=.301, p<.001) and academic task support (β=.294, p=.008). [→ Manikonda 2026](#manikonda-2026)
+`q2 i?` Self-reported negative impact was positively associated with early reliance (β=.402, p=.004) and attitudinal change (β=.386, p<.001). [→ Manikonda 2026 (2)](#manikonda-2026-2)
+`q2 i?` Self-reported positive impact was positively associated with cognitive reliance (β=.495, p<.001), academic task support (β=.242, p=.016), and confidence in GenAI reliability (β=.196, p=.020). [→ Manikonda 2026 (3)](#manikonda-2026-3)
 
 ## Evidence
 

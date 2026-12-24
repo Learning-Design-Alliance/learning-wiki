@@ -37,7 +37,8 @@ The article recommends that "educators and policymakers should embed real-life p
 - Scientific literacy, sustainability awareness, and transversal skills
 
 ## Related Strategies
-- 
+
+- [Integrate sustained authentic PBL with real-world problem contexts, collaborative inquiry and iterative design across STEM curricula](sustained-authentic-pbl-stem-curriculum-strategy.md)
 
 ## Examples
 -

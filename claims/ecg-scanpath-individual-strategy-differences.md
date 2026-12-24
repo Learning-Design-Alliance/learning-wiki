@@ -53,3 +53,4 @@ Authors' interpretation of the scanpath comparisons across 31 clinicians from th
 - [Teacher scanpaths are most dissimilar across combined expertise-and-culture sub-groups, significantly for attentional gaze and marginally for communicative gaze](expertise-culture-subgroup-scanpath-difference.md) — related
 - [Teacher scanpaths are more similar within expertise levels than across expertise once culture is controlled, for both attentional and communicative gaze](expertise-differentiates-teacher-scanpaths.md) — related
 - [Correct and incorrect ECG interpreters differ significantly in fixation duration only for lead I, with most other leads showing no significant difference](lead-i-fixation-duration-group-difference.md) — related
+- [Medical students learning to read electrocardiograms are reported to change where they look as they acquire visual expertise](ecg-learners-attention-shifts-as-visual-expertise-grows.md) — related

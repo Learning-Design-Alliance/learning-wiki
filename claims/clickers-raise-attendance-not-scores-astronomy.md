@@ -45,11 +45,9 @@ Quasi-experimental two-term comparison (Fig. 6) in an introductory cosmology cou
 
 
 ## Related Claims
-- Total ASTR122 scores were uniform across four terms, with means of 56.5, 54.1, 56.7 and 56.3 and standard deviations of 12 — related
 - [Classroom quizzing delivered by clickers, computer software, or paper improves student performance on classroom exams in middle school and college courses](classroom-quizzing-improves-exam-performance-across-grades-and-content.md) — reports the opposite
 - [Clicker participation and homework completion each significantly predict performance on isomorphic exam questions, with no synergistic interaction](clicker-participation-and-homework-completion-predict-exam-performance.md) — related
 - [A course section that reviewed with Kahoot no-stakes quizzes differed significantly in high-stakes multiple-choice exam scores from a section that reviewed with a study guide and lecture, a difference the authors report as improvement without printing group means](kahoot-testing-effect-higher-exam-scores.md) — reports the opposite
-- Under an objective grading scheme, 29% of introductory astronomy students fail to meet minimal college standards, 41% perform satisfactorily, and 30% reach good or superior work — related
 - [Clicker polling coincided with increased attendance, after-class questions, and online discussion postings compared with prior course offerings](clickers-anecdotal-engagement-increases.md) — related
 - [Pre-lecture quiz completion rose from semester 1 to semester 2 among the same students after Introducing Level Up!, in one uncontrolled pre-post study (95% CI for mean difference (−0.29, −0.15))](level-up-within-year-engagement-increase.md) — related
-- [Graded clicker questions raised attendance relative to ungraded cards, and attendance significantly predicted final course grade](graded-clickers-attendance-predicts-grade.md) — related
+- [Attendance was higher in a section with graded clicker questions than in one with ungraded cards, and attendance predicted final course grade](graded-clickers-attendance-predicts-grade.md) — related

@@ -50,7 +50,6 @@ The review reports, citing Jenifer et al. (2023) and Muradoglu et al. (2025), th
 - [Endorsement of brilliance-oriented FABs predicts lower self-efficacy among stigmatized students in brilliance-oriented contexts](brilliance-contexts-lower-self-efficacy.md) — related
 - [Brilliance cues reduce stigmatized students' interest and intrinsic motivation, with effects emerging by age 6–7 and persisting into adulthood](brilliance-cues-reduce-intrinsic-motivation.md) — related
 - [Brilliance stereotypes associating brilliance with boys, higher-SES, and White children emerge by age 6](brilliance-stereotypes-emerge-by-age-six.md) — related
-- Intersectional brilliance stereotypes show mixed patterns, supporting both intersectional invisibility and double jeopardy accounts — related
 - [Brilliance-oriented contexts heighten anxiety among intellectually stigmatized students](brilliance-contexts-heighten-anxiety.md) — related
 - [Girls show less confidence and interest in math and science from early adolescence, and a strong math/science self-concept predicts course choice and performance for both genders](girls-confidence-interest-gap-self-concept-predicts-choices.md) — related
 - [Preservice teachers' FABs decline over four years of university teacher education in five of six subject groups](fab-decline-over-teacher-education.md) — a narrower finding that bears on this claim
@@ -60,3 +59,4 @@ The review reports, citing Jenifer et al. (2023) and Muradoglu et al. (2025), th
 - [Children aged 3–6 on average associated math with their own gender, indicating in-group favoritism rather than stereotype endorsement](young-children-math-own-gender-in-group-preference.md) — related
 - [Fields perceived to require innate brilliance are male-dominated, and fixed mindsets disproportionately harm girls' math performance](brilliance-beliefs-linked-to-male-dominated-fields.md) — related
 - [Parents who endorse math-gender stereotypes underestimate daughters' and overestimate sons' math ability, shaping children's ability beliefs and career choices](parental-math-gender-stereotypes-children-ability-beliefs.md) — related
+- [By year end, girls holding traditional gender beliefs had lower math achievement the more math-anxious their female teacher was, the review reports](teacher-math-anxiety-girls-stereotype-achievement.md) — related

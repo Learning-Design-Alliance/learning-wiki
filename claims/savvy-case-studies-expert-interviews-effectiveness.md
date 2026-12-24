@@ -46,6 +46,5 @@ Qualitative evaluation described in the introduction: two case studies conducted
 
 
 ## Related Claims
-- A multimodal EEG-fNIRS dataset was collected from 31 participants watching three instructional videos, yielding over 4.5 million data points with expert-verified attention labels — related
 - [Expert review identified six cross-case themes, including cognitive load concerns (four experts) and resource demands (all five)](expert-review-six-cross-case-themes.md) — related
 - [96.9% of participating experts reported the video-assessment-remediation workflow provides a more effective learning experience than instructional videos alone](969-percent-experts-prefer-remediation-workflow.md) — related

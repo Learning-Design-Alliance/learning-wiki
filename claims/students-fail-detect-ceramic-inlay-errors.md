@@ -48,5 +48,4 @@ Analysis of error-detection examination answer sheets from 86 fifth-year student
 ## Related Claims
 - [Student questionnaire responses indicated the error-detection examination was new to most students, revealed their knowledge level, and increased motivation to restudy conservative dentistry](error-detection-exam-positive-student-evaluation.md) — related
 - [More than 30% of fifth-year dental students forgot basic cavity preparation procedures despite prior classroom assessment and clinical training](students-forget-basic-cavity-preparation.md) — related
-- After using the digital inlay platform, preclinical dental students averaged 43.32 ± 16.17 out of 60 on a restorative-concepts exam, with 48.03% scoring 50 or higher — related
 - [Most students reported increased motivation for independent study and improved understanding of fundamental inlay/onlay concepts after platform use](vr-inlay-platform-motivation-and-concept-understanding.md) — related

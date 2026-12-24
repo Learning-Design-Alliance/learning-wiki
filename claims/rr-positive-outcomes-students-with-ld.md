@@ -48,6 +48,6 @@ Systematic review of 19 studies (2001–2014) meeting inclusion criteria for stu
 - [Reading Fluency](../learner-variables/reading-fluency.md) — outcome: measured as an outcome of the instruction studied
 
 ## Related Claims
-- [Performance criteria, easier-level text, and more repeated readings are associated with greater fluency gains, with stated limits on maintenance and generalization](rr-moderators-criterion-text-difficulty.md) — a narrower finding that bears on this claim
+- [Easier-level text and more repeated readings are associated with greater fluency gains, with stated limits on generalization; a performance criterion is recommended on thin evidence](rr-moderators-criterion-text-difficulty.md) — a narrower finding that bears on this claim
 - [Accuracy gains from repeated reading generalize and maintain less well than rate and comprehension gains, and increasing rate may trade off against accuracy](rr-accuracy-generalization-tradeoff.md) — a narrower finding that bears on this claim
 - [Repeated reading interventions with multiple features improve oral reading fluency of elementary students with reading difficulties, with widely varying effect sizes](repeated-reading-improves-orf-reading-difficulties.md) — related

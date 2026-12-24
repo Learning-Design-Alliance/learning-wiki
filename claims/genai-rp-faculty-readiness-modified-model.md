@@ -48,7 +48,6 @@ CFA of the faculty readiness scale (N=132): the initial three-factor model showe
 - [The Challenge scale's three-factor structure was confirmed for students but did not reach satisfactory fit for faculty](genai-rp-challenge-scale-faculty-poor-fit.md) — related
 - [Exploratory factor analysis in the pilot stage supported a four-factor solution, with three items removed (a weak loading, a cross-loading, and a low item–total correlation with duplicated content)](pilot-efa-four-factor-solution.md) — related
 - [The student GenAI-RP readiness scale shows a validated three-factor structure: GenAI Comprehension, Ethical Awareness, and GenAI Utilization and Proficiency](genai-rp-student-readiness-three-factors.md) — related
-- A confirmatory factor analysis on a new sample confirms the three-factor structure with acceptable model fit and moderate convergent validity — related
 - [The MID competency scale showed acceptable model fit except for a mediocre RMSEA](mid-competency-instrument-model-fit.md) — related
 - [The Brazilian SEPC scale replicates the original three-factor structure and achieves satisfactory confirmatory factor analysis fit once correlations between items' errors are modelled](sepc-br-cfa-replicates-original-factors.md) — related
 - [The structural and measurement models fit satisfactorily, but the programming latent variable showed low loadings and convergent validity (AVE = 0.188), with ASC and INH items removed](cfa-model-fit-low-prog-convergent-validity.md) — related

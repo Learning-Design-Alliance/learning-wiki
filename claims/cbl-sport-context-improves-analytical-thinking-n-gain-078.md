@@ -52,3 +52,4 @@ Pretest-posttest experimental study with replication across four classes at two 
 - [PBL-CBL produces significantly higher theoretical knowledge scores than LBL in orthopedic education](pbl-cbl-higher-theoretical-scores-orthopedics.md) — related
 - [In a grade XI geography class, learning with the REACT strategy raised geography skills from a pretest average of 76.08 to a posttest average of 84.41, an N-gain of 0.901 in the high category](react-strategy-raises-geography-skills-high-ngain.md) — related
 - [BFP students' Scientific Literature Test scores rose from 32% to 86% in one uncontrolled pre-post study](bfp-slt-gains-32-to-86.md) — related
+- [Student teachers' normalized gain in spatial literacy averaged 0.78 over seven weeks with an AI-based digital textbook, highest for reasoning (0.86), with no comparison group](ai-textbook-high-n-gain-spatial-literacy.md) — related

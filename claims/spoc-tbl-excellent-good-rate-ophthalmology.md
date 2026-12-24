@@ -43,13 +43,14 @@ Comparison of grade categories in the RCT: observation group 25 excellent (73.53
 > "the percentage of students achieving excellent or good categories (defined as scores ≥ 80) in the observation group was significantly higher than those in the control group (Table 4)."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Table 5 prints control-group before-after effect sizes that its means and SDs cannot give (learning motivation 33.81 to 34.47, SD about 2.2, printed d = 2.210; self-management 31.72 to 31.81, printed d = 2.171), and Table 2 prints P = .649 for t = 1.879 and P = .032 for t = 3.061. The between-group d values used in the claims do fit their means.
 
 ## Related Claims
 - [SPOC+TBL students perceive larger gains in teamwork, communication, creativity, critical thinking and clinical practice skills](spoc-tbl-perceived-skill-improvements.md) — related
 - [Satisfaction differed significantly between SPOC&TBL and conventionally taught students on five of seven survey dimensions](spoc-tbl-higher-satisfaction-five-dimensions.md) — related
-- [The grade-level improvement under constructive alignment was significant mainly in the 'good' grade band, with a shift from low- to high-scoring bands](constructive-alignment-good-grade-band-shift.md) — related
+- [More students earned a 'good' grade in a cohort taught with constructive alignment than in the previous, traditionally taught cohort; differences in the other grade bands were not significant](constructive-alignment-good-grade-band-shift.md) — related
 - [PBL students achieve significantly higher excellent-rate proportions on EBERs-ISH theoretical assessments than LBL students, with no significant differences in good or fail rates](pbl-higher-theoretical-excellent-rate-ebers-ish.md) — related
 - [The RFPETM group had a far larger proportion of students rated excellent (69.77%) on final scores than the TPETM group (4.62%)](rfpetm-excellent-final-score-proportion-69-77-percent.md) — related
 - [A higher proportion of students reached the excellent performance level with the feedback-equipped device than without it](feedback-device-more-excellent-level-cpr.md) — related
 - [In a virtual-gallery philosophy course with an AI mediator, 80% of participating first-year students achieved a good or excellent grade on the final test, significantly above an assumed 50% chance baseline](virtual-gallery-ai-mediator-80-percent-good-excellent-grades.md) — related
+- [Grade distributions differed between nursing cohorts with and without short anatomy videos, with fewer very low grades and more grades of 6.1–8.0 in the video cohorts](grade-distribution-shift-educational-pills.md) — related

@@ -17,7 +17,7 @@ sources:
 # Use small-group role-play sessions with observer note-taking and instructor feedback to develop dialogue skills
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 6 claims (4 for, 2 mixed) · 2 studies (1 causal, 1 review), `q2` · 0 of 2 report an effect size · 6 claims rest on one study
+> **Evidence** · 4 claims (3 for, 1 mixed) · 2 studies (1 causal, 1 review), `q2` · 0 of 2 report an effect size · 4 claims rest on one study
 
 ## Description
 The article's implementable procedure for developing dialogue skills through role-play: after two orientation sessions on dialogue values and assigned real-life roles, participants were "divided into five groups and met for 90 min twice a week for a total period of 10 weeks", playing proponent and opponent by turn at a round table while peers observed and took notes, and the instructor gave feedback after each session in the Dialogue Corner of the Multimedia Hall.
@@ -40,9 +40,7 @@ The article's implementable procedure for developing dialogue skills through rol
 ## Claims
 
 - [The control group's mean dialogue skills score rose only slightly, from 6.04 to 9.09, with no statistically significant pre–post difference](../claims/control-group-no-significant-dialogue-gain.md) [+W]
-- [Among the four dialogue skill standards, respect for others showed the highest post-administration mean and good listening the lowest](../claims/dialogue-standard-means-respect-highest-listening-lowest.md) [~W]
-- [Role-play instruction improved dialogue skills from pre-administration to post-administration among advanced-level learners of Arabic as a second language](../claims/role-play-improved-dialogue-skills-prepost.md) [+W]
-- [The authors report that role-play helped learners develop self-confidence, decision-making, and persistence during dialogue sessions](../claims/role-play-observed-self-confidence-decision-persistence.md) [+W]
+- [Advanced learners of Arabic as a second language scored higher on a dialogue skills scale after ten weeks of role-play instruction than before it](../claims/role-play-improved-dialogue-skills-prepost.md) [+W]
 - [Post-administration dialogue skills scores of the role-play group exceeded those of the traditionally taught control group](../claims/role-play-posttest-scores-exceeded-control.md) [+W]
 - [Role play in CST is reported to increase empathy and provide safe practice, but students note artificiality and poor acting authenticity](../claims/role-play-benefits-and-artificiality-cst.md) [~W]
 

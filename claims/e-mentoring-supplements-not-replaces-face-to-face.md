@@ -46,7 +46,6 @@ Survey of 18 CNEP mentees; open-ended responses on e-mentoring's role. Ten mente
 
 ## Related Claims
 - [Mentee experiences in the CNEP program are similar to those in the PMI's novice mentoring program](cnep-experiences-similar-to-novice-mentoring.md) — related
-- Most students would use CHLS regularly but only about a quarter saw it replacing private tutoring — related
 - [The review concludes that low-cost simulation methods' ability to fully replace high-fidelity methods remains uncertain, as some critical psychomotor or situational skills may require more immersive training](low-cost-simulation-cannot-fully-replace-high-fidelity-uncertain.md) — related
 - [Students judged that videos cannot replace bedside tutorials but could supplement them, citing flexible access, better audio-visual features, better organisation, and provision of theory](students-videos-supplement-not-replace-bedside.md) — related
 - [Simulation-based learning cannot replace operating-room skills acquisition but can catalyse students' transition from the learning phase to the competency phase](sbl-catalyses-learning-to-competency-transition.md) — related

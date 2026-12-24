@@ -69,3 +69,4 @@ Stepwise regression found picture type (diagrams vs photographs) nonsignificant 
 - [Faster initial-pass studying rate predicted better retention, delayed retention, and transfer and lower cognitive load, but the effect was mostly due to modality](faster-studying-rate-predicts-outcomes-and-load.md)
 - [Fifth graders review videos mostly linearly forward, whereas review of illustrated texts combines varied strategies](review-strategies-vary-by-modality.md)
 - [Video-based materials produce longer total fixation duration and more visits than other modalities](video-materials-longer-fixation-more-visits.md) — related
+- [Adding illustrations to a sailing text shows no detectable effect on seventh graders' learning rate](labelled-illustrations-no-effect-learning-rate-sailing-text.md) — related

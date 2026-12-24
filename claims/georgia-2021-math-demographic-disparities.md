@@ -49,5 +49,4 @@ Descriptive analysis of 2021 Georgia math achievement rate distributions by race
 - [Socioeconomic Status](../learner-variables/socioeconomic-status.md) — predictor: outcomes differ by group: a gap reflecting circumstances and treatment, not a cause
 
 ## Related Claims
-- Georgia K-12 Math and English achievement rates declined significantly from 2019 to 2021 with a partial recovery in 2022 and a contraction of the score distribution — related
 - [Black–White achievement gaps widen during the school year in both rural and nonrural schools](black-white-gaps-widen-during-school-year-rural-and-nonrural.md) — related

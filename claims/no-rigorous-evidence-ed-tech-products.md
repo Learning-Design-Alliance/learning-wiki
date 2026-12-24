@@ -63,19 +63,11 @@ Survey and interview findings from district participants. The report states ther
 
 
 ## Related Claims
-- Discovery of ed-tech products is a serious challenge for both districts and providers — related
-- School districts and ed-tech developers hold different perspectives on the role and value of school-based technology pilots in procurement — related
-- District stakeholders are mostly satisfied with procurement while providers are largely dissatisfied — related
 - [Teachers' Grow use is strongly influenced by technology professional development, their own use of technology, and principal support for Grow](tech-pd-own-use-influence-grow.md) — related
 - [Districts rely more on peer recommendations and pilots than on rigorous evidence when choosing ed-tech products](districts-rely-peer-recommendations-pilots-over-rigorous-evidence.md) — related
-- Students, teachers, and principals are perceived to have limited involvement in ed-tech procurement decisions, and providers are far less satisfied with end-user involvement than district stakeholders — related
-- Technology directors are the least likely to trust evidence from providers, with only 29 percent satisfied with the credibility of provider evidence — related
 - [Existing school-based behavioral health TA in California is siloed, and equitable access depends on local leaders' individual knowledge and networks](siloed-behavioral-health-ta-unequal-access.md) — related
 - [Most surveyed ed tech developers report their products are informed by research, but purchasers struggle to evaluate that research](developers-report-research-informed-products.md) — related
 - [More than 70 percent of the 180 most popular literacy applications referenced no research in their design](literacy-apps-lack-research-reference.md) — related
-- Districts engage with edtech products primarily through three scenarios: RFPs, vendor pitches, and peer recommendations — related
 - [Districts defined pilot success differently, making it difficult to set a standard for evaluating product effects on student improvement](varied-success-definitions-hinder-evaluation.md) — related
-- District teams struggled to produce rigorous, reliable evidence for assessing their improvement work — related
 - [Teachers tended to adopt district-provided tools, and single-application step-by-step training supported uptake of Forms](district-provided-tools-single-tool-training.md) — related
 - [Most popular EdTech products lack research evidence of positive learning impact](edtech-products-lack-evidence-base.md) — a narrower finding that bears on this claim
-- Polish and Turkish participants differed significantly in how they learned about the applications, with teacher recommendation least common and a moderate-level association — related

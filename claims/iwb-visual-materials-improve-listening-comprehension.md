@@ -52,6 +52,6 @@ Pre-test post-test control group experiment with two intact 8th-grade classes (n
 - [Experimental and control groups did not differ significantly in listening comprehension achievement before the intervention](iwb-study-pretest-equivalence.md) — related
 - [Learning from interactive whiteboard lessons supported by visual materials persisted, with only a small significant decline four weeks after the post-test](iwb-visual-persistence-of-learning.md) — related
 - [Experimental-group students' listening comprehension scores rose significantly from pre-test to post-test after interactive whiteboard instruction with visual materials](iwb-visual-within-group-gain.md) — a narrower finding that bears on this claim
-- Experimental and control groups did not differ significantly on the listening pretest — related
 - [The experimental class taught with OTIL lessons in Moodle scored significantly higher on the listening post-test than the control class](otil-moodle-significant-posttest-advantage.md) — related
 - [Interactive-whiteboard-supported mathematics teaching produces significantly higher adjusted post-test achievement than blackboard teaching in 7th-grade equation topics](iwb-math-achievement-ancova-7th-grade.md) — related
+- [Interactive 3D content produced significantly higher history post-test comprehension scores than text-based materials in a controlled experiment with 47 university students](interactive-3d-higher-history-posttest-scores.md) — related

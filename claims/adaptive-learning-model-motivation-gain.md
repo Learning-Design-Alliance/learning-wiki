@@ -1,7 +1,7 @@
 ---
 type: claim
-title: A 15-week model-based elective course produced a significantly larger motivational gain than conventional methodology training in pre-service EFL teachers
-description: A 15-week model-based elective course produced a significantly larger motivational gain than conventional methodology training in pre-service EFL teachers
+title: "Pre-service EFL teachers in a 15-week model-based elective course reported a larger motivation gain than an intact cohort in conventional methodology training"
+description: "Pre-service EFL teachers in a 15-week model-based elective course reported a larger motivation gain than an intact cohort in conventional methodology training"
 id: adaptive-learning-model-motivation-gain
 status: review
 generated:
@@ -18,7 +18,7 @@ sources:
     rigour: 2
 ---
 
-# A 15-week model-based elective course produced a significantly larger motivational gain than conventional methodology training in pre-service EFL teachers
+# Pre-service EFL teachers in a 15-week model-based elective course reported a larger motivation gain than an intact cohort in conventional methodology training
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3` · `i3` large
@@ -26,7 +26,7 @@ sources:
 > **Design limits** · Zhorabekova A 2026: groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-23)
 
 ## Subclaims
-`q3 i3` The Time × Group interaction for motivation was significant, F(1,104) = 24.82, p < .001, partial η2 = .19, with a large between-group gain-score effect (Cohen's d = 0.97). [→ Zhorabekova A 2026](#zhorabekova-a-2026)
+`q3 i3` The Time × Group interaction for self-reported motivation was significant, F(1,104) = 24.82, p < .001, partial η2 = .19, with a large between-group gain-score effect (Cohen's d = 0.97). [→ Zhorabekova A 2026](#zhorabekova-a-2026)
 
 ## Evidence
 
@@ -44,5 +44,5 @@ Quasi-experimental pre-test/post-test control group study of 106 third-year pre-
 
 
 ## Related Claims
-- [Model-based instruction produced significantly larger cognitive competence gains than conventional methodology training in pre-service EFL teachers](adaptive-learning-model-cognitive-gain.md) — related
-- [Model-based instruction produced the largest gains in instructional performance, exceeding motivational and cognitive interaction effects](adaptive-learning-model-performance-gain.md) — related
+- [Pre-service EFL teachers in a model-based course on digital adaptive learning gained more on a cognitive competence test than an intact cohort in conventional methodology training](adaptive-learning-model-cognitive-gain.md) — related
+- [Pre-service EFL teachers in a model-based course gained more on rated lesson projects than an intact cohort in conventional training, the largest group difference of the three competence domains](adaptive-learning-model-performance-gain.md) — related

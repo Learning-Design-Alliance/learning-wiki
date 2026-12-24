@@ -45,6 +45,5 @@ The review reports three behavioral training studies in which participants learn
 
 
 ## Related Claims
-- Motivational relevance conferred by conceptual knowledge prioritizes visual processing, as shown by moderators of the other-race effect — related
 - [In-depth semantic knowledge penetrates early visual processing, reducing the P100 component and aiding recognition of blurred objects](semantic-knowledge-reduces-p100-early-visual-processing.md) — related
 - [Verbal labels have a special status in influencing visual processing beyond mere association](verbal-labels-special-status-visual-processing.md) — related

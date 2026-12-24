@@ -9,7 +9,7 @@ generated:
   at: 2026-10-11
 evidence_strength: moderate
 newest_evidence: 2026
-source_checked: 2026-12-22
+source_checked: 2026-12-23
 recheck_by: 2029
 sources:
   - id: reza-farzi-2026
@@ -26,7 +26,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · associational `r1` · `q2`
-> **Currency** · newest study 2026 · checked against its sources 2026-12-22 (automated, 1 of 1 entry) · not reviewed by a person · recheck by 2029: tool and model accuracy changes quickly
+> **Currency** · newest study 2026 · checked against its sources 2026-12-23 (automated, 1 of 1 entry) · not reviewed by a person · recheck by 2029: tool and model accuracy changes quickly
 
 ## Subclaims
 `q2 i?` ChatGPT-3.5 demonstrated close alignment with human scoring and consistently identified surface-level issues in student argumentative essays. [→ Reza Farzi 2026](#reza-farzi-2026)
@@ -45,7 +45,7 @@ Mixed-methods comparison in which 30 first-year EAP students each submitted two 
 > "The findings suggest that while ChatGPT-3.5 consistently identified surface-level issues and demonstrated close alignment with human scoring, it was less effective in addressing rhetorical structure and contextual nuance."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: abstract only
 
 ## Related Claims
 - [Chain-of-thought prompting yields higher-quality GenAI feedback on argumentative essays than Zero-shot prompting and teacher feedback](cot-prompting-higher-feedback-quality-than-zero-shot-and-teacher.md) — related

@@ -46,9 +46,10 @@ Pre–post comparison of attitudes using the Chinese-version APuP (13 items, fiv
 
 ## Related Claims
 - [Four of five attitude dimensions rose significantly from pre-test to post-test, but the responsibility dimension did not change significantly, in one single-group pre-test–post-test study](responsibility-attitude-dimension-unchanged.md) — a narrower finding that bears on this claim
-- [An in-situ simulated patient environment improved knowledge and attitude scores across all professional groups](in-situ-simulated-patient-environment-improved-knowledge-attitude.md) — related
+- [Healthcare workers' knowledge and attitude scores were higher after an in-situ simulated patient environment than before it in every professional group, in a pre-post evaluation with no comparison group](in-situ-simulated-patient-environment-improved-knowledge-attitude.md) — related
 - [Operating room nurses' total MDRPI knowledge scores rose from pre-test to post-test after hybrid PBL–simulation training in one uncontrolled pre-post study (Cohen's dz = 2.231)](pbl-simulation-training-increased-or-nurse-mdrpi-knowledge.md) — related
 - [Providers' HBB knowledge scores rose significantly from pre-training to immediately post-training after HBB training, in one uncontrolled pre-post study](hbb-training-increases-provider-knowledge-immediately.md) — related
 - [Written knowledge scores rose from 19.04 (SD 3.77) to 22.32 (SD 3.23) among 94 paired participants in one uncontrolled pre-post study of the BEST 3N1 workshop (mean change 3.28 points on a 30-item test, Cohen dz=0.60)](best-3n1-knowledge-test-improvement.md) — related
 - [The BEST 3N1 workshop improved orthopedic casting competence (total rubric score change 2.19 points, Cohen dz=1.27)](best-3n1-casting-competence-improvement.md) — related
 - [Nursing students' attitudes towards pressure injury prevention are generally positive, with APUP scores averaging 76.4%](cl-apup-attitudes-positive-76-percent.md) — related
+- [After the training, teachers agreed more that automatic tutors match human tutors’ efficiency, and their answers were more spread out](increased-divergence-automated-tutoring-perceptions.md) — related

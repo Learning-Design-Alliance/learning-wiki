@@ -48,9 +48,4 @@ In the same multigroup SEM with accelerometer-measured in-school MVPA, the boys'
 - [Gender](../learner-variables/gender.md) — moderator: an instructional effect differs by group
 
 ## Related Claims
-- Boys spent more time in MVPA and less time in ST during school hours, whereas girls had higher GPAs — related
-- More positive classroom peer relations are associated with lower in-school MVPA among girls, with no significant association among boys — related
-- Greater in-school sedentary time is linked to higher GPA among girls but not boys, and this gender difference was statistically significant — related
-- Formal tests did not indicate statistically significant gender differences in the MVPA-related associations — related
-- No significant associations were found between classroom peer ecology variables and in-school sedentary time for either gender — related
 - [The PA–academic performance relationship in Model 2 was significant for girls but not for boys](pa-academic-relationship-gender-subgroup.md) — related

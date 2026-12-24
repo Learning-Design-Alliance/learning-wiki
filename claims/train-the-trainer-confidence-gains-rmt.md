@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Train-the-trainer workshops for research mentor training produce significant retrospective gains in facilitator confidence
-description: Train-the-trainer workshops for research mentor training produce significant retrospective gains in facilitator confidence
+title: "Attendees at train-the-trainer workshops for research mentor training retrospectively rated their facilitation confidence higher after the workshop than before it"
+description: "Attendees at train-the-trainer workshops for research mentor training retrospectively rated their facilitation confidence higher after the workshop than before it"
 id: train-the-trainer-confidence-gains-rmt
 status: review
 generated:
@@ -28,7 +28,7 @@ sources:
     rigour: 3
 ---
 
-# Train-the-trainer workshops for research mentor training produce significant retrospective gains in facilitator confidence
+# Attendees at train-the-trainer workshops for research mentor training retrospectively rated their facilitation confidence higher after the workshop than before it
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · design `r3` · `q2`
@@ -64,9 +64,8 @@ Retrospective confidence survey at four national Facilitating Entering Mentoring
 
 
 ## Related Claims
-- [Attendees rate the streamlined train-the-trainer workshop highly satisfactory](ft-workshop-satisfaction-ratings.md) — related
 - [Trained facilitators report that institutional support is essential to implementing research mentor training](institutional-support-barrier-rmt-implementation.md) — related
 - [Mentors trained by facilitators trained in the workshop rate the facilitators as effective](mentors-rate-trained-facilitators-effective.md) — related
-- [44% of train-the-trainer attendees reported implementing research mentor training at their institutions](rmt-implementation-forty-four-percent.md) — related
+- [After train-the-trainer workshops, 44% of attendees reported scheduled or actual implementation of research mentor training at their institutions (58% responding)](rmt-implementation-forty-four-percent.md) — related
 - [Retrospective pre/post confidence rose on all four course learning objectives with large rank-biserial effects (N=159)](retrospective-confidence-gains-me373.md) — related
 - [Trainees feel more ready to cascade MECC training when delivery fulfils their role and goals they helped set, and many attendees are not prepared to become trainers](preparedness-role-goals-mecc-cascade.md) — related

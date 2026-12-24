@@ -47,7 +47,6 @@ The review's synthesis of intervention studies (e.g. PERMA-based listening/speak
 ## Related Claims
 - [Positive psychology enhances SL/FL learning engagement and well-being](pp-enhances-engagement-and-wellbeing.md) — a narrower finding that bears on this claim
 - [Positive psychological traits and emotions are significantly and positively correlated with SL/FL learning performance and can predict it](pp-positively-correlated-with-language-performance.md) — a narrower finding that bears on this claim
-- PP–SL/FL research is dominated by university students (76%) and quantitative methods (~49%) — related
 - [Grit and enjoyment are key positive-psychology predictors of language learning success](grit-and-enjoyment-predict-language-success.md) — related
 - [PP interventions reduce language learning anxiety](pp-interventions-reduce-language-anxiety.md) — a narrower finding that bears on this claim
 - [Utility-value interventions enhance perceived utility value, engagement, performance, and persistence in introductory college science courses](uvi-improve-engagement-performance-persistence.md) — a broader claim this one bears on

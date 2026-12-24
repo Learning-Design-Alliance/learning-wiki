@@ -48,13 +48,8 @@ The article reports, citing Doshi and Hauser, that generative AI assistance "sig
 
 - [AI systems are non-neutral socio-technical artifacts embedding cultural assumptions and power relations](ai-non-neutral-embeds-power-relations.md) — the general claim this finding bears on, with the studies behind it
 - [Reviewed literature reports risks of overreliance, AI errors in complex tasks, and students' uncritical acceptance of AI-generated outputs](ai-math-risks-overreliance-errors-uncritical-trust.md) — related
-- Reviewed studies consistently raise concerns about AI accuracy, overreliance, academic integrity, and reduced critical engagement in Arab EL2 contexts — related
-- LLM-assisted inductive qualitative coding carries risks of superficial themes, broad or redundant codes, and hallucinated interpretations, so LLMs should augment rather than replace human researchers — related
 - [All AI-generated outputs in the project underwent mandatory human-in-the-loop review, positioning AI as augmentative rather than substitutive](mandatory-human-in-the-loop-review-ai-outputs.md) — related
-- Practitioners hold near-universal commitments to human oversight and critical evaluation of AI outputs — related
 - [LLM access boosts individual story creativity while significantly homogenising output across writers (review attribution)](llm-access-homogenises-creative-output.md) — possibly the same claim (merge candidate)
-- AI assistance raises individual creative self-assessments but reduces collective diversity of novel content (reviewed finding) — possibly the same claim (merge candidate)
-- GenAI-enabled stories are more similar to the GenAI ideas and to other stories in their condition, reducing collective diversity of novel content — a narrower finding that bears on this claim
 - [GenAI use in creative contexts tends toward regression to the mean: less skilled users improve while higher skilled users decline](genai-creativity-regression-to-the-mean.md) — related
 - [GNN training homogenizes concept representations, with 62.7% of prerequisite pairs becoming increasingly similar during DGCPL training](gnn-training-homogenizes-concept-representations.md) — a narrower finding that bears on this claim
 - [Single-LLM writing assistance increased idea-level homogenization across writers, while a role-specialized duo of architecturally distinct LLMs preserved baseline diversity](role-specialized-duo-preserves-idea-diversity.md) — a narrower finding that bears on this claim
@@ -65,3 +60,4 @@ The article reports, citing Doshi and Hauser, that generative AI assistance "sig
 - [The content team used GenAI sparingly to augment creativity and routine tasks, but found outputs stale, lacking diversity for their context, and raising intellectual-property concerns](content-team-sparingly-creativity-limits.md) — a narrower finding that bears on this claim
 - [Risk-biased AI assistants offset the AI homogenization effect on portfolio diversity, with risk-seeking assistance offsetting 91% of it](biased-ai-offsets-portfolio-homogenization.md) — a narrower finding that bears on this claim
 - [The framework provides interpretable insights into the depth and diversity of topic exploration, supporting convergent and divergent dimensions of group creativity](topic-modeling-insights-convergent-divergent-creativity.md) — related
+- [Generative AI can raise average individual creativity ratings while reducing the diversity (novelty) of outputs across a group](ai-assistance-raises-individual-creativity-reduces-group-diversity.md) — a broader claim this one bears on

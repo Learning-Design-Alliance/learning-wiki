@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Differences emerged progressively over follow-up (significant Group × Time effects) and were comparable across the three age-tailored intervention versions
-description: Differences emerged progressively over follow-up (significant Group × Time effects) and were comparable across the three age-tailored intervention versions
+title: "Attendance differences between SES NXT and waitlist youth emerged over follow-up (significant Group × Time effects), with no significant difference detected between the three age-tailored versions"
+description: "Attendance differences between SES NXT and waitlist youth emerged over follow-up (significant Group × Time effects), with no significant difference detected between the three age-tailored versions"
 id: ses-nxt-group-time-and-age-version-effects
 status: review
 generated:
@@ -28,7 +28,7 @@ sources:
     rigour: 2
 ---
 
-# Differences emerged progressively over follow-up (significant Group × Time effects) and were comparable across the three age-tailored intervention versions
+# Attendance differences between SES NXT and waitlist youth emerged over follow-up (significant Group × Time effects), with no significant difference detected between the three age-tailored versions
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r2`–`r3` · `q3`
@@ -56,7 +56,7 @@ Johnsen, Øverup, & Hald. (2026). From break-up to show-up: a randomized control
 
 `q3 · i?` · `causal · r2`
 
-Secondary analysis of outcomes by intervention age version (6–8, 9–12, 13–17), augmented by a non-significant three-way Group × Time × age group interaction, so the "comparable effectiveness across the 6–8, 9–12, and 13–17-year versions of SES NXT" was supported.
+Secondary analysis of outcomes by intervention age version (6–8, 9–12, 13–17), augmented by a non-significant three-way Group × Time × age group interaction, which the authors read as suggesting comparable effectiveness, while stating that the study was not powered for this and that the non-significant result is inconclusive.
 
 > "no significant differences in outcomes were observed by intervention age version at T3, suggesting comparable effectiveness across the 6–8, 9–12, and 13–17-year versions of SES NXT."
 

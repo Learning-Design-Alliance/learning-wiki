@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Structured prompting raises perceived interaction clarity and dependability but reduces perceived novelty of AI-supported learning
-description: Structured prompting raises perceived interaction clarity and dependability but reduces perceived novelty of AI-supported learning
+title: "Students rated AI-supported review clearer but less novel than slide-based review, with structured prompting rated slightly higher than unprompted AI on clarity and dependability"
+description: "Students rated AI-supported review clearer but less novel than slide-based review, with structured prompting rated slightly higher than unprompted AI on clarity and dependability"
 id: prompting-raises-perspicuity-dependability-lowers-novelty
 status: review
 generated:
@@ -28,14 +28,14 @@ sources:
     rigour: 2
 ---
 
-# Structured prompting raises perceived interaction clarity and dependability but reduces perceived novelty of AI-supported learning
+# Students rated AI-supported review clearer but less novel than slide-based review, with structured prompting rated slightly higher than unprompted AI on clarity and dependability
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r2` · `q3`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i?` The prompted condition scored highest on pragmatic UEQ dimensions, particularly Perspicuity (1.59 vs 0.77 control) and Dependability (1.23). [→ Xiaoyu Hou 2026](#xiaoyu-hou-2026)
+`q3 i?` The prompted condition scored highest on pragmatic UEQ dimensions, Perspicuity (1.59, against 1.46 unprompted and 0.77 control) and Dependability (1.23, against 0.89 and 0.78); no significance tests are reported. [→ Xiaoyu Hou 2026](#xiaoyu-hou-2026)
 `q3 i?` Novelty scores were lower in both AI conditions than in the slide-based control condition. [→ Xiaoyu Hou 2026 (2)](#xiaoyu-hou-2026-2)
 
 ## Evidence
@@ -46,7 +46,7 @@ Xiaoyu Hou, Bo Xiao, Hexu Liu and Shane Mueller. (2026). The Role of Instruction
 
 `q3 · i?` · `causal · r2`
 
-UEQ (short version, 26 items, six dimensions, −3 to +3 scale) administered to all 95 participants. The prompted group's Perspicuity mean of 1.59 versus the control's 0.77 was described as significantly enhancing clarity; Dependability was 1.23 versus 0.78.
+UEQ (short version, 26 items, six dimensions, −3 to +3 scale) administered to all 95 participants. The prompted group's Perspicuity mean of 1.59 versus the control's 0.77 was described as significantly enhancing clarity, but no test is reported and the unprompted AI group scored 1.46; Dependability was 1.23 versus 0.89 unprompted and 0.78 control.
 
 > "Perspicuity increases substantially in the Prompted group (1.59) compared to the Control group (0.77), indicating that the structured prompting strategy significantly enhances interaction clarity and reduces cognitive ambiguity."
 
@@ -72,7 +72,7 @@ UEQ hedonic dimensions in the same experiment. The article reports Novelty "decl
 - [Providing elaborate explanations and summary interactives instead of just scores increases students' perceptions of engagement and understanding and reduces mind wandering](elaborate-feedback-raises-engagement-perceptions.md) — related
 - [GAI-assisted DST creation produced significantly better team creativity performance than traditional methods, particularly in novelty and user experience](gai-assisted-dst-improves-team-creativity.md) — related
 - [Observable indicators showed micro-action completion was higher with structured task-clarity prompts and communicative autonomy improved particularly after AmicoTuo sessions, while transition-to-human follow-through was not quantified](amico-indicator-patterns-micro-actions-autonomy.md) — related
-- Users rated the pediatric endocrinology e-learning tool positively across all six UEQ categories, with attractiveness and stimulation highest and dependability lowest — related
 - [The simulation model demonstrated high usability across all six UEQ domains, with attractiveness rated highest and excellent internal consistency (Cronbach's alpha = 0.91)](sbml-probing-simulator-ueq-usability.md) — related
 - [User Experience Questionnaire evaluations did not differ significantly between the EyelearnMR and control groups](no-ueq-difference-between-arms.md) — related
 - [Students rated the predefined prompt tool significantly more positive than the ad-hoc prompt tool in five of six UEQ user experience categories](students-prefer-predefined-prompt-tool-ux.md) — related
+- [Generative AI can raise average individual creativity ratings while reducing the diversity (novelty) of outputs across a group](ai-assistance-raises-individual-creativity-reduces-group-diversity.md) — related

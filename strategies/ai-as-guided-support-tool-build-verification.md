@@ -57,6 +57,8 @@ The article recommends that educators position AI as an augmentation rather than
 - [Embed teacher-guided, verification-focused AI routines into blended PBL nursing courses](teacher-guided-verification-ai-pbl-nursing.md)
 - [Prompt LLM chatbots for explicit justification and source-linked verification so learners use them as metacognitive scaffolds rather than answer keys](llm-scaffold-justification-verification-prompting.md)
 - [Practical recommendations for integrating Gen-AI into primary science reading](gen-ai-science-reading-integration-recommendations.md)
+- [Orchestrate AI tools for initial exposure and motivation while retaining explicit dictionary strategy training for consolidation and productive vocabulary use](complementary-ai-dictionary-orchestration-strategy.md)
+- [Integrate AI tools through structured pre-class, in-class, and after-class workflows while keeping the teacher in a filtering and adaptation role](structured-ai-workflow-teacher-filtering-strategy.md)
 
 ## Examples
 -

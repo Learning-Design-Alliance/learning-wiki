@@ -38,7 +38,7 @@ The article advises that educators who prioritize within-course success may "ass
 
 ## Claims
 
-- [The retention benefit of additional retrieval practice is time-limited: it improves within-semester but not across-semester retention of precalculus knowledge](../claims/practice-amount-effect-time-limited-precalc.md) [~M]
+- [Among students who went on to calculus, extra retrieval practice improved within-semester but not across-semester retention of precalculus knowledge](../claims/practice-amount-effect-time-limited-precalc.md) [~M]
 - [Increasing the spacing of retrieval practice improves within-semester retention of precalculus knowledge on the final exam](../claims/spacing-retrieval-practice-within-semester-precalc.md) [+M]
 
 ## Related Strategies

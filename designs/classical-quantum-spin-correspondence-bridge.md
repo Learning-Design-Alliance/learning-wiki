@@ -53,4 +53,4 @@ The article organises its teaching approach around a property-by-property corres
 -
 
 ## Key Sources
-- Kyla Adams, Anastasia Lonshakova, David Blair, David Treagust, Tejinder Kaur. (2023). Spin(ing) into the classroom: Quantum spin activities for Year 6—10 physics. https://www.google.com/search?q=%22Spin(ing)+into+the+classroom%22+quantum+spin+activities
+- Kyla Adams, Anastasia Lonshakova, David Blair, David Treagust, Tejinder Kaur. (2023). Spin(ing) into the classroom: Quantum spin activities for Year 6—10 physics. [doi:10.48550/arXiv.2405.05528](https://doi.org/10.48550/arXiv.2405.05528)

@@ -46,10 +46,7 @@ Self-reported 21-item TAM questionnaire (5-point Likert scale) administered only
 
 ## Related Claims
 - [Adding gamification to an in-person radiology rotation produces significantly higher radiographic-interpretation knowledge scores than the in-person rotation alone in fifth-year medical students](gamification-raises-radiographic-interpretation-knowledge.md) — related
-- Gamification-group students reported positive technology acceptance, with Perceived Usefulness, Concentration, and Attitude towards Using the highest-rated TAM domains — related
 - [Gamification-group students reported positive game-user satisfaction, with Enjoyment and Visual Aesthetics the highest-rated GUESS domains](guess-satisfaction-enjoyment-visual-aesthetics-highest.md) — related
-- Experimental-group students expressed positive attitudes toward gamification, accepting the technique at a high level overall — related
-- Students reported overall high satisfaction with the application (2.84, S.D. 0.13), with enjoyment rated highest — related
 - [Students rated the gamified board game very positively, with all survey items averaging above 4.21 out of 5](board-game-survey-items-above-4-21.md) — related
 - [A 14-week structural gamification course improved preservice primary teachers' attitudes and motivation towards physics and chemistry across the past, present and future dimensions](gamified-course-improved-attitudes-motivation.md) — related
 - [Educators and children with SpLD showed high technology acceptance of the five serious games across two interview sessions](spld-serious-games-high-tam-acceptance.md) — related

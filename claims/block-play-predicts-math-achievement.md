@@ -87,7 +87,6 @@ An intact group of 37 four-year-olds at a play-oriented preschool was rated on b
 - [Cognitive load theory](../theories/cognitive-load-theory.md) — framework for why structured construction tasks manage intrinsic load while building spatial schemas
 - [Preschool block play complexity predicts later mathematics achievement, with relationships emerging by seventh grade](block-play-complexity-predicts-later-math-achievement.md) — related
 - [Spatial Skills Improve Through Block Building](spatial-skills-improve-through-block-building.md) — related
-- The study's correlational, cross-sectional design limits internal validity and causal interpretation — related
 - [Exposing young children to early math concepts supports reasoning, problem solving, and later success in and out of school](early-math-exposure-supports-reasoning-and-later-success.md) — a broader claim this one bears on
 - [Academic and nonacademic skills developed in preschool and early elementary years are foundational to important longer-term outcomes](early-years-skills-foundational-longer-term-outcomes.md) — related
 - [The program showed no significant overall math difference, though items on visual-spatial vocabulary and nonstandard measurement improved for the treatment condition](nico-nor-math-null-with-item-gains.md) — related
@@ -99,9 +98,8 @@ An intact group of 37 four-year-olds at a play-oriented preschool was rated on b
 - [Spatial ability correlates with educational performance across many STEM disciplines and sub-disciplines](spatial-ability-correlates-stem-performance.md) — related
 - [ANS acuity is a unique concurrent predictor of preschool math ability beyond expressive vocabulary, non-numerical attention RT, and memory span](ans-acuity-unique-concurrent-predictor-beyond-domain-general.md) — related
 - [Non-verbal intelligence measures (Raven, WISC Block Design) are non-significant math predictors when well-specified spatial and memory measures are in the model](nonverbal-iq-nonsignificant-math-predictor.md) — related
-- Supporting early childhood math development is important for young children's development — a broader claim this one bears on
 - [Spatial ability scores are positively associated with mathematics performance across children and adults, as the review reports](spatial-ability-associated-mathematics-performance.md) — a broader claim this one bears on
-- No evidence that experience with metal building outfits or Tinker Toy blocks improves constructive ability test performance — related
 - [Not all spatial interventions are equivalent: concrete-material training yields larger math gains than computer-based training, and effects increase with age](spatial-training-moderators-concrete-materials-and-age.md) — related
 - [Playing MATHERIAL improved math achievement](matherial-improved-math-achievement.md) — related
 - [A 12-week theme-based block play intervention significantly improved Chinese preschoolers' overall language capacity relative to free block play, controlling for pretest scores](theme-based-block-play-improves-language-ancova.md) — related
+- [More favourable early childhood physical environments are associated with better indicators of activity and play, interaction and coexistence, and involvement and regulation, with moderate-to-low certainty](favourable-ecec-environments-wellbeing-associations.md) — related

@@ -45,7 +45,6 @@ Ordered logistic regression on the same 27,954-child cross-sectional survey (Tab
 
 
 ## Related Claims
-- Nearly half of surveyed Chinese primary school children never participate in sports teams or clubs — related
 - [Sports participation frequency is positively associated with Chinese grades in Chinese primary school children, with the highest odds at 3 or more times per week](sports-participation-chinese-grades-positive-association.md) — related
 - [Sports participation frequency is positively associated with English grades, with the highest odds at 3 or more times per week](sports-participation-english-grades-positive-association.md) — related
 - [Associations between sports participation and grades are stronger for boys than girls, and girls showed no significant dose relationship in Chinese and math](sports-participation-grades-sex-differences.md) — related

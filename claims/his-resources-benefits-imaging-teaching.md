@@ -45,6 +45,5 @@ Authors' interpretive discussion (type e) of the benefits of acquiring typical c
 
 
 ## Related Claims
-- Over 80% of students rated the HIS-based BOPPPS model positively on learning efficiency, interest, clinical thinking ability, and course satisfaction — related
 - [Students rated dynamic visual, auditory, and still-image resources as contributing more to skill acquisition than kinesthetic simulator practice or self-written notes](multimodal-resource-contribution-rankings.md) — related
 - [Students using the 3D model reported higher confidence, greater ability to visualize spatial relationships, and greater enjoyment than textbook-image students](3d-model-higher-confidence-visualization-enjoyment.md) — related

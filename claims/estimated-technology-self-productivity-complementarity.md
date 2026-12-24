@@ -45,7 +45,6 @@ The paper reports that Cunha et al. (2006b) estimate a strong endowment-by-inves
 
 
 ## Related Claims
-- Adverse impacts of school closures are most pronounced for younger school-age children, driven by self-productivity and dynamic complementarity in human capital production — related
 - [Sensitive and critical periods exist in child development: some skills are more readily acquired at certain stages, and later remediation is less effective](sensitive-periods-later-remediation-less-effective.md) — a broader claim this one bears on
 - [Early investment in disadvantaged children shows high economic returns, but its effects fade if not followed up by later investment](early-investment-high-returns-requires-followup.md) — related
 - [Simulation shows balanced investment across childhood outperforms adolescent-only remediation: 91% high school graduation and 37% college enrollment versus 35% higher cost for late-only policy](balanced-investment-beats-adolescent-remediation-simulation.md) — related

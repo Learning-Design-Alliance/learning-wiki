@@ -49,5 +49,4 @@ Independent-samples t-tests comparing female (professional behaviors 31.9±7.2) 
 
 ## Related Claims
 - [Univariable differences across competency profiles concentrate in career-stage and psychological variables, while sex, education and specialist nurse status show no significant differences](profile-differences-career-stage-psychological-variables.md) — reports the opposite
-- Female final-year nursing students scored higher than male students on both competence and (reversed) error tendency (Partial η² = 0.143) — reports the opposite
 - [Sociodemographic and job-related characteristics differ across competence profiles](sociodemographic-differences-across-profiles.md) — reports the opposite

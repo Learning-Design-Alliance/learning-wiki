@@ -51,4 +51,4 @@ The article's concluding recommendations, agreed by both faculty and student pop
 -
 
 ## Key Sources
-- Javid, C. Z. (2011). EMP Needs of Medical Undergraduates in a Saudi Context. Kashmir Journal of Language Research, 14(1), 89-110. https://scholar.google.com/scholar?q=EMP+Needs+of+Medical+Undergraduates+in+a+Saudi+Context
+- Javid, C. Z. (2011). EMP Needs of Medical Undergraduates in a Saudi Context. Kashmir Journal of Language Research, 14(1), 89-110. [doi:10.48550/arXiv.1410.6469](https://doi.org/10.48550/arXiv.1410.6469)

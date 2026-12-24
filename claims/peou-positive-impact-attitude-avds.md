@@ -57,7 +57,6 @@ SEM analysis using IBM SPSS AMOS 27 on TAM questionnaire data from the experimen
 - [Students' willingness to accept learning analytics systems is moderately predicted by their attitudes toward data control and sharing](privacy-attitudes-predict-analytics-acceptance.md) — related
 - [Perceived ease of use is a robust predictor, positively and significantly influencing students' attitudes towards CSCL and their perceptions of usefulness](ease-of-use-predicts-attitude-and-usefulness-cscl.md) — related
 - [Perceived usefulness, rather than perceived ease of use, was the primary predictor of LLM adoption across TAM-based studies](perceived-usefulness-predicts-llm-adoption.md) — related
-- Experimental-group students reported positive perceptions of AR, with highest scores for enjoyment (M = 4.44) and ease of use (M = 4.29) — related
 - [Perceived ease of use was the strongest predictor of both perceived usefulness (β = 1.02) and behavioral intention to use 3D Organon (β = 1.01)](ease-of-use-strongest-predictor-usefulness-intention.md) — related
 - [Perceived ease of use of Zoom is positively correlated with perceived usefulness, attitude and behavioral intention](peu-positive-correlation-tam-zoom.md) — related
 - [Personalized Learning, Academic Integrity, Trust in Evaluation, Collaborative Learning, and Learning Analytics do not significantly predict Behavioral Intention toward ABCD assessments](clt-factors-not-predictors-of-behavioral-intention.md) — related
@@ -65,3 +64,4 @@ SEM analysis using IBM SPSS AMOS 27 on TAM questionnaire data from the experimen
 - [Perceived usefulness fully mediated the ease-of-use–attitude relationship, with no direct ease-of-use effect on attitudes](pu-fully-mediates-peou-attitude-ai-feedback.md) — reports the opposite
 - [Interest/Enjoyment correlates strongly with Perceived Usefulness and Behavioral Intention in the 2D video groups](enjoyment-correlates-pu-bi.md) — related
 - [Students appreciated the ease of use and usefulness of the chatbot-based tool for improving English skills](students-appreciated-chatbot-ease-of-use-usefulness.md) — related
+- [Two students with little computer experience and negative attitudes to technology struggled to use an AI-supported mathematics platform](ai-literacy-barriers-to-benefit.md) — related

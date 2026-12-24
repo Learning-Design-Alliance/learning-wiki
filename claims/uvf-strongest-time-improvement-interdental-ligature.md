@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Unsupervised video feedback significantly improved execution time for the interdental ligature, with 81% of UVF students improving speed"
-description: "Unsupervised video feedback significantly improved execution time for the interdental ligature, with 81% of UVF students improving speed"
+title: "Interdental ligature execution time fell significantly only in the unsupervised video feedback group, where 81% of students got faster, but the groups did not differ significantly at post-test"
+description: "Interdental ligature execution time fell significantly only in the unsupervised video feedback group, where 81% of students got faster, but the groups did not differ significantly at post-test"
 id: uvf-strongest-time-improvement-interdental-ligature
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 2
 ---
 
-# Unsupervised video feedback significantly improved execution time for the interdental ligature, with 81% of UVF students improving speed
+# Interdental ligature execution time fell significantly only in the unsupervised video feedback group, where 81% of students got faster, but the groups did not differ significantly at post-test
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
 > **Currency** · newest study 2020 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i?` UVF significantly improved execution time for the interdental ligature (p < 0.02), with 81% of students improving speed. [→ Lukas B. Seifert 2020](#lukas-b-seifert-2020)
+`q3 i?` Execution time for the interdental ligature fell significantly from pre-test to post-test in the UVF group (p < 0.02), where 81% of students improved speed, but average times did not differ significantly between the three groups at post-test (p = 0.08). [→ Lukas B. Seifert 2020](#lukas-b-seifert-2020)
 
 ## Evidence
 
@@ -42,8 +42,8 @@ Time-to-perform analysis in the randomized study's ligature results: "the time n
 > "Notably, the time needed to execute the exercises significantly im- proved in the UVF group (p < 0.02) (Table 3)."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Printed statistics are inconsistent for the venous catheter: the DEF group has the largest drop from post-test to OSCE (20.13 to 17.33, d = -1.55), yet only the smaller IVF and UVF drops are reported as significant; "no significant improvement between T1 and T2 in the UVF group (p > 0.9)" conflicts with the significant UVF deterioration T1-T2 (p = 0.042) and appears to mean T0-T2.
 
 ## Related Claims
-- [All three feedback modalities (DEF, IVF, UVF) significantly improve interdental ligature performance from pre-test to post-test with no significant between-group differences at post-test](feedback-modalities-improve-interdental-ligature-performance.md) — related
+- [Interdental ligature performance rose significantly from pre-test to post-test in all three feedback groups (DEF, IVF, UVF), with no significant between-group differences at post-test](feedback-modalities-improve-interdental-ligature-performance.md) — related
 - [All groups showed good long-term retention of the interdental ligature, with no significant differences between post-test and six-week OSCE and significant pre-to-OSCE gains](long-term-retention-interdental-ligature-all-groups.md) — related

@@ -51,3 +51,5 @@ Accelerometer analysis (final two years of the LOOK cluster RCT) of sedentary ti
 - [Specialist PE teachers delivered more lessons per week and were more actively engaged in teaching than generalist classroom teachers](specialist-teachers-more-engaged-lessons-look.md) — related
 - [Children taught PE by specialist PE teachers show significantly greater improvement in overall physical fitness (PFI) than children taught by generalist teachers](specialist-pe-teachers-greater-pfi-improvement.md) — related
 - [Daily physical activity declined with age in both groups, with no significant age by group interaction](eotc-pa-declines-with-age.md) — related
+- [Daily steps rose by about 560 in girls given extra hip-hop dance classes and by about 165 in girls at a comparison school](hiphop-dance-daily-steps-increase.md) — related
+- Sedentary behavior time was high and did not differ between nutritional-status and treatment groups in children aged 5–9 — related

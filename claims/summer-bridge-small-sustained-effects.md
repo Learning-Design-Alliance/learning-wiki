@@ -46,7 +46,6 @@ The report's sustainability analysis compared two-year learning gains of student
 
 
 ## Related Claims
-- Most Chicago teachers and principals reported that Summer Bridge and Lighthouse had positive effects on participating students — related
 - [Students in higher-achieving schools had larger Summer Bridge gains, so the program did not ameliorate quality differences across schools](summer-bridge-gains-vary-by-school-achievement.md) — related
 - [Summer Bridge produced short-term test-score gains and allowed more students to meet promotion cutoffs, particularly among sixth and eighth graders](summer-bridge-short-term-test-score-gains.md) — related
 - [Summer Bridge gains were relatively uniform across demographic and achievement groups, with highest-risk third graders benefiting most](summer-bridge-uniform-gains-across-groups.md) — related

@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Incidental vocabulary gains show retention problems, with losses over time moderated by feedback timing and topic interest
-description: Incidental vocabulary gains show retention problems, with losses over time moderated by feedback timing and topic interest
+title: "Findings on how well incidental vocabulary gains last are mixed, with delayed feedback and interesting topics linked to better retention"
+description: "Findings on how well incidental vocabulary gains last are mixed, with delayed feedback and interesting topics linked to better retention"
 id: incidental-vocabulary-retention-problems
 status: review
 generated:
@@ -9,7 +9,6 @@ generated:
   at: 2026-09-27
 evidence_strength: weak
 newest_evidence: 2019
-source_checked: 2026-12-05
 sources:
   - id: zou-2019
     resource: "https://doi.org/10.5539/elt.v12n12p39"
@@ -29,14 +28,14 @@ sources:
     rigour: 1
 ---
 
-# Incidental vocabulary gains show retention problems, with losses over time moderated by feedback timing and topic interest
+# Findings on how well incidental vocabulary gains last are mixed, with delayed feedback and interesting topics linked to better retention
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · review `r1` · `q2`
-> **Currency** · newest study 2019 · checked against its sources 2026-12-05 (automated, 2 of 2 entries) · not reviewed by a person
+> **Currency** · newest study 2019 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Retention studies show all groups lose some gains in the long run, and a short study-test lag combined with delayed feedback leads to better word retention than immediate feedback. [→ Zou 2019](#zou-2019)
+`q2 i?` One reviewed study found all groups lost some gains in the long run, while another found most words kept a month later without much attrition; a short study-test lag combined with delayed feedback leads to better word retention than immediate feedback. [→ Zou 2019](#zou-2019)
 `q2 i?` Vocabulary growth from passages with interesting topics tends to last over time. [→ Zou 2019 (2)](#zou-2019-2)
 
 ## Evidence

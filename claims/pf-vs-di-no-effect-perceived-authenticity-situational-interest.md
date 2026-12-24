@@ -48,10 +48,9 @@ Quasi-experimental study of 152 10th graders (PF n=80, DI n=72, whole classes as
 ## Related Claims
 - [Students who collaborated (in collaborative and combined conditions) reported higher situational interest in the fractions activity](collaborating-students-higher-situational-interest.md) — related
 - [Students' perceived authenticity of the learning activity correlated with their situational interest but not with their knowledge acquisition](perceived-authenticity-correlates-interest-not-knowledge.md) — related
-- [PF students did not outperform DI students when learning social science research methods in two quasi-experimental studies with 10th graders, failing to replicate the STEM-domain PF effect](pf-effect-not-replicated-non-stem-research-methods.md) — related
+- [Productive Failure did not beat direct instruction for 10th graders learning social science research methods: direct instruction did better in one quasi-experimental study and the two did not differ in the other](pf-effect-not-replicated-non-stem-research-methods.md) — related
 - [Students' individual interest in social sciences correlated with their situational interest during the OSL visit (catch r = .27; hold r = .26)](individual-interest-correlates-situational-interest-osl.md) — related
 - [High school students perceived interest-driven data exploration activities in a data science curriculum as personally authentic, though not uniformly](interest-driven-datasets-perceived-personally-authentic.md) — related
-- Students in the mixed condition expressed higher situational interest than those working individually only — related
 - [Observing scientist versus peer models has no direct or authenticity-mediated effect on students' situational interest](model-authenticity-no-effect-situational-interest.md) — related
 - [Perceived authenticity of the observed models significantly affects triggered but not maintained situational interest](perceived-authenticity-affects-triggered-not-maintained-interest.md) — related
 - [Tenth graders perceive scientist video models as more authentic than peer models, specifically regarding the models themselves but not other authenticity dimensions](scientist-models-perceived-more-authentic-than-peer-models.md) — related

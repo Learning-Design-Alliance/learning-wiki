@@ -47,5 +47,4 @@ Among 48 educators who supervised students with FTP issues, 25 (52%, CI 38-66) f
 ## Related Claims
 - [Educators report student FTP issues affect client care, most commonly through increased length of stay and reduced quality of care](ftp-issues-affect-client-care.md) — related
 - [Clinical educators report less confidence and comfort supporting student mental health issues than other fitness to practise domains](educators-less-confident-supporting-mental-health-ftp.md) — related
-- Most educators report work satisfaction is affected by supervising students with FTP issues — related
 - [Most surveyed physiotherapy clinical educators report supervising students with fitness to practise issues, most commonly clinical competence concerns](physio-educators-supervise-students-with-ftp-issues.md) — related

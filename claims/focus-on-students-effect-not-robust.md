@@ -45,9 +45,8 @@ In the pre-post study, the ANOVA for focus on students was significant, F(2,406)
 
 
 ## Related Claims
-- [Studying double-content examples before video-based analyses hindered student teachers' noticing and reasoning compared to studying without them](double-content-examples-hindered-noticing-reasoning.md) — related
+- [Student-teacher cohorts that studied double-content examples before video-based analyses gained less in noticing and reasoning than an earlier cohort that did not](double-content-examples-hindered-noticing-reasoning.md) — related
 - [Complete and faded double-content examples did not differentially affect student teachers' professional vision](fading-no-differential-effect-pvcm.md) — related
 - [Chatbot preference groups differed in total EBAPS and Axis 4/5 scores at the nominal level, with small effect sizes, but not after Bonferroni adjustment](chatbot-preference-ebaps-omnibus-kw-results.md) — related
-- [Teaching resources used within the flipped classroom years do not affect average grades, except for the year with reduced technology access](flipped-resources-no-effect-except-technology-classroom-year.md) — related
-- Position affects post-test TQM perceptions: principals rated applicability higher, significantly in management structure and overall but not the cultural dimension — related
+- [Average grades did not differ significantly between most flipped classroom years despite changing teaching resources, except between 2017/2018 and 2018/2019, when access to a technology classroom changed](flipped-resources-no-effect-except-technology-classroom-year.md) — related
 - [Post-simulation satisfaction, self-confidence, and perceptions of educational practices differ significantly by academic year, with higher values among students in more advanced years and large effect sizes](sbl-satisfaction-confidence-increase-with-academic-year.md) — related

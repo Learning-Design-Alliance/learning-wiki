@@ -42,7 +42,7 @@ When pandemic conditions halted in-person instruction, the authors provided remo
 - [Students answered discussion questions averaging 76% of available points, performing best on the signal-to-noise question](../claims/discussion-question-performance-76-percent.md) [+W]
 - [Student written reports averaged 88 ± 9 and oral reports 89 ± 6 out of 100, close to the course average](../claims/student-report-scores-88-written-89-oral.md) [+W]
 - [All 18 assessed students obtained accurate antimony a1g phonon frequencies, and 11 of 18 obtained accurate pulse durations](../claims/students-accurate-phonon-frequencies-pulse-durations.md) [+W]
-- [Virtual labs increase confidence but cannot fully replace hands-on experimental learning](../claims/virtual-labs-cannot-replace-hands-on-learning.md) [~W]
+- [Medical students reported familiarity and confidence after virtual labs, but the labs did not fully replace hands-on experimental learning](../claims/virtual-labs-cannot-replace-hands-on-learning.md) [~W]
 - [Virtual and remote labs provide additional benefits: distance learning support, accessibility for handicapped people, and safety for dangerous experimentation](../claims/virtual-remote-labs-additional-benefits.md) [+W]
 
 ## Related Strategies

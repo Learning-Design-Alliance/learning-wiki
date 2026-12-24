@@ -46,12 +46,8 @@ Qualitative, interpretive analysis of written responses to a researcher-made thr
 
 ## Related Claims
 - [Critical discourse-based instruction significantly improves EFL learners' reading comprehension compared with conventional instruction](cda-instruction-improves-efl-reading-comprehension.md) — related
-- Journal writing generated positive attitudes and intrinsic motivation for writing among EFL students — related
-- Iraqi EFL learners held predominantly positive attitudes toward flipped classroom instruction — related
 - [Criterion measures, attitudes towards learning English, instrumentality promotion, and ideal L2 self are the strongest predictors of L2 self-efficacy](strongest-motivation-predictors-of-self-efficacy.md) — related
 - [Experimental participants report positive attitudes toward timed reading, citing better concentration, confidence, and motivation to read more](timed-reading-positive-attitudes.md) — related
-- Weekly journal writing as a self-assessment technique significantly increased Iranian EFL learners' intrinsic motivation over a semester — related
-- Overall analytical reading practices improved significantly after CDA instruction compared with traditional teaching — related
 - [A scripted-imagery and goal-setting intervention increased motivation, confidence, and positive attitudes toward English in 90% of the experimental group versus 50%, 75%, and 90% respectively in the control group](magid-2014-ideal-l2-self-intervention-motivation-gains.md) — related
 - [Teachers independently reported increased motivation, confidence, and positive attitudes in program participants](magid-2014-teacher-corroboration.md) — related
 - [Supplementary textbook use improved learners' attitudes, confidence, interest, and perceived reading ability over a semester](supplementary-textbooks-improve-attitudes-confidence-interest.md) — related

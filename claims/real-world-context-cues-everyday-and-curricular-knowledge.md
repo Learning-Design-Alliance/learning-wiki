@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Tasks cuing the presence of a real-world context are more likely to invoke students' everyday and curricular knowledge and to generate and connect diverse ideas"
-description: "Tasks cuing the presence of a real-world context are more likely to invoke students' everyday and curricular knowledge and to generate and connect diverse ideas"
+title: "Tasks cuing a real-world context are conjectured, on theoretical grounds, to be more likely to invoke students' everyday and curricular knowledge and to lead them to generate and connect diverse ideas"
+description: "Tasks cuing a real-world context are conjectured, on theoretical grounds, to be more likely to invoke students' everyday and curricular knowledge and to lead them to generate and connect diverse ideas"
 id: real-world-context-cues-everyday-and-curricular-knowledge
 status: review
 generated:
@@ -28,7 +28,7 @@ sources:
     rigour: 3
 ---
 
-# Tasks cuing the presence of a real-world context are more likely to invoke students' everyday and curricular knowledge and to generate and connect diverse ideas
+# Tasks cuing a real-world context are conjectured, on theoretical grounds, to be more likely to invoke students' everyday and curricular knowledge and to lead them to generate and connect diverse ideas
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · theoretical `r3` · `q2`
@@ -66,9 +66,9 @@ Theoretical design conjecture RW2, grounded in the SIAM account of idea generati
 ## Related Claims
 - [Tasks cuing students to generate mechanistic explanations invoke everyday and curricular knowledge and promote generation and connection of diverse ideas](mechanistic-explanation-cues-diverse-ideas.md) — related
 - [Tasks cuing students to extract physical implications from mathematical expressions facilitate generation and connection of ideas and seeking coherence between them](physical-interpretation-of-mathematics-facilitates-sensemaking.md) — related
-- [Tasks cuing students to engage with multiple representations facilitate generation and connection of ideas and establishing coherence between them](multiple-representations-facilitate-idea-generation-and-coherence.md) — related
+- [Tasks cuing students to engage with multiple representations are conjectured, on theoretical grounds, to help them generate and connect ideas and seek coherence between them](multiple-representations-facilitate-idea-generation-and-coherence.md) — related
 - [Students valued the open-ended generative task for connecting physics to real contexts but reported unfamiliarity with making assumptions](student-perceptions-of-generative-task.md) — related
 - [Students may make real-world physics connections without valuing or labeling them as physics, adding complexity to interpreting attitude measures](connections-without-labeling-as-physics.md) — related
 - [Students perceived CCS tasks as authentic problems whose answers teachers did not already know (52.2%) versus everyday school (8%)](ccs-tasks-authentic-teacher-no-answer.md) — related
 - [Life-science students rarely think of or talk about physics in everyday life yet make a variety of connections to the real world](life-science-students-rarely-think-physics-but-connect.md) — related
-- [Tasks that together cue real-world contexts, mechanistic explanation, multiple representations, and physical interpretation of mathematics increase the likelihood of student sensemaking in physics](task-features-increase-likelihood-sensemaking-physics.md) — a broader claim this one bears on
+- [A theoretical argument holds that tasks which together cue real-world contexts, mechanistic explanation, multiple representations, and physical interpretation of mathematics increase the likelihood of student sensemaking in physics](task-features-increase-likelihood-sensemaking-physics.md) — a broader claim this one bears on

@@ -46,5 +46,4 @@ Pearson correlation analysis within the napping group (n = 26) between NREM freq
 
 ## Related Claims
 - [Longer NREM periods in a short nap negatively correlate with subsequent encoding performance, possibly due to sleep inertia](nrem-percentage-negative-correlation-encoding.md) — related
-- Percentage of stage 1 sleep positively correlates with encoding performance in an exploratory analysis — related
 - [A short pre-lesson nap improves immediate memory encoding of a biology lesson in high-school students](short-pre-lesson-nap-improves-encoding.md) — related

@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "More students in the segmented-interactive video group reached the competence level after the intervention (70.3% vs 55.6% in the continuous-video control group)"
-description: "More students in the segmented-interactive video group reached the competence level after the intervention (70.3% vs 55.6% in the continuous-video control group)"
+title: "More students in the segmented-interactive video group reached the competence level after the intervention (70.3% vs 55.6% with a continuous video), but the group difference in competency was not statistically significant"
+description: "More students in the segmented-interactive video group reached the competence level after the intervention (70.3% vs 55.6% with a continuous video), but the group difference in competency was not statistically significant"
 id: segmented-interactive-video-competence-level-descriptive-advantage
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 1
 ---
 
-# More students in the segmented-interactive video group reached the competence level after the intervention (70.3% vs 55.6% in the continuous-video control group)
+# More students in the segmented-interactive video group reached the competence level after the intervention (70.3% vs 55.6% with a continuous video), but the group difference in competency was not statistically significant
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Descriptively, 70.3% of the treatment group reached the competence level post-test compared with 55.6% of the control group. [→ Hamzah Nurul Rimadhayanti 2026](#hamzah-nurul-rimadhayanti-2026)
+`q2 i?` Descriptively, 70.3% of the treatment group reached the competence level post-test compared with 55.6% of the control group; the difference in competency was not statistically significant. [→ Hamzah Nurul Rimadhayanti 2026](#hamzah-nurul-rimadhayanti-2026)
 
 ## Evidence
 
@@ -37,7 +37,7 @@ Hamzah Nurul Rimadhayanti, Mohd Fadzil Abdul Hanid & Mohamad Ikram Zakaria (2026
 
 `q2 · i?` · `causal · r1`
 
-Descriptive comparison of post-test IPPI competency levels between the control (continuous video, 63 students) and treatment (segmented-interactive video, 64 students) groups, reported in Table 6. "more students achieved a competency level in the treatment group"; the difference was not tested as statistically significant.
+Descriptive comparison of post-test IPPI competency levels between the control (continuous video, 63 students) and treatment (segmented-interactive video, 64 students) groups, reported in Table 6. "more students achieved a competency level in the treatment group"; the article reports that the difference in competency between the groups was not statistically significant (r = 0.153, p = 0.086).
 
 > "more students achieved a competency level in the treatment group, with 45 students (70.3%) compared to the control group, with 35 students (55.6%) achieving the competency level"
 

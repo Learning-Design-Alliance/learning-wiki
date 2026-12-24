@@ -54,3 +54,4 @@ Preregistered within-subjects experiment with 155 children (Mage = 12.08 years) 
 - [Students show large immediate pre-to-post knowledge gains within a single LLM-supported learning session](large-immediate-gains-llm-supported-session.md) — related
 - [Students' argumentative essay quality improves substantially from initial to revised drafts regardless of feedback source](essay-quality-improves-from-initial-to-revised.md) — related
 - [Test-takers rate LLM-generated feedback as persuasive and useful as human instructor feedback (Wilcoxon signed-rank tests show no significant difference)](llm-feedback-rated-equal-to-human-feedback.md) — related
+- [Accessibility-audit assignment scores rose from first draft to revision after either AI or instructor feedback, for both male and female students](significant-pre-post-improvements-both-feedback-groups.md) — related

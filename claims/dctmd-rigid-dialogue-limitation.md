@@ -46,4 +46,3 @@ Authors' stated limitation of the completed video, offered as interpretation rat
 
 ## Related Claims
 - [Students perceived the GPT-based virtual patient encounters as realistic and easy to converse with](ai-virtual-patient-perceived-realistic.md) — related
-- The instructional video was refined through two expert evaluation phases before completion — related

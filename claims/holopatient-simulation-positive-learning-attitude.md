@@ -45,8 +45,6 @@ Descriptive post-test survey of the same 100-student sample; attitude measured w
 
 
 ## Related Claims
-- Motivation and attitude after HoloPatient simulation differ by age, major satisfaction, GPA, and gender (exploratory subgroup comparisons) — related
 - [Nursing students report high learning motivation following HoloPatient-based simulation education (exploratory, one-group post-test)](holopatient-simulation-high-learning-motivation.md) — related
 - [Learning motivation and learning attitude are significantly positively correlated after HoloPatient-based simulation (r = .59–.78)](motivation-attitude-positive-correlation-holopatient.md) — related
 - [Students describe HoloPatient simulation positively (concentration, edutainment, practical learning) but report Wi-Fi instability and cybersickness as barriers](holopatient-qualitative-themes-experiences-barriers.md) — related
-- Nursing students express positive perception of preclinical maternity simulation sessions, with objectives and information rated highest and fidelity/realism rated lowest — a broader claim this one bears on

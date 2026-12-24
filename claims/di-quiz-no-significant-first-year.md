@@ -38,7 +38,7 @@ Anna Apostolidi, Sotirios P. Fortis, Sofia Liossi, Effie G. Papageorgiou, Anasta
 
 `q2 · i0` · `causal · r1`
 
-Between-class comparison in first-year EPAS DYPA Pharmacology classes (A1 n=11; A2 n=10) using Mann–Whitney U tests with Holm-Bonferroni correction. The article reports the difference "was not statistically significant ( p _adj = 0.963, r = 0.09)"; equivalence was not tested.
+Comparison of a traditional session and the differentiated session that followed it, taken by the same first-year EPAS DYPA Pharmacology classes (A1 n=11; A2 n=10) and tested as independent samples, using Mann–Whitney U tests with Holm-Bonferroni correction. The article reports the difference "was not statistically significant ( p _adj = 0.963, r = 0.09)"; equivalence was not tested.
 
 > "In the first-year classes, the difference between instructional approaches was not statistically significant ( p _adj = 0.963, r = 0.09)"
 
@@ -46,8 +46,8 @@ Between-class comparison in first-year EPAS DYPA Pharmacology classes (A1 n=11; 
 
 
 ## Related Claims
-- [Differentiated instruction produced significantly better application exercise performance than traditional instruction among second-year students, with the study's largest effect size](di-application-exercises-second-year-largest-effect.md) — related
+- [Second-year vocational pharmacy students scored higher on application exercises after a differentiated session than after the traditional session that preceded it (r = 0.52)](di-application-exercises-second-year-largest-effect.md) — related
 - [Second-year students reported significantly higher learning engagement following differentiated instruction than following traditional instruction](di-higher-engagement-second-year.md) — related
-- [Differentiated instruction produced significantly higher knowledge quiz scores than traditional instruction among second-year vocational pharmacy students](di-higher-quiz-scores-second-year-vocational-pharmacy.md) — related
+- [Second-year vocational pharmacy students scored higher on knowledge quizzes after a differentiated session than after the traditional session that preceded it (r = 0.42)](di-higher-quiz-scores-second-year-vocational-pharmacy.md) — related
 - [Perceived cognitive load was not significantly lower under differentiated instruction after correction in either grade level](di-lower-cognitive-load-not-significant-after-correction.md) — related
 - [First-year students' engagement advantage for differentiated instruction reached nominal significance but did not survive correction for multiple comparisons](di-engagement-first-year-nominal-not-robust.md) — related

@@ -15,7 +15,7 @@ sources:
     title: "Gholson, B., & Craig, S. D. (2006). Promoting Constructive Activities that Support Vicarious Learning During Computer-Based Instruction. Educ Psychol Rev 18:119–139. https://doi.org/10.1007/s10648-006-9006-3"
     author: "Gholson, B., & Craig, S. D."
     q: 2
-    i: 3
+    i: "?"
     kind: review
     rigour: 2
   - id: gholson-2006-2
@@ -31,11 +31,11 @@ sources:
 # A deep-level reasoning questions condition outperformed interactive AutoTutor in computer literacy, with preliminary physics results showing comparable gains
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study (2 entries) · review `r2` · `q2` · `i3` large
+> **Evidence** · 1 study (2 entries) · review `r2` · `q2`
 > **Currency** · newest study 2006 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i3` In computer literacy, the deep-level reasoning questions group outperformed the interactive group (gains of 7, d=2.29 vs. 4, d=1.39). [→ Gholson 2006](#gholson-2006)
+`q2 i?` In computer literacy, the deep-level reasoning questions group outperformed the interactive group (mean pretest-to-posttest gains of 7 vs. 4; within-group d = 2.29 vs. 1.39). [→ Gholson 2006](#gholson-2006)
 `q2 i?` In a preliminary, incomplete physics study, interactive and deep-level questions groups showed comparable learning gains. [→ Gholson 2006 (2)](#gholson-2006-2)
 
 ## Evidence
@@ -44,9 +44,9 @@ sources:
 
 Gholson, B., & Craig, S. D. (2006). Promoting Constructive Activities that Support Vicarious Learning During Computer-Based Instruction. Educ Psychol Rev 18:119–139. https://doi.org/10.1007/s10648-006-9006-3
 
-`q2 · i3` · `review · r2`
+`q2 · i?` · `review · r2`
 
-The review reports Craig et al.'s (in press) Experiment 2 in computer literacy: "learners in a deep-level reasoning questions group outperformed those in an interactive group," with printed effect sizes of 2.29 versus 1.39.
+The review reports Craig et al.'s (in press) Experiment 2 in computer literacy: "learners in a deep-level reasoning questions group outperformed those in an interactive group," with pretest-to-posttest effect sizes of 2.29 versus 1.39 within each group; no between-group effect size is printed.
 
 > "In That study, learners in a deep-level reasoning questions group outperformed those in an interactive group"
 

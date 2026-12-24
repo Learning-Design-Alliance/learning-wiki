@@ -70,3 +70,4 @@ Two-Way ANOVA of post-test mathematics learning motivation by teaching group and
 - [No statistically significant gender differences in pretest or posttest mathematics anxiety in either group](peer-tutoring-anxiety-no-gender-differences.md) — related
 - [Gender does not significantly moderate TRIAD treatment effects on first-grade mathematics achievement](gender-not-moderator-triad-first-grade.md) — related
 - [No significant gender difference in word-problem performance on either formatted or unformatted test forms](no-gender-difference-either-test-form.md) — related
+- [No significant interaction effect between pretest exposure and chatbot-assisted instruction on mathematics performance](no-pretest-chatbot-interaction-effect.md) — related

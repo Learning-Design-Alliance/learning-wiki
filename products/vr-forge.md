@@ -27,7 +27,7 @@ VR Forge is a desktop-based authoring system developed by Horst and Dörner for 
 - [IN-Tiles and the non-immersive VR Forge toolkit received statistically indistinguishable AttrakDiff ratings](../claims/in-tiles-attrakdiff-similar-to-vr-forge.md) [+M]
 - [Spatial authoring tasks via desktop UI in VR Forge were perceived as counter-intuitive, with Q7 rated lowest](../claims/vr-forge-spatial-tasks-counter-intuitive.md) [-W]
 - [Copying, saving, and deleting VR nuggets one at a time was reported as inefficient in VR Forge](../claims/vr-forge-batch-operations-inefficient.md) [-W]
-- [Domain experts rated the VR Forge authoring tool positively, with all aspect means above the neutral value and significant differences from neutral](../claims/vr-forge-study-positive-ratings.md) [+W]
+- [Seventeen participants without VR expertise rated the VR Forge authoring tool above neutral on ease of use, workflow and efficiency](../claims/vr-forge-study-positive-ratings.md) [+W]
 
 ## Related Products and Programmes
 

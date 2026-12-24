@@ -47,4 +47,3 @@ Observational analysis of logged user interactions across six course offerings w
 ## Related Claims
 - [Students who changed one parameter at a time in model fitting were more efficient than those changing multiple parameters](parameter-fitting-strategy-efficiency.md) — a narrower finding that bears on this claim
 - [Comparing model behavior to real Euglena experiments helped students recognize subtle differences beyond what instructions discussed](bifocal-modeling-reveals-real-model-differences.md) — a narrower finding that bears on this claim
-- [Students reported that the virtual-lab lesson made learning fun, helped them figure out concepts themselves, and supported thinking like real scientists](students-report-simulation-lesson-fun-and-concept-figuring.md) — related

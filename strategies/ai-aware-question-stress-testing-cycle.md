@@ -17,7 +17,7 @@ sources:
 # AI-aware question authoring cycle: stress-test draft questions with GenAI tools and revise when superficial completion is too easy
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 6 claims (6 for) · 4 studies (2 design, 1 review, 1 theoretical), `q1`–`q2` · 0 of 4 report an effect size · 6 claims rest on one study
+> **Evidence** · 5 claims (5 for) · 4 studies (2 design, 1 review, 1 theoretical), `q1`–`q2` · 0 of 4 report an effect size · 5 claims rest on one study
 
 ## Description
 A five-step authoring cycle in which teaching teams draft questions against learning outcomes, attempt them with the GenAI tools students are likely to use (e.g. ChatGPT, Gemini, Claude, DeepSeek), inspect answers for "correctness, completeness, and deceptively plausible omissions", revise tasks when GenAI answers too readily, and re-test before deployment. The article used it to move questions toward scenario-based, context-rich, module-specific prompts with local schemas and subtle discriminators.
@@ -44,7 +44,6 @@ A five-step authoring cycle in which teaching teams draft questions against lear
 - [GenAI's default output on a take-home exam question remained at the quantitative, multistructural SOLO phase, producing polished but pedagogically thin responses](../claims/genai-default-output-multistructural-pedagogically-thin.md) [+W]
 - [In a simulated interaction, the NuPaD skill file's structural constraints override a GenAI's default tendency toward immediate, superficial answers](../claims/nupad-skill-file-overrides-answer-tendency.md) [+W]
 - [Only 44.0% of attempted practice-exam triads were substantively complete, and attempts declined across questions](../claims/practice-exam-triad-completion-44-percent.md) [+W]
-- [The AI-integrated essay subtotal (mean 0.486) was not trivially maximized relative to the MCQ subtotal (mean 0.767), and module components were descriptively summarized](../claims/genai-coursework-descriptive-attainment.md) [+W]
 
 ## Related Strategies
 

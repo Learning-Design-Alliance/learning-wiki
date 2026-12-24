@@ -67,3 +67,5 @@ The same review passage reports that, taking the established competence levels a
 ## Related Claims
 - [The researcher-made Mini-CEX and Logbook checklists showed high inter-rater consistency (average measure ICC = 0.990)](mini-cex-logbook-checklist-icc-0-990.md) — related
 - [A rater-training workshop did not improve inter-rater reliability of mini-CEX scores compared with no training](rater-training-workshop-no-reliability-improvement-mini-cex.md) — related
+- [Dietitians scoring student consultations with the Mini-CEX diverge most on a mid-level performance, giving scores from unsatisfactory to superior](mini-cex-assessors-diverge-on-mid-level-student-performance.md) — related
+- [Clinical dietitians using the Mini-CEX distinguish unsatisfactory, satisfactory and superior student consultations on video in line with an expert panel, though exact scores seldom match](mini-cex-dietitians-distinguish-student-competence-levels-videos.md) — related

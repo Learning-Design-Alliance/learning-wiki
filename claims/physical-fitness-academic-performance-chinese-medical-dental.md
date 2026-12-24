@@ -48,7 +48,5 @@ Observational analysis of 212 medical and 104 dental students using college phys
 - [Physical Well-Being](../learner-variables/physical-wellbeing.md) — predictor: learners who differ on it differ in outcomes
 
 ## Related Claims
-- Breakfast eating frequency is significantly associated with academic performance among Chinese medical and dental students — related
-- Regression models combining demographics, lifestyle, and fitness explain 23.7% to 58.0% of variance in academic performance — related
 - [Library visiting frequency and book borrowing are associated with academic performance among medical and dental students](library-usage-academic-performance-medical-dental.md) — related
 - [Three factors are most significant contributors to academic performance: canteen eating frequency, library visits, and physical fitness](three-significant-factors-academic-performance.md) — related

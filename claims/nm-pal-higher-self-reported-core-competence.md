@@ -52,4 +52,3 @@ Randomized comparison of 128 first-year students (NM-PAL n=64 vs lecture-based n
 - [Benefits of peer-assisted learning are sensitive to the perceived expertise of peer mentors, a boundary condition identified in qualitative data](pal-boundary-condition-mentor-expertise.md) — related
 - [Integrated online-PBL-CBL teaching yields higher total theoretical examination scores than traditional lecture-based teaching in breast surgery education](online-pbl-cbl-higher-theoretical-exam-scores-breast-surgery.md) — related
 - [SDH-integrated CBL raises self-assessed core competencies on six dimensions (r = 0.48–0.67) versus CBL alone](sdh-cbl-raises-self-assessed-competencies.md) — related
-- Volunteer postgraduate Peer Academic Leaders self-reported growth in knowledge integration (93.3%) and academic communication and mentoring competence, as preliminary exploratory findings — related

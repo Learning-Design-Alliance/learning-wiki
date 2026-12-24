@@ -45,5 +45,4 @@ A program evaluation comparing two-year averages before EAP's inception and seve
 
 
 ## Related Claims
-- The APS Bridge Program aims, within a decade, to raise the URM share of physics PhDs to match the bachelor's degree share, a gap of roughly 30 more doctoral degrees — related
 - [For underrepresented minority and first-generation science majors, the Markov model tightens SYGR confidence intervals by 25-42% and reduces year-to-year variability](markov-tighter-cis-underrepresented-subgroups.md) — related

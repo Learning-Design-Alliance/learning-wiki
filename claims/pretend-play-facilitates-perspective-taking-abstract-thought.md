@@ -71,14 +71,7 @@ The review reports, citing Jenkins and Astington, a longitudinal study in which 
 - [SEL programs improve social emotional skills](sel-programs-improve-social-emotional-skills.md) — the general claim this finding bears on, with the studies behind it
 - [False-belief training improves preschoolers' theory of mind scores but the review reports it has no effect on language skills](false-belief-training-no-language-effect.md) — related
 - [In pretend play the child behaves beyond her average age and daily behaviour](pretend-play-child-head-taller.md) — related
-- Pretend play and divergent problem solving show a reciprocal relationship, with cooperative play broadly and thematic play specifically influential — related
-- Pretend play enactment of stories facilitates narrative recall and expression over shorter time periods but not later unprompted recall — related
-- Title I preschool classrooms showed no typical increase in social pretense and verbal interaction over time, most evident in lowest-SES classrooms — related
-- Pretense play training improves conservation of quantity in nonconserving preschoolers — a narrower finding that bears on this claim
-- Pretense play training improves gender constancy on the first posttest but not the second — a narrower finding that bears on this claim
-- Play's most important role, per Piaget, is developing representational language and thought through ludic symbolism — related
 - [Thought and language become increasingly interdependent in the first few years, with private speech evolving into inner speech as self-regulation](vygotsky-private-speech-inner-speech.md) — related
-- Infants and adults automatically take account of others' false beliefs, as shown by looking time and reaction time — related
 - [Reading fiction gives at most a very small gain on theory-of-mind and social-cognition tasks, and the single-passage literary-fiction effect did not replicate](reading-literary-fiction-improves-theory-of-mind.md) — related
 - [The home environment plays an important role in early childhood development](home-environment-role-early-childhood-development.md) — related
 - [Studies measuring the amount of pretend play yield lower correlations with social competence than studies measuring the quality of pretend play](pretend-play-amount-lower-correlations-than-quality.md) — related
@@ -86,3 +79,5 @@ The review reports, citing Jenkins and Astington, a longitudinal study in which 
 - [The findings contradict Piaget's thesis that children under six or seven cannot decenter, supporting that preschoolers can take the perspective of others](preschoolers-decenter-contradicting-piaget.md) — related
 - [Preschool children's drawing task scores rose significantly from pre-test to post-test in one single-group pre-test/post-test study of a role play program with symbolic elements, with a medium–large average effect size of 0.45](role-play-symbolic-elements-improves-drawing-scores.md) — a narrower finding that bears on this claim
 - [Sports skills development plays a unique role in decentralization during the preschool period](sports-skills-decentralization-early-childhood.md) — related
+- [Children with more parent-reported peer problems show larger false belief gains after doll play, but not after tablet play](peer-problems-correlate-with-false-belief-gain-doll-play.md) — a narrower finding that bears on this claim
+- [Parent-reported amount and social context of play are not significantly related to children's false belief gains](play-amount-and-company-unrelated-to-false-belief-gain.md) — a narrower finding that bears on this claim

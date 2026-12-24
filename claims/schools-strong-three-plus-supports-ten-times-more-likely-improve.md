@@ -131,16 +131,12 @@ The report attributes this finding to prior CCSR research examining 100 elementa
 
 ## Related Claims
 
-- Chicago schools strong in most of the five essential supports were about 10 times more likely to show substantial gains in reading and mathematics — possibly the same claim (merge candidate)
-- Larger elementary and middle schools (600+ students) are more likely to be weak in three or more essentials — related
 - [Fewer than 10 percent of elementary schools with a sustained weakness in one essential support showed improvements in student outcomes (attributed to Bryk et al., 2010)](sustained-weakness-one-support-few-improve.md) — related
 - [Ninety-five Chicago elementary schools showed substantial improvement in academic productivity, accumulating an extra half year of learning in reading and over 1.25 years in mathematics over eight grades](95-improving-schools-extra-half-year-reading-1-25-math.md) — related
-- Schools serving highly disadvantaged students with strong organizational supports improve learning and retain teachers as well as more advantaged schools — related
 - [Schools strong in the essential supports are more likely to improve student learning over time](essential-supports-strength-linked-academic-improvement.md) — a broader claim this one bears on
 - [Schools weak in most essential supports were four to five times more likely to stagnate than schools with strong overall organizational capacity](weak-essential-supports-four-to-five-times-stagnation.md) — related
 - [Only 50% of a school's 5Essentials score is explained by the previous year's score, indicating substantial year-to-year malleability of school climate](5essentials-score-only-half-explained-by-prior-year.md) — related
 - [Among elementary schools with strong 5Essentials results, high-poverty schools improved more than low-poverty schools on more than one-half of measures](high-poverty-strong-schools-improved-more.md) — related
-- Schools strong in five essential supports were at least ten times more likely to show substantial reading and math gains — related
 - [The five essential supports matter in combination: strength on clusters of supports, not isolated domains, predicts improvement](supports-matter-in-combined-clusters.md) — a broader claim this one bears on
 - [Schools with strong essential supports were more likely to sit in communities with strong social capital, low crime, and low density of abused or neglected children](strong-supports-linked-community-social-capital-low-crime.md) — related
 - [The five essential supports reinforce each other and depend on a school environment infused with mutual trust](essential-supports-mutual-trust-reinforce-each-other.md) — related

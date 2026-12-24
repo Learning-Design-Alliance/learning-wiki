@@ -65,8 +65,6 @@ Interpretation of SSL cluster feature profiles in the discussion. The Advanced g
 
 
 ## Related Claims
-- Cluster differences in BFD scores are significant only for node connectivity and reciprocity among eleven network metrics — related
-- Average degree, number of cycles, and average cycle lengths show no significant differences across cloud physics experience groups — reports the opposite
 - [Disciplinary experience is the learner characteristic that best explains variance in concept-map graph metrics](experience-best-explains-concept-map-graph-variance.md) — related
 - [Expert and novice card sorters are not distinguishable by macroscopic graph measures: 3-cycles, maximum clique size, diameter, and average path length](macroscopic-graph-measures-no-expert-novice-difference.md) — related
 - [Semi-supervised label propagation separates experience levels into distinct clusters with accuracy close to 58%](ssl-label-propagation-refines-experience-clusters.md) — related

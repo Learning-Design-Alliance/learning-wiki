@@ -65,4 +65,3 @@ Same longitudinal ML analysis; Table 1 shows Reading β* = 0.0139–0.0201 with 
 
 ## Related Claims
 - [Higher self-reported depression predicts lower NAPLAN Numeracy and Reading scores 7–8 months later](depression-predicts-lower-naplan-scores.md) — related
-- Self-reported anxiety and positive affect did not significantly predict NAPLAN scores, though anxiety may have a small non-significant positive effect when depression is held fixed — related

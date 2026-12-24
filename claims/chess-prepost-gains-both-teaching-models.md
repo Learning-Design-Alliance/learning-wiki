@@ -62,11 +62,10 @@ Descriptive pre-test to post-test comparison reported for Kindergarten B, which 
 > "This disparity was also reflected in the data from Garden B, where the logical thinking ability of the experimental group improved from 59 to 71, while the control group only improved from 59 to 61."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The printed t-tests cannot be right: df = 38 for 400 children, and t = 4.23 with df = 38 does not give d = 0.85 with a CI of [0.65, 1.05] (the same mismatch holds for all seven outcomes).
 
 ## Related Claims
-- [The article reports that in Western education systems chess teaching shows significant social-skills and logical-thinking effects but limited long-term cognitive improvement](chess-effects-differ-western-education-systems.md) — related
-- [Chess instruction significantly improved young children's attention compared with no-instruction controls (Cohen's d = 0.85)](chess-teaching-improves-attention-young-children.md) — possibly the same claim (merge candidate)
+- [Young children given chess instruction scored significantly higher on attention than children given none (reported Cohen's d = 0.85)](chess-teaching-improves-attention-young-children.md) — possibly the same claim (merge candidate)
 - [Both constructivist and teacher-centered groups improved significantly from pre-test to post-test, with a larger mean gain under the constructivist approach](both-groups-significant-gains-critical-reading.md) — related
-- [Chess instruction significantly improved young children's mathematics scores compared with no-instruction controls (Cohen's d = 0.90)](chess-teaching-improves-math-scores.md) — related
-- [Chess instruction significantly improved young children's patience compared with no-instruction controls (Cohen's d = 0.80)](chess-teaching-improves-patience-self-discipline.md) — related
+- [Young children given chess instruction scored significantly higher in mathematics than children given none (reported Cohen's d = 0.90)](chess-teaching-improves-math-scores.md) — related
+- [Young children given chess instruction scored significantly higher on patience than children given none (reported Cohen's d = 0.80)](chess-teaching-improves-patience-self-discipline.md) — related

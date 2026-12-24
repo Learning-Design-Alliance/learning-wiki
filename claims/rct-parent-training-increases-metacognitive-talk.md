@@ -42,7 +42,7 @@ Preregistered randomized controlled trial with 43 typically developing French-sp
 > "The intervention produced durable increases in parental metacognitive talk, sustained at the six-month follow-up, and transferred to parent–child reminiscence conversations."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: abstract only
 
 ## Related Claims
 - [Both parental metacognitive talk gains and child metacognition gains are maintained at six-month follow-up](metacognitive-talk-effects-maintained-six-months.md) — possibly the same claim (merge candidate)

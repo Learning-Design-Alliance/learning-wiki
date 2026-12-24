@@ -39,8 +39,8 @@ The article recommends delivering social-emotional skills training within physic
 
 ## Claims
 
-- [Following the intervention, experimental-group students scored higher than controls on all four emotional skills and total emotional skills, with effects from small to medium](../claims/sel-training-pe-emotional-skills-outcomes.md) [+M]
-- [Following the intervention, experimental-group students scored higher than controls on all four social skills and total social skills, with effects from small to medium](../claims/sel-training-pe-social-skills-outcomes.md) [+M]
+- [After social-emotional skills training in physical education, students rated their own emotional skills higher than controls on all four skills and in total, with small to medium effects](../claims/sel-training-pe-emotional-skills-outcomes.md) [+M]
+- [After social-emotional skills training in physical education, students rated their own social skills higher than controls on all four skills and in total, with small to medium effects](../claims/sel-training-pe-social-skills-outcomes.md) [+M]
 - [Youth school students' self-reported social-emotional skills developed more favorably with a Social-Emotional Skills Training Program in physical education classes than without it (significant Group × Time interaction, η2 p = 0.33)](../claims/sel-training-pe-youth-schools-significant-interaction.md) [+M]
 
 ## Related Strategies

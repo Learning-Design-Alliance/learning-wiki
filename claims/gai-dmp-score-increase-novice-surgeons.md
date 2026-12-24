@@ -46,6 +46,5 @@ Exploratory Wilcoxon signed-rank analyses restricted to pairs with measured scor
 
 ## Related Claims
 - [Baseline DMP recognition before gAI varies by expertise, with junior trainees scoring significantly lower than trainers in both anatomical areas](baseline-dmp-recognition-expertise-differences.md) — related
-- In the suprapancreatic area, gAI-induced recognition change rates are significantly lower for trainers than junior trainees but not senior trainees — related
 - [gAI intervention produces subjective recognition changes in anatomical landmarks that are significantly less frequent among trainers than trainees in the infrapyloric area](gai-infrapyloric-recognition-change-expertise-gradient.md) — related
 - [gAI validation meets predefined performance criteria, with pancreas Dice coefficients of 0.71–0.88 and median Likert ratings of 4 for pancreas and DMP](gai-validation-dice-likert-benchmarks.md) — related

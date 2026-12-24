@@ -47,8 +47,7 @@ Retention test applied to both groups on May 6th, 2016, 21 days after the six-we
 ## Related Claims
 - [Ninth-grade English students taught with activity-based posters scored significantly higher on the unit post-test than students taught with guidebook, course book and workbook](activity-based-posters-higher-posttest-achievement.md) — related
 - [No significant difference between the experimental group's post-test and its 21-day retention test scores](poster-group-posttest-retention-no-difference.md) — related
-- No significant difference between the control group's post-test and its 21-day retention test scores — related
 - [The experimental group's academic achievement rose significantly from pre-test to post-test under activity-based poster teaching](poster-group-significant-pre-post-gain.md) — related
 - [The experimental group's average achievement enhancement (28.14 points) exceeded the control group's (19.27 points) despite a lower pre-test mean](cta-module-greater-score-enhancement.md) — related
-- [Narrative theory instruction improved students' image creativity scores for poster design](narrative-theory-improved-image-creativity-scores.md) — related
+- [Students taught with narrative theory scored higher on image creativity in poster design than a matched group taught by the case method](narrative-theory-improved-image-creativity-scores.md) — related
 - [Teams using 3-D tablet or AR tools achieved better knowledge retention than textbook control teams](experimental-groups-better-knowledge-retention-than-control.md) — related

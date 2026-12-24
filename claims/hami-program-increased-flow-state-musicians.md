@@ -43,7 +43,6 @@ Within the quasi-experimental design (nonequivalent comparison group, pre-post),
 
 
 ## Related Claims
-- Flow State correlates negatively with Musical Performance Anxiety (r = –0.40) and positively with Social Skills (r = 0.45) at pre-test — related
 - [The program significantly decreased Musical Performance Anxiety in performing musicians (d = 0.24)](hami-program-decreased-music-performance-anxiety.md) — related
 - [The program improved the Flow dimensions of sense of control (d = 0.47) and loss of self-consciousness (d = 0.70) but not transformation of time or autotelic experience](hami-improved-control-and-self-consciousness-dimensions.md) — a narrower finding that bears on this claim
 - [Postgraduate online students' perceived awareness, understanding and application of self-regulated learning rose from pre-test to post-test after using the ePSRL Management System, in one group with no comparison group](epsrl-increases-perceived-srl-awareness-understanding-application.md) — related

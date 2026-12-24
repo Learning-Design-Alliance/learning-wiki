@@ -47,4 +47,3 @@ A non-randomized pretest-posttest study of 126 pupils in four intact computer-me
 ## Related Claims
 - [GIS-integrated computer-mediated instruction showed no significant effect on pupils' retention of environmental education concepts three weeks after posttest](gis-integration-no-significant-retention-effect-ee-nigeria.md) — related
 - [Treatment groups' retention means were descriptively higher than the comparison group's despite no significant difference](descriptive-retention-mean-advantage-egis.md) — related
-- Instructional treatment has a significant main effect on primary pupils' environmental knowledge — reports the opposite

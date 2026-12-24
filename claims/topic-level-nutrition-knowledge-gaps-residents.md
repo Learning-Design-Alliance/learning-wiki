@@ -49,7 +49,6 @@ Table 2 reports the percentage of correct answers for each of the nine knowledge
 - [About half of surveyed Italian ObGyn residents demonstrate insufficient knowledge of women's nutrition across life stages](italian-obgyn-residents-insufficient-nutrition-knowledge.md) — related
 - [Most surveyed ObGyn residents report insufficient curriculum time for women's nutrition and would value training on the topic](residents-report-insufficient-nutrition-curriculum-time.md) — related
 - [LLM performance on anatomy MCQs varies significantly across anatomical topics, with Head & Neck and Abdomen highest and Upper Limb lowest](llm-anatomy-topic-performance-variation.md) — related
-- Supplementation recommendations among surveyed residents are prevalent but heterogeneous across conditions and micronutrients — related
 - [LLM accuracy varied by subject area, with oral pathology (94%) and salivary gland diseases (91.8%) highest and radiological anatomy (67.3%) lowest; only Copilot showed a statistically significant across-subject difference](subject-area-accuracy-variation-dus-llms.md) — related
 - [Item-level performance reveals specific weaknesses in radiology interpretation and specialized clinical topics](item-level-weaknesses-radiology-clinical-topics-syria.md) — related
 - [Nurses' correct response rates vary by MDT topic, highest for benefits and lowest for enzyme secretion and pressure-ulcer suitability](mdt-knowledge-item-level-gaps.md) — related

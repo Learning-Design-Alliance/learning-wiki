@@ -46,5 +46,5 @@ Theoretical argument in the introduction (type e): the authors list limitations 
 
 ## Related Claims
 - [Within prompt–response AI interfaces, students without guidance rarely move beyond prompt tuning, yielding interactions of limited educational value and increased reliance on outputs](prompt-response-interface-limits-learning-value.md) — related
-- Pedagogical challenges inherent in distance and online learning must be considered in instructional design and software development — related
 - [Student resistance to feedback and demands for proof of skill make coaching authority fragile, prompting coaches to curate visible markers of expertise](student-resistance-fragile-coaching-authority.md) — related
+- [Traditional lecture-based instruction leaves students underprepared for ill-structured collaborative engineering problems (author's argument)](traditional-instruction-ill-structured-problems-gap.md) — related

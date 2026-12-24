@@ -80,10 +80,10 @@ Null result on the self-assessed knowledge outcome (0–10 scale) from Session O
 - [After a guided-inquiry lesson with the collision-carts simulation, students' self-reported knowledge of the physics increased and most rated the lesson enjoyable and valuable](collision-carts-simulation-lesson-positive-student-feedback.md) — related
 - [In Study 1, ChatTutor produced significantly higher trust, enjoyment, and behavioral intentions than ChatGPT, while students were blind to condition](chattutor-trust-enjoyment-intentions-study1.md) — related
 - [Mental simulation training increased children's reading motivation in both grades, while control-group motivation showed no significant change](mental-simulation-training-raises-reading-motivation.md) — related
-- Students reported growing confidence in using AI after the lessons — related
 - [The sports education model raises students' interest/enjoyment in physical education lessons more than the direct teaching model](sem-raises-interest-enjoyment-over-direct-teaching.md) — related
 - [AI-assisted annotation raises dental students' self-reported confidence in detecting caries at all depths](ai-annotation-raises-caries-detection-confidence.md) — related
 - [SDTM raised trainee engagement and enjoyment ratings with large effect sizes](sdtm-higher-engagement-and-enjoyment-ratings.md) — related
 - [ESL didactics significantly increase students' behavioral, emotional, and cognitive engagement](esl-increases-student-engagement-all-components.md) — related
 - [The Lego® simulation significantly increased situational interest-feeling (enjoyment) relative to the control condition, with a medium effect size](lego-simulation-increased-si-feeling.md) — related
-- [Hands-on 3D model instruction significantly increased situational affective outcomes — lesson enjoyment, model construction interest, perceived mastery, perceived utility, and modeling skill need — relative to conventional instruction](affective-gains-3d-phage-model.md) — related
+- [Students in a class taught with a hands-on 3D phage model reported higher lesson enjoyment, model construction interest, perceived mastery, perceived utility, and modeling skill need than students in a conventionally taught class](affective-gains-3d-phage-model.md) — related
+- [Access to a RAG AI tutor makes no statistically significant difference to self-reported individual interest or self-efficacy in an undergraduate course](rag-ai-tutor-no-significant-self-reported-interest-self-efficacy.md) — related

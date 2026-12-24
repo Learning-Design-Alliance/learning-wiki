@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Affective reinforcement after a negative alert coincided with stabilization of an ongoing engagement structure, producing a brief affective shift from confusion to reassurance that returned to confusion
-description: Affective reinforcement after a negative alert coincided with stabilization of an ongoing engagement structure, producing a brief affective shift from confusion to reassurance that returned to confusion
+title: "Brief teacher affirmation after a negative alert coincided with stabilization of one student's ongoing engagement structure and a momentary shift from confusion to reassurance"
+description: "Brief teacher affirmation after a negative alert coincided with stabilization of one student's ongoing engagement structure and a momentary shift from confusion to reassurance"
 id: affective-reinforcement-stabilizes-engagement-structure
 status: review
 generated:
@@ -9,7 +9,6 @@ generated:
   at: 2026-10-10
 evidence_strength: weak
 newest_evidence: 2026
-source_checked: 2026-12-05
 sources:
   - id: osama-swidan-2026
     resource: "https://doi.org/10.1007/s11858-026-01810-7"
@@ -21,11 +20,11 @@ sources:
     rigour: 2
 ---
 
-# Affective reinforcement after a negative alert coincided with stabilization of an ongoing engagement structure, producing a brief affective shift from confusion to reassurance that returned to confusion
+# Brief teacher affirmation after a negative alert coincided with stabilization of one student's ongoing engagement structure and a momentary shift from confusion to reassurance
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · qualitative `r2` · `q1`
-> **Currency** · newest study 2026 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
 `q1 i?` Brief verbal affirmations that did not alter the mathematical framing coincided with stabilization: the motivating desire and cognitive orientation remained intact while the affective tone shifted toward reassurance. [→ Osama Swidan 2026](#osama-swidan-2026)
@@ -59,3 +58,4 @@ Qualitative analysis of one episode in which the teacher watched Dema without sp
 - [NGI functioned as a mechanism for emotional coordination, restoring individual members' affective states through shared laughter](ngi-emotional-coordination-shared-affect.md) — related
 - [In-situ analysis of challenge episodes reveals a wide range of cognitive, motivational, emotional, and socially oriented micro-level challenges in collaborative learning](challenge-episodes-reveal-micro-level-challenges.md) — a broader claim this one bears on
 - [Experts scaffold by reassuring novices to continue acting or thinking, removing uncertainty about whether they chose the right action](reassurance-cues-sustain-novice-continuation.md) — related
+- [Pilot skill development followed a non-linear, burst-like trajectory coinciding with affect-rich episodes, but alternative accounts remain unexcluded](burst-like-literacy-emergence-descriptive.md) — related

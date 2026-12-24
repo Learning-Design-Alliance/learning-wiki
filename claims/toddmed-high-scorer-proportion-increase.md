@@ -47,4 +47,3 @@ Descriptive distribution of total correct answers among the same 80 students at 
 
 ## Related Claims
 - [Knowledge scores of nursing students increased significantly after the ToddMed® digital escape room, with a large effect size but only a one-point median change on a low-reliability 10-item test](toddmed-escape-room-knowledge-increase.md) — related
-- [The knowledge gains from the ToddMed® escape room should be interpreted cautiously due to low instrument reliability, absent control group, and possible ceiling effect](toddmed-knowledge-interpretation-cautions.md) — related

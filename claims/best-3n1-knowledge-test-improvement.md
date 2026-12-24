@@ -53,5 +53,6 @@ Pre-post analysis of a 30-item multiple-choice knowledge test administered befor
 - [Scores for all three orthopedic casting rubric components (equipment, procedural steps, postapplication care) rose from pre-test to post-test in one uncontrolled pre-post study](casting-rubric-components-all-improved.md) — related
 - [In an RCT of trauma orthopedic teaching, PBL combined with virtual simulation produced significantly higher written examination scores than lecture-based teaching (88.48 ± 4.02 vs. 77.04 ± 5.31, p < 0.01)](pbl-virtual-simulation-higher-written-exam-trauma-orthopedics.md) — related
 - [A single-session Metaverse-based Lanna Dance learning environment significantly improved participants' knowledge acquisition](metaverse-lanna-knowledge-gains.md) — related
-- [Across the full cohort, mean scores rose from 62.4% pre-test to 81.7% post-test, a 19.3-point knowledge gain](cohort-knowledge-gain-19-3-points.md) — related
-- [Communication-related knowledge test scores improved after the workshop (Cohen's d_z = 0.39)](teamstepps-workshop-improved-knowledge-scores.md) — related
+- [Communication-related knowledge test scores rose from pre-test to post-test after a 4-h TeamSTEPPS-based workshop, in a single-group pre-post study (Cohen's d_z = 0.39)](teamstepps-workshop-improved-knowledge-scores.md) — related
+- [Mean knowledge scores for medical students in the SEMc group rose from baseline to post-course; the within-group change was large and statistically significant (d = 2.23).](semc-within-group-knowledge-gain.md) — related
+- [Some courses in evidence-based practice show large effects on total test scores that combine knowledge and skills](ebp-teaching-large-effects-total-test-scores-some-studies.md) — related

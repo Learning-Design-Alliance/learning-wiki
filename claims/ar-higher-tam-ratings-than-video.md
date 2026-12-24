@@ -67,3 +67,4 @@ TAM engagement subscale from the post-session survey of 24 participants: AR (M =
 - [Residents rated IVR training as more enjoyable, easier to use, and with greater teaching capacity than video training, except for implant-specific steps](resident-experience-ratings-ivr-vs-video.md) — related
 - [IVR trainees rate the educational module higher than control trainees on enjoyment, ease of use, repetitivity, perceived improvement, and overall satisfaction](ivr-higher-perceived-benefits-ratings.md) — related
 - [Students evaluated the serious game as more engaging but the e-module as easier to use](game-more-engaging-emodule-easier-to-use.md) — related
+- [Students rated the iVR experience higher than the video on heuristic evaluation overall (p = 0.01), except for perceived ease of use, which did not differ.](ivr-heuristic-evaluation-favors-ivr-except-ease-of-use.md) — related

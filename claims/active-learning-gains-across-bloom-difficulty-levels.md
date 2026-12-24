@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Active-learning flipped instruction improved correct answers at all three Bloom difficulty levels, with the largest gains on medium and difficult questions
-description: Active-learning flipped instruction improved correct answers at all three Bloom difficulty levels, with the largest gains on medium and difficult questions
+title: "A flipped section with active learning answered more questions correctly than a flipped section with minimal discussion at all three Bloom difficulty levels, with the widest gaps on medium and difficult questions"
+description: "A flipped section with active learning answered more questions correctly than a flipped section with minimal discussion at all three Bloom difficulty levels, with the widest gaps on medium and difficult questions"
 id: active-learning-gains-across-bloom-difficulty-levels
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 1
 ---
 
-# Active-learning flipped instruction improved correct answers at all three Bloom difficulty levels, with the largest gains on medium and difficult questions
+# A flipped section with active learning answered more questions correctly than a flipped section with minimal discussion at all three Bloom difficulty levels, with the widest gaps on medium and difficult questions
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
@@ -42,7 +42,7 @@ One-way ANOVA comparison of correct answers by question difficulty (knowledge, c
 > "The mean of given correct answers for easy, medium, and hard levels in the treatment group vs the control group were [Mean ± SE; (6.79± 1. 3 vs 6.19± 0.18 p<0.05; 6.28± 0.18 vs 5.38± 0.19 p<0.001; 6.14± 0.19 vs 5.09± 0.2 p<0.001)] respectively ."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The easy-question mean for the treatment group is printed as 6.79 ± 1.3 (SE); with that SE the difference from 6.19 ± 0.18 could not reach p < 0.05, so it is probably a misprint for 0.13. The abstract gives the pooled treatment mean as 76.93, the results as 76.8.
 
 ## Related Claims
 - [LLM difficulty labels track structural question features: stem length, option length, and digits in stems rise monotonically across Easy, Medium, and Hard labels](llm-difficulty-labels-track-structural-item-features.md) — related
@@ -53,3 +53,4 @@ One-way ANOVA comparison of correct answers by question difficulty (knowledge, c
 - [In a physiology course, student performance declined as exam-question Bloom's level rose (80% knowledge, 70% comprehension, 55% application points earned)](physiology-exam-performance-declines-with-bloom-level.md) — related
 - [Students gain the most from peer instruction when questions are difficult and higher-order rather than easy recall questions](pi-difficult-questions-greatest-gains.md) — related
 - [Gains are largest on application/analysis questions, with smaller but significant gains in comprehension and knowledge/recall](mcq-generation-largest-application-analysis-gains.md) — related
+- [No significant CBL-control difference on two examination items (easy and hard detection-knowledge questions)](cbl-null-items-q3-q5-no-difference.md) — related

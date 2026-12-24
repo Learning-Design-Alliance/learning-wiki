@@ -52,4 +52,3 @@ Content analysis of open-ended survey responses from 411 physicians compared fre
 - [Approximately one-fifth of open-ended comments in both question formats coded to intrinsic CanMEDS roles, with responses mapping across all six roles](canmeds-intrinsic-roles-coded-both-question-formats.md) — related
 - [Self-perceived global health competency improved significantly in five of seven CanMEDS roles, with small effect sizes, but not for communicator and collaborator](canmeds-self-assessment-five-of-seven-roles-improved.md) — related
 - [Health advocate emerges as the intrinsic CanMEDS role most difficult to teach and evaluate](health-advocate-most-difficult-role.md) — related
-- The need for collaboration with physicians was the most prominent challenge Monastir dentists faced in managing medically compromised patients — related

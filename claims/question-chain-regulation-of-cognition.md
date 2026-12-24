@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Question-chain groups scored significantly higher than the control group on regulation of cognition, with no difference between the two chain forms
-description: Question-chain groups scored significantly higher than the control group on regulation of cognition, with no difference between the two chain forms
+title: "Question-chain groups rated their own regulation of cognition significantly higher than the control group did, with no significant difference between the two chain forms"
+description: "Question-chain groups rated their own regulation of cognition significantly higher than the control group did, with no significant difference between the two chain forms"
 id: question-chain-regulation-of-cognition
 status: review
 generated:
@@ -28,7 +28,7 @@ sources:
     rigour: 1
 ---
 
-# Question-chain groups scored significantly higher than the control group on regulation of cognition, with no difference between the two chain forms
+# Question-chain groups rated their own regulation of cognition significantly higher than the control group did, with no significant difference between the two chain forms
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r1` · `q2`
@@ -36,7 +36,7 @@ sources:
 > **Design limits** · Xiuyu Lin 2026: groups were assigned but students were analysed as independent · Xiuyu Lin 2026 (2): groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-23)
 
 ## Subclaims
-`q2 i?` The control group scored lower on regulation of cognition than both chain groups (F = 3.323, p = .041; post hoc p = .020 and .043). [→ Xiuyu Lin 2026](#xiuyu-lin-2026)
+`q2 i?` The control group rated its own regulation of cognition lower than both chain groups did (F = 3.323, p = .041; post hoc p = .020 and .043). [→ Xiuyu Lin 2026](#xiuyu-lin-2026)
 `q2 i?` Progressive and divergent chain groups did not differ on regulation of cognition (p = .836). [→ Xiuyu Lin 2026 (2)](#xiuyu-lin-2026-2)
 
 ## Evidence
@@ -62,9 +62,9 @@ LSD post hoc comparisons: no significant regulation-of-cognition difference betw
 > "The control group differed significantly from Experimental Group 1 (p = .020) and Experimental Group 2 (p = .043), whereas the difference between the two experimental groups was not significant (p = .836)."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The printed achievement ANOVA (F = 3.807, p = .035) does not fit 83 students (df 2, 80 gives p = .026); it fits about 30 graded units (df 2, 27), so grades were probably analysed per film group. The SDs printed for regulation of cognition (0.07-0.10) cannot be SDs given F = 3.323 and are probably standard errors.
 
 ## Related Claims
 - [Students in both question-chain groups earned significantly higher course grades than the free-form control group](question-chain-higher-achievement-genai-course.md) — related
-- [Both progressive and divergent question-chain groups showed significantly more learning-strategy and learning-monitoring behaviors in GenAI logs than a free-form questioning control group](question-chain-increases-srl-behaviors-genai-logs.md) — related
-- [Question-chain groups scored significantly higher than the control group on knowledge of cognition, with no difference between the two chain forms](question-chain-knowledge-of-cognition.md) — related
+- [GenAI logs of both question-chain groups contained more learning-strategy and learning-monitoring behaviors than a free-form questioning group's, and the mix of the two differed significantly across groups](question-chain-increases-srl-behaviors-genai-logs.md) — related
+- [Question-chain groups rated their own knowledge of cognition significantly higher than the control group did, with no significant difference between the two chain forms](question-chain-knowledge-of-cognition.md) — related

@@ -42,9 +42,7 @@ Comparative analysis across three interface conditions examined cultural compreh
 > "cultural comprehension (material identification accuracy improved by 34%), offering new pathways for immersive heritage preservation and education"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: abstract only
 
 ## Related Claims
-- [Ethnographic interviews with fifteen traditional craftsmen inform how tactile simulation represents traditional craftsmanship](craftsman-ethnographic-interviews-inform-tactile-simulation.md) — related
 - [Haptic integration significantly enhances user engagement in virtual heritage exhibitions, with a mean increase of 1.4 points on a seven-point scale](haptic-integration-increases-engagement-virtual-heritage.md) — related
-- [Tactile simulation can bridge the sensory gap between physical and virtual heritage experiences](tactile-simulation-bridges-sensory-gap-virtual-heritage.md) — related

@@ -46,10 +46,11 @@ Wilcoxon signed-ranks tests on paired pre/post scores in each group of the rando
 
 ## Related Claims
 - [A remote educational escape room for databases produced a statistically significant pre-to-post knowledge increase with a large effect size (r=0.69)](remote-escape-room-database-learning-gains.md) — a narrower finding that bears on this claim
-- [Escape room-based teaching produces significant knowledge gain (Cohen's d = 1.29) among undergraduate medical students on a pre-post assessment](escape-room-knowledge-gain-medical.md) — a narrower finding that bears on this claim
-- [An escape room group achieved higher declarative mental health knowledge than case-based learning, but elevated anxiety and motivation negatively correlated with knowledge acquisition](escape-room-mental-health-knowledge-anxiety-motivation-tradeoff.md) — related
+- [Undergraduate medical students scored higher on a knowledge test after an interdisciplinary escape room than before it (Cohen's d = 1.29, one group, no comparison group)](escape-room-knowledge-gain-medical.md) — a narrower finding that bears on this claim
+- [In one study cited by a review, nursing students in an escape room scored higher on declarative mental health knowledge and reported more anxiety than a case-based learning group, and their motivation and satisfaction were negatively correlated with knowledge acquisition](escape-room-mental-health-knowledge-anxiety-motivation-tradeoff.md) — related
 - [Students learning software modeling through an educational escape room outperform students taught by traditional lecture in knowledge acquisition (ANCOVA-adjusted post-test, r = 0.25)](escape-room-outperforms-lecture-software-modeling.md) — related
 - [Software engineering students hold overwhelmingly positive perceptions of the educational escape room and prefer it over traditional lectures](positive-student-perceptions-escape-room.md) — related
 - [Students who completed the escape room achieved higher academic performance than controls, with a small-medium effect](escape-room-academic-performance-advantage.md) — related
 - [The escape room intervention produced no significant difference in science academic achievement between groups, though both groups improved significantly](escape-room-no-achievement-difference.md) — related
 - [Each analysed Escape Room platform produced significant pre-to-post improvements with large effect sizes](per-platform-er-improvements.md) — related
+- [A high school class that learned the history of Earth and life through an escape room gained more on a knowledge test than a class taught by lecture](escape-room-vs-lecture-high-school-earth-history-knowledge-gains.md) — related

@@ -65,6 +65,5 @@ Correlation between the social interdependence measure and an anxiety scale (fee
 
 
 ## Related Claims
-- Integration–performance link fails in specialized offices, contradicting the differentiation–integration paradigm — related
 - [Modes of interdependence are weakly or negligibly intercorrelated across brokerage offices](interdependence-modes-weakly-negatively-correlated.md) — related
 - [Negative specialization–role interdependence relationship holds only in offices low on workgroup process](specialization-role-interdependence-moderated-by-social-climate.md) — related

@@ -57,9 +57,10 @@ Dependent-sample t-tests for experimental group II (Sd = 15): exam anxiety t = 2
 - [Self-efficacy and performance goal motivation did not change significantly in any of the three groups](no-change-self-efficacy-performance-goal.md) — related
 - [Within the mind-map planning group, pre-to-post gains are significant on most self-regulation strategies and motivational beliefs, including a significant test-anxiety decrease](mind-map-group-within-group-prepost-gains.md) — a broader claim this one bears on
 - [Writing anxiety decreased significantly in both the Facebook experimental group and the control group](writing-anxiety-decreased-both-groups.md) — related
-- Third-grade control students receiving no relaxation training showed no significant decrease in test anxiety — related
-- Relaxation training produced a significant pre-to-post reduction in test anxiety among third-grade students in the experimental group — a broader claim this one bears on
 - [Contrary to expectations, the digital writing workshop significantly decreased fourth-graders' writing motivation while control-group motivation did not change](digital-writing-workshop-decreases-writing-motivation.md) — related
 - [The experimental group's anxiety control changed significantly from pre- to post-treatment while the control group's did not](anxiety-control-change-within-groups.md) — related
 - [The program reduced personality anxiety in the experimental group in both grades, while control-group personality anxiety did not change significantly](pe-program-reduced-personality-anxiety.md) — related
 - [At feature level, goal-oriented motivation was the only feature with significant EGI pre-post improvement, and initiative showed the best pre-post improvement in both groups](sl-sec-feature-level-gains-goal-motivation-initiative.md) — related
+- [Students who practised writing with the WriteMate chatbot had lower writing anxiety after the eight-week study than before, measured within the experimental group from pre-test to post-test](writemate-writing-anxiety-decreased.md) — related
+- [Self-efficacy and affect ratings fell when source-based argument and compare-and-contrast writing was introduced, most consistently among eighth graders](self-efficacy-affect-declines-source-based-writing.md) — related
+- One item in the motivation-to-learn-more-science dimension showed a pronounced mean decrease of −0.624 between pretest and posttest — related

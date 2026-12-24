@@ -46,6 +46,5 @@ Quasi-experimental study of students aged 11-13; paired-samples t test on the ex
 
 ## Related Claims
 - [At posttest, the swimming-training group scored significantly lower on stress than the control group](posttest-stress-lower-swimming-than-control.md) — related
-- [Within the treatment group, perceived stress dropped significantly from pre-test to post-test, with no significant further change from post-test to follow-up](ree-within-group-stress-change-sustained.md) — related
 - [Experimental-group mean stress continued to decrease from post-test to follow-up, indicating a sustained CTI effect](cti-posttest-to-followup-continued-decrease.md) — related
-- [Perceived stress decreased significantly within the MOC-trained group from pretest to post-test while it increased significantly within the control group](moc-training-within-group-stress-change.md) — related
+- [Self-reported stress fell from high to low among nursing students in an exam-preparation and stress-management program, while it rose slightly among students who continued the standard curriculum](moc-training-within-group-stress-change.md) — related

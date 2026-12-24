@@ -17,7 +17,7 @@ sources:
 # Adopt structured AI governance: AI-literacy faculty development, clear use policies, AI citation requirements, and bias audits
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 1 claim (1 mixed) · 1 study (1 qualitative), `q1` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · no claims cited
 
 ## Description
 The article recommends a bundled set of implementation practices for institutions integrating AI tutors. It states that "Faculty development should include training in AI literacy, bias awareness, and adaptive instruction" and that clear policies must reinforce academic integrity. It also points to detection tools, citation policies, and digital literacy training so learners can critically evaluate AI-generated responses, and highlights institutional exemplars such as Trinity College Dublin's AI citation requirement and California State University's bias mitigation strategies.
@@ -38,7 +38,6 @@ The article recommends a bundled set of implementation practices for institution
 
 ## Claims
 
-- [Institutional AI adoption shows full integration (Stanford, Harvard) versus selective implementation in policy and monitoring (Georgia State, Khan Academy)](../claims/institutional-ai-adoption-alignment-apim.md) [~W]
 
 ## Related Strategies
 
@@ -47,6 +46,7 @@ The article recommends a bundled set of implementation practices for institution
 - [Robust governance frameworks, faculty development, equitable access, and rigorous validation required for successful AI integration](governance-faculty-development-equitable-access-ai-integration.md)
 - [Institutions should respond to GenAI with clear governance frameworks and structured professional training programs for staff.](genai-governance-frameworks-and-professional-training.md)
 - [Build ethical AI integration on four coordinated levels: faculty professional development, ethics curricula, clear institutional guidelines, and interdisciplinary updating](four-level-ethical-ai-integration-strategy.md)
+- [Introduce chatbots within an institutional framework that supports faculty and protects human teaching](institutional-framework-for-chatbot-integration-higher-education.md)
 
 ## Examples
 -

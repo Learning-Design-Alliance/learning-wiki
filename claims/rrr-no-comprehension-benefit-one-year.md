@@ -46,6 +46,6 @@ Planned contrasts from the RCT's ANCOVA analyses on 1-year follow-up story compr
 
 ## Related Claims
 - [Parent-reported implementation did not moderate the condition effects on narrative outcomes](implementation-no-moderation-narrative.md) — related
-- [Total story quality showed a marginally significant benefit of RRR over the control condition at one-year follow-up](rrr-marginal-story-quality-benefit.md) — related
+- [Total story quality was not significantly higher in the RRR condition than in the control condition at one-year follow-up (p = 0.087)](rrr-marginal-story-quality-benefit.md) — related
 - [One year after a 6-week parent program, children in the RRR condition recalled more of a story's propositions in a retell than children in the activity-based control condition (g = 0.61)](rrr-one-year-story-memory-benefit.md) — reports the opposite
 - [One year after the program, RRR children used more dialogue in their story retellings than control children (g = 0.68)](rrr-one-year-dialogue-quality-benefit.md) — reports the opposite

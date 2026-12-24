@@ -65,6 +65,5 @@ The review attributes this limitation to Zhang et al.'s study: validation agains
 
 
 ## Related Claims
-- Chinese radiology residents' competency averages at ACGME milestone level 2, below the level-4 training-qualification standard — related
 - [LDA topic modelling of 6,087 written student feedback responses yields six SET-related topics](lda-six-topics-from-student-feedback.md) — related
 - [Neither Step 1 nor Step 2 CK correlates with ACGME competency-domain resident assessments](step-scores-no-association-acgme-competency-domains.md) — related

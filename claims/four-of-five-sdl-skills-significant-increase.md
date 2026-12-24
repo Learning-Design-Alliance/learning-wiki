@@ -70,3 +70,5 @@ Paired t-test for Item 4 (critically think) on the same 89 paired respondents; t
 - [About 63% of responding first-year students agreed the CRE course contributed to their ability to demonstrate initiative and self-direction in learning](cre-satisfaction-self-direction-agreement.md) — related
 - [Imminent clinical skills examinations were the dominant incentive for SDL engagement, with students practising mainly equipment-dependent skills](imminent-exams-incentivise-sdl.md) — related
 - [Four of the five targeted competencies (critical thinking, communication, collaboration, curiosity) increased significantly, while ethics did not](targeted-competencies-four-significant-ethics-null.md) — related
+- [Teachers rated their competency in assessing self-directed learning higher after a STEAM platform-and-coaching programme than before it (d = 1.02, one group)](sdl-assessment-domain-large-gain.md) — related
+- [Eighth graders rated their self-directed learning higher after a platform-supported STEAM programme than before it, overall and on all five components (d = 0.76, one group)](overall-sdl-capabilities-improved.md) — related

@@ -56,6 +56,7 @@ The article recommends that educators adopt the combined BOPPPS-CBL approach in 
 - [When implementing DwGJ-based simulation with CBL, structure teaching hours and expand trained instructor capacity](dwgj-cbl-implementation-recommendations.md)
 - [Standardize delivery of a new teaching model via instructor training, standardized curriculum and shared teaching aids](standardized-delivery-instructor-training-curriculum-aids.md)
 - [Incorporate CBL into medical curricula with standardized assessment, faculty development, and attention to implementation features](cbl-curriculum-implementation-strategy.md)
+- [Integrate the BOPPPS model into clinical nursing residency teaching settings to enhance knowledge acquisition and practical readiness](boppps-integration-clinical-nursing-residency-strategy.md)
 
 ## Examples
 -

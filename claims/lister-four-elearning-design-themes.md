@@ -45,8 +45,7 @@ The article reports, citing Lister (2014), a review that analyzed "17 studies fr
 
 
 ## Related Claims
-- Six major challenge themes faced by K-12 teachers during early COVID-19 online teaching emerged from thematic analysis — related
-- [Learner-instructor and learner-content engagement strategies are negatively associated with digital distraction in online courses](instructor-content-engagement-associated-lower-distraction.md) — related
+- [In rule mining of an online-course survey, learner-content engagement strategies were weakly associated with lower digital distraction; the learner-instructor associations did not reach p < .05](instructor-content-engagement-associated-lower-distraction.md) — related
 - [Interviews revealed six themes: enhanced efficiency, improved quality, facilitated reflection, increased interaction, improved collaboration, and concerns about over-reliance](gai-dst-interview-six-themes.md) — related
 - [Four EFL learners interviewed about synchronous online forum discussion described seven themes: positive feelings, motivation, interaction, writing-skill gains and autonomy, alongside practical challenges and a cultural issue](ofd-learner-perceptions-seven-themes.md) — related
 - [Course-level factors increasing MOOC effectiveness include discussion forums, multiple resources and delivery systems, interactivity, and teacher communication and support](mooc-course-level-effectiveness-factors.md) — related

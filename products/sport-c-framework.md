@@ -28,4 +28,4 @@ A classroom instructional framework developed by Basoah et al. that embeds STEM 
 -
 
 ## Key Sources
-- Jeffrey Basoah, Dr. William Scherer, Dr. Karis Boyd-Sinkler, Dr. Reid Bailey. (2022). The SPORT-C Intervention: An Integration of Sports, Case-Based Pedagogy and Systems Thinking Learning. https://www.google.com/search?q=%22The+SPORT-C+Intervention%22+Basoah
+- Jeffrey Basoah, Dr. William Scherer, Dr. Karis Boyd-Sinkler, Dr. Reid Bailey. (2022). The SPORT-C Intervention: An Integration of Sports, Case-Based Pedagogy and Systems Thinking Learning. [doi:10.48550/arxiv.2307.11755](https://doi.org/10.48550/arxiv.2307.11755)

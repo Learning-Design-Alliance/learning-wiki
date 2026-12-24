@@ -46,5 +46,4 @@ Post-lecture survey (Group S2) with one-sample one-tailed Wilcoxon tests on the 
 
 
 ## Related Claims
-- After a lecture on game development, students' own ratings of how much their knowledge of the process and the industry had grown were significantly above zero, on one post-lecture survey with no comparison group — related
 - [Misconception reduction was uncorrelated with changes in career motivation and with the number of lectures attended](misconception-reduction-uncorrelated-with-motivation-and-attendance.md) — related

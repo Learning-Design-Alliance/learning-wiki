@@ -64,7 +64,8 @@ Hint-usage analysis from Escapp logs (Table 2): puzzle 3 was solved by 89 teams 
 
 
 ## Related Claims
-- [Across the 52 reviewed studies, most educational escape rooms used sequential puzzle pathways, team sizes of four to six, and 60-minute time limits](eer-format-survey-52-studies.md) — related
+- [Across the 52 reviewed studies, most educational escape rooms used sequential puzzle pathways; four to six was the most common team size and 60 minutes the most common time limit](eer-format-survey-52-studies.md) — related
 - [Participants across ages reported VENOMventure as fun and helpful for learning, and nearly all observed groups completed the game.](venomventure-fun-learning-perceptions.md) — related
 - [Some medical students experienced the digital escape rooms as overwhelming, with cognitive overload and a few quitting within 20–25 minutes](escape-rooms-overwhelming-cognitive-overload.md) — related
 - [Remote educational escape rooms appear effective for learning databases, but a recent meta-analysis found remote escape rooms less effective than face-to-face ones, and comparison to other remote activities remains untested](remote-escape-rooms-effectiveness-open-questions.md) — related
+- [Classroom observations showed experimental-group students' tension and urgency during escape-game puzzle-solving was generally accompanied by continued task engagement and group collaboration rather than withdrawal](eeg-anxiety-with-continued-engagement-observation.md) — related

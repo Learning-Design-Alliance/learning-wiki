@@ -50,4 +50,4 @@ Linear mixed model main effects in the randomized experiment: condition not sign
 - [Children using the ZPDES learning-progress-personalized ITS learn more mathematics than children using a hand-designed predefined linear sequence](zpdes-outperforms-predef-learning-gains.md) — reports the opposite
 - [No overall condition effect or Time × Condition interaction on the EF composite, despite gains in all groups](no-omnibus-condition-effect-ef-composite.md) — related
 - [Children improved their numerical and letter-sound knowledge between pre-test and post-test regardless of condition](numeracy-letter-sound-gains-all-conditions.md) — related
-- [Using the ITS reduced executive state-math anxiety and improved algebra learning across conditions](its-reduces-executive-state-ma-improves-algebra.md) — related
+- [Executive state-math anxiety fell and algebra scores rose from before to after using an algebra tutoring system, in both versions and with no untreated comparison group](its-reduces-executive-state-ma-improves-algebra.md) — related

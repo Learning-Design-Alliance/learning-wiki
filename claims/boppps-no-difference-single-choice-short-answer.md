@@ -48,4 +48,4 @@ Null comparison on two sections of the same comprehensive final examination in t
 - [Boppps Higher Final Exam Noun Interpretation Scores](boppps-higher-final-exam-noun-interpretation-scores.md)
 - [Undergraduate otolaryngology students taught with the BOPPPS model reported higher competency self-ratings and learning motivation than traditionally taught peers](boppps-higher-competency-self-ratings-otolaryngology.md) — related
 - [Perceived learning pressure, course comprehension and time spent showed no significant difference between the experimental and control groups](boppps-no-difference-pressure-comprehension-time.md) — related
-- [BOPPPS teaching advantage concentrates in single-choice questions with no significant differences in true/false or case-based essay sections](boppps-advantage-single-choice-only.md) — reports the opposite
+- [In one nonrandomised study, a BOPPPS-based blended class outscored a lecture class on single-choice examination questions but not significantly on true/false or case-based essay questions](boppps-advantage-single-choice-only.md) — reports the opposite

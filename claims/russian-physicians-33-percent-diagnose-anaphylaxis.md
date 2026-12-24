@@ -48,7 +48,5 @@ Cross-sectional online survey (VrachiRF.ru, February–March 2016) of 299 Russia
 ## Related Claims
 - [Only 29% of physicians who correctly diagnosed anaphylaxis selected intramuscular adrenalin as first-line treatment, and only 15% of all respondents did so](adrenalin-first-line-selected-by-minority.md) — related
 - [Correct anaphylaxis diagnosis was strongly associated with choosing adrenalin as first-line treatment](diagnosis-associated-with-adrenalin-choice.md) — related
-- Physicians in secondary/tertiary care diagnosed anaphylaxis significantly more often than primary care/private practice physicians — related
 - [Self-perceived competence is heterogeneous across pediatric scenarios, with high confidence for seizures, anaphylaxis, and hypoglycemia but markedly lower confidence for neonatal care, pediatric polytrauma, and resuscitation](heterogeneous-self-perceived-competence-pediatric-scenarios.md) — related
 - [In scenario-based assessment, knowledge of multiple trauma scored highest and septic shock lowest among the five tested life-threatening conditions](scenario-based-assessment-condition-score-ranking.md) — related
-- Russian physicians showed little differentiation between sIgE and sIgG food-allergen testing, with majorities endorsing both — related

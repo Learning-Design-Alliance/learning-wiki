@@ -72,3 +72,4 @@ Path analysis of the same 203-student sample for adaptive help seeking; the full
 - [Academic self-efficacy predicts teacher-rated help-seeking tendencies above and beyond prior achievement](self-efficacy-unique-predicts-help-seeking.md) — related
 - [A social demonstration-approach goal negatively predicts adaptive help seeking](social-demonstration-approach-hinders-adaptive-help-seeking.md) — related
 - [Teacher and peer support negatively predict work avoidance, while parent support is not a significant predictor](teacher-peer-support-buffer-work-avoidance.md) — related
+- [Effects of the resourcefulness framing were largely specific to the targeted resource, with no meaningful effects on broader motivational measures](framing-effects-resource-specific.md) — related

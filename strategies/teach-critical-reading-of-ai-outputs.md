@@ -44,6 +44,7 @@ The article recommends valuing voice over polish and treating AI uncertainty as 
 - [Redesign assessment so fluency is not enough: process logs, staged drafts, in-class composition, and oral defences](assessment-redesign-visible-thinking-process.md)
 - [Teach AI literacy as epistemic calibration and design assessment that preserves visible spaces for human reasoning and ownership](ai-literacy-epistemic-calibration-assessment-strategy.md)
 - [Use lightweight transparency cues about AI fallibility to encourage more cautious, help-seeking interaction strategies](lightweight-ai-fallibility-transparency-cues.md)
+- [Voice-preserving AI use: treat AI as an editor with constraints rather than a content generator](voice-preserving-ai-as-editor-with-constraints.md)
 
 ## Examples
 -

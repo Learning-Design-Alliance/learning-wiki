@@ -45,4 +45,4 @@ Pearson correlation analyses of gain scores for engagement, motivation, mathemat
 
 
 ## Related Claims
-- [Both online and offline game-based instruction produced measurable math and geography gains in Grade 1 classes, with no statistically significant between-group difference](grade1-game-format-no-significant-difference.md) — related
+- [Grade 1 classes gained in math and geography with either online or offline games, and post-test scores did not differ significantly between the two formats](grade1-game-format-no-significant-difference.md) — related

@@ -49,3 +49,4 @@ Two experiments reported in the article tested hypotheses derived from the TBRS 
 - [Segmenting Improves Multimedia Learning](segmenting-improves-multimedia-learning.md) — related
 - [Letting learners pace instruction helped on complex material in one experiment, while learner control in general showed almost no effect across 18 studies](learner-paced-beats-system-paced-complex-material.md) — related
 - [The segmenting, cognitive-load, and learning-time effects are confirmed for system-paced segmentation](segmenting-effects-confirmed-system-paced.md) — related
+- [Immersion in the metaverse accounted for 32.5% of performance variability after controlling for initial knowledge](immersion-explains-32-5-percent-performance-variability.md) — related

@@ -66,7 +66,6 @@ Experiential-learning theme from the same interviews: AI simulations let learner
 
 ## Related Claims
 - [Teachers describe AI companions as a low-stakes rehearsal space for students who struggle socially, including autistic students](ai-companion-rehearsal-space-struggling-students.md) — related
-- AI-driven situated learning reshapes education by enhancing authenticity and transforming evaluation into assessment woven into the learning process — related
 - [The review reports that real-world experiential simulations offer affordances beyond virtual-only formats, including heightened presence through embodiment, place, and face-to-face social immersion](real-world-simulations-embodiment-affordances.md) — related
 - [Adult learners perceive AI as supporting consolidation-phase comparison, knowledge reorganization, and transfer](ai-supports-consolidation-comparison-reorganization-transfer.md) — related
 - [Adult learners expect AI to support problem-centered learning by activating background knowledge, generating diagnostic insights, and strengthening critical thinking](ai-supports-problem-centered-critical-thinking.md) — related
@@ -84,5 +83,7 @@ Experiential-learning theme from the same interviews: AI simulations let learner
 - [Group workbench activities raise specific facilitation challenges around participation and assumptions](workbench-group-facilitation-challenges.md) — related
 - [Learning AI is argued to motivate students in STEM subjects by letting them meaningfully explore real-world applications of what they study](ai-learning-motivates-stem-students.md) — related
 - [AI-integrated VR can adapt the learning environment in real time to personalize support and challenges](ai-adaptive-vr-personalization.md) — related
-- [Metaverse has significant potential for transforming higher education through immersive, interactive environments and digital twins](metaverse-potential-higher-education-transformation.md) — related
-- [Virtual simulations and excursions in the Metaverse help students learn complex concepts and real-world situations more engagingly](metaverse-simulations-excursions-engagement.md) — related
+- [A review of 31 publications judges the Metaverse promising for higher education, while finding evidence that it improves learning limited and mixed](metaverse-potential-higher-education-transformation.md) — related
+- [Virtual simulations and excursions in the Metaverse are reported to make complex concepts and real-world situations more engaging to learn](metaverse-simulations-excursions-engagement.md) — related
+- [Qualitative interviews highlighted the VR street view component as added value: it let therapists observe the adolescent's real-life situation and let adolescents revisit places they could not physically access.](vr-street-view-added-value-forensic-therapy.md) — a narrower finding that bears on this claim
+- [Active pedagogy supports practical development when students face authentic tasks requiring decision justification, revision, and consequence evaluation](authentic-tasks-practical-transfer-conditions.md) — related

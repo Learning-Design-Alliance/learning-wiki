@@ -70,7 +70,6 @@ Same bootstrapped mediation analysis: the two simple-mediation pathways had conf
 - [Health-related quality of life indirectly improves academic success via intrinsic motivation alone and via burnout plus intrinsic motivation serially](hrqol-indirect-effects-via-burnout-intrinsic-motivation.md) — related
 - [School climate and academic motivation chain-mediate the effect of academic self-concept on psychological truancy](chain-mediation-climate-motivation-truancy.md) — related
 - [Achievement goals and grit sequentially chain-mediate the growth mindset–mathematics achievement relationship](chain-mediation-goals-grit-math.md) — related
-- Serial mediation through work skills then educational motivation is significant but smaller (Ind3: Twork→WSk→EdMot→CThink, β=.004, 95% CI .0010-.0079) — related
 - [Trust in AI and academic self-efficacy serially mediate the literacy-to-continued-use association (literacy → trust → self-efficacy → use)](serial-mediation-literacy-trust-efficacy-use.md) — related
 - [Psychological state alone mediates the academic foundation–exam success relationship (21.9% of total effect)](psychological-state-direct-mediation-path.md) — related
 - [A serial chain through psychological state then behavioral engagement mediates exam success (10.8% of total effect)](serial-chain-psychological-state-behavioral-engagement.md) — related
@@ -78,3 +77,4 @@ Same bootstrapped mediation analysis: the two simple-mediation pathways had conf
 - [Motivation did not mediate the effect of audio-learning on exam grades](motivation-does-not-mediate-exam-grade-effect.md) — related
 - [Academic engagement did not mediate the relationship between feedback format and students’ decisions to access and review feedback](no-engagement-mediation-feedback-access.md) — related
 - [Music type indirectly affected task performance through sequential flow–engagement mediation](sequential-flow-engagement-mediation-music.md) — related
+- [Immersive involvement relates to perceived retention indirectly through gamified motivation and through the serial engagement-to-motivation pathway](serial-mediation-motivation-retention-ai-vr.md) — related

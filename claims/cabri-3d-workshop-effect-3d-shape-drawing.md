@@ -49,3 +49,4 @@ True experimental study in which 30 pre-service elementary mathematics teachers 
 - [Collaborative speech strongly co-occurs with actions on virtual objects and virtual hand gestures in shared VR geometry tasks](speech-co-occurs-with-actions-and-gestures-shared-vr.md) — related
 - [Embodied collaborative construction can build shared geometric reasoning](embodied-collaborative-construction-can-build-shared-geometric-reasoning.md) — related
 - [Multi-modal representations created during collaboration act as metaphors that shape joint reasoning and meaning making](multimodal-representations-as-metaphors-joint-reasoning.md) — related
+- [GeoGebra-supported problem-based learning leads to higher 3D geometry post-test scores than lecture-based teaching among in-service primary mathematics teachers at one Ugandan college](geogebra-pbl-inservice-primary-teachers-3d-geometry-uganda.md) — related

@@ -71,16 +71,13 @@ GEE model predicting negative valence monitoring duration from physiological mea
 - [In Scenario B, higher group-level physiological arousal is associated with greater task performance satisfaction](group-arousal-higher-task-satisfaction-scenario-b.md) — related
 - [Emotional synchrony frequency differs slightly across regulatory activities but the metric does not discriminate SSRL, cognitive, and task-execution interactions](emotional-synchrony-differs-by-regulatory-activity-limited-discrimination.md) — related
 - [Physiologically activating group states are rare but co-occur with visible emotional expressions more often than deactivating states](simultaneous-physiological-activation-with-emotional-expressions.md) — related
-- Stress biomarker and self-report measures show negative correlations with simulation performance across outcome categories — related
 - [On a multimodal transfer task, 33.1% of students recognized a deliberately reduced-valency humanitarian poster issue and linked it to an appropriate rhetorical effect](multimodal-poster-valency-rhetorical-transfer.md) — related
 - [EDA changepoint and autocorrelation values are high for PE and low for Assembly, with Assembly showing fewer SCR peaks](eda-changepoint-autocorrelation-course-differences.md) — related
 - [Programming with a human teammate produced significantly more positive and more arousing emotional change than programming with the AI teammate](human-teammate-more-positive-arousing-emotion.md) — related
 - [Incremental theories significantly predict goal monitoring: negatively with negative emotions (r = -.233) and positively with expectations (r = .157)](incremental-theories-predict-goal-monitoring.md) — related
 - [The frequency of arousal episodes during an exam significantly correlated with exam grade (r = 0.66, p = 0.02).](eda-arousal-episodes-exam-grade-correlation.md) — related
-- Low arousal was the most dominant state during learning (on average 60%), with medium arousal in 24% and high arousal in 17%. — related
-- A U-shaped EDA curve was found during physics tasks: arousal increased at the start, dropped during the first part, and increased again at the end. — related
 - [Nine of fourteen studies found a significant relationship between physiological arousal as measured by EDA and learning outcomes, while three reported no significant relations.](nine-of-fourteen-eda-learning-outcome-significant.md) — related
 - [Correlations between performance metrics and arousal were not statistically significant, though participants with lower EDA arousal showed better performance improvements](lower-arousal-better-motor-improvement.md) — related
 - [Participants in the VR condition showed on average less physiological arousal during training than those in the physical condition](vr-training-lower-physiological-arousal.md) — related
 - [Controller interaction imposes lower cognitive load in pattern design, while natural interaction imposes lower cognitive load in craft process simulation](cognitive-load-flips-across-design-and-simulation-phases.md) — related
-- Physiological arousal declined significantly across the lesson in both the personalized-learning and conventional-instruction classes — related
+- [In ancestral-house VR scenes, emotional behaviour brings higher self-rated arousal and larger pupils than neutral behaviour](emotional-behaviour-in-ancestral-house-vr-scenes-raises-rated-arousal-over-neutral-behaviour.md) — related

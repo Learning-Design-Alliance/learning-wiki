@@ -9,7 +9,7 @@ generated:
   at: 2026-09-27
 evidence_strength: moderate
 newest_evidence: 2007
-source_checked: 2026-11-05
+source_checked: 2026-12-23
 sources:
   - id: jia-frydenberg-2007
     resource: "https://portal.issn.org/resource/ISSN/1492-3831"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · associational `r1` · `q2`
-> **Currency** · newest study 2007 · checked against its sources 2026-11-05 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2007 · checked against its sources 2026-12-23 (automated, 1 of 1 entry) · not reviewed by a person
 > **Evidence quality** · No study behind this claim is a peer-reviewed article with a DOI: it rests on a source with no registered publication record (a web page, book or unpublished report). It is kept because 2 design pages cite it; treat it as a lead to check, not an established finding.
 
 ## Subclaims
@@ -52,9 +52,6 @@ Secondary analysis regrouping the two-year drop data: online drops before course
 - [Online attrition during Orientation Week is twice that of onground classes' first week](orientation-week-attrition-double-online.md) — related
 - [Online continuing education courses show lower persistence than comparable onground courses (79% vs 84%) over eight quarters](online-continuing-education-persistence-lower-than-onground.md) — related
 - [Self-reported withdrawal reasons are largely similar online and onground, led by no/other reason, transfer, and schedule conflict](withdrawal-reasons-similar-across-modalities.md) — related
-- Attrition did not differ significantly between cognitive apprenticeship and control sections, and withdrawing students did not cite the instructional method — related
-- Course modality moderated student experience: instructor responsiveness was more prevalent in face-to-face classes and online students reported more frustration — related
 - [Disappearing students complicated maintaining constructivist groups in the online course](disappearing-students-online-group-work.md) — related
-- The redesigned course showed a non-significant 8.55% improvement in retention (drop/fail/withdraw) compared with the existing course. — related
 - [A week after a TeachNow session, almost 30% more control-group students had dropped out compared to helped students](teachnow-session-reduces-dropout.md) — related
 - [No consensus exists on online education quality: some reports find no significant outcome differences between online and face-to-face students while others claim higher drop-out and poorer performance](no-consensus-online-learning-outcomes.md) — related

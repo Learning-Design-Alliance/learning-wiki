@@ -43,10 +43,9 @@ Multivariate regression in the hospital setting (Table 4), adjusting for group, 
 > "Safety and Learning −2.6 (−4.2;−1.0)**"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The Results text and Table 2 disagree on the hospital Usefulness and Performance totals (27.3 vs 25.7 in the text, 36.6 vs 34.6 in the table; only the table fits the item means), and the age coefficient's 95% CI (−0.11 to 0.02) includes zero while p < 0.01 is printed.
 
 ## Related Claims
 - [Video-based and IVR training achieved similar Usefulness and Performance ratings, with no adjusted between-group difference](usefulness-performance-no-adjusted-difference.md) — related
 - [In the hospital setting, the video-based group scored significantly higher on Satisfaction and Experience than the IVR group](hospital-video-higher-satisfaction-than-ivr.md) — related
 - [IVR and control groups do not differ in attending-surgeon interventions, verbal answers to composite questions, or safety cessations](ivr-null-surgeon-intervention-questions-safety.md) — related
-- [IVR usability was rated around 9 out of 10, with slightly higher scores in primary care than the hospital](ivr-usability-around-nine-higher-primary-care.md) — reports the opposite

@@ -46,7 +46,6 @@ Repeated-measures ANOVA on RDK thresholds in a matched controlled study of 24 ma
 
 ## Related Claims
 - [Reading comprehension improved in both groups, with a between-group difference only at follow-up](comprehension-gains-limited-follow-up-only.md) — related
-- Magnocellular-based visual motion training is a multi-component program combining saccadic, motion-detection, counting and accommodation tasks with home practice — related
 - [Magnocellular training improved reading accuracy in Persian children with reading difficulty, with gains persisting at follow-up](magnocellular-training-improves-reading-accuracy.md) — related
 - [Visual reading errors decreased after magnocellular training, but only from the twelfth session onward](visual-reading-errors-reduced-late.md) — related
 - [Greater improvement in low-contrast magnocellular temporal processing after training predicts greater reading accuracy improvement in dyslexic children](low-contrast-flicker-improvement-predicts-reading-accuracy-gain.md) — related

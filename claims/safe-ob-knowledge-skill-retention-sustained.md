@@ -47,4 +47,4 @@ Quantitative secondary outcome: 154 of 166 anesthesia providers completed pre- a
 ## Related Claims
 - [Knowledge-check trajectories differ: ENC 1 knowledge scores decline by 6 months while remaining above pretraining, and ENC 2 knowledge scores stay stable](venc-knowledge-check-trajectories.md) — related
 - [Team training programs in hospitals produce sustained improvements in teamwork knowledge, skills, attitudes, and behaviors on the job, up to 12 months after training](team-training-sustained-ksa-transfer-hospitals.md) — a broader claim this one bears on
-- [E-learning and face-to-face disaster medicine training both significantly improve knowledge and 1-month retention with no significant difference between modalities](elearning-f2f-comparable-disaster-medicine-knowledge.md) — related
+- [Medical students' disaster medicine knowledge rose after both e-learning and face-to-face training and stayed higher at 1 month, with no significant difference between modalities](elearning-f2f-comparable-disaster-medicine-knowledge.md) — related

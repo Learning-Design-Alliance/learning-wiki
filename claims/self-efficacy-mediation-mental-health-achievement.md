@@ -46,5 +46,4 @@ Same 5000-resample bootstrap mediation analysis (Table 3) on the freshman survey
 
 ## Related Claims
 - [Learning adaptation and academic self-efficacy chain-mediate the negative relationship between mental health and academic achievement, accounting for 40.57% of the total effect](chain-mediation-learning-adaptation-self-efficacy.md) — related
-- The standalone mediation path from mental health through learning adaptation to academic achievement is not significant — related
 - [Learning adaptation partially mediates the relationship between mental health and academic self-efficacy](learning-adaptation-partial-mediation-self-efficacy.md) — related

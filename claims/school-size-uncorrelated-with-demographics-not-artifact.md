@@ -46,7 +46,6 @@ Correlational check within the Results & Discussion of the regional school sampl
 
 ## Related Claims
 - [Course-offering parity between demographic cohorts declines with the popularity of the AP STEM exam, from near parity for Calculus AB to 50% and below for second-year AP courses](ap-stem-parity-declines-with-exam-popularity.md) — related
-- The percentage of Hispanic students and the percentage of SED students at Northern California public high schools are highly correlated (r2 = 0.60) — related
 - [Percentage Hispanic and percentage socioeconomically disadvantaged are strongly correlated across Northern California public non-charter high schools (r2 = 0.60)](hispanic-sed-correlation-norcal-high-schools.md) — related
 - [%SED similarly predicts physics offerings (p<0.001), while %ELL is not a significant predictor](regression-sed-significant-ell-not.md) — related
 - [Roughly one-in-two Cohort 1 schools versus about one-in-eight Cohort 2 schools offer Calculus BC, AP Biology, AP Chemistry, and at least one AP Physics](full-ap-stem-combination-one-in-two-versus-one-in-eight.md) — related

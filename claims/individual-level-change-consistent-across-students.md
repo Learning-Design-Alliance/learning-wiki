@@ -51,3 +51,4 @@ Individual-level analysis of MCT score directions for all 47 students (41 at fol
 - [SKIT shows better 3-month knowledge retention with smaller score declines from baseline](skit-better-knowledge-retention-3-month.md) — related
 - [Both Jigsaw and traditional teaching significantly improve anatomy and physiology knowledge from baseline to post-intervention in higher-education nursing students](jigsaw-and-tt-improve-knowledge-post-intervention.md) — a broader claim this one bears on
 - [No statistically significant differences in anatomy and physiology knowledge between Jigsaw and traditional teaching at post-intervention or three-month follow-up](no-knowledge-difference-jigsaw-vs-tt.md) — related
+- [TST-trained residents showed better 2-month skill retention, with smaller score declines between post-training and follow-up assessments](tst-better-two-month-retention.md) — related

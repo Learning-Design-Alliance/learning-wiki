@@ -88,5 +88,4 @@ The same hypothesis testing supported the interest path; Table 9 prints "INTERES
 - [Attitude, facilitating conditions, and social influence correlate most strongly with behavioral intention, while perceived ease of use correlates weakest](at-fc-si-strongest-bi-correlates-peou-weakest.md) — related
 - [Perceived enjoyment of GenAI tools is positively associated with in-service teachers' attitudes, perceived ease of use and behavioural intention in a Dominican Republic survey](enjoyment-predicts-attitude-ease-intention-genai.md) — related
 - [Intention to use ChatGPT frequently predicts intention to verify information, which strongly predicts responsible use](intention-predicts-verification-and-responsible-use.md) — related
-- Perceived opportunity, perceived usefulness, and negative emotions do not significantly predict students' intention to use ChatGPT frequently — related
-- [Psychological ownership and perceived importance were significant predictors of ESG academic performance](esg-ownership-importance-predict-performance.md) — related
+- [Perceived importance of the course predicted ESG exam scores in a gamified course; the two psychological ownership components did not do so significantly](esg-ownership-importance-predict-performance.md) — related

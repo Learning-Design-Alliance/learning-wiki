@@ -49,8 +49,6 @@ Narrative synthesis in the Discussion of session lengths across the included stu
 - [The overwhelming majority of VBC participants across the studies found VBC a useful training tool](vbc-perceived-usefulness-positive.md) — related
 - [Exercise session time of 30 minutes or less yields a larger working memory effect than longer sessions in chronic exercise interventions](shorter-session-time-larger-working-memory-effect.md) — reports the opposite
 - [No dose-response effect: video benefits do not systematically increase with intervention length](no-dose-response-video-duration.md) — a broader claim this one bears on
-- Duration of an average PLL session (50–180 minutes) did not significantly moderate the effect on cognitive achievement; the descriptive 60-versus-120-minute advantage did not generalise across durations — related
-- Students identified coaching benefits in three broad themes (improved cognitions, behaviors, subjective well-being) and limitations including 30-minute session length and desire for more accountability — related
 - [Educational videos of 5 to 20 minutes are appropriate, with 6 to 9 minutes suggested as ideal for maximizing learning gains while minimizing inattention](video-length-5-20-minutes.md) — related
 - [Video-based feedback sessions run substantially longer than direct observation feedback sessions (26.2 vs. 13.5 minutes)](video-feedback-sessions-longer-than-direct-observation.md) — related
 - [Participant attrition between workshop sessions remained a persistent challenge across both workshop iterations](rai-workshop-attrition-challenge.md) — related
@@ -63,3 +61,4 @@ Narrative synthesis in the Discussion of session lengths across the included stu
 - [Evidence on optimal online lecture duration was lacking; the authors observed mini-lectures of about 20 minutes with intervening questions or exercises](mini-lectures-20-minutes-duration-evidence-lacking.md) — reports the opposite
 - [PBL effect sizes do not differ significantly by grade, intervention duration, session length, or weekly frequency.](pbl-moderators-no-significant-differences.md) — related
 - [Excessively short and long training durations obtain poorer empathy results, and the optimum training time remains undetermined](empathy-training-duration-middle-term.md) — related
+- [The authors report VR rehabilitation sessions 32% shorter than conventional ones, though the trial protocol set the same session length for both groups](vr-rehab-session-time-reduction.md) — related

@@ -49,6 +49,7 @@ Based on user feedback and the literature, the authors recommend enhancing reali
 - [Prioritize exaggerated, easy-to-read avatar emotional expressions over lifelike realism in communication-training avatars](favor-expressive-over-lifelike-avatar-expressions.md)
 - [Use 3D virtual worlds as distance education environments to provide rich social presence](use-3d-virtual-worlds-distance-education-social-presence.md)
 - [Design implications for MR remote training systems: prefer volumetric playback for presence, avoid poorly animated avatars, use annotations when presence is unimportant](mr-training-cue-selection-implications.md)
+- [Select avatar style and scene context according to training goal, anxiety level and training stage in VR public speaking systems](calibrate-avatar-style-scene-context-to-training-goal.md)
 
 ## Examples
 -

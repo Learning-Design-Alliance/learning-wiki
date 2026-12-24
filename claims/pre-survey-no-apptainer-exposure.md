@@ -46,6 +46,5 @@ Pre-event survey administered during registration for the training events from 3
 
 
 ## Related Claims
-- The Apptainer module reached 360 registered participants across training events between 2023 and 2025 — related
 - [Post-training surveys showed a visible increase in participants' self-reported familiarity with core Apptainer commands](post-survey-familiarity-increase.md) — related
 - [Participants were mostly novices in the targeted concept (Anscombe's Quartet) but reported some domain-specific familiarity with numerical and graphical representations](participants-novice-anscombes-quartet.md) — a narrower finding that bears on this claim

@@ -9,8 +9,10 @@ rates at study institutions rose 3.5 points" tests no design variable; the popul
 setting it describes are already coded on the evidence entries of design claims, where they
 filter that evidence. git history keeps every removed page.
 
-A bullet that is nothing but a link to a removed page (with its marker) is dropped; a link in
-running prose keeps its text and loses the link. Nothing else on the linking page changes.
+A list bullet that opens with a link to a removed page is dropped with whatever follows the link
+("- related", a marker, a note on why it was cited), unless it also links a page that stays; a
+link in running prose keeps its text and loses the link. Until 2026-12-23 only a bare link was
+dropped, so 40,700 bullets on 24,000 pages still stated removed claims as plain text. Nothing else on the linking page changes.
 Every removal is written to the log file named by --log, one JSON line per page, with the
 reason given.
 
@@ -30,7 +32,7 @@ sys.path.insert(0, str(Path(__file__).parent))
 import okf_lib  # noqa: E402
 
 LINK = re.compile(r"\[([^\]]*)\]\(<?([^)>\s#]+\.md)(#[^)>\s]*)?>?\)")
-BARE_BULLET = re.compile(r"^\s*[-*]\s*(?:\*\*)?\[[^\]]*\]\([^)]*\)(?:\*\*)?\s*(?:\[[+~\-X][SMW]?\])?\s*$")
+OPENING_LINK = re.compile(r"^\s*[-*]\s*(?:\*\*)?\[")
 
 
 def inbound(keys: set) -> dict:
@@ -92,8 +94,11 @@ def strip_links(path: Path, gone: set) -> int:
             lines.append(line)
             continue
         removed += len(hits)
-        if BARE_BULLET.match(line):
-            continue
+        if OPENING_LINK.match(line) and not line.lstrip().startswith("|"):
+            first = LINK.search(line)
+            stays = [m for m in LINK.finditer(line) if target(m.group(2)) not in gone and ".md" in m.group(2)]
+            if target(first.group(2)) in gone and not stays:
+                continue
         lines.append(LINK.sub(lambda m: m.group(1) if target(m.group(2)) in gone else m.group(0), line))
     if removed:
         path.write_text("\n".join(lines), encoding="utf-8")

@@ -45,10 +45,5 @@ Analysis of open-ended question answers (Table 2) in a quasi-experimental pretes
 
 
 ## Related Claims
-- Both experimental and control preservice teachers held knowledge gaps and misconceptions about global warming before instruction, most commonly that global warming happens due to ozone layer depletion — related
-- Visual-materials instruction produced a statistically significant within-group increase in global warming attitudes (d = 0.93), while traditional instruction did not (d = 0.33) — related
-- When pretest scores were controlled, the posttest attitude difference between the visual-materials and traditional groups was not statistically significant, though the experimental group's adjusted mean was higher — related
-- All six interviewed experimental-group preservice teachers said visual materials changed their outlook on global warming and made them follow related news more attentively — related
-- Environmentally friendly behaviors increased far more in the visual-materials group (about 65%) than in the control group (about 4%) — related
 - [PAIR-C scaffolding improved near transfer and, by the authors' account, deep understanding and misconception reduction in emergent-phenomena instruction](pair-c-scaffolding-shows-mixed-evidence-for-emergent-phenomena-instruction.md) — related
 - [Grade 11 students taught environmental education with the Four Noble Truths method plus metacognitive techniques scored higher than traditionally taught students on pretest-adjusted posttests of global warming knowledge, awareness, decreasing behavior and critical thinking, except in the deduction aspect](fnt-metacognitive-outperforms-traditional-global-warming.md) — related

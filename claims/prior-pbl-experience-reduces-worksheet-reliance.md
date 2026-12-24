@@ -47,5 +47,4 @@ Authors' stated limitation in the Limitations section, citing Schmidt et al. (19
 ## Related Claims
 - [Integrating hard scaffolds such as worksheets into PBL may reduce students' feelings of choice and autonomy](worksheets-may-reduce-autonomy-in-pbl.md) — related
 - [Scaffolds such as worksheets may not play a significant role in enhancing learning within the social constructivist PBL framework](worksheets-may-not-enhance-learning-social-constructivist-pbl.md) — related
-- A special-issue study used a quasi-experimental approach to compare the effects of worksheet scaffolds on student learning and academic achievement in PBL — related
 - [Worksheet scaffolds in PBL produced no significant learning benefit after correcting for initial knowledge differences](worksheet-scaffold-no-significant-learning-effect-pbl.md) — related

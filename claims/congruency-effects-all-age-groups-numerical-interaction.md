@@ -72,3 +72,4 @@ Mixed-design ANOVA on RTs for the animal-size Stroop task. The article reports a
 - [The correlation between ANS-task performance and mathematical performance appears significant only when incongruent trials requiring inhibition are considered](ans-math-link-incongruent-trials-inhibition.md) — related
 - [Children show a larger Stroop-like congruency effect than adults in non-symbolic magnitude comparison, which cognitive-control accounts attribute to poorer inhibition](children-larger-congruency-effect-poorer-inhibition.md) — related
 - [Spatial separation of digits congruent with the rules of arithmetic facilitates calculation performance](spatial-digit-grouping-facilitates-arithmetic.md) — related
+- [Children's metacognitive monitoring accuracy suffers when inhibition demands increase (incongruent Stroop trials)](monitoring-accuracy-suffers-high-inhibition-demands.md) — related

@@ -74,3 +74,4 @@ Second retention comparison in the same 4-week follow-up: "Didactic lecture 6.31
 - [Skills taught with hands-on simulator practice are retained better at 4 weeks, and lecture-only teaching shows the greatest learning decay](simulator-practice-better-four-week-retention.md) — related
 - [Lectures followed by direct activities worked well, enabling students to try skills immediately after the lecture](lectures-followed-by-activities-worked.md) — related
 - [Knowledge measured by MCQ decays significantly between immediate post-lecture testing and delayed testing 8–12 weeks later, regardless of lecture format](mcq-decay-8-12-weeks-after-lectures.md) — related
+- [CBPD-CM students outperformed didactic-lecture students on immediate posttests for both pathology topics (p < 0.0001)](cbpd-cm-outperformed-dl-posttest.md) — related

@@ -47,3 +47,4 @@ Subsample analyses in the same study, split by gender. The authors caution that 
 ## Related Claims
 - [Girls exhibited a stronger decrease in mathematics ASC than boys over the school year, while school type did not predict ASC development](girls-stronger-asc-decrease-school-type-null.md) — related
 - [The GI/E model relations among achievement, self-concept, and intrinsic value are invariant across gender groups](gender-invariance-gie-model-music-visual-arts.md) — related
+- [The gain from after-school mathematics lessons for low-achieving Nigerian secondary students shows no significant difference between boys and girls](after-school-mathematics-benefit-no-gender-difference-nigeria.md) — reports the opposite

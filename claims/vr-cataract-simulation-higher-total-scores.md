@@ -47,10 +47,9 @@ Prospective quasi-experimental study of 71 undergraduates: experimental group (n
 
 ## Related Claims
 - [VR-trained students outperformed control students in all three assessed competency modules in both assessment modes](vr-cataract-three-module-subscore-advantage.md) — a narrower finding that bears on this claim
-- [Virtual reality simulation training is associated with safer cataract surgery outcomes than supervised surgical training on actual patients alone](vrs-safer-than-supervised-cataract-training.md) — related
+- [Across separate studies, complication rates were lower after virtual reality simulation training than in supervised cataract surgery training on patients](vrs-safer-than-supervised-cataract-training.md) — related
 - [Three comparative studies reported superior outcomes for distance simulation over traditional training, involving augmented reality telementoring, remote robotic teaching, and a virtual classroom](distance-simulation-superior-outcomes-three-studies.md) — related
 - [Third-year medical students who took the VR-based IAVSE course achieved higher human anatomy theory scores than students in the traditional laboratory course](iavse-higher-anatomy-theory-scores.md) — related
-- Virtual and traditionally taught nursing groups showed no significant difference in practical skills measured by OSCE — reports the opposite
 - [Trainees trained on an animal-experiment-based simulation platform achieved significantly higher anatomy scores than control trainees (d = 0.68)](simulation-platform-higher-anatomy-scores-endoscopic-thyroidectomy.md) — related
 - [Simulation-platform trainees outperformed controls on specialized thyroid theory scores (d = 0.85) and surgeon-rated surgical proficiency (d = 0.82)](simulation-platform-higher-theory-and-surgical-proficiency.md) — related
 - [Adding a virtual simulation teaching platform to traditional teaching improves medical undergraduates' anatomical knowledge of gastrointestinal diseases](virtual-simulation-platform-improves-anatomical-knowledge.md) — related
@@ -68,3 +67,5 @@ Prospective quasi-experimental study of 71 undergraduates: experimental group (n
 - [The experimental group demonstrated superior laboratory skill performance, with pronounced advantages in aseptic technique and dilution accuracy](ai-virtual-lab-skill-development-advantage.md) — related
 - [VR-assisted pelvic movement training added to conventional classes produces superior practical examination performance compared with conventional classes alone](vr-assisted-pelvic-training-superior-practical-performance.md) — related
 - [VR-based laboratory simulations of body acceleration improved university students' physics learning outcomes compared with traditional lab activities](vr-simulations-improve-body-acceleration-outcomes.md) — a narrower finding that bears on this claim
+- [Undergraduate art students taught with the VirtuArt VR platform reported higher overall learning motivation at post-test than students taught with conventional instruction](virtuart-higher-overall-learning-motivation.md) — related
+- [Interns taught with an ISO 15189-based simulated laboratory model score significantly higher on quality management capability across pre-inspection, in-inspection, and post-inspection quality control, understanding of quality management systems, and awareness of quality improvement than traditionally taught interns](iso15189-simulated-lab-higher-quality-management-scores.md) — related

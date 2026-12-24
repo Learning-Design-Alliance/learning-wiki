@@ -47,5 +47,4 @@ Independent t-tests by gender (129 female, 40 male) in the same study showed fem
 ## Related Claims
 - [A 14-week Computer II course raised pre-service teachers' self-rated competency with practical content development tools from medium to high](computer-ii-course-raises-ptcd-competency.md) — related
 - [Perceptions of necessity about practical content development tools slightly but significantly decreased after the course, remaining high](necessity-perception-slight-decrease-after-course.md) — related
-- Competency and necessity perceptions did not differ significantly by department or daily internet use — related
 - [Posttest attitude differences between experimental and control groups did not vary by gender](mesnevi-values-education-no-gender-difference.md) — related

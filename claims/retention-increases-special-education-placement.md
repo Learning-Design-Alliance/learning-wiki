@@ -48,9 +48,7 @@ Tracking of retained cohorts under the CPS promotional policy shows an 18 percen
 - [Learning Disabilities and Developmental Differences](../learner-variables/learning-disabilities.md) — outcome: instruction changes it
 
 ## Related Claims
-- Students were identified for special education after failing the promotion gate, not before taking it — related
 - [Retained sixth graders had lower achievement growth than promoted low-achieving counterparts](sixth-grade-retention-lowered-achievement-growth.md) — related
 - [Retained students showed smaller three-year achievement gains than previously socially promoted students, though Rasch adjustment erased the gap for once-retained third graders](retained-students-smaller-gains-than-social-promotes.md) — related
 - [Fewer than 60 percent of retained third and sixth graders in 1998 and 1999 raised their test scores to the promotional cutoff even with an extra January chance to pass](retained-students-struggled-second-time-through-gate.md) — related
-- Students retained in first or second grade differ demographically from promoted peers before retention — related
 - [Abecedarian reduced special education placement and grade retention relative to controls, consistent with foot-in-the-door advantages in school structures](abecedarian-special-education-grade-retention-effects.md) — related

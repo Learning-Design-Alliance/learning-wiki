@@ -38,7 +38,7 @@ Rittle-Johnson, Bethany; Koedinger, Kenneth R. (2002). Comparing Instructional S
 
 `q2 · i?` · `causal · r1`
 
-Repeated-measures ANOVA on gain scores (posttest minus pretest percent correct) for the 72 students who completed, with condition between-subjects: "students in the iterative condition made greater gains than students in the concepts-first condition (23 vs. 13 percentage point gain)", F(1, 72) = 3.92, plotted in Figure 4.
+Repeated-measures ANOVA on gain scores (posttest minus pretest percent correct) for the 72 students who completed, with condition between-subjects: "students in the iterative condition made greater gains than students in the concepts-first condition (23 vs. 13 percentage point gain)", F(1, 72) = 3.92, plotted in Figure 4. No p value is printed, and this F corresponds to about p = .05. Conditions were assigned by class period (four classes), not to individual students.
 
 > "There was a main effect for condition, F(1, 72) = 3.92. As shown in Figure 2, students in the iterative condition made greater gains than students in the concepts-first condition (23 vs. 13 percentage point gain)."
 

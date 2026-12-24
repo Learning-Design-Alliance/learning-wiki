@@ -50,4 +50,3 @@ Subsection analysis comparing standardised versus non-standardised VSWM measures
 - [Studies using a standardised mathematics measure yield significantly larger VSWM–mathematics effect sizes](standardised-math-measure-larger-effect-sizes.md) — related
 - [Type of VSWM assessed (simultaneous, sequential, or both) shows only a marginally non-significant influence on effect sizes](vswm-type-marginally-non-significant.md) — related
 - [VSWM shows an overall positive relationship with mathematics performance in school-aged children](vswm-positive-association-mathematics-performance.md) — a broader claim this one bears on
-- Smaller sample sizes are associated with larger VSWM–mathematics effect sizes — related

@@ -48,4 +48,3 @@ Author's argument (type e) in the section on the intended audience, offered with
 - [The authors argue that a puzzle-game format is well suited to learning Feynman diagram rules because learning to draw diagrams is rule application and problem solving, the format in which players readily learn complicated rules through play](puzzle-game-format-for-feynman-diagram-rules.md) — related
 - [Interactive 3D mixed-reality environments let learners 'play' with STEM problems, which the authors argue improves understanding of theory and applications](mr-3d-play-with-stem-problems.md) — related
 - [The article argues that embedding quantum operations in game mechanics can cultivate quantum intuition through play](quantum-intuition-through-play-argument.md) — a broader claim this one bears on
-- Card-placement rules can be mapped onto the conditions of the four fundamental particle interactions — related

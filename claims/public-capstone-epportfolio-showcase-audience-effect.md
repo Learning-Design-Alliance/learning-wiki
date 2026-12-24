@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Public capstone ePortfolio showcases gave students an authentic audience and renewed energy and focus for integrative work
-description: Public capstone ePortfolio showcases gave students an authentic audience and renewed energy and focus for integrative work
+title: "In one capstone, the authors report that public ePortfolio showcases gave students an authentic audience and renewed energy and focus for integrative work"
+description: "In one capstone, the authors report that public ePortfolio showcases gave students an authentic audience and renewed energy and focus for integrative work"
 id: public-capstone-epportfolio-showcase-audience-effect
 status: review
 generated:
@@ -9,7 +9,6 @@ generated:
   at: 2026-09-27
 evidence_strength: weak
 newest_evidence: 2021
-source_checked: 2026-11-05
 sources:
   - id: showcase
     title: showcase
@@ -25,11 +24,11 @@ sources:
     rigour: 2
 ---
 
-# Public capstone ePortfolio showcases gave students an authentic audience and renewed energy and focus for integrative work
+# In one capstone, the authors report that public ePortfolio showcases gave students an authentic audience and renewed energy and focus for integrative work
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 2 studies · 2 design `r2` · `q1`
-> **Currency** · newest study 2021 · checked against its sources 2026-11-05 (automated, 2 of 2 entries) · not reviewed by a person
+> **Currency** · newest study 2021 · not yet checked against its sources · not reviewed by a person
 > **Evidence quality** · No study behind this claim is a peer-reviewed article with a DOI: it rests on an ERIC document (a report, conference paper or thesis). It is kept because 6 design pages cite it; treat it as a lead to check, not an established finding.
 
 ## Subclaims
@@ -63,9 +62,8 @@ Description of the COVID-pivot virtual showcase in spring 2020: instructors crea
 ## Related Claims
 
 - [Compared with non-ePortfolio peers, students in courses requiring ePortfolios were generally more engaged, earned higher grades, and were more likely to complete and persist, per the 26-institution project evidence](epportfolio-courses-engagement-grades-persistence.md) — the general claim this finding bears on, with the studies behind it
-- [Philanthropic Studies case: ePortfolio moved from a capstone-only final project (2013) to four required courses (by 2017), described as the foundation for fully integrating it into the curriculum](philanthropic-studies-epportfolio-curricular-integration.md) — related
+- [Philanthropic Studies case: ePortfolio moved from a capstone-only final project (2013) to four courses (by 2017), described as the foundation for fully integrating it into the curriculum](philanthropic-studies-epportfolio-curricular-integration.md) — related
 - [Authentic Audiences Improve Student Work](authentic-audiences-improve-student-work.md) — a broader claim this one bears on
-- The ePortfolio social pedagogy ecosystem appears to be an effective way for students to integrate deeper learning and document developing information literacy competencies as self-assessment — related
 - [Instructional designers employ teaching activities such as self-reflection, authentic learning, and collaborative work to foster dispositions, but application is inconsistent](teaching-activities-foster-dispositions.md) — a broader claim this one bears on
 - [Students in the cloud-based constructivism and connectivism model created 21 educational innovations, four accepted for academic publication](students-create-21-educational-innovations.md) — related
 - [Students who completed the Effective Presentations course showed significantly better organization and content skills than non-course students](cr752-better-organization-content-skills.md) — related

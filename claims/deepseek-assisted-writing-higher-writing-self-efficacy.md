@@ -66,3 +66,4 @@ Follow-up univariate ANOVA on scientific writing self-efficacy found 'Writing he
 - [AI assistance significantly affected EFL learners' writing motivation, self-efficacy, engagement, and collaborative writing tendency](chatgpt-affects-motivation-self-efficacy-engagement.md) — a broader claim this one bears on
 - [ChatGPT-integrated instruction produced significantly higher post-test writing motivation scores than conventional instruction among EFL learners, with a medium effect size](chatgpt-instruction-enhanced-efl-writing-motivation.md) — related
 - [Intrinsic motivation partly explained the association between writing support type and scientific writing self-efficacy](intrinsic-motivation-mediation-support-type-self-efficacy.md) — a broader claim this one bears on
+- [Essays that students wrote with AI chatbot assistance scored significantly higher than essays by students writing without it](ai-assisted-students-higher-posttest-than-unassisted.md) — related

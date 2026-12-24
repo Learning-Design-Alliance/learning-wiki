@@ -49,4 +49,3 @@ Multi-centre open-label randomised controlled trial at 9 UK hospitals; 572 parti
 - [Pre-course Microsim did not change pre- or post-course multiple choice exam scores compared with standard preparation](microsim-precourse-mcq-no-difference.md) — related
 - [No CPR quality metric differed significantly between the intervention and control groups](no-cpr-metric-difference-between-arms.md) — a narrower finding that bears on this claim
 - [Earlier chest compression initiation in the control group during ventricular fibrillation is the only notable ALS performance difference](control-earlier-chest-compressions-vf.md) — a narrower finding that bears on this claim
-- Participants evaluated the Microsim pre-course programme favourably, with 79% willing to recommend it to colleagues — related

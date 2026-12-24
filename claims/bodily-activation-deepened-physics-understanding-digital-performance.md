@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Bodily activation with gestures and poses deepened students' and a teacher's understanding of physics concepts conveyed in a digitized dance-physics performance, in a science-teaching seminar
-description: Bodily activation with gestures and poses deepened students' and a teacher's understanding of physics concepts conveyed in a digitized dance-physics performance, in a science-teaching seminar
+title: "The authors report that acting out a dance-physics video with gestures and poses helped three students and their teacher understand its physics concepts"
+description: "The authors report that acting out a dance-physics video with gestures and poses helped three students and their teacher understand its physics concepts"
 id: bodily-activation-deepened-physics-understanding-digital-performance
 status: review
 generated:
@@ -9,7 +9,6 @@ generated:
   at: 2026-11-19
 evidence_strength: weak
 newest_evidence: 2022
-source_checked: 2026-12-22
 sources:
   - id: carol-marie-webster-2022
     resource: "https://doi.org/10.48550/arXiv.2208.08441"
@@ -29,14 +28,14 @@ sources:
     rigour: "?"
 ---
 
-# Bodily activation with gestures and poses deepened students' and a teacher's understanding of physics concepts conveyed in a digitized dance-physics performance, in a science-teaching seminar
+# The authors report that acting out a dance-physics video with gestures and poses helped three students and their teacher understand its physics concepts
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · qualitative `r1` · `q1`
-> **Currency** · newest study 2022 · checked against its sources 2026-12-22 (automated, 2 of 2 entries) · not reviewed by a person
+> **Currency** · newest study 2022 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q1 i?` In a seminar-type classroom experiment, activation of bodies with gestures and poses deepened the students' and teacher's understandings of what took place in the digitized performance video. [→ Carol Marie Webster 2022](#carol-marie-webster-2022)
+`q1 i?` In a seminar session with three students, the authors report that activation of bodies with gestures and poses deepened the students' and teacher's understandings of what took place in the digitized performance video. [→ Carol Marie Webster 2022](#carol-marie-webster-2022)
 `q1 i?` Students transferred the idea of mechanical equilibrium from the digitized performance into the physical classroom, producing a new bodily form (pulling a sheet of paper). [→ Carol Marie Webster 2022 (2)](#carol-marie-webster-2022-2)
 
 ## Evidence
@@ -67,5 +66,5 @@ In the transferability stage, directed by one student's proposal, the other stud
 ## Related Claims
 - [Science students reported that embodying scientific concepts through choreography deepened their understanding of those concepts](embodied-choreography-deepened-science-concept-understanding.md) — a broader claim this one bears on
 - [Gestures and bodily actions lighten cognitive load and extend mathematical ideas across group members during collaboration](gestures-material-scaffolding-collaboration.md) — related
-- [Embodied Nerf-gun activities increased students' self-reported understanding of, and ability to explain, key neural communication concepts in a pre-post seminar design](embodied-nerf-activities-increase-self-reported-understanding-neural-communication.md) — related
+- [Students rated their understanding of, and ability to explain, key neural communication concepts higher after a seminar of embodied Nerf-gun activities than before it (one group, no comparison)](embodied-nerf-activities-increase-self-reported-understanding-neural-communication.md) — related
 - [Young children collaboratively develop their own gestures to represent and explain challenging science concepts in a mixed-reality environment](young-children-collaborative-gestures-mr-science.md) — related

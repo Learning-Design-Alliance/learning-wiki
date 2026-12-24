@@ -48,3 +48,4 @@ MMRM analysis of partial HPSF versus control schools on mathematics test scores;
 - [Full HPSF schools (healthy lunch plus structured physical activity) showed significant, growing mathematics gains versus control schools over four years](full-hpsf-mathematics-gains-versus-control.md) — related
 - [Full HPSF schools outperformed partial HPSF schools (physical activity only) in mathematics from year 2 onward](full-hpsf-outperformed-partial-hpsf-mathematics.md) — related
 - [Performance in mathematics tests significantly improved after school-based physical activity interventions compared with control groups](pa-interventions-improve-math-performance.md) — related
+- [After accounting for ceiling effects in mathematics, measurable improvement appeared only in the intervention group](math-ceiling-adjusted-intervention-only-gains.md) — related

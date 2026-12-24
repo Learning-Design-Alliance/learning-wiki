@@ -50,6 +50,7 @@ A three-part implementation strategy for universities adopting the cultivation m
 - [Interdisciplinary task-design guidelines: respect disciplinary differences in language, identify cross-disciplinary reasoning similarities, and engage students in seeking coherence across apparently contradictory disciplinary ideas](interdisciplinary-task-design-guidelines-strategy.md)
 - [Institutional-level actions to improve astronomers' statistical training: add applied statistics courses, create cross-disciplinary venues, make joint hires, and reward interdisciplinary work](institutional-astrostatistics-training-actions.md)
 - [Introduce PBL gradually with clear guidelines, mentorship, and institutional backing, supported by dedicated teacher training workshops and preparation time](pbl-physics-gradual-introduction-teacher-support.md)
+- [Coordinate gamification adoption across universities, teacher education programs, and policymakers](three-level-gamification-adoption-strategy.md)
 
 ## Examples
 -

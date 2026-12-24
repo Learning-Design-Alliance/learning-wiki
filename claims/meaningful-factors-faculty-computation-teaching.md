@@ -65,6 +65,5 @@ Response-distribution analysis of the five meaningful variables (Fig. 3), with �
 
 ## Related Claims
 - [Model results are robust to varying training fraction and number of trees, but the highest-physics-degree factor is only marginally meaningful](hyperparameter-robustness-variable-importance.md) — related
-- Faculty at institutions offering only bachelors degrees in physics were more likely than faculty at any other institution type to have experience teaching computation — related
 - [Demographic, departmental, and institutional factors are less useful predictors of faculty experience teaching computation](demographic-departmental-factors-less-predictive.md) — related
 - [A reduced model using only the five meaningful features performs nearly as well as the full 44-feature model](five-feature-model-nearly-full-performance.md) — related

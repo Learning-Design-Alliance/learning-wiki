@@ -42,7 +42,7 @@ A 3 x 2 between-within mixed ANOVA on Experiment 2 (N = 64 undergraduates studyi
 > "and a main effect of study condition, F1(2, 61) = 41.609, MSE = 2.064, p < .001; F2 (2, 126) = 506.88, MSE = 6.659, p < .001, with both the affix-centric (58.7% recall), and base-centric (71.3% recall) condition supporting better recall compared to the control condition (28.0% recall)."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The text gives overall Experiment 1 recall as 28.3%, which the three printed condition means (17.6%, 24.2%, 29.0%) cannot average to; no claim uses that figure.
 
 ## Related Claims
 - [The memory advantage of base-centric matrix study extends to low-frequency and novel (zero-frequency) morphologically complex words](base-centric-advantage-extends-novel-words.md) — related

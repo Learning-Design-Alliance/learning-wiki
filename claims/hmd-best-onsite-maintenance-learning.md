@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "For on-site collaborators, the Head-Mounted Display was perceived best for maintenance and learning tasks, closely followed by HHD & Articulated Support"
-description: "For on-site collaborators, the Head-Mounted Display was perceived best for maintenance and learning tasks, closely followed by HHD & Articulated Support"
+title: "For on-site collaborators, the Head-Mounted Display was rated best for boiler maintenance, while for laboratory training it was rated equal to a hand-held device"
+description: "For on-site collaborators, the Head-Mounted Display was rated best for boiler maintenance, while for laboratory training it was rated equal to a hand-held device"
 id: hmd-best-onsite-maintenance-learning
 status: review
 generated:
@@ -28,7 +28,7 @@ sources:
     rigour: 2
 ---
 
-# For on-site collaborators, the Head-Mounted Display was perceived best for maintenance and learning tasks, closely followed by HHD & Articulated Support
+# For on-site collaborators, the Head-Mounted Display was rated best for boiler maintenance, while for laboratory training it was rated equal to a hand-held device
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r2` · `q2`

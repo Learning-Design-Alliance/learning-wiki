@@ -48,4 +48,3 @@ Linear regression (Model 3, Table 6) with final course score as dependent variab
 - [Students in the RPS introductory physics course persist in engineering at higher one-year rates than lecture-course students, significantly so in spring](rps-course-higher-one-year-engineering-persistence.md) — related
 - [RPS students scored 0.22 standard deviations higher on the post-diagnostic than lecture students with the same incoming physics knowledge](rps-higher-postdiagnostic-learning-gains.md) — related
 - [RPS students had higher odds of persisting in engineering after controlling for semester, an association attenuated and non-significant when controlling for final grade](rps-persistence-odds-logistic-regression.md) — related
-- Students who enrolled in the RPS course had lower pre-diagnostic scores than lecture-course students — related

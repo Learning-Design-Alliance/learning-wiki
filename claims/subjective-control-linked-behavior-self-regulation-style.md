@@ -46,5 +46,3 @@ Ascertaining-stage diagnostics of the 50 seventh-grade pupils using the Level of
 
 
 ## Related Claims
-- The \"Find yourself\" sensory-room program significantly reduced the proportion of adolescents with a low level of subjective control in the experimental group (φ = 2.59, significant at the 1% level) — related
-- After the program, 100% of the experimental group showed a medium level of behavior self-regulation, with a significant change on the low and medium levels (φ = 2.59) — related

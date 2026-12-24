@@ -49,7 +49,6 @@ The review's thematic synthesis of multiple reviewed studies reports that "using
 - [A gap exists between students' ethical awareness and their GenAI practices, with students who frequently engage in behaviours they view as unethical and rationalisations normalising such use](awareness-behaviour-gap-genai-integrity.md) — related
 - [Students identify navigating ethical and legal dimensions of GenAI as a third priority area for curriculum development](genai-ethical-legal-dimensions-priority.md) — related
 - [Students distinguish learning-support GenAI uses from substitutionary uses, with uncertainty highest for minimally modified AI content](learning-support-versus-substitutionary-genai-judgment.md) — a narrower finding that bears on this claim
-- Evaluators view GenAI use in story writing as broadly acceptable but reject unacknowledged use and demand compensation for source creators — a narrower finding that bears on this claim
 - [Design students' GenAI use concentrates on research, writing and brainstorming tasks, with low use for image, media and code generation](genai-use-concentrated-research-writing-brainstorming.md) — related
 - [Undergraduate students hold mixed views on whether using GenAI for coursework constitutes plagiarism, ranging from not misconduct to serious misconduct](students-mixed-views-genai-plagiarism.md) — related
 - [Students and educators disagree on the acceptability of unacknowledged generative AI use across academic writing subtasks](student-educator-ai-acceptability-gaps.md) — related

@@ -47,7 +47,6 @@ Comparative analysis of course offerings from the UC Course List for 324 schools
 
 ## Related Claims
 - [Second-year AP physics courses show wide parity gaps of 30% and lower between cohorts; total physics parity drops to 52%](second-year-ap-physics-parity-gaps-30-percent-lower.md) — a narrower finding that bears on this claim
-- Calculus BC is offered at 72.1% of Cohort 1 schools but only 36.2% of Cohort 2 schools, a parity of 50% — a narrower finding that bears on this claim
 - [Roughly one-in-two Cohort 1 schools versus about one-in-eight Cohort 2 schools offer Calculus BC, AP Biology, AP Chemistry, and at least one AP Physics](full-ap-stem-combination-one-in-two-versus-one-in-eight.md) — related
 - [School size is effectively uncorrelated with the demographic categories of interest, suggesting offering disparities are not school size artifacts](school-size-uncorrelated-with-demographics-not-artifact.md) — related
 - [Schools with higher %Hispanic and %SED offer less physics access: 73.8% of lower-left-quadrant schools offered at least one AP course versus 39% of upper-right-quadrant schools](quadrant-ap-access-gap.md) — related

@@ -46,7 +46,3 @@ RL experiments in the TextWorld Cooking domain with GATA across four settings (l
 
 
 ## Related Claims
-- Forcing GATA to examine the cookbook does not improve its performance — related
-- GATA performance in TextWorld Cooking is largely unaffected by the presence or absence of instructions — related
-- LTL-GATA outperforms GATA baselines and achieves high task-completion success rates across Cooking levels — related
-- LTL progression is critical to LTL-GATA's performance; removing it causes a large drop below baseline performance — related

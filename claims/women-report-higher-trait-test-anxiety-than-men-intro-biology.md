@@ -54,3 +54,4 @@ Regression analysis of preintervention Cognitive Test Anxiety Scale responses fr
 - [Learning strategies relate to test anxiety: persistence positively, environmental structuring negatively, time management not significantly, and women report higher test anxiety](learning-strategies-test-anxiety-effects.md) — related
 - [Women report significantly higher stress impact, anxiety and psychological support use than men during high-stakes examination preparation.](gender-differences-stress-anxiety-medical-students.md) — related
 - [High-stakes examinations can disadvantage marginalised groups, including gendered performance differences in STEM](high-stakes-exams-disadvantage-marginalised-groups.md) — related
+- [Trait test anxiety is negatively associated with final course grade and first exam performance in introductory biology and chemistry courses](trait-test-anxiety-negatively-predicts-stem-course-performance.md) — related

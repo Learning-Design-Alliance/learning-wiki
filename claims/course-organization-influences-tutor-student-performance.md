@@ -47,4 +47,3 @@ Reflective comparison of two parallel 1998 tutoring experiences at Chalmers: an 
 ## Related Claims
 - [Students reported that well-organized pre-lecture notes improved course clarity, though some students used them to be more passive in class](pre-lecture-notes-organization-clarity.md) — related
 - [Clinical teaching by senior tutors was experienced as threatening, and the safety of PAL was understood in contrast to it](threat-of-the-ward-clinical-teaching.md) — related
-- In a synchronous online environment, self-organization can be seen as a continuum, and there is strong interdependence between processes and content — related

@@ -45,5 +45,3 @@ Before-after comparison of 55 10th-semester dental students' classifications of 
 
 
 ## Related Claims
-- Only four of eleven diagnostic parameters (extent, grading, percentage of bone loss per age, phenotype) improved significantly, with small-to-medium effects; seven parameters showed no significant change — a narrower finding that bears on this claim
-- Parameters requiring knowledge transfer and clinical experience (complexity, tooth loss, radiographic bone-loss localization) showed no improvement, suggesting the ICM cannot compensate for procedurally acquired clinical skills — related

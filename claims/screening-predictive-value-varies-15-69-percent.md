@@ -43,7 +43,7 @@ Predictive linking and ROC analyses relating grade 3 EOY screening classificatio
 > "The percentage of students classified as on track who did not reach MCAS ELA proficiency standards ranged from 15 percent to 69 percent across screening assessments. Students who were classified by their grade 3 EOY literacy screening assessment performance to be at any level of risk of reading difficulties rarely met MCAS Grade 3 ELA proficiency standards."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The report contradicts itself: its key findings say 52 percent of students were ever at any risk and about 27 percent at the highest risk, while its results say 52 percent of scores were below benchmark, 64 percent of students were ever at risk, 30 percent of scores were in the highest risk category and 39 percent of students were ever at significant risk.
 
 ## Related Claims
 - [Screening assessment benchmarks indicating significant risk shift up and down on the MCAS scale within and across grades, so students with the same skills may be classified differently at different times](benchmark-cut-scores-shift-on-mcas-scale.md) — related
@@ -53,5 +53,5 @@ Predictive linking and ROC analyses relating grade 3 EOY screening classificatio
 - [Few students identified as significantly below benchmark in grades 1–3 met MCAS expectations 1 or 2 years later, with higher rates for earlier identification](significant-risk-low-mcas-meeting-rates.md) — related
 - [Equipercentile linking shows grade 3 screening benchmark cut scores identifying at-risk students cluster in the MCAS Partially Meeting Expectations performance level, with variation among assessments](risk-cut-scores-cluster-mcas-partially-meeting.md) — related
 - [Among students below benchmark at the start of grade 1, meeting screening benchmarks earlier is associated with higher grade 3 MCAS proficiency rates](earlier-benchmark-attainment-higher-mcas.md) — related
-- [Early screening benchmark status predicts later performance: most beginning-of-year at-risk students stay at risk, and meeting benchmarks by end of grade 1 is associated with much higher grade 3 MCAS odds](massachusetts-early-benchmark-status-predicts-later-mcas.md) — related
+- [Early screening status predicts later performance: more than half of students at risk at the beginning of the year stay at risk, and among students at risk at the start of grade 1, those who meet benchmarks by the end of grade 1 are at least 1.3 times as likely to meet grade 3 MCAS expectations as those who meet them later](massachusetts-early-benchmark-status-predicts-later-mcas.md) — related
 - [SAG model prediction performance varies widely across corpora even with the same architecture, so benchmark results cannot predict performance on new data sets](sag-performance-varies-across-corpora.md) — related

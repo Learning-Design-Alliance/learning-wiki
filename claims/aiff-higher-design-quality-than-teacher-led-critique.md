@@ -42,7 +42,7 @@ ANCOVA of posttest rubric scores for two intact third-year advertising design cl
 > "Group assignment remained significant after this adjustment, F(1, 74) = 9.87, p = 0.002, partial eta squared = .118. The AIFF group's adjusted posttest mean was 0.33 points higher than the TLC group's on the 1-5 scale."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The ANCOVA table does not fit the printed descriptives: for creative performance and self-efficacy the error mean squares (0.384, 1.247) imply residual SDs (0.62, 1.12) larger than the raw post-test SDs (0.54-0.59, 1.02-1.08), which a covariate can only reduce, and for design quality an adjusted difference of 0.33 with error 0.121 gives F of about 17, not 9.87. The printed d values do fit the means and SDs.
 
 ## Related Claims
 - [After controlling for pretest performance, AIFF students scored higher than TLC students on creative performance judged by independent raters](aiff-higher-creative-performance-cat.md) — related
@@ -51,3 +51,5 @@ ANCOVA of posttest rubric scores for two intact third-year advertising design cl
 - [STEM students using real-time AI feedback achieved nearly double the mean gain score of students receiving conventional human-led instruction](ai-feedback-nearly-doubles-technical-skill-gain-kwara.md) — related
 - [Critique scores did not differ significantly between the blended AI-integrated curriculum group and the traditional lecture group](critique-score-no-significant-difference-blended-ai-curriculum.md) — related
 - [AI-peer integrated feedback produces significantly higher posttest behavioral engagement than conventional peer feedback in EFL writing](ai-peer-feedback-higher-behavioral-engagement.md) — related
+- [Preservice chemistry teachers in a reading-based flipped class scored higher on posttest lesson design than those in a GenAI-supported flipped class, after controlling for pretest scores](r-fl-outperforms-ai-fl-lesson-design.md) — related
+- [At posttest, the experimental group received higher expert-rated instructional-content quality than the control group (7.8 vs. 6.9 on a 0-10 scale, Cohen's d = 0.74, unadjusted).](ai-ustaz-content-quality-rating.md) — related

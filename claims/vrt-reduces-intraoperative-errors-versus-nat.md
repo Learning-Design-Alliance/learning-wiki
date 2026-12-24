@@ -70,7 +70,7 @@ Single-centre two-arm RCT randomizing 13 participants to VR training or no addit
 - [Virtual reality training reduces time to completion of laparoscopic cholecystectomy tasks compared with no additional training](vrt-reduces-time-to-completion-versus-nat.md) — related
 - [No significant differences found between virtual reality training and simulation training in GOALS scores or time to completion](vrt-versus-st-no-significant-difference.md) — related
 - [Intraoperative feedback reduces error scores in cholecystectomy and simulated procedures](feedback-reduces-error-scores.md) — related
-- [Simulation-based training improves laparoscopic performance time in the operating room](simulation-training-improves-performance-time.md) — related
+- [Most studies in a review found that simulation-based training shortened laparoscopic performance time in the operating room or on a porcine model](simulation-training-improves-performance-time.md) — related
 - [Simulation-based training reduces intraoperative errors in laparoscopic surgery](simulation-training-reduces-intraoperative-errors.md) — a broader claim this one bears on
 - [Novice trainees completing a structured VR simulation curriculum achieved significantly higher total GOALS scores than controls in a porcine cholecystectomy post-test](structured-vrst-curriculum-higher-goals-total.md) — related
 - [Technical errors during biotissue training decreased significantly per attempt, but clinically relevant errors remained at the final attempt, especially for pancreaticojejunostomy](learnbot-error-decrease-residual-errors.md) — related
@@ -102,3 +102,4 @@ Single-centre two-arm RCT randomizing 13 participants to VR training or no addit
 - [Self-assessment during simulation training reduces needed repetitions and completion time, indicating behavioral change](sa-behavior-level-training-efficiency.md) — related
 - [Residents trained with virtual reality perform surgery substantially faster and are less likely to cause injury than residents with conventional training, as shown in a randomized blinded study of the MIST-VR laparoscopic simulator](vr-trained-residents-faster-fewer-injuries-mist-vr.md) — possibly the same claim (merge candidate)
 - [Post-training practical skill scores were significantly lower (better) in the integrated group than the conventional group, with a medium-to-large effect size](integrated-group-lower-skill-scores-mann-whitney.md) — related
+- [Adding VR balance-perception training to standard training raised pilots' correct answers per second more than simulator training alone (p = 0.019)](vr-training-correct-rate-per-second-improvement.md) — related

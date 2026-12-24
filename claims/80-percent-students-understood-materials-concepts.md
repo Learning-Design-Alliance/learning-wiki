@@ -45,6 +45,5 @@ Summary of structured-group usability results (MDSC and SCCB students); the arti
 
 
 ## Related Claims
-- More than 90% of volunteers asked questions after print examination and wanted to know more about astronomy, indicating the prints stimulated interest without supplemental material — related
 - [The majority of volunteers could identify and trace each texture type across both star cluster and galaxy prints, transferring the texture vocabulary between object types](texture-translation-across-star-cluster-galaxy-prints.md) — related
 - [In structured usability sessions, 90% of students including 100% of students with some vision could distinguish features on the 3D prints and identify individual textures](structured-students-90-percent-distinguish-3d-print-textures.md) — related

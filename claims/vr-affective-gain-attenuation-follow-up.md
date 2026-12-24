@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Affective gains from VR-based emergency nursing training attenuate at follow-up, from three weeks to six months post-intervention
-description: Affective gains from VR-based emergency nursing training attenuate at follow-up, from three weeks to six months post-intervention
+title: "Self-efficacy gains from VR-based emergency nursing training were no longer significant at three weeks in one quasi-experimental study"
+description: "Self-efficacy gains from VR-based emergency nursing training were no longer significant at three weeks in one quasi-experimental study"
 id: vr-affective-gain-attenuation-follow-up
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 3
 ---
 
-# Affective gains from VR-based emergency nursing training attenuate at follow-up, from three weeks to six months post-intervention
+# Self-efficacy gains from VR-based emergency nursing training were no longer significant at three weeks in one quasi-experimental study
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · review `r3` · `q2`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Chang et al. found self-efficacy gains significant at one week were no longer statistically significant at three weeks; two of three studies with follow-up documented attenuation of reported gains. [→ Wei Liu 2026](#wei-liu-2026)
+`q2 i?` Chang et al. found self-efficacy gains significant at one week were no longer statistically significant at three weeks; across all outcomes, two of three studies with follow-up documented attenuation, the other being a loss of cognitive gains at six months. [→ Wei Liu 2026](#wei-liu-2026)
 
 ## Evidence
 
@@ -50,3 +50,5 @@ Quasi-experimental study (moderate-immersion 360° chemical disaster training, I
 - [Knowledge and self-efficacy scores remained stable, while attitude scores slightly decreased from post-test to two-month follow-up among medical interns in one uncontrolled pre-post study](knowledge-self-efficacy-attitude-retention.md) — related
 - [Skill retention after simulation is rarely measured; at 2-month follow-up only the VR group maintained significant ISVS improvement](simulation-skill-retention-two-month-follow-up.md) — related
 - [Self-reported confidence gains from on-call simulation may not persist: at 6-month follow-up, confidence was lower than immediately after simulation](confidence-gains-decline-six-months-followup.md) — related
+- [Two weeks after Merrill-based training most of the knowledge gain had faded, and the difference from conventional training was no longer statistically significant](merrill-group-two-week-retention-between-group-difference-nonsignificant.md) — related
+- [A three-day UDL professional development program was associated with a statistically significant decrease in educators' concerns about inclusive education from pre-measurement to six-month follow-up](udl-pdp-significant-decrease-concerns-follow-up.md) — related

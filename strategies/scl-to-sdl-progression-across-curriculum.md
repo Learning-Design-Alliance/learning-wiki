@@ -54,6 +54,7 @@ The article recommends introducing active methods progressively: "Introducing th
 - [Integrate PBL activities that deliberately target both cognitive and interpersonal dimensions of practice, introduced earlier in the curriculum](pbl-dual-cognitive-interpersonal-integration-strategy.md)
 - [Integrate jigsaw learning for introducing conceptually difficult topics with student-generated flashcards for later revision and self-directed retrieval practice](jigsaw-introduction-flashcard-revision-integration-strategy.md)
 - [Incorporate mentoring, early clinical exposure, and active learning approaches to support motivation during early academic transitions](motivation-support-early-academic-transitions.md)
+- [Integrate CBPD-CM alongside other active learning methods: before or after lectures, during early clinical exposure, and as revision before assessments](integrate-cbpd-cm-active-learning.md)
 
 ## Examples
 -

@@ -48,7 +48,6 @@ Structural equation modeling of multi-item scales (4 items per emotion per domai
 ## Related Claims
 - [Within-domain emotion structure only partially matches the valence–activation model: anger relates more strongly to boredom than to anxiety, and enjoyment–boredom and anger–boredom correlations are conspicuously strong](within-domain-structure-anger-boredom-enjoyment-patterns.md) — related
 - [The six achievement emotion regulation strategies are empirically separable constructs, and corresponding strategies across emotions are sufficiently distinct to warrant emotion-specific measures](raeq-strategies-separable-emotion-specific-constructs.md) — related
-- Emotional volatility shows small marginally significant incremental positive associations with cognitive activation, classroom management, and teacher enthusiasm, and the general anxiety factor is weakly negatively associated with classroom management — related
 - [Between-domain relations of academic emotions are weaker in Grade 11 than Grade 8, indicating increasing domain differentiation with age](between-domain-emotions-weaker-with-grade-level.md) — related
 - [The strength of within-domain relations among academic emotions differs considerably across school subjects, strongest in mathematics and weakest in German](within-domain-emotion-relations-differ-across-domains.md) — related
 - [Within-domain relations of academic emotions are stable across grade levels, with no significant differences between Grade 8 and Grade 11](within-domain-relations-stable-across-grades.md) — related
@@ -57,3 +56,5 @@ Structural equation modeling of multi-item scales (4 items per emotion per domai
 - Between-domain relation strength varies modestly by emotion type: enjoyment and anxiety show the weakest and pride the strongest between-domain relations at both grade levels — related
 - [Emotions and achievement correlate most strongly within the same academic domain, supporting convergent and discriminant validity of domain-specific emotion measures](emotions-achievement-same-domain-convergent-validity.md) — related
 - [Correlations between different reading and mathematics competencies are generally smaller than within-domain correlations](cross-domain-reading-math-correlations-smaller-than-within-domain.md) — related
+- [Domain-specific gain magnitudes were weakly and non-significantly correlated, qualifying the multidomain interpretation](weak-cross-domain-gain-correlations.md) — related
+- [A student's enjoyment or anxiety in one school subject says little about the same emotion in another subject](achievement-emotions-domain-specific-across-school-subjects.md) — possibly the same claim (merge candidate)

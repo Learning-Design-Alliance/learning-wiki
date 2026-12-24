@@ -9,7 +9,7 @@ generated:
   at: 2026-10-11
 evidence_strength: moderate
 newest_evidence: 2026
-source_checked: 2026-10-20
+source_checked: 2026-12-23
 sources:
   - id: rania-abdelghani-2026
     resource: "https://doi.org/10.48550/arxiv.2606.08568"
@@ -33,7 +33,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · associational `r1`–`r2` · `q2` · `i2` medium
-> **Currency** · newest study 2026 · checked against its sources 2026-10-20 (automated, 2 of 2 entries) · not reviewed by a person
+> **Currency** · newest study 2026 · checked against its sources 2026-12-23 (automated, 2 of 2 entries) · not reviewed by a person
 
 ## Subclaims
 `q2 i2` Students selecting 'just give me the final answers' showed higher executive REQUEST rates (46.4% vs. 19.2%, r=.33, p<.01) and higher answer-seeking content (39.9% vs. 16.0%, r=.33, p<.01). [→ Rania Abdelghani 2026](#rania-abdelghani-2026)
@@ -85,4 +85,5 @@ Same correlational intent-enactment analysis, reporting null associations for le
 - [Executive help use is not significantly correlated with any achievement goal in an ILE](executive-help-no-goal-correlation.md) — related
 - [Achievement goal scores did not predict use of the Little Help or Step By Step strategies.](achievement-goals-not-predict-little-help-or-step-by-step.md) — related
 - [Task goals increased requests for instrumental hints but did not affect requests for executive solutions](task-goal-increases-hint-requests-not-solutions.md) — related
-- [Children who requested help for early unsolved puzzles solved more later puzzles on their own, especially under task goals](early-help-seeking-predicts-later-independent-solving.md) — related
+- [Children who requested help for early unsolved puzzles solved more later puzzles on their own](early-help-seeking-predicts-later-independent-solving.md) — related
+- [Student-GPT-5 dialogue episodes shifted from predominantly procedural answer-making requests in discussion sessions to more sensemaking-oriented interactions on the end-of-term assignment.](dialogue-episodes-shift-answer-making-to-sensemaking.md) — related

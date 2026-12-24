@@ -38,7 +38,7 @@ Deepti Bora, Ulla Richardson, Anna-Maija Poikkeus, Minna Torppa. (2025). Support
 
 `q3 · i?` · `causal · r2`
 
-Hierarchical regression analyses in the study's Results part 2 examined the association between attendance at the 40 phonics lessons and post-test outcomes for the intervention groups; the article's results summary states "Amount of attendance to teacher-led phonics instruction predicted intervention groups’ paper-based letter sound knowledge gains." No regression coefficient is printed in the provided text.
+Hierarchical regression analyses in the study's Results part 2 examined the association between attendance at the 40 phonics lessons and post-test outcomes for the intervention groups; the article's results summary states "Amount of attendance to teacher-led phonics instruction predicted intervention groups’ paper-based letter sound knowledge gains." Attendance uniquely explained 4% of the variance in post-test letter sound knowledge (standardised β = 0.20, p = .002; Table 4).
 
 > "Amount of attendance to teacher-led phonics instruction predicted intervention groups’ paper-based letter sound knowledge gains."
 

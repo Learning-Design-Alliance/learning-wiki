@@ -1,7 +1,7 @@
 ---
 type: claim
-title: TBL improves nursing knowledge of high-risk pregnancy, especially analysis-focused and problem-solving items rather than short-answer items
-description: TBL improves nursing knowledge of high-risk pregnancy, especially analysis-focused and problem-solving items rather than short-answer items
+title: "Nursing students in TBL classes scored higher on a high-risk pregnancy knowledge posttest than students in lecture classes, on analysis-focused and problem-solving items but not short-answer items"
+description: "Nursing students in TBL classes scored higher on a high-risk pregnancy knowledge posttest than students in lecture classes, on analysis-focused and problem-solving items but not short-answer items"
 id: tbl-improves-nursing-knowledge-analysis-items
 status: review
 generated:
@@ -28,7 +28,7 @@ sources:
     rigour: 2
 ---
 
-# TBL improves nursing knowledge of high-risk pregnancy, especially analysis-focused and problem-solving items rather than short-answer items
+# Nursing students in TBL classes scored higher on a high-risk pregnancy knowledge posttest than students in lecture classes, on analysis-focused and problem-solving items but not short-answer items
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r2` · `q2`

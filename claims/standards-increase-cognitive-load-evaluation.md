@@ -61,7 +61,7 @@ On perceived task difficulty during evaluation, negative standards showed a sign
 > "Regarding task difficulty, we found a statistically significant main effect of negative example standards, F(1, 122) = 7.15, p = .009, ηp2 = .05, but not of expert example standards, F(1, 122) = 2.64, p = .107, ηp2 = .02."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: One printed statistic does not fit: the interaction on bias is given as F(1, 122) = 5.46 with p = .044 and partial eta squared = .03; that F implies p of about .021 and .04. The result is significant either way.
 
 ## Related Claims
 - [Expert example standards increase subjective task difficulty and mental effort during example evaluation](expert-standards-increase-difficulty-effort.md) — related

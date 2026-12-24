@@ -46,18 +46,11 @@ This is a descriptive statement in the fact sheet's introduction about how the p
 
 
 ## Related Claims
-- Female principals empowered others through shared ownership, committee involvement, and staff development — a narrower finding that bears on this claim
-- The principals' personal ethic of care, rooted in motherhood, transferred to their professional leadership roles — related
-- The ethic of care was found in all three female principals studied, expressed in teaching, learning, dedication to students, and child-centered schools — related
-- Female principals enacted care through a 'listening then deciding' pattern of situational decision making — related
-- Female principals maintained autonomy and connectedness despite hierarchical bureaucratic structures, and reported no isolation — related
 - [Schools enlisted all staff, including non-instructional staff, as communication resources, opening additional school-family channels](all-staff-family-communication-channels.md) — related
 - [Foxglove Elementary distributes leadership across staff roles but has few mechanisms to coordinate the work](foxglove-decentralized-leadership-weak-coordination.md) — related
 - [Ivy's principal identifies building culture and relationships as his foremost leadership responsibility for student learning](ivy-principal-culture-relationships-priority.md) — related
 - [At Ivy Elementary, teachers lead grade-level goal setting and participate in school-level decisions, with the principal empowering staff](ivy-teacher-led-goals-collective-decisions.md) — a narrower finding that bears on this claim
 - [High-performing CHSRI schools shared four practices for guiding and sustaining instructional improvement: defining leadership responsibilities, creatively distributing them, institutionalizing routines, and focusing team work on school-wide goals](chsri-four-improvement-practices.md) — a narrower finding that bears on this claim
-- Principals' direct involvement with classroom instruction showed no benefits and some detriments for instructional quality in high schools — a narrower finding that bears on this claim
-- Fund-supported principals plan fewer total years in the principalship but more years in education than other principals — related
 - [In one school, well-defined instructional priorities plus deliberate leadership facilitated sustained developmental practices](developmental-practices-require-clear-priorities-and-leadership.md) — related
 - [Schools commonly require documented teacher performance goals, created collaboratively with a principal or set by the principal](documented-teacher-goals-collaborative-or-principal-set.md) — related
 - [Deeper co-leadership emerges when staff support lets partners progressively take on responsibility, but recedes when staff carry the process](calibrated-support-co-leadership.md) — related
@@ -72,6 +65,4 @@ This is a descriptive statement in the fact sheet's introduction about how the p
 - [Instructionally relevant decisions influenced by state assessments are made by many actors beyond day-to-day teacher-student interactions](systemwide-actors-shape-instruction-via-assessment.md) — related
 - [According to teachers, principals with elementary teaching experience provided more helpful and actionable direct instructional support in some cases](teaching-experience-principals-more-helpful-support.md) — related
 - [Principals in improving schools actively reach out to teachers, parents, and community leaders and coordinate programs strategically](improving-school-principals-reach-out-coordinate-programs.md) — related
-- Over 85 years, the PIL knowledge base shifted from principals as chief school administrators, to the roles of principals and teachers, to more integrated investigations — related
 - [School research investigations produce a reflex benefit for principals and teachers](research-reflex-effect-school-staff.md) — related
-- The ethical foundation directly influences effective communication, personal mastery, and authentic collaboration in the holistic leadership model. — related

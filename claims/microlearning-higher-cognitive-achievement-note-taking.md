@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Microlearning-based training produced higher post-test cognitive achievement in electronic visual note-taking than traditional instruction (moderate effect d = 0.75)
-description: Microlearning-based training produced higher post-test cognitive achievement in electronic visual note-taking than traditional instruction (moderate effect d = 0.75)
+title: "Female college students taught electronic visual note-taking by microlearning scored higher on a post-test of knowledge than students taught traditionally (d = 0.75)"
+description: "Female college students taught electronic visual note-taking by microlearning scored higher on a post-test of knowledge than students taught traditionally (d = 0.75)"
 id: microlearning-higher-cognitive-achievement-note-taking
 status: review
 generated:
@@ -18,7 +18,7 @@ sources:
     rigour: 2
 ---
 
-# Microlearning-based training produced higher post-test cognitive achievement in electronic visual note-taking than traditional instruction (moderate effect d = 0.75)
+# Female college students taught electronic visual note-taking by microlearning scored higher on a post-test of knowledge than students taught traditionally (d = 0.75)
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2` · `i2` medium
@@ -44,7 +44,6 @@ Independent-samples t-test on post-test knowledge achievement scores in a quasi-
 
 
 ## Related Claims
-- [Microlearning-based training produced higher post-test practical performance in electronic visual note-taking than traditional instruction (moderate effect d = 0.63)](microlearning-higher-practical-performance-note-taking.md) — related
-- [Microlearning-based training produced higher post-test digital self-efficacy than traditional instruction (moderate-to-large effect d = 0.86)](microlearning-higher-digital-self-efficacy.md) — related
-- [All experimental-group participants completed the full 11-module microlearning series, viewing each module at least twice](full-completion-and-repeat-viewing-microlearning-modules.md) — related
+- [Female college students taught electronic visual note-taking by microlearning scored higher on an observed practical performance checklist than students taught traditionally (d = 0.63)](microlearning-higher-practical-performance-note-taking.md) — related
+- [Female college students trained by microlearning reported higher post-test digital self-efficacy than students taught traditionally (d = 0.86)](microlearning-higher-digital-self-efficacy.md) — related
 - [Microlearning produces more durable knowledge gains than webinars and routine training in EMTs at one-month follow-up](microlearning-more-durable-knowledge-than-webinar-emts.md) — related

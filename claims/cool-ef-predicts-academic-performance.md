@@ -67,7 +67,4 @@ Same hierarchical regression analyses (Tables 13–14). The article reports that
 - [EF measures jointly account for 43% of math variance, with inhibition (Tap Test) a significant unique predictor but cognitive flexibility (FIST) not significant in any model](tap-test-significant-fist-not-in-math-prediction.md) — related
 - [Interference suppression, but not response inhibition, relates to academic achievement and schooling skills](interference-suppression-not-response-inhibition-predicts-school-competence.md) — related
 - [HRV improvement predicts academic grades, working memory, and self-pressure, but not Stroop cognitive flexibility](hrv-predicts-grades-memory-not-stroop.md) — related
-- Cognitive learning outcomes dominate the reviewed meta-analyses; skills measures appear in 26–43% and student assessments in only 13–26% of studies — related
 - [Changes in inhibition control and working memory, but not cognitive flexibility, predict change in children's emotional competence](ic-wm-change-predicts-ec-change.md) — related
-- Only a few executive functions correlated with math school results, with design fluency the sole significant posttest correlate in the experimental condition — related
-- Hot and cool executive functioning are ends of a continuum, though the distinction faces psychometric validation difficulties — related

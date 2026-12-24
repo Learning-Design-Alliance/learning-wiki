@@ -46,6 +46,6 @@ Interview-based content analysis finding on the exploration sub-theme. The artic
 
 
 ## Related Claims
-- [Poorly grounded GenAI self-study risks fabricated content, and in reviewed comparisons it did no better, and sometimes worse, than internet search, blended teaching, textbooks or video](genai-self-study-fabrication-curated-resources.md) — related
+- [Poorly grounded GenAI self-study risks fabricated content, and in several reviewed comparisons, though not all, it did no better, and sometimes worse, than internet search, blended teaching, textbooks or video](genai-self-study-fabrication-curated-resources.md) — related
 - [Students prioritise speed and specificity of answers over depth when under workbook-completion pressure, favouring ChatGPT over multi-resource searching](efficiency-prioritised-over-depth-cbl.md) — related
 - [TikTok creators construct a peer pedagogy of four success pathways: strategic resource curation, relentless practice, systematic memorisation with active recall, and deliberate over-preparation](tiktok-peer-pedagogy-four-pathways.md) — related

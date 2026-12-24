@@ -45,6 +45,5 @@ Post-training self-administered questionnaire with six sections, completed by al
 
 
 ## Related Claims
-- Residents report satisfaction above 4 points across all eight evaluated aspects of peer-assisted learning under the LSPPDM mode — related
 - [Experimental-group trainees report higher satisfaction than controls in teaching atmosphere, learning interest, and learning efficiency](digital-cbl-higher-satisfaction-interest-efficiency.md) — related
 - [LSPPDM group scored higher on the laparoscopic theoretical knowledge assessment](lsppdm-higher-theoretical-knowledge-scores.md) — related

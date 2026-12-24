@@ -45,5 +45,4 @@ Authors' limitation analysis of the randomized trial, in which an average of 31 
 
 
 ## Related Claims
-- Housestaff responded favorably to the Clinical Pearls and quiz program despite email fatigue — related
 - [Email-based spaced education reinforcement did not significantly improve quiz performance among internal medicine housestaff overall](spaced-education-no-overall-benefit-housestaff.md) — related

@@ -73,4 +73,4 @@ The same bootstrap mediation analysis found the indirect effect through EF on pr
 - [The mediating effects of executive functioning and attention problems did not significantly differ from each other on any first-grade outcome](mediators-not-significantly-different.md) — related
 - [An after-school EF/VS intervention improves directly assessed executive function in kindergarten and first-grade children (intent-to-treat)](after-school-intervention-improves-executive-function.md) — related
 - [The after-school EF/VS intervention showed no direct intent-to-treat effect on teacher-rated classroom behavior composites, with a trend for problem behaviors](no-direct-effect-classroom-behavior-composites.md) — related
-- [T1 metacognitive regulation mediates the longitudinal intervention effect on T3 motivation and achievement in a four-wave design](metacognitive-regulation-longitudinal-mediation-t3.md) — related
+- [Self-reported metacognitive regulation at week 9 mediates the intervention effect on motivation and color-work achievement at week 18 in a four-wave trial](metacognitive-regulation-longitudinal-mediation-t3.md) — related

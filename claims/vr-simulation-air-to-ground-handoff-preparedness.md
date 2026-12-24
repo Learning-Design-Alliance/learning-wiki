@@ -9,7 +9,6 @@ generated:
   at: 2026-12-23
 evidence_strength: moderate
 newest_evidence: 2026
-source_checked: 2026-12-23
 sources:
   - id: chou-yu-shan-2026
     resource: "https://doi.org/10.1155/jonm/3797620"
@@ -33,11 +32,11 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r1`–`r2` · `q2` · `i3` large
-> **Currency** · newest study 2026 · checked against its sources 2026-12-23 (automated, 2 of 2 entries) · not reviewed by a person
+> **Currency** · newest study 2026 · 1 of 2 entries checked against their sources (automated) · not reviewed by a person
 
 ## Subclaims
 `q2 i3` The VR group's preparedness score exceeded the control group's at posttest (Hedges' g = 1.30) and at the 8-week follow-up (g = 0.81). [→ Chou Yu-Shan 2026](#chou-yu-shan-2026)
-`q2 i3` GEE analysis shows the experimental group improved 18.69 points more than controls from baseline to posttest and 13.07 points more to follow-up (both p < 0.001). [→ Chou Yu-Shan 2026 (2)](#chou-yu-shan-2026-2)
+`q2 i3` GEE analysis favored the experimental group from baseline to posttest and to follow-up (both p < 0.001); the printed coefficients (18.69 and 13.07) match that group's own gain, while the posttest means in Table 3 imply about 13 points more gain than controls. [→ Chou Yu-Shan 2026 (2)](#chou-yu-shan-2026-2)
 
 ## Evidence
 
@@ -57,15 +56,17 @@ Chou Yu-Shan, Ma Hon-Ping, Huang Chu-Yu, Li Chia-Jung, Chou Li-Ying, Cheng Su-Fe
 
 `q2 · i3` · `causal · r2`
 
-Generalized estimating equation analysis with AR(1) correlation structure and robust standard errors, control group as reference, on the same 76-nurse cohort. The Group × time interaction showed a greater experimental-group improvement of "18.69 points, which is greater than that of the control group" (p < 0.001); Hedges' g = 1.30.
+Generalized estimating equation analysis with AR(1) correlation structure and robust standard errors, control group as reference, on the same 76-nurse cohort. The Group × time interaction favored the experimental group: "18.69 points, which is greater than that of the control group" (p < 0.001); Hedges' g = 1.30. By the means in Table 3 the experimental group gained 18.7 points and the control group 5.4, so 18.69 is the experimental group's own gain, not the difference.
 
 > "From O1 to O2, the experimental group demonstrated an improvement of 18.69 points, which is greater than that of the control group, a difference that was statistically significant (p < 0.001)."
 
 ## Discussion
+Problems in the article itself, found on checking this page against it: Printed statistics conflict: the GEE group-by-time coefficients (18.69, 13.07, 10.84, 7.95) equal the VR group's own gains, not the difference in gains; the 8-week preparedness row (means 53.3 and 67.7, t = -2.235, CI -17.80 to -0.96, g = 0.81) is not internally consistent; Table 5 repeats the O2 'being unsupported' t and CI at O3.
+
 Nurses were assigned by training date, not at random (sequential cohorts), and the outcome is self-reported. The authors say the findings are associations, not causal effects.
 
 
 ## Related Claims
-- [VR simulation training increases emergency nurses' psychological safety during handoff training more than a traditional drill, while control-group psychological safety declined](vr-training-psychological-safety-handoff.md) — related
+- [Emergency nurses trained with VR simulation reported higher psychological safety after handoff training than nurses trained with a traditional drill](vr-training-psychological-safety-handoff.md) — related
 - [Immersive virtual reality disaster training improved emergency nurses' preparedness and self-efficacy with short-term retention](immersive-vr-training-improved-preparedness-self-efficacy.md) — related
 - [Skill retention after simulation is rarely measured; at 2-month follow-up only the VR group maintained significant ISVS improvement](simulation-skill-retention-two-month-follow-up.md) — related

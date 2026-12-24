@@ -65,7 +65,6 @@ In the same user-testing analysis, critical comments concerned "emotional concer
 
 ## Related Claims
 - [User preference between chatbot and e-learning prototypes differed by evaluation setting: group sessions favored the e-learning, individual testing favored the chatbot](e-learning-vs-chatbot-preference-reversed-by-setting.md) — related
-- In individual user testing, four of five junior oncologists expressed a willingness to use a digital training tool to acquire information-provision skills — related
 - [Peer annotation of students' own recorded encounters is broadly acceptable to medical students](peer-video-annotation-acceptable.md) — related
 - [An expert appraisal workshop of an early VER prototype by twenty international experts stressed the importance of annotation to connect rubric and video](expert-workshop-stressed-annotation-importance.md) — related
 - [Medical students report gaining more from annotating a peer's video than from annotating their own video in communication skills training](peer-annotation-valued-over-self-annotation.md) — related
@@ -74,3 +73,4 @@ In the same user-testing analysis, critical comments concerned "emotional concer
 - [Oncological HCP desire digital training connected to clinical practice, with feedback on videotaped skills from peers, experts, or patients, progress monitoring, and tailoring to individual needs](hcp-training-preferences-feedback-tailoring.md) — a broader claim this one bears on
 - [Qualitative feedback valued in-situ reflection, AI story feedback and video annotation, while social sharing and self-control features drew criticism](qualitative-feedback-value-and-friction.md) — related
 - [Training methods involving actual patient interactions and video recording of interviews with feedback had the highest curriculum success rate (100%)](real-patient-and-video-feedback-methods-highest-success.md) — related
+- [Coaches and lecturers see technical complexity as a barrier to adopting VR training and coach involvement as necessary for its use](coaches-see-simple-interface-and-coach-guidance-as-adoption-conditions.md) — related

@@ -51,4 +51,4 @@ Observational component of the Rwanda Literacy Boost randomized controlled trial
 - [The PD program had a large and significant impact on classroom print environments in rural Rwanda](rwanda-literacy-boost-print-environment.md) — related
 - [STeLLA content-plus-pedagogy PD produced greater student science gains than content-only training](stella-outperformed-content-only-pd.md) — related
 - [STeLLA VbPD significantly improved teachers' science content knowledge, pedagogical content knowledge, and teaching practice relative to a content deepening comparison](stella-vbpd-improves-teacher-outcomes.md) — reports the opposite
-- [ASAP-PD showed no group differences in observed classroom implementation of ASAP focused practice compared with materials-only classrooms](asap-pd-no-observed-fidelity-difference.md) — related
+- [Observed classroom implementation of ASAP focused practice did not differ significantly between ASAP-PD and materials-only classrooms, although the printed difference was large (d = 1.02) and only 12 classrooms were compared](asap-pd-no-observed-fidelity-difference.md) — related

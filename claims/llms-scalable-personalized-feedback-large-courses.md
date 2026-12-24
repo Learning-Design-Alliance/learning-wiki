@@ -33,7 +33,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · review `r2` · `q2`
-> **Currency** · newest study 2025 · 1 of 2 entries checked against their sources (automated) · not reviewed by a person · recheck by 2028: tool and model accuracy changes quickly
+> **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person · recheck by 2028: tool and model accuracy changes quickly
 
 ## Subclaims
 `q2 i?` The reviewed studies show LLMs respond to student questions almost instantly, shortening feedback delay and letting students clarify doubts in real time and take ownership of identifying errors independently. [→ Martínez-Peláez 2025](#martinez-pelaez-2025)
@@ -81,4 +81,3 @@ Faculty-perspective synthesis in the RQ3 section: automation of routine feedback
 - [Automated analysis found AI-mediated feedback offered significantly greater actionability and stronger support for independent learning than human-only feedback](ai-mediated-feedback-actionability-independent-learning.md) — a narrower finding that bears on this claim
 - [Educators in the reviewed studies identify enhanced personalized instruction as the most emphasized benefit of AI-automated feedback in higher education](personalization-most-emphasized-ai-feedback-benefit.md) — related
 - [Frequent regular feedback enables better student monitoring and self-regulation of progress (Gibbs and Simpson, attributed)](frequent-regular-feedback-self-regulation.md) — related
-- [AI tutors can reduce faculty grading time by more than 30% (review synthesis)](ai-tutors-reduce-grading-time-over-30-percent.md) — related

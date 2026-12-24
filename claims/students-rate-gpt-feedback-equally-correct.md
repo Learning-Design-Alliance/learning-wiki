@@ -49,3 +49,4 @@ Stage 2 evaluation in which four student researchers (three undergraduates, one 
 - [All four student researchers rated GPT-generated feedback as more useful than human-written feedback](students-rate-gpt-feedback-more-useful.md) — related
 - [Student researchers' success at identifying GPT-generated feedback was low, with the graduate rater at 63% and undergraduates from 13% to 31%](low-success-identifying-gpt-feedback.md) — related
 - [LLM-generated feedback quality ratings are similar to human ratings, whereas LLM authenticity ratings are higher and presumably inaccurate](llm-zero-shot-rater-feedback-similar-authenticity-inflated.md) — related
+- [LLM-generated and teacher-written hints produced no statistically detectable difference on either immediate correction or next-problem success](llm-hints-equivalent-teacher-written-hints.md) — related

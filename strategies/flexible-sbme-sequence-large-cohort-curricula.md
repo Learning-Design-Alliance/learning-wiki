@@ -40,7 +40,7 @@ Because the cross-over trial found no significant interaction between teaching m
 
 - [Teaching sequence (simulation-first vs. conventional-first) was not associated with self-perceived endoscopy-related competence](../claims/endoscopy-sbme-sequence-not-associated-competence.md) [+W]
 - [Self-perceived endoscopy-related competence (CCQ) improved significantly from baseline after the first teaching activity in both SIM-first and CON-first groups](../claims/sbme-360-video-ccq-improves-both-sequences.md) [+W]
-- [After baseline adjustment, the teaching method effect on CCQ at T2 was non-significant for most items except CCQ3, which favored the SIM-first group](../claims/t2-teaching-method-effect-nonsignificant-except-ccq3.md) [+W]
+- [After baseline adjustment, teaching method had no significant effect on self-rated competence at T2 for four of five CCQ items; only CCQ3 differed, and the article does not say in which direction](../claims/t2-teaching-method-effect-nonsignificant-except-ccq3.md) [+W]
 
 ## Related Strategies
 - 

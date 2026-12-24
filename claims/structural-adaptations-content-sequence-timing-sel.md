@@ -78,3 +78,4 @@ Sequence adaptations "involved three sub-types of adaptations: splitting the les
 - [Process Adaptations Teacher Student Spectrum](process-adaptations-teacher-student-spectrum.md)
 - [All 17 teachers implementing two SEL programs reported making at least one adaptation](all-17-teachers-made-adaptations-sel.md) — related
 - [Teachers' reasons for adapting SEL lessons grouped into program, student, and contextual factors](three-reason-categories-teacher-adaptation-sel.md) — related
+- [Teachers reported delivering Passport with high fidelity while simultaneously making adaptations to lesson content, timings and activities](passport-teachers-high-fidelity-with-adaptations.md) — related

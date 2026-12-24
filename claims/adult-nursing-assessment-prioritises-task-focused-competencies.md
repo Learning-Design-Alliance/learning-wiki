@@ -48,3 +48,4 @@ Qualitative content analysis of open comments from 27 practice assessors (81 com
 ## Related Claims
 - [Relational competencies such as compassion and communication are recognised in adult nursing assessments but commented on less frequently, more succinctly and with less elaboration](relational-competencies-underrepresented-in-adult-nursing-assessment.md) — possibly the same claim (merge candidate)
 - [Communication feedback in adult nursing assessment is perfunctory unless tied to functional safety tasks such as SBAR handover and escalation of concerns](communication-feedback-perfunctory-except-functional-contexts.md) — a narrower finding that bears on this claim
+- [Systematic review of 73 studies reports cognitive, task-focused comments are the most frequent form of online peer feedback](cognitive-content-most-frequent-online-peer-feedback.md) — related

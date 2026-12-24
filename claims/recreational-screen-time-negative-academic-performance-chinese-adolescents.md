@@ -56,3 +56,4 @@ Cross-sectional multiple linear regression on 175 CEPS middle school students, a
 - [Video game playing is negatively related to Chinese adolescents' academic achievement](video-game-playing-negative-academic-achievement-chinese-adolescents.md) — related
 - [Screen viewing time, particularly television viewing, is negatively associated with academic achievement but not with executive function](screen-viewing-tv-negative-academic-achievement.md) — related
 - [Grade 7 mental unwellness negatively predicts Grade 8 academic performance in Chinese, mathematics, and English after controlling for prior performance and demographics](mental-unwellness-predicts-lower-academic-performance-china.md) — related
+- [Longer screen use and background television go with weaker child language skills, while educational programs and co-viewing go with stronger ones](screen-quality-coviewing-versus-duration-child-language.md) — related

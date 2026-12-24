@@ -71,3 +71,4 @@ Same Spearman correlation analysis: the interpretation dimension is significantl
 - [Non-expert participants often fail to notice empathy differences between chatbot versions, so self-reported perceived empathy alone is an unreliable assessment method](nonexpert-perceived-empathy-unreliable.md) — related
 - [Agreement between chatbot preference and perceived learning attribution was low (39%)](low-agreement-preference-learning-attribution-39-percent.md) — related
 - [Ratings of user-friendliness, input identification, and interaction correlate strongly and positively with overall learning efficacy and experience ratings](usability-aspects-correlate-with-efficacy-experience.md) — related
+- [A chatbot-based HTML module lowered self-reported emotional reactions and routine adherence more than cognitive rigidity and short-term thinking](chatbot-resistance-effects-larger-for-emotion-and-routine-than-cognition.md) — related

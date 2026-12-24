@@ -46,5 +46,4 @@ Descriptive result from the post-course satisfaction survey in the single-group 
 
 ## Related Claims
 - [Most pharmacy students (93.5%) rated real prescriptions as highly effective for course engagement](real-prescriptions-engagement-rating-pilot.md) — related
-- [87.1% of students preferred group exams and 90.3% perceived improved future consultation skills](group-exam-and-consultation-perceptions-pilot.md) — related
 - [Students perceived simulator-based cardiovascular physiology practicals very positively](positive-student-perception-simulator-practicals.md) — related

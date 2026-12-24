@@ -45,5 +45,5 @@ Secondary analysis of latency in Experiment 1 restricted to the 6 of 15 rule-con
 
 
 ## Related Claims
-- [Participants respond faster on trials where they report using a rule rather than an example, and reported strategy shifts over days](strategy-reports-rule-faster-than-example.md) — possibly the same claim (merge candidate)
+- [Participants who reported using both methods responded faster on trials where they reported using a rule rather than an example, and the size of that difference changed over days](strategy-reports-rule-faster-than-example.md) — possibly the same claim (merge candidate)
 - [Participants answered the originally studied examples faster than other examples, consistent with retrieval of the study example](study-example-retrieval-advantage.md) — related

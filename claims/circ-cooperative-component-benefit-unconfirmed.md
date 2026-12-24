@@ -49,9 +49,7 @@ Alternate contrast from the same cluster randomized trial (Appendix D.3): CIRC v
 - [In a quasi-experimental study, CIRC showed no statistically significant effect on comprehension outcomes after WWC clustering and multiple-comparison adjustments](circ-qed-comprehension-indeterminate.md) — related
 - [CIRC has potentially positive effects on comprehension for beginning readers, with an average improvement index of +12 percentile points across two studies](circ-potentially-positive-comprehension-effects.md) — related
 - [Reading comprehension strategy programs in grades 3–6 yield a medium average effect size of 0.34](grades36-comprehension-programs-es-034.md) — related
-- [Cooperative learning is more effective in classes of 1-30 students than in classes of more than 30 students](cooperative-learning-small-class-size-more-effective.md) — related
-- Comprehension gains appeared on main-idea and inference items but not on word-meaning-guessing items — related
+- [Cooperative learning has large effects on vocational students' mathematics outcomes in both smaller (1-30) and larger (more than 30) samples, with no tested difference between them](cooperative-learning-small-class-size-more-effective.md) — related
 - [The authors observed that CIRC students gained vocabulary, became more able to identify main ideas and references, and worked in an enjoyable, enthusiastic group climate](circ-observed-vocabulary-and-climate-gains.md) — related
 - [Post-test reading comprehension means were 81.45 for the CIRC group versus 76.09 for the control group](circ-posttest-means-81-45-vs-76-09.md) — related
-- [The study's results contrast with claims that students in Islamic countries cannot be taught through cooperative learning](ctbl-contradicts-ab-raza-islamic-countries-claim.md) — related
 - [Under CIRC the share of students failing fell from 53.33% to 0%, while the classical-method control group's failing share fell only from 66.66% to 50%](circ-post-test-failing-category-shift.md) — related

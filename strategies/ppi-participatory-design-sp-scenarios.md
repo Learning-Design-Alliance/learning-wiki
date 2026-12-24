@@ -43,7 +43,8 @@ The authors recommend that physical therapist educators experienced in SBE use p
 - [Clinical educators propose simulated patients in scenarios informed by real patient experiences as a way to prepare students for complex, unpredictable patient encounters.](../claims/sp-scenarios-complex-unpredictable-encounters.md) [+W]
 
 ## Related Strategies
-- 
+
+- [Participatory AI design with educators as co-designers of scenarios, training data, and revisions](participatory-ai-design-educators-co-designers.md)
 
 ## Examples
 -

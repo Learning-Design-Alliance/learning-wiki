@@ -46,7 +46,7 @@ A forward-looking recommendation from the discussion: because truth-seeking rema
 - [Critical thinking subscales open-mindedness, analyticity, self-confidence, maturity and truth-seeking improved with CBL combined with the STEM education concept versus control, while systematicity and inquisitiveness did not develop significantly](../claims/cbl-stem-critical-thinking-subscale-gains-mixed.md) [~W]
 - [HOTS-oriented teaching improves disposition towards critical thinking subscales including truth-seeking, open-mindedness, self-confidence, and maturity](../claims/hots-teaching-improves-ct-dispositions.md) [+W]
 - [Four CTDI-CV dimensions (open-mindedness, inquisitiveness, cognitive maturity, systematicity) scores rose significantly from pre-test to post-test after mind mapping, in one uncontrolled pre-post study](../claims/mind-mapping-improved-four-ctdi-dimensions.md) [+W]
-- [Only the Jigsaw method improved critical thinking dispositions, overall and across truth-seeking, open-mindedness, systematicity, self-confidence, inquisitiveness and maturity of judgment; Group Investigation improved only inquisitiveness](../claims/jigsaw-improves-ct-dispositions-group-investigation-not.md) [+W]
+- [Self-reported critical thinking dispositions rose from pre-test to post-test in a Jigsaw class, overall and on six of seven subscales, while a Group Investigation class rose only on inquisitiveness](../claims/jigsaw-improves-ct-dispositions-group-investigation-not.md) [+W]
 
 ## Related Strategies
 - 

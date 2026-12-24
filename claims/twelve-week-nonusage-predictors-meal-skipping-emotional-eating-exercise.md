@@ -64,6 +64,4 @@ Cox proportional hazards multiple regression on 6686 completing 12 week subscrib
 
 
 ## Related Claims
-- Real-world subscribers of a commercial web-based weight loss program show high subscription retention of 97% at 12 weeks and 77% at 52 weeks — related
-- Among 52 week subscribers, eating breakfast is associated with reduced nonusage risk while drinking tea or coffee with sugar increases it — related
 - [Nonusage attrition is high in a commercial web-based weight loss program: only 35% of 12 week and 30% of 52 week completing subscribers remain users, with half nonusers by week 9 or 46](nonusage-attrition-high-commercial-web-weight-loss.md) — related

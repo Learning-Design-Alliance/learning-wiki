@@ -51,4 +51,3 @@ In an introductory physics course administered in 2020 and 2021, students comple
 - [Guaranteed one-on-one counseling with nudging increases academic plan completion by about 23 percentage points over control](one-on-one-nudging-increases-academic-plan-completion.md) — related
 - [Guaranteed workshop counseling with nudging increases academic plan completion by about 20 percentage points over a business-as-usual control group](workshop-nudging-increases-academic-plan-completion.md) — related
 - [Without grade incentives, students stopped completing in-class collaborative activities and out-of-class work in flipped and asynchronous online classes](grade-incentives-needed-online-activities.md) — reports the opposite
-- [The study demonstrates the effectiveness of nudging students to complete L2 learning activity](nudging-effective-for-l2-activity-completion.md) — related

@@ -58,3 +58,4 @@ Stage 1 TSSEM pooled correlation analysis of the whole sample (k = 107, N = 21,8
 - [Morphological awareness is a significantly stronger correlate of adult reading comprehension than phonological awareness and RAN](morphological-awareness-stronger-than-phonological-ran.md) — related
 - [Six component reading skills show strong average relationships with reading comprehension in struggling adult readers (rs ≥ .50)](six-strong-component-skills-adult-reading-comprehension.md) — related
 - [No significant subgroup difference was found in the magnitude of the direct effect of MA on reading comprehension for any moderator (except lower elementary non-significance)](no-subgroup-difference-direct-effect.md) — related
+- [Morphological awareness and reading comprehension are strongly correlated in Basque](ma-reading-comprehension-correlation-basque.md) — related

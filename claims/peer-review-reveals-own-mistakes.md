@@ -49,7 +49,6 @@ Student quote from iteration 2 qualitative data on peer review and online feedba
 - [Children express metacognitive knowledge of self by identifying their own mistakes and weaknesses in academic working skills during measurement activities](knowledge-of-self-expressions-young-children-math.md) — related
 - [Critical constructive feedback is neglected at multiple, independently measurable processing stages](critical-constructive-feedback-is-neglected-at-multiple-stages.md) — related
 - [Montessori maths materials embed error feedback through in-built control of error, e.g., the Spindle Box's fixed count of 55 spindles](montessori-materials-error-feedback-control-of-error.md) — related
-- Classroom observations showed experimental students readily adopted the three approaches but still made mistakes with abstract concepts and problem decomposition — related
 - [During the cooperative learning program, students developed social and group-work skills, with high performers guiding teammates and low performers succeeding with peer help](cooperative-program-social-skill-development-observation.md) — related
 - [Learners perceived instructor corrective feedback delivered through Voice Thread as helpful for improving grammar accuracy](online-instructor-feedback-perceived-helpful.md) — related
 - [Task-based group participants prepared classified ads in groups of three and received peer and instructor feedback, supporting ZPD-based cooperative learning.](task-based-cooperative-feedback-zpd.md) — related
@@ -63,3 +62,4 @@ Student quote from iteration 2 qualitative data on peer review and online feedba
 - [Frequent formative assessment used throughout a course can greatly improve student learning by giving students repeated opportunities to reflect and giving instructors real-time feedback](frequent-formative-assessment-improves-learning.md) — related
 - [Peer error-spotting scoring penalizes invalid placements in the card game](peer-error-spotting-scoring-rule.md) — related
 - [Instructor and peer feedback combined with inter-team comparison fostered reflective thinking and revision of program plans](feedback-comparison-fostered-reflective-thinking.md) — related
+- 90.9% of experimental students demonstrated medium or high reflective-evaluative competencies in self-assessment — related

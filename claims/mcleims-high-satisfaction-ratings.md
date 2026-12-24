@@ -46,7 +46,6 @@ Descriptive analysis of a locally developed 23-item five-point Likert questionna
 
 ## Related Claims
 - [Students rated all student-facing design principles positively, with formative assessment and learning content rated highest (above 6 on a 7-point scale)](design-principles-rated-positively-survey.md) — related
-- Teachers rated the CSC coaching as highly satisfactory (TCES total M = 89.92) — related
 - [Participants rated the VOC training highly on means efficacy, usefulness, and satisfaction, suggesting strong perceived value of the tool.](voc-training-high-means-efficacy-satisfaction.md) — related
 - [Students reported positive usability and acceptance of MentorChat](mentorchat-positive-usability-acceptance.md) — related
 - [Students taught with the 5E+AI model reported significantly higher learning interest, self-perceived communication competence, and course satisfaction](5e-ai-model-improved-self-report-questionnaire-dimensions.md) — related
@@ -72,21 +71,12 @@ Descriptive analysis of a locally developed 23-item five-point Likert questionna
 - [Resident satisfaction with TEE training did not differ significantly among the three teaching methods](no-satisfaction-difference-among-tee-teaching-methods.md) — related
 - [High global satisfaction with the mobile application among m-learning students](high-satisfaction-mobile-application.md) — related
 - [Participants rated the one-day workshop highly, with overall satisfaction averaging 4.78 out of 5](pa-workshop-satisfaction-478-of-5.md) — related
-- [Attendees rate the streamlined train-the-trainer workshop highly satisfactory](ft-workshop-satisfaction-ratings.md) — related
 - [All three OCTQ global ratings showed mean scores greater than 4, raising ceiling-effect concerns](octq-global-ratings-ceiling-effect.md) — related
 - [Learners rated the circuit-measuring cooperative system positively on a five-point Likert questionnaire](likert-questionnaire-positive-circuit-measuring-system.md) — related
 - [Students rated the lidyef2018 program highly on a 5-point evaluation survey, with an overall score of 4.09±0.77](lidyef2018-evaluation-survey-4-09.md) — related
-- 91.4% of surveyed students rated the three-day AI bootcamp's overall quality as high or very high — related
 - [Students rated the gamified board game very positively, with all survey items averaging above 4.21 out of 5](board-game-survey-items-above-4-21.md) — related
-- Students who participated in Oxford-style debates rated the didactic tool highly useful and passed the course in the first evaluation round — related
-- Participants and program directors perceive strong educational value in the one-day bronchoscopy course — related
 - [Both CSBT and TSBT groups report high satisfaction with simulation-based training usefulness, realism, and teaching quality](high-satisfaction-both-csbt-and-tsbt-groups.md) — related
-- Participants reported high satisfaction with the micro-feedback workshop, rating all 22 workshop feedback items at 4 or higher on a 5-point scale — related
-- Senior nursing students report above-average satisfaction with the online learning method — related
-- Students rated the usability of the VRBSG instruction as high, with a mean of 126.78 ± 10.34 out of 150 — related
 - [Learners' satisfaction with the e-Writing instructional design program averaged 4.34, an excellent level](ewriting-satisfaction-rated-excellent-434.md) — related
 - [Students positively perceived MDSL on acceptance, effectiveness, and comparison with TDSL, with mean Likert scores above 4](mdsl-positive-student-perceptions.md) — related
 - [Students, teachers, and one parent rated CICO highly acceptable, with an overall mean of 5.6 out of 6](cico-high-social-validity.md) — related
-- Learner satisfaction was uniformly high across all IPO domains (item means 4.92–4.99 of 5.00), with phantom fidelity the only meaningfully lower endorsement — related
 - [Nurses rated the web-based program's usability and quality positively, with overall course evaluation highest and computer use lowest among usability variables](nurses-positive-usability-quality-ratings.md) — related
-- [Teachers rated the DilDav program highly on a 13-item satisfaction survey, with an overall mean of 4.33 on a five-point scale](dildav-pilot-satisfaction-survey-4-33.md) — related

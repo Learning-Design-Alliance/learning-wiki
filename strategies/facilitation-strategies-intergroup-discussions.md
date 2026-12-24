@@ -40,7 +40,7 @@ The article describes four facilitation aspects: attending to participants' emot
 ## Claims
 
 - [Co-regulation strategies were reported to create a safe, positive classroom climate and to help youth manage emotions](../claims/co-regulation-supports-climate-and-youth-emotion-regulation.md) [+W]
-- [Using co-regulation strategies helped facilitators and youth build warm, trusting relationships](../claims/co-regulation-builds-warm-trusting-relationships.md) [+W]
+- [Facilitators and youth reported that co-regulation strategies helped them build warm, trusting relationships](../claims/co-regulation-builds-warm-trusting-relationships.md) [+W]
 
 ## Related Strategies
 

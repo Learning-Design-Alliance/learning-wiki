@@ -64,7 +64,3 @@ Authors' interpretation in the Discussion, citing a Kenyan validation finding th
 
 
 ## Related Claims
-- In crude graphical and bivariate analyses, average test performance in all three Uwezo tests decreases as birth-year PfPR increases — related
-- The negative English-literacy association is robust to household fixed effects, a cohort-level pseudo-panel, alternative malaria-data restrictions, and competency-cutoff outcomes — related
-- Among children aged 7–9, birth-year malaria prevalence is negatively associated with achievement across all three tests, supporting the ceiling-effect explanation for the null full-sample results — related
-- The estimated malaria effect accounts for roughly 40 to 50 percent of the English test-score gap between districts at the extremes of the 2000 PfPR distribution — related

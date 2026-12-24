@@ -46,4 +46,3 @@ Correlational analysis across the three institutions (Table 2). Printed effect s
 
 ## Related Claims
 - [UMAT scores correlate positively with early-year medical school GPA, most strongly at Institution A (r up to 0.48)](umat-correlates-early-year-medical-gpa.md) — related
-- High school grade average is the strongest multivariate predictor of cumulative GPA at graduation among allied health students at King Saud University — related

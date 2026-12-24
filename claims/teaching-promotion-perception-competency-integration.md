@@ -68,4 +68,3 @@ Multivariable linear regression on the composite integration score (N = 537) adj
 - [Faculty in private institutions report higher agreement that teaching performance influences promotion than those in public institutions (exploratory)](private-institution-teaching-promotion-perception.md) — related
 - [Perceived research dominance shows no detected association with non-technical competency integration](research-dominance-no-integration-association.md) — related
 - [Dual-incentivized faculty report the highest competency integration and research-incentivized faculty the lowest](incentive-profile-integration-differences.md) — related
-- Instructional staff agree teaching is valued by administrations but rate effective teaching's role in annual review, salary, and promotion/tenure processes near neutral — related

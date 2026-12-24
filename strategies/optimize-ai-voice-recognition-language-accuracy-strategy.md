@@ -54,4 +54,4 @@ The authors recommend that developers address voice recognition limitations befo
 -
 
 ## Key Sources
-- Coristine A, Tanriover O, Cakmakkaya O, Tanriverdi M, Kitapcioglu D, Aksoy ME, Ozkan AE, Usseli T, Cabuk Colak D, Torun T. (2025). Enhancing Immersion in Virtual Reality–Based Advanced Life Support Training: Randomized Controlled Trial. JMIR Serious Games. https://doi.org/10.2196/68272
+- Kitapcioglu, D., Aksoy, M. E., Ozkan, A. E., Usseli, T., Cabuk Colak, D., & Torun, T. (2025). Enhancing Immersion in Virtual Reality–Based Advanced Life Support Training: Randomized Controlled Trial. JMIR Serious Games. https://doi.org/10.2196/68272

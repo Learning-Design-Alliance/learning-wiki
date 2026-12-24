@@ -46,7 +46,6 @@ A perspective argument stated in the article's abstract, not an empirical test. 
 
 
 ## Related Claims
-- Among 16 graduate students solving a plasma physics homework problem, obtaining the compact form of the dielectric function perfectly correlated with correctly solving for its roots — related
 - [Teachers report AI tools enhance students' higher-order scientific skills including experimental design, inquiry, hypothesis testing, and argumentation](ai-enhances-higher-order-scientific-skills.md) — related
 - [Asking students to express physical ideas in a functional programming language deepens their understanding of basic physics](haskell-programming-deepens-physics-understanding.md) — related
 - [In one qualitative study of interviews and open-ended questionnaires, science teachers report that AI tools let students experience risky or inaccessible phenomena and practise virtually before real lab work](ai-enables-authentic-contextualized-science-experiences.md) — related

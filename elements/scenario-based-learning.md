@@ -13,7 +13,7 @@ generated:
 # Scenario-Based Learning
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 19 claims (14 for, 5 mixed) · 15 studies (9 causal, 3 qualitative, 1 review, 1 associational, 1 design), `q2`–`q3` · 0 of 15 report an effect size · 19 claims rest on one study
+> **Evidence** · 20 claims (14 for, 6 mixed) · 16 studies (10 causal, 3 qualitative, 1 review, 1 associational, 1 design), `q2`–`q3` · 0 of 16 report an effect size · 20 claims rest on one study
 
 ## Description
 Scenario-based learning is the element in which instruction is organized around a realistic situation, case, or mission that requires learners to interpret information and make decisions in context. It is useful when the goal is application, transfer, and judgment under conditions that resemble real use.
@@ -42,9 +42,8 @@ Scenario-based learning is the element in which instruction is organized around 
 
 ### Claims
 <!-- Claims bearing on this element, each a link to a claim page followed by its evidence tag, e.g. [+M] -->
-- [The closer training content is to authentic clinical scenarios, the smoother its translation into practice](../claims/contextualized-teaching-facilitates-transfer.md) [+M]
+- [Specialty nurses and their trainers reported that the closer training content is to authentic clinical scenarios, the smoother its translation into practice](../claims/contextualized-teaching-facilitates-transfer.md) [+M]
 - [Primary school students evaluate the scenario-based case study method as a positive learning experience in the 'from Production to Consumption' unit](../claims/scenario-case-study-positive-student-experience.md) [+W] — attached 2026-11-02 from Ahu TANERİ (2018), which proposed "Four scenario-based lesson plans for the 'from Production to Consumption' unit".
-- Preservice teachers' self-reported attitudes toward the teaching profession rose significantly from before to after participation in a scenario-based blended learning environment combined with teaching practice, in one uncontrolled pre-post study [~W] — attached 2026-11-03 from Samsa et al. (2010), which proposed "Scenario-based blended learning environment for the Teaching Practices course".
 - [Adding a tabletop exercise to lecturing produced consistently greater improvements in nurses' disaster preparedness than lecturing alone](../claims/tabletop-plus-lecture-beats-lecture-alone.md) [+M] — attached 2026-11-04 from Delbene Lara et al. (2026), which proposed "Tabletop exercises for disaster preparedness training"; tests this page's relationship.
 - [Scenario-based animation training produced higher post-test e-learning motivation than routine skill video training in nursing students](../claims/rom-animation-higher-motivation.md) [+W] — attached 2026-11-05 from Özsaban Aysel et al. (2026), which proposed "Scenario-based ROM exercises animation video (multiple sclerosis case, nursing-process scenario, 3D Studio Max)".
 - [Scenario-based animation training produced higher post-test e-learning attitudes than routine skill video training, which alone did not change attitudes](../claims/rom-animation-higher-attitude.md) [+W] — attached 2026-11-05 from Özsaban Aysel et al. (2026), which proposed "Scenario-based ROM exercises animation video (multiple sclerosis case, nursing-process scenario, 3D Studio Max)".
@@ -62,6 +61,7 @@ Scenario-based learning is the element in which instruction is organized around 
 - [Scenario-based training produced higher post-test BLS knowledge scores than video training and control in nurse anesthesia students](../claims/sg-posttest-bls-knowledge-exceeds-vg-cg.md) [+W] — attached 2026-12-11 from Saidkhani V et al. (2024), which proposed "Two-hour scenario-based BLS training session with group scenario work on a mannequin, peer presentation, and coach feedback"; tests this page's relationship.
 - [Scenario-based training produced higher post-test BLS skill scores than video training and control in nurse anesthesia students](../claims/sg-posttest-bls-skill-exceeds-vg-cg.md) [+W] — attached 2026-12-11 from Saidkhani V et al. (2024), which proposed "Two-hour scenario-based BLS training session with group scenario work on a mannequin, peer presentation, and coach feedback"; tests this page's relationship.
 - [Inexperienced drug-use-prevention volunteers given SVVR training with group discussion reported larger gains in problem-solving than volunteers given no training](../claims/svvr-improves-volunteer-problem-solving.md) [+M] — attached 2026-12-22 from Chiang C-H et al. (2021), which proposed "Five-scenario SVVR training program for novice drug-use-prevention volunteers".
+- [Pre-service English teachers taught with gamified tourism scenarios scored higher than a traditionally taught cohort on linguistic competence, communicative effectiveness and interaction skills, but not overall](../claims/gamified-immersive-contextual-improved-linguistic-communicative-interaction.md) [~W] — attached 2026-12-23 from Nyshanova S et al. (2026), which proposed "Six-week scenario-based gamified intervention with systematic role rotation in tourism contexts".
 
 ## Related Elements
 - [Problem Scenario](problem-scenario.md)

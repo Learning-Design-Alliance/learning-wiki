@@ -41,11 +41,12 @@ Stratified analysis of final exam question cognitive levels in the same quasi-ex
 > "the experimental group achieved significantly higher scores on comprehensive analytical questions measuring knowledge application, analysis and synthesis (39.73 ± 8.43 vs. 34.28 ± 8.11, t = 2.84, p = 0.005, Cohen's d = 0.66"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Printed t statistics do not fit the printed means, SDs and n: total score t = 2.87 with p = 0.013 (the data give t of about 2.6), and analytical score t = 2.84 (the data give about 3.1). The effect sizes d = 0.54 and 0.66 do fit.
 
 ## Related Claims
 - [No significant difference was observed between the collaborative and control groups on basic knowledge (memory and comprehension) exam questions](collaborative-model-basic-knowledge-no-difference.md) — related
-- [Hybrid teaching produced significantly higher subjective-question scores, which the authors interpret as evidence of gains in knowledge application and comprehensive analytical skills](subjective-scores-higher-hybrid.md) — related
+- [Cohorts taught with OBE-based hybrid teaching scored higher on subjective exam questions than an earlier traditionally taught cohort, which the authors read as better knowledge application](subjective-scores-higher-hybrid.md) — related
 - [The written-exam advantage of the BOPPPS-based workshop lay in application-type questions, not single-answer basic-concept items](boppps-workshop-application-question-advantage.md) — related
 - [FC+CBL students scored higher on design questions than traditional-method students in Introduction to Environmental Health Science](fc-cbl-higher-design-question-scores-mph.md) — related
 - [BOPPPS-PBL advantages concentrated in comprehension, application and engagement measures, not basic factual recall](boppps-pbl-higher-order-score-advantages.md) — related
+- [Literature students' lower-order outcomes such as factual recall rose from pre-test to post-test, while higher-order analytical skills showed minimal growth, in the control group receiving traditional lectures](lecture-gains-limited-lower-order-outcomes.md) — related

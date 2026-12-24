@@ -76,8 +76,8 @@ Theme 3 from older-adult interviews and Theme 2 from care-provider interviews (1
 - [Teachers reported student gains in motivation and confidence to engage in literacy and mathematics learning activities](tec-summer-teacher-reported-motivation-gains.md) — related
 - [Students perceived AIvaluate assessments as reducing social pressure and offering flexible pacing and ease of use, but noted technical challenges and lack of dynamic human interaction](aivaluate-thematic-advantages-and-limitations.md) — related
 - [Educators face challenges at the student level, teacher level, and institutional level](makerspace-three-level-challenges.md) — related
-- Class teachers reported that some pupils' confidence and social skills improved during the programme — related
 - [Individual teaching and video tutorials are valued for personalised pacing in older adults' digital learning](individual-teaching-video-tutorials-personalised-pacing.md) — related
 - [Learners report that familiarity with the digital self motivates exploration but can also trigger social discomfort](digital-self-familiarity-motivation-discomfort.md) — related
 - [Engagement and motivation outcomes vary by age group and cultural background](engagement-outcomes-vary-by-age-and-culture.md) — related
 - [Adaptability to the AIGC teaching model varied by technical familiarity, with less familiar students facing early hurdles but still improving with support](aigc-adaptability-varies-by-technical-familiarity.md) — related
+- [Qualitative usability feedback highlighted clarity, motivational value, and educational potential, while older participants requested larger text and simplified controls, and motivational barriers persisted among low-adherence older adults](smartcloth-qualitative-usability-feedback.md) — related

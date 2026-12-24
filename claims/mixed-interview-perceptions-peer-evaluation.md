@@ -47,9 +47,7 @@ Qualitative follow-up interviews with six experimental-group students selected b
 ## Related Claims
 - [Most interviewees attributed writing improvement to explicit instruction, scaffolding and collaborative learning, and self-regulated writing, though some felt uncomfortable in pair work](gbsri-interview-attributions-and-pair-work-discomfort.md) — related
 - [Access to spell check and editing tools without explicit instruction did not improve, and may have reduced, control students' error correction](tool-access-alone-insufficient-editing.md) — related
-- Journal writing with weekly teacher feedback fostered cooperative learning atmosphere and student-teacher rapport — related
 - [Time management is the most overwhelming writing difficulty reported by the EFL students, alongside spelling and grammatical mistakes](time-management-overwhelming-efl-writing-difficulty.md) — related
-- EFL students' writing skill rose from pre-test to post-test after scaffolding through the writing process approach in one uncontrolled pre-post study, while most students still had difficulty with basic elements such as grammar. — related
 - [Students reported practical barriers including discomfort photographing in public, difficulty photographing children, unequal group participation, and time management difficulties](photovoice-tbl-practical-barriers.md) — related
 - [Students still had some difficulty providing peer feedback, particularly when using the personal goals initially defined by their peers](peer-feedback-difficulty-peers-personal-goals.md) — related
 - [Interviewees reported ChatGPT supported CSL academic writing through error correction and by inspiring ideas and refining expression](chatgpt-dual-feedback-error-correction-idea-inspiration.md) — related

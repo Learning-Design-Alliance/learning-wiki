@@ -55,7 +55,6 @@ Zero-order correlation analysis of growth model parameters in the 358-child samp
 - [Initial phonological awareness uniquely predicts growth in letter-name knowledge, most strongly via elision skill](initial-phonological-awareness-predicts-letter-name-growth.md) — related
 - [The bidirectional relation between letter-name knowledge and phonological awareness was independent of maturation and correlated developmental trajectories](bidirectional-relation-independent-of-maturation.md) — related
 - [The bidirectional letter-knowledge–phonological-awareness relation extends to supra-phonemic tasks, indicating an earlier developmental origin than previously reported](bidirectional-relation-extends-to-supra-phonemic-tasks.md) — related
-- Final achievement level and rate of achievement change were positively correlated: students with higher final levels experienced smaller achievement decrements — related
 - [Children with higher initial levels in NRS or CS show slower subsequent linear growth in the same component](negative-intercept-slope-correlations-numeracy.md) — a narrower finding that bears on this claim
 - [Math fluency in grades 3-5 showed a cumulative growth pattern with a small significant positive intercept-slope correlation](math-fluency-cumulative-growth-grades-3-5.md) — related
 - [Kindergarten-to-fifth-grade slope-intercept correlations varied across reading measures, showing cumulative, compensatory, and stable patterns for different measures](mixed-slope-intercept-correlations-reading-measures.md) — related
@@ -63,6 +62,5 @@ Zero-order correlation analysis of growth model parameters in the 358-child samp
 - [ADHD has a weaker negative effect on achievement in higher-achieving schools (positive slope–intercept correlation)](weaker-adhd-effect-in-higher-achieving-schools.md) — related
 - [Reading and math both show fan-spread growth in academically at-risk children, with negative proportional change indicating attenuated growth over grades](fan-spread-growth-reading-math-at-risk.md) — reports the opposite
 - [Children with less initial fraction knowledge showed greater pretest-to-posttest gains, reversing the typical Matthew effect](lower-initial-knowledge-greater-gains.md) — possibly the same claim (merge candidate)
-- Preschools whose children started with lower early literacy scores tended to grow more over the year (r = −0.71) — related
 - [Children with higher initial object control or executive function status showed slower subsequent growth rates](higher-initial-status-slower-skill-growth.md) — a narrower finding that bears on this claim
 - [Lower-proficiency learners showed proportionally higher growth rates than high achievers from pre-test to post-test in a single-group pre-post study with no comparison group](compensatory-effect-lower-proficiency-learners.md) — related

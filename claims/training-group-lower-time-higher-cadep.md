@@ -1,7 +1,7 @@
 ---
 type: claim
-title: The gamified training group shows generally lower task times and higher CADEP ergonomic scores than the control group
-description: The gamified training group shows generally lower task times and higher CADEP ergonomic scores than the control group
+title: "The gamified training group generally took less time on the coloring task than the control group; its higher posture (CADEP) scores cannot be read as better posture"
+description: "The gamified training group generally took less time on the coloring task than the control group; its higher posture (CADEP) scores cannot be read as better posture"
 id: training-group-lower-time-higher-cadep
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 2
 ---
 
-# The gamified training group shows generally lower task times and higher CADEP ergonomic scores than the control group
+# The gamified training group generally took less time on the coloring task than the control group; its higher posture (CADEP) scores cannot be read as better posture
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2`
@@ -28,7 +28,7 @@ sources:
 > **Design limits** · Surajit Kizhur Suresh 2026: the intervention came bundled with another change (read from the study by two models, 2026-12-23)
 
 ## Subclaims
-`q2 i?` Figure 3 shows the training group taking generally less time for the coloring task and demonstrating higher CADEP ergonomic posture scores overall than the control group. [→ Surajit Kizhur Suresh 2026](#surajit-kizhur-suresh-2026)
+`q2 i?` Figure 3 shows the training group taking generally less time for the coloring task and scoring higher overall on the modified CADEP posture sheet than the control group, although the methods section scores inappropriate posture higher (0 = appropriate, 2 = inappropriate). [→ Surajit Kizhur Suresh 2026](#surajit-kizhur-suresh-2026)
 
 ## Evidence
 
@@ -38,12 +38,12 @@ Surajit Kizhur Suresh, Annapoorna Shenoy, Manuel S Thomas, Srikant Natarajan, Ti
 
 `q2 · i?` · `causal · r2`
 
-Figure 3 of the RCT plots time taken and modified CADEP score distributions for the two groups (34 per group). The figure caption describes the direction of both distributions; the article prints no test statistics for these outcomes.
+Figure 3 of the RCT plots time taken and modified CADEP score distributions for the two groups (34 per group). The figure caption describes the direction of both distributions and reads higher CADEP scores as better, which contradicts the scoring in the methods (2 = inappropriate); the article prints no test statistics for these outcomes.
 
 > "a Distribution of time taken (in minutes): The training group shows a generally lower time taken compared to the control group, indicating improved efficiency. b Distribution of CADEP scores: The training group demonstrates higher scores overall than the control group, suggesting better performance"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The text calls U = 420, p = 0.053 the overall average error, but Table 2 gives it for the premolar average (total error p = 0.013); CADEP is scored 0 = appropriate to 2 = inappropriate, yet higher scores are reported as better.
 
 ## Related Claims
 - [Ergonomic working posture quality varies by component: students succeeded best at clock position and shoulder rest, least at neck inclination and lumbar lordosis](ergonomic-posture-component-variation.md) — related

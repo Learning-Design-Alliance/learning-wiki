@@ -50,3 +50,5 @@ Descriptive category distribution (Table 3) of the 20-item knowledge questionnai
 - [A far larger share of simulation-cohort students reached the satisfactory skill category after training compared with the control cohort](skill-category-shift-simulation-vs-control.md) — related
 - [Far more simulation-trained students reached good or excellent skill levels than controls](simulation-group-good-excellent-skill-levels.md) — related
 - [Post-test performance categories differed significantly between PLM and CT, with far more exceptional performers after PLM (44 vs 20)](posttest-category-difference-plm-ct.md) — related
+- [Grade distributions differed between nursing cohorts with and without short anatomy videos, with fewer very low grades and more grades of 6.1–8.0 in the video cohorts](grade-distribution-shift-educational-pills.md) — related
+- [Far more experimental-group students reached high normalized gain (41% vs 8%), and fewer fell in the low category (10% vs 28%).](n-gain-high-category-radec-virtual-lab.md) — related

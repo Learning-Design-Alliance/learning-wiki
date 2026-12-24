@@ -49,5 +49,3 @@ Cross-sectional hierarchical linear regression in the ActiveBrains baseline samp
 
 ## Related Claims
 - [The inattention/hyperactivity subscale drives the association between SDB severity and school grades](inattention-hyperactivity-subscale-drives-sdb-school-grades.md) — a narrower finding that bears on this claim
-- Adding BMI as a confounder leaves the SDB–grades associations unchanged — related
-- SDB severity is not associated with standardized-test academic performance in children with overweight/obesity — related

@@ -45,7 +45,6 @@ Indicator-level descriptive results from the Malang City questionnaire survey (T
 
 
 ## Related Claims
-- The article asserts that excellent accountability management systems and digital transformation capabilities guarantee equal access to education for all students — related
 - [Across 38 countries, external control is highest in assessment and lowest in curriculum and budget](external-control-highest-assessment-lowest-curriculum.md) — related
 - [Distributions of external control scores differ across school-function domains, with curriculum skewing toward internal control](control-score-distributions-vary-by-domain.md) — related
 - [Extreme country cases: Spain reports universal external control of hiring while the Netherlands reports universal internal control of HR, curriculum, and budget](extreme-country-control-cases-spain-netherlands.md) — related
@@ -53,8 +52,6 @@ Indicator-level descriptive results from the Malang City questionnaire survey (T
 - [Higher-quality superior-school accountability management systems are associated with higher digital transformation capability in Indonesian public elementary schools](accountability-quality-correlates-digital-transformation-capability.md) — related
 - [Shared and well-communicated mission, vision, and goals are critical to district and CMO performance](shared-mission-vision-goals-critical-districts-cmos.md) — related
 - [CHSRI small schools lack a shared vision of high-quality instruction, and the link between school themes and curriculum remains weak in year two](chsri-no-shared-vision-quality-instruction.md) — related
-- Districts most often cite quality and integrity of the testing program as its strength, followed by identifying student strengths and weaknesses — related
 - [Teacher communication-technology competence scores highest while virtualizing-process technology use scores lowest among digital transformation indicators](digital-transformation-indicator-strengths-weaknesses.md) — related
 - [No statistically significant stakeholder differences on Literacy, Curriculum, Instruction and Assessment, Community Partnerships, Collaborative Leadership, or Data and Privacy](no-significant-differences-on-five-frs-lf-constructs.md) — related
 - [The intended audience of assessment results, whether internal or external stakeholders, shapes what an assessment for a library makerspace should do](audience-shapes-assessment-design.md) — related
-- The highest rated element was Effective Learning Experiences (4.0) and the lowest rated element was Parent Involvement (3.5) across all districts — related

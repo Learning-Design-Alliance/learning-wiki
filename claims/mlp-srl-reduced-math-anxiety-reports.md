@@ -49,7 +49,8 @@ Qualitative subtheme "A Shift in Attitude Toward Mathematics" from content analy
 
 ## Related Claims
 - [Mlp Srl Increases Math Attitude](mlp-srl-increases-math-attitude.md)
-- [An eight-week MLP-SRL intervention significantly increases high school students’ mathematics motivation relative to a control group](mlp-srl-increases-math-motivation.md) — related
-- [An eight-week MLP-SRL intervention significantly increases high school students’ self-regulation scores relative to a control group following the existing curriculum](mlp-srl-increases-self-regulation.md) — related
+- [High school students in a class taught with the eight-week MLP-SRL programme reported larger gains in mathematics motivation than a comparison class](mlp-srl-increases-math-motivation.md) — related
+- [High school students in a class taught with the eight-week MLP-SRL programme reported larger gains in self-regulation than a comparison class following the existing curriculum](mlp-srl-increases-self-regulation.md) — related
 - [Students in the MLP-SRL program reported improved metacognitive monitoring and more realistic time planning](mlp-srl-metacognitive-monitoring-gains.md) — related
 - [Practical STEM workshops significantly increase positive emotions and decrease negative emotions towards STEM in trainee primary teachers](stem-workshops-improve-trainee-teacher-emotions.md) — related
+- [Reviewed studies report socio-emotional and attitudinal outcomes of transmedia digital narratives, including greater motivation, self-confidence, participation, and reduced mathematics anxiety](tdn-socioemotional-outcomes-math.md) — related

@@ -47,8 +47,6 @@ Review reports Gliksman and Henik (2018) study comparing DD and dyslexia adults 
 ## Related Claims
 - [Adults with DD show deficient alerting and executive attention with preserved orienting, indicating domain-general deficits beyond number processing](dd-adults-alerting-executive-attention-deficits.md) — related
 - [Adults with DD show deficient time/duration processing but preserved length processing, with mixed findings across studies](dd-adults-time-duration-deficit-length-mixed.md) — related
-- Adults with DD show a reduced Number Stroop effect during physical comparison, suggesting weaker automatic activation of number magnitude — related
-- Neuroimaging shows adults with DD exhibit stronger frontal activations during number semantics, reduced right parietal grey matter, and altered functional connectivity during non-symbolic magnitude comparison — related
 - [Adults with DD rely on time-consuming back-up strategies like finger usage for single-digit arithmetic, with prolonged response latencies that appear number-specific](dd-adults-backup-strategies-prolonged-latencies.md) — related
 - [Adults with dyslexia without dyscalculia show no deficit in nonsymbolic numerical magnitude processing](dyslexia-without-dyscalculia-intact-magnitude-processing.md) — related
 - [Functional neuroimaging may delineate the neural substrates of mnemonic techniques](fmri-neural-substrates-of-mnemonic-techniques.md) — related

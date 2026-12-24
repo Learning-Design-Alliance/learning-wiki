@@ -70,3 +70,4 @@ Same Pearson correlation analysis; the V1–S2 association was "r = 0.42, p = 0.
 - [Obstetric ultrasound residents' simulator assessment scores correlated strongly and positively with their scores on assessments with pregnant volunteers](simulator-assessment-scores-correlate-with-real-patient-performance.md) — related
 - [TSM and OSATS scores strongly positively correlated (Spearman's ρ = 0.88)](tsm-osats-strong-correlation.md) — related
 - [Semester grades correlate strongly with practical carving test scores (r = 0.775)](semester-grades-practical-test-correlation.md) — related
+- [Theory and practical test results correlated strongly in the e-learning group but not in the lecture-notes group at T2](theory-practice-correlation-elearning-only.md) — related

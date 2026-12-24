@@ -13,7 +13,7 @@ generated:
 # Mathematical Flexibility
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 36 claims (23 show a difference, 10 mixed, 3 no difference) · 32 studies (17 causal, 8 associational, 4 qualitative, 2 quant-synthesis, 1 review), `q1`–`q4` · 10 of 32 report an effect size · 33 claims rest on one study
+> **Evidence** · 41 claims (28 show a difference, 10 mixed, 3 no difference) · 34 studies (19 causal, 8 associational, 4 qualitative, 2 quant-synthesis, 1 review), `q1`–`q4` · 11 of 34 report an effect size · 38 claims rest on one study
 
 ## Description
 Mathematical flexibility is the ability to keep several representations of a number in mind (a fraction as a shaded region, a decimal, a point on a line) and several ways of solving a problem, and to move among them adaptively, choosing the strategy that suits the problem rather than always using the same one. The Learner Variability Navigator says it helps learners understand concepts more deeply and find solutions more efficiently. It is measured with tasks that test knowledge of multiple strategies for solving equations and judgement of which is most efficient.
@@ -56,8 +56,6 @@ LVN follows it from preschool to grade 10. Its general counterpart is cognitive 
 - [Strategy consistency is stable within individuals across RB and II tasks](../claims/strategy-consistency-stable-across-tasks.md) [-M] — instruction changes it
 - [Strategy type and strategy consistency relate distinctly to learning success in RB versus II tasks](../claims/strategy-consistency-success-distinct-by-task.md) [~M] — learners who differ on it differ in outcomes
 - [The positive association between flexible reactions and reversal learning is significant only in adults, with no significant age-by-flexibility interaction](../claims/flexibility-rl-relation-adults-only.md) [~M] — learners who differ on it differ in outcomes
-- Homework solutions showed experimental students using multiple strategies correctly while control students made additive errors [+W] — instruction changes it
-- Additional time with comparison materials particularly improved students' conceptual and flexibility knowledge, not procedural knowledge [+M] — measured as an outcome of the instruction studied
 - [Learning behavior engagement correlates positively with operational skill outcomes, with no significant correlation for flexibility](../claims/engagement-correlates-skill-outcomes.md) [-M] — learners who differ on it differ in outcomes
 - [The authors report role reversal cultivates flexible problem-solving compared with one-way traditional teaching](../claims/role-reversal-flexible-problem-solving-claim.md) [+W] — measured as an outcome of the instruction studied
 - [Correct numeric solutions far more often began by finding an unknown in terms of known quantities (86% vs 50%), while symbolic solutions more often began with equations containing multiple unknowns (32% vs 2%)](../claims/strategy-differences-numeric-symbolic-solutions.md) [+M] — learners who differ on it differ in outcomes
@@ -70,10 +68,15 @@ LVN follows it from preschool to grade 10. Its general counterpart is cognitive 
 - [Comparing alternative solution strategies yields greater procedural flexibility than sequential study of the same strategies for fifth- and sixth-graders learning computational estimation](../claims/comparison-greater-flexibility-estimation.md) [+M] — measured as an outcome of the instruction studied
 - [The comparison manipulation changed intervention activity: compare students' explanations referenced multiple strategies and made more explicit comparisons, and comparison frequency predicted flexibility gains](../claims/comparison-manipulation-check-explanations.md) [+S] — measured as an outcome of the instruction studied
 - [Watching worked examples fosters narrow pattern-matching schemas rather than flexible ones](../claims/worked-examples-foster-pattern-matching-schemas.md) [+W] — measured as an outcome of the instruction studied
-- [The working-with-real-problems stage with guidance, networking, and gradation principles supported multiple correct solution paths](../claims/working-problems-stage-flexibility-finding.md) [+M] — measured as an outcome of the instruction studied
+- [In the working-with-real-problems stage of a Treffinger-RME unit, students solved problems correctly in more than one way, which the authors read as flexibility](../claims/working-problems-stage-flexibility-finding.md) [+M] — measured as an outcome of the instruction studied
 - [After PINTER instruction, students produced multiple procedurally different solutions to the same algebra word problem](../claims/pinter-students-multiple-solution-procedures.md) [+W] — measured as an outcome of the instruction studied
 - [The PjBL-TPS group outperformed the control group on the fluency, flexibility, and elaboration post-tests](../claims/pjbl-tps-fluency-flexibility-elaboration-gains.md) [+M] — measured as an outcome of the instruction studied
 - [Long time limits yield larger effects on fluency and flexibility when the long condition is timed rather than untimed](../claims/time-limits-timed-vs-untimed-moderator.md) [~M] — measured as an outcome of the instruction studied
+- [In post-test interviews, pupils who had played the game explained their correct answers with flexible mental calculation strategies more often than pupils taught traditionally](../claims/gameplay-visible-flexible-strategies.md) [+W] — measured as an outcome of the instruction studied
+- [Students in history-integrated lessons report expansion of their strategy repertoire for solving cubic equations](../claims/history-lessons-expand-strategy-repertoire.md) [+W] — measured as an outcome of the instruction studied
+- [Students in history-integrated lessons report improved situational strategy selection based on equation structure](../claims/history-lessons-situational-strategy-selection.md) [+W] — measured as an outcome of the instruction studied
+- [Students taught cubic equations through their history gained more from pretest to post-test in strategy flexibility than students taught standard methods](../claims/history-lessons-greater-flexibility-gain-scores.md) [+M] — measured as an outcome of the instruction studied
+- [Students taught cubic equations through their history used innovative first steps more often on a post-test than students taught standard methods](../claims/history-integrated-lessons-higher-cubic-flexibility.md) [+M] — measured as an outcome of the instruction studied
 
 ## Measures
 - **Flexibility in problem solving** (Star & Rittle-Johnson, 2008): Measures students' knowledge of multiple strategies and strategy efficiency in equation solving.

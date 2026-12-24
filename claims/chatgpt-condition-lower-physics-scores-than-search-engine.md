@@ -45,8 +45,8 @@ Rank-aligned one-way ANOVA comparing main-test scores between the ChatGPT condit
 
 
 ## Related Claims
-- In the ChatGPT condition, main test score correlated with pretest score (τ=.37, p=.02), while in the search engine condition it correlated with self-assessed physics knowledge (τ=.27, p=.03) — related
 - [Perceived accuracy and quality of ChatGPT answers did not differ significantly from perceived search engine answer accuracy and quality](no-significant-difference-perceived-answer-quality.md) — related
 - [ChatGPT users showed a non-significant trend toward worse overall informal learning outcomes than Google Search users over 8 days](chatgpt-worse-informal-learning-outcome-trend.md) — related
 - [Brain connectivity during essay writing systematically scales down with the amount of external support, with Brain-only strongest, Search Engine intermediate, and LLM weakest](brain-connectivity-scales-down-with-external-support-essay-writing.md) — related
 - [ChatGPT condition had no main effect on collaborative interdisciplinary problem-solving or engagement](chatgpt-condition-no-main-effect.md) — related
+- [The search-engine group significantly outperformed the GenAI group on writing novelty](genai-novelty-gain-smaller.md) — related

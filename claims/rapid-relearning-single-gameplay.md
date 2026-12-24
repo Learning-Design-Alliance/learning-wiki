@@ -45,7 +45,7 @@ Retention analysis of the Lumosity data (Fig. 6) comparing first and second game
 
 
 ## Related Claims
-- [Performance loss after breaks in practice grows with delay: a 100-day delay yields a 20% reduction and a 400-day delay a 50% reduction in first-gameplay performance](delay-dependent-forgetting-naturalistic-practice.md) — related
+- [In self-scheduled play of two cognitive training games, first-gameplay performance was about 20% lower after a 100-day break and 50% lower after a 400-day break](delay-dependent-forgetting-naturalistic-practice.md) — related
 - [The interactive two-timescale model (M4) provides the most general account of naturalistic learning, though the additive-forgetting model (M3) fits better at six of eight interval subsets](interactive-model-best-general-account.md) — related
 - [Repeated retrieval practice alters the rate at which learned items are forgotten, according to learn-to-criterion studies and forgetting-curve analyses the chapter reviews](repeated-retrieval-alters-the-rate-of-forgetting.md) — a broader claim this one bears on
 - [The retrieval (TTST) advantage appeared at both short (5 min) and long (24 h) retention delays, with no reliable evidence that it differed between them](ttst-advantage-not-different-at-5min-24h.md) — related

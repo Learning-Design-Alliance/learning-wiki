@@ -82,7 +82,6 @@ Same survey's collocated-word analysis; respondents split on whether physiologic
 
 
 ## Related Claims
-- The seven most common action verbs in pharmacology summative written assessments are discuss, describe, outline, include, explain, give, and write, with weighted frequencies differing across programmes — related
 - [A facilitated face-to-face focus group of nine pharmacology educators reached consensus on the meanings of common assessment action verbs and collocated words](pharmacology-focus-group-consensus-verb-meanings.md) — related
 - [Use of the action verbs discuss, outline, include and write increased across programme years, while describe, explain and give showed inconsistent or no change](action-verb-frequency-increases-across-programme-years.md) — related
 - [Pharmacology assessment action verbs are weighted towards the Understand tier of Bloom's revised taxonomy, a pattern unchanged across programmes and years of study](pharmacology-assessment-verbs-weighted-understand-tier.md) — related

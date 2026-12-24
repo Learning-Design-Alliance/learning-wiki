@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Pre-class self-study in the inverted classroom increased the learning burden for a substantial minority of students
-description: Pre-class self-study in the inverted classroom increased the learning burden for a substantial minority of students
+title: "A substantial minority of inverted-classroom students (39 of 98) reported that self-study before class increased their learning burden"
+description: "A substantial minority of inverted-classroom students (39 of 98) reported that self-study before class increased their learning burden"
 id: inverted-classroom-increased-learning-burden
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 2
 ---
 
-# Pre-class self-study in the inverted classroom increased the learning burden for a substantial minority of students
+# A substantial minority of inverted-classroom students (39 of 98) reported that self-study before class increased their learning burden
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2`
@@ -48,8 +48,7 @@ Survey item from the web-based questionnaire of the inverted classroom group (n=
 
 
 ## Related Claims
-- [Over 96% of flipped classroom residents express satisfaction, but 32.1% report increased time demands and 28.6% report greater self-presentation pressure](fc-satisfaction-and-implementation-challenges.md) — related
 - [Flipped-classroom students reported more burden and pressure and spent more preparation time than lecture-based students](flipped-classroom-burden-pressure-preparation-time.md) — related
-- [The micro-video flipped classroom model imposes substantially increased preparation time and pressure on both teachers and students](micro-video-flipped-classroom-preparation-burden.md) — related
+- [The authors report that the micro-video flipped classroom demands more preparation time from teachers and students and puts them under more pressure (not measured)](micro-video-flipped-classroom-preparation-burden.md) — related
 - [Students reported higher pre-class burden with FC+CBL but no increase in in-class pressure relative to LBC](fc-cbl-pre-class-burden-not-in-class-pressure.md) — related
 - [Course participants reported high satisfaction (95.5%) and perceived clinical impact (97.7%), but nearly half reported a high or moderately high learning burden](tripartite-course-satisfaction-burden-survey.md) — related

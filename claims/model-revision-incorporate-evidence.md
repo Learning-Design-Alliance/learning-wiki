@@ -61,7 +61,7 @@ Classroom example of the Make Ideas in the Room Accessible support during model 
 > "I encourage you to look at other people's results as well as your own just because they might have ideas you want to include in your model."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The article prints '76% (n = 96 episodes)' of 131 episodes, but 96 of 131 is 73%. All findings rest on two instructors, who designed the curriculum; one is an author.
 
 ## Related Claims
 - [In model creation, experienced AIM-Bio instructors' overall goal was that students create explanatory models of their own ideas, supported by encouraging modeling as a cognitive tool and building a supportive classroom culture.](model-creation-goal-explanatory-models.md) — related

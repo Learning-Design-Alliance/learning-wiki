@@ -46,7 +46,6 @@ Synthesis of prior reviews' measurement-quality conclusions: the review reports 
 
 ## Related Claims
 
-- A systematic review identified 52 instruments assessing teachers' competence for inclusive teaching of autistic children, with 28 assessing knowledge, 26 beliefs, and 11 motivation — related
 - [Reported teacher self-efficacy for teaching autistic children differs across countries, with relatively high levels in Ireland and the opposite conclusion for German teachers](country-differences-teacher-self-efficacy-autistic-children.md) — related
 - [The evidence base for school mindfulness interventions is heterogeneous and many studies are underpowered](mindfulness-schools-heterogeneous-underpowered.md) — related
 - [Validation evidence across the 15 RCR measures is partial and heterogeneous, with no test–retest, criterion validity or factor-analytic evidence reported](rcr-measure-validation-evidence-heterogeneous-limited.md) — a narrower finding that bears on this claim
@@ -55,14 +54,12 @@ Synthesis of prior reviews' measurement-quality conclusions: the review reports 
 - [The majority of published RCR education evaluations use measures without reported validation evidence](majority-rcr-evaluations-unvalidated-measures.md) — related
 - [Reflective capacity is regarded by many as an essential characteristic of professional competence in the health professions](reflective-capacity-essential-professional-competence.md) — related
 - [Almost all reviewed instruments target general knowledge about autism rather than teachers' knowledge of autism-specific evidence-based practices, for which only two quantitative studies were found](knowledge-practices-gap-autism-teacher-instruments.md)
-- Marked heterogeneity of assessment methods, many lacking formal validation, limits comparability between studies and standardisation of the field — related
 - [No existing ethics-of-teaching instrument was developed specifically for health professions education](no-instruments-specific-to-health-professions-education.md) — related
 - [Procedure-specific assessment tools hold greater educational potential than readily available global tools, though few provide benchmark scores](procedure-specific-tools-educational-potential.md) — related
 - [Few EBP intervention studies used high-quality instruments, and no high-quality instrument covers all five EBP steps](few-high-quality-ebp-instruments-used.md) — a narrower finding that bears on this claim
 - [Final-product analysis and procedure time have mixed validity evidence and are unlikely to be useful in isolation as measures of technical proficiency](final-product-and-procedure-time-mixed-validity-adjunctive.md) — a narrower finding that bears on this claim
 - [All but seven of the 20 included studies reported using valid and reliable instruments, including the Fresno test, Berlin questionnaire, and EBP competence questionnaire](validated-instruments-used-in-most-studies.md) — related
 - [Exam-based assessment of teaching outcome in German medical schools is limited by methodological problems and insufficient quality control of summative exams](exam-based-outcome-assessment-limited.md) — a narrower finding that bears on this claim
-- Few EBP measurement instruments exist, and validation studies using comparison groups are rare — related
 - [Quantum education initiatives lack systematic evaluation of learning outcomes](quantum-education-lacks-empirical-evaluation.md) — a narrower finding that bears on this claim
 - [The CASHN questionnaire scored highest on methodological quality and level of evidence, and the Chase instrument was the most comprehensive, among ten nurse manager competency instruments](cashn-highest-quality-nm-competency-instrument.md) — related
 - [Objective assessment tools in 3D cardiac simulation training are heterogeneous, and many lack evidence of reliability, discrimination, or construct validity](heterogeneous-objective-assessment-validity-gap.md) — a narrower finding that bears on this claim

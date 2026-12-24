@@ -9,19 +9,19 @@ generated:
   by: "process:wiki-ingest"
   at: 2026-11-29
 evidence_strength: moderate
-newest_evidence: 2001
+newest_evidence: 1999
 sources:
   - id: bransford-2001
-    resource: "https://scholar.google.com/scholar?q=Rethinking+Transfer+Bransford+Schwartz"
-    title: "Bransford, J. D., & Schwartz, D. L. (2001). Rethinking Transfer: A Simple Proposal With Multiple Implications. Review of Research in Education, Vol. 24, 61-100. https://scholar.google.com/scholar?q=Rethinking+Transfer+Bransford+Schwartz"
+    resource: "https://doi.org/10.3102/0091732x024001061"
+    title: "Bransford, J. D., & Schwartz, D. L. (1999). Rethinking Transfer: A Simple Proposal With Multiple Implications. Review of Research in Education, Vol. 24, 61-100. https://doi.org/10.3102/0091732x024001061"
     author: "Bransford, J. D., & Schwartz, D. L."
     q: 2
     i: "?"
     kind: theoretical
     rigour: 3
   - id: bransford-2001-2
-    resource: "https://scholar.google.com/scholar?q=Rethinking+Transfer+Bransford+Schwartz"
-    title: "Bransford, J. D., & Schwartz, D. L. (2001). Rethinking Transfer: A Simple Proposal With Multiple Implications. Review of Research in Education, Vol. 24, 61-100. https://scholar.google.com/scholar?q=Rethinking+Transfer+Bransford+Schwartz"
+    resource: "https://doi.org/10.3102/0091732x024001061"
+    title: "Bransford, J. D., & Schwartz, D. L. (1999). Rethinking Transfer: A Simple Proposal With Multiple Implications. Review of Research in Education, Vol. 24, 61-100. https://doi.org/10.3102/0091732x024001061"
     author: "Bransford, J. D., & Schwartz, D. L."
     q: 2
     i: "?"
@@ -33,7 +33,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · review `r2` · `q2`
-> **Currency** · newest study 2001 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 1999 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
 
@@ -48,7 +48,7 @@ sources:
 
 ### Bransford 2001
 
-Bransford, J. D., & Schwartz, D. L. (2001). Rethinking Transfer: A Simple Proposal With Multiple Implications. Review of Research in Education, Vol. 24, 61-100. https://scholar.google.com/scholar?q=Rethinking+Transfer+Bransford+Schwartz
+Bransford, J. D., & Schwartz, D. L. (1999). Rethinking Transfer: A Simple Proposal With Multiple Implications. Review of Research in Education, Vol. 24, 61-100. https://doi.org/10.3102/0091732x024001061
 
 `q2 · i?` · `theoretical · r3`
 
@@ -70,7 +70,7 @@ Study with middle school students using the Jasper series' smart tools and embed
 
 ### Bransford 2001 (2)
 
-Bransford, J. D., & Schwartz, D. L. (2001). Rethinking Transfer: A Simple Proposal With Multiple Implications. Review of Research in Education, Vol. 24, 61-100. https://scholar.google.com/scholar?q=Rethinking+Transfer+Bransford+Schwartz
+Bransford, J. D., & Schwartz, D. L. (1999). Rethinking Transfer: A Simple Proposal With Multiple Implications. Review of Research in Education, Vol. 24, 61-100. https://doi.org/10.3102/0091732x024001061
 
 `q2 · i?` · `review · r2`
 

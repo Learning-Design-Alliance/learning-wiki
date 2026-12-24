@@ -52,13 +52,9 @@ Exploratory moderator analyses reported in the Limitations section, with results
 - [Negative life events predict rank-order decreases in self-control in early adolescents over time, controlling for baseline self-control and demographics](negative-life-events-predict-self-control-decreases.md) — related
 - [The discipline–self-control association is similar in magnitude across discipline components, gender, age, region, informant, reliability, and research design](discipline-self-control-moderators-null.md) — related
 - [Demographic moderators (child gender, parent gender, ethnicity, sample type, socio-economic status) show limited moderating effects on the self-efficacy–partnership association](limited-demographic-moderators.md) — related
-- Associations with teacher wellbeing are moderated by sample type (in-service vs pre-service) and educational setting, while age and education show nonsignificant associations — related
 - [Age, gender, developmental status, SES, and sample region do not significantly moderate the inhibitory control–mathematical ability correlation](no-demographic-moderation-inhibitory-control-math.md) — related
 - [Background variables (need for cognition, test anxiety, mindset, puzzle experience) showed no consistent moderating patterns across the three experiments](background-moderators-no-consistent-patterns.md) — related
-- Background variables: gender, school socio-economic status, and prior acquaintance with students showed no significant differences in experiences, while number of children and seniority correlated positively with positive and negatively with negative experiences. — related
 - [The PSU–achievement relationship is not significantly moderated by sex, region, age, year of publication, study quality, achievement indicator, PSU assessment format, or publication status](psu-achievement-link-robust-to-methodological-demographic-moderators.md) — related
-- No differences in attention span based on sex were found or expected in this age group — related
-- Baseline characteristics including age, sex, previous experience, and resident versus intern status did not significantly influence clinical intubation time — related
 - [Effects of LP-based personalization are robust to individual characteristics such as school satisfaction, technology experience, gender and age](personalization-effects-robust-to-individual-characteristics.md) — related
 - [Little reliable moderation by learner characteristics, with one exploratory gender interaction favoring women and non-binary students under constructive instruction](moderation-gender-interaction-exploratory.md) — related
 - [Randomization checks in the STAR experiment found no significant differences on measured student and teacher characteristics](star-randomization-checks-no-significant-differences.md) — related
@@ -70,3 +66,4 @@ Exploratory moderator analyses reported in the Limitations section, with results
 - [Participant characteristics (gender, race/ethnicity, age, comorbidity, delinquency, baseline severity) show no significant association with substance use reduction](participant-characteristics-not-associated-with-reduction.md) — related
 - [SEGUE score improvement did not differ significantly by PGY level, specialty, or educational background in exploratory subgroup analyses](no-subgroup-differences-segue-improvement.md) — related
 - [Exploratory subgroup analyses show no evidence of differential learning effects across age, gender, or professional background](foamed-subgroups-no-differential-effects.md) — related
+- No significant sex-based differences in subjective or objective outcomes within either group — related

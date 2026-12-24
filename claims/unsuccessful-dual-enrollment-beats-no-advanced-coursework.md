@@ -50,6 +50,4 @@ Comparative analysis matching dual enrollment non-passers who took no AP or IB a
 - [Dual enrollment participation is associated with an approximately 8.5 percentage point increase in college enrollment probability, with larger gains for students from low-income and first-generation backgrounds](dual-enrollment-participation-8-5-point-college-enrollment-gain.md) — related
 - [OUSD's open-access dual enrollment program maintains an 82 percent course pass rate among predominantly first-generation, low-income students and students of color](ousd-open-access-dual-enrollment-high-pass-rates.md) — related
 - [Passing the college algebra placement test near the cut-off and enrolling in dual enrollment college algebra was associated with a 16 percent higher likelihood of going to college](dual-enrollment-college-algebra-16-percent-college-enrollment.md) — related
-- Automatic (opt-out) enrollment policies increase enrollment and success of students of color and low-income students in advanced courses, per research the brief cites — related
-- Students who take college-level courses in high school are more likely to graduate, go on to college, and earn a degree — a broader claim this one bears on
 - [Advanced Placement and dual enrollment participation have similarly positive impacts on student success](ap-and-dual-enrollment-similarly-positive-impacts.md) — related

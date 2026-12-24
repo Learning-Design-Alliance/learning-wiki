@@ -51,4 +51,4 @@ The article recommends designing tasks that require students to analyze the same
 -
 
 ## Key Sources
-- Kevin L. Van De Bogart and MacKenzie R. Stetzer. (2016). Investigating student understanding of bipolar junction transistor circuits. https://scholar.google.com/scholar?q=Investigating+student+understanding+of+bipolar+junction+transistor+circuits
+- Kevin L. Van De Bogart and MacKenzie R. Stetzer. (2016). Investigating student understanding of bipolar junction transistor circuits. [doi:10.48550/arXiv.1806.00404](https://doi.org/10.48550/arXiv.1806.00404)

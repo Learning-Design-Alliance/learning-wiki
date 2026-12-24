@@ -42,9 +42,8 @@ Qualitative content analysis of learning diaries kept by experimental-group stud
 > "During the experimental period, students' learning diaries showed that students aimed at reducing the time needed for learning by identifying more efficient learning strategies, by identifying barriers to learning, identifying knowledge gaps, and by setting a study timeline."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Printed subscale means (vigor 23.18, dedication 26.93, absorption 24.83) exceed 18, the highest score a three-item UWES-9S subscale rated 0-6 can give. The dedication difference is called non-significant in the text but has p = 0.013 in Table 6, and Table 7 gives n = 313 where 91 students answered the scale.
 
 ## Related Claims
-- Fear of failure was the most frequently reported barrier to learning among experimental-group master's students (63.26%) — related
 - [Diary keeping has no significant effect on cognitive strategies such as rehearsal, elaboration, organization, and critical thinking](diaries-no-effect-cognitive-strategies.md) — related
 - [Neither diary-keeping nor diary-plus-instruction improved university students' academic performance](no-academic-performance-improvement.md) — related

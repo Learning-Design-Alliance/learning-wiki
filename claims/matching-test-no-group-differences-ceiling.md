@@ -61,9 +61,9 @@ Experiment 2 matching scores: "the four groups did not differ significantly in t
 > "the four groups did not differ significantly in their scores on the matching test, F(l, 71) = 0.25, MSE = 2.59, p = .86"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: In Experiment 2 the printed music means run opposite to the stated results: retention 3.57 with music against 2.76 without, and transfer 4.40 against 3.37, while the text says music lowered both. The labels look swapped; the follow-up tests support the text.
 
 ## Related Claims
-- [The combination of music and sounds (Group NSM) was particularly detrimental to learning, with significant music-by-sounds interactions](music-sounds-combination-worst-group.md) — related
+- [Combining music with environmental sounds was particularly detrimental to retention and transfer in Experiment 1, while in Experiment 2 narration alone beat every version with added sound on transfer](music-sounds-combination-worst-group.md) — related
 - [Adding background music to a narrated animation reduced the verbal material students remembered from the narration in two experiments](music-impairs-retention-narrated-animation.md) — related
 - [Adding background music to a narrated animation led students to produce significantly fewer problem solutions in two experiments](music-impairs-transfer-narrated-animation.md) — related

@@ -54,6 +54,7 @@ The authors recommend that agriscience teachers "design lessons that consider ea
 
 - [Applicable Reflection](applicable_reflection.md)
 - [Sequence immersive VR viewing with an introductory lecture and teacher-facilitated reflective group dialogues to make VR experiences collaborative](vr-viewing-lecture-reflection-sequence.md)
+- [Focus VR course design on reflective connections between knowledge and experience](vr-course-design-reflective-connections.md)
 
 ## Examples
 -

@@ -38,7 +38,7 @@ Yin H, Tao N, Wu S, Wang Y and Niu T. (2026). Effects of structured generative A
 
 `q2 · i?` · `causal · r2`
 
-Learning performance analyses in the matched sample used scores on three data analysis tasks and the final course grade, rated blind to condition by two raters (ICC = 0.923–0.941), with baseline covariate adjustment and FDR correction. The article reports adjusted differences of 3.92, 5.15, 3.27, and 4.48 points; no effect sizes are printed.
+Learning performance analyses in the matched sample used scores on three data analysis tasks, rated blind to condition by two raters (ICC = 0.923–0.941), and the final course grade from a separate final examination, with baseline covariate adjustment and FDR correction. The article reports adjusted differences of 3.92, 5.15, 3.27, and 4.48 points; no effect sizes are printed.
 
 > "The learning performance ﬁndings showed that students receiving structured AI feedback obtained higher scores across all three data analysis assignments and the ﬁnal course grade."
 

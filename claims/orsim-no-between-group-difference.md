@@ -43,9 +43,9 @@ Objective secondary outcome of the randomised study comparing the two training g
 > "of anaesthesia residents between the two study groups was not statistically significant in the five"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Two printed statistics cannot be right as printed: the non-novice AirSim change is a median of 4 with an interquartile range of 8-9 (the median lies outside it, probably a lost minus sign), and trainee-rated realism in the 3D-printed group has a standard deviation of 0.0.
 
 ## Related Claims
-- [FBI training with either 3D-printed difficult airway models or AirSim manikins significantly improved global rating scale operative performance, with no significant between-group difference in improvement](grs-fbi-improvement-both-models-no-group-difference.md) — related
+- [Residents' self-rated operative performance on a global rating scale rose from before to after FBI training with either 3D-printed difficult airway models or AirSim manikins, with no significant difference in improvement between the randomised groups](grs-fbi-improvement-both-models-no-group-difference.md) — related
 - [Exploratory post-hoc analysis: novice and non-novice residents differed significantly on ORSIM scenario 4 but not on scenarios 3 and 5](novice-nonnovice-orsim-scenario4-difference.md) — related
 - [The ORSIM bronchoscopy simulator shows the most comprehensive validation among fibreoptic simulators, with construct validity (experts outperforming novices) and predictive validity](orsim-strongest-construct-predictive-validity.md) — related

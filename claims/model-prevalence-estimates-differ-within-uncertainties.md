@@ -47,6 +47,5 @@ Outcomes analysis with statistical and systematic uncertainty estimates for QC a
 
 ## Related Claims
 - [All three trained models measure a similar trend in QC skill prevalence across lab units, with L1b highest and L1a fewest](qc-prevalence-trend-consistent-across-models.md) — related
-- For the PI code, all three models measure a similar low, stable prevalence across sessions, with the single-session L2 unit lowest — related
 - [Models with similar rank correlations differ substantially in estimating difficulty magnitude (RMSE and MAE)](llm-difficulty-magnitude-error-varies-across-models.md) — a broader claim this one bears on
 - [Coordinate-specific uncertainties with model-specific error estimates give a more accurate representation of model-space span than pooled, equal-fractional assumptions, and show greater post-test than pretest uncertainty](coordinate-specific-uncertainties-more-accurate.md) — related

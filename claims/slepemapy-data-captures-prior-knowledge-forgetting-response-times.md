@@ -73,4 +73,3 @@ The authors list three prior studies using the data — prior knowledge modellin
 - [A single time-invariant ACT-R forgetting function cannot simultaneously capture recall accuracy on short and long between-session intervals](single-forgetting-function-fails-across-timescales.md) — related
 - [The survey reports, citing Pavlik et al., that no single knowledge tracing model was always the best, and that a better model must consider multiple student features and the learning context.](no-single-knowledge-tracing-model-is-always-best.md) — related
 - [In Mnemosyne flashcard log data, adding a delay term improves the recall-prediction performance of exponential forgetting curve memory models.](delay-term-improves-exponential-forgetting-curve-recall-prediction.md) — related
-- Existing knowledge cannot answer how forgetfulness depends on time without repetitions, or what proportion increased certainty of reproduction bears to the number of repetitions. — related

@@ -85,5 +85,5 @@ Self-perception items on the pre-test. Only a minority (17.1%, n = 35) said they
 
 ## Related Claims
 - [Workshop participants converge on the claim that generative AI benefits accrue fastest to students who already understand the material](ai-benefits-accrue-to-stronger-students.md) — related
-- A majority of students (60.8%) indicated awareness of DLISt7 despite it being an unpublished framework — related
 - [Students develop misconceptions about GenAI itself, believing it reasons like—or better than—a human and is practically infallible](student-misconceptions-genai-infallibility.md) — related
+- [Survey items on everyday applications, innovation, and ethics started high and rose only slightly, and the article reports the changes as non-significant although the printed p-values are 0.004 to 0.049](non-significant-items-ethics-innovation-everyday.md) — related

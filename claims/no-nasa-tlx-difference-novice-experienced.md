@@ -50,7 +50,6 @@ NASA Task Load Index questionnaire administered after the simulated procedure. T
 ## Related Claims
 - [Experienced participants scored significantly higher than novices on both OSATS and TSMs in simulated crural repair](experienced-outperform-novices-osats-tsm.md) — related
 - [Teacher perceived workload did not differ significantly across conditions on any NASA-TLX subscale, though the experimental condition was descriptively lower on most subscales](aied-u-no-significant-workload-difference.md) — related
-- Under NASA TLX, AR-group students felt more frustrated but believed they performed relatively better, with nearly equal overall workload scores — related
 - [Global cognitive load (NASA TLX) change did not differ between training groups](nasa-tlx-global-change-no-group-difference.md) — related
 - [Perceived cognitive load did not differ between facilitator-guided and self-guided debriefing groups](no-cognitive-load-difference-debriefing.md) — related
 - [Perceived task load on the NASA-TLX is higher for novices than beginners and experienced endoscopists](endonix-nasa-tlx-higher-novices.md) — reports the opposite
@@ -71,7 +70,7 @@ NASA Task Load Index questionnaire administered after the simulated procedure. T
 - [Reviewer experience does not directly affect rating scale accuracy and does not interact with training condition](reviewer-experience-no-accuracy-effect.md) — related
 - [Peer attention cues do not significantly change cognitive workload, and workload positively correlates with test accuracy](peer-attention-workload-null-and-positive-correlation.md) — related
 - [Perceived cognitive load did not differ between VR and slideshow learning conditions](no-cognitive-load-difference-vr-slideshow.md) — related
-- Perceived workload did not differ significantly between novice and expert firefighters, though the difference in mental demand approached significance with experts higher — a narrower finding that bears on this claim
 - [Mental load is higher in the VR simulator than in real conditions on all three circuits, and does not increase with circuit difficulty](mental-load-higher-vr-all-circuits.md) — related
 - [Skin conductance response amplitude correlates moderately with temporal demand during VR training](scramp-temporal-demand-correlation.md) — related
 - [Cognitive workload (NASA-TLX) did not differ significantly between conventional and VR-based 3D modelling, though the VR mean was higher](nasa-tlx-no-significant-difference-vr-modelling.md) — related
+- [Students rehearsing an oral assessment report a higher workload with a virtual teacher in VR than with a human teacher or alone](virtual-teacher-oral-rehearsal-higher-self-reported-workload-than-human.md) — related

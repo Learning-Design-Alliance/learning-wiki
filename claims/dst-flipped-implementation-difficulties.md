@@ -42,9 +42,8 @@ Authors' discussion of implementation barriers observed in the study. The articl
 > "The findings showed that students found flipping the Classroom and DST technique difficult due to the non-availability of tech gadgets and less understanding of tech at the Intermediate level"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The printed means disagree: experimental post-test 6.71 in the text and 6.41 in Tables 2-4, experimental pre-test 2.61 in the text and 2.28 in Table 3, and Table 2 transposes the control post-test and experimental pre-test (2.28 and 3.47).
 
 ## Related Claims
-- [DST-based instruction was reported to facilitate a conducive flipped-classroom learning environment in which student academic performance was enhanced](dst-facilitated-flipped-environment-performance.md) — reports the opposite
 - [All interviewed students found the pre-class videos beneficial, mainly because they could repeat them, but some found scheduling time for them difficult](pre-class-videos-beneficial-interview-flipped-efl.md) — related
 - [Iraqi EFL learners reported infrastructure, technology, and social barriers to flipped classroom implementation](fci-implementation-barriers-iraq.md) — related

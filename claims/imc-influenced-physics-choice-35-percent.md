@@ -46,11 +46,7 @@ Survey 1, an anonymous google questionnaire in spring 2023 inviting former IMC p
 
 
 ## Related Claims
-- Slightly more than half of former Masterclass participants work outside science and R&D, while STEM-related careers prevail overall — related
-- Most surveyed young HEP practitioners report being influenced by Masterclasses towards particle physics, including six who had no prior ambition — related
 - [Among fans, influence of IMC on career decision shows a hint of anti-correlation with pre-existing ambition, with ambivalent respondents nudged towards particle physics](imc-anticorrelation-ambition-influence-fans.md) — related
 - [Masterclasses act as a nudge: they support participants ambivalent about particle physics but do not convert those clearly opposed](imc-nudge-effect-ambivalent-participants.md) — related
 - [The authors conclude Masterclasses have a nudging effect on participants open to a scientific career and function as cultural transfer beyond particle physics](imc-nudging-effect-and-cultural-transfer.md) — a broader claim this one bears on
-- Career plans stated after Masterclasses roughly align with current professions, with pronounced peaks in IT and physics and some respondents converging into physics or IT from other plans — related
 - [Former Masterclass participants report a positive shift in their attitude towards science and research](imc-positive-attitude-shift-science.md) — related
-- Planned professions stated right after a Masterclass largely match respondents' actual later careers — related

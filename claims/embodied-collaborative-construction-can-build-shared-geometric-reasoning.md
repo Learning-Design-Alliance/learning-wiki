@@ -55,7 +55,6 @@ This is a single case study of four graduate students already trained in embodie
 
 - [The review reports that role-playing exercises significantly enhanced students' 21st-century skills including communication, collaboration, and critical thinking](role-play-enhances-21st-century-skills.md) — the general claim this finding bears on, with the studies behind it
 - (none yet linked)
-- Constructivist learning environments are built on four system attributes: context, construction, collaboration, and conversation — related
 - [Embodied dance improvisation supports physics engagement and sense-making](embodied-dance-improvisation-supports-physics-engagement-and-sensemaking.md) — related
 - [Multimodal, culturally grounded formative assessment supports engagement and agency](multimodal-culturally-grounded-assessment-supports-engagement-and-agency.md) — related
 - [Witkin's orientation tests showed marked individual differences and self-consistency in perceiving the upright, with only a tendency toward two distinguishable groups](witkin-orientation-tests-individual-differences-self-consistency.md) — related
@@ -81,7 +80,6 @@ This is a single case study of four graduate students already trained in embodie
 - [Perceptual tasks dominate the Harrow proficiency levels supported by existing ITS, with physical activities and non-discursive communication rare](harrow-tasks-perceptual-dominance.md) — related
 - [Instructor questioning combined with the AR app's virtual rows and columns supported students' shift to multiplicative reasoning](social-technological-scaffolding-synergy-area-reasoning.md) — related
 - [In the motion capture game The Hidden Village, pose creation spurred gesturally embodied argumentation expressed more in gesture than in precise mathematical speech](thv-gesturally-embodied-argumentation.md) — a narrower finding that bears on this claim
-- Pupils reported generally positive perceptions of learning two-dimensional shape properties with Logo — related
 - [Media scaffolding helped students investigate geometry properties, form mental concrete shapes, and complete geometry tasks](media-scaffolding-three-helps-geometry.md) — related
 - [Students' basic geometry skills on curved-solid objects improved after learning with the media](before-after-basic-geometry-skills-improved.md) — related
 - [Micro:bit calculator tasks help students recognize when computing by machine or by hand is more efficient](microbit-calculator-efficiency-recognition.md) — related
@@ -93,3 +91,4 @@ This is a single case study of four graduate students already trained in embodie
 - [Many workshop participants could articulate new scientific concepts post-workshop, often grounded in visual or embodied understanding](workshop-learning-gains-embodied-understanding.md) — related
 - [Perceptual–spatial embodied mechanisms show strongest support in physics and spatial reasoning domains](perceptual-spatial-mechanisms-physics-strongest.md) — a broader claim this one bears on
 - [A three-week Cabri 3D Plus workshop affected pre-service elementary mathematics teachers' drawing of three-dimensional geometric shapes](cabri-3d-workshop-effect-3d-shape-drawing.md) — related
+- [Multimodal and collaborative re-creation of the story, including a student dramatization, extended engagement and reportedly involved normally reserved students](multimodal-dramatization-transmedia-engagement.md) — related

@@ -41,7 +41,7 @@ The review's forward-looking design recommendation is that "Future studies shoul
 ## Claims
 
 - [Classroom-based physical activity showed no statistically significant pooled effect on cognitive function in primary school children (SMD = 0.33, CI crossing zero)](../claims/classroom-physical-activity-no-effect-cognitive-function.md) [+W]
-- [Classroom-based physical activity interventions did not affect children's overall physical activity levels in meta-analysis (SMD = 0.40, CI crossing zero)](../claims/classroom-physical-activity-no-effect-overall-pa.md) [+W]
+- [Classroom-based physical activity interventions showed no statistically significant pooled effect on children's physical activity levels (SMD = 0.40, CI crossing zero)](../claims/classroom-physical-activity-no-effect-overall-pa.md) [+W]
 
 ## Related Strategies
 

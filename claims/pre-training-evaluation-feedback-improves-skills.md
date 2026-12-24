@@ -42,7 +42,7 @@ Review's summary of Li et al. (third-year medical students, Sichuan, n = 40): th
 > "After evaluation with a skill reporter, better results with significant differences in the intervention group, except in hand positioning, which was the same."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The review contradicts itself on Roppolo et al. [9]: the results text says voice advisory manikin groups had significantly better skills, Table 3 says the only significant skill difference favoured the traditional group.
 
 ## Related Claims
 - [Real-time feedback systems generally improve CPR quality in simulation-based training, particularly compression rate and depth](real-time-feedback-improves-cpr-quality-simulation.md) — related

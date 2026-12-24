@@ -47,7 +47,4 @@ Multivariable conditional logistic regression (R, clogit) among the 55 AMSJ auth
 ## Related Claims
 - [Publication in the Australian Medical Student Journal is associated with future PubMed-indexed publications (OR 3.43)](amsj-publication-associated-future-pubmed-publications.md) — a broader claim this one bears on
 - [AMSJ publication is associated with higher degree attainment, driven by Masters degrees but not PhDs or graduate certificates/diplomas](amsj-publication-associated-higher-degree-attainment.md) — related
-- AMSJ authors were significantly more likely to enter surgical training, with no association for GP/emergency or physician training — related
-- The Australian findings replicate the New Zealand MSJ association for publications and higher degrees, but not for PhDs or faculty positions — a broader claim this one bears on
-- No significant association was found between AMSJ publication and future faculty position attainment — related
 - [NZMSJ publication independently predicts post-graduation publication after adjusting for higher degree and faculty position (OR 2.64)](nzmsj-publication-independent-predictor-postgrad-publication.md) — related

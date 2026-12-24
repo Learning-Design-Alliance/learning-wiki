@@ -51,9 +51,11 @@ This is the review's cross-study synthesis of the 22 included empirical studies,
 - [In one mixed-methods study of university students, reported in a review, gamified vocabulary learning gave better test results, motivation and satisfaction than traditional instruction](gamification-raises-motivation-satisfaction.md) — related
 - [PBL, including PBL combined with VR, improves EFL vocabulary acquisition](pbl-improves-efl-vocabulary-acquisition.md) — related
 - [Debate contributed 96.1% to speaking skill achievement, with fluency the largest contributing aspect (67.4%)](debate-contribution-speaking-aspects.md) — related
-- The Small Group Activity group outperformed the Individual Activity group on all five measured speaking aspects (vocabulary, fluency, grammar, pronunciation, comprehension) — related
 - [MAVL with digital flashcards yields higher vocabulary gains than traditional methods in EFL contexts](mavl-higher-vocabulary-gains-than-traditional.md) — related
 - [PBL is reported to improve specific EFL language skills, including vocabulary, speaking, persuasive writing, and reading comprehension](pbl-improves-efl-language-skills.md) — related
 - [Flipped instruction is most effective for writing outcomes and least conclusively effective for vocabulary/grammar outcomes](flipped-instruction-writing-speaking-strongest.md) — related
 - [Vocabulary acquisition and speaking are the most common VR language targets; VR facilitates initial vocabulary learning but shows less evidence of long-term retention](vr-vocabulary-acquisition-most-common-target.md) — related
 - [AI chatbot use in EFL contexts is associated with improvements in vocabulary acquisition, grammar mastery, and writing fluency](ai-chatbots-improve-vocabulary-grammar-writing-efl.md) — related
+- A tool combination approach was used: Claude AI for writing proficiency, Write & Improve for English competencies, and Speak AI and Duolingo Max for conversational skills — related
+- [Students rated Claude AI highest and educators rated Speak AI highest for personalised feedback in English learning, but no student-educator difference was statistically significant](student-educator-divergence-tool-effectiveness.md) — related
+- [After staged chatbot speaking practice, differences from classes only are largest for interactive communication and pronunciation and smallest for grammatical accuracy](chatbot-speaking-practice-larger-differences-interaction-pronunciation-than-grammar-accuracy.md) — related

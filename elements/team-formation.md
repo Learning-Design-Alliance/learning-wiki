@@ -13,7 +13,7 @@ generated:
 # Team Formation
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 16 claims (8 for, 8 mixed) · 12 studies (4 causal, 3 design, 2 associational, 1 quant-synthesis, 1 review, 1 qualitative), `q1`–`q3` · 0 of 12 report an effect size · 16 claims rest on one study
+> **Evidence** · 16 claims (9 for, 7 mixed) · 12 studies (5 causal, 2 associational, 2 design, 1 quant-synthesis, 1 review, 1 qualitative), `q1`–`q3` · 1 of 12 report an effect size · 16 claims rest on one study
 
 ## Description
 
@@ -35,7 +35,7 @@ The designer chooses a method (random, instructor-assigned, self-formed, or algo
 - Persistence is not shown to raise knowledge-test results. In a randomized online TBL trial, [permanent and temporary teams scored nearly identically](../claims/permanent-vs-temporary-teams-no-dktest-difference.md) [~M]. Choose persistent teams for motivation, continuity or a cumulative score, not for test gains.
 - [No permanent-team benefit appeared in either topic subgroup](../claims/no-permanent-team-benefit-either-topic-subgroup.md) [~M]. After the cardiovascular TBL, permanent teams tended to do worse, though the difference was not significant.
 - Instructor effort is a cost to plan for when forming teams by hand. One capstone report states that [creating teams manually required over 20 hours of instructor effort](../claims/algorithm-reduces-instructor-workload-milliseconds.md) [~M].
-- A team-management plan is not clearly valuable to every team. [Teams rated it above average, but middle-grade teams rated it lowest and saw minimal added value](../claims/team-management-plan-perception.md) [~M].
+- A team-management plan is not clearly valuable to every team. Teams rated it above average, but middle-grade teams rated it lowest and saw minimal added value [~M].
 - Matching on data does not always change outcomes. [Group summary scores did not differ significantly between algorithm-formed and random groups](../claims/group-summary-scores-no-significant-difference.md) [~M].
 - Learners' own preferences (topic, teammates, skill fit) [dominated former capstone students' priorities](../claims/student-team-formation-priorities-survey.md) [~W]. Formation that ignores them may meet resistance, and this evidence is a small brief survey.
 
@@ -58,6 +58,7 @@ The designer chooses a method (random, instructor-assigned, self-formed, or algo
 - No claim in this wiki tests a shared cumulative team score or a flat-hierarchy team structure. Guidance on those two features is a proposal. Make the score or goal explicit, and keep roles to what the task needs.
 
 ### Claims
+
 - [Greedy equity-score formation gave a narrower range of team equity scores than self-formed teams](../claims/equity-score-teams-narrower-range-than-self-formed.md) [+M]. Deliberate formation can produce more balanced teams.
 - [Class TBL assessment performance declined when students self-formed teams compared with equity-driven formation](../claims/self-formed-teams-lower-tbl-marks.md) [+M]. This favors designed formation over self-selection in the setting studied.
 - [An algorithm produced assignments in milliseconds where manual formation took over 20 hours](../claims/algorithm-reduces-instructor-workload-milliseconds.md) [+M]. Automation can cut the instructor workload of formation.
@@ -67,8 +68,9 @@ The designer chooses a method (random, instructor-assigned, self-formed, or algo
 - [Permanent and temporary teams did not differ on knowledge-test scores](../claims/permanent-vs-temporary-teams-no-dktest-difference.md) [~M]. Persistence needs a justification other than test scores.
 - [Students rated a CTF exercise as helpful for learning teammates' expertise and for role assignment](../claims/ctf-rated-helpful-expertise-recognition.md) [+M]. A short activity before formation can surface expertise.
 - [Teams judged CTF-based initial role assignments accurate, with at most one role swap](../claims/teams-confirmed-ctf-role-assignment-accuracy.md) [+W]. This is weak evidence from two teams.
-- [All teams rated a team management plan above average, with middle-grade teams lowest](../claims/team-management-plan-perception.md) [~M]. The plan is a usable add-on, but its value varies by team.
+- All teams rated a team management plan above average, with middle-grade teams lowest [~M]. The plan is a usable add-on, but its value varies by team.
 - [The article treats group composition, friendship and similarity as central antecedents of team formation](../claims/friendship-similarity-antecedents-team-formation.md) [~W]. It names the topic only and reports no findings here.
+- [Cross-disciplinary teams show greater XR technical knowledge gains than same-branch teams in a progressive AR/VR engineering course](../claims/cross-disciplinary-teams-greater-xr-learning-gains.md) [+M] — attached 2026-12-23 from Nanade S et al. (2026), which proposed "Python-based systematic team-formation algorithm and open GitHub repository".
 
 ## Related Elements
 - [Group Work](../elements/group-work.md): the activity teams carry out once formed.

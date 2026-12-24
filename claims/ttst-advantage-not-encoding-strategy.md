@@ -42,12 +42,11 @@ Laboratory experiment with 60 undergraduates learning 30 Eskimo/English pairs wh
 > "More pairs from the TTST condition than the pure ST condition were correctly completed [F(1,59) = 11.52, MSe = 2.96,p < .005]."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Experiment 3's sign test is printed as z = 1.83 for 32 against 13 subjects, but those counts give about 2.7; 1.83 is also Experiment 2's Day 2 value, so it looks like a misprint. The conclusion (reliable) is unchanged.
 
 ## Related Claims
 - [The retrieval benefit occurs at the level of individual items, not through general practice at retrieval](retrieval-benefit-item-level.md) — related
 - [The TTST advantage persists in a pure-list design, ruling out differential rehearsal (Experiment 4)](ttst-advantage-not-differential-rehearsal.md) — related
 - [Retrieval before re-presentation (TTST) improves final cued recall of nonsense-syllable/number pairs relative to pure study (Experiment 1)](ttst-beats-pure-st-nonsense-pairs.md) — related
 - [The TTST advantage replicates with meaningful Eskimo/English word pairs (Experiment 2)](ttst-beats-pure-st-eskimo-pairs.md) — related
-- Preschoolers' recall of repeated items exceeds the maximum predicted by encoding variability theories assuming independent encodings — related
 - [The testing effect replicates when test/study and study trials are presented in blocked order, ruling out retrieval of other pairs during study trials](testing-effect-replicates-blocked-order.md) — related

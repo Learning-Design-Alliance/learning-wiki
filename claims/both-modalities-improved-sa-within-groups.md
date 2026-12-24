@@ -61,3 +61,4 @@ Wilcoxon signed-rank within-group tests in the pilot RCT of 35 interns. VR SA ro
 - [VR implementation in university physical education reduced security incidents by 65% and increased independence in practice by more than 20%](vr-reduced-security-incidents-increased-independence.md) — related
 - [The VR sample group's scores were significantly higher at post-test than pre-test (mean 5.88 to 9.25), based on a within-group pre-test/post-test comparison](vr-sample-significant-prepost-gain.md) — related
 - [Skill scores increased significantly only in the simulation group, while knowledge increased in both groups](within-group-skill-gain-simulation-only.md) — related
+- [MRI completion was reported as 97.7% with VR preparation against 88.4%, with no significance test](vr-preparation-increases-mri-completion-rate.md) — related

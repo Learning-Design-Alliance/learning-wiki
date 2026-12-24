@@ -62,7 +62,7 @@ Null questionnaire results from the same RCT: structure/timing ratings did not d
 > "While no significant difference was found regarding the structure and timing of the training sessions (P = 0.59),"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The OSCE effect size of d = 0.6 in the power analysis does not fit the printed OSCE totals (66.70 SD 2.45 vs 58.61 SD 3.73), which give a d above 2.
 
 ## Related Claims
 - [VR-trained trainees outperform lecture-trained trainees on all three post-training OSCE stations and on total OSCE score in mass casualty management](vr-training-higher-osce-all-stations.md) — related
@@ -71,4 +71,4 @@ Null questionnaire results from the same RCT: structure/timing ratings did not d
 - [Learning gain from pre- to post-test is significantly greater for VR-trained trainees than for lecture-trained trainees in mass casualty management](vr-training-greater-learning-gain-mci.md) — related
 - [Immersive virtual reality disaster training improved emergency nurses' preparedness and self-efficacy with short-term retention](immersive-vr-training-improved-preparedness-self-efficacy.md) — related
 - [VR training for mass casualty incidents shows high overall acceptability and applicability for most users, with exceptions for users experiencing obstacles](vr-mci-training-high-acceptability.md) — related
-- VR training increased reflective thinking and decision-making more than traditional training in ECE trainees — related
+- [XR users felt more confident using the learning system than Desktop users (SUS9, Cohen's d = −0.9)](xr-users-more-confident-sus9.md) — related

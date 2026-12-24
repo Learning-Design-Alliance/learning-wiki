@@ -17,7 +17,7 @@ sources:
 # Three presentation versions: PowerPoint only, PowerPoint with a circle overlay of the teacher's eye movements, and PowerPoint with an inversed blur of the material
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 2 claims (2 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · 2 claims (2 for) · 1 study (1 causal), `q3` · 1 of 1 report an effect size · 2 claims rest on one study
 
 ## Description
 The proof-of-concept manipulated how students in a live classroom received the teacher's gaze information. Per the article, students saw the PowerPoint only, or the PowerPoint "with an overlay of the teacher's eye movements as a circle" or "as an inversed blurring of the material". These three versions constitute the conditions across which gaze-following and learning outcomes were compared in the study.

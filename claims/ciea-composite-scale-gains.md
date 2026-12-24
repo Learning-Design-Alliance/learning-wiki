@@ -68,5 +68,4 @@ Same ANOVA analysis of the overall General Adaptation score; the article reports
 
 ## Related Claims
 - [Five-month implementation of the CIEA produced significant group-by-time interactions favouring the experimental group on five of eight basic social-behaviour scales](ciea-improved-five-basic-social-behaviour-scales.md) — related
-- Before implementation the experimental and control groups were equivalent on nearly all social-behaviour scales, differing only on Secure-Anxious — related
 - [The CIEA did not produce a significant group-by-time difference on the Prosocial-Egotistical basic scale](ciea-no-prosocial-scale-effect.md) — related

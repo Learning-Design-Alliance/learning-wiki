@@ -42,7 +42,7 @@ Exploratory within-group bivariate Pearson correlation using system-log session 
 > "A Pearson correlation between iteration frequency and the design quality gain score (posttest minus pretest) was significant and positive, r(37) = 0.41, p = 0.009."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The ANCOVA table does not fit the printed descriptives: for creative performance and self-efficacy the error mean squares (0.384, 1.247) imply residual SDs (0.62, 1.12) larger than the raw post-test SDs (0.54-0.59, 1.02-1.08), which a covariate can only reduce, and for design quality an adjusted difference of 0.33 with error 0.121 gives F of about 17, not 9.87. The printed d values do fit the means and SDs.
 
 ## Related Claims
 - [After controlling for pretest performance, students receiving AI-supported iterative feedback earned higher design quality scores than students in teacher-led critique](aiff-higher-design-quality-than-teacher-led-critique.md) — related

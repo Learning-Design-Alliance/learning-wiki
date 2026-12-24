@@ -53,4 +53,4 @@ Where drill materials isolate one process or one set at a time, the article reco
 -
 
 ## Key Sources
-- Zirbes, L. (1919). A Problem for Careful Research: How Does the Ability to Make Rapid Mental Adjustments Affect Test Scores and Pupil Achievements? The Journal of Educational Psychology. https://www.google.com/search?q=%22How+Does+the+Ability+to+Make+Rapid+Mental+Adjustments+Affect+Test+Scores+and+Pupil+Achievements%22+Zirbes
+- Zirbes, L. (1921). Department for discussion of research problems. A problem for careful research: How does the ability to make rapid mental adjustments affect test scores and pupil achievements? *Journal of Educational Psychology, 12*(1), 44-49. [doi:10.1037/h0067548](https://doi.org/10.1037/h0067548)

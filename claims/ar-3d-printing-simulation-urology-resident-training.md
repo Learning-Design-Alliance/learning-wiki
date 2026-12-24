@@ -54,7 +54,7 @@ Narrative review synthesis reporting the reviewed meta-analysis (Xiong et al.) f
 - [Simulation-based training should be incorporated into surgical curricula targeting novice learners](simulation-training-should-be-incorporated-into-curricula.md) — a broader claim this one bears on
 - [AR-assisted training improves OSATS Global scores in novice laparoscopic learners](ar-training-improves-osats-global-laparoscopic.md) — a narrower finding that bears on this claim
 - [Only one included study assessed predictive validity, showing a curriculum including body donor lab sessions improved real-patient laparoscopic performance over conventional training](single-predictive-validity-study-palter.md) — a broader claim this one bears on
-- [Simulation-based training improves laparoscopic performance time in the operating room](simulation-training-improves-performance-time.md) — a broader claim this one bears on
+- [Most studies in a review found that simulation-based training shortened laparoscopic performance time in the operating room or on a porcine model](simulation-training-improves-performance-time.md) — a broader claim this one bears on
 - [All participants improved their surgical performance over the course of the training sessions](all-attendees-improved-surgical-performance-training.md) — related
 - [Low-cost physical simulators embedded in a urological emergency curriculum produced statistically significant performance improvements](urologic-emergency-physical-simulation-curriculum-gains.md) — related
 - [No augmented reality application for medical training has completed a full validation process, and no follow-up studies on skill retention or clinical improvement could be identified](no-ara-completed-full-validation-process.md) — related

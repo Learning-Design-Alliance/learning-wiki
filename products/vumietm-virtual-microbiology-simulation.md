@@ -23,8 +23,8 @@ A commercially available interactive digital application developed for simulatin
 - **VUMIE™ virtual microbiology simulation for clinical microbiology education**: VUMIE™ is a commercially available virtual microbiology simulation incorporated into a second-year integrated pharmacotherapeutics course for Bachelor of Pharmacy students. The article describes it as 'an interactive digital microbiology application which simulates workflow in a microbiology laboratory using visually accurate workspace, equipment, and consumables'. Students completed three 1–2 h sessions covering Gram staining, media, biochemical tests and susceptibility testing; the software provided instant results and a lab report showing errors made during the activity. (Baumann-Birkbeck L et al. (2021))
 
 ### Claims
-- [VUMIE™ produced learning outcomes statistically comparable to the wetlab, with no significant difference between the two interventions](../claims/vumie-wetlab-comparable-outcomes-no-significant-difference.md) [+M]
-- [Overall Gram stain skills improved significantly from baseline after VUMIE™ but not after the wetlab alone](../claims/gram-stain-skills-wetlab-nonsignificant-vumie-significant.md) [+M]
+- [Students' self-rated knowledge, skills and confidence did not differ significantly after a virtual microbiology simulation (VUMIE™) and after a wetlab](../claims/vumie-wetlab-comparable-outcomes-no-significant-difference.md) [+M]
+- [Students' self-rated Gram stain skills were significantly above baseline after VUMIE™ but not after the wetlab, though both groups' mean rating was the same (3.9 of 5)](../claims/gram-stain-skills-wetlab-nonsignificant-vumie-significant.md) [+M]
 
 ## Related Products and Programmes
 -

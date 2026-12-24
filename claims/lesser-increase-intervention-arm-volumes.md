@@ -47,4 +47,3 @@ Abstract-reported per-protocol percentages of change in summed volumes; the arti
 ## Related Claims
 - [Baseline volume moderated the intervention effect: groups with the highest baseline test ordering and prescription volumes showed the largest improvements](highest-baseline-volumes-largest-improvements.md) — related
 - [Audit and feedback with peer review in existing local quality improvement collaboratives showed no intention-to-treat effect on GPs' test ordering or prescribing volumes](itt-null-audit-feedback-peer-review-lqic.md) — a broader claim this one bears on
-- Per-protocol analysis showed desired-direction differences for about half the clinical topics, with larger improvements in practices with the highest baseline volumes — related

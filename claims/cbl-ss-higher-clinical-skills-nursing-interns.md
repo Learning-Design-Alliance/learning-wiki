@@ -46,9 +46,10 @@ Non-randomized two-group quasi-experiment with 72 complete cases (37 interventio
 
 ## Related Claims
 - [Clinical theory scores did not differ significantly between CBL-SS and conventional teaching groups after FDR correction](cbl-ss-clinical-theory-no-difference.md) — related
-- CBL combined with scenario simulation showed favourable short-term acceptability among intervention-group interns — related
 - [After teaching, medical interns taught with practical training scenario simulation score significantly higher on all Mini-CEX clinical-skill dimensions than interns taught with bedside teaching](simulation-teaching-higher-minicex-post-teaching.md) — related
 - [All evaluated critical-thinking disposition domains and the total score were higher in the CBL-SS group and remained significant after FDR correction](cbl-ss-critical-thinking-disposition-higher.md) — related
 - [Scenario simulation combined with case teaching improved doctor-patient communication skills more than traditional lecture-based training](scenario-simulation-improves-doctor-patient-communication.md) — related
 - [Undergraduate medical students receiving integrated PBL combined with LBC scored significantly higher than LBC-only students in most clinical examinations (all P < .01)](integrated-pbl-lbc-higher-clinical-exam-scores.md) — related
 - [PBL-CBL-RISE integrated teaching raised post-internship practical assessment scores significantly higher than traditional instruction](pbl-cbl-rise-higher-practical-scores-pharmacy-interns.md) — related
+- [Case-based scenario simulation teaching produced higher theoretical CPR exam scores than conventional lecture-based instruction in medical and nursing interns](case-scenario-simulation-higher-cpr-theoretical-scores.md) — related
+- [Self-reported learning burden did not differ significantly between interns taught CPR by case-based scenario simulation and lecture-based peers](case-scenario-simulation-no-extra-learning-burden.md) — related

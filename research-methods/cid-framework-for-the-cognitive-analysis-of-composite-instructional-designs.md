@@ -28,7 +28,7 @@ The CID framework (a framework for the cognitive analysis of composite instructi
 ### Claims
 - [PS-I instructional designs can improve conceptual understanding and transfer when design principles are met](../claims/ps-i-improves-conceptual-understanding-transfer.md) [+M]
 - [PS-I effects did not replicate in all domains: null sequence effects in Bayesian reasoning, javelin throwing, and inquiry-skill sequencing](../claims/ps-i-null-results-new-domains.md) [~W]
-- [Worked-example preparation deepens subsequent learning via more elaboration during the future-learning phase](../claims/worked-example-preparation-more-elaboration-future-learning.md) [+W]
+- [Preparing with a worked example led to more elaboration during the following learning phase than inventing did](../claims/worked-example-preparation-more-elaboration-future-learning.md) [+W]
 - [Inventing-phase failure was unproductive: invented solutions did not correlate with transfer, but suboptimal inventions related to lower interest and learning time](../claims/inventing-failure-unproductive-no-transfer-correlation.md) [~W]
 - [In the Bayesian-reasoning problem-solving phase, most students generated only one solution attempt, far fewer than in the original variance study](../claims/few-solution-attempts-bayesian-problem-solving.md) [+M]
 - [Students' generated solutions rarely matched the erroneous solutions included in the explicit instruction phase](../claims/mismatch-generated-instructed-solutions-bayesian.md) [+M]

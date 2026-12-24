@@ -41,12 +41,12 @@ The article details an implementable warm-up protocol: each student's previous-s
 
 ## Claims
 
-- [All four groups improved physical and technical performance over the nine-week program, with control gains indicating substantial practice/familiarization effects](../claims/control-group-practice-familiarization-gains.md) [+W]
+- [All four groups improved physical and technical performance over the nine-week program; the very large technical gain even in the control group likely reflects practice or familiarization](../claims/control-group-practice-familiarization-gains.md) [+W]
 - [Feeling-scale (affective) scores increased with large effects in the combined and music-only conditions relative to a control group whose affect deteriorated](../claims/preferred-music-feeling-scale-improvement.md) [+W]
 - [Ratings of perceived exertion showed no significant main effects of time, group, or time × group across the intervention](../claims/rpe-no-significant-effects.md) [+W]
 - [Post hoc subgroup correlations were significant for technical–distance change in the combined group and affect–technical change in the music group, with no whole-cohort correlation](../claims/subgroup-change-correlations-hypothesis-generating.md) [+W]
-- [Combined VSM and preferred music during warm-up is associated with medium-to-large descriptive effect-size advantages over control in shot-put distance across a nine-week learning program](../claims/vsm-preferred-music-combined-shot-put-distance.md) [+W]
-- [Combined VSM and music, and VSM alone, produced larger technical-score gains than control at formative and summative assessments](../claims/vsm-technical-score-gains-vs-control.md) [+W]
+- [Combined VSM and preferred music during warm-up showed medium descriptive advantages over control in shot-put distance across a nine-week program, though the time × group interaction was not significant](../claims/vsm-preferred-music-combined-shot-put-distance.md) [+W]
+- [Classes given combined VSM and music, or VSM alone, showed larger technical-score gains than the control class at formative and summative assessments](../claims/vsm-technical-score-gains-vs-control.md) [+W]
 
 ## Related Strategies
 - 

@@ -39,7 +39,7 @@ The article recommends pairing educational chatbots with established teaching me
 
 ## Claims
 
-- [Chatbot-based learning environments act as drivers of student engagement and instruments for educational inclusiveness](../claims/chatbot-environments-engagement-inclusiveness.md) [+W]
+- [A literature review reports that chatbot-based learning environments are seen as drivers of student engagement and instruments for educational inclusiveness](../claims/chatbot-environments-engagement-inclusiveness.md) [+W]
 - [Educational chatbots offer continuous interaction with instructional support and feedback tailored to individual needs](../claims/chatbots-continuous-interaction-tailored-feedback.md) [+W]
 - [Educational chatbots provide targeted, immediate assistance and constant access to online STEM content at any time](../claims/chatbots-targeted-immediate-assessment-stem.md) [+W]
 
@@ -49,6 +49,7 @@ The article recommends pairing educational chatbots with established teaching me
 - [Use AI chatbots as supportive, non-autonomous supplements in dental education and practice, with expert oversight](ai-as-supplementary-non-autonomous-dental-tool.md)
 - [Combine digital assessment systems with traditional teaching methods rather than replacing them](combine-digital-and-traditional-dental-teaching.md)
 - [Use VR simulation as a supplement to, not a replacement for, traditional audiology training](vr-as-supplement-to-traditional-audiology-training.md)
+- [Supplement rule-based writing instruction with an interactive chatbot for extra explanation and practice](chatbot-supplement-rule-based-writing-instruction.md)
 
 ## Examples
 -

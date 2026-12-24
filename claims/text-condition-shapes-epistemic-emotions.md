@@ -70,6 +70,5 @@ Same text-level mixed-model analyses: positive refutation texts raised curiosity
 - [Paragraphs presenting inconsistent information in refutation texts elicit activating epistemic emotions and suppress deactivating emotions, with text condition × paragraph interactions](inconsistent-paragraphs-activate-epistemic-emotions.md) — related
 - [Negative in-the-moment emotions toward correct-outcome sentences predict significantly lower open-ended knowledge revision scores](negative-emotions-correct-outcome-predict-lower-revision.md) — related
 - [Attending a game session rather than a lecture increased all epistemic emotions except boredom among university students in a Diplomacy-based international relations course.](game-sessions-increase-epistemic-emotions-except-boredom.md) — related
-- Epistemic emotions showed no significant carry-over (autoregressive) stability from one course session to the next, except boredom after session type was included. — related
 - [Reading standard, positive, or negative refutation texts yields significantly higher open-ended explanation scores than reading non-refutation texts in adults](refutation-texts-explanation-knowledge-revision-adults.md) — related
 - [Negative feedback elicits stronger negative emotional responses than positive feedback.](negative-feedback-stronger-negative-emotions.md) — related

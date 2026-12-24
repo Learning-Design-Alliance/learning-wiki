@@ -17,7 +17,7 @@ sources:
 # Dyad practice protocol with alternating active and observer roles
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 4 claims (3 for, 1 mixed) · 1 study (1 causal), `q3` · 1 of 1 report an effect size · 4 claims rest on one study
+> **Evidence** · 3 claims (3 for) · 1 study (1 causal), `q3` · 1 of 1 report an effect size · 3 claims rest on one study
 
 ## Description
 An implementable dyad practice recipe: paired students alternate between actively managing the simulated encounter and observing the partner, may suggest, comment, or discuss essential steps, and continue working in pairs while writing patient workups, with discussion time self-regulated. The article instructed pairs "to alternate between actively managing the patient encounter and observing their partner, to ensure equal amounts of hands-on time".
@@ -45,7 +45,6 @@ An implementable dyad practice recipe: paired students alternate between activel
 - [Dyad practice prompts higher confidence in managing future patient encounters than single practice](../claims/dyad-training-higher-confidence-patient-management.md) [+W]
 - [Dyad practice yields higher patient-encounter performance test scores than single practice 2 weeks after training](../claims/dyad-training-higher-patient-encounter-performance.md) [+W]
 - [Dyad practice advantage concentrates on the RIME Manager element, with no significant differences on Reporter, Interpreter, or Educator elements](../claims/dyad-training-manager-element-advantage.md) [+W]
-- [Rater agreement on the performance test was moderate (ICC 0.69) and the two raters differed significantly on Reporter and Manager elements](../claims/rater-agreement-and-rater-differences-rime-elements.md) [~W]
 
 ## Related Strategies
 

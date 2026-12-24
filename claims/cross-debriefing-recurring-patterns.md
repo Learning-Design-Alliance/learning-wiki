@@ -49,3 +49,4 @@ Second-step LLM analysis comparing AI-generated evaluations across all 30 sessio
 - [Experts identified recurring quality problems in LLM-generated OSCEs: leading cues, vignette-script inconsistencies, and overly theoretical content](expert-identified-quality-problems-llm-generated-osces.md) — related
 - [Recurring benefits of GenAI in STEAM education include engagement, teacher productivity, and creativity when supported by sound pedagogy](genai-steam-benefits-engagement-productivity.md) — related
 - [An LLM prompted with the DASH framework produced a complete structured evaluation across all 6 DASH elements for 100% of 30 real postsimulation debriefings](llm-dash-debriefing-analysis-feasibility.md) — a broader claim this one bears on
+- [Instructor qualitative feedback found ChatGPT strong in objectives and structured debriefing but deficient in consistent provision of dynamic vital signs](chatgpt-vital-signs-provision-deficiency.md) — related

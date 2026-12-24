@@ -37,14 +37,13 @@ Kleinbeck, C., Schieber, H., Kreimeier, J., Martin-Gomez, A., Unberath, M., and 
 
 `q3 · i?` · `causal · r2`
 
-Two-way repeated-measures MANOVA on objective line-following measures (duration, mean error, SD of deviation) from the VR study; two outlier trials were removed. No effect size was printed for the nulls.
+Two-way repeated-measures MANOVA on objective line-following measures (duration, mean error, SD of deviation) from the VR study; two outlier trials were removed. The printed effect sizes were η2p = .007 for avatar type, .069 for injury and .058 for the interaction; equivalence was not tested.
 
 > "There was no statistically significant interaction effect between Avatar Type and Injury, F(3, 37) = .759, p = .524,Wilks′Λ = .942, η2p = .058. There also was no statistically significant main effect of Avatar Type, F(3, 37) = .087, p = .967,Wilks′Λ = .993, η2p = .007, or Injury, F(3, 37) = .912, p = .445,Wilks′Λ = .931, η2p = .069, on the dependent variables."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Some printed statistics do not agree with each other: the arousal and valence rows are swapped between Tables 1 and 2; F(1, 41) = .450 for body ownership is printed with p = .833 (it gives about .51); and F(1, 41) = 6.08 is printed with p < .001 (it gives about .02). None changes which results are significant.
 
 ## Related Claims
-- [Task completion time on the line-following task decreases across repeated trials regardless of avatar condition](line-following-duration-decreases-over-trials.md) — related
 - [Virtual injuries on an embodied avatar do not negatively affect users' subjective vitality or affective valence](virtual-injuries-no-vitality-decrease.md) — related
 - [Embodying a skeleton avatar or an injured avatar does not reduce virtual body ownership compared to a healthy human avatar](anatomical-injured-avatars-no-ownership-loss.md) — related

@@ -1,7 +1,7 @@
 ---
 type: claim
-title: When total learning time is fixed, permitting learners to skip feedback after retrieval improves delayed final recall compared with mandatory feedback
-description: When total learning time is fixed, permitting learners to skip feedback after retrieval improves delayed final recall compared with mandatory feedback
+title: "When total learning time is fixed, allowing feedback after retrieval to be skipped, by the learner or by a computer, improves delayed final recall compared with mandatory feedback"
+description: "When total learning time is fixed, allowing feedback after retrieval to be skipped, by the learner or by a computer, improves delayed final recall compared with mandatory feedback"
 id: skipping-feedback-fixed-time-improves-recall
 status: review
 generated:
@@ -9,7 +9,6 @@ generated:
   at: 2026-10-16
 evidence_strength: moderate
 newest_evidence: 2010
-source_checked: 2026-12-05
 sources:
   - id: matthew-jensen-hays-2010
     resource: "https://doi.org/10.3758/PBR.17.6.797"
@@ -21,11 +20,11 @@ sources:
     rigour: 2
 ---
 
-# When total learning time is fixed, permitting learners to skip feedback after retrieval improves delayed final recall compared with mandatory feedback
+# When total learning time is fixed, allowing feedback after retrieval to be skipped, by the learner or by a computer, improves delayed final recall compared with mandatory feedback
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
-> **Currency** · newest study 2010 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2010 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
 `q3 i?` Final recall was reliably greater when feedback skipping was permitted (M = .72) than when it was forbidden (M = .63). [→ Matthew Jensen Hays 2010](#matthew-jensen-hays-2010)

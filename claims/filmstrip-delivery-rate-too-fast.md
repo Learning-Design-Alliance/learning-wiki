@@ -46,5 +46,4 @@ From the results of the questionnaire and examination administered after the fou
 
 ## Related Claims
 - [Most graduate engineering students were willing to accept sound filmstrips for instruction, but many wanted opportunities to ask questions](students-accept-filmstrips-want-questions.md) — related
-- Sound was recorded on an inexpensive tape recorder for the filmstrip materials — related
 - [Sound filmstrips and classroom lectures produced no significant difference in learning among graduate engineering students](sound-filmstrips-no-significant-difference-lectures.md) — related

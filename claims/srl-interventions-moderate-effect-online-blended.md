@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Self-regulated learning interventions have a moderate effect (0.65) on learning outcomes in online and blended environments
-description: Self-regulated learning interventions have a moderate effect (0.65) on learning outcomes in online and blended environments
+title: "In a meta-analysis of 15 intervention and association studies, self-regulated learning had a moderate pooled effect size (0.65) on learning outcomes in online and blended environments"
+description: "In a meta-analysis of 15 intervention and association studies, self-regulated learning had a moderate pooled effect size (0.65) on learning outcomes in online and blended environments"
 id: srl-interventions-moderate-effect-online-blended
 status: review
 generated:
@@ -9,7 +9,6 @@ generated:
   at: 2026-10-02
 evidence_strength: moderate
 newest_evidence: 2024
-source_checked: 2026-12-04
 sources:
   - id: guntur-2024
     resource: "https://doi.org/10.24059/olj.v28i3.4025"
@@ -21,14 +20,14 @@ sources:
     rigour: 2
 ---
 
-# Self-regulated learning interventions have a moderate effect (0.65) on learning outcomes in online and blended environments
+# In a meta-analysis of 15 intervention and association studies, self-regulated learning had a moderate pooled effect size (0.65) on learning outcomes in online and blended environments
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · quant-synthesis `r2` · `q3` · `i2` medium
-> **Currency** · newest study 2024 · checked against its sources 2026-12-04 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2024 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i2` Across 15 studies combined under a random effects model, SRL interventions showed a moderate effect size of 0.65 on learning outcomes in online and blended environments. [→ Guntur 2024](#guntur-2024)
+`q3 i2` Across 15 studies combined under a random effects model, self-regulated learning showed a moderate pooled effect size of 0.65 on learning outcomes in online and blended environments. [→ Guntur 2024](#guntur-2024)
 
 ## Evidence
 
@@ -38,7 +37,7 @@ Guntur, M., & Purnomo, Y. W. (2024). A Meta-Analysis of Self-Regulated Learning 
 
 `q3 · i2` · `quant-synthesis · r2`
 
-Meta-analysis of 15 studies (5,519 participants) from Scopus, IEEE Explore, and ERIC, using Cohen's d under a random effects model. The forest plot yielded a pooled effect size of 0.65, which the authors classify as "moderate" per Cohen et al.'s thresholds (moderate = 0.50–0.80).
+Meta-analysis of 15 studies (5,519 participants) from Scopus, IEEE Explore, and ERIC, which examined either the effect of self-regulated learning or its association with learning outcomes, using Cohen's d under a random effects model. The forest plot yielded a pooled effect size of 0.65, which the authors classify as "moderate" per Cohen et al.'s thresholds (moderate = 0.50–0.80).
 
 > "Figure 3 shows that a random effects model (RE Model) with a value of 0.65 was found. This means that self-regulated learning intervention studies affect learning results in online and blended environments by 65%"
 
@@ -58,23 +57,22 @@ The "65%" is the source's own wording for a pooled Cohen's d of 0.65; a d of 0.6
 <!-- synthesis:end -->
 
 ## Discussion
+Problems in the article itself, found on checking this page against it: Table 3 prints p values above 1 (1.75, 7.90, 6.55) beside Qb values of 173.87, 161.69 and 234.39, yet reports no moderator as significant; the text also counts 21 effect-size categories (5 low, 9 moderate, 7 large) for 15 studies.
 
 ## Related Claims
 
 - [Self-regulated learning improves achievement](self-regulated-learning-improves-achievement.md) — the general claim this finding bears on, with the studies behind it
 - [SRL interventions combining metacognitive, cognitive, and motivational components were most frequent and, per the authors, had the greatest impact](mixed-srl-strategy-interventions-greatest-impact.md) — related
-- [The effect of SRL interventions does not differ significantly by course type, SRL strategy type, school level, or learning context](srl-effect-no-significant-moderator-differences.md) — related
-- Effect sizes across SRL intervention studies are highly heterogeneous, requiring a random effects model — related
+- [One meta-analysis reports that the effect of self-regulated learning does not differ by course type, strategy type, school level or learning context, but its printed statistics contradict this for all but strategy type](srl-effect-no-significant-moderator-differences.md) — related
 - [Publication bias is unlikely to explain the consistency of SRL intervention effect sizes](srl-meta-analysis-no-publication-bias.md) — related
 - [In a randomized trial of SRL interventions in an online mathematics preparation course, group and time interacted significantly on SRL knowledge, self-efficacy and the SRL overall score, with Group TDP (training + diary + peer feedback) showing the most prominent gains](srl-web-training-peer-feedback-group-by-time-interaction-online-math-prep.md) — related
 - [Web-based SRL training combined with a learning diary (Group TD) produced statistically significant pre-post gains in SRL knowledge, the SRL overall score and self-efficacy, but not in mathematics scores, among prospective university students in an online preparation course](web-based-srl-training-with-diary-raises-srl-knowledge-and-self-efficacy-not-math.md) — related
 - [A daily learning diary alone (Group D) did not produce statistically significant pre-post gains on any measured outcome in an online mathematics preparation course](learning-diary-alone-no-significant-srl-gains-online-math-prep-course.md) — related
 - [SRL interventions in a four-week online mathematics preparation course did not significantly change the mathematics overall score (interaction marginal), while the mathematics focus score on self-chosen chapters showed a statistically significant group by time interaction](srl-interventions-math-overall-score-marginal-focus-score-significant-online-prep-course.md) — related
-- [Self-regulated learning strategies have a large pooled effect (d = 0.859) on academic achievement across 21 Turkish studies](srl-strategies-large-effect-academic-achievement.md) — related
+- [Self-regulated learning strategies show a large pooled association (d = 0.859) with academic achievement across 21 Turkish studies, 12 of them correlational](srl-strategies-large-effect-academic-achievement.md) — related
 - [Measuring the impact of math instruction and interventions is key to improving students' overall math performance](measuring-math-impact-key-to-improving-performance.md) — related
 - [Self-management interventions significantly and positively impact academic outcomes (achievement and work completion) in single-case design studies](sm-interventions-improve-academic-outcomes-scd.md) — related
 - [Blended implementation models matched to learner skill level: high-touch blended for lowest-skilled learners, online courses for more advanced students](blended-high-touch-lowest-skilled-adults.md) — related
-- A survey of 100 leading companies found 86 percent use blended learning strategies combining an average of 4.8 different modalities — related
 - [In association-rule mining of survey data from 530 college students in online courses, goal setting, environment structuring and time management were the strategies most often associated with lower digital distraction](srl-strategies-associated-lower-digital-distraction.md) — related
 - [The GenAI feedback group showed a statistically significant post-intervention improvement in the Task Strategies dimension of SRL compared with the tutor group](genai-feedback-improved-task-strategies-srl.md) — a narrower finding that bears on this claim
 - [Forming implementation intentions produces a medium-to-large positive effect (d = .65) on goal attainment across 94 independent tests](implementation-intentions-improve-goal-attainment.md) — related
@@ -89,7 +87,6 @@ The "65%" is the source's own wording for a pooled Cohen's d of 0.65; a d of 0.6
 - [SRL interventions produce large average effects on academic and motivational outcomes, per meta-analytic syntheses](srl-interventions-large-average-effects.md) — related
 - [Interventions targeting motivation produce positive achievement outcomes of medium average size (d = 0.49) regardless of which motivation theory underlies them](motivation-interventions-achievement-d049-theory-agnostic.md) — related
 - [Metacognitive scaffolding outperforms conceptual scaffolding alone in online learning environments](metacognitive-scaffolding-outperforms-conceptual.md) — related
-- Under Cohen's model, the effect of e-learning on academic achievement is interpreted as a statistically significant moderate positive effect — related
 - [Evidence-based learning, blended learning and computer-based learning combined with STEM showed large significant effects on learning achievement](seitla-evidence-blended-computer-large-effects.md) — related
 - [Risk competence scores rose from pre-test to post-test among students in the blended learning program (Cohen's d = 2.61)](blended-re-c-program-large-overall-gain.md) — related
 - [Self-assessment and peer-assessment interventions have positive effects on self-regulated learning strategies and affective outcomes (Hedges' g = 0.205 to 0.683)](sa-pa-positive-effects-srl-strategies-affective-outcomes.md) — related

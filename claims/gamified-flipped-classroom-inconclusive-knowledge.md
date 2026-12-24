@@ -43,7 +43,7 @@ Subgroup analysis of two RCTs (n=99) of gamified flipped classroom/animation app
 > "These interventions (two studies, n=99) exhibited a large effect size (SMD=1.62, 95% CI [0.18, 3.43]) with extremely high heterogeneity (I 2=96%). However, the confidence interval crossing zero indicates nonsignificant effects"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The flipped-classroom subgroup prints SMD = 1.62, 95% CI [0.18, 3.43] but the text says the interval crosses zero; 1.62 is the midpoint of [-0.18, 3.43], so a minus sign was probably dropped.
 
 ## Related Claims
 - [Heterogeneity across flipped-classroom studies was consistently high (I² > 90%) and was largely not explained by prespecified subgroup analyses, indicating context-dependent effects](flipped-classroom-high-heterogeneity-context-dependent.md) — a broader claim this one bears on
@@ -55,7 +55,6 @@ Subgroup analysis of two RCTs (n=99) of gamified flipped classroom/animation app
 - [Gamified clinical skill learning produces the largest effects on skill performance, with very high between-study heterogeneity](gamified-learning-skill-performance-largest-effect.md) — related
 - [School-based EdTech interventions show a moderate positive pooled effect on student attainment (d = 0.4), with high heterogeneity across studies](edtech-pooled-effect-attainment-d-0-4.md) — related
 - [Flipped classrooms are associated with improved self-directed learning ability in medical education (pooled SMD = 2.54), but extreme heterogeneity precludes interpreting this as a uniform effect](flipped-classroom-self-directed-learning-ability.md) — related
-- Substantial heterogeneity in intervention design, outcome measures, and feedback structures limited comparability across reviews, and no pooled meta-analysis was feasible — related
 - [Evidence on clinical reasoning teaching strategies is inconclusive, so no specific teaching strategy can currently be recommended](no-clinical-reasoning-strategy-recommendable-inconclusive-evidence.md) — related
 - [Greater question spacing in a gamified spaced-education game (four questions every 4 days) yields higher posttest scores than two questions every 2 days](spaced-education-question-spacing-improves-knowledge.md) — related
 - [Gamified flipped classroom did not significantly improve nursing students' skills performance compared with conventional flipped classroom](gamified-fc-no-skills-performance-gain.md) — related

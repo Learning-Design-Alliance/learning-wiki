@@ -71,9 +71,7 @@ Study 2 evaluated a behavioural-based coaching program with trainee accountants.
 - [Academic Self-Concept](../learner-variables/academic-self-concept.md) — outcome: instruction changes it
 
 ## Related Claims
-- A combined cognitive and behavioural coaching program outperformed cognitive-only and behavioural-only programs for academic performance, with gains maintained at follow-up only for the combined program. — related
-- Participation in a solution-focused cognitive-behavioural life coaching program is associated with significantly enhanced mental health, quality of life and increased goal attainment in normal adults. — related
-- [Using the ITS reduced executive state-math anxiety and improved algebra learning across conditions](its-reduces-executive-state-ma-improves-algebra.md) — related
+- [Executive state-math anxiety fell and algebra scores rose from before to after using an algebra tutoring system, in both versions and with no untreated comparison group](its-reduces-executive-state-ma-improves-algebra.md) — related
 - [Problem-based curricula enhance deep approaches and discourage surface approaches compared with subject-based curricula](problem-based-curricula-deep-approach-advantage.md) — related
 - [Across all RCTs, mindfulness-based interventions significantly improve mindfulness, executive functioning, attention, depression, anxiety/stress and negative behaviours in youth, with small effect sizes](mbis-small-positive-effects-all-rcts-youth.md) — related
 - [Students whose anxiety, surprise or enjoyment decreased over the course achieved more positive learning-outcome change than students with stable trajectories in those emotions.](decreasing-emotions-linked-better-learning-gains.md) — related
@@ -81,4 +79,5 @@ Study 2 evaluated a behavioural-based coaching program with trainee accountants.
 - [School-based PSC programs improve students' self-esteem, relationships, school performance and reduce stress, anxiety, depression, bullying and violence compared to controls](psc-programs-improve-mental-health-and-school-outcomes.md) — related
 - [Non-significant changes in deep and surface learning approaches for intervention versus control groups](curriculum-embedded-interventions-null-learning-approach.md) — related
 - [Peer mentoring did not significantly reduce anxiety or depression in operating room students](peer-mentoring-no-anxiety-depression-reduction-or-students.md) — related
-- [Coaching interventions improve psychological well-being outcomes including depression, anxiety, and stress in graduate health professions students](coaching-improves-psychological-wellbeing.md) — related
+- [In two randomised trials, coaching programs were followed by short-lived reductions in depression and anxiety in one and lower perceived study stress in the other, with no difference on most other well-being measures](coaching-improves-psychological-wellbeing.md) — related
+- [High-ability students' self-reported deep learning strategy and overall deep approach fell during an online enrichment program, while a comparison group showed no significant change](enrichment-program-high-ability-self-reported-deep-strategy-fell.md) — related

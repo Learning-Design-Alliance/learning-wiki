@@ -67,7 +67,7 @@ Regression models for knowledge acquisition showed the predictors "hardly explai
 ## Related Claims
 - [PS-DI learners consulted the reference book on supplier selection procedure far more often than DI-PS learners (d = .83)](ps-di-more-reference-book-use.md) — related
 - [Overall problem-solving performance did not differ significantly between DI-PS and PS-DI (p = .08)](overall-problem-solving-performance-no-significant-difference.md) — related
-- [Instructional design and preferences interacted in predicting knowledge: DI-PS assignment and DI-PS preference were negatively associated with conceptual knowledge gain](design-preference-interaction-knowledge-gains.md) — related
+- [Preference for DI-PS was negatively associated with conceptual knowledge gain while assignment to DI-PS had no significant effect; for procedural knowledge, design and preference interacted](design-preference-interaction-knowledge-gains.md) — related
 - [DI-PS significantly outperformed PS-DI on the two supplier-reasoning problem-solving criteria (d = .60 and d = .64)](di-ps-outperforms-ps-di-supplier-reasoning-criteria.md) — related
 - [PS-DI learners reported higher intrinsic in-scenario cognitive load during problem solving (d = .53)](ps-di-higher-intrinsic-in-scenario-cognitive-load.md) — related
 - [Notetaking was not a significant predictor of knowledge acquisition](notetaking-not-significant-predictor.md) — related

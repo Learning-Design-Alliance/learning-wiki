@@ -46,6 +46,9 @@ The article recommends integrating ChatGPT into the classroom as a supplementary
 - [Implement AI-peer integrated feedback as a standardized two-phase revision cycle with rubric-aligned prompting and instructor monitoring](ai-peer-integrated-feedback-cycle-strategy.md)
 - [Rather than prohibiting ChatGPT, educators can allow classroom use and facilitate dialogue about its benefits and drawbacks](chatgpt-classroom-dialogue-not-prohibition.md)
 - [Integrate GAI tools like ChatGPT with technical support, pedagogical balance, and instructor guidance](strategy-gai-classroom-integration-support-balance.md)
+- [Combine AI interventions with traditional pedagogical approaches to balance cognitive benefits against over-reliance](balance-ai-integration-with-traditional-pedagogy.md)
+- [Use AI chatbots such as ChatGPT as practice partners to supplement traditional grammar instruction on persistent problem areas like subject-verb agreement](chatgpt-practice-partner-supplement-grammar-instruction.md)
+- [Integrate chatbots as supplementary science instruction with teacher training and safeguards against overreliance](chatbot-supplementary-science-instruction-strategy.md)
 
 ## Examples
 -

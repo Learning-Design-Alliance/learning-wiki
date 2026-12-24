@@ -78,3 +78,5 @@ The benchmark compares models from the deep learning family only; it does not in
 - [LSTM-based Deep Knowledge Tracing reached AUC 0.85 on Khan Academy eighth-grade math data, a notable improvement over standard BKT's AUC 0.68](dkt-lstm-auc-0-85-khan-math.md) — related
 - [KC-supervised fine-tuned BERT initialization yields small test-AUC gains over matched baselines on ASSISTments 2009 and 2012, with unchanged or lower accuracy](kc-supervised-bert-small-auc-gains.md) — related
 - [PSI-KT achieves robustly higher within-learner prediction accuracy than baselines on three online-learning datasets, except in the largest cohorts](psi-kt-superior-within-learner-prediction.md) — related
+- [Unsupervised clustering diagnostics alone do not select the knowledge-component partition that optimizes downstream knowledge tracing.](clustering-diagnostics-insufficient-for-kc-selection.md) — related
+- [Initializing Deep Knowledge Tracing with pretrained semantic representations does not consistently improve performance over standard sparse baselines.](dkt-semantic-initialization-no-benefit.md) — related

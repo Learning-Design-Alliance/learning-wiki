@@ -73,5 +73,5 @@ In the same regression analyses, access modality did not significantly predict t
 - [Learners used products outside class despite infrastructure limits: 65% of surveyed students reported doing software work outside class while mobile access was largely unavailable](adult-ed-out-of-class-use-mobile-gap.md) — related
 - [Number of failed subjects differs significantly by connecting device type among LMS-connecting students](device-type-failed-subjects-differences.md) — related
 - [Students predominantly accessed the podcasts on smartphones and laptops, contrasting with earlier computer-dominated access patterns](podcasts-accessed-mainly-smartphones.md) — related
-- Zoom and Google platforms were the most used online learning platforms in pandemic-related online medical education — related
 - [Perceived sociability and distance learning motivation in synchronous distance courses do not differ by connecting device (computer or smartphone/tablet)](sociability-motivation-no-device-difference.md) — related
+- [In the VCC condition, laptop users reported higher Interface ratings than tablet or smartphone users; no significant device-related comparison was reported for standard AI](laptop-users-higher-interface-ratings-vcc.md) — related

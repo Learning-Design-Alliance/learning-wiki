@@ -52,6 +52,5 @@ SEM analysis of the 300-staff survey. The article reports that compatibility wit
 - [Students perceived AIvaluate assessments as reducing social pressure and offering flexible pacing and ease of use, but noted technical challenges and lack of dynamic human interaction](aivaluate-thematic-advantages-and-limitations.md) — related
 - [Digital education innovations are an interplay of technological, pedagogical, organisational and governance-related dimensions](digital-education-innovation-four-dimension-interplay.md) — related
 - [Internal organisational conditions strengthen internal social drivers promoting technological change](organisational-culture-sustainability-strengthen-social-drivers-ai-adoption.md)
-- Empirical evidence surrounding innovative technology-enhanced-learning practices in K-12 education is at best patchy — related
 - [Technology-based assessment innovations, including digital question banks, machine learning-assisted systems, LMS-based assessments and game-based quizzes, are increasingly adopted in general chemistry assessment](digital-assessment-innovation-trend-general-chemistry.md) — related
 - [Learners are more likely to accept an online course they perceive as advantageous, technically easy, and compatible with their values](online-course-acceptance-advantage-ease-compatibility.md) — related

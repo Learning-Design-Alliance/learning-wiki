@@ -68,9 +68,7 @@ Scheffe post-hoc comparisons on reading-comprehension gains; "female participant
 - [Collaborative joint reading through a teacher's blog produces significantly larger reading comprehension gains than individual reading of the same stories on paper](blog-joint-reading-improves-reading-comprehension-gains.md) — related
 - [Post-treatment gain-score differences were concentrated between male control students and blog-group students, while within-condition gender contrasts were not significant](scheffe-gain-pairwise-blog-reading.md) — a narrower finding that bears on this claim
 - [Experimental-group females significantly outperformed both control-group subgroups in post-hoc comparisons](experimental-females-outperformed-control-subgroups.md) — a narrower finding that bears on this claim
-- Posttest scores differed significantly across the four gender-by-instruction subgroups in a one-way ANOVA — related
 - [Vocabulary gains differed across course-gender groups, with flipped-course males improving most while within-group gender differences were not significant](cl-voc-gender-course-interaction.md) — related
 - [Flipped BBCALL participants made statistically outstanding progress in reading comprehension compared with non-flipped participants (d = 0.55)](cl-flipped-bbcall-reading-comprehension-outperformance.md) — related
-- Male and female experimental and control students were homogeneous in reading comprehension before the treatment — related
 - [Male secondary students showed higher critical thinking N-gain than female students in both experimental and control groups](gender-gap-critical-thinking-n-gain.md) — related
 - [Training type interacted with gender on choice reaction time: females in the experimental group improved more than males](gender-moderates-crt-improvement.md) — related

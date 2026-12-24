@@ -17,7 +17,7 @@ sources:
 # MP-AILOF: a motivation–performance adaptive AI literacy optimization framework integrating learner profiling, motivation modeling, performance prediction, and adaptive instructional optimization
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 2 claims (2 for) · 1 study (1 causal), `q3` · 0 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · 2 claims (2 for) · 1 study (1 causal), `q2` · 1 of 1 report an effect size · 2 claims rest on one study
 
 ## Description
 MP-AILOF is a conceptual framework that formulates AI literacy instruction as a data-driven optimization problem. It integrates four components: 'multidimensional AI literacy feature extraction to represent learners' cognitive and technical competencies', 'latent motivational state estimation', academic performance prediction, and 'adaptive instructional parameter optimization to determine the most appropriate training strategy according to predicted learner needs'. It operationalizes Social Cognitive Theory and Self-Determination Theory within a continuous adaptive instructional process that treats AI literacy as an evolving process rather than a static competency.

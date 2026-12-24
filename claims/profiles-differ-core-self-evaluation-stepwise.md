@@ -49,3 +49,4 @@ One-way ANOVA with latent profile classification as the independent variable. Me
 - [Career adapt-abilities significantly and negatively predict AI anxiety among English majors](career-adapt-abilities-negatively-predict-ai-anxiety-english-majors.md) — related
 - [Latent learner profiles did not moderate the effectiveness of the adaptive ITS](learner-profiles-no-moderation-adaptive-its.md) — related
 - [At Time 3, profile membership was significantly associated with Japanese learning self-efficacy and learning burnout, with all three profiles differing pairwise](profiles-predict-self-efficacy-and-burnout.md) — related
+- [Cumulative formative milestone completion showed a stepwise association with overall semester performance, with participation tier membership accounting for 14.1% of variance (η² = 0.1409)](participation-tier-14-percent-variance.md) — related

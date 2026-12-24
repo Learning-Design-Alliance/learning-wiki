@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Second-year medical students improve their intercultural and interprofessional communication performance between first and second run-throughs of MPathic-VR scenarios
-description: Second-year medical students improve their intercultural and interprofessional communication performance between first and second run-throughs of MPathic-VR scenarios
+title: "Second-year medical students scored better on their second run-through of each MPathic-VR communication scenario than on their first, after personalised feedback, with no comparison group repeating the scenarios"
+description: "Second-year medical students scored better on their second run-through of each MPathic-VR communication scenario than on their first, after personalised feedback, with no comparison group repeating the scenarios"
 id: mpathic-vr-repeat-runthrough-improvement
 status: review
 generated:
@@ -9,7 +9,6 @@ generated:
   at: 2026-10-17
 evidence_strength: moderate
 newest_evidence: 2017
-source_checked: 2026-12-05
 sources:
   - id: kron-frederick-w-md-2017
     resource: "https://doi.org/10.1016/j.pec.2016.10.024"
@@ -29,11 +28,11 @@ sources:
     rigour: 3
 ---
 
-# Second-year medical students improve their intercultural and interprofessional communication performance between first and second run-throughs of MPathic-VR scenarios
+# Second-year medical students scored better on their second run-through of each MPathic-VR communication scenario than on their first, after personalised feedback, with no comparison group repeating the scenarios
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r3` · `q3` · `i3` large
-> **Currency** · newest study 2017 · checked against its sources 2026-12-05 (automated, 2 of 2 entries) · not reviewed by a person
+> **Currency** · newest study 2017 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
 `q3 i3` Scores decreased significantly from first to second run-through of the intercultural scenario (η2 = 0.45), reflecting improved communication performance. [→ Kron Frederick W. MD 2017](#kron-frederick-w-md-2017)
@@ -47,7 +46,7 @@ Kron Frederick W. MD, Fetters Michael D. MD, MPH, MA, Scerbo Mark W. PhD, White 
 
 `q3 · i3` · `causal · r3`
 
-Repeated-measures ANOVA on MPathic-VR scenario scores in the multisite RCT (lower score = better performance). Scores fell from "the first run-through (M=11.67, SD=6.26) to the second run-through (M=5.89, SD=5.12)" with η2 = 0.45.
+Repeated-measures ANOVA on scenario scores within the MPathic-VR arm of the multisite RCT (lower score = better performance); the comparison arm did not play the scenarios. Scores fell from "the first run-through (M=11.67, SD=6.26) to the second run-through (M=5.89, SD=5.12)" with η2 = 0.45.
 
 > "For the intercultural communication scenario, scores decreased significantly from the first run-through (M=11.67, SD=6.26) to the second run-through (M=5.89, SD=5.12), F(1,207) = 166.14, p <.0001, η2 = 0.45."
 
@@ -69,7 +68,7 @@ Repeated-measures ANOVA on the interprofessional scenario in the same trial. Sco
 - [MPathic-VR-trained students achieve significantly higher composite scores than computer-based learning students on a subsequent advanced communication OSCE, several days later](mpathic-vr-osce-composite-transfer.md) — related
 - [Students trained with MPathic-VR report significantly more positive attitudes toward their learning experience than computer-based learning students](mpathic-vr-more-positive-attitudes.md) — related
 - [MPathic-VR training produces a significant advantage on the OSCE nonverbal communication scale, suggesting particular value for acquiring nonverbal skills](mpathic-vr-nonverbal-osce-advantage.md) — related
-- [In one group measured before and after, learning satisfaction and self-evaluation ratings were significantly higher after VR-based training than after conventional training](vr-training-higher-satisfaction-self-evaluation.md) — related
+- [Students rated learning satisfaction and self-evaluation significantly higher after VR-based training than after conventional training, which all of them completed first](vr-training-higher-satisfaction-self-evaluation.md) — related
 - [Conventional training received significantly higher ratings for perceived realism and immersion than VR-based training (r=0.774)](conventional-training-higher-realism-immersion.md) — related
 - [Repeated brief VR exposures reduced state anxiety during the first two practice sessions.](vr-practice-sessions-reduce-state-anxiety.md) — related
 - [MPathic scores improved significantly from the first to the second run-through of each scenario after automated feedback](mpathic-scores-improve-after-feedback-repeat.md) — possibly the same claim (merge candidate)

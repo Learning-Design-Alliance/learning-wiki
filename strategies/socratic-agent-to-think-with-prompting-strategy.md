@@ -57,9 +57,11 @@ The article's third session opened with a detailed prompt instructing the chatbo
 - [Deepening Prompt v1.0: a five-component Socratic tutoring prompt structure for evaluating AI tutors](deepening-prompt-v1-socratic-components.md)
 - [Five-step algorithm for a teacher's preparation of a course chatbot](five-step-chatbot-preparation-algorithm.md)
 - [Configure a course-specific AI learning agent as a Socratic scaffold that withholds direct answers and adjusts support across instructional stages](ai-agent-socratic-scaffold-configuration-strategy.md)
+- [Use Socratic questioning AI designs that withhold direct answers to reshape the trust-reliance relationship](socratic-withhold-answers-reshape-trust-reliance.md)
+- [Prompt-engineering strategy configuring AI as a strict, skeptical Socratic tutor with a four-step interaction algorithm](socratic-tutor-prompt-engineering-strategy.md)
 
 ## Examples
 -
 
 ## Key Sources
-- dos Santos, R. P. (2023). Enhancing Physics Learning with ChatGPT, Bing Chat, and Bard as Agents-to-Think-With: A Comparative Case Study. https://scholar.google.com/scholar?q=Enhancing+Physics+Learning+with+ChatGPT+Bing+Chat+and+Bard+as+Agents-to-Think-With
+- dos Santos, R. P. (2023). Enhancing Physics Learning with ChatGPT, Bing Chat, and Bard as Agents-to-Think-With: A Comparative Case Study. [doi:10.2139/ssrn.4478305](https://doi.org/10.2139/ssrn.4478305)

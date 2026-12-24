@@ -49,5 +49,4 @@ Independent sample t-tests on PTES dimensions of teaching and learning, communit
 - [Students in a LinkedIn group community scored significantly higher on overall satisfaction than control group students](linkedin-group-higher-satisfaction.md) — related
 - [Students in a LinkedIn group community scored significantly higher on engagement than control group students](linkedin-group-higher-engagement.md) — reports the opposite
 - [Behavioural engagement with the LinkedIn group community is positively and significantly related to student satisfaction](behavioural-engagement-satisfaction-linkedin.md) — related
-- [Experimental and control groups did not differ significantly on pre-test NOS or SK scores](pretest-equivalence-noss-sks-groups.md) — related
 - [International students with prior LinkedIn experience show higher levels of engagement within the experimental LinkedIn group](international-students-higher-linkedin-engagement.md) — related

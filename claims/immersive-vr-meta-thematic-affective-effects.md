@@ -42,7 +42,7 @@ Meta-thematic content analysis of participant views in 8 studies; affective code
 > "Regarding the affective effects of the immersive virtual reality environments obtained from the meta-thematic analysis, codes such as "sense of presence", "motivating", "exciting", "satisfaction", "interesting", and "increasing self-confidence" were created."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Table 5 prints some confidence limits that cannot be right, apparently with minus signs lost: mathematics 0.156 [0.765, 0.454] has a lower limit above its upper limit.
 
 ## Related Claims
 - [The vast majority of nursing students report positive emotional experiences in virtual simulation teaching, including excitement, reduced psychological burden, and boosted confidence](vs-positive-emotional-experiences.md) — related
@@ -63,4 +63,4 @@ Meta-thematic content analysis of participant views in 8 studies; affective code
 - [Undergraduates in 3D VR-based synchronous distance courses report higher perceived sociability than those in web-based synchronous courses](vr-synchronous-courses-higher-perceived-sociability.md) — related
 - [Flow positively affects intrinsic motivation, situational interest, and self-efficacy in VR nursing training](flow-boosts-motivation-interest-self-efficacy.md) — related
 - [Broader reviews of immersive VR in higher education identify recurring design elements—narrative framing, embodied interaction, and structured debriefing—that distinguish effective VR instruction from novelty use](immersive-vr-higher-ed-design-elements-narrative-embodiment-debriefing.md) — related
-- [Hands-on 3D model instruction significantly increased situational affective outcomes — lesson enjoyment, model construction interest, perceived mastery, perceived utility, and modeling skill need — relative to conventional instruction](affective-gains-3d-phage-model.md) — related
+- [Students in a class taught with a hands-on 3D phage model reported higher lesson enjoyment, model construction interest, perceived mastery, perceived utility, and modeling skill need than students in a conventionally taught class](affective-gains-3d-phage-model.md) — related

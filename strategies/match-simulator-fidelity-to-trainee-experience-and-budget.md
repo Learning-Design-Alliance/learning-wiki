@@ -51,6 +51,8 @@ The review recommends choosing "the most appropriate simulator for the target au
 ## Related Strategies
 
 - [Use a progressive curriculum from low-fidelity to high-fidelity simulation, reserving high-fidelity simulation for refining performance](progressive-low-to-high-fidelity-simulation-curriculum.md)
+- [Use a low-cost 180° simulation arena to tailor stress levels to participants' learning objectives through various parameters](low-cost-simulation-arena-tailor-stress-to-learning-objectives.md)
+- [Choose non-immersive setups when only self-reported emotional responses are needed, and immersive setups for high-fidelity stress-inoculation training that must elicit physiological responses](ive-vs-nive-selection-violent-crowd-training.md)
 
 ## Examples
 -

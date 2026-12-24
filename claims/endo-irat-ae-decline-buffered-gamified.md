@@ -67,5 +67,4 @@ IRAT-to-AE trajectory analysis in the CNS session: Gamified +6.4 pp (p < 0.001),
 ## Related Claims
 - [Individual Readiness Assurance Test and Application Exercise scores did not differ significantly between gamified and traditional GRAT formats in either physiology module](no-irat-ae-difference-grat-format.md) — related
 - [Traditional GRAT teams significantly outperformed gamified GRAT teams in the Endocrinology session but not in the CNS session](endo-grat-traditional-outperformed-gamified.md) — related
-- [Mixed-model ANOVA showed a significant main effect of Session on performance, no main effect of Format/Order, and no Session × Format/Order interaction](mixed-anova-session-main-effect.md) — related
 - [Post-session student perceptions rose from baseline in both formats, with the gamified group reporting notably higher scores across all four comparative domains in the CNS session](likert-post-session-gamified-higher-cns.md) — related

@@ -17,7 +17,7 @@ sources:
 # Provide intentional instruction through direct observation, verbalization of maneuvers, preoperative nasal analysis, and structured feedback during rhinoplasty training.
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 5 claims (5 for) · 3 studies (1 quant-synthesis, 1 review, 1 design), `q2` · 0 of 3 report an effect size · 5 claims rest on one study
+> **Evidence** · 4 claims (4 for) · 2 studies (1 quant-synthesis, 1 review), `q2` · 0 of 2 report an effect size · 4 claims rest on one study
 
 ## Description
 The review proposes intentional instruction as a future direction to enhance rhinoplasty learning. Recommendations include: simulation models providing opportunities for constructive feedback and evaluation via direct observation by attendings or formal review of surgical videos; attending surgeons verbalizing maneuvers and notable decision-making points during operations; performing preoperative comprehensive nasal analysis between attending and trainee; utilizing Gunter diagrams for cartilage graft strategy and planning; and offering rhinoplasty educational opportunities including didactic lectures, journal clubs, cadaveric labs, and conferences. The authors emphasize that "intentional feedback and instruction allow for continual revision of techniques for improvement of techniques and ultimate aesthetic results."
@@ -41,7 +41,6 @@ The review proposes intentional instruction as a future direction to enhance rhi
 
 ## Claims
 
-- [Structured debriefings enabled all scenario participants to reflect on and discuss their performance with constructive instructor feedback](../claims/three-phase-debriefing-reflection-feedback.md) [+W]
 - [All but one of five studies reporting resident confidence before and after an educational intervention reported increased resident confidence.](../claims/rhinoplasty-education-interventions-increase-resident-confidence.md) [+W]
 - [All five studies that assessed changes in resident knowledge reported increased knowledge about the specific rhinoplasty technique following the intervention.](../claims/rhinoplasty-education-interventions-increase-resident-knowledge.md) [+W]
 - [Residents who underwent a 40-hour cadaver rhinoplasty training program performed better on live rhinoplasty than those who did not, with higher \"very good\" scores (76% vs. 4%, p<0.001).](../claims/cadaver-rhinoplasty-training-improves-live-performance.md) [+W]

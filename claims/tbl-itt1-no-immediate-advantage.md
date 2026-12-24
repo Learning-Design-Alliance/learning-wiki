@@ -52,3 +52,4 @@ In the same randomized controlled trial, the 30-minute ITT1 was administered to 
 - [A supplementary team-based learning class improved fourth- and fifth-year medical students' key-feature problem examination performance in neurology](supplementary-tbl-improves-key-feature-examination-neurology.md) — related
 - [TBL students report significantly higher classroom engagement than LBL students across all three class sessions](tbl-higher-classroom-engagement-than-lbl.md) — related
 - [Team-based learning produced significantly higher test scores than lecture-based learning on a test taken one week after class (ITT2)](tbl-itt2-retention-advantage-over-lbl.md) — related
+- [Team-based learning students in a large class reported higher motivation than lecture students only when their initial motivation was below a threshold](team-based-learning-motivation-advantage-only-low-pretest-students-large-class.md) — related

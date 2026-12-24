@@ -46,14 +46,12 @@ In the Priority 3 section on assessment, the report cites research showing that 
 ## Related Claims
 
 - [Assessment for learning improves achievement](assessment-for-learning-improves-achievement.md) — the general claim this finding bears on, with the studies behind it
-- Chicago's algebra-for-all policy led schools to create more mixed-ability math classrooms when eliminating remedial classes — related
 - [Taking English I instead of remedial English increased English credit earning with no adverse consequences on failure rates or test scores](english-enrollment-effect-increased-credit-no-adverse.md) — a narrower finding that bears on this claim
 - [The double-dose policy led schools to track algebra classes by entering math skills, making classrooms more homogeneous in ability](double-dose-induced-algebra-tracking.md) — related
 - [Four remedial reading interventions combined improved phonemic decoding, word reading accuracy and fluency, and reading comprehension for third-grade struggling readers one year after the interventions ended, though not on all measures](four-reading-interventions-improved-third-grade-reading-one-year-later.md) — related
 - [In one NVCC summer bridge cohort, 100 percent of students continued to the next semester, described as much higher than normal retention rates](nvcc-bridge-program-full-retention.md) — related
 - [Short-term remediation covering missed grade 3 material in grade 4 halves the long-term loss, but leaves the cohort 0.55 years behind the no-shock counterfactual](short-term-remediation-halves-long-term-loss.md) — related
 - [Remediation combined with long-term reorientation of instruction to children's learning levels fully mitigates the shock and surpasses the no-shock counterfactual by more than a year of learning](remediation-plus-reorientation-surpasses-counterfactual.md) — related
-- Large majorities of incoming California community college students place into remedial-level mathematics and English — related
 - [Requiring all students to take college-prep ninth-grade courses did not increase dropout or reduce graduation, including for low-ability students](college-prep-all-no-dropout-increase.md) — related
 - [Differentiated instruction and tracking are studied as both remedy and catalyst for unequal achievement depending on discipline](differentiation-remedy-or-catalyst-by-discipline.md) — related
 - [Bridge programs targeting academically underprepared students reported success remediating students into higher course placement](bridge-remediation-programs-report-success.md) — reports the opposite

@@ -13,7 +13,7 @@ sources:
   - id: yan-d-2026
     title: Yan D 2026
     q: 3
-    i: 2
+    i: 1
     kind: causal
     rigour: 2
 ---
@@ -21,11 +21,11 @@ sources:
 # The misleading-advice advantage of the independent-first sequence appears in both final plan accuracy and final rationale accuracy
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r2` · `q3` · `i2` medium
+> **Evidence** · 1 study · causal `r2` · `q3` · `i1` small
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i?` In version-adjusted models, Group A had higher final plan accuracy (0.608 vs. 0.439, OR = 1.938, p < 0.001) and higher final rationale accuracy (0.585 vs. 0.406, OR = 2.028, p < 0.001) under misleading recommendations. [→ Yan D 2026](#yan-d-2026)
+`q3 i1` In version-adjusted models, Group A had higher final plan accuracy (0.608 vs. 0.439, OR = 1.938, p < 0.001) and higher final rationale accuracy (0.585 vs. 0.406, OR = 2.028, p < 0.001) under misleading recommendations. [→ Yan D 2026](#yan-d-2026)
 
 ## Evidence
 
@@ -33,7 +33,7 @@ sources:
 
 Yan D (2026) Independent judgment before viewing generative AI recommendations reduces susceptibility to misleading advice: a randomized scenario-based experiment with preservice teachers. Front. Psychol. 17:1936522. https://doi.org/10.3389/fpsyg.2026.1936522
 
-`q3 · i2` · `causal · r2`
+`q3 · i1` · `causal · r2`
 
 Secondary decomposition of the joint outcome into plan and rationale components, analyzed with the same participant-clustered logistic GEE specification. Under expert-keyed recommendations neither component contrast was statistically significant (plan p = 0.717; rationale p = 0.062).
 

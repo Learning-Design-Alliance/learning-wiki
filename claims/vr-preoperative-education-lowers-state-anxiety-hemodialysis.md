@@ -50,3 +50,6 @@ Non-equivalent groups pre-posttest quasi-experimental study of 30 hemodialysis p
 - [Within the VR group, state and trait anxiety decreased significantly from pre-test to post-test, while the control group showed no significant change](vr-group-within-group-anxiety-decrease-control-null.md) — related
 - [Simulation training does not significantly reduce anxiety or stress relative to theoretical instruction alone, though both improved within the simulation group](simulation-no-between-group-anxiety-stress-reduction.md) — reports the opposite
 - [Baseline anxiety and self-efficacy did not differ between the intervention and control groups before the intervention](sps-cbl-baseline-equivalence-observed.md) — related
+- [Immersive VR-based preoperative education lowers STAI-State anxiety one hour before lumbar laminectomy surgery compared with attention-matched in-person education](vr-preop-education-lower-stai-state-laminectomy.md) — related
+- [Self-reported anxiety before cardiac catheterization fell after an educational video in both formats, by about 11 points in VR and 5 points in 2D](vr-video-lowers-sai-scores-within-group.md) — related
+- [Young adults, mostly students, reported lower state, trait and Beck anxiety after a training VR session with EMDR elements ('Anxiety: Stop') than before it](vr-training-program-reduces-anxiety.md) — related

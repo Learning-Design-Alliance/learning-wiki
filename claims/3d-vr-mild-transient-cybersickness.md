@@ -79,3 +79,5 @@ Descriptive safety outcome of the feasibility RCT. The article reports "3 partic
 - [VR interventions showed a favourable safety profile with only three mild motion sickness cases among 388 CRC participants](vr-safety-favorable-crc-review.md) — related
 - [Cybersickness was common but mostly mild after VR training, with different estimates from a global question versus the SSQ](vr-training-cybersickness-common-mild.md) — related
 - [Cybersickness was low among VR completers, but motion-sickness and technical exclusions were non-trivial and qualify the safety profile](vrsq-low-completers-attrition-limits-feasibility.md) — related
+- [Delivery of VR fire-safety training was feasible, with only two mild transient adverse-symptom reports and one minor technical issue](vr-fire-safety-delivery-feasible-mild-adverse-events.md) — related
+- [Usability, satisfaction, workload and sickness ratings did not differ significantly between VR cognitive training paired with lifestyle-education videos and the same training paired with non-health videos](lifestyle-education-addition-no-added-burden-ivr.md) — related

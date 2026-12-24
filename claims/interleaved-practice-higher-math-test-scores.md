@@ -69,7 +69,6 @@ Classroom experiment with 126 seventh-graders practicing the same graph and slop
 - [Playing MATHERIAL improved math achievement](matherial-improved-math-achievement.md) — related
 - [Mostly interleaved mathematics practice outscored mostly blocked practice on an unannounced delayed test in a large cluster randomized classroom trial](interleaved-practice-beats-blocked-delayed-test-rohrer-2019.md) — a narrower finding that bears on this claim
 - [A pilot study with 83 seventh graders found a large interleaving benefit (d = 0.97) preceding the main trial](interleaving-pilot-study-large-effect.md) — a narrower finding that bears on this claim
-- The experiment used a counterbalanced crossover design in which the same practice problems were rearranged into blocked and interleaved versions — related
 - [Interleaved mathematics assignments nearly doubled final test performance compared with blocked assignments in seventh grade (72% vs. 38%, d = 1.05)](interleaved-math-practice-nearly-doubles-test-scores.md) — related
 - [Classroom mathematics practice benefits from spacing and interleaving, and interleaving's benefits can go beyond the spacing it creates](spacing-interleaving-benefits-real-world-mathematics.md) — a broader claim this one bears on
 - [Interleaved mathematics practice nearly doubled delayed test scores compared with blocked practice in a grade 7 classroom experiment using superficially dissimilar problems](interleaved-practice-doubled-delayed-test-scores-grade7.md) — a narrower finding that bears on this claim
@@ -81,4 +80,4 @@ Classroom experiment with 126 seventh-graders practicing the same graph and slop
 - [Recent studies have each found a spacing effect in mathematics classrooms, extending an effect established mostly with laboratory verbal materials](spacing-effect-mathematics-classrooms.md) — related
 - [Teachers in an interleaving trial largely endorsed interleaved practice, though most reported that problems are easier within blocks](teachers-endorse-interleaved-practice-feasibility.md) — related
 - [Interleaved practice produces much greater retention than massed practice in problem-solving domains, though benefits do not extend to all disciplines](interleaved-practice-improves-retention-mixed-domains.md) — a broader claim this one bears on
-- [Study limitations: small effect, intact classes, no delayed post-test, no individual level transitions tracked](geogebra-study-limitations.md) — related
+- [Students who fully implemented PIPES scored substantially higher than same-school comparison groups who omitted interleaved practice and independent problem-solving](pipes-full-implementation-beats-comparison-groups.md) — a narrower finding that bears on this claim

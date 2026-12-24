@@ -48,7 +48,6 @@ Prospective randomized controlled trial; 121 fourth-year medical students random
 - [Between-group difference in BLS knowledge gain is not statistically significant, with a numerically higher gain in the video group](bls-video-vs-simulation-knowledge-gain-no-difference.md) — related
 - [Step-level OSCE checklist performance is similar between video and simulation groups after Bonferroni correction](bls-osce-step-level-no-group-differences.md) — a narrower finding that bears on this claim
 - [Within both training groups, knowledge scores rose significantly from pre-test to post-test, with very large within-group effect sizes](bls-prepost-knowledge-gain-both-groups.md) — related
-- In a randomised crossover trial, simulation training produced a 22% absolute increase in scores for assessing critically unwell patients versus didactic lectures — related
 - [Simulation training across medical and surgical scenarios yields significantly higher OSCE scores than didactic lectures across two year groups](simulation-higher-osce-scores-zhang.md) — related
 - [Candidates receiving additional musculoskeletal training (lectures, workshops, video, spaced education, or SCIM) scored higher or similar on OSCEs compared with controls](additional-msk-training-osce-higher-or-similar.md) — related
 - [Scenario-based simulation yields higher post-test knowledge scores than video-based training in anaesthesia undergraduates learning perioperative anaphylaxis management](sbs-higher-post-test-than-vbt-perioperative-anaphylaxis.md) — related
@@ -67,3 +66,4 @@ Prospective randomized controlled trial; 121 fourth-year medical students random
 - [Instructor-evaluated BLS–AED skills after training were statistically better in the traditional group, mainly influenced by the Safe Discharge item](bls-instructor-scored-skills-better-traditional-post-course.md) — related
 - [Both teaching groups showed substantial pre-post OSCE improvement in tendon reflex examination, with no statistically significant between-group difference in improvement (Cohen d=−0.26; P=.21)](osce-improvement-comparable-across-modalities.md) — related
 - [No significant difference between formative OSCE and lecture-based training on post-training MCQ scores or pre-to-post MCQ change](osce-training-no-mcq-difference.md) — related
+- [The OSCE-simulation group scored higher than the traditional instruction group on a post-training MCQ knowledge test (Cohen's d = 0.84), after a larger gain from pre-test (pilot, non-randomised)](mcq-gains-greater-simulation-group.md) — related

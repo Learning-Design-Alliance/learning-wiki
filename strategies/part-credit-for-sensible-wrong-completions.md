@@ -45,4 +45,4 @@ The article suggests two methods of handling accuracy in scoring: give no credit
 -
 
 ## Key Sources
-- Walter R. Miles and Julian E. Butterworth. (1912). A Tentative Standardization of a Completion Test. The Journal of Educational Psychology, pp. 329-336. https://www.google.com/search?q=%22A+Tentative+Standardization+of+a+Completion+Test%22
+- Miles, W. R., & Butterworth, J. E. (1916). A tentative standardization of a completion test. *Journal of Educational Psychology, 7*(6), 329-336. [doi:10.1037/h0072794](https://doi.org/10.1037/h0072794)

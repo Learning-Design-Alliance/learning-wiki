@@ -45,6 +45,3 @@ Survey of 79 German, Finnish, and Croatian physics lab instructors who listed up
 
 
 ## Related Claims
-- The Covid-19 pandemic significantly increased regular use of smartphones/tablets, simulations, digital exams, and communication tools, with use remaining above pre-pandemic levels afterward — related
-- Instructors perceive open forms of labwork and specific digital technologies (e.g., microcontrollers for experimental skills) as useful for reaching their learning objectives — related
-- Instructors show a generally positive attitude toward digital technologies in physics lab courses, measured with a psychometrically strong single-factor scale — related

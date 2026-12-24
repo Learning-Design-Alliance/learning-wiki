@@ -46,11 +46,8 @@ Semi-structured interviews with eight purposively selected respondents, each las
 
 ## Related Claims
 - [Engineering students develop implicit rules for using GenAI as a self-directed, efficient learning tool when traditional educational tools fall short](genai-implicit-rules-self-directed-efficient-learning.md) — related
-- A hybrid human-AI workflow using GPT-4o with retrieval-augmented generation supported efficient inductive thematic analysis while preserving researcher judgment — related
 - [Students view AI videos as appropriate for simple, visualizable, and supplemental learning contexts but inappropriate for complex, subjective, or interactive ones](students-contextualize-ai-video-appropriateness.md) — related
-- Students' primary concerns about AI videos are inaccurate information, reduced interaction with educators, and diminished educational value — related
 - [The amount of AI-generated code in a submission was the dominant factor influencing students' ethical and rule-compliance judgments](amount-of-ai-generated-code-dominant-factor-in-ethical-judgments.md) — related
-- Topic modeling of open-ended responses revealed five themes centered on ChatGPT's simplicity, speed, and role as a support tool — related
 - [Open-ended learner feedback revealed four themes: trust in AI scaffolding, feedback clarity, engagement, and task authenticity](cyberagents-qualitative-four-themes.md) — related
 - [Collaborative testing shows the taxonomy enables comparison between similar GenAI activities while inevitably falling short of portraying all entangled aspects](taxonomy-testing-reveals-limits-and-comparison.md) — related
 - [Frequent generative AI use enhances perceived confidence and efficiency but increases technological dependence among university students](genai-self-efficacy-paradox-technological-dependence.md) — possibly the same claim (merge candidate)
@@ -74,11 +71,11 @@ Semi-structured interviews with eight purposively selected respondents, each las
 - [EFL learners rated explicit strategy instruction favorably and reported increased confidence and efficiency in learning.](learners-perceive-strategy-instruction-as-useful.md) — related
 - [Students rated AI most valuable for time-efficient information gathering and complex mechanism explanation, while remaining cautious about AI information accuracy.](student-ai-perceptions-efficiency-versus-accuracy-caution.md) — related
 - [Role clarity and internal motivation are reported as motivation-related influences on EBP competence, with unclear role expectations and low volition hindering development](role-clarity-motivation-tcm-nurse-ebp.md) — related
-- Student thematic analysis yielded three themes: educational applications, opportunities of AI use, and challenges and suggestions — related
 - [A tailored AI training course plus informed AI use significantly improved physicians' perceptions of AI accuracy, time efficiency, training value, and willingness to adopt AI](ai-training-improves-physician-perceptions-of-ai.md) — related
 - [Students report increased clarity about appropriate AI use and its learning effects after the scenario-ranking activity](ai-scenario-activity-student-clarity-reflections.md) — related
 - [Almost-always ChatGPT users' reliance appears habitual, which the authors flag as potential dependency](habitual-reliance-almost-always-users.md) — related
 - [Thematic analysis of student reflections identifies four themes on AI integration, including human-AI synergy and over-reliance risks](gci-reflections-four-themes.md) — related
 - [Qualitative: RL-condition participants valued initial failure before AI access, while Always-condition participants reported laziness and dependence](qualitative-themes-initial-failure-vs-dependence.md) — related
-- Word frequency survey: cooperation and participation terms dominated students' perceptions, while “Improve feedback efficiency” was rarely selected — related
 - [Qualitative analysis found students shifted from rule-based reasoning toward recognition of legal ambiguity, structured evidence-based argumentation, and deeper perspective-taking](qualitative-thematic-shifts.md) — related
+- [Students in the AI-assisted model reported anxiety about loss of epistemic authority, heightened cognitive load, and difficulty interpreting chatbot responses](chatbot-cognitive-epistemic-concerns.md) — related
+- Thematic analysis of reflective essays corroborated the expert ratings, with practical applicability and confidence with digital tools most frequently noted — related

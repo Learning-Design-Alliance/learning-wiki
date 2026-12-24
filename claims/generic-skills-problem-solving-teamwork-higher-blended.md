@@ -58,7 +58,7 @@ Bonferroni-adjusted analysis of the Generic Skills items: "remained statisticall
 > "Developing their problem skills (Q2) and developing their ability to work as a team member (Q11, remained statistically significant following adjustment for multiple comparisons."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: On the Good Teaching scale the text says only Q33 survived Bonferroni correction, but Table 3 prints corrected p values of 0.004 for Q4 and 0.019 for Q20 as well as 0.033 for Q33.
 
 ## Related Claims
 - [No evidence of a difference between blended learning and online flipped classroom students on the Clear Goals and Standards scale after Bonferroni adjustment, though two items favoured blended learning before correction](clear-goals-standards-no-difference-after-bonferroni.md) — related

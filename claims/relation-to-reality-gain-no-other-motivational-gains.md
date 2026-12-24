@@ -47,3 +47,4 @@ Pre/post t-tests on four motivational subscales (6-level Likert, 5-7 items each)
 
 ## Related Claims
 - [The course significantly increases curiosity state (d = 0.46) and shows a small, non-significant increase in self-concept (d = 0.26)](cosmology-course-curiosity-self-concept-gains.md) — reports the opposite
+- [Perceived relation to reality showed a small significant pre/post gain in the whole sample (d = 0.29), while interest did not change significantly](mde-relation-to-reality-small-gain-interest-unchanged.md) — possibly the same claim (merge candidate)

@@ -42,10 +42,10 @@ Same four-week comparative study of 60 volunteers (30 per group); accuracy measu
 > "The operational accuracy rate reached 92.3%, 13.7 percentage points higher than the control groups 78.6%."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Table 3 does not reproduce the printed totals: 1,103 of 1,200 is 91.9%, not 91.5%, and the five units' recommendation rates average about 94%, not 96.2%.
 
 ## Related Claims
 - [VR-trained learners make 12.7 erroneous operations versus 34.8 in the orally taught control group](vr-weaving-fewer-operational-errors.md) — related
-- [VR-based training reduces Nanjing brocade weaving skill mastery time by 64.9% compared with oral master-apprentice instruction](vr-weaving-training-shortens-mastery-time.md) — related
-- [Knowledge retention remains at 85.2% four weeks after VR-based weaving training, versus 69.4% for controls](vr-weaving-knowledge-retention-four-weeks.md) — related
-- [VR instruction raises cultural cognition scores about Nanjing brocade to 87.4 points, 1.84 times the control group's 47.6](vr-weaving-cultural-cognition-gain.md) — related
+- [VR-taught learners mastered basic Nanjing brocade weaving skills in 64.9% less time than learners taught orally by a master](vr-weaving-training-shortens-mastery-time.md) — related
+- [Knowledge retention was 85.2% at four weeks among VR-taught weaving learners, versus 69.4% for orally taught learners](vr-weaving-knowledge-retention-four-weeks.md) — related
+- [Learners taught weaving in VR scored 87.4 of 100 on a questionnaire about Nanjing brocade culture and technique, against 47.6 for orally taught learners](vr-weaving-cultural-cognition-gain.md) — related

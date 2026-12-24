@@ -46,5 +46,4 @@ Randomized two-group comparison reported in the Results section of a clinical tr
 
 ## Related Claims
 - [Daily assessment and final examination scores are significantly higher for oral medicine trainees taught with bedside plus WeChat CBL than with bedside instruction alone](wechat-cbl-higher-assessment-final-exam-scores.md) — related
-- [The authors interpret multi-way WeChat group interaction as improving the smoothness of relationships among teachers, students, doctors and patients](wechat-group-multiway-interaction-relationship-smoothness.md) — related
 - [Eight new teaching methods (PBL + CBL, PBL + CP, CBL + WeChat, PBL + WeChat, TBL, PBL, PBL + EBM, CBL) each significantly outperform LBL on residents' theoretical scores](new-methods-outperform-lbl-theoretical-scores.md) — related

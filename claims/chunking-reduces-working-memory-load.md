@@ -90,7 +90,7 @@ Four experiments on how chunks help working memory. Chunking improved recall not
 | [Cowan 2001](https://doi.org/10.1017/s0140525x01003922) | q2 · review · r? | i? | this claim |
 | [Thalmann et al. 2019](https://doi.org/10.1037/xlm0000578) | q3 · causal · r? | i? | this claim |
 | Furukawa 1978 | q2 · causal · r1 | i1; i? | [Short chunking study outlines produce higher test performance than long chunking study out](short-cso-improves-test-performance.md) (supports); [High CPC students outperform low CPC students only on the delayed posttest under the chunk](cpc-difference-delayed-posttest-only.md) (qualifies) |
-| Do 2024 | q1 · causal · r1 | i? | [Deliberate practice can expand short-term memory capacity beyond the conventional seven-it](deliberate-practice-expands-memory-capacity.md) (qualifies) |
+| Do 2024 | q1 · causal · r1 | i? | [A dissertation retells Ericsson's digit-recall experiment, in which deliberate practice let a subject recall far more than seven digits](deliberate-practice-expands-memory-capacity.md) (qualifies) |
 <!-- synthesis:end -->
 
 ## Discussion
@@ -108,7 +108,7 @@ This has a direct design consequence: chunking imposed from outside only helps w
 - [Instructional guidance that helps novices can become redundant or counterproductive as expertise grows.](expertise-reversal-effect.md)
 - [Clear Structure Improves Learning](clear-structure-improves-learning.md) — related
 - [Cognitive Overload Degrades Learning](cognitive-overload-degrades-learning.md) — related
-- [Deliberate practice can expand short-term memory capacity beyond the conventional seven-item limit](deliberate-practice-expands-memory-capacity.md) — related
+- [A dissertation retells Ericsson's digit-recall experiment, in which deliberate practice let a subject recall far more than seven digits](deliberate-practice-expands-memory-capacity.md) — related
 - [Normal adults typically can keep in mind only about 3 or 4 items, a limit replicated across many methods](adult-working-memory-limit-3-4-chunks.md) — related
 - [Collaborative learning distributes cognitive load across multiple working memories, aiding learning of high-load tasks](collaborative-learning-collective-working-memory-advantage.md) — related
 - [Two subsets of rational-number CCS items demand working memory capacities of 4 or 5 units respectively](rational-number-item-subsets-capacity-demands.md) — related

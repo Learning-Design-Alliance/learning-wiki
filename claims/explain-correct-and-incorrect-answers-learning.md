@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Asking children to explain both correct and incorrect answers promoted acquisition of the Correct Rule more than explaining only correct answers or explaining own answers
-description: Asking children to explain both correct and incorrect answers promoted acquisition of the Correct Rule more than explaining only correct answers or explaining own answers
+title: "Asking children to explain correct answers, alone or together with incorrect ones, promoted acquisition of the Correct Rule more than feedback alone; adding incorrect answers showed only a non-significant trend toward further gain"
+description: "Asking children to explain correct answers, alone or together with incorrect ones, promoted acquisition of the Correct Rule more than feedback alone; adding incorrect answers showed only a non-significant trend toward further gain"
 id: explain-correct-and-incorrect-answers-learning
 status: review
 generated:
@@ -36,16 +36,16 @@ sources:
     rigour: "?"
 ---
 
-# Asking children to explain both correct and incorrect answers promoted acquisition of the Correct Rule more than explaining only correct answers or explaining own answers
+# Asking children to explain correct answers, alone or together with incorrect ones, promoted acquisition of the Correct Rule more than feedback alone; adding incorrect answers showed only a non-significant trend toward further gain
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (3 entries) · causal `r?` · `q3`
 > **Currency** · newest study 2008 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i?` Children asked to explain both correct and incorrect answers acquired the Correct Rule more often than children asked only to explain their own answers. [→ Siegler and Chen 2008](#siegler-and-chen-2008)
+`q3 i?` Children asked to explain both correct and incorrect answers acquired the Correct Rule more often than children who only received feedback on their own answers. [→ Siegler and Chen 2008](#siegler-and-chen-2008)
 `q3 i?` Children asked to explain correct answers only acquired the Correct Rule more often than children asked to explain their own answers. [→ Siegler and Chen 2008 (2)](#siegler-and-chen-2008-2)
-`q3 i?` Explaining both correct and incorrect answers showed a trend toward more Correct Rule acquisition than explaining only correct answers. [→ Siegler and Chen 2008 (3)](#siegler-and-chen-2008-3)
+`q3 i?` Explaining both correct and incorrect answers showed a non-significant trend (p < .08) toward more Correct Rule acquisition than explaining only correct answers. [→ Siegler and Chen 2008 (3)](#siegler-and-chen-2008-3)
 
 ## Evidence
 

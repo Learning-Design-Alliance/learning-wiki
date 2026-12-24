@@ -44,7 +44,7 @@ The authors advocate that future simulation training programs for shoulder dysto
 - [Half of teams did not use suprapubic pressure at all, and no team performed the Gaskin or Zavanelli maneuver](../claims/suprapubic-pressure-omitted-gaskin-zavanelli-not-performed.md) [+W]
 - [Team communication, stress management, and task management were not significantly associated with high technical performance](../claims/team-communication-stress-task-management-not-associated-technical-performance.md) [~W]
 - [Few teams maximally scored recognizing and verbalizing shoulder impaction, applying suprapubic pressure, or discouraging pushing](../claims/technical-skill-challenges-shoulder-dystocia-video-review.md) [+W]
-- [Prior evidence cited by the article shows simulation training improved shoulder dystocia delivery outcomes and reduced neonatal complications](../claims/prior-evidence-simulation-improves-outcomes.md) [+W]
+- [Prior studies cited by the article report more successful shoulder dystocia deliveries and fewer brachial plexus injuries after simulation training than before it](../claims/prior-evidence-simulation-improves-outcomes.md) [+W]
 
 ## Related Strategies
 

@@ -48,8 +48,6 @@ The report cites UC Davis (2024) findings, without naming their design, in its K
 ## Related Claims
 - [Participation in informal science education activities is correlated with increased science interest, science identity development, and career intentions](isea-participation-science-identity-career-intentions.md) — a broader claim this one bears on
 - [Individuals involved in technology exposure and exploration programs are more likely to pursue or enroll in technology-related education and training](exposure-programs-increase-tech-pursuit.md) — a broader claim this one bears on
-- Annual student feedback reports at least 70% felt more confident and enthusiastic about pursuing a STEM career — related
 - [Post-program surveys show most students felt more likely to pursue STEM, more comfortable in university labs, and found the program appropriately challenging](discovery-survey-attitudes-comfort-pursuit.md) — related
-- SSUK strongly encouraged alumni to pursue physics-related degrees, with 61% of respondents studying physics-related subjects versus 4.1% of UK students nationally — related
 - [Interns reported enhanced skills toward a STEM career and a majority wanted to pursue particle physics research after their undergraduate degree](internship-enhanced-stem-skills-particle-physics-intent.md) — related
 - [The course helped physics students cross disciplinary boundaries into education pursuits](tlp-disciplinary-boundary-crossing.md) — a narrower finding that bears on this claim

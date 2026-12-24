@@ -47,6 +47,7 @@ From participant feedback, the article recommends that faculty and librarians de
 
 - [Iteratively refine teaching modules using learner feedback and expert review each course block](iterative-module-refinement-learner-expert-feedback.md)
 - [No-code lab content development via structured Lab Module Generator spreadsheets](lab-module-generator-no-code-content.md)
+- [Refine the VR content and technical setup before wider implementation of Street Temptations](street-temptations-vr-refinement-recommendations.md)
 
 ## Examples
 -

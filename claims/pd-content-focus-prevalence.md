@@ -37,7 +37,7 @@ Darling-Hammond, L., Hyler, M. E., Gardner, M. (2017). Effective Teacher Profess
 
 `q2 · i?` · `review · r2`
 
-Coding result from the report's review of 35 methodologically rigorous studies meeting experimental or comparison-group criteria. The report states "Thirty-one of the 35 studies we reviewed featured a specific content focus as part of the PD model," with the remainder discipline-generic or insufficiently described.
+Coding result from the report's review of 35 methodologically rigorous studies, which used an experimental or comparison-group design or analysed student outcomes with statistical controls. The report states "Thirty-one of the 35 studies we reviewed featured a specific content focus as part of the PD model." Of the other four, two focused on pedagogies that were not discipline specific, one on inquiry-based learning and technology for standards-based instruction, and one described its PD too thinly to tell.
 
 > "Thirty-one of the 35 studies we reviewed featured a specific content focus as part of the PD model."
 
@@ -49,4 +49,4 @@ Coding result from the report's review of 35 methodologically rigorous studies m
 - [Collaboration appeared in 32 of 35 reviewed studies, and collaborative PD models showed student achievement gains](pd-collaboration-prevalence-and-gains.md) — related
 - [Micro-credentials incorporate prominent features of effective professional development: they are content-focused, job-embedded, and incorporate active learning](micro-credentials-features-of-effective-professional-development.md) — related
 - [Effective professional development is content focused, active, collaborative, modeled, coached, feedback-rich, and sustained over time](effective-pd-seven-features.md) — a broader claim this one bears on
-- [All 35 reviewed studies used models or modeling, and curriculum without PD support yielded worse outcomes than older curriculum with none](pd-models-and-curriculum-support.md) — related
+- [All 35 reviewed studies used models or modeling; in one quasi-experiment, students whose teachers used a new curriculum without PD scored below those on the older curriculum](pd-models-and-curriculum-support.md) — related

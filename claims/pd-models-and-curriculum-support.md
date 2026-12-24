@@ -1,7 +1,7 @@
 ---
 type: claim
-title: All 35 reviewed studies used models or modeling, and curriculum without PD support yielded worse outcomes than older curriculum with none
-description: All 35 reviewed studies used models or modeling, and curriculum without PD support yielded worse outcomes than older curriculum with none
+title: "All 35 reviewed studies used models or modeling; in one quasi-experiment, students whose teachers used a new curriculum without PD scored below those on the older curriculum"
+description: "All 35 reviewed studies used models or modeling; in one quasi-experiment, students whose teachers used a new curriculum without PD scored below those on the older curriculum"
 id: pd-models-and-curriculum-support
 status: review
 generated:
@@ -28,7 +28,7 @@ sources:
     rigour: 2
 ---
 
-# All 35 reviewed studies used models or modeling, and curriculum without PD support yielded worse outcomes than older curriculum with none
+# All 35 reviewed studies used models or modeling; in one quasi-experiment, students whose teachers used a new curriculum without PD scored below those on the older curriculum
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · review `r2` · `q2`–`q3`
@@ -36,7 +36,7 @@ sources:
 
 ## Subclaims
 `q2 i?` All 35 studies reviewed included curricular models and/or modeling of effective instruction. [→ Darling-Hammond 2017](#darling-hammond-2017)
-`q3 i?` Students whose teachers used a new science curriculum with PD outperformed those whose teachers used it without PD; students of teachers using the older curriculum without PD also outperformed the new-curriculum-no-PD group. [→ Darling-Hammond 2017 (2)](#darling-hammond-2017-2)
+`q3 i?` Students whose teachers used a new science curriculum with PD outperformed those whose teachers used it without PD; students of teachers who kept the older curriculum also outperformed the new-curriculum-no-PD group (one quasi-experimental study of 23 teachers). [→ Darling-Hammond 2017 (2)](#darling-hammond-2017-2)
 
 ## Evidence
 
@@ -56,7 +56,7 @@ Darling-Hammond, L., Hyler, M. E., Gardner, M. (2017). Effective Teacher Profess
 
 `q3 · i?` · `review · r2`
 
-Doppelt et al. (2009) study of 8th-grade science teachers using a new electronics curriculum, with content-based collaborative inquiry sessions. The report concludes students were better off if teachers did not attempt new curricular materials without effective PD supporting them.
+Doppelt et al. (2009), a two-year quasi-experimental study of 23 8th-grade science teachers using a new electronics curriculum, with content-based collaborative inquiry sessions. The report concludes students were better off if teachers did not attempt new curricular materials without effective PD supporting them.
 
 > "Students whose teachers used the new curriculum and participated in PD had statistically greater achievement than those students whose teachers used the new curriculum with no PD. Even more significant, achievement for students of those teachers who continued to use the older standard curriculum was greater than that of those students whose teachers used the new curriculum with no PD."
 

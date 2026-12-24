@@ -47,6 +47,6 @@ Descriptive report of 61 webinars delivered to ophthalmology residents from Apri
 ## Related Claims
 - [Hiding residents' answers until all had responded encouraged participation by all residents, in contrast to traditional lectures where only one or two students respond](hidden-answers-encourage-all-participation.md) — related
 - [Peer Discussion Improves Conceptual Understanding](peer-discussion-improves-conceptual-understanding.md) — a broader claim this one bears on
-- [Formative participants preferred post-session debriefing over in-session interruption, with timing treated as contingent on error severity](feedback-timing-post-session-debrief-preference.md) — related
+- [Several medical students preferred a debrief after an AI patient consultation over in-session interruption, except where an error is severe or safety-critical](feedback-timing-post-session-debrief-preference.md) — related
 - [No statistically significant difference in overall proportion of correct answers on dental trauma cases between control, webinar-only, and combined webinar-plus-in-person intervention groups of general dentists](no-significant-overall-difference-dental-trauma-cpd-groups.md) — related
 - [Individual thinking and voting before peer discussion improve students' engagement and discussion quality, so steps 2 and 3 should not be skipped](pi-individual-voting-before-discussion-matters.md) — related

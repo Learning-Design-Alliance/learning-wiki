@@ -47,14 +47,13 @@ Independent-samples t-tests comparing males (n = 37) and females (n = 47) at pos
 ## Related Claims
 - [No statistically significant post-test gender difference in English academic performance (d = −0.12)](no-posttest-gender-difference-english-performance.md) — related
 - [No statistically significant gender differences in perceived learning outcomes across any dimension among higher vocational students](no-gender-differences-perceived-learning-outcomes-vocational.md) — related
-- Male and female students were statistically equivalent on English performance and psychological variables at pre-test — related
 - [Male students report significantly higher overall technological self-efficacy than female students (p = 0.001)](overall-gender-gap-technological-confidence.md) — reports the opposite
-- Achievement differences favor females over males under both teaching conditions, with a small effect — related
 - [Gender differences in statistics engagement favor female students in clinical application and method familiarity, with all comparisons significant at p < 0.05](gender-differences-statistics-engagement-medical-students.md) — reports the opposite
 - [Gender disparity in emergency self-efficacy favors males, but the behavioral capability difference is not statistically significant](gender-gap-emergency-self-efficacy-not-capability.md) — related
-- No statistically significant gender differences in academic performance, perceived stress, or chronotype in this sample — related
 - [No significant gender differences in examination performance within any of the three teaching-modality groups](no-gender-difference-anatomy-modality-groups.md) — related
 - [No overall gender differences in examination performance, with one exception at T1 for Rater 1](no-gender-difference-facial-examination-osce.md) — related
 - [No gender, ethnicity, or major differences emerged in pre-post self-efficacy scores in the MI courses](no-gender-ethnicity-major-self-efficacy-differences.md) — related
 - [Significant gender gaps in physics self-efficacy favoring male students persist at the end of both physics 1 and physics 2, with moderate effect sizes](gender-gap-physics-self-efficacy-intro-sequence.md) — reports the opposite
 - [Female students present more favorable empathy and actual behaviors than male students in environmental education across both teaching methods](female-students-more-favorable-empathy-behaviors.md) — related
+- [Female students reported more favorable attitudes toward people with disabilities than male students after watching a short video (p = 0.033), a gap that was not significant beforehand (p = 0.059); gender did not change the effect of the video type](gender-posttest-attitude-difference.md) — reports the opposite
+- [No significant gender × major interaction effects on any mindset outcome, and adjusted gender contrasts on mindset and achievement were small and statistically non-significant](null-gender-effects-mindset-achievement.md) — related

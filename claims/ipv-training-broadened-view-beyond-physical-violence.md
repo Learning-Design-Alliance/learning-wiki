@@ -42,7 +42,7 @@ Qualitative content analysis of responses to six open-ended questions presented 
 > "Students reported that the training helped to develop a broader view of what IPV is. Especially their misconception that IPV only appeared as physical violence was corrected."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The paired t-tests print impossible degrees of freedom for n = 34 (31.28, 19.46, 30.28); they look like mean differences (47.38 to 78.66 is 31.28) printed in the df slot. The Discussion also says older students differed, which Table 3 does not show.
 
 ## Related Claims
 - [Some family violence training raises clinician awareness of covert indicators, but these clinicians still report needing further training](some-training-covert-indicator-awareness-partial.md) — related

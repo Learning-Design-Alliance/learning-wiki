@@ -50,8 +50,8 @@ Satisfaction was a secondary outcome measured with study-specific 7-point Likert
 - [VR and HFS did not differ significantly in their effect on interns' desaturation confidence change, though the trial was not powered as a noninferiority study](no-group-difference-confidence-change.md) — related
 - [Novices training on a high-fidelity VR arthroscopy simulator report significantly greater satisfaction with instrument handling and with the overall knee arthroscopy training experience than novices on a low-fidelity simulator](high-fidelity-greater-instrument-handling-and-overall-satisfaction.md) — related
 - [Participants express high satisfaction with VR MCI training and motivation to repeat it](vr-mci-training-satisfaction-motivation-repeat.md) — related
-- Practitioners rate the simulation and its collaborative process as rather authentic — related
 - [All groups report high simulator satisfaction, with novices most satisfied (median 44 vs 38 vs 35, p = 0.02)](high-satisfaction-bronchoscopy-simulator-novices-most-satisfied.md) — related
 - [Students were significantly more satisfied with high-fidelity simulation than with case-based discussion](simulation-higher-student-satisfaction.md) — related
 - [Students were significantly more satisfied learning with the traditional instructional format than with the VR format](control-format-higher-satisfaction-than-vr.md) — related
 - [Participants rate HFS debriefing as providing significantly better feedback than the VR module](hfs-feedback-better-than-vr.md) — related
+- [Participants significantly preferred the VR condition over the traditional condition overall](vr-geoscience-significant-condition-preference.md) — related

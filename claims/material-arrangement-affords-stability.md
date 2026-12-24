@@ -48,15 +48,10 @@ Qualitative analysis of the group's material setting. The author reports student
 
 - [Material choice shapes conceptual learning and who feels invited to learn](material-choice-shapes-conceptual-learning-and-participation.md) — the general claim this finding bears on, with the studies behind it
 - [Precisely coordinated transitions among spatial-orientational behavioral clusters help stabilize local patterns of student thinking](behavioral-clusters-stabilize-thinking.md) — related
-- Changes in the constraints of activity (attention, object location, interaction patterns) provide opportunities for new locally stable patterns of thinking to take hold — a broader claim this one bears on
-- Learning objects clearly lifted forward during a lesson resulted in pupils' learning, even when not the intended learning object — related
-- Contextual micro-features (worksheet wording, salient length differences, matching part-whole structure) support persistence of the less-distance-implies-less-time intuition — a narrower finding that bears on this claim
 - [The physical stability of material artifacts such as stacked tickertape strips and worksheets stabilizes students' attention, action, and knowledge use](material-artifact-stability-stabilizes-thinking.md) — related
-- Synchronized collective behaviors oriented to strips and worksheets dynamically stabilize the students' initial activity and thinking — related
 - [A network of three mutually overlapping intuitive ideas (less distance implies less time, bunched up means faster, faster implies less time) stabilizes students' initial thinking](network-of-intuitive-ideas-stabilizes-thinking.md) — related
 - [Reflexive noticing shifts teacher discourse from stabilization to possibility, while surprises alone often re-stabilize it](reflexive-noticing-shifts-stabilization-to-possibility-discourse.md) — related
 - [In Oceanside, teachers' successes in supporting student academic discourse diminished when teachers followed newly adopted instructional materials too closely](close-following-of-new-materials-diminished-discourse-gains.md) — related
-- Structural stability in the model is decided by a convex hull constraint on the resultant center of mass — related
 - [Student dyads given planning software enacted changed practices not intended by designers or facilitators](planning-software-enactment-practices-changed-unintended.md) — related
 - [Students' collective understanding during a physics tutorial alternates repeatedly between two distinct interpretations of tickertape distance rather than changing once](student-understanding-alternates-between-local-coherences-tickertape.md) — related
 - [What is possible for students to perceive or discern in a laboratory depends on the measurement technology used, even when the object of learning is the same](technology-determines-discernible-critical-features-labs.md) — related

@@ -1,7 +1,7 @@
 ---
 type: claim
-title: AI hallucinations, digital literacy gaps, and cultural biases underscored risks of over-reliance and superficial engagement
-description: AI hallucinations, digital literacy gaps, and cultural biases underscored risks of over-reliance and superficial engagement
+title: "Undergraduates using ChatGPT reported unreliable output, difficulty understanding the tool and one-sided answers, which the authors read as risks of over-reliance and superficial engagement"
+description: "Undergraduates using ChatGPT reported unreliable output, difficulty understanding the tool and one-sided answers, which the authors read as risks of over-reliance and superficial engagement"
 id: gai-risks-over-reliance-superficial-engagement
 status: review
 generated:
@@ -9,7 +9,6 @@ generated:
   at: 2026-12-12
 evidence_strength: weak
 newest_evidence: 2025
-source_checked: 2026-12-12
 sources:
   - id: gohar-rahman-2025
     resource: "https://doi.org/10.53761/srkt0510"
@@ -17,18 +16,19 @@ sources:
     author: Gohar Rahman, Eqab Ali A. Almutairi, Mohammad Almutairi, and Badri Abdulhakim Mudhsh
     q: 1
     i: "?"
+    n: 100
     kind: causal
     rigour: "?"
 ---
 
-# AI hallucinations, digital literacy gaps, and cultural biases underscored risks of over-reliance and superficial engagement
+# Undergraduates using ChatGPT reported unreliable output, difficulty understanding the tool and one-sided answers, which the authors read as risks of over-reliance and superficial engagement
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r?` · `q1`
-> **Currency** · newest study 2025 · checked against its sources 2026-12-12 (automated, 1 of 1 entry) · not reviewed by a person
+> **Evidence** · 1 study · causal `r?` · `q1` · n=100
+> **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q1 i?` Students and the analysis identified fabricated AI outputs, digital literacy gaps, and cultural biases as challenges pointing to risks of over-reliance and superficial engagement. [→ Gohar Rahman 2025](#gohar-rahman-2025)
+`q1 i?` Students described inaccurate or outdated AI output, trouble understanding how the tool works, and biased or oversimplified answers, which the authors read as risks of over-reliance and superficial engagement. [→ Gohar Rahman 2025](#gohar-rahman-2025)
 
 ## Evidence
 
@@ -36,14 +36,14 @@ sources:
 
 Gohar Rahman, Eqab Ali A. Almutairi, Mohammad Almutairi, and Badri Abdulhakim Mudhsh. (2025). The Impact of AI-Powered Text Generation Tools on the Critical Thinking Skills of Undergraduate Students. https://doi.org/10.53761/srkt0510
 
-`q1 · i?` · `causal · r?`
+`q1 · i?` · `n=100` · `causal · r?`
 
-Qualitative survey findings: 'challenges such as AI "hallucinations" (fabricated outputs), digital literacy gaps, and cultural biases' were reported, which the authors read as underscoring risks of over-reliance and superficial engagement.
+Thematic analysis of open-ended survey answers in a study of 100 undergraduates at one Pakistani university; the risks were not measured, and the only cultural-bias example given is one student's observation about Nigerian literature. The authors' summary: 'challenges such as AI "hallucinations" (fabricated outputs), digital literacy gaps, and cultural biases' were reported, which the authors read as underscoring risks of over-reliance and superficial engagement.
 
 > "However, challenges such as AI "hallucinations" (fabricated outputs), digital literacy gaps, and cultural biases underscored risks of over-reliance and superficial engagement."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Printed statistics look wrong: in Table 3 the ChatGPT group's post-test SDs are 0.12 to 0.18 (pre-test 1.25 to 1.40), and the printed t values (4.10, 3.75, 2.95) do not follow from the printed means and SDs with 50 per group (about 7.6, 7.3 and 5.0). The two qualitative tallies (33 and 72 'of 100') exceed 100, and include the control group, which did not use ChatGPT. The abstract sentences quoted on the claims come from an earlier abstract and are not in the published article.
 
 ## Learner Variables
 - [Digital Literacy](../learner-variables/digital-literacy.md) — predictor: learners who differ on it differ in outcomes
@@ -59,3 +59,4 @@ Qualitative survey findings: 'challenges such as AI "hallucinations" (fabricated
 - [Challenges with chatbot-integrated IDLE differed by achievement level, with digital literacy a barrier across both groups](chatbot-idle-challenges-by-achievement-level.md) — related
 - [Interviews with ChatBot-group students highlighted increased confidence, motivation, and engagement, alongside concerns about over-reliance and plagiarism](chatbot-interviews-confidence-motivation-engagement.md) — related
 - [Empirical studies report overreliance and shortcut learning as high-evidence cognitive risks of chatbot use, with plagiarism and loss of metacognition at medium evidence](chatbot-cognitive-risks-overreliance-shortcut-learning.md) — related
+- [Students identify over-reliance, hallucinated outputs, and cognitive dependency as key limitations of AI in medical training](ai-limitations-overreliance-hallucination-dependency.md) — a narrower finding that bears on this claim

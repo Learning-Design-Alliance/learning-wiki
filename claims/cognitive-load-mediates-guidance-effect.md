@@ -49,7 +49,7 @@ Multi-categorical mediation (PROCESS, 5000 bootstrap samples) on the full sample
 - [Case comparison shifts student teachers' beliefs about operant conditioning toward more positive, regardless of experimental condition](case-comparison-shifts-beliefs-operant-conditioning.md)
 - [Providing key features during case comparison improves student teachers' ability to explain teacher behavior with operant conditioning principles, but not lower levels of understanding](key-features-improve-explanation-in-case-comparison.md) — related
 - [The number of substantive comments during discussion mediated the effect of preparatory condition on immediate learning, but not on long-term learning](substantive-comments-mediate-immediate-learning.md) — related
-- [Presenting principles before case comparison yields higher germane load and lower extraneous load than presenting them after](input-before-raises-germane-lowers-extraneous-load.md) — related
+- [Presenting principles before case comparison yields higher self-rated germane load and lower self-rated extraneous load than presenting them after](input-before-raises-germane-lowers-extraneous-load.md) — related
 - [Germane cognitive load fully mediates the effect of information-search tool on justification quality (exploratory analysis)](germane-load-mediates-tool-effect-on-justification-quality.md) — related
 - [Cognitive load showed no significant mediation of the effects of navigation features or self-explanation prompts on video learning outcomes](cognitive-load-no-mediation-video-learning.md) — related
 - [Cognitive load mediates the effect of personalized paths on learning outcomes, with motivation and self-efficacy as complementary mediators](cognitive-load-mediation-pathway.md) — related
@@ -57,3 +57,4 @@ Multi-categorical mediation (PROCESS, 5000 bootstrap samples) on the full sample
 - [Timing of instructional input (before vs. after case comparison) did not significantly affect conceptual knowledge acquisition](input-timing-no-effect-knowledge-case-comparison.md) — related
 - [The preparatory study material provided matters less than the learning instructions, since almost all students prepared regardless of material](instructions-outweigh-material-inverted-classroom.md) — related
 - [In the SRL condition, germane cognitive load fully mediated the relationship between control and active learning and low-level knowledge](germane-load-mediation-control-active-learning-knowledge.md) — related
+- [Experimental groups reported lower extraneous cognitive load and higher germane load than the control group, with the interpretation stated as speculative](cognitive-load-lower-extraneous-higher-germane-experimental.md) — related

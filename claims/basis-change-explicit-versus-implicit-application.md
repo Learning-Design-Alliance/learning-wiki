@@ -45,6 +45,6 @@ Midterm exam analysis in in-person class 2 (Table IV, question 2c appearing in t
 
 
 ## Related Claims
-- [Direct transfer often fails across distant contexts, so cross-disciplinary learning foregrounds transformative and integrative processes](far-transfer-failure-motivates-transformation-focus.md) — a broader claim this one bears on
+- [Assessments often fail to detect direct transfer across distant contexts, so the cross-disciplinary learning construct foregrounds transformative and integrative processes](far-transfer-failure-motivates-transformation-focus.md) — a broader claim this one bears on
 - [Productive use of assumptions simplifies problem solving and helps determine which principles apply](assumptions-simplify-problem-solving.md) — related
 - [Three weeks after the CQS, in one single-group pre-post study with no comparison group, students in the second in-person class showed no appreciable change in basis-change and translation performance, while question 7 performance rose nearly to full correctness from post-test to midterm](cqs-retention-midterm-three-weeks.md) — related

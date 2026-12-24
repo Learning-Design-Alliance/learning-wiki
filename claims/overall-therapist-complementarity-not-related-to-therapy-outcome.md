@@ -50,7 +50,5 @@ Behavioral analysis of 120 rated tape segments from 20 late-adolescent clients (
 - [During the early stage of therapy, more severely maladjusted clients elicit higher levels of therapist complementarity](early-stage-maladjustment-elicits-complementarity.md) — related
 - [Observed interaction frequencies support the Interaction Matrix cell weightings, with the most interactions in the highest-weighted cells](interaction-frequencies-support-matrix-weightings.md) — related
 - [During the middle stage of therapy, successful therapists respond at a significantly lower level of complementarity than unsuccessful therapists](middle-stage-lower-complementarity-successful-therapists.md) — reports the opposite
-- Therapy relationships do not show a transition from relational incongruence to congruence across sessions — related
-- Response redundancy (relational congruence) is not related to working alliance ratings — related
 - [Quality of the therapeutic relationship and counseling effectiveness are not correlated with each other, though both correlate with therapist experience](therapeutic-relationship-quality-uncorrelated-with-effectiveness.md) — related
 - [Observer-rated therapeutic alliance declines from pre to post intervention across both simulation modalities, with a significant overall time effect whose group-specific declines do not survive Bonferroni correction](sbl-therapeutic-alliance-decline.md) — related

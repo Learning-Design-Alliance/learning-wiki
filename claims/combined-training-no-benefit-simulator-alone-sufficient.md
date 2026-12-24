@@ -53,3 +53,4 @@ Authors' interpretation of the randomized trial's between-group ANOVA results in
 - [Combining expressive writing with arousal reappraisal yields no additional benefit over either intervention alone](combined-expressive-writing-reappraisal-no-added-benefit.md) — related
 - [Combining mental practice with modeling improved the key events checklist beyond either strategy alone, but added no further gains on the other two clinical performance measures](combined-strategy-key-events-gain-only.md) — related
 - [Simulation-based POCUS training mostly produced outcomes without significant difference from traditional teaching](simulation-pocus-training-comparable-traditional.md) — related
+- [Adding a flipped classroom to ECG drawing shows no significant difference in residents' ECG test scores compared with drawing alone](adding-flipped-classroom-to-ecg-drawing-no-significant-difference.md) — a narrower finding that bears on this claim

@@ -45,6 +45,5 @@ Secondary correlational analyses in the Results section of the 40-participant ex
 
 
 ## Related Claims
-- [University students report above-average use of time-compressed speech and lean toward judging it negatively for learning](students-report-frequent-compressed-speech-use-negative-attitude.md) — related
 - [Time spent on e-learning modules and number of authentic videos watched did not correlate with MSE test performance](engagement-no-correlation-mse-scores.md) — related
 - [Short-video exposure does not impair memory encoding of static pictures (Study 2 null result)](short-video-no-effect-static-picture-encoding.md) — related

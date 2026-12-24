@@ -53,4 +53,4 @@ The review's challenges section (attributing these concerns to Kumar and Jain, 2
 - [GenAI in education presents a dual profile of potential benefits and significant concerns](genai-personalization-bias-tensions.md) — related
 - [Common risks of AI integration in nursing education include technological inequities, faculty preparedness gaps, and ethical concerns around privacy and bias](ai-nursing-education-risks-inequity-ethics.md) — related
 - [Four recurrent risks accompany GenAI personalization in higher-education CS: academic integrity, privacy, bias and equity, and over-reliance, each with operational mitigation](genai-personalization-risks-mitigation.md) — related
-- [Some included studies caution against over-reliance on AI chatbots in EFL learning](studies-caution-against-chatbot-over-reliance-efl.md) — related
+- [Some reviewed EFL studies warn that heavy reliance on AI chatbots might hold back interpersonal communication and pragmatic language use](studies-caution-against-chatbot-over-reliance-efl.md) — related

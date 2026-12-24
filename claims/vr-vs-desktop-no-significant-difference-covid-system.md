@@ -68,4 +68,4 @@ Descriptive experiment data (Table 5) from the same study: Group A averaged 67% 
 - [A plot-based VR COVID-19 education system produces significantly higher public-health knowledge scores than no media (control)](vr-covid-education-beats-control-knowledge.md) — related
 - [Immersion principle: people do not necessarily learn better in 3D immersive virtual reality than with a corresponding 2D desktop presentation (d = -0.10 across 9 tests)](immersion-principle-no-vr-benefit.md) — a broader claim this one bears on
 - [VR users complete the autonomous assembly assignment significantly faster and with fewer errors than desktop users](vr-faster-fewer-errors-assignment.md) — reports the opposite
-- [Desktop VR participants had significantly more previous experience with their device than immersive VR participants](desktop-group-higher-previous-device-experience.md) — related
+- [Increased XR engagement did not translate to better learning outcomes: in-lesson multiple-choice performance was comparable between XR and Desktop groups](xr-engagement-did-not-improve-learning-outcomes.md) — related

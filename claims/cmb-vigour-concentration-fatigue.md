@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Classroom movement breaks increase vigour and concentration and decrease fatigue immediately after the break
-description: Classroom movement breaks increase vigour and concentration and decrease fatigue immediately after the break
+title: "University students report more vigour and concentration and less fatigue right after an active classroom movement break than with no break"
+description: "University students report more vigour and concentration and less fatigue right after an active classroom movement break than with no break"
 id: cmb-vigour-concentration-fatigue
 status: review
 generated:
@@ -9,7 +9,6 @@ generated:
   at: 2026-10-31
 evidence_strength: weak
 newest_evidence: 2022
-source_checked: 2026-12-22
 sources:
   - id: lynch-julia-2022
     resource: "https://doi.org/10.3390/ijerph19137775"
@@ -21,11 +20,11 @@ sources:
     rigour: 2
 ---
 
-# Classroom movement breaks increase vigour and concentration and decrease fatigue immediately after the break
+# University students report more vigour and concentration and less fatigue right after an active classroom movement break than with no break
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · quant-synthesis `r2` · `q2`
-> **Currency** · newest study 2022 · checked against its sources 2026-12-22 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2022 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Compared to no break, self-reported vigour and concentration increased and fatigue decreased significantly immediately following an active movement break, with improvements sustained for 20 minutes. [→ Lynch Julia 2022](#lynch-julia-2022)
@@ -46,7 +45,7 @@ Single-group intervention–control study (Blasche et al., n = 66) comparing 6 m
 
 
 ## Related Claims
-- [Classroom movement breaks increase physical activity and reduce sedentary behaviour during university classes](cmb-increases-class-physical-activity.md) — related
+- [University students walk or stand more in classes with movement breaks or sit-stand desks than in classes without them](cmb-increases-class-physical-activity.md) — related
 - [PAL and CMB interventions are feasible and acceptable to university students and staff](cmb-pal-feasible-acceptable-tertiary.md) — related
 - [A 10-minute run break midway through a lecture improves objectively measured visual attention in university students](cmb-run-improves-visual-attention.md) — related
 - [Low-intensity exercise during university class significantly increases students' vigour during the lesson](classroom-exercise-increases-vigour.md) — possibly the same claim (merge candidate)

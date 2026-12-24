@@ -54,4 +54,3 @@ Three-step moderated hierarchical regression in the same cross-sectional LD samp
 - [Sustained attention significantly moderates the physical fitness–Chinese language relationship, with stronger fitness–achievement association at low (better) sustained attention](dauf-moderates-fitness-chinese-language.md) — related
 - [Higher DAUF sustained attention scores (poorer sustained attention) are significantly negatively correlated with academic performance in children with LD](dauf-attention-negative-correlation-academic-ld.md) — related
 - [Physical fitness is significantly positively correlated with Chinese language and mathematics performance in children with learning disabilities](fitness-positive-correlation-academic-ld-children.md) — related
-- Children with language-type and mathematics-type LD showed no significant differences in age, BMI, IQ, physical activity, fitness, or sustained attention — related

@@ -46,6 +46,5 @@ Retrospective subsample selection using parent report on the Early Childhood Inv
 
 
 ## Related Claims
-- The ASD-risk subsample differed from the non-identified sample on all parent-reported baseline outcomes but on only one teacher-reported measure (SSiS Empathy) — related
 - [FSN showed similar effects for students with or at risk of comorbid ADHD, ASD, or anxiety disorders](fsn-subsample-comorbid-conditions.md) — related
 - [More than a third of preschoolers screened for externalizing behavior in the PFS trial also met criteria as at risk for comorbid ADHD, and differed from nonidentified peers at baseline](externalizing-preschoolers-comorbid-adhd-risk-subgroup.md) — related

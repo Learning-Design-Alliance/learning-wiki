@@ -46,6 +46,5 @@ Single-group post-test study (October–December 2019) of 91 RN-BSN students in 
 
 ## Related Claims
 - [Self-confidence in learning was significantly higher among nurses with more work experience, while satisfaction did not differ by work experience](self-confidence-higher-more-work-experience-simulation.md) — related
-- [Nursing students report high satisfaction and self-confidence after hybrid simulation training](high-satisfaction-self-confidence-hybrid-simulation-nursing.md) — related
 - [Support and problem-solving design-feature scores were higher among more work-experienced students, with feedback scoring highest and fidelity lowest](support-problem-solving-higher-experienced-nurses.md) — related
 - [Students in the flipped classroom adult-health nursing course report high satisfaction approaching agreement at semester end](flipped-classroom-high-satisfaction-nursing-students.md) — related

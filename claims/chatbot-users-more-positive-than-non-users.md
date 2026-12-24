@@ -51,16 +51,14 @@ One-way ANOVA comparing users and non-users on 5-point Likert items (3 neutral) 
 - [Gender, age and English proficiency show nuanced group differences in chatbot attitudes and concerns](gender-age-proficiency-chatbot-differences.md) — related
 - [Students in the generative AI-supported condition reported favorable attitudes toward AI-supported geometry learning, with moderate confidence in technology use](genai-geometry-favorable-attitudes.md) — related
 - [Teachers' attitudes toward GenAI tools significantly predict their behavioural intention to integrate them](attitude-predicts-intention-genai.md) — related
-- Higher GenAI usage clusters report greater perceived difficulty, lower self-assessed understanding, and different trust in AI-generated code — related
 - [Premium-access GenAI users report greater perceived benefits than free-only users, largest for tasks beyond current expertise](premium-access-greater-perceived-benefits.md) — related
-- Students express willingness to integrate GenAI in learning and future careers, and willingness correlates with knowledge and frequency of use — related
 - [Students using LecturaAgents reported stronger perceived understanding, assessment readiness, and future learning support than comparison-tool users](lecturaagents-student-survey-perceptions.md) — related
 - [VLI learners held more positive attitudes toward the learning situation than TCI learners](vli-more-positive-attitudes-than-tci.md) — related
 - [Year 3 participants showed more positive attitudes toward the integrated courses than year 1 participants (97% vs 74% positive)](year3-more-positive-attitude-integrated-courses.md) — related
 - [Students report low self-assessed knowledge but high perceived need for education and willingness to train](low-self-knowledge-high-education-need.md) — related
 - [Teachers who use AI more frequently hold stronger beliefs in its effectiveness and greater willingness to integrate it, but not fewer perceived drawbacks](higher-ai-use-linked-to-stronger-effectiveness-beliefs.md) — related
-- EFL teachers agree more on AI's perceived effectiveness and their willingness to integrate it than on perceived drawbacks for pronunciation teaching — related
 - [Prior AI experience was associated with more favorable learning-related perceptions after P-A.I.R. engagement](pair-prior-ai-experience-moderators.md) — related
 - [The Cognitive Tutor Geometry curriculum showed no statistically significant effects on students' confidence in mathematics, perceived utility of mathematics, or attitudes toward technology](cognitive-tutor-geometry-no-attitude-effects.md) — related
 - [Participants show a high level of readiness to use chatbots for self-learning](high-student-readiness-chatbot-self-learning.md) — related
 - [AI-chatbot users did not perform significantly better than matched non-users on DOM-COR reasoning quality in open-web assessment tasks](llm-users-no-better-dom-cor-quality.md) — related
+- [In the standard AI condition only, infrequent chatbot users reported lower User Adoption and Learning Management ratings than frequent users, while no significant frequency-related comparison was reported for VCC](rare-chatbot-users-lower-ratings-standard-ai.md) — related

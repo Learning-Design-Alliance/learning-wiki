@@ -48,3 +48,4 @@ Descriptive comparison of pre- and post-test means in the quasi-experiment: the 
 - [Both instructional groups improved significantly from pre-test to post-test, with larger gains in the generative AI-supported group](genai-geometry-within-group-gains.md) — related
 - [Mean clinical decision-making scores increased pre to post in both groups, with the intervention group scoring higher at posttest (52.24 vs 48.09).](atls-simulation-prepost-score-gains-intervention-vs-control.md) — related
 - [Experimental and control groups did not differ significantly in science achievement before the motion graphic treatment](pretest-equivalence-motion-graphic-groups.md) — related
+- [Both experimental and control groups of Grade 7 TLE-ICT students showed significant learning improvements from pre-test to post-test](both-groups-significant-learning-improvements-tle-ict.md) — related

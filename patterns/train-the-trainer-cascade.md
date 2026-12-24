@@ -14,7 +14,7 @@ grain_size: course
 # Train-the-Trainer Cascade
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 28 claims (14 for, 8 mixed, 6 against) · 17 studies (6 qualitative, 6 design, 4 causal, 1 review), `q1`–`q3` · 0 of 17 report an effect size · 28 claims rest on one study
+> **Evidence** · 28 claims (14 for, 8 mixed, 6 against) · 18 studies (6 qualitative, 6 design, 5 causal, 1 review), `q1`–`q3` · 0 of 18 report an effect size · 28 claims rest on one study
 
 ## Description and scope
 
@@ -102,19 +102,20 @@ This pattern scopes a delivery structure for a fixed program. It does not design
 4. **Support and monitor** (sustain fidelity): [Formative Assessment](../elements/formative-assessment.md). Coordinators observe delivery, gather feedback, and support trainers across tiers to keep quality consistent.
 
 ## Further evidence, not yet read against this model
+
 Claims that bear on this pattern and that the model above does not yet use. Each marker's direction is the writer's reading and its strength is capped by the claim's recorded evidence.
 - [Tiered training (diklat berjenjang) for PAUD teachers ran effectively, with independent assignments completed at very good and good ratings and improved teaching competence](../claims/diklat-berjenjang-effective-paud-teacher-competence.md) [+M]
 - [Evaluation of the tiered training indicated that PAUD teachers' understanding and competence increased over the course of the program](../claims/diklat-berjenjang-understanding-competence-increase.md) [+M]
-- [Teachers completing the online self-training modules achieved 90/90 post-test scores significantly higher than their pre-test scores](../claims/teacher-self-training-modules-posttest-gains.md) [+M]
-- [Students in the target group obtained statistically significantly higher post-test than pre-test scores after the student development project](../claims/student-teamwork-posttest-gains-300.md) [+M]
+- [Twelve teachers scored higher on a teamwork-knowledge test after one month of online self-training modules than before, meeting the 90/90 criterion](../claims/teacher-self-training-modules-posttest-gains.md) [+M]
+- [Students rated their own teamwork skills higher after a two-month teacher-guided development project than before it](../claims/student-teamwork-posttest-gains-300.md) [+M]
 - [Students taught by phonics-trained EFL teachers scored significantly higher in overall English achievement than students taught by untrained teachers](../claims/phonics-trained-teachers-students-higher-overall-achievement.md) [+M]
 - [Birth attendants' resuscitation knowledge test pass rates rose from 74% before to 99% after initial HBB training in a single-group pre-post study](../claims/hbb-initial-training-improves-knowledge.md) [+M]
-- [Attendees rate the streamlined train-the-trainer workshop highly satisfactory](../claims/ft-workshop-satisfaction-ratings.md) [+M]
 - [Cultural safety training programs used a wide variety of delivery modalities, with teaching/lectures most common (30%), and only 12% provided follow-up support beyond the primary training period](../claims/cst-modality-variety-lectures-most-common.md) [~M]
 - [Trainers structure sessions by setting clear goals, forming small groups with clear roles, and using a whiteboard to summarize procedure logic](../claims/sbl-session-structuring-practices.md) [+M]
 - [The PITSTOP suicide cluster randomized trial is designed to test full-staff TtT-e training against implementation as usual across 43 departments and 936 professionals](../claims/pitstop-cluster-rct-design-43-departments.md) [~M]
 - [Enrollment in the tutor training program increased steadily across cohorts, with 27 graduates completing and 56 trainees enrolled](../claims/tutor-program-enrollment-increasing-cohorts.md) [+M]
 - [Method-specific training differs across named active learning methods: no SCALE-UP users had formal professional development, while all ISLE users trained through direct engagement with multiple training forms](../claims/method-specific-training-varies-scale-up-isle.md) [~M]
+- [Caregivers' use of taught techniques dropped when student coaches carried out techniques themselves and rose again after a short fidelity check-in](../claims/coaches-demonstrating-too-much-reduces-caregiver-practice-fidelity-check-in.md) [+M] — attached 2026-12-23 from Richelle McGuire et al. (2025), which proposed "Cascading Coaching with Bilingual Student Clinicians".
 
 ## Related Patterns
 - [Professional Development](../patterns/professional-development.md): the broader pattern for teacher or staff learning; the cascade is one way to deliver it at scale through trained peers, with the added concern of fidelity across tiers.

@@ -65,7 +65,6 @@ Total and direct effect regressions from the same PROCESS model 6 analysis. The 
 
 ## Related Claims
 - [No statistically significant difference between the work-skills route and the educational-motivation route (C1: β=-.0021, CI includes zero)](ind1-ind2-no-significant-difference.md) — related
-- Serial mediation through work skills then educational motivation is significant but smaller (Ind3: Twork→WSk→EdMot→CThink, β=.004, 95% CI .0010-.0079) — related
 - [Greater teamwork is positively and significantly correlated with critical thinking in secondary school students (r=.532, p<.001)](teamwork-correlated-critical-thinking-secondary.md) — related
 - [Teamwork, work skills and educational motivation each significantly predict critical thinking in the full regression (β=.44, .23, .03; R-sq=.3465)](teamwork-skills-motivation-predict-critical-thinking.md) — related
 - [Teamwork predicts critical thinking via educational motivation (Ind2: Twork→EdMot→CThink, β=.052, 95% CI .0318-.0747)](teamwork-via-educational-motivation-indirect-effect.md) — related

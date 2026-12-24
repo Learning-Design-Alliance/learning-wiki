@@ -24,7 +24,7 @@ A 50-item standardized questionnaire developed at Dundee University Medical Scho
 - **Dundee Ready Education Environment Measure (DREEM) inventory**: The DREEM is a 50-item self-report inventory assessing student perceptions of the educational environment in medical and health professions schools, organized into five subscales: Students' Perception of Teaching, Perception of Teachers, Academic Self-Perception, Perception of Atmosphere, and Social Self-Perception, rated on a 0–4 Likert scale. In this study it served as the measure of educational environment antecedents, with "an excellent internal consistency, with a Cronbach's alpha coefficient of 0.95". Its overall score of 200 is banded from very poor to excellent. (Kassab Salah Eldin et al. (2024))
 
 ### Claims
-- [PBL is associated with higher overall DREEM medical educational environment scores than LBL in randomized trials](../claims/pbl-higher-dreem-than-lbl.md) [+M]
+- [PBL is associated with higher student ratings of the medical educational environment (DREEM) than LBL across six Chinese trials, three of them not properly randomised](../claims/pbl-higher-dreem-than-lbl.md) [+M]
 - [PBL outperformed LBL on all five DREEM subscales, including perceptions of teachers and social self-perceptions](../claims/pbl-favors-all-dreem-subscales.md) [+M]
 - [Students perceived the educational environment as generally positive (median DREEM 115), with lowest scores in academic and social self-perception](../claims/dreem-positive-environment-low-self-perception-scores.md) [+M]
 - [Satisfaction with the educational environment is a protective factor for academic performance (OR = 0.60)](../claims/educational-environment-satisfaction-protects-performance.md) [+M]

@@ -67,5 +67,4 @@ The same study is cited for the transactivity assumption: higher-transactivity d
 - [Two transactivity-supporting scripts each help dyads, but combining them appears to interfere](combined-transactivity-scripts-interfere.md) — related
 - [Whether a CSCL script prompts transactive activities does not significantly moderate its effects on domain-specific knowledge, and for collaboration skills the difference runs opposite to the expected direction](transactivity-moderator-not-significant.md) — reports the opposite
 - [Student blogging supports transactive building and emergent common knowledge in a persistent community blogosphere](blogging-transactive-community-blogosphere.md) — related
-- The editors identify sequentiality of CSCL discourse — how one action takes up a previous action in online interaction — as a central, under-theorized problem — related
 - [Observing a simulated doctor–patient interaction can be as effective for learning as actively participating](observer-role-as-effective-as-active-participation-simulation.md) — related

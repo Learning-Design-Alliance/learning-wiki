@@ -51,3 +51,4 @@ Multiple regression models in the randomized trial, with chronological age at ba
 ## Related Claims
 - [Fpi Benefits Children Below 12 Month Language](fpi-benefits-children-below-12-month-language.md)
 - [Random assignment to Focused Playtime Intervention produced larger gains in responsive parental behaviors (maternal synchronization) than the control condition](fpi-increases-responsive-parental-behaviors.md) — related
+- [Baseline language skills moderate the intervention effect: children with poorer initial expressive language show stronger and more persistent effects](initial-language-skills-moderate-intervention-effect.md) — related

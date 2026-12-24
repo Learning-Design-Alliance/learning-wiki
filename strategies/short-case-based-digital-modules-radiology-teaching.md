@@ -17,7 +17,7 @@ sources:
 # Integrate short, case-based digital modules with instant feedback into radiology teaching
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 6 claims (5 for, 1 mixed) · 1 study (1 causal), `q3` · 1 of 1 report an effect size · 6 claims rest on one study
+> **Evidence** · 5 claims (5 for) · 1 study (1 causal), `q3` · 1 of 1 report an effect size · 5 claims rest on one study
 
 ## Description
 The authors conclude that "integrating short, case-based digital modules into radiology teaching may help strengthen early competency in CXR interpretation." The strategy uses brief self-paced digital case sets requiring binary diagnostic decisions with immediate feedback, deployable without institutional software infrastructure. The app's active decision-making and feedback are the mechanisms the authors credit for improved detection performance.
@@ -41,9 +41,8 @@ The authors conclude that "integrating short, case-based digital modules into ra
 
 - [App users spent more time on the intervention and more often learned collaboratively than script users](../claims/app-group-more-time-collaborative-use.md) [+W]
 - [App-based learning produced significantly greater pre/post gains in accuracy and sensitivity than script-based learning](../claims/app-versus-script-change-accuracy-sensitivity.md) [+W]
-- [App-based gamified training increased medical students' pneumothorax detection accuracy and sensitivity from pre- to post-test](../claims/lulurad-app-improves-accuracy-sensitivity-within-group.md) [+W]
-- [The post-test radiograph set was intrinsically more difficult than the pre-test set in an independent no-intervention sample](../claims/post-test-set-intrinsically-more-difficult.md) [~W]
-- [Script-based self-study decreased sensitivity while increasing specificity, with no significant accuracy change](../claims/script-learning-sensitivity-decreased-specificity-increased.md) [+W]
+- [Medical students' pneumothorax detection accuracy and sensitivity were higher after brief training with a gamified app than before it](../claims/lulurad-app-improves-accuracy-sensitivity-within-group.md) [+W]
+- [After script-based self-study, medical students' pneumothorax detection sensitivity was lower and specificity higher than before, on a post-test the authors found to be harder, with no significant accuracy change](../claims/script-learning-sensitivity-decreased-specificity-increased.md) [+W]
 - [Specificity change did not differ significantly between the app and script groups](../claims/specificity-change-no-between-group-difference.md) [+W]
 
 ## Related Strategies

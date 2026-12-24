@@ -128,6 +128,7 @@ Immersion can increase engagement and situational interest, but engagement is no
 - [Split-testing format: embodied interaction versus 3D video demonstration within the same VR environment](within-vr-split-testing-format.md)
 - [Use immersive VR training sessions to develop sport-specific motor skills in novices](immersive-vr-sessions-for-novice-sport-skills.md)
 - [Use repeatable VR emergency scenarios as a safe precursor to live-fire training](vr-repeatable-emergency-training-precursor.md)
+- [Surround immersive VR anatomy sessions with pre-briefing on equipment and content plus an end-of-intervention debriefing](prebrief-debrief-around-vr-anatomy-sessions.md)
 
 ## Examples
 - **Osso VR** (https://ossovr.com) — hands-on surgical training simulations with performance analytics used in medical device training and residency preparation.

@@ -47,6 +47,4 @@ Open-ended questionnaire responses from the 68-student survey were processed wit
 
 ## Related Claims
 - [Non-economic and economic disadvantages are the top hindering factors for medical students' pursuit of a teaching career](demotivators-teaching-non-economic-economic.md) — related
-- Teaching is the second most prevalent aspiring professional role among graduating medical students, chosen by 59% after the clinical role (90%) — related
-- Narratives of love and happiness for academic work intertwine with normalization of exploitation, producing a \"passion trap\" of pain and fatigue amid unstable contracts — related
 - [Medical students value interpersonal and personal qualities — especially respect and patience — most in an exemplary teacher, but judge bad teachers mainly on teaching-domain failures](exemplary-teacher-attributes-medical-students.md) — related

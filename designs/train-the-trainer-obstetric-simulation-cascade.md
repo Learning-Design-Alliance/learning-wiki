@@ -42,7 +42,7 @@ A cascaded training delivery model in which "training was cascaded down from mas
 - [Mono Professional Obstetric Simulation No Combined Mortality Change](../claims/mono-professional-obstetric-simulation-no-combined-mortality-change.md) [-M]
 - [Active involvement in tailoring MECC training content builds ownership that facilitates cascade responsibility, particularly for trainers whose delivery is not part of their role](../claims/ownership-tailoring-facilitates-cascade.md) [+W]
 - [Trainees feel more ready to cascade MECC training when delivery fulfils their role and goals they helped set, and many attendees are not prepared to become trainers](../claims/preparedness-role-goals-mecc-cascade.md) [~W]
-- [The TtT model has unique value for MECC because trainers' knowledge of the organizations and individuals they train to increases the quality of MECC training delivered](../claims/ttt-local-knowledge-increases-training-quality.md) [+W]
+- [Participants saw unique value in the TtT model for MECC: trainers who know the organizations and individuals they train were felt to deliver better-quality MECC training](../claims/ttt-local-knowledge-increases-training-quality.md) [+W]
 - [Quantity-based monitoring of TtT success (numbers trained and sessions delivered) can encourage undue focus on numbers rather than quality of cascaded MECC training](../claims/quantity-monitoring-overlooks-cascade-quality.md) [-W]
 
 ## Patterns Used

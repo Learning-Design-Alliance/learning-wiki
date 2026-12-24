@@ -52,6 +52,5 @@ Delphi consensus recommendation (strong, low-quality evidence, 95% consensus) co
 - [Certification eligibility requires auditable key performance indicators: FNA/B diagnostic adequacy above 85%, photo documentation in over 90% of procedures, and a 30-day complication rate under 5%](eus-certification-kpi-thresholds.md) — related
 - [Teaching-related, novice personal, patient-related and feedback-related factors affected mini-CEX and DOPS implementation efficacy](mini-cex-dops-multifactor-efficacy.md) — related
 - [Newly certified EUS practitioners should receive a minimum of one year of postcertification mentorship because performance continues to improve after certification](one-year-postcertification-eus-mentorship.md) — related
-- Current US endoscopic credentialing lacks national standards, exposing the process to conflicts of interest, and the authors argue for national consensus standards and independent proctoring — related
 - [Individual WBA tools reach a generalisability coefficient of at least 0.80 with nine DOPS, eight mini-CEX, and nine MSF rounds](individual-wba-tools-g08-thresholds.md) — related
 - [High-reliability professions rely on objective, repeated competency assessment, whereas neurosurgical competency maintenance is typically inferred from volume and credentials](objective-assessment-lesson-high-reliability-professions.md) — related

@@ -65,7 +65,6 @@ Secondary-outcome logistic regression for faculty in the same trial, for NIH men
 
 
 ## Related Claims
-- Faculty success rates in the coaching program exceeded national NIH benchmarks for R01-equivalent and K awards — related
 - [Neither intervention factor significantly affected award or success outcomes for postdoctoral fellows](postdocs-no-intervention-effects.md) — related
 - [Structured scientific advisor engagement, but not extended coaching dose, doubled faculty success odds among submitters of national proposals](structured-sa-engagement-faculty-success-rates.md) — related
 - [Extended coaching duration did not significantly improve faculty award outcomes after covariate adjustment, despite positive unadjusted associations](extended-coaching-duration-null-after-adjustment.md) — related

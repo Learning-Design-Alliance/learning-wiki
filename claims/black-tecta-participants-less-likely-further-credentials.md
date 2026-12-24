@@ -50,5 +50,3 @@ Cumulative link mixed modeling of degree attainment found 'Black TECTA participa
 - [Black TECTA participants took 7.4 more months on average to earn a CDA after orientation than white participants](black-tecta-participants-longer-cda-completion-time.md) — related
 - [Lack of childcare support, language barriers, unrecognized international degrees, and stigma shaped providers' educational pathways](identity-barriers-learning-while-parenting-language-credentials.md) — related
 - [Rural and urban TECTA participants showed no statistically significant differences in credential attainment or time to completion](rural-urban-no-significant-difference-tecta-credential-outcomes.md) — related
-- TECTA credential attainment concentrated below the bachelor's level, with only 1.8% of participants completing a bachelor's degree or higher — related
-- African American teacher candidates are less likely to receive job offers than white candidates despite similar or better qualifications. — related

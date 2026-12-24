@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "A self-regulated learning intervention including coaching significantly increased first-year medical students' anticipated use of SRL skills"
-description: "A self-regulated learning intervention including coaching significantly increased first-year medical students' anticipated use of SRL skills"
+title: "After brief videos and a class session on self-regulated learning, first-year medical students anticipated using SRL skills more than they reported using them before"
+description: "After brief videos and a class session on self-regulated learning, first-year medical students anticipated using SRL skills more than they reported using them before"
 id: srl-intervention-increases-srl-use-medical-students
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 2
 ---
 
-# A self-regulated learning intervention including coaching significantly increased first-year medical students' anticipated use of SRL skills
+# After brief videos and a class session on self-regulated learning, first-year medical students anticipated using SRL skills more than they reported using them before
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · review `r2` · `q2`
@@ -37,7 +37,7 @@ Donaldson M, McBride S, Wilhelm M, Parent-Nichols J, Thomas R, Scanlon E, Griswo
 
 `q2 · i?` · `review · r2`
 
-In the Boyd et al. Harvard Medical School quality improvement study, 153 of 169 first-year students (90.5% response rate) completed pre and post surveys. The SRL intervention combined four brief videos with a faculty-led 90-minute in-class session including reflection and goal setting. Post-coaching interviews identified themes including strategic learning and improved well-being.
+In the Boyd et al. Harvard Medical School quality improvement study, a single group with no comparison, 153 of 169 first-year students (90.5% response rate) completed pre and post surveys. The SRL intervention combined four brief videos with a faculty-led 90-minute in-class session including reflection and goal setting. Individual coaching was a separate pilot (N = 15) evaluated by interview; post-coaching interviews identified themes including strategic learning and improved well-being.
 
 > "A statistically significant increase was observed between students' use of skills in all domains (evidence–based learning strategies, goal setting, and reflection) of self–regulated learning prior to the intervention and their anticipated use of these skills after the intervention."
 
@@ -46,5 +46,5 @@ In the Boyd et al. Harvard Medical School quality improvement study, 153 of 169 
 
 ## Related Claims
 - [Identified SRL interventions all focused on goal setting and monitoring and none on supporting self-evaluation](srl-interventions-neglect-self-evaluation.md) — related
-- [Training SRAE facilitators significantly increased their self-reported knowledge of self-regulation](srae-co-regulation-training-increases-self-regulation-knowledge.md) — related
+- [SRAE facilitators rated their own knowledge of self-regulation higher after an initial training than before it](srae-co-regulation-training-increases-self-regulation-knowledge.md) — related
 - [Using the chatbot-based journaling system improves self-reported SRL strategy use from pre-survey to 12-week follow-up in all groups, including baseline](journaling-system-improves-srl-all-groups.md) — related

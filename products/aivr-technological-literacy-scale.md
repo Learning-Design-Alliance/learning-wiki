@@ -22,7 +22,7 @@ An 8-item Likert self-report scale developed by Jiawei Shao et al. to assess pri
 <!-- A programme's own frameworks, tools, indicators and instruments, as its sources describe them -->
 
 ### Claims
-- [AI–VR technological literacy moderates the effects of the AI–VR enhanced flipped classroom on achievement, motivation, and metacognitive self-regulation](../claims/technological-literacy-moderates-ai-vr-flipped-outcomes.md) [+M]
+- [Self-rated AI–VR technological literacy moderates the effects of the AI–VR enhanced flipped classroom on achievement, motivation, and metacognitive self-regulation, only modestly for achievement](../claims/technological-literacy-moderates-ai-vr-flipped-outcomes.md) [+M]
 
 ## Related Products and Programmes
 -

@@ -77,7 +77,6 @@ A PRISMA 2020 systematic review with a narrative (not meta-analytic) synthesis. 
 - [Students show signs of dropout risk early in high school, and schools that reach out in the ninth-grade year can keep them on track to graduate](ninth-grade-early-outreach-keeps-students-on-track.md) — related
 - [AI-supported adaptive systems are reported to enhance adult learner engagement, motivation, and outcomes when aligned with learner goals and prior knowledge](ai-adaptive-systems-enhance-adult-engagement.md) — related
 - [Balancing the dataset significantly improved model predictive performance but increased bias under demographic parity](data-balancing-improves-accuracy-increases-bias.md) — related
-- Predicting student outcomes was a common AIEd use in higher education, with ten studies predicting academic performance — related
 - [Early warning and proactive support agents are associated with reported retention and grade improvements in institutional deployments](early-warning-agents-retention-gains.md) — related
 - [Using predictive analytics while ignoring teacher knowledge may misidentify students at risk of dropping out and negatively influence teacher views](ignoring-teacher-knowledge-misidentifies-risk-students.md) — related
 - [More than 30% of identified at-risk students visited previously unengaged learning activities within two weeks of the relational feedback email](relational-feedback-email-increases-activity-visits.md) — a narrower finding that bears on this claim
@@ -96,3 +95,4 @@ A PRISMA 2020 systematic review with a narrative (not meta-analytic) synthesis. 
 - [The intervention substantially reduced the need for remedial teaching and grade retention](reduced-remedial-teaching-grade-retention.md) — related
 - [Coursera's AI-powered learning path personalization is reported to enable higher course completion rates and superior learner outcomes](coursera-ai-personalization-higher-completion-reported.md) — a narrower finding that bears on this claim
 - [Faculty reported the SLP enabled automated grading, learning-trajectory tracking, early identification of at-risk students and a shift toward personalized tutoring](slp-faculty-feedback-monitoring-efficiency.md) — a narrower finding that bears on this claim
+- [Nine of 53 Gulf higher-education experts advocated AI and predictive analytics for early identification of gifted university students beyond traditional nomination](experts-ai-predictive-analytics-early-identification.md) — related

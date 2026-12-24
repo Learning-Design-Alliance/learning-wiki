@@ -48,6 +48,7 @@ The article offers a seven-step implementation recipe for professional writing c
 
 - Pairr Peer And Ai Review Plus Reflection
 - [Critical Friends Protocol](critical-friends-protocol.md)
+- [Guidance strategies for responsible, critical, and AI-literate student use of writing chatbots](responsible-ai-literacy-chatbot-strategies.md)
 
 ## Examples
 -

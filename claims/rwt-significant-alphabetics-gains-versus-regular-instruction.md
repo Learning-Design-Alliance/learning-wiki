@@ -70,9 +70,8 @@ WWC calculations for the RWT versus regular instruction comparison on the CTOPP 
 ## Related Claims
 - [Read, Write & Type!™ shows no statistically significant alphabetics advantages over the Auditory Discrimination in Depth® comparison](rwt-no-advantage-over-auditory-discrimination-in-depth.md) — related
 - [No individual alphabetics outcome reached statistical significance in the WWC analysis](voyager-alphabetics-null-significance.md) — related
-- Reading Go! tutoring produced significantly positive decoding and word-reading outcomes for low-performing first graders compared to students who did not receive the program — related
-- Enhanced Core Reading Instruction improves word-level reading outcomes for first graders compared to control (average effect size +0.24) — related
 - [Read, Write & Type!™ shows no discernible effects on reading comprehension or vocabulary for beginning readers](rwt-no-discernible-comprehension-effects.md) — related
 - [One-year follow-up and LiPS-vs-RWT supplemental comparisons showed mostly non-significant differences, with some follow-up alphabetics effects remaining significant](lips-supplemental-followup-mixed-findings.md) — related
 - [Preschool phonological awareness training produced no durable effects on Grade 6 reading measures relative to control](phoneme-training-no-grade6-effect.md) — related
 - [First graders receiving the computer-supported interventions showed significantly stronger outcomes than the treatment-as-usual control group at immediate posttest across word reading, phonemic decoding, phonological awareness, rapid naming, comprehension, and spelling](computer-interventions-beat-control-posttest.md) — a broader claim this one bears on
+- [Only alphabet knowledge and decoding showed significant Training Type x Time interactions; phoneme matching, phoneme segmenting, vocabulary and narrative measures did not](null-interactions-other-behavioral-measures.md) — reports the opposite

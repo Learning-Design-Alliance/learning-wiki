@@ -46,7 +46,7 @@ Within-subjects ANOVA of retention at two time points among students who advance
 
 
 ## Related Claims
-- [The retention benefit of additional retrieval practice is time-limited: it improves within-semester but not across-semester retention of precalculus knowledge](practice-amount-effect-time-limited-precalc.md) — related
-- [Increasing the spacing of retrieval practice improves across-semester retention of precalculus knowledge measured at the start of a subsequent calculus course](spacing-retrieval-practice-across-semester-precalc.md) — related
+- [Among students who went on to calculus, extra retrieval practice improved within-semester but not across-semester retention of precalculus knowledge](practice-amount-effect-time-limited-precalc.md) — related
+- [Increasing the spacing of retrieval practice improves retention of precalculus knowledge across the final exam and a test at the start of a calculus course four weeks later](spacing-retrieval-practice-across-semester-precalc.md) — related
 - [Increasing the spacing of retrieval practice improves within-semester retention of precalculus knowledge on the final exam](spacing-retrieval-practice-within-semester-precalc.md) — related
 - [Spaced quizzing increases end-of-semester retention of calculus learning objectives relative to massed quizzing](spacing-increases-calculus-retention.md) — related

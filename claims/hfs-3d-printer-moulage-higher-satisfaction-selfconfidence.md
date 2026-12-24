@@ -75,3 +75,4 @@ Mann–Whitney U comparison on the Self-Confidence in Learning subscale (Cronbac
 - [Control group reports higher satisfaction with current learning than the 3D game-simulation group (p = 0.047, r = 0.23)](traditional-methods-higher-satisfaction-current-learning.md) — reports the opposite
 - [Confidence improvements with moulage are widely reported but reach statistical significance in only a minority of studies](moulage-confidence-gains-inconsistent.md) — related
 - [Moulage produces statistically significant higher learner satisfaction than comparator scenarios in simulation-based education](moulage-higher-learner-satisfaction-vs-comparator.md) — related
+- [Self-rated satisfaction and self-confidence in learning (SSCLS) were significantly higher after high-fidelity simulation with a remote facilitator than after a simulation laboratory with a face-to-face facilitator](sscls-satisfaction-higher-high-fidelity.md) — related

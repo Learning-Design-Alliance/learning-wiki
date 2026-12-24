@@ -67,3 +67,4 @@ Experimental-class flexibility scores rose from 56,67 to 82,22, "with an n-gain 
 - [Elaboration gains were higher under PBL through e-learning (n-gain 0,42, effective) than under e-learning without PBL (n-gain 0,25, less effective)](pbl-elearning-elaboration-gain-higher.md) — related
 - [Fluency gains were higher under PBL through e-learning than under e-learning without PBL](pbl-elearning-fluency-gain-higher.md) — related
 - [Originality gains were higher under PBL through e-learning (n-gain 0,5, effective) than under e-learning without PBL (n-gain 0,27, less effective)](pbl-elearning-originality-gain-higher.md) — related
+- [QR-supported PBL improved flexibility and originality sub-skills of creative thinking but not fluency, details, or overall CT](pbl-qr-codes-flexibility-originality-only.md) — related

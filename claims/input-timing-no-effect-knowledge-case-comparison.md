@@ -43,10 +43,10 @@ Null result from the same MANCOVA in the randomized 2×2 experiment (N = 181). T
 > "no significant effect of timing of input, F(3, 169) = 0.19, p = .904, ηp2 = 0.003, and no significant interaction effect, F(3, 169) = 0.32, p = .810, ηp2 = 0.01"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The effect size printed for germane load (F(2, 169) = 32.73, ηp² = 0.61) cannot be right: that F gives at most about 0.28, and the group means (4.82 and 4.82 against 3.99 and 4.09) suggest about 0.16, so 0.61 is probably a misprint.
 
 ## Related Claims
 
 - [Case comparison shifts student teachers' beliefs about operant conditioning toward more positive, regardless of experimental condition](case-comparison-shifts-beliefs-operant-conditioning.md)
-- [Presenting principles before case comparison yields higher germane load and lower extraneous load than presenting them after](input-before-raises-germane-lowers-extraneous-load.md) — related
+- [Presenting principles before case comparison yields higher self-rated germane load and lower self-rated extraneous load than presenting them after](input-before-raises-germane-lowers-extraneous-load.md) — related
 - [Higher germane load and lower extraneous load mediate the effect of instructional guidance on conceptual knowledge](cognitive-load-mediates-guidance-effect.md) — related

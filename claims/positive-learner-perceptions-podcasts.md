@@ -47,9 +47,7 @@ Likert-scale podcasting contribution questionnaire given to the 17 male experime
 ## Related Claims
 - [Using podcasts as a motivational teaching strategy significantly increased Iranian EFL learners' motivation for listening (ELCMS)](podcasts-increase-listening-motivation-efl.md) — related
 - [Interviewed learners unanimously perceived improvement in their listening comprehension and valued podcasts as a supplementary tool](interview-themes-listening-achievement-supplementary.md) — related
-- Most interviewed HIL students perceived that effortfully replaying podcasts enhanced their learning — related
 - [First-year medical students perceived 3-minute podcasts mainly as a supplementary revision and assessment-preparation tool](short-podcasts-perceived-revision-tool.md) — a narrower finding that bears on this claim
 - [Students value video podcasts mainly for convenience of on-the-go, anywhere learning](podcast-valued-for-convenience.md) — a narrower finding that bears on this claim
 - [Saudi EFL students reported positive motivation toward podcast-based listening learning (overall M = 3.77)](podcast-motivation-positive-efl-students.md) — related
 - [Participants held positive attitudes toward both listening practices, with LBRWL attitudes relatively stronger than RWL attitudes](positive-attitudes-lbrwl-stronger.md) — related
-- Experimental-group analysts reported predominantly positive perceptions of the AI component's usefulness, acceptance, and productivity potential, with mixed views on role replacement — related

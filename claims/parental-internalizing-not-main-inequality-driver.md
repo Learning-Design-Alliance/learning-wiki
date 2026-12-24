@@ -46,6 +46,5 @@ Authors' interpretation in the Discussion comparing magnitudes across their own 
 
 ## Related Claims
 - [In differentially exposed sibling comparisons the association is weakened but remains statistically significant (z = 0.04), significant only for exposure at ages 14–16, not 11–13.](sibling-comparison-attenuated-association.md) — related
-- The corrected article examines the association between parental internalizing disorders and child school performance — related
 - [The association between parental internalizing disorders and child GPA disappears in adoptee children (β = 0.03, not statistically significant).](adoptee-association-disappears.md) — related
 - [Parental internalizing disorders are negatively associated with child GPA in the population sample, attenuating from β = −0.43 unadjusted to β = −0.20 after full adjustment.](parental-internalizing-gpa-population-association.md) — related

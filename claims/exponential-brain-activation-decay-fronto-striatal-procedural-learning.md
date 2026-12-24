@@ -45,10 +45,7 @@ Exponential decay-curve fitting of practiced-condition encoding activation acros
 
 
 ## Related Claims
-- In the practiced condition, 23 brain parcels showed genotype differences in exponential model fit, mostly favoring the Met group and concentrated in frontal and striatal regions — related
-- BDNF Val66Met genotype is associated with behavioral learning curves: Met-allele carriers show higher learning gain and, per the authors, less efficient early learning — related
 - [Behavioral learning curves in a procedural working memory task are better fit by an exponential model than a linear model across five training sessions](exponential-model-behavioral-procedural-learning-curves.md) — related
-- Subcortical but not cortical activation-trajectory parameters classify BDNF genotype above chance in an exploratory decision-tree analysis — related
 - [The reported benefit and confidence gain of RESS support decay over consecutive thrombectomies, indicating increasing trainee autonomy](ress-benefit-decays-with-trainee-autonomy.md) — a narrower finding that bears on this claim
 - [Laparoscopic learning curves follow an exponential decay shape, with efficiency learned faster than precision](laparoscopic-learning-curves-exponential-decay.md) — a narrower finding that bears on this claim
 - [A learning-curve offset method estimates augmented-cues VR training as equivalent to 0.93 real tyre-change sessions versus 0.37 for conventional VR training](equivalent-training-sessions-learning-curve-offset.md) — a narrower finding that bears on this claim

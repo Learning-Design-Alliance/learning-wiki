@@ -42,7 +42,7 @@ Quasi-experimental comparison of 100 first-year Thai EFL undergraduates in exper
 > "For the overall results, significant differences were not observed between students in both groups (t(2, 98) = 1.920, p = 0.06) with a modest effect size: Cohen's d = (12.985 − 12.435)/1.432245 = 0.384013."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The autonomy t-test prints p = 1.05, which is impossible; t(49) = 1.652 gives about 0.105.
 
 ## Learner Variables
 - [Vocabulary](../learner-variables/vocabulary.md) — outcome: measured as an outcome of the instruction studied

@@ -49,7 +49,7 @@ A stepwise multiple linear regression in Study 2 (N = 75 after excluding one chi
 - [Inferencing](../learner-variables/inferencing.md) — predictor: learners who differ on it differ in outcomes
 
 ## Related Claims
-- [Children with EAL started lower on homonym measures than EL1 peers, with receptive-knowledge and metacognitive deficits persisting after controlling for general vocabulary, yet both groups benefited equally from the intervention](eal-homonym-challenge-yet-equal-intervention-benefit.md) — related
+- [Children with EAL scored lower on homonym measures than EL1 peers, with receptive-knowledge and metacognitive deficits persisting after controlling for general vocabulary, and no difference between the groups in benefit from the intervention was detected](eal-homonym-challenge-yet-equal-intervention-benefit.md) — related
 - [In Study 2, inference training improved metacognitive awareness of taught homonym knowledge more than implicit reading exposure](study2-metacognitive-awareness-taught-homonyms.md) — related
 - [In Study 2, inference training produced greater gains in receptive knowledge of taught homonyms than implicit reading exposure to the same words](study2-inference-beats-implicit-exposure-receptive.md) — related
 - [Vocabulary uniquely predicts local coherence inference making for 6- and 8-year-olds, but neither vocabulary nor working memory predicts it for 10-year-olds](vocabulary-unique-predictor-local-coherence-younger-children.md) — related

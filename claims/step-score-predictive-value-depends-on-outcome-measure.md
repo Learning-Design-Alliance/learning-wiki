@@ -50,7 +50,6 @@ The review's own narrative synthesis of emergency medicine studies No. 5-16 (Res
 - [Step Scores No Association Acgme Competency Domains](step-scores-no-association-acgme-competency-domains.md)
 - [Failing Step 1 predicts measured negative outcomes during emergency medicine residency](step1-failure-predicts-negative-resident-outcomes.md) — a narrower finding that bears on this claim
 - [Residency specialty match is significantly associated with the combination of USMLE Step 1 and Step 2 CK scores](usmle-scores-associated-with-residency-specialty-manova.md) — related
-- Students matching into Dermatology had the highest mean USMLE scores and students matching into Family Medicine the lowest — related
 - [Cumulative GPA, USMLE Step 1, USMLE Step 2 CK and MCAT scores were not predictive of self-directed learning readiness](gpa-usmle-mcat-not-predictive-sdlr.md) — a narrower finding that bears on this claim
 - [Higher Step 2 CK scores predict board certification in obstetrics and gynecology](step2-ck-predicts-board-certification.md) — related
 - [Step 1 and Step 2 CK predict Step 3 overall score far better than its CCS case simulation component](step-scores-predict-step3-knowledge-not-ccs.md) — related

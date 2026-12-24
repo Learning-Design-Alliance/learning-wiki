@@ -44,6 +44,8 @@ jobs:
       # The labelled simulator line: its form, and that no evidence tool counts it.
       - name: Simulator line tests
         run: python3 scripts/test_simulator_line.py
+      - name: Merging batch branches keeps corrected wording and new links
+        run: python3 scripts/test_merge_batches.py
 
       - name: Generated indexes are current
         run: |

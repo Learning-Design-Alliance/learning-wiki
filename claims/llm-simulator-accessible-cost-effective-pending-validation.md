@@ -47,7 +47,7 @@ Authors' concluding interpretation of the pilot evaluation; no objective learner
 
 ## Related Claims
 - [Final evaluation panellists rated the LLM-based gastroenterology clinical simulator highly across all four domains, with educational value highest (mean 4.57)](llm-simulator-high-ratings-four-domains-pilot.md) — a narrower finding that bears on this claim
-- [In a paired crossover study, the AIPatient GenAI system matched or exceeded human-simulated patients on emotional realism, technical reliability, and clinical reasoning support](aipatient-matches-or-exceeds-human-simulated-patients.md) — related
+- [In a paired crossover study, medical students rated the AIPatient GenAI system higher than human-simulated patients on emotional realism, technical reliability, and support for clinical reasoning](aipatient-matches-or-exceeds-human-simulated-patients.md) — related
 - [Controlled GenAI virtual-patient and communication studies reported short-term skill gains, but positive findings were not universal](genai-virtual-patient-short-term-gains-mixed.md) — related
 - [Phase VI AI-enabled systems face six documented challenges: explainability, hallucination risk, prompt sensitivity, computational cost, validation complexity, and limited large-scale evidence](phase-vi-ai-systems-six-challenges.md) — related
 - [Iterative prompt refinement and expert pilot-testing may partly explain favorable LLM virtual patient output quality](iterative-prompt-refinement-expert-testing-improves-output.md) — related

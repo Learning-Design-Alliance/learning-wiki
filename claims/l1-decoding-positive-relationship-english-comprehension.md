@@ -56,3 +56,4 @@ Meta-analysis pooling six studies with independent correlations consisting of 10
 - [L2 oral language shows a moderate to strong positive relationship with L2 reading comprehension for multilingual learners, and the correlation increases with age](l2-oral-language-correlates-english-reading-comprehension.md) — related
 - [Comprehension strategy use distinguished better ML readers more accurately than English reading fluency did](strategy-use-distinguishes-better-ml-readers.md) — related
 - [L2 oral language proficiency predicts reading comprehension more strongly than decoding skills](oral-proficiency-predicts-l2-reading-comprehension.md) — reports the opposite
+- [In English-speaking children learning Chinese, early pinyin reading predicts oral Chinese proficiency four months later, while early oral proficiency does not predict later pinyin reading](early-pinyin-reading-predicts-chinese-oral-proficiency-four-months.md) — related

@@ -47,4 +47,3 @@ Descriptive comparison across the full sample of 221 participating students (126
 ## Related Claims
 - [Synchronously tutored PBL groups (tutor in the room or online) score higher on cognitive aspects, motivational aspects and overall group effectiveness than asynchronously tutored groups](synchronous-tutoring-higher-group-effectiveness-than-asynchronous.md) — related
 - [The TGEI subscales show adequate homogeneity and reliability, but the total sum score is not a homogeneous construct](tgei-subscales-homogeneous-total-not.md) — related
-- No significant gender differences in self-efficacy, optimism, resilience, perceived stress or GPA among medical undergraduates — related

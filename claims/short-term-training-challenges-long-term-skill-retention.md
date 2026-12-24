@@ -46,7 +46,6 @@ This is the protocol's discussion-section synthesis (authors' interpretation) of
 
 ## Related Claims
 
-- The study's correlational, cross-sectional design limits internal validity and causal interpretation — related
 - [Distributed Practice Improves Retention](spaced-practice-improves-retention.md) — related
 - [Computer programmer employment is projected to decline 10% from 2021 to 2031 due to automation, and apprenticeships placed in automation-vulnerable pathways risk reinforcing disparities](automation-declines-programmer-jobs-apprenticeship-risk.md) — related
 - [Evidence on GenAI in chemistry education is concentrated in short-term outcomes, with durable transfer and retention rarely tested](genai-chemistry-evidence-short-term-outcomes.md) — related
@@ -60,7 +59,6 @@ This is the protocol's discussion-section synthesis (authors' interpretation) of
 - [Included e-learning programs were short (45 minutes to 4 hours), supporting feasibility of integration into hospital orientation or refresher training](short-elearning-durations-feasible-for-hospital-training.md) — reports the opposite
 - [No included flipped classroom study assessed long-term learning retention](no-long-term-retention-evidence-flipped-classroom.md) — a narrower finding that bears on this claim
 - [Critical evidence gaps include longitudinal effects on skill retention, comparative evaluations of guardrail designs, equity impacts at scale, and standardized replication metrics](genai-personalization-evidence-gaps.md) — related
-- The authors interpret the weaker individual-level effects as possibly due to the informative-only format, short duration, and highly educated sample — a narrower finding that bears on this claim
 - [Short-term skill retention after AR-guided training was stable for time and imaging metrics at a minimum one-day follow-up](ar-simulator-short-term-retention-stable.md) — related
 - [Comprehensive data linking simulation training to patient outcomes, complication rates, and long-term skill retention are lacking](simulation-skill-transfer-outcomes-lacking.md) — related
 - [Evidence for transfer of SBE-gained knowledge and skills to clinical practice is weak, with scarce control groups and longitudinal studies](sbe-evidence-gaps-transfer-weak.md) — related
@@ -68,7 +66,6 @@ This is the protocol's discussion-section synthesis (authors' interpretation) of
 - [Evidence for bootcamp benefits is limited by absent control groups, self-reported subjective measures and lack of long-term follow-up](bootcamp-evidence-limits-no-control-no-followup.md) — possibly the same claim (merge candidate)
 - [Participant feedback was uniformly positive and a six-month survey provides weak evidence of skill retention and long-term impact](participant-feedback-and-six-month-retention-survey.md) — a narrower finding that bears on this claim
 - [Whether RCDP skill gains transfer to real clinical care and are retained over time remains untested](rcdp-transfer-and-retention-untested.md) — a narrower finding that bears on this claim
-- Open questions remain on whether VGS improves clinical practice or can replace clinical hours — related
 - [The authors state that long-term retention of skills is better when learned and repeatedly trained over a longer time frame, making the compact two-day format a limitation](longer-timeframe-better-skill-retention.md) — possibly the same claim (merge candidate)
 - [Simulation training effects on board communication were smaller than typical simulation effects in clinical settings, possibly due to self-assessed outcomes and brief dosage](simulation-effect-smaller-than-clinical-meta-analyses.md) — related
 - [Retention was subtopic-dependent: participants retained minimum competency only in indications/contraindications short- and long-term, and in adverse events long-term](highflow-retention-varied-by-subtopic.md) — related
@@ -83,3 +80,4 @@ This is the protocol's discussion-section synthesis (authors' interpretation) of
 - [Frequent clinical practice, refresher sessions and structured longitudinal training are associated with better ultrasound skill retention](reinforcement-associated-with-retention.md) — a narrower finding that bears on this claim
 - [Enhanced supervision and longitudinal formats improved POCUS technical skills, autonomy, and long-term retention](pocus-training-intensity-supervision-drive-outcomes.md) — a narrower finding that bears on this claim
 - [Long-term evidence of VR intervention effectiveness remains scarce, with novelty effects and insufficient durations as named gaps](vr-long-term-evidence-scarce.md) — a narrower finding that bears on this claim
+- [Studies of evidence-based practice teaching rarely test whether learning lasts or whether patients benefit](ebp-teaching-studies-rarely-test-long-term-or-patient-outcomes.md) — a narrower finding that bears on this claim

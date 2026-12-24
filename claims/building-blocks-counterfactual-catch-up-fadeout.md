@@ -75,3 +75,4 @@ The same review passage reports that control-group math achievement “grew by n
 - [Fadeout reflected faster control-group growth during the first year after intervention, not intervention-group skill loss](control-catchup-first-year-fadeout.md) — a narrower finding that bears on this claim
 - [Early math intervention effects fadeout substantially, with 45% to 79% of original impacts decaying in the first year after end of treatment](early-math-intervention-fadeout-45-79-percent.md) — related
 - [Pre-K effects on standardized test scores faded to null by the end of high school while absenteeism effects remained generally durable](tulsa-prek-test-score-fadeout-attendance-durability.md) — related
+- [Small-group mathematics instruction at ages 7 to 9 raised national numeracy scores 3.5 years later, with about 40-50% of the earlier gain fading](small-group-mathematics-instruction-gain-persists-grade-8-partial-fadeout.md) — related

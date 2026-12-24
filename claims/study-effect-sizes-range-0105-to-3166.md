@@ -45,4 +45,3 @@ Per-study Hedge's g values reported in Table 7 of the meta-analysis. The article
 
 
 ## Related Claims
-- Individual study effect sizes ranged from 0.010 to 2.031, with two studies exceeding 2.00, and the forest plot shows a difference greater than zero in favour of the experimental group — related

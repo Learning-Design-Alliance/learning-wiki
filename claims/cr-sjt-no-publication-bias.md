@@ -46,7 +46,6 @@ Publication‐bias assessment within the meta‐analysis using funnel plot inspe
 
 ## Related Claims
 - [Publication bias is unlikely to explain the consistency of SRL intervention effect sizes](srl-meta-analysis-no-publication-bias.md) — related
-- [Publication-bias checks indicate the pooled effect is unlikely to result from publication bias](srl-meta-analysis-publication-bias-absent.md) — related
 - [No evidence of publication bias is found in the meta-analysis of LLM examination accuracy](no-publication-bias-llm-exam-accuracy.md) — related
 - [The pooled effect of writing instruction for US ELL students is robust to sensitivity analyses but funnel plot asymmetry suggests possible missing positive effect sizes](sensitivity-and-bias-checks-ell-writing-meta.md) — related
 - [Publication type, outcome type and outcome assessment stage did not significantly moderate CR‐SJT validity](cr-sjt-non-significant-moderators.md) — related

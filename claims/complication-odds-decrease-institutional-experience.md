@@ -45,7 +45,6 @@ Binary logistic regression on the bi-institutional cohort, adjusted for IWATE di
 
 
 ## Related Claims
-- Estimated blood loss decreased modestly as institutional case numbers progressed, while higher IWATE difficulty increased blood loss — related
 - [Overall complication rates do not differ significantly between late and early hip arthroscopy experience phases](hip-arthroscopy-complications-no-experience-difference.md) — related
 - [Surgeon experience in hip arthroscopy is associated with significantly shorter operative time in late versus early experience phases](hip-arthroscopy-experience-shorter-operative-time.md) — related
 - [No significant differences in learning progression between individual console surgeons](no-surgeon-level-learning-progression-differences.md) — related

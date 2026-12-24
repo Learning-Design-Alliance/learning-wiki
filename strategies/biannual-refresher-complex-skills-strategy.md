@@ -57,6 +57,7 @@ Based on the observed skill decay in both groups, the authors recommend that ski
 - [Combine RCDP with additional reinforcement methods to sustain long-term skill retention](combine-rcdp-with-reinforcement-for-retention.md)
 - [Use quantified decay benchmarks to schedule refresher training before skill proficiency declines](refresher-training-decay-benchmarks.md)
 - [Schedule cricothyroidotomy retraining at intervals shorter than six months, such as one to three months or flash in-situ sessions](retraining-intervals-shorter-than-six-months-cricothyroidotomy.md)
+- [Schedule periodic reinforcement after gamified teaching to counter learning decay](periodic-reinforcement-after-gamified-teaching.md)
 
 ## Examples
 -

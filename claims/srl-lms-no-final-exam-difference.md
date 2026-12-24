@@ -46,10 +46,12 @@ Mann–Whitney test on the week-14 final exam (five open-ended questions, 100-po
 
 ## Related Claims
 - [Experimental-group students scored significantly higher than controls on the first (midterm) exam](srl-lms-higher-midterm-exam-score.md) — related
-- [The 5E+AI teaching model significantly improved medical students' medical knowledge test scores compared with lecture-based instruction](5e-ai-model-improved-medical-knowledge-test-scores.md) — related
+- [Medical students taught with the 5E+AI model scored significantly higher on a medical knowledge test than the previous semester's lecture-taught cohort](5e-ai-model-improved-medical-knowledge-test-scores.md) — related
 - [The HIS-based BOPPPS teaching model group scored significantly higher than the traditional teaching group on case reading and total end-of-term exam scores in both semesters](boppps-his-higher-case-reading-total-scores.md) — related
 - [Mid-term exam scores favored the experimental group (79.8 ± 7.0 vs 71.5 ± 7.3, mean difference 8.3, P < 0.001) with baseline prerequisite scores equivalent between groups](ai-kg-midterm-and-baseline-equivalence.md) — related
 - [Total exam scores did not differ significantly between students taught with integrated Rain Classroom/CBL and traditional lectures](rain-classroom-cbl-no-total-score-difference.md) — related
-- [BOPPPS teaching advantage concentrates in single-choice questions with no significant differences in true/false or case-based essay sections](boppps-advantage-single-choice-only.md) — related
+- [In one nonrandomised study, a BOPPPS-based blended class outscored a lecture class on single-choice examination questions but not significantly on true/false or case-based essay questions](boppps-advantage-single-choice-only.md) — related
 - [In one nonrandomised quasi-experiment, a BOPPPS-based blended teaching class scored significantly higher on final examination and process assessment than a traditional lecture-based class](boppps-higher-final-exam-process-assessment.md) — reports the opposite
 - [Flipped physical classroom blended learning produced higher final exam scores than flipped virtual classroom blended learning and traditional learning](flipped-physical-classroom-higher-final-exam.md) — related
+- [The gamified and control groups showed no significant difference on the first midterm exam in week 6](no-significant-difference-first-midterm-gamified-number-theory.md) — related
+- [The gamified online group significantly outperformed the traditional control group on the end-of-semester second midterm with a large effect](gamified-group-outperformed-second-midterm-number-theory.md) — related

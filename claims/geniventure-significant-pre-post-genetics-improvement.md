@@ -45,6 +45,5 @@ One-group pre/post comparison of 316 students' genetics knowledge after classroo
 
 
 ## Related Claims
-- Students showed significant content-knowledge gains from pre-test to post-test after the Digital World level — related
-- [All ten multimedia treatment conditions produced significant pre-to-post achievement gains with medium or high effect sizes](all-treatments-produced-significant-gains.md) — a broader claim this one bears on
+- [In all ten multimedia conditions, post-test electricity scores were higher than pre-test scores (d = .34 to .86); no untaught comparison group was included](all-treatments-produced-significant-gains.md) — a broader claim this one bears on
 - [First- and second-grade students' multiple-choice understanding of particle behavior improved significantly after seven STEP mixed-reality sessions.](step-mc-prepost-gains.md) — a broader claim this one bears on

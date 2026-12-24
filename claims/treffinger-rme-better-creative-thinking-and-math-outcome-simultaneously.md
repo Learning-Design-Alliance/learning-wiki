@@ -53,5 +53,5 @@ Quasi-experimental posttest-only control group study of 101 fifth graders in Lel
 - [The gain (enhancement) in critical mathematical thinking skills is larger under culture-based RME than under conventional education](rme-culture-based-larger-critical-thinking-gain.md) — related
 - [Students taught with culture-based RME show better character than students taught with conventional mathematics education](rme-culture-based-better-character.md) — related
 - [Culture-based RME outperforms school level: low-school RME students outperformed medium-school conventional students in achievement and gain](rme-effect-exceeds-school-level-effect.md) — related
-- [The practice-with-process stage with interaction, reality, and activity principles led students to the originality aspect of creative thinking](practice-process-stage-originality-finding.md) — related
-- [The basic tools stage with reality and activity principles led students to the fluency aspect of creative thinking](basic-tools-stage-fluency-finding.md) — related
+- [In the practice-with-process stage of a Treffinger-RME unit, most students gave correct answers using uncommon ideas, which the authors read as originality](practice-process-stage-originality-finding.md) — related
+- [In the basic tools stage of a Treffinger-RME unit, most students gave more than one relevant idea per problem, which the authors read as fluency](basic-tools-stage-fluency-finding.md) — related

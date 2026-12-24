@@ -17,7 +17,7 @@ sources:
 # Stage-tailored platform design: instructor modeling and structured scenarios for pre-clinical students; mobile access, case libraries, and adaptive assessment for interns
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · no claims cited
 
 ## Description
 The article recommends adapting the Moodle platform to students' clinical experience levels. For pre-clinical students, maintain the "teacher model + structured resources + virtual simulation" triad; for clinical interns, strengthen mobile-friendly interfaces for fragmented on-demand learning, develop a real-world case repository spanning multiple specialties, introduce adaptive assessment adjusting difficulty by performance trajectories, and add virtual community functions such as cross-hospital case-sharing forums and live expert consultations.
@@ -41,7 +41,6 @@ The article recommends adapting the Moodle platform to students' clinical experi
 
 ## Claims
 
-- [Item-level DREEM ratings differed by stage: G4 students rated teacher role-modeling and resource richness highest, while G5 students prioritized flexible access and case discussion](../claims/stage-specific-item-level-needs.md) [+W]
 
 ## Related Strategies
 

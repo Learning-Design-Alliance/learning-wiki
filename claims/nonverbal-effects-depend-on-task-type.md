@@ -9,7 +9,6 @@ generated:
   at: 2026-10-16
 evidence_strength: weak
 newest_evidence: 2010
-source_checked: 2026-10-20
 sources:
   - id: nicole-c-krämer-gary-bente-2010
     resource: "https://doi.org/10.1007/s10648-010-9123-x"
@@ -25,7 +24,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · review `r2` · `q2`
-> **Currency** · newest study 2010 · checked against its sources 2026-10-20 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2010 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Baylor and Kim showed facial expressions were particularly valuable for attitudinal learning but detrimental for procedural learning. [→ Nicole C. Krämer & Gary Bente 2010](#nicole-c-kramer-gary-bente-2010)
@@ -43,7 +42,7 @@ The review reports, citing Baylor and Kim (2008), that "facial expressions were 
 > "Baylor and Kim (2008) showed that the effects of nonverbal behavior are dependent on the task: facial expressions were particularly valuable for attitudinal learning, but detrimental for procedural learning."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: abstract only
 
 ## Related Claims
 - [Pedagogical agents significantly improve learners' self-efficacy expectations (g = 0.29), with effects moderated by grade level, facial expressions, and reliability reporting](pa-improve-self-efficacy-expectations.md) — related

@@ -62,6 +62,7 @@ The authors' forward-looking recommendation from the discussion: combine online 
 - [Add virtual simulation to the online platform of blended clinical skills courses](virtual-simulation-in-blended-skills-platform.md)
 - [Implement blended BOPPPS teaching by combining online platform phases with the six BOPPPS steps](blended-boppps-implementation-strategy.md)
 - [Promote combined online, offline, intracurricular and extracurricular teaching modes rather than fully replacing offline education](promote-combined-online-offline-teaching-modes.md)
+- [Add a Newcomer Guidance Module and offline technical training to mitigate the digital divide in platform-based nurse training](necp-newcomer-guidance-module-strategy.md)
 
 ## Examples
 -

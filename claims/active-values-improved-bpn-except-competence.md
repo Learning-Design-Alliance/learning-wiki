@@ -48,6 +48,7 @@ Post-test intergroup Mann–Whitney U comparisons in the quasi-experimental stud
 - [Belonging](../learner-variables/belonging.md) — outcome: measured as an outcome of the instruction studied
 
 ## Related Claims
-- [Repeated-measures analysis yielded p < 0.001 group differences in autonomy, PMI, teacher and school climate, prosocial behaviours, and general climate, with eta-squared effects up to 0.073](tpsr-between-group-prepost-differences.md) — related
+- [Student-reported autonomy, need satisfaction, climate and prosocial behaviour changed differently across non-randomised TPSR and control groups, with eta-squared up to 0.073](tpsr-between-group-prepost-differences.md) — related
 - [In the EG-PE group, pre-to-post differences were observed in motivation regulations, climate, prosocial behaviour, and the self-determination index, but not in all variables under study](tpsr-pe-only-limited-improvements.md) — related
-- [Girls improved intrinsic motivation to experience, autonomy, and all climate-related variables under TPSR, with additional gains in the whole-context group](tpsr-female-students-broader-improvements.md) — related
+- [Among girls, both TPSR groups reported higher intrinsic motivation to experience, autonomy, and climate at post-test than the control group, with more differences in the whole-context group](tpsr-female-students-broader-improvements.md) — related
+- [Sex moderated the pre-post changes in task orientation, autonomy, relatedness, and intrinsic motivation, while project mark and prior transversal competences did not](sex-moderates-tbl-psychological-changes.md) — related

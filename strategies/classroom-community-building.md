@@ -67,6 +67,8 @@ Community building supports learning indirectly but powerfully: sense of belongi
 - [Build student buy-in deliberately: explain the method on day one and connect early quizzes to worksheets](student-buy-in-flipped-large-lecture.md)
 - [Offer flexible group and individual work options, structured peer-support opportunities, and low-stakes group activities to build confidence](flexible-group-options-structured-peer-support-low-stakes-start.md)
 - [Pair lectures that support upcoming labs with social activities that build belonging in a research community](lectures-support-labs-plus-social-belonging.md)
+- [Embed brief structured peer mutual-aid routines in large lectures as a complement, not a substitute, for institutional support](peer-mutual-aid-complement-institutional-support-strategy.md)
+- [Build classroom belonging for early adolescents at school, class and teacher level](school-class-teacher-level-belonging-supports-early-adolescents.md)
 
 ## Examples
 - **PBL networks** (e.g., problem-based learning in medical curricula such as at McMaster and Maastricht) use persistent small tutorial groups whose repeated interdependent work builds strong cohort community alongside content learning.

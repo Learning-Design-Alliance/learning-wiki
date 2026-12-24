@@ -49,4 +49,3 @@ Cross-classified model (M2) regressing 61 teacher lesson-reports on students' sa
 ## Related Claims
 - [No transmission was found from teachers' positive emotions to students' emotions, from teachers' emotions to students' negative emotions, or from students' emotions to teachers' positive emotions](null-paths-in-lesson-emotion-transmission.md) — related
 - [Teachers' higher lesson-specific negative emotions predicted lower positive emotions in students](teacher-negative-emotions-lower-student-positive-emotions.md) — related
-- Teachers' negative emotions decreased during the school day while their positive emotions showed no change — related

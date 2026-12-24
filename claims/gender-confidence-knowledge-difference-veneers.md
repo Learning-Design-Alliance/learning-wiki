@@ -56,8 +56,8 @@ Independent samples t-test on subjective scores among 134 interns (83 female, 51
 - [Male interns scored higher than female interns on oral disease diagnostic performance (p = 0.003), a difference the authors urge interpreting cautiously](male-interns-higher-oral-diagnosis-scores-p003.md) — related
 - [OSPE benefit scores differ by gender (females higher, P = .004) while OSCE benefit scores do not](gender-difference-ospe-benefit-score.md) — related
 - [In this study, male dental students scored slightly higher on the academic motivation scale than female students](male-higher-motivation-dental-jigsaw.md) — related
-- Male residents reported significantly higher interest in oral and maxillofacial surgery and higher self-assessed clinical abilities than female residents, with no gender difference in self-assessed theoretical knowledge — related
 - [Patients' distrust and residents' lack of confidence were the primary factors limiting resident trainees' clinical reception in oral and maxillofacial surgery outpatient clinics](resident-reception-barriers-distrust-and-confidence.md) — related
 - [Female students awarded tutors a significantly higher mean performance ranking than male students](female-students-higher-tutor-performance-ranking.md) — related
 - [Male students report more confidence in clinical situations than female students, with no gender difference in demonstrated knowledge](gender-confidence-knowledge-gap.md) — possibly the same claim (merge candidate)
 - [Male residents reported larger self-efficacy gains than female residents for professionalism and general knowledge](gender-difference-se-gains-knowledge-assessment.md) — related
+- [Male faculty reported higher baseline self-efficacy for designing a study than female faculty, with no other significant self-efficacy differences by gender or URM status](male-faculty-higher-study-design-self-efficacy.md) — related

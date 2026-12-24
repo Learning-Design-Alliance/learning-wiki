@@ -50,4 +50,4 @@ A forward-looking modeling recommendation from the discussion: because expert la
 -
 
 ## Key Sources
-- Robert V. Lindsey, Mohammad Khajah, Michael C. Mozer. (2014). Automatic Discovery of Cognitive Skills to Improve the Prediction of Student Learning. https://scholar.google.com/scholar?q=Automatic+Discovery+of+Cognitive+Skills+to+Improve+the+Prediction+of+Student+Learning
+- Robert V. Lindsey, Mohammad Khajah, Michael C. Mozer. (2014). Automatic Discovery of Cognitive Skills to Improve the Prediction of Student Learning. https://proceedings.neurips.cc/paper_files/paper/2014/hash/a4bfca3e09377c477f2d70e104363061-Abstract.html

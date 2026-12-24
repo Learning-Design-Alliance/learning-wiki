@@ -25,7 +25,7 @@ sources:
 > **Currency** · newest study 2023 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` On the Emphasis on Independence scale, OFC students reported significantly less choice in the ways they were assessed (Q34, P > 0.001, Bonferroni corrected p = 0.004). [→ Ní Gabhann-Dromgoole J 2023](#ni-gabhann-dromgoole-j-2023)
+`q2 i?` On the Emphasis on Independence scale, OFC students reported significantly less choice in the ways they were assessed (Q34, P < 0.001 in Table 3, Bonferroni corrected p = 0.004). [→ Ní Gabhann-Dromgoole J 2023](#ni-gabhann-dromgoole-j-2023)
 
 ## Evidence
 
@@ -43,7 +43,7 @@ CEQ36 survey of TD versus OFC students. On the Emphasis on Independence scale, "
 
 
 ## Related Claims
-- [OFC students felt it was harder to determine what standard of work was expected than traditional delivery students](ofc-harder-standard-of-work.md) — related
-- [Online flipped classroom students reported the approach did not motivate students to do their best or provide adequate feedback, compared to traditional delivery students](ofc-lower-staff-motivation-feedback-satisfaction.md) — related
-- [OFC students found the course significantly less beneficial for helping develop their problem skills than the TD group](ofc-less-problem-skills-benefit.md) — related
+- [Medical students in an online flipped classroom were less likely than traditionally taught students to say they knew the standard of work expected, though not significantly after correction for multiple tests](ofc-harder-standard-of-work.md) — related
+- [Medical students in an online flipped classroom were less likely than traditionally taught students to say staff motivated them or gave helpful feedback, though not significantly after correction for multiple tests](ofc-lower-staff-motivation-feedback-satisfaction.md) — related
+- [Medical students in an online flipped classroom were less likely than traditionally taught students to say the course helped their problem-solving skills, though not significantly after correction for multiple tests](ofc-less-problem-skills-benefit.md) — related
 - [Blended learning students reported greater choice in how they learn, the work they do and how they are assessed than online flipped classroom students, though no Independence item survived Bonferroni correction](independence-choice-satisfaction-higher-blended-ophthalmology.md) — related

@@ -49,6 +49,7 @@ As a future development, the authors recommend "the use of augmented reality to 
 - [Use augmented reality systems with mixed reality capture and motion tracking to teach procedural skills remotely as if mentor and trainee were co-located](ar-mixed-reality-procedural-training-strategy.md)
 - [Develop dedicated augmented reality libraries for building learning systems in the mobile-oriented learning environment of higher education institutions](ar-libraries-mobile-learning-future.md)
 - [Strengthen interinstitutional collaboration and investigate emerging technologies (3D printing, augmented reality) in simulation-based medical education research](strengthen-collaboration-emerging-technologies-strategy.md)
+- [Integrate extended reality into fire safety education programs for all age groups](xr-fire-safety-education-integration-strategy.md)
 
 ## Examples
 -

@@ -55,6 +55,5 @@ Standardized linear regressions on 492 students predicting Graduate GPA (Table 4
 - [Getting the relative weights of admissions variables right matters more than getting the precise shape of the admissions curve correct](weights-matter-more-than-curve-shape.md) — related
 - [Traditional graduate admissions measures, particularly the GRE and Physics GRE, disproportionately exclude underrepresented groups and are poor predictors of PhD completion](gre-pgre-exclude-urm-poor-predictors.md) — related
 - [Undergraduate GPA is the only admissions metric statistically significantly associated with physics PhD completion across all models studied](ugpa-only-consistent-predictor-physics-phd-completion.md) — related
-- Graduate GPA is the admissions-related measure most strongly correlated with PhD completion (rpb = 0.43) — related
 - [UGPA and GRE-P are weak but statistically significant predictors of graduate GPA, while GRE-Q and GRE-V are not, in a multiple regression on 1,955 US physics PhD students](ugpa-grep-significant-weak-predictors-ggpa.md) — reports the opposite
 - [uGPA was a more consistent predictor than the MCAT of graduate school GPA and medical school preclinical and clinical GPAs across cohorts](ugpa-more-consistent-predictor-than-mcat.md) — related

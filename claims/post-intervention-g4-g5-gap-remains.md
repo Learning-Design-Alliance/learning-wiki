@@ -46,7 +46,7 @@ Between-group post-intervention comparison in the quasi-experiment (n = 30 per g
 
 
 ## Related Claims
-- [Post-intervention G4 scores were statistically indistinguishable from G5 baseline scores, indicating the course elevated pre-clinical students toward internship levels](g4-post-matches-g5-baseline.md) — reports the opposite
+- [After the course, pre-clinical (G4) students’ test scores did not differ significantly from the baseline scores of students already in clinical internships (G5); equivalence was not tested and there was no control group](g4-post-matches-g5-baseline.md) — reports the opposite
 - [Clinical-internship (G5) dental students' case analysis scores rose significantly from pre-test to post-test after the course, while total CCT scores did not change significantly in a within-group comparison](moodle-course-g5-case-analysis-only.md) — related
 - [In pre-clinical (G4) dental students, case analysis scores rose from pre-test to post-test after a 4-week Moodle-based clinically oriented supplementary course, while total CCT scores rose marginally in one uncontrolled pre-post study](moodle-course-improves-g4-case-analysis.md) — related
 - [Faculty regard bedside teaching as irreplaceable for learning empathy and communication, and students say simulation cannot fully replicate real patients](bedside-teaching-irreplaceable-empathy-communication.md) — related

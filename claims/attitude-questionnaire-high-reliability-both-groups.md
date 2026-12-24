@@ -51,6 +51,3 @@ Reliability analysis of the two questionnaires (mathematics confidence and compu
 - [The post-interaction reflection instrument showed satisfactory internal consistency (Cronbach's α = .863)](ai-reflection-instrument-alpha-863.md) — related
 - [TAILS dimensions show high internal consistency, with Cronbach's alpha values above 0.90](tails-high-internal-consistency.md) — related
 - The Microsoft Mathematics group outperformed the control group on the Calculus post test — related
-- Students taught with Microsoft Mathematics reported more positive mathematics-confidence attitudes than controls — related
-- First-year Calculus students taught with Microsoft Mathematics showed a larger pre-to-post test gain than conventionally taught controls — related
-- The seven holistic leadership factors demonstrated high internal consistency across pre- and post-test administrations. — related

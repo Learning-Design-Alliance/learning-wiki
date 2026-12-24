@@ -17,7 +17,7 @@ sources:
 # Frontline-driven AI integration theory: instructors empowered to design and refine AI solutions for their own classrooms
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 2 claims (2 for) · 1 study (1 causal), `q3` · 0 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · 2 claims (2 for) · 1 study (1 causal), `q3` · 1 of 1 report an effect size · 2 claims rest on one study
 
 ## Description
 This theory holds that successful AI integration in higher education proceeds bottom-up, leveraging instructors' unique knowledge of their classes and students rather than centrally mandated tools. The article states that "successful integration of AI will probably require significant input, design effort, and creativity from individual frontline instructors," and that empowering instructors gives them "ownership and autonomy over the AI in their classrooms" so they can dynamically refine designs in response to student feedback. In the study, instructors submitted AI innovation proposals that had to exceed students' ambient AI usage, then received technological support and a knowledge-sharing platform. Students' questions and difficulties can reveal where explanations, prompts, or activities need revision, supporting continuous instructional improvement.

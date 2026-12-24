@@ -46,6 +46,4 @@ Editorial summary of Willis et al. (2016)'s cross-continental, cross-institution
 
 
 ## Related Claims
-- Four scholarly responses apply Willis et al.'s typology to K-12 learning analytics from educational, practice, ethical, and policy perspectives — a narrower finding that bears on this claim
 - [AIED technologies span school administration to personalised learning, with ethical risks including surveillance, privacy loss, and dehumanising prescriptive teaching](aied-technologies-applications-ethical-challenges-synthesis.md) — related
-- Legitimate concerns exist about aied rollout regarding datafication, surveillance, and possibly poor pedagogy — related

@@ -58,4 +58,4 @@ The article recommends embedding structured AI training, such as its 1.5-hour as
 -
 
 ## Key Sources
-- Sapci A Hasan, Gupta Gaurav Kumar, Tran Tu K, Vejdanihemmat Mohsen, Qunaibi Eyad A, Al-Qaaneh Ayman M, Ismail Baraa F, Muhidat Hussam I, Rageh Farhia S, Musallam Najwa A, Fawzy Alaa K. (2026). Effectiveness of Informed AI Use on Clinical Competence of General Practitioners and Internists: Pre-Post Intervention Study. JMIR Medical Education. https://doi.org/10.2196/75534
+- Qunaibi, E. A., Al-Qaaneh, A. M., Ismail, B. F., Muhidat, H. I., Rageh, F. S., Musallam, N. A., & Fawzy, A. K. (2026). Effectiveness of Informed AI Use on Clinical Competence of General Practitioners and Internists: Pre-Post Intervention Study. JMIR Medical Education. https://doi.org/10.2196/75534

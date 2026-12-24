@@ -3,12 +3,13 @@ type: claim
 title: Experimental-group residents report significantly higher satisfaction than control-group residents across the seven measured teaching dimensions
 description: Experimental-group residents report significantly higher satisfaction than control-group residents across the seven measured teaching dimensions
 id: boppps-flipped-higher-teaching-satisfaction
+aliases: [boppps-flipped-teaching-satisfaction-residents]
 status: review
 generated:
   by: "process:wiki-ingest"
   at: 2026-11-06
 evidence_strength: moderate
-newest_evidence: 2025
+newest_evidence: 2026
 sources:
   - id: wei-linna-2025
     resource: "https://doi.org/10.1186/s12909-025-07246-z"
@@ -26,17 +27,28 @@ sources:
     i: "?"
     kind: causal
     rigour: 2
+  - id: li-j-2026
+    resource: "https://doi.org/10.3389/feduc.2026.1924196"
+    title: "Li J, Yang J and Zheng S (2026). Application of the BOPPPS model combined with flipped classroom in clinical practice competency training for gastroenterology residents in standardized residency programs. Front. Educ. 11:1924196. https://doi.org/10.3389/feduc.2026.1924196"
+    author: Li J, Yang J and Zheng S
+    q: 3
+    i: "?"
+    kind: causal
+    rigour: 2
 ---
 
 # Experimental-group residents report significantly higher satisfaction than control-group residents across the seven measured teaching dimensions
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study (2 entries) · causal `r2` · `q3`
-> **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
+> **Evidence** · 2 studies (3 entries) · 2 causal `r2` · `q3`
+> **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
+
 `q3 i?` Experimental-group residents were significantly more satisfied with the teaching than control-group residents on enhancing independent learning ability, learning interest, teamwork, clinical thinking, practical operation, comprehensive quality, and doctor-patient communication. [→ Wei Linna 2025](#wei-linna-2025)
 `q3 i?` Satisfaction proportions favouring the experimental group are printed for the first four dimensions, e.g. 97.14% vs 54.29% for improving practical operation level. [→ Wei Linna 2025 (2)](#wei-linna-2025-2)
+
+`q3 i?` Satisfaction rates were significantly higher in the observation group in all seven domains (Fisher’s exact test, P < 0.001 for all), e.g., 96.7% vs. 53.3% for practical skills. [→ Li J 2026](#li-j-2026)
 
 ## Evidence
 
@@ -60,10 +72,22 @@ Table 4 proportions for three dimensions: 97.14% vs 54.29% for practical operati
 
 > "Improving practical operation level	Improving comprehensive quality	Improving doctor-patient communication ability	Experimental	34(97.14%)	30(85.71%)	30(85.71%)	Control	19(54.29%)	16(45.71%)	12(34.29%)"
 
+### Li J 2026
+
+Li J, Yang J and Zheng S (2026). Application of the BOPPPS model combined with flipped classroom in clinical practice competency training for gastroenterology residents in standardized residency programs. Front. Educ. 11:1924196. https://doi.org/10.3389/feduc.2026.1924196
+
+`q3 · i?` · `causal · r2`
+
+Satisfaction survey (seven items, locally developed, pilot-tested with CVI = 0.94 and α = 0.917) administered to both randomized groups. The largest reported gaps were 93.3% versus 46.7% for clinical thinking and 96.7% versus 53.3% for practical skills; all differences were statistically significant. No effect sizes were printed.
+
+> "For enhancement of clinical thinking skills, satisfaction was 93.3% (56/60) in the observation group versus 46.7% (28/60) in the control group; for improvement in practical operation/clinical skills, the scores are 96.7% (58/60) versus 53.3% (32/60); and for improvement in doctor–patient communication, the scores are 86.7% (52/60) versus 36.7% (22/60)."
+
 ## Discussion
 
+*Merged from “Residents in the BOPPPS + flipped classroom group report higher teaching satisfaction than lecture-based control residents across all seven surveyed domains” (boppps-flipped-teaching-satisfaction-residents):* Problems in the article itself, found on checking this page against it: SDLRS totals do not fit together: baseline about 80 in both groups (Table 1) but 154.2 and 140.0 at post-test (Table 4), so the lecture group would have gained 60 points on a 40-200 scale. The abstract also gives control satisfaction as 34.3%-54.3%, while Table 5 shows 36.7%-55.0%.
 
 ## Related Claims
+
 - [Obstetrics and gynecology residents taught with BOPPPS combined with flipped classroom score significantly higher than traditionally taught residents on consultation, clinical thinking assessment, and clinical practice skill assessment](boppps-flipped-higher-og-resident-assessment-scores.md) — related
 - [Higher engagement with case-based learning is significantly associated with greater satisfaction, better understanding, and enhanced perceived skills](cbl-engagement-associated-with-satisfaction-and-perceived-benefits.md) — related
 - [Questionnaire surveys favor PBL over LBL for theoretical knowledge mastery, clinical diagnostic thinking, teamwork, problem solving, document consultation, learning interest, and learning efficiency](pbl-questionnaire-advantages-chinese-srt.md) — related
@@ -76,7 +100,6 @@ Table 4 proportions for three dimensions: 97.14% vs 54.29% for practical operati
 - [Residents taught with BOPPPS combined with flipped classroom achieve significantly higher PTA clinical thinking ability scores than traditionally taught residents across all eight PTA dimensions](boppps-flipped-higher-pta-clinical-thinking.md) — related
 - [Intern satisfaction with teaching is significantly higher in the simulation group than the control group on all five measured aspects](intern-satisfaction-higher-simulation-group.md) — related
 - [Nursing students perceived the in-class flipped classroom as addressing limited self-operational practice time and enhancing learning efficiency and effectiveness](perceived-efficiency-limited-practice-time.md) — related
-- Nursing students rated knowledge mastery, classroom atmosphere, and communication and collaboration as the top three aspects of learning satisfaction in the in-class flipped classroom — related
 - [NSTIS students reported significantly higher learning outcomes on enhancing learning interest and satisfying the need for relevant case information](nstis-higher-learning-interest-and-case-information.md) — related
 - [Nursing students using the NSTIS-based simulation rated overall classroom teaching effectiveness higher than students using printed materials](nstis-higher-teaching-effect-questionnaire-total.md) — related
 - [Most experimental students reported the design-thinking flipped classroom enhanced knowledge comprehension and comprehensive abilities without increasing learning burden](dt-flipped-perceived-gains-no-burden.md) — related
@@ -92,9 +115,7 @@ Table 4 proportions for three dimensions: 97.14% vs 54.29% for practical operati
 - [DOPS-assessed nurses report higher satisfaction on self-directed learning, patient communication, learning effect, and clinical flexibility](dops-higher-training-satisfaction-four-items.md) — related
 - [Experimental-group students' approval rates were significantly higher than the control group's for four teaching-effect items, including creating an active classroom atmosphere](higher-approval-teaching-effect-items-blended-group.md) — related
 - [Teacher ratings favored control for independent learning but SDTM for doctor–patient communication](sdtm-communication-up-independent-learning-down.md) — related
-- Experimental-group students rated the simulation course as improving enthusiasm, practical operation ability, and teamwork, with weaker gains in doctor-patient communication — related
 - [Clinical thinking improvement and learning pressure showed no significant difference between the SBS & CBL and LBL & CBL groups](clinical-thinking-no-group-difference.md) — related
-- Most experimental-group students reported agreement with, interest in, and engagement from the flipped classroom plus web-based learning system — related
 - [Students rated all questionnaire items higher in the combined flipped classroom + PBL group, with significant advantages in motivation, interaction and multiple self-perceived abilities](flipped-pbl-higher-perceptions-and-competence-ratings.md) — related
 - [Student satisfaction slightly favours online eLearning: 4 of 29 studies showed higher satisfaction online, 20 showed no difference](online-elearning-satisfaction-mixed.md) — related
 - [MF + CBL students were more satisfied than LBL students with lecture content, teaching method and student self-efficacy](mf-cbl-satisfaction-three-dimensions.md) — related
@@ -105,7 +126,6 @@ Table 4 proportions for three dimensions: 97.14% vs 54.29% for practical operati
 - [The experimental group expressed higher satisfaction than the control group across five learning outcomes, with statistically significant differences](experimental-group-higher-satisfaction-five-outcomes.md) — related
 - [PBL-CBL teaching raised knowledge sharing, storage, application and innovation ability and total questionnaire scores relative to LBL](pbl-cbl-higher-knowledge-processing-ability-scores.md) — related
 - [DPC group rated clinical thinking, satisfaction, and other questionnaire items higher than the traditional group](dpc-higher-self-evaluation-satisfaction.md) — related
-- [Students rated the metaverse course's enhancement of team collaboration skills above 80% across all eight dimensions](metaverse-teamwork-satisfaction-above-80.md) — related
 - [Micro-course plus flipped classroom students reported significantly higher satisfaction than traditionally taught controls on learning interest, theoretical understanding, and communication skills](micro-course-fc-higher-satisfaction-interest-understanding-communication.md) — related
 - [Experimental-group students rated lecturers better at explaining concepts and making subjects interesting and reported higher overall course satisfaction than control-group students](boppps-better-staff-perceptions-satisfaction.md) — related
 - [Midwifery students taught with the \"typical case discussion and scenario simulation\" mode report higher course satisfaction than traditionally taught students](course-satisfaction-higher-case-scenario-mode.md) — related
@@ -120,6 +140,12 @@ Table 4 proportions for three dimensions: 97.14% vs 54.29% for practical operati
 - [Combined holography-CBL teaching outperformed CBL-only teaching on teaching satisfaction, self-directed learning ability, and seven further post-training competency ratings](holography-cbl-higher-satisfaction-self-directed-learning.md) — related
 - [Intervention students reported higher scores than controls across all four questionnaire domains, though unblinded self-report limits interpretation](boppps-peer-instruction-more-positive-learning-experience.md) — related
 - [Experimental-group residents rated the largest satisfaction difference on feedback effectiveness, scoring DOPS feedback and radar charts favourably](mes-dops-feedback-effectiveness-satisfaction-advantage.md) — a narrower finding that bears on this claim
-- [PBL-CBL-RISE interns outperformed controls across all five comprehensive competency dimensions, with teamwork improvement the most modest](pbl-cbl-rise-five-competency-dimensions.md) — related
+- [Instructors and peers rated PBL-CBL-RISE interns higher than controls on all five competency dimensions, with the smallest gap in teamwork](pbl-cbl-rise-five-competency-dimensions.md) — related
 - [Teaching satisfaction was significantly higher under the PBL-CBL-RISE model across all seven evaluated aspects](pbl-cbl-rise-higher-teaching-satisfaction.md) — possibly the same claim (merge candidate)
 - [SPOC+TBL students perceive larger gains in teamwork, communication, creativity, critical thinking and clinical practice skills](spoc-tbl-perceived-skill-improvements.md) — related
+- [CBL and traditional groups did not differ significantly on clarity of learning objectives, satisfaction with teaching quality, or overall course satisfaction](cbl-no-difference-satisfaction-items.md) — related
+- [Medical students taught in an intelligent clinical skills learning community report significantly higher course satisfaction, learning interest and motivation, and autonomous learning than traditionally taught students](clinical-skills-learning-community-higher-satisfaction-motivation.md) — related
+- [Students in the cloud laboratory group reported more favorable self-assessed competency-related learning outcomes across all five questionnaire dimensions (Cronbach's α = 0.87)](cloud-lab-self-reported-competency-outcomes.md) — related
+- [Interns in the PDCA-CBL group reported significantly higher overall teaching satisfaction than those taught traditionally](pdca-cbl-higher-teaching-satisfaction.md) — related
+- [BOPPPS + flipped classroom training yields higher clinical practice competency scores than lecture-based teaching across admission interview, clinical reasoning, and procedural skills in gastroenterology residents](boppps-flipped-clinical-competency-gastroenterology-rct.md) — related
+- [Residents taught with BOPPPS/FC-CBL self-rated teaching satisfaction and self-directed learning higher than lecture-taught residents, with large reported effect sizes but an inconsistently described rating scale](boppps-fc-cbl-large-effect-satisfaction-self-directed-learning.md) — related

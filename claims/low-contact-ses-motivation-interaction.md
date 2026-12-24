@@ -45,7 +45,7 @@ Interaction between the low-contact indicator and family SES in the multiple reg
 
 
 ## Related Claims
-- [Baseline math performance interacted with teacher–student contact level, with low contact amplifying disadvantages for below-baseline students](baseline-performance-contact-interaction-math.md) — related
+- [Below-average starting math performance went with lower end-of-grade math achievement more strongly under low than under medium teacher–student contact during pandemic closures](baseline-performance-contact-interaction-math.md) — related
 - [Pandemic schooling produced negative average effects on first-grade students' intrinsic value and self-concept in reading and writing, but not in math](covid-grade1-motivation-decline-language.md) — related
 - [High teacher–student contact during pandemic school closures was associated with higher math achievement compared with regular schooling](high-teacher-contact-higher-math-achievement.md) — related
 - [Low teacher–student contact during pandemic closures was associated with negative effects on first-grade students' reading and writing motivation](low-teacher-contact-motivation-decline.md) — a broader claim this one bears on

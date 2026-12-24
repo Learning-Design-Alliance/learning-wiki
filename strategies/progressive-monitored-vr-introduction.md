@@ -41,7 +41,7 @@ For contexts where stakeholders remain cautious about VR for inclusive learning,
 ## Claims
 
 - [A systematic review concludes VR technologies promote educational inclusion and participation, allowing students with disabilities to learn under equal conditions](../claims/vr-promotes-inclusive-participation.md) [+W]
-- [Review finds VR supports social-skills practice for students with autism in safe, predictable, and sensory-controllable environments](../claims/vr-safe-social-practice-asd.md) [+W]
+- [VR environments can offer students with autism safe, predictable and sensory-controllable conditions for practising social interaction, according to earlier work cited in a review](../claims/vr-safe-social-practice-asd.md) [+W]
 - [Review finds VR enables personalized learning by adapting academic content to individual students' needs and paces](../claims/vr-personalizes-content-for-inclusion.md) [+W]
 - [Review identifies teacher training, cost and infrastructure, and student data privacy as the main challenges for VR in inclusive education](../claims/vr-inclusion-challenges-training-cost-privacy.md) [~W]
 - [An innovation foreign to the rest of its system may be rejected; lasting change needs a coordinated bundle of innovations.](../claims/isolated-innovations-are-rejected-by-the-system-they-enter.md) [~W]

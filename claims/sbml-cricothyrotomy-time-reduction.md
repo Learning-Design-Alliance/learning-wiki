@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "SBML reduced mean simulated cricothyrotomy completion time from 4:25 minutes at pretest to 3:10 minutes at posttest"
-description: "SBML reduced mean simulated cricothyrotomy completion time from 4:25 minutes at pretest to 3:10 minutes at posttest"
+title: "In one group with no comparison group, mean simulated cricothyrotomy completion time was 4:25 minutes before SBML and 3:10 minutes after"
+description: "In one group with no comparison group, mean simulated cricothyrotomy completion time was 4:25 minutes before SBML and 3:10 minutes after"
 id: sbml-cricothyrotomy-time-reduction
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 1
 ---
 
-# SBML reduced mean simulated cricothyrotomy completion time from 4:25 minutes at pretest to 3:10 minutes at posttest
+# In one group with no comparison group, mean simulated cricothyrotomy completion time was 4:25 minutes before SBML and 3:10 minutes after
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q3`
@@ -48,4 +48,3 @@ Paired t-tests comparing procedure time for the same 37 participants, measured f
 - [In one uncontrolled pretest–posttest study, simulated cricothyrotomy checklist scores rose from a 70% median at pretest to 100% at posttest](sbml-cricothyrotomy-checklist-improvement.md) — related
 - [Mean procedure time decreased from 3.45 to 1.53 minutes after training (p < 0.001)](sbml-probing-procedure-time-reduction.md) — related
 - [All 37 surgeons reached the minimum passing standard at posttest after SBML, compared with one at pretest, in one group with no comparison group](sbml-cricothyrotomy-mastery-standard-attainment.md) — related
-- Most survey respondents reported increased confidence and rated the cricothyrotomy SBML programme highly — related

@@ -69,4 +69,3 @@ Relative-gaze RM-ANOVA interaction in the same subsample; printed F(10,480) = 3.
 - [EATS detected disgust with lower agreement (90%) than other basic emotions, highlighting a limitation of facial-expression-only measurement](eats-disgust-lower-agreement-limitation.md) — related
 - [Confusion patterns for virtual faces strongly resemble those for real faces, with disgust most commonly confused with anger across all tasks](vr-confusion-patterns-resemble-real-faces.md) — related
 - [Emotion recognition accuracy in an immersive VR street task is comparable to conventional photo and video tasks in healthy adults](vr-emotion-recognition-comparable-photo-video.md) — related
-- [The group-by-emotion interaction in facial-expression time was statistically significant, indicating prompt effects varied by emotion type](group-emotion-interaction-facial-expression-vr.md) — related

@@ -51,7 +51,7 @@ A daily online learning diary with two sections per learning day. "Before learni
 - [Self-report measures of SRL capture perceptions of strategy use rather than implementation quality, and a combined trace-data approach may be best](../claims/self-report-srl-limitations-combined-approach.md) [~W]
 - [The choice of online versus offline measures of SRL moderates the strength of the relationship between SRL processes and achievement](../claims/measure-type-moderates-srl-achievement-relation.md) [~W]
 - [A Monitoring and Regulation Strategy delivered online increased university students' exam scores, whereas the Monitoring Exercise alone showed no significant effect](../claims/mrs-strategy-increased-exam-scores.md) [+W]
-- [The intervention did not increase students' SRL aptitude, yet supported higher course grades](../claims/regulatory-support-no-increase-srl-aptitude.md) [~W]
+- [Programming course groups given regulatory support had higher course grades than a no-support group, but showed no significant gain in self-reported SRL aptitude](../claims/regulatory-support-no-increase-srl-aptitude.md) [~W]
 - [Neither diary-keeping nor diary-plus-instruction improved university students' academic performance](../claims/no-academic-performance-improvement.md) [-W]
 - [During the experimental period, learning diaries showed master's students identifying more efficient strategies, barriers, knowledge gaps, and study timelines](../claims/learning-diaries-strategy-identification-masters.md) [+M] — attached 2026-12-11 from Dumitru C et al. (2024), which proposed "Three-phase learning diary instrument based on the Peters-Burton and Botov self-regulated learning framework"; tests this page's relationship.
 

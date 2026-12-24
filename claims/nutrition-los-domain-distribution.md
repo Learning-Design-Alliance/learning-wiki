@@ -47,5 +47,3 @@ Descriptive analysis of the medical programme educational standards. The article
 ## Related Claims
 - [Nutrition-related learning objectives range from 0 to 16 across the ten analysed Polish health professional programmes](nutrition-lo-range-0-to-16-poland.md) — related
 - [NKLM 2.0 coded segments distribute unevenly across four nutrition-counselling code categories, with preventive nutritional knowledge the largest](nklm2-segment-distribution-four-categories.md) — related
-- Seven themes of nutrition-related learning objectives were identified across the analysed programmes — related
-- Nutritional assessment learning objectives appear only in nursing and midwifery standards — related

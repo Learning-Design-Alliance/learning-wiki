@@ -65,4 +65,4 @@ Despite positive views of hybrid feedback, 12 experimental-group students "expli
 
 ## Related Claims
 - [Pre-service teachers valued AI-generated feedback for immediacy and improvement suggestions but reported lack of precision and technical issues as drawbacks](ai-feedback-immediacy-advantage-precision-limitation.md) — related
-- [Pre-service teachers who received hybrid AI and teacher feedback rated the feedback as more useful than those who received teacher feedback only](hybrid-feedback-higher-perceived-usefulness.md) — related
+- [Nearly all pre-service teachers found the feedback on their writing useful, whether from the teacher only (36 of 41) or from AI plus the teacher (46 of 48)](hybrid-feedback-higher-perceived-usefulness.md) — related

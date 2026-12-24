@@ -53,6 +53,7 @@ The article recommends HistoRM-style serious games as a complementary learning s
 ## Related Strategies
 
 - [Use team-based gamified quizzes at the start and end of teaching sessions to complement traditional histology teaching](team-based-gamified-quiz-strategy.md)
+- [Use gamified clinical case resolution with immediate feedback videos as a complementary tool for reinforcing previously acquired knowledge](gamified-clinical-case-feedback-video-strategy.md)
 
 ## Examples
 -

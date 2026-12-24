@@ -9,7 +9,7 @@ generated:
   at: 2026-09-28
 evidence_strength: moderate
 newest_evidence: 2011
-source_checked: 2026-12-22
+source_checked: 2026-12-23
 sources:
   - id: sarré-2011
     resource: "https://dx.doi.org/10.14705/rpnet.2011.000012"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
-> **Currency** · newest study 2011 · checked against its sources 2026-12-22 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2011 · checked against its sources 2026-12-23 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Most negotiation routines were triggered by content-related problems (30) and few by syntactic problems (7); no syntactic trigger was found in text chat, explained by its short turns (9 words on average versus 55 in videoconferencing and 130 in discussion board). [→ Sarré 2011](#sarre-2011)
@@ -46,7 +46,7 @@ Trigger analysis across modes (Table 10) shows content-related triggers were the
 
 
 ## Related Claims
-- [Closed meaning-focused tasks foster more negotiation of meaning and negative feedback than open tasks in CMC](closed-tasks-foster-more-negotiation-than-open-tasks.md) — related
-- [Completing meaning-focused tasks through CMC fosters negotiated interactions in all three modes (discussion board, text chat, videoconferencing)](cmc-meaning-focused-tasks-foster-negotiated-interactions.md) — related
-- [Videoconferencing was conducive to more negotiation of meaning than text chat and discussion board, measured as proportion of negotiated turns](videoconferencing-more-negotiated-turns-than-chat-and-board.md) — related
+- [In one CMC course, learners negotiated meaning and gave negative feedback more often during closed meaning-focused tasks than during open ones](closed-tasks-foster-more-negotiation-than-open-tasks.md) — related
+- [Learners completing meaning-focused tasks through CMC negotiated meaning in all three modes (discussion board, text chat, videoconferencing)](cmc-meaning-focused-tasks-foster-negotiated-interactions.md) — related
+- [Videoconferencing sessions contained a higher proportion of negotiated turns than text chat or discussion board interactions](videoconferencing-more-negotiated-turns-than-chat-and-board.md) — related
 - [Negotiations are the most common language-related episodes in mobile voice chat, with phonetic triggers most abundant](negotiations-most-common-lres-mobile-voice-chat.md) — related

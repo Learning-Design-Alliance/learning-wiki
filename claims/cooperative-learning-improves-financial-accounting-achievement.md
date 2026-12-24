@@ -46,9 +46,7 @@ ANCOVA on post-test scores with pre-test as covariate in a randomized pre-test-p
 
 ## Related Claims
 - [After treatment, demonstration-method students significantly outperform conventional-approach students in financial accounting achievement, with a large effect](demonstration-method-posttest-advantage-financial-accounting.md) — related
-- Cooperative TGT significantly improves Grade 11 students' mathematics understanding compared with conventional teaching over a five-week intervention — related
-- Cooperative TGT significantly improves Grade 11 students' mathematics communication compared with conventional teaching — related
 - [Descriptive post-test means show the demonstration group (M = 58.57) scored higher than the control group (M = 48.13)](descriptive-posttest-means-demonstration-versus-control.md) — related
-- MANOVA with repeated measures showed significant main effects of test-time and a significant group-learning-by-test-time interaction on mathematics achievement — related
 - [Grade 10 learners taught financial mathematics with a group approach significantly outperformed learners taught with conventional non-group instruction](group-approach-outperforms-non-group-grade10-financial-maths.md) — related
 - [All three experimental approaches were equally effective for spelling achievement and significantly better than conventional instruction](three-approaches-equal-spelling-achievement.md) — related
+- [After adjusting for pre-test scores, physics post-test scores differed between a class taught with projects, simulations and ChatGPT and a class taught traditionally, by a margin that only just reached significance (p = 0.049)](ancova-group-effect-integrated-pbl-physics.md) — related

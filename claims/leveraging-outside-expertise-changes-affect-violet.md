@@ -46,7 +46,7 @@ Longitudinal case study of one student, Violet, in the second iteration of NEXUS
 
 ## Related Claims
 - [A biology major's relationship with physics shifted over a year-long interdisciplinary physics course, from hatred and avoidance toward identification, mixed affect, and more expert-like ways of knowing](violet-expanding-relationship-with-physics.md) — possibly the same claim (merge candidate)
-- [Recruiting a student's relationship with biology into physics tasks engaged her in physics reasoning and increased her liking of physics](leveraging-biology-identity-engages-physics.md) — a narrower finding that bears on this claim
+- [In a case study of one biology major, physics tasks that drew on her biology knowledge were ones she engaged with more, and she reported liking physics more once she saw the connections](leveraging-biology-identity-engages-physics.md) — a narrower finding that bears on this claim
 - [A student's outgoing epistemological stance toward physics expanded toward seeing physics knowledge as meaningful and consequential for biology and chemistry](outgoing-epistemological-stance-expansion.md) — a narrower finding that bears on this claim
 - [Early classroom interactions calling for definitional knowledge prompted a student to distance herself from physics, reinforcing her incoming expectations](definitional-knowledge-calls-prompt-disengagement.md) — related
 - [In NEXUS/Physics test classes, biology students bring sophisticated reasoning from other courses and reconcile previously unnoticed inconsistencies in their knowledge.](nexus-physics-students-reconcile-inconsistencies.md) — related

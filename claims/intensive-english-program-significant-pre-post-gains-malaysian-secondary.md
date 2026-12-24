@@ -67,4 +67,3 @@ Descriptive statistics reported in Table 2 for the same 30 students. The article
 ## Related Claims
 - [Most low-scoring students were placed in level 103 (high elementary) of the CIEP following the placement test](ciep-placement-distribution-level-103-majority.md) — related
 - [All 30 students passed their assigned CIEP levels and 17 students moved out of the elementary level by passing level 103](ciep-level-progression-outcomes-thirty-students.md) — related
-- Intensive ESL learners' oral English development was examined in four intact classes of approximately 100 French-speaking students aged 10–12 after a 5-month course — related

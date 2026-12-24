@@ -46,6 +46,5 @@ Descriptive statistics from the MANOVA show the experimental group's reading-alo
 
 ## Related Claims
 - [English verbal songs significantly improve connected speech aspects of adult EFL learners' speech production](english-verbal-songs-improve-connected-speech-production.md) — a broader claim this one bears on
-- Songs were selected based on popularity, familiarity, amount, and speed of speech delivery criteria — related
 - [English verbal songs show no significant difference in effect between reading-aloud and speaking modes of speech production](songs-equal-effect-reading-aloud-speaking.md) — a broader claim this one bears on
 - [Song intervention significantly improves connected speech in speaking mode](songs-improve-speaking-connected-speech.md) — related

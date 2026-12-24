@@ -62,7 +62,7 @@ ANCOVA adjusting for baseline scores: "no significant difference was observed" f
 > "However, no significant difference was observed the changes in the mean score in the subscales of Airway management and artificial ventilation (p = 0.26)"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Table 3's effect sizes (0.4 to 0.7) carry no metric; the printed means, SDs and t values give d of about 0.9 to 2.0, so they look like correlations (r), and the i2 codes read as d may be too low.
 
 ## Related Claims
 - [Post-test CPR skills (BLS, ALS, and defibrillator) are higher in the FCBS group than the SBE group](fcbs-cpr-higher-skill-scores.md) — related

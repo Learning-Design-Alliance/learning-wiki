@@ -46,5 +46,4 @@ Postponed-test MANCOVA in the same quasi-experimental study detected significant
 
 ## Related Claims
 - [The mental group outperformed the technology group in reasoning on the postponed test, with no other significant postponed differences](mental-beats-technology-reasoning-postponed.md) — related
-- The omnibus multivariate tests detected significant differences among the three groups at both post-test and postponed test — related
 - [The short-lived advantage of technology-delivered instruction may reflect a novelty effect, though further research is needed](novelty-effect-short-term-technology-impact.md) — related

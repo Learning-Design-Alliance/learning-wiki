@@ -45,7 +45,6 @@ Wilcoxon signed-rank comparison of paired peer evaluation scores within the same
 
 
 ## Related Claims
-- Cooperative attitude scores correlate across school years (rs = 0.225) and with paper test scores in both settings — related
 - [Peer evaluation scores for degree of prior learning in first-year book review sessions correlate with those in preclinical PBL sessions (rs = 0.355)](prior-learning-peer-evaluation-correlates-across-years.md) — related
 - [PBL peer evaluation scores for degree of prior learning correlate most strongly with paper test scores (rs = 0.551), the strongest relationship among the domains](prior-learning-pbl-strongest-correlation-achievement.md) — related
 - [Contribution to group discussion in book review sessions correlates only weakly with paper test scores (rs = 0.146), unlike PBL discussion scores (rs = 0.515)](discussion-book-review-weak-achievement-correlation.md) — related

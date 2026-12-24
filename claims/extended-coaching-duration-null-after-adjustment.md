@@ -48,7 +48,6 @@ Unadjusted logistic regression on coaching duration among faculty in the randomi
 ## Related Claims
 - [Structured scientific advisor engagement, but not extended coaching dose, doubled faculty success odds among submitters of national proposals](structured-sa-engagement-faculty-success-rates.md) — related
 - [Extended coaching dose benefited faculty with prior research grant submissions but not those without](extended-dose-prior-submission-moderator.md) — reports the opposite
-- Faculty success rates in the coaching program exceeded national NIH benchmarks for R01-equivalent and K awards — related
 - [Neither intervention factor significantly affected award or success outcomes for postdoctoral fellows](postdocs-no-intervention-effects.md) — related
 - [Structured engagement of participants' scientific advisors in group coaching is associated with significantly higher odds of faculty receiving national grant awards, driven by NIH K awards](structured-sa-engagement-faculty-award-odds.md) — related
 - [Structured scientific advisor engagement benefited URM faculty substantially more than non-URM faculty for R01-like awards and success rates](structured-sa-urm-moderator.md) — related

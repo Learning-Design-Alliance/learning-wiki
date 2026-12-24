@@ -47,9 +47,9 @@ Quantitative experiment with 164 preservice teachers in an introductory special 
 ## Related Claims
 - [In WHY2 physics studies, AutoTutor outperformed read-textbook and no-materials controls and performed comparably to WHY2/Atlas and non-expert human tutors](why2-autotutor-physics-gains.md) — related
 - [Listening to podcasts improved EFL students' self-regulation more than listening to radio programs](podcasts-improved-efl-self-regulation.md) — related
-- Most interviewed HIL students perceived that effortfully replaying podcasts enhanced their learning — related
 - [Using podcasts as a motivational teaching strategy significantly increased Iranian EFL learners' motivation for listening (ELCMS)](podcasts-increase-listening-motivation-efl.md) — related
 - [Video podcast instruction yields higher gain scores than conventional teaching in Educational Psychology among B.Ed students](video-podcast-higher-gain-scores-bed-psychology.md) — related
 - [AI-generated podcasts, both personalized and generalized, received significantly higher Attractiveness ratings than textbook reading](ai-podcasts-more-attractive-than-textbook.md) — related
 - [Personalized AI-generated podcasts produced significantly higher test scores than both generalized podcasts and textbook reading in the Philosophy subject](personalized-podcast-higher-philosophy-test-scores.md) — related
 - [Learning special relativity with a VR space-exploration system yields higher achievement than learning with physics textbooks](vr-spacecraft-relativity-higher-achievement-than-textbook.md) — a narrower finding that bears on this claim
+- [Medical laboratory technologists using the RZX platform achieved significantly higher posttest morphology scores than those using conventional textbook- and atlas-based self-directed learning](rzx-higher-posttest-morphology-scores.md) — related

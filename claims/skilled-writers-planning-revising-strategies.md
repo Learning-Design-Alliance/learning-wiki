@@ -46,15 +46,11 @@ Interview findings on revising strategies of the nine skilled EFL writers, who c
 
 
 ## Related Claims
-- Skilled EFL writers undergo a recursive writing process in which planning, writing, and reviewing repeat and embed within each other during composing. — related
-- Skilled EFL writers are aware that coherence and continuity are required elements of text and deliberately fulfill coherence requirements when composing and revising. — related
-- [Global errors hinder communication while local errors affect only a single sentence element, informing which errors to correct](global-versus-local-errors-correction.md) — related
-- Skilled EFL writers are aware of their own writing strengths and weaknesses and exploit strengths while compensating for weaknesses such as limited vocabulary. — related
-- Skilled EFL writers possess declarative knowledge that topic familiarity influences how much and how well they can write about a topic. — related
-- Organization and task analysis were the most difficult problems in New York state writing competency testing — related
+- [Global errors hinder communication while local errors affect only a single sentence element, and error treatment should differ by error type](global-versus-local-errors-correction.md) — related
 - [Struggling adult writers show limited planning and revision in their writing process, similar to younger writers](struggling-adult-writers-limited-planning-revision.md) — related
 - [SRL writing-stage clusters differed in production and revision but not in pausing](srl-writing-clusters-production-revision.md) — related
 - [Skilled EFL writers possess audience awareness, keeping readers in mind to judge whether their writing is understandable and coherent.](skilled-writers-audience-awareness.md) — related
 - [Interviewees reported depicting triggers idea flow and motivation while outlining supports systematic organization and saves time](interview-viewpoints-strengths-of-both-strategies.md) — related
 - [Supplementary exercises targeting outlining, coherence, and unity developed experimental-group students' writing skills to some extent in a controlled pre/post-test experiment](supplementary-exercises-improve-organized-efl-writing.md) — related
 - [Problem detection and diagnosis are the hardest revision steps, and novices focus on surface changes](revision-problem-detection-novice-difficulty.md) — related
+- [English teachers at one Indonesian Islamic senior high school reported that students struggled with generating ideas, organizing sentences and vocabulary in descriptive writing](indonesian-efs-students-descriptive-writing-difficulties.md) — related

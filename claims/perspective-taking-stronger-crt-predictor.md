@@ -50,4 +50,3 @@ Multivariate multiple regression analysis of the 143-teacher survey comparing th
 ## Related Claims
 - [Both teacher qualities predict culturally sensitive teaching more strongly than socially sensitive teaching](crt-predictors-stronger-for-culturally-sensitive.md) — related
 - [Teachers with more positive multicultural attitudes and higher perspective taking abilities report engaging more frequently in both culturally and socially sensitive teaching](teacher-attitudes-perspective-taking-linked-crt.md) — related
-- Teachers in schools with higher minoritized student concentration report more positive multicultural attitudes, higher perspective taking, and more culturally sensitive teaching — related

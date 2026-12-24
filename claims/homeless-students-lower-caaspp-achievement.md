@@ -66,12 +66,9 @@ The same CAASPP descriptive analysis reports subgroup proficiency among students
 
 ## Related Claims
 - [Students in foster care meet or exceed state standards at much lower rates than other students in English language arts and mathematics](foster-care-low-caaspp-achievement.md) — related
-- Statewide California mathematics achievement on the CAASPP was mostly stagnant from 2015 to 2018 and lagged behind English language arts gains — related
-- Academic achievement of students in foster care improved before the pandemic but lost all gains afterward, with only 19 percent meeting ELA standards in 2022–23 — related
 - [Each within-year school move is associated with lower CAASPP achievement among students in foster care](school-mobility-associated-lower-achievement.md) — related
 - [California students experiencing homelessness graduate at lower rates (69% vs. 83%) and enroll in college at lower rates (50% vs. 64%) than peers statewide](homeless-students-lower-graduation-college-going.md) — related
 - [Schools with high teacher turnover and large proportions of underprepared teachers are associated with lower achievement for all students and for students experiencing homelessness, after accounting for other factors](teacher-turnover-underprepared-teachers-lower-achievement-homeless.md) — related
-- Homelessness is associated with substantially lower 4-year graduation rates (68% vs. 86% for all students) — related
 - [In both Colorado and Washington, youth in foster care and youth experiencing homelessness are consistently prioritized in policy and practice, while migrant and justice-involved youth remain less reliably supported](hmy-foster-homeless-prioritized-migrant-justice-overlooked.md) — related
 - [Students experiencing homelessness show lower academic proficiency than economically disadvantaged but stably housed peers in reading, mathematics, and science](homelessness-lower-academic-proficiency.md) — related
 - [Students experiencing homelessness show substantially lower achievement and graduation than housed peers (reported from a New York City study)](homeless-students-lower-achievement-graduation-nyc.md) — related

@@ -52,7 +52,8 @@ The article outlines three practical uses of the theory for educators: "(a) by s
 - [A systematic review of bias-mitigation training names considering the opposite as a previously validated way to reduce judgment biases, without testing it itself](../claims/considering-the-opposite-reduces-bias.md) [+W]
 
 ## Related Strategies
-- 
+
+- [Teach parents and teachers about cognitive biases so they can create perspective-checking moments for children](teach-parents-teachers-bias-to-prompt-childrens-perspective-checks.md)
 
 ## Examples
 -

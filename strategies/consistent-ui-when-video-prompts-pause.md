@@ -53,6 +53,7 @@ The discussion identifies a design contributor to extraneous load: prompts chang
 - [Future pacing design should explore pausing at key moments rather than evenly slowing visuals](pacing-design-pause-at-key-moments-strategy.md)
 - [Keep instructional prompts concise and position instructions adjacent to the work to reduce Extraneous Load in assembly training](concise-proximal-instructions-assembly-training.md)
 - [Use a completely modal programming style in applet class libraries to minimize instructor programming effort](modal-style-applet-library-strategy.md)
+- [Delaying the verbal explanation after images and text appear in instructional vocabulary videos](delayed-explanation-after-visuals-strategy.md)
 
 ## Examples
 -

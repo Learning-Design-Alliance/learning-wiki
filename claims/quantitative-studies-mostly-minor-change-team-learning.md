@@ -66,6 +66,5 @@ A systematic review; this entry gives its account of one included quantitative s
 
 
 ## Related Claims
-- Quantitative and qualitative study designs differ in which change types and characteristics they can identify — related
 - [Qualitative studies identify dynamics, patterns, and development in team learning behaviours, linked to situated knowledge and transactivity](qualitative-studies-dynamics-patterns-development.md) — reports the opposite
 - [Team reflection, sharing, and boundary crossing relate positively to innovative work behaviour over time](team-learning-behaviours-innovative-work-behaviour.md) — related

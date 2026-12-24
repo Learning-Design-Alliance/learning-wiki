@@ -46,4 +46,3 @@ Section 4 reports selection outcomes: an international selection committee of 25
 
 
 ## Related Claims
-- ASP2026 received 436 student applications from 45 countries, the largest number received across all ASP editions at the time of writing — related

@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "An 11-week '11 for Health' football program produced greater baseline-adjusted gains than standard physical education in balance, jump, and agility among Turkish fifth-graders"
-description: "An 11-week '11 for Health' football program produced greater baseline-adjusted gains than standard physical education in balance, jump, and agility among Turkish fifth-graders"
+title: "Turkish fifth graders in an 11-week \"11 for Health\" football class had better baseline-adjusted balance, jump and agility scores than a class given standard physical education"
+description: "Turkish fifth graders in an 11-week \"11 for Health\" football class had better baseline-adjusted balance, jump and agility scores than a class given standard physical education"
 id: 11-for-health-physical-performance-gains-turkish-children
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 1
 ---
 
-# An 11-week '11 for Health' football program produced greater baseline-adjusted gains than standard physical education in balance, jump, and agility among Turkish fifth-graders
+# Turkish fifth graders in an 11-week "11 for Health" football class had better baseline-adjusted balance, jump and agility scores than a class given standard physical education
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2` · `i3` large
@@ -55,3 +55,7 @@ Quasi-experimental pre–post study of 56 fifth-graders (CG n = 29, TG n = 27) u
 - [Post-test between-group comparisons showed significant differences for the experimental group in weekend afterschool physical activity, sedentary time and speed–agility](post-test-group-differences-apa-sedentary-speed-agility.md) — related
 - [In a TPSR-SEM hybridization quasi-experiment, control-group students improved significantly in standing long jump and speed-agility while the experimental group did not, and large baseline between-group differences diminished by post-test](hybridized-tpsr-sem-control-group-fitness-gains.md) — reports the opposite
 - [IFT outperformed conventional PE on all six individual health-related fitness indicators after adjustment for baseline](ift-superior-all-six-indicators.md) — related
+- [Playing Naji Iriano significantly increases children's physical activity self-efficacy relative to control at both post-tests in adjusted analyses](naji-iriano-increases-pa-self-efficacy.md) — related
+- [After 10 weeks the SEM-based PFPM group's mean health-related fitness score was higher than the control group's (59.87 vs 55.76), but the printed t value does not support the reported significance](sem-pfpm-health-fitness-indicators-posttest-gain.md) — related
+- [A 12-week EMT program produced higher adjusted post-intervention motor proficiency than standard physical education in Indonesian adolescents](emt-improves-motor-proficiency-adolescents.md) — related
+- [Upper primary students taught seated para-volleyball gained more in shuttle-run agility over 12 weeks than students at another school taught standing volleyball](para-volleyball-physical-education-agility-gain-larger-than-standing-volleyball.md) — related

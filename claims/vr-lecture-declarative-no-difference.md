@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Declarative (conceptual) knowledge gains did not differ significantly between VR and lecture modalities
-description: Declarative (conceptual) knowledge gains did not differ significantly between VR and lecture modalities
+title: "Declarative (conceptual) knowledge scores after instruction did not differ significantly between VR and lecture groups"
+description: "Declarative (conceptual) knowledge scores after instruction did not differ significantly between VR and lecture groups"
 id: vr-lecture-declarative-no-difference
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 1
 ---
 
-# Declarative (conceptual) knowledge gains did not differ significantly between VR and lecture modalities
+# Declarative (conceptual) knowledge scores after instruction did not differ significantly between VR and lecture groups
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q3`
@@ -43,7 +43,7 @@ Two-sample t-test (Welch's correction) comparing declarative-knowledge percentag
 > "Conversely, for declarative knowledge (“D%” in the table), no significant difference was found, indicating that both groups achieved a similar level of conceptual understanding regardless of the learning modality."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Table 3's standard deviations for the declarative and procedural percentages (1.03% to 2.95%) cannot be SDs: the printed t of 2.0974 only follows if they are variances. The text says only pre-learning total score predicted a post-learning outcome, but Table 7 shows pre-learning declarative score also did (p < 0.01).
 
 ## Related Claims
 - [Imaginative capability did not show a statistically significant rise from lecture to VR in one uncontrolled pre-post study](vr-imaginative-capability-no-significant-gain.md) — related

@@ -42,7 +42,7 @@ Exploratory secondary analysis in the same randomized trial; theoretical knowled
 > "The mean total theoretical knowledge scores did not differ significantly between groups (conventional: 16.59 ± 2.69; blended learning: 16.35 ± 2.74; p = 0.35), see Table 2."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The knowledge comparison prints p = 0.35, but its means, SDs and group sizes give p of about 0.63 two-sided; the conclusion (no significant difference) is unchanged.
 
 ## Related Claims
 - [A blended-learning ultrasound curriculum with 4-hour face-to-face teaching is non-inferior to a conventional 8-hour course in OSCE performance](blended-ultrasound-non-inferior-osce.md) — related
@@ -50,5 +50,5 @@ Exploratory secondary analysis in the same randomized trial; theoretical knowled
 - [Medical imaging interns receiving the SPOC-based blended package achieve higher department-specific end-of-rotation examination scores than controls, with a more modest absolute difference](spoc-blended-package-higher-end-of-rotation-exam.md) — related
 - [A video-based, student tutor-led ultrasound course yields OSCE total scores comparable to a faculty staff-led course without media support](vist-osce-total-score-comparable-to-faculty-course.md) — related
 - [Modified Mini-CEX combined with SBAR teaching improves clinical skills scores but not theoretical exam scores](mini-cex-sbar-improves-clinical-skills-not-theory.md) — related
-- [BOPPPS-based blended teaching produces significantly higher overall course scores than traditional lecture-based teaching](boppps-higher-overall-course-scores.md) — related
+- [In one nonrandomised study, students in a BOPPPS-based blended class had significantly higher overall course scores than students in a traditional lecture-based class](boppps-higher-overall-course-scores.md) — related
 - [Simulation-based online ultrasound training produces theoretical and practical outcomes comparable to traditional on-site instruction in physiotherapy students](simulation-online-ultrasound-training-comparable-outcomes.md) — related

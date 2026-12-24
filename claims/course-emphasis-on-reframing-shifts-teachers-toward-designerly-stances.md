@@ -50,18 +50,15 @@ This is a quasi-experimental, within-course comparison (not a randomized trial) 
 - (none yet linked)
 - [Collaborative critique-and-redesign instruction shifts students from a value-free view of objectivity toward a procedural one](collaborative-evidence-critique-shifts-students-toward-procedural-objectivity.md) — related
 - [A teacher's appropriation of the engineering design process reframed restrictive STEM narratives in her teaching and personal life](teacher-appropriation-of-edp-reframes-restrictive-stem-narratives.md) — related
-- Word-frequency changes in reflections suggest a shift away from given-information-based strategies — related
 - [Developing curricular design knowledge enables small-scale responsive adaptations within a structured curriculum](curricular-knowledge-enables-responsive-instructional-moves.md) — related
-- By 2026, opening-lecture polls in two AI-focused MSc courses show pronounced shifts toward investing in human intelligence, most notably 90% in Design Thinking for AI — related
-- Linguistic analysis of abstracts shows shifts from knowledge to learning and toward more stakeholders — related
 - [Students in a collaborative, project-based engineering design course gained declarative knowledge but not procedural or principled knowledge or personal interest](dinsmore-project-based-declarative-only.md) — related
 - [The report calls for reframing edtech certification applications to help developers identify equity gaps in the research they use](certification-equity-gap-reframing.md) — related
 - [Providing a learner profile shifts an LLM's selected instructional strategies from content-focused to learner-centered](learner-profile-shifts-llm-instructional-strategy-selection.md) — related
 - [A 13-week TPACK-based course significantly improves pre-service preschool teachers' instructional design competence compared with traditional instruction](tpack-course-improves-preservice-preschool-idc.md) — related
 - [Ms Excel can be used to instruct most of the Basic Statistics Course content conceptually with pre-service science teachers](excel-feasible-teaching-basic-statistics-course.md) — related
-- Teacher-researchers shifted epistemic stances from a positivistic perspective to a more grounded framework — related
-- Action research shifted teacher-researchers from a problem-fixing orientation to a problem-posing orientation — related
 - [Grounding curriculum development in conceptual frameworks and a systematic process (Kern) enabled scholarly dissemination of a pediatrics curriculum beyond the authors' institution](kern-framework-scholarly-dissemination-pediatrics-curriculum.md) — related
 - [Productive reflective discussion about teaching is anchored in specific observed practices and in connections between concrete examples and general principles of teaching and learning](contextual-and-conceptual-anchors-productive-reflection.md) — related
 - [Reframing a content question as a pedagogical task repositions teachers away from problem-solver risk and creates opportunities to practice CKT](pedagogical-reframing-repositions-teachers.md) — related
 - [A specifically designed university course significantly improves pre-service teachers' cognitive dispositions of adaptive intervention competence over one semester, with gains more pronounced than in the control group.](university-course-improves-adaptive-intervention-knowledge.md) — related
+- [Master's students in teacher education developed mentoring, analytical, and project-based research competencies through observing and supporting the school projects](masters-student-mentoring-competencies.md) — related
+- [In end-of-course reflections, many students reported moving from a linear or vague view of the engineering design process to seeing it as cyclical and iterative](narrative-shifted-linear-to-cyclical-edp-view.md) — related

@@ -36,7 +36,7 @@ sources:
 > **Currency** · newest study 2019 · checked against its sources 2026-12-10 (automated, 2 of 2 entries) · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Groups that acquired CPR skills through a voice advisory mannequin obtained better skill results with statistically significant differences relative to other groups in the reviewed trials. [→ García-Suárez 2019](#garcia-suarez-2019)
+`q2 i?` Groups that acquired CPR skills through a voice advisory mannequin obtained better skill results with statistically significant differences relative to other groups in two reviewed trials, according to the review's text; its own table for one of them (Roppolo et al.) shows a skill difference only in compression rate, favouring the instructor-led group. [→ García-Suárez 2019](#garcia-suarez-2019)
 `q2 i?` In one reviewed trial (Isbye et al.), the instructor-led group obtained better immediate skill results than the VAM self-directed groups, and ventilations were not improved at first. [→ García-Suárez 2019 (2)](#garcia-suarez-2019-2)
 
 ## Evidence
@@ -62,7 +62,7 @@ The review reports a counter-result from one included trial: the "instructor-led
 > "Finally, in the study by Isbye et al. [22], the instructor-led group obtained better results than the self-directed groups that used a VAM."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The review contradicts itself on Roppolo et al. [9]: the results text says voice advisory manikin groups had significantly better skills, Table 3 says the only significant skill difference favoured the traditional group.
 
 ## Related Claims
 - [Theoretical BLS knowledge outcomes do not differ between instructor-led sessions and self-directed computer CD/DVD learning](bls-theory-instructor-vs-self-directed-no-difference.md) — related

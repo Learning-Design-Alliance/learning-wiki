@@ -62,11 +62,11 @@ Simple effect from the same OLS model within the purpose-affording note conditio
 > "those who received the student purpose intervention earned higher scores on the writing assignment relative to those in the control condition, AME (i.e., average marginal effect, or simple effect) = 0.307, SE (standard error) = 0.152, z = 2.028, p = .043, SMD (i.e., standard mean difference) = 0.330"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The main effect of the purpose intervention is printed as SMD = −0.050 with 95% CI [−.171, 0.271], an interval centred on +0.050; the sign of the estimate is probably a misprint. The size (negligible) is unaffected.
 
 ## Related Claims
 - [The purpose intervention showed no significant main effect on writing scores against an active pro-learning control](no-main-effect-purpose-intervention-active-control.md) — related
 - [Effects of the purpose intervention and note were concentrated among nonnative English-speaking students](purpose-intervention-effects-nonnative-english-speakers.md) — related
 - [The combined purpose intervention and note closed the writing performance gap between nonnative and native English speakers](combined-purpose-interventions-closed-nonnative-achievement-gap.md) — a narrower finding that bears on this claim
 - [A conservative Bayesian causal forest analysis supported the moderation by nonnative English speaker status](bcf-robustness-moderation-nonnative-speakers.md) — a narrower finding that bears on this claim
-- [Wise interventions show larger or lasting effects only when the context is also changed to support the proffered perspective](context-change-complements-wise-interventions.md) — possibly the same claim (merge candidate)
+- [In two studies, a wise intervention had its main effect only when the context was also changed to support the proffered perspective](context-change-complements-wise-interventions.md) — possibly the same claim (merge candidate)

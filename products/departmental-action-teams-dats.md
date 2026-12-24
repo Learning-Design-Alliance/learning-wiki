@@ -29,5 +29,5 @@ Departmental Action Teams are department-scoped faculty collaborative teams, sup
 -
 
 ## Key Sources
-- Reinholz, D. L., Corbo, J. C., Dancy, M. H., Finkelstein, N., & Deetz, S. (2014). Towards a Model of Systemic Change in University STEM Education. https://scholar.google.com/scholar?q=Towards+a+Model+of+Systemic+Change+in+University+STEM+Education. [doi:10.2307/j.ctv2x00vcx.13](https://doi.org/10.2307/j.ctv2x00vcx.13)
+- Reinholz, D. L., Corbo, J. C., Dancy, M. H., Finkelstein, N., & Deetz, S. (2014). Towards a Model of Systemic Change in University STEM Education. [doi:10.2307/j.ctv2x00vcx.13](https://doi.org/10.2307/j.ctv2x00vcx.13)
 - Joel C. Corbo, Daniel L. Reinholz, Melissa H. Dancy, Stanley Deetz, and Noah Finkelstein. (2014). A Framework for Transforming Departmental Culture to Support Educational Innovation. https://arxiv.org/abs/1412.3034

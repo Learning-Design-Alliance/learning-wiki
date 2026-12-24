@@ -17,7 +17,7 @@ sources:
 # Networked-based Inquiry: a physics learning model grounded in constructivism and connectivism
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 2 claims (2 for) · 1 study (1 causal), `q3` · 0 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q3` · 0 of 1 report an effect size · 1 claim rests on one study
 
 ## Description
 Networked-based Inquiry is a development of inquiry-based learning that integrates networked learning, defined as an approach that encourages "connections between students and learning resources, between students and students, and between students and teachers by relying on ICT". The article states the model "is based on constructivism learning theory and connectivism learning theory": constructivism shapes its emphasis on knowledge construction from concrete experience, collaboration, observation, and reflection, while connectivism shapes its emphasis on gaining new knowledge through ICT-mediated interaction with learning communities and resources. It aims to develop 21st-century skills through a balanced combination of scientific processes and ICT use.
@@ -39,7 +39,6 @@ Networked-based Inquiry is a development of inquiry-based learning that integrat
 
 ### Claims
 - [Networked Based Inquiry Higher 21St Century Skills Than Inquiry](../claims/networked-based-inquiry-higher-21st-century-skills-than-inquiry.md) [+M]
-- [Networked Inquiry Cognitive Outcomes 79 Completeness 93](../claims/networked-inquiry-cognitive-outcomes-79-completeness-93.md) [+M]
 
 ## Related Designs
 - 

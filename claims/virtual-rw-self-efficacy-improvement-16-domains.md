@@ -61,7 +61,7 @@ The largest gains fell in the Data Mining and Statistical Analysis workshop's do
 > "The greatest improvement in self-efficacy scores were for "Understanding an ANOVA test" (4.56 ± 3.33) followed closely by "Understanding the types of T-tests" (4.35 ± 3.33)."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: RW5 quiz gains by prior research experience (14.55% and 9.27%) are both below the printed overall RW5 gain (17.49%), which cannot be right if the two subgroups make up the sample.
 
 ## Related Claims
 - [Students with prior research experience showed greater self-efficacy gains in statistical analysis domains such as ANOVA and T-tests](prior-research-experience-greater-stats-self-efficacy-gains.md) — a narrower finding that bears on this claim

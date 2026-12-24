@@ -46,11 +46,6 @@ Correlational analysis of factor scores from 188 ninth-graders (17% black, 83% w
 
 
 ## Related Claims
-- Canonical analysis of IAR and CDR factor scores yields two nontrivial canonical functions (R = .644 and .463) — related
-- Principal components analyses of both the IAR and CDR yield eleven components with eigenvalues of one or greater — related
-- Locus of control instruments measuring domains beyond academic achievement increase the number of dimensions obtained — a broader claim this one bears on
-- Intelligence test scores are significantly correlated with locus of control for both normal and delinquent adolescents — related
-- Locus of control scores show no significant main effects of behavioral condition (normal vs. delinquent) or sex — related
 - [Baseline intercorrelations among the six tests were small, suggesting the battery covered relatively independent cognitive processes](baseline-intercorrelations-independent-processes.md) — related
 - [Modes of interdependence are weakly or negligibly intercorrelated across brokerage offices](interdependence-modes-weakly-negatively-correlated.md) — related
 - [Intercorrelations among analyzed trait ratings show a spread of the general impression, and their size varies extremely with the rating method, from central tendencies of 0.3 to 0.9](trait-rating-spread-method-variable-intercorrelations.md) — related

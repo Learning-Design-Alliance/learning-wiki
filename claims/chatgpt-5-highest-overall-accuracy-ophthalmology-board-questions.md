@@ -63,3 +63,4 @@ Evaluation of four LLMs on 81 board-style multiple-choice questions (27 recall-,
 - [Claude achieved the highest biochemistry MCQ accuracy (92.5%), followed by GPT-4 (85.1%), Gemini (78.5%), and Copilot (64%), with only Copilot below the student average](claude-highest-accuracy-biochemistry-mcq-ranking.md) — related
 - [GPT-4o achieves the highest accuracy on USMLE-style MCQs (90.4%), outperforming GPT-4 (81.1%) and GPT-3.5 (60.0%)](gpt-4o-90-percent-usmle-mcq-accuracy-outperforms-predecessors.md) — related
 - [GPT-4o significantly outperforms GPT-4 in diagnostics (92.7% vs 83.5%), and both beat GPT-3.5 (65.2%)](gpt-4o-diagnostics-accuracy-beats-gpt-4-and-gpt-3-5.md) — related
+- [All four evaluated LLMs surpassed the 60% passing threshold on the TMLSE, with accuracy improving across model generations](llms-surpass-tmlse-passing-threshold.md) — related

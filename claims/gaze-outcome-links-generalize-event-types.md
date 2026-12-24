@@ -45,4 +45,3 @@ Non-pre-registered follow-up rerunning each best-fitting model with self-reporte
 
 
 ## Related Claims
-- No ambient-to-focal shift was found within events: gaze parameters did not differ across event phases or between the first and second five seconds — related

@@ -45,7 +45,6 @@ Program report on the Rolling Rutherford-style activity illustrating how physici
 
 
 ## Related Claims
-- Learners measured real cosmic-ray muons with a portable detector and reenacted a particle collision — related
 - [International Masterclasses let students worldwide analyze real ATLAS particle collision data, attracting around 13,000 students from around 60 countries annually](masterclasses-real-atlas-data-13000-students.md) — related
 - [International Masterclasses reach over 10,000 high school students per year with authentic experiment data and international videoconferences](imc-reaches-10000-students-yearly.md) — related
 - [By 2019 International Masterclasses involved over 10,000 high school students in 332 masterclasses at 239 institutions measuring authentic data from six experiments](imc-2019-scale-10000-students-332-masterclasses.md) — related

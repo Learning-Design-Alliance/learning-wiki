@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Flipped classroom produced a statistically significant improvement in EFL listening comprehension where the non-flipped active-learning strategy did not
-description: Flipped classroom produced a statistically significant improvement in EFL listening comprehension where the non-flipped active-learning strategy did not
+title: "EFL listening scores rose significantly in the flipped classroom group but not in the active-learning group, though the groups' adjusted means overlapped"
+description: "EFL listening scores rose significantly in the flipped classroom group but not in the active-learning group, though the groups' adjusted means overlapped"
 id: flipped-efl-listening-significant-gain
 status: review
 generated:
@@ -36,7 +36,7 @@ sources:
     rigour: 1
 ---
 
-# Flipped classroom produced a statistically significant improvement in EFL listening comprehension where the non-flipped active-learning strategy did not
+# EFL listening scores rose significantly in the flipped classroom group but not in the active-learning group, though the groups' adjusted means overlapped
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (3 entries) · causal `r1` · `q2`
@@ -46,7 +46,7 @@ sources:
 ## Subclaims
 `q2 i?` Pre-service teachers in the flipped classroom group improved significantly on B2 First listening scores (2.8 ± 0.6, p < 0.0001). [→ Birova L 2023](#birova-l-2023)
 `q2 i?` The control group taught with the non-flipped active-learning strategy showed no statistically significant listening improvement (1.2 ± 0.8, p = 0.1174). [→ Birova L 2023 (2)](#birova-l-2023-2)
-`q2 i?` On the B2 First exam, only the flipped experimental group demonstrated a statistically significant improvement in listening skills. [→ Birova L 2023 (3)](#birova-l-2023-3)
+`q2 i?` On the B2 First exam, only the flipped experimental group demonstrated a statistically significant improvement in listening skills, but the two groups' pre-test-adjusted means had overlapping 95% confidence intervals. [→ Birova L 2023 (3)](#birova-l-2023-3)
 
 ## Evidence
 
@@ -76,7 +76,7 @@ Birova L, Ruiz-Cecilia R and Guijarro-Ojeda JR (2023). Flipped classroom in EFL:
 
 `q2 · i?` · `causal · r1`
 
-The article's summary of the B2 First listening results: only the flipped group "demonstrated a statistically significant improvement in their listening skills in English", while the control group did not show a statistically significant effect.
+The article's summary of the B2 First listening results: only the flipped group "demonstrated a statistically significant improvement in their listening skills in English", while the control group did not show a statistically significant effect. The estimated marginal means, adjusted for the pre-test, had "clearly overlapping 95% confidence intervals".
 
 > "only the experimental group, which received the intervention in the form of the flipped classroom teaching model, demonstrated a statistically significant improvement in their listening skills in English"
 
@@ -84,12 +84,11 @@ The article's summary of the B2 First listening results: only the flipped group 
 
 
 ## Related Claims
-- [Both flipped classroom and active-learning strategies significantly improved English grammar, with no statistically significant difference between the two groups](flipped-efl-grammar-both-strategies-improve.md) — related
-- [Flipped classroom significantly improved pre-service teachers' perception and comprehension of English pronunciation on the Oxford listening test](flipped-efl-pronunciation-perception-gain.md) — related
+- [English grammar scores rose significantly in both the flipped and the active-learning groups, with no significant difference in gains](flipped-efl-grammar-both-strategies-improve.md) — related
+- [Pre-service teachers' scores on an Oxford listening test of pronunciation perception rose after a flipped classroom course (no control result reported)](flipped-efl-pronunciation-perception-gain.md) — related
 - [Egyptian EFL students' listening comprehension scores rose from pre-test to post-test in a one-group pre-posttest study of the flipped classroom model](flipped-classroom-improves-efl-listening-comprehension.md) — related
 - [Prior EFL flipped-classroom studies report positive but partly non-significant performance effects](prior-flipped-efl-studies-mixed-performance-evidence.md) — related
-- ANCOVA with pre-test covariates showed no statistically significant baseline differences between the flipped and control groups in listening or grammar — related
 - [Flipped classroom instruction produced significantly better post-test writing scores than traditional instruction among Iraqi EFL sophomores](fci-improves-iraqi-efl-writing-posttest.md) — related
 - [Flipped instruction produces significantly higher grammatical competence posttest scores than non-flipped instruction among basic EFL users (very large effect).](flipped-vs-nonflipped-grammar-posttest.md) — related
-- [Flipped classroom instruction produced higher achievement posttest scores than traditional instruction in an instructional technologies course for pre-service mathematics teachers](flipped-classroom-higher-achievement-preservice-math.md) — related
-- [The online pre-reading flipped format (Format B) produced significantly higher reading comprehension outcomes than the in-class pre-reading format (Format A)](format-b-online-prereading-outperformed-format-a.md) — related
+- [Pre-service mathematics teachers in a flipped instructional technologies course scored higher on the achievement posttest than a traditionally taught group, in a quasi-experiment](flipped-classroom-higher-achievement-preservice-math.md) — related
+- [EFL students taught with online pre-reading (Format B) had higher reading comprehension scores than a non-randomised group taught with in-class pre-reading (Format A)](format-b-online-prereading-outperformed-format-a.md) — related

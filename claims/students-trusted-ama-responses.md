@@ -50,3 +50,4 @@ In the post-survey question "Do you trust AMA responses?", "The students trusted
 - [Some children in a K-8 school study used a 'trust test' strategy, asking a chatbot questions they already knew the answers to, to evaluate it as a credible information source](children-trust-test-chatbot-with-known-answers.md) — related
 - [Children described the chatbot in five themes — knowledge, utility, fun, smart, and limitations — and showed varied, partial understanding of how it works](children-describe-chatbot-five-themes.md) — related
 - [Students anthropomorphized the chatbot and built relationships with it through personal and social questions](children-anthropomorphize-educational-chatbot.md) — related
+- Chatbot use in science learning was rare among the surveyed intermediate students, indicating low integration of chatbots in science education — related

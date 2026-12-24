@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "The grade-level improvement under constructive alignment was significant mainly in the 'good' grade band, with a shift from low- to high-scoring bands"
-description: "The grade-level improvement under constructive alignment was significant mainly in the 'good' grade band, with a shift from low- to high-scoring bands"
+title: "More students earned a 'good' grade in a cohort taught with constructive alignment than in the previous, traditionally taught cohort; differences in the other grade bands were not significant"
+description: "More students earned a 'good' grade in a cohort taught with constructive alignment than in the previous, traditionally taught cohort; differences in the other grade bands were not significant"
 id: constructive-alignment-good-grade-band-shift
 status: review
 generated:
@@ -28,7 +28,7 @@ sources:
     rigour: 1
 ---
 
-# The grade-level improvement under constructive alignment was significant mainly in the 'good' grade band, with a shift from low- to high-scoring bands
+# More students earned a 'good' grade in a cohort taught with constructive alignment than in the previous, traditionally taught cohort; differences in the other grade bands were not significant
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r1` · `q2`
@@ -64,7 +64,6 @@ Descriptive comparison of grade-band proportions shown in Figure 1, described in
 
 
 ## Related Claims
-- [Students in the constructively aligned group showed more consistent course experience ratings than the control group](constructive-alignment-consistent-experience-ratings.md) — related
 - [Low-scoring students (pre-test 60–79) improved more than average/high-scoring students under game-based instruction](low-score-group-gains-game-based-instruction.md) — related
 - [A higher proportion of SPOC+PBL students scored 91–100 points on the neurology unit test than LBL students](spoc-pbl-more-top-band-unit-test-scores.md) — related
 - [A larger share of the SPOC+TBL group reached excellent or good overall grades](spoc-tbl-excellent-good-rate-ophthalmology.md) — related

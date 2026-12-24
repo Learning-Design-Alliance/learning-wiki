@@ -66,7 +66,7 @@ Pairwise comparisons within the repeated-measures MANOVA of 90 experimental and 
 - [Control-group students' academic performance means significantly decreased over the same period while the experimental group's increased](control-group-means-decreased-during-intervention-period.md) — related
 - [Attitude change from pretest to posttest was not significant in the manipulatives group, while the traditional-instruction group's attitudes decreased significantly](attitude-change-nonsignificant-experiment-decrease-control.md) — related
 - [The comparison group showed a statistically significant decrease in reading rate from pretest to posttest](comparison-group-significant-rate-decrease.md) — related
-- Both experimental and control groups improved significantly from pretest to posttest over the four-month period — related
 - [Traditional classroom teaching showed no significant improvement in students' critical thinking ability over the same period](traditional-teaching-no-critical-thinking-gain.md) — related
 - [Girls exhibited a stronger decrease in mathematics ASC than boys over the school year, while school type did not predict ASC development](girls-stronger-asc-decrease-school-type-null.md) — related
 - [A teacher-implemented SRL narrative intervention increases elementary students' perceived competence relative to a comparison group, with a small effect size](srl-narrative-intervention-increases-perceived-competence.md) — related
+- Control-group students showed no statistically significant change in attitudes toward poetry over the intervention period — related

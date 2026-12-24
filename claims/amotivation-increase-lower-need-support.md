@@ -9,7 +9,7 @@ generated:
   at: 2026-10-18
 evidence_strength: moderate
 newest_evidence: 2023
-source_checked: 2026-12-22
+source_checked: 2026-12-23
 sources:
   - id: louise-maddens-2023
     resource: "https://doi.org/10.1007/s11251-022-09606-4"
@@ -33,7 +33,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r2` · `q2` · `i1`–`i2`
-> **Currency** · newest study 2023 · checked against its sources 2026-12-22 (automated, 2 of 2 entries) · not reviewed by a person
+> **Currency** · newest study 2023 · checked against its sources 2026-12-23 (automated, 2 of 2 entries) · not reviewed by a person
 > **Design limits** · Louise Maddens 2023: groups were assigned but students were analysed as independent · Louise Maddens 2023 (2): groups were assigned but students were analysed as independent (read from the study by two models, 2026-10-25)
 
 ## Subclaims
@@ -63,7 +63,7 @@ Independent samples t-test on mean differences between the 97 baseline and 118 n
 > "the increases in amotivation [t(213) = 2.196, p = 0.029, d = 0.301] does differ significantly between the two conditions. More specifically, the increase was lower in the need supportive condition compared to the baseline condition."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The text gives posttest amotivation as 2.38 in the need-supportive group and 2.18 in the baseline group, the reverse of Table 3 and of its own conclusion; the change scores the claim uses agree with Table 3.
 
 ## Related Claims
 - [Autonomous motivation decreased and controlled motivation increased overall, with no differences between the need-supportive and baseline conditions](autonomous-controlled-motivation-unaffected.md) — related

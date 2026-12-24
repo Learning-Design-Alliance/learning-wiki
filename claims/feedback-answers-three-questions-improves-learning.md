@@ -76,7 +76,6 @@ Open questions this page should eventually resolve with cited evidence: (1) the 
 - [Action-oriented feedback](../strategies/action-oriented-feedback.md) — a strategy built around the "where to next" step
 - [Feedback Improves Learning When It Addresses Task Goals](feedback-most-effective-at-task-and-process-levels.md) — related
 - [Feedback improves learning, with a medium average effect that varies widely by feedback type](feedback-improves-learning.md) — a broader claim this one bears on
-- Goal setting is widely believed to improve individual performance, and this belief is being tested in schools — related
 - [Feedback about self as a person is the least effective feedback level; task, process, and self-regulation feedback support learning and combine for greater impact](feedback-levels-task-process-self-regulation-effective.md) — related
 - [Summative setting-level indicators do not allow quick feedback on school practices, so schools set attendance goals and monitor them weekly or monthly to determine whether new practices are improving those indicators](summative-versus-formative-setting-level-indicators.md) — related
 - [Students trust and respect teachers who support them as learners through clear lessons, monitoring, feedback, and individualized support, not teachers who act as buddies](students-want-teachers-supporting-as-learners.md) — related
@@ -93,10 +92,7 @@ Open questions this page should eventually resolve with cited evidence: (1) the 
 - [A practitioner brief, citing Heritage (2009), reports that teachers who can identify a stage of student learning cannot necessarily identify the next instructional steps](noticing-not-enough-next-steps.md) — related
 - [School survey report information is intended to help schools assess their progress and plan for the future](survey-reports-support-school-progress-assessment.md) — related
 - [Learning analytics research most often supports the 'where the learner is now' stage of formative assessment (51% of studies) and rarely the 'how to get there' stage (2%)](la-support-concentrated-where-learner-is-now.md) — a narrower finding that bears on this claim
-- The review proposes an evidence-based conceptual framework to guide design and practice of future LA-based feedback practices — related
-- Studies of oral-reading feedback seldom engage established feedback theories, relying instead on empirical research, and none advanced theory — a narrower finding that bears on this claim
 - [Grounding LAI feedback in constructive alignment and the Hattie–Timperley feedback model structures personalised interventions](ca-and-feedback-model-structure-lai-interventions.md) — a narrower finding that bears on this claim
-- Adaptive navigation support is less directive and more cooperative than traditional curriculum sequencing — related
 - [Little post-2014 progress on generating questions of controlled difficulty, feedback generation, and verbalisation](aqg-little-progress-difficulty-feedback-verbalisation.md) — related
 - [Structure can be characterized by seven practice components: expectation/goal-setting, rules and routines, organization of lessons and materials, monitoring and signals, feedback, rewards and punishment, and eliciting student involvement](structure-seven-component-taxonomy.md) — related
 - [Station checklists identified performance gaps in all four stations despite orientation education and inpatient practice, enabling targeted actionable feedback](osce-checklists-identified-performance-gaps-all-stations.md) — a narrower finding that bears on this claim
@@ -105,3 +101,5 @@ Open questions this page should eventually resolve with cited evidence: (1) the 
 - [Feedback quality rubric criteria showed significant pre-test-to-post-test gains across models after a single judge-guided regeneration step, with self-regulated next steps showing the largest gain, in one single-group pre-post study.](judge-guided-regeneration-improves-feedback-quality.md) — a narrower finding that bears on this claim
 - [Effective feedback requires Sadler's three conditions: knowledge of standards, comparison of standards to one's own work, and action to close the gap](sadler-three-conditions-effective-feedback.md) — related
 - [Most college students report self-testing to monitor their learning rather than to boost learning, and this rationale is unrelated to GPA](self-testing-used-for-monitoring.md) — related
+- [Feedback is most effective at the task, process, and self-regulation levels and least effective as general praise](feedback-effective-task-process-self-regulation-levels.md) — related
+- [Learner interviews suggest why learner-facing feedback had little effect: it reported a group-level statistic, some learners preferred to listen, learners disputed the measure, and learner-to-learner interaction was rare](learner-feedback-barriers-group-statistic-preference.md) — a narrower finding that bears on this claim

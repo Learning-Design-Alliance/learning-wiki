@@ -13,7 +13,7 @@ generated:
 # Pre-Class Video/Lecture
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 44 claims (20 for, 17 mixed, 7 against) · 43 studies (24 causal, 6 review, 4 quant-synthesis, 3 associational, 3 qualitative, 2 theoretical, 1 design), `q1`–`q4` · 7 of 43 report an effect size · 39 claims rest on one study
+> **Evidence** · 43 claims (20 for, 16 mixed, 7 against) · 42 studies (23 causal, 6 review, 4 quant-synthesis, 3 associational, 3 qualitative, 2 theoretical, 1 design), `q1`–`q4` · 7 of 42 report an effect size · 38 claims rest on one study
 
 ## Description
 Instructional content — exposition, worked demonstrations, or recorded lectures — is delivered via video before class, so that synchronous time can be spent on application, discussion, and feedback rather than first exposure. The video functions as the initial-instruction component of a [Flipped Classroom](../principles/flipped-learning.md), shifting information transmission outside the group learning space.
@@ -63,12 +63,12 @@ Pre-class video works only when paired with accountability and application: stud
 - [Preservice teachers rated the video as simpler and more superficial than the text with the same content](../claims/video-rated-simpler-than-text-study2.md) [~W]
 - [Fifth graders review videos mostly linearly forward, whereas review of illustrated texts combines varied strategies](../claims/review-strategies-vary-by-modality.md) [~W]
 - [Watching an instructional video on sourcing before viewing had no significant effect on source recognition or convincingness judgments](../claims/instructional-video-no-effect-source-consideration.md) [-W]
-- [Guiding questions and student control over video movement improve learning outcomes and satisfaction](../claims/guiding-questions-and-video-control-improve-learning.md) [~W]
+- [In studies one essay cites, students given guiding questions while watching a video scored higher on a later test, and students who could control movement through a video learned more and were more satisfied](../claims/guiding-questions-and-video-control-improve-learning.md) [~W]
 - [No dose-response effect: video benefits do not systematically increase with intervention length](../claims/no-dose-response-video-duration.md) [~W]
 - [Participants reported preferring learning from videos over learning from digital texts](../claims/students-prefer-learning-from-videos.md) [+W]
 - [Students were less attentive during video watching than during lecture, with video showing the greatest alpha power of the four activities](../claims/video-watching-least-attentive-alpha.md) [-W]
 - [Students responded with polarised feedback to a redesigned technology-rich active-learning course, with almost a quarter disliking the flipped-video approach](../claims/polarised-student-feedback-technology-rich-active-learning-course.md) [~W]
-- [The video lectures were effective overall, producing significant knowledge gains](../claims/video-lecture-overall-effectiveness.md) [+W]
+- [Preservice teachers who took the video lectures gained more knowledge on all three topics than a non-randomised control group that only took the tests](../claims/video-lecture-overall-effectiveness.md) [+W]
 - [Learners recognize an instructor's positive versus negative emotional tone in video lectures.](../claims/learners-recognize-instructor-emotional-tone-video.md) [~W]
 - [Self-reported preparation behaviors, especially watching tutorial videos, predict performance in the e-learning sessions](../claims/preparation-behaviors-predict-session-performance.md) [+W]
 - [Experimental and control groups differed only in use of instructional videos](../claims/experimental-control-groups-differed-only-in-video-use.md) [+W]
@@ -78,13 +78,12 @@ Pre-class video works only when paired with accountability and application: stud
 - [Students performed significantly better on comprehension questions after live lecture than after pre-recorded lecture](../claims/live-lecture-better-comprehension-questions.md) [-W]
 - [Students performed comparably on exam questions from live lectures and pre-recorded lectures overall, including on memory questions](../claims/prl-vs-live-lecture-no-overall-difference.md) [+W]
 - [Students perceived flipped learning as having a distinct set of affordances (flexible video access, preparation, interaction) and constraints (video length, lack of guidance while watching)](../claims/flipped-learning-affordances-constraints-perceptions.md) [+W]
-- [Students perceive lecturer-generated summaries in video lectures as helpful for review, note-taking, and maintaining attention](../claims/student-perceptions-of-video-summaries-positive.md) [~W]
+- [Some students found summaries in video lectures helpful for review, note-taking and attention, while others found them redundant in short or simple videos, or distracting](../claims/student-perceptions-of-video-summaries-positive.md) [~W]
 - [Video summaries delivered by a guest lecturer, with a change of setting, did not show the recall benefit that summaries from the usual lecturer did](../claims/guest-lecturer-summaries-negate-recall-benefit.md) [~W]
 - [The flipped classroom has two components: direct video instruction outside class and active face-to-face learning inside class](../claims/flipped-classroom-two-components.md) [+W]
 - [Focusing resources on high-implementing teachers increased video assignments and student completion rates](../claims/rmep-high-implementer-focus-increased-video-activity.md) [~W]
 - [Middle school students completed a larger percentage of assigned videos than high school students](../claims/rmep-middle-school-higher-video-completion.md) [~W]
 - [Most teachers initially did not assign online videos, with 61 percent assigning none during fall 2014](../claims/rmep-low-teacher-video-adoption-year-2.md) [-W]
-- [Intervention adherence in the experimental group is high, with a 96.7% mean micro-video completion rate, 100% online quiz participation, and 93.3% mean seminar attendance](../claims/spoc-blended-package-high-adherence.md) [~W]
 - [Students rated the flipped classroom positively, emphasizing clinical-case activities and teacher involvement, with video-viewing time the main weakness](../claims/fc-neurosurgery-student-satisfaction.md) [~W] — attached 2026-11-07 from Gutiérrez-González R et al. (2023), which proposed "Edpuzzle platform for pre-class video-recorded lectures with embedded quizzes".
 - [Flexible e-learning video teaching improves medical students' diagnostic accuracy of funduscopic findings more than a face-to-face lecture](../claims/elearning-video-improves-fundus-diagnostic-accuracy.md) [+M] — attached 2026-11-08 from Shikino Kiyoshi et al. (2021), which proposed "Flexible e-learning video approach for fundus examination skills".
 - [EM-bound medical students completed optional pre-class videos at a higher rate than students pursuing other specialties](../claims/em-bound-students-higher-video-completion.md) [+W] — attached 2026-11-09 from Rose E et al. (2018), which proposed "Zaption-tracked pre-class video priming modules for pediatric fever and shortness of breath".

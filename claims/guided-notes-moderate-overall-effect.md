@@ -42,8 +42,7 @@ Meta-analysis of 12 useable studies yielding 27 independent effect sizes and 1,5
 > "The overall mean effect measure for this group of effect sizes was d = 0.546, p < .001, a moderate effect size according to the rough standards established by Cohen (1977)."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Printed statistics disagree: Q values of 0.43 to 0.67 are reported as significant at p < .05, and the stated minimum effect size of -.008 conflicts with negative effects down to about -.37 in Table 1.
 
 ## Related Claims
-- [Guided-notes effect sizes differ by study sample size, with the smallest and largest samples showing the largest effects](guided-notes-sample-size-moderator.md) — related
 - [Guided notes benefit achievement more relative to student-generated notes than relative to professor-provided full lecture notes](guided-notes-vs-note-type-moderator.md) — a narrower finding that bears on this claim

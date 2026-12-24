@@ -46,7 +46,8 @@ The article's implementable recipe: replace or supplement instructor-curated out
 - [Listening scores showed large gains from pre-test to post-test in the experimental class after 14 weeks of ChatGPT-4-based IDLE listening practice, in one uncontrolled pre-post study](../claims/chatgpt4-idle-listening-within-group-gains.md) [+M]
 
 ## Related Strategies
-- 
+
+- [Supplement rule-based writing instruction with an interactive chatbot for extra explanation and practice](chatbot-supplement-rule-based-writing-instruction.md)
 
 ## Examples
 -

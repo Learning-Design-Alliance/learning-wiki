@@ -45,4 +45,3 @@ Applicant survey analysis shown in Figure 1, a probability distribution of accep
 
 
 ## Related Claims
-- Astronomy PhD program applicant pools grew by an average of 62% between 2018-2019 and 2023-2024 while average admissions offers stayed flat — related

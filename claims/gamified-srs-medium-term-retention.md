@@ -65,5 +65,5 @@ Descriptive medium-term results from the same delayed assessment; the article no
 
 ## Related Claims
 - [Knowledge gains persisted one month post-intervention despite a slight decline, remaining above pre-intervention levels](knowledge-gains-persisted-one-month-post-intervention.md) — related
-- [Executive function gains from the intervention were partially retained one month later despite significant reduction](ef-gains-partially-retained-one-month.md) — related
+- [One month after the game sessions, children's executive function scores had fallen from post-test but stayed above pre-test](ef-gains-partially-retained-one-month.md) — related
 - [Wooclap-supported gamified active learning was associated with statistically significant short-term performance gains in three of four comparisons, with medium-to-large effect sizes](gamified-srs-short-term-performance-gains.md) — related

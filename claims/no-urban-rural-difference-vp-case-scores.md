@@ -53,3 +53,5 @@ Analysis of 56 participants (14 urban, 42 rural) comparing scores by workplace a
 - [Rural and urban TECTA participants showed no statistically significant differences in credential attainment or time to completion](rural-urban-no-significant-difference-tecta-credential-outcomes.md) — related
 - [Knowledge scores rose from pre-test to post-test after the SDL package, in one uncontrolled pre-post study, with no significant difference in change by area of practice](no-practice-area-difference-sdl-ecg-knowledge-gain.md) — related
 - [No significant urban–rural difference in AI literacy scores, though the p-value approaches threshold](no-urban-rural-ai-literacy-difference.md) — related
+- [Urban teachers rated their information literacy at significantly higher levels than rural teachers after training](urban-rural-information-literacy-gap.md) — reports the opposite
+- [Urban CHWs scored significantly higher than rural CHWs after adjustment](urban-location-predicts-chw-knowledge.md) — reports the opposite

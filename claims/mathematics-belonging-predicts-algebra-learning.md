@@ -81,7 +81,6 @@ The same follow-up study found "non-Asian racial and ethnic minority students re
 - [Middle school mathematics teachers frame low persistence in i-Ready Math as an interaction among motivational, cognitive, and contextual factors, with four recurring themes](teachers-frame-low-persistence-four-themes.md) — related
 - [Belonging, task relevance, and individual mindset together predict classroom self-efficacy, with belonging the strongest predictor](belonging-task-relevance-mindset-predict-self-efficacy.md) — related
 - [Sense of belonging to mathematics is positively related to algebraic thinking in reviewed studies](belonging-mathematics-positive-algebra.md) — a broader claim this one bears on
-- Few algebra studies examine mathematical and motivational/socioemotional propensities in tandem — related
 - [Mathematics self-efficacy is the most commonly studied motivational propensity and is usually positively related to algebraic thinking](math-self-efficacy-positive-algebra.md) — related
 - [A sense of relatedness moderates East Asian learners' internalization of others' choices, with benefits of other-made choices diminishing without belongingness](relatedness-moderates-other-made-choices.md) — related
 - [Belonging may be more predictive of students' classroom participation and learning behavior than self-efficacy](belonging-more-predictive-than-self-efficacy.md) — related
@@ -91,3 +90,4 @@ The same follow-up study found "non-Asian racial and ethnic minority students re
 - [Time 1 competence expectancy and sense of belonging to math predicted algebra post-test scores](motivation-predicts-algebra-posttest.md) — possibly the same claim (merge candidate)
 - [Sense of belonging to math predicts intent to pursue math beyond other predictors](sense-of-belonging-predicts-math-intent.md) — related
 - [Growth mindsets were not associated with school belonging, contrary to predictions](growth-mindsets-no-belonging-effect.md) — related
+- [Perceived teacher support is the belonging factor most strongly associated with middle school students’ expectancy, and it adds to expectancy in predicting subject value](teacher-support-strongest-belonging-factor-motivation.md) — related

@@ -52,6 +52,6 @@ SEM analysis with bootstrap test (bootstrap = 5000) in Mplus8.3 on the 1171-adol
 - [Adolescents' empathy is significantly positively correlated with prosocial behavior (r = 0.333)](empathy-prosocial-behavior-positive-correlation-adolescents.md) — related
 - [Adolescents' empathy is significantly positively correlated with social support (r = 0.164)](empathy-social-support-positive-correlation-adolescents.md) — related
 - [Teacher–student relationship quality partially mediates the association between student behavior and peer relationships](tsr-partially-mediates-behavior-peer-association.md) — related
-- Partial least squares structural equation modelling was used to test the research model and hypotheses — related
 - [Attitude partially mediates the relationship between knowledge and practice in structural equation modelling](attitude-partially-mediates-knowledge-practice.md) — related
 - [Changes in student attitudes and behaviors mediate 80% of the intervention's effect on GPA](attitudes-behaviors-mediate-gpa-effect.md) — related
+- [Self-reported empathy and interpersonal relationships statistically mediated the link between a values-guided basketball program and self-reported prosocial behavior](chain-mediation-empathy-interpersonal-prosocial.md) — related

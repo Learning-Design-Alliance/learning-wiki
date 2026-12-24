@@ -46,4 +46,3 @@ The roadmap reports, citing the Piña et al. catalog analysis of 1,456 US instit
 
 
 ## Related Claims
-- U.S. institutions offer 8,456 courses mentioning quantum, mostly in physics and chemistry, and 529 dedicated QISE courses — related

@@ -53,3 +53,4 @@ In the RCT comparing 2D versus 3D display groups (28 students each), Mann–Whit
 - [AR/VR and digital tools in anatomy learning show consistently high student acceptance and better 3D understanding, but effects on knowledge gain vary widely across studies](arvr-anatomy-high-acceptance-mixed-knowledge-gain.md) — reports the opposite
 - [Across 21 reviewed studies, 3D visualization methods were significantly more effective than traditional methods for learning anatomy in twelve studies, while nine found no significant advantage](3d-visualization-more-effective-anatomy-review.md) — related
 - [Virtual reality anatomy learning showed no consistent advantage: three of four reviewed VR studies favored VR over books, but one found no advantage over static 2D depictions](virtual-reality-anatomy-no-consistent-advantage.md) — related
+- [VR shows no advantage over traditional lectures for learning sailboat structure](vr-no-advantage-sailboat-structure.md) — related

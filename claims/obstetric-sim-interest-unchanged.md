@@ -45,5 +45,4 @@ Null finding from the same pre-post Likert questionnaire: "Participants showed a
 
 
 ## Related Claims
-- Trainees reported high satisfaction with the simulation course, rating training-effectiveness items highest, while disagreeing most that simulation can replace training on pregnant women — related
 - [Trainees' self-rated confidence in performing obstetric ultrasound examinations rose significantly from pre-test to post-test after the simulation course, in one uncontrolled pre-post study](obstetric-sim-confidence-gain.md) — related

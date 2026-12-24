@@ -48,6 +48,4 @@ Program-leader report on outcomes of the first two cohorts of the CNMCC Breaking
 ## Related Claims
 
 - [An adult-education market report asserts, quoting earlier research it does not detail, that adult training yields better results the more closely it relates to a real job or occupation](employer-relevant-training-improves-adult-outcomes.md) — the general claim this finding bears on, with the studies behind it
-- HackerRank test scores and prior coding experience are significantly associated with increased odds of persistence across both the coursework and apprenticeship phases of the LC101 program — related
-- Educational attainment is not significantly associated with persistence in either the coursework or apprenticeship phase of the LC101 program — related
 - [Bundling multiple interventions is associated with relatively strong effects on developmental students' outcomes](bundling-interventions-stronger-effects.md) — related

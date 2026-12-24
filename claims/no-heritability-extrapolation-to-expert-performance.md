@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Heritability of everyday abilities cannot be extrapolated to expert performance; twins almost never reach elite levels
-description: Heritability of everyday abilities cannot be extrapolated to expert performance; twins almost never reach elite levels
+title: "The expert-performance perspective argues that heritability of everyday abilities cannot be extrapolated to expert performance, noting that twins almost never reach elite levels"
+description: "The expert-performance perspective argues that heritability of everyday abilities cannot be extrapolated to expert performance, noting that twins almost never reach elite levels"
 id: no-heritability-extrapolation-to-expert-performance
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 2
 ---
 
-# Heritability of everyday abilities cannot be extrapolated to expert performance; twins almost never reach elite levels
+# The expert-performance perspective argues that heritability of everyday abilities cannot be extrapolated to expert performance, noting that twins almost never reach elite levels
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · review `r2` · `q2`

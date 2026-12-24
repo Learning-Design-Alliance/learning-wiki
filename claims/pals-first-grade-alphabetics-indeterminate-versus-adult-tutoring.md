@@ -50,8 +50,6 @@ Randomized field trial by McMaster et al. (2005) with 41 first-grade nonresponde
 - [For first-grade nonresponders, PALS showed a substantively important negative (but statistically non-significant) effect on reading comprehension versus adult tutoring](pals-mcmaster-comprehension-negative-effect.md) — related
 - [PALS showed no statistically significant effects on near-transfer and far-transfer reading fluency for first graders](pals-fluency-no-significant-effects-first-grade.md) — related
 - [K-PALS shows statistically significant positive effects on Rapid Letter Sounds for kindergarten students in all three training-support conditions](pals-k-pals-significant-rapid-letter-sound-gains.md) — related
-- Early Steps one-to-one tutoring substantially raises first graders' Word Attack and Passage Comprehension scores (average effect size +0.86) — related
-- TRI shows an average effect size of +0.51 on Woodcock reading outcomes across two studies — related
 - [Only letter naming among rapid-naming measures showed significant correlation with reading and writing](letters-rapid-naming-significant-correlation-reading-writing.md) — related
 - [Alphabet instruction benefits did not transfer to letter-word identification, phonological awareness, emergent reading, or developmental spelling](alphabet-instruction-no-transfer-emergent-literacy.md) — related
 - [Early literacy intervention reduced the proportion of nonresponders to 7.05% versus 25.35% among controls](intervention-reduces-nonresponder-rate.md)
@@ -63,3 +61,4 @@ Randomized field trial by McMaster et al. (2005) with 41 first-grade nonresponde
 - [Word recognition interventions yield small to moderate effects on norm-referenced reading outcomes for fourth and fifth graders](word-recognition-small-moderate-effects-norm-referenced.md) — related
 - [In the 2005 RCT, K-PALS students outperformed controls on only one of five reading measures, Rapid Letter Sounds](kpals-2005-advantage-single-measure.md) — related
 - [Across-years models showed a significant negative K-PALS by Time interaction for Word Identification and Word Attack, indicating the relative treatment effect reliably decreased over time](kpals-time-interaction-negative-wid-wat.md) — related
+- [Single-letter identification threshold showed no differential improvement between intervention and control groups](slit-no-differential-improvement.md) — related

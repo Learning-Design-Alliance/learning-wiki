@@ -47,4 +47,3 @@ Quantitative comparison of per-unit EPAA counts across the pilot phases. The art
 ## Related Claims
 - [EPA assessments were feasible for interns across specialties, with 738 EPAAs submitted by 119 interns and 283 assessors, mostly completed in 10 minutes or less](epa-assessments-feasible-for-interns-national-framework-pilot.md) — related
 - [EPA assessment frequency varied by type, with EPA1 most frequent and EPA2 least frequent](epa-assessment-frequency-varies-by-type.md) — related
-- Registrar assessors conducted the majority of EPAAs, but consultant predominance occurred in Emergency — related

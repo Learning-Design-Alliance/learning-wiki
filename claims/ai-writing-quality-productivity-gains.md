@@ -57,3 +57,4 @@ Writing-quality and time outcomes from the pilot experiment (Figures 3 and 4). T
 - [Participants with stronger prior knowledge and writing skill benefit most from AI-assisted active reading, while reading outside one's best field lowers accuracy](prior-knowledge-moderates-ai-learning-benefit.md) — related
 - [AI access raises immediate unaided test scores by 7.2 percentage points (0.28 SD) after a timed learning phase](genai-access-raises-immediate-test-scores.md) — related
 - [AI severs the correlation between artefact quality and cognitive engagement, breaking the artefact-as-proxy for learning](ai-breaks-artefact-as-proxy.md) — related
+- [Students flagged 70% more discrepancies in news articles when working with AI tools than in their earlier unaided analyses](ai-assisted-bias-identification-increased-70-percent.md) — related

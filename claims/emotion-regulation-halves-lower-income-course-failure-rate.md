@@ -47,4 +47,3 @@ Logistic regression on course passing (passing both semesters) in the same rando
 ## Related Claims
 - [Brief pre-exam emotion regulation writing exercises significantly improve final examination performance for lower-income ninth-grade students](pre-exam-emotion-regulation-boosts-lower-income-exam-performance.md) — related
 - [Pre-exam emotion regulation interventions show no benefit for higher-income students on any primary outcome](no-emotion-regulation-benefit-higher-income-students.md) — related
-- In preintervention quarters, PEER students received lower first-exam scores than their classmates in introductory biology — related

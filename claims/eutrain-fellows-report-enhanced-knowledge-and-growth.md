@@ -45,5 +45,4 @@ A self-report survey of EUtrain fellows conducted by the authors to determine wh
 
 
 ## Related Claims
-- Most EUtrain fellows did not consider themselves independent researchers or translational medicine professionals at the end of the three-year training — related
 - [EUtrain fellows reported that the program created a solid, long-lasting European-wide professional network and developed multidimensional skills](eutrain-network-and-multidimensional-skills.md) — related

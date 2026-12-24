@@ -39,8 +39,8 @@ Based on its findings, the study "recommended that the school adopt the FC appro
 ## Claims
 
 - [Control-group students reported that limited instructional hours and lack of reference resources hindered their learning of textile weaving](../claims/control-students-report-limited-hours-resources.md) [+W]
-- [The flipped classroom approach significantly enhanced senior high school students' learning achievement in textile weaving compared with traditional teacher-centred teaching](../claims/fc-enhances-weaving-achievement-shs.md) [+M]
-- [The flipped classroom approach significantly enhanced students' self-efficacy for weaving compared with traditional teacher-centred teaching](../claims/fc-enhances-weaving-self-efficacy.md) [+M]
+- [First-year senior high school students in a flipped-classroom weaving class scored higher on the textile weaving post-test than a class taught in the traditional teacher-centred way](../claims/fc-enhances-weaving-achievement-shs.md) [+M]
+- [Students in a flipped-classroom weaving class rated their self-efficacy higher after the course than a class taught in the traditional teacher-centred way](../claims/fc-enhances-weaving-self-efficacy.md) [+M]
 - [Experimental-group students reported that the flipped classroom advanced self-efficacy and supported learner engagement](../claims/fc-students-report-engagement-self-efficacy.md) [+W]
 
 ## Related Strategies

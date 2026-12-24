@@ -45,6 +45,6 @@ Explanatory IRT model comparison (M0e to M1) in a pretest-training-posttest desi
 
 
 ## Related Claims
-- [Children who initially used non-analogical strategies improved more from pretest to posttest than analogical reasoners, especially with tutoring feedback](non-analogical-reasoners-gain-more-feedback.md) — related
-- [Working memory moderates feedback effects: higher working memory children gain more from tutoring feedback and no feedback, but gains in the multiple-try condition are unrelated to working memory](wm-moderates-feedback-effects-analogy.md) — related
+- [Children who initially used non-analogical strategies improved more from pretest to posttest than analogical reasoners, with a marginally larger difference under tutoring feedback](non-analogical-reasoners-gain-more-feedback.md) — related
+- [Working memory moderates feedback effects: children with higher working memory gain more with no feedback and, marginally, with tutoring feedback, but gains in the multiple-try condition are unrelated to working memory](wm-moderates-feedback-effects-analogy.md) — related
 - [Working memory capacity is related to initial analogical reasoning ability in children](wm-related-initial-analogy-ability.md) — related

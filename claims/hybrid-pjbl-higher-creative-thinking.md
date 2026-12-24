@@ -51,3 +51,4 @@ ANCOVA on Marzano-based creative thinking skill test sheets in the same two-clas
 - [Hybrid-PjBL produces significantly higher learning outcomes than lecture-based instruction in an environmental knowledge course for preservice teachers](hybrid-pjbl-higher-learning-outcomes.md) — related
 - [Hybrid-PjBL does not significantly increase learning motivation relative to conventional instruction, though descriptive trends favor it](hybrid-pjbl-motivation-null.md) — related
 - [The PjBL-TPS course produced significantly higher post-course creative thinking scores than traditional teaching](pjbl-tps-higher-posttest-creative-thinking.md) — related
+- [Science teacher candidates taught with hybrid ethnoscience project-based learning and virtual assistive technology scored higher on a critical thinking posttest than a traditionally taught group](hybrid-epjbl-enhanced-stc-critical-thinking.md) — related

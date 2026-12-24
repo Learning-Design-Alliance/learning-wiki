@@ -17,7 +17,7 @@ sources:
 # Three-part course transformation combining enhanced preparation, in-class analysis, and project accountability
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 5 claims (4 for, 1 mixed) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 5 claims rest on one study
+> **Evidence** · 4 claims (3 for, 1 mixed) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 4 claims rest on one study
 
 ## Description
 The authors restructured the junior-level Electronics course around three coordinated changes: enhanced student preparation for labs (prelabs requiring mathematical models and predictions, plus skill activities with screencasts), emphasis on collecting, analyzing, and reporting data during class time (enhanced notebooks, in-class comparison of measurement and prediction, graded participation), and increased accountability in student-designed projects (a three-stage proposal phase and weekly project updates). The transformation was "designed to ad- dress several goals including: (1) making the experience more authentic and aligned with current practices of ex- perimental physicists working with electronics."
@@ -43,9 +43,8 @@ The authors restructured the junior-level Electronics course around three coordi
 
 - [Students in a transformed electronics course whose lab guides explicitly prompted modeling identified the measurement-model discrepancy in a voltage-divider experiment more often than the previous year's traditional cohort](../claims/explicit-prompting-increases-discrepancy-identification.md) [+W]
 - [Students in a transformed electronics lab course (which made the prompt to compare model and measurement explicit, among many other changes) refined their measurement models far more often than students in the traditional course](../claims/explicit-prompting-increases-model-refinement.md) [+W]
-- [Authors report a preliminary, unquantified indication that students in the transformed course compare and refine models in later weeks, with internalization left for future study](../claims/preliminary-internalization-later-weeks.md) [+W]
-- [Without explicit prompting, students do not resolve discrepancies between model and measurement even when aware of them](../claims/students-do-not-resolve-discrepancies-unprompted.md) [~W]
-- [With explicit prompting, students universally engage in the expert-like practice of refining measurement models](../claims/universal-engagement-with-prompting.md) [+W]
+- [In a traditional electronics lab whose guide did not explicitly prompt model revision, most students identified why model and measurement disagreed but only 27% refined the model](../claims/students-do-not-resolve-discrepancies-unprompted.md) [~W]
+- [In a transformed electronics course whose guide explicitly prompted each modeling step, all 44 students' write-ups of one voltage-divider lab refined the measurement model](../claims/universal-engagement-with-prompting.md) [+W]
 
 ## Related Strategies
 

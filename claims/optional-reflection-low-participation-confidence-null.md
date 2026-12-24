@@ -48,3 +48,4 @@ Participation and self-confidence analysis in Study 2's CS1 field experiment: of
 - [Optional video feedback added no apparent benefit to satisfaction, confidence, preparedness or OSCE scores, with the video-feedback group achieving the lowest OSCE scores](optional-video-feedback-no-added-benefit.md) — related
 - [Most students in a large-enrollment introductory biology course completed at least some of the optional preclass reading guides, with about half completing the entire guide before class each day](high-preclass-reading-guide-completion-rates.md) — related
 - [Placement participation was elective and self-selected, attracting students more comfortable with teaching's interpersonal demands](anatomy-ems-self-selection-bias.md) — a broader claim this one bears on
+- [A 4Rs-based reflection exercise did not detectably change dental students' self-rated awareness of uncertainty or comfort with it](reflection-exercise-no-effect-uncertainty-awareness.md) — related

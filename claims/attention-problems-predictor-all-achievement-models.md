@@ -46,6 +46,4 @@ Regression analysis of 1754 primary school students using SENA self-report scale
 
 ## Related Claims
 - [Defiant behavior predicts overall academic achievement at both school levels but only some subsector models](defiant-behavior-overall-achievement-predictor.md) — related
-- Hyperactivity–impulsivity predicts achievement only in some subsectors and does not contribute to explaining overall academic achievement in primary school — related
 - [All three externalizing symptom scales correlate negatively and significantly with overall achievement, with attention problems highest in both school groups](externalizing-scales-negative-correlation-gpa.md) — related
-- Regression models explain 23.7% of overall achievement variance in primary school and 17.1% in secondary school — related

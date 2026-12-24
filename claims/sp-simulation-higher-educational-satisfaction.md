@@ -46,4 +46,4 @@ Independent t-test comparing post-education satisfaction in the quasi-experiment
 
 
 ## Related Claims
-- [Standardized-patient simulation education produces greater increases in self-reported basic epidemiological investigation clinical performance ability than table-top case analysis among aircraft quarantine officials](sp-simulation-greater-bei-clinical-performance-gains.md) — related
+- [Aircraft quarantine officials given standardized-patient simulation education reported greater gains in basic epidemiological investigation clinical performance ability than those given table-top case analysis](sp-simulation-greater-bei-clinical-performance-gains.md) — related

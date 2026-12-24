@@ -45,4 +45,3 @@ End-of-pilot vocabulary test (end of January 2012) in the same two-group design.
 
 
 ## Related Claims
-- The explanation assisted REACT group retains its advantage on a delayed test nine weeks after the intervention despite score decline — related

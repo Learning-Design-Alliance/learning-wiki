@@ -1,7 +1,7 @@
 ---
 type: claim
-title: CHAEA-based MECG heterogeneous groups differ from random groups only in maturity, remaining indistinguishable on the other five scales
-description: CHAEA-based MECG heterogeneous groups differ from random groups only in maturity, remaining indistinguishable on the other five scales
+title: "Students rated teams formed by a learning-styles (CHAEA) grouping algorithm higher than randomly formed teams only on group maturity, not on the other five scales"
+description: "Students rated teams formed by a learning-styles (CHAEA) grouping algorithm higher than randomly formed teams only on group maturity, not on the other five scales"
 id: chaea-mecg-groups-differ-random-only-maturity
 status: review
 generated:
@@ -18,14 +18,14 @@ sources:
     rigour: 2
 ---
 
-# CHAEA-based MECG heterogeneous groups differ from random groups only in maturity, remaining indistinguishable on the other five scales
+# Students rated teams formed by a learning-styles (CHAEA) grouping algorithm higher than randomly formed teams only on group maturity, not on the other five scales
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r2` · `q3`
 > **Currency** · newest study 2023 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i?` CHAEA-based MECG heterogeneous groups perform significantly better than random groups only on maturity, with performance indistinguishable from random grouping on the remaining scales. [→ Vallès-Català T 2023](#valles-catala-t-2023)
+`q3 i?` Students' questionnaire ratings of CHAEA-based MECG heterogeneous groups were significantly better than of random groups only on maturity, and did not differ significantly on the remaining five scales. [→ Vallès-Català T 2023](#valles-catala-t-2023)
 
 ## Evidence
 
@@ -43,4 +43,4 @@ Same paired real-classroom experiment, CHAEA arm: paired t-tests on the Navarro 
 
 
 ## Related Claims
-- [LML-based MECG heterogeneous groups perform significantly better than random groups on 4 of 6 team-performance scales in higher education](lml-mecg-groups-outperform-random-four-scales.md) — related
+- [Master's students rated teams formed by a learning-patterns (LML) grouping algorithm higher than randomly formed teams on 4 of 6 scales of how the team worked](lml-mecg-groups-outperform-random-four-scales.md) — related

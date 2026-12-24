@@ -68,4 +68,3 @@ Null metaregression results across 57 countries: the Gini index of income inequa
 - [Sense of belonging relates more strongly to reading achievement in countries with lower social mobility (b = −3.093)](belonging-stronger-in-lower-mobility-countries.md) — related
 - [Self-efficacy showed a slightly negative meta-analytic mediation effect, with negative mediation in some countries and positive in others](self-efficacy-negative-mediation-effect.md) — related
 - [Self-perceived reading competency is the strongest mediator of SES–reading achievement (indirect βa×b, SMD = 0.020); fear of failure is the weakest](self-perceived-competency-strongest-mediator.md) — related
-- GII mediates the relationship between economic inequality and academic achievement — related

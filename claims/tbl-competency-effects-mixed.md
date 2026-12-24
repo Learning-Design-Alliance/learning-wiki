@@ -70,7 +70,6 @@ Same review synthesis: problem-solving was reported in three studies; Lee et al.
 - [Higher engagement with case-based learning is significantly associated with greater satisfaction, better understanding, and enhanced perceived skills](cbl-engagement-associated-with-satisfaction-and-perceived-benefits.md) — related
 - [FC-TBL students reported greater perceived gains in independent learning, teamwork, thinking, communication and problem-solving than LBL students](fc-tbl-perceived-competency-gains.md) — related
 - [In Chinese neurology education, TBL alone or combined with other methods is associated with improved self-study ability, communication skills, and teamwork ability versus LBL](tbl-improves-self-study-communication-teamwork.md) — related
-- Qualitative interviews identify five themes: learning interest, self-directed learning, communication and humanistic care, clinical thinking, and improvement suggestions — related
 - [PBL-CBL outperforms LBL on subjective comprehensive competencies including self-learning, interest, efficiency, clinical thinking, teamwork, and communication](pbl-cbl-subjective-competencies-orthopedics.md) — related
 - [Nursing students in TBL show higher classroom engagement, more positive attitudes, and higher satisfaction than LBL students](tbl-higher-engagement-satisfaction-nursing.md) — related
 - [The FC with TBL blended learning group showed a much larger improvement in problem-solving ability than the traditional lecture group](fc-tbl-improved-problem-solving.md) — related
@@ -79,6 +78,7 @@ Same review synthesis: problem-solving was reported in three studies; Lee et al.
 - [Reviewed studies yield divergent results on TBL effects for problem solving and critical thinking skills](tbl-problem-solving-critical-thinking-divergent.md) — a broader claim this one bears on
 - [Team-based learning facilitates critical reasoning and team working, empowering nurses to provide safe care with confidence](tbl-facilitates-critical-reasoning-and-team-working.md) — related
 - [Nursing students' self-reported problem-solving ability in high-risk pregnancy nursing rose more with TBL than with instructor-centered lectures](tbl-improves-problem-solving-high-risk-pregnancy.md) — related
-- [TBL improves nursing students' self-directed learning ability in high-risk pregnancy nursing compared with lectures](tbl-improves-self-directed-learning-nursing.md) — related
-- [Three sessions of TBL did not significantly improve nursing students' communication ability relative to lectures](tbl-no-communication-effect-three-sessions.md) — reports the opposite
+- [Nursing students' self-reported self-directed learning ability rose more with TBL than with instructor-centered lectures](tbl-improves-self-directed-learning-nursing.md) — related
+- [Nursing students' self-reported communication ability did not rise significantly more after three TBL sessions than after lectures](tbl-no-communication-effect-three-sessions.md) — reports the opposite
 - [TBL is positively associated with personal and professional skills including critical thinking, self-directed learning, study habits, communication, self-efficacy, psychological empowerment, and self-reflection](tbl-iran-personal-professional-skills-gains.md) — related
+- [After the gamification programme, self-perceived communication, teamwork, leadership and decision making, and analytical thinking were rated higher than before it, while four other transversal competencies did not differ significantly](physiotherapy-olympic-games-transversal-selective-gains.md) — related

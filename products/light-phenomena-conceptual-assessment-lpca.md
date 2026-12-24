@@ -29,4 +29,4 @@ A 30-item multiple-choice conceptual inventory developed to assess secondary and
 -
 
 ## Key Sources
-- Purwoko Haryadi Santoso, Edi Istiyono, Haryanto, Heri Retnawati. (2023). Validating Light Phenomena Conceptual Assessment Through The Lens of CTT and IRT Framework. https://creativecommons.org/licenses/by-nc-sa/4.0/
+- Purwoko Haryadi Santoso, Edi Istiyono, Haryanto, Heri Retnawati. (2023). Validating Light Phenomena Conceptual Assessment Through The Lens of CTT and IRT Framework. [doi:10.48550/arXiv.2312.16153](https://doi.org/10.48550/arXiv.2312.16153)

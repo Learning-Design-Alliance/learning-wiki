@@ -45,11 +45,11 @@ The article's results text, contradicted in part by its Table 2:
 > "trainees answered both concept questions (e.g., repeated treatment of hyperthyroidism with iodine-131, contraindications to treatment of hyperthyroidism with iodine-131, nature of iodine-131, procedure of thyroid imaging) and application questions (e.g., determination of the dose of iodine-131 therapy, precautions after treatment) with a significantly higher percentage of correct answers (all P < 0.001)"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Printed statistics that cannot be right: Likert SDs too small for their means (4.91 ± 0.08, 4.89 ± 0.09 and 4.38 ± 0.31 on whole-number ratings from 36 people), and 'all P < 0.001' in the text against Table 2, where 7 of 20 items are not significant.
 
 ## Related Claims
-- [Post-course knowledge quiz scores rose from pre-course to post-course in nuclear medicine residents after a flipped classroom combined with case-based learning, in one uncontrolled pre-post study](flipped-classroom-cbl-improves-nuclear-medicine-resident-quiz-scores.md) — related
-- [Active-learning flipped instruction improved correct answers at all three Bloom difficulty levels, with the largest gains on medium and difficult questions](active-learning-gains-across-bloom-difficulty-levels.md) — a broader claim this one bears on
+- [Knowledge quiz scores rose from pre-course to post-course in residents rotating through a nuclear medicine department after a flipped classroom combined with case-based learning, in one uncontrolled pre-post study](flipped-classroom-cbl-improves-nuclear-medicine-resident-quiz-scores.md) — related
+- [A flipped section with active learning answered more questions correctly than a flipped section with minimal discussion at all three Bloom difficulty levels, with the widest gaps on medium and difficult questions](active-learning-gains-across-bloom-difficulty-levels.md) — a broader claim this one bears on
 - [Case-based learning and combined emerging methods show non-significant pooled advantages over lecture-based learning](cbl-combined-methods-nonsignificant-dental.md) — reports the opposite
 - [Flipped classroom shows a significant pooled advantage over lecture-based learning in dental education (SMD = 0.50)](flipped-classroom-significant-vs-lbl-dental.md) — a broader claim this one bears on
 - [Emerging teaching methods (PBL, CBL, FC) significantly improve dental students' exam scores compared to lecture-based learning](emerging-methods-improve-dental-exam-scores.md) — a broader claim this one bears on

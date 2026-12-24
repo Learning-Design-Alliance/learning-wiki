@@ -42,7 +42,7 @@ This pattern describes the structure of the experimental technical mathematics c
 
 - [Cognitive Apprenticeship Hybrid Model Six Strategies](../theories/cognitive-apprenticeship-hybrid-model-six-strategies.md) [+M]
 - [Cognitive apprenticeship instruction produced no significant differences from traditional instruction on post-treatment problem-solving, final, and standardized mathematics exams in community college technical mathematics](../claims/cognitive-apprenticeship-no-significant-exam-differences-technical-math.md) [~W]
-- [Cognitive apprenticeship students became more anxious about mathematics but reported gains in self-confidence, rapport, and enjoyment](../claims/cognitive-apprenticeship-attitude-anxiety-confidence-effects.md) [~W]
+- [Cognitive apprenticeship students' mathematics anxiety rose slightly while controls' fell, a difference that was not significant; interviews and teacher logs suggested they enjoyed the approach and grew in confidence](../claims/cognitive-apprenticeship-attitude-anxiety-confidence-effects.md) [~W]
 
 ## Sequence
 <!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->

@@ -43,7 +43,6 @@ Related-samples t-tests in the experimental group (n = 28) showed a significant 
 
 
 ## Related Claims
-- Flow State correlates negatively with Musical Performance Anxiety (r = –0.40) and positively with Social Skills (r = 0.45) at pre-test — related
 - [Group-by-time interactions showed the experimental group improved in Flow State and decreased MPA relative to the control group over the program period](group-time-interaction-flow-and-mpa.md) — related
 - [A 12-week online self-regulation program significantly increased Flow State in performing musicians (d = 0.36)](hami-program-increased-flow-state-musicians.md) — related
 - [Within the VR group, state and trait anxiety decreased significantly from pre-test to post-test, while the control group showed no significant change](vr-group-within-group-anxiety-decrease-control-null.md) — related

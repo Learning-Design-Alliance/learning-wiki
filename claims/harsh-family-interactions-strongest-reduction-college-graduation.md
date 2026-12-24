@@ -68,7 +68,6 @@ The authors' interpretation in the Discussion, comparing the aggregate's coeffic
 
 ## Related Claims
 - [Academic aspirations in late adolescence mediate the effects of early-adolescent parental hostility, emotional rejection, and harsh family interactions on college graduation](academic-aspirations-mediate-harsh-parenting-graduation-effects.md) — related
-- Family composition, parental SES, school type, and school location consistently predict immigrant youths' college graduation and academic aspirations — related
 - [Parental hostility, emotional rejection, and harsh family interactions in early adolescence predict lower academic aspirations in late adolescence](harsh-parenting-lowers-late-adolescent-academic-aspirations.md) — related
 - [Parental hostility in early adolescence significantly and negatively predicts successful college graduation of immigrant youths in young adulthood](parental-hostility-lowers-immigrant-youth-college-graduation.md) — related
 - [Parental emotional rejection in early adolescence significantly and negatively predicts successful college graduation of immigrant youths in young adulthood](parental-emotional-rejection-lowers-college-graduation.md) — related

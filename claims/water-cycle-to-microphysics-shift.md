@@ -47,5 +47,4 @@ Cross-sectional comparison of joint weighted conceptual networks built from conc
 ## Related Claims
 - [As experience increases, node centrality shifts from Water Mass toward microphysical concepts, with Droplet Growth gaining the largest increases](centrality-shift-toward-microphysical-concepts.md) — a narrower finding that bears on this claim
 - [Disciplinary experience in cloud physics is the participant characteristic that most strongly differentiates conceptual-network structure](experience-most-differentiates-cloud-physics-networks.md) — related
-- Average degree, number of cycles, and average cycle lengths show no significant differences across cloud physics experience groups — related
 - [Focal node analysis showed advanced learners' central concepts converged with experts' after the game, while novices' remained divergent](focal-nodes-convergence-advanced-learners.md) — related

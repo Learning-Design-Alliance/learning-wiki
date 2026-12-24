@@ -45,9 +45,8 @@ Descriptive analysis of post-test scores in the same quasi-experiment (Table 1):
 
 
 ## Related Claims
-- The hybrid approach produced a significant advantage in the problem-solving domain but not in the conceptual-understanding domain — related
 - [SimCalc treatment effects were not sensitive to school socioeconomic status or percentage of Hispanic students, and 91% of 7th-grade treatment classrooms exceeded the control-group mean gain](simcalc-effects-insensitive-demographics.md) — related
 - [Propensity score analysis estimated a Texas generalizability index of 0.91, and post-stratification yielded a population average treatment effect of 1.47 versus a conventional estimate of 1.44](propensity-score-population-treatment-effect.md) — related
 - [Experimental-group students scored significantly higher than control students on the open-ended physics questionnaire](pbl-game-open-questionnaire-advantage.md) — related
 - [PBL-treated undergraduates produced higher-quality problem solutions than non-PBL controls](pbl-improves-solution-quality-malaysian-undergraduates.md) — related
-- Post-test scores were more consistent (lower standard deviation) in the teaching-aids groups than in the control groups on both measures — related
+- [Cadets rated contextualized PBL slightly above conventional learning for understanding, motivation, self-direction and collaboration, but slightly below it for problem-solving (descriptive, untested)](pbl-perception-four-positive-one-decline.md) — related

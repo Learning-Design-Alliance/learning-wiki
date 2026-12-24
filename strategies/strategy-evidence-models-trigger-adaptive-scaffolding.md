@@ -58,4 +58,4 @@ The article recommends that intelligent game-based learning environments use ind
 -
 
 ## Key Sources
-- Akram, B., Mott, B., Min, W., Boyer, K. E., Wiebe, E., & Lester, J. (2017). Improving Stealth Assessment in Game-based Learning with LSTM-based Analytics. https://scholar.google.com/scholar?q=Improving+Stealth+Assessment+in+Game-based+Learning+with+LSTM-based+Analytics
+- Akram, B., Mott, B., Min, W., Boyer, K. E., Wiebe, E., & Lester, J. (2018). Improving Stealth Assessment in Game-based Learning with LSTM-based Analytics. https://eric.ed.gov/?id=ED593099

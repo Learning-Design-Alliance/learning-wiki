@@ -55,3 +55,4 @@ Logistic regression on Swedish administrative register data for 266,664 individu
 - [Individuals with social anxiety disorder are less likely to be eligible for vocational or academic upper secondary programmes than the general population](sad-lower-upper-secondary-eligibility.md) — related
 - [Children with ADHD on methylphenidate were more likely than unmedicated children with ADHD to attend higher levels of secondary education](methylphenidate-secondary-school-level-odds.md) — related
 - [No support for social causation: incomplete compulsory-school grades, non-eligibility, and age-12 performance were not associated with mental health at age 20 after adjustment](no-social-causation-grades-to-mental-health.md) — related
+- [Female students and students with ADHD report higher test anxiety on average than male students and students without ADHD](test-anxiety-higher-female-adhd-students-meta.md) — related

@@ -44,7 +44,7 @@ A design recommendation arising from residual skill gaps: 'simulation-based meth
 - [Simulation-based breast health education significantly increased confidence, skills, and behavioral awareness related to breast cancer among Afghan refugee women compared to the control group](../claims/simulation-education-confidence-behavior-increase.md) [+W]
 - [Simulation-based breast health education significantly increased awareness of breast cancer risk factors among Afghan refugee women compared to the control group](../claims/simulation-education-risk-factor-awareness-increase.md) [+W]
 - [Simulation-based breast health education significantly increased awareness of the 11 warning signs of breast cancer among Afghan refugee women compared to the control group](../claims/simulation-education-warning-sign-awareness-increase.md) [+W]
-- [The closer training content is to authentic clinical scenarios, the smoother its translation into practice](../claims/contextualized-teaching-facilitates-transfer.md) [+W]
+- [Specialty nurses and their trainers reported that the closer training content is to authentic clinical scenarios, the smoother its translation into practice](../claims/contextualized-teaching-facilitates-transfer.md) [+W]
 
 ## Related Strategies
 

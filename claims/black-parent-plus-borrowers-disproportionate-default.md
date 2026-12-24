@@ -49,11 +49,4 @@ The brief attributes this comparison to an Urban Institute report on reshaping P
 - [Race and Ethnicity](../learner-variables/race-and-ethnicity.md) — predictor: outcomes differ by group: a gap reflecting circumstances and treatment, not a cause
 
 ## Related Claims
-- As of May 2025, 5.3 million borrowers were in default and another 4 million were in severe delinquency — related
-- Black parent borrowers struggle more with repayment and sacrifice retirement savings more than White parent borrowers — related
-- Parent PLUS loans take up a larger share of typical Black family income than of typical White family income — related
-- Black parents take out Parent PLUS loans at a higher rate than any other racial or ethnic group, and low-income Black PLUS borrowing is growing — related
-- Black students default on federal student loans at far higher rates than White peers even within the same income group — related
-- The 2011 tightening of Parent PLUS credit standards sharply reduced PLUS access at HBCUs and cost them about $168 million — related
-- Black borrowers, and Black women in particular, are less likely to receive family or financial help with college costs or loan payments — related
 - [HBCU enrollment continued to decline in 2013-14 despite the partial rebound in PLUS loans](hbcu-enrollment-continued-declining-2013-14.md) — related

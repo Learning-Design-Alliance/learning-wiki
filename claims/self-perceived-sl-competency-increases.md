@@ -70,5 +70,4 @@ Pre-post survey item on confidence interpreting graphs (P = 0.108 in Table 1); t
 - [During a flipped classroom semester, practical scientific literacy skills rose, with TOSLS scores rising 16.3% from semester start to end in a single-group pre-post study](flipped-classroom-tosls-gain-16-percent.md) — related
 - [Individual TOSLS skill categories improve significantly during a flipped classroom semester, with gains from 12.1% to 22.0%, while creating graphs and quantitative problem-solving gains do not reach significance](flipped-classroom-tosls-category-gains.md) — related
 - [Self-rated mastery of translation skills differed little between the flipped and traditional classes](flipped-translation-skills-mastery-small-difference.md) — related
-- Students perceived their understanding of metabolism as significantly improved over the semester — related
 - [Continued practice with graphing and proportional-relationship activities improves students' weak math skills over the semester](math-practice-graphing-improves-over-semester.md) — related

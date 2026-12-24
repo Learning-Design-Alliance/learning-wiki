@@ -66,7 +66,7 @@ In Table 5, the safe injection practices subdomain showed means of 3.79 ± 0.56 
 ## Related Claims
 - [Awareness of standard precautions increased significantly in both education groups, with no statistically significant difference between the simulation and peer role-play methods.](awareness-standard-precautions-increased-both-groups.md) — related
 - [Awareness of respiratory etiquette (58.6%) and of WHO guidance permitting COVID-19 mothers to breastfeed (53.6%) was incomplete among respondents](respiratory-etiquette-breastfeeding-knowledge-gaps.md) — related
-- [Hybrid simulation with role-playing improves hand hygiene compliance and PPE use in medication administration among nursing students](hybrid-simulation-improves-hand-hygiene-and-ppe-nursing.md) — related
+- [Among nursing students, hand hygiene compliance and PPE use in medication administration rose between the first and second hybrid simulation sessions with role-playing, in one uncontrolled pre-post study](hybrid-simulation-improves-hand-hygiene-and-ppe-nursing.md) — related
 - [Role play in CST is reported to increase empathy and provide safe practice, but students note artificiality and poor acting authenticity](role-play-benefits-and-artificiality-cst.md) — related
 - [A brief in-situ simulation intervention mitigated an MRSA outbreak in a newly renovated NICU and improved hand hygiene compliance](in-situ-simulation-mrsa-outbreak-nicu.md) — related
 - [Small-group, communication-focused SP simulations increase pre-licensure nursing students' comfort and confidence in therapeutic communication](sp-simulation-increases-therapeutic-communication-comfort.md) — related

@@ -46,10 +46,7 @@ Retrospective matched-cohort study of 55 AMSJ first authors (2010–2015) versus
 
 ## Related Claims
 - [AMSJ publication remains independently predictive of future PubMed-indexed publication after adjustment for higher degree and faculty position (OR 2.56)](amsj-publication-independently-predictive-pubmed-multivariable.md) — a narrower finding that bears on this claim
-- The Australian findings replicate the New Zealand MSJ association for publications and higher degrees, but not for PhDs or faculty positions — a broader claim this one bears on
 - [AMSJ publication is associated with higher degree attainment, driven by Masters degrees but not PhDs or graduate certificates/diplomas](amsj-publication-associated-higher-degree-attainment.md) — related
-- AMSJ authors were significantly more likely to enter surgical training, with no association for GP/emergency or physician training — related
-- No significant association was found between AMSJ publication and future faculty position attainment — related
 - [Medical students who complete an intercalated BMedSc(Hons) research degree are more than seven times as likely to have at least one post-graduation peer-reviewed publication than matched controls](bmedschons-sevenfold-postgrad-publication-odds.md) — related
 - [NZMSJ student authors had already published more in PubMed-indexed journals before graduation than matched controls (OR 5.38)](nzmsj-authors-more-pregraduation-publications.md) — related
 - [NZMSJ student authors are significantly more likely to publish in PubMed-indexed journals after graduation than matched controls (OR 3.09)](nzmsj-publication-associated-postgraduation-publishing.md) — related

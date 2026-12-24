@@ -47,4 +47,3 @@ This is the article's analysis of its own graded survey of student models from A
 
 ## Related Claims
 - [Accessibility and complexity dimensions show the lowest portability restrictions among surveyed student models, while popularity and architecture show the highest.](accessibility-complexity-lowest-restrictions-architecture-popularity-highest.md) — related
-- Educational data mining keywords redistribute across new clusters over time, showing evolving specialization in AIED — related

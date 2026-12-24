@@ -45,6 +45,5 @@ User evaluation with musicians from the Peabody Institute of the Johns Hopkins U
 
 
 ## Related Claims
-- Participants give positive feedback on AR visual and audio perception and on gesture and voice interaction — related
 - [81% of sensing modules achieve average error below 0.4 N RMSE and 90% achieve worst error below 5% FSO](fretboard-validation-error-percentages.md) — related
 - [The sensing modules show high linearity, with calibration coefficients of determination above 0.99](fretboard-sensors-high-linearity-r2-above-99.md) — related

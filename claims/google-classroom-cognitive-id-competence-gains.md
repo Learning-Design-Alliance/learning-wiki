@@ -47,4 +47,4 @@ One-group quasi-experiment (pre- and posttest) in which 61 female preservice tea
 ## Related Claims
 - [Learning instructional design via Google Classroom produced statistically significant pretest–posttest gains in preservice teachers' cognitive, behavioural, and social engagement](google-classroom-engagement-three-domain-gains.md) — related
 - [Preservice teachers who learned instructional design through Google Classroom received high descriptive ratings on all five practical skill areas of their instructional design products](google-classroom-practical-id-competence-product-scores.md) — related
-- [Using Google Classroom in the educational process was associated with statistically significant differences in scholastic achievement](google-classroom-significant-achievement-differences.md) — related
+- [Students randomly assigned to use Google Classroom scored higher on a course test than a traditionally taught group, while Google Plus and Google Drive groups did not differ significantly from it](google-classroom-significant-achievement-differences.md) — related

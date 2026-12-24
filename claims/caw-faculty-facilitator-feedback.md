@@ -47,4 +47,3 @@ Voluntary feedback survey of 15 faculty facilitators comparing the CAW intervent
 
 ## Related Claims
 - [Student feedback survey: majorities endorsed the structured approach, statistical application, and case application, while 40% found the exercise burdensome](caw-student-feedback-survey-results.md) — related
-- [Students valued teacher guidance (90%) and recommended continuation of the activity (93%)](pbl-scaffolding-teacher-guidance-continuation.md) — related

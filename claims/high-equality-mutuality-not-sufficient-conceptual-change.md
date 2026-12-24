@@ -1,7 +1,7 @@
 ---
 type: claim
-title: In one single-group pre-post study, dyads with high joint on-task engagement and high equality and mutuality of engagement included one student who showed substantial conceptual change and another who showed none
-description: In one single-group pre-post study, dyads with high joint on-task engagement and high equality and mutuality of engagement included one student who showed substantial conceptual change and another who showed none
+title: "In one single-group pre-post study, two of the three dyads with high joint on-task engagement and high equality and mutuality of engagement had one student who showed substantial conceptual change and one who showed none"
+description: "In one single-group pre-post study, two of the three dyads with high joint on-task engagement and high equality and mutuality of engagement had one student who showed substantial conceptual change and one who showed none"
 id: high-equality-mutuality-not-sufficient-conceptual-change
 status: review
 generated:
@@ -9,7 +9,6 @@ generated:
   at: 2026-10-02
 evidence_strength: moderate
 newest_evidence: 1997
-source_checked: 2026-11-05
 sources:
   - id: tao-1997
     resource: "https://eric.ed.gov/?id=ED406151"
@@ -21,15 +20,15 @@ sources:
     rigour: 1
 ---
 
-# In one single-group pre-post study, dyads with high joint on-task engagement and high equality and mutuality of engagement included one student who showed substantial conceptual change and another who showed none
+# In one single-group pre-post study, two of the three dyads with high joint on-task engagement and high equality and mutuality of engagement had one student who showed substantial conceptual change and one who showed none
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
-> **Currency** · newest study 1997 · checked against its sources 2026-11-05 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 1997 · not yet checked against its sources · not reviewed by a person
 > **Evidence quality** · No study behind this claim is a peer-reviewed article with a DOI: it rests on an ERIC document (a report, conference paper or thesis). It is kept because 4 design pages cite it; treat it as a lead to check, not an established finding.
 
 ## Subclaims
-`q2 i?` In dyads with high joint on-task engagement high in equality and mutuality, one student showed substantial conceptual change after instruction while the other showed none (Sam at post-test; Nigel showed no change at post-test but substantial change at the final interview). [→ Tao 1997](#tao-1997)
+`q2 i?` In two of the three dyads with high joint on-task engagement high in equality and mutuality, one student showed substantial conceptual change after instruction while the other showed none (Sam at post-test; Nigel showed no change at post-test but substantial change at the final interview). [→ Tao 1997](#tao-1997)
 
 ## Evidence
 
@@ -51,7 +50,7 @@ Case-study analysis of the Sam/Mick and Nigel/Stan dyads, whose conversational i
 
 - [Co-construction of shared understanding needed to be accompanied by students' personal construction and sense making for conceptual change to be stable over time](personal-construction-required-stable-conceptual-change.md) — the general claim this finding bears on, with the studies behind it
 - [Alternative conceptions in force and motion were very difficult to change: of 14 students, 6 showed substantial conceptual change, 1 some change, and 7 no change](force-motion-conceptions-difficult-to-change.md) — related
-- [Computer-supported collaborative learning with simulation programs fostered conceptual change for students who were cognitively engaged and prepared to reflect on and reconstruct their conceptions](cscl-simulation-conceptual-change-cognitive-engagement.md) — related
+- [In a case study of seven dyads in one class, collaborative learning with simulation programs was followed by conceptual change for students who were cognitively engaged and prepared to reflect on and reconstruct their conceptions](cscl-simulation-conceptual-change-cognitive-engagement.md) — related
 - [Peer conflicts did not always produce conceptual change; they appeared to work only for students prepared to reflect on and reconstruct their conceptions](peer-conflicts-conditional-on-reflection.md) — related
 - [VR participants lacked mutual engagement in collaborative role-playing during the teaching simulation](vr-participants-lacked-mutual-engagement-role-playing.md) — related
 - [Awareness prompts stimulated discourse about more concepts but did not improve shared drawing quality in elementary dyads](awareness-prompts-discourse-not-drawing-quality.md) — related

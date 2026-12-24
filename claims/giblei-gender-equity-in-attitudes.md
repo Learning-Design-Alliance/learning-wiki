@@ -1,7 +1,7 @@
 ---
 type: claim
-title: GIBLEI promoted gender equity in biology attitudes while gender gaps persisted under traditional instruction
-description: GIBLEI promoted gender equity in biology attitudes while gender gaps persisted under traditional instruction
+title: "Male and female students held similar overall biology attitudes both before and after GIBLEI, while the female advantage already present in the traditional group persisted"
+description: "Male and female students held similar overall biology attitudes both before and after GIBLEI, while the female advantage already present in the traditional group persisted"
 id: giblei-gender-equity-in-attitudes
 status: review
 generated:
@@ -28,14 +28,14 @@ sources:
     rigour: 1
 ---
 
-# GIBLEI promoted gender equity in biology attitudes while gender gaps persisted under traditional instruction
+# Male and female students held similar overall biology attitudes both before and after GIBLEI, while the female advantage already present in the traditional group persisted
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r1` · `q2`
 > **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` At posttest, male and female GIBLEI students held statistically similar overall attitudes toward biology (p = .439). [→ Chengere AM 2025](#chengere-am-2025)
+`q2 i?` At posttest, male and female GIBLEI students held statistically similar overall attitudes toward biology (p = .439), as they had at pretest (p = .261). [→ Chengere AM 2025](#chengere-am-2025)
 `q2 i?` Within the TLEI control group, females continued to score significantly higher than males in overall attitude at posttest (p = .025). [→ Chengere AM 2025 (2)](#chengere-am-2025-2)
 
 ## Evidence
@@ -61,13 +61,12 @@ Independent-samples t-test within the TLEI control group showed pretest gender d
 > "These differences persisted into the posttest, where females continued to score higher than males in overall attitude (M = 4.19 vs. M = 3.89, p = .025)."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Table 2 cannot be right: the GIBLEI group's biology-as-a-process pretest mean is 3.82, but its male and female means are 2.70 and 3.75. The text on Table 4 (correlations stronger in the GIBLEI group) also disagrees with the table.
 
 ## Related Claims
 - [GIBLEI did not significantly change students' views of biology as a career](giblei-career-attitude-non-significant.md) — related
-- [Guided inquiry-based laboratory instruction (GIBLEI) produced significantly higher overall attitudes toward biology than traditional laboratory instruction among Ethiopian grade 10 students](giblei-overall-attitude-posttest-advantage.md) — related
-- [Posttest attitude dimensions were more strongly interconnected in the GIBLEI group than in the traditional-instruction group](giblei-attitude-dimension-correlations.md) — related
-- [GIBLEI increased enthusiasm toward biology more than traditional laboratory instruction](giblei-enthusiasm-posttest-advantage.md) — related
+- [Ethiopian grade 10 students taught with guided inquiry-based laboratory instruction (GIBLEI) reported significantly more positive overall attitudes toward biology than those in traditional laboratory instruction](giblei-overall-attitude-posttest-advantage.md) — related
+- [GIBLEI students reported higher enthusiasm toward biology at posttest than students in traditional laboratory instruction](giblei-enthusiasm-posttest-advantage.md) — related
 - [Overall attitudes improved significantly within the GIBLEI group from pretest to posttest but remained unchanged within the traditional-instruction group](giblei-prepost-attitude-gain-control-stagnation.md) — related
 - [Jigsaw's advantage over conventional instruction held for both male and female students, with no significant main effect of treatment on gender](jigsaw-gender-neutral-attitude-effect.md) — related
 - [Science process skills post-test scores did not differ significantly by gender in either the guided-inquiry or the traditional instruction group](no-gender-difference-in-sps-posttest.md) — related

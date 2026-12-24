@@ -50,3 +50,4 @@ Pre-post analysis of day 3 casting competence using a keyword-based rubric (equi
 - [Written knowledge scores rose from 19.04 (SD 3.77) to 22.32 (SD 3.23) among 94 paired participants in one uncontrolled pre-post study of the BEST 3N1 workshop (mean change 3.28 points on a 30-item test, Cohen dz=0.60)](best-3n1-knowledge-test-improvement.md) — related
 - [Wound suturing checklist scores rose from 4.14 to 7.72 among pediatric emergency practitioners after the BEST 3N1 workshop, in a single-group pre-post study (mean change 3.58 points on a 0-8 scale)](best-3n1-suturing-checklist-improvement.md) — related
 - [Total attitude scores (APuP) significantly improved after training (dz = 1.728)](apup-attitude-scores-improved-after-training.md) — related
+- [Some courses in evidence-based practice show large effects on total test scores that combine knowledge and skills](ebp-teaching-large-effects-total-test-scores-some-studies.md) — related

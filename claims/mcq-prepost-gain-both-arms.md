@@ -66,5 +66,5 @@ Separate paired pre/post comparisons for each arm on the same MCQ, "separately a
 ## Related Claims
 - [MCQ scores in the control group without structured reflection fell from pre-test to post-test in a within-group pre-test–post-test measurement](no-reflection-mcq-decline.md) — reports the opposite
 - [E-learning modules with digitized brainstem cross-sections significantly improved anatomical knowledge immediately and after one week](elearning-brainstem-sections-significant-gains.md) — related
-- [Video instruction between simulations improved SPE-2 total performance, driven by the HPI subcategory, while the video-prior cohort showed no significant change](video-between-spe2-improvement-hpi.md) — related
+- [The cohort shown a video between simulations scored higher in SPE-2 than in SPE-1, mainly in HPI, while the video-prior cohort did not change significantly and the two cohorts did not differ significantly in SPE-2](video-between-spe2-improvement-hpi.md) — related
 - [Pre-course Microsim did not change pre- or post-course multiple choice exam scores compared with standard preparation](microsim-precourse-mcq-no-difference.md) — related

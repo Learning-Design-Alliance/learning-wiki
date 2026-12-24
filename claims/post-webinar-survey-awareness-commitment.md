@@ -46,5 +46,4 @@ Evaluation survey distributed by email to attendees of the December 2024 launch 
 
 ## Related Claims
 - [Early e-learning evaluation (n=6) showed mean perceived knowledge about designing trials including adults lacking capacity rose from 7.2 to 8.8 on a 10-point scale](elearning-knowledge-score-7-2-to-8-8.md) — related
-- Researchers report that a lack of knowledge about legal, ethical, and methodological issues is the root of the exclusion of adults lacking capacity to consent from trials — related
 - [In a UK stakeholder survey (n=82), 40% of the 79 respondents who answered reported no previous training related to research involving adults lacking capacity to consent](survey-82-forty-percent-no-prior-training.md) — related

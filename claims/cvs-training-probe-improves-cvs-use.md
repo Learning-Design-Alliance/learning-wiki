@@ -72,3 +72,4 @@ Within the Training-Probe condition, paired comparisons showed children "did bet
 - [Children who received explicit CVS training were more likely to name the control of variables strategy as the similarity among the tasks.](cvs-training-raises-strategy-similarity-awareness.md) — related
 - [Older elementary school children outperformed younger children in using the control of variables strategy.](cvs-use-increases-with-grade.md) — related
 - [Explicit instruction plus practice in controlling variables transfers to new materials seven months later, with stronger transfer in older children](control-of-variables-instruction-transfers-seven-months.md) — possibly the same claim (merge candidate)
+- [Primary students who had received inquiry-based physics lessons knew more physics about two years later, and a short CVS training raised control-of-variables skills more than a control training did](three-trainings-manipulation-checks-effective.md) — related

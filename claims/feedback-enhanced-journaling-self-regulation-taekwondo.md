@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Feedback-enhanced reflective journaling produced higher post-test self-regulation than reflective journaling alone among Taekwondo athletes
-description: Feedback-enhanced reflective journaling produced higher post-test self-regulation than reflective journaling alone among Taekwondo athletes
+title: "Feedback-enhanced reflective journaling produced higher post-test self-reported self-regulation than reflective journaling alone among Taekwondo athletes"
+description: "Feedback-enhanced reflective journaling produced higher post-test self-reported self-regulation than reflective journaling alone among Taekwondo athletes"
 id: feedback-enhanced-journaling-self-regulation-taekwondo
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 2
 ---
 
-# Feedback-enhanced reflective journaling produced higher post-test self-regulation than reflective journaling alone among Taekwondo athletes
+# Feedback-enhanced reflective journaling produced higher post-test self-reported self-regulation than reflective journaling alone among Taekwondo athletes
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3` · `i3` large
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i3` At post-test, the experimental group scored significantly higher on self-regulation than the control group (M = 4.214 vs. M = 3.764, d = 0.99). [→ Ryu Seok 2026](#ryu-seok-2026)
+`q3 i3` At post-test, the experimental group scored significantly higher on self-reported self-regulation than the control group (M = 4.214 vs. M = 3.764, d = 0.99). [→ Ryu Seok 2026](#ryu-seok-2026)
 
 ## Evidence
 
@@ -47,7 +47,6 @@ Independent-samples t-test on post-intervention data from a randomized experimen
 ## Related Claims
 - [Feedback-enhanced reflective journaling produced higher post-test perceived performance beliefs than journaling alone](feedback-enhanced-journaling-perceived-performance-taekwondo.md) — related
 - [Group × time interaction shows feedback-enhanced journaling improved perceived performance more than journaling alone](interaction-perceived-performance-feedback-journaling.md) — related
-- [Mechanisms of feedback-enhanced journaling (self-monitoring, self-evaluation, behavioral adjustment) were not directly measured](journaling-feedback-mechanisms-untested.md) — related
 - [SRL support modules (progress dashboard and reflection prompts) in a flipped unit produced higher SRL skills, engagement, and learning performance than control](yoon-2021-srl-modules-fc-benefits.md) — a broader claim this one bears on
 - [Web-based SRL training combined with a learning diary (Group TD) produced statistically significant pre-post gains in SRL knowledge, the SRL overall score and self-efficacy, but not in mathematics scores, among prospective university students in an online preparation course](web-based-srl-training-with-diary-raises-srl-knowledge-and-self-efficacy-not-math.md) — related
 - [A daily learning diary alone (Group D) did not produce statistically significant pre-post gains on any measured outcome in an online mathematics preparation course](learning-diary-alone-no-significant-srl-gains-online-math-prep-course.md) — related

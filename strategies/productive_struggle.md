@@ -12,7 +12,7 @@ generated:
 # Productive Struggle
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 6 claims (6 for) · 17 studies (9 causal, 5 quant-synthesis, 2 theoretical, 1 review), `q2`–`q4` · 8 of 17 report an effect size
+> **Evidence** · 6 claims (6 for) · 17 studies (9 causal, 5 quant-synthesis, 2 theoretical, 1 review), `q1`–`q4` · 7 of 17 report an effect size
 
 ## Description
 Productive struggle is the deliberate design of a phase in which learners attempt problems that are beyond their current independent competence, generating methods, errors, and questions before canonical instruction is provided. The struggle is "productive" when it activates relevant prior knowledge, surfaces misconceptions, and creates a need for the explanation that follows — not when it degenerates into unguided floundering.

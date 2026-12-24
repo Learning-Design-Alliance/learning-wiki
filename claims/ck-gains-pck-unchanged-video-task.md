@@ -46,4 +46,4 @@ Category-level analysis of the video-vignette notes (Tables 2 and 3): CK error i
 
 ## Related Claims
 - [PCK and CK of secondary mathematics teachers can be distinguished empirically](pck-ck-empirically-distinguishable.md) — a broader claim this one bears on
-- [Teacher education interventions can promote student teachers' reflective CRK for teaching systems thinking, with a significant improvement emerging at follow-up](intervention-promotes-reflective-crk-systems-thinking-followup.md) — related
+- [Student teachers' reflective knowledge for teaching systems thinking differed across three courses and an untaught control group at a two-week follow-up, but not right after the courses](intervention-promotes-reflective-crk-systems-thinking-followup.md) — related

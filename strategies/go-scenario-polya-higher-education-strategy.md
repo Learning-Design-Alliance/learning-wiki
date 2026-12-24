@@ -17,7 +17,7 @@ sources:
 # Use Go-based scenario-based learning with Polya’s framework to support problem-solving competency in higher education
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 2 claims (1 for, 1 against) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · 2 claims (1 for, 1 against) · 1 study (1 causal), `q2` · 1 of 1 report an effect size · 2 claims rest on one study
 
 ## Description
 A strategy the authors advance in their conclusion: integrating scenario-based learning and Polya’s framework through Go-based learning as an instructional approach for developing problem-solving competency among undergraduates. The article states, "the integration of scenario-based learning and Polya’s framework through Go-based learning can serve as an instructional approach to support the development of problem-solving competency in higher education."
@@ -42,7 +42,7 @@ A strategy the authors advance in their conclusion: integrating scenario-based l
 ## Claims
 
 - [Undergraduate students taught with the scenario-based, Polya-integrated Go instructional approach showed higher problem-solving competency after the intervention than before](../claims/sbl-polya-go-improved-problem-solving-within-group.md) [+W]
-- [Posttest problem-solving scores were higher in the experimental group than the control group but the difference was not statistically significant](../claims/sbl-polya-go-posttest-control-difference-not-significant.md) [-W]
+- [Undergraduates taught with a scenario-based, Polya-integrated Go approach did not score significantly higher on a problem-solving posttest than those given conventional instruction](../claims/sbl-polya-go-posttest-control-difference-not-significant.md) [-W]
 
 ## Related Strategies
 - 

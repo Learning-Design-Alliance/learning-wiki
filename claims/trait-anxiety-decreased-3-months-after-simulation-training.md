@@ -51,3 +51,4 @@ Prospective pilot case-control study at Nancy-Brabois University Hospital; withi
 - [State anxiety significantly improved 3 months after simulation-based training, though trained participants had higher baseline state anxiety than controls](state-anxiety-improved-3-months-after-simulation-training.md) — related
 - [At 3 months, trait anxiety was lower in trained participants than controls but without reaching statistical significance](trait-anxiety-controls-vs-participants-3-months-not-significant.md) — related
 - [Within the VR group, state and trait anxiety decreased significantly from pre-test to post-test, while the control group showed no significant change](vr-group-within-group-anxiety-decrease-control-null.md) — related
+- [Young adults, mostly students, reported lower state, trait and Beck anxiety after a training VR session with EMDR elements ('Anxiety: Stop') than before it](vr-training-program-reduces-anxiety.md) — related

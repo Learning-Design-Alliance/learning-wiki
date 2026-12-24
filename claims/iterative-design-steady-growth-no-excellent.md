@@ -9,7 +9,6 @@ generated:
   at: 2026-09-27
 evidence_strength: moderate
 newest_evidence: 2025
-source_checked: 2026-12-05
 sources:
   - id: ren-2025
     resource: "https://doi.org/10.5539/hes.v15n2p37"
@@ -33,11 +32,11 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r1` · `q2`
-> **Currency** · newest study 2025 · checked against its sources 2026-12-05 (automated, 2 of 2 entries) · not reviewed by a person
+> **Currency** · newest study 2025 · 1 of 2 entries checked against their sources (automated) · not reviewed by a person
 > **Design limits** · Ren 2025: the intervention came bundled with another change · Ren 2025 (2): the intervention came bundled with another change (read from the study by two models, 2026-10-25)
 
 ## Subclaims
-`q2 i?` Across three rounds of iterative design, original plan means rose from 58.2 to 67.6 to 76.6, and by the final round all five products were rated good or above. [→ Ren 2025](#ren-2025)
+`q2 i?` Across three rounds of iterative design, original plan means rose from 58.2 to 67.6 to 76.6, and in the final round all five revised plans were rated good or above, though two of the five original plans were only fair. [→ Ren 2025](#ren-2025)
 `q2 i?` Neither original nor revised lesson plans received any excellent grades (above 90) in any round. [→ Ren 2025 (2)](#ren-2025-2)
 
 ## Evidence
@@ -48,7 +47,7 @@ Ren, X., Chano, J., & Saihong, P. (2025). Developing a TPACK-based Course to Pro
 
 `q2 · i?` · `causal · r1`
 
-Analysis of lesson plans from five groups across three iterative design cycles, scored with the Lesson Plan Scoring Rubric (Table 5): original means 58.2, 67.6, 76.6; revised means 74.6, 75.6, 79.4. In the first round no original design reached a good grade; "all 5 products were rated as good or above" by the last round.
+Analysis of lesson plans from five groups across three iterative design cycles, scored with the Lesson Plan Scoring Rubric (Table 5): original means 58.2, 67.6, 76.6; revised means 74.6, 75.6, 79.4. In the first round no original design reached a good grade; "all 5 products were rated as good or above" by the last round, which Table 5 shows for the revised plans only (two originals were fair).
 
 > "By the last round of design practice, all 5 products were rated as good or above."
 
@@ -63,6 +62,7 @@ Descriptive analysis of the same five groups' scored plans across all rounds: de
 > "However, both the original and the revised manuscripts received no excellent grades."
 
 ## Discussion
+Problems in the article itself, found on checking this page against it: Table 3 cannot be right: the post-test comparison is printed as T = 38.732 with p = 0.018, the control pre-test SD (3.8090) repeats its mean, and the pre-test p (-0.099) repeats the t value. No claim here rests on that table.
 
 ## Related Claims
 
@@ -81,3 +81,6 @@ Descriptive analysis of the same five groups' scored plans across all rounds: de
 - [The \"Among\" leadership model improved lesson plan preparation, with the mean rising from 1.56 (very low) to 4.13 across cycles](among-model-improves-lesson-plan-preparation.md) — related
 - [Lesson plans scored M = 3.29 (SD = .91) on the modified TPACK-based rubric, with significantly lower scores for ChatGPT function selection than instructional strategies](tiar-scores-chatgpt-function-selection-weaker.md) — related
 - [Preservice teachers who learned instructional design through Google Classroom received high descriptive ratings on all five practical skill areas of their instructional design products](google-classroom-practical-id-competence-product-scores.md) — related
+- [Preservice teachers' lesson plan scores tended to cluster at higher levels than microteaching scores, especially in earlier program stages](planning-enactment-asymmetry-preservice.md) — related
+- [After structured ADDIE-based professional development, teachers' instructional design competency and their rated lesson plan quality were higher than before, with no control group](addie-pd-prepost-gains-tacs-rubric.md) — related
+- [Pre-service teachers' expert-rated lesson designs rise over eight weeks of weekly design and guided revision, in a study with no untrained comparison group](pre-service-lesson-design-scores-rise-over-eight-weeks-of-ai-or-teacher-guided-revision.md) — related

@@ -47,11 +47,10 @@ Authors' interpretive analysis in the Developmental Trajectories discussion sect
 
 ## Related Claims
 - [Formal concept analysis identifies self-monitoring as the primary developmental gateway and multiple viable pathways to expertise](fca-self-monitoring-gateway-multiple-pathways.md) — possibly the same claim (merge candidate)
-- Combinatorial enumeration yields 216 scenarios, filtered to 24 priority scenarios across three developmental tiers — related
-- Focal scenario analysis reveals that no existing theory explains coordination of multiple monitoring sources — related
 - [Three internal arrangements of Processes and Structures (P→S, S→P, P⇄S) form the basis of scenario differentiation](three-internal-arrangements-monitoring-control.md) — related
 - [The article interprets Frequent Switchers' balanced AI-note coordination as achieving the best performance, with multiple pathways to adequate performance in CACI](frequent-switchers-best-performance.md) — a narrower finding that bears on this claim
 - [Observed AI-mediated interpretive episodes distribute across three developmental trajectories — AI-dependent (35.71%), AI-enhanced (38.10%), and AI-critical (26.19%) — with fully critical engagement least frequent](three-developmental-trajectories-episode-distribution.md) — related
 - [Multiple sufficient configurations lead to high AI literacy performance (equifinality)](fsqca-multiple-pathways-high-ai-literacy.md) — related
 - [AI literacy priorities manifest as developmentally distinct pedagogical patterns across educational phases](developmentally-distinct-ai-literacy-patterns-by-phase.md) — related
 - [University students report heterogeneous retrospectively perceived GenAI skill-development trajectories, with rapid-early-improvement-then-plateau the most frequent pattern](heterogeneous-perceived-genai-skill-trajectories.md) — related
+- [Pilot skill development followed a non-linear, burst-like trajectory coinciding with affect-rich episodes, but alternative accounts remain unexcluded](burst-like-literacy-emergence-descriptive.md) — a narrower finding that bears on this claim

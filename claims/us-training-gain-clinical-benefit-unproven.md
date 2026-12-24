@@ -51,4 +51,3 @@ Authors' interpretive statement (type e) in the Discussion, with no data reporte
 - [Simulator-based learning curves do not translate directly to clinical performance, and prior studies report shorter mastery times for simpler ultrasound procedures](simulator-learning-curves-do-not-translate-directly-to-clinical-performance.md) — a broader claim this one bears on
 - [Self-reported confidence and familiarity with screening tools did not reliably translate into accurate sepsis determination](confidence-competence-gap-sepsis-recognition.md) — related
 - [The literature poorly addresses whether simulation-learned obstetric ultrasound skills transfer to clinical practice and are sustained over time](simulation-skill-transfer-to-clinic-poorly-addressed.md) — a broader claim this one bears on
-- Open questions remain on whether VGS improves clinical practice or can replace clinical hours — related

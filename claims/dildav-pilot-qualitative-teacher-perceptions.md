@@ -58,10 +58,9 @@ Development recommendation theme from the descriptive qualitative analysis (Tabl
 > "Teachers emphasized the need to reduce the overall intensity of the program, as re/f_lected in statements such as “It would be better to reduce the intensity and divide it into smaller parts.”"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Printed statistics do not agree: the control pre-test mean is 49.6 in Table 2 but 52.9 (the experimental group's value) in the control comparison; t(118) = 2.98 is reported as p > .008 when it gives p of about .003; the post-test means give t of about 9.4, not 15.45; and the group and interaction sums of squares are about double what the cell means give (interaction F is 177.56 in the text, 117.56 in Table 3).
 
 ## Related Claims
 - [The time × group interaction was statistically significant: knowledge gains over time were substantially greater for teachers in the DilDav experimental group than for control group teachers](dildav-pilot-time-group-interaction-knowledge-gain.md) — related
-- [Teachers rated the DilDav program highly on a 13-item satisfaction survey, with an overall mean of 4.33 on a five-point scale](dildav-pilot-satisfaction-survey-4-33.md) — related
 - [Teachers identified program duration and application opportunities as the main limitations of the TTPGE](ttpge-duration-and-practice-limitations.md) — related
 - [Participants reported the TTPGE increased their awareness and knowledge of gifted students' characteristics, needs, and curriculum implementation](ttpge-awareness-and-knowledge-gains.md) — related

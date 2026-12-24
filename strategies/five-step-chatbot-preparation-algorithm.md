@@ -43,12 +43,13 @@ The article prescribes a five-step preparation procedure so that the chatbot's a
 ## Claims
 
 - [Chatbot effectiveness depends on pedagogical organization of use rather than the tool's technical characteristics](../claims/chatbot-effect-depends-on-pedagogical-organization.md) [+W]
-- [Spontaneous, unguided student use of generative chatbots reduces independent cognitive activity and produces uncritical copying of ready-made answers](../claims/spontaneous-chatbot-use-reduces-independent-activity.md) [+W]
+- [One author argues that spontaneous, unguided student use of generative chatbots often reduces independent cognitive activity and leads to uncritical copying of ready-made answers](../claims/spontaneous-chatbot-use-reduces-independent-activity.md) [+W]
 
 ## Related Strategies
 
 - [Use a Socratic-type prompting script that asks the AI to provoke reflection rather than deliver ready-made answers](socratic-agent-to-think-with-prompting-strategy.md)
 - [Implementation recommendations: teacher training in prompt design, syllabus use rules, gradual topic-by-topic rollout, and combined traditional controls](gradual-chatbot-implementation-recommendations.md)
+- [Five-stage chatbot-design activity sequence with intercultural content choices](five-stage-didactic-chatbot-design-strategy.md)
 
 ## Examples
 -

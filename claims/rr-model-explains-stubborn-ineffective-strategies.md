@@ -45,5 +45,4 @@ Theoretical argument, not a new empirical test: the authors argue that stubborn 
 
 
 ## Related Claims
-- Children's spelling justifications can be coded into RR-model representational levels, with E1 splitting into phonological (E1A) and morphological (E1B) sub-levels — related
 - [Self-explanation promotes transfer of general patterns but can reduce recall of details and cause overgeneralization](self-explanation-improves-transfer-reduces-detail-recall.md) — related

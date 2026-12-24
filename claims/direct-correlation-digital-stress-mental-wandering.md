@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Digital stress and mental wandering are directly correlated among university students
-description: Digital stress and mental wandering are directly correlated among university students
+title: "Digital stress and self-reported mind wandering were weakly positively correlated among 40 university students selected for high levels of both (r = 0.311)"
+description: "Digital stress and self-reported mind wandering were weakly positively correlated among 40 university students selected for high levels of both (r = 0.311)"
 id: direct-correlation-digital-stress-mental-wandering
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 1
 ---
 
-# Digital stress and mental wandering are directly correlated among university students
+# Digital stress and self-reported mind wandering were weakly positively correlated among 40 university students selected for high levels of both (r = 0.311)
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q1`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q1 i?` The study reports a direct correlation between digital stress and mental wandering among the study subjects. [→ Alotaibi MHM 2026](#alotaibi-mhm-2026)
+`q1 i?` Digital stress and mental wandering showed a weak positive correlation (r = 0.311, p = 0.05 as printed) in the experimental group of 40 students, chosen for scoring high on both scales. [→ Alotaibi MHM 2026](#alotaibi-mhm-2026)
 
 ## Evidence
 
@@ -37,7 +37,7 @@ Alotaibi MHM. (2026). The effectiveness of a proposed counseling program in redu
 
 `q1 · i?` · `causal · r1`
 
-Correlational finding reported by the study, which the article frames as "a variable not commonly addressed in previous research"; the article states "The results also revealed a direct correlation between digital stress and mental wandering."
+Pearson correlation in the experimental group (n = 40; Table 15), r = 0.311, which the article calls "a weak positive correlation" and which it the article frames as "a variable not commonly addressed in previous research"; the article states "The results also revealed a direct correlation between digital stress and mental wandering."
 
 > "The results also revealed a direct correlation between digital stress and mental wandering."
 

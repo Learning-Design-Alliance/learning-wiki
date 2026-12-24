@@ -38,7 +38,7 @@ Because the meaning-focused RRR and soundplay SSS versions of Tender Shoots each
 
 ## Claims
 
-- [Total story quality showed a marginally significant benefit of RRR over the control condition at one-year follow-up](../claims/rrr-marginal-story-quality-benefit.md) [+M]
+- [Total story quality was not significantly higher in the RRR condition than in the control condition at one-year follow-up (p = 0.087)](../claims/rrr-marginal-story-quality-benefit.md) [+M]
 - [RRR showed no significant benefit for children's story comprehension at the one-year follow-up compared to either SSS or ABC](../claims/rrr-no-comprehension-benefit-one-year.md) [~W]
 - [One year after the program, RRR children used more dialogue in their story retellings than control children (g = 0.68)](../claims/rrr-one-year-dialogue-quality-benefit.md) [+M]
 - [One year after a 6-week parent program, children in the RRR condition recalled more of a story's propositions in a retell than children in the activity-based control condition (g = 0.61)](../claims/rrr-one-year-story-memory-benefit.md) [+M]

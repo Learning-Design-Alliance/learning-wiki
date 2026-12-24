@@ -70,11 +70,9 @@ Within-Montessori analysis in the same longitudinal study: classroom-level perce
 - [Low-income children in high-fidelity Montessori significantly closed the achievement gap with higher-income children by the end of a longitudinal lottery study](montessori-closed-income-achievement-gap.md) — related
 - [In a lottery-based comparison, Montessori children showed advantages on academic, executive function, social and theory-of-mind measures, with no differences on all measures](montessori-lottery-study-advantages.md) — related
 - [The stronger a school's adherence to Montessori principles (implementation fidelity), the stronger its positive impact on maths](montessori-fidelity-moderates-maths-impact.md) — possibly the same claim (merge candidate)
-- Montessori students lessened or closed the baseline gap across all five ASQ domains — related
-- Overall ASQ gains for Montessori students were not statistically significant in the standard difference-in-difference analysis — related
-- Montessori classroom conversion improved personal-social development in displaced refugee children — a narrower finding that bears on this claim
 - [Montessori preschool children show steeper academic achievement growth than lottery-loser controls, with significant differences emerging by ages 4 and 5](montessori-preschool-academic-achievement-growth.md) — related
 - [Montessori preschool halves the income–achievement correlation and closes the income achievement gap by the end of preschool](montessori-preschool-income-achievement-gap.md) — related
 - [Adapted public Montessori education showed no advantage over conventional education on math, executive functions, or social skills in disadvantaged kindergarteners](montessori-public-null-academic-cognitive-social.md) — reports the opposite
 - [Montessori Education produces a large, statistically significant improvement in children's academic achievement compared with other pedagogical approaches](montessori-large-effect-academic-achievement.md) — related
 - [Montessori Education produces a statistically significant improvement in children's social skills compared with other pedagogical approaches](montessori-significant-effect-social-skills.md) — a broader claim this one bears on
+- [A free Montessori-based preschool for marginalised girls in rural northern Nigeria raises assessed school readiness by more than one standard deviation compared with no preschool programme](montessori-preschool-marginalized-girls-nigeria-school-readiness.md) — related

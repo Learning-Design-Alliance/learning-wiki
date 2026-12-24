@@ -71,4 +71,3 @@ On getting to know traditions and customs better, 84% of each group agreed; the 
 - [Experimental-group students reported larger phonological gains than control-group students, especially in managing English speech rhythm (92% vs 79%)](song-education-phonological-gains.md) — related
 - [After the integrated activities, experimental-group students shifted from agreeing to disagreeing with items such as getting upset easily with people from different cultures and thinking their culture is better than other cultures](item-level-shifts-prejudice-and-discomfort-items.md) — related
 - [Songs and practice opportunities may support skill retention and peer bonding](whs-songs-practice-retention-bonding.md) — related
-- [Participants report cultural understanding gains, with 88% reporting deep or some understanding of cultural significance](vr-cultural-understanding-depth.md) — related

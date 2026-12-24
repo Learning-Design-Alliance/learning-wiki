@@ -56,7 +56,6 @@ Ethnographic attendance data from the Digital Café study. The authors report th
 - [Individual internet penetration in rural Bangladesh (36.5%) is about half the urban rate (71.4%), which one case-study preprint argues puts cloud-dependent AI tools out of reach for rural learners](rural-urban-connectivity-exclusion-bangladesh.md) — related
 - [Motivation, internet connectivity, and hardware/software problems were widespread challenges in remote STEM courses](widespread-remote-stem-challenges-motivation-connectivity.md) — related
 - [Participants spent much of their out-of-school time alone at home](vi-students-alone-at-home-out-of-school.md)
-- Pedagogical challenges inherent in distance and online learning must be considered in instructional design and software development — a broader claim this one bears on
 - [Learners' daily learning time is shifting from formal schooling toward informal learning, with informal learning now taking roughly half of learners' daily learning time](informal-learning-shift-half-of-daily-time.md) — related
 - [The West-European context of the TPD review limits its international generalisability, since about half the world's students lack household computer access](tpd-review-west-european-context-limit.md) — related
 - [Most sampled MA TEFL students had sufficient computer and internet access for online learning](sample-computer-internet-access-sufficient.md) — related

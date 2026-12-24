@@ -48,4 +48,3 @@ RM-ANOVA on the self-reported English grade points showed development "did not d
 - [The Additives Abitur (AA) support program showed no significant effect on English test development, although student-athletes with AA scored higher at both measurements](additives-abitur-no-significant-english-development-effect.md) — related
 - [Students attending an Elite Sport School achieved worse English test development than non-student-athletes at comprehensive schools](ess-students-worse-english-development-than-comprehensive.md) — related
 - [English test and grade point development did not differ significantly between student-athletes without AA and dropouts, but developed better for student-athletes at ESS1 and for dropouts at ESS2/3](student-athletes-vs-dropouts-english-development.md) — related
-- Development of English test results and grade points differed among the six student groups over the Abitur phase — related

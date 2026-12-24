@@ -46,5 +46,4 @@ Trainer items in the questionnaire section evaluating expertise, willingness to 
 
 
 ## Related Claims
-- [Attendees rate the streamlined train-the-trainer workshop highly satisfactory](ft-workshop-satisfaction-ratings.md) — related
 - [Learners self-rated trainers' feedback as more valuable after repeated practice than after the first independent performance, in pre-post assessments within each group](feedback-valued-more-after-repeated-practice.md) — related

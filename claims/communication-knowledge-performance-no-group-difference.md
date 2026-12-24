@@ -86,7 +86,7 @@ Within-group paired comparisons (N=64) revealed "significant improvements in com
 ## Related Claims
 - [AI-powered VRS produced higher sepsis care knowledge than human-controlled VRS in nursing students](ai-vrs-higher-sepsis-care-knowledge.md) — related
 - [Human-controlled VRS produced significantly higher self-efficacy in interprofessional communication than AI-powered VRS](human-vrs-higher-communication-self-efficacy.md) — related
-- [VR-based nurse-physician communication team training produced communication performance and interprofessional-attitude gains similar to live simulation](vr-noninferior-live-simulation-team-communication.md) — related
+- [VR-based nurse-physician team training led to communication performance similar to live simulation, with similar gains in interprofessional attitudes](vr-noninferior-live-simulation-team-communication.md) — related
 - [VR simulation shows signals of benefit for communication training in undergraduate nursing students, especially for self-reported knowledge, self-efficacy, attitudes and confidence](vr-communication-training-nursing-benefit-signals.md) — a broader claim this one bears on
 - [Sepsis care performance did not differ significantly between nursing students trained with an AI-powered doctor versus a human-controlled doctor in virtual reality simulation](sepsis-care-performance-no-difference-ai-vs-human-vrs.md) — related
 - [Skill retention after simulation is rarely measured; at 2-month follow-up only the VR group maintained significant ISVS improvement](simulation-skill-retention-two-month-follow-up.md) — related

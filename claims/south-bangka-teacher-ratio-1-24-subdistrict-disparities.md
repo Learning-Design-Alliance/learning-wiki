@@ -47,6 +47,3 @@ Documentary analysis of the Educational Profile 2020 of South Bangka reported in
 
 
 ## Related Claims
-- Teachers on substandard credentials are unequally distributed, concentrated in districts serving more low-income students — related
-- Shortage districts fill vacancies with substandard-credential teachers (55%), substitutes (24%), and out-of-field assignments (22%), with high-poverty districts using substandard credentials most — related
-- Every surveyed district filled some vacancies with underprepared teachers, and substandard credentials nearly tripled from 2012–13 to 2019–20 — related

@@ -27,7 +27,7 @@ sources:
 > **Currency** · newest study 2019 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i2` Mathematics improved significantly more in the combo and cognition groups than in the aerobic group (ηp2 = .096), with no difference between the two cognitively engaging groups. [→ Egger Fabienne 2019](#egger-fabienne-2019)
+`q3 i2` Mathematics improved significantly more in the combo and cognition groups than in the aerobic group (p = .001 and p = .002; ηp2 = .096 for the three-group comparison), with no difference between the two cognitively engaging groups. [→ Egger Fabienne 2019](#egger-fabienne-2019)
 
 ## Evidence
 
@@ -49,6 +49,6 @@ ANCOVA on standardized mathematics scores (Heidelberger Rechentest) pre-to-post 
 - [The three PA break conditions were successfully differentiated on physical exertion and perceived cognitive engagement, with equal pleasure across groups](pa-break-manipulation-check-validated.md) — related
 - [Physical activity, including brief aerobic exercise sessions, improves children's selective attention](physical-activity-improves-children-selective-attention.md) — related
 - [Exercise intensity differentially moderates acute exercise cognitive benefits, with moderate intensity favoring executive functions and high intensity favoring information processing](exercise-intensity-moderates-cognitive-benefits.md) — related
-- [Twenty weeks of classroom PA breaks did not significantly improve children's updating or inhibition regardless of cognitive engagement or exertion level](pa-breaks-no-updating-inhibition-gains.md) — related
+- [Children's updating and inhibition did not differ after 20 weeks of three types of classroom PA breaks varying in cognitive engagement and exertion](pa-breaks-no-updating-inhibition-gains.md) — related
 - [Executive functions in childhood benefit from moderate-to-vigorous intensity and aerobic physical activity interventions](mvpa-aerobic-pa-benefits-executive-functions.md) — related
 - [Moderate-to-vigorous physical activity improves cognitive function across the lifespan, with moderate-to-strong support](pa-improves-cognition-lifespan.md) — related

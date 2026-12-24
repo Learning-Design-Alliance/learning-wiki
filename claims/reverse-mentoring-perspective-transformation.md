@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Reverse mentoring promoted perspective transformation through experiential dialogue rather than simple knowledge transfer
-description: Reverse mentoring promoted perspective transformation through experiential dialogue rather than simple knowledge transfer
+title: "Across four small studies of reverse mentoring, participants described broadened perspectives, which the review attributes to experiential dialogue rather than knowledge transfer"
+description: "Across four small studies of reverse mentoring, participants described broadened perspectives, which the review attributes to experiential dialogue rather than knowledge transfer"
 id: reverse-mentoring-perspective-transformation
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 2
 ---
 
-# Reverse mentoring promoted perspective transformation through experiential dialogue rather than simple knowledge transfer
+# Across four small studies of reverse mentoring, participants described broadened perspectives, which the review attributes to experiential dialogue rather than knowledge transfer
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · review `r2` · `q2`

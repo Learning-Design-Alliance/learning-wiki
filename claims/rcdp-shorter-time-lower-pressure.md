@@ -45,7 +45,7 @@ Blinded post-training competency assessment in the same 24-resident RCT found "t
 
 
 ## Related Claims
-- [RCDP training with an ex vivo porcine intussusception model produces higher post-training theoretical and practical assessment scores than traditional teaching methods in radiology residents](rcdp-exvivo-model-higher-air-enema-scores.md) — related
+- [RCDP training produces higher post-training theoretical and practical air enema scores than traditional teaching methods in radiology residents when both use an ex vivo porcine intussusception model](rcdp-exvivo-model-higher-air-enema-scores.md) — related
 - [RCDP training yields larger pre-to-post improvement effect sizes than TTM for theoretical and practical air enema scores](rcdp-larger-prepost-effect-sizes.md) — related
-- [RCDP implementation involves more feedback cycles and longer instructor contact than TTM, with no difference in number of repeated operations](rcdp-more-feedback-cycles-same-repetitions.md) — related
+- [RCDP training involved more feedback cycles than TTM, with no difference in number of repeated operations](rcdp-more-feedback-cycles-same-repetitions.md) — related
 - [Rapid cycle deliberate practice improves neonatal resuscitation performance and confidence compared with standard training](rcdp-improves-neonatal-resuscitation-performance.md) — a broader claim this one bears on

@@ -1,7 +1,7 @@
 ---
 type: claim
-title: The catalytic keyword-testing interaction emerged with two rounds of retrieval practice but was absent with four rounds (Experiment 3)
-description: The catalytic keyword-testing interaction emerged with two rounds of retrieval practice but was absent with four rounds (Experiment 3)
+title: "The planned catalytic keyword-testing contrast was significant with two rounds of retrieval practice but not with four; at two rounds the overall interaction was only marginal (Experiment 3)"
+description: "The planned catalytic keyword-testing contrast was significant with two rounds of retrieval practice but not with four; at two rounds the overall interaction was only marginal (Experiment 3)"
 id: catalytic-interaction-limited-to-low-testing-dose
 status: review
 generated:
@@ -28,7 +28,7 @@ sources:
     rigour: 2
 ---
 
-# The catalytic keyword-testing interaction emerged with two rounds of retrieval practice but was absent with four rounds (Experiment 3)
+# The planned catalytic keyword-testing contrast was significant with two rounds of retrieval practice but not with four; at two rounds the overall interaction was only marginal (Experiment 3)
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r2` · `q3` · `i1`–`i2`

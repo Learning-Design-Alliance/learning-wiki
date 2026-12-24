@@ -1,7 +1,7 @@
 ---
 type: claim
-title: AI-based educational interventions for students with Down syndrome show a large pooled effect on learning measures (g = 2.00), but the estimate is imprecise and exploratory
-description: AI-based educational interventions for students with Down syndrome show a large pooled effect on learning measures (g = 2.00), but the estimate is imprecise and exploratory
+title: "The pooled estimate for AI-based educational interventions on learning in students with Down syndrome is large (g = 2.00) but not statistically significant (95% CI −0.89 to 4.90), so no effect is established"
+description: "The pooled estimate for AI-based educational interventions on learning in students with Down syndrome is large (g = 2.00) but not statistically significant (95% CI −0.89 to 4.90), so no effect is established"
 id: ai-ds-interventions-pooled-g-2-imprecise
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 2
 ---
 
-# AI-based educational interventions for students with Down syndrome show a large pooled effect on learning measures (g = 2.00), but the estimate is imprecise and exploratory
+# The pooled estimate for AI-based educational interventions on learning in students with Down syndrome is large (g = 2.00) but not statistically significant (95% CI −0.89 to 4.90), so no effect is established
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · quant-synthesis `r2` · `q2`

@@ -48,7 +48,6 @@ Independent-samples t-test comparing male (n = 388) and female (n = 722) student
 - [Gender](../learner-variables/gender.md) — predictor: outcomes differ by group: a gap reflecting circumstances and treatment, not a cause
 
 ## Related Claims
-- Male students are significantly more work-avoidant than female students in the project-based course, with no gender differences on the other measures — related
 - [Male students report significantly higher overall technological self-efficacy than female students (p = 0.001)](overall-gender-gap-technological-confidence.md) — related
 - [Female student teachers score significantly higher on performance goal orientation than male students, with no gender differences on the other dimensions](gender-performance-goal-orientation-females-higher.md) — related
 - [Gender differences in AI perception scores appear only in the overall score and attitudes dimension, with males scoring higher](gender-differences-ai-perceptions-limited-dimensions.md) — related
@@ -56,13 +55,11 @@ Independent-samples t-test comparing male (n = 388) and female (n = 722) student
 - [Gender, age and English proficiency show nuanced group differences in chatbot attitudes and concerns](gender-age-proficiency-chatbot-differences.md) — related
 - [After gamified security training, female students gave more positive confidence and format-preference ratings than male students (descriptive survey percentages, no inferential test)](gender-differences-gamified-security-training.md) — related
 - [Male faculty report modestly higher self-perceived GenAI knowledge than female faculty in TK and TPK, with small effect sizes](gender-differences-technological-genai-knowledge-small-effects.md) — related
-- Gender was not significantly correlated with social–emotional competence in this sample, though it functioned as a moderator — related
 - [Perceived learning outcomes differ across grades only in the skill application dimension, with first-year students scoring significantly higher than second-year students](grade-differences-limited-to-skill-application-first-year-higher.md) — related
 - [Student gender showed no detectable effect on rubric-based teaching quality scores, though the analysis was underpowered](gender-no-detectable-effect-underpowered.md) — related
 - [The technological gender gap emerges only within Technology-oriented pathways, with parity in Arts and Sciences](gender-gap-emerges-only-in-technology-pathway.md) — related
 - [Female students performed significantly worse than male students overall, and learning effects of experience were higher for male students](gender-differences-legal-exam-performance.md) — related
 - [Gender disparities in CT education show a very small but statistically significant overall effect favoring males (g = 0.106)](small-significant-gender-gap-ct-overall.md) — related
-- All dimensions of perceived learning outcomes differ significantly across major categories, with Education, Food/Pharmaceuticals and Transportation students scoring higher than Civil Engineering, Biology/Chemical and Electronics students — related
 - [No gender differences in writing self-efficacy were found in any included postsecondary study](no-gender-differences-writing-self-efficacy.md) — related
 - [The exam playbook intervention showed no statistically significant treatment-effect differences by gender, race, class standing, or prior performance](exam-playbook-no-subgroup-treatment-differences.md) — related
 - [The review reports that highly competent PALs increased learners' application of acquired knowledge while low-competent PALs increased self-efficacy](pal-competency-self-efficacy-application-tradeoff.md) — related
@@ -99,7 +96,6 @@ Independent-samples t-test comparing male (n = 388) and female (n = 722) student
 - [Evaluation scores differed significantly by demographics: female, younger, and undergraduate students rated e-learning quality higher](elearning-quality-demographic-differences.md) — reports the opposite
 - [Graduating GPA did not differ significantly between male and female students except within the Makrumah pathway, where male students performed better](no-gender-gpa-difference-except-makrumah.md) — related
 - [Satisfaction with the computer laboratory was the most favorably rated e-Learning component while satisfaction with teaching faculty was the least rated, with significant differences by gender, school, age and year of study](ghana-elearning-satisfaction-lab-highest-faculty-lowest.md) — related
-- Pre-test OSCE scores differed by age and gender, but post-test scores did not — related
 - [Self-confidence levels did not differ significantly by GPA, gender, or university](cxr-confidence-no-differences-gpa-gender-university.md) — related
 - [Gender is not a significant predictor of first-term academic performance in any of the analyzed degrees](gender-not-significant-predictor-api.md) — related
 - [No gender difference in any of the six GAP-test competence domains among medical students](no-gender-difference-gap-test-domains.md) — possibly the same claim (merge candidate)
@@ -110,7 +106,7 @@ Independent-samples t-test comparing male (n = 388) and female (n = 722) student
 - [No gender, ethnicity, or major differences emerged in pre-post self-efficacy scores in the MI courses](no-gender-ethnicity-major-self-efficacy-differences.md) — related
 - [Alternative midterm exam aggregation methods show no consistent differential benefit for female versus male students, leaving sex grade gaps unchanged](aggregation-methods-no-sex-equity-effect.md) — related
 - [Male and female students did not differ significantly in any of the questions about students' views towards early clinical exposure](ece-attitudes-no-gender-differences.md) — related
-- [MANCOVA showed no statistically significant effects of sex, age, or grade on scientific awareness and research innovation capabilities, with the independent variables accounting for most outcome variance](mancova-covariates-null-variance-explained.md) — related
 - [Detection rates of >2 h/d screen time differ significantly by gender among left-behind children aged 3–6](screen-time-gender-difference-detection-rate-left-behind-children.md) — related
 - [No significant differences in students' learning or self-efficacy scores by gender, academic year, or age](no-gender-year-age-differences-learning-self-efficacy.md) — related
 - [Group differences in perceived scientific inquiry competence did not vary by gender in this study](dmg-stem-pbl-no-gender-moderation.md) — related
+- [Male faculty reported higher baseline self-efficacy for designing a study than female faculty, with no other significant self-efficacy differences by gender or URM status](male-faculty-higher-study-design-self-efficacy.md) — related

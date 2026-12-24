@@ -58,4 +58,4 @@ The article recommends that researchers and educators stop treating shortness as
 -
 
 ## Key Sources
-- Yidi Zhang, Jindi Wang, Pedro Bem-Haja, Zhipeng Li, Lei Shi, Thomas K. F. Chiu. (2026). Educational Short Videos: Bibliometric Trends, Thematic Structure, and Operationalisation. https://www.google.com/search?q=Educational+Short+Videos+Bibliometric+Trends+Thematic+Structure+and+Operationalisation
+- Yidi Zhang, Jindi Wang, Pedro Bem-Haja, Zhipeng Li, Lei Shi, Thomas K. F. Chiu. (2026). Educational Short Videos: Bibliometric Trends, Thematic Structure, and Operationalisation. [doi:10.48550/arXiv.2608.06932](https://doi.org/10.48550/arXiv.2608.06932)

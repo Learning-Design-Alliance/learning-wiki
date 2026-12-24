@@ -79,6 +79,6 @@ Moderated multiple linear regressions in Study 2 predicted the z-standardised pr
 ## Related Claims
 - [Recruiting students in inclusive classes for evaluating RP teacher training was feasible, but pre-post attrition was high](feasible-recruitment-high-attrition-rp-studies.md) — related
 - [Students with and without suspected or diagnosed SEND did not differ significantly in climate, victimisation, or inclusion at pre-test](no-send-differences-climate-victimisation-inclusion.md) — related
-- At pre-test, intervention-group students rated the student-teacher relationship scale higher than control-group students (r = 0.22) — related
 - [Shifting to restorative practices reduced exclusionary discipline and its racial disparities while improving climate and achievement](restorative-practices-reduce-exclusionary-discipline.md) — reports the opposite
-- [A 12-week structured counselor–teacher collaboration program significantly improves teacher-perceived inclusive school climate compared with routine practice in inclusive junior secondary schools](sctc-improves-inclusive-school-climate.md) — related
+- [Teachers in schools running a 12-week structured counselor–teacher collaboration program rated inclusive school climate higher than teachers in matched schools with routine practice](sctc-improves-inclusive-school-climate.md) — related
+- [Post-intervention t-tests found no significant differences between comic-workshop and control groups in Learning for all students, Classroom climate, or Collaborative learning (d = 0.36–0.50), with too little power to detect moderate effects](post-test-null-dimensions-underpowered.md) — related

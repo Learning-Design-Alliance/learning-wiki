@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Over four months and four sessions, LLM-group participants performed worse than Brain-only participants at neural, linguistic, and scoring levels
-description: Over four months and four sessions, LLM-group participants performed worse than Brain-only participants at neural, linguistic, and scoring levels
+title: "The authors conclude that over four sessions LLM-group essay writers performed worse than Brain-only writers at neural, linguistic and scoring levels, though the LLM group swapped tools in session 4"
+description: "The authors conclude that over four sessions LLM-group essay writers performed worse than Brain-only writers at neural, linguistic and scoring levels, though the LLM group swapped tools in session 4"
 id: llm-group-worse-neural-linguistic-scoring-four-sessions
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 1
 ---
 
-# Over four months and four sessions, LLM-group participants performed worse than Brain-only participants at neural, linguistic, and scoring levels
+# The authors conclude that over four sessions LLM-group essay writers performed worse than Brain-only writers at neural, linguistic and scoring levels, though the LLM group swapped tools in session 4
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
 > **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Across the four sessions, LLM-group participants performed worse than Brain-only counterparts at all reported levels: neural, linguistic, and scoring. [→ Nataliya Kosmyna 2025](#nataliya-kosmyna-2025)
+`q2 i?` The authors conclude that, over four sessions, LLM-group participants performed worse than Brain-only counterparts at neural, linguistic and scoring levels; their own results table says the LLM-to-Brain essays in session 4 were scored high by both the AI judge and human teachers. [→ Nataliya Kosmyna 2025](#nataliya-kosmyna-2025)
 
 ## Evidence
 
@@ -37,7 +37,7 @@ Nataliya Kosmyna, Eugene Hauptmann, Ye Tong Yuan, Jessica Situ, Xian-Hao Liao, A
 
 `q2 · i?` · `causal · r1`
 
-Longitudinal comparison across the four sessions conducted over four months with the same group assignments (54 participants in sessions 1-3, 18 completing session 4). The article states the LLM group "performed worse than their counterparts in the Brain-only group at all levels". No effect sizes are printed.
+Longitudinal comparison over four months: 54 participants kept the same group in sessions 1-3, and the 18 who completed session 4 were switched (LLM users wrote without tools, Brain-only writers used the LLM). The article states the LLM group "performed worse than their counterparts in the Brain-only group at all levels". No effect sizes are printed.
 
 > "the LLM group's participants performed worse than their counterparts in the Brain-only group at all levels: neural, linguistic, scoring."
 

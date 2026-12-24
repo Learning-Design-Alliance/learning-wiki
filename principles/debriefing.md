@@ -25,7 +25,7 @@ sources:
 # Debriefing
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 50 claims (31 for, 17 mixed, 2 against) · 63 studies (20 causal, 15 review, 13 quant-synthesis, 7 qualitative, 4 design, 2 associational, 2 theoretical), `q1`–`q4` · 11 of 63 report an effect size · 39 claims rest on one study
+> **Evidence** · 49 claims (30 for, 17 mixed, 2 against) · 62 studies (20 causal, 15 review, 13 quant-synthesis, 7 qualitative, 3 design, 2 associational, 2 theoretical), `q1`–`q4` · 11 of 62 report an effect size · 38 claims rest on one study
 
 ## Conditional relationship
 
@@ -132,7 +132,7 @@ Claims about debriefs or group reflection that the earlier page did not cite, an
 - [Students' evaluation of group processing as a positive contribution to learning increased significantly from the beginning to the end of the course and again to the time of survey](../claims/group-processing-perceived-value-increases-over-time.md) [+W]: retrospective ratings by 46 former seminar students of a recurring group-reflection routine (5.4 → 8.6 → 8.9 on a 10-point scale). Bears on repeating debriefs across a course as a routine learners come to value; associational, self-report.
 - [Feedback improves learning by a medium amount on average, but its effect varies widely with the information it carries, and a substantial share of feedback effects are negative](../claims/feedback-improves-learning.md) [~S]: the general feedback claim behind step 8; the warning that over a third of feedback interventions made performance worse is the reason a debrief's feedback must carry usable information.
 - [Metacognitive prompts improve learning](../claims/metacognitive-prompts-improve-learning.md) [+M]: prompts to plan, monitor and evaluate in computer-based environments (g = 0.40), stronger when task-specific, adaptive and paired with feedback; used above only for the self-paced row.
-- [Video evidence in VAD increased participants' acceptance of feedback and its credibility, reducing disputes over whether critical observations were correct](../claims/video-evidence-increases-feedback-acceptance.md) [+W] — attached 2026-10-18 from Stefan A. Schreder et al. (2025), which proposed "Implement video-assisted debriefing with careful facilitation that balances positive and negative feedback to protect psychological safety".
+- [Participants and facilitators felt that video evidence in VAD made feedback more credible and easier to accept, with fewer disputes over whether critical observations were correct](../claims/video-evidence-increases-feedback-acceptance.md) [+W] — attached 2026-10-18 from Stefan A. Schreder et al. (2025), which proposed "Implement video-assisted debriefing with careful facilitation that balances positive and negative feedback to protect psychological safety".
 - [Structured briefing and debriefing were largely absent from studies showing stress-impaired performance, and may contribute to impaired outcomes](../claims/briefing-debriefing-absent-impaired-studies.md) [+W] — attached 2026-10-31 from Vage A et al. (2024), which proposed "Design simulation courses with structured briefing and debriefing and avoid relying on extensively stressful content as a learning tool".
 - [Participants perceive manikin death as reflecting inadequate resuscitation, but facilitator reassurance and debriefing resolve this](../claims/death-perceived-as-failure-mitigated-by-debrief.md) [+W] — attached 2026-10-31 from Apara Teleireoluwa et al. (2024), which proposed "Debriefs after paediatric manikin death need skilled facilitation with designated time for emotional and communication discussion"; tests this page's relationship.
 - [Focus-group participants in the RLC group attributed their improvements to the model's learner-centred, incremental reflective structure, psychological safety, and support for equitable participation in multicultural groups](../claims/qualitative-rlc-incremental-psychological-safety.md) [+W] — attached 2026-11-06 from Almomani Emad et al. (2025), which proposed "Offer structured, scaffolded debriefing models like RLC especially to junior or less experienced staff".
@@ -150,7 +150,7 @@ Claims about debriefs or group reflection that the earlier page did not cite, an
 - [In the pig transport role play, students only recognise the performative impact of their own behaviour when observers report it back to them](../claims/observer-feedback-reveals-performative-impact.md) [+W] — attached 2026-11-10 from Doorn Neelke N. (2011), which proposed "Every role play should include a systematic plan for observation and feedback, preferably by the students themselves"; tests this page's relationship.
 - [Affiliation declined from pre-test to post-test in the medical debriefing group but did not change from pre-test to post-test in the TeamGAINS group](../claims/affiliation-declines-medical-debriefing-unchanged-teamgains.md) [~M] — attached 2026-12-02 from Eismann H et al. (2019), which proposed "Use TeamGAINS-style debriefing covering non-technical skills in medical student simulation courses to avoid negative affiliation effects".
 - [Debriefing significantly moderates the effect of IVR experience on behavioral performance but not on knowledge acquisition](../claims/debriefing-moderates-ivr-behavior-not-knowledge.md) [~W] — attached 2026-12-22 from Qinna Feng et al. (2021), which proposed "Four-stage individualized debriefing strategy for IVR-based instruction"; tests this page's relationship.
-- [Debriefing raises both interpretation and decision-making knowledge scores, with a larger effect on decision making](../claims/debriefing-effect-decision-making-greater-than-interpretation.md) [+W] — attached 2026-12-22 from Qinna Feng et al. (2021), which proposed "Four-stage individualized debriefing strategy for IVR-based instruction"; tests this page's relationship.
+- [After an IVR pedestrian lesson, debriefed children scored higher on interpretation and especially decision-making questions, but their overall knowledge gain from pretest was not significantly larger](../claims/debriefing-effect-decision-making-greater-than-interpretation.md) [+W] — attached 2026-12-22 from Qinna Feng et al. (2021), which proposed "Four-stage individualized debriefing strategy for IVR-based instruction"; tests this page's relationship.
 
 ## Objective and learner-valued goal
 
@@ -170,7 +170,7 @@ A good debrief conversation, a correct stated change, the next performance, dela
 - [In one design report on 25 cybersecurity tabletop exercises, the authors observed that trainees consistently wanted more debriefing time than the schedule allowed](../claims/reflection-debriefing-time-underscheduled.md) [+W]
 - [All interviewed facilitators preferred video-assisted debriefing over verbal debriefing because video allowed precise, objective feedback that they felt participants accepted more readily across differences in hierarchy](../claims/facilitators-prefer-vad-objective-feedback.md) [~W]
 - [In the debriefings, students who observed a scenario via live video join facilitators in attempts to reconceptualise the experiences expressed by scenario participants, using audiovisual appearances as a resource](../claims/peer-students-reconceptualisation-supported.md) [+W]
-- [Implementing VAD raised facilitator cognitive demand, debriefing time, and attention competition with the video, with segment-search time greater in lower-tech VAD](../claims/vad-implementation-costs-facilitator-cognitive-load.md) [~W]
+- [Facilitators reported that video-assisted debriefing added cognitive demand and drew attention from their explanations, and participants noticed longer debriefings, especially while segments were located in lower-tech VAD](../claims/vad-implementation-costs-facilitator-cognitive-load.md) [~W]
 - [Reflections immediately following the events of interest facilitate greater and more situated recall and precision](../claims/immediate-reflection-situated-recall.md) [+W]
 - [Debriefing presence shows a numerical trend toward stronger knowledge gains but the subgroup difference is not significant](../claims/ivr-debriefing-knowledge-subgroup-trend.md) [~W]
 - [Feedback and debriefing are the most important educational components of simulation-based learning in cardiac arrest education](../claims/feedback-debriefing-most-important-simulation-components.md) [+W]
@@ -179,7 +179,6 @@ A good debrief conversation, a correct stated change, the next performance, dela
 - [Roundtable debriefing in the emergency department produced no statistically significant reduction in patient fall rates](../claims/roundtable-debriefing-no-fall-reduction.md) [-W]
 - [Trainees valued grief training activities involving reflection, debriefing with peers and the direct involvement of bereaved caregivers](../claims/trainees-value-reflective-and-bereaved-caregiver-involvement.md) [+W]
 - [CHW trainees value real-time SP feedback and debriefing for refining MI techniques and deepening learning](../claims/chws-value-sp-feedback-and-debriefing-in-mi-simulation-training.md) [+W]
-- [Pre-class preparation (93.5%) and instructor debriefings (93.6%) were rated highly effective](../claims/preclass-and-debrief-ratings-pilot.md) [+W]
 
 ## Related Principles
 - [Purposeful Reflection](reflection.md) — debriefing is one of the most structured forms of reflection after action
@@ -217,6 +216,7 @@ A good debrief conversation, a correct stated change, the next performance, dela
 - [Written reflection homework discussed in the group at the next session](../strategies/written-reflection-homework-group-discussion.md)
 - [Give individualized verbal feedback on written reflections using the Ask-Tell-Ask model the day after each reflective activity](../strategies/ask-tell-ask-verbal-feedback-on-reflections.md)
 - [Use structured debriefing sessions that connect skill performance to Bjørk's model concepts](../strategies/structured-debriefing-bjork-model-reflection.md)
+- [What, so what, now what guiding questions for clinical reflection](../strategies/what-so-what-now-what-guiding-questions-clinical-reflection.md)
 
 ## Key Sources
 - Cheng, A., Grant, V., Dieckmann, P., Arora, S., Robinson, T., & Eppich, W. (2015). Faculty development for simulation programs. *Simulation in Healthcare, 10*(4), 217-222. [doi:10.1097/SIH.0000000000000090](https://doi.org/10.1097/SIH.0000000000000090)

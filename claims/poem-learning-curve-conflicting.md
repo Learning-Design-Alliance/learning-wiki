@@ -66,5 +66,4 @@ The review reports this animal-model study as cited evidence informing the Japan
 ## Related Claims
 - [Methods and terminology used to define the point at which the robot-assisted learning curve is overcome are inconsistent and often lack statistical validation](inconsistent-thresholds-terminology-learning-curve-overcome.md) — a broader claim this one bears on
 - [Learning curve estimates in robot-assisted surgery vary substantially between studies of the same procedure and are subject to considerable uncertainty](robotic-learning-curve-estimates-heterogeneous-uncertain.md) — a broader claim this one bears on
-- Prior studies of the robot-assisted sacrocolpopexy learning curve report considerably higher proficiency case numbers than this study, with heterogeneous analysis methods — a broader claim this one bears on
 - [A plateau in performance does not necessarily equate to high-quality performance, so 'overcome' thresholds may misrepresent surgeon mastery](plateau-does-not-equate-high-quality-performance.md) — related

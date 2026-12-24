@@ -66,5 +66,4 @@ CTT internal-consistency analysis of the pretest data found alpha = 0.373, lower
 
 ## Related Claims
 - [Most LPCA items meet CTT difficulty and discrimination criteria, but nine items show low discriminating power and items 18 and 28 violate IRT monotonicity](lpca-flagged-items-low-discrimination.md) — related
-- The 2-PL model is the best-fitting IRT model for the LPCA dataset — related
 - [CTT and IRT produce statistically comparable student ability estimates on the LPCA at the test level](ctt-irt-comparable-lpcb-ability-estimates.md) — related

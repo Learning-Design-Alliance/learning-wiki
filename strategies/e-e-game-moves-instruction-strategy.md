@@ -53,4 +53,4 @@ The article's analysis of the estimation epistemic game implies instructors can 
 -
 
 ## Key Sources
-- Bahar Modir, Paul W. Irving, Steven F. Wolf, and Eleanor C. Sayre. (2013). Learning about the Energy of a Hurricane System through an Estimation Epistemic Game. https://scholar.google.com/scholar?q=Learning+about+the+Energy+of+a+Hurricane+System+through+an+Estimation+Epistemic+Game
+- Bahar Modir, Paul W. Irving, Steven F. Wolf, and Eleanor C. Sayre. (2013). Learning about the Energy of a Hurricane System through an Estimation Epistemic Game. [doi:10.48550/arXiv.1407.3243](https://doi.org/10.48550/arXiv.1407.3243)

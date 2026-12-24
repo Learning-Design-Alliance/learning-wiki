@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Average reading comprehension accuracy is lowest in the Mandarin music condition for both listening-habit groups
-description: Average reading comprehension accuracy is lowest in the Mandarin music condition for both listening-habit groups
+title: "With Mandarin-lyric music, average reading comprehension accuracy was below no music for both listening-habit groups, and significantly below English-lyric music only for non-listeners"
+description: "With Mandarin-lyric music, average reading comprehension accuracy was below no music for both listening-habit groups, and significantly below English-lyric music only for non-listeners"
 id: mandarin-lyrics-lowest-average-accuracy
 status: review
 generated:
@@ -24,15 +24,15 @@ sources:
     rigour: 2
 ---
 
-# Average reading comprehension accuracy is lowest in the Mandarin music condition for both listening-habit groups
+# With Mandarin-lyric music, average reading comprehension accuracy was below no music for both listening-habit groups, and significantly below English-lyric music only for non-listeners
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 2 studies · 2 causal `r2` · `q3`
 > **Currency** · newest study 2024 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i?` For non-listeners, accuracy with Mandarin music was significantly lower than with English music (t (58) = −45.508) and with no music (t (58) = −150.401). [→ Sun Y 2024](#sun-y-2024)
-`q3 i?` For listeners, accuracy with Mandarin music was significantly lower than with no music (t (58) = −14.524). [→ Sun Y 2024 (2)](#sun-y-2024-2)
+`q3 i?` For non-listeners, accuracy with Mandarin music was significantly lower than with English music (mean difference −0.142) and with no music (mean difference −0.467). [→ Sun Y 2024](#sun-y-2024)
+`q3 i?` For listeners, accuracy with Mandarin music was slightly but significantly lower than with no music (mean difference −0.045, 95% CI [−0.086, −0.003]); no significant difference from English music was reported. [→ Sun Y 2024 (2)](#sun-y-2024-2)
 
 ## Evidence
 
@@ -42,7 +42,7 @@ Sun Y, Sun C, Li C, Shao X, Liu Q and Liu H (2024) Impact of background music on
 
 `q3 · i?` · `causal · r2`
 
-Post hoc comparisons among music conditions within the non-listener groups of the formal experiment: "the accuracy rates while listening to Mandarin music are significantly lower than with English music [t (58) = −45.508, p < 0.001]" and lower than with no music.
+Post hoc comparisons among music conditions within the non-listener groups of the formal experiment: "the accuracy rates while listening to Mandarin music are significantly lower than with English music [t (58) = −45.508, p < 0.001]" and lower than with no music. The mean differences were −0.142 and −0.467; the printed t values are too large for these differences and group sizes (15 per cell).
 
 > "post hoc analyses revealed the accuracy rates while listening to Mandarin music are significantly lower than with English music [t (58) = −45.508, p < 0.001] and significantly lower than accuracy rates with no music [t (58) = −150.401, p < 0.001]"
 
@@ -52,16 +52,16 @@ Sun Y, Sun C, Li C, Shao X, Liu Q and Liu H (2024) Impact of background music on
 
 `q3 · i?` · `causal · r2`
 
-Post hoc comparison within the listener groups of the same experiment: "the accuracy rates while listening to Mandarin music are significantly lower than accuracy rates with no music [t (58) = −14.524, p < 0.001]"; the printed mean difference was −0.045.
+Post hoc comparison within the listener groups of the same experiment: "the accuracy rates while listening to Mandarin music are significantly lower than accuracy rates with no music [t (58) = −14.524, p < 0.001]"; the printed mean difference was −0.045 (95% CI [−0.086, −0.003]), an interval that does not fit the printed t value.
 
 > "For the listener, post hoc analyses revealed the accuracy rates while listening to Mandarin music are significantly lower than accuracy rates with no music [t (58) = −14.524, p < 0.001]."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Several post hoc t values cannot be right: t(58) = -150.401 for a mean difference of -0.467 and t(58) = -14.524 for a difference of -0.045 with 95% CI [-0.086, -0.003], in comparisons of cells with 15 participants each (30 per comparison, not 60).
 
 ## Related Claims
-- [Baseline reading comprehension did not differ across the three music groups before the experiment](baseline-comprehension-equal-across-music-groups.md) — related
 - [Pop music with lyrics lowers reading comprehension accuracy compared to no music](lyrics-music-lowers-reading-comprehension.md) — a broader claim this one bears on
 - [Non-listeners show lower reading comprehension accuracy than listeners when music is present](non-listeners-more-disrupted-by-lyrical-music.md) — related
 - [Music type by text language interaction: same-language lyrics reduce reading comprehension accuracy more than different-language lyrics](same-language-lyrics-greater-reading-distraction.md) — related
 - [Background music with lyrics impaired reading comprehension and listening performance, especially under high linguistic load](lyrical-bgm-interference.md) — a broader claim this one bears on
+- [Background music with lyrics lowers recall and reading comprehension relative to silence, with smaller and less consistent decrements for instrumental music, a mini-review reports](lyrical-music-recall-reading-costs-esports-review.md) — related

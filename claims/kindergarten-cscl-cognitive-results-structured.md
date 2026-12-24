@@ -45,6 +45,4 @@ Editorial summary of Eun Mee Lim's study of computer-supported collaborative int
 
 
 ## Related Claims
-- CSCL relations matter in two ways: interventions informed by empirical studies can support collaboration, and CSCL environments can foster key competencies — a broader claim this one bears on
-- Affordances of technology for collaborative learning are created through design to the extent that appropriate principles have been applied in an effective way — related
 - [The authors conclude from students' questionnaire self-reports that collaboration can be cultivated through project-based learning](pbl-cultivates-collaboration.md) — related

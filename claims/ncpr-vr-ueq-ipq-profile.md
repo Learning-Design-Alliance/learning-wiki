@@ -46,7 +46,6 @@ Descriptive UEQ and IPQ results from the feasibility study (n = 32), scored per 
 
 
 ## Related Claims
-- Users rated the pediatric endocrinology e-learning tool positively across all six UEQ categories, with attractiveness and stimulation highest and dependability lowest — related
 - [Perceived usefulness and realism are the most common UX dimensions assessed, with less experienced users rating usefulness more positively](ux-usefulness-realism-dominant-dimensions.md) — related
 - [The simulation model demonstrated high usability across all six UEQ domains, with attractiveness rated highest and excellent internal consistency (Cronbach's alpha = 0.91)](sbml-probing-simulator-ueq-usability.md) — related
 - [The EyelearnMR platform received positive User Experience Questionnaire evaluations for attractiveness, efficiency, dependability, stimulation, and novelty, with perspicuity neutral](eyelearnmr-positive-ueq-evaluations.md) — related
@@ -56,6 +55,8 @@ Descriptive UEQ and IPQ results from the feasibility study (n = 32), scored per 
 - [Users rate the CAE Vimedix simulator's physical characteristics and image sharpness positively but rate realism and direct transferability of its display to real conditions lower](vimedix-realism-transferability-lower-ratings.md) — related
 - [Nursing students rated the ESNPNSD positively on all six UEQ dimensions](esnpnsd-positive-ueq-scores-all-dimensions.md) — related
 - [Sense of presence in the 3D mode was moderate (involvement, realism, and spatial presence below 5 out of 7) with no differences between groups, attributed to a static virtual world](rineo-3d-presence-moderate-static-world.md) — related
-- PXI results indicate moderately high player experience with audiovisual appeal highest — related
 - [Personalization did not improve Attractiveness ratings, and no significant effects were found on the Stimulation subscale](personalization-no-enjoyment-benefit.md) — related
 - [The IVR application performed better than average on all IPQ subscales compared to igroup database reference data](ivr-ipq-above-average-presence.md) — reports the opposite
+- [Background scent shows no significant effect on self-reported involvement or experienced realism in a VR vocabulary task](background-scent-no-effect-vr-involvement-realism.md) — related
+- [Audio and visual format did not significantly change simulator sickness or most presence ratings in a virtual classroom; only experienced realism differed](virtual-classroom-format-presence-sickness-null.md) — related
+- [Interaction technique makes no significant difference to students’ reported presence, hedonic quality or errors when working with a chart in VR](vr-chart-interaction-technique-no-detected-difference-presence-hedonic-errors.md) — related

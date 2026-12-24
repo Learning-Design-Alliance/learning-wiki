@@ -10,10 +10,10 @@ generated:
 evidence_strength: moderate
 newest_evidence: 1916
 sources:
-  - id: godfrey-h-thomson-1916
-    resource: "https://scholar.google.com/scholar?q=%22A+Hierarchy+without+a+General+Factor%22"
-    title: "Godfrey H. Thomson. (1916). A Hierarchy without a General Factor. British Journal of Psychology, VIII, Part 3. https://scholar.google.com/scholar?q=%22A+Hierarchy+without+a+General+Factor%22"
-    author: Godfrey H. Thomson
+  - id: thomson-1916
+    resource: "https://doi.org/10.1111/j.2044-8295.1916.tb00133.x"
+    title: "Thomson, G. H. (1916). A hierarchy without a general factor 1. *British Journal of Psychology, 1904-1920, 8*(3), 271-281. [doi:10.1111/j.2044-8295.1916.tb00133.x](https://doi.org/10.1111/j.2044-8295.1916.tb00133.x)"
+    author: Thomson, G. H.
     q: 2
     i: "?"
     kind: theoretical
@@ -27,13 +27,13 @@ sources:
 > **Currency** · newest study 1916 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` A hierarchy of correlations among ten tests, built from 109 specific and 36 overlapping group factors with none running through all ten tests, differs from a perfect hierarchy containing a General Factor by an average of only 0.016. [→ Godfrey H. Thomson 1916](#godfrey-h-thomson-1916)
+`q2 i?` A hierarchy of correlations among ten tests, built from 109 specific and 36 overlapping group factors with none running through all ten tests, differs from a perfect hierarchy containing a General Factor by an average of only 0.016. [→ Thomson 1916](#thomson-1916)
 
 ## Evidence
 
-### Godfrey H. Thomson 1916
+### Thomson 1916
 
-Godfrey H. Thomson. (1916). A Hierarchy without a General Factor. British Journal of Psychology, VIII, Part 3. https://scholar.google.com/scholar?q=%22A+Hierarchy+without+a+General+Factor%22
+Thomson, G. H. (1916). A hierarchy without a general factor 1. *British Journal of Psychology, 1904-1920, 8*(3), 271-281. [doi:10.1111/j.2044-8295.1916.tb00133.x](https://doi.org/10.1111/j.2044-8295.1916.tb00133.x)
 
 `q2 · i?` · `theoretical · r3`
 

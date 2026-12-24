@@ -27,7 +27,7 @@ sources:
 > **Currency** · newest study 1998 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i?` Verification covariates did not account for a significant portion of prediction-task variance, F(1, 18) = 0.21, p > .6, indicating shallow and deep understanding dissociate. [→ Schwartz 1998](#schwartz-1998)
+`q3 i?` Verification covariates did not account for a significant portion of prediction-task variance, F(1, 18) = 0.21, p > .6; verification scores were near ceiling (93% average). [→ Schwartz 1998](#schwartz-1998)
 
 ## Evidence
 
@@ -45,7 +45,6 @@ ANCOVA in Experiment 1 used correct schema and encoding verifications as covaria
 
 
 ## Related Claims
-- [Across conditions, students made more encoding predictions than schema predictions on the transfer task](more-encoding-than-schema-predictions.md) — related
 - [Falsifiable hypothesis: unrestricted AI use on deep-processing tasks will produce a product–process dissociation—higher-rated assignments but lower unaided delayed transfer](h3-product-process-dissociation-hypothesis.md) — related
 - [Prior domain knowledge predicts learning outcomes but not, on average, learning gains](prior-knowledge-predicts-outcomes-not-gains.md) — related
 - [Masked and unmasked task performance tap different components of skilled reading](masked-unmasked-dissociation.md) — related

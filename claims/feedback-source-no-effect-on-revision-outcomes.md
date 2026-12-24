@@ -74,7 +74,6 @@ In the same ANCOVA, initial essay quality was a significant covariate, F(1, 64) 
 - [Expressed helpfulness of AI feedback showed no association with next essay reflection depth](helpfulness-no-association-next-reflection-depth.md) — related
 - [Dwell time on the essay correlates positively with the quality of revised essays as assessed by professors](dwell-time-on-essay-correlates-with-revision-quality.md) — related
 - [Developmental writing students' rubric-scored drafts improved significantly from first to revised draft across all feedback groups](drafts-improved-significantly-raters-scores.md) — related
-- The no-feedback control group also significantly improved grammatical accuracy from drafts to revisions — related
 - [AI-mediated and human-only feedback conditions showed no statistical difference on post-test learning scores, despite higher revision quality being associated with higher learning](no-post-test-difference-ai-mediated-feedback.md) — related
 - [MPOIS-coded student essays show speculative and motivational sentences declining after feedback while inference statements do not increase](mpois-essay-coding-shifts-speculation-down-inference-flat.md) — related
 - [Students did not show evidence of self-revising when asked to write short first drafts without a forced paired revision assignment](no-self-revision-without-forced-paired-assignment.md) — reports the opposite
@@ -82,3 +81,4 @@ In the same ANCOVA, initial essay quality was a significant covariate, F(1, 64) 
 - [The written peer feedback condition produced higher argumentative essay quality than the unwritten and managed conditions](written-peer-feedback-condition-superior-essay-quality.md) — reports the opposite
 - [Both AI-generated and teacher feedback produced higher revised-essay quality than a no-feedback control in undergraduate argumentative writing](ai-and-teacher-feedback-beat-control-revised-essay-quality.md) — related
 - [AI-generated feedback was statistically equivalent to teacher feedback on revised-essay quality within a prespecified ±0.35 SD margin](ai-feedback-equivalent-to-teacher-on-performance.md) — related
+- [Essay scores rise more in a writing section with immediate AI feedback and more revision cycles than in a section with teacher feedback returned after about ten days](essay-scores-rise-more-in-ai-feedback-section-than-delayed-teacher-feedback-section.md) — reports the opposite

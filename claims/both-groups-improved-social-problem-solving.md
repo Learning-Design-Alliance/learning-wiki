@@ -69,15 +69,11 @@ Dependent t-test within the 38 control children showed a significant pre-to-post
 
 ## Related Claims
 - [The TMPT Program improves 5-6-year-old children's social problem-solving skills relative to a control group](tmpt-program-improves-preschool-social-problem-solving.md) — related
-- Both control and experimental sixth-grade groups made statistically significant overall gains on the Lunar Phases Concept Inventory from pre to post — related
-- Both experimental and control groups improved their proportional reasoning scores from pretest to posttest — related
-- Students taught with the Target-Task Problem-Solving Model significantly outperformed lecture-method students on the Performance Test on Current Electricity — related
-- [Layered Curriculum activities produced a significant pre-to-post gain in experimental students' problem solving skills scores](layered-curriculum-prepost-gain.md) — related
+- [Problem solving skills scores of students taught with Layered Curriculum activities rose significantly from pre-test to post-test, while the control group's did not](layered-curriculum-prepost-gain.md) — related
 - [The same intervention significantly improved learners' problem-solving, with a medium practical effect (d = 0.6)](business-simulation-intervention-improves-problem-solving.md) — related
 - [The experimental group's gains were not sustained: at post-test 2 its problem recognition was lower than both the control group and its own post-test 1, and problem-solving showed no significant change](intervention-effect-not-sustained-without-continued-implementation.md) — related
 - [Experimental group students significantly outperformed control group students on the post-test of problem solving skills](layered-curriculum-posttest-group-difference.md) — related
 - [Within the experimental group, social skill scores increased significantly from pretest to posttest and follow-up](fss-psv-experimental-group-social-skill-increase.md) — related
-- The control group showed no significant change in problem-solving perceptions or achievement over the seven-week period — related
 - [Control-group children receiving only traditional pre-school education showed no significant pre-test to post-test change in social skills, psycho-social development or social problem solving](control-group-no-significant-social-development-change.md) — reports the opposite
 - [A systematic Values Education Programme raises pre-school children’s social skills, psycho-social development and social problem solving skills significantly more than regular pre-school education](values-education-programme-improves-preschool-social-development.md) — related
 - [Montessori method supported by a Social Skills Training Program improves kindergarten children's social problem-solving skills](montessori-social-skills-training-improves-social-problem-solving.md) — related

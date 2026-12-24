@@ -51,3 +51,4 @@ Research-team observations of the I Love Science! events; several parents report
 - [After SISTEM, caregivers significantly increased their understanding of early science learning and STEM careers and their confidence supporting their child's science learning](sistem-caregiver-beliefs-confidence-gains.md) — related
 - [Translation features in mobile apps enabled direct communication between educators and parents who speak languages other than English](app-translation-features-direct-communication.md) — related
 - [A bilingual robot speaking Spanish and English equally was essential for integrating Spanish and English speakers](bilingual-robot-integrates-language-diversity.md) — related
+- [Student clinicians and caregivers valued Spanish-language coaching materials but wanted a longer programme and more translation support](participants-value-spanish-coaching-want-longer-program-translation.md) — related

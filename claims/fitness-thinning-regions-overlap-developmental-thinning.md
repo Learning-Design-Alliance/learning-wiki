@@ -53,5 +53,4 @@ Narrative comparison in the Discussion situating the study's findings against pr
 - [Aerobic fitness group differences in cortical thickness are regionally specific, absent in middle frontal, middle temporal, and parietal areas](fitness-cortical-thickness-differences-regionally-specific.md) — related
 - [Higher fit preadolescent children show decreased cortical thickness in superior frontal, superior temporal, and lateral occipital cortex relative to lower fit children](higher-fit-children-decreased-cortical-thickness-frontal-temporal-occipital.md) — related
 - [Cortical thinning in anterior and superior frontal cortex is associated with better arithmetic achievement across all children](frontal-cortical-thinning-associated-better-arithmetic.md) — related
-- The authors hypothesize that brain-reading cortical thickness correlations are positive in early reading acquisition and negative at later, consolidated stages — related
 - [The authors attribute the yoga effects to physical-activity-related brain changes, while noting research on mechanisms in children is very limited](yoga-mechanism-brain-changes-hypothesis.md) — related

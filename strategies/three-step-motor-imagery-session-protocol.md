@@ -55,6 +55,7 @@ A structured mental-practice recipe in which athletes first use external imagery
 - [Mental imagery and mental chronometry drills to probe and develop spatial memory of a race track](visualization-mental-chronometry-track-memory-drills.md)
 - [Use imagery profiling to design tailored guided imagery interventions embedded in regular training](tailored-guided-imagery-intervention-strategy.md)
 - [Integrate 20 minutes of skill-specific PETTLEP imagery with 20 minutes of physical practice in youth soccer training sessions](pettlep-imagery-integrated-session-strategy.md)
+- [Daily 15-minute pre-bedtime imagery plus paced-breathing protocol with digital reminders for youth athletes](daily-imagery-breathing-bedtime-protocol.md)
 
 ## Examples
 -

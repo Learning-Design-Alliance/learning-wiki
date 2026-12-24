@@ -45,4 +45,3 @@ Questionnaire-based follow-up of participants conducted one month after the bios
 
 
 ## Related Claims
-- The CRI:SIS intervention was iteratively adapted 22 times over 12 months in response to evolving COVID-19 guidelines — related

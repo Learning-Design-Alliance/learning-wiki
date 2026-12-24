@@ -145,6 +145,7 @@ This pattern is scoped to a short routine embedded in a larger lesson. It is not
 - [Office-hours-experience lecture model: collaborative quantitative problem solving followed by Think-Pair-Share sequences whose answer choices model incorrect mathematical expressions](../designs/office-hours-experience-tps-quantitative-problem-solving-model.md)
 - [PjBL-TPS five-stage course model for enhancing creative thinking](../designs/pjbl-tps-five-stage-course-model.md)
 - [Think-Pair-Share as a three-phase cooperative learning strategy grounded in Vygotsky's social constructivist theory](../designs/think-pair-share-cooperative-strategy-vygotsky.md)
+- [Inquiry-then-worked-example strategy instruction with scaffolded THINK–PAIR–SHARE communication in a digital environment](../designs/digital-strategy-instruction-scaffolded-communication-pattern.md)
 
 ## Key Sources
 - Lyman, F. (1981). The responsive classroom discussion: The inclusion of all students. In A. Anderson (Ed.), *Mainstreaming digest* (pp. 109-113). University of Maryland.

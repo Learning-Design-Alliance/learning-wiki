@@ -52,3 +52,4 @@ Comparison of AI score distribution against a Gaussian reflecting Physics in Soc
 - [ChatGPT scores rose from V1 to V3 across assessment types in one uncontrolled pre-post study, with V3 achieving the highest average scores](rubric-integration-improves-chatgpt-scores.md) — related
 - [A randomly chosen GPT-4 essay from the study's prompts would achieve a First or Upper Second-Class grade 81.43% of the time, potentially advantaging weaker students](random-ai-essay-first-or-2-1-81-percent.md) — related
 - [Online Advanced Lab students perform comparably to in-person students on average, but with a broader performance distribution](online-advanced-lab-performance-comparable-broader-distribution.md) — related
+- [ChatGPT had the highest average effectiveness score (4.71 points) among the integrated AI tools, though the article does not say how the scores were obtained](chatgpt-highest-tool-effectiveness-rating.md) — related

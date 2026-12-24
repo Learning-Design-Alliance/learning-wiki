@@ -47,4 +47,3 @@ The review attributes this finding to Suppes and Ginsberg (1962) on children's c
 
 ## Related Claims
 - [Feedback Enhances Retrieval Practice](feedback-enhances-retrieval-practice.md) — related
-- Children's language is highly resistant to alteration by adult intervention, challenging a simple imitation theory — related

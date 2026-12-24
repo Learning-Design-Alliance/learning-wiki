@@ -48,7 +48,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (4 entries) · review `r3` · `q2`
-> **Currency** · newest study 2017 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2017 · 2 of 4 entries checked against their sources (automated) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` The chapter reports, citing Butler (2010, Experiment 1), that practicing retrieval enhanced performance on new final inference questions relative to restudying, and variable tests were no better than same tests. [→ Karpicke 2017](#karpicke-2017)
@@ -99,7 +99,7 @@ The chapter reports Eglington and Kang (2016), who reused Tran et al.'s material
 > "Eglington and Kang used Tran et al. ’s materials and found positive effects of retrieval practice on ﬁnal inference performance when subjects studied the sentences simultaneously and when they practiced free recall."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: src_001.txt is cut off at about 120,000 characters, partway through section 2.27.6.2, so the sections behind classroom-quizzing-improves-exam-performance-across-grades-and-content, students-report-classroom-retrieval-practice-helps-learning-and-reduces-exam-nervousness, whether-element-interactivity-limits-retrieval-practice-effects-is-contested and two entries of retrieval-practice-benefits-extend-to-nonverbal-spatial-and-differently-structured-text-materials could not be read; those were checked only against the sentences the pages quote.
 
 ## Related Claims
 - [Retrieval Practice Improves Transfer](retrieval-practice-improves-transfer.md)
@@ -115,7 +115,6 @@ The chapter reports Eglington and Kang (2016), who reused Tran et al.'s material
 - [No intervention benefits on source references in students' written conclusions (far transfer question)](sourcing-intervention-no-far-transfer-benefit.md) — related
 - [Practice testing outperforms no-activity controls and restudy, with format and feedback moderators](practice-testing-superior-to-restudy.md) — related
 - [Addressing did not enhance transfer performance in study 1](addressing-no-transfer-effect.md) — related
-- Comprehension gains appeared on main-idea and inference items but not on word-meaning-guessing items — related
 - [No interaction between practice and final test question format: matching formats does not enhance the retrieval effect, challenging transfer-appropriate processing](no-format-interaction-challenges-tap.md) — related
 - [The numerical problem format correlated more weakly with final exam score (r = 0.430) than the fill-in-the-blank format (r = 0.830)](numerical-problem-weakest-final-exam-correlation.md) — related
 - [In Experiment 3, restudy plus a second retrieval attempt increased short-answer retrieval success, and final performance showed a format × question type interaction in which multiple-choice outperformed short-answer on inference questions](exp3-restudy-interaction-inference.md) — related
@@ -124,3 +123,4 @@ The chapter reports Eglington and Kang (2016), who reused Tran et al.'s material
 - [In Experiment 1, retrieval practice enhanced children's performance on a transfer final test more than study alone (26% vs. 11%)](testing-effect-transfer-final-test-experiment-1.md) — possibly the same claim (merge candidate)
 - [Increased retrieval practice use did not translate into better final exam performance; no significant condition differences on key concept or transfer scores](no-performance-effect-delayed-test.md) — reports the opposite
 - [The brief inference intervention did not transfer to inference with novel words in Study 2](study2-no-transfer-novel-word-inference.md) — related
+- [TTS gains are largest for literal recall and vocabulary questions and smallest for inferential questions, with no significant group × condition interaction for inference items](tts-gain-question-type-pattern.md) — related

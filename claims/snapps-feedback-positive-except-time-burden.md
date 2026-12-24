@@ -45,7 +45,6 @@ Khanke Shraddha; Buch Pankti; Buch Archana; Gore Charusheela. (2026). Impact of 
 
 
 ## Related Claims
-- [At-risk students reported general satisfaction with the relational feedback intervention, and most respondents preferred it more frequently than twice per semester](at-risk-students-satisfied-prefer-frequent-feedback.md) — related
 - [Students most strongly endorsed the perceived advantages of mobile learning, with 70.3% responding positively to the advantages items](perceived-advantages-mobile-learning-70-percent.md) — related
 - [Undergraduate physics students react highly positively to the IF-AT format](students-highly-positive-reaction-to-if-at.md) — related
 - [Pre-service teachers in the flipped-learning group reported high satisfaction with the flipped learning activity's usefulness for video-production skills](positive-questionnaire-feedback-flipped-activity.md) — related

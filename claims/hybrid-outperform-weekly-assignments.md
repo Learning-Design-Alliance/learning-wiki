@@ -42,9 +42,7 @@ Independent samples t-test on twelve weekly assignment scores showed the hybrid 
 > "the average score on weekly assignments in the hybrid sections (8.73) was significantly higher than that in the online section (8.06) at F-Value 5.995"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The printed F-values and p-values are Levene-type tests of equal variances (the article says each 'measured the difference between hybrid and online variances'), not tests of the means. t recomputed from the printed means and standard errors gives the same conclusions: weekly about 2.1, second major about 3.2, final about 0.7, overall about 1.4.
 
 ## Related Claims
 - [Hybrid students significantly outperformed online students on the second major assignment](hybrid-outperform-second-major-assignment.md) — related
-- Web-facilitated section students earned significantly higher final exam means than both hybrid and online section students in an undergraduate exercise psychology course — related
-- No significant difference between online and hybrid students on the first major assignment — related

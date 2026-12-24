@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Completing meaning-focused tasks through CMC fosters negotiated interactions in all three modes (discussion board, text chat, videoconferencing)
-description: Completing meaning-focused tasks through CMC fosters negotiated interactions in all three modes (discussion board, text chat, videoconferencing)
+title: "Learners completing meaning-focused tasks through CMC negotiated meaning in all three modes (discussion board, text chat, videoconferencing)"
+description: "Learners completing meaning-focused tasks through CMC negotiated meaning in all three modes (discussion board, text chat, videoconferencing)"
 id: cmc-meaning-focused-tasks-foster-negotiated-interactions
 status: review
 generated:
@@ -9,7 +9,6 @@ generated:
   at: 2026-09-28
 evidence_strength: moderate
 newest_evidence: 2011
-source_checked: 2026-12-22
 sources:
   - id: sarré-2011
     resource: "https://dx.doi.org/10.14705/rpnet.2011.000012"
@@ -21,14 +20,14 @@ sources:
     rigour: 1
 ---
 
-# Completing meaning-focused tasks through CMC fosters negotiated interactions in all three modes (discussion board, text chat, videoconferencing)
+# Learners completing meaning-focused tasks through CMC negotiated meaning in all three modes (discussion board, text chat, videoconferencing)
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
-> **Currency** · newest study 2011 · checked against its sources 2026-12-22 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2011 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Meaning-focused task completion through computer-mediated communication fosters negotiated interactions, with negotiation of meaning occurring in discussion board, text chat and videoconferencing interactions. [→ Sarré 2011](#sarre-2011)
+`q2 i?` Learners completing meaning-focused tasks through computer-mediated communication produced negotiated interactions, with negotiation of meaning occurring in discussion board, text chat and videoconferencing interactions. [→ Sarré 2011](#sarre-2011)
 
 ## Evidence
 
@@ -38,7 +37,7 @@ Sarré, C. (2011). Computer-mediated negotiated interactions: how is meaning neg
 
 `q2 · i?` · `causal · r1`
 
-Analysis of interactions from 12 groups of four French NNS biology students who completed five ESP scenarios online, with the six collaborative tasks of scenarios 2–5 analysed (data from the first scenario were not used; 24 chat logs, 24 discussion board files, 24 video files) shows that "the completion of meaning-focused tasks through computer-mediated communication does foster negotiated interactions" in all three modes.
+Analysis of interactions from 12 groups of four French NNS biology students who completed five ESP scenarios online, with the six collaborative tasks of scenarios 2–5 analysed (data from the first scenario were not used; 24 chat logs, 24 discussion board files, 24 video files) leads the author to conclude that "the completion of meaning-focused tasks through computer-mediated communication does foster negotiated interactions" in all three modes.
 
 > "The very first conclusion that can be drawn from the analysis of the data collected is the fact that the completion of meaning-focused tasks through computer-mediated communication does foster negotiated interactions."
 
@@ -49,7 +48,7 @@ Analysis of interactions from 12 groups of four French NNS biology students who 
 
 | Study | Design | Effect as recorded | Bears on this claim through |
 |---|---|---|---|
-| [Sarré 2011](https://doi.org/10.14705/rpnet.2011.000012) | q2 · causal · r1 | i? | this claim; [Closed meaning-focused tasks foster more negotiation of meaning and negative feedback than](closed-tasks-foster-more-negotiation-than-open-tasks.md) (supports); [In one study, discussion board interactions produced no negative feedback, which the autho](discussion-board-no-negative-feedback-synchrony-required.md) (supports); [Videoconferencing was conducive to more negotiation of meaning than text chat and discussi](videoconferencing-more-negotiated-turns-than-chat-and-board.md) (qualifies); [Content-related problems trigger most negotiation routines, and syntactic triggers are abs](content-triggers-dominate-syntactic-triggers-absent-text-chat.md) (qualifies); [Unprompted self-correction dominates negative feedback in NNS-NNS CMC interaction, interpr](self-correction-dominates-negative-feedback-face-saving.md) (qualifies) |
+| [Sarré 2011](https://doi.org/10.14705/rpnet.2011.000012) | q2 · causal · r1 | i? | this claim; [In one CMC course, learners negotiated meaning and gave negative feedback more often durin](closed-tasks-foster-more-negotiation-than-open-tasks.md) (supports); [In one study, discussion board interactions produced no negative feedback, which the autho](discussion-board-no-negative-feedback-synchrony-required.md) (supports); [Videoconferencing sessions contained a higher proportion of negotiated turns than text cha](videoconferencing-more-negotiated-turns-than-chat-and-board.md) (qualifies); [Content-related problems trigger most negotiation routines, and syntactic triggers are abs](content-triggers-dominate-syntactic-triggers-absent-text-chat.md) (qualifies); [Among 48 French biology master's students working online with each other, unprompted self-](self-correction-dominates-negative-feedback-face-saving.md) (qualifies) |
 | Arslanyilmaz 2010 | q2 · causal · r2 | i3 | [Non-native speaker dyads provided with subtitled videos before tasks produce a significant](subtitled-videos-increase-negotiation-of-meaning-online-tbll.md) (supports) |
 <!-- synthesis:end -->
 
@@ -57,10 +56,10 @@ Analysis of interactions from 12 groups of four French NNS biology students who 
 
 
 ## Related Claims
-- [Closed meaning-focused tasks foster more negotiation of meaning and negative feedback than open tasks in CMC](closed-tasks-foster-more-negotiation-than-open-tasks.md) — a narrower finding that bears on this claim
-- [Videoconferencing was conducive to more negotiation of meaning than text chat and discussion board, measured as proportion of negotiated turns](videoconferencing-more-negotiated-turns-than-chat-and-board.md) — related
+- [In one CMC course, learners negotiated meaning and gave negative feedback more often during closed meaning-focused tasks than during open ones](closed-tasks-foster-more-negotiation-than-open-tasks.md) — a narrower finding that bears on this claim
+- [Videoconferencing sessions contained a higher proportion of negotiated turns than text chat or discussion board interactions](videoconferencing-more-negotiated-turns-than-chat-and-board.md) — related
 - [In one study, discussion board interactions produced no negative feedback, which the author attributes to their asynchrony](discussion-board-no-negative-feedback-synchrony-required.md) — related, from the same study: discussion boards produced negotiation but no negative feedback
 - [Content-related problems trigger most negotiation routines, and syntactic triggers are absent from text chat where turns are short](content-triggers-dominate-syntactic-triggers-absent-text-chat.md) — related
 - [Non-native speaker dyads provided with subtitled videos before tasks produce a significantly higher percentage of negotiated turns in online TBLL than dyads without videos](subtitled-videos-increase-negotiation-of-meaning-online-tbll.md) — related
-- [Unprompted self-correction dominates negative feedback in NNS-NNS CMC interaction, interpreted as a face-saving preference](self-correction-dominates-negative-feedback-face-saving.md) — related
+- [Among 48 French biology master's students working online with each other, unprompted self-correction made up almost all negative feedback, interpreted as a face-saving preference](self-correction-dominates-negative-feedback-face-saving.md) — related
 - [Learning happens across formal, non-formal and informal settings, face-to-face and online](formal-non-formal-informal-learning-settings-interplay.md) — a broader claim this one bears on

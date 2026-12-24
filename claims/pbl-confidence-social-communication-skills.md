@@ -1,7 +1,7 @@
 ---
 type: claim
-title: PBL curricula instill more confidence in social and communication skills among undergraduate medical students
-description: PBL curricula instill more confidence in social and communication skills among undergraduate medical students
+title: "Five studies suggest that undergraduate medical students taught with PBL feel more confident in their social and communication skills"
+description: "Five studies suggest that undergraduate medical students taught with PBL feel more confident in their social and communication skills"
 id: pbl-confidence-social-communication-skills
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 2
 ---
 
-# PBL curricula instill more confidence in social and communication skills among undergraduate medical students
+# Five studies suggest that undergraduate medical students taught with PBL feel more confident in their social and communication skills
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · review `r2` · `q2`

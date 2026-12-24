@@ -46,4 +46,3 @@ Programme implementation report following the task analysis findings; the articl
 
 ## Related Claims
 - [Nurses who completed a tailored 72-hour training program scored significantly higher on overall clinical performance than untrained nurses in cardiac surgery wards](tailored-training-higher-nurse-clinical-performance.md) — related
-- Nursing and MCH nursing cadres showed clear distinctions in scope of practice between the nursing and maternal/child health career tracks — related

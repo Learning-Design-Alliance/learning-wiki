@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Team-based learning shows no significant difference in multiple-choice question scores compared to traditional teaching
-description: Team-based learning shows no significant difference in multiple-choice question scores compared to traditional teaching
+title: "Team-based learning shows no clear difference in multiple-choice question scores from traditional teaching in two pooled comparisons"
+description: "Team-based learning shows no clear difference in multiple-choice question scores from traditional teaching in two pooled comparisons"
 id: team-based-learning-no-significant-difference-mcq-scores
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 2
 ---
 
-# Team-based learning shows no significant difference in multiple-choice question scores compared to traditional teaching
+# Team-based learning shows no clear difference in multiple-choice question scores from traditional teaching in two pooled comparisons
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · quant-synthesis `r2` · `q3`
 > **Currency** · newest study 2024 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i?` Team-based learning shows no significant difference in multiple-choice question scores compared to traditional teaching (SMD = 0.48, CI crosses zero). [→ Zhang Z 2024](#zhang-z-2024)
+`q3 i?` Team-based learning shows no significant difference in multiple-choice question scores compared to traditional teaching (SMD = 0.48, CI crosses zero) across two comparisons; pooled as a raw mean difference, the same data favoured team-based learning (MD = 0.91, 95% CI 0.17 to 1.66). [→ Zhang Z 2024](#zhang-z-2024)
 
 ## Evidence
 
@@ -37,7 +37,7 @@ Zhang Z, Zhang Z, Yu Y, Jiang M, Deng L, Guo L. (2024). Impact of different teac
 
 `q3 · i?` · `quant-synthesis · r2`
 
-A meta-analysis of randomized controlled trials and crossover trials comparing team-based learning with traditional teaching. The pooled analysis found "no significant difference in the scores between the 2 groups, with a SMD of 0.48".
+A meta-analysis of randomized controlled trials and crossover trials; two comparisons set team-based learning against traditional teaching. Using mean differences instead of SMD, the result was significant in favour of team-based learning. The pooled analysis found "no significant difference in the scores between the 2 groups, with a SMD of 0.48".
 
 > "The analysis results indicate that there is no significant difference in the scores between the 2 groups, with a SMD of 0.48, 95% CI (–0.36, 1.31)"
 

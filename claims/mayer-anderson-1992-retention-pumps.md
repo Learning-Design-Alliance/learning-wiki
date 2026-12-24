@@ -1,7 +1,7 @@
 ---
 type: claim
-title: All narration or animation treatments produced equivalent retention that exceeded a no-instruction control in the pump lesson
-description: All narration or animation treatments produced equivalent retention that exceeded a no-instruction control in the pump lesson
+title: "All narration or animation treatments exceeded a no-instruction control on retention in the pump lesson, with only one difference among the treatments"
+description: "All narration or animation treatments exceeded a no-instruction control on retention in the pump lesson, with only one difference among the treatments"
 id: mayer-anderson-1992-retention-pumps
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 2
 ---
 
-# All narration or animation treatments produced equivalent retention that exceeded a no-instruction control in the pump lesson
+# All narration or animation treatments exceeded a no-instruction control on retention in the pump lesson, with only one difference among the treatments
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
 > **Currency** · newest study 1992 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i?` In Experiment 1, the no-instruction control group averaged about 3 idea units on the retention test whereas each of the treatment groups averaged between approximately 6 and 8 units, with the treatment groups not differing from one another. [→ Mayer 1992](#mayer-1992)
+`q3 i?` In Experiment 1, the no-instruction control group averaged about 3 idea units on the retention test whereas each of the treatment groups averaged between approximately 6 and 8 units, with the treatment groups not differing from one another except that one successive group (animation then narration, alternating) scored higher than the animation-only group. [→ Mayer 1992](#mayer-1992)
 
 ## Evidence
 

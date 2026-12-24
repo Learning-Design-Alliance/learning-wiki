@@ -70,3 +70,4 @@ Review's account of Müller et al. (2017), a pre-post study of 41 nature-kinderg
 - [Forest preschool shows mixed subjective-outcome effects: improved sleep, resilience, and curiosity, but no changes in academic readiness or illness and injury incidence](forest-school-subjective-outcomes-mixed.md) — related
 - [Higher outdoor active play at age 8 years is favorably associated with executive function and academic achievement, whereas high indoor active play is unfavorably associated](outdoor-play-favorable-indoor-play-unfavorable.md) — related
 - [Outdoor environments enhance children’s symbolic play more than indoor environments due to natural materials, open-endedness, and spaciousness](outdoor-envs-enhance-symbolic-play-more-than-indoor.md) — related
+- [Preschool children with more active outdoor play show better self-regulation, which is in turn associated with better academic achievement](active-outdoor-play-associated-self-regulation-preschool.md) — related

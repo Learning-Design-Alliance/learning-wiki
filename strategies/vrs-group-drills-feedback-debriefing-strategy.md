@@ -17,7 +17,7 @@ sources:
 # Structure VRS sessions as group scenario drills followed by peer discussion and instructor-led debriefing
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 4 claims (4 for) · 3 studies (1 causal, 1 qualitative, 1 design), `q2` · 0 of 3 report an effect size · 4 claims rest on one study
+> **Evidence** · 3 claims (3 for) · 2 studies (1 causal, 1 qualitative), `q2` · 0 of 2 report an effect size · 3 claims rest on one study
 
 ## Description
 The article's VRS session recipe combines collaborative drills with structured reflection: the lesson "began with an introduction to VR system operation (5-10 minutes), followed by group VRS scenario drills (30-40 minutes)", after which each student executed their part, received system feedback, discussed the session with group members, and completed a 10-minute instructor-led debriefing with questions and reflections before repeating the drills. This sequence is intended to help students consolidate learning and transform it into meaningful learning outcomes.
@@ -40,7 +40,6 @@ The article's VRS session recipe combines collaborative drills with structured r
 
 ## Claims
 
-- [Structured debriefings enabled all scenario participants to reflect on and discuss their performance with constructive instructor feedback](../claims/three-phase-debriefing-reflection-feedback.md) [+W]
 - [Medical students valued debriefing sessions after VR training as key opportunities for reflection and consolidating learning](../claims/debriefing-valued-reflection-consolidation-vr.md) [+W]
 - [Students' VRS learning experiences formed four themes converging on a core theme of strengthening clinical patient care competencies](../claims/vrs-experience-themes-clinical-competencies.md) [+W]
 - [VRS teaching produced significantly higher posttest infection control knowledge scores than traditional teaching in undergraduate nursing students](../claims/vrs-higher-posttest-infection-control-knowledge.md) [+W]
@@ -67,6 +66,9 @@ The article's VRS session recipe combines collaborative drills with structured r
 - [Pair VR scenario training with structured group and panel discussions to consolidate learning](vr-training-with-group-panel-discussions.md)
 - [Implement XR case simulations with a simulation checklist, fiction contract, structured debriefing, and a competence-oriented approach delivered by a competent simulation faculty](xr-simulation-checklist-fiction-contract-debriefing-strategy.md)
 - [Structure each VR history session as orientation, guided exploration, scenario interaction, and reflective debriefing](vr-history-session-four-phase-structure.md)
+- [Small-group turn-taking IVR session structure with post-activity worksheet discussion](small-group-turn-taking-ivr-session-strategy.md)
+- [AI rehearsal of interviews limited to bounded tasks and fictional scenarios with structured debriefing](ai-rehearsal-limited-task-fictional-scenario.md)
+- [Explore more structured implementation models — weekly teaching themes, staged scenario release, faculty-led debriefing, and curriculum integration — to support consistent engagement](structured-implementation-models-ai-consultation.md)
 
 ## Examples
 -

@@ -50,6 +50,7 @@ The article's implementation recipe for VR labs pairs students so that while one
 - [Run pre-conference networking and training activities (buddy pairing, introductory videos, talk/poster guidance) before an international meeting](preconference-networking-training-strategy.md)
 - [Implement classroom VR instruction with a scaffolded multi-week sequence, shared headsets with turn-taking, and a constant instructional structure across conditions](scaffolded-turn-taking-vr-classroom-implementation.md)
 - [Pair VR interdisciplinary learning aids with a simulation-based teaching strategy featuring experiential, interactive, collaborative, learner-centered activity](simulation-based-strategy-with-vr-aids.md)
+- [Running headset VR in small groups with a shared monitor](small-group-headset-vr-shared-monitor.md)
 
 ## Examples
 -

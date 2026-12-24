@@ -48,7 +48,6 @@ Authors' interpretation (type e) from the Discussion: age at assessment did not 
 - [Age and Developmental Stage](../learner-variables/age-and-developmental-stage.md) — predictor: learners who differ on it differ in outcomes
 
 ## Related Claims
-- Negative effects of prematurity on academic outcomes appear unchanged despite increased survival in the antenatal steroids and surfactant era — related
 - [Preterm children score 0.71 SD below full-term peers in arithmetic](preterm-arithmetic-deficit-0-71-sd.md) — related
 - [Children born preterm score significantly lower than term-born peers on aggregate standardized reading measures](preterm-aggregate-reading-deficit.md) — related
 - [Preterm children score 0.44 and 0.52 SD lower on reading and spelling](preterm-reading-spelling-deficits.md) — related

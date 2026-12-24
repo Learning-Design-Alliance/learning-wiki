@@ -53,4 +53,3 @@ School-based cluster RCT with 87 intervention and 84 control teachers (FAS; 86 a
 - [The program was particularly effective for teachers with higher baseline coping difficulty, with no significant effect for those with lower baseline difficulty](program-effective-higher-baseline-difficulty-teachers.md) — related
 - [Knowledge effects persisted at T3 for numerically expressed items (prevalence, onset timing) and total correct answers, but not for non-numeric items](numeric-knowledge-items-effective-non-numeric-not.md) — related
 - [Only one of three actual behaviors — looking at children from the perspective of a child in need of support — improved significantly; recognizing children and consulting other teachers did not](one-behavior-improved-others-null.md) — related
-- Teachers' open-ended responses indicated plans to look carefully at children's backgrounds and stay close to them, with staying close the most common impression — related

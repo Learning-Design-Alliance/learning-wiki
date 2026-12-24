@@ -45,6 +45,6 @@ Tukey-Kramer post-hoc tests in the quasi-experimental field study found "no diff
 
 
 ## Related Claims
-- [The AI chatbot produced significant improvements over textual support across every post-test variable, with small-to-medium effects](chatbot-affective-gains-over-textbook-physics.md) — related
+- [Ninth-graders using an AI chatbot reported lower cognitive load and more positive affect than those using textbook-style support on every post-test scale, with small-to-medium effects](chatbot-affective-gains-over-textbook-physics.md) — related
 - [Tiered support did not produce statistically significant affective gains over textbook-style support in individual problem solving, though cognitive load was significantly lower](tiered-vs-textbook-affective-null-individual-problem-solving.md) — related
 - [ADA produces directional but non-significant trends toward more positive-activating and less negative-deactivating emotions versus conventional materials](ada-emotions-directional-non-significant.md) — related

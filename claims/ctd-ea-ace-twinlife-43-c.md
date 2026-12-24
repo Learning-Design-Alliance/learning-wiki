@@ -46,34 +46,25 @@ Model-fitting of a CTD ACE structural equation model to twin-only data from the 
 
 
 ## Related Claims
-- Adjusting published twin-study ACE estimates for assortative mating raises mean heritability by about 17 points and lowers shared environmental estimates by about 16 points — related
 - [Twin-specific shared environments account for a substantial portion of CTD shared-environment estimates for educational attainment and cannot be interpreted as between-family environmental differences](twin-specific-environments-not-between-family.md) — related
 - [Under phenotypic assortment NTFD models, parental education shows no environmental effect on offspring educational attainment once genetic influences are accounted for](parental-education-no-environmental-effect-pa-models.md) — related
 - [The best-fitting NTFD model estimates heritability of educational attainment at 51% and total shared environmental influence at 26%, disaggregated into twin-specific (16%) and sibling-shared (10%) components](ntfd-best-fit-aste-51-26.md) — related
 - [Dizygotic twin correlations for educational attainment are consistently higher than non-twin sibling correlations across countries, suggesting twin-specific shared environments are a general phenomenon](dz-twin-correlations-exceed-sibling-correlations.md) — related
-- Educational achievement is highly heritable, and the common environmental variance is attributable to SES effects — related
-- Genetic and environmental variance components of educational achievement decrease with increasing parental SES — related
 - [Environmental factors such as social support modulate classic individual-difference findings, including delay of gratification and heritability estimates](environmental-factors-modulate-individual-difference-findings.md) — related
-- Twin and adoption studies suggest that 50–80% of IQ variation is due to genetic differences, with the range reflecting population heritability — related
-- Within twin pairs, education–methylation associations persist but are attenuated, implicating shared environmental or genetic factors — related
 - [GPAΔ is strikingly highly heritable (85%), exceeding the heritability of achievement itself (67%)](gpad-heritability-85-percent-exceeds-achievement.md) — related
 - [Educational achievement is highly heritable across school years and subjects, with twin heritability around 60% and SNP heritability around 30%](educational-achievement-heritability-60-percent-twin-30-snp.md) — related
 - [Genetic factors account for a substantial share of variation in educational outcomes and related behavioral traits](genetic-factors-substantial-share-educational-outcome-variation.md) — possibly the same claim (merge candidate)
 - [Age-to-age change in achievement is largely explained by non-shared environmental factors, while genetic and shared environmental influences are stable](genetic-stability-environmental-change-achievement.md) — related
 - [Genetic stability of educational achievement persists after controlling for general cognitive ability (g), with genetic factors explaining about 60% of stability](genetic-stability-persists-controlling-for-g.md) — related
 - [Heritability estimates are population-specific parameters, and the heritability of cognitive skills rises gradually through childhood and adolescence](heritability-population-specific-rises-through-childhood.md) — related
-- A large share of the genetic influence on secondary-school attainment is due to genes that did not influence primary-school performance — related
 - [Twin ratings show chaos in the home is partially genetically confounded with school achievement (22% genetic variance; 37% of association via shared genes)](chaos-home-genetic-confound-school-achievement.md) — related
 - [A Fisherian model including relatives-in-law fits Norwegian national-test correlations with R² = 0.873, estimating heritability of 0.503 and genotypic partner correlation of 0.430, but underestimates monozygotic twins](fisherian-model-with-in-laws-underestimates-mz-twins-school-performance.md) — related
-- Monozygotic twins correlate far more strongly (~0.85) than dizygotic twins and siblings (~0.50), suggesting nonadditive genetic effects or gene–environment interplay — related
 - [Heritability of mathematics and GPA is higher in 17-year-olds than in 11-year-olds, but the reverse holds for German grades](cohort-effect-heritability-math-gpa-not-german.md) — related
 - [Additive genetic effects explain a substantial share of variance in school grades in mathematics, German, and GPA in both 11- and 17-year-old cohorts](genetic-effects-school-grades-twinlife.md) — related
 - [Within monozygotic twin pairs, the twin with more ADHD symptoms scored lower on educational achievement than the co-twin](mz-intrapair-adhd-achievement-differences.md) — related
 - [A-level achievement at age 18 is highly heritable (59% overall; 65% STEM, 49% humanities) with small shared-environment influence](a-level-achievement-highly-heritable.md) — related
 - [Choosing to continue to A-levels after compulsory education is moderately heritable (44%) with an equally large shared-environment influence (47%)](a-level-continuation-choice-moderately-heritable.md) — related
 - [Students' educational expectations respond to prior academic performance, even after controlling for unobserved genetic and shared environmental confounders and cognitive ability](expectations-respond-to-prior-performance-twin-design.md) — related
-- Genetic variance accounted for more of total variance in educational attainment for men (58%) than women (40%), with greater total and genetic variance for men — related
-- Partners show high similarity in genetic factors for educational attainment (r = .73) — related
 - [Shared environmental influence on achievement tapers off at university while remaining substantial for educational choices, consistent with the generalist genes hypothesis](shared-environment-tapers-university-generalist-genes.md) — related
 - [Additive genetic influences account for 46-57% of the variance in university entrance exam achievement, university enrolment, university quality and university achievement](twin-heritability-university-success-variables.md) — related
 - [A large proportion of GCSE variance is not accounted for by g, so non-g factors have a substantial impact on educational attainment](non-g-factors-substantial-impact-attainment.md) — related

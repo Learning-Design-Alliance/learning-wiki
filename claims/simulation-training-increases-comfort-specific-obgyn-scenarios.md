@@ -50,7 +50,6 @@ Same pre-post survey (N = 13) with descriptive statistics. Scenario-specific com
 - [Prior to training, most residents lacked specific bad news training and knowledge of communication protocols](residents-lack-prior-bad-news-training.md) — related
 - [A 3-hour simulation-based breaking bad news curriculum improves OB/GYN residents' self-perceived preparedness to deliver bad news](simulation-breaking-bad-news-improves-obgyn-resident-self-perceived-preparedness.md) — a broader claim this one bears on
 - [Integrated micro-skills training-CPTM improves OSCE practical skill scores versus traditional teaching](microskills-cptm-higher-osce.md) — related
-- A retrospective chart review identified 1,096 perinatal-loss diagnoses at the hospital over roughly three years — related
 - [In an uncontrolled pre–post study, both lecture and simulation cohorts had statistically significantly higher self-reported knowledge, competence, and comfort with breaking bad news after training than before (p < 0.001)](bbn-both-modalities-significant-prepost-gains.md) — related
 - [In-depth interviews with 5 medical students, 5 PCPs, and 5 breast cancer survivors identified gaps in communication skills training and shaped the scenario's timing, mode, and SPIKES-based protocol](formative-interviews-informed-vsp-design.md) — related
 - [Tool learning objectives were heterogeneous: 42% targeted anamnesis/history-taking interviews, 42% taught general communication skills, and 8% covered giving bad news](heterogeneous-learning-objectives-virtual-tools.md) — related
@@ -60,3 +59,5 @@ Same pre-post survey (N = 13) with descriptive statistics. Scenario-specific com
 - [In a single-group pre-post survey, residents self-reported being most comfortable with delivering bad news and symptom management and least comfortable with disease prognostication](residents-least-comfortable-prognostication.md) — related
 - [Programs substitute simulation for required skills more often than for clinical or field internship hours, and most programs want to use more simulation](simulation-substitutes-skills-more-than-hours.md) — related
 - [Simulated patient feedback improved scores on counseling, informed consent and history-taking stations but not on the breaking-bad-news station](sp-feedback-station-level-mixed.md) — related
+- [Anesthesia practitioners' self-reported confidence in breaking bad news to pediatric guardians rose after simulation training in both groups](confidence-increases-after-simulation-training.md) — related
+- [Anesthesia practitioners' checklist-scored difficult-conversation skills rose after a SPIKES/NURSE simulation curriculum in both immediate and delayed training groups](spikes-nurse-simulation-improves-checklist-skills.md) — related

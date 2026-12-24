@@ -51,7 +51,7 @@ Between-subject experiment (N = 16 without graphs, N = 20 with graphs), 36 engin
 - [Picture bias: graphs made students more likely to confirm problem statements, irrespective of whether the statements were true](picture-bias-graphs-confirm-statements.md) — related
 - [Contrasting problems show a graph can help on one problem and harm on another: verbal data reveal both more active graph use and more shallow, confident confirmation when graphs were present](graph-helpful-harmful-contrasting-cases.md) — related
 - [Multiple representations improve learning](multiple-representations-improve-learning.md) — a broader claim this one bears on
-- [Solving problems with graphs increased mental effort, shown by a higher proportion of silence in think-aloud data](graphs-increase-mental-effort-silence.md) — related
+- [Students solving problems with graphs were silent slightly more of the time while thinking aloud, but the difference was not significant (p = .07)](graphs-increase-mental-effort-silence.md) — related
 - [Watching a multimedia presentation increases the probability of answering mid-term test questions correctly](multimedia-presentation-increases-probability-correct-answers.md) — reports the opposite
 - [Physics education research consensus: learning with more representations makes students less affected by the representational format of problem statements](multiple-representations-reduce-format-dependence.md) — related
 - [Calculus-based students at RIT and UMaine answered far more often correctly than algebra-based students, with no significant representational differences in response patterns](calculus-based-higher-vector-addition-accuracy-uniform-methods.md) — related

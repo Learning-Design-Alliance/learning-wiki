@@ -40,9 +40,9 @@ An implementable practice recommendation drawn from the study's discussion: when
 
 ## Claims
 
-- [A two-stage project-based STEAM-based curriculum significantly improves elementary students' overall scientific creativity scores from pretest to posttest](../claims/steam-curriculum-improves-scientific-creativity-elementary.md) [+W]
-- [STEAM-based curriculum significantly improves the fluency and flexibility components of scientific creativity but not the originality component](../claims/steam-improves-fluency-flexibility-not-originality.md) [+W]
-- [STEAM-based curriculum effects on scientific creativity are similar across genders, though control-group females showed no significant pretest-posttest gain](../claims/steam-gender-similar-scientific-creativity-gains.md) [+W]
+- [Elementary students’ scientific creativity scores rose significantly from before to after a two-stage project-based STEAM curriculum](../claims/steam-curriculum-improves-scientific-creativity-elementary.md) [+W]
+- [After a STEAM curriculum, elementary students’ fluency and flexibility scores in scientific creativity rose significantly, but originality did not change significantly](../claims/steam-improves-fluency-flexibility-not-originality.md) [+W]
+- [Scientific creativity scores rose significantly for both boys and girls overall after a STEAM curriculum, though girls in the control group showed no significant gain](../claims/steam-gender-similar-scientific-creativity-gains.md) [+W]
 
 ## Related Strategies
 

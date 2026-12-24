@@ -70,7 +70,6 @@ School-level matched-pair randomized effectiveness trial in 76 schools across 4 
 ## Related Claims
 
 - [An earlier Number Rockets study showed positive effects but was excluded from evidence ratings because its tutors were the authors' graduate students](number-rockets-earlier-study-excluded.md) — related
-- Pirate Math tutoring raises math achievement of low-achieving third graders with an effect size of +0.37 on Key Math — related
 - [Number Rockets shows no differential impact by baseline mathematics proficiency](no-differential-impact-baseline-proficiency.md) — related
 - [Number Rockets effects under real-world effectiveness conditions are smaller than in the original efficacy trial, with lower implementation fidelity](effectiveness-smaller-than-efficacy-fidelity.md) — related
 - [Number of intervention sessions delivered is not associated with school-pair level impacts on TEMA-3](no-dosage-impact-relationship.md) — related

@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Tasks cuing students to engage with multiple representations facilitate generation and connection of ideas and establishing coherence between them
-description: Tasks cuing students to engage with multiple representations facilitate generation and connection of ideas and establishing coherence between them
+title: "Tasks cuing students to engage with multiple representations are conjectured, on theoretical grounds, to help them generate and connect ideas and seek coherence between them"
+description: "Tasks cuing students to engage with multiple representations are conjectured, on theoretical grounds, to help them generate and connect ideas and seek coherence between them"
 id: multiple-representations-facilitate-idea-generation-and-coherence
 status: review
 generated:
@@ -28,7 +28,7 @@ sources:
     rigour: 3
 ---
 
-# Tasks cuing students to engage with multiple representations facilitate generation and connection of ideas and establishing coherence between them
+# Tasks cuing students to engage with multiple representations are conjectured, on theoretical grounds, to help them generate and connect ideas and seek coherence between them
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · theoretical `r3` · `q2`
@@ -65,7 +65,7 @@ Theoretical design conjecture MR2, distinguishing intra-representational and int
 
 ## Related Claims
 - [Tasks cuing students to extract physical implications from mathematical expressions facilitate generation and connection of ideas and seeking coherence between them](physical-interpretation-of-mathematics-facilitates-sensemaking.md) — related
-- [Tasks that together cue real-world contexts, mechanistic explanation, multiple representations, and physical interpretation of mathematics increase the likelihood of student sensemaking in physics](task-features-increase-likelihood-sensemaking-physics.md) — a broader claim this one bears on
+- [A theoretical argument holds that tasks which together cue real-world contexts, mechanistic explanation, multiple representations, and physical interpretation of mathematics increase the likelihood of student sensemaking in physics](task-features-increase-likelihood-sensemaking-physics.md) — a broader claim this one bears on
 - [Multiple representations improve learning](multiple-representations-improve-learning.md) — related
 - [A systematic review argues that concrete materials aid mathematics and science learning when they are explicitly and gradually connected to the abstract symbols they represent](manipulatives-require-connection-to-concept.md) — related
-- [Tasks cuing the presence of a real-world context are more likely to invoke students' everyday and curricular knowledge and to generate and connect diverse ideas](real-world-context-cues-everyday-and-curricular-knowledge.md) — related
+- [Tasks cuing a real-world context are conjectured, on theoretical grounds, to be more likely to invoke students' everyday and curricular knowledge and to lead them to generate and connect diverse ideas](real-world-context-cues-everyday-and-curricular-knowledge.md) — related

@@ -13,7 +13,7 @@ generated:
 # Retrieval
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 25 claims (11 for, 12 mixed, 2 against) · 25 studies (16 causal, 4 quant-synthesis, 4 review, 1 theoretical), `q2`–`q4` · 11 of 25 report an effect size · 23 claims rest on one study
+> **Evidence** · 25 claims (11 for, 12 mixed, 2 against) · 25 studies (16 causal, 4 quant-synthesis, 4 review, 1 theoretical), `q2`–`q4` · 12 of 25 report an effect size · 23 claims rest on one study
 
 ## Description
 Retrieval practice (the "testing effect") requires learners to pull information out of memory — via free recall, short-answer questions, quizzes, or self-explanation — instead of passively reviewing it. The act of successful retrieval itself modifies memory, making the retrieved knowledge more accessible later than equivalent time spent re-reading.
@@ -62,7 +62,7 @@ Retrieval is one of the most robust findings in learning science: testing as a l
 - [Repeated test-restudy trials produced higher final cued recall than study-only or single test-restudy controls across both experiments](../claims/test-restudy-beats-controls.md) [+M]
 - [The overt-retrieval advantage does not significantly differ by definition complexity (number of idea units), contrary to a retrieval-dynamics prediction](../claims/overt-advantage-not-moderated-by-idea-units.md) [~W]
 - [Overt retrieval also outperforms covert retrieval for key terms, but with a smaller advantage than for definitions](../claims/overt-beats-covert-retrieval-key-terms-smaller.md) [~W]
-- [Across eight delayed-test comparisons, testing showed a small numerical advantage over restudy, but confidence intervals were wide and the combined effect imprecise](../claims/small-scale-meta-analysis-testing-restudy-imprecise.md) [+W]
+- [Across eight delayed-test comparisons, testing after worked examples showed only a small, non-significant advantage over restudy (d = 0.19, p = .076)](../claims/small-scale-meta-analysis-testing-restudy-imprecise.md) [+W]
 - [Retrieval practice mostly increases susceptibility to misinformation (retrieval-enhanced suggestibility)](../claims/retrieval-practice-increases-misinformation-susceptibility.md) [-W]
 - [The memory rating requirement moderated the restudy-versus-retrieval pattern: interference on retrieval trials and facilitation on restudy trials both contributed to the restudy superiority.](../claims/memory-rating-reactivity-moderates-restudy-advantage.md) [~W]
 - [Across repeated digit tests pupils improved with practice, with large uniform increases attributed to unconscious memory of the previous day's digits, and no fatigue effect on recall was found](../claims/pupils-improve-with-practice-no-fatigue-effect.md) [+W]

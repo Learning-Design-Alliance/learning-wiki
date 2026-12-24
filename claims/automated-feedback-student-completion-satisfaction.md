@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Instructors’ checking of automated feedback is suggestively linked to higher student assignment completion and course satisfaction
-description: Instructors’ checking of automated feedback is suggestively linked to higher student assignment completion and course satisfaction
+title: "Instructors' checking of automated feedback is suggestively linked to higher completion of one of two student assignments and more survey responses, but not to higher course ratings"
+description: "Instructors' checking of automated feedback is suggestively linked to higher completion of one of two student assignments and more survey responses, but not to higher course ratings"
 id: automated-feedback-student-completion-satisfaction
 status: review
 generated:
@@ -28,7 +28,7 @@ sources:
     rigour: 2
 ---
 
-# Instructors’ checking of automated feedback is suggestively linked to higher student assignment completion and course satisfaction
+# Instructors' checking of automated feedback is suggestively linked to higher completion of one of two student assignments and more survey responses, but not to higher course ratings
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r2` · `q3`

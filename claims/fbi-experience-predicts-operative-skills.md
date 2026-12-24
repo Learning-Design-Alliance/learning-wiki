@@ -42,7 +42,7 @@ Multivariable linear regression with VIF checked (VIF = 1); e.g. ORSIM1 intubati
 > "Additionally, almost all the outcome variables regarding operative skills were significantly associated with the FBI experience within 1 year (Table 2)."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Two printed statistics cannot be right as printed: the non-novice AirSim change is a median of 4 with an interquartile range of 8-9 (the median lies outside it, probably a lost minus sign), and trainee-rated realism in the 3D-printed group has a standard deviation of 0.0.
 
 ## Related Claims
 - [Exploratory post-hoc analysis: among non-novice residents, FBI time improved significantly only in the 3D-printed model group](non-novice-fbi-time-improved-only-3d-printed.md) — related
@@ -50,4 +50,4 @@ Multivariable linear regression with VIF checked (VIF = 1); e.g. ORSIM1 intubati
 - [In multivariable regression, 360°-VR training and more than 10 years of clinical expertise were independently associated with higher HELP-RER(2) scores](regression-vr-and-expertise-predict-help-rer.md) — related
 - [The ORSIM bronchoscopy simulator shows the most comprehensive validation among fibreoptic simulators, with construct validity (experts outperforming novices) and predictive validity](orsim-strongest-construct-predictive-validity.md) — related
 - [Validation quality does not consistently correlate with simulator fidelity, and high-fidelity VR simulators' superiority over simpler models for fibreoptic intubation has not been demonstrated](simulator-fidelity-does-not-track-validation-quality.md) — related
-- [FBI training with either 3D-printed difficult airway models or AirSim manikins significantly improved global rating scale operative performance, with no significant between-group difference in improvement](grs-fbi-improvement-both-models-no-group-difference.md) — related
+- [Residents' self-rated operative performance on a global rating scale rose from before to after FBI training with either 3D-printed difficult airway models or AirSim manikins, with no significant difference in improvement between the randomised groups](grs-fbi-improvement-both-models-no-group-difference.md) — related

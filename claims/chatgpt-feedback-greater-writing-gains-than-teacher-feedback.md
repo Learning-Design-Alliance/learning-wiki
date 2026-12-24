@@ -64,7 +64,13 @@ Paired-samples pre/post comparison within the same quasi-experiment; the results
 
 
 ## Related Claims
-- [Structured AI-supported writing instruction produced a large posttest writing proficiency advantage over traditional instruction in Saudi EFL undergraduates](structured-ai-workflow-writing-gains-efl.md) — related
+- [Saudi EFL undergraduates in a section taught with a structured AI-supported writing workflow scored much higher on posttest writing than those in a traditionally taught section](structured-ai-workflow-writing-gains-efl.md) — related
 - [AI-mediated active learning produces significantly larger EFL writing gains than traditional teacher-centered instruction in a 15-week quasi-experiment](ai-mediated-active-learning-writing-gains.md) — related
 - [AI-mediated language instruction produces significantly greater English learning achievement gains than traditional instruction among EFL learners](ai-instruction-greater-efl-achievement-gains.md) — related
 - [More than 70% of ChatGPT-feedback students reported positive affective engagement in English academic writing](chatgpt-positive-affective-engagement-efl-writing.md) — related
+- [Students in groups using structured ChatGPT tasks rated their linguistic creativity higher after a semester than students in traditionally taught groups (d = 1.10), with intact groups compared](chatgpt-mediated-tasks-stronger-linguistic-creativity-gains.md) — related
+- [Iranian EFL learners who practised speaking with ChatGPT for 8 weeks gained more oral proficiency than a non-randomised human pair-work group](chatgpt-practice-greater-opi-gains-than-pair-work.md) — related
+- [A corpus-based TALL intervention produced significantly higher post-test medical English writing scores than traditional instruction after controlling for pre-test scores](corpus-tall-raises-medical-english-writing-scores.md) — related
+- [Undergraduates in AI-enhanced EFL classes scored higher on an EFL proficiency test after 12 weeks than before (74.2 to 85.6)](ai-efl-academic-gain-significant.md) — related
+- [Self-rated linguistic creativity rose over a semester of structured ChatGPT tasks (d = 1.61) and rose less in traditionally taught groups (d = 0.84)](eg-within-group-gain-d-1-61.md) — related
+- [English writing scores of a Pakistani undergraduate class using generative AI within active learning rose more from pre-test to post-test than those of a class in another programme taught from textbooks](genai-active-learning-efl-writing-scores-rose-more-than-textbook-class.md) — related

@@ -69,4 +69,3 @@ Quantitative content analysis of think-aloud transcripts during feedback process
 - [During peer-feedback processing, students deal with errors in one of two patterns: immediately knowing whether they agree with feedback, or first having to study the feedback more thoroughly](two-patterns-error-feedback-processing.md) — related
 - [Feedback provision proceeded linearly through the text, while feedback processing was less linear and used two interchangeable strategies](linear-provision-less-linear-processing-procedure.md) — related
 - [Educator influence through motivating, mentorship, evaluation and feedback supports student SDL development](educator-influence-motivation-mentorship-feedback-sdl.md) — related
-- The impact of different peer feedback contents on feedback perceptions and revision efficiency is hardly studied despite feedback content being a core component of peer assessment — related

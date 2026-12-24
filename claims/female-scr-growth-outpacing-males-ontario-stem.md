@@ -49,6 +49,3 @@ Mixed effects linear regression of yearly change in Student Continuation Rate on
 - [Gender](../learner-variables/gender.md) — predictor: outcomes differ by group: a gap reflecting circumstances and treatment, not a cause
 
 ## Related Claims
-- Median female proportion increased significantly in almost all senior STEM courses, with widely varying effect sizes across disciplines — related
-- Mathematics courses had the highest continuation rates and the smallest male/female gaps in continuation — related
-- Male students' continuation into grade 12 biology declined sharply while female continuation rose, widening the biology gender gap — related

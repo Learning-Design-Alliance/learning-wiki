@@ -48,5 +48,4 @@ Discussion analysis of the survey's coverage findings for competencies related t
 ## Related Claims
 - [Only about one third of dietetic supervised practice directors rate their graduates 'very prepared' to provide nutrition care for patients with obesity](dietetic-directors-graduates-not-very-prepared-obesity-care.md) — related
 - [In U.S. dietetic supervised practice programs, obesity assessment and interprofessional-team competencies are covered 'to a great extent' while etiology/pathophysiology competencies are the least covered](dietetic-programs-obesity-competency-coverage.md) — related
-- Dietetic supervised practice directors most frequently rate 'perform effectively in an interprofessional team' and 'discuss obesity in a non-judgmental manner' as very important competencies — related
 - [More than 40% of dietetic supervised practice directors report obesity education is not a formal program objective](obesity-education-not-formal-objective-42-percent.md) — related

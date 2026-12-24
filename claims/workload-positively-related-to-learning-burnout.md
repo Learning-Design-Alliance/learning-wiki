@@ -46,6 +46,5 @@ Longitudinal SEM path analysis; workload measured at both waves with a scale ada
 
 ## Related Claims
 - [English anxiety is positively related to learning burnout](english-anxiety-positively-related-to-learning-burnout.md) — related
-- Young researchers show higher risk for burnout, and extreme workload is normalised in academic success narratives — related
 - [Qualitative survey themes describe 'Pedagogical Burnout': faculty report detection policing displaces teaching, casts them as 'Digital Prosecutors', and fuels an unwinnable arms race](pedagogical-burnout-detection-policing.md) — related
 - [Changes in self-efficacy are negatively related to changes in learning burnout](self-efficacy-change-negatively-related-to-burnout-change.md) — related

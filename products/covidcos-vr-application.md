@@ -13,7 +13,7 @@ generated:
 # CoVIDCos VR application
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 2 claims (1 for, 1 mixed) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · 1 claim (1 mixed) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
 
 ## Description
 A provider-developed immersive virtual-reality application for instructor-guided training in safe PPE donning and doffing, developed with VR experts and a hospital infection prevention and control team.
@@ -23,7 +23,6 @@ A provider-developed immersive virtual-reality application for instructor-guided
 - **CoVIDCos IVR application for PPE donning and doffing training**: The CoVIDCos VR application was developed by an external provider under guidance of two VR experts and the hospital infection prevention and control team, recreating safe donning and doffing of PPE procedures. The article states "The training was conducted using the CoVIDCos VR application" and that it was "designed to enhance experiential learning and provide immediate feedback". Sessions were instructor-guided, with an explanation phase, navigation instructions and verbal support, and duration adjusted to each participant's needs. (Caro-Benito C et al. (2026))
 
 ### Claims
-- [IVR usability was rated around 9 out of 10, with slightly higher scores in primary care than the hospital](../claims/ivr-usability-around-nine-higher-primary-care.md) [+M]
 - [In the hospital setting, the video-based group scored significantly higher on Satisfaction and Experience than the IVR group](../claims/hospital-video-higher-satisfaction-than-ivr.md) [~M]
 
 ## Related Products and Programmes

@@ -48,7 +48,6 @@ Randomized comparative study of 84 undergraduate medical students at Peking Unio
 
 ## Related Claims
 - [Previously NIHSS-trained health care professionals who followed an interactive e-learning module scored higher on a knowledge acquisition quiz than those who followed a didactic video](elearning-beats-video-nihss-acquisition.md) — related
-- In a randomised crossover trial, simulation training produced a 22% absolute increase in scores for assessing critically unwell patients versus didactic lectures — related
 - [The intervention group receiving lecture plus clinical simulation showed greater cognitive-performance improvement (67.8%) than the control group receiving lecture plus routine training (57.4%), a statistically significant intergroup difference](pph-simulation-outperforms-lecture-intergroup.md) — related
 - [Simulation training across medical and surgical scenarios yields significantly higher OSCE scores than didactic lectures across two year groups](simulation-higher-osce-scores-zhang.md) — related
 - [Scenario-based simulation yields higher post-test knowledge scores than video-based training in anaesthesia undergraduates learning perioperative anaphylaxis management](sbs-higher-post-test-than-vbt-perioperative-anaphylaxis.md) — related
@@ -56,3 +55,5 @@ Randomized comparative study of 84 undergraduate medical students at Peking Unio
 - [Emergency medicine residents' quiz scores on defibrillator function improved from 60% to 84% after a lecture-plus-simulation intervention](simulation-improves-resident-defibrillator-quiz-scores.md) — related
 - [Didactic lectures produced greater knowledge gain than asynchronous computer-based modules for novice learners in an acute care course](didactic-beats-asynchronous-knowledge-gain-novices.md) — related
 - [Game simulation produced higher post-training TCCC knowledge test scores than a video-based online course](sg-outperformed-video-knowledge-tccc.md) — a narrower finding that bears on this claim
+- [Undergraduate students showed greater quiz-score improvement after an iVR Krebs cycle experience than after a popular biochemistry video (0.72-point mean difference).](ivr-krebs-cycle-quiz-gains-exceed-video.md) — related
+- [Undergraduate psychology students who watched a systemic-techniques demonstration video implemented systemic techniques better in a standardised simulation than students who re-read the instructional text](systemic-video-improves-systemic-technique-implementation.md) — related

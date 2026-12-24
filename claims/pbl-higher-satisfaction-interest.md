@@ -42,7 +42,7 @@ Randomized controlled trial of 57 pharmacy students; Table 1 reports satisfactio
 > "Results showed that the PBL group had significantly higher satisfaction and interest levels in the course compared to the LBL group (both p < 0.001, Table 1)."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Table 2's final-exam SDs (1.38 and 1.76 on a 100-point exam) would give d of about 7; they, and most of Table 3's 'SDs' (for example 0.12 where the printed response shares give about 0.6), look like standard errors. No effect size should be computed from them.
 
 ## Related Claims
 - [More PBL than LBL students report satisfaction with improved learning interest (RR = 2.08)](pbl-satisfaction-learning-interest.md) — a narrower finding that bears on this claim

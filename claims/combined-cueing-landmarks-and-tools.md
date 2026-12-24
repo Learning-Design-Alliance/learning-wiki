@@ -27,7 +27,7 @@ sources:
 > **Currency** · newest study 2024 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Landmark-directed 'where to look' cueing occurred most often with combined verbal-nonverbal cues (17.07% of excerpts), and combined cueing also clarified how to manipulate tools, e.g. molding a novice's hands during scaling strokes. [→ Christine C. A. van Nooijen · Bjorn B. de Koning · Wichor M. Bramer · Anna Isahakyan · Maryam Asoodar · Ellen Kok · Jeroen J. G. van Merrienboer · Fred Paas 2024](#christine-c-a-van-nooijen-bjorn-b-de-koning-wichor-m-bramer-anna-isahakyan-maryam-asoodar-ellen-kok-jeroen-j-g-van-merrienboer-fred-paas-2024)
+`q2 i?` Landmark-directed 'where to look' cueing occurred most often in excerpts with combined verbal-nonverbal cues, a category that made up 28 of the 164 excerpts (17.07%), and combined cueing also clarified how to manipulate tools, e.g. molding a novice's hands during scaling strokes. [→ Christine C. A. van Nooijen · Bjorn B. de Koning · Wichor M. Bramer · Anna Isahakyan · Maryam Asoodar · Ellen Kok · Jeroen J. G. van Merrienboer · Fred Paas 2024](#christine-c-a-van-nooijen-bjorn-b-de-koning-wichor-m-bramer-anna-isahakyan-maryam-asoodar-ellen-kok-jeroen-j-g-van-merrienboer-fred-paas-2024)
 
 ## Evidence
 

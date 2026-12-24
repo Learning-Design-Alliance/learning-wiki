@@ -52,3 +52,4 @@ Paired-samples t tests on goal endorsement means in the introductory psychology 
 - [Achievement goal pursuit is largely stable across a semester, yet poor early exam performance predicts decreased mastery and performance-approach goal pursuit and increased performance-avoidance goal pursuit](exam-feedback-regulates-achievement-goals.md) — related
 - [Most motivational and self-regulation measures did not differ by competitive preference, though overall interest in educational psychology declined over the semester](no-competitiveness-differences-motivation-measures.md) — related
 - [Metacognitive instruction increased mastery-approach goals and incremental theories of intelligence](metacognitive-instruction-mastery-goals-incremental-views.md) — related
+- [Students offered the summer program reported marginally higher mastery goal orientation than controls, with no difference in intrinsic motivation](summer-program-increased-mastery-goal-orientation.md) — related

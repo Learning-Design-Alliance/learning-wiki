@@ -65,7 +65,6 @@ Error analysis of full-FRQ homework responses (N = 25) at School 1: four student
 
 ## Related Claims
 - [After lecture instruction, fewer than 30% of upper-division students use correct reasoning that the entropy of the universe stays the same over a Carnot cycle, and fewer than 20% recognize that a better-than-Carnot engine would decrease the universe's entropy](eeq-carnot-second-law-connection-failure.md) — related
-- EEQ response patterns are statistically similar between two institutions on three of four sub-questions, but differ significantly on the Carnot working-substance question — related
 - [Only one of four interviewed students spontaneously generated a Taylor series expansion of reservoir entropy in the Boltzmann factor derivation](students-fail-to-spontaneously-generate-taylor-series-physical-context.md) — related
 - [Upper-division students show difficulty reasoning about physically impossible situations, such as a heat engine with QL = 0, during tutorial activities](difficulty-reasoning-impossible-situations.md) — related
 - [About half of upper-division statistical mechanics students can correctly interpret the terms of a truncated Taylor series from a graph before instruction](half-stat-mech-students-interpret-taylor-series-graphically.md) — related

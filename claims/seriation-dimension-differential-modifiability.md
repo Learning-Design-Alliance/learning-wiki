@@ -46,6 +46,6 @@ Treatment × Dimension × Time interaction, F = 5.99, p = .014, ηp² = .01, on 
 
 ## Related Claims
 - [Mediated seriation teaching within computerized dynamic assessment improves seriation performance more than unmediated practice in kindergarten and Grade 1 children](mediation-cda-improves-seriation-kindergarten-grade1.md) — related
-- [Mediation gains transfer to seriation items with novel, unmediated dimensions (Cylinders and Cones problems)](mediation-transfers-to-novel-dimension-items.md) — related
+- [Mediation gains extend to seriation items whose dimensions were not introduced in the preliminary stage (Cylinders and Cones problems)](mediation-transfers-to-novel-dimension-items.md) — related
 - [Mediated seriation intervention transfers to math readiness more than unmediated practice](seriation-intervention-transfers-to-math-readiness.md) — related
 - [Seriational modifiability predicts post-teaching math readiness beyond prior math scores and demographics](seriational-modifiability-predicts-math-modifiability.md) — related

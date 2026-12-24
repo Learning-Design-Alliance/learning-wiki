@@ -46,5 +46,4 @@ Narrative review of international certification pathways. The review reports tha
 
 ## Related Claims
 - [International frameworks incorporate structured curricula, mentorship, proctoring, and competency-based progression](international-frameworks-structured-competency-progression.md) — a broader claim this one bears on
-- Brazilian regulations lack specialty-specific criteria for robotic cardiac surgery training — related
 - [Lack of standardised universally adopted training curricula persists across the literature](lack-standardised-training-curricula-heterogeneity.md) — related

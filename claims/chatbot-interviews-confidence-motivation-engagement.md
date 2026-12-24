@@ -48,7 +48,8 @@ Qualitative phase of the sequential explanatory design: semi-structured intervie
 ## Related Claims
 - [Interviews revealed six themes: enhanced efficiency, improved quality, facilitated reflection, increased interaction, improved collaboration, and concerns about over-reliance](gai-dst-interview-six-themes.md) — possibly the same claim (merge candidate)
 - [Interviewed experimental-group students reported more focused planning, better understanding, confidence, and transferable skills, alongside reservations about over-reliance on AI](mas-agent-qualitative-interview-outcomes.md) — possibly the same claim (merge candidate)
-- [AI hallucinations, digital literacy gaps, and cultural biases underscored risks of over-reliance and superficial engagement](gai-risks-over-reliance-superficial-engagement.md) — related
+- [Undergraduates using ChatGPT reported unreliable output, difficulty understanding the tool and one-sided answers, which the authors read as risks of over-reliance and superficial engagement](gai-risks-over-reliance-superficial-engagement.md) — related
 - [Easy access to AI-generated answers may reduce learners' motivation to engage deeply with material](ai-over-reliance-reduces-deep-engagement.md) — related
 - [University students held positive attitudes toward GAI in DST creation but expressed moderate concern about over-reliance and low concern about reduced social interaction](student-perceptions-gai-dst-mixed-attitudes.md) — related
 - [Potential negative consequences of LLM use in nursing education include academic integrity concerns, inaccurate output, bias, and over-reliance](llm-nursing-education-negative-consequences.md) — related
+- [University students use LLM chatbots to generate ideas, outlines and rephrasings with less mental effort, while half of those interviewed worry about over-reliance](students-use-llm-chatbots-for-ideation-and-outlining-while-half-fear-over-reliance.md) — related

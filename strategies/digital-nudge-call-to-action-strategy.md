@@ -17,7 +17,7 @@ sources:
 # Issue a digitally nudged call to action to direct students toward an online learning activity
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 3 claims (2 for, 1 mixed) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 3 claims rest on one study
+> **Evidence** · 2 claims (1 for, 1 mixed) · 1 study (1 causal), `q1` · 1 of 1 report an effect size · 2 claims rest on one study
 
 ## Description
 This strategy sends students a digital call to action that nudges them toward completing a target learning activity, here a gamified online language learning tool. The article reports that the nudged call to action produced a significant 5% treatment effect on quiz test performance even though few students actively participated in the gamified activities. It is implementable in online learning environments where instructors can deliver prompts through the learning platform.
@@ -43,9 +43,8 @@ This strategy sends students a digital call to action that nudges them toward co
 
 ## Claims
 
-- [Digitally nudging students toward a gamified online learning tool produced a significant 5% treatment effect on quiz test performance among first-year Japanese university students](../claims/digital-nudge-5-percent-quiz-treatment-effect.md) [+W]
-- [Few first-year students voluntarily participated in the gamified online learning activities despite being nudged toward them](../claims/low-voluntary-gamified-participation.md) [~W]
-- [The study demonstrates the effectiveness of nudging students to complete L2 learning activity](../claims/nudging-effective-for-l2-activity-completion.md) [+W]
+- [Lower-scoring first-year students emailed nudges toward gamified vocabulary practice scored about 5% higher on quizzes than expected at the cut-off](../claims/digital-nudge-5-percent-quiz-treatment-effect.md) [+W]
+- [Few lower-scoring first-year students used optional gamified practice quizzes despite repeated email nudges](../claims/low-voluntary-gamified-participation.md) [~W]
 
 ## Related Strategies
 

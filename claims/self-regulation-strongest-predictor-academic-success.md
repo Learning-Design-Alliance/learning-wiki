@@ -65,6 +65,5 @@ Stepwise regression (ENTER then STEPWISE) predicting study success; multicolline
 
 ## Related Claims
 - [Engagement correlates positively with perceived academic success among non-medical healthcare students (r = .50)](engagement-correlates-academic-success-healthcare-students.md) — related
-- GPA correlates negligibly with perceived academic success in non-medical healthcare students (r = .04, not significant) — related
 - [Self-efficacy correlates positively with perceived academic success among non-medical healthcare students (r = .43)](self-efficacy-correlates-academic-success-healthcare-students.md) — related
 - [A regression model combining self-regulation, engagement and self-efficacy explains 36% of variance in perceived academic success](three-predictors-explain-36-percent-variance-academic-success.md) — related

@@ -47,4 +47,4 @@ From their low and unstable correlations, the authors recommend that tests such 
 -
 
 ## Key Sources
-- Downey, J. E., and Anderson, J. E. (1914). Form and Position in Handwriting Interpretation. Part I. The Journal of Educational Psychology. https://www.google.com/search?q=%22Form+and+position+in+handwriting+interpretation%22+Downey+Anderson
+- Downey, J. E., and Anderson, J. E. (1914). Form and Position in Handwriting Interpretation. Part I. The Journal of Educational Psychology. [doi:10.1037/h0073323](https://doi.org/10.1037/h0073323)

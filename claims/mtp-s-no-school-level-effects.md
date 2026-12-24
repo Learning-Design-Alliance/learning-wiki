@@ -51,4 +51,3 @@ Preliminary hierarchical linear modeling (SAS PROCMIXED) of children nested with
 - [Unconditional intraclass correlations are smaller in low-SES schools and in low-achievement schools than in the full national sample.](icc-smaller-low-ses-low-achievement-schools.md) — related
 - [School-level ICCs for science achievement range from 0.172 to 0.312 across three states and grades, with lower values in Texas](science-icc-range-0172-0312-two-level.md) — related
 - [Roughly 45% of variance in Chinese adolescents' achievement lies between schools, supporting multilevel modeling](between-school-variance-achievement-icc-pisa-china.md) — related
-- Nearly half the variance in kindergarten-entry scores lies between districts, with less variance in achievement trends at the district level — related

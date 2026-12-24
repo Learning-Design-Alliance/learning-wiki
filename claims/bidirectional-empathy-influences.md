@@ -88,6 +88,6 @@ Descriptive theme from the thematic synthesis (Table 3, n = 8 studies). Peers re
 ## Related Claims
 - [Trainees who adopted a tick-box goal generally took an opportunistic approach in the translation phase and consequently perceived less positive mini-CEX outcomes](tick-box-goal-opportunistic-poorer-outcomes.md) — related
 - [Raters perceive that OSCE shortcomings drive students to learn to pass the exam rather than to practise medicine, encouraging superficial learning](osce-flaws-drive-superficial-student-learning.md) — related
-- [Grading practices can diminish interest, encourage easier paths, and reduce quality of thinking in maker education](grading-harms-maker-education-outcomes.md) — a broader claim this one bears on
+- [A paper on assessing maker education argues, citing Kohn, that grading can diminish interest, encourage easier paths and reduce quality of thinking](grading-harms-maker-education-outcomes.md) — a broader claim this one bears on
 - [Students perceive that interacting with others in experiential learning fosters empathy and a sense of community by enhancing perspective-taking (beauty)](students-interaction-empathy-perspective-taking.md) — related
 - [Six contextual factors mediate the influence of cultural factors on discussion behaviors, either inhibiting or enhancing discussion](six-contextual-factors-mediate-discussion.md) — a broader claim this one bears on

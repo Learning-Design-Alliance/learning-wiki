@@ -42,7 +42,7 @@ Delayed post-test measure in the quasi-experimental pre-post control group study
 > "knowledge retention at one-week post-test (78.6% vs. 62.4%, d = 1.53)"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: abstract only
 
 ## Related Claims
 - [Knowledge was significantly retained three weeks after intervention, with no significant difference in retention between the three groups](vr-video-equal-knowledge-retention-ets.md) — related

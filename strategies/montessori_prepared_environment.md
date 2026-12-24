@@ -62,6 +62,7 @@ The strategy externalizes instructional control into the physical setting, reduc
 - [Learning Stations / Centers](../strategies/learning-stations.md) — spatially organized self-directed activity, a partial implementation of the same principle
 - [Introduce practical life materials into non-Montessori classrooms to support fine motor skills and attention](introduce-practical-life-materials-non-montessori.md)
 - [Adopt a Guided Autonomy framework: phased freedom with recommended routes plus cognitive scaffolding for dynamic difficulty](guided-autonomy-vr-narrative-design-strategy.md)
+- [Practice implications: hands-on material engagement, productive difficulty, and affect as instructional content in the 4-8 window](crt-practice-implications-working-hypotheses.md)
 
 ## Examples
 - **AMI/AMS Montessori classrooms** ([https://amiusa.org](https://amiusa.org), [https://amshq.org](https://amshq.org)) — authentic implementations with sequenced didactic materials (e.g., golden beads, sandpaper letters) and three-hour work cycles.

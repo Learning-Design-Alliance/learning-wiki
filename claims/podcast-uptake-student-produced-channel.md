@@ -47,5 +47,5 @@ Self-report uptake questionnaire administered to the 25 experimental-group parti
 ## Related Claims
 - [EFL higher education students who created and listened to mobile podcasts outperformed a control group on a listening-comprehension and vocabulary proficiency test after a six-week treatment](podcast-listening-comprehension-gain-saudi-efl.md) — related
 - [Saudi EFL students reported positive motivation toward podcast-based listening learning (overall M = 3.77)](podcast-motivation-positive-efl-students.md) — related
-- [Higher episode completion (>50%) is independently associated with greater learning gain, and the centre effect on gain is mediated by engagement](podcast-dose-response-learning-gain.md) — related
+- [Medical students who reported listening to more than half of six AI revision podcasts gained more from pre-test to post-test, after adjusting for baseline score and centre](podcast-dose-response-learning-gain.md) — related
 - [Students held moderately to strongly positive attitudes toward podcast-based learning, favoring short episodes of 2-5 minutes](podcast-attitudes-short-episodes-favored.md) — related

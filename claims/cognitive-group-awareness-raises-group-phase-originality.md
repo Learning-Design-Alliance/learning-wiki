@@ -54,3 +54,4 @@ Group-level ANCOVA comparing 11 triads per experimental condition in the group p
 - [Flexibility mediates the effect of cognitive group awareness on originality in the subsequent individual phase, acting as a complementary mediator](flexibility-mediate-group-awareness-originality.md) — related
 - [SCAMPER prompts marginally increase persistence of individually generated ideas in hybrid brainstorming](scamper-prompts-increase-persistence-marginal.md) — related
 - [Brainstorming instruction improved each creative-thinking skill — fluency, flexibility and originality — on the posttest](brainstorming-improves-fluency-flexibility-originality.md) — related
+- [Text-based AI during the divergent phase produces higher divergent creative performance than image-generative AI in art and design students](text-ai-divergence-higher-divergent-performance.md) — related

@@ -64,7 +64,6 @@ Two-stage hierarchical multiple regression predicting high-alpha decoding peak l
 
 
 ## Related Claims
-- ERP and alpha-band EEG signals decode old vs new faces above chance, with the high-alpha band more discriminative than the low-alpha band — related
 - [Higher eye movement consistency is associated with higher ERP decoding accuracy and faster face recognition responses](consistency-erp-decoding-accuracy-faster-responses.md) — related
 - [A more eyes-focused scanning pattern and higher eye movement consistency are each correlated with better face recognition performance](eyes-focused-pattern-consistency-correlate-better-recognition.md) — related
 - [A more eye-focused eye movement pattern is associated with higher EEG decoding accuracy for old vs new faces in the high-alpha band](eyes-focused-pattern-higher-high-alpha-decoding-accuracy.md) — related

@@ -47,3 +47,4 @@ Weighted descriptive statistics by gender (Table 1) on the ECLS-K:2011 estimatio
 ## Related Claims
 - [SEL competency associations with reading are invariant by sex, but associations of Self-Awareness and Self-Management with numeracy are significantly stronger for boys than girls](sel-numeracy-associations-stronger-boys.md) — related
 - [Teacher-rated grades show girls rated slightly higher than boys, but gender is unrelated to test performance](gender-grades-not-test-performance.md) — related
+- [Relatedness to teachers is more strongly associated with classroom engagement for boys than for girls in grades 3 to 6](teacher-relatedness-engagement-link-stronger-for-boys.md) — related

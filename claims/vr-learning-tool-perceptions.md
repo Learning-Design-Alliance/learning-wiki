@@ -45,7 +45,6 @@ Likert-scale survey of the 65 experimental-group students, analyzed with princip
 
 ## Related Claims
 - [Students value VR as a tool, with highest agreement on home access and lowest on items requiring extra unpaid work](vr-tool-value-perceptions.md) — related
-- Students strongly agree that VR anatomy training enhances memorization and learning efficiency — related
 - [After training, 85%–92% of nurses self-reported agreeing or strongly agreeing that the VR materials achieved their purpose and that they would recommend them](nurses-positive-responses-vr-materials-85-92-percent.md) — related
 - [VR-supported and control groups show no significant difference in overall normalized learning gain on a 14-item 3D vectors questionnaire](vr-vectors-no-overall-gain-difference.md) — related
 - [On questionnaire items requiring visualization, the VR group achieved a medium normalized gain (0.27) while the control group achieved a low gain (0.14)](vr-vectors-visualization-items-gain.md) — related

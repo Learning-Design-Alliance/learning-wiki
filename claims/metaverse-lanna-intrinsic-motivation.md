@@ -45,7 +45,6 @@ Paired-sample t-tests on the Intrinsic Motivation Inventory in the same single-g
 
 
 ## Related Claims
-- Qualitative feedback indicated high cultural appreciation, with 77% of participants reporting better understanding of Lanna Dance's cultural context — related
 - [A single-session Metaverse-based Lanna Dance learning environment significantly improved participants' knowledge acquisition](metaverse-lanna-knowledge-gains.md) — related
 - [VR-based learning significantly raises intrinsic motivation of librarian students on all three IMI subscales compared to text-based learning](vr-raises-intrinsic-motivation-librarian-students.md) — related
 - [Participants rated the Metaverse Lanna Dance platform as acceptable and good in usability, with an average SUS score of 77](metaverse-lanna-sus-usability.md) — related

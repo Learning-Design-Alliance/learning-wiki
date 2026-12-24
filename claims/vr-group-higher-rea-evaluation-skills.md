@@ -46,8 +46,7 @@ Between-group comparison of evaluation skills measured post-intervention with th
 
 
 ## Related Claims
-- The VR and 2D video groups did not differ significantly in baseline knowledge before the intervention — related
-- [VR experiential learning produced a significant 20.67-point knowledge improvement in assistive technology, whereas 2D video produced a non-significant 3.67-point improvement](vr-experiential-learning-knowledge-gain-assistive-technology.md) — related
+- [Students taught about assistive technology with VR gained 20.67 points on a knowledge test, against a non-significant 3.67 points in an earlier, non-randomised cohort shown a 2D video](vr-experiential-learning-knowledge-gain-assistive-technology.md) — related
 - [Clinical medicine students showed the largest score gap, 89.88 versus 68.34, between virtual-simulation and control groups](clinical-medicine-largest-virtual-simulation-score-gap.md) — related
 - [Oral placement therapists viewing unmodified 2D lecture video scored higher on a knowledge test than those viewing modified stereoscopic 3D VR video (92.00% vs 77.80% average)](vr-video-lower-knowledge-test-than-2d-lecture.md) — related
 - [Middle-school students taking a virtual field trip via a 3D HMD report higher presence than students taking the same trip as a 2D video](hmd-virtual-field-trip-higher-presence-than-2d-video.md) — related

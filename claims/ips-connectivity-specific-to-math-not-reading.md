@@ -47,4 +47,3 @@ HLM analysis testing individual Word Reading scores of the WIAT-II as a predicto
 ## Related Claims
 - [Children with higher math ability maintain consistently higher inter-hemispheric IPS connectivity over development](higher-math-ability-higher-interhemispheric-ips-connectivity.md) — related
 - [Left IPS connectivity with right IPS, superior parietal lobule, and fusiform gyrus increases over childhood](ips-posterior-connectivity-increases-longitudinally.md) — a broader claim this one bears on
-- A reliable positive relationship between parietal NRE and math achievement appears only in children, not adolescents or adults — related

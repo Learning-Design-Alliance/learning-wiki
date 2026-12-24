@@ -1,7 +1,7 @@
 ---
 type: claim
-title: VR-360 education produced a significantly greater short-term reduction in anticipatory anxiety than conventional nurse-led education at the first follow-up after CT simulation
-description: VR-360 education produced a significantly greater short-term reduction in anticipatory anxiety than conventional nurse-led education at the first follow-up after CT simulation
+title: "Patients given VR-360 education before radiation therapy showed a greater short-term drop in anxiety than patients given nurse-led education, in a non-randomised comparison"
+description: "Patients given VR-360 education before radiation therapy showed a greater short-term drop in anxiety than patients given nurse-led education, in a non-randomised comparison"
 id: vr360-education-short-term-anxiety-reduction-rt
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 2
 ---
 
-# VR-360 education produced a significantly greater short-term reduction in anticipatory anxiety than conventional nurse-led education at the first follow-up after CT simulation
+# Patients given VR-360 education before radiation therapy showed a greater short-term drop in anxiety than patients given nurse-led education, in a non-randomised comparison
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2`
@@ -45,8 +45,11 @@ GEE group-by-time interaction analysis of HADS-A in the quasi-experimental study
 
 
 ## Related Claims
-- [The anxiety-reducing benefit of VR-360 education did not persist after radiation therapy treatment initiation](vr360-anxiety-benefit-not-sustained-after-treatment-start.md) — related
+- [The greater anxiety reduction seen in patients given VR-360 education had disappeared by the fifth radiation therapy session](vr360-anxiety-benefit-not-sustained-after-treatment-start.md) — related
 - [VR-360 education produced no additional improvement in depressive symptoms compared with conventional nurse-led education](vr360-education-no-depressive-symptom-benefit.md) — related
 - [VR-360 education did not produce greater RT knowledge gains than conventional nurse-led education when guideline-based structured education was already provided](vr360-education-no-knowledge-advantage-radiation-therapy.md) — related
 - [Watching the 360° VR video did not reduce students' anxiety at their first in-person attendance of a caesarean section](vr-video-no-anxiety-reduction-first-cs.md) — reports the opposite
 - [Immersive VR tracheostomy training reduced anxiety more than regular training at follow-up](vr-tracheostomy-training-reduced-anxiety.md) — related
+- [Treatment-related anxiety reductions were greater but not statistically significant with the immersive education program versus standard of care](treatment-related-anxiety-nonsignificant-pilot.md) — related
+- [Adding an immersive-video education program to the usual consultation reduced radiation oncology patients' self-reported care plan anxiety more than the consultation alone in a small pilot](ipep-greater-care-plan-anxiety-reduction-pilot.md) — related
+- [Adding an immersive-video education program to the usual consultation raised patients' self-reported understanding of radiation therapy more than the consultation alone in a small pilot](ipep-greater-understanding-gain-pilot.md) — related

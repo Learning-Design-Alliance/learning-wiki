@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Team goal clarity rose between the first and second hackathon events, team process rose then dropped at the third event, and team participation dropped then rose, with all team property perceptions remaining at or above 4.00
-description: Team goal clarity rose between the first and second hackathon events, team process rose then dropped at the third event, and team participation dropped then rose, with all team property perceptions remaining at or abo...
+title: "Students' ratings of team goal clarity rose between the first and second hackathon events, ratings of team process rose then dropped at the third event, and ratings of team participation dropped then rose, with all of these remaining at or above 4.00"
+description: "Students' ratings of team goal clarity rose between the first and second hackathon events, ratings of team process rose then dropped at the third event, and ratings of team participation dropped then rose, with all of these remaining at or above 4.00"
 id: team-property-trends-across-hackathon-events
 status: review
 generated:
@@ -37,14 +37,14 @@ sources:
     rigour: 2
 ---
 
-# Team goal clarity rose between the first and second hackathon events, team process rose then dropped at the third event, and team participation dropped then rose, with all team property perceptions remaining at or above 4.00
+# Students' ratings of team goal clarity rose between the first and second hackathon events, ratings of team process rose then dropped at the third event, and ratings of team participation dropped then rose, with all of these remaining at or above 4.00
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (3 entries) · design `r2` · `q2`
 > **Currency** · newest study 2022 · not yet checked against its sources · not reviewed by a person · **overdue for a recheck since 2025**: local conditions change quickly
 
 ## Subclaims
-`q2 i?` Perceived team goal clarity showed a significant rise between the first and second hackathon events and relative stability by the third event. [→ Abasi-amefon O. Affia 2022](#abasi-amefon-o-affia-2022)
+`q2 i?` Perceived team goal clarity rose (no statistical test was run) between the first and second hackathon events and relative stability by the third event. [→ Abasi-amefon O. Affia 2022](#abasi-amefon-o-affia-2022)
 `q2 i?` Perceived team process rose between the first and second hackathon events and dropped at the third event, remaining at or above 4.00. [→ Abasi-amefon O. Affia 2022 (2)](#abasi-amefon-o-affia-2022-2)
 `q2 i?` Perceived team participation dropped between the first and second events and rose at the third event to the same level as the first. [→ Abasi-amefon O. Affia 2022 (3)](#abasi-amefon-o-affia-2022-3)
 

@@ -49,10 +49,11 @@ Exploratory analysis: coded forum and wiki actions (coordination, monitoring, ma
 - [Homogeneous problem perceptions predict better regulation outcomes in collaborative groups](homogeneous-problem-perceptions-predict-regulation-success.md) — related
 - [Interactions kindle similar-level interactions: argumentation triggers high-cognitive exchanges while sharing and discussing without reasoning keep interactions low-cognitive](high-cognitive-kindles-high-cognitive.md) — related
 - [Engaging in argumentation-triggered, information-triggered, or socially-triggered interaction sequences is positively associated with grades, while facilitated discussions is not](initiating-sequence-clusters-associate-grades.md) — related
-- Temporal process analysis reveals group- and task-related differences that the frequency accounts did not show, in the interchange of CPS elements over time — related
 - [Optimal clustering of five-channel CPS sequences detected three types of collaborative patterns among graduate student groups](three-collaborative-pattern-types-cps.md) — related
 - [Collaborative dynamic-geometry problem solving relies on coordinating math-content and social/collaborative resources](oner-coordinated-math-social-resources.md) — related
 - [Sequence-alignment clusters of small-group action logs differ in productivity and balance of contribution, with the largest cluster showing the lowest word count and highest imbalance](sequence-alignment-clusters-differ-in-quality.md) — related
 - [Blackboard-based instruction is associated with more balanced participation than face-to-face discussion, where one or two participants tend to dominate](blackboard-more-balanced-participation-than-face-to-face.md) — related
 - [Combining instructional video and self-study immediately before testing yields equally high scores regardless of sequence](immediate-video-self-study-combination-sequence-null.md) — related
 - [Automatically detected drivers report significantly higher self-reported individual engagement than passengers in face-to-face collaborative learning](drivers-higher-self-reported-engagement.md) — related
+- [Cultural alignment of self-regulation strategies is a boundary condition for engagement's binding mechanisms (as reported by Cho et al., 2017)](cultural-alignment-binding-boundary.md) — related
+- [Higher collaboration scores are associated with higher self-reported academic integrity](collaboration-associated-with-academic-integrity.md) — related

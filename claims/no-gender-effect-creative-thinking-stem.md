@@ -53,4 +53,3 @@ In the two-way MANOVA of post-test TTCT scores, the multivariate test revealed t
 - [Grade level influenced TTCT fluency, elaboration, and originality but not flexibility among the studied physics students](grade-level-effects-ttct-fluency-elaboration-originality.md) — related
 - [A STEM-based physics curriculum produced significantly higher TTCT fluency, flexibility, and originality than a traditional curriculum in UAE high-school students](stem-curriculum-higher-fluency-flexibility-originality.md) — related
 - [A STEM-based curriculum did not significantly change TTCT elaboration relative to a traditional curriculum](stem-curriculum-no-elaboration-gain.md) — related
-- The curriculum effect interacted with grade level for fluency and elaboration but not for flexibility or originality — related

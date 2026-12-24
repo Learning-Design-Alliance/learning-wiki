@@ -59,4 +59,4 @@ The article describes an introductory physics course for life sciences built aro
 -
 
 ## Key Sources
-- Benjamin D. Geller, Jack Rubien, Sara M. Hiebert, and Catherine H. Crouch. (2021). The impact of introductory physics for the life sciences in a senior biology capstone course. https://scholar.google.com
+- Benjamin D. Geller, Jack Rubien, Sara M. Hiebert, and Catherine H. Crouch. (2021). The impact of introductory physics for the life sciences in a senior biology capstone course. [doi:10.1103/physrevphyseducres.18.010120](https://doi.org/10.1103/physrevphyseducres.18.010120)

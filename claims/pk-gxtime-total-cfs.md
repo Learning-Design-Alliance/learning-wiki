@@ -46,9 +46,9 @@ Mixed-design ANOVA (Group × Time) on total CFS scores for the three arms. Neith
 
 ## Related Claims
 - [Both Pecha Kucha and conventional presentation groups achieved significantly higher post-test carbon footprint awareness than the no-intervention control in a three-arm RCT](pk-both-groups-vs-control-cfs.md) — related
-- [Electricity utilization awareness showed a significant Group × Time interaction (η2p = 0.055) but no significant main effects](pk-electricity-gxtime.md) — related
+- [The Group × Time interaction for electricity utilization awareness (p = 0.036, η2p = 0.055) did not meet the study's corrected significance threshold for subscales](pk-electricity-gxtime.md) — related
 - [Waste management was the CFS subscale with the strongest intervention-related effect, with a significant Group × Time interaction (η2p = 0.125) surviving Bonferroni correction](pk-waste-management-subscale-gain.md) — related
 - [Transportation and fuel consumption subscales showed no significant group, time, or Group × Time effects across the study groups](pk-transportation-fuel-null.md) — related
 - [The group effect on post-test CFS remained significant after ANCOVA adjustment for baseline scores, department, and academic year](pk-ancova-group-effect.md) — related
 - [Within-group improvement in total CFS was statistically significant only in the conventional presentation group, with a positive but non-significant trend in the Pecha Kucha group](pk-within-group-only-conventional.md) — related
-- [Food consumption subscale showed a significant main effect of group (η2p = 0.059) but no significant pairwise differences or change over time](pk-food-consumption-group-effect.md) — related
+- [The food consumption subscale showed no differential change over time between groups, and its main effect of group (p = 0.028, η2p = 0.059) did not meet the study's corrected significance threshold](pk-food-consumption-group-effect.md) — related

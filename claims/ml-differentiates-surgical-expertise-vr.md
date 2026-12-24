@@ -46,7 +46,6 @@ Authors' assertion in this commentary, citing prior machine-learning studies of 
 
 
 ## Related Claims
-- Intelligent tutoring systems are automated teaching platforms that provide individualized performance feedback to learners using a variety of simulators — related
 - [Computer vision and machine learning enable objective, automated surgical skill assessment](computer-vision-objective-skill-assessment.md) — possibly the same claim (merge candidate)
 - [Automated video metrics correlate with validated expert-based assessment tools](automated-video-metrics-correlate-with-validated-tools.md) — a narrower finding that bears on this claim
 - [The EyeSi Surgical Simulator can differentiate VRS novices from experts, providing construct validity evidence](eyesi-differentiates-novices-from-experts-vrs.md) — related

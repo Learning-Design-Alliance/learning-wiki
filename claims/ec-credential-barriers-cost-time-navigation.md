@@ -50,7 +50,6 @@ Narrative synthesis of research on candidate barriers in the challenges section 
 - [Race and Ethnicity](../learner-variables/race-and-ethnicity.md) — predictor: outcomes differ by group: a gap reflecting circumstances and treatment, not a cause
 
 ## Related Claims
-- Most U.S. states offer a stand-alone early childhood teaching credential, but fewer than half require lead public preschool teachers to hold one — related
 - [Early educators face financial, academic, and structural barriers to college enrollment and degree completion, disproportionately affecting students of color](ece-educator-college-completion-barriers.md) — possibly the same claim (merge candidate)
 - [The brief reports that adult learners often need high-touch support such as navigators through enrollment and financial aid](adult-learners-need-navigator-high-touch-support.md) — related
 - [Financial hardship disproportionately impacts residents of color, and financial barriers are the biggest recruitment challenge](hardship-disproportionately-impacts-residents-of-color.md) — possibly the same claim (merge candidate)

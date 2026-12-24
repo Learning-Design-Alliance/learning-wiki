@@ -57,3 +57,4 @@ Quasi-experimental mixed-methods case study in which four young designers comple
 - [NASA-TLX mental demand was the highest workload subscale, rising from a median of 37.50 in round 1 to 60.00 in round 2](nasa-tlx-mental-demand-highest.md) — related
 - [Participants required approximately 36% perceived work effort (NASA TLX) to perform the VR scenario activities, with performance the highest-weighted subscale](nasa-tlx-36-percent-workload.md) — related
 - [The text classification tool produced significantly lower workload than the affinity diagram method on NASA-TLX overall and all six dimensions](tool-lower-nasa-tlx-workload-than-affinity-diagram.md) — related
+- [Avatar editing was the highest cognitive-load task (median 7 of 9), and case-solving cognitive load was significantly lower in the second year](avatar-editing-highest-cognitive-load.md) — related

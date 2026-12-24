@@ -33,7 +33,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 2 studies · 1 causal `r?`, 1 review `r1` · `q2`–`q3` · n=93
-> **Currency** · newest study 2024 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2024 · 1 of 2 entries checked against their sources (automated) · not reviewed by a person
 <!-- deprecated title (2026-10-05, overstated its evidence): Pretraining Improves Transfer -->
 
 Learners who receive instruction on key concepts, terms, or characteristics of a system *before* the main instruction are expected to learn and transfer better than learners who go straight into it. One randomised experiment recorded here (Delgado & Mayer 2024, n = 93, immersive VR) found this against no pretraining; neither recorded source compares pretraining with the same content given during or after the lesson.
@@ -103,11 +103,9 @@ Second-hand attribution: the article reports that Gegner et al. (2009) found pre
 - [Chunking reduces working memory load](chunking-reduces-working-memory-load.md) — the working-memory constraint pretraining addresses
 - [Cognitive overload degrades learning](cognitive-overload-degrades-learning.md) — the failure mode pretraining is designed to prevent
 - [Analogical reasoning improves transfer](comparing-contrasting-cases-improves-learning.md) — another route to transfer via well-structured prior knowledge
-- Embedding pretraining outperforms end-to-end training in DynEmb, avoiding the overfitting that end-to-end training exhibits — related
 - [A training-design argument, not tested by any study recorded here, holds that practising whole complex tasks improves transfer of complex skills](whole-task-performance-improves-transfer.md) — related
 - [Immersive technologies such as virtual reality should reinforce, not substitute, the original educational action](vr-reinforcement-not-substitute.md) — related
 - [Errorless discrimination training avoids emotional responses and yields more effective transfer than errorful training (Terrace's pigeon studies)](errorless-discrimination-learning-transfer-advantage.md) — related
-- Transfer from instructional media is empirically possible but its probability under heavy real-world exposure remains unestablished — related
 - [CLT-aligned e-learning modules improved cognitive load profiles and OSCE performance in simulation-based medical training (review-attributed to Gutierrez et al., 2023)](clt-aligned-e-learning-modules-improve-osce-performance.md) — related
 - [In one qualitative study of interviews and open-ended questionnaires, science teachers report that AI tools let students experience risky or inaccessible phenomena and practise virtually before real lab work](ai-enables-authentic-contextualized-science-experiences.md) — related
 - [Four interrelated components are essential in blueprints for complex learning](four-components-essential-complex-learning-blueprints.md) — related
@@ -119,6 +117,4 @@ Second-hand attribution: the article reports that Gegner et al. (2009) found pre
 - [More response pretraining trials produce better performance in the task situation](more-response-pretraining-trials-better-transfer.md) — a narrower finding that bears on this claim
 - [Response pretraining on reaction keys in the absence of the task stimuli improves later performance on the actual training task](response-pretraining-absent-stimuli-transfer-eckstrand.md) — related
 - [Twenty of 36 reviewed articles tested or recommended Mayer's multimedia learning principles, which the review treats as the foundation of the content domain](mayer-principles-foundation-content-domain-postgraduate-me.md) — related
-- The proposed system's content model treats concepts as the smallest indivisible parts of a topic that are transferred to the knowledge base for relocation — related
 - [Learner-paced part-before-whole presentation yielded better transfer than whole-before-part presentation in Experiment 1](exp1-part-whole-transfer-advantage.md) — related
-- The IVR lesson was deliberately stripped to a single medium characteristic — 3D portrayal of space — and designed to Mayer's multimedia principles to equate cognitive load with the PowerPoint condition — related

@@ -13,7 +13,7 @@ generated:
 # Functional Behavior Assessment
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 16 claims (11 for, 5 mixed) · 23 studies (8 quant-synthesis, 7 causal, 7 review, 1 theoretical), `q1`–`q4` · 4 of 23 report an effect size · 11 claims rest on one study
+> **Evidence** · 16 claims (11 for, 5 mixed) · 23 studies (8 quant-synthesis, 7 causal, 7 review, 1 theoretical), `q1`–`q4` · 3 of 23 report an effect size · 11 claims rest on one study
 
 ## Conditional relationship
 
@@ -111,7 +111,7 @@ Learners, settings and outcomes differ across these claims (one child in a feedi
 
 The earlier page cited no claims. These claims bear on neighbouring parts of the relationship and were found while converting it; none has been read against the model above beyond its own claim page.
 
-- [PBIS implementation is associated with significant pre-to-post reductions in externalizing and total problem behaviors of students with ED in self-contained settings](../claims/pbis-reduces-externalizing-total-problems-ed-self-contained.md) [+W] — same uncontrolled pre–post study as the fidelity claims; positive behavior support as a whole, not function-based planning.; same study; its own page flags it as a possible duplicate of the claim above.
+- [Trained teachers rated students with ED in self-contained settings as having fewer externalizing and total problem behaviors at the end of PBIS training than at its start](../claims/pbis-reduces-externalizing-total-problems-ed-self-contained.md) [+W] — same uncontrolled pre–post study as the fidelity claims; positive behavior support as a whole, not function-based planning.; same study; its own page flags it as a possible duplicate of the claim above.
 - [Disruptive student behavior is associated with less academic engaged time and lower achievement](../claims/disruptive-behavior-lowers-engagement-and-achievement.md) [+W] — why the behavior matters for learning; a background statement reported second-hand in a review.
 - [Teachers feel more in control and more competent when they have a formal plan for discipline and procedures](../claims/formal-discipline-plan-increases-teacher-control-and-competence.md) [+W] — bears on the earlier page's case for planned, documented responses; a second-hand statement in a practitioner brief, about teachers' feelings, not student behavior.
 - [Positive teacher–student relationships are associated with greater student engagement and, more weakly, with achievement](../claims/teacher-student-relationships-improve-engagement.md) [~M] — bears on the trust the earlier page says documented, fair responses build; correlational meta-analyses that do not show direction.

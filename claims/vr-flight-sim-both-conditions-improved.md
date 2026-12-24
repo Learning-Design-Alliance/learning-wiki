@@ -27,7 +27,7 @@ sources:
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i?` Each condition improved significantly from pretest to posttest, indicating that simulator-supported instruction was educationally effective in both formats. [→ Velásquez Cifuentes DS 2026](#velasquez-cifuentes-ds-2026)
+`q3 i?` Each condition improved significantly from pretest to posttest; there was no group without simulator instruction, so the gains cannot be attributed to the simulator. [→ Velásquez Cifuentes DS 2026](#velasquez-cifuentes-ds-2026)
 
 ## Evidence
 

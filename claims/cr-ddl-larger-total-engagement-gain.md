@@ -1,7 +1,7 @@
 ---
 type: claim
-title: CR-DDL courses showed a larger increase in total engagement than standard LMS-based courses over the semester
-description: CR-DDL courses showed a larger increase in total engagement than standard LMS-based courses over the semester
+title: "Self-reported total engagement rose more in CR-DDL courses than in standard LMS-based courses over the semester, in a non-randomised comparison"
+description: "Self-reported total engagement rose more in CR-DDL courses than in standard LMS-based courses over the semester, in a non-randomised comparison"
 id: cr-ddl-larger-total-engagement-gain
 status: review
 generated:
@@ -18,7 +18,7 @@ sources:
     rigour: 2
 ---
 
-# CR-DDL courses showed a larger increase in total engagement than standard LMS-based courses over the semester
+# Self-reported total engagement rose more in CR-DDL courses than in standard LMS-based courses over the semester, in a non-randomised comparison
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
@@ -26,7 +26,7 @@ sources:
 > **Design limits** · Renaldi R 2026: the intervention came bundled with another change (read from the study by two models, 2026-12-23)
 
 ## Subclaims
-`q3 i?` Students in CR-DDL courses demonstrated a statistically significant larger increase in total engagement than students in comparison courses (group × time estimate = 0.31, SE = 0.07, p < 0.001). [→ Renaldi R 2026](#renaldi-r-2026)
+`q3 i?` Students in CR-DDL courses demonstrated a statistically significant larger increase in self-reported total engagement than students in comparison courses (group × time estimate = 0.31, SE = 0.07, p < 0.001). [→ Renaldi R 2026](#renaldi-r-2026)
 
 ## Evidence
 
@@ -36,7 +36,7 @@ Renaldi R, Abidin AR, Syafrani and Aryantiningsih DS (2026) A Culturally Respons
 
 `q3 · i?` · `causal · r2`
 
-Quasi-experimental comparison of 129 CR-DDL students with 123 comparison students across six course clusters, analysed with linear mixed-effects models including a random intercept for course. Mean engagement change "+0.52 vs. + 0.13" with the reported group × time estimate and CI. No standardised effect size printed.
+Quasi-experimental comparison of 129 CR-DDL students with 123 comparison students across six course clusters, analysed with linear mixed-effects models including a random intercept for course. Engagement was the self-report HESES scale. Mean engagement change "+0.52 vs. + 0.13" with the reported group × time estimate and CI. No standardised effect size printed.
 
 > "The CR-DDL group demonstrated a larger increase in total engagement than the comparison group (mean change, +0.52 vs. + 0.13; group × time estimate = 0.31, SE = 0.07, approximate Wald 95% CI 0.17–0.45, p < 0.001)."
 

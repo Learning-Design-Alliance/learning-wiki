@@ -48,4 +48,4 @@ Study 1 specificity analysis applying the same linear mixed-effects modeling str
 - [Social Supports](../learner-variables/social-supports.md) — outcome: measured as an outcome of the instruction studied
 
 ## Related Claims
-- [In Study 1, cooperation among colleagues showed a small but significant linear increase from pre-test to post-test after a game-based intervention targeting collaboration, in a single-group pre-post study with no comparison group.](cooperation-small-significant-linear-increase.md) — related
+- [In Study 1, employees' self-reported cooperation among colleagues showed a small but significant linear increase from baseline through follow-ups about 4 and 12 months after a game-based intervention, in a single group with no comparison](cooperation-small-significant-linear-increase.md) — related

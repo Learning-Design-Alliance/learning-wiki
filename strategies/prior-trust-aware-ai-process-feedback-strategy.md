@@ -45,11 +45,11 @@ The article recommends, pending replication, a multi-component framework for hyb
 
 ## Claims
 
-- [AI and dose-matched human process feedback show no average difference in metacognitive regulation, though the trial was underpowered so equivalence is not inferable](../claims/ai-human-feedback-no-average-difference-metacognition.md) [~W]
-- [Gamification produces a small-to-medium effect on metacognitive regulation in undergraduate color education, measured four weeks post-intervention](../claims/gamification-metacognitive-regulation-color-education.md) [+W]
-- [T1 metacognitive regulation mediates the longitudinal intervention effect on T3 motivation and achievement in a four-wave design](../claims/metacognitive-regulation-longitudinal-mediation-t3.md) [+W]
+- [AI and dose-matched human process feedback show no average difference in self-reported metacognitive regulation, though the trial was underpowered so equivalence is not inferable](../claims/ai-human-feedback-no-average-difference-metacognition.md) [~W]
+- [Gamification has a small-to-medium effect on self-reported metacognitive regulation in undergraduate color education, measured four weeks post-intervention](../claims/gamification-metacognitive-regulation-color-education.md) [+W]
+- [Self-reported metacognitive regulation at week 9 mediates the intervention effect on motivation and color-work achievement at week 18 in a four-wave trial](../claims/metacognitive-regulation-longitudinal-mediation-t3.md) [+W]
 - [Prior AI credibility belief moderates the AI-versus-human indirect effect on T3 motivation, with high-belief learners benefiting; achievement-path moderation does not reach significance](../claims/prior-ai-credibility-belief-moderates-ai-feedback-indirect-effect.md) [+M]
-- [Adding process feedback to gamification yields a marginal, specification-sensitive increment over gamification alone](../claims/process-feedback-increment-over-gamification-marginal.md) [+W]
+- [Adding process feedback to gamification yields a marginal, specification-sensitive increment in self-reported metacognitive regulation over gamification alone](../claims/process-feedback-increment-over-gamification-marginal.md) [+W]
 
 ## Related Strategies
 

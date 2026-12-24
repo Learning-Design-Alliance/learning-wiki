@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Participation in service-learning significantly improves students' perception of the connection between the studied subject and real life"
-description: "Participation in service-learning significantly improves students' perception of the connection between the studied subject and real life"
+title: "Service-learning students rated the connection between the studied subject and real life slightly higher after their projects than before, but no higher than conventional-methodology peers at posttest"
+description: "Service-learning students rated the connection between the studied subject and real life slightly higher after their projects than before, but no higher than conventional-methodology peers at posttest"
 id: sl-eg-improved-subject-real-life-connection
 status: review
 generated:
@@ -18,7 +18,7 @@ sources:
     rigour: 2
 ---
 
-# Participation in service-learning significantly improves students' perception of the connection between the studied subject and real life
+# Service-learning students rated the connection between the studied subject and real life slightly higher after their projects than before, but no higher than conventional-methodology peers at posttest
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2`
@@ -35,7 +35,7 @@ Santos Rego MA, Mella Núñez Í, Naval C and Vázquez Verdera V (2021) The Eval
 
 `q2 · i?` · `causal · r2`
 
-Within-group pretest–posttest comparison on the university training scale for the SL experimental group: "we noted signiﬁcant improvements in the EG" in satisfaction concerning "the connection between the studied subject and real life".
+Within-group pretest–posttest comparison on the university training scale for the SL experimental group: "we noted signiﬁcant improvements in the EG" in satisfaction concerning "the connection between the studied subject and real life" (4.62 to 4.69). The control group stayed at 4.69, and the two groups did not differ at posttest (Table 3, p = 0.836).
 
 > "we noted signiﬁcant improvements in the EG, where, after the conclusions of the SL project, a greater degree of satisfaction concerning the connection between the studied subject and real life was evident."
 

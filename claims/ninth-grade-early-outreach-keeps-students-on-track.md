@@ -45,7 +45,6 @@ The chapter's overview asserts, citing prior research, that dropout risk signs a
 
 
 ## Related Claims
-- BARR reduces ninth-grade chronic absenteeism in a large school-level randomized study — related
 - [Check & Connect has statistically significant positive effects on staying in school for high school students with disabilities](check-and-connect-reduces-dropout-staying-in-school.md) — related
 - [Non-core course failures in ninth grade were associated with decreases in four-year graduation rates similar to core course failures](non-core-failures-graduation-risk.md) — related
 - [Ninth-grade on-track status predicts graduation more strongly than prior achievement, with a 55 percentage point gap after controls](ontrack-predicts-graduation-beyond-prior-achievement.md) — related
@@ -72,5 +71,4 @@ The chapter's overview asserts, citing prior research, that dropout risk signs a
 - [A substantial share of dropouts show no clear signs of disengagement or major problems in the years before dropping out](forty-percent-dropouts-no-clear-disengagement.md) — related
 - [Monitoring drop-out rates at specific pages identified difficult text, and revising those pages lowered drop-out rates back to normal](dropout-monitoring-guided-text-revision.md) — related
 - [For disengaged starters, starting low and failing to improve engagement was consequential, associated with a high probability of early drop-out, though about half improved](disengaged-starters-nonimproving-engagement-dropout.md) — related
-- Attendance and dropout improved after year one of the intervention and reverted after the project ended — related
 - [Check & Connect mentoring had no detectable impact on engagement, academic progress, dropout, or graduation for at-risk general education high school students](check-connect-no-impact-general-education-at-risk.md) — a narrower finding that bears on this claim

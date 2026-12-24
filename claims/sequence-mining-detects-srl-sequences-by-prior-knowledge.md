@@ -68,3 +68,4 @@ Descriptive sequence-mining result: only one sequence exceeded 80% support in ea
 
 ## Related Claims
 - [Differential sequence mining shows significant differences in frequencies of SRL process sequences by prior knowledge group while controlling for condition](differential-sequence-mining-srl-frequencies-by-prior-knowledge.md) — related
+- Prior knowledge strongly influenced metacognitive engagement in the adaptive environment, per the study's summary of results — related

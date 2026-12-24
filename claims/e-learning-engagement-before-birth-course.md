@@ -47,6 +47,4 @@ Self-reported e-learning usage collected from the 174 study participants before 
 
 ## Related Claims
 - [96% of study participants met the required performance standard in shoulder dystocia simulation training after completing e-learning](96-percent-meet-standard-shoulder-dystocia-simulation.md) — related
-- [Intervention adherence in the experimental group is high, with a 96.7% mean micro-video completion rate, 100% online quiz participation, and 93.3% mean seminar attendance](spoc-blended-package-high-adherence.md) — related
 - [Every student present submitted at least one question response for each simulation, without external incentives](full-participation-question-submission.md) — related
-- [All experimental-group participants completed the full 11-module microlearning series, viewing each module at least twice](full-completion-and-repeat-viewing-microlearning-modules.md) — related

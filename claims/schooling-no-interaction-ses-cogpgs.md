@@ -65,7 +65,6 @@ Bayesian ROPE analysis used two boundaries (0.05 and 0.02) because of a lack of 
 
 ## Related Claims
 - [CogPGS and SES each showed large, independent, positive effects on all three intelligence domains](cogpgs-ses-independent-effects-intelligence.md) — related
-- In a European-ancestry subsample, main-effect results stayed generally the same with slightly larger cogPGS and smaller SES effects, and interactions remained non-significant — related
 - [Relative to chronological age, one year of schooling had its largest ratio on working memory (ratio = 2.2), higher than cIQ (1.1) and fIQ (0.54)](schooling-age-ratio-highest-working-memory.md) — related
 - [Schooling's effect on general intelligence (g) was 0.136 SD, mirroring the domain findings, with no significant interactions](schooling-effect-general-intelligence-g.md) — related
 - [One year of schooling significantly improves children's crystallized intelligence, fluid intelligence, and working memory (schooling β = 0.13, 0.10, 0.09 respectively)](schooling-improves-three-intelligence-domains.md) — related

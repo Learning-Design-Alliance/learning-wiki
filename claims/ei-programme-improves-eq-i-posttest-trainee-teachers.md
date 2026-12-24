@@ -1,7 +1,7 @@
 ---
 type: claim
-title: An eight-session curriculum-integrated EI programme produces significantly higher post-test self-reported EI (EQ-i) than control, with a large effect size
-description: An eight-session curriculum-integrated EI programme produces significantly higher post-test self-reported EI (EQ-i) than control, with a large effect size
+title: "Trainee teachers given an eight-session curriculum-integrated EI programme score higher on post-test self-reported EI (EQ-i) than control classes, with a large difference"
+description: "Trainee teachers given an eight-session curriculum-integrated EI programme score higher on post-test self-reported EI (EQ-i) than control classes, with a large difference"
 id: ei-programme-improves-eq-i-posttest-trainee-teachers
 status: review
 generated:
@@ -9,7 +9,6 @@ generated:
   at: 2026-12-13
 evidence_strength: moderate
 newest_evidence: 2018
-source_checked: 2026-12-13
 sources:
   - id: gilar-corbi-2018
     resource: "https://doi.org/10.1186/s41155-018-0112-1"
@@ -21,11 +20,11 @@ sources:
     rigour: 2
 ---
 
-# An eight-session curriculum-integrated EI programme produces significantly higher post-test self-reported EI (EQ-i) than control, with a large effect size
+# Trainee teachers given an eight-session curriculum-integrated EI programme score higher on post-test self-reported EI (EQ-i) than control classes, with a large difference
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3` · `i3` large
-> **Currency** · newest study 2018 · checked against its sources 2026-12-13 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2018 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
 `q3 i3` Experimental-group students scored significantly higher than controls on the EQ-i total score at post-test (d = 1.31). [→ Gilar-Corbi 2018](#gilar-corbi-2018)
@@ -43,7 +42,7 @@ Independent-samples t test at post-test (Table 1) in a quasi-experimental nonequ
 > "EQ-i total score 9.53 .00 − 9.13 170.49 .00 − 3.33 .36 − 4.05 − 2.61 1.31"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Table 2 prints paired effect sizes that cannot be right (d = .13 for t = -14.52 with n = 93; d = .12 for t = -9.83); no claim uses them.
 
 ## Learner Variables
 - [Emotional Intelligence](../learner-variables/emotional-intelligence.md) — outcome: measured as an outcome of the instruction studied
@@ -51,7 +50,7 @@ Independent-samples t test at post-test (Table 1) in a quasi-experimental nonequ
 ## Related Claims
 - [A 10-week SEL-oriented emotional intelligence training program significantly increased pre-service primary teachers' emotional intelligence scores relative to the existing program, with a large effect size](eq-training-sel-ancova-large-effect.md) — related
 - [The training program increases teachers' emotional intelligence on the EQ-i](teacher-training-increases-emotional-intelligence-eqi.md) — related
-- [The EI programme produces significantly higher post-test ability EI (MSCEIT) than control, with a large effect size](ei-programme-improves-msceit-posttest-trainee-teachers.md) — related
+- [Trainee teachers given a curriculum-integrated EI programme score higher on post-test ability EI (MSCEIT) than control classes, with a large difference](ei-programme-improves-msceit-posttest-trainee-teachers.md) — related
 - [Ten-session social-emotional skills training significantly increased elementary teachers' total social-emotional intelligence and its components compared to control](sel-training-increases-teacher-social-emotional-intelligence.md) — related
 - [EITP significantly improves both trait EI (EQ-i factors) and skill-based EI (STEU and STEM) after the intervention](eitp-improves-eqi-and-steu-stem.md) — related
 - [EI training improved emotional intelligence on the EQi:YV interpersonal, adaptability, and total scales](eqi-yv-ei-gains-interpersonal-adaptability-total.md) — related

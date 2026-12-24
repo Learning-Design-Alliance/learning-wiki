@@ -13,7 +13,7 @@ generated:
 # Content-Linked Movement
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 16 claims (14 for, 2 mixed) · 13 studies (4 qualitative, 3 causal, 3 review, 3 design), `q1`–`q3` · 3 of 13 report an effect size · 16 claims rest on one study
+> **Evidence** · 15 claims (13 for, 2 mixed) · 12 studies (4 qualitative, 3 causal, 3 review, 2 design), `q1`–`q3` · 3 of 12 report an effect size · 15 claims rest on one study
 
 ## Description
 
@@ -75,7 +75,7 @@ In a lesson it usually comes straight after a short input phase (for example a [
 - [Embodied dance improvisation supported physics engagement and sense-making](../claims/embodied-dance-improvisation-supports-physics-engagement-and-sensemaking.md) [+M] in a small qualitative study of high-school girls with prior dance training.
 - [Embodied Nerf-gun activities raised students' self-reported understanding of neural communication concepts](../claims/embodied-nerf-activities-increase-self-reported-understanding-neural-communication.md) [+M]. This is self-report in a pre-post seminar design.
 - [Bodily activation with gestures and poses deepened student teachers' understanding of physics concepts](../claims/bodily-activation-deepened-physics-understanding-digital-performance.md) [+W]. This is a very small case experiment.
-- [Connecting abstract math content to bodily experience is expected to optimise comprehension and memory](../claims/bodily-experience-math-comprehension-rationale.md) [+W]. This is a design rationale, not a result.
+- Connecting abstract math content to bodily experience is expected to optimise comprehension and memory [+W]. This is a design rationale, not a result.
 - [Embedding movement in routine lessons was perceived as feasible and acceptable when whole-class, creative and curriculum-based](../claims/movement-feasible-whole-class-design.md) [+M].
 - [Some science students reported no learning benefit from movement-based teaching](../claims/some-science-students-no-benefit-from-movement.md) [~M].
 - [Young children watching movement videos showed no greater knowledge recall than seated viewers](../claims/movement-videos-no-knowledge-gain-young-children.md) [~M].

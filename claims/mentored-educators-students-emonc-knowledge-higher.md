@@ -47,4 +47,4 @@ Endline online multiple-choice knowledge assessment of final-year students, with
 ## Related Claims
 - [Students taught by trained and mentored educators scored significantly higher than controls on all three EmONC OSCE skills and on the combined average skills score](mentored-educators-students-osce-skills-higher.md) — related
 - [Educators who received training plus 3-monthly mentoring had significantly higher observed teaching skills at endline than controls who received training alone](mentored-educators-teaching-skills-higher-endline.md) — related
-- [Training on the updated EmONC-enhanced curriculum significantly improved midwifery educators' EmONC knowledge and confidence to teach EmONC](educator-training-improved-emonc-knowledge-confidence.md) — related
+- [Midwifery educators' EmONC knowledge and self-rated confidence to teach EmONC were significantly higher after training on the updated EmONC-enhanced curriculum than before it](educator-training-improved-emonc-knowledge-confidence.md) — related

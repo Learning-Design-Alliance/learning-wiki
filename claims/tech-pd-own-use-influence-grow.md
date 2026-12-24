@@ -48,9 +48,7 @@ HLM analysis of the 2003 survey; the printed table reports professional developm
 
 - [Teachers receiving 11 or more hours of training on integrating digital content report almost double the reliance on software and the Internet compared with untrained teachers](pd-integration-training-doubles-reliance.md) — the general claim this finding bears on, with the studies behind it
 - [Principal support for Grow predicts teacher Grow use above and beyond teacher demographics and technology factors](principal-support-predicts-teacher-grow-use.md) — related
-- Teacher technology use and school culture explain an additional 18 percent of school-by-school differences in high school student technology use — related
 - [Teacher characteristics from the will-skill-tool model — data literacy, availability of data technologies, and positive beliefs — predict teachers' pedagogical use of digital data, with data literacy the strongest predictor](wst-characteristics-predict-teacher-digital-data-use.md) — related
-- Grow use is consistently greater in predominantly African-American schools across Chicago — related
 - [No readily accessible sources of rigorous evidence exist for most ed-tech products](no-rigorous-evidence-ed-tech-products.md) — related
 - [Only 18 percent of schools strongly agree teachers are sufficiently trained to use technology for instruction](schools-teacher-technology-training-insufficient.md) — related
 - [Between schools, principal leadership has small positive indirect relationships with test-score gains and GPA through the learning climate and classroom instruction](leadership-achievement-between-schools-via-climate.md) — related

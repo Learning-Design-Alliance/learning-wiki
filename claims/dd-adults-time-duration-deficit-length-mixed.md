@@ -53,3 +53,6 @@ Review reports De Visscher et al. (2018) finding DD deficits in numerosity and d
 - [Adults with dyslexia without dyscalculia show no deficit in nonsymbolic numerical magnitude processing](dyslexia-without-dyscalculia-intact-magnitude-processing.md) — related
 - [Distance estimation is preserved in adults with developmental dyscalculia](dd-adults-distance-estimation-preserved.md) — related
 - [Adults with developmental dyscalculia are impaired in everyday numerical tasks, particularly time estimation, measure, and money usage](dd-adults-impaired-informal-nadl.md) — related
+- [Among adults with dyscalculia, more severe dyscalculia goes with poorer duration discrimination](dyscalculia-severity-relates-to-poorer-duration-discrimination.md) — related
+- [Adults with dyscalculia are worse than controls at calculating with clock times but do not differ detectably in estimating durations or comparing times](dyscalculic-adults-time-calculation-impaired-estimation-not.md) — related
+- [Digits that are irrelevant to the task worsen duration discrimination in adults with dyscalculia but not in controls](task-irrelevant-digits-disrupt-duration-discrimination-dyscalculia.md) — related

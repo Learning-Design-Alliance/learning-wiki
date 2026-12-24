@@ -90,7 +90,7 @@ The authors apply Clark's and Levie & Dickie's critiques directly to early-2000s
 | Levie and Dickie 1973 | q2 · theoretical · r? | i? | this claim |
 | Lockee, Moore, and Burton 2001 | q2 · theoretical · r? | i? | this claim |
 | Salomon 1983 | q2 · theoretical · r3 | i0 | [The measured advantage of computer-based instruction over conventional teaching shrinks wh](cbi-advantage-shrinks-same-teacher-comparisons.md) (supports) |
-| Martin 2003 | q3 · causal · r2 | i? | [In one experiment with 256 undergraduates, computer-based lesson versions that included pr](practice-presence-raises-cbi-posttest-achievement.md) (supports) |
+| Martin 2003 | q3 · causal · r2 | i? | [In one experiment with 18 class sections (256 undergraduates), computer-based lesson versions that included practice with feedback produced significantly higher posttest scores than versions without practice](practice-presence-raises-cbi-posttest-achievement.md) (supports) |
 | [Slezak 2011](https://doi.org/10.48550/arxiv.1110.0050) | q2 · causal · r2 | i? | [The computer-based implementation showed no significant difference from individual paper-b](computer-based-no-better-than-individual-paper.md) (supports); [A computer-based implementation of the tutorial yields the lowest post-test scores, statis](computer-based-tutorial-implementation-lowest-posttest.md) (qualifies) |
 | Gilbert 1999 | q2 · theoretical · r3 | i? | [A tool's effectiveness results from the whole configuration of events, activities, and con](tool-effectiveness-depends-on-context-configuration.md) (supports) |
 | [Brewe 2007](https://doi.org/10.48550/arxiv.0709.2738) | q2 · causal · r1 | i? | [The authors of one physics-course study attribute its technology-supported gains to the st](lab-technology-gains-depend-on-active-engagement-pedagogy.md) (supports) |
@@ -110,7 +110,6 @@ This claim is methodological rather than an effect-size finding: it does not ass
 A live tension worth flagging: the claim that "media do not influence learning, only method does" (the strong form of Clark's position) has itself been contested by media researchers such as Kozma (1994), who argued some media genuinely afford instructional methods that would be impractical or impossible in others — the confound Clark identifies is real, but does not necessarily prove media are inert.
 
 ## Related Claims
-- A theoretical gap exists between delivery-system/media theory and instructional strategy theory and other ISD steps — related
 - [The authors of one physics-course study attribute its technology-supported gains to the student-centred, active-engagement pedagogy the technology was used within](lab-technology-gains-depend-on-active-engagement-pedagogy.md) — related
 - [Bilingual education evaluations have produced uninterpretable data by failing to model child-input by treatment interactions](bilingual-evaluations-ignore-interactions.md) — a narrower finding that bears on this claim
 - [Simulation Based Education Improves Outcomes](simulation-based-education-improves-outcomes.md) — related
@@ -131,4 +130,3 @@ A live tension worth flagging: the claim that "media do not influence learning, 
 - [The educational value of any medium is relative: it depends on how it is used, the characteristics of the students, and the context of use](medium-educational-value-relative-to-use-and-context.md) — related
 - [Highest learning gains occurred in classes with small-group collaboration, but implementation factors confound modality comparisons](small-group-and-prior-instruction-moderate-lt-gains.md) — a narrower finding that bears on this claim
 - [General modality comparisons confound multiple technological features, making it difficult to isolate what drives social presence](modality-comparisons-confound-social-presence-predictors.md) — a narrower finding that bears on this claim
-- [The Kahoot-based formative assessment effects are attributed to the approach as a whole, not to gamification specifically, because the design cannot isolate individual components](kahoot-effect-attributed-to-whole-approach.md) — a narrower finding that bears on this claim

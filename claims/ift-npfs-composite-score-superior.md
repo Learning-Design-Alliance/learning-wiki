@@ -41,11 +41,11 @@ In a 14-week parallel-group assessor-blinded RCT with 60 preschoolers (30 per gr
 > "the covariance analysis (adjusted for baseline NPFS score) revealed that the improvement of the experimental group was significantly higher that of the control group (adjusted mean difference = 8.784, F = 83.902, p < 0.001, η2 = 0.595, 95% CI = [6.864–10.705])"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The text gives the baseline composite difference as p = 0.612, d = 0.13, but Table 2 gives p = 0.053, d = 0.503, so the groups were less comparable at baseline than the text says; the main result is adjusted for baseline.
 
 ## Related Claims
 - [IFT outperformed conventional PE on all six individual health-related fitness indicators after adjustment for baseline](ift-superior-all-six-indicators.md) — a narrower finding that bears on this claim
 - [Percentage improvements across all six components were consistently greater in the IFT group than in the control group](ift-percent-gains-versus-control.md) — a narrower finding that bears on this claim
 - [Within the IFT group, all six fitness components improved significantly from pre to post, with large to very large effect sizes](ift-within-group-all-six-gains.md) — related
-- [Conventional PE produced significant improvement in only four of six fitness indicators, with no significant change in sit-and-reach or balance beam](conventional-pe-four-of-six-gains.md) — related
-- [A gain-score sensitivity analysis produced findings consistent with the ANCOVA results, showing greater improvement in the LBP group](gain-score-sensitivity-lbp-consistent.md) — related
+- [Preschoolers in conventional PE improved from before to after 14 weeks on only four of six fitness indicators, with no significant change in sit-and-reach or balance beam](conventional-pe-four-of-six-gains.md) — related
+- [The experimental curriculum yielded superior fitness change scores to the conventional curriculum in most test-by-age comparisons over 12 weeks](leg-curriculum-outperforms-conventional-change-scores.md) — related

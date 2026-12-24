@@ -65,7 +65,7 @@ The review's synthesis of 15 included studies (two RCTs, one quasi-experimental,
 - [Participants anticipate professional development and patient-level benefits from interprofessional learning](anticipated-benefits-ipe-pharmacy.md) — related
 - [Pre-health students' self-reported confidence in clinical identification and emergency skills rose from pre-test to post-test after clinical simulation in one uncontrolled pre-post study.](simulation-increases-clinical-confidence.md) — related
 - [A competency-based multiactor emergency preparedness training curriculum improved cognitive knowledge, self-assessed skill, and scenario performance after video debriefing](competency-based-multiactor-ept-improved-performance.md) — related
-- [An in-situ simulated patient environment improved knowledge and attitude scores across all professional groups](in-situ-simulated-patient-environment-improved-knowledge-attitude.md) — related
+- [Healthcare workers' knowledge and attitude scores were higher after an in-situ simulated patient environment than before it in every professional group, in a pre-post evaluation with no comparison group](in-situ-simulated-patient-environment-improved-knowledge-attitude.md) — related
 - [Most participants reported perceived competency gains in interprofessional collaboration, communication, teamwork and empathy, and professional knowledge and skills](mcleims-perceived-competency-gains.md) — a narrower finding that bears on this claim
 - [Providers reported increased skill, knowledge, and confidence after training interventions](provider-confidence-knowledge-skill-increased-after-training.md) — a narrower finding that bears on this claim
 - [Participants most cited improved teamwork and exposure to rare clinical scenarios as key benefits](simulation-participants-valued-teamwork-and-rare-scenario-exposure.md) — related
@@ -92,8 +92,8 @@ The review's synthesis of 15 included studies (two RCTs, one quasi-experimental,
 - [Non-technical skills improved significantly in mixed-experience teams in an exploratory analysis, a finding the authors say requires confirmation with an adequate sample size](nts-improvement-mixed-experience-teams.md) — related
 - [Post-course self-reported competency and confidence in managing emergency situations increased after HASU simulation training](hasu-simulation-confidence-increase.md) — a narrower finding that bears on this claim
 - [Interprofessional training is associated with significantly better postcourse communication/teamwork self-efficacy for doctors, but not overall or leadership scores](ip-doctors-communication-teamwork-gain.md) — related
-- Team leaders report gains in skills, confidence, and interest in astronomy among participants — related
 - [Reflective techniques in healthcare education are associated with learning, changed attitudes, and organisational-level impact](reflective-techniques-associated-with-learning.md) — related
 - [Instructor-led online NCD training increased health professionals' knowledge, as in the Catalonian EMS stroke course](instructor-led-online-ncd-knowledge-gains.md) — related
 - [Self-rated teamwork skills increased far more in the experimental group (2.04 to 3.4) than in the control group (2.0 to 2.14)](cl-pbl-cloud-teamwork-self-assessment-gains.md) — related
 - [High-fidelity simulation improves team collaboration, communication and leadership in pediatric emergency scenarios](hfs-teamwork-communication-narrative-synthesis.md) — related
+- [Self-perceived knowledge of stroke assessment scales and outcome measures rose significantly from pre- to post-in-person training](stroke-assessment-scales-knowledge-gains-myanmar.md) — a narrower finding that bears on this claim

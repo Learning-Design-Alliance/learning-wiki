@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Higher perceived presence and realism are associated with lower extraneous cognitive load, which in turn relates to more aid use and more time spent in VR training
-description: Higher perceived presence and realism are associated with lower extraneous cognitive load, which in turn relates to more aid use and more time spent in VR training
+title: "Higher perceived presence and realism are associated with lower extraneous cognitive load in VR training, and higher extraneous load with more aid use and more time spent"
+description: "Higher perceived presence and realism are associated with lower extraneous cognitive load in VR training, and higher extraneous load with more aid use and more time spent"
 id: sem-presence-realism-lower-extraneous-load
 status: review
 generated:
@@ -28,7 +28,7 @@ sources:
     rigour: 2
 ---
 
-# Higher perceived presence and realism are associated with lower extraneous cognitive load, which in turn relates to more aid use and more time spent in VR training
+# Higher perceived presence and realism are associated with lower extraneous cognitive load in VR training, and higher extraneous load with more aid use and more time spent
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r2` · `q2`

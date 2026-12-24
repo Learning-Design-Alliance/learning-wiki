@@ -43,10 +43,10 @@ Cross-cohort comparison of relative response frequencies (Tables 4–5). The aut
 > "In the first cohort (decision tree), 94% of participants agreed that the chatbot was usable without limitations, compared with 64% in the second cohort."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The shares of students improving are attached to the wrong cohorts: 73.7% and 18.9% are only possible for n = 95 (2019–2022) and 65.6% and 28.1% for n = 32 (2024), the reverse of the text. The questionnaire also has 36 respondents from a 2024 experimental group of 32, and the methods say both that students were randomly allocated and that they were not.
 
 ## Related Claims
 - [Decision-tree and LLM chatbot cohorts did not differ significantly in post-test scores, though a medium effect size on improvement suggests a possibly meaningful difference](chatbot-architecture-cohort-comparison-non-significant.md) — related
-- Students in both chatbot cohorts evaluated the chatbots positively, with over 90% recommending their use in other courses — related
 - [LLM-based chatbots receive significantly higher usability ratings than predefined chatbots in a VR cultural heritage game](llm-chatbot-higher-usability-vr-heritage.md) — reports the opposite
 - [Users rate chatbots easy to use with clear, relevant, largely accurate responses, but the intrusive pop-up design is the largest annoyance](chatbot-ux-clear-relevant-popup-annoyance.md) — related
+- [More students agreed they could use a decision-tree chatbot without limitations such as screen size or connection (94%) than did students given an LLM chatbot in a later cohort (64%)](llm-chatbot-higher-engagement-more-critical-usability.md) — possibly the same claim (merge candidate)

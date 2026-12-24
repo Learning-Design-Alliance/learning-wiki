@@ -48,5 +48,4 @@ Authors' retrospective assessment of feedback after the hands-on workshop at the
 ## Related Claims
 - [Hands-on QIST approaches are associated with deeper understanding and more rapid uptake of quantum concepts, based on self-reported skill gains at a 2020 remote global summer school](hands-on-qist-self-reported-skill-gains-summer-school.md) — related
 - [220 Spanish speakers registered for the beginner-friendly online quantum computing workshop series and hackathon, 66% of whom self-identified as introductory level](spanish-quantum-hackathon-220-registrants-66-percent-beginners.md) — related
-- [Attendees rate the streamlined train-the-trainer workshop highly satisfactory](ft-workshop-satisfaction-ratings.md) — related
 - [Attendees perceived that Anatomy Club workshops improved their understanding of anatomy and medical pathologies and increased their anatomical knowledge](anatomy-club-perceived-understanding-knowledge-gains.md) — related

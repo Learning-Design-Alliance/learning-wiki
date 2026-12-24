@@ -55,3 +55,5 @@ Teaching-satisfaction questionnaire administered to all 106 students after class
 - [Students taught with AIGC digital scenarios reported higher learning interest and satisfaction than traditionally taught peers](aigc-scenario-teaching-raises-interest-and-satisfaction.md) — related
 - [PBL classrooms showed higher student interaction frequency than lecture-based classrooms, averaging 15.8 versus 5.3 interactions per 30-min session](pbl-physics-higher-classroom-interaction-frequency.md) — related
 - [Reform-group interns reported significantly higher teaching satisfaction for teaching content, learning resources, classroom atmosphere, and teaching methods](fc-snapps-higher-satisfaction-four-dimensions.md) — related
+- [Students using interactive 3D history content reported higher self-efficacy and satisfaction than the text-based control group](interactive-3d-higher-self-efficacy-satisfaction.md) — related
+- [Interns taught CPR with case-based scenario simulation reported higher satisfaction with classroom interaction and teaching methods than lecture-based peers](case-scenario-simulation-higher-satisfaction.md) — related

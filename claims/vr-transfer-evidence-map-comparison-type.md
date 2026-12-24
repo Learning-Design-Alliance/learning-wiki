@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Positive VR transfer findings concentrate in comparisons against no training, whereas comparisons against active physical practice produced positive, null and negative results
-description: Positive VR transfer findings concentrate in comparisons against no training, whereas comparisons against active physical practice produced positive, null and negative results
+title: "Positive VR transfer findings concentrate in comparisons against no training or unspecified control activity, whereas comparisons against active physical practice produced positive, null and negative results"
+description: "Positive VR transfer findings concentrate in comparisons against no training or unspecified control activity, whereas comparisons against active physical practice produced positive, null and negative results"
 id: vr-transfer-evidence-map-comparison-type
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 2
 ---
 
-# Positive VR transfer findings concentrate in comparisons against no training, whereas comparisons against active physical practice produced positive, null and negative results
+# Positive VR transfer findings concentrate in comparisons against no training or unspecified control activity, whereas comparisons against active physical practice produced positive, null and negative results
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · review `r2` · `q2`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` The direction of reported findings depends on the comparison condition: positive results cluster with no-training controls; active-practice comparisons are mixed. [→ Dhanaji Shivaji Jadhav and Dr. S.S. Autade 2026](#dhanaji-shivaji-jadhav-and-dr-ss-autade-2026)
+`q2 i?` The direction of reported findings depends on the comparison condition: positive results cluster with no-training or unspecified-activity controls; active-practice comparisons are mixed. [→ Dhanaji Shivaji Jadhav and Dr. S.S. Autade 2026](#dhanaji-shivaji-jadhav-and-dr-ss-autade-2026)
 
 ## Evidence
 
@@ -37,7 +37,7 @@ Dhanaji Shivaji Jadhav and Dr. S.S. Autade. (2026). Transfer and Retention of Mo
 
 `q2 · i?` · `review · r2`
 
-The evidence map (Fig. 2) of the critical synthesis arranges the reviewed studies by comparison condition and direction of finding. It shows the concentration of positive results against no-training controls. The advantage over equivalent physical practice is task-dependent and not yet established.
+The evidence map (Fig. 2) of the critical synthesis arranges the reviewed studies by comparison condition and direction of finding. It shows the concentration of positive results against no-training or unspecified-activity controls. The advantage over equivalent physical practice is task-dependent and not yet established.
 
 > "Positive transfer is concentrated in comparisons with no training or unspecified control activity, whereas comparisons with active physical practice produced positive, null and negative results."
 

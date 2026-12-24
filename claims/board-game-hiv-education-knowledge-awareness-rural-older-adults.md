@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Board game-based HIV education produced a significantly greater post-intervention gain in HIV knowledge awareness (93.7%) than lecture-based education (73.4%) among rural older adults"
-description: "Board game-based HIV education produced a significantly greater post-intervention gain in HIV knowledge awareness (93.7%) than lecture-based education (73.4%) among rural older adults"
+title: "More rural older adults reached the HIV knowledge threshold after board game sessions (93.7%) than after lectures (73.4%)"
+description: "More rural older adults reached the HIV knowledge threshold after board game sessions (93.7%) than after lectures (73.4%)"
 id: board-game-hiv-education-knowledge-awareness-rural-older-adults
 status: review
 generated:
@@ -18,7 +18,7 @@ sources:
     rigour: 1
 ---
 
-# Board game-based HIV education produced a significantly greater post-intervention gain in HIV knowledge awareness (93.7%) than lecture-based education (73.4%) among rural older adults
+# More rural older adults reached the HIV knowledge threshold after board game sessions (93.7%) than after lectures (73.4%)
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
@@ -36,16 +36,16 @@ Guo J, Yang Q and Zhou L (2026) Board game-based education for HIV prevention am
 
 `q2 · i?` · `causal · r1`
 
-Between-group comparison of the binary HIV knowledge awareness outcome in a quasi-experimental study of rural older adults (intervention n = 48, control n = 49) allocated by village. The table reports a "Rate difference = 20.3% (6.2, 34.4%), Cramer's V = 0.27" favoring the board game group, χ2 = 27.927, p < 0.001.
+Between-group comparison of the binary HIV knowledge awareness outcome in a quasi-experimental study of rural older adults (intervention n = 48, control n = 49) allocated by village. The table reports a "Rate difference = 20.3% (6.2, 34.4%), Cramer's V = 0.27" favoring the board game group (between-group χ2 = 7.240, p = 0.012 as printed).
 
 > "Post 36 (73.4) 45 (93.7) χ2 = 27.927, p < 0.001 (Intervention) Rate difference = 20.3% (6.2, 34.4%), Cramer's V = 0.27"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Table 7's baseline differences do not follow from its own means (attitude 16.33 vs 17.10 is printed as a mean difference of 0.02; knowledge 43.7% vs 44.8% as -5.0%), and all participants are listed as having had AIDS education although prior HIV education was an exclusion criterion. Post-test figures in Table 5 are consistent.
 
 ## Related Claims
-- [The board game group showed a substantially larger post-intervention improvement in HIV-related attitudes than the lecture group (MD = 7.82, Cohen's d = 2.23)](board-game-hiv-education-attitude-gains.md) — related
-- [The board game group showed a greater post-intervention improvement in HIV preventive behaviors than the lecture group (MD = 3.43, Cohen's d = 0.72)](board-game-hiv-education-behavior-gains.md) — related
+- [Rural older adults taught HIV prevention with a board game reported more favourable attitudes afterwards than those taught by lecture (MD = 7.82, Cohen's d = 2.23)](board-game-hiv-education-attitude-gains.md) — related
+- [Rural older adults taught HIV prevention with a board game reported more preventive behaviour afterwards than those taught by lecture (MD = 3.43, Cohen's d = 0.72)](board-game-hiv-education-behavior-gains.md) — related
 - [The board game group rated their HIV prevention skills higher after the intervention than the lecture group did (MD = 2.84, Cohen's d = 0.84)](board-game-hiv-education-skill-gains.md) — related
 - [Condom use self-efficacy after the intervention was significantly higher in the board game group than the lecture group (median difference = 4.00, r = 0.31)](board-game-hiv-education-condom-self-efficacy.md) — related
 - [Educational digital storytelling significantly improved HIV/AIDS knowledge among English language speaking children in rural Nigeria at post-treatment compared with a no-intervention control group](edsi-improves-hiv-knowledge-rural-children.md) — related

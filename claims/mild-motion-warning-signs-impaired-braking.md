@@ -49,5 +49,5 @@ Simulator speed-profile analysis in the last 240 m before the stop line comparin
 
 
 ## Related Claims
-- [Full-level motion cues produce the smoothest braking to a target point in a driving simulator, with warning signs adding no significant benefit under full motion](full-motion-cues-smoothest-simulator-braking.md) — related
+- [Drivers braked most smoothly to a target point under full-level motion cues in a driving simulator, with warning signs making no visible further difference in the last 240 m](full-motion-cues-smoothest-simulator-braking.md) — related
 - [In the warning-signs scenario, fixation on warning signs decreased with motion level, and warning signs reduced track focus under mild motion](warning-signs-gaze-mild-motion.md) — related

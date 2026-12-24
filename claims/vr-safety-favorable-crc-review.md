@@ -42,10 +42,10 @@ Pooled safety synthesis across all seven included studies (388 participants). Th
 > "with only three mild cases of transient motion sickness (nausea and dizziness) documented, both of which resolved spontaneously without necessitating withdrawal (inci‑ dence rate: 0.77%)"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The review's figures conflict: comprehension accuracy for Shepherd et al. (n = 9) is 92% vs. 71% in the text and 100% vs. 80% in Table 1, and motion sickness cases are given as both three and two.
 
 ## Related Claims
-- [VR interventions reduced anxiety or improved emotional state in six of seven CRC studies, with significant state-anxiety reductions in two RCTs](vr-reduces-anxiety-crc-patients.md) — related
+- [Six of seven CRC studies reported lower anxiety or better emotional state with VR, with significant state-anxiety reductions in two RCTs, one of which combined VR with exercise training](vr-reduces-anxiety-crc-patients.md) — related
 - [Mild, transient cybersickness occurs in a minority of novices using 3D VR video acclimatisation](3d-vr-mild-transient-cybersickness.md) — related
 - [Simulator sickness was low (median SSQ 1.9) with no serious adverse events](ncpr-vr-low-simulator-sickness.md) — related
 - [Five of 20 midwives reported mild cybersickness after VR training, resolving within 5 minutes without any participant stopping the session](virgid-mild-cybersickness-five-midwives-transient.md) — related
@@ -54,3 +54,5 @@ Pooled safety synthesis across all seven included studies (388 participants). Th
 - [Physical symptoms such as dizziness and nausea are common during VR MCI training and can degrade training quality for some users](vr-mci-training-physical-symptoms.md) — reports the opposite
 - [The 3D VR mode of RiNeo MR caused no simulator sickness: subjects reported discomfort levels of 1 or lower out of 3 on all SSQ symptoms](rineo-3d-no-simulator-sickness.md) — related
 - [Cybersickness was low among VR completers, but motion-sickness and technical exclusions were non-trivial and qualify the safety profile](vrsq-low-completers-attrition-limits-feasibility.md) — related
+- [Delivery of VR fire-safety training was feasible, with only two mild transient adverse-symptom reports and one minor technical issue](vr-fire-safety-delivery-feasible-mild-adverse-events.md) — related
+- [Most healthy students report absent or slight sickness symptoms after about 30 minutes of seated VR memory tasks designed without self-motion](seated-vr-memory-tasks-without-self-motion-few-self-reported-sickness-symptoms.md) — a narrower finding that bears on this claim

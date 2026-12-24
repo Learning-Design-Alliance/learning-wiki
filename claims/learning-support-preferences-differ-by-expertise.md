@@ -50,8 +50,7 @@ Case study of user-study participants' behavioral patterns. Beginners (P4, P8-10
 ## Related Claims
 - [A formative study with 7 students and 3 instructors identified five key challenges impeding exploratory learning in existing supply chain simulations.](five-barriers-exploratory-scm-simulation.md) — related
 - [Pilot self-efficacy gains decreased with self-reported expertise: beginners gained most (+1.18), intermediates +0.94, and advanced users +0.46, all significant](cc-self-train-gains-by-expertise-level.md) — related
-- Khanmigo does not support learner fit: its language and topics may be too advanced for beginner-level learners — related
-- Khanmigo partially supports the meaning focus criterion: two-way meaning-oriented interactions exist, but cognitive complexity can be problematic for beginners — related
 - [SupplyNet fostered a reciprocal relationship between engagement and learning support operating through two pathways: engagement leading to learning and learning itself becoming engaging.](reciprocal-engagement-learning-dual-pathway.md) — related
 - [SupplyNet was rated significantly higher than the Beer Game baseline on learning support (p<0.01), including connecting decisions to performance.](supplynet-higher-learning-support-than-baseline.md) — related
 - [Most trainees self-rated as beginner or intermediate in overall EBM ability](trainees-self-rate-beginner-intermediate-ebm.md) — related
+- [Overall simulator preference was nearly split, and preference was not significantly associated with expertise level](lp-simulator-preference-split-not-expertise-linked.md) — related

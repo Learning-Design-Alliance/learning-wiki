@@ -50,4 +50,3 @@ Author's interpretive claim in the Limitations section: "the transition to OBL d
 
 ## Related Claims
 - [The COVID-19 mandated shift to digital teaching created learning and performance contexts so different that the Philipsen et al. TPD-for-OBL framework's applicability may be limited](covid-context-limits-tpd-ob-framework.md) — a broader claim this one bears on
-- Few New York charter teachers reported technology challenges during the remote transition (66% of schools said under a quarter of teachers did), with attention and engagement the more common difficulties — related

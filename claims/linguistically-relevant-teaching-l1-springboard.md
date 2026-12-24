@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Linguistically relevant teaching, including L1 as a springboard for L2 acquisition, is necessary for ELL success
-description: Linguistically relevant teaching, including L1 as a springboard for L2 acquisition, is necessary for ELL success
+title: "Half the studies in a synthesis of service-learning with ELLs argue that teachers should use ELLs' first language as a springboard for L2 acquisition"
+description: "Half the studies in a synthesis of service-learning with ELLs argue that teachers should use ELLs' first language as a springboard for L2 acquisition"
 id: linguistically-relevant-teaching-l1-springboard
 status: review
 generated:
@@ -28,7 +28,7 @@ sources:
     rigour: 2
 ---
 
-# Linguistically relevant teaching, including L1 as a springboard for L2 acquisition, is necessary for ELL success
+# Half the studies in a synthesis of service-learning with ELLs argue that teachers should use ELLs' first language as a springboard for L2 acquisition
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · review `r2` · `q2`

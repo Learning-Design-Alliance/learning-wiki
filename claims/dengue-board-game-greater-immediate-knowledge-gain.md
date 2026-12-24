@@ -46,7 +46,7 @@ Two-arm cluster randomized controlled trial of 106 primary healthcare nurses in 
 
 
 ## Related Claims
-- [Board game-based HIV education produced a significantly greater post-intervention gain in HIV knowledge awareness (93.7%) than lecture-based education (73.4%) among rural older adults](board-game-hiv-education-knowledge-awareness-rural-older-adults.md) — related
+- [More rural older adults reached the HIV knowledge threshold after board game sessions (93.7%) than after lectures (73.4%)](board-game-hiv-education-knowledge-awareness-rural-older-adults.md) — related
 - [Dengue preventive attitudes improved over time but did not differ between board game and lecture groups (non-significant group-by-time interaction)](dengue-attitudes-improved-similarly-both-groups.md) — related
 - [Both the board game and the lecture significantly improved AMR knowledge immediately after the intervention, with no significant difference between the two formats at T1 or T2.](both-formats-improve-amr-knowledge-immediately.md) — related
 - [A board-game gamification intervention produced significantly greater one-month AMR knowledge retention than a conventional lecture covering the same information.](board-game-better-amr-retention-than-lecture.md) — related

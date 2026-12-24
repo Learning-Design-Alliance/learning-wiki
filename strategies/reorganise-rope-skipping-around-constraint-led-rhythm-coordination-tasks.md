@@ -17,7 +17,7 @@ sources:
 # Reorganise routine rope-skipping practice around constraint-led rhythm and coordination tasks instead of count-focused repetition
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 4 claims (4 for) · 1 study (1 causal), `q2` · 1 of 1 report an effect size · 4 claims rest on one study
+> **Evidence** · 2 claims (2 for) · 1 study (1 causal), `q2` · 1 of 1 report an effect size · 2 claims rest on one study
 
 ## Description
 The article's strategy is to replace repetition-and-counting instruction with systematic manipulation of task, environmental, and individual constraints: rhythmic cueing as a temporal reference, segmented bouts to reduce task complexity, error-recovery goals to help children resume coordinated action after interruptions, and peer synchronisation for external pacing. It was embedded within regular physical-education lessons in an existing curriculum, requiring no external specialists or new equipment, and was associated with a small additional task-specific gain over usual practice.
@@ -40,10 +40,8 @@ The article's strategy is to replace repetition-and-counting instruction with sy
 
 ## Claims
 
-- [The class-adjusted intervention difference did not vary across the five grade cohorts (Grades 2–6)](../claims/no-grade-cohort-moderation-effect.md) [+W]
-- [The standard deviation of 1-min rope-skipping performance decreased in both conditions from baseline to post-programme assessment](../claims/performance-sd-decreased-both-conditions.md) [+W]
+- [No evidence was found that the difference associated with a rhythm–coordination rope-skipping programme varied across Grades 2–6](../claims/no-grade-cohort-moderation-effect.md) [+W]
 - [In the primary class-adjusted ANCOVA, participation in the rhythm–coordination rope-skipping programme was associated with an additional 6.36 skips in 1-min performance versus usual practice](../claims/rhythm-coordination-programme-6-point36-skip-gain.md) [+W]
-- [Class-aware sensitivity analyses yielded estimates of 5.32–6.42 skips and leave-one-class-out estimates of 5.87–6.92 skips, all directionally consistent with the primary estimate](../claims/sensitivity-analyses-directionally-consistent.md) [+W]
 
 ## Related Strategies
 - 

@@ -49,3 +49,4 @@ A three-factor ANOVA pooled across both experiments used phase (prereward, rewar
 - [Reward retroactively enhances 24-h memory for conceptually related items that were never themselves rewarded](reward-retroactive-enhancement-related-items-24h.md) — related
 - [The timing of reward cues moderates the reward-by-interest interaction on memory over time (four-way interaction), with effects emerging only after consolidation](reward-cue-timing-four-way-interaction.md) — related
 - [Reward motivation does not improve immediate recognition memory for rewarded or conceptually related items](no-immediate-reward-memory-benefit.md) — related
+- [The retroactive memory benefit of emotional learning appears on delayed tests but not on an immediate test](retroactive-emotional-memory-benefit-absent-immediate-test.md) — a narrower finding that bears on this claim

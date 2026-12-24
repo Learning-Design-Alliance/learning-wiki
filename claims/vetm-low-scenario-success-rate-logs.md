@@ -50,3 +50,4 @@ Observational analysis of 379 automatically created log files from the four eval
 - [In-game behaviors collected unobtrusively in serious games show promising relationships with candidate ability level in the target professional competency](in-game-behavior-indicates-ability.md) — related
 - [In an introductory calculus-based physics course, the percentage of correctly solved online homework problems is highest in the semester with the lowest number of allowed tries (10) and lowest with essentially unlimited tries (99)](more-allowed-tries-lower-homework-completion.md) — related
 - [Professional ambulance crew nurses rate the VETM serious game positively across all six evaluated dimensions, with user engagement highest and perceived difficulty lowest](vetm-positive-professional-ratings-six-dimensions.md) — related
+- Engagement with the formative H5P resource was high: a 96% completion rate and a mean of 7.4 attempts per student — related

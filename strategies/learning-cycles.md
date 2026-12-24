@@ -12,7 +12,7 @@ generated:
 # Learning Cycles
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 4 claims (3 for, 1 mixed) · 15 studies (7 causal, 3 review, 3 theoretical, 2 quant-synthesis), `q1`–`q4` · 4 of 15 report an effect size
+> **Evidence** · 4 claims (3 for, 1 mixed) · 15 studies (7 causal, 3 review, 3 theoretical, 2 quant-synthesis), `q1`–`q4` · 3 of 15 report an effect size
 
 ## Description
 A learning cycle is an instructional sequence that deliberately orders experience before explanation: learners first explore a phenomenon or problem, then receive formal instruction that names and structures what they observed, then apply the concept in a new context. The best-known variants are the Karplus learning cycle from science education (exploration → invention of the concept → discovery of applications) and the [5E model](https://bscs.org/bscs-5e-instructional-model/) (Engage, Explore, Explain, Elaborate, Evaluate), both developed at BSCS. Kolb's experiential learning cycle (concrete experience → reflective observation → abstract conceptualization → active experimentation) applies the same logic to adult and workplace learning.
@@ -77,6 +77,7 @@ Learning cycles embody the "experience before formalization" principle: concepts
 - [Phenomenon-based learning cycle: observation, questioning, investigation, modelling, explanation, extension](quantum-phenomenon-inquiry-cycle.md)
 - [Modeling instructional cycle: introduction and representation, coordination, application, abstraction and generalization, and incremental development](modeling-instructional-cycle-phases.md)
 - [Implement A-5E-STEM by pairing hands-on 5E phases with evidence-based argumentation in each phase](a5e-stem-classroom-implementation-two-factors.md)
+- [Embed KWDL problem-solving scaffolding within the explore and elaborate phases of an inquiry learning cycle](embed-kwdl-in-explore-elaborate-phases-strategy.md)
 
 ## Examples
 - **BSCS Science: An Investigative Approach** ([bscs.org](https://bscs.org)) — the high school biology program built directly on the 5E model, with each chapter structured as Engage–Explore–Explain–Elaborate–Evaluate

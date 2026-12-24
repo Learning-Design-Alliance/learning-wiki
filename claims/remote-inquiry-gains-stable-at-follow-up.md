@@ -46,14 +46,13 @@ Post-to-follow-up mixed ANOVA in the randomized experiment, based on only n = 72
 
 ## Related Claims
 - [The order of video and virtual experiments (video-virtual vs. virtual-video) does not affect conceptual understanding in remote inquiry learning](experiment-sequence-no-effect-remote-inquiry.md) — related
-- [Guided inquiry learning with virtual and video experiments during Covid-19 remote schooling significantly improves seventh-graders' conceptual understanding in physics](remote-inquiry-virtual-video-experiments-improve-conceptual-understanding.md) — related
+- [Seventh-graders' conceptual understanding scores in physics rose from pre-test to post-test across a guided remote lesson with virtual and video experiments](remote-inquiry-virtual-video-experiments-improve-conceptual-understanding.md) — related
 - [Seventh-graders in remote inquiry learning accurately monitor their own learning, with no differences between experimentation conditions](accurate-metacognitive-monitoring-remote-inquiry.md) — related
 - [Accuracy of experimentation shows no condition differences but a small condition effect and correlates strongly with conceptual understanding at post-test](experimentation-accuracy-correlates-with-understanding.md) — related
 - [Combining a video experiment with a virtual experiment does not foster conceptual understanding more than a virtual experiment alone during remote schooling](video-virtual-combination-no-advantage-over-virtual-only.md) — related
-- Teaching quality improved only in the combined-intervention group and only during the first half of the program (measurement one to two), with an effect size of .44 — related
-- Three weeks after the experiment, retest grades showed a very slight decrease in both groups, but experimental-group students with home Internet access showed no decrease — related
-- Daily assessments were associated with slightly lower student evaluations of faculty — related
 - [Phase 1 participants retained their knowledge gains at a 4-week follow-up, with a slight nonsignificant decline from post-test.](venomventure-4week-retention.md) — related
 - [Knowledge gains from both PAL and NAL weeks were not significantly retained at the one-week follow-up](pal-nal-retention-not-significant.md) — related
 - [In one uncontrolled pre-post study, intervention-group accuracy rose significantly from baseline to final training and was similar at follow-up and under distraction](lp-accuracy-retention-stability.md) — related
 - [Objective anatomy knowledge scores declined slightly from pre- to post-intervention in both metacognitive awareness groups](cpssm-knowledge-slight-decline.md) — related
+- [Within the experimental group, self-reported Decent Work perceptions rose from pre-test to post-test, followed by a slight decline at follow-up while remaining well above baseline](decent-work-gains-maintained-follow-up.md) — a narrower finding that bears on this claim
+- [Pre-test and post-test mean SEL scores remain relatively stable with slight competency-specific changes during the PBL period](sel-mean-scores-stable-across-pbl.md) — related

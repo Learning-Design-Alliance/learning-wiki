@@ -52,12 +52,10 @@ The project report's rationale section asserts this as established by research o
 ## Related Claims
 - [Collaborative Learning Improves Outcomes](collaborative-learning-improves-outcomes.md) — related
 - [Cooperative Learning Improves Achievement](cooperative-learning-improves-achievement.md) — a narrower finding that bears on this claim
-- Cooperative learning produces significantly greater achievement than traditional instruction in most long-duration controlled comparisons — a narrower finding that bears on this claim
 - [Service-learning within integrated projects is associated with improvements in students' self-efﬁcacy, self-esteem, social responsibility, and community participation](service-learning-improves-civic-and-personal-outcomes.md) — related
 - [Small-group learning improves undergraduate STEM achievement](small-group-learning-improves-stem-achievement.md) — a narrower finding that bears on this claim
 - [A meta-analysis of 352 studies found achievement was higher for students engaged in cooperative learning than in competitive or individualistic learning](cooperative-learning-higher-achievement-than-competitive-individualistic.md) — a narrower finding that bears on this claim
 - [Strong relational trust and cooperative adult effort distinguish improving schools from schools with flat or declining test scores](relational-trust-linked-school-improvement.md) — related
-- Cell-Ed micro-module learners showed significantly higher self-esteem scores than a control group — a narrower finding that bears on this claim
 - [Instructional practices aligned to the Belonging MDP were associated with significant declines in students' perceptions that science required too much effort or threatened self-esteem](belonging-mdp-reduces-effort-and-threat-perceptions.md) — related
 - [The LI(A)RA project produced competitive, scholarly, and educational outcomes that validated the framework's practices](liara-outcomes-validate-framework.md) — related
 - [Cooperative concept mapping produces better meaningful learning than individualistic concept mapping](cooperative-concept-mapping-better-than-individual.md) — a narrower finding that bears on this claim
@@ -66,7 +64,6 @@ The project report's rationale section asserts this as established by research o
 - [With scrambled randomization and novel material, jigsaw produced no difference versus individualistic learning on a life-sciences test](jigsaw-vs-individualistic-null-sleep-cycle-e2.md) — reports the opposite
 - [Prior meta-analysis reported an effect size of 0.76 for academic controversy versus individualistic learning on achievement](johnson-johnson-controversy-meta-analysis-076.md) — a narrower finding that bears on this claim
 - [Prior Turkish research overwhelmingly reports positive achievement effects of cooperative learning techniques, in contrast to this study's null result](turkish-cooperative-learning-studies-93-percent-positive.md) — a narrower finding that bears on this claim
-- The article reports that involvement in cooperative learning is a strong predictor of undergraduate academic performance — a narrower finding that bears on this claim
 - [Group discussion (case-oriented small group discussion and Jigsaw) improves perceptions and retention versus lectures in dental materials science](group-discussion-jigsaw-dental-materials.md) — a narrower finding that bears on this claim
 - [Cooperative learning improves outcomes over competition and individualistic effort only when five basic elements are implemented](cooperative-learning-five-elements-qist.md) — related
 - [Cooperation and interpersonal competition, separately implemented, lead to differential instrumental gamification outcomes in the fitness context](sim-separate-differential-instrumental-outcomes.md) — related
@@ -75,4 +72,4 @@ The project report's rationale section asserts this as established by research o
 - [Interpersonal relations of experimental students were not enhanced despite cooperative learning embedded in the programs](gift-interpersonal-relations-not-enhanced.md) — reports the opposite
 - [Cooperative learning produces higher achievement and productivity than competitive or individualistic learning across subjects and age groups](cooperative-beats-competitive-individualistic-achievement.md) — related
 - [Cooperative goal structures are associated with higher achievement and more positive peer relationships than competitive or individualistic structures](cooperative-goal-structures-achievement-peer-relationships.md) — a narrower finding that bears on this claim
-- [Role rotation and cooperative play restructured interpersonal relationships, reducing static subgroups and increasing relational permeability](baskin-reduces-static-subgroups.md) — a narrower finding that bears on this claim
+- [Students and teachers described new relationships across the class and fewer static subgroups during a Baskin programme built on role rotation and cooperative play](baskin-reduces-static-subgroups.md) — a narrower finding that bears on this claim

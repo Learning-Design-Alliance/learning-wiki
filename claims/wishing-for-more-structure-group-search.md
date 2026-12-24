@@ -50,3 +50,4 @@ Thematic analysis (Wishing for more structure sub-theme) of the 20 interviews; s
 - [First-year coursework is perceived as being in conflict with searching for a research group, limiting time to explore research options](coursework-research-in-tension.md) — related
 - [Nearly all new teachers appreciated whatever curricular guidance they had and wished for more specification](new-teachers-want-more-curricular-guidance.md) — related
 - [All participants complained about design complexity and lack of search guidance, and all preferred a single search box](participants-prefer-single-search-box.md) — related
+- [Student-teachers in school-based service-learning projects report strain from balancing coursework with placements and want more preparation](student-teachers-report-workload-role-strain-service-learning.md) — related

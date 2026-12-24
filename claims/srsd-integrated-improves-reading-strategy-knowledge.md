@@ -64,6 +64,6 @@ Maintenance (T1 vs T4) contrasts for reading-strategy knowledge; control-group k
 
 
 ## Related Claims
-- [Reading-strategy knowledge and reading comprehension significantly predicted written-expression improvement in the integrated group](reading-strategy-knowledge-predicts-written-expression.md) — related
+- [Within the integrated group, midpoint reading-strategy knowledge and reading comprehension were moderately correlated with written-expression scores](reading-strategy-knowledge-predicts-written-expression.md) — related
 - [An integrated SRSD reading-writing program improved reading comprehension in 5th-6th graders with SLD relative to comparison and control groups, including at six-week maintenance](srsd-integrated-improves-reading-comprehension-sld.md) — related
 - [Integrated-program gains in story structure and writing-strategy knowledge held over the control group throughout but were matched or surpassed by the writing-only comparison group at posttest and maintenance](structure-writing-strategy-knowledge-crossover.md) — related

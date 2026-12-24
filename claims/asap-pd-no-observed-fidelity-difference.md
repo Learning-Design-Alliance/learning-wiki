@@ -1,7 +1,7 @@
 ---
 type: claim
-title: ASAP-PD showed no group differences in observed classroom implementation of ASAP focused practice compared with materials-only classrooms
-description: ASAP-PD showed no group differences in observed classroom implementation of ASAP focused practice compared with materials-only classrooms
+title: "Observed classroom implementation of ASAP focused practice did not differ significantly between ASAP-PD and materials-only classrooms, although the printed difference was large (d = 1.02) and only 12 classrooms were compared"
+description: "Observed classroom implementation of ASAP focused practice did not differ significantly between ASAP-PD and materials-only classrooms, although the printed difference was large (d = 1.02) and only 12 classrooms were compared"
 id: asap-pd-no-observed-fidelity-difference
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 2
 ---
 
-# ASAP-PD showed no group differences in observed classroom implementation of ASAP focused practice compared with materials-only classrooms
+# Observed classroom implementation of ASAP focused practice did not differ significantly between ASAP-PD and materials-only classrooms, although the printed difference was large (d = 1.02) and only 12 classrooms were compared
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2`
@@ -37,7 +37,7 @@ Steinbrenner, J.R.; Reszka, S.; Kuhn, L.J.; Dees, R.; Parkin, R.; Watson, L.R. (
 
 `q2 · i?` · `causal · r2`
 
-Intent-to-treat analysis of live classroom observations in the pilot cluster randomized control trial; no statistically significant group difference in observed focused practice fidelity. The authors suggest social desirability bias, delayed skill growth, and single-day observation error as explanations.
+Intent-to-treat analysis of live classroom observations in the pilot cluster randomized control trial; no statistically significant group difference in observed focused practice fidelity (B = 0.35, 95% CI −0.13 to 0.83; printed effect size 1.02 with 12 classrooms). The authors suggest social desirability bias, delayed skill growth, and single-day observation error as explanations.
 
 > "However, the impact of ASAP-PD was not evident in observed ASAP implementation, as there were not significant differences between groups in ASAP focused practice (i.e., dense practice in individual or small group settings)"
 

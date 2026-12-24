@@ -142,3 +142,4 @@ Survey analysis of 48 IE courses (N = 4458): "Eighty-five percent (41 courses, N
 - [IE courses show higher Mechanics Baseline problem-solving scores than traditional courses, and MB and FCI posttest scores correlate strongly (r = + 0.91)](ie-enhances-problem-solving-mb-fci-r91.md) — related
 - [The GPT-3.5-to-GPT-4 score jump corresponds to a hypothetical normalized learning gain of g = 86.7%, more than twice the average effect of an interactive physics course](gpt4-hypothetical-normalized-gain-86-7.md) — related
 - [Posttest grade incentives do not appear to be a significant factor in determining normalized gain in IE courses](posttest-grade-incentives-not-significant-factor.md) — related
+- [Normalised gain after the intervention was low (g = 0.23), indicating improvement remained small relative to the maximum possible score](low-normalised-gain-hake-g-023.md) — related

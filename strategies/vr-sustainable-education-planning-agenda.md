@@ -41,7 +41,7 @@ For educational planners and policymakers, the review prescribes a three-part ag
 ## Claims
 
 - [VR shows substantial but mixed cognitive effects, with non-significant results when instructional design fails to manage task complexity or cognitive load](../claims/vr-cognitive-effects-mixed-under-poor-design.md) [~W]
-- [Affective outcomes are the most consistently reported benefit of VR-based learning, appearing in 48.6% of primary studies](../claims/vr-affective-outcomes-most-consistently-reported.md) [+W]
+- [In a review of VR-based learning, 18 of 37 primary studies (48.6%) reported affective benefits such as motivation and engagement, fewer than reported cognitive benefits (24, 64.9%)](../claims/vr-affective-outcomes-most-consistently-reported.md) [+W]
 
 ## Related Strategies
 
@@ -49,6 +49,8 @@ For educational planners and policymakers, the review prescribes a three-part ag
 - [Invest in educator professional learning on experiential AI pedagogies using existing federal funding streams](fund-educator-ai-professional-learning.md)
 - [Prioritize scalable, low-cost simulation solutions and phased implementation so resource-limited settings can adopt the RT competency framework](scalable-low-cost-simulation-phased-implementation-rt.md)
 - [Select VR modality by pedagogical criteria and design for cognitive load management](modality-by-context-and-load-design-strategy.md)
+- [Prioritize scalable, offline-capable digital solutions and teacher training in self-directed pedagogies over high-cost hardware infrastructure in resource-constrained schools](offline-capable-frugal-steam-tech-strategy.md)
+- [Practical implementation steps: partnerships, SDG integration, curriculum reform, sustainable infrastructure, and entrepreneurship](implementation-steps-gulf-talent-development.md)
 
 ## Examples
 -

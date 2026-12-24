@@ -46,3 +46,4 @@ The authors report, from their own workshop experiences with educators, that "th
 
 ## Related Claims
 - [The three named educator concerns are time or workload of planning, enacting, and evaluating retrieval practice; perceived usefulness limited to basic knowledge; and test anxiety](retrieval-practice-concerns-workload-scope-anxiety.md) — possibly the same claim (merge candidate)
+- [Students report higher test anxiety when tests seem difficult, are presented as consequential, or are of an unfamiliar kind](perceived-difficulty-evaluative-tests-higher-test-anxiety-meta.md) — related

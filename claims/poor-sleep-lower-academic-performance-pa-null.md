@@ -73,7 +73,6 @@ Same ordinal logistic regression model: PA (PAGUIDE binary variable) showed no s
 - [Physical activity and sleep quality independently predict GPA after adjusting for age and BMI, whereas BMI does not](pa-sleep-independent-gpa-predictors-regression.md) — related
 - [Frequent daytime sleepiness is associated with impaired academic achievement, attention, and learning motivation in school-aged children](frequent-daytime-sleepiness-impaired-school-performance.md) — related
 - [PA and sleep duration are independently associated with PWB, with no significant interaction between them](pa-sleep-independent-pwb-no-interaction.md) — related
-- Fourth-year students had lower odds of poor sleep quality than second-year students — related
 - [No significant association was found between sleep quality and academic achievement (GPA)](no-association-sleep-quality-gpa.md) — reports the opposite
 - [Good sleepers obtain significantly higher average academic grades than poor sleepers among nursing students](good-sleepers-higher-grades-nursing-students.md) — a narrower finding that bears on this claim
 - [Students with good sleep quality had a significantly higher mean GPA than students with poor sleep quality (d = 0.628)](good-sleep-higher-gpa-lebanese-university-students.md) — related

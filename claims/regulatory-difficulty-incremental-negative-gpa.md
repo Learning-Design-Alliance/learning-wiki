@@ -46,7 +46,6 @@ Three-block hierarchical regression with classroom-clustered robust standard err
 
 ## Related Claims
 - [Frequency and intensity dimensions show no significant adjusted association with GPA, unlike regulatory difficulty](frequency-intensity-no-significant-gpa-association.md) — related
-- The GPA association persists after excluding academic-overlap items (β = −0.186) — a narrower finding that bears on this claim
 - [Achievement motivation is positively associated with GPA and total aggression negatively in the adjusted model](achievement-motivation-positive-aggression-negative-gpa.md) — related
 - [Regulatory difficulty in digital engagement is negatively associated with achievement motivation in adolescents (β = −0.330)](regulatory-difficulty-negative-achievement-motivation.md) — related
 - [Regulatory difficulty in digital engagement is positively associated with total aggression in adolescents (β = 0.380)](regulatory-difficulty-positive-total-aggression.md) — related

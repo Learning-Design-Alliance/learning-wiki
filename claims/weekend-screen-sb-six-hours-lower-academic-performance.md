@@ -67,7 +67,6 @@ The discussion quantifies the Figure 1 contrast, reporting the ≥6 h/day weeken
 - [Boys spend more time on screen-based sedentary behavior than girls, while girls show better academic performance except in mathematics and science](sex-differences-screen-sb-and-academic-performance.md) — related
 - [Weekend screen-based sedentary behavior is negatively associated with academic performance in both girls and boys aged 8–19](weekend-screen-sb-negative-academic-performance-chinese-students.md) — a broader claim this one bears on
 - [The weekday/weekend interaction with sedentary behavior on academic performance is significant in girls but not boys](weekday-weekend-sb-interaction-academic-performance-girls.md) — related
-- Boys spent more time in MVPA and less time in ST during school hours, whereas girls had higher GPAs — related
 - [Children who watched more than two hours of television per day at grade 3 had a lower NAPLAN reading score at grade 5 than those watching one hour or less](tv-over-two-hours-grade3-lower-grade5-reading.md) — related
 - [Screen time of two or more hours per weekday is independently associated with low academic performance](screen-time-two-hours-associated-low-academic-performance.md) — related
 - [Children meeting the screen time guideline spent more time reading and less time watching television than those not meeting it, suggesting screen time displaces literacy-supporting activities](screen-time-displaces-reading-literacy.md) — related

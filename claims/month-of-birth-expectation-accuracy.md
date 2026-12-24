@@ -48,8 +48,5 @@ Regression of teacher expectation accuracy on month of delivery (recoded with Se
 - [Children from lower-income households underperform their teachers' expectations at age 14](household-income-expectation-accuracy-ks3.md) — related
 - [Pupils whose mothers have lower educational qualifications underperform their teachers' expectations relative to pupils of degree-educated mothers at ages 11 and 14](maternal-education-patterning-of-expectation-accuracy.md) — related
 - [Teacher expectations of achievement are strongly associated with pupils' realised national exam scores at ages 11 and 14](teacher-expectations-strongly-track-achievement-ks2-ks3.md) — related
-- Pupils with higher polygenic scores for educational attainment outperform their teachers' expectations relative to pupils with lower scores — related
-- SNP heritability of teacher expectation accuracy is imprecisely estimated, with only weak evidence at ages 11 and 14 — related
 - [Parental social class patterns teacher expectation accuracy at age 11 but not at age 14](parental-social-class-expectation-accuracy-age-11-only.md) — related
 - [Each month later a child is born after September raises the risk of a poor score at every Key Stage and of SEN, with the effect largest at KS1](month-of-birth-relative-to-september-graded-risk.md) — related
-- [WISC and key stage 1 scores contain similar information about pupils' cognitive development](wisc-ks1-measure-similar-cognition.md) — related

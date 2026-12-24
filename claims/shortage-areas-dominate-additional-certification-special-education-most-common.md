@@ -65,11 +65,9 @@ Descriptive analysis (appendix table B2) shows administration at 36 percent, fol
 
 
 ## Related Claims
-- About 5 percent of experienced New York State public school teachers in 2015/16 earned at least one additional certificate between October 2015 and October 2017 — related
 - [Pathway use varied substantively by certification area: 73 percent of career and technical education additional certificate holders used the individual evaluation pathway, and 57 percent of health education holders used the alternative in-state pathway](pathway-use-varies-by-certification-area.md) — related
 - [Experienced teachers with baseline certificates in early childhood education earned additional certificates at higher rates (15 percent) than teachers with baseline certificates in other areas](early-childhood-baseline-highest-additional-certification-rate.md) — related
 - [Multiple workforce factors contributed to the growth of alternative teacher certification programs](factors-driving-alternative-certification-growth.md) — related
-- Residencies prepare teachers for high-need subjects and schools, with most NCTR-network graduates hired in shortage fields and Title I schools — related
 - [In 2015–16, 48 states plus DC reported special education teacher shortages, 42 reported mathematics shortages, and 40 reported science shortages](state-subject-area-shortage-counts-2015-16.md) — related
 - [Districts with shortages most often lack special education, mathematics, and science teachers, and most lack middle and high school teachers](shortage-subjects-special-education-math-science.md) — related
 - [Additional certificate holders had fewer years of teaching experience on average (7 years) than teachers who did not earn additional certificates (15 years)](additional-certificate-holders-less-experienced.md) — related

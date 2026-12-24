@@ -45,9 +45,7 @@ Mediation model on the subsample with achievement data (child-level AA available
 
 
 ## Related Claims
-- School-level academic achievement does not mediate the association between school-level parental education and school-level academic self-concept — related
 - [Children of lower-educated parents report less positive academic self-concept than children of higher-educated parents, with differences stable from fourth to sixth grade](household-parental-education-lower-child-asc.md) — related
 - [School-level parental education moderates the household-education–ASC association: children of lower-educated parents show less positive ASC only in higher parental education schools](cross-level-interaction-household-school-parental-education-asc.md) — related
 - [School-level academic self-concept is lower in higher parental education schools than in lower parental education schools](school-asc-lower-in-higher-parental-education-schools.md) — related
-- Household- and school-level parental education are positively correlated, indicating tendency toward similar parental education attainment at both levels — related
 - [Initial levels and changes in self-concepts and parent expectations predict third-level attainment, with parent expectations a stronger predictor for economically vulnerable children](self-concept-expectations-predict-attainment.md) — related

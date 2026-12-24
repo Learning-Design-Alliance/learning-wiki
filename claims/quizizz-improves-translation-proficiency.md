@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Using Quizizz in the translation classroom significantly improves EFL learners' translation proficiency compared with traditional non-gamified instruction"
-description: "Using Quizizz in the translation classroom significantly improves EFL learners' translation proficiency compared with traditional non-gamified instruction"
+title: "EFL learners in a translation class that used Quizizz scored significantly higher on a translation posttest than a class given the same items without gamification, after adjusting for pretest scores"
+description: "EFL learners in a translation class that used Quizizz scored significantly higher on a translation posttest than a class given the same items without gamification, after adjusting for pretest scores"
 id: quizizz-improves-translation-proficiency
 status: review
 generated:
@@ -18,7 +18,7 @@ sources:
     rigour: 2
 ---
 
-# Using Quizizz in the translation classroom significantly improves EFL learners' translation proficiency compared with traditional non-gamified instruction
+# EFL learners in a translation class that used Quizizz scored significantly higher on a translation posttest than a class given the same items without gamification, after adjusting for pretest scores
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2` · `i3` large

@@ -42,7 +42,7 @@ Semi-structured interviews (30–45 min) and an approximately 60-min focus group
 > "Participants highlighted several recurrent challenges in learning electrocardiogram (ECG) interpretation, particularly difficulties in recognizing arrhythmia patterns and interpreting ECG tracings with confidence in clinical settings."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The printed t(12) = 2.45 does not fit the printed means, SDs and r = 0.874, which give t of about 3.4.
 
 ## Related Claims
 - [A formative study with six teachers and two experts identified five core challenges in lesson plan adaptation, including lack of systematic student profile data and fragmented refinement workflows](five-challenges-lesson-plan-adaptation.md) — related

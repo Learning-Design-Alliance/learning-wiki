@@ -50,6 +50,5 @@ The review reports, citing Reitano et al. 2023 (29 medical and non-medical stude
 - [Participants perceive skills as transferable between the Hugo RAS and dV-trainer, with higher workload reported on the SP platform](participant-perceptions-transferability-workload.md) — related
 - [Prior robotic surgical experience is the main driver of better baseline performance and skills progression](prior-robotic-experience-driver-transfer.md) — related
 - [Prior laparoscopic and robotic experience transferred to the Versius platform, enabling proficiency in fewer than 40 cases under structured proctoring](skill-transfer-prior-experience-versius.md) — related
-- All ten participants perceived multi-platform access as beneficial and console skills as transferrable across platforms — related
 - [Quality and efficiency metrics (economy of motion, master workspace range) are equivalent across the two robotic platforms, with one significant workspace-range exception](quality-efficiency-metrics-equivalent.md) — related
 - [The transfer process violates the ergodicity assumption, so group-mean analyses conceal person-specific transferrer types](ergodicity-violation-conceals-transferrer-types.md) — related

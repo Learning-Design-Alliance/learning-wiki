@@ -66,7 +66,6 @@ Same practice section: overall oral health education rates were low, especially 
 
 ## Related Claims
 - [Only 67.2% of dental residents report familiarity with TDI management protocols, varying significantly by specialty](dental-residents-tdi-familiarity-specialty-gap.md) — related
-- Only 36.3% of residents feel confident treating traumatized immature teeth while 96.9% want more training — related
 - [Traditional classroom teaching dominates TDI learning while internet resource use varies sharply by specialty](traditional-classroom-dominates-tdi-learning.md) — related
 - [94.5% of residents affirm the importance of vital pulp preservation, with significant specialty differences](residents-affirm-pulp-preservation-importance.md) — related
 - [Only 29.9% of surveyed dental students had ever treated a clinical TDI case independently](few-dental-students-treated-tdi-independently.md) — related

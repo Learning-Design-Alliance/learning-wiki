@@ -46,5 +46,3 @@ Curriculum survey of seven Brazilian control engineering undergraduate programs 
 
 
 ## Related Claims
-- In the licenciatura (physics teaching) course at UFSC, success rates are 17,7% for women and 19% for men (23% after excluding recent incomers). — related
-- In the bacharelado (bachelor in physics) course at UFSC, success rates are 13,4% for women and 16,8% for men (19,6% and 21,4% after correction). — related

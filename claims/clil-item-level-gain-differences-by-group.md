@@ -42,8 +42,8 @@ Paired-samples statistics by item (Table 7): experimental item E t -3.024 sig .0
 > "For the experimental group, the mean of the posttest is significantly higher than the mean of the pretest in the items E and F, while for the control group, the average of the posttest is similar to the pretest."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Table 3 has misprints: df of 2 and 9 where 32 and 29 are expected, and the control row repeats the post-test mean difference and confidence interval from Table 2; the text also swaps the two groups' post-test means.
 
 ## Related Claims
-- [CLIL applications helped an initially disadvantaged experimental group become statistically similar to the control group in English test scores](clil-experimental-group-levels-with-control-posttest.md) — related
+- [Nursing students taught with CLIL activities started behind a comparison group in English and no longer differed significantly from it at post-test, though both groups gained similar amounts](clil-experimental-group-levels-with-control-posttest.md) — related
 - [Both experimental groups significantly improved in active learning strategies, value of mathematics learning, and learning environment stimulation, while the control group did not](experimental-groups-gains-active-learning-value-environment.md) — related

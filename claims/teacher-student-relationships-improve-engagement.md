@@ -157,7 +157,6 @@ A narrative review reports this meta-analysis of more than 90 PreK–12 articles
 - [Brief intervention: empathic discipline cuts suspensions](brief-intervention-empathic-discipline-cuts-suspensions.md) — relationship-oriented teacher practice improves behavioral outcomes
 - [Check-ins](../principles/check-ins.md) — a practical routine for building relationship quality
 - [Belonging](../elements/belonging.md) — the design element most directly supported by strong relationships
-- The study's correlational, cross-sectional design limits internal validity and causal interpretation — related
 - [Positive teacher-student relationships fulfill relatedness needs and support internalization of learning](relatedness-care-support-internalization.md) — related
 - [Assessment for learning improves achievement](assessment-for-learning-improves-achievement.md) — feedback practices are a relational channel through which teachers sustain engagement
 - [An ERIC digest reports that a 2000 validity study gave strong initial evidence that National Board certification identifies teachers who are more expert and whose students learn more deeply](board-certification-identifies-more-expert-teachers.md) — related
@@ -174,17 +173,13 @@ A narrative review reports this meta-analysis of more than 90 PreK–12 articles
 - [The evidence base does not yet provide a menu of program options for helping students at risk of dropping out, and program developers need a way to identify approaches while stronger scientific evidence is developed](no-menu-of-dropout-prevention-program-options-yet.md) — related
 - [Classroom environment is positively associated with students' self-reported motivation and other noncognitive factors within students](classroom-environment-relates-to-noncognitive-factors.md) — a narrower finding that bears on this claim
 - [Classrooms in high-performing CHSRI schools showed positive, mutually respectful student-teacher relationships with emotional and academic support](chsri-positive-student-teacher-relationships.md) — a narrower finding that bears on this claim
-- Teachers are more likely to stay in schools where parents support their work and where students feel safe and peers behave appropriately — related
-- Coherent instruction is theorized to promote achievement by supporting connected learning experiences and student motivation — related
 - [Schools that mitigated proximity-to-homicide effects had stronger, more positive school climates, including engaging instruction and trusting relationships](positive-school-climate-mitigates-homicide-effects.md) — related
 - [Academic and test disengagement are connected through a common association with poor self-management](self-management-common-link-disengagement.md) — related
 - [Teacher support is one of the strongest predictors of student belonging](teacher-support-strongest-predictor-school-belonging.md) — related
 - [The paper reports that culturally responsive pedagogies are associated with more student engagement, agency, and responsibility for seeking information](crse-pedagogies-engagement-agency-claim.md) — related
 - [Positive teacher–student relationships relate to math outcomes through self-efficacy, intrinsic motivation, belonging, engagement, and mathematics identity](relationships-pathways-self-efficacy-motivation-identity.md) — a narrower finding that bears on this claim
-- Subject-matter-centered reform that ignores climate may raise achievement scores while increasing dropout rates — related
 - [Interest correlates moderately with academic achievement (mean correlation r = .31, meta-analytic)](interest-achievement-correlation-31.md) — related
 - [Pokémon Go play is associated with improved social well-being, belonging, and connection, and reduced anxiety about leaving the house](pokemon-go-social-wellbeing-benefits.md) — a narrower finding that bears on this claim
-- Theories of school belonging situate causes at the individual level and neglect the structural and compositional features of schools, which remain under-theorized — related
 - [Formative assessment is theorized to foster motivation by supporting autonomy, competence, and relatedness](formative-assessment-fosters-motivation-autonomy-competence-relatedness.md) — related
 - [Brief social-belonging interventions improve academic outcomes and well-being, especially for students facing identity threat, but risk being used to fix students rather than structures](social-belonging-intervention-improves-outcomes-but-misuse-risk.md) — related
 - [Negative aspects of the teacher–student relationship are particularly predictive of peer relationships](negative-tsr-aspects-most-predictive-of-peer-relationships.md) — related
@@ -193,10 +188,12 @@ A narrative review reports this meta-analysis of more than 90 PreK–12 articles
 - [Teachers' (not students') perceptions of the TSR correlate most strongly with student academic achievement](teacher-perceptions-correlate-achievement.md) — related
 - [Meta-analytic longitudinal evidence shows achievement affects later motivation about twice as strongly as motivation affects later achievement, with both pooled effects small](scharmer-pooled-achievement-motivation-effects-twice.md) — related
 - [In Study 1, peer and teacher relatedness correlate moderately with each other and with outcomes, while well-being and engagement correlate only trivially](relatedness-descriptive-correlations-study1.md) — related
-- Methodological features explain variation in structure findings: methods centering teachers' and students' experiences and aligning with the focal outcome matter — related
 - [Student–teacher relationship processes may be one proximal mechanism through which school-level moderation of genetic associations with achievement operates, though this was not tested directly](school-level-moderation-hypothesis.md) — related
 - [Individual student support is positively associated with all three school adjustment outcomes, while cognitive activation is unexpectedly negatively related to reading comprehension](teaching-quality-dimension-specific-outcome-links.md) — a narrower finding that bears on this claim
 - [Teacher support, promotion of cultural competence, and critical consciousness socialization are each positively correlated with behavioral and emotional academic engagement, while only teacher support correlates with academic aspirations and expectations](support-dimensions-correlated-engagement.md) — a narrower finding that bears on this claim
 - [Teacher behavior showed no correlation with student learning gain in the intervention](teacher-behavior-uncorrelated-with-learning-gain.md) — related
 - [School belonging shows small-to-moderate positive correlations with motivational, social-emotional and behavioural outcomes (r between .30 and .39)](school-belonging-motivational-social-behavioural-correlations.md) — a narrower finding that bears on this claim
 - [Intervention effects are stronger for proximal teacher outcomes than for student learning](proximal-outcomes-stronger-than-student-learning.md) — related
+- [Quality of instructional practices is strongly associated with teacher-student relationships in crisis-affected schools](instructional-quality-associated-teacher-student-relationships.md) — related
+- [Secondary students who report more well-being and school belonging also report more intrinsic motivation](school-belonging-well-being-and-motivation-correlate-in-adolescents.md) — a narrower finding that bears on this claim
+- [Among specific support indicators, teacher empathy and emotional warmth most strongly predict teacher-reported early school leaving, followed by study format and feedback quality](teacher-empathy-strongest-teacher-reported-predictor-early-leaving.md) — a narrower finding that bears on this claim

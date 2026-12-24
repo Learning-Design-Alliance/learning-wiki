@@ -57,7 +57,6 @@ This is a conceptual paper that proposes hypothetical studies on three digital l
 ## Related Claims
 
 - [Spoken–written advantages are larger for second-language and nonfluent first-language readers and for low prior knowledge learners](reader-fluency-prior-knowledge-moderate-redundancy.md) — the general claim this finding bears on, with the studies behind it
-- Wraparound SES math gains are notable for Hispanic, female, and Title I students — related
 - [Prior meta-analytic and experimental evidence reports positive effects of linguistic simplification on learning outcomes, attributed by the review literature cited in this article](linguistic-simplification-positive-learning-outcomes-prior-evidence.md) — a broader claim this one bears on
 - [Simplifying journal articles and providing glossaries of unfamiliar terms preceded the second-cycle improvement in proposal writing](simplification-and-glossary-supported-second-cycle-gains.md) — a narrower finding that bears on this claim
 - [Interactionally modified input aids comprehension but shows no advantage for retention among beginner learners](interactionally-modified-input-aids-comprehension-not-retention.md) — related

@@ -56,3 +56,4 @@ A mixed treatment comparison meta-analysis of 21 studies (22,622 examinees) pool
 - [No students failed the virtual OSCE or their clerkship, with cut-scores set by the Borderline Regression Method and an Angoff process](virtual-osce-no-failures-brm-angoff.md) — related
 - [Norm-referenced SET cut-offs label more professors unsatisfactory than criterion-referenced cut-offs, and quantitative courses draw lower SET ratings](norm-referenced-set-cutoffs-label-more-unsatisfactory.md) — related
 - [Norm-referenced methods predominated for setting cut-off scores, with criterion-referenced methods used only for OSCEs](dach-norm-referenced-cut-off-scores.md) — related
+- [AI Cosmos learners' programs reached criterion-level algorithmic mastery more often than LLM-as-Teacher learners' did; the difference from a vanilla LLM, which had a similar passing rate, was not significant](ai-cosmos-criterion-mastery-vs-passing-score.md) — related

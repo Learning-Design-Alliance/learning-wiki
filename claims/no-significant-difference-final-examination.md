@@ -42,14 +42,9 @@ Independent samples t-test comparing final examination scores of online (n = 104
 > "The students’ performances on the final examination, Table 1 (Panel D), were not statistically different at F-value 0.422"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The printed F-values and p-values are Levene-type tests of equal variances (the article says each 'measured the difference between hybrid and online variances'), not tests of the means. t recomputed from the printed means and standard errors gives the same conclusions: weekly about 2.1, second major about 3.2, final about 0.7, overall about 1.4.
 
 ## Related Claims
-- Web-facilitated section students earned significantly higher final exam means than both hybrid and online section students in an undergraduate exercise psychology course — related
-- No statistically significant differences among the three sections on mid-term exam, online journal entries, or combined totals — related
-- No significant difference between online and hybrid students on the first major assignment — related
-- Web-facilitated section students earned significantly higher final course grade and final letter grade means than online section students — related
-- More than 92.3% of web-facilitated students earned an overall grade of A compared to 83.3% of hybrid and 62.5% of online students — related
 - [Online students were as successful as hybrid students in overall course performance](online-as-successful-as-hybrid-overall-performance.md) — possibly the same claim (merge candidate)
 - [Hybrid Physician Associate students performed as well as or better than on-campus students across both years, with no observed difference in academic or clinical exam performance](hybrid-students-perform-as-well-or-better.md) — related
 - [Students in the hybrid section scored significantly lower than students in the traditional section on all midterm and final exams in introductory microbiology](hybrid-section-lower-exam-scores-microbiology.md) — related

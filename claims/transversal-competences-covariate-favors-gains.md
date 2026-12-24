@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Only previous transversal competences influenced pre-to-post changes, favoring students with greater awareness of digitally supported tools and bibliographic searches
-description: Only previous transversal competences influenced pre-to-post changes, favoring students with greater awareness of digitally supported tools and bibliographic searches
+title: "Only self-rated previous transversal competences were related to the pre-to-post changes, in favor of students reporting greater awareness of digitally supported tools and bibliographic searches"
+description: "Only self-rated previous transversal competences were related to the pre-to-post changes, in favor of students reporting greater awareness of digitally supported tools and bibliographic searches"
 id: transversal-competences-covariate-favors-gains
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 1
 ---
 
-# Only previous transversal competences influenced pre-to-post changes, favoring students with greater awareness of digitally supported tools and bibliographic searches
+# Only self-rated previous transversal competences were related to the pre-to-post changes, in favor of students reporting greater awareness of digitally supported tools and bibliographic searches
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
@@ -48,3 +48,5 @@ ANCOVA on pretest–post-test differences with academic performance, virtual pos
 - [Ego motivational climate showed no significant change after the jigsaw and digitally supported task program](ego-motivational-climate-unchanged-jigsaw-program.md) — related
 - [The co-creation environment significantly influenced post-test self-regulation after controlling for the pretest](cocreation-environment-causal-self-regulation.md) — related
 - [Gender, prior digital experience, training and related factors influence digital competence](digital-competence-influencing-factors.md) — a broader claim this one bears on
+- [Sex moderated the pre-post changes in task orientation, autonomy, relatedness, and intrinsic motivation, while project mark and prior transversal competences did not](sex-moderates-tbl-psychological-changes.md) — reports the opposite
+- [Sport Sciences students rated task- and ego-oriented motivational climate and their autonomy, competence and relatedness higher after a 12-week TBL course with digital tasks than before it, with no control group](tbl-digital-intervention-improves-motivational-climate-and-psychological-needs.md) — related

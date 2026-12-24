@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "The metacognitively guided unit improves students' constructive hope toward climate action more than traditional instruction"
-description: "The metacognitively guided unit improves students' constructive hope toward climate action more than traditional instruction"
+title: "Students' self-reported constructive hope about climate rose more in a class taught the metacognitively guided unit than in a class taught the same content traditionally"
+description: "Students' self-reported constructive hope about climate rose more in a class taught the metacognitively guided unit than in a class taught the same content traditionally"
 id: metacognitive-unit-constructive-hope-gains
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 2
 ---
 
-# The metacognitively guided unit improves students' constructive hope toward climate action more than traditional instruction
+# Students' self-reported constructive hope about climate rose more in a class taught the metacognitively guided unit than in a class taught the same content traditionally
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3` · `i3` large
@@ -47,6 +47,6 @@ Repeated-measures ANOVA (N = 59); the quoted fragment reports "t(27) = 8.71, p <
 
 ## Related Claims
 - [Post-intervention climate-change perceptions are the strongest predictor of constructive hope, unlike knowledge or attitudes](climate-perceptions-predict-constructive-hope.md) — related
-- [A metacognitively guided food–climate unit improves ninth-grade students' sustainable food literacy knowledge more than traditional instruction](metacognitive-guidance-unit-sfl-knowledge-gains.md) — related
-- [The metacognitively guided unit improves climate-change attitudes more than traditional instruction](metacognitive-unit-climate-attitudes-gains.md) — related
-- [The metacognitively guided unit improves climate-change perceptions substantially more than traditional instruction](metacognitive-unit-climate-perceptions-gains.md) — related
+- [A ninth-grade class taught a metacognitively guided food–climate unit gained more in sustainable food literacy knowledge than a class taught the same content traditionally](metacognitive-guidance-unit-sfl-knowledge-gains.md) — related
+- [Self-reported climate-change attitudes rose more in a class taught the metacognitively guided unit than in a class taught the same content traditionally](metacognitive-unit-climate-attitudes-gains.md) — related
+- [Self-reported climate-change perceptions rose more in a class taught the metacognitively guided unit than in a class taught the same content traditionally](metacognitive-unit-climate-perceptions-gains.md) — related

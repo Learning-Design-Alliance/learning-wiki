@@ -80,7 +80,7 @@ Model 1 main effect of teacher-rated relationship quality (STRS composite of clo
 - [EF abilities strongly predict pre-academic abilities in preschoolers](efs-predict-preacademic-abilities-preschool.md) — a broader claim this one bears on
 - [Young children’s EF skills show a robust positive relationship with academic outcomes in preschool through third grade](ef-correlates-academic-outcomes-preschool-third-grade.md) — a broader claim this one bears on
 - [EF strongly predicts mathematics achievement with an unusually large standardized path (β ≈ 0.96–0.97)](ef-strongly-predicts-math-latent-path.md) — related
-- Age negatively moderates the path from executive function to mathematics achievement, while gender and age moderation is non-significant on all other paths in both models — related
 - [Family background covariates relate similarly to Reading and Science but differently to Math, while contextual covariates act similarly across outcomes](background-reading-science-vs-math-pattern.md) — related
 - [In Montessori classrooms, initial executive function does not predict academic achievement growth, unlike in conventional schools](montessori-executive-function-achievement-decoupling.md) — related
 - [Montessori shows positive effects on executive function (g = 0.36) and creativity (g = 0.26) with moderate-quality evidence, and on inner experience of school (g = 0.41) and social skills (g = 0.23) with low-quality evidence](montessori-executive-function-creativity-effects.md) — related
+- [Teacher-student relationships are the main predictor of empathy and wellbeing, and instructional quality is associated with both only indirectly, through those relationships](teacher-student-relationships-drive-sel-wellbeing.md) — related

@@ -38,7 +38,7 @@ Sara El Hamdani, Petr Bouchner, Tereza Kunclova and David Lehet. (2023). The Imp
 
 `q2 · i?` · `causal · r1`
 
-Questionnaire-based MISC motion-sickness ratings collected after each run from approximately 24 participants. The article reports 95% scored ≤3 pts and 90% reported improved comfort with each run; the one participant who could not complete the experiment had the highest score.
+Questionnaire-based MISC motion-sickness ratings given at the end of the experiment by approximately 24 participants. The article reports 95% scored ≤3 pts and 90% reported improved comfort with each run; the one participant who could not complete the experiment had the highest score.
 
 > "Figure 11
 presents the distribution of the total number of participants according to their scores of motion sickness and shows that most participants (95%) were assigned a low MISC score (≤3 pts), with only two participants having a score higher."

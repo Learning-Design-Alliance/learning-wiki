@@ -49,6 +49,6 @@ Null finding from the pretest-posttest control group study (n art-based = 10, n 
 - [Neither the VR application nor the traditional lesson produced a significant positive change in pro-environmental attitudes](no-attitude-change-either-condition.md) — related
 - [Neither the group effect nor the group × time interaction on SABS scores was significant, indicating similar attitude change across the three simulation methods](no-group-or-interaction-effect-on-sabs-scores.md) — related
 - [Neither intervention produced significant changes in stress perception or general teacher self-efficacy compared to control](no-significant-effects-stress-self-efficacy.md) — related
-- [VR-based nurse-physician communication team training produced communication performance and interprofessional-attitude gains similar to live simulation](vr-noninferior-live-simulation-team-communication.md) — related
+- [VR-based nurse-physician team training led to communication performance similar to live simulation, with similar gains in interprofessional attitudes](vr-noninferior-live-simulation-team-communication.md) — related
 - [A virtual art-based training program significantly increased project managers' attention to their environment (medium effect)](virtual-art-based-training-increased-attention-to-environment.md) — related
 - [Mood and attention improve significantly after both interventions, while impulses and anxiety do not change significantly](mood-attention-improve-impulses-anxiety-do-not.md) — related

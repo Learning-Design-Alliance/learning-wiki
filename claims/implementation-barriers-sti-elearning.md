@@ -47,6 +47,4 @@ Self-reported reasons from follow-up questionnaire respondents who partially or 
 ## Related Claims
 - [97.2% of GPs' formulated intended changes were partially or fully implemented in daily practice](ctc-intended-changes-implemented.md) — related
 - [In one uncontrolled pre-post study, participants' scores rose from pre-test to post-test on 5 of 11 knowledge and attitude questions after completing the e-learning program 'The STI-consultation', with statistically significant changes](sti-elearning-knowledge-attitude-increase.md) — related
-- Participants also made 180 'unintended' changes in daily practice, relatively often concerning working conditions and attitude — related
 - [Lack of staff time was the most significant barrier to implementing the e-learning and care-planning intervention](staff-time-barrier-implementation.md) — related
-- Schools delivered very few RTI sessions in practice, making it impossible to implement, monitor and adjust the intervention as intended — related

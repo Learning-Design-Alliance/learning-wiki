@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Universal school-based SEL programs produce statistically significant positive effects on social-emotional and related outcomes, per two comprehensive meta-analyses
-description: Universal school-based SEL programs produce statistically significant positive effects on social-emotional and related outcomes, per two comprehensive meta-analyses
+title: "Students in universal school-based SEL programs had significantly better social-emotional and related outcomes than non-participants, per two comprehensive meta-analyses that included non-randomised studies"
+description: "Students in universal school-based SEL programs had significantly better social-emotional and related outcomes than non-participants, per two comprehensive meta-analyses that included non-randomised studies"
 id: sel-meta-analyses-significant-positive-effects
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 2
 ---
 
-# Universal school-based SEL programs produce statistically significant positive effects on social-emotional and related outcomes, per two comprehensive meta-analyses
+# Students in universal school-based SEL programs had significantly better social-emotional and related outcomes than non-participants, per two comprehensive meta-analyses that included non-randomised studies
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · review `r2` · `q3`
 > **Currency** · newest study 2017 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i?` Two comprehensive meta-analytic reviews of school-based SEL programs (213 studies in one case and 75 in the other) found statistically significant positive effects on a host of social-emotional and related outcomes, with average effect sizes ranging from small to moderate-to-large. [→ Stephanie M. Jones 2017](#stephanie-m-jones-2017)
+`q3 i?` Two comprehensive meta-analytic reviews of school-based SEL programs (213 studies in one case and 75 in the other) found statistically significant positive effects on a host of social-emotional and related outcomes, with average effect sizes ranging from small to moderate-to-large; both reviews included studies without random assignment, so the authors say the effects could be inflated. [→ Stephanie M. Jones 2017](#stephanie-m-jones-2017)
 
 ## Evidence
 
@@ -56,3 +56,4 @@ The article's synthesis of two comprehensive meta-analytic reviews of school-bas
 - [Universal school intervention programs typically show small average effect sizes, with median effects between d = 0.07 and d = 0.16 per a cited review of 74 meta-analyses](universal-interventions-median-effect-sizes-small.md) — related
 - [Publication type, number of participants, and school level of children moderate the overall effects of universal school-based SEL programs in Japan](japanese-sel-moderators-publication-type-participants-school-level.md) — a narrower finding that bears on this claim
 - [A seven-month school-based SEL intervention was associated with pre-post improvements in children's emotion understanding in both a Spanish and a Venezuelan school](sel-intervention-associated-emotion-understanding-gains.md) — a narrower finding that bears on this claim
+- [The study's effect size (d = 0.26) exceeds the average reported for comparable professional development programs in recent meta-analyses but is smaller than some other benchmarks](pd-effect-size-above-meta-analytic-averages.md) — related

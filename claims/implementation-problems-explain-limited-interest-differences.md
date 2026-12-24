@@ -71,3 +71,4 @@ Authors' interpretation (type e), not a tested result; offered as a possible exp
 - [Students found the inquiry-based mobile learning environment interest-generating, citing integration, ease of use, learning outside the classroom, and collaboration, with no sign of a novelty effect wearing off](students-found-mobile-environment-interest-generating.md) — related
 - [Students identified undetailed interpretation and ineffective feedback as the main disadvantages of the WeChat mobile learning mode](wechat-mobile-learning-disadvantages.md) — a narrower finding that bears on this claim
 - [When multimodal technology was implemented in assessment, learning was greater and the needs of educationally disadvantaged students were more often met](multimodal-technology-assessment-greater-learning.md) — related
+- [Action and Expression was the UDL principle with the most persistent implementation challenges in lesson plans](action-expression-implementation-gap.md) — related

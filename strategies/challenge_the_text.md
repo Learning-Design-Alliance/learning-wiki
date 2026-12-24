@@ -64,6 +64,7 @@ Question generation transforms reading from comprehension into evaluation, and s
 - [Building Empathy](../principles/building-empathy.md) — perspective-taking questions ("How would this event read from the other side?") connect critique to empathy
 - [Integrate the discourse analysis method into language and literature lessons as the primary textual analysis instruction](integrate-discourse-analysis-in-literature-lessons.md)
 - [Assign small-group responses to popular science articles to build critical reading of science in media](popular-science-article-response-assignments.md)
+- [Use student-generated questions after critical reading as an assessment window on higher-order thinking](student-generated-questions-after-reading-strategy.md)
 
 ## Examples
 - A middle school class reading a textbook account of westward expansion generates questions about whose voices are absent (Indigenous nations, women), then compares the account with a primary source from a displaced community.

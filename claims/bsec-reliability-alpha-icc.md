@@ -78,4 +78,3 @@ Test-retest stability study in which 50 subjects completed the scale at two meas
 - [The C-Scale-I shows acceptable internal consistency (α = 0.92, ω = 0.92) and two-week test-retest reliability (ICC = 0.74)](c-scale-i-reliability-icc-alpha.md) — related
 - [The ECAQ general factor shows excellent internal consistency and good one-month test-retest reliability](ecaq-reliability-omega-icc.md) — related
 - [The COA-CBIC demonstrated internal consistency (α = 0.852) and test–retest reliability (r = 0.814)](coa-cbic-reliability-alpha-and-retest.md) — related
-- [The Empathic Tendency Scale showed good internal consistency in this sample, improving from pretest (α = 0.84) to posttest (α = 0.90)](empathic-tendency-scale-reliability-current-sample.md) — related

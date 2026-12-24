@@ -44,4 +44,4 @@ The authors outline forward-looking methodological work: exploring how different
 -
 
 ## Key Sources
-- Marusic A, Buljan I, Gallagher S, O'Connor S, Jenkinson J, Car J, Carlstedt-Duke J, Tudor Car L, Posadzki P, Whiting P, Zary N, Atun R, Majeed A, Campbell J. (2019). Digital Education in Health Professions: The Need for Overarching Evidence Synthesis. Journal of Medical Internet Research. https://doi.org/10.2196/12913
+- Car, J., Carlstedt-Duke, J., Tudor Car, L., Posadzki, P., Whiting, P., Zary, N., Atun, R., Majeed, A., & Campbell, J. (2019). Digital Education in Health Professions: The Need for Overarching Evidence Synthesis. Journal of Medical Internet Research. https://doi.org/10.2196/12913

@@ -87,5 +87,4 @@ A significant simple main effect for SENS in the G condition supplements the mai
 
 ## Related Claims
 - [Presenting resolvable scientific controversies significantly increases absolutism only in the NG condition (no sensitization, general approach) and the SI condition (sensitization, infusion approach), via a disordinal interaction](absolutism-increases-ng-si-conditions.md) — related
-- [Evaluativism increases in a condition-specific pattern: without sensitization the general approach yields the larger increase, with sensitization only the infusion approach fosters evaluativism, via a disordinal interaction](evaluativism-increase-condition-specific.md) — related
-- [Randomization checks show no pretest differences in absolutism or multiplicism, but evaluativism pretest scores differ between sensitization conditions (d = 0.579)](pretest-evaluativism-differs-by-sensitization.md) — related
+- [Evaluativism rose more with the infusion than the general approach when students had an epistemological sensitization; without it the two approaches did not differ significantly](evaluativism-increase-condition-specific.md) — related

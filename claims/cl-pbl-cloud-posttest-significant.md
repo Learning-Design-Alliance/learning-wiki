@@ -45,7 +45,7 @@ Post-test comparison in a semester experiment in which students were randomly di
 
 
 ## Related Claims
-- [PBL students showed significantly greater post-test gains in conceptual understanding and problem-solving than lecture-based controls, with a very large effect size (Cohen's d = 1.85) versus a moderate one (d = 0.72)](pbl-physics-large-gains-conceptual-problem-solving.md) — a broader claim this one bears on
+- [PBL students gained more from pre- to post-test in conceptual understanding and problem-solving than lecture-taught controls (19.9 versus 6.6 points)](pbl-physics-large-gains-conceptual-problem-solving.md) — a broader claim this one bears on
 - [Integrating the Medical Cloud Dictionary with PBL yielded significantly higher overall module scores than traditional PBL](mcd-pbl-higher-overall-scores.md) — related
 - [In a randomized trial of physiotherapy students, AI-supported PBL produced greater two-week knowledge retention than traditional PBL, with a very large within-group effect from post-test to follow-up (Cohen's d = 3.14)](ai-pbl-greater-knowledge-retention-two-weeks.md) — related
 - [AI-supported PBL produced significantly greater gains in AI self-efficacy than traditional PBL, with a very large between-group effect (Cohen's d = 1.78)](ai-pbl-greater-ai-self-efficacy-gains.md) — related
@@ -53,3 +53,4 @@ Post-test comparison in a semester experiment in which students were randomly di
 - [PBL-DeepSeek students show higher Mini-CEX clinical competence across all seven domains than traditionally taught students](deepseek-pbl-minicex-clinical-gains.md) — related
 - [Self-assessed programming skills rose from 2.76 to 3.73 and project-creation ability reached 4.01 in the experimental group after PBL with cloud tools](cl-pbl-cloud-programming-self-assessment-gains.md) — related
 - [Experimental-group test scores rose 15.3% over the semester versus 5.8% in the control group](cl-pbl-cloud-test-score-gains.md) — related
+- [Senior secondary students who chose school-based STEM projects gained more on a STEM competency rubric (2.11 to 3.41, within-group d = 2.14) than an observational group (2.08 to 2.56)](stem-project-participation-large-competency-gains.md) — related

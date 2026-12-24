@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Conceptual change strategies in cooperative groups reduced misconceptions in community college chemistry, but poor group leadership undermined discussion
-description: Conceptual change strategies in cooperative groups reduced misconceptions in community college chemistry, but poor group leadership undermined discussion
+title: "In one community college chemistry study, sections using conceptual change strategies in cooperative groups had fewer misconceptions at posttest than comparison sections, but poor group leadership undermined discussion"
+description: "In one community college chemistry study, sections using conceptual change strategies in cooperative groups had fewer misconceptions at posttest than comparison sections, but poor group leadership undermined discussion"
 id: cooperative-conceptual-change-chemistry-misconceptions
 status: review
 generated:
@@ -9,7 +9,6 @@ generated:
   at: 2026-09-25
 evidence_strength: moderate
 newest_evidence: 1993
-source_checked: 2026-11-05
 sources:
   - id: blosser-1993
     resource: "https://eric.ed.gov/?id=ED351207"
@@ -29,11 +28,11 @@ sources:
     rigour: 2
 ---
 
-# Conceptual change strategies in cooperative groups reduced misconceptions in community college chemistry, but poor group leadership undermined discussion
+# In one community college chemistry study, sections using conceptual change strategies in cooperative groups had fewer misconceptions at posttest than comparison sections, but poor group leadership undermined discussion
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · review `r2`–`r3` · `q2`–`q3`
-> **Currency** · newest study 1993 · checked against its sources 2026-11-05 (automated, 2 of 2 entries) · not reviewed by a person
+> **Currency** · newest study 1993 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
 `q3 i?` Audio-tape analysis in Basili and Sanford's pretest-posttest control-group study found a significantly lower proportion of misconceptions for four of the five concepts on the posttest for the experimental group. [→ Blosser 1993](#blosser-1993)
@@ -85,9 +84,7 @@ Reported second-hand: Blosser's bulletin summarizes Basili and Sanford's (1991) 
 
 - [Collaborative situations often fail to be productive in practice, so orchestrating collaboration is not simple](collaborative-situations-often-fail-productive.md) — the general claim this finding bears on, with the studies behind it
 - [Science-classroom studies of cooperative learning show mixed results, with several null or negative comparisons](cooperative-learning-science-studies-mixed.md) — related
-- Cooperative biology instruction raised achievement and improved perceived classroom atmosphere in Israeli junior high studies — related
 - [The learning cycle is reported as an effective means for learning science concepts and processes](learning-cycle-effective-science-learning.md) — related
 - [Cooperative concept mapping produces better meaningful learning than individualistic concept mapping](cooperative-concept-mapping-better-than-individual.md) — related
 - [Conflict-based instruction improves science conceptual learning, though staged contradictions helped only learners who reported being confused, and no study isolates disequilibrium as the mechanism](cognitive-disequilibrium-motivates-conceptual-change.md) — a broader claim this one bears on
 - [Interactive engagement requires both partners' utterances to be primarily constructive and a sufficient degree of turn taking](interactive-requires-constructive-turn-taking.md) — related
-- Group discussion and interaction quality in cooperative learning groups was deeply affected by the group leader's attitude — related

@@ -46,6 +46,6 @@ ANCOVA of posttest mathematics achievement for the three randomized groups contr
 
 
 ## Related Claims
-- [AI-GILP produced significantly lower mathematics anxiety than both GILP and TL among fifth graders, with an omnibus group effect of partial η2 = .208](ai-gilp-reduced-math-anxiety.md) — related
+- [AI-GILP produced significantly lower self-reported mathematics anxiety than both GILP (d = −0.60) and TL (d = −0.75) among fifth graders](ai-gilp-reduced-math-anxiety.md) — related
 - [Gamification has small positive effects on cognitive, motivational and behavioral learning outcomes](gamification-has-small-positive-effects-on-learning-outcomes.md) — a broader claim this one bears on
 - [The learning environment has an overall multivariate effect on the combined cognitive, emotional, and motivational outcome set in a gamified digital course RCT](learning-environment-manova-omnibus-gamification-rct.md) — related

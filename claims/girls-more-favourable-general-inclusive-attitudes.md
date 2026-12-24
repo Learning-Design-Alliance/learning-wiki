@@ -64,4 +64,4 @@ Mann–Whitney U tests in Results §3.1 on the same sample. The descriptive dire
 
 
 ## Related Claims
-- [An inclusive Sports Day produced significant pre-to-post gains in both general and specific attitudes towards inclusion in PE](sports-day-improved-inclusive-attitudes-pre-post.md) — related
+- [Self-reported attitudes towards inclusion in PE rose from before to after a school Sports Day, across the intervention and control groups combined](sports-day-improved-inclusive-attitudes-pre-post.md) — related

@@ -45,7 +45,6 @@ One-group post-test survey of 100 third-year nursing students after a HoloPatien
 
 
 ## Related Claims
-- Motivation and attitude after HoloPatient simulation differ by age, major satisfaction, GPA, and gender (exploratory subgroup comparisons) — related
 - [Nursing students report positive learning attitudes following HoloPatient-based simulation education (exploratory, one-group post-test)](holopatient-simulation-positive-learning-attitude.md) — related
 - [Learning motivation and learning attitude are significantly positively correlated after HoloPatient-based simulation (r = .59–.78)](motivation-attitude-positive-correlation-holopatient.md) — related
 - [Students describe HoloPatient simulation positively (concentration, edutainment, practical learning) but report Wi-Fi instability and cybersickness as barriers](holopatient-qualitative-themes-experiences-barriers.md) — related

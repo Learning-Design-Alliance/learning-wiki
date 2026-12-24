@@ -49,6 +49,7 @@ The authors recommend extending the tested mode beyond basketball: "MOOC + flipp
 - [Re-arrange and extend the web-assisted flipped-classroom activity materials to other science subjects and disciplines](rearrange-web-assisted-materials-other-subjects.md)
 - [Extend the CBL model to other subjects and study programs, and develop sports-specific systematic physics reference material for the examination phase](cbl-extension-and-sports-physics-reference-strategy.md)
 - [Extend the integrated \"W + flipped classroom\" and \"B + BOPPPS\" model to other engineering courses while continuously optimizing design and teacher skills](wfc-boppps-application-to-engineering-courses.md)
+- [Transform any team sport with social interaction potential into a prosocial-development tool via a cooperation, respect, empathy, and ethics teaching framework](team-sport-values-framework-strategy.md)
 
 ## Examples
 -

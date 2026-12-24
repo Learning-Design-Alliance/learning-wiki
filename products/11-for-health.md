@@ -23,8 +23,8 @@ generated:
 - **'11 for Health' school-based football and health-education program (11 weeks, two 45-minute sessions per week)**: A school-based physical activity and health education intervention developed by FIFA with international public health specialists, designed for children aged 10–12 years and intended for curriculum integration. It "combines football-based movement activities with structured health themes" through two weekly 45-minute sessions: Play Football and Play Fair. In this study it was delivered by trained experienced coaches adhering to the standardized Coaching Manual, replacing one PE lesson per week for the training group. (Ali Mert Şendil et al. (2026))
 
 ### Claims
-- [An 11-week '11 for Health' football program produced greater baseline-adjusted gains than standard physical education in balance, jump, and agility among Turkish fifth-graders](../claims/11-for-health-physical-performance-gains-turkish-children.md) [+M]
-- [The program group showed greater baseline-adjusted improvements than controls in response inhibition, reaction time, planning/problem-solving, and working-memory outcomes](../claims/11-for-health-executive-function-gains.md) [+M]
+- [Turkish fifth graders in an 11-week "11 for Health" football class had better baseline-adjusted balance, jump and agility scores than a class given standard physical education](../claims/11-for-health-physical-performance-gains-turkish-children.md) [+M]
+- [Children in the "11 for Health" class had better baseline-adjusted scores than a standard PE class on response inhibition, reaction time, working memory and most planning measures](../claims/11-for-health-executive-function-gains.md) [+M]
 
 ## Related Products and Programmes
 -

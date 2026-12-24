@@ -17,7 +17,7 @@ sources:
 # Run a CSLS-based newspaper terminology bingo game with peer-designed cards and newspaper matching
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 5 claims (3 for, 1 mixed, 1 against) · 1 study (1 causal), `q2` · 1 of 1 report an effect size · 5 claims rest on one study
+> **Evidence** · 3 claims (2 for, 1 against) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 3 claims rest on one study
 
 ## Description
 This strategy implements the CSLS model as a newspaper terminology bingo game. Groups of 4–5 students "collaborate to design a bingo card (using a 3 × 3 grid)", exchange cards with other groups, and match terms with corresponding examples from an English-language newspaper while consulting a terminology bank; the instructor verifies answers, and the first group completing three lines wins three extra course points.
@@ -43,11 +43,9 @@ This strategy implements the CSLS model as a newspaper terminology bingo game. G
 
 ## Claims
 
-- [A CSLS-based gamified bingo activity improved university students' News English learning performance more than lecture-based instruction](../claims/csls-gamified-bingo-improves-news-english-performance.md) [+W]
-- [Both lower-achieving and higher-achieving students in the gamified group improved their News English performance significantly](../claims/gamification-benefits-lower-and-higher-achievers.md) [+W]
-- [Experimental-group participants regarded the gamified activity as fun, peer-interactive, hands-on, and supportive of content learning](../claims/gamified-activity-fun-peer-interactive-feedback.md) [+W]
+- [University students who played a gamified bingo activity after a lecture scored higher on a newspaper-terms test than a class given the lecture only](../claims/csls-gamified-bingo-improves-news-english-performance.md) [+W]
+- [Both lower-achieving and higher-achieving students in the gamified class scored significantly higher on a newspaper-terms test after the activity than before](../claims/gamification-benefits-lower-and-higher-achievers.md) [+W]
 - [Lecture-based instruction alone produced no significant pretest-to-post-test gain in News English learning performance](../claims/lecture-only-no-significant-news-english-gain.md) [-W]
-- [No significant gender differences in News English learning performance were found in either group at pretest or post-test](../claims/no-gender-difference-in-news-english-performance.md) [~W]
 
 ## Related Patterns
 - [Gamified Team Competition](../patterns/gamified-team-competition.md): carries out Challenge rounds

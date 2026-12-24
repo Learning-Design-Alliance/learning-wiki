@@ -48,7 +48,7 @@ The review's synthesis across 36 studies characterizes the challenge landscape. 
 ## Related Claims
 - [Students experience challenges across all four aspects of transdisciplinary learning for sustainability, including unsettling reflection on sustainability issues, tensions with non-academic partners, disciplinary communication difficulties, and struggles with multiple perspectives](td-learning-four-aspect-challenges.md) — related
 - [Three general challenges recur in transdisciplinary learning environments: navigating uneven relationships, managing high time demands, and adapting to unfamiliarity with transdisciplinarity](td-learning-general-challenges.md) — related
-- Research on transdisciplinary sustainability learning disproportionately examines students, with educational staff and societal partners underrepresented — related
 - [Students enact agency toward the self by maintaining motivation through embracing uncertainty and learning from mistakes, and by taking time for reflection and serendipity](agency-toward-self-actions.md) — related
 - [Reflexivity, perspective taking, analogical reasoning, and tolerance of ambiguity and uncertainty each positively relate to knowledge integration in inter- and transdisciplinary work](four-competencies-predict-knowledge-integration.md) — related
 - [Emotional regulation, especially tolerance of uncertainty, supports physicians' management of clinical uncertainty](emotion-regulation-supports-uncertainty-management.md) — related
+- [Medical students report higher clinical self-efficacy for uncertainty and routine-task items than for social-aspect items involving hierarchy, needing help, and social comparison](cses-ms-item-mean-pattern-task-vs-social-aspects.md) — related

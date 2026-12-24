@@ -45,5 +45,3 @@ Retest stage of the psychopedagogical experiment, applying the same evaluation t
 
 
 ## Related Claims
-- Using ICT as a teaching method in tourism classes produces higher post-test competence scores than traditional methods — related
-- Both samples improved from pretest to post-test, with the ICT experimental sample improving faster — related

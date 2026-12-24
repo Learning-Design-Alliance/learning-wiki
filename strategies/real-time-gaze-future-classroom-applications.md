@@ -17,7 +17,7 @@ sources:
 # Use real-time gaze displays during live teaching as a candidate future application in educational practice, alongside open research questions
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 2 claims (1 for, 1 against) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · 2 claims (1 for, 1 against) · 1 study (1 causal), `q3` · 1 of 1 report an effect size · 2 claims rest on one study
 
 ## Description
 The authors point to future applications of real-time eye movement displays in educational practice. Having shown a technically feasible proof-of-concept in which a teacher's eye movements were displayed live to classroom students, they state they "discuss open research questions and possible future applications in educational practice". Classrooms becoming increasingly digital is the trend they give as motivation for the technology entering classrooms soon.
@@ -38,8 +38,8 @@ The authors point to future applications of real-time eye movement displays in e
 
 ## Claims
 
-- [In a live classroom, real-time displays of the teacher's eye movements significantly affected how closely students followed the teacher's gaze.](../claims/real-time-emme-increased-gaze-following.md) [+W]
-- [Real-time eye movement displays had no impact on students' learning in this proof-of-concept classroom study.](../claims/real-time-emme-no-learning-impact.md) [-W]
+- [In a digital classroom, showing the teacher's eye movements in real time made students look closer to where the teacher was looking](../claims/real-time-emme-increased-gaze-following.md) [+W]
+- [Showing the teacher's eye movements in real time did not significantly change students' knowledge test scores in a small classroom experiment](../claims/real-time-emme-no-learning-impact.md) [-W]
 
 ## Related Strategies
 - 

@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Interdisciplinary sequences benefited students' interest only when disciplines were sufficiently integrated; multidisciplinary sequences lacking true integration did not, with negative effects on positive feelings in PE"
-description: "Interdisciplinary sequences benefited students' interest only when disciplines were sufficiently integrated; multidisciplinary sequences lacking true integration did not, with negative effects on positive feelings in PE"
+title: "The authors conclude that interdisciplinary PE sequences raise students' interest only when disciplines are sufficiently integrated, from one integrated project that favored the sequence and two multidisciplinary ones that did not"
+description: "The authors conclude that interdisciplinary PE sequences raise students' interest only when disciplines are sufficiently integrated, from one integrated project that favored the sequence and two multidisciplinary ones that did not"
 id: integration-degree-moderates-interest-effects
 status: review
 generated:
@@ -9,7 +9,6 @@ generated:
   at: 2026-12-11
 evidence_strength: mixed
 newest_evidence: 2023
-source_checked: 2026-12-22
 sources:
   - id: benoit-tonnetti-and-vanessa-lentillon-kaestner-2023
     resource: "https://doi.org/10.3390/educsci13040373"
@@ -29,11 +28,11 @@ sources:
     rigour: 1
 ---
 
-# Interdisciplinary sequences benefited students' interest only when disciplines were sufficiently integrated; multidisciplinary sequences lacking true integration did not, with negative effects on positive feelings in PE
+# The authors conclude that interdisciplinary PE sequences raise students' interest only when disciplines are sufficiently integrated, from one integrated project that favored the sequence and two multidisciplinary ones that did not
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r1` · `q1`
-> **Currency** · newest study 2023 · checked against its sources 2026-12-22 (automated, 2 of 2 entries) · not reviewed by a person
+> **Currency** · newest study 2023 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
 `q1 i?` The authors conclude that when integration of disciplines is sufficient and links between concepts are strong, interdisciplinary sequences seem to benefit students' motivation. [→ Benoit Tonnetti and Vanessa Lentillon-Kaestner 2023](#benoit-tonnetti-and-vanessa-lentillon-kaestner-2023)
@@ -62,7 +61,7 @@ Authors' interpretation of the projects 2 and 3 findings: "negative effects on p
 > "Nevertheless, the integration must be sufficient because, in the framework of a multidisciplinary sequence, negative effects on positive feelings have been perceived in PE classes."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The article contradicts itself on project 1 in PE: the abstract and Results give the significant difference as Maintained-SI Feelings, the Discussion as Maintained-SI Value (the claim already says so).
 
 ## Related Claims
 - [In a well-integrated interdisciplinary PE–art sequence, students showed higher Maintained-SI Feelings and Value in art, and a significant Maintained-SI difference in PE, in favor of the interdisciplinary over the disciplinary sequence](integrated-interdisciplinary-pe-art-raised-maintained-si.md) — a narrower finding that bears on this claim

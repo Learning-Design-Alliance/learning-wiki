@@ -51,5 +51,5 @@ Fixed-effect estimate from explanatory IRT model M2 in the 999-child sample, rep
 
 ## Related Claims
 - [Interactive tutoring feedback leads to greater progression in children's analogy solving than multiple-try feedback, which is more effective than no feedback](tutoring-feedback-greatest-analogy-gains-children.md) — related
-- [Working memory moderates feedback effects: higher working memory children gain more from tutoring feedback and no feedback, but gains in the multiple-try condition are unrelated to working memory](wm-moderates-feedback-effects-analogy.md) — related
+- [Working memory moderates feedback effects: children with higher working memory gain more with no feedback and, marginally, with tutoring feedback, but gains in the multiple-try condition are unrelated to working memory](wm-moderates-feedback-effects-analogy.md) — related
 - [Building extensive, well-organized domain knowledge may enhance functional use of intelligence in novel problems](organized-knowledge-enhances-functional-intelligence.md) — related

@@ -46,5 +46,4 @@ Authors’ interpretation of the longitudinal repeated measures data (T5–T6, d
 
 
 ## Related Claims
-- Surgical trainees show a dual emotional pattern of high engagement alongside early signs of burnout — related
 - [High affective empathy is associated with more depression, anxiety and burnout, while cognitive empathy shows the opposite pattern](affective-empathy-mental-health-issues-cognitive-opposite.md) — related

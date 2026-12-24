@@ -44,6 +44,6 @@ Simple-effects and descriptive contrasts in the local analysis of the eye-tracki
 
 ## Related Claims
 - [Full-width spacing shortened regressive duration, gaze duration, and total fixation duration and reduced fixation counts in local word analysis](full-width-spacing-eases-local-lexical-processing-tibetan.md) — related
-- [Interword spacing facilitates Tibetan sentence reading, and the facilitative effect increases as spacing size increases](spacing-facilitates-tibetan-reading-increasing-with-size.md) — related
+- [Full-width interword spacing gave Tibetan readers shorter fixations and longer saccades, but did not shorten total sentence reading time](spacing-facilitates-tibetan-reading-increasing-with-size.md) — related
 - [High-proficiency Tibetan readers showed larger saccade amplitudes, fewer fixations, and shorter total reading time than low-proficiency readers](tibetan-proficiency-main-effect-eye-movements.md) — related
 - [Tibetan reading shows a cross-linguistic difference from Chinese: full-width spaces facilitated Tibetan reading, whereas full-character spaces disrupt Chinese reading](tibetan-versus-chinese-spacing-size-divergence.md) — a broader claim this one bears on

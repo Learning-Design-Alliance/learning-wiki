@@ -80,3 +80,4 @@ This Learning Policy Institute research overview summarises (its notes 36–37) 
 - [Learning engagement mediates the relationship between professional identity and academic achievement in nursing students](learning-engagement-mediate-professional-identity-academic-achievement.md) — related
 - [Conscientiousness and intrinsic motivation jointly predicted achievement, with school belonging as partial mediator](individual-factors-predict-achievement-belonging-partial-mediation.md) — related
 - [Teacher engagement in HPE is influenced by individual, institutional, student, and relationship factors](hpe-teacher-engagement-four-factor-categories.md) — related
+- [Secondary students who report more well-being and school belonging also report more intrinsic motivation](school-belonging-well-being-and-motivation-correlate-in-adolescents.md) — related

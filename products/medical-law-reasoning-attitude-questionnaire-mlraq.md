@@ -22,7 +22,7 @@ The MLRAQ is a 24-item, five-domain Likert-scale questionnaire developed by Abdi
 <!-- A programme's own frameworks, tools, indicators and instruments, as its sources describe them -->
 
 ### Claims
-- [IRAC-based medical law education significantly improved residents' total attitude toward medical law reasoning versus a non-randomized control group](../claims/irac-training-improved-medical-law-attitude.md) [+M]
+- [Residents who took IRAC-based medical law training gained significantly more on self-reported attitude toward medical law reasoning than a non-randomized control group](../claims/irac-training-improved-medical-law-attitude.md) [+M]
 
 ## Related Products and Programmes
 -

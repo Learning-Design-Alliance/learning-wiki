@@ -17,7 +17,7 @@ sources:
 # Optimize dark-mode interface settings for children's developmental and wellness needs by synthesizing HCI, developmental psychology, and usability evidence
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 3 claims (1 for, 2 mixed) · 1 study (1 review), `q1` · 0 of 1 report an effect size · 3 claims rest on one study
+> **Evidence** · 1 claim (1 for) · 1 study (1 review), `q1` · 0 of 1 report an effect size · 1 claim rests on one study
 
 ## Description
 The article proposes a concrete design strategy: when selecting or tuning dark themes for children's interfaces, draw jointly on "human-computer interaction (HCI), developmental psychology, and usability studies" to optimize dark mode for "children's unique developmental and wellness needs." The strategy is used to derive insights on focus, fatigue, comfort, and accessibility in educational contexts.
@@ -38,9 +38,7 @@ The article proposes a concrete design strategy: when selecting or tuning dark t
 
 ## Claims
 
-- [Dark mode is reported to weigh reduced blue light exposure against decreased visibility and possible adverse impacts on children's creativity and mood](../claims/dark-mode-blue-light-visibility-mood-tradeoff.md) [~W]
-- [Dark mode is reported to enhance focus, reduce digital fatigue, and improve comfort in productivity and educational tasks for children](../claims/dark-mode-enhances-focus-educational-tasks.md) [+W]
-- [Dark color schemes are reported to influence children's mood, focus, and long-term usability through interplay with cognitive development](../claims/dark-schemes-influence-children-mood-focus-usability.md) [~W]
+- [A narrative review suggests dark mode has potential to enhance focus, reduce digital fatigue, and improve comfort for children, without reporting measured effects](../claims/dark-mode-enhances-focus-educational-tasks.md) [+W]
 
 ## Related Strategies
 - 

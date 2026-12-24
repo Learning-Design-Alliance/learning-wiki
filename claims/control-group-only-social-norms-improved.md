@@ -44,11 +44,12 @@ Pre-post analysis in the traditionally taught control group (n = 55) showed sign
 
 ## Related Claims
 - [The control group also made statistically significant pretest-to-posttest gains in speaking and writing, so improvement was not exclusive to the short-stories treatment](control-group-also-improved-significantly.md) — related
-- [Nursing students' communication clarity rose significantly from before to after ISBAR-structured handover simulation teaching, in an uncontrolled pre-post study](isbar-simulation-improves-communication-clarity.md) — related
+- [Nursing students' self-rated communication clarity rose significantly from before to after ISBAR-structured handover simulation teaching, in an uncontrolled pre-post study](isbar-simulation-improves-communication-clarity.md) — related
 - [The control group also improved significantly on most sub-dimensions, but no sub-dimension reached full development and its general developmental level did not change significantly](control-group-prepost-gains-limited.md) — related
 - [The study cannot attribute the observed gains to any single component of the combined intervention, and its evidence is limited by small sample, short duration and possible assessor bias](combined-intervention-confounding-limitations-ultrasound-study.md) — related
 - [Service learning had a limited influence on PETE students' subjective happiness, with significant improvement only on the item comparing happiness with peers](sl-limited-effect-subjective-happiness-pete.md) — related
 - [Service-learning does not produce statistically significant changes in PETE students' academic self-efficacy](sl-academic-self-efficacy-no-significant-change.md) — related
 - [Service-learning produces a small but statistically significant global improvement in PETE students' Effective Personality](sl-global-ep-improvement.md) — related
-- [Significant social entrepreneurship competency gains from pre-test to post-test in both intervention groups of PETE students, in a pre-post study without a comparison group](sl-sec-significant-prepost-gains-both-groups.md) — related
+- [Social entrepreneurship competency scale scores of PETE students rose significantly from pre-test to post-test in both service-learning groups, in a pre-post study without an untreated comparison group](sl-sec-significant-prepost-gains-both-groups.md) — related
 - [Several indicator changes appeared in both the experimental and control groups, and no between-group comparison of change was performed, so the variations cannot be attributed to the mediation activity](shared-control-group-changes-prevent-attribution.md) — related
+- [Social skill scores rose from pre-test to post-test after gamified learning in one group with no comparison group, with largest gains for peer relationships and compliance with rules and more moderate gains for self-management and assertive behavior](differential-gains-social-skill-dimensions.md) — related

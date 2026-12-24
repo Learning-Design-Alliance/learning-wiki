@@ -49,7 +49,6 @@ One-way ANOVA comparison of post-test BLS knowledge scores across the three rand
 - [ANCOVA controlling for pre-test scores found the intervention significantly affected BLS knowledge (effect size 0.54) and skill (effect size 0.79) between the scenario and video groups](ancova-bls-intervention-effect-sizes-054-079.md) — related
 - [The control group showed no statistically significant change in BLS knowledge or skill from pre-test to post-test](control-group-no-bls-knowledge-skill-change.md) — related
 - [Scenario-based simulation yields higher post-test knowledge scores than video-based training in anaesthesia undergraduates learning perioperative anaphylaxis management](sbs-higher-post-test-than-vbt-perioperative-anaphylaxis.md) — related
-- [Knowledge scores differ significantly across the four testing rounds over time](time-trend-knowledge-scores-testing-rounds.md) — related
 - [Both video-based and simulation-based training significantly improve paediatric BLS knowledge immediately after training](video-and-simulation-improve-bls-knowledge-immediately.md) — related
 - [Both video-based and simulation-based training produce similarly high practical skills post-training with no overall between-group difference](video-and-simulation-similar-practical-skills-post-training.md) — related
 - [Game simulation produced higher post-training TCCC knowledge test scores than a video-based online course](sg-outperformed-video-knowledge-tccc.md) — a narrower finding that bears on this claim

@@ -52,13 +52,10 @@ Multiple-group invariance tests in the longitudinal SEM compared constrained and
 - [The same cognitive processes account for variability in arithmetic skills in children at family-risk of dyslexia and typically developing controls](same-cognitive-processes-arithmetic-fr-td.md) — related
 - [Boys and girls do not differ in the type of mental models of the day and night cycle they hold](no-gender-difference-day-night-mental-models.md) — related
 - [The temporal asymmetry holds across gender and initial ability levels, with a cautious gender difference in the French lagged effect](temporal-asymmetry-gender-ability-invariance.md) — related
-- The ANCOVA and CHANGE models can be transformed into one another, so empirical model fit is no criterion for choosing between them — related
-- No sex difference in the effect of drill on arithmetic improvement — related
 - [Retention effects are developmentally invariant across students retained in Years 5, 6, 7, and 8, and mostly positive overall](retention-effects-developmentally-invariant.md) — related
 - [Gender affects levels of self-concept and mathematics achievement but not the pattern of causal predominance](gender-levels-not-causal-pattern.md) — related
 - [Prior longitudinal SEM studies of self-concept versus achievement causality show heterogeneous causal predominance, varying with design, self-concept operationalization, domain, and achievement measure](heterogeneous-causal-predominance-prior-studies.md) — related
 - [Boys and girls show no gender difference in overall early math achievement on the TEMA-3](no-gender-difference-tema3-overall-math-achievement.md) — related
-- Formal tests did not indicate statistically significant gender differences in the MVPA-related associations — a narrower finding that bears on this claim
 - [The GI/E model relations among achievement, self-concept, and intrinsic value are invariant across gender groups](gender-invariance-gie-model-music-visual-arts.md) — related
 - [Variance-covariance structures of gaming and motivation differ by sex, supporting sex-stratified modeling](sex-noninvariance-gaming-motivation-covariance.md) — reports the opposite
 - [SEL competency associations with reading are invariant by sex, but associations of Self-Awareness and Self-Management with numeracy are significantly stronger for boys than girls](sel-numeracy-associations-stronger-boys.md) — related
@@ -68,3 +65,4 @@ Multiple-group invariance tests in the longitudinal SEM compared constrained and
 - [Transition-path groups did not differ in gender composition or age distribution](no-gender-age-differences-transition-paths.md) — related
 - [The SEM-based intervention's effects did not differ between boys and girls on any study variable](sem-effects-similar-boys-girls.md) — a narrower finding that bears on this claim
 - [Childhood self-control's predictive implications were equally evident among boys and girls, though girls showed higher mean self-control](self-control-gender-similar-prediction.md) — related
+- [The digital game intervention's effects on creative expression showed no gender differences among children aged 4–6](digital-games-creative-expression-no-gender-difference.md) — related

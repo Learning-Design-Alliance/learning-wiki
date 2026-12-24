@@ -49,5 +49,5 @@ In the same randomized trial, self-reported time spent on VP practice over a wee
 - [VP practice improves multiple-response questionnaire knowledge scores regardless of construction or solving condition](vp-practice-mrq-gains-no-group-effect.md) — related
 - [Authors hypothesize the null VP-construction effect reflects the expertise reversal effect in novice learners](expertise-reversal-vp-construction-hypothesis.md) — related
 - [Students spent significantly less time on the eBook than on eCase or classroom teaching, and eCase students spent the most time](time-on-task-varies-by-method.md) — related
-- [Virtual patient design-variant comparisons rarely show significant differences, with feedback and scaffolding exceptions](vp-design-variants-mostly-null.md) — related
+- [Virtual patient design variants rarely differed in knowledge outcomes (1 of 8 studies), while 3 of 4 studies found a design difference in skills outcomes](vp-design-variants-mostly-null.md) — related
 - [Evidence comparing virtual patient design variants is too sparse to give clear recommendations, with only isolated significant design effects](vp-design-variants-insufficient-evidence.md) — related

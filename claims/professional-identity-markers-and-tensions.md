@@ -68,4 +68,3 @@ Discussion section: tensions stem from academics' perception of themselves, of t
 - [Technology integration functioned as both an enabler and a disruptor of academics' professional identities](technology-dual-role-enabler-disruptor-identity.md) — related
 - [Graduate students with hybrid researcher-teacher identities hold more synergistic RTN perceptions than those with researcher identities](hybrid-identity-more-synergistic-rtn.md) — related
 - [Passive student participation in online learning created identity tension for academics](online-student-disengagement-identity-tension.md) — related
-- Physics has the lowest growth and student retention among all STEM subjects — related

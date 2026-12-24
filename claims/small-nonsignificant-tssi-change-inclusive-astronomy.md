@@ -51,3 +51,4 @@ Pre- and post-course survey using 25 items from the Thinking About Science Surve
 - [A post-competition survey found that GeCAA made a positive impact on participants' views of astronomy and astrophysics](gecaa-2020-survey-positive-impact-views.md) — related
 - [Quantitative Likert-scale attitude data showed no trends significant at the p<0.05 level using a Wilcoxon signed rank test](sciwri-quantitative-nonsignificant-wilcoxon.md) — related
 - [Pre-to-post change in engineering attitudes was not statistically significant in the pilot workshop](no-significant-prepost-attitude-change-pilot.md) — related
+- [Intervention students reported significantly improved attitudes toward science and astronomy while non-intervention students' attitude scores significantly dropped](attitudes-significant-small-effect-intervention.md) — reports the opposite

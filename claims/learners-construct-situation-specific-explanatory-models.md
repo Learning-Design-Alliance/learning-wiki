@@ -49,4 +49,3 @@ Qualitative analysis of audiotaped and transcribed small-group discussions of th
 - [Novices and experts differ in problem representation: novices segment the problem and use surface analogies, while experts apply general underlying principles](novices-segment-experts-generalize-problem-representation.md) — related
 - [Constructive learning beats active and passive learning](constructive-learning-beats-active-passive.md) — related
 - [Receiving knowledge passively hampers the development of relational competence](receiving-knowledge-passively-hampers-relational-competence.md) — a narrower finding that bears on this claim
-- The construction-integration model of sentence recognition gives a good qualitative account and a good quantitative fit to the recognition data — related

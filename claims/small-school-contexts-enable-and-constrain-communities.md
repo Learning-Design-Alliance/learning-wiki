@@ -51,7 +51,6 @@ Fieldwork across seven CHSRI schools found teachers perceived small schools as h
 - [Resource mismatch, missing incentives, and discontinuous post-training support constrain the sustainability of training transfer](resource-mismatch-and-support-discontinuity-constrain-transfer.md) — related
 - [Teachers see high workload, habits, low-quality data and skills, and predisposition as the main constraints on data-informed analysis, and none regularly collect teaching data](teacher-data-use-obstacles-workload-habits-skills.md) — related
 - [Time for teacher learning and collaboration is scarce and fragmented under the standard CPS contract, limiting reform and professional community](teacher-collaboration-time-scarce-contract.md) — related
-- Coaches carry heavy workloads, often holding other roles and supporting large caseloads of teachers — related
 - [Professional learning on emerging technologies is widely available but misaligned with faculty workload, time, and incentives](professional-learning-misaligned-faculty-workload.md) — related
 - [Effective professional development is content focused, active, collaborative, modeled, coached, feedback-rich, and sustained over time](effective-pd-seven-features.md) — related
 - [Teachers used student perception data to shift lesson design, modify norms, and target personalized intervention, but heavy workload inhibited data integration](perception-data-use-and-workload-barrier.md) — related
@@ -63,7 +62,6 @@ Fieldwork across seven CHSRI schools found teachers perceived small schools as h
 - [Peer reflective groups encourage student teachers to challenge existing theories and model collaborative professional development](peer-reflective-groups-challenge-student-teacher-views.md) — related
 - [Lack of time and heavy workload are organizational barriers to team-based professional development in higher education](time-workload-barriers-team-pd.md) — related
 - [Barriers to soft skills integration: time constraints, systemic obstacles, learner emotional strain, and adapting to new modalities](soft-skills-curricular-barriers-medical-education.md) — related
-- Adaptive READS teachers were more likely than Traditional READS teachers to report that 'friends' and 'fiddle' learning experiences were more helpful to their implementation than 'focus' activities — related
 - [Teachers experienced a responsibility-capacity paradox: they view emotional support as core to their role yet feel structurally limited by workload, low mental health literacy and lack of training](responsibility-capacity-paradox-teachers.md) — related
 - [The authors attribute the trainee–instructor competency rating gap to lack of timely feedback and heavy instructor workloads, drawing on interviews with trainee nurses only](qualitative-explanation-competency-gap-feedback-workload.md) — related
 - [Teachers viewed the flipped classroom favourably overall but raised workload and student-preparation concerns, with experienced flipped teachers more receptive](fc-teacher-perception-workload-resistance.md) — related
@@ -72,3 +70,4 @@ Fieldwork across seven CHSRI schools found teachers perceived small schools as h
 - [In-service teachers with permanent positions were very difficult to involve actively in professional development, while young teachers without permanent positions were more open to innovation](in-service-permanent-teachers-hard-to-involve.md) — related
 - [Community managers contributed 23% of conversation on average but their share varied widely across communities, from nearly all posts in C++ to 4% in Java, and managers reported heavy administrative workload.](community-manager-contribution-varies-and-workload-heavy.md) — related
 - [Educators proactively raise that LLM-based edtech increases their workload and decreases their autonomy](educator-workload-and-autonomy-harms.md) — related
+- [Student-teachers in school-based service-learning projects report strain from balancing coursework with placements and want more preparation](student-teachers-report-workload-role-strain-service-learning.md) — related

@@ -49,6 +49,7 @@ The authors recommend developing and integrating artificial intelligence in virt
 - [Replace Wizard of Oz facilitation with generative AI chatbots and automated AI-driven assessment in future simulator iterations](generative-ai-replacement-for-woz-simulation-strategy.md)
 - [Integrate LLM-driven avatars and multimodal feedback to enable dynamic, context-dependent sales dialogue practice](llm-avatars-future-vr-sales-training.md)
 - [Use fidelity-aware simulated patients as a low-risk complement to supervision for deliberate psychotherapy practice](fidelity-aware-simulated-patients-deliberate-practice.md)
+- [Integrate an AI avatar into a virtual reality learning environment to support learning and engagement](ai-avatar-in-vr-learning-environment-strategy.md)
 
 ## Examples
 -

@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Pretest-to-posttest performance differences after the inquiry-based tutorial reflect learning beyond traditional lecture alone
-description: Pretest-to-posttest performance differences after the inquiry-based tutorial reflect learning beyond traditional lecture alone
+title: "After an inquiry-based tutorial on the method of images, upper-level physics students did better than after lecture alone on some questions, but gains differed between classes"
+description: "After an inquiry-based tutorial on the method of images, upper-level physics students did better than after lecture alone on some questions, but gains differed between classes"
 id: pretest-posttest-gains-moi-tutorial
 status: review
 generated:
@@ -15,19 +15,19 @@ sources:
     title: "Kashyap, J. S., Devaty, R. P. and Singh, C. (2026). Instructor Framing and Incentives Shape Physics Students' Engagement and Learning Gains from an Inquiry-Based Electrostatics Tutorial on the Method of Images. [doi:10.3390/educsci16040594](https://doi.org/10.3390/educsci16040594)"
     author: Kashyap, J. S., Devaty, R. P. and Singh, C.
     q: 2
-    i: "?"
+    i: 2
     kind: design
     rigour: 3
 ---
 
-# Pretest-to-posttest performance differences after the inquiry-based tutorial reflect learning beyond traditional lecture alone
+# After an inquiry-based tutorial on the method of images, upper-level physics students did better than after lecture alone on some questions, but gains differed between classes
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · design `r3` · `q2`
+> **Evidence** · 1 study · design `r3` · `q2` · `i2` medium
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Differences between the pretest (after lecture-based instruction) and posttest (after the tutorial) indicate what students learned from the inquiry-based tutorial beyond the lecture. [→ Kashyap 2026](#kashyap-2026)
+`q2 i?` On the three harder questions of the same test, a class tested after the tutorial scored higher than another year's class tested after lecture only (effect sizes 0.3, 0.6 and 0.5); a third class, told the tutorial was not part of the course, showed the least improvement. [→ Kashyap 2026](#kashyap-2026)
 
 ## Evidence
 
@@ -35,9 +35,9 @@ sources:
 
 Kashyap, J. S., Devaty, R. P. and Singh, C. (2026). Instructor Framing and Incentives Shape Physics Students' Engagement and Learning Gains from an Inquiry-Based Electrostatics Tutorial on the Method of Images. [doi:10.3390/educsci16040594](https://doi.org/10.3390/educsci16040594)
 
-`q2 · i?` · `design · r3`
+`q2 · i2` · `design · r3`
 
-Quasi-experimental in-class administration of scaffolded pretest and posttest across three instructors' classes over four years; the authors interpret the pretest-posttest difference as reflecting learning from the inquiry-based tutorial compared to traditional lecture. The available text prints no test statistics or effect sizes for this comparison.
+Quasi-experimental in-class administration of scaffolded pretest and posttest across three instructors' classes over four years; the authors interpret the pretest-posttest difference as reflecting learning from the inquiry-based tutorial compared to traditional lecture. The pretest and posttest differed in difficulty, so the harder test was compared across two instructors' classes assumed to be comparable (Table 3: effect sizes 0.3, 0.6 and 0.5); no significance tests are printed.
 
 > "The performance difference in the pretest administered after lecture -based instruction and the posttest administered after working through the tutorial reflects students' ability to appl y what they learned from the inquiry -based tutorial compared to traditional lecture."
 

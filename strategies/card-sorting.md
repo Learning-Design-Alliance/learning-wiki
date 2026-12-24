@@ -63,6 +63,7 @@ Sorting is a form of discriminative comparison: learners must attend to features
 - [Comparing Cases](../elements/comparing-cases.md) — the same discriminative-comparison mechanism applied to worked problems rather than concepts
 - [Jigsaw](../strategies/jigsaw-cooperative-learning.md) — sorting can be embedded in group tasks where each member holds partial card sets
 - [Execution-time comparison enactment sequence for elementary algorithm lessons](execution-time-comparison-enactment-sequence.md)
+- [Sort new material into owned baskets before recall](sort-learning-cards-into-owned-baskets-before-recall.md)
 
 ## Examples
 - **Schwartz & Bransford's contrasting cases (1998)** — students sorted and compared quantitative descriptions of bird populations before instruction, which prepared them to extract far more from the subsequent lecture than lecture-only peers.

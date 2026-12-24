@@ -62,7 +62,7 @@ Study 1a: test relative accuracy did not differ between conditions; explain rela
 > "there was no difference in test relative accuracy between the two groups, t(139) = 1.59, p = 0.12, d = 0.27. There was a marginal difference in explain relative accuracy, t(156) = 1.87, p = 0.06, d = 0.30."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Study 1b prints X2(1) = 68.10, p = 0.004 for a comparison of 18 people; a chi-square with 1 df cannot exceed n, and p = 0.004 matches about 8.10, so it is probably a misprint.
 
 ## Related Claims
 
@@ -76,4 +76,3 @@ Study 1a: test relative accuracy did not differ between conditions; explain rela
 - [In-between explaining did not improve metacomprehension accuracy relative to other conditions in either experiment](no-metacomprehension-accuracy-effect-in-between-explaining.md) — related
 - [Images in the exam did not significantly improve calibration accuracy between EOL judgments and actual performance](images-no-significant-calibration-improvement.md) — related
 - [Video assembly instructions raise judgments of learning relative to static diagrams without improving recognition performance (Experiment 1)](video-instructions-raise-jol-not-learning-exp1.md) — related
-- Four covariates — image/text study preference, prior academic performance, previous drawing-based learning experiences, and habit of studying through drawings — were significant and controlled in the ANCOVAs — related

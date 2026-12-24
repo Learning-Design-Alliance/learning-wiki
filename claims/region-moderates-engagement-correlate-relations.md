@@ -49,7 +49,6 @@ Moderator analyses tested gender, age, grade level, publication status, publicat
 - [Agentic engagement is the strongest predictor of teacher support but not of peer support](agentic-engagement-strongest-predictor-teacher-support.md) — related
 - [Emotional engagement is the strongest predictor of motivation, especially need-based motivations](emotional-engagement-strongest-predictor-motivation.md) — related
 - [Geographical region significantly moderates AI literacy intervention effects, with Europe and East Asia outperforming North America](geographic-region-moderates-ai-literacy-effects.md) — related
-- Research on K‑5 writing motivation self‑reports grew sharply after 2009 and is geographically concentrated in North America and Asia — related
 - [The ToM–achievement association is significantly weaker in European samples than in Asian and North American samples](european-samples-weaker-tom-achievement-link.md) — related
 - [The magnitude of sex differences in mathematics varies across geographical regions, with larger estimated effects in Central Europe (d = 0.164) and Central and South America (d = 0.153) than in North America (d = 0.047)](geographic-region-moderation-sex-differences-mathematics.md) — related
 - [Study region significantly moderates the ANS-well-being correlation among K-12 youth, with the abstract reporting a stronger association in East Asian contexts](region-moderates-ans-wellbeing-k12.md) — a narrower finding that bears on this claim
@@ -68,3 +67,4 @@ Moderator analyses tested gender, age, grade level, publication status, publicat
 - [The negative math anxiety-performance link is strongest in studies with Asian samples and weakest in studies with European samples](geographic-region-moderates-math-anxiety-performance.md) — related
 - [Country of origin moderates the validity of Extraversion for college grades, with substantial positive validity only for East Asian studies](country-moderates-extraversion-grades-validity.md) — related
 - [Culture moderates the link between affective teacher-student relationships and students' externalizing behavior problems](culture-moderates-tsr-ebp-link.md) — related
+- [An instructor reports that student groups draw on members' varied backgrounds, such as language or art history, when dating artworks](background-knowledge-cues-art-dating.md) — related

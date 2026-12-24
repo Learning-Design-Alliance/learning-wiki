@@ -45,6 +45,7 @@ The authors recommend that educators use automated chatbot systems to supply sup
 ## Related Strategies
 
 - [Use an interactive chatbot to supply additional reading instructions and exercises for EFL learners](chatbot-supplementary-reading-practice-strategy.md)
+- [Use WhatsApp-based chatbot learning media to enhance virus-material understanding and strengthen the Pancasila student profile](whatsapp-chatbot-media-virus-profile-strategy.md)
 
 ## Examples
 -

@@ -50,3 +50,4 @@ Partial-sample reliability comparison of 1911 matched respondents against studen
 - [PLIC shows course-level test-retest reliability: pre-survey means do not differ across semesters after correction](plic-test-retest-reliability.md) — related
 - [A two-profile latent solution best characterizes students' PLIC critical thinking responses at both pre- and post-instruction in a large multi-institutional dataset](two-profile-plic-latent-structure.md) — related
 - [Matched students rated their assigned teaching style higher than unmatched students, suggesting matching may affect satisfaction rather than performance](matching-raises-satisfaction-not-performance.md) — related
+- [Item-level response profile distributions on concept-matched anchor questions did not differ significantly between Responders and Non-responders after FDR adjustment, with small effect sizes (Cramer's V = 0.06–0.11)](anchor-response-profiles-non-significant.md) — related

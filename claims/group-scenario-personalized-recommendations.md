@@ -47,4 +47,4 @@ In part 2 of the session, small groups each assigned a different commercial weig
 ## Related Claims
 - [Second-year medical students perceived an active collaborative EBM-based obesity lifestyle session as a positive, engaging learning experience](ebm-obesity-session-positive-perception.md) — a broader claim this one bears on
 - [Qualitative interviews suggest narrative features acted as a catalyst for meaning-making and peer-assisted elements provided social scaffolding for skill development](nm-pal-qualitative-mechanisms-meaning-making-scaffolding.md) — a broader claim this one bears on
-- [The closer training content is to authentic clinical scenarios, the smoother its translation into practice](contextualized-teaching-facilitates-transfer.md) — a broader claim this one bears on
+- [Specialty nurses and their trainers reported that the closer training content is to authentic clinical scenarios, the smoother its translation into practice](contextualized-teaching-facilitates-transfer.md) — a broader claim this one bears on

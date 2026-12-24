@@ -63,7 +63,6 @@ The review reports, citing Wouters et al. (2013) and Clark et al. (2016), that s
 - [The survey reports, citing Long and Aleven, that students who used DragonBox enjoyed the experience more, while students who used the Lynnette intelligent tutoring system performed significantly better on the test.](intelligent-tutor-lynnette-outperformed-dragonbox-on-test.md) — related
 - [Extramural English gaming relates to better L2 proficiency, but effects vary by activity type and strategy](extramural-gaming-vocabulary-effects-mixed.md) — related
 - [Quizizz-based gamification improved word memorization over traditional methods for intermediate learners](quizizz-gamification-better-memorization.md) — a narrower finding that bears on this claim
-- The FTS proposes that fading distinguishes expert from non-expert peers via a game-progress threshold, and peer-tutoring collaboration is expected to improve non-expert game progress and knowledge gained — related
 - [Guided Play Improves Academic Outcomes](play-based-learning-improves-outcomes.md) — related
 - [The review reports that participants in simulation-game conditions had significantly higher skill-based knowledge outcomes than those in non-game conditions](simulation-games-higher-skill-based-knowledge.md) — related
 - [Immediate Elaborated Feedback in a formative assessment game significantly improved students' programming knowledge, interest, and problem-solving versus systems without immediate feedback](immediate-elaborated-feedback-improves-programming-learning.md) — a narrower finding that bears on this claim
@@ -76,9 +75,6 @@ The review reports, citing Wouters et al. (2013) and Clark et al. (2016), that s
 - [A serious virtual world class does not produce statistically significant differences in learning effectiveness compared with a traditional class of identical learning objectives and contents](svw-no-learning-effectiveness-difference-e-junior.md) — reports the opposite
 - [A serious game simulation complementing CPR instruction improved theoretical knowledge but not CPR skills](serious-game-improves-cpr-knowledge-not-skills.md) — a narrower finding that bears on this claim
 - [Students who used AR in STEM had improved outcomes compared to those who received traditional instruction, per the Mystakidis et al. review](ar-stem-improved-outcomes-vs-traditional.md) — related
-- Digital game-based vocabulary learning increases children's motivation compared with traditional methods — related
-- Inference-based computer games produce better vocabulary learning than traditional hardcopy word lists — a narrower finding that bears on this claim
-- Word analysis of 103 educational digital game studies reveals diverse terminology for the same concept — related
 - [The serious-game group performed digital exploration of the pleural cavity significantly better, a key patient-safety step](serious-game-digital-exploration.md) — a narrower finding that bears on this claim
 - [Game-based e-learning produced significantly higher cognitive learning outcome than script-based instruction for medical students learning phase contrast microscopic urinalysis](gbel-urinalysis-higher-cognitive-outcome-than-script.md) — a narrower finding that bears on this claim
 - [Individually played serious games with objective knowledge assessment outperform traditional learning for health professions knowledge, with moderate-to-large effect sizes](serious-gaming-knowledge-superior-traditional-learning.md) — a narrower finding that bears on this claim

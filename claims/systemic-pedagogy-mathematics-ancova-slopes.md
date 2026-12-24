@@ -1,7 +1,7 @@
 ---
 type: claim
-title: In Mathematics, the Grade 2 systemic classroom showed a significant adjusted advantage (d = 0.92), while the Grade 1 ANCOVA violated the homogeneity-of-slopes assumption and showed differences only for lower-performing students
-description: In Mathematics, the Grade 2 systemic classroom showed a significant adjusted advantage (d = 0.92), while the Grade 1 ANCOVA violated the homogeneity-of-slopes assumption and showed differences only for lower-performin...
+title: "In Mathematics, the Grade 2 systemic-pedagogy classroom had higher adjusted teacher-rated scores than the control classroom (d = 0.92); in Grade 1 the difference varied with pretest score and was significant below 2.176, which covered 93.9% of pupils"
+description: "In Mathematics, the Grade 2 systemic-pedagogy classroom had higher adjusted teacher-rated scores than the control classroom (d = 0.92); in Grade 1 the difference varied with pretest score and was significant below 2.176, which covered 93.9% of pupils"
 id: systemic-pedagogy-mathematics-ancova-slopes
 status: review
 generated:
@@ -28,7 +28,7 @@ sources:
     rigour: 1
 ---
 
-# In Mathematics, the Grade 2 systemic classroom showed a significant adjusted advantage (d = 0.92), while the Grade 1 ANCOVA violated the homogeneity-of-slopes assumption and showed differences only for lower-performing students
+# In Mathematics, the Grade 2 systemic-pedagogy classroom had higher adjusted teacher-rated scores than the control classroom (d = 0.92); in Grade 1 the difference varied with pretest score and was significant below 2.176, which covered 93.9% of pupils
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r1` · `q2` · `i3` large
@@ -66,5 +66,5 @@ Johnson–Neyman analysis for Grade 1 Mathematics, where the Group × Pretest in
 
 ## Related Claims
 - [After adjusting for baseline, the systemic-pedagogy Grade 1 classroom showed higher teacher-rated Language performance than the control classroom (d = 0.40)](systemic-pedagogy-grade1-language-ancova.md) — related
-- [In Grade 2, the systemic-pedagogy classroom showed a larger adjusted Language advantage over the control classroom (d = 1.16), with the control group declining over time](systemic-pedagogy-grade2-language-ancova.md) — related
+- [In Grade 2, the systemic-pedagogy classroom had higher adjusted teacher-rated Language scores than the control classroom (d = 1.16), whose own ratings declined over the term](systemic-pedagogy-grade2-language-ancova.md) — related
 - [After controlling for pretest achievement, Treatment students scored significantly higher on posttest mathematics achievement than Control students, with an adjusted mean difference of 5.15 points](cognitively-grounded-blended-math-higher-posttest.md) — related

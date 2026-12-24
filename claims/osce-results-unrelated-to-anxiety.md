@@ -49,11 +49,9 @@ Null finding from the logistic-regression and pairwise correlation analyses repo
 
 ## Related Claims
 - [State anxiety showed no significant correlation with summative OSCE performance](no-correlation-state-anxiety-osce-performance.md) — possibly the same claim (merge candidate)
-- Logistic regression identified access score, final exam knowledge score, final skill score and OSCE score as associated with cohort, but not anxiety measures — related
 - [State anxiety measured before the OSCE decreased after completing the test in both cohorts, suggesting exam-related rather than persistent anxiety](state-anxiety-decreases-after-osce.md) — related
 - [Occupational therapy students assessed after the COVID-19 pandemic showed higher baseline trait anxiety than the prepandemic cohort](postpandemic-higher-trait-anxiety-osce.md) — related
 - [Post-exam anxiety is inversely correlated with OSCE score: students with the lowest post-OSCE anxiety achieved better scores](post-exam-anxiety-inversely-correlated-osce-score.md) — related
 - [Pre-exam anxiety did not correlate with OSCE score, and women reported higher pre-exam anxiety than men](pre-exam-anxiety-no-score-link-gender-difference.md) — a narrower finding that bears on this claim
 - [Test anxiety does not correlate with previous or impending academic performance in medical school](test-anxiety-uncorrelated-with-academic-performance.md) — possibly the same claim (merge candidate)
-- [Gender was not associated with OSCE scores or baseline state anxiety in this cohort](osce-gender-no-association.md) — related
 - [No statistically significant correlation was found between STAI-State anxiety and OSCE2 performance in either group](stai-osce-no-correlation.md) — a narrower finding that bears on this claim

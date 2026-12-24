@@ -37,7 +37,7 @@ Gradual release is the element in which responsibility for performance shifts fr
 ### Claims
 <!-- Claims bearing on this element, each a link to a claim page followed by its evidence tag, e.g. [+M] -->
 - [A 12-week NCDC-aligned gradual-release blending routine improves oral blending in Luganda-medium Primary 3 classrooms (g = 0.63).](../claims/blending-routine-luganda-oral-blending-gain.md) [~M] — attached 2026-12-23 from Kabugo (2026), which proposed "NCDC-aligned gradual-release blending routine (12-week, Primary 3, Luganda and Lusoga)".
-- [The NCDC-aligned blending routine supports early reading instruction in both Luganda- and Lusoga-medium Ugandan Primary 3 classrooms.](../claims/ncdc-routine-effective-both-languages.md) [~M] — attached 2026-12-23 from Kabugo (2026), which proposed "NCDC-aligned gradual-release blending routine (12-week, Primary 3, Luganda and Lusoga)".
+- [A 12-week NCDC-aligned blending routine improves oral blending in both Luganda- and Lusoga-medium Ugandan Primary 3 classrooms, but carry-over to decoding and word reading is uncertain in Lusoga](../claims/ncdc-routine-effective-both-languages.md) [~M] — attached 2026-12-23 from Kabugo (2026), which proposed "NCDC-aligned gradual-release blending routine (12-week, Primary 3, Luganda and Lusoga)".
 
 ## Related Elements
 - [Fading](fading.md)

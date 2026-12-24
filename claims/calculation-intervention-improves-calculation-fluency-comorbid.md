@@ -1,7 +1,7 @@
 ---
 type: claim
-title: A calculation strategy intervention improved calculation fluency on multi-digit, derived-fact problems in children with comorbid fluency problems
-description: A calculation strategy intervention improved calculation fluency on multi-digit, derived-fact problems in children with comorbid fluency problems
+title: "Children with comorbid fluency problems given a calculation strategy intervention gained more in calculation fluency than children given usual support or a reading intervention"
+description: "Children with comorbid fluency problems given a calculation strategy intervention gained more in calculation fluency than children given usual support or a reading intervention"
 id: calculation-intervention-improves-calculation-fluency-comorbid
 status: review
 generated:
@@ -9,27 +9,26 @@ generated:
   at: 2026-12-23
 evidence_strength: moderate
 newest_evidence: 2026
-source_checked: 2026-12-23
 sources:
   - id: pulkkinen-2026
     resource: "https://doi.org/10.1177/00222194261441290"
     title: "Pulkkinen, J. M., Heikkilä, R. T., Eklund, K. M., Koponen, T. K., & Aro, M. T. (2026). Effects of Calculation and Reading Fluency Interventions Focusing on Awareness and Adaptive Use of Strategies: Supporting Children With Comorbid Fluency Problems. Journal of Learning Disabilities, OnlineFirst. https://doi.org/10.1177/00222194261441290"
     author: "Pulkkinen, J. M., Heikkilä, R. T., Eklund, K. M., Koponen, T. K., & Aro, M. T."
     q: 2
-    i: 3
+    i: 2
     kind: causal
     rigour: 2
 ---
 
-# A calculation strategy intervention improved calculation fluency on multi-digit, derived-fact problems in children with comorbid fluency problems
+# Children with comorbid fluency problems given a calculation strategy intervention gained more in calculation fluency than children given usual support or a reading intervention
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r2` · `q2` · `i3` large
-> **Currency** · newest study 2026 · checked against its sources 2026-12-23 (automated, 1 of 1 entry) · not reviewed by a person
+> **Evidence** · 1 study · causal `r2` · `q2` · `i2` medium
+> **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 > **Design limits** · Pulkkinen 2026: groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-23)
 
 ## Subclaims
-`q2 i3` The calculation intervention group's gain on the calculation fluency task exceeded both comparison groups, with a large within-group effect in C-I (d = 1.13) and moderate-to-close-to-large between-group effects (C-I vs BAU d = 0.56; C-I vs R-I d = 0.74). [→ Pulkkinen 2026](#pulkkinen-2026)
+`q2 i2` The calculation intervention group's gain on the calculation fluency task exceeded both comparison groups, with a large within-group effect in C-I (d = 1.13) and moderate-to-close-to-large between-group effects (C-I vs BAU d = 0.56; C-I vs R-I d = 0.74). [→ Pulkkinen 2026](#pulkkinen-2026)
 
 ## Evidence
 
@@ -37,7 +36,7 @@ sources:
 
 Pulkkinen, J. M., Heikkilä, R. T., Eklund, K. M., Koponen, T. K., & Aro, M. T. (2026). Effects of Calculation and Reading Fluency Interventions Focusing on Awareness and Adaptive Use of Strategies: Supporting Children With Comorbid Fluency Problems. Journal of Learning Disabilities, OnlineFirst. https://doi.org/10.1177/00222194261441290
 
-`q2 · i3` · `causal · r2`
+`q2 · i2` · `causal · r2`
 
 Time × group ANOVA on the calculation fluency task showed a "significant interaction effect between time and group on . . . calculation fluency (F(2, 137) = 13.03, p < .001)"; post hoc tests showed the C-I gain exceeded BAU and R-I, with a large within-C-I effect (within-group d = 1.13) and between-group effect sizes in Table 3 of C-I vs BAU d = 0.56 and C-I vs R-I d = 0.74.
 

@@ -46,15 +46,13 @@ Quasi-experimental pre-post study: twenty experimental-group students taught via
 
 ## Related Claims
 - [Blackboard-based instruction was more effective than traditional instruction in improving post-test achievement, with the experimental group outperforming the control group](blackboard-outperformed-traditional-instruction-posttest.md) — related
-- The experimental and control groups were homogeneous in teaching methods achievement at the start of the experiment — related
 - [Blackboard-based blended teaching produced significantly higher academic achievement than traditional teaching, with η² = 0.75](blackboard-blended-teaching-achievement-eta-075.md) — related
 - [The experimental group's descriptive pre- and post-test means were higher than the control group's, but the unadjusted difference was not tested](mi-descriptive-pre-post-means.md) — related
-- The CAI group shows no statistically significant pre-test to post-test gain in learning Voice in English Grammar — related
 - [The experimental group's achievement scores improved significantly from pre-test to post-test after instruction with e-Mind Maps](e-mind-maps-within-group-achievement-gain.md) — related
 - [Overall EFL pre-service teacher speaking performance rose from pre-test to post-test after MI-based instruction, in one group with no comparison group](mi-instruction-improves-efl-preservice-speaking-overall.md) — related
 - [Scores on the making-requests subskill rose from pre-test to post-test among EFL pre-service teachers in a single-group pre-post study following MI-based instruction](mi-instruction-improves-making-requests-subskill.md) — related
 - [Blended Blackboard CMC instruction using discussion boards, blogs and wikis significantly improves integrated reading/writing performance in EFL college students](blackboard-cmc-improves-integrated-reading-writing.md) — related
-- Student teachers' teaching implementation skills were higher at posttest than pretest after blended e-learning, with a statistically significant difference in one uncontrolled pre-post study. — related
 - [Normalized gain was low in both the e-learning and face-to-face groups, with <g> = .116 for the experimental group and .043 for the control group](el-sociolinguistic-normalized-gain-low.md) — related
 - [EFL students who took a grammar course remotely via Blackboard during the COVID-19 pandemic scored higher on the same grammar test than a control group taught the same course in person](virtual-grammar-blackboard-outperformed-face-to-face.md) — related
 - [Blackboard Collaborate breakout groups produced higher cognitive achievement of physical education teaching styles than online lectures alone](blackboard-breakout-groups-superior-cognitive-achievement.md) — related
+- [A freshman class taught with virtual-context resources scored higher on an English listening-and-speaking posttest than a traditionally taught class, though the printed statistics are inconsistent](vr-context-resources-improve-college-english-listening-speaking.md) — related

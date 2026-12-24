@@ -48,4 +48,4 @@ A between-participant regression on the MOOC data used final exam grade as an ab
 - [Students who complete more practice activities also tend to space their study more](activity-completion-predicts-spacing.md) — related
 - [In a self-regulated MOOC, spacing study across more sessions predicts higher unit quiz performance within participants](self-regulated-spacing-predicts-mooc-quiz-performance.md) — related
 - [Students who spaced their study more also performed better on the MOOC final exam](spacing-predicts-final-exam-mooc.md) — related
-- [The spacing benefit on quiz performance is larger for lower-ability students than for higher-ability students](spacing-benefit-larger-lower-ability.md) — related
+- [The positive association between spacing and quiz performance is larger for students with lower final exam grades (the study's proxy for ability) than for those with higher grades](spacing-benefit-larger-lower-ability.md) — related

@@ -45,7 +45,6 @@ Specialty-group comparison within the controlled trial of 48 internet CME activi
 
 
 ## Related Claims
-- Effect sizes among the 48 internet CME activities were highest for the cardiology and neurology activities — related
 - [Interactive case-based internet CME activities showed a significantly higher effect size than text-based clinical update activities](interactive-case-based-internet-cme-higher-effect-size.md) — related
 - [Internet CME participants were more likely than the national physician average to have direct patient care as their principal responsibility](internet-cme-participants-patient-care-principal-responsibility.md) — related
 - [Both the InsuOnline game and a traditional onsite CME session significantly improved primary care physicians' insulin-prescribing competence immediately after and 3 months after the interventions](insuonline-cme-both-improve-competence.md) — related

@@ -48,6 +48,7 @@ The article's Recommendations section proposes concrete institutional actions: "
 - [Use simulated patients in the early study period and integrate real patients gradually as communication skills develop](sp-early-rp-gradual-integration-strategy.md)
 - [Curriculum recommendations: small-group workshops with interview simulations and feedback, videotape review, and creative approaches for preclinical students](history-taking-curriculum-recommendations.md)
 - [Stakeholder-recommended improvements: better SP compensation and breaks, backup rosters, hybrid training, and clinical faculty involvement](stakeholder-sp-programme-improvement-strategies.md)
+- [Embed formative OSCE-based communication modules in professionalism curricula with format-matched control comparators, faculty development, and exploration of virtual/tele-simulation adjuncts](formative-osce-dispute-prevention-curricular-strategy.md)
 
 ## Examples
 -

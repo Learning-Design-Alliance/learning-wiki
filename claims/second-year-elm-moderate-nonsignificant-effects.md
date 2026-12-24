@@ -16,7 +16,7 @@ sources:
     title: "Doabler, C. T., Nelson, N. J., Kennedy, P. C., Stoolmiller, M., Fien, H., Clarke, B., Gearin, B., Smolkowski, K., & Baker, S. K. (2018). Investigating the longitudinal effects of a core mathematics program on evidence-based teaching practices in mathematics. Learning Disability Quarterly, 41(3), 144–158. https://doi.org/10.1177/0731948718756040"
     author: "Doabler, C. T., Nelson, N. J., Kennedy, P. C., Stoolmiller, M., Fien, H., Clarke, B., Gearin, B., Smolkowski, K., & Baker, S. K."
     q: 3
-    i: 0
+    i: 1
     kind: causal
     rigour: 2
 ---
@@ -24,12 +24,12 @@ sources:
 # A second year of ELM experience showed moderate but non-significant advantages for teacher demonstrations, group responses, and academic feedback, with no advantage for individual responses
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r2` · `q3` · `i0` negligible
+> **Evidence** · 1 study · causal `r2` · `q3` · `i1` small
 > **Currency** · newest study 2018 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
 
-`q3 i0` In the Year-2 cross-sectional comparison, ELM-ELM teachers had non-significantly different rates than CON-ELM teachers, with moderate effect sizes for teacher demonstrations (g = 0.33), group responses (g = 0.42), and academic feedback (g = 0.43), and a quite small effect for individual responses (g = -0.10). [→ Doabler 2018](#doabler-2018)
+`q3 i1` In the Year-2 cross-sectional comparison, ELM-ELM teachers had non-significantly different rates than CON-ELM teachers, with moderate effect sizes for teacher demonstrations (g = 0.33), group responses (g = 0.42), and academic feedback (g = 0.43), and a quite small effect for individual responses (g = -0.10). [→ Doabler 2018](#doabler-2018)
 
 `q3 i1` In the Year 2 cross-sectional comparison, ELM-ELM teachers did not differ significantly from CON-ELM teachers, but Hedges's g was 0.33 for teacher demonstrations, 0.42 for group responses, and 0.43 for academic feedback, versus −0.10 for individual responses. [→ Doabler 2018](#doabler-2018)
 
@@ -39,7 +39,7 @@ sources:
 
 Doabler, C. T., Nelson, N. J., Kennedy, P. C., Stoolmiller, M., Fien, H., Clarke, B., Gearin, B., Smolkowski, K., & Baker, S. K. (2018). Investigating the longitudinal effects of a core mathematics program on evidence-based teaching practices in mathematics. Learning Disability Quarterly, 41(3), 144–158. https://doi.org/10.1177/0731948718756040
 
-`q3 · i0` · `causal · r2`
+`q3 · i1` · `causal · r2`
 
 Year-2 cross-sectional comparison of ELM-ELM versus CON-ELM teachers from the ELM efficacy trial latent variable models. The article reports "effect sizes (Hedges' g) for teacher demonstrations, group responses, and academic feedback were moderate, 0.33, 0.42, 0.43" and g = -0.10 for individual responses, all non-significant.
 

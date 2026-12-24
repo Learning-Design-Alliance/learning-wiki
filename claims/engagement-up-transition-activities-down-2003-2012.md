@@ -52,12 +52,9 @@ Decade-trend finding from the NLTS 2012 brief comparing 2003 and 2012 survey wav
 
 ## Related Claims
 - [Youth with an IEP became more engaged in school and extracurricular activities over the past decade, with little change in grade retention, suspensions, and expulsions](iep-youth-increased-school-engagement-2003-2012.md) — related
-- Over the past decade (2003–2012), high school youth with an IEP became more engaged in school and extracurricular activities — related
 - [Participation in key transition activities, including discussing transition plans with school staff and student employment during high school, declined over the decade](iep-youth-transition-activities-declined.md) — possibly the same claim (merge candidate)
 - [Youth with an IEP are more likely than a decade ago to receive supports at school but less likely to receive them at home](iep-youth-school-supports-up-home-supports-down.md) — related
 - [Among 2012 disability groups, youth with intellectual disability, autism, deaf-blindness, multiple disabilities, and orthopedic impairments were most at-risk in preparation for life after high school](five-disability-groups-most-at-risk-transition-preparation.md) — related
 - [Grade retention, suspensions, and expulsions among youth with an IEP showed little change over the past decade](iep-youth-discipline-retention-little-change-decade.md) — related
 - [NLTS 2012 is the third in a series of federally sponsored studies of youth with disabilities under IDEA](nlts-2012-third-in-series-idea-youth.md) — related
 - [Among students with an IEP, youth with emotional disturbance or an intellectual disability experienced more positive changes over the past decade than youth in other disability groups](emotional-disturbance-intellectual-disability-most-positive-change.md) — a narrower finding that bears on this claim
-- Students with learning disabilities reported increased enthusiasm and engagement when learning mathematics through CBI — related
-- Participation in multiple school transition activities is associated with better outcomes than single events, especially for boys — related

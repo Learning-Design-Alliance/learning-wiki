@@ -62,7 +62,7 @@ Same log-file criteria applied to the day-four interventions: the resources e-ma
 > "The last two interventions (new information about resources and discussion in chat sessions) were less successful in provoking iteration."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: abstract only
 
 ## Related Claims
 

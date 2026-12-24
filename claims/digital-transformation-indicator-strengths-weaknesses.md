@@ -45,7 +45,6 @@ Indicator-level descriptive results from the same survey (Table 2): teacher comm
 
 
 ## Related Claims
-- The article asserts that excellent accountability management systems and digital transformation capabilities guarantee equal access to education for all students — related
 - [Accountability management system indicator scores average higher than elementary schools' digital transformation capability indicator scores](accountability-indicators-outscore-digital-transformation-indicators.md) — related
 - [Higher-quality superior-school accountability management systems are associated with higher digital transformation capability in Indonesian public elementary schools](accountability-quality-correlates-digital-transformation-capability.md) — related
 - [Accountability strengths lie in school climate and communication while stakeholder-involved vision evaluation scores lowest](accountability-indicator-strengths-weaknesses.md) — related

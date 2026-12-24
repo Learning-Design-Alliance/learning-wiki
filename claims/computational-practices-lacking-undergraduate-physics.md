@@ -66,7 +66,7 @@ Analysis of one-hour follow-up interviews with six purposefully selected partici
 
 ## Related Claims
 - [Students report code understanding, debugging, and AI-limitation awareness as primary learning benefits of buggy GenAI programming tasks](student-reflections-buggy-genai-learning-benefits.md) — related
-- [Scaffolded task progression shifts novice reasoning from local completion toward diagnosis and systematic debugging as task demands increase](scaffolded-task-progression-diagnostic-shift.md) — related
+- [As high-school novices moved through a scaffolded task progression, their observed reasoning shifted from local completion toward diagnosis and systematic debugging](scaffolded-task-progression-diagnostic-shift.md) — related
 - [Junior and senior computational physicists discussed skill needs differently, with junior interviewees grounding talk in particular projects and not raising computational thinking](generational-divide-computational-skill-perceptions.md) — related
 - [Students should develop meta-knowledge about what computing can do and what tools are appropriate for certain tasks](meta-knowledge-what-computation-can-do.md) — related
 - [Undergraduate physics students in a computational essay project demonstrated material computational literacy practices including debugging, tinkering, and algorithmic thinking](students-demonstrate-material-computational-literacy-practices.md) — a narrower finding that bears on this claim

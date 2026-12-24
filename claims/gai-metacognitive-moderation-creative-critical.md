@@ -54,3 +54,4 @@ Moderated mediation testing with Model 7 showed the "interaction term between cr
 - [GenAI-assisted education produces significantly higher higher-order thinking abilities than non-GenAI approaches (g = 0.72)](genai-higher-order-thinking-g072.md) — related
 - [AI dependency level positively moderates the relationship between critical thinking and creative thinking](ai-dependency-moderates-critical-thinking-creativity-link.md) — related
 - [Critical thinking mediates the relationship between MAS and creative thinking, with a significant indirect effect and a non-significant direct effect](mas-critical-thinking-mediation-creativity.md) — related
+- [Metacognitive training and tool condition interact in predicting post-test written reflection quality of pre-service teachers](metacognition-by-ai-tool-interaction-reflection-quality.md) — related

@@ -51,5 +51,4 @@ Moderated mediation analyses testing whether anxiety accounted for the income in
 ## Related Claims
 - [Academic anxiety mediates between one-tenth and one-fifth of the social class test gap across social class indicators, anxiety forms, and school domains](anxiety-mediation-social-class-test-gap.md) — related
 - [National income inequality strengthens the economically based social class test gap (family economic capital)](income-inequality-strengthens-economically-based-gap.md) — related
-- National income inequality weakens the culturally based social class test gap (parental education, cultural capital) — related
 - [Non-competence-based constructs including temperaments, attachment, and socioeconomic variables predict or moderate achievement goals](non-competence-constructs-integrate-with-achievement-goals.md) — a broader claim this one bears on

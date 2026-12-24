@@ -46,5 +46,5 @@ Exploratory analysis of the 94 students who performed better with interleaved st
 
 ## Related Claims
 - [In Experiment 1, personalized feedback after the test made students significantly more positive about interleaved studying, yet they still did not consider it more effective or desirable than blocked studying](feedback-improves-interleaved-considerations-exp1.md) — related
-- [Individual performance feedback increased retrieval practice choice only among students who had actually benefited from retrieval practice (Experiment 1)](individual-feedback-increases-retrieval-practice-choice-only-for-beneficiaries.md) — related
+- [After individual performance feedback, retrieval practice choice rose only among students who had actually benefited from retrieval practice (Experiment 1, no comparison group)](individual-feedback-increases-retrieval-practice-choice-only-for-beneficiaries.md) — related
 - [In Experiment 1, students' prospective judgments of learning were higher for blocked studying even though actual test performance was higher for interleaved studying](jol-outcome-dissociation-interleaved-exp1.md) — related

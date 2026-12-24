@@ -46,7 +46,6 @@ An online survey of the U.S. particle physics community gathered practitioners' 
 
 
 ## Related Claims
-- Higher education feeds the quantum industry mainly through physics degrees, with most companies reporting at least one physics Ph.D. employee who often moves into engineering roles — related
 - [PER graduate students in physics departments show a mismatch between wanting and expecting a tenure track research intensive position](desire-expectation-mismatch-research-intensive-tt.md) — related
 - [A mismatch exists between higher education's response to quantum workforce demand and what industry requests: only 14% of companies mentioned master's degrees while many institutions are considering them, and 52% requested short on-demand courses](masters-degree-vs-industry-short-course-demand.md) — related
 - [Roughly 20% of surveyed physicists wish students arrived with prior training in Unix shell scripting, remote-platform access, and compiling, skills outside many courses' technical reach](prior-training-wished-for-shell-remote-compiling.md) — a narrower finding that bears on this claim

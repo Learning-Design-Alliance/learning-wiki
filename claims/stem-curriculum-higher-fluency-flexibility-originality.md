@@ -69,10 +69,9 @@ Univariate follow-up in the same two-way MANOVA showed a large group difference 
 ## Related Claims
 - [Student gender had no significant impact on any of the four TTCT creative-thinking measures](no-gender-effect-creative-thinking-stem.md) — related
 - [Grade level influenced TTCT fluency, elaboration, and originality but not flexibility among the studied physics students](grade-level-effects-ttct-fluency-elaboration-originality.md) — related
-- The curriculum effect interacted with grade level for fluency and elaboration but not for flexibility or originality — related
 - [A STEM-based curriculum did not significantly change TTCT elaboration relative to a traditional curriculum](stem-curriculum-no-elaboration-gain.md) — related
 - [Instruction method had a significant multivariate effect on creative thinking across the four TTCT metrics](stem-treatment-omnibus-manova-creative-thinking.md) — a broader claim this one bears on
 - [CREACT groups outperformed control groups on all four TTCT subcomponents (fluency, flexibility, originality, elaboration)](creact-between-group-subcomponents-significant.md) — related
 - [The combined escape room intervention significantly improved figural creative thinking across all four TTCT dimensions versus control, including elaboration](escape-room-improves-figural-creative-thinking.md) — related
-- [CREATE meta-creative pedagogy produces a significant omnibus intervention effect on creative thinking components simultaneously in elementary students](create-omnibus-immediate-effect-creative-thinking.md) — related
-- [The cyber–physical ball unit improved students' creativity fluency and flexibility relative to the control group](cps-ball-improves-creativity-fluency-flexibility.md) — related
+- [CREATE meta-creative pedagogy raised sixth-graders' fluency and originality on the immediate post-test, but not their flexibility](create-omnibus-immediate-effect-creative-thinking.md) — related
+- [Students in the class taught with a cyber–physical ball scored higher than the comparison class on creative fluency and flexibility after the unit](cps-ball-improves-creativity-fluency-flexibility.md) — related

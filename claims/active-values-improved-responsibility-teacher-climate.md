@@ -47,6 +47,6 @@ In the same quasi-experimental pre/post comparison of 102 primary students, post
 
 ## Related Claims
 - [In the EG-PE group, pre-to-post differences were observed in motivation regulations, climate, prosocial behaviour, and the self-determination index, but not in all variables under study](tpsr-pe-only-limited-improvements.md) — related
-- [Secondary students taught with TPSR across at least 60% of subjects showed a moderate-to-high pre-to-post improvement in social responsibility and small-to-moderate improvements in other variables](tpsr-global-education-improves-responsibility.md) — related
-- [Girls improved intrinsic motivation to experience, autonomy, and all climate-related variables under TPSR, with additional gains in the whole-context group](tpsr-female-students-broader-improvements.md) — related
+- [Secondary students taught with TPSR across at least 60% of teaching time reported moderately higher social responsibility, resilience, and teacher climate after eight months than before](tpsr-global-education-improves-responsibility.md) — related
+- [Among girls, both TPSR groups reported higher intrinsic motivation to experience, autonomy, and climate at post-test than the control group, with more differences in the whole-context group](tpsr-female-students-broader-improvements.md) — related
 - [The program increased intention to be physically active and decreased amotivation in the experimental group](active-values-increased-intention-decreased-amotivation.md) — related

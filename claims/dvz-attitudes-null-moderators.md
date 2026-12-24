@@ -61,8 +61,8 @@ Mann–Whitney U test comparing tenth- and eleventh-graders' perceptions; "Post-
 > "Post-test (Sig) values of 0.121 and above indicate no significant difference in students' opinions of the impact of Zoom debate discussions on critical thinking and evidence-based writing skills across grades."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The questionnaire item tables (5 to 9) carry the before-debate means of Table 13, though the text reports their p values as improvements. The text also swaps the group labels for evidence and tone scores (Table 4 has the experimental group higher on both), and Table 11 rejects the null at p = 0.057.
 
 ## Related Claims
-- [Debating via Zoom significantly improved students' argumentation (evidence-based) writing from pre-test to post-test, with the experimental group ahead on essay introduction](dvz-improves-argumentation-writing.md) — related
-- [Debating via Zoom improved students' social skills, with question-answering confidence and free expression reaching significance](dvz-improves-social-skills.md) — related
+- [Students in classes that debated via Zoom scored higher than non-randomised comparison classes on argumentation writing at post-test, including the essay introduction](dvz-improves-argumentation-writing.md) — related
+- [Students' self-reported ratings of how far debating via Zoom helps social skills rose from before to after the debates in the experimental group, with no significant change in the control group](dvz-improves-social-skills.md) — related

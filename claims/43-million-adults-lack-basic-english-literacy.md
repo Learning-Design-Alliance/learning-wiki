@@ -47,9 +47,4 @@ The report states as motivating context that "Nearly 43 million U.S. adults lack
 
 ## Related Claims
 - [Federally-funded adult ESL programs and citizenship classes largely exclude older beginner immigrants because instruction is designed for workforce-bound younger adults](older-beginners-excluded-from-standard-adl-esl.md) — related
-- Philippine basic literacy is 89.8% and functional literacy 73.2%, yet BNFE serves only 1.07% of estimated adult education clientele — related
-- US adult education serves only a fraction of an estimated 36 million low-skilled adults, and digital materials receive only about a quarter of the adult instructional-materials budget — related
-- Only 11 percent of the 36 million low-skilled U.S. adults who could benefit from education and training are currently served by the public and private educational system — related
-- Capacity gap in adult education — programs serve about four million of 36 million U.S. adults reading at a 3rd grade level or below — alongside high smart phone ownership among adult education students — related
 - [A review reports that digital skills gaps span demographic groups and are associated with e-learning acceptance, job performance, and earnings](digital-literacy-gaps-span-demographics.md) — related
-- Rigorous effectiveness research on literacy instruction for adult ESL learners was nearly absent prior to this study — related

@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Hybrid simulation with role-playing improves hand hygiene compliance and PPE use in medication administration among nursing students
-description: Hybrid simulation with role-playing improves hand hygiene compliance and PPE use in medication administration among nursing students
+title: "Among nursing students, hand hygiene compliance and PPE use in medication administration rose between the first and second hybrid simulation sessions with role-playing, in one uncontrolled pre-post study"
+description: "Among nursing students, hand hygiene compliance and PPE use in medication administration rose between the first and second hybrid simulation sessions with role-playing, in one uncontrolled pre-post study"
 id: hybrid-simulation-improves-hand-hygiene-and-ppe-nursing
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 1
 ---
 
-# Hybrid simulation with role-playing improves hand hygiene compliance and PPE use in medication administration among nursing students
+# Among nursing students, hand hygiene compliance and PPE use in medication administration rose between the first and second hybrid simulation sessions with role-playing, in one uncontrolled pre-post study
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
@@ -43,12 +43,12 @@ Quasi-experimental pre-post comparison of 78 first-year nursing students across 
 > "For example, hand hygiene compliance rose from 67.9% to 93.6%, and the use of Personal Protective Equipment (PPE) increased from 78.2% to 96.2% (both p < 0.001)."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The abstract and discussion give allergy verification as 44.3% to 91.8% and patient identification as 53.6% to 94.7%, but the results section gives 10.3% to 74.4% and 7.7% to 84.6% for what appear to be the same checks.
 
 ## Related Claims
 - [Among nursing students, correct dosage calculation and reconstitution rates rose from 1.3% to 93.6% between the first and second hybrid simulation sessions with role-playing, in one uncontrolled pre-post study](hybrid-simulation-improves-dosage-calculation-nursing.md) — related
-- [Hybrid simulation with role-playing improves patient identification accuracy and allergy verification among nursing students](hybrid-simulation-improves-patient-id-and-allergy-verification.md) — related
-- [Role-playing simulation with SBAR-based observation improves nurse-patient communication behaviors among nursing students](role-play-sbar-improves-nurse-patient-communication.md) — related
+- [Among nursing students, patient identification and allergy checks rose between the first and second hybrid simulation sessions with role-playing, in one uncontrolled pre-post study](hybrid-simulation-improves-patient-id-and-allergy-verification.md) — related
+- [Among nursing students, observed nurse-patient communication behaviors improved between the first and second role-playing simulations, in one uncontrolled pre-post study](role-play-sbar-improves-nurse-patient-communication.md) — related
 - [Standardising aseptic technique with the ANTT Clinical Practice Framework increased staff mean compliance with hand hygiene, glove use, key-part protection, and aseptic field management, as reported by Clare and Rowley](antt-cpf-standardisation-increased-compliance.md) — related
 - [Simulation training increased nursing students' confidence in cardiopulmonary physical examination skills more than traditional training (Tawalbeh et al. study)](simulation-confidence-cardiopulmonary-tawalbeh.md) — related
 - [Undergraduate medical student education combining didactic sessions, role-play and experiential learning increased confidence in medication history and reconciliation](student-confidence-increased-medication-reconciliation.md) — related
@@ -61,3 +61,4 @@ Quasi-experimental pre-post comparison of 78 first-year nursing students across 
 - [The standardized-patient simulation group outperformed the peer role-play group in the hand hygiene, personal protective equipment, respiratory etiquette, and worker safety performance subdomains, but not in safe injection practices.](sp-group-better-performance-subdomains.md) — related
 - [Both SDL and SCL active training methods significantly increase hand hygiene knowledge scores among fifth-year medical students](sdl-scl-increase-hand-hygiene-knowledge.md) — related
 - [Statistically significant rises in scores for critical safety-related procedural steps such as hand hygiene, patient identification, and allergy assessment, from pre-test to post-test in one single-group study](vr-safety-steps-significant-improvements.md) — related
+- [Patient-safety knowledge test scores rose from before to after playing a board game in three groups of dental and dental hygiene students, with no comparison group that did not play](patient-safety-knowledge-rose-after-dentsafe-board-game-no-control.md) — related

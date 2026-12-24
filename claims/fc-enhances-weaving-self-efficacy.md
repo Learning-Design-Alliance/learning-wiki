@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "The flipped classroom approach significantly enhanced students' self-efficacy for weaving compared with traditional teacher-centred teaching"
-description: "The flipped classroom approach significantly enhanced students' self-efficacy for weaving compared with traditional teacher-centred teaching"
+title: "Students in a flipped-classroom weaving class rated their self-efficacy higher after the course than a class taught in the traditional teacher-centred way"
+description: "Students in a flipped-classroom weaving class rated their self-efficacy higher after the course than a class taught in the traditional teacher-centred way"
 id: fc-enhances-weaving-self-efficacy
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 1
 ---
 
-# The flipped classroom approach significantly enhanced students' self-efficacy for weaving compared with traditional teacher-centred teaching
+# Students in a flipped-classroom weaving class rated their self-efficacy higher after the course than a class taught in the traditional teacher-centred way
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q3` · `i3` large
@@ -43,10 +43,10 @@ ANCOVA on the 8-item MSLQ self-efficacy scale (Cronbach's alpha = 0.94) with pre
 > "The ANCOVA test results [F(1, 41) = 9.85, p = 0.003] illustrated (See Table 4) that the FC approach (Mean = 32.70; SD = 3.87) yielded more significant results than the orthodox didactic teaching approach (Mean = 17.10; SD = 3.72)."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Self-efficacy post-test means of 32.70 (SD 3.87) and 17.10 (SD 3.72) imply a gap of about four SDs, which does not fit F(1, 41) = 9.85 and partial eta squared 0.194; the achievement F prints 33 error df where 44 students and one covariate give 41.
 
 ## Related Claims
-- [The flipped classroom approach significantly enhanced senior high school students' learning achievement in textile weaving compared with traditional teacher-centred teaching](fc-enhances-weaving-achievement-shs.md) — related
+- [First-year senior high school students in a flipped-classroom weaving class scored higher on the textile weaving post-test than a class taught in the traditional teacher-centred way](fc-enhances-weaving-achievement-shs.md) — related
 - [Flipped classroom teaching produces significantly higher immediate post-course EBN knowledge scores than traditional lecture-based instruction](flipped-classroom-immediate-ebn-knowledge-gains.md) — related
 - [Second-year nursing students taught with blended learning combined with a flipped classroom design achieved significantly higher course grades than students taught by traditional teacher-centred learning](blended-flipped-learning-higher-nursing-course-grades.md) — related
 - [SRL support modules (progress dashboard and reflection prompts) in a flipped unit produced higher SRL skills, engagement, and learning performance than control](yoon-2021-srl-modules-fc-benefits.md) — related
@@ -55,6 +55,6 @@ ANCOVA on the 8-item MSLQ self-efficacy scale (Cronbach's alpha = 0.94) with pre
 - [AI-assisted CBL+FC residents achieve higher OSCE total scores than lecture controls, driven by history collection and physical examination stations](ai-assisted-cbl-fc-osce-total-scores.md) — related
 - [Peer-teaching flipped classroom students show higher calculus conceptual understanding than conventional flipped classroom students after controlling for pretest](ptfc-beats-cfc-conceptual-understanding.md) — related
 - [Experimental-group students reported that the flipped classroom advanced self-efficacy and supported learner engagement](fc-students-report-engagement-self-efficacy.md) — related
-- [Flipped classroom instruction backed by digital storytelling lectures significantly improved K-12 physics post-test achievement compared with pre-test performance](dst-flipped-classroom-improved-physics-achievement.md) — related
-- [Integrating collaborative concept mapping into flipped classroom instruction yields higher academic achievement than conventional flipped instruction after controlling for pre-test scores](ccm-fc-higher-academic-achievement.md) — related
-- [VR-based training reduces Nanjing brocade weaving skill mastery time by 64.9% compared with oral master-apprentice instruction](vr-weaving-training-shortens-mastery-time.md) — related
+- [Physics scores rose significantly from pre-test to post-test in a class taught with flipped digital storytelling lectures, and also in the conventionally taught comparison class](dst-flipped-classroom-improved-physics-achievement.md) — related
+- [A flipped class that also built collaborative concept maps scored higher on an educational psychology test than a conventional flipped class, after controlling for pre-test scores](ccm-fc-higher-academic-achievement.md) — related
+- [VR-taught learners mastered basic Nanjing brocade weaving skills in 64.9% less time than learners taught orally by a master](vr-weaving-training-shortens-mastery-time.md) — related

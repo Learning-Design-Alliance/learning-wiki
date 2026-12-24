@@ -61,3 +61,4 @@ Same pre-test/post-test control-group experiment (87 prospective teachers); the 
 - [Science teacher candidates' self-rated science teaching self-efficacy did not differ significantly from pre-test to post-test in one group with no comparison group after a Quantum Learning Model seminar and model-aligned laboratory course](quantum-learning-no-self-efficacy-gain.md) — related
 - [Experimental science teachers showed significantly greater self-efficacy gains than control science teachers across all test comparisons](trails-science-experimental-vs-control-self-efficacy-differences.md) — related
 - [Metacognitive instruction raised adolescents' task value and self-efficacy for science](metacognitive-instruction-task-value-self-efficacy.md) — related
+- [Prospective mathematics teachers reported much higher infographic design self-efficacy after an infographic design course than before it](infographic-design-process-improves-design-self-efficacy.md) — related

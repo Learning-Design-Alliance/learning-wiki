@@ -83,9 +83,7 @@ Subjective satisfaction evaluation of the prototype using the SUS scoring approa
 - [The Ethics Game received high perceived usability, with a mean SUS score of 83.14 rated Good to Excellent](ethics-game-high-sus-usability.md) — related
 - [Metabook enables novice users to create 3D books with high usability, and usability and time satisfaction are uncorrelated with education level and waiting time](metabook-high-usability-novice-creation.md) — related
 - [Malinowski's Lens received an overall SUS score of 83/100, in the 'excellent' usability range](malinowskis-lens-sus-83.md) — related
-- Students rated the usability of the VRBSG instruction as high, with a mean of 126.78 ± 10.34 out of 150 — related
 - [Usability testing with the System Usability Scale rated Termbot at an average score of 83.25, which the authors interpret as user satisfaction](termbot-sus-usability-83-25.md) — related
-- [Participants evaluated the pancreatic cancer awareness game favourably, with a mean System Usability Scale score of 59.16 out of 70 and predominantly high star ratings.](participants-rated-pancreatic-game-favourably.md) — related
 - [The evaluated Blackboard system achieved an overall usability score of 343 out of 500, which students considered usable](blackboard-overall-usability-score-343.md) — related
 - [VLEYE receives an average SUS score of about 85.67, corresponding to an adjective rating of about Excellent](vleye-sus-score-85-67-excellent.md) — related
 - [The IVR prototype achieved a high System Usability Scale score of 85.88, superior to over 96 percent of evaluated systems](ivr-prototype-sus-85-88.md) — related

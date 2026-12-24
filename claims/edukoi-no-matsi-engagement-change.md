@@ -48,3 +48,4 @@ Paired-sample t-tests comparing mATSI scores of 67 students who responded in bot
 - [During a first middle-school test of Edukoi, classes maintained high attention and reported enjoyment, but found counting stars by sound very difficult.](edukoi-classroom-test-qualitative-feedback.md) — related
 - [Shape recognition through Edukoi sonification is above chance but less robust than colour recognition](edukoi-shape-recognition-above-chance.md) — related
 - [Neither PD approach changed teacher perceptions of teaching or attitudes towards teaching](pd-no-change-teacher-perceptions.md) — related
+- [Intention to use AI did not change, and the number of chatbot sessions was unrelated to attitude change on any of the 15 scales (Spearman ρ from −.10 to .19)](no-dose-response-intention-flat.md) — related

@@ -54,6 +54,7 @@ The review recommends a staged adoption pathway for AI in nursing education. It 
 - [Phased implementation of AI assessment starting with root opportunities in low-stakes settings](phased-ai-assessment-implementation-roadmap.md)
 - [Adopt a step-wise approach to technology integration in clinical skills teaching, starting with simple familiar tools matched to learning outcomes](stepwise-technology-integration-clinical-skills.md)
 - [Incorporate automated skills testing as formative assessment in an adaptive learning cycle with repetitive testing](automated-testing-adaptive-learning-cycle.md)
+- [Phased, multi-tiered implementation of CHIN-SKIP from teacher training through pilot testing to policy-level scaling](chin-skip-phased-implementation-strategy.md)
 
 ## Examples
 -

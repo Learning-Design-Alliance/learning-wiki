@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Post-test performance fell within the equivalence margin for each of the four course subjects (shortness of breath, chest pain, abdominal pain, cardiovascular shock)
-description: Post-test performance fell within the equivalence margin for each of the four course subjects (shortness of breath, chest pain, abdominal pain, cardiovascular shock)
+title: "By subject, low-fidelity simulation was non-inferior to high-fidelity simulation on all four post-tests, but only the chest pain interval fell wholly within the ±1-point equivalence margin"
+description: "By subject, low-fidelity simulation was non-inferior to high-fidelity simulation on all four post-tests, but only the chest pain interval fell wholly within the ±1-point equivalence margin"
 id: subject-subgroup-post-test-cis-within-equivalence-margin
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 2
 ---
 
-# Post-test performance fell within the equivalence margin for each of the four course subjects (shortness of breath, chest pain, abdominal pain, cardiovascular shock)
+# By subject, low-fidelity simulation was non-inferior to high-fidelity simulation on all four post-tests, but only the chest pain interval fell wholly within the ±1-point equivalence margin
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
 > **Currency** · newest study 2022 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i?` Subject-specific subgroup analysis showed non-inferior confidence intervals for all four topics, with each 95% CI falling within the ±1-point equivalence margin. [→ Offenbacher J 2022](#offenbacher-j-2022)
+`q3 i?` Subject-specific subgroup analysis showed non-inferior confidence intervals for all four topics, but only chest pain's 95% CI fell wholly within the ±1-point equivalence margin; the other three extended above +1 in favor of low fidelity. [→ Offenbacher J 2022](#offenbacher-j-2022)
 
 ## Evidence
 
@@ -37,7 +37,7 @@ Offenbacher J, Petti A, Xu H, Levine M, Manyapu M, Guha D, Quint M, Chertoff A, 
 
 `q3 · i?` · `causal · r2`
 
-Subject-subgroup equivalence analysis of post-test scores in the crossover study: each topic-specific interval fell within the margin — “SB (95% CI, −0.35 and 1.27); CP (95% CI, −0.53 and 0.94); AP (95% CI, −0.88 and 1.17); CS (95% CI, −0.04 and 1.29)”.
+Subject-subgroup equivalence analysis of post-test scores in the crossover study: only the chest pain interval fell wholly within the margin, and the other three had upper limits above +1 — “SB (95% CI, −0.35 and 1.27); CP (95% CI, −0.53 and 0.94); AP (95% CI, −0.88 and 1.17); CS (95% CI, −0.04 and 1.29)”.
 
 > "Subject specific CIs were as follows: SB (95% CI, −0.35 and 1.27); CP (95% CI, −0.53 and 0.94); AP (95% CI, −0.88 and 1.17); CS (95% CI, −0.04 and 1.29)."
 

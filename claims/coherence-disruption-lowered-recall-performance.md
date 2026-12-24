@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Disrupting text coherence lowered both practice-test and retention-test performance
-description: Disrupting text coherence lowered both practice-test and retention-test performance
+title: "Practice-test and retention-test scores were lower in the experiment using scrambled facts than in the one using the coherent text (untested comparison across experiments)"
+description: "Practice-test and retention-test scores were lower in the experiment using scrambled facts than in the one using the coherent text (untested comparison across experiments)"
 id: coherence-disruption-lowered-recall-performance
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 2
 ---
 
-# Disrupting text coherence lowered both practice-test and retention-test performance
+# Practice-test and retention-test scores were lower in the experiment using scrambled facts than in the one using the coherent text (untested comparison across experiments)
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`

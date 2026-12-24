@@ -48,5 +48,3 @@ Evidence cited in the Fair section of this review on coeducational PE. The revie
 - [Gender](../learner-variables/gender.md) — moderator: an instructional effect differs by group
 
 ## Related Claims
-- Boys show greater fitness and physical activity than girls, but academic achievement does not differ by sex in this sample — related
-- Regular twice-weekly 40-minute physical education alone lacked sufficient intensity to enhance cardiovascular endurance — related

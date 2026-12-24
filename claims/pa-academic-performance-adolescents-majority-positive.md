@@ -51,6 +51,5 @@ Review synthesis of studies relating physical activity to academic performance i
 - [MVPA at 14.5y is not significantly associated with GCSE academic performance at 16y in British adolescents](mvpa-not-associated-gcse-performance.md) — reports the opposite
 - [Grade 4 school-day MVPA does not predict Grade 5 Fall course grades in residualized longitudinal analyses](mvpa-longitudinal-null-grade5.md) — reports the opposite
 - [A 10-minute increase in daily school-day MVPA has a significant positive indirect association with math, writing, and spelling grades through cardiorespiratory fitness](mvpa-indirect-positive-cardiorespiratory-fitness.md) — related
-- The MVPA–academic performance association is modified by BMI z-score, though neither stratified association reaches significance — related
 - [Physical activity is positively associated with cognition in adolescents, with 70% of reviewed associations positive and 10% negative](pa-cognition-adolescent-association-majority-positive.md) — related
 - [Physical activity shows predominantly positive associations with cognitive performance in adolescents, with vigorous activity specifically linked to cognitive gains](vigorous-pa-cognitive-performance-adolescents.md) — possibly the same claim (merge candidate)

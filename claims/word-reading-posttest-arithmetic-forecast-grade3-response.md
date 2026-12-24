@@ -45,6 +45,6 @@ Logistic regression predicting adequate response (standard score of 90 or above 
 
 
 ## Related Claims
-- [Different responsiveness-determination approaches (status vs. slope, criteria, domains, cut points) identify different students as adequate and inadequate responders, with little or no overlap](rti-responsiveness-criteria-disagree.md) — related
+- [Different ways of determining response to intervention (status vs. slope, criteria, domains, cut points) are likely to identify different students as adequate and inadequate responders, and there may be little or no overlap](rti-responsiveness-criteria-disagree.md) — related
 - [The most important kindergarten predictors of Grade 6 MD are RAN, spatial relations, arithmetic skills, number concepts, attention-orientation, and counting](top-predictors-md-ran-spatial-attention.md) — related
 - [Pre-intervention math performance does not forecast which at-risk students will respond inadequately to intervention](pre-intervention-skill-not-forecast-inadequate-response.md) — related

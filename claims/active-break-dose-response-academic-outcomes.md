@@ -62,15 +62,15 @@ Narrative synthesis of two dose studies: Janssen et al. compared no break, passi
 > "Results showed that selective attention scores improved most after the moderate-intensity active break [41]."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Several printed intervals cannot be right: SMD = -1.13 (95% CI -0.72 to 0.46) for national standardised tests lies outside its own interval; the lower limit for progress monitoring tools is 0.22 in the abstract and -0.22 in the results; the lower limit for physical activity is -1.15 in the abstract and -0.15 in the results; and the passive-break coefficient B = 0.27 is printed with an interval of -0.35 to -0.18. The claims use the results-section values.
 
 ## Related Claims
 - [Classroom physical activity increases children's on-task behaviour, with no consistent gain on attention or other cognitive tests](classroom-physical-activity-improves-attention.md) — related
-- [Classroom movement breaks increase vigour and concentration and decrease fatigue immediately after the break](cmb-vigour-concentration-fatigue.md) — related
+- [University students report more vigour and concentration and less fatigue right after an active classroom movement break than with no break](cmb-vigour-concentration-fatigue.md) — related
 - [Evidence on selective attention from classroom physical activity breaks is inconclusive, with one study reporting a negative effect](pa-breaks-selective-attention-inconclusive.md) — related
 - [Acute PA before mathematics testing shows mixed effects: 10- and 20-min exercise breaks raised math scores but 5-min breaks did not, and pre-test PA sessions helped in two of four studies](acute-pa-timing-dose-math-performance.md) — possibly the same claim (merge candidate)
 - [A 10-minute run break midway through a lecture improves objectively measured visual attention in university students](cmb-run-improves-visual-attention.md) — related
-- [Classroom-based physical activity interventions improve attention and/or on-task behavior in most reviewed studies of schoolchildren aged 4–18](cbpa-improves-attention-on-task-schoolchildren.md) — related
+- [In most reviewed studies (16 of 20), attention and/or on-task behavior was significantly better after classroom-based physical activity in students aged 7–16](cbpa-improves-attention-on-task-schoolchildren.md) — related
 - [Concentration levels increased in all three in-class break intervention groups (BALANCE, CARDIO and MENTAL) after 5 weeks of daily 15-min sessions in primary school children](in-class-breaks-increase-concentration-all-formats.md) — a narrower finding that bears on this claim
 - [Twelve weeks of daily active breaks significantly improved psychological resilience in management students, with a significant Group × Time interaction favouring the experimental group](active-breaks-improve-resilience-management-students.md) — related
 - [Leisure-time physical activity, but not PA breaks, is associated with fewer self-reported attention difficulties during home studying](ltpa-reduces-daily-attention-difficulties.md) — related

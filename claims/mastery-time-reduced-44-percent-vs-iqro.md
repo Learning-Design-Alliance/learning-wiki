@@ -46,4 +46,3 @@ From a practical implementation standpoint, the application demonstrated high ef
 
 ## Related Claims
 - [Gamification-based learning increased Hijaiyah letter mastery scores by 107% in a 4-week study with 50 elementary school students](gamification-hijaiyah-107-percent-score-gain.md) — related
-- [Intervention adherence in the experimental group is high, with a 96.7% mean micro-video completion rate, 100% online quiz participation, and 93.3% mean seminar attendance](spoc-blended-package-high-adherence.md) — related

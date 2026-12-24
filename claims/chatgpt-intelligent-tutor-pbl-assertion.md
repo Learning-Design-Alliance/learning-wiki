@@ -10,10 +10,10 @@ generated:
 evidence_strength: weak
 newest_evidence: 2024
 sources:
-  - id: de-azevedo-cardoso-t-2024
+  - id: wu-et-al-2024
     resource: "https://doi.org/10.2196/52483"
-    title: "de Azevedo Cardoso T, Chartash D, Zhang F, Hasnain M, Zhu L, McGowan B, Wu Y, Zheng Y, Feng B, Yang Y, Kang K, Zhao A. (2024). Embracing ChatGPT for Medical Education: Exploring Its Impact on Doctors and Medical Students. JMIR Medical Education. https://doi.org/10.2196/52483"
-    author: de Azevedo Cardoso T, Chartash D, Zhang F, Hasnain M, Zhu L, McGowan B, Wu Y, Zheng Y, Feng B, Yang Y, Kang K, Zhao A.
+    title: "Wu, Y., Zheng, Y., Feng, B., Yang, Y., Kang, K., & Zhao, A. (2024). Embracing ChatGPT for Medical Education: Exploring Its Impact on Doctors and Medical Students. JMIR Medical Education. https://doi.org/10.2196/52483"
+    author: "Wu, Y., Zheng, Y., Feng, B., Yang, Y., Kang, K., & Zhao, A."
     q: 1
     i: "?"
     kind: theoretical
@@ -27,14 +27,14 @@ sources:
 > **Currency** · newest study 2024 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q1 i?` In PBL, ChatGPT can function as an intelligent tutor providing pertinent information, explanations, and suggestions, and can generate patient cases from real-world data. [→ de Azevedo Cardoso T 2024](#de-azevedo-cardoso-t-2024)
-`q1 i?` The authors caution that ChatGPT cannot entirely replace skills honed through genuine patient interactions and complex case analysis. [→ de Azevedo Cardoso T 2024](#de-azevedo-cardoso-t-2024)
+`q1 i?` In PBL, ChatGPT can function as an intelligent tutor providing pertinent information, explanations, and suggestions, and can generate patient cases from real-world data. [→ Wu et al. 2024](#wu-et-al-2024)
+`q1 i?` The authors caution that ChatGPT cannot entirely replace skills honed through genuine patient interactions and complex case analysis. [→ Wu et al. 2024](#wu-et-al-2024)
 
 ## Evidence
 
-### de Azevedo Cardoso T 2024
+### Wu et al. 2024
 
-de Azevedo Cardoso T, Chartash D, Zhang F, Hasnain M, Zhu L, McGowan B, Wu Y, Zheng Y, Feng B, Yang Y, Kang K, Zhao A. (2024). Embracing ChatGPT for Medical Education: Exploring Its Impact on Doctors and Medical Students. JMIR Medical Education. https://doi.org/10.2196/52483
+Wu, Y., Zheng, Y., Feng, B., Yang, Y., Kang, K., & Zhao, A. (2024). Embracing ChatGPT for Medical Education: Exploring Its Impact on Doctors and Medical Students. JMIR Medical Education. https://doi.org/10.2196/52483
 
 `q1 · i?` · `theoretical · r1`
 

@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Overall average cavity outline error is lower in the gamified training group, but the difference is only borderline significant
-description: Overall average cavity outline error is lower in the gamified training group, but the difference is only borderline significant
+title: "Premolar average cavity outline error was lower in the gamified training group than in the control group, but the difference was not statistically significant (p = 0.053)"
+description: "Premolar average cavity outline error was lower in the gamified training group than in the control group, but the difference was not statistically significant (p = 0.053)"
 id: overall-average-error-borderline-significant
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 2
 ---
 
-# Overall average cavity outline error is lower in the gamified training group, but the difference is only borderline significant
+# Premolar average cavity outline error was lower in the gamified training group than in the control group, but the difference was not statistically significant (p = 0.053)
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i?` The overall average error was lower in the training group (median = 6.11) than in the control group (median = 9.37), but the difference was borderline significant (U = 420, P = 0.053). [→ Surajit Kizhur Suresh 2026](#surajit-kizhur-suresh-2026)
+`q3 i?` Premolar average error was lower in the training group (median = 6.11) than in the control group (median = 9.37), but the difference was not statistically significant (U = 420, p = 0.053). [→ Surajit Kizhur Suresh 2026](#surajit-kizhur-suresh-2026)
 
 ## Evidence
 
@@ -37,12 +37,12 @@ Surajit Kizhur Suresh, Annapoorna Shenoy, Manuel S Thomas, Srikant Natarajan, Ti
 
 `q3 · i?` · `causal · r2`
 
-Mann–Whitney U comparison of overall average ImageJ percentage error between the 34-member training and 34-member control groups in the RCT; the p-value fell just above the 0.05 threshold.
+Mann–Whitney U comparison of premolar average ImageJ percentage error (the text calls it the overall average, but Table 2 gives these figures for the premolar average and a significant total error, p = 0.013) between the 34-member training and 34-member control groups in the RCT; the p-value fell just above the 0.05 threshold.
 
 > "The overall average error was lower in the training group (median = 6.11) than in the control group (median = 9.37), although this difference was borderline significant (U = 420, P = 0.053)."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The text calls U = 420, p = 0.053 the overall average error, but Table 2 gives it for the premolar average (total error p = 0.013); CADEP is scored 0 = appropriate to 2 = inappropriate, yet higher scores are reported as better.
 
 ## Related Claims
 - [Total cavity outline error is significantly lower in the gamified training group than in the control group](gamified-training-lower-total-error.md) — related

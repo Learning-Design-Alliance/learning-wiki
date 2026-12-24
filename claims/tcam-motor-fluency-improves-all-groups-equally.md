@@ -50,4 +50,4 @@ Within-group Wilcoxon signed-rank comparison of pre- and post-test TCAM fluency 
 - [Both BRAINballs and traditional PE groups significantly improved locomotor and object control skills over one school year](both-groups-improved-gross-motor-skills-year.md) — related
 - [Eduball-based PE caused no deterioration in gross motor development, and locomotor skills did not differ between groups at post-test](eduball-no-gross-motor-deterioration.md) — related
 - [Two weekly Eduball PE sessions improved eye-hand coordination (Piórkowski apparatus) relative to one weekly session and to traditional PE](eduball-pe-piorkowski-coordination-eg2-advantage.md) — related
-- [Creative disposition does not significantly change over an 8-week STEAM-integrated PE intervention](steam-rb-creative-disposition-null.md) — related
+- [Self-rated creative disposition does not differ significantly between STEAM-integrated and traditional PE after 8 weeks](steam-rb-creative-disposition-null.md) — related

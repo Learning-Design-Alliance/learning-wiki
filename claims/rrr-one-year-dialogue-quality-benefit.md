@@ -46,6 +46,6 @@ Bootstrapped planned contrast (Table 6) on the dialogue subtype of story quality
 
 
 ## Related Claims
-- [Total story quality showed a marginally significant benefit of RRR over the control condition at one-year follow-up](rrr-marginal-story-quality-benefit.md) — related
+- [Total story quality was not significantly higher in the RRR condition than in the control condition at one-year follow-up (p = 0.087)](rrr-marginal-story-quality-benefit.md) — related
 - [RRR showed no significant benefit for children's story comprehension at the one-year follow-up compared to either SSS or ABC](rrr-no-comprehension-benefit-one-year.md) — reports the opposite
 - [One year after a 6-week parent program, children in the RRR condition recalled more of a story's propositions in a retell than children in the activity-based control condition (g = 0.61)](rrr-one-year-story-memory-benefit.md) — related

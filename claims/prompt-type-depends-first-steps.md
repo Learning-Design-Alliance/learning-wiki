@@ -50,3 +50,4 @@ Analysis comparing networks for three problems of different prompt types: Proble
 - [Problems with more subsections lead to relatively more complex solution networks](subsections-increase-network-complexity.md) — related
 - [Students take varied solution paths on a well-structured mechanics problem, differing in starting codes](varied-starting-codes-well-structured-problem.md) — related
 - [Path analysis of 17 explanations of one problem found all solution paths unique, varying in strategy, sequence, and granularity](unique-solution-paths-path-analysis.md) — related
+- [After 5E lessons on motion, many Grade 7 students described the same stepwise procedure for solving distance-velocity-time problems](after-5e-motion-lessons-students-describe-shared-stepwise-procedure.md) — related

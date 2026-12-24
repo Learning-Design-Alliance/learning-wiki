@@ -47,8 +47,6 @@ The report's multi-site analysis of charter schools in Chicago, Denver, Milwauke
 ## Related Claims
 - [On average, lottery-based charter middle schools are neither more nor less successful than traditional public schools in improving student achievement](charter-middle-schools-no-average-achievement-advantage.md) — a narrower finding that bears on this claim
 - [Lottery-based charter middle schools show no average difference from traditional public schools in student behavior and school progress](charter-middle-schools-no-average-behavior-progress-difference.md) — related
-- Neither the hopes of voucher and charter supporters nor the fears of skeptics have been realized, per the authors' synthesis — a broader claim this one bears on
 - [In the vast majority of 22 KIPP middle schools, impacts on students' state assessment scores in math and reading are positive, statistically significant, and educationally substantial](kipp-middle-schools-positive-significant-math-reading-impacts.md) — related
 - [The Kauffman School's achievement impacts are higher than the average impacts found in studies of other charter schools](kauffman-impacts-exceed-average-charter-impacts.md) — related
 - [KIPP charter middle schools produce positive, statistically significant test-score effects in reading, math, science, and social studies](kipp-middle-schools-positive-significant-achievement-effects.md) — related
-- Little evidence that Philadelphia charter schools help or harm achievement of students in nearby district schools — related

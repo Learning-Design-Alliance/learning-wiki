@@ -64,8 +64,7 @@ This is the article's account of the meta-analysis by Chuanwen et al. (2024) of 
 > "The results revealed a significant moderate positive effect of VR on practical skills (g = 0.477). Moderator analyses indicated that the disciplinary category significantly influenced the effect size, with medical students demonstrating the largest improvement in practical skills."
 
 ## Discussion
-
-
+Problems in the article itself, found on checking this page against it: The abstract gives g = 0.461 for the university science-laboratory experiment, while the body and Table 1 give presence d = 1.30 and poorer learning d = 0.80 for it.
 
 ## Related Claims
 

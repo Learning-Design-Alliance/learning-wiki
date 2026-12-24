@@ -47,6 +47,3 @@ Results section reports the evaluated sample: "A total of 827 students were eval
 
 ## Related Claims
 - [Dental students' communication skills with standardized patients remained consistent in several domains and improved over time in others across 2016–2022](dental-sp-communication-seven-year-trends.md) — related
-- Patient 2 evaluations showed significant trends in all domains, with the highest variability in sustaining relationship (F = 96.37) and closing session (F = 108.29) — related
-- Patient 1 evaluations showed significant positive variability in the closing session domain (F = 40.36; p = 5.18949E-10) — related
-- Patient 3 evaluations showed high consistency in the introduction domain (F = 11.36; p < 0.0008) and significant positive variability in closing session (F = 9.13; p < 0.003) — related

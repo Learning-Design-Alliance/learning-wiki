@@ -45,6 +45,4 @@ In the K5 category (meaningfulness of learning), the M/A group pupils rated the 
 
 
 ## Related Claims
-- The CLIL group rated the mathematics teaching climate significantly better than the control group. — related
-- The M/A group rated fairness of the teacher's approach better than the control group. — related
 - [Providing meaningful choice during a lesson increases perceived autonomy and triggered situational interest in undergraduates learning statistics](choice-increases-autonomy-triggered-situational-interest.md) — related

@@ -51,4 +51,3 @@ Multivariable linear regression on the survey's CPR score (0–11, n = 500) with
 - [Syrian medical students overwhelmingly prefer hands-on practical workshops for CPR training, across academic stages and university types](hands-on-workshops-preferred-cpr-training-format.md) — related
 - [MI symptom recognition varies by age group and improves with clinical stage, with weakest items in time-critical ACS recognition](mi-recognition-age-stage-item-gaps.md) — related
 - [Syrian medical students show moderate CPR knowledge (mean 5.03/11) and MI symptom knowledge (mean 11.50/18) with the largest CPR gaps in AED timing and defibrillation parameters](syrian-medical-students-moderate-cpr-mi-knowledge-aed-gaps.md) — related
-- Greater self-reported willingness to intervene in emergencies is associated with higher CPR knowledge among Syrian medical students — related

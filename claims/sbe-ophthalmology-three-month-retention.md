@@ -70,7 +70,6 @@ Same three-month follow-up of the pilot study; mean knowledge score was 11 ± 3.
 - [Nursing students' knowledge of bleeding control rose from pre-training to immediately post-training and remained above pre-training levels at three months after training with a low-cost haemorrhage-control task simulator in a high-fidelity scenario, in one uncontrolled pre-post study](task-simulator-improves-bleeding-control-knowledge.md) — related
 - [Extremity tourniquet skill and self-confidence decline significantly at two months while remaining above baseline](extremity-tourniquet-skill-decay-two-months.md) — related
 - [Knowledge gains persisted one month post-intervention despite a slight decline, remaining above pre-intervention levels](knowledge-gains-persisted-one-month-post-intervention.md) — related
-- Synectics workshops significantly increase perceived teamwork skills immediately after training, with gains retained three months later — related
 - [A short simulation-based ophthalmology workshop immediately improves medical students' ophthalmology knowledge, confidence, and interest in the specialty](sbe-ophthalmology-workshop-immediate-gains.md) — related
 - [Midwives' knowledge gains from e-learning decay: one-month retention knowledge is significantly lower than immediately post-intervention but still significantly above pre-intervention](knowledge-decays-one-month-after-e-learning-but-stays-above-baseline.md) — related
 - [Self-reported confidence gains from on-call simulation may not persist: at 6-month follow-up, confidence was lower than immediately after simulation](confidence-gains-decline-six-months-followup.md) — reports the opposite
@@ -84,3 +83,4 @@ Same three-month follow-up of the pilot study; mean knowledge score was 11 ± 3.
 - [MI competence gains after workshop training declined at four-month follow-up, and training enrichments did not add benefit](mi-competence-gains-decline-follow-up.md) — related
 - [Knowledge gains from the blended program partially decay at two-month follow-up, though scores remain above baseline](pivc-knowledge-decay-follow-up.md) — related
 - [Theoretical and OSCE scores declined at the 2-month follow-up in both instruction groups, with no significant time-by-instruction-type interaction](scores-declined-2-months-no-time-type-interaction.md) — related
+- [Fifth-year medical students' Knowledge of QI Scale scores were higher right after and one month after a QI workshop than before it, with no comparison group](qi-workshop-increases-medical-student-knowledge.md) — related

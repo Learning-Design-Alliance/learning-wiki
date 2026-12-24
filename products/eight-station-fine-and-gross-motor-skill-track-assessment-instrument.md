@@ -22,7 +22,7 @@ Yilmaz et al. developed this eight-station physical-education assessment for mea
 <!-- A programme's own frameworks, tools, indicators and instruments, as its sources describe them -->
 
 ### Claims
-- [Eight weeks of motor skill, imagery, or combined training produces significant between-group differences in post-test scores on seven of eight skill-track stations in 13-year-old boys](../claims/motor-imagery-between-group-station-score-differences.md) [+M]
+- [After eight weeks of motor skill, imagery, combined or no training, post-test scores differed significantly between groups on six of eight skill-track stations in 13-year-old boys](../claims/motor-imagery-between-group-station-score-differences.md) [+M]
 
 ## Related Products and Programmes
 -

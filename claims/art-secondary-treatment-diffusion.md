@@ -45,4 +45,3 @@ Authors' interpretive argument in the Discussion, offered as an explanation for 
 
 
 ## Related Claims
-- Parent and teacher ratings of externalizing problem behaviour decreased from pre to post in both intervention and control groups, with no other significant effects — related

@@ -49,4 +49,3 @@ Bayesian mixed-effect models on the same n = 536 VBM sample quantified evidence 
 - [In children and adolescents, arithmetic skill is positively related to gray matter volume in the left inferior frontal gyrus and left middle temporal gyrus](arithmetic-skill-left-ifg-mtg-gray-matter-volume.md) — related
 - [Gray matter volume significantly predicts children's multiplication skill in a cross-validated model](gmv-predicts-multiplication-children.md) — related
 - [Gray matter volume of widespread cortical regions significantly predicts children's subtraction skill in a cross-validated model](gmv-predicts-subtraction-children.md) — related
-- In children, arithmetic fact retrieval problems elicit increased activity in the left hippocampus rather than the angular gyrus — related

@@ -123,6 +123,8 @@ SRL instruction works best when strategy teaching is embedded in authentic subje
 - [Use journals and metacognitive questions during science methods coursework to prompt metacognitive strategy use](journals-and-metacognitive-questions-in-science-methods-course.md)
 - [Embed McR monitoring-and-evaluation practice in the last 10 minutes of each subject-matter session](mcr-end-of-session-monitoring-evaluation-strategy.md)
 - [Structure chatbot vocabulary sessions around explicit self-regulated learning strategies](chatbot-srl-session-structure-strategy.md)
+- [Grounding metacognitive strategy training in authentic vocational tasks with teacher modeling and structured peer feedback](authentic-vocational-tasks-metacognitive-training-strategy.md)
+- [Build metacognitive prompts into virtual simulations](add-metacognitive-prompts-to-virtual-simulation.md)
 
 ## Examples
 - **[Reciprocal Teaching](reciprocal_teaching.md) (Palincsar & Brown)** — small groups rotate the roles of summarizer, questioner, clarifier, and predictor while reading; the teacher models then fades, transferring regulation to students over ~20 sessions.
@@ -151,7 +153,7 @@ SRL instruction works best when strategy teaching is embedded in authentic subje
 # Self Regulated Learning Strategy Instruction
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 3 claims (2 for, 1 mixed) · 8 studies (4 quant-synthesis, 2 review, 1 causal, 1 theoretical), `q1`–`q4` · 4 of 8 report an effect size
+> **Evidence** · 5 claims (4 for, 1 against) · 18 studies (8 quant-synthesis, 5 causal, 3 review, 1 qualitative, 1 theoretical), `q1`–`q4` · 6 of 18 report an effect size
 
 ## Description
 Self Regulated Learning (SRL) strategy instruction makes the processes of successful learning — goal setting, planning, strategy selection, self-monitoring, and self-evaluation — explicit objects of teaching rather than assumed prerequisites. Instructors model strategies, provide guided practice, and gradually transfer control so learners can deploy and adapt strategies independently across tasks. The approach treats the learner, not just the content, as the target of instruction.

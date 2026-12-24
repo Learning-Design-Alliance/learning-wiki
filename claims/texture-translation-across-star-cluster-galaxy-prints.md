@@ -47,4 +47,3 @@ Analysis of compiled written records across all group sessions, organized by the
 ## Related Claims
 - [At least 80% of structured-group students understood the materials and concepts despite knowing little about galaxies or star clusters](80-percent-students-understood-materials-concepts.md) — related
 - [In structured usability sessions, 90% of students including 100% of students with some vision could distinguish features on the 3D prints and identify individual textures](structured-students-90-percent-distinguish-3d-print-textures.md) — related
-- Volunteers quickly identified that NGC 1566 has an organized spiral structure while NGC 3344 has a more confused structure, and identified the Whirlpool galaxy's arms as distinct but more tightly wound than NGC 1566 — related

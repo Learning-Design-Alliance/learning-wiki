@@ -50,6 +50,5 @@ Covariate results from the LMMs in the quasi-experimental study; the quote repor
 - [Female nursing students report greater e-learning satisfaction, higher self-efficacy, and higher perceived academic performance than male students](female-nursing-students-higher-satisfaction-self-efficacy-performance.md) — related
 - [SDL use and frequency of use differed significantly between male and female pharmacy students](gender-difference-sdl-use.md) — related
 - [Female medical and dental educators score higher on student-centred teaching than male educators in Karachi, Pakistan](female-educators-higher-student-centric-scores-pakistan.md) — related
-- Female medical faculty score lower on the formal authority teaching style than male faculty (regression coefficient −0.20) — related
 - [Faculty tend to be rated more highly when male, of commonly White surname, scientifically younger, and of full professor rank](demographic-biases-in-set-ratings.md) — reports the opposite
 - [Interventions show a significant positive overall effect on teacher self-efficacy](interventions-significant-positive-overall-effect-teacher-self-efficacy.md) — related

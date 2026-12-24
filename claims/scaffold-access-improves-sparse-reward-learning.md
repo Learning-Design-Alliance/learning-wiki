@@ -46,5 +46,4 @@ Simulation comparison across six settings (PointMaze, MiniGrid, Fetch, Meta-Worl
 
 ## Related Claims
 - [In the sparse-reward ball-catching environment all curricula enable learning with similar reward, and initializing the context distribution does not significantly change performance](all-curricula-enable-learning-ball-catching.md) — related
-- Trajectory-derived scaffolds constructed automatically from one reference trajectory per context retain or exceed hand-built scaffold gains across three settings — related
 - [A counting construction proves that synchronized global pacing can be insufficient when contexts need conflicting amounts of assisted practice](synchronized-global-pacing-insufficiency.md) — related

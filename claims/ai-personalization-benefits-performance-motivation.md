@@ -61,6 +61,7 @@ Thematic synthesis of the reviewed studies (Section 4.1). The review reports tha
 - [Chatbot integration in a smart classroom is expected by the authors to increase learner engagement and academic achievement](chatbot-engagement-achievement-expectation.md) — related
 - [Adaptive educational hypermedia systems are reported effective at tailoring instruction for heterogeneous groups in higher education and K-12](aeh-effective-tailoring-heterogeneous-groups.md) — related
 - [The article asserts ChatGPT enables personalized medical education by generating materials adapted to each student's needs and feedback](chatgpt-personalized-learning-materials-assertion.md) — related
-- [The review concludes chatbots offer benefits including teaching personalization, self-learning, and real-time feedback](chatbot-benefits-personalization-self-learning-feedback.md) — related
+- [Articles on educational chatbots commonly credit them with personalization, better assessment and real-time feedback, but their effectiveness still needs evaluation](chatbot-benefits-personalization-self-learning-feedback.md) — related
 - [Students experienced chatbot-integrated IDLE as more interactive, engaging, and personalized than traditional out-of-class resources](chatbot-idle-interactivity-personalization-experience.md) — a narrower finding that bears on this claim
 - [Educational chatbots offer continuous interaction with instructional support and feedback tailored to individual needs](chatbots-continuous-interaction-tailored-feedback.md) — a narrower finding that bears on this claim
+- [Qualitative findings indicate AI chatbots facilitated immediate feedback, contextualized practice, and enhanced learner engagement](ai-chatbot-qualitative-benefits-medical-english.md) — related

@@ -9,6 +9,7 @@ generated:
   at: 2026-11-08
 evidence_strength: moderate
 newest_evidence: 2021
+source_checked: 2026-12-23
 recheck_by: 2024
 sources:
   - id: miranda-fernanda-berchelli-girão-alves-gerson-pereira-junior-mazzo-alessandra-2021
@@ -25,7 +26,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r2` · `q2`
-> **Currency** · newest study 2021 · not yet checked against its sources · not reviewed by a person · **overdue for a recheck since 2024**: tool and model accuracy changes quickly
+> **Currency** · newest study 2021 · checked against its sources 2026-12-23 (automated, 1 of 1 entry) · not reviewed by a person · **overdue for a recheck since 2024**: tool and model accuracy changes quickly
 
 ## Subclaims
 `q2 i?` After content analysis and expert revision, all items of the competence frameworks reached a CVI of at least 0.85, exceeding the 0.80 acceptability threshold the study set. [→ Miranda Fernanda Berchelli Girão; Alves Gerson Pereira-Junior; Mazzo Alessandra 2021](#miranda-fernanda-berchelli-girao-alves-gerson-pereira-junior-mazzo-alessandra-2021)

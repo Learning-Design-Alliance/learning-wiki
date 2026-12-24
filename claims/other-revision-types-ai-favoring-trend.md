@@ -45,5 +45,6 @@ Same t-test analysis of coded revisions across the remaining revision types. Del
 
 
 ## Related Claims
-- [The AI-label group made significantly more textual revisions, particularly replacements, than the teacher-label group despite rating the identical feedback less favorably](ai-label-more-revisions-dissociation.md) — related
-- [Identical feedback labeled as teacher-generated is rated more favorably than when labeled AI-generated across all seven perception dimensions, though differences do not reach statistical significance](teacher-label-favorable-perceptions-non-significant.md) — related
+- [Learners told that feedback came from AI made significantly more replacements when revising than learners told the same feedback came from a teacher, though their ratings of the feedback did not differ significantly](ai-label-more-revisions-dissociation.md) — related
+- [Learners' ratings of identical feedback did not differ significantly whether it was labeled teacher-generated or AI-generated, though six of seven dimensions leaned toward the teacher label](teacher-label-favorable-perceptions-non-significant.md) — related
+- [Posttest differences favoring the substantive and combined revision groups over rewriting practice appeared in content addition but not in deletion, change, or reorganization](content-addition-gains-but-not-deletion-change-reorganization.md) — related

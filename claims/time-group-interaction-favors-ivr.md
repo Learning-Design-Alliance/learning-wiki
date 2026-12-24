@@ -46,7 +46,8 @@ Repeated measures ANOVA incorporating pretest knowledge, reported in Results (Ta
 
 
 ## Related Claims
-- [IVR-based instruction yields a significantly larger increase in domain-specific knowledge than paper-based instruction in retail vocational apprenticeship](ivr-larger-knowledge-gain-retail-vet.md) — possibly the same claim (merge candidate)
+- [Retail apprentices in classes taught with IVR gained more domain-specific knowledge than those in classes taught with paper-based tasks](ivr-larger-knowledge-gain-retail-vet.md) — possibly the same claim (merge candidate)
 - [ATLS simulation training produces a significantly greater improvement in clinical decision-making scores over time than no training (significant time × group interaction).](atls-simulation-improves-trauma-decision-making-nursing-students.md) — related
 - [A significant time-by-group interaction in repeated-measures ANOVA indicated the AI group improved more substantially than the control group](ai-grammar-anova-time-group-interaction.md) — related
 - [IVR showed a main effect advantage over paper on the proportion aspect of garden design quality, but this advantage may be limited to students using IVR after paper](ivr-proportion-advantage-garden-design.md) — related
+- [Thermodynamics scores changed over time in favour of students whose immersive simulations included vibration feedback (time-by-group interaction, partial η² = 0.09)](rmanova-time-group-interaction-hvis.md) — a narrower finding that bears on this claim

@@ -17,7 +17,7 @@ sources:
 # Redesign library websites with a single unified search box, clearer icon and link labeling, and dedicated events/services pages
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 12 claims (12 for) · 5 studies (5 design), `q2` · 0 of 5 report an effect size · 12 claims rest on one study
+> **Evidence** · 10 claims (10 for) · 4 studies (4 design), `q1`–`q2` · 0 of 4 report an effect size · 10 claims rest on one study
 
 ## Description
 The authors recommend user-centered redesign of academic library websites, especially for non-native English speakers. They advise that "designers to create one single search box to run a search across the multiple databases", that designers "consider changing the labeling of icons and links to make them clearer, especially for the non-native users", and that a dedicated page for events or services be created for efficient browsing.
@@ -48,17 +48,16 @@ The authors recommend user-centered redesign of academic library websites, espec
 - [All participants complained about design complexity and lack of search guidance, and all preferred a single search box](../claims/participants-prefer-single-search-box.md) [+W]
 - [Student usability tests identified specific website elements that undermined discoverability, including drop-down boxes, top tabs, and confusing label pairs](../claims/unlv-site-elements-undermined-discoverability.md) [+W]
 - [Usability tests with ten UNLV students found the library website was not as conducive to discovery of resources and services as hoped](../claims/unlv-student-usability-tests-site-hindered-discovery.md) [+W]
-- [Heuristic evaluation and usability study findings were applied in an iterative redesign of an LIS library Web site to better serve its special academic library population](../claims/ucd-lis-site-iterative-redesign.md) [+W]
+- [Expert review of a library website before user testing led to clearer menu labels, a home link placed first and the same menu on every page](../claims/ucd-lis-site-iterative-redesign.md) [+W]
 - [A specialized three-participant test comparing the library website with Google for Special Collections tasks illustrated discovery difficulties including unfamiliar interfaces and library jargon](../claims/special-collections-usability-test-revealed-discovery-difficulties.md) [+W]
-- [The UMN library website had never previously been examined for usability, motivating new interface recommendations](../claims/umn-library-website-first-usability-examination.md) [+W]
 - [A redesigned user-interface prototype for the UMN library website was rated by students as easier to use and easier to understand than the old version](../claims/umn-library-prototype-easier-than-old-version.md) [+W]
-- [The initial website scored 63% overall on the Travis checklist, with the lowest category scores for Home Page, Task Orientation & Site Functionality, Page Layout & Visual Design, and Help, Feedback & Error Tolerance](../claims/initial-review-63-percent-lowest-categories.md) [+W]
 
 ## Related Strategies
 
 - [User-Friendly Library Website Practices](user-friendly_library_website_practices.md)
 - [Implementing intermediary homepage changes targeting usability-identified discovery problems while a full redesign is planned](intermediary-redesign-from-usability-findings.md)
 - [Discuss and derive design recommendations for Web-based services for library patrons from LIS programs](web-services-recommendations-lis-patrons.md)
+- [Produce interface redesign prototypes targeting identified usability issues in an institutional LMS](live-unpad-interface-redesign-prototype-strategy.md)
 
 ## Examples
 -

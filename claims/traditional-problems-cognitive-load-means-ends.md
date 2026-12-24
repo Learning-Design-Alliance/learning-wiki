@@ -45,8 +45,8 @@ Student-learning research finding reported by the speaker: traditional answer-or
 
 
 ## Related Claims
-- [Learning with erroneous examples often imposed higher cognitive load than correct examples or problem-solving](errex-higher-cognitive-load.md) — related
-- [Erroneous examples show no general learning benefit over correct examples in most comparisons, but outperform them for negative knowledge in some studies](errexs-vs-correx-mixed-benefit.md) — related
+- [Erroneous examples generally imposed higher cognitive load than correct examples, while comparisons with problem-solving were contradictory](errex-higher-cognitive-load.md) — related
+- [Erroneous examples outperformed correct examples in 9 of 21 comparisons and did not differ in 11, with advantages for outcomes such as negative knowledge](errexs-vs-correx-mixed-benefit.md) — related
 - [Hidden semi-Markov model analysis of mathematical problem-solving yields brain-processing stages matching rationally expected problem-solving steps](hidden-semi-markov-stages-confirm-problem-solving-steps.md) — related
 - [In a reformed introductory biology course, instructors used equations as referents for reasoning about biological systems rather than for problem-solving with precise answers, unlike typical introductory physics use](biology-equations-as-referents-not-problem-solving.md) — related
 - [Most problems undergraduate biology students are asked to solve are simple exercises, creating a coursework-practice gap](biology-coursework-practice-gap-exercises-not-authentic-problems.md) — related

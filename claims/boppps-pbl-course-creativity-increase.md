@@ -49,7 +49,6 @@ Single-group pretest–posttest pilot with all 60 newly recruited nurses analyse
 - [Participants rated the BOPPPS-PBL teaching model highly, with a mean teaching-effectiveness score of 56.43 ± 5.17 out of 60](boppps-pbl-high-teaching-effectiveness-ratings.md) — related
 - [Group innovation project presentations scored a mean of 80.57 ± 11.29 out of 100, with teamwork the highest-rated dimension](innovation-demonstration-scores-descriptive.md) — related
 - [At 1-year follow-up, the 10 groups produced 16 documented innovation outputs linked to course-developed projects, including 10 patent-submission activities](one-year-innovation-outputs-documented.md) — related
-- The creativity item on summarising findings and proposing generalisable new theories did not significantly change after the course — related
 - [PBL teaching improves problem-solving, independent learning, teamwork, communication and clinical reasoning abilities more than traditional teaching in orthopaedics education](pbl-improves-process-abilities-orthopaedics.md) — a broader claim this one bears on
 - [Self-reported disaster nursing competency rose more in a BOPPPS-based blended disaster-nursing elective than with no disaster-nursing instruction, but not significantly more than in the same elective taught by lecture](boppps-blended-teaching-disaster-nursing-competency-gains.md) — related
 - [Blended BOPPPS teaching is associated with higher total scores than lecture-based learning in Chinese medical undergraduates](blended-boppps-higher-total-scores.md) — a broader claim this one bears on
@@ -57,4 +56,3 @@ Single-group pretest–posttest pilot with all 60 newly recruited nurses analyse
 - [Undergraduate MSUS course participants' self-rated ultrasound competency rose significantly from course start to end within the course group during a blended-learning course](msus-course-self-perceived-competency-gain.md) — related
 - [Students' preference for collaborative learning increased significantly after the tool-assisted course, while preference for general learning did not change significantly](collaborative-learning-preference-increased-kbdex-course.md) — related
 - [Learning flow increases significantly after online learning among senior nursing students](online-learning-significant-learning-flow-increase.md) — related
-- Technical stream chapter: score gain and a collaborative-learning–efficacy correlation of 0.606 in an uncontrolled 20-student study — related

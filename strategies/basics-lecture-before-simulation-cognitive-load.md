@@ -52,6 +52,7 @@ The authors recommend, invoking cognitive load theory, that "instructors should 
 - [Ensure participant familiarity with VR before deploying it for instruction](ensure-vr-familiarity-before-instruction.md)
 - [Simplify novel-technique controls and support teachers when deploying role-play and immersive tools in lectures](simplify-role-play-controls-support-teachers-immersive-lecturing.md)
 - [Four implications for designing and deploying simulations of complex science topics](simulation-design-implications-for-practice.md)
+- [Optimize instructional design by test-item type, upholding traditional methods for foundational items and simulations for advanced skills](item-type-differentiated-instructional-design.md)
 
 ## Examples
 -

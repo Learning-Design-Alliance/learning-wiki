@@ -47,4 +47,3 @@ ANCOVA interaction tests on the essay-quality data of the 39-group study; the ar
 ## Related Claims
 - [GD groups wrote essays significantly better in total grounds quality, total conceptual quality, and average conceptual quality, but did not cover more topics and were not better in average grounds quality.](gd-essays-total-grounds-conceptual-quality.md) — related
 - [Groups using the Graphical Debate-tool constructed representations of significantly higher quality than groups using the Textual Debate-tool, for both debate positions.](gd-tool-higher-quality-representations.md) — related
-- [Students in the GD and TD conditions did not differ significantly in time online or in adding, editing, or deleting elements in the Debate-tool.](no-condition-difference-tool-activity.md) — related

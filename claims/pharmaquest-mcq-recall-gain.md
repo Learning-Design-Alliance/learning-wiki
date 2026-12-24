@@ -1,7 +1,7 @@
 ---
 type: claim
-title: PharmaQuest plus lectures improved immediate cardiovascular pharmacology recall among Iranian health professions students versus lecture-only controls (d = 1.02)
-description: PharmaQuest plus lectures improved immediate cardiovascular pharmacology recall among Iranian health professions students versus lecture-only controls (d = 1.02)
+title: "Iranian health professions students using PharmaQuest plus lectures scored higher on immediate cardiovascular pharmacology recall than the previous year's lecture-only cohort (d = 1.02)"
+description: "Iranian health professions students using PharmaQuest plus lectures scored higher on immediate cardiovascular pharmacology recall than the previous year's lecture-only cohort (d = 1.02)"
 id: pharmaquest-mcq-recall-gain
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 1
 ---
 
-# PharmaQuest plus lectures improved immediate cardiovascular pharmacology recall among Iranian health professions students versus lecture-only controls (d = 1.02)
+# Iranian health professions students using PharmaQuest plus lectures scored higher on immediate cardiovascular pharmacology recall than the previous year's lecture-only cohort (d = 1.02)
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2` · `i3` large
@@ -37,15 +37,13 @@ Atashpour S, Mosalanejad L, Keshavarz M. (2026). PharmaQuest: a culturally-local
 
 `q2 · i3` · `causal · r1`
 
-Quasi-experimental controlled trial comparing 344 intervention students against 325 historical-control students at Jahrom University of Medical Sciences. The abstract reports intervention "mean 85.3 ± 10.2" versus control 68.4 ± 12.1, with Cohen's d = 1.02; equivalence beyond the printed difference was not tested beyond the t-test.
+Quasi-experimental controlled trial comparing 344 intervention students against 325 historical-control students at Jahrom University of Medical Sciences. The abstract reports intervention "mean 85.3 ± 10.2" versus control 68.4 ± 12.1, with Cohen's d = 1.02 as printed, although these means and SDs imply a larger value.
 
 > "Intervention group MCQ scores were significantly higher (mean 85.3 ± 10.2) than controls (68.4 ± 12.1; mean difference 16.9, 95% CI 14.2–19.6, p < 0.001, Cohen’s d = 1.02), representing a 23.7% increase."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Printed statistics conflict: d = 1.02 and d = 1.2 for the same exam comparison (the means and SDs imply about 1.5); Table 5's d values of 0.59-0.78 do not follow from its means and SDs (medical 24 ± 3 vs 18 ± 4); app time is 8.2 h in the abstract and 2 h 30 min in the results; the acceptance items ask about learning English vocabulary, not pharmacology.
 
 ## Related Claims
-- [Nursing students showed the largest knowledge gains from the gamified intervention (d = 1.2)](nursing-students-largest-gains-pharmaquest.md) — related
-- [The gamified intervention yielded a 23.7% increase in pharmacology exam scores (Cohen's d = 1.2, 95% CI (1.0–1.5))](pharmaquest-237-percent-exam-increase.md) — related
-- [Gamified learning produced significantly higher cardiovascular pharmacology scores than traditional instruction across all four disciplines, with effect sizes d = 0.59–0.78](pharmaquest-discipline-ancova-gains.md) — related
-- [Students showed substantial behavioral engagement with PharmaQuest, averaging over 8 hours of app use and 92% level completion](pharmaquest-behavioral-engagement-analytics.md) — related
+- [Students given a pharmacology game alongside lectures scored higher in cardiovascular pharmacology than the previous year's lecture-only cohort in all four disciplines, with effect sizes d = 0.59–0.78](pharmaquest-discipline-ancova-gains.md) — related
+- [Gamification-based teaching produced higher MCQ test scores than lecture-based teaching on infertility and abortion topics in a randomized trial of health professions students](gamification-higher-mcq-scores-than-lecture-infertility-abortion.md) — related

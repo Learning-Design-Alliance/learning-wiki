@@ -69,7 +69,6 @@ A further predicted benefit stated in the conclusion, with no data and no argume
 
 ## Related Claims
 - [Collaborative Learning Improves Outcomes](collaborative-learning-improves-outcomes.md)
-- Students' writing is argued, citing Bruffee, to be only as good as their conversation about writing — related
 - [Collaborative Writing Improves Text Quality](collaborative-writing-improves-text-quality.md) — a broader claim this one bears on
 - [Peer Feedback Improves Writing](peer-feedback-improves-writing.md) — related
 - [Collaborative writing methods such as peer criticism and group revision were in use before the collaborative learning movement](collaborative-writing-methods-predate-the-collaborative-learning-movement.md) — related

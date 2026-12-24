@@ -69,4 +69,3 @@ Same diagnostic questionnaire, item Q1.5 on the Fibonacci sequence; 34 of 37 sen
 - [Identification of golden-ratio examples among natural and humanised elements improved, with 48.6% answering all options correctly after the sessions versus none before](improved-identification-golden-ratio-natural-elements.md) — related
 - [Seniors improved on all test questions after the sessions but retained most difficulty on fraction calculation and polygon identification](item-level-gains-residual-fraction-difficulty.md) — related
 - [Post-test scores after the four STEAM sessions were significantly higher than pre-test scores among the seniors](significant-pre-post-score-increase-golden-ratio-sessions.md) — related
-- Seniors partially agreed that the golden ratio spans areas of knowledge, with strongest agreement on sustainability applications — related

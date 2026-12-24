@@ -8,11 +8,11 @@ generated:
   by: "process:wiki-ingest"
   at: 2026-12-12
 evidence_strength: moderate
-newest_evidence: 2006
+newest_evidence: 2007
 sources:
   - id: beck-2006
-    resource: "https://scholar.google.com/scholar?q=%22Does+learner+control+affect+learning%22"
-    title: "Beck, J. (2006). Does learner control affect learning? https://scholar.google.com/scholar?q=%22Does+learner+control+affect+learning%22"
+    resource: "https://www.cs.cmu.edu/~listen/pdfs/AIED2007_Beck_affect.pdf"
+    title: "Beck, J. (2007). Does learner control affect learning? https://www.cs.cmu.edu/~listen/pdfs/AIED2007_Beck_affect.pdf"
     author: Beck, J.
     q: 2
     i: "?"
@@ -24,7 +24,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · associational `r2` · `q2`
-> **Currency** · newest study 2006 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2007 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Disaggregating by grade, first graders had a median B of 0.98, second graders 0.89, and third graders 0.49, suggesting younger readers benefit less from choosing their own stories. [→ Beck 2006](#beck-2006)
@@ -33,7 +33,7 @@ sources:
 
 ### Beck 2006
 
-Beck, J. (2006). Does learner control affect learning? https://scholar.google.com/scholar?q=%22Does+learner+control+affect+learning%22
+Beck, J. (2007). Does learner control affect learning? https://www.cs.cmu.edu/~listen/pdfs/AIED2007_Beck_affect.pdf
 
 `q2 · i?` · `associational · r2`
 

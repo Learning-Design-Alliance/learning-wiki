@@ -9,7 +9,7 @@ generated:
   at: 2026-09-25
 evidence_strength: moderate
 newest_evidence: 1996
-source_checked: 2026-11-05
+source_checked: 2026-12-23
 sources:
   - id: schunk-1996
     resource: "https://eric.ed.gov/?id=ED394663"
@@ -33,7 +33,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · review `r2` · `q2`
-> **Currency** · newest study 1996 · checked against its sources 2026-11-05 (automated, 2 of 2 entries) · not reviewed by a person
+> **Currency** · newest study 1996 · checked against its sources 2026-12-23 (automated, 2 of 2 entries) · not reviewed by a person
 > **Evidence quality** · No study behind this claim is a peer-reviewed article with a DOI: it rests on an ERIC document (a report, conference paper or thesis). It is kept because 5 design pages cite it; treat it as a lead to check, not an established finding.
 <!-- deprecated title (2026-10-05, overstated its evidence): Proximal goals, ability attributional feedback, and peer models raise self-efficacy for learning more than distant goals, effort feedback, and teacher models -->
 
@@ -79,14 +79,14 @@ Empirical evidence section reporting Schunk (1984) on attributional feedback. Th
 | Andrew Leichsenring 2010 | q1 · qualitative · r2 | i? | [Speaking practice opportunities and teacher support reduced classroom anxiety and increase](speaking-practice-reduced-flca-increased-self-efficacy.md) (supports) |
 | [Xinfei Cen 2026](https://doi.org/10.48550/arxiv.2606.17470) | q2 · causal · r2 | i? | [Post-training self-efficacy did not differ significantly between ITS-based and paper-based](its-practice-no-self-efficacy-gain.md) (counts against) |
 | [Ethan Dickey 2026](https://doi.org/10.48550/arxiv.2607.27586) | q3 · causal · r2 | i? | [Midterm self-efficacy (comfort and confidence) did not differ between conditions after thr](genai-condition-no-self-efficacy-difference.md) (qualifies) |
-| [McKim 2016](https://doi.org/10.5032/jae.2016.01073) | q2 · review · r2 | i? | [Vicarious experiences are positively related to agriculture student teachers' general teac](vicarious-experiences-positive-teaching-efficacy.md) (supports); [Mastery experiences may not be the optimal method for initially increasing preservice agri](mastery-experiences-not-optimal-initially-preservice-efficacy.md) (qualifies); [The effect of social persuasion on student teacher efficacy depends on its form: verbal fe](social-persuasion-form-moderates-efficacy-effect.md) (qualifies) |
+| [McKim 2016](https://doi.org/10.5032/jae.2016.01073) | q2 · review · r2 | i? | [Vicarious experiences are positively related to agriculture student teachers' general teac](vicarious-experiences-positive-teaching-efficacy.md) (supports); [Mastery experiences may not be the optimal method for initially increasing preservice agri](mastery-experiences-not-optimal-initially-preservice-efficacy.md) (qualifies); [How social persuasion relates to student teacher efficacy depends on its form: verbal feedback from cooperating teachers goes with higher efficacy, a structured communication tool went with lower efficacy, and pairing with a peer made no difference](social-persuasion-form-moderates-efficacy-effect.md) (qualifies) |
 | [Sung 2026](https://doi.org/10.19173/irrodl.v27i2.9140) | q2 · causal · r1 | i? | [An online PD program using unplugged explainable machine-learning activities increased K–1](unplugged-ml-pd-raises-teacher-ai-self-efficacy.md) (supports) |
 | Sutcher 2017 | q2 · review · r2 | i? | [Problem-based learning connecting coursework and practice is associated with stronger cand](problem-based-principal-preparation-self-efficacy.md) (supports) |
 | [selfefficacy-yahaira](https://doi.org/10.51388/20.500.12265/217) | q2 · qualitative · r? | i? | [Authentic, challenging projects in the Learning Studio developed students' self-efficacy f](authentic-projects-build-career-self-efficacy.md) (supports) |
 | [Babineau 2025](https://doi.org/10.51388/20.500.12265/263) | q1 · design · r2 | i? | [Early exposure to career pathways in high school is reported to enhance students' self-eff](early-career-pathway-exposure-enhances-self-efficacy.md) (supports) |
 | [Daniel M. Oppenheimer 2025](https://doi.org/10.1007/s40593-025-00521-6) | q2 · causal · r1 | i? | [Students' self-efficacy for using generative AI increased over the semester, with current ](self-efficacy-growth-generative-ai-semester.md) (supports) |
-| [Bellhäuser 2022](https://doi.org/10.3389/fpsyg.2022.813381) | q3 · causal · r2 | i? | [Adding small peer feedback groups to web-based SRL training and a diary (Group TDP) produc](peer-feedback-groups-added-to-web-based-srl-training-raise-srl-self-efficacy-and-math-focus-score.md) (supports) |
-| [Elaheh Sanoubari 2026](https://doi.org/10.48550/arxiv.2604.00300) | q2 · design · r2 | i2 | [Playing REMind significantly increased children's perceived self-efficacy for defending pe](remind-increased-self-efficacy-for-defending.md) (supports) |
+| [Bellhäuser 2022](https://doi.org/10.3389/fpsyg.2022.813381) | q3 · causal · r2 | i? | [Students given web-based SRL training, a diary and small peer feedback groups (Group TDP) showed statistically significant pre-post gains in SRL knowledge, self-reported SRL, self-efficacy and the mathematics focus score; only the mathematics gain was absent in Group TD, which had no peer feedback](peer-feedback-groups-added-to-web-based-srl-training-raise-srl-self-efficacy-and-math-focus-score.md) (supports) |
+| [Elaheh Sanoubari 2026](https://doi.org/10.48550/arxiv.2604.00300) | q2 · design · r2 | i2 | [Children's perceived self-efficacy for defending peers was higher after playing REMind than before, in one group of 18 without a comparison](remind-increased-self-efficacy-for-defending.md) (supports) |
 | [Zain Naboulsi 2026](https://doi.org/10.48550/arxiv.2604.17460) | q2 · causal · r? | i3; i? | [A within-subjects pilot with 27 professional software engineers found statistically signif](cc-self-train-pilot-self-efficacy-gains.md) (supports); [Pilot self-efficacy gains decreased with self-reported expertise: beginners gained most (+](cc-self-train-gains-by-expertise-level.md) (qualifies) |
 <!-- synthesis:end -->
 
@@ -100,12 +100,10 @@ Both entries come from one narrative review (Schunk 1996), which reports the fin
 ## Related Claims
 
 - [Process goals lead to better skill acquisition for novices than outcome goals.](process-goals-outperform-outcome-goals-for-novices.md) — the general claim this finding bears on, with the studies behind it
-- Learning goals and self-evaluation raise task orientation and lower ego orientation, and self-efficacy correlates positively with task orientation — related
 - [Learners' task-specific self-efficacy beliefs predict whether they initiate, persist through, and recover from difficulty on academic tasks.](self-efficacy-predicts-academic-persistence.md) — a broader claim this one bears on
 - [Goal setting improves performance](goal-setting-improves-performance.md) — related
 - [Praise for intelligence, rather than for effort, after success undermines children's motivation and performance after a later failure](feedback-praise-reduces-learning.md) — related
 - [Specific, difficult goals lead to higher performance than easy or vague \"do your best\" goals.](specific-difficult-goals-lead-to-higher-performance.md) — related
-- Teacher self-efficacy is associated with student achievement and with implementing new practices — related
 - [Attributional feedback raises self-efficacy and performance, with ability versus effort feedback credibility depending on learners' capabilities and timing](attributional-feedback-credibility-effort-ability.md) — related
 - [Proximal goals produced higher motivation, skill, self-efficacy, and intrinsic interest than distant or general goals](proximal-goals-benefit-efficacy-and-skill.md) — possibly the same claim (merge candidate)
 - [Cognitive modeling raised division skill more than didactic instruction while both raised self-efficacy equally, with self-efficacy mediating treatment effects](cognitive-modeling-versus-didactic-instruction-division.md) — related
@@ -113,6 +111,6 @@ Both entries come from one narrative review (Schunk 1996), which reports the fin
 - [An online PD program using unplugged explainable machine-learning activities increased K–12 educators' AI self-efficacy from below-moderate to above-moderate levels](unplugged-ml-pd-raises-teacher-ai-self-efficacy.md) — a narrower finding that bears on this claim
 - [Prolonged reading failure leads students to attribute failure to fixed low ability and define reading as a failure situation](reading-failure-fixed-ability-attribution.md) — related
 - [Mastery experiences may not be the optimal method for initially increasing preservice agriculture teachers' self-efficacy](mastery-experiences-not-optimal-initially-preservice-efficacy.md) — related
-- [Playing REMind significantly increased children's perceived self-efficacy for defending peers](remind-increased-self-efficacy-for-defending.md) — a narrower finding that bears on this claim
+- [Children's perceived self-efficacy for defending peers was higher after playing REMind than before, in one group of 18 without a comparison](remind-increased-self-efficacy-for-defending.md) — a narrower finding that bears on this claim
 - [When self-efficacy is low, repeated negative or diminishing peer-comparison feedback may worsen self-efficacy and lead toward goal abandonment](negative-feedback-may-worsen-low-self-efficacy.md) — reports the opposite
 - [Active learning is reported to increase students' self-efficacy (review-attributed)](active-learning-increases-math-self-efficacy-indonesia.md) — related

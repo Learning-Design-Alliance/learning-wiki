@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Adding process feedback to gamification yields a marginal, specification-sensitive increment over gamification alone
-description: Adding process feedback to gamification yields a marginal, specification-sensitive increment over gamification alone
+title: "Adding process feedback to gamification yields a marginal, specification-sensitive increment in self-reported metacognitive regulation over gamification alone"
+description: "Adding process feedback to gamification yields a marginal, specification-sensitive increment in self-reported metacognitive regulation over gamification alone"
 id: process-feedback-increment-over-gamification-marginal
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 2
 ---
 
-# Adding process feedback to gamification yields a marginal, specification-sensitive increment over gamification alone
+# Adding process feedback to gamification yields a marginal, specification-sensitive increment in self-reported metacognitive regulation over gamification alone
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3` · `i1` small
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i1` Pooled Arms A+B significantly outperformed gamification alone (Arm C) on T3 metacognitive regulation (d = 0.24, p_Holm = 0.048), but one of three sensitivity schemes attenuated to non-significance. [→ Shao 2026](#shao-2026)
+`q3 i1` Pooled Arms A+B significantly outperformed gamification alone (Arm C) on T3 self-reported metacognitive regulation (d = 0.24, p_Holm = 0.048), but one of three sensitivity schemes attenuated to non-significance. [→ Shao 2026](#shao-2026)
 
 ## Evidence
 
@@ -45,6 +45,6 @@ Cluster-robust ANCOVA contrasting pooled process-feedback arms (A+B) against gam
 
 
 ## Related Claims
-- [AI and dose-matched human process feedback show no average difference in metacognitive regulation, though the trial was underpowered so equivalence is not inferable](ai-human-feedback-no-average-difference-metacognition.md) — related
-- [Gamification produces a small-to-medium effect on metacognitive regulation in undergraduate color education, measured four weeks post-intervention](gamification-metacognitive-regulation-color-education.md) — related
+- [AI and dose-matched human process feedback show no average difference in self-reported metacognitive regulation, though the trial was underpowered so equivalence is not inferable](ai-human-feedback-no-average-difference-metacognition.md) — related
+- [Gamification has a small-to-medium effect on self-reported metacognitive regulation in undergraduate color education, measured four weeks post-intervention](gamification-metacognitive-regulation-color-education.md) — related
 - [Generative learning strategy prompts with metacognitive feedback yield higher self-regulation, strategy-use quality, recall and comprehension than strategy tools alone, controlling for prior knowledge](prompts-metacognitive-feedback-beat-tools-alone-generative-learning.md) — related

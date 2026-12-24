@@ -42,12 +42,13 @@ Posttest correlation analysis of CCT and CTDS total scores in the quasi-experime
 > "Considering the overall score in the CCT test and in the CTDS, there is a weak correlation for group 1 (Group Investigation) (r(53) = 0.21, p = .130) and for group 2 (Jigsaw) (r(18) = 0.27, p = .272)."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The Jigsaw versus Group Investigation test is printed as t(110), but the two groups hold 71 students (df 69).
 
 ## Learner Variables
 - [Critical Thinking](../learner-variables/critical-thinking.md) — predictor: learners who differ on it differ in outcomes
 
 ## Related Claims
 - [No significant overall difference in critical and creative thinking skills between the Jigsaw and Group Investigation methods](no-cct-difference-jigsaw-group-investigation.md) — related
-- [Cooperative learning via Jigsaw and Group Investigation raised critical and creative thinking skills more than lecture in Portuguese undergraduates](cooperative-methods-raise-cct-skills-over-lecture.md) — related
+- [Critical and creative thinking scores rose from pre-test to post-test in Portuguese undergraduate classes taught with Jigsaw or Group Investigation, but not in a lecture class](cooperative-methods-raise-cct-skills-over-lecture.md) — related
 - [Within-group correlations between critical-thinking disposition and emergency competence total scores were weak and non-significant in both groups](ctd-emergency-competence-weak-total-correlations.md) — related
+- [Nursing students who report stronger creative thinking dispositions also report stronger self-regulated learning, before and after a cooperative learning course](creative-thinking-disposition-correlates-self-regulated-learning-nursing-students.md) — related

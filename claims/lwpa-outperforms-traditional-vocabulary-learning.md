@@ -44,6 +44,7 @@ Experimental design with N = 51 first-year Ukrainian ESL students randomly assig
 > "Students in the LWPA group had a mean score of 81.9 versus 63.2 for the Comparison group. Results from a one-way ANOVA indicate that exam performance difference was statistically significant, F= 8.761, df = 1, p < 05"
 
 ## Discussion
+Problems in the article itself, found on checking this page against it: The sub-section standard deviations in Table 2 cannot be right as printed: Identify Speaker is 91.8% (SD 2.7) against 74.5% (SD 5.1) with n = 14 and 37, which would give q of about 17, not the 3.68 reported. The LWPA mean total is 81.9 in the text and 81.1 in Table 2.
 
 ## Learner Variables
 - [Physical Well-Being](../learner-variables/physical-wellbeing.md) — predictor: learners who differ on it differ in outcomes
@@ -54,7 +55,7 @@ Experimental design with N = 51 first-year Ukrainian ESL students randomly assig
 - [Audio lessons training vocabulary from L1 to L2 yield better L1-to-L2 translation than traditional L2-to-L1 training](l1-to-l2-audio-training-improves-translation.md) — related
 - [Amount of listening time while active was not significantly related to End-of-Unit exam performance](listening-time-not-significantly-related-to-exam-score.md) — related
 - [The LWPA advantage on the End-of-Unit exam persists after removing oral comprehension scores](lwpa-advantage-persists-without-oral-comprehension.md) — a narrower finding that bears on this claim
-- [Treatment effect interacts with exam sub-section, with oral comprehension showing the largest LWPA advantage](lwpa-by-exam-subsection-interaction.md) — related
+- [The advantage of listening while physically active depended on the exam sub-section: significant for both oral comprehension sections and for translating from Ukrainian, not for the other five](lwpa-by-exam-subsection-interaction.md) — related
 - [ESL students using a spaced L2 vocabulary acquisition strategy with monthly incidental listening outperformed comparison students on the End-of-Experiment test](svas-spaced-listening-outperforms-comparison-end-of-experiment.md) — related
 - [The SVAS group outperformed the comparison group across oral comprehension and vocabulary rubrics, with the largest gaps in answering questions and translating from Ukrainian](svas-advantage-across-test-rubrics.md) — related
 - [Combining intentional and incidental vocabulary learning produces greater gains and better retention than either mode alone](combined-intentional-incidental-greater-gains.md) — related
@@ -62,4 +63,4 @@ Experimental design with N = 51 first-year Ukrainian ESL students randomly assig
 - [Active listening training produced a significantly larger vocabulary gain than traditional listening practice in fourth-grade students over eight weeks](active-listening-training-vocabulary-gain.md) — related
 - [Explicit instruction combined with an intentional learning environment produced higher self-reported receptive knowledge of target vocabulary in fifth-grade ESL learners than the same lesson taught by another teacher](explicit-instruction-intentional-learning-improve-vocabulary-reception.md) — related
 - [A Doer Effect is observed in the non-WEIRD sample: practice remains significantly related to exam scores while accounting for prior radio listening, whereas prior listening alone is not](doer-effect-radio-phone-uganda.md) — related
-- [Meaning-first vocabulary instruction significantly outperformed form-first instruction on post-test vocabulary acquisition and sentence-level use in Grade 4 bilingual learners (d = 1.37)](meaning-first-beats-form-first-posttest-vocabulary.md) — related
+- [Grade 4 bilingual learners taught vocabulary meaning-first scored higher than form-first peers on a self-report vocabulary mastery scale (d = 1.37)](meaning-first-beats-form-first-posttest-vocabulary.md) — related

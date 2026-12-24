@@ -67,3 +67,4 @@ The article reports, citing Dawson and Sutherland-Smith (2018) and Dawson et al.
 - [Student work from project-based research assignments showed lower Turnitin similarity percentages than work from literature-review assignments](prbl-lower-turnitin-similarity.md) — related
 - [ChatGPT writes essays of comparable quality to human authors, which markers rarely flag as AI-generated](chatgpt-essay-quality-equivalent-human.md) — a narrower finding that bears on this claim
 - [No evidence of cheating was found in either online open book assessment by Turnitin collusion review, marking for irrelevant answers, or score-pattern analysis](no-cheating-evidence-online-open-book-radiologic-pathology.md) — related
+- [Automated integrity indicators require corroboration, competent human review, reasons, and appeal; a detector score alone cannot establish authorship or intent](automated-indicators-require-corroboration-and-review.md) — related

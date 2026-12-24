@@ -46,7 +46,6 @@ Post-intervention between-group comparison on the dialogue skills assessment sca
 
 
 ## Related Claims
-- [Role-play instruction improved dialogue skills from pre-administration to post-administration among advanced-level learners of Arabic as a second language](role-play-improved-dialogue-skills-prepost.md) — related
+- [Advanced learners of Arabic as a second language scored higher on a dialogue skills scale after ten weeks of role-play instruction than before it](role-play-improved-dialogue-skills-prepost.md) — related
 - [The control group's mean dialogue skills score rose only slightly, from 6.04 to 9.09, with no statistically significant pre–post difference](control-group-no-significant-dialogue-gain.md) — related
 - [Low achievers taught through activity based learning significantly outscored low achievers taught traditionally on the speaking post-test](abl-low-achievers-speaking-posttest.md) — related
-- [Among the four dialogue skill standards, respect for others showed the highest post-administration mean and good listening the lowest](dialogue-standard-means-respect-highest-listening-lowest.md) — a narrower finding that bears on this claim

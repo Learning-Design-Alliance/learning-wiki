@@ -27,7 +27,7 @@ sources:
 > **Currency** · newest study 2020 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i?` Students taught with PBL+LBL performed significantly better on medical record writing assessments than students taught with LBL alone (RR = 3.44, 95% CI 2.94–3.93, P < .00001). [→ Liu CX 2020](#liu-cx-2020)
+`q3 i?` Students taught with PBL+LBL performed significantly better on medical record writing assessments than students taught with LBL alone (pooled estimate 3.44, 95% CI 2.94–3.93, P < .00001; the article labels it RR, but for a score it looks like a mean difference). [→ Liu CX 2020](#liu-cx-2020)
 
 ## Evidence
 
@@ -37,12 +37,12 @@ Liu CX, Ouyang WW, Wang XW, Chen D, Jiang ZL. (2020). Comparing hybrid problem-b
 
 `q3 · i?` · `quant-synthesis · r2`
 
-Meta-analysis of the 7 studies reporting the medical record writing assessment score, analyzed with a random effects model (I2 = 87%). The pooled relative risk favored PBL+LBL: "RR = 3.44, 95% CI: 2.94∼3.93".
+Meta-analysis of the 7 studies reporting the medical record writing assessment score, analyzed with a random effects model (I2 = 87%). The pooled estimate, which the article labels a relative risk although the outcome is a score, favored PBL+LBL: "RR = 3.44, 95% CI: 2.94∼3.93".
 
 > "Meta-analysis results indicated that the medical record writing assessment performance of students was significantly better in PBL + LBL group than in LBL group (RR = 3.44, 95% CI: 2.94∼3.93, P < .00001)"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The pooled score outcomes are printed as relative risks (4.84, 1.60, 3.44, 9.13), which test scores cannot give; their intervals are symmetric on the raw scale, so they are almost certainly mean differences mislabelled as RR.
 
 ## Related Claims
 

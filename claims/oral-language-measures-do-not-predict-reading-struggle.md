@@ -57,7 +57,6 @@ The guide's summary, in Recommendation 1's carry-out section, of studies contras
 - [A 1997 conference paper reports, citing Sticht, a positive correlation between preschool oral language skills and later reading achievement](oral-language-predicts-reading-achievement.md) — the general claim this finding bears on, with the studies behind it
 - [English-language measures of phonological processing, letter knowledge, and word and text reading validly identify which English learners need additional reading support](english-early-reading-measures-valid-screen-english-learners.md) — possibly the same claim (merge candidate)
 - [L2 oral language proficiency predicts reading comprehension more strongly than decoding skills](oral-proficiency-predicts-l2-reading-comprehension.md) — reports the opposite
-- Listening proficiency transfers to other language skills, including reading and writing, in second language learners — reports the opposite
 - [Cross-linguistic transfer is skill-specific: phonological awareness and print concepts are more likely to transfer across languages, while vocabulary and comprehension are more language-dependent](cross-linguistic-transfer-skill-specific.md) — related
 - [Adaptive routing and comprehension-based passage leveling structure the MAP Reading Fluency assessment](map-rf-adaptive-routing-and-passage-leveling.md) — related
 - [The best math-predicting model is specific to mathematics; reading requires a different model](math-model-specificity-reading.md) — related
@@ -65,7 +64,6 @@ The guide's summary, in Recommendation 1's carry-out section, of studies contras
 - [Sticht's Law holds that reading skill cannot exceed listening skill](sticht-law-reading-cannot-exceed-listening.md) — reports the opposite
 - [Phoneme awareness is a stronger predictor of reading development than rhyme awareness](phoneme-awareness-stronger-predictor-than-rhyme.md) — related
 - [A general oral language factor comprising syntax and vocabulary indicators significantly predicts reading comprehension in all grades 4–10, in models whose latent factors together account for 72%–99% of its variance](general-oral-language-factor-predicts-comprehension.md) — reports the opposite
-- The literature review reports multiple ways YouTube can support language learning, including listening skills, reading comprehension and learner autonomy — related
 - [Code-related skills remain important predictors throughout development even as oral language gains importance for comprehension](code-related-skills-remain-important-throughout.md) — related
 - [Heritage-language phonological, morphological, and comprehension skills transfer to learning to read in English](heritage-language-skills-transfer-english-literacy.md) — reports the opposite
 - [Foundational literacy components remain essential in bilingual contexts when coordinated across languages and supported by oral language development and cross-linguistic transfer](foundational-literacy-essential-in-bilingual-contexts.md) — reports the opposite

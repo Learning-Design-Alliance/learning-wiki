@@ -48,6 +48,5 @@ Subgroup correlational analysis among the 15 BL-arm participants using a validat
 - [Digital Literacy](../learner-variables/digital-literacy.md) — predictor: learners who differ on it differ in outcomes
 
 ## Related Claims
-- Teachers' feelings about online teaching during early COVID-19 showed near-zero, insignificant correlations with age and years of teaching experience — related
 - [State anxiety showed no significant correlation with summative OSCE performance](no-correlation-state-anxiety-osce-performance.md) — related
 - [Exploratory subgroup and correlation analyses show mostly no significant differences in benefit or experience scores by child and family characteristics](aac-perceptions-null-subgroup-associations.md) — related

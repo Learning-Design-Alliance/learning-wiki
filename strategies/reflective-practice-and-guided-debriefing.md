@@ -49,6 +49,7 @@ This strategy holds that the inclusion of reflective practice sessions, supervis
 - [Continuing professional development programmes tailored to personality disorder management, including short informal awareness sessions and simulation learning, should be evaluated for effectiveness.](pd-tailored-cpd-programmes.md)
 - [Use instructor-led reflective debriefing and role-play with standardized patients to prepare students for the transition to clinical training](debriefing-roleplay-clinical-transition-strategy.md)
 - [Extend empathy mapping with case discussion into clinical teaching for senior students and newly qualified nurses](empathy-maps-case-discussion-clinical-teaching-strategy.md)
+- [Reflect, inform, practice: a consultation sequence for early childhood teachers](reflect-inform-practice-classroom-consultation-sequence.md)
 
 ## Examples
 -

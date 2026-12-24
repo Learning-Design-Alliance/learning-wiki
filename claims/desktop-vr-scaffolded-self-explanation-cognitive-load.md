@@ -92,4 +92,4 @@ Bayesian estimation compared germane cognitive load between conditions. No meani
 - [Combined verbal+visual AI scaffolding lowers intrinsic cognitive load relative to verbal-only scaffolding, but not relative to no scaffolding](qookies-visual-scaffolding-lower-intrinsic-cognitive-load.md) — related
 - [Self-generation with feedback raises intrinsic, extraneous and overall cognitive load and lowers germane load compared to reading](generation-raises-cognitive-load-lowers-germane.md) — related
 - [VR shows substantial but mixed cognitive effects, with non-significant results when instructional design fails to manage task complexity or cognitive load](vr-cognitive-effects-mixed-under-poor-design.md) — a broader claim this one bears on
-- [Students in the multi-sensory VR condition reported higher engagement than traditionally instructed students, without excessive cognitive load](vr-multisensory-engagement-cognitive-load.md) — related
+- [Students in the multi-sensory VR condition had higher engagement scores than traditionally instructed students, without excessive perceived cognitive load](vr-multisensory-engagement-cognitive-load.md) — related

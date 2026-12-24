@@ -48,4 +48,3 @@ Same confirmatory SEM path analysis of arithmetic calculation (N = 170 adults, M
 - [Math anxiety impairs numeracy primarily through working memory, with no significant indirect effect through number processing](ma-wm-pathway-numeracy.md) — related
 - [The relative strength of MA's pathways varies by mathematical task type: WM dominates for numeracy, both WM and number processing operate for arithmetic](ma-pathways-vary-by-task-type.md) — a broader claim this one bears on
 - [Working memory and symbolic number processing are both linked to adult arithmetic and numeracy, replicating prior research](wm-np-predict-adult-math.md) — related
-- The article proposes three candidate explanations for the ANS-math link — foundational mapping to symbols, arithmetic difficulty, and reduced engagement with math anxiety — but cannot adjudicate among them — related

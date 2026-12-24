@@ -17,7 +17,7 @@ sources:
 # DeepSeek-R1-assisted PBL curriculum for glaucoma clerkship
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 3 claims (3 for) · 1 study (1 causal), `q3` · 1 of 1 report an effect size · 3 claims rest on one study
+> **Evidence** · 2 claims (2 for) · 1 study (1 causal), `q3` · 1 of 1 report an effect size · 2 claims rest on one study
 
 ## Description
 A two-week glaucoma teaching intervention in which fourth-year students used the DeepSeek-R1 model within PBL: preclass AI-supported case preparation, simulated patient consultations, in-class group discussion of AI-generated diagnostic results, and collaborative summary writing. The same instructor and textbook were used for both groups, and "The two groups received the same amount of instruction time." Faculty reviewed AI content before class.
@@ -42,7 +42,6 @@ A two-week glaucoma teaching intervention in which fourth-year students used the
 
 - [PBL-DeepSeek students achieve higher theoretical examination scores than traditionally taught students in a glaucoma clerkship](../claims/deepseek-pbl-higher-theory-scores-glaucoma.md) [+M]
 - [PBL-DeepSeek students show higher Mini-CEX clinical competence across all seven domains than traditionally taught students](../claims/deepseek-pbl-minicex-clinical-gains.md) [+M]
-- [Students in the PBL-DeepSeek group report high satisfaction and would continue using the approach, but a minority worry about AI accuracy](../claims/deepseek-pbl-satisfaction-and-accuracy-concerns.md) [+W]
 
 ## Sequence
 <!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->

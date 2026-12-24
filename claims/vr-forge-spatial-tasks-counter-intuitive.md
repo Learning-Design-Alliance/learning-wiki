@@ -43,7 +43,7 @@ From the VR Forge user study discussion, supported by qualitative comments (e.g.
 
 
 ## Related Claims
-- [Domain experts rated the VR Forge authoring tool positively, with all aspect means above the neutral value and significant differences from neutral](vr-forge-study-positive-ratings.md) — related
+- [Seventeen participants without VR expertise rated the VR Forge authoring tool above neutral on ease of use, workflow and efficiency](vr-forge-study-positive-ratings.md) — related
 - [VR Forge and IN Tiles showed no significant difference in ease of use but differed significantly in workflow, with VR Forge rated lower](vr-forge-vs-in-tiles-comparison.md) — related
 - [Laymen authors rate the IN-Tiles immersive authoring toolkit significantly above neutral on all evaluation aspects, with a short familiarization time](in-tiles-laymen-ratings-above-neutral.md) — related
 - [Copying, saving, and deleting VR nuggets one at a time was reported as inefficient in VR Forge](vr-forge-batch-operations-inefficient.md) — related

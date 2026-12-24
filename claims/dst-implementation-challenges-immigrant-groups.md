@@ -52,4 +52,3 @@ The review's abstract synthesizes challenges across the nine included studies: "
 - [AI curricular integration is constrained by four barrier domains: infrastructure deficiencies, financial costs, data privacy concerns, and faculty digital readiness gaps, varying by institutional resource level](socio-technical-barriers-ai-curricula.md) — a broader claim this one bears on
 - [Digital storytelling interventions increased HPV vaccination awareness and intentions among immigrant mother groups](dst-increased-hpv-vaccination-intent-immigrant-mothers.md) — related
 - [Digital storytelling supported mental health recovery, empowerment, and community dialogue among immigrant and refugee groups](dst-mental-health-recovery-empowerment.md) — related
-- [Metaverse adoption in education and finance faces challenges including cybersecurity, legislation needs, and digital divide issues](metaverse-challenges-cybersecurity-digital-divide.md) — related

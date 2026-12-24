@@ -46,6 +46,5 @@ Methods-section fabrication result: patient CT angiography datasets were reconst
 
 
 ## Related Claims
-- Blister-like dilations can be placed at different sites — the trunk, the root of the branch, or the left branch — on the same anatomical vascular model — related
 - [A desktop-3D-printed hollow elastic vascular model produces blister-like aneurysm dilations with maximum diameters of 5 to 10 mm under pulsatile flow](dynamic-blister-like-bulging-simulated-pulsatile-flow.md) — related
 - [FDM-printed phantoms showed smaller mean shape difference from the STL model (0.53 ± 0.46 mm) than PolyJet phantoms (0.98 ± 0.55 mm), with all measurements within limits of agreement](fdm-polyjet-phantom-accuracy-bland-altman.md) — related

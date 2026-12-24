@@ -67,10 +67,9 @@ The review's meta-aggregation (Table 4, Category 5) includes the finding 'Virtua
 - [Patients experience healthcare professionals as competent in digital counselling when they can efficiently provide digital support and solve technological problems](patients-experience-hcp-competence-efficient-digital-support.md) — related
 - [Patients experience healthcare professionals as competent in digital counselling when they establish a reciprocal relationship built on trust, listening, and a comfortable atmosphere](patients-experience-hcp-competence-reciprocal-relationship.md) — related
 - [Caregivers want information about the disease, specific patient care, and how to be a caregiver](caregiver-information-needs-disease-care-caregiving.md) — related
-- Nurse-led telecare and telemedicine improve communication, self-management, and continuity of care in biologics therapy — related
-- GPs widely believe evidence must be integrated with clinical experience and tailored to individual patients — related
 - [Student nurses applied the seven CoRT critical thinking tools when delivering health talks to patients](cort-tools-applied-in-nursing-health-talks.md) — related
 - [Patient experience competencies prioritize patient-centered technology use, digital literacy, privacy awareness, and empowering patients through technology](patient-experience-digital-health-competencies.md) — related
 - [Periodic nurse contact, monitoring and ongoing dialogue encouraged participants to persist with ULT during up-titration](ongoing-dialogue-monitoring-encouraged-persistence.md) — related
 - [Health professionals experienced in patient education describe sensitivity to patients' interests and learning needs and the ability to tailor education to each patient as the hallmarks of an expert educator](sensitivity-and-individualization-hallmarks-expert-patient-educator.md) — related
 - [Factor II patients hold a self-empowered interpretive perspective, wanting detailed information and full expression of preferences](interpretive-self-empowered-perspective.md) — related
+- [Patients who tried an early endometriosis education game wanted it to address not being believed by professionals, as well as more treatment information](endometriosis-game-patient-feedback-not-being-believed.md) — related

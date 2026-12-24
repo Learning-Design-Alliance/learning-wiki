@@ -51,10 +51,10 @@ Quasi-experiment with pretest-posttest control group design; 60 first-semester v
 - [Experimental-group students outperformed control-group students on post-test feedback literacy after CEA implementation](cea-improved-feedback-literacy.md) — a narrower finding that bears on this claim
 - [Experimental-group students outperformed control-group students on post-test speaking performance after CEA implementation](cea-improved-speaking-performance.md) — a narrower finding that bears on this claim
 - [AI-peer integrated feedback produces significantly higher posttest affective engagement than conventional peer feedback in EFL writing](ai-peer-feedback-higher-affective-engagement.md) — related
-- Learning method significantly influences conceptual understanding and learning independence simultaneously in physics learning — related
 - [Group dynamics-oriented instruction significantly improves Iranian EFL learners' speaking ability](gdoi-improves-speaking-ability-iranian-efl.md) — related
 - [Introducing regular formative self-assessment significantly improves EFL learners' self-efficacy in a quasi-experimental institute setting](self-assessment-improves-efl-self-efficacy.md) — related
 - [Self-assessment has a significant simultaneous effect on students' independence and writing competence together](self-assessment-simultaneous-effect-manova.md) — related
 - [Integrating dynamic speaking assessments with standardized criterion-referenced assessments significantly improves post-test performance](integrated-dynamic-standardized-assessment-improves-post-cra.md) — related
 - [MAR-assisted STEM-based learning differs significantly from conventional learning on scientific literacy and achievement simultaneously (multivariate effect)](mar-stem-multivariate-difference.md) — related
-- [Formative assessment produced a significant multivariate effect on EFL students' motivation at Time 3 but not at Time 2](fa-motivation-multivariate-effect-time3-not-time2.md) — related
+- [EFL students' self-reported motivation differed significantly between formative-assessment and conventional classes at Time 3 but not at Time 2](fa-motivation-multivariate-effect-time3-not-time2.md) — related
+- [One-way MANOVA shows the integrated instructional approach has a simultaneous, statistically significant effect on both critical thinking and literary appreciation](manova-joint-effect-reflective-collaborative.md) — related

@@ -10,10 +10,10 @@ generated:
 evidence_strength: moderate
 newest_evidence: 2026
 sources:
-  - id: li-p-2026
+  - id: pei-et-al-2026
     resource: "https://doi.org/10.2196/77728"
-    title: "Li P, Taoyu J, Yaxin L, Xiao-li P, Muzi L, Haoying D. (2026). Evaluation of the Bridge-in, Objective, Preassessment, Participatory Learning, Postassessment, and Summary–Based Instructional Model in Disaster Nursing: Quasi-Experimental Study. JMIR Medical Education. https://doi.org/10.2196/77728"
-    author: Li P, Taoyu J, Yaxin L, Xiao-li P, Muzi L, Haoying D.
+    title: "Pei, L., Jia, T., Liu, Y., Pang, X.-l., Li, M., & Dou, H. (2026). Evaluation of the Bridge-in, Objective, Preassessment, Participatory Learning, Postassessment, and Summary–Based Instructional Model in Disaster Nursing: Quasi-Experimental Study. JMIR Medical Education. https://doi.org/10.2196/77728"
+    author: "Pei, L., Jia, T., Liu, Y., Pang, X.-l., Li, M., & Dou, H."
     q: 2
     i: "?"
     kind: causal
@@ -27,13 +27,13 @@ sources:
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Wilcoxon signed-rank tests revealed significant within-group pretest-to-posttest improvements in all three groups (all P<.001, r=0.874). [→ Li P 2026](#li-p-2026)
+`q2 i?` Wilcoxon signed-rank tests revealed significant within-group pretest-to-posttest improvements in all three groups (all P<.001, r=0.874). [→ Pei et al. 2026](#pei-et-al-2026)
 
 ## Evidence
 
-### Li P 2026
+### Pei et al. 2026
 
-Li P, Taoyu J, Yaxin L, Xiao-li P, Muzi L, Haoying D. (2026). Evaluation of the Bridge-in, Objective, Preassessment, Participatory Learning, Postassessment, and Summary–Based Instructional Model in Disaster Nursing: Quasi-Experimental Study. JMIR Medical Education. https://doi.org/10.2196/77728
+Pei, L., Jia, T., Liu, Y., Pang, X.-l., Li, M., & Dou, H. (2026). Evaluation of the Bridge-in, Objective, Preassessment, Participatory Learning, Postassessment, and Summary–Based Instructional Model in Disaster Nursing: Quasi-Experimental Study. JMIR Medical Education. https://doi.org/10.2196/77728
 
 `q2 · i?` · `causal · r1`
 
@@ -46,5 +46,4 @@ Within-group pretest-posttest paired comparisons using Wilcoxon signed-rank test
 
 ## Related Claims
 - [Self-reported disaster nursing competency rose more in a BOPPPS-based blended disaster-nursing elective than with no disaster-nursing instruction, but not significantly more than in the same elective taught by lecture](boppps-blended-teaching-disaster-nursing-competency-gains.md) — related
-- Both groups improved significantly from pretest to posttest, and the experimental group's posttest scores significantly exceeded the control group's — related
-- Both experimental and control students showed significant pre-to-post gains on the Newton's Laws achievement test — related
+- [Rubric scores rose significantly from pretest to posttest in all five competency dimensions under both PBL and conventional instruction](within-group-gains-both-instructional-approaches.md) — related

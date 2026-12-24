@@ -52,6 +52,7 @@ The article recommends using social media messaging and group tools — WhatsApp
 - [Student-produced social-media science-communication posts as a mandatory concluding activity](student-social-media-scicomm-posts-strategy.md)
 - [Personal guidance of course participants by email or MMS, including discussion of real practice cases with photographs](email-mms-personal-guidance-cme.md)
 - [Use closed Facebook groups as a low-cost, accessible venue for vlog-based peer feedback where an LMS is unaffordable](facebook-groups-low-cost-peer-feedback-speaking.md)
+- [Use WhatsApp-based chatbot learning media to enhance virus-material understanding and strengthen the Pancasila student profile](whatsapp-chatbot-media-virus-profile-strategy.md)
 
 ## Examples
 -

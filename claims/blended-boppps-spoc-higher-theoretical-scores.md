@@ -67,7 +67,8 @@ Baseline homogeneity check in the same randomized study: pre-training theoretica
 ## Related Claims
 - [Blended BOPPPS–SPOC training produced significantly shorter operation time than traditional teaching in simulated skills assessment](blended-boppps-spoc-shorter-operation-time.md) — related
 - [Medical imaging interns receiving the SPOC-based blended package achieve higher department-specific end-of-rotation examination scores than controls, with a more modest absolute difference](spoc-blended-package-higher-end-of-rotation-exam.md) — related
-- [Trainees in the blended BOPPPS–SPOC group reported high contentment with the teaching strategy](high-satisfaction-blended-boppps-spoc-training.md) — related
 - [Fifth-year medical students taught with the SPOC&TBL blended model scored significantly higher on comprehensive analysis questions than conventionally taught peers](spoc-tbl-higher-comprehensive-analysis-scores.md) — related
 - [Neurology residents taught with an ADDIE-based flipped classroom scored significantly higher on theoretical knowledge and clinical skills assessments than residents taught with traditional PBL/CBL/LBL methods](addie-flipped-classroom-higher-theory-skill-scores-neurology-residents.md) — related
 - [Fifth-year medical students taught with BOPPPS combined with Rain Classroom scored significantly higher on a nephrology final examination than students taught by traditional lecture](boppps-rain-classroom-higher-nephrology-exam-scores.md) — related
+- [NICU nurses trained in stoma care with SPOC + BOPPPS scored higher on a theoretical knowledge test than nurses taught by traditional lectures (F = 32.537, P < 0.001)](spoc-boppps-higher-theoretical-knowledge-nicu-stoma.md) — related
+- [NICU nurses trained in stoma care with SPOC + BOPPPS reported higher self-efficacy in clinical assessment, relationships and education, and teamwork than lecture-taught nurses](spoc-boppps-self-efficacy-three-dimensions.md) — related

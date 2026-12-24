@@ -58,16 +58,16 @@ Randomized experiment in one urban middle school: 38 students in grades 6–8 ra
 - [Repeated peer reading did not produce transferable fluency gains on the AIMSweb posttest for most struggling adolescent readers](repeated-reading-no-fluency-transfer-adolescents.md) — related
 - [The relationship between reading fluency and comprehension was inconsistent among struggling adolescent readers in both groups](inconsistent-fluency-comprehension-relationship.md) — related
 - [In a large RCT (n = 871), Fusion Reading produced a small significant effect on word reading efficiency (Glass Δ = 0.11) but no significant differences on reading comprehension measures](fusion-striving-readers-rct-small-effects.md) — related
-- ECHOS teachers significantly improved their PreSCOT scores in predicting, investigating, and evaluating across the year while control teachers did not — related
 - [Anticipatory reading guides significantly improve reading comprehension scores for third-grade struggling readers compared to traditional instruction.](anticipatory-reading-guides-improve-third-grade-comprehension.md) — related
 - [The timing and organization of remediation programs were not related to participants' learning growth, and gains were largest in higher grades](timing-organization-null-higher-grades-larger.md) — related
 - [A smaller proportion of Tier 3 students than hoped met benchmarks for adequate response, and proportions did not differ from typical school instruction](tier3-adequate-response-proportions-not-different.md) — related
 - [Reading interventions for struggling readers in Grades 4–12 yield a smaller mean effect of 0.21 on standardized, norm-referenced measures](standardized-measures-mean-effect-0-21.md) — related
 - [One-to-one and small-group tutoring programs improve reading outcomes for secondary struggling readers](secondary-tutoring-reading-programs-effective.md) — reports the opposite
 - [STARI improved word recognition, morphological awareness, and efficiency of basic reading comprehension among struggling adolescent readers](stari-itt-gains-word-recognition-morphology-efficiency.md) — reports the opposite
-- [Tier 2 RtI reading interventions produce statistically significant gains in word reading and related skills](tier2-reading-interventions-effective.md) — related
+- [Two reviewed Tier 2 RtI reading programmes reported higher word-reading scores after instruction, but one group already led at pretest and the other's gains were measured against its own pretest](tier2-reading-interventions-effective.md) — related
 - [The multicomponent reading intervention showed no significant main effect on end-of-year reading comprehension relative to control](no-main-treatment-effect-mcri-comprehension.md) — related
 - [At-risk readers who received the intervention narrowed the fluency gap with typically reading peers only marginally](tier2-intervention-fluency-gap-narrowed-typical-readers.md) — related
 - [The Tier-2 intervention produced a small improvement in reading fluency relative to delayed intervention control in Grade 3 at-risk readers](tier2-intervention-small-reading-fluency-gain-grade3.md) — related
 - [Interventions for struggling readers in the 1930s were universally successful in raising reading grade-equivalent scores regardless of approach](1930s-interventions-universally-raised-ge-scores.md) — reports the opposite
 - [A yearlong Tier 2 reading intervention produced small overall advantages over comparison instruction for sixth-grade struggling readers (median d = +0.16)](tier2-middle-school-reading-small-effects.md) — related
+- Students across all groups significantly improved recognition speed between Week 10 and Week 18, while the Time effect on accuracy was not significant — related

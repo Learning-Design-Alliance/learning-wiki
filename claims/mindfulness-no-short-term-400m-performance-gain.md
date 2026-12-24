@@ -36,7 +36,7 @@ sources:
 
 ## Subclaims
 `q3 i?` No significant time × group interactions were detected in 400 m swim time or mean velocity (F = 3.932 and 2.383, p = 0.057 and 0.134). [→ Sifi 2026](#sifi-2026)
-`q3 i?` Main effects of time were significant for 400-m swim time and mean velocity, indicating both groups improved slightly, with trivial within-group effect sizes in the EG. [→ Sifi 2026 (2)](#sifi-2026-2)
+`q3 i?` Main effects of time were significant for 400-m swim time and mean velocity, but within groups only the EG's times changed significantly (p = 0.002), by a trivial amount (d = 0.035); the control group's did not (p = 0.513). [→ Sifi 2026 (2)](#sifi-2026-2)
 
 ## Evidence
 
@@ -61,9 +61,11 @@ Same ANOVA model: significant main effects of time for both performance variable
 > "A significant main effect of time was observed for 400-m swim time (F = 8.521, p = 0.007, η²p = 0.233, both large) and mean velocity (F = 5.362, p = 0.028, η²p = 0.161, both large)."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The article prints η²p = 123 for the swim-time interaction (evidently 0.123).
 
 ## Related Claims
 - [A three-week pre-swim mindfulness program was followed by larger gains in self-reported basic and psychosomatic mental skills than standard training in youth swimmers](mindfulness-gains-basic-psychosomatic-skills-swimmers.md) — related
 - [The mindfulness group showed higher mean HRpeak and RPE across training sessions but markedly lower intra-subject and inter-session variability than controls](mindfulness-lower-internal-load-variability-swimmers.md) — related
-- [Cognitive mental skills improved more in the mindfulness group than controls after baseline-adjusted analysis, but controls also improved substantially](mindfulness-cognitive-skills-ancova-swimmers.md) — related
+- [Self-rated cognitive mental skills were higher in the mindfulness group than in controls after adjusting for a large baseline difference, but controls' ratings also rose substantially](mindfulness-cognitive-skills-ancova-swimmers.md) — related
+- [Exploratory sex-based subgroup analyses found no significant group × sex interactions for any outcome](sex-subgroup-analyses-non-significant.md) — related
+- [200-m freestyle performance improved in both groups over 10 weeks, with no significant group × time interaction attributable to the intervention](swim-performance-both-groups-no-interaction.md) — related

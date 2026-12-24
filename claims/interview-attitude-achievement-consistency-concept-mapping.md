@@ -66,4 +66,3 @@ Within the same interview analysis, the authors note that "Despite all the inter
 ## Related Claims
 - [Undergraduate students taught circular and rotational motion with concept mapping achieved significantly higher post-test scores than students taught with tutorial sheets](concept-mapping-outperforms-tutorial-sheets-achievement.md) — related
 - [Descriptive post-test means numerically favoured the spider concept mapping group, though not significantly](spider-concept-map-descriptive-mean-advantage.md) — related
-- No significant difference in achievement between male and female students taught basic science with concept mapping — related

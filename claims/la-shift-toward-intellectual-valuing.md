@@ -46,5 +46,4 @@ Qualitative analysis of LA teaching reflections across Fall 2012 and Winter 2013
 
 ## Related Claims
 - [The shift toward intellectual valuing co-occurred with more detailed attention to student thinking](valuing-shift-co-occurs-attention-student-thinking.md) — related
-- Novice teachers in the SPU LA Program instantiate all three ways of valuing student ideas — a broader claim this one bears on
 - [STEM PLC participation increases teachers' deliberation about students' mathematics or science thinking and shifts instruction toward attention to student reasoning and diverse problem-solving modes](stem-plc-instructional-practice-shifts.md) — related

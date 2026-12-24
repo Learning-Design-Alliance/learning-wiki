@@ -49,6 +49,5 @@ In the same randomized trial of 78 students tested on a separate cadaver, "There
 - [Students trained on a cadaver reported higher satisfaction with the training than students trained on a manikin](cadaver-training-higher-satisfaction.md) — related
 - [Manikin and cadaver training models produced similar time to successful endotracheal intubation in fourth-year medical students tested on a cadaver](cadaver-vs-manikin-similar-time-to-eti.md) — related
 - [Percentage of glottic opening achieved did not differ significantly between cadaver- and manikin-trained students](cadaver-vs-manikin-pogo-null.md) — related
-- Students rating themselves extremely confident after training demonstrated decreased time to successful ETI, but only four students chose this rating — related
 - [Cumulative endotracheal intubation experience is associated with increased first attempt success among emergency medicine trainees after adjustment for device, indication, and airway difficulty](cumulative-eti-experience-increases-first-attempt-success.md) — related
 - [Just-in-time simulation training immediately before the procedure improves first-attempt intubation success and reduces attempt duration](jitt-improves-first-attempt-intubation-success.md) — related

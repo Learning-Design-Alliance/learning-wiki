@@ -45,6 +45,6 @@ Post hoc pairwise comparison from the self-efficacy ANCOVA in the same 102-parti
 
 ## Related Claims
 - [Self-directed GenAI use does not significantly differ from traditional instruction on posttest GenAI literacy](self-directed-genai-no-literacy-gain.md) — related
-- [Teacher-guided GenAI use yields higher adjusted posttest Teaching Self-efficacy than both comparison groups, with a modest effect](teacher-guided-genai-higher-self-efficacy.md) — related
-- [Teacher-guided GenAI use yields higher adjusted posttest GenAI literacy than both self-directed GenAI use and traditional instruction](teacher-guided-genai-higher-literacy.md) — related
+- [Pre-service teachers in a class given teacher-guided GenAI use reported higher adjusted posttest Teaching Self-efficacy than both comparison classes, a modest difference](teacher-guided-genai-higher-self-efficacy.md) — related
+- [Pre-service teachers in a class given teacher-guided GenAI use had higher adjusted GenAI literacy test scores than classes with self-directed GenAI use or traditional instruction](teacher-guided-genai-higher-literacy.md) — related
 - [No statistically significant difference between the CALL group and the MALL group on motivation, anxiety, or self-efficacy](no-call-mall-difference-psychological-gains.md) — related

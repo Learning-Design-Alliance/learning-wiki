@@ -58,7 +58,6 @@ One-way ANCOVAs (baseline mindset covariate) comparing intervention (n = 72) and
 - [Learning biologically primary words is rated as more enjoyable and more interesting than learning biologically secondary words](primary-words-more-enjoyable-interesting.md) — related
 - [Adults recall more biologically primary knowledge words than biologically secondary knowledge words in a paired vocabulary learning task](primary-words-recalled-better-than-secondary-words.md) — related
 - [Field experiment: strategic mindset intervention benefited academically prepared students' strategy use, with no significant benefit detected for average or lower-performing students](strategic-mindset-field-intervention-moderated-by-preparedness.md) — related
-- The TextNow programme produced no statistically significant difference in enjoyment of reading or motivation to read compared with the comparison group — related
 - [The difference between groups in finding the training method enjoyable and effective was not statistically significant](pechakucha-enjoyable-effective-null.md) — a narrower finding that bears on this claim
 - [Adult learners show no statistically significant difference in recall performance across the four learning conditions](ai-synthetic-video-no-recall-difference.md) — related
 - [Perseverance benefits of a mindset intervention were significant only early in a challenging task and largest for students with pre-existing fixed mindsets](intervention-perseverance-benefits-limited-to-early-questions.md) — related
@@ -68,3 +67,5 @@ One-way ANCOVAs (baseline mindset covariate) comparing intervention (n = 72) and
 - [A growth mindset reading–writing intervention significantly enhances growth mindset beliefs in primary school children aged 10–12.](growth-mindset-reading-writing-raises-mindset-beliefs-primary.md) — related
 - [Neither the growth mindset reading–writing intervention nor the praise-for-effort intervention had a significant main effect on retention or transfer performance in primary school children.](mindset-praise-no-learning-performance-effect-primary.md) — related
 - [No significant media type or segmentation effects on Interest/Enjoyment, which was rated high across all experimental conditions](no-media-segmentation-effect-interest-enjoyment.md) — related
+- [The modeling intervention did not significantly change reported strategy use, task performance, self-efficacy, or utility beliefs](modeling-video-no-effects-strategy-use-performance.md) — related
+- [A video and writing task meant to raise control, value and enjoyment raises 7th graders' self-reported control but not their self-reported value or enjoyment](control-value-video-writing-manipulates-control-not-value.md) — related

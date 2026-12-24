@@ -69,4 +69,4 @@ From the same stakeholder thematic analysis: stakeholders felt simulation-based 
 - [Prenatal clinicians describe inadequate, generic, and disengaging TIC training relying heavily on self-directed learning](inadequate-generic-tic-training-prenatal.md) — related
 - [LEDs reported low initial confidence in acute medical scenarios and named staff shortages, workload and absence of dedicated learning time as barriers to attending teaching](led-low-initial-confidence-attendance-barriers.md) — a narrower finding that bears on this claim
 - [Participants recommend embedding simulation in curricula with structured goals, protected time and tailored facilitator feedback](simulation-curriculum-integration-protected-time-feedback.md) — related
-- [Low uptake and brief use of e-learning materials limit their measured impact, and can be enhanced by reminders, protected study time and support mechanisms](elearning-uptake-barriers-and-enhancers.md) — related
+- [Low uptake and brief use of e-learning may explain its lack of measured benefit; prior studies suggest reminders, protected study time and faculty support raise use](elearning-uptake-barriers-and-enhancers.md) — related

@@ -42,7 +42,7 @@ Reported finding of the three-factor between-subjects experiment manipulating in
 > "The findings indicate that animation was overall beneficial to retention, while for transfer, only learners studying collaboratively benefited from animated over static graphics."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: abstract only
 
 ## Related Claims
 - [Animation is overall beneficial to retention compared with static graphics in multimedia instruction about dynamic systems](animation-benefits-retention-over-static-graphics.md) — related

@@ -65,5 +65,4 @@ Item-difficulty analysis of Experiment II using first-recall correctness values 
 
 ## Related Claims
 - [Experiment I: items missed on a first test trial retained associative strength, favoring incremental theory](experiment-one-missed-items-retained-strength.md) — related
-- Percentage repetition of correct responses was below 100% in a group measured before and after — related
 - [Items are more likely to be learned in shorter lists: 75% correct in a five-item list versus 59% in a ten-item list](list-length-effect-five-versus-ten-item-lists.md) — related

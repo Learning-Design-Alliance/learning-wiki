@@ -45,9 +45,9 @@ The review reports the Iyengar and Lepper (1999) experiments, in which children 
 
 
 ## Related Claims
-- The GAP correlates with an independent performance-based persistence measure and with physics post-test scores, supporting construct validity — related
 - [In a self-regulated solving phase, S JOSs predicted solving success and AS and NS JOSs predicted effort regulation](exp3-s-jos-predictive-self-regulated-solving.md) — related
 - [S JOSs were discriminating but not predictive of later solving success in Experiments 1 and 2](s-jos-not-predictive-of-solving.md) — related
 - [In Experiment 2, assessment condition differentially affected pupils' anagram difficulty choice, with easier anagrams chosen under grading conditions](assessment-condition-affects-anagram-choice.md) — related
 - [Highly motivated subjects perform worse than moderately motivated subjects on anagram solving](overmotivation-worse-anagram-performance.md) — related
 - [Offering choice over instructionally incidental features increased children's liking of the activity](cordova-lepper-1996-choice-liking.md) — a narrower finding that bears on this claim
+- [Elementary students given tasks set in their own interests reported more interest in the learning content than students given magnetism tasks, a difference accounted for by interest in the task context](context-personalization-increases-interest-learning-content.md) — related

@@ -48,6 +48,7 @@ Teachers encouraged growth mindsets both explicitly and implicitly. Explicitly, 
 - [Teachers enact agency-building instruction through five moves: valuing strengths, fostering autonomy, encouraging initiative, reinforcing growth mindset, and modeling metacognition](five-teacher-moves-build-el-agency.md)
 - [Modeling a Growth Mindset](modeling_a_growth_mindset.md)
 - [Cultivate mathematics belonging by publicly recognizing every student as a mathematical thinker](mathematics-belonging-recognition-practices.md)
+- [Embed growth mindset principles across the educational ecosystem—teachers emphasize mastery goals and effort, institutions recognize improvement](embed-growth-mindset-across-educational-ecosystem.md)
 
 ## Examples
 -

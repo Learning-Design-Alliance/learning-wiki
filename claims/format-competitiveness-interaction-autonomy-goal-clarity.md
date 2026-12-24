@@ -61,7 +61,7 @@ Same interaction analysis: the format × competitiveness interaction was also si
 > "signiﬁcance for eGameFlow dimensions of Autonomy [F (1,138) /equals 4.137, p /equals 0.044, ηc /equals 0.029] and Goal Clarity [F (1,138) /equals 6.304, p /equals 0.013, η2 /equals 0.044]"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The prose reports the competitiveness effect on test scores as F(1,138) = 35.45, p = 0.01; Table 4 shows 35.45 is the sum of squares and F is 8.06.
 
 ## Related Claims
 - [Affective flow dimensions of challenge and immersion did not reach significance in the trivia-format game-based learning study](affective-flow-dimensions-not-significant-trivia-gbl.md) — related

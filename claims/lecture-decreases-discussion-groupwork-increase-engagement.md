@@ -54,10 +54,8 @@ Proportion of class time devoted to group work 0.04 0.01 **"
 - [Faculty-signaled classroom climate relates to engagement: courses where instructors treat no question as too elementary and own responsibility for student success show more engaged students](faculty-climate-signals-engage-students.md) — related
 - [Evidence that classroom network structure relates to course outcomes under interactive pedagogies is mixed](mixed-evidence-network-density-course-outcomes.md) — related
 - [The author proposes that students in flipped classes perceive less learning because they experience difficulty during class-time problem solving, whereas lecture students perceive understanding while following lectures](difficulty-in-class-lowers-perceived-learning.md) — related
-- The authors hypothesize, but do not yet test, that student-centered guest lecturing promotes more engagement than traditional guest lecturing and that perceived engagement translates into active engagement behavior — related
-- [Class time in the flipped model was devoted to active learning activities rather than lecturing](flipped-class-time-active-learning-activities.md) — a narrower finding that bears on this claim
 - [Faculty report spending significantly more time on lecture than any other classroom practice in their largest courses, though average lecture time is below 50%.](lecture-dominates-classroom-time.md) — related
-- [Intervention increases behavioral engagement: voluntary responses, evidence-referencing, and discussion time](genai-cbl-behavioral-engagement.md) — related
+- [Classes taught with GenAI-assisted progressive-disclosure CBL showed more voluntary responses, evidence-referencing and discussion time than static-CBL classes in a nonrandomized comparison](genai-cbl-behavioral-engagement.md) — related
 - [Instructors in traditional fixed-seat classrooms report more lecture than those in classrooms designed to accommodate group work](fixed-seat-classrooms-more-lecture.md) — related
 - [Generative-instruction classes spend a significantly greater proportion of class time on higher-order cognitive skill questions than active-instruction classes](generative-instructors-more-time-on-hocs.md) — related
 - [Students perceived the problem-based fundamental nursing curriculum as predominantly lecture-based despite its problem-based design intention](students-perceived-pbln-as-lecture-based.md) — related
@@ -65,3 +63,4 @@ Proportion of class time devoted to group work 0.04 0.01 **"
 - [Flipped classroom techniques with video lectures were reported by one teacher to improve engagement and learning outcomes](flipped-classroom-video-lectures-report-improvement.md) — a narrower finding that bears on this claim
 - [Modern physics courses are predominantly lecture-based (74.9%) with low adoption of interactive pedagogical approaches](modern-physics-pedagogy-lecture-dominant-low-interactivity.md) — related
 - [Instructors adopt random call to hold students accountable for engaging in cognitive work during class](random-call-accountability-rationale.md) — related
+- [Students in a flipped class reported higher engagement than students in a lecture-based class on every engagement subscale, including cognitive engagement (d = 5.04) and engagement with teachers (d = 6.55)](flipped-classroom-heses-engagement-domains.md) — a narrower finding that bears on this claim

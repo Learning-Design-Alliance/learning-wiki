@@ -13,7 +13,7 @@ generated:
 # Learning Disabilities Spelling Scale (LDSS)
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · no claims cited
 
 ## Description
 A 32-item teacher-rated scale developed by Alamri for profiling and monitoring visual-orthographic and phonetic spelling skills in primary students with learning disabilities.
@@ -22,7 +22,6 @@ A 32-item teacher-rated scale developed by Alamri for profiling and monitoring v
 <!-- A programme's own frameworks, tools, indicators and instruments, as its sources describe them -->
 
 ### Claims
-- [The LDSS two-factor model (visual and phonetic spelling) achieved acceptable fit and significant factor loadings, supporting the scale's reliability](../claims/ldss-two-factor-structure-validated.md) [+M]
 
 ## Related Products and Programmes
 -

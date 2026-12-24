@@ -49,6 +49,7 @@ The article demonstrates a pre-intervention qualitative design: demonstrating a 
 
 - [Mitigations for delivering virtual surgical skills courses: facilitators, re-playable demonstrations, and connectivity safeguards](virtual-course-technical-mitigations-strategy.md)
 - [Phase 4 qualitative assessment of instrument acceptability through interviews and focus groups with four stakeholder groups](cpd-instrument-acceptability-interviews-focus-groups.md)
+- [Engage students, teachers, curriculum specialists, and technology specialists in a four-stage framework-development process before intervention design](four-stage-stakeholder-framework-development-strategy.md)
 
 ## Examples
 -

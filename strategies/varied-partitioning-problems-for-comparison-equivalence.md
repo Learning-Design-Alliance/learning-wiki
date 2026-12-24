@@ -53,4 +53,4 @@ Teachers help children compare fractional parts and explore equivalence by tryin
 -
 
 ## Key Sources
-- The Conceptual Basis for Fractions. (2011). Developed at least in part with Federal funds from the U.S. Department of Education under contract number ED-PEP-11-C-0068. https://creativecommons.org/licenses/by-nc-nd/4.0/
+- The Conceptual Basis for Fractions. (2011). Developed at least in part with Federal funds from the U.S. Department of Education under contract number ED-PEP-11-C-0068.

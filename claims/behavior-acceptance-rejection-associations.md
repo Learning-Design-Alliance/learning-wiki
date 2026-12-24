@@ -66,7 +66,4 @@ The review reports, citing multiple studies, that children "are less accepted an
 ## Related Claims
 - [Prosocial behavior, aggression, and peer relationships are stratified along gender, ethnoracial, and socioeconomic lines](citizenship-behavior-sociodemographic-stratification.md) — related
 - [Peer group descriptive norms and social cohesion socialize individual children's prosocial and aggressive behavior over time](peer-group-norms-socialize-individual-behavior.md) — related
-- Peer-nominated aggressive behavior varies widely between children, with physical aggression nominations ranging up to all classmates — related
-- Children differ substantially in peer-nominated prosocial behavior in elementary classrooms — related
-- Prosocial and aggressive descriptive norms vary considerably between classrooms — related
 - [Peer-rejected adolescents received help more often but gave help less often and did not help low-rejected peers](rejected-adolescents-help-asymmetry.md) — related

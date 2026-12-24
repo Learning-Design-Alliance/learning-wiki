@@ -51,7 +51,6 @@ The review's synthesis of risk‐factor analyses across included CHD studies, al
 - [Poverty predicts children's cortisol and executive function, partially mediated by parental sensitive caregiving](poverty-cortisol-executive-function-mediation.md) — related
 - [Total grade sum in ninth grade was affected by both CHD complexity and sex, with boys with univentricular heart averaging just above pass grades.](chd-complexity-and-sex-affect-total-grade-sum.md) — related
 - [Children with both congenital heart disease and a concurrent major noncardiac anomaly had significantly poorer academic outcomes than children with CHD alone.](chd-with-mca-poorer-outcomes-than-chd-alone.md) — a narrower finding that bears on this claim
-- Maternal education predicts academic achievement but not executive function, with no diagnosis interactions — related
 - [Qualification for upper secondary school among children with CHD did not change across surgical eras before, during, or after centralization of pediatric heart surgery.](no-improvement-uss-qualification-across-surgical-eras.md) — related
 - [Children with severe congenital heart disease showed the greatest disparity in not being qualified for upper secondary school compared with children without CHD in the full population.](severe-chd-greatest-nonqualification-disparity.md) — related
 - [Being small for gestational age or preterm nearly doubled the risk of not qualifying for upper secondary school among children with CHD without major noncardiac anomalies.](sga-preterm-double-nonqualification-risk-chd.md) — related

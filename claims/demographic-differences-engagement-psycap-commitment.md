@@ -48,8 +48,6 @@ Independent-samples t-tests and one-way ANOVA on demographic differences in the 
 - [Gender](../learner-variables/gender.md) — predictor: outcomes differ by group: a gap reflecting circumstances and treatment, not a cause
 
 ## Related Claims
-- Female Korean immigrants showed better psychosocial adjustment than males on diffusion, isolation, and intimacy resolution — related
-- Professional commitment is essentially uncorrelated with AI literacy and shows no significant bivariate correlation with learning engagement — related
 - [Female students reported higher learning agency than male students after controlling for GenAI literacy and year of study](female-higher-learning-agency-genai-contexts.md) — related
 - [Gender is associated with small differences in GenAI use, literacy, and monitoring, while educational level shows no significant differences](gender-small-differences-genai-use.md) — related
 - [Male faculty report modestly higher self-perceived GenAI knowledge than female faculty in TK and TPK, with small effect sizes](gender-differences-technological-genai-knowledge-small-effects.md) — related

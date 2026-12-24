@@ -45,7 +45,6 @@ Paired-samples t-test comparison of pre- and post-intervention TTCT figural scor
 
 
 ## Related Claims
-- Students reported that tangram activities provided opportunities to think creatively — related
 - [No significant change in fluency or abstractness of title after the tangram intervention](tangram-intervention-fluency-abstractness-no-change.md) — related
 - [Elaboration scores rose significantly from pre-test to post-test, while originality and resistance to premature closure scores fell significantly, after the tangram intervention in one uncontrolled pre-post study](tangram-intervention-mixed-ttct-dimension-changes.md) — related
 - [CREACT groups outperformed control groups on all four TTCT subcomponents (fluency, flexibility, originality, elaboration)](creact-between-group-subcomponents-significant.md) — related

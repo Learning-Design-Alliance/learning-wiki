@@ -130,8 +130,6 @@ The standard remedy in the cooperative learning literature is **individual accou
 - [Social learning theory](../theories/social-learning-theory.md) — theoretical grounding for peer modeling and reinforcement within groups
 - [Assessment for learning improves achievement](assessment-for-learning-improves-achievement.md) — improvement-based team scoring is a form of assessment for learning applied at the group level
 - [Anonymous real-time sharing of student responses mitigates evaluation apprehension while preserving individual accountability (authors' account)](anonymity-mitigates-evaluation-apprehension.md) — related
-- PjBL assessment research should evaluate outcomes across all four quadrants, not only Flexible-Cooperative designs — related
-- Cooperative learning produces significantly greater achievement than traditional instruction in most long-duration controlled comparisons — related
 - [In secondary-school research, cooperative learning beat frontal teaching in 68% of comparisons, with STAD most and Jigsaw least successful](secondary-cooperative-learning-newmann-thompson.md) — related
 - [Science-classroom studies of cooperative learning show mixed results, with several null or negative comparisons](cooperative-learning-science-studies-mixed.md) — related
 - [Cooperative Learning Improves Achievement](cooperative-learning-improves-achievement.md) — a broader claim this one bears on
@@ -145,7 +143,6 @@ The standard remedy in the cooperative learning literature is **individual accou
 - [Heterogeneously grouped teams show more benefits than homogeneously formed teams](heterogeneous-teams-more-benefits-than-homogeneous.md) — related
 - [Structuring positive interdependence (role, reward, or both) did not affect posttest achievement for undergraduate business majors in asynchronous online small group work](interdependence-type-no-achievement-effect-asynchronous.md) — related
 - [Collaborative learning](../principles/collaborative-learning.md) — principle-level guidance on structuring group interaction
-- Cooperative biology instruction raised achievement and improved perceived classroom atmosphere in Israeli junior high studies — related
 - [Research at primary and secondary levels indicates students learn more through non-competitive collaborative group work than in individualized competitive classrooms](collaborative-group-work-beats-competitive-classrooms-k12.md) — a broader claim this one bears on
 - [Groups of high-performing students often fail problem-solving tasks when they do not collaborate, showing why collaborative skills need assessment and feedback](high-performing-groups-fail-without-collaboration.md) — a narrower finding that bears on this claim
 - [Peer programs, including cooperative learning strategies, were concluded to be the single most effective school-based approach for reducing youth alcohol and drug use](peer-programs-most-effective-drug-use-prevention.md) — related
@@ -162,7 +159,7 @@ The standard remedy in the cooperative learning literature is **individual accou
 - [Large group size (4-5 members) limited individual participation and may have inflated self-assessed confidence](large-group-size-limited-participation-confidence.md) — reports the opposite
 - [In one reviewed study, students who first collaborate and then complete an activity individually in the VRL are more successful than students who complete an individual task first and then collaborate](collaborate-first-then-individual-more-successful-vrl.md) — related
 - [A game-based collaboration script with assigned in-game roles shifted elementary students' attitudes towards collaboration](game-script-shifted-collaboration-attitudes.md) — related
-- [Individual rewards yield significant mCSCL effects while group reward methods do not](mcscl-individual-rewards-significant.md) — related
+- [mCSCL effects were significant in studies using individual rewards but not in the few using group rewards, and the difference between reward methods was not significant](mcscl-individual-rewards-significant.md) — related
 - [Successful groups respond more appropriately to proposals and maintain joint attention better than less successful groups, and their members outperform on individual mastery and transfer tests](successful-groups-engaged-responses-joint-attention.md) — related
 - [Individualized instruction shows low effects compared to cooperative and collaborative learning](individualized-instruction-low-effects-versus-collaborative.md) — related
 - [Alignment, rewards, and setting do not discriminate between peer assessment design classes, because a single practice typically dominates each](peer-assessment-nondiscriminating-elements.md) — related
@@ -174,7 +171,6 @@ The standard remedy in the cooperative learning literature is **individual accou
 - [Cooperative and collaborative learning show larger achievement effects than problem-based and peer-led team learning in engineering and technology classrooms](cooperative-collaborative-larger-effects-than-pbl-peer-led.md) — related
 - [Self-selected and randomly formed small groups show larger achievement effects than ability-based grouping, and groups of three to five students outperform pairs](group-formation-and-size-moderate-small-group-effects.md) — related
 - [Cooperative learning, computer-supported collaborative learning, and digital games probably improve learning.](cooperative-learning-cscl-and-digital-games-probably-improve-learning.md) — a broader claim this one bears on
-- Students in Cooperative TGT classrooms learned to socialise while learning mathematics and became more active learners — related
 - [Structured collaboration did not significantly improve balance of student code contributions compared to free collaboration](structured-dpp-no-contribution-balance-gain.md) — related
 - [Task-based group participants prepared classified ads in groups of three and received peer and instructor feedback, supporting ZPD-based cooperative learning.](task-based-cooperative-feedback-zpd.md) — a narrower finding that bears on this claim
 - [Cooperative learning benefits both low- and high-proficiency EFL students in the Chinese context](cooperative-writing-benefits-all-proficiency-levels.md) — a narrower finding that bears on this claim
@@ -189,7 +185,6 @@ The standard remedy in the cooperative learning literature is **individual accou
 - [Students using explicit strategies in mixed-ability collaborative groups of three with rotating roles benefit more in problem-solving than when working alone](cooperative-groups-three-benefit-more-than-alone.md) — a narrower finding that bears on this claim
 - [The best member's individual-round performance correlates with team-round outcomes in two-stage physics exams (r = 0.70)](best-member-score-correlates-team-outcome-two-stage.md) — related
 - [Personalized assignments promoted student collaboration and discussion while making mechanical copying much less likely](personalized-assignments-promote-collaboration-reduce-copying.md) — related
-- Virtual team size predicts decision-making effectiveness, with social loafing observed even in four-member teams — related
 - [For students needing help, individual test scores were better when all other group members actively participated](all-others-active-participation-helps-help-needing-students.md) — a narrower finding that bears on this claim
 - [Whether every group member actively participated was the single best predictor of group mean individual test scores, accounting for 53% of variance](everyone-active-predicts-group-mean-individual-scores.md) — related
 - [Inquiry-oriented elementary science programs emphasizing professional development without science kits improve achievement (weighted ES=+0.36 in 10 studies)](inquiry-pd-without-kits-positive-effect.md) — related

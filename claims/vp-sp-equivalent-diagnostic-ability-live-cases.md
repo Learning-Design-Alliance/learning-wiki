@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Pre-post diagnostic ability was equivalent between groups for the acute stress disorder and bereavement cases, and neither group improved significantly on the PTSD case
-description: Pre-post diagnostic ability was equivalent between groups for the acute stress disorder and bereavement cases, and neither group improved significantly on the PTSD case
+title: "Swapping two of four live standardized patients for virtual ones made no significant difference to diagnostic gains on the two cases both groups saw live, and neither group improved on the PTSD case"
+description: "Swapping two of four live standardized patients for virtual ones made no significant difference to diagnostic gains on the two cases both groups saw live, and neither group improved on the PTSD case"
 id: vp-sp-equivalent-diagnostic-ability-live-cases
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 2
 ---
 
-# Pre-post diagnostic ability was equivalent between groups for the acute stress disorder and bereavement cases, and neither group improved significantly on the PTSD case
+# Swapping two of four live standardized patients for virtual ones made no significant difference to diagnostic gains on the two cases both groups saw live, and neither group improved on the PTSD case
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
 > **Currency** · newest study 2006 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i?` Pre-post workshop diagnostic abilities were equivalent between the control and intervention groups for the acute stress disorder and bereavement cases, and there was no significant pre-post change for the PTSD case in either group. [→ Triola M 2006](#triola-m-2006)
+`q3 i?` Pre-post workshop gains in diagnostic ability did not differ significantly between the control and intervention groups for the acute stress disorder (P = .44) and bereavement (P = .86) cases, which both groups saw live, and there was no significant pre-post change for the PTSD case in either group. [→ Triola M 2006](#triola-m-2006)
 
 ## Evidence
 
@@ -37,7 +37,7 @@ Triola M, Feldman H, Kalet AL, Zabar S, Kachur EK, Gillespie C, Anderson M, Grie
 
 `q3 · i?` · `causal · r2`
 
-Clinical-vignette analysis in the randomized trial covering the two cases delivered live to both groups. Diagnostic ability was "equivalent for the 2 live cases: Acute stress disorder and bereavement", and the PTSD case showed no significant change in either group; no effect sizes are printed.
+Clinical-vignette analysis in the randomized trial covering the two cases delivered live to both groups. The article calls diagnostic ability "equivalent for the 2 live cases: Acute stress disorder and bereavement", though equivalence was not tested, and the PTSD case showed no significant change in either group; no effect sizes are printed.
 
 > "Pre-post workshop diagnostic abilities were equivalent for the 2 live cases: Acute stress disorder and bereavement (Table 3). There was no significant change in pre-post workshop diagnostic abilities for the PTSD case in either the control or intervention group."
 

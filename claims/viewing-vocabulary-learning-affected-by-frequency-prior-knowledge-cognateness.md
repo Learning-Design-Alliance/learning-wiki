@@ -54,12 +54,10 @@ Across the two experiments with Dutch-speaking EFL learners, the article states 
 - [Vocabulary Knowledge Grows Incrementally With Repeated Encounters In Varied Contexts](vocabulary-knowledge-grows-incrementally-with-repeated-encounters-in-varied-contexts.md) — the general claim this finding bears on, with the studies behind it
 
 - [Prior Knowledge Determines New Learning](prior-knowledge-determines-new-learning.md) — the general claim this finding bears on, with the studies behind it
-- Before this study, no research had explored incidental vocabulary learning through viewing a single full-length TV program — related
 - [Viewing a single full-length L2 TV program results in incidental vocabulary learning at the level of meaning recall and meaning recognition](viewing-full-length-tv-incidental-vocabulary-learning.md) — related
 - [Marginal glosses, dictionary use, and repeated occurrence of unknown words each positively affect incidental vocabulary learning](marginal-glosses-dictionary-recurrence-improve-incidental-learning.md) — related
 - [The more often learners meet a word while reading, the more likely they are to learn it incidentally; a meta-analysis of correlational studies finds a moderate correlation](exposure-frequency-predicts-incidental-gains.md) — related
 - [Test item construction, including avoidance of cognate L1 equivalents, often affects KVL difficulty scores beyond the genuine difficulty of the words](test-item-construction-affects-kvl-difficulty-scores.md) — related
 - [Reading a single authentic novel yields incidental vocabulary gains, with more gains for words occurring more than five times](single-novel-reading-incidental-vocabulary-gains.md) — related
-- Repeated encounters with novel words in the cartoons familiarized learners with words they had reported never seeing at pre-test — related
 - [The vocabulary advantage of increased input holds for both cognates and non-cognates](input-advantage-cognates-and-non-cognates.md) — related
 - [Prior knowledge of general vocabulary made no significant contribution to learning single words or collocations through lecture viewing](prior-vocabulary-knowledge-no-significant-contribution.md) — related

@@ -45,5 +45,3 @@ Blocked randomized field trial with 435 recruited students in a summer credit re
 
 
 ## Related Claims
-- Needs-improvement messages, not positive messages, drove the credit-earning effect — related
-- Teacher-to-parent communication reduces student absenteeism — related

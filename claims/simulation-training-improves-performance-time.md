@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Simulation-based training improves laparoscopic performance time in the operating room
-description: Simulation-based training improves laparoscopic performance time in the operating room
+title: "Most studies in a review found that simulation-based training shortened laparoscopic performance time in the operating room or on a porcine model"
+description: "Most studies in a review found that simulation-based training shortened laparoscopic performance time in the operating room or on a porcine model"
 id: simulation-training-improves-performance-time
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 2
 ---
 
-# Simulation-based training improves laparoscopic performance time in the operating room
+# Most studies in a review found that simulation-based training shortened laparoscopic performance time in the operating room or on a porcine model
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · review `r2` · `q3`
 > **Currency** · newest study 2015 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i?` Of 13 studies assessing performance time, thirteen reported statistically significant improvement. [→ Vanderbilt Allison A. 2015](#vanderbilt-allison-a-2015)
+`q3 i?` The review states that all 13 studies assessing performance time reported statistically significant improvement, but also that two studies (Bennett et al., 2011; Gala et al., 2013) found no significant change between groups. [→ Vanderbilt Allison A. 2015](#vanderbilt-allison-a-2015)
 
 ## Evidence
 
@@ -37,12 +37,12 @@ Vanderbilt Allison A., Grover Amelia C., Pastis Nicholas J., Feldman Moshe, Gran
 
 `q3 · i?` · `review · r2`
 
-Review of 13 studies measuring performance time at posttest evaluation, with "thirteen studies reported statistically significant improvement."
+Review of 13 studies measuring performance time at posttest evaluation, with "thirteen studies reported statistically significant improvement," although the same section says two studies found no significant change in time. Post-tests were run in the operating room in 12 of the 21 reviewed studies and on a porcine model in 9.
 
 > "Of the 13 (62%) studies that assessed whether the training intervention resulted in the improvement of performance time, thirteen studies reported statistically significant improvement."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Performance time is reported inconsistently: 'thirteen studies reported statistically significant improvement' of 13, but the same paragraph says two studies found no significant change.
 
 ## Related Claims
 - [A simulation-based mastery-learning curriculum using the Guildford MATTU TEP model produced faster TEP repair, higher GOALS scores and fewer complications than standard apprenticeship training](guildford-mattu-mastery-learning-improves-tep-outcomes.md) — a narrower finding that bears on this claim

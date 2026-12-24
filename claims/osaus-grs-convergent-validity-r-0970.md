@@ -52,3 +52,4 @@ Criterion-related (convergent) validity analysis comparing OSAUS with a single-i
 - [Novices unexpectedly scored higher than experts on OSAUS for HMD measurement in a simulated setting](osaus-novice-higher-than-expert-scores.md) — related
 - [Group size (one to four trainees) did not significantly affect transfer test performance on OSAUS or GRS scores after simulation-based ultrasound training](group-size-no-effect-skills-transfer.md) — related
 - [The examiner-rated SDMA scale scores are significantly and positively correlated with SDMA global, SPS, and SPS global scores](sdma-sps-scales-positive-correlations.md) — related
+- [DOPS checklist scores correlated strongly with global expert impression, while subjective competence correlated only weakly with objective performance](dops-global-impression-correlation-subjective-objective-weak.md) — related

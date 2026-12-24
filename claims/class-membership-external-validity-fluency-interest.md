@@ -46,9 +46,7 @@ Post-hoc validity ANOVAs using class membership as the grouping variable found s
 
 ## Related Claims
 - [Demographic covariates were significantly associated with latent class membership](covariates-associated-latent-class-membership.md) — related
-- Adolescents' math and L1 self-concept and interest development across Grades 7–9 is best described by a single homogeneous trajectory profile — related
 - [Metacognition profile classifications differ between second and fourth graders](grade-level-differences-metacognition-profiles.md) — related
-- No statistically significant mean differences by sleep health class on literacy, mathematics, or executive functioning after covariate adjustment — related
 - [School language achievement differs largely across the three motivation–metacognition profiles after adjusting for covariates](achievement-differs-large-across-mmsr-profiles.md) — related
 - [No significant associations were found between mathematics goal profile membership and developments in mathematics achievement](no-profile-math-achievement-association.md) — related
 - [Calculation fluency changed in all math-SE profiles on raw scores, but grade-adjusted (z-score) change was found only for the high-SE and low-to-high-SE profiles](se-profiles-calculation-fluency-growth.md) — related

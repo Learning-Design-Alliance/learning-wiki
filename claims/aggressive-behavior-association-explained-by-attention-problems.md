@@ -69,4 +69,3 @@ Objective-1 regression with the growth-model intercept set at 1½ years; the art
 - [Once attention problems are accounted for, more emotional problems from 1½ to 10 years are associated with better academic attainment](emotional-problems-positive-predictors-adjusting-attention.md) — related
 - [Children's positive feelings about school attenuate the relationship between aggression and academic development](feelings-about-school-protective-moderator.md) — related
 - [Child sex does not moderate the associations of aggressive behavior, emotional, or attention problems with academic attainment](no-sex-interaction-problems-attainment.md) — related
-- Trajectories of problems from 1½ to 10 years show decreasing aggressive behavior but stable emotional and attention problems — related

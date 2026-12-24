@@ -47,9 +47,6 @@ Third theme of the interview-based thematic analysis. A participant explained: "
 
 
 ## Related Claims
-- Trustworthiness and goodwill, more than expertise, set the limits of students' reliance on AI-generated feedback — related
-- EFL students perceive AI-generated writing feedback as a competent source that improves vocabulary, grammar, structure, coherence, and values its immediacy — related
-- Students' reservations about AI feedback centre on trustworthiness (data privacy) and goodwill (impersonal, demotivating feedback) — related
 - [First-year EAP students prefer a hybrid feedback model combining AI-generated comments with instructor feedback over either source alone](students-prefer-hybrid-ai-instructor-feedback.md) — possibly the same claim (merge candidate)
 - [Students trust educator feedback more than AI-generated feedback: 90.5% versus 60.1% rated it somewhat or very trustworthy in an Australian survey](educator-feedback-trusted-more-than-ai-feedback.md) — related
 - [Students exercise ethical agency in GenAI use through human-AI collaboration strategies, personal ethical frameworks, strategic calibration of use, and resistance to over-reliance](student-ethical-agency-genai-use.md) — related

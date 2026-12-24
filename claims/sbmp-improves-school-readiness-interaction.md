@@ -1,7 +1,7 @@
 ---
 type: claim
-title: An eight-week school-based mindfulness program improves child-assessed school readiness in preschool children, with a significant Group × Time interaction (ηp2 = .342)
-description: An eight-week school-based mindfulness program improves child-assessed school readiness in preschool children, with a significant Group × Time interaction (ηp2 = .342)
+title: "Preschool classes given an eight-week school-based mindfulness program gained more in child-assessed school readiness than a comparison class (Group × Time ηp2 = .342)"
+description: "Preschool classes given an eight-week school-based mindfulness program gained more in child-assessed school readiness than a comparison class (Group × Time ηp2 = .342)"
 id: sbmp-improves-school-readiness-interaction
 status: review
 generated:
@@ -28,7 +28,7 @@ sources:
     rigour: 1
 ---
 
-# An eight-week school-based mindfulness program improves child-assessed school readiness in preschool children, with a significant Group × Time interaction (ηp2 = .342)
+# Preschool classes given an eight-week school-based mindfulness program gained more in child-assessed school readiness than a comparison class (Group × Time ηp2 = .342)
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r1`–`r2` · `q3` · `i3` large
@@ -66,3 +66,5 @@ Post hoc Bonferroni-corrected pairwise comparisons following the mixed-design AN
 ## Related Claims
 - [A trained classroom teacher delivering the mindfulness program achieved outcomes comparable to researcher-led implementation, with no significant difference between the two conditions](teacher-led-comparable-to-researcher-led.md) — related
 - [A 12-week mindfulness-based Kindness Curriculum produced greater gains in teacher-rated social competence than a wait-list control in preschool children](kc-greater-gains-teacher-rated-social-competence.md) — related
+- [Kindergarten children in an eight-week blended mindfulness program had higher mindfulness post-test scores than children following the regular curriculum, after adjusting for pre-test scores](blended-learning-mindfulness-kindergarten-posttest-advantage.md) — related
+- [The experimental group's mindfulness scores increased significantly from pre-test to post-test over the eight-week program](blended-program-within-group-mindfulness-gain.md) — related

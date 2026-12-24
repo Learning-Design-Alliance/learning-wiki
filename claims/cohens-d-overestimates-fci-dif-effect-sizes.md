@@ -51,4 +51,3 @@ Appendix D presents item-level DIF effect sizes computed both ways for the LASSO
 - [DIF analysis identifies eight FCI items with large differential item functioning in Sample 1, six unfair to women and two biased in favor of women](fci-dif-large-items-sample1.md) — related
 - [Most Spanish test items show negligible differential item functioning across gender and Hispanic–White comparisons](spanish-dif-negligible-most-items.md) — related
 - [DIF analyses indicate the vast majority of MAP Growth items show negligible differential item functioning across gender and racial/ethnic groups](map-growth-negligible-dif-gender-race-ethnicity.md) — related
-- FCI Item 17 on elevator contact forces shows a strong performance advantage for the South African UJ cohort (h = 0.92) — related

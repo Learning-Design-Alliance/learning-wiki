@@ -47,4 +47,3 @@ Outcomes analysis applying three trained models to 468 lab notes, reported as ba
 
 ## Related Claims
 - [Absolute prevalence estimates differ across models and generally do not agree within uncertainties, despite similar trends](model-prevalence-estimates-differ-within-uncertainties.md) — related
-- For the PI code, all three models measure a similar low, stable prevalence across sessions, with the single-session L2 unit lowest — related

@@ -36,7 +36,6 @@ ITSS is a web-based intelligent tutoring system for grades K–8 that teaches st
 - [In the grades 4-5 cluster RCT, ITSS produced statistically significant positive effects on all six comprehension outcomes (average effect size 0.24)](../claims/itss-grade45-rct-comprehension-gains.md) [+S]
 - [In the grade 7 cluster RCT, ITSS produced statistically significant positive effects on all eight comprehension outcomes (average effect size 0.23)](../claims/itss-grade7-rct-comprehension-gains.md) [+M]
 - [ITSS has positive effects on reading comprehension, based on two studies meeting WWC standards covering 6,724 students](../claims/itss-positive-effects-comprehension.md) [+M]
-- ITSS shows a positive but statistically non-significant effect on Grade 4 reading comprehension (effect size +0.10) [~W] — (also cited [+W])
 
 ## Related Products and Programmes
 -

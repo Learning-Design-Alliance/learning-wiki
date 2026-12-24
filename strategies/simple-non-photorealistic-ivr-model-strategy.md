@@ -52,4 +52,4 @@ The article recommends that educational IVR experiences for layout knowledge do 
 -
 
 ## Key Sources
-- Cetin Tuker, Togan Tong. (2019). Comparing Field Trips, VR Experiences and Video Representations on Spatial Layout Learning in Complex Buildings. https://scholar.google.com/scholar?q=Comparing+Field+Trips+VR+Experiences+and+Video+Representations+on+Spatial+Layout+Learning+in+Complex+Buildings
+- Cetin Tuker, Togan Tong. (2019). Comparing Field Trips, VR Experiences and Video Representations on Spatial Layout Learning in Complex Buildings. [doi:10.48550/arXiv.2105.01968](https://doi.org/10.48550/arXiv.2105.01968)

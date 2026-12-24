@@ -67,5 +67,4 @@ The review's physical health synthesis reports "sleep disturbances, reported by 
 - [Safety](../learner-variables/safety.md) — predictor: learners who differ on it differ in outcomes
 
 ## Related Claims
-- Cyberbullying victims exhibit three times greater signs of depression than non-victims, with depression prevalence of 30% to 50% among victims and a four-times-higher likelihood of developing suicidal thoughts — related
 - [Adolescents victimized in both traditional and cyber contexts report greater negative emotional impact from cyberbullying than cyber-only victims.](dual-context-victims-report-greater-cyberbullying-impact.md) — related

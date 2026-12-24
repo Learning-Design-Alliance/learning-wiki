@@ -64,7 +64,6 @@ The authors' interpretation of the low active participation: "Students appeared 
 
 
 ## Related Claims
-- Most high-school students found the online wave-particle duality laboratory topics interesting and about half said it fostered their curiosity — related
 - [Online chat and polls encouraged students, including shy students, to express misconceptions without fear of disrupting the class](chat-and-polls-encourage-misconception-expression.md) — related
 - [Odds of avoiding interaction during online lectures are higher with unsatisfactory platform atmosphere, slow instructor response, not feeling safe, opposite-sex students, poor internet, and fear of negative comments](adjusted-predictors-of-interaction-avoidance-online-lectures.md) — related
 - [Fear of embarrassment and lack of psychological safety reduce nursing students' participation and retention in active learning activities](psychological-safety-barrier-active-learning-nursing.md) — related

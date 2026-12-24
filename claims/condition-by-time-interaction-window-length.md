@@ -44,4 +44,3 @@ Individual-level linear mixed-effects models of raw SC with AR(1) residuals, fit
 
 
 ## Related Claims
-- Physiological arousal declined significantly across the lesson in both the personalized-learning and conventional-instruction classes — related

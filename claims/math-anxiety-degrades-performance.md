@@ -92,9 +92,6 @@ Multilevel meta-analysis of 223 studies from research conducted 1992–2018 (pub
 - [Belonging interventions improve outcomes](belonging-interventions-improve-outcomes.md) — social-belonging and appraisal-reduction interventions address the evaluative concerns that drive anxiety
 - [Test-enhanced learning](retrieval-practice-improves-retention.md) — testing benefits must be weighed against the evaluative pressure that can trigger anxiety-based impairment
 - [Brief expressive writing before an exam can raise test-anxious students' scores, but across the wider literature its effect on test performance is negligible](expressive-writing-improves-exam-performance.md) — related
-- Synthesis and Evaluation subtests measure general mental ability rather than knowledge for lower grades or unfamiliar content — related
-- Drop-out from adult language classes is slightly higher than from other courses, with anxiety and feelings of inadequacy a contributing reason — related
-- Writing anxiety can constrain or paralyze adult writers, with recognizable signs — related
 - [Guiding analytics for learners can improve mathematics achievement, retention, learning strategies, and reduce math anxiety](guiding-analytics-improves-achievement-and-strategies.md) — related
 - [The anxiety–achievement correlation varies across educational levels, target languages, and anxiety types](anxiety-achievement-moderators-levels-languages-anxiety-types.md) — related
 - [L2 anxiety is negatively correlated with L2 achievement, with a mean correlation of r = −.36 across 216 effect sizes](l2-anxiety-negative-correlation-achievement-meta-analysis.md) — a narrower finding that bears on this claim
@@ -121,7 +118,6 @@ Multilevel meta-analysis of 223 studies from research conducted 1992–2018 (pub
 - [Test anxiety correlates negatively with math achievement at a pooled r = −.23, weaker than math anxiety's correlation](test-anxiety-negative-correlation-math-achievement.md) — related
 - [Academic buoyancy moderates the relation between anxiety and mathematics test performance, with performance highest when anxiety is low and buoyancy high](buoyancy-moderates-anxiety-performance.md) — related
 - [Math anxiety negatively correlates with math performance, controlling for general anxiety and word task performance](math-anxiety-underperformance-partial-correlation-daker-2023.md) — a narrower finding that bears on this claim
-- Disgust and anxiety during dissection are negatively associated with motivation, interest and achievement (as reported in prior work cited by the article) — a narrower finding that bears on this claim
 - [Reduced anxiety redirects attention from task-irrelevant worry to the writing assignment itself](anxiety-reduction-frees-attention-for-writing.md) — related
 - [Test anxiety is negatively correlated with academic performance measures such as USMLE scores and academic grades](test-anxiety-negative-correlation-performance-medical-students.md) — related
 - [Students' anxiety associations centre on testing and assessment rather than on physics or maths, suggesting distinct types of anxiety](test-anxiety-assessment-not-stem-subjects.md) — related
@@ -133,3 +129,5 @@ Multilevel meta-analysis of 223 studies from research conducted 1992–2018 (pub
 - [No effect of publication year on the math anxiety-performance link across 2000-2018](publication-year-no-moderation-math-anxiety-performance.md) — related
 - [Mathematics anxiety correlates negatively with mathematics performance, plausibly through avoidance and working-memory overload](math-anxiety-negative-performance-working-memory.md) — possibly the same claim (merge candidate)
 - [Mathematics anxiety is more closely related to test anxiety than to academic performance, but is not reducible to test or general anxiety](math-anxiety-related-to-test-anxiety-not-reducible.md) — related
+- [Math anxiety correlates negatively with math achievement at precollege and college levels, with an unclear relation in children under about 10](math-anxiety-achievement-correlations-suarez-review.md) — a narrower finding that bears on this claim
+- [Interventions for mathematics anxiety moderately reduced anxiety and improved performance in a 50-study meta-analysis reviewed in the paper](math-anxiety-interventions-moderate-anxiety-and-performance-effects-review.md) — related

@@ -1,7 +1,7 @@
 ---
 type: claim
-title: IVR-based instruction yields a significantly larger increase in domain-specific knowledge than paper-based instruction in retail vocational apprenticeship
-description: IVR-based instruction yields a significantly larger increase in domain-specific knowledge than paper-based instruction in retail vocational apprenticeship
+title: "Retail apprentices in classes taught with IVR gained more domain-specific knowledge than those in classes taught with paper-based tasks"
+description: "Retail apprentices in classes taught with IVR gained more domain-specific knowledge than those in classes taught with paper-based tasks"
 id: ivr-larger-knowledge-gain-retail-vet
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 2
 ---
 
-# IVR-based instruction yields a significantly larger increase in domain-specific knowledge than paper-based instruction in retail vocational apprenticeship
+# Retail apprentices in classes taught with IVR gained more domain-specific knowledge than those in classes taught with paper-based tasks
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2` · `i2` medium
@@ -38,7 +38,7 @@ David Kablitz, Matthias Conrad and Stephan Schumann. (2023). Immersive VR-based 
 
 `q2 · i2` · `causal · r2`
 
-Two-way repeated measures ANOVA on pretest-posttest knowledge scores of first-year retail trainees (IVR n = 42, control n = 37) in a quasi-experimental field study. The interaction effect was significant with a printed effect size of ɳ2 p = 0.261, with the IVR group scoring "markedly higher on the posttest" (M = 14.98 vs. 12.49).
+Two-way repeated measures ANOVA on pretest-posttest knowledge scores of first-year retail trainees (IVR n = 42, control n = 37) in a quasi-experimental field study with two intact school classes per condition and no random assignment. The interaction effect was significant with a printed effect size of ɳ2 p = 0.261, with the IVR group scoring "markedly higher on the posttest" (M = 14.98 vs. 12.49).
 
 > "Nevertheless, a significant interaction effect (time*group) is determined (F[2,63] = 22.19; p < 0.001; ɳ2 p = 0.261), demonstrating a significantly higher increase in the experimental (IVR) group's test score"
 
@@ -47,7 +47,7 @@ Two-way repeated measures ANOVA on pretest-posttest knowledge scores of first-ye
 
 ## Related Claims
 - [Motion sickness symptoms experienced during IVR lessons show no significant link to domain-specific posttest performance](motion-sickness-no-link-posttest.md) — related
-- [IVR-based lessons produce moderate motion sickness symptoms, with means below the scale midpoint across three measurement points](moderate-motion-sickness-ivr-lessons.md) — related
+- [Retail trainees reported moderate motion sickness symptoms after IVR lessons, with means below the scale midpoint at all three measurement points](moderate-motion-sickness-ivr-lessons.md) — related
 - [The experimental and control groups did not differ significantly in writing scores at pre-test, supporting attribution of post-test differences to the instructional methods](groups-equivalent-at-pretest-writing.md) — related
 - [Fifth-graders learning science in IVR with embedded SRL support outperformed the non-SRL group on posttest water-concept knowledge](srl-ivr-posttest-outperformed-nsrl.md) — related
 - [AR-based instruction increases computer hardware course achievement compared to print materials in vocational education](ar-increases-vet-hardware-achievement.md) — related

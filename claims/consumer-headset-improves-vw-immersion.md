@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Consumer-technology headset displays can improve learners' immersion in virtual-world learning activities"
-description: "Consumer-technology headset displays can improve learners' immersion in virtual-world learning activities"
+title: "Adults rated Oculus Rift headset scenarios as more realistic, engaging and compelling than a Second Life scenario on a standard monitor"
+description: "Adults rated Oculus Rift headset scenarios as more realistic, engaging and compelling than a Second Life scenario on a standard monitor"
 id: consumer-headset-improves-vw-immersion
 status: review
 generated:
@@ -16,18 +16,19 @@ sources:
     author: Torsten Reiners, Lincoln C. Wood and Sue Gregory
     q: 2
     i: "?"
+    n: 13
     kind: causal
     rigour: "?"
 ---
 
-# Consumer-technology headset displays can improve learners' immersion in virtual-world learning activities
+# Adults rated Oculus Rift headset scenarios as more realistic, engaging and compelling than a Second Life scenario on a standard monitor
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r?` · `q2`
+> **Evidence** · 1 study · causal `r?` · `q2` · n=13
 > **Currency** · newest study 2014 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Experiments comparing a headset display with established technologies provide evidence that consumer technology can improve immersion in virtual-environment learning activities. [→ Torsten Reiners 2014](#torsten-reiners-2014)
+`q2 i?` Thirteen adults who tried both rated Oculus Rift headset scenarios higher than a Second Life scenario on a monitor for being realistic, usable, interesting, engaging and compelling. [→ Torsten Reiners 2014](#torsten-reiners-2014)
 
 ## Evidence
 
@@ -35,9 +36,9 @@ sources:
 
 Torsten Reiners, Lincoln C. Wood and Sue Gregory. (2014). Experimental study on consumer-technology supported authentic immersion in virtual environments for education and vocational training. https://doi.org/10.14742/apubs.2014.1074
 
-`q2 · i?` · `causal · r?`
+`q2 · i?` · `n=13` · `causal · r?`
 
-The article's abstract reports a series of experiments comparing consumer headset technology with established technologies; the abstract states the experiments "provide evidence that consumer-technology can improve immersion". No effect sizes or sample details are printed in the supplied text.
+Preliminary within-subject study in which 13 volunteers (university staff, students and two outsiders, aged 20 to 54) tried a Second Life warehouse on a monitor, a monitor driving simulation and four Oculus Rift scenarios, then gave ratings and short interviews. On seven-point scales the headset scenarios were rated higher on all five qualities (for example engaging, 6.8 against 4.7, t(12) = 5.53). The authors state the experiments "provide evidence that consumer-technology can improve immersion". The scenarios differed in content (a house and a roller coaster against a warehouse), no random or balanced order is described, and learning was not measured. Dizziness or queasiness followed in 77% of cases. The authors say the ratings are only an approximate guide, not meant for inferential statistics, and print no effect size.
 
 > "These experiments provide evidence that consumer-technology can improve immersion and equip educators with an affordable instrument to present classes that learners 'take more seriously'."
 
@@ -45,6 +46,4 @@ The article's abstract reports a series of experiments comparing consumer headse
 
 
 ## Related Claims
-- [Clunky, unnatural controls and displays in virtual worlds reduce students' opportunity to immerse themselves and focus on experiential learning](clunky-vw-controls-reduce-immersion.md) — related
-- [VR technologies can intensify students' learning experiences toward more immersive and engaging involvement in the learning process in higher education](vr-intensifies-immersive-engaging-learning.md) — a broader claim this one bears on
 - [In one meta-analysis, modality-effect studies using virtual reality head-mounted displays show larger effects than studies using computer screens or audio-tapes](modality-effect-stronger-in-virtual-reality.md) — a narrower finding that bears on this claim

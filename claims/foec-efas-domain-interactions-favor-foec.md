@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Significant EFAS interaction effects for response inhibition, task initiation, sequential planning, and organization consistently favored the FOEC intervention
-description: Significant EFAS interaction effects for response inhibition, task initiation, sequential planning, and organization consistently favored the FOEC intervention
+title: "Significant interaction effects on the parent-reported EFAS for response inhibition, task initiation, sequential planning, and organization consistently favored the FOEC intervention"
+description: "Significant interaction effects on the parent-reported EFAS for response inhibition, task initiation, sequential planning, and organization consistently favored the FOEC intervention"
 id: foec-efas-domain-interactions-favor-foec
 status: review
 generated:
@@ -18,7 +18,7 @@ sources:
     rigour: 2
 ---
 
-# Significant EFAS interaction effects for response inhibition, task initiation, sequential planning, and organization consistently favored the FOEC intervention
+# Significant interaction effects on the parent-reported EFAS for response inhibition, task initiation, sequential planning, and organization consistently favored the FOEC intervention
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
@@ -36,7 +36,7 @@ Zheng L, Ma T, Cao A and Si M (2026) A future-oriented executive control design 
 
 `q3 · i?` · `causal · r2`
 
-EFAS domain-level follow-ups from the same two-arm randomized trial. The article reports "significant interaction effects for response inhibition, task initiation, sequential planning, and organization", each favoring the FOEC group; no effect sizes are printed.
+EFAS domain-level follow-ups from the same two-arm randomized trial. The article reports "significant interaction effects for response inhibition, task initiation, sequential planning, and organization", each favoring the FOEC group; no effect sizes are printed. Outcomes were unblinded parent reports, and the FOEC group had about 20 extra minutes of training per session.
 
 > "A similar pattern was observed for the EFAS, with significant interaction effects for response inhibition, task initiation, sequential planning, and organization. These components consistently favored the FOEC intervention."
 
@@ -44,7 +44,7 @@ EFAS domain-level follow-ups from the same two-arm randomized trial. The article
 
 
 ## Related Claims
-- [Significant interaction effects on the BRIEF were concentrated in the Inhibit, Shift, Initiate, Plan/Organize, and Metacognition Index domains, favoring the FOEC group](foec-brief-domain-interactions-favor-foec.md) — related
-- [In a randomized trial with 80 children with ADHD, FOEC-based immersive VR added to conventional EF training produced greater pre-to-post improvements than EF training alone on the BRIEF and EFAS](foec-vr-brief-efas-interaction-greater-than-ef-only.md) — a broader claim this one bears on
+- [On the parent-reported BRIEF, significant interaction effects were concentrated in the Inhibit, Shift, Initiate, Plan/Organize, and Metacognition Index domains, favoring the FOEC group](foec-brief-domain-interactions-favor-foec.md) — related
+- [In a randomized trial with 80 children with ADHD, adding FOEC-based immersive VR to conventional EF training produced greater pre-to-post improvements in parent-reported executive function (BRIEF and EFAS) than EF training alone](foec-vr-brief-efas-interaction-greater-than-ef-only.md) — a broader claim this one bears on
 - [Game-based digital interventions show no significant effect on behavioral outcomes (inhibition and monitoring) in children with ADHD](game-based-interventions-no-effect-behavioral-outcomes-adhd.md) — related
 - [Game-based digital interventions show no significant effect on BRIEF-measured working memory, initiation, planning/organization, or organizing materials in children with ADHD](game-based-interventions-no-effect-brief-cognitive-subdomains-adhd.md) — related

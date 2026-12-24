@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Personalized scaffolds increased frequencies of high cognition and monitoring relative to control, but learning outcomes did not differ between conditions.
-description: Personalized scaffolds increased frequencies of high cognition and monitoring relative to control, but learning outcomes did not differ between conditions.
+title: "Students given personalized scaffolds showed more high cognition and monitoring than a control group, but learning outcomes did not differ between conditions"
+description: "Students given personalized scaffolds showed more high cognition and monitoring than a control group, but learning outcomes did not differ between conditions"
 id: scaffolds-changed-srl-processes-not-outcomes
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: "?"
 ---
 
-# Personalized scaffolds increased frequencies of high cognition and monitoring relative to control, but learning outcomes did not differ between conditions.
+# Students given personalized scaffolds showed more high cognition and monitoring than a control group, but learning outcomes did not differ between conditions
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r?` · `q2`
@@ -46,7 +46,6 @@ Summary of the previous analyses (Lim et al., 2023) re-analyzed in this study, r
 
 
 ## Related Claims
-- The field lacks micro-level S-SRL theory and methodological guidelines, and studies have not connected temporal/sequential characteristics to learning gains — related
 - [Scaffolded conditions in Betty's Brain showed scaffolding-induced strategy use within the scaffolding time window although the three conditions did not differ in learning gains](scaffolding-alters-strategy-use-not-learning-gains.md) — related
 - [During collaborative learning, low and high cognition have remarkably long lasting (6 lags) positive effects on themselves, planning induces low cognition which sparks high cognition, and scaffolding does not alter these sequences](statistical-discourse-analysis-regulation-cognition-sequences.md) — related
 - [Real-time detection of SRL processes can personalize scaffold content, with all five scaffolds personalized to some extent but to varying degrees (scaffolds 2 and 5 most, scaffold 3 least).](real-time-srl-detection-personalizes-scaffold-content-varying-degrees.md) — related

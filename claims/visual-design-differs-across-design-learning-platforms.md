@@ -48,4 +48,3 @@ One-way ANOVA in the quantitative analysis of 154 student responses (51, 53, 50 
 - [Content organization ratings differ significantly across platforms, with Platform 3 rated higher than Platform 1](content-organization-differs-across-design-learning-platforms.md) — related
 - [Objectives ratings showed a non-significant overall ANOVA but a significant post hoc advantage for Platform 3 over Platform 1](objectives-post-hoc-platform3-beats-platform1.md) — related
 - [Platform 1 achieved the lowest overall user experience score and the highest rating variability among the three platforms](platform1-lowest-overall-ux-highest-variability.md) — related
-- Web analytics of Platform 1 over one year revealed a 72.64% bounce rate and average engagement under 39 seconds, exceeding usability concerns — related

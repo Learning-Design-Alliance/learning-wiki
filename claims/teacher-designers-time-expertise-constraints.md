@@ -49,7 +49,5 @@ Descriptive statement in the ecology-of-education section, set against research 
 - [Professional staff show a pragmatically compressed GenAI profile with high ethical awareness and the widest span of create-level endorsement of any cohort](professional-staff-compressed-genai-profile.md) — related
 - [Academic integrity and professional-development concerns about AI spanned all surveyed units, though interpreted differently, and several respondents raised equity concerns](integrity-equity-concerns-span-all-units.md) — related
 - [GenAI lowers the barrier to advanced tasks, letting less-experienced practitioners achieve outcomes once requiring formal training or mentorship](genai-lowers-barrier-to-advanced-it-tasks.md) — related
-- TEL design is not a distinct teacher competence but part of ordinary learning design — related
-- Special issue findings are soft: small-scale case studies limit generalizability — related
 - [Districts report recurring pain points in edtech evaluation, including no formal process, curriculum–technology team disconnects, uneven evaluation depth, and outdated tool inventories](district-edtech-evaluation-pain-points.md) — related
 - [The special issue presents emerging K-12 AI education work spanning curricula, frameworks, and teacher professional development](special-issue-k12-ai-education-articles.md) — a broader claim this one bears on

@@ -69,14 +69,8 @@ Pedagogical experiment at the Technical University in Zvolen (2009/10) with four
 
 ## Related Claims
 
-- The experimental group's posttest mean (75.71) exceeded the control group's (63.72) after treatment — related
-- Both groups improved from pretest to posttest, with most experimental students passing the KKM threshold of 60 — related
-- High, average and low achievers taught with SMTV each significantly outperformed their DMTV counterparts on the posttest — related
-- High, average and low achievers taught with SMTV each significantly outperformed their DMTV counterparts on the retention test — related
 - [The benefit of interactive methods appeared independently of students' incoming knowledge, including weak and strong pretest performers](interactive-gains-independent-of-pretest.md)
 - [The constructive method benefited higher-performing students more, while the explicit group had a lower failure percentage](constructive-method-failure-rate-lower-performers.md) — reports the opposite
-- CPS sections showed larger pre-posttest gains than the control group despite lower pretest preparedness — related
-- Experimental class shows higher average SPS observation percentages across all three meetings — related
 - [Experimental groups' post-test mean scores far exceeded control groups' across all three school categories](pbl-post-test-means-exceed-control.md) — related
 - [Cooperative learning benefits higher-achieving students more on competency tests](cooperative-learning-benefits-higher-achievers.md) — related
 - [Hand hygiene passing rate measured by bacterial colony count was significantly higher in the intervention group (95.0%) than the control group (57.5%) at posttest](mixed-media-intervention-improved-hand-hygiene-passing.md) — related
@@ -89,4 +83,3 @@ Pedagogical experiment at the Technical University in Zvolen (2009/10) with four
 - [The storybook group's post-test descriptive statistics outperformed the control group's, with a higher mean and lower variability](storybook-group-descriptives-outperformed-control.md) — related
 - [The experimental and existing classes had similar pretest means, but the experimental-class posttest mean was higher (81 vs 72.55)](cel-badis-posttest-mean-advantage-similar-pretests.md) — related
 - [The pass rate (score ≥ 60) was significantly higher in the MOOC-based flipped classroom group than in the lecture-based group](mooc-flipped-higher-pass-rate.md) — related
-- [The experimental group started with a lower pre-test mean but achieved a higher post-test mean than the control group](smrpg-pre-post-descriptives-law-groups.md) — related

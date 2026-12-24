@@ -17,7 +17,7 @@ sources:
 # Solar energy STEM–PjBL project using real solar power plant data, seasonal correction factors, and regression modeling
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 2 claims (2 for) · 1 study (1 causal), `q2` · 1 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q2` · 1 of 1 report an effect size · 1 claim rests on one study
 
 ## Description
 An educational project in which undergraduates "worked directly with a photovoltaic power plant installed in a campus parking area, which served as a real-world experimental site for STEM-based research". Students analyzed real-time and historical performance parameters, compared forecasted PVOUT from the Global Solar Atlas with actual production, identified loss factors, proposed seasonal correction factors, and built a multifactor regression model. The article presents it as the main instructional intervention for developing research autonomy and engineering thinking in solar energy education.
@@ -42,7 +42,6 @@ An educational project in which undergraduates "worked directly with a photovolt
 - connecting theoretical knowledge with real-world applications
 
 ### Claims
-- [Student Regression Model Forecast Improvement](../claims/student-regression-model-forecast-improvement.md) [+M]
 - [Stem Pjbl Solar Experiment Post Test Difference](../claims/stem-pjbl-solar-experiment-post-test-difference.md) [+M]
 
 ## Sequence

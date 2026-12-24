@@ -46,6 +46,4 @@ TAM2-based survey analysis of RATsApp users; the article reports "a significant 
 
 ## Related Claims
 - [Relevance to the studies is significantly linearly related to perceived usefulness (p = 3·10−5), and this relationship is not moderated by output quality](relevance-to-studies-predicts-perceived-usefulness-ratsapp.md) — related
-- Among RATsApp users, intention to use shows a significant linear relation with frequency of use (0.42, p = 0.0014) — related
-- RATsApp users rate the quality of expert-generated feedback highly, with nearly 70% rating it as high — related
 - [Prospective teachers rated ChatGPT 3.5 as highly usable but rated its output quality below neutral when creating physics tasks](chatgpt-high-usability-low-output-quality-ratings.md) — related

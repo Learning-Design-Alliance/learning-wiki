@@ -45,7 +45,6 @@ Post-hoc mixed regression in the same longitudinal fMRI sample. The session × r
 
 
 ## Related Claims
-- Cortical activation changes were not linked to reading fluency or phoneme perception, and pre-CG showed no significant covariate interactions — related
 - [No significant behavioural text-based recalibration effect was observed in the MRI scanner environment across the three sessions](no-mri-behavioural-recalibration.md) — related
 - [Left STG developmental activation change interacts with baseline age: younger children peak at session 2, older children show more activation at session 3](stg-activation-age-interaction.md) — related
 - [Cortical activation in left STG and lateral inferior precentral gyrus shows non-linear developmental change across three yearly fMRI sessions in 8–11-year-old children](left-stg-precg-nonlinear-development-letterspeech.md) — a broader claim this one bears on

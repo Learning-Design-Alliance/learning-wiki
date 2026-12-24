@@ -9,7 +9,6 @@ generated:
   at: 2026-12-23
 evidence_strength: moderate
 newest_evidence: 2026
-source_checked: 2026-12-23
 sources:
   - id: kemp-j-2026
     resource: "https://doi.org/10.2196/80087"
@@ -33,7 +32,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r2` · `q3` · `i2` medium
-> **Currency** · newest study 2026 · checked against its sources 2026-12-23 (automated, 2 of 2 entries) · not reviewed by a person
+> **Currency** · newest study 2026 · 1 of 2 entries checked against their sources (automated) · not reviewed by a person
 
 ## Subclaims
 `q3 i2` Both groups improved significantly in self-efficacy and beliefs from post-didactic to post-experiential timepoints. [→ Kemp J 2026](#kemp-j-2026)
@@ -47,7 +46,7 @@ Kemp J, Rosen A, Kim H, Adams Larsen M, Benito K, Freeman J, Machan J, Tuerk P. 
 
 `q3 · i2` · `causal · r2`
 
-In the feasibility trial's within-group GEE analyses from T1 to T2, the desktop and headset groups improved in self-efficacy with "significant improvement in exposure self-efficacy (d=0.66, P<.001; d=0.93, P<.001)" respectively. No group had didactic training alone, so the added benefit of the practice was not tested.
+In the feasibility trial's within-group GEE analyses from T1 to T2, the desktop and headset groups improved in self-efficacy with "significant improvement in exposure self-efficacy (d=0.66, P<.001; d=0.93, P<.001)" respectively. The desktop group's change in beliefs (d=0.46) was not significant after Holm adjustment (adjusted P=.10). No group had didactic training alone, so the added benefit of the practice was not tested.
 
 > "Both groups demonstrated significant improvement in exposure self-efficacy (d=0.66, P<.001; d=0.93, P<.001) and beliefs (d=0.46, P<.01; d=0.66, P<.001) from post-didactic to post-experiential."
 

@@ -47,5 +47,4 @@ Descriptive analysis of the researcher-developed SOLO-scored test given to 92 gr
 
 ## Related Claims
 - [82.5% of students answered the path-independence question (4-A) at the prestructural level, confusing path with angle](path-independence-question-4a-prestructural-82-5.md) — related
-- Student scores clustered at the low end, with 72% scoring between 2 and 6 points out of 20 — related
 - [Students performed far better on the familiar-context ranking question (83.3% correct) than on abstract-level questions](familiar-context-question-5-success-83-3.md) — related

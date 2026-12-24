@@ -83,7 +83,7 @@ Footnote correlational analysis of the same study: at Grade 6 the help seeking�
 
 
 ## Related Claims
-- [Children who requested help for early unsolved puzzles solved more later puzzles on their own, especially under task goals](early-help-seeking-predicts-later-independent-solving.md) — related
+- [Children who requested help for early unsolved puzzles solved more later puzzles on their own](early-help-seeking-predicts-later-independent-solving.md) — related
 - [Children under salient task goals requested help for more unsolved puzzles than children under salient ego goals](task-goal-prompts-more-help-requests-than-ego-goal.md) — related
 - [Persistence after unsuccessful help-seeking bids and use of copying varied by ability level](persistence-and-copying-after-unsuccessful-bids.md) — related
 - [Aptitude-process interactions: for low-knowledge learners (not high), errors predict worse outcomes and help seeking better ones](aptitude-process-interactions-help-seeking.md) — related

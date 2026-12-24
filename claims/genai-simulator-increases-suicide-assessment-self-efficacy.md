@@ -46,7 +46,6 @@ Paired-sample t-test in a before-after pilot study of 27 psychiatrists using the
 
 ## Related Claims
 - [In one uncontrolled pre-post study, psychiatrists' self-rated willingness to treat patients at suicide risk rose from pre-intervention to post-intervention after a GenAI simulator session.](genai-simulator-increases-willingness-to-treat-suicidal-patients.md) — related
-- Users rated the GenAI simulator positively for future utility, feedback quality and recommendation, while ratings for resemblance to human interaction were moderate — related
 - [Self-efficacy gains from GenAI simulator training were larger for clinicians with fewer years of experience, while willingness-to-treat gains were unrelated to experience](self-efficacy-gains-negatively-correlated-clinical-experience.md) — related
 - [Non-randomized and pre/post-test studies broadly support simulation training benefits for attitudes, skills, knowledge and behaviors, though subject to natural learning effects](simulation-nonrct-ppt-narrative-support.md) — a broader claim this one bears on
 - [Students’ prompt self-efficacy increased significantly after the scaffolded GenAI course (t = 3.729, p < .001)](prompt-self-efficacy-significant-increase.md) — related
@@ -59,3 +58,7 @@ Paired-sample t-test in a before-after pilot study of 27 psychiatrists using the
 - [In an interprofessional needs assessment, all 32 learners showed significant self-efficacy improvements and feedback redirected the simulation toward early-career medical students](needs-assessment-32-learners-self-efficacy.md) — related
 - [The brief gatekeeper training produces significantly greater improvement in suicide-prevention self-efficacy than an attention control](brief-gatekeeper-training-self-efficacy-gains.md) — related
 - [The brief praise training significantly increased teachers' self-efficacy scores](praise-training-increased-teacher-self-efficacy.md) — related
+- [More practice time was the most common improvement requested after a 20-minute GenAI safety-planning simulation (6 of 20 professionals)](open-ended-feedback-simulator-useful-innovative-time-limited.md) — related
+- [Willingness to actively manage patients experiencing suicidal ideation significantly increased after a single simulator session, while other self-ratings did not change significantly](simulator-session-increased-willingness-manage-suicidal-patients.md) — related
+- [After one simulated-patient session, psychology undergraduates’ self-rated efficacy showed no statistically relevant change for non-verbal behaviour, attentive listening, encouraging patients to describe worries, or empathy](one-simulated-patient-session-no-shift-empathy-listening-efficacy.md) — related
+- [Psychology undergraduates’ self-rated communicative self-efficacy rose from a retrospective pre-rating to a post-rating around one 60-minute simulated-patient session, in one group with no comparison group](psychology-simulated-patient-session-self-rated-communication-efficacy.md) — related

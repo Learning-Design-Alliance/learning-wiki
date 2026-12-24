@@ -50,4 +50,5 @@ Historical cohort of 190 medical students (n=96 control, n=94 intervention) in a
 - [MDT-CDIO integrated teaching yields higher theoretical assessment scores than traditional teaching in orthopedic clinical education](mdt-cdio-higher-theoretical-assessment-scores.md) — related
 - [AI-assisted peer teaching improves OSCE performance, with the largest effect on clinical reasoning](ai-assisted-peer-teaching-osce-clinical-reasoning.md) — related
 - [In the same RCT, no significant between-group differences were observed in baseline theoretical knowledge or clinical skills scores before teaching](pbl-virtual-simulation-no-baseline-differences-trauma-orthopedics.md) — related
-- [ChatGPT-assisted students score higher than controls on the orthopedics examination after a 2-week intervention](chatgpt-group-higher-orthopedics-test-score.md) — related
+- [Medical students who reviewed with ChatGPT for a week scored higher on an orthopedics examination than students who reviewed with the internet](chatgpt-group-higher-orthopedics-test-score.md) — related
+- [Vocational students in AI-supported classes scored higher on a knowledge examination and a practical-skills assessment after 10 weeks than students in conventional classes, with the larger difference in practical skills](ai-teaching-knowledge-skills-supplementary-gains.md) — related

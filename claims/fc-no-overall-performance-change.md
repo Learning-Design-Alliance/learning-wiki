@@ -45,8 +45,8 @@ Mann-Whitney comparisons of midterm test results across teaching setups; the stu
 
 
 ## Related Claims
-- No statistically significant differences among the three sections on mid-term exam, online journal entries, or combined totals — related
 - [Overall midterm performance did not differ significantly between test and control sections, presumably because respiratory concepts were a small share of the exam](overall-midterm-difference-insignificant.md) — related
 - [Within test sections, students performed significantly better on spirometry concepts than on other midterm concepts when data were pooled across semesters](spirometry-concepts-beat-other-concepts-within-test-sections.md) — related
 - [Medical students taught histology with a flipped-classroom blended model scored significantly higher on the end-of-course exam than students taught conventionally in a randomized trial](flipped-classroom-higher-histology-exam-scores.md) — reports the opposite
 - [Flipped classroom seminars improved immediate topic-specific test performance in three of four pharmacology topics compared with conventional teaching](fc-immediate-test-gains-three-topics.md) — related
+- [Adding a seminar with silent robot-drawing videos to usual teaching showed no statistically significant difference in trochoid exam scores](robot-drawing-videos-added-to-teaching-no-significant-trochoid-gain.md) — related

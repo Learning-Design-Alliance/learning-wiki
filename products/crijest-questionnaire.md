@@ -29,4 +29,4 @@ The CRIJEST questionnaire is a self-report assessment instrument, adapted here t
 -
 
 ## Key Sources
-- Patrice Potvin, Abdelkrim Hasni, and Ousmane Sy. (2017). Using inquiry-based interventions to improve secondary students' interest in science and technology. European Journal of Science and Mathematics Education, Vol. 5, No. 3, 262-270. https://scholar.google.com/scholar?q=Using+inquiry-based+interventions+to+improve+secondary+students+interest+in+science+and+technology
+- Patrice Potvin, Abdelkrim Hasni, and Ousmane Sy. (2017). Using inquiry-based interventions to improve secondary students' interest in science and technology. European Journal of Science and Mathematics Education, Vol. 5, No. 3, 262-270. [doi:10.30935/scimath/9510](https://doi.org/10.30935/scimath/9510)

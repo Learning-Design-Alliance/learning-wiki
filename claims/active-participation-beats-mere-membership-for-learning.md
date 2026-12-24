@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Active participation in a community has a more significant impact on learning than mere membership
-description: Active participation in a community has a more significant impact on learning than mere membership
+title: "From a survey of 28 honours students' perceptions, one author concludes that active participation in a community matters more for learning than mere membership"
+description: "From a survey of 28 honours students' perceptions, one author concludes that active participation in a community matters more for learning than mere membership"
 id: active-participation-beats-mere-membership-for-learning
 status: review
 generated:
@@ -9,7 +9,6 @@ generated:
   at: 2026-09-26
 evidence_strength: weak
 newest_evidence: 2021
-source_checked: 2026-12-05
 sources:
   - id: wabike-2021
     resource: "https://doi.org/10.5296/jei.v7i2.18814"
@@ -21,14 +20,14 @@ sources:
     rigour: 1
 ---
 
-# Active participation in a community has a more significant impact on learning than mere membership
+# From a survey of 28 honours students' perceptions, one author concludes that active participation in a community matters more for learning than mere membership
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · associational `r1` · `q2`
-> **Currency** · newest study 2021 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2021 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` The study concludes that active participation has a more significant impact on learning than mere membership, and that feeling accepted enhances the learning experience. [→ Wabike 2021](#wabike-2021)
+`q2 i?` The author concludes from students' self-reports that active participation has a more significant impact on learning than mere membership, and that feeling accepted enhances the learning experience; learning was not measured and active and passive members were not compared. [→ Wabike 2021](#wabike-2021)
 
 ## Evidence
 
@@ -38,7 +37,7 @@ Wabike, P. (2021). Enhancing Learning through Community Membership: Honours Stud
 
 `q2 · i? · the article prints no effect size for this finding` · `associational · r1`
 
-Author's conclusion drawn from the mixed-methods survey of 28 honours students; the comparison between active participation and mere membership is the authors' interpretation of perception data, not a tested contrast between groups.
+Author's conclusion drawn from the mixed-methods survey of 28 honours students; the comparison between active participation and mere membership is the author's interpretation of perception data, not a tested contrast between groups.
 
 > "The study also showed that activ e participation has a more significant impact on learning than mere membership."
 
@@ -51,7 +50,6 @@ Author's conclusion drawn from the mixed-methods survey of 28 honours students; 
 - [The student-tutor relationship alone is judged insufficient: peer mixing and virtual communities are needed to counter isolation in online research supervision](virtual-communities-counter-supervision-isolation.md) — related
 - [A minority of honours community members feel the community is too closed, hindering knowledge growth](honours-community-closedness-hinders-knowledge-growth.md) — related
 - [Belonging is multi-faceted and context-dependent, with different expressions (group membership, momentary feeling, durable sense) often conflated in research](belonging-multifaceted-context-dependent.md) — related
-- School belonging research is marked by definitional ambiguity and terminology confusion, including conflation of belonging with acceptance, inclusion, and participation — related
 - [Honours community members report isolation and negative bias from regular students and lecturers](honours-community-isolation-from-regular-students.md) — related
 - [Belonging is a prerequisite for effective collaborative learning, not merely a positive outcome](belonging-prerequisite-for-collaborative-learning.md) — related
 - [Closed membership restricted by invitation, together with inclusive social activities, was credited by participants with building a friendly collaborative atmosphere that extends beyond the meetings](closed-membership-social-activities-atmosphere-cme.md) — related

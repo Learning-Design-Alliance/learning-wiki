@@ -67,4 +67,3 @@ Across the same interview corpus, instructor conceptions of ownership did not in
 ## Related Claims
 - [During the project-choice phase, participants' ownership conceptions involved contributions to and emotional responses about the choice, but no instances of new understanding](choice-phase-contributions-emotional-not-understanding.md) — related
 - [During project execution, participants' ownership conceptions spanned all three interaction categories: contributions, new understanding, and emotional responses](execution-phase-all-three-interactions.md) — related
-- [In interviews at five institutions, every interaction category and every project phase of the ownership model was identified in a majority of participant transcripts](ownership-model-maps-majority-transcripts.md) — a broader claim this one bears on

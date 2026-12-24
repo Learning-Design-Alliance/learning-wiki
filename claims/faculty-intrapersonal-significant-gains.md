@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Intrapersonal self-perception improves significantly in four faculties including Health Sciences, Experimental Sciences, Law/Business/Government and Medicine
-description: Intrapersonal self-perception improves significantly in four faculties including Health Sciences, Experimental Sciences, Law/Business/Government and Medicine
+title: "Students' self-rated intrapersonal competence was higher after a year-long accompaniment course than before it in four of seven faculties, with no comparison group"
+description: "Students' self-rated intrapersonal competence was higher after a year-long accompaniment course than before it in four of seven faculties, with no comparison group"
 id: faculty-intrapersonal-significant-gains
 status: review
 generated:
@@ -18,7 +18,7 @@ sources:
     rigour: 1
 ---
 
-# Intrapersonal self-perception improves significantly in four faculties including Health Sciences, Experimental Sciences, Law/Business/Government and Medicine
+# Students' self-rated intrapersonal competence was higher after a year-long accompaniment course than before it in four of seven faculties, with no comparison group
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q3`
@@ -40,9 +40,8 @@ Faculty-level paired comparisons of BGCQ intrapersonal scores (Figures 1). The a
 > "significant differences in the self-perception of intrapersonal development are observed in favor of the post-intervention moment (post-test) in the Faculties of Health Sciences (p < 0.001), Experimental Sciences (p < 0.001), Law, Business and Government (p = 0.006), and Medicine (p < 0.001)."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Printed faculty scores cannot be right: Law, Business and Government pre-test means of 47.3 and 43.7 against post-test means of 89.8 and 91.3 with a printed progress of only 2.2 and 0.3; the power section prints d = 4.05 for Experimental Sciences.
 
 ## Related Claims
-- [Linear mixed models show a significant positive time effect on both dimensions, with women, older students, and Medicine students scoring higher](mixed-model-time-and-covariate-effects.md) — a broader claim this one bears on
-- Post-test competence differences between faculties were significant only for some competences and small in size, while every faculty improved — related
+- [First-year students rated their interpersonal and intrapersonal competences slightly higher after a year-long accompaniment course than before it, with no comparison group; women and Medicine students rated themselves higher on both, older students only on the intrapersonal dimension](mixed-model-time-and-covariate-effects.md) — a broader claim this one bears on
 - [First-year students' self-reported intrapersonal competences rose significantly from pre-test to post-test over a year of curricular individual mentoring](ufv-mentoring-improved-intrapersonal-competences-prepost.md) — a broader claim this one bears on

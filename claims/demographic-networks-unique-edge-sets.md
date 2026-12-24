@@ -46,5 +46,4 @@ Structural comparison of ten ASES backbone networks (full plus demographic split
 
 ## Related Claims
 - [Women and men respondents produce significantly different ASES network partitions, with the men network most similar and the women network least similar to the full network](women-men-ases-partition-differences.md) — related
-- Bridge and nonbridge program networks share only about one-third of their edges — related
 - [Population size relates to network comparison measures but does not fully explain differences between demographic-based and full ASES networks](population-size-not-full-explanation-network-differences.md) — related

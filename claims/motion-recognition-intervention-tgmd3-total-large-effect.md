@@ -61,10 +61,11 @@ Supplementary 2 × 2 mixed ANOVA on the same pilot RCT sample confirmed the grou
 
 
 ## Related Claims
-- [A 10-week gamified AR mobile app produces larger fundamental motor skill gains than standard kindergarten activities in 4–6-year-olds](gamified-ar-app-larger-fms-gains-than-standard-activities.md) — related
+- [Children aged 4–6 in classes using a 10-week gamified AR mobile app made larger fundamental motor skill gains than children in standard kindergarten activities](gamified-ar-app-larger-fms-gains-than-standard-activities.md) — related
 - [The intervention improved ball skills with a large effect under a satisfied slope-homogeneity assumption](motion-recognition-intervention-ball-skills-effect.md) — a narrower finding that bears on this claim
-- [The intervention improved locomotor skills with a large effect, supported across ANCOVA, change-score t-test, and Mann–Whitney analyses despite a slope-homogeneity violation](motion-recognition-intervention-locomotor-effect.md) — a narrower finding that bears on this claim
+- [A motion recognition-based exercise intervention improved locomotor skills in children with intellectual disability (d = 0.78), supported across ANCOVA, change-score t-test and Mann–Whitney analyses despite a slope-homogeneity violation](motion-recognition-intervention-locomotor-effect.md) — a narrower finding that bears on this claim
 - [No intervention effect on preschoolers' fundamental movement skills assessed with the TGMD-3, with all skills increasing over time in both groups](olpp-no-fms-effect.md) — related
 - [The HSDS intervention increases preschoolers' locomotor skill scores more than usual practice in childcare centres](hsds-increases-locomotor-skills-preschoolers.md) — related
 - [Across the 16-week CHAMP mastery-climate intervention, preschool children's posttest locomotor, ball skill, and total TGMD-3 scores were higher than pretest scores](champ-improves-tgmd-locomotor-ball-total.md) — related
 - [FMS interventions in childcare and kindergarten settings produce small-to-large beneficial effects on overall fundamental movement skills in children aged 2–6 years](fms-interventions-improve-overall-fms-preschoolers.md) — a broader claim this one bears on
+- [A secondary PE class given teacher-led video feedback with Kinovea motion analysis (called AI-supported) gained more on the TGMD-3 motor test than a class given ordinary feedback](ai-video-feedback-motor-learning-secondary-pe.md) — related

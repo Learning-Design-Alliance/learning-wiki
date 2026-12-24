@@ -59,7 +59,6 @@ This is methodologically careful naturalistic research (q2-q3: peer-reviewed, sy
 - [Interdisciplinary studio collaboration deepened students' disciplinary skills while exposing them to cross-disciplinary skills](interdisciplinary-collab-deepens-disciplinary-and-cross-disciplinary-skills.md) — related
 - [Students believed interdisciplinary studio experiences would ease their transition into the workforce](studio-experience-prepares-students-for-workforce.md) — related
 - [Subtle teacher guidance, not imposition, enables interdisciplinary integration in small-group deliberation](subtle-teacher-guidance-not-imposition-enables-interdisciplinary-integration.md) — related
-- The study calls for integrative research designs that combine knowledge from multiple fields, including network, multi-level, and simulation modeling — related
 - [Teachers in one focus-group study show disciplinary variation in how they assess communication](disciplinary-variation-communication-assessment.md) — related
 - [Weinstein argues critical thinking needs a disciplinary perspective incorporating substantive methodological criteria from within disciplines](disciplinary-perspective-critical-thinking.md) — related
 - [Three discourse patterns emerged during collaborative multidisciplinary modeling, differing in the extent to which students merged disciplinary perspectives](three-interdisciplinary-discourse-patterns.md) — related
@@ -67,7 +66,8 @@ This is methodologically careful naturalistic research (q2-q3: peer-reviewed, sy
 - [Bennett et al.'s study engaged a diverse cross-section of university teachers across disciplines and modalities, yet reported common shared design practices](diverse-cohort-common-shared-design-practices.md) — related
 - [In one physicist–biologist collaboration, extended, frequent conversation surfaced tacit disciplinary assumptions about content, epistemology, and competencies that, the authors conclude, surveys or occasional discussion do not reveal.](sustained-cross-disciplinary-dialogue-surfaces-tacit-assumptions.md) — related
 - [The estimation epistemic game consists of six basic moves from problematize to evaluation](e-e-game-six-basic-moves.md) — related
-- The article claims its collaborative-writing rules originate from the authors' own frustrating and stressful experiences rather than from systematic study — related
-- [Cross-field application of disciplinary knowledge is only explicitly emphasised from second year and foregrounded only in higher degrees](cross-field-application-timing-finding.md) — related
+- [In one South African physicist's assessments, cross-field application of disciplinary knowledge was explicitly emphasised only from second year and foregrounded only in higher degrees](cross-field-application-timing-finding.md) — related
 - [The diverse perspectives of others profoundly enrich the problem-solving process, while collaboration poses its own challenges](diverse-perspectives-enrich-problem-solving.md) — related
 - [Disciplinary egocentrism hinders student-centric approaches in undergraduate education](disciplinary-egocentrism-undergraduate-barrier.md) — related
+- [Cross-disciplinary teams' final XR project quality trends higher but does not reach statistical significance (d = 1.01, p = .084)](cross-disciplinary-project-quality-marginal.md) — related
+- [Students in cross-disciplinary teams rate learning from teammates with different academic backgrounds far higher than students in same-branch teams](cross-disciplinary-teams-collaborative-experience-advantage.md) — related

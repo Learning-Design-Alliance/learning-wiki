@@ -12,8 +12,8 @@ newest_evidence: 1920
 source_checked: 2026-10-25
 sources:
   - id: pintner-1920
-    resource: "https://www.google.com/search?q=A+Combined+Mental-Educational+Survey+Pintner+Marshall"
-    title: "Pintner, R., and Marshall, H. (1920). A Combined Mental-Educational Survey. The Journal of Educational Psychology. https://www.google.com/search?q=A+Combined+Mental-Educational+Survey+Pintner+Marshall"
+    resource: "https://doi.org/10.1037/h0072103"
+    title: "Pintner, R., and Marshall, H. (1920). A Combined Mental-Educational Survey. The Journal of Educational Psychology. [doi:10.1037/h0072103](https://doi.org/10.1037/h0072103)"
     author: Pintner, R., and Marshall, H.
     q: 1
     i: "?"
@@ -34,7 +34,7 @@ sources:
 
 ### Pintner 1920
 
-Pintner, R., and Marshall, H. (1920). A Combined Mental-Educational Survey. The Journal of Educational Psychology. https://www.google.com/search?q=A+Combined+Mental-Educational+Survey+Pintner+Marshall
+Pintner, R., and Marshall, H. (1920). A Combined Mental-Educational Survey. The Journal of Educational Psychology. [doi:10.1037/h0072103](https://doi.org/10.1037/h0072103)
 
 `q1 · i?` · `associational · r2`
 
@@ -46,13 +46,4 @@ This is the authors' interpretive claim in the introduction, offered without dat
 
 
 ## Related Claims
-- Equal practice increases rather than reduces initial ability differences in addition within the same grade — related
-- Cases with Differences of minus 9 or below — 21.5 per cent of the standardization sample — are described as marked cases of wasted intelligence whose ability is not being utilized — related
-- Substantial overlap exists between bright and dull groups: 48 per cent of poor pupils match the lowest good-group record — related
-- Schooling adjusted to the average under-serves exceptionally intelligent pupils and can be morally dangerous for them — possibly the same claim (merge candidate)
-- Pedagogy has developed for average and subnormal children but still lacks a pedagogy of supernormal children — related
-- The editorial asserts that competition is particularly valuable in developing the capacities of pupils of more than average ability — related
-- School surveys with the scale found clear-cut group differences between sections, schools, and institutional children — related
-- Median age per grade, not per cent of retardation, is the best single statement of the age-grade situation for most practical purposes — related
-- In a Detroit age-grade survey, retardation peaked at the fifth grade and fell to a minimum at the eighth, with retardation greatest among negroes and Italians and acceleration greatest among United States whites, Scotch, and Russians — related
 - [Non-intelligent E-learning systems applying one style to all learners are argued to reduce efficiency because learners differ](one-style-fits-all-reduces-efficiency-claim.md) — related

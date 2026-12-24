@@ -48,14 +48,15 @@ Quasi-experimental study of 120 vocational college students in two intact classe
 - [Metacognition](../learner-variables/metacognition.md) — outcome: measured as an outcome of the instruction studied
 
 ## Related Claims
-- College students given web-based metacognitive skills training rated their self-plan, self-monitor and total metacognitive scores higher at posttest than pretest, but gained more than a control group only on self-plan — related
-- Diary keeping significantly increases metacognition strategy use of pre-service science teachers — related
 - [Explicit metacognitive strategy instruction increases ESL learners' use of monitoring and assessment strategies but not planning strategies](metacognitive-instruction-increases-monitoring-assessment-not-planning.md) — related
 - [The personalized teaching intervention was associated with significantly greater vocabulary breadth gains than conventional instruction (d = 0.93).](personalized-teaching-vocabulary-breadth-gains.md) — related
 - [Self-reported SRL questionnaire scores rose over a five-week goal-setting intervention in all conditions, with no differences between conditions](srl-skills-increase-all-conditions.md) — related
 - [Experimental-group students who received metacognitive strategy training outperformed control-group students on the post-training vocabulary test](metacognitive-training-vocabulary-posttest-gain.md) — related
-- [Metacognitive skills differed between the CirGI and conventional classes on every indicator — planning, monitoring and evaluation](cirgi-mean-differences-all-metacognitive-indicators.md) — related
+- [CirGI students scored higher than conventionally taught students on planning and evaluation, while monitoring post-test means were almost the same (60.71 vs 60.51) despite a reported significant difference](cirgi-mean-differences-all-metacognitive-indicators.md) — related
 - [CirGI students' metacognitive skills increased on all indicators, with the largest gain in evaluation and the smallest in planning](cirgi-metacognitive-gains-evaluation-highest-planning-lowest.md) — related
 - [CCMT gains were significant in knowledge of persons, knowledge of tasks, planning, monitoring, and evaluation, but not in debugging, prediction, or knowledge of strategies](ccmt-subdimension-gains-mixed.md) — related
 - [Formative assessment instruction raised students' metacognitive awareness ratings compared with conventional teaching](formative-assessment-raises-metacognitive-awareness.md) — related
 - [A brief digital SRL training raised secondary students’ self-reported metacognitive awareness, including planning and monitoring awareness](srl-training-raises-adolescent-metacognitive-awareness.md) — related
+- [Vocational students rated their self-regulated learning higher after a 20-session metacognitive and social cognitive strategy intervention than before it](integrated-cognitive-strategies-improved-vocational-srl.md) — related
+- [Vocational students given a 20-session metacognitive and social cognitive strategy intervention rated their self-regulated learning higher at post-test than a control class](integrated-strategies-post-test-self-motivation-advantage.md) — related
+- [Self-reported metacognitive awareness differed significantly on only one of eight dimensions, conditional knowledge, between mentored and unmentored flipped jigsaw classes](peer-mentorship-added-to-flipped-jigsaw-self-reported-metacognition-conditional-only.md) — related

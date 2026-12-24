@@ -47,5 +47,3 @@ Survey-style mapping in which 27 administrators selected pertinent competencies 
 
 ## Related Claims
 - [Hospital administrators report that practice and on-the-job experience, not dedicated study, are the foundations on which their HIT competencies are built](ha-competencies-built-through-practice-experience.md) — related
-- Hospital administrators face both controllable challenges (cost, data security, EMR implementation) and uncontrollable challenges (technology and management acceptance) in using HIT — related
-- Hospital administrators depend on digital technology in their day-to-day work, with self-reported reliance ranging from 50% to full dependency — related

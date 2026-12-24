@@ -63,3 +63,4 @@ ANCOVA comparing group means controlling for prior knowledge in a randomized exp
 - [LLM-supported socio-scientific inquiry lowered cognitive load but produced lower-quality reasoning and argumentation than conventional search](llm-inquiry-lower-load-lower-reasoning.md) — a broader claim this one bears on
 - [The teachable agent reduced mental effort but not mental load: the groups did not differ significantly on mental load](chat-melody-mental-effort-not-mental-load.md) — related
 - [Needs matching, reduced cognitive load, and learning focus mediate the effect of ChatGPT-supported personalized learning on outcomes](chatgpt-pal-three-mechanisms-mediation.md) — related
+- [Experimental groups reported lower extraneous cognitive load and higher germane load than the control group, with the interpretation stated as speculative](cognitive-load-lower-extraneous-higher-germane-experimental.md) — related

@@ -48,4 +48,4 @@ Randomized controlled trial of 40 second-year dental students assigned to conven
 - [The simulation group's post-test tooth preparation performance significantly exceeds the conventional group's post-test performance](simulation-posttest-outperforms-conventional-posttest.md) — a narrower finding that bears on this claim
 - [Simulation training produces a large pre-to-post gain in tooth preparation scores, larger than the conventional group's gain](simulation-prepost-gain-large.md) — related
 - [VR training produces statistically comparable performance outcomes to phantom head training in minimally invasive endodontics (no significant main effect of training method)](vr-comparable-phantom-head-training-endodontics.md) — related
-- [No significant Method × Sequence interaction or main effects in a 2×2 mixed ANOVA of TMJ teaching evaluation scores](mixed-anova-method-sequence-interaction-null-tmj.md) — related
+- [Teaching TMJ topics theory-first or practice-first made no significant difference to dental students' ratings of the two teaching methods](mixed-anova-method-sequence-interaction-null-tmj.md) — related

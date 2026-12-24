@@ -46,7 +46,6 @@ Quasi-experimental comparison of total average OSCE scores across all stations b
 
 ## Related Claims
 - [Stations that changed from text-based to e-module preparation between 2012 and 2013 showed significantly higher scores, while text-only stations did not change](between-cohort-e-module-introduction-gain.md) — a narrower finding that bears on this claim
-- E-modules were developed for the more difficult skills, suggesting the observed improvement may underestimate the true effect — related
 - [Mandatory e-module preparation was associated with sharply improved self-reported preparation and increased preparation time, but the causal ingredient remains open](mandatory-e-modules-preparation-behavior-motivation.md) — related
 - [Within the 2012-2013 cohort, students scored significantly higher on OSCE stations prepared with e-modules than on stations with text-based preparation](within-cohort-e-module-stations-higher.md) — a narrower finding that bears on this claim
 - [Within participants, students scored significantly higher on the OSCE station prepared with an e-module than on their text-based-prepared station, but station order may bias this comparison](within-participant-e-module-advantage-order-bias.md) — a narrower finding that bears on this claim

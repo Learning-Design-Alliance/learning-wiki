@@ -45,11 +45,10 @@ Quasi-experimental comparison of four teaching units in the 2021/2022 academic y
 
 
 ## Related Claims
-- Active learning instruction produced significantly higher overall final exam scores than traditional lecture instruction in a preparatory-year writing and research course — related
 - [BOPPPS-flipped classroom reform is linked to significantly higher regular academic grades in pediatric dentistry than traditional instruction](boppps-flipped-higher-regular-grades-pediatric-dentistry.md) — related
 - [First-year nursing students taught with a flipped classroom scored significantly higher on knowledge post-test and persistence tests than students taught by traditional lecture](fcm-higher-knowledge-posttest-persistence-nursing.md) — related
 - [Fifth-year medical students taught with BOPPPS combined with Rain Classroom scored significantly higher on a nephrology final examination than students taught by traditional lecture](boppps-rain-classroom-higher-nephrology-exam-scores.md) — related
-- [Flipped classroom combined with active-learning activities yields higher pooled exam scores than flipped classroom with minimal discussion in introductory A&P](flipped-active-learning-higher-pooled-exam-scores-ap.md) — related
+- [In introductory A&P, a flipped section with active-learning activities had higher pooled exam scores than a flipped section with minimal discussion](flipped-active-learning-higher-pooled-exam-scores-ap.md) — related
 - [Medical students taught histology with a flipped-classroom blended model scored significantly higher on the end-of-course exam than students taught conventionally in a randomized trial](flipped-classroom-higher-histology-exam-scores.md) — related
 - [Dental undergraduates taught with the P-I-T-D-S flipped classroom model scored significantly higher on the Dental Exam, Test, and Total Score than those taught by traditional lecture](pitds-flipped-higher-scores-than-lecture.md) — related
 - [In one nonrandomised quasi-experiment, a BOPPPS-based blended teaching class scored significantly higher on final examination and process assessment than a traditional lecture-based class](boppps-higher-final-exam-process-assessment.md) — related
@@ -58,6 +57,7 @@ Quasi-experimental comparison of four teaching units in the 2021/2022 academic y
 - [Adopting a flipped/blended learning approach coincided with substantially higher mean exam marks than traditional passive lecturing in an introductory programming course for geoscience undergraduates](blended-learning-higher-exam-marks-geoscience-programming.md) — related
 - [Final-exam mean differences between flipped and non-flipped students were not statistically significant, with only three non-flipped students sitting the final](flipped-final-exam-no-significant-difference.md) — related
 - [Across the three unit exams, exam performance was significantly higher in the blended learning semester than in the traditional baseline semester (partial η2 = 0.14)](blended-semester-higher-exam-performance.md) — related
-- [Flipped classroom teaching significantly improves medical students' physiology final exam scores compared with traditional lecture teaching](fc-improves-physiology-exam-scores.md) — related
+- [A medical class taught physiology with a flipped classroom scored higher on the final exam than a comparison class taught with traditional lectures](fc-improves-physiology-exam-scores.md) — related
 - [Continuously reviewing learning objectives is associated with significantly higher grades in flipped classrooms](reviewing-learning-objectives-higher-grades.md) — related
 - [A BOPPPS-based peer instruction approach was associated with higher final physiology examination scores than lecture-based teaching in a class-based quasi-experiment](boppps-peer-instruction-higher-physiology-exam-scores.md) — related
+- [Adding meal-sharing activities to three chapters of a nutrition course made no detectable difference to nursing students' final exam or course grades](meal-sharing-blended-nutrition-teaching-no-difference-final-grades.md) — related

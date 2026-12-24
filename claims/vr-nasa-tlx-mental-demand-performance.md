@@ -71,8 +71,9 @@ NASA-TLX experienced-performance subscale comparison between groups using the Wi
 - [NASA-TLX mental workload scores are higher in novices and differ significantly by experience level in tasks 1 and 2](nasa-tlx-mental-workload-differs-by-laparoscopic-experience.md) — related
 - [VR-trained students reported mixed workload profiles: less temporal demand but more mental demand, physical demand, and effort than controls, none statistically significant](vr-mixed-nasa-tlx-workload-profile.md) — related
 - [Experienced welders scored higher than novices on welding quality when using a VR welding simulator](experienced-welders-outscore-novices-vr-simulator.md) — related
-- Perceived workload did not differ significantly between novice and expert firefighters, though the difference in mental demand approached significance with experts higher — related
 - [VR elicited significantly higher frustration than the physical lab, attributed to navigation challenges and motion discomfort](vr-higher-frustration-composite-lab.md) — related
 - [Participants required approximately 36% perceived work effort (NASA TLX) to perform the VR scenario activities, with performance the highest-weighted subscale](nasa-tlx-36-percent-workload.md) — related
 - [Skin conductance response amplitude correlates moderately with temporal demand during VR training](scramp-temporal-demand-correlation.md) — related
 - [Cognitive workload (NASA-TLX) did not differ significantly between conventional and VR-based 3D modelling, though the VR mean was higher](nasa-tlx-no-significant-difference-vr-modelling.md) — related
+- [Students using haptic immersive simulations rated their performance higher and their effort and frustration lower on the NASA-TLX than a visual-only group, though no significance test is printed](hvis-nasa-tlx-performance-effort-frustration.md) — related
+- [Young adults rate seated immersive VR memory tasks as mentally demanding but low in frustration](seated-vr-memory-tasks-rated-mentally-demanding-but-not-frustrating.md) — related

@@ -1,7 +1,7 @@
 ---
 type: claim
-title: The anxiety-reducing benefit of VR-360 education did not persist after radiation therapy treatment initiation
-description: The anxiety-reducing benefit of VR-360 education did not persist after radiation therapy treatment initiation
+title: "The greater anxiety reduction seen in patients given VR-360 education had disappeared by the fifth radiation therapy session"
+description: "The greater anxiety reduction seen in patients given VR-360 education had disappeared by the fifth radiation therapy session"
 id: vr360-anxiety-benefit-not-sustained-after-treatment-start
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 2
 ---
 
-# The anxiety-reducing benefit of VR-360 education did not persist after radiation therapy treatment initiation
+# The greater anxiety reduction seen in patients given VR-360 education had disappeared by the fifth radiation therapy session
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2`
@@ -46,6 +46,6 @@ GEE analysis of HADS-A at the second follow-up (after the fifth RT session; Post
 
 ## Related Claims
 - [VR-360 education did not produce greater RT knowledge gains than conventional nurse-led education when guideline-based structured education was already provided](vr360-education-no-knowledge-advantage-radiation-therapy.md) — related
-- [VR-360 education produced a significantly greater short-term reduction in anticipatory anxiety than conventional nurse-led education at the first follow-up after CT simulation](vr360-education-short-term-anxiety-reduction-rt.md) — related
+- [Patients given VR-360 education before radiation therapy showed a greater short-term drop in anxiety than patients given nurse-led education, in a non-randomised comparison](vr360-education-short-term-anxiety-reduction-rt.md) — related
 - [VR-360 education produced no additional improvement in depressive symptoms compared with conventional nurse-led education](vr360-education-no-depressive-symptom-benefit.md) — related
 - [Watching the 360° VR video did not reduce students' anxiety at their first in-person attendance of a caesarean section](vr-video-no-anxiety-reduction-first-cs.md) — related

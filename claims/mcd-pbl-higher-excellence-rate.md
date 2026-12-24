@@ -48,8 +48,9 @@ Chi-square test on excellence rates (scores ≥ 80) in the randomized experiment
 - [PBL students achieve significantly higher excellent-rate proportions on EBERs-ISH theoretical assessments than LBL students, with no significant differences in good or fail rates](pbl-higher-theoretical-excellent-rate-ebers-ish.md) — related
 - [Dictionary-integrated PBL produced a higher module pass rate than traditional PBL (100% vs 98.6%)](mcd-pbl-higher-pass-rate.md) — related
 - [The RFPETM group had a far larger proportion of students rated excellent (69.77%) on final scores than the TPETM group (4.62%)](rfpetm-excellent-final-score-proportion-69-77-percent.md) — related
-- [PBL vs LBL alone produces higher excellence rates than PBL+LBL vs LBL in Chinese medical courses](pbl-alone-higher-excellence-than-pbl-lbl-combination.md) — related
+- [Excellence rates exceeded lecture-based learning by more with PBL alone (RR = 2.02) than with PBL+LBL (RR = 1.57) in Chinese medical courses, but the difference was not significant](pbl-alone-higher-excellence-than-pbl-lbl-combination.md) — related
 - [The 3D-printed PBL group showed a higher excellence rate and lower poor/failure rate on the in-class theoretical test section analysis](3d-printed-pbl-section-analysis-excellence-rates.md) — related
 - [PBL yields higher course examination excellence rates than LBL in introductory Chinese undergraduate medical courses](pbl-higher-excellence-rates-chinese-medical-courses.md) — related
 - [Combining PBL with traditional teaching was associated with significantly higher excellent rates and pass rates on the Immunochemistry final exam than the traditional expository model alone](pbl-combination-higher-excellent-pass-rates-immunochemistry.md) — related
 - [Integrating the Medical Cloud Dictionary with PBL yielded significantly higher overall module scores than traditional PBL](mcd-pbl-higher-overall-scores.md) — related
+- [PBL produced higher student feedback ratings than traditional teaching on 10 of 11 course-evaluation items among Chinese master's students](pbl-higher-student-feedback-graduate-course-china.md) — related

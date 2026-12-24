@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Knowledge graph-based automated assessment and feedback improved college students' group performance on posttests and group artefacts in online collaborative learning"
-description: "Knowledge graph-based automated assessment and feedback improved college students' group performance on posttests and group artefacts in online collaborative learning"
+title: "College student groups given knowledge graph-based automated assessment and feedback scored higher on posttests and group artefacts than groups without it in online collaborative learning"
+description: "College student groups given knowledge graph-based automated assessment and feedback scored higher on posttests and group artefacts than groups without it in online collaborative learning"
 id: kg-feedback-group-performance-posttest-artefacts
 status: review
 generated:
@@ -15,7 +15,7 @@ sources:
     title: "Zheng, L., Long, M., Chen, B., & Fan, Y. (2023). Promoting knowledge elaboration, socially shared regulation, and group performance in collaborative learning: an automated assessment and feedback approach based on knowledge graphs. International Journal of Educational Technology in Higher Education, 20, 46. https://doi.org/10.1186/s41239-023-00415-4"
     author: "Zheng, L., Long, M., Chen, B., & Fan, Y."
     q: 2
-    i: "?"
+    i: 3
     kind: causal
     rigour: 2
   - id: zheng-2023-2
@@ -23,21 +23,21 @@ sources:
     title: "Zheng, L., Long, M., Chen, B., & Fan, Y. (2023). Promoting knowledge elaboration, socially shared regulation, and group performance in collaborative learning: an automated assessment and feedback approach based on knowledge graphs. International Journal of Educational Technology in Higher Education, 20, 46. https://doi.org/10.1186/s41239-023-00415-4"
     author: "Zheng, L., Long, M., Chen, B., & Fan, Y."
     q: 2
-    i: "?"
+    i: 3
     kind: causal
     rigour: 2
 ---
 
-# Knowledge graph-based automated assessment and feedback improved college students' group performance on posttests and group artefacts in online collaborative learning
+# College student groups given knowledge graph-based automated assessment and feedback scored higher on posttests and group artefacts than groups without it in online collaborative learning
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study (2 entries) · causal `r2` · `q2`
+> **Evidence** · 1 study (2 entries) · causal `r2` · `q2` · `i3` large
 > **Currency** · newest study 2023 · not yet checked against its sources · not reviewed by a person
 > **Design limits** · Zheng 2023: groups were assigned but students were analysed as independent · Zheng 2023 (2): groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-23)
 
 ## Subclaims
-`q2 i?` Posttest and group artefact scores differed significantly between experimental and control groups, favouring the experimental group (posttest F = 7.45, p = 0.010; artefacts F = 12.87, p = 0.001). [→ Zheng 2023](#zheng-2023)
-`q2 i?` The article reports a large effect size on the posttest and group artefact scores based on Cohen's (1988) criteria, printing only the bound η2 > 0.138 rather than an exact effect size. [→ Zheng 2023 (2)](#zheng-2023-2)
+`q2 i3` Posttest and group artefact scores differed significantly between experimental and control groups, favouring the experimental group (posttest F = 7.45, p = 0.010; artefacts F = 12.87, p = 0.001). [→ Zheng 2023](#zheng-2023)
+`q2 i3` The article reports large effect sizes by Cohen's (1988) criteria: η2 = 0.18 for the posttest and η2 = 0.28 for group artefacts. [→ Zheng 2023 (2)](#zheng-2023-2)
 
 ## Evidence
 
@@ -45,7 +45,7 @@ sources:
 
 Zheng, L., Long, M., Chen, B., & Fan, Y. (2023). Promoting knowledge elaboration, socially shared regulation, and group performance in collaborative learning: an automated assessment and feedback approach based on knowledge graphs. International Journal of Educational Technology in Higher Education, 20, 46. https://doi.org/10.1186/s41239-023-00415-4
 
-`q2 · i?` · `causal · r2`
+`q2 · i3` · `causal · r2`
 
 One-way ANCOVA with pretest covariate in the quasi-experiment, run after normality and homogeneity checks; significant differences "in scores for posttests (F = 7.45, p = 0.010) and group artefacts (F = 12.87, p = 0.001)" favoured the experimental group.
 
@@ -55,9 +55,9 @@ One-way ANCOVA with pretest covariate in the quasi-experiment, run after normali
 
 Zheng, L., Long, M., Chen, B., & Fan, Y. (2023). Promoting knowledge elaboration, socially shared regulation, and group performance in collaborative learning: an automated assessment and feedback approach based on knowledge graphs. International Journal of Educational Technology in Higher Education, 20, 46. https://doi.org/10.1186/s41239-023-00415-4
 
-`q2 · i?` · `causal · r2`
+`q2 · i3` · `causal · r2`
 
-Same ANCOVA analysis of the quasi-experiment; the article reports "a large effect size on the posttest and group artefact scores (η2 > 0.138)" based on Cohen's (1988) criteria, printing only a lower bound rather than an exact effect size.
+Same ANCOVA analysis of the quasi-experiment; the article reports "a large effect size on the posttest and group artefact scores (η2 > 0.138)" based on Cohen's (1988) criteria, and Table 3 prints η2 = 0.18 for the posttest and 0.28 for group artefacts.
 
 > "Moreover, the proposed approach had a large effect size on the posttest and group artefact scores (η2 > 0.138) based on Cohen's (1988) criteria."
 
@@ -65,7 +65,7 @@ Same ANCOVA analysis of the quasi-experiment; the article reports "a large effec
 
 
 ## Related Claims
-- [Knowledge graph-based automated assessment and feedback promoted knowledge elaboration in online collaborative learning](kg-feedback-knowledge-elaboration.md) — related
+- [Groups given knowledge graph-based automated assessment and feedback showed greater knowledge elaboration in their online discussions than groups without it](kg-feedback-knowledge-elaboration.md) — related
 - [Groups receiving knowledge graph-based feedback showed richer socially shared regulation behavioural transitions than control groups](kg-feedback-ssr-behavioural-transitions.md) — related
 - [Guideline-based ontology training did not significantly increase the similarity of students' ontology artefacts to expert gold-standard ontologies](no-significant-gold-standard-similarity-effect-ontology-training.md) — related
 - [Analog artefacts such as the nautical paper chart serve as public inscriptions and arenas for reasoning about rule following, making students' intentions assessable to instructors and teammates](paper-chart-inscription-assessment-arena.md) — related

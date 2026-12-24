@@ -48,7 +48,7 @@ Eye-tracking AOI analysis of 36 participants randomly assigned to solve the prob
 ## Related Claims
 - [Performance was unrelated to dwell time on the graph but increased with dwell time on the problem statement](statement-dwell-predicts-performance.md) — related
 - [Students allocated roughly equal attention to the graph and the molecular model, both above chance, while attending little to the equations](equal-attention-model-graph-low-equations.md) — related
-- [Solving problems with graphs increased mental effort, shown by a higher proportion of silence in think-aloud data](graphs-increase-mental-effort-silence.md) — related
+- [Students solving problems with graphs were silent slightly more of the time while thinking aloud, but the difference was not significant (p = .07)](graphs-increase-mental-effort-silence.md) — related
 - [Picture bias: graphs made students more likely to confirm problem statements, irrespective of whether the statements were true](picture-bias-graphs-confirm-statements.md) — related
 - [Frequent eye transitions between graph and problem statement were marginally associated with correct answers](graph-statement-transitions-performance.md) — related
 - [Contrasting problems show a graph can help on one problem and harm on another: verbal data reveal both more active graph use and more shallow, confident confirmation when graphs were present](graph-helpful-harmful-contrasting-cases.md) — related

@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "A larger share of blended-arm students scored 4 or higher and achieved full marks (88.7% vs. 61.9%; exploratory chi-square 18.71, p < 0.001)"
-description: "A larger share of blended-arm students scored 4 or higher and achieved full marks (88.7% vs."
+title: "A larger share of blended-arm than traditional-arm dental students scored 4 or higher out of 5 (88.7% vs. 61.9%), in an exploratory comparison of non-randomized groups that ignores subgroup allocation"
+description: "A larger share of blended-arm than traditional-arm dental students scored 4 or higher out of 5 (88.7% vs. 61.9%), in an exploratory comparison of non-randomized groups that ignores subgroup allocation"
 id: high-mcq-score-proportions-blended-arm
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 1
 ---
 
-# A larger share of blended-arm students scored 4 or higher and achieved full marks (88.7% vs. 61.9%; exploratory chi-square 18.71, p < 0.001)
+# A larger share of blended-arm than traditional-arm dental students scored 4 or higher out of 5 (88.7% vs. 61.9%), in an exploratory comparison of non-randomized groups that ignores subgroup allocation
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
@@ -28,7 +28,7 @@ sources:
 > **Design limits** · Talabani RM 2026: groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-23)
 
 ## Subclaims
-`q2 i?` At the student level, 88.7% of blended-arm students versus 61.9% of traditional-arm students scored 4 or higher out of 5, with full marks in 43.3% versus 34.0% (exploratory unadjusted chi-square 18.71, p < 0.001). [→ Talabani RM 2026](#talabani-rm-2026)
+`q2 i?` At the student level, 88.7% of blended-arm students versus 61.9% of traditional-arm students scored 4 or higher out of 5 (exploratory unadjusted chi-square 18.71, p < 0.001); full marks were 43.3% versus 34.0%. [→ Talabani RM 2026](#talabani-rm-2026)
 
 ## Evidence
 
@@ -43,7 +43,7 @@ Descriptive high-score distribution analysis at the student level in the quasi-e
 > "At the student level, 60 of 97 students (61.9%) in the traditional model and 86 of 97 (88.7%) in the blended model scored 4 or higher out of 5. Full marks were achieved by 33 students (34.0%) and 42 students (43.3%), respectively. The exploratory unadjusted chi-square comparison was 18.71 (p < 0.001)."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The post-test is described as five one-point items, yet the article prints half-point scores (subgroup F, n = 31, median 4.5; quartiles of 3.5 and 4.5), which that scoring cannot give.
 
 ## Related Claims
 - [Subgroup-level comparison of blended versus traditional teaching favored the blended arm but was highly imprecise and not statistically conclusive (p = 0.247)](blended-model-subgroup-comparison-inconclusive.md) — related
@@ -55,3 +55,4 @@ Descriptive high-score distribution analysis at the student level in the quasi-e
 - [Medical imaging interns receiving the SPOC-based blended package report higher teaching satisfaction than controls, with a marked ceiling pattern in the experimental group](spoc-blended-package-higher-teaching-satisfaction.md) — related
 - [A significantly larger proportion of integrated-teaching trainees positively evaluate the teaching method (100% vs. 86.0%)](teaching-satisfaction-proportion-chi-square.md) — related
 - [Clinical medicine students showed the largest score gap, 89.88 versus 68.34, between virtual-simulation and control groups](clinical-medicine-largest-virtual-simulation-score-gap.md) — related
+- [A larger proportion of VR-group students (89%) than lecture-group students (62%) achieved good post-test knowledge (≥ 9/12)](vr-group-larger-proportion-good-knowledge-89-vs-62.md) — related

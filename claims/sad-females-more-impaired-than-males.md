@@ -68,3 +68,4 @@ Sex-stratified analysis of eligibility to access a vocational programme in the c
 - [Individuals with social anxiety disorder have significantly lower odds of achieving each post-compulsory educational milestone, with finishing upper secondary education showing the greatest impairment](sad-lower-odds-post-compulsory-milestones.md) — related
 - [Sibling comparison attenuates but does not eliminate the association between social anxiety disorder and educational impairment, indicating SAD is associated with impairment in its own right](sibling-comparison-attenuated-persistent-association.md) — related
 - [Female students have lower odds of engaging in physical activity than male students](female-students-lower-odds-physical-activity.md) — related
+- [Female students and students with ADHD report higher test anxiety on average than male students and students without ADHD](test-anxiety-higher-female-adhd-students-meta.md) — related

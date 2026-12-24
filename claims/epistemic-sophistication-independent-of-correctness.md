@@ -46,7 +46,6 @@ Methodological rationale in the study section explains case selection from the v
 
 ## Related Claims
 - [Journeyman physics students can shift their epistemological framings quickly yet in a controlled manner during problem solving](journeymen-quick-controlled-epistemological-frame-shifts.md) — possibly the same claim (merge candidate)
-- Observed epistemological framings extend over durations from ten seconds to ten minutes — a broader claim this one bears on
 - [Novice and journeyman physics students can get stuck in an epistemological framing that blocks use of knowledge they know well and that would reveal their error](getting-stuck-in-epistemological-frame.md) — related
 - [Epistemological frames of novice-leaning physics students can be sticky, trapping them for many minutes](sticky-epistemological-frames-novice-students.md) — related
 - [A journeyman student can nest Calculation, Physical Mapping, and Invoking Authority framings within an overarching framing that values coherence among lines of reasoning](overarching-coherency-valuing-framing.md) — related

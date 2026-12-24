@@ -46,7 +46,6 @@ Discussion of the qualitative interview study. The authors observe that "our par
 
 ## Related Claims
 - [Learners experience LTT as highly realistic because of reactive physiology, real bleeding, and actions having consequences with instantaneous feedback](ltt-clinical-realism-reactive-physiology.md) — related
-- [Structured debriefings enabled all scenario participants to reflect on and discuss their performance with constructive instructor feedback](three-phase-debriefing-reflection-feedback.md) — related
 - [Graduate students in a simulated clinical course reported positive experiences with its weekly debriefing and guided exploration of psychometric properties](debriefing-psychometric-instruction-valued.md) — related
 - [Medical students valued debriefing sessions after VR training as key opportunities for reflection and consolidating learning](debriefing-valued-reflection-consolidation-vr.md) — related
 - [Learners' and educators' suggestions for optimising live tissue training cluster into three themes: Planning, Delivering, and Experiencing LTT](ltt-optimisation-three-themes.md) — related

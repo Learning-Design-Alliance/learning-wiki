@@ -46,7 +46,6 @@ Steel post-hoc comparison of the learned student group (n = 15) against practici
 
 
 ## Related Claims
-- Correspondence analysis of CWM conversations identified distinct characteristic words per group: identification and politeness phrases for trained students and the word “dull” for physiotherapists — related
 - [Trained students were significantly less likely than physiotherapists to perform physical contact, moving around the patient, and explanation of test results during CWM tasks](cwm-item-gaps-physical-contact-results.md) — related
 - [No significant group differences appeared on five other CWM items: explaining movement methods, checking understanding, explaining with the body, pain assessment, and paraphrasing technical terms](cwm-items-no-association.md) — related
 - [Physiotherapy students who learned OSCE-based medical communication techniques scored significantly higher on total MC skills than both untrained students and practicing physiotherapists](osce-mc-training-higher-mc-skills.md) — related

@@ -47,6 +47,4 @@ Combined analysis of Calculus I results across all Unesp programs offering the d
 
 ## Related Claims
 - [Admission exam grades differ systematically by track and predict Calculus I success across score terciles](admission-exam-grades-predict-calculus-success.md) — related
-- Biology graduation rates are significantly higher for SU and EP students than for PPI students at Unesp — a narrower finding that bears on this claim
-- UNESP's admissions process shifts high-performing quota applicants into the universal-system category, so entry-route groups differ systematically in pre-university conditions — related
 - [Physics graduation rates show no statistically significant differences across SU, EP, and PPI admission tracks at Unesp](physics-graduation-no-track-differences.md) — related

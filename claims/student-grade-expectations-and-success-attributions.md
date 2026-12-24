@@ -65,4 +65,3 @@ Light-touch content analysis of free responses to what influences success at uni
 
 
 ## Related Claims
-- CPS students' ACT scores fall below both their college aspirations and their own expectations, and most interviewed students scored lower than they expected — related

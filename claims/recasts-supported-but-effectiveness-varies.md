@@ -9,7 +9,6 @@ generated:
   at: 2026-09-28
 evidence_strength: weak
 newest_evidence: 2010
-source_checked: 2026-11-05
 sources:
   - id: robert-dekeyser-2010
     resource: "https://www.um.es/ijes"
@@ -34,7 +33,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 2 studies · 1 quant-synthesis `r?`, 1 review `r2` · `q2`–`q3` · `i2` medium · n=15 studies (N=827); recasts n=7 studies, k=13
-> **Currency** · newest study 2010 · checked against its sources 2026-11-05 (automated, 2 of 2 entries) · not reviewed by a person
+> **Currency** · newest study 2010 · 1 of 2 entries checked against their sources (automated) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` The corrective-feedback literature is overall supportive of recasts because they provide positive evidence when the learner is maximally receptive, yet recast effectiveness varies by language area and learner variables. [→ Robert DeKeyser 2010](#robert-dekeyser-2010)
@@ -48,7 +47,7 @@ Robert DeKeyser. (2010). Practice for Second Language Learning: Don't Throw out 
 
 `q2 · i?` · `review · r2`
 
-Narrative review of corrective-feedback research, citing multiple studies and meta-analyses (e.g. Li 2010; Lyster & Saito 2010; Russell & Spada 2006). The review reports recasts are supported overall but their "effectiveness of recasts varies" with language part and learner characteristics.
+An argumentative article on practice in second language learning, with a short passage on corrective feedback that cites other studies and meta-analyses (e.g. Li 2010; Lyster & Saito 2010; Russell & Spada 2006); it is not itself a review of that research. The article reports that recasts are supported overall but their "effectiveness of recasts varies" with language part and learner characteristics.
 
 > "Overall, the literature is supportive of recasts, because they  provide positive evidence at a time when the learner is maximally receptive to them (Long, 2009; Pica,  2009). The effectiveness of recasts varies, however, depending on the part of language th at is at issue, and the previous knowledge, willingness to focus on form, and aptitudes of  the students"
 
@@ -74,17 +73,15 @@ Lyster and Saito (2010), a meta-analysis of 15 classroom studies, supports recas
 ## Related Claims
 
 - [Corrective feedback on second-language errors has a significant effect on L2 development that is maintained on delayed tests](corrective-feedback-effect-on-l2-development-is-significant-and-durable.md) — the general claim this finding bears on, with the studies behind it
-- No research yet addresses the three-way interaction of learner aptitudes, characteristics of the target forms, and practice modalities — related
 - [College EFL instructors in a Mexican case study showed more positive attitudes towards implicit oral corrective feedback strategies (recast, body language) than explicit ones](efl-teachers-prefer-implicit-ocf-strategies.md) — related
 - [EFL instructors were unaware of most OCF strategy types and did not consider students' cognition when deciding on corrective feedback](teachers-unaware-ocf-strategies-cognition-absent.md) — related
-- [Explicit teaching is more effective for EFL copular be learning but its effect is not durable](explicit-teaching-effective-but-not-durable.md) — related
+- [In three intact EFL classes, the class taught the copular be explicitly outperformed the implicitly taught and untaught classes, but the advantage did not last](explicit-teaching-effective-but-not-durable.md) — related
 - [Metalinguistic feedback's gains on wh-question performance decline over a ten-day delay while recast gains hold, leaving the two no different](recasts-more-enduring-than-metalinguistic-feedback.md) — a narrower finding that bears on this claim
-- [Metalinguistic feedback and recasts, but not clarification requests, significantly improve Iranian EFL learners' wh-question performance on an immediate post-test](metalinguistic-recasts-effective-immediate-wh-questions.md) — a narrower finding that bears on this claim
-- [Metalinguistic feedback outperforms recasts on the immediate post-test, but the two do not differ significantly on the delayed post-test](metalinguistic-beats-recasts-immediate-not-delayed.md) — a narrower finding that bears on this claim
+- [Iranian EFL classes given metalinguistic feedback or recasts scored higher than a control class on an immediate wh-question grammaticality test, while a class given clarification requests did not](metalinguistic-recasts-effective-immediate-wh-questions.md) — a narrower finding that bears on this claim
+- [In a study of four intact EFL classes, the class given metalinguistic feedback outscored the class given recasts on an immediate wh-question grammaticality test, but not significantly on the delayed test](metalinguistic-beats-recasts-immediate-not-delayed.md) — a narrower finding that bears on this claim
 - [Declarative memory predicts immediate UGJT posttest gains for irregular past tense only under recasts](declarative-memory-predicts-irregular-past-ugjt-recasts.md) — a narrower finding that bears on this claim
 - [Child EFL learners receiving recasts in task-based lessons improve their production of third person singular -s from pretest to posttest, in a study with no no-recast comparison group](recasts-facilitate-child-efl-third-person-s-development.md) — a narrower finding that bears on this claim
 - [Corrective feedback facilitates L2 grammatical development, with explicit feedback stronger immediately and implicit feedback better maintained over time](cf-facilitates-l2-grammar-explicit-implicit-durability.md) — related
-- Pragmatic recasts improved learners' request performance in one study but showed no significant effects in another, leaving recast effectiveness mixed — a narrower finding that bears on this claim
 - [Laboratory and classroom studies assess the effects of recasts and different CF types differentially](lab-and-classroom-studies-cf-effects-recasts.md) — related
 - [All three groups benefited from the instructional intervention, with both experimental groups benefiting the most](all-groups-benefited-experimental-most.md) — related
 - [Prompts were overall more effective than recasts as corrective feedback for L2 grammar learning](prompts-more-effective-than-recasts-overall.md) — related

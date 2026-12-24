@@ -45,11 +45,6 @@ In the review's discussion of learning-theory integration, it reports that "only
 
 
 ## Related Claims
-- Most of the 23 reviewed CA studies for novice programmers relied on subjective usability measures, with only three using objective pre/post-test designs to measure knowledge gains — related
 - [Four reviewed CAs explicitly integrate pedagogical theories, including the Vygotskian perspective, the 4C/ID model, scaffolding, and gamification](four-cas-integrate-pedagogical-theories.md) — possibly the same claim (merge candidate)
 - [Because learning theories are not operationalized into system structures, pedagogical use of digital resources is delegated to teachers' judgment at the moment of use](pedagogical-use-delegated-to-teacher-judgment.md) — related
-- Most NLP-for-LA studies (89.10%) never apply their models in real educational settings, revealing a gap between model development and practical use — a broader claim this one bears on
-- Most research on noncognitive assessment and segmentation in postsecondary education is theoretical rather than applied to college practice — a broader claim this one bears on
-- Theoretical grounding in teacher-AI learning task design research is fragmented, with a significant number of studies lacking explicit theoretical frameworks — related
 - [Rigorous investigation of GenAI's actual educational and cognitive effects remains limited despite increasing integration into learning environments](genai-pedagogical-effects-investigation-limited.md) — related
-- The most frequently measured pedagogical aspects of technology integration are enhancing students' cognitive engagement, promoting collaboration between students, and allowing students to conduct research online. — related

@@ -46,11 +46,6 @@ Descriptive statistics from the cross-sectional baseline (n = 1277 with valid se
 
 ## Related Claims
 - [STH infection and stunting are associated with poorer Flanker task performance in sex-specific patterns: less accurate congruent responses in infected girls, slower congruent responses in stunted girls, and slower incongruent responses in stunted boys](stunting-sth-flanker-cognitive-associations.md) — related
-- No evidence that soil-transmitted helminth infections are associated with academic achievement in multivariate analyses of South African primary schoolchildren — related
-- South African schoolgirls infected with soil-transmitted helminths show lower accuracy on congruent Flanker trials than non-infected girls, with no differences in other Flanker domains — related
-- Stunting prevalence was 26.6% and thinness 28.9% among school-age children in the study districts — related
 - [Undernutrition burden was high among the sampled urban primary school children, with wasting at 34.0%, underweight at 24.0%, stunting at 23.8% and overweight at 4.3%](malnutrition-prevalence-urban-primary-schools-northern-ethiopia.md) — related
 - [Undernutrition categories each affected at least 20% of the girls at baseline, and stunting affected 17.4% over the follow-up period](undernutrition-prevalence-primary-school-girls.md) — related
-- Among South African primary school girls, higher cardiorespiratory fitness is consistently associated with higher grades and stunting with poorer grades in language and mathematics — related
 - [Boys had higher stunting prevalence than girls at birth, early childhood and late childhood](boys-higher-stunting-prevalence-than-girls.md) — related
-- Stunting prevalence was significantly higher in male than female primary school children in the study sample — related

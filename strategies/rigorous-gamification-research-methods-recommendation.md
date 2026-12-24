@@ -43,6 +43,7 @@ Based on the shortcomings identified in the reviewed literature, the review reco
 - [Design future PA-performance research with adequate control groups and sample size, valid and reliable measurement instruments, compliance measurement, and appropriate data analysis](pa-research-recommendations-design.md)
 - [Combine gamification with traditional methodology over the long term and select games according to students' feelings](gamification-future-two-methodology-combination.md)
 - [Build gamification platforms that support easy configuration of gamified learning prototypes for experimental validation](gamification-platforms-easy-configuration-strategy.md)
+- [Adopt rigorous designs and validated instruments in future gamification research](future-gamification-research-validated-instruments-strategy.md)
 
 ## Examples
 -

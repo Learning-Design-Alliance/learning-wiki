@@ -39,7 +39,7 @@ The article recommends attending to treatment intensity through group size and d
 ## Claims
 
 - [AMPPS-1:1 did not produce robust visual-analysis improvements in complex computation fluency for most of five students with math difficulties](../claims/ampps-11-computation-no-functional-relationship.md) [-W]
-- [AMPPS-1:1 improved word-problem-solving performance for four of five students, with a medium statistically significant collective NAP effect](../claims/ampps-11-word-problem-improvements.md) [+W]
+- [Four of five students improved in word-problem solving during AMPPS-1:1, with a medium, statistically significant pooled NAP effect but only one significant individual effect](../claims/ampps-11-word-problem-improvements.md) [+W]
 
 ## Related Strategies
 

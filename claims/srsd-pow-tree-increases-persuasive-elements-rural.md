@@ -9,6 +9,7 @@ generated:
   at: 2026-11-02
 evidence_strength: moderate
 newest_evidence: 2017
+source_checked: 2026-12-23
 sources:
   - id: mason-et-al-2017
     resource: "https://doi.org/10.1177/8756870517723617"
@@ -32,7 +33,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r2` · `q3` · `i2`–`i3`
-> **Currency** · newest study 2017 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2017 · checked against its sources 2026-12-23 (automated, 2 of 2 entries) · not reviewed by a person
 
 ## Subclaims
 `q3 i3` At posttest, intervention students scored significantly higher on total elements written than control students (d = 0.90). [→ Mason et al. 2017 (2)](#mason-et-al-2017-2)
@@ -72,4 +73,3 @@ The same multilevel model analysis at the late-spring maintenance time point fou
 - [The largest SRSD effects in rural Grade 5–6 classrooms are for writing reasons and explanations, with smaller effects for topic and ending sentences](srsd-largest-effects-reasons-explanations.md) — related
 - [SRSD for POW + TREE instruction increases the total number of words written by Grade 5–6 rural students compared with control, with smaller effects than for elements](srsd-pow-tree-increases-words-written-rural.md) — related
 - [Strategy Instruction Improves Writing Quality](strategy-instruction-improves-writing-quality.md) — a broader claim this one bears on
-- SRSD interventions produce large effect sizes on writing outcomes for students with EBD and meet standards for an evidence-based practice — related

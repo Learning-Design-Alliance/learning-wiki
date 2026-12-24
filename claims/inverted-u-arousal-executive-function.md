@@ -60,7 +60,8 @@ Theoretical neurobiological argument in the review: rising catecholamines and co
 - [Declining math self-efficacy is characterized by decreasing mastery experiences and increasing negative emotional and physiological arousal](decreasing-se-negative-mastery-and-arousal.md) — related
 - [The relationship between OET and final-test recall followed a skewed inverted-U, with performance predicted to decrease as OET approaches 1](inverted-u-oet-recall.md) — a narrower finding that bears on this claim
 - [Low-intensity emotions are associated with performance between high and low levels](low-intensity-emotions-intermediate-performance.md) — a narrower finding that bears on this claim
-- The article reports three main effects of self-regulation: calming, refreshing, and activating — related
 - [In the 2012 study, SAM calibration showed participants understood the emotion scale, with valence decreasing and arousal increasing across standardized images](sam-calibration-understood-2012-study.md) — related
 - [Avatar choice and immersion level shape embodiment, agency, and physiological arousal in Envisioning Corals](avatar-embodiment-envisioning-corals.md) — related
 - [Highly motivated subjects perform worse than moderately motivated subjects on anagram solving](overmotivation-worse-anagram-performance.md) — a narrower finding that bears on this claim
+- [Violent crowd behavior in a virtual train station shifts self-reported affect toward a more negative and aroused profile compared to non-violent crowd behavior, regardless of immersion](violent-virtual-crowd-negative-affect.md) — a narrower finding that bears on this claim
+- [Self-regulation techniques can impair performance when misapplied, including paralysis by analysis and under-arousal](self-regulation-pitfalls-misapplied-techniques.md) — related

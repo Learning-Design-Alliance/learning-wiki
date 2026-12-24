@@ -46,7 +46,6 @@ A paired-samples t-test in a single-group pre–post quasi-experimental study of
 
 ## Related Claims
 - [Learning gains did not differ by campus location.](pi-gains-comparable-across-campuses.md) — related
-- [Student perceptions of peer instruction were generally favorable.](pi-favorable-student-perceptions.md) — related
 - [Exit quiz scores correlated positively with both pre- and post-PI scores.](exit-quiz-correlates-pre-post-pi.md) — related
 - [Item-level analysis found statistically significant score rises on 9 of 10 peer instruction questions from pre-test to post-test in one group with no comparison group, after Holm–Bonferroni correction.](pi-item-level-improvement-nine-of-ten.md) — related
 - [No significant association was observed between student perceptions and measured learning gains.](perceptions-not-aligned-with-gains.md) — related

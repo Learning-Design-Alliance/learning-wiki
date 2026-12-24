@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "An operational exercise empowerment program increased nurses' disaster response competence across all domains, with a significant group-by-time interaction"
-description: "An operational exercise empowerment program increased nurses' disaster response competence across all domains, with a significant group-by-time interaction"
+title: "Nurses in an operational exercise empowerment program had higher disaster response competence than a comparison group after the program and at three months, in a quasi-experimental study"
+description: "Nurses in an operational exercise empowerment program had higher disaster response competence than a comparison group after the program and at three months, in a quasi-experimental study"
 id: operational-exercise-program-increased-disaster-competence
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 2
 ---
 
-# An operational exercise empowerment program increased nurses' disaster response competence across all domains, with a significant group-by-time interaction
+# Nurses in an operational exercise empowerment program had higher disaster response competence than a comparison group after the program and at three months, in a quasi-experimental study
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · review `r2` · `q2`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` In a quasi-experimental study of 70 nurses, the intervention group's competence was significantly higher than control immediately post-intervention and at 3 months, competence increased significantly in all domains, and the group-by-time interaction was significant. [→ Delbene Lara 2026](#delbene-lara-2026)
+`q2 i?` In a quasi-experimental study of 70 nurses, the intervention group's competence was significantly higher than control immediately post-intervention and at 3 months, competence rose significantly in all domains in the intervention group but not in the control group, and the group-by-time interaction was significant. [→ Delbene Lara 2026](#delbene-lara-2026)
 
 ## Evidence
 
@@ -42,7 +42,7 @@ Quasi-experimental pretest–posttest study (Aliakbari et al. 2022, Iran) of an 
 > "Immediately post‐intervention and at 3 months, intervention group competence significantly higher than control (187.11 ± 19.72 and 187.25 ± 19.72 vs. control 128.31 ± 21.32 and 128.31 ± 21.35; both p < 0.001). Competence increased significantly in all domains (management, ethics, personal, teamwork, technical) in intervention group (p = 0.001), no significant change in control (p > 0.05). Group × time interaction significant (p<0.001)."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The review prints telemedicine posttest 8.20 ± 1.34 (n = 44) and in-person 8.69 ± 1.22 (n = 914) with p = 1.0 for the difference; those figures give p of about .02, so the p value looks wrong.
 
 ## Related Claims
 - [A multimodality simulation disaster education program improved hospital nurses' disaster competencies across outcomes](multimodality-simulation-improved-disaster-competency.md) — related

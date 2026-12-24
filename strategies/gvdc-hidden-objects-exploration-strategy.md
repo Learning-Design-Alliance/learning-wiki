@@ -17,7 +17,7 @@ sources:
 # Embed a hidden-objects challenge in a virtual tour so learners search key areas and do not overlook important content
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 3 claims (2 for, 1 mixed) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 3 claims rest on one study
+> **Evidence** · 2 claims (2 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 2 claims rest on one study
 
 ## Description
 The GVDC gamifies navigation with a hidden-objects element: "users were required to seek hidden items in each room to unlock an achievement", challenging them to search strategically placed items in key areas of dental practice. The authors report this approach "ensured that users did not overlook important information" and that positive perceptions of motivation to complete all game tasks reflect the element's effectiveness in engaging and motivating users.
@@ -40,9 +40,8 @@ The GVDC gamifies navigation with a hidden-objects element: "users were required
 
 ## Claims
 
-- [Completing the gamified virtual dental clinic produces statistically significant knowledge score increases in both undergraduate and postgraduate dental learners (P < 0.001).](../claims/gvdc-knowledge-gains-both-groups.md) [+W]
+- [Knowledge scores were significantly higher after than before completing a gamified virtual dental clinic in both undergraduate and postgraduate dental learners (P < 0.001), with no comparison group](../claims/gvdc-knowledge-gains-both-groups.md) [+W]
 - [Both undergraduate and postgraduate participants rated the GVDC positively on usefulness, ease of use, and enjoyment, with no statistically significant differences between groups (P > 0.05).](../claims/gvdc-positive-perceptions-no-group-differences.md) [+W]
-- [Undergraduates rated perceived enjoyment most positively while postgraduates rated it least positive, with learning-process enjoyability the lowest-rated single item among postgraduates.](../claims/gvdc-enjoyment-divergence-ug-pg.md) [~W]
 
 ## Related Strategies
 - 

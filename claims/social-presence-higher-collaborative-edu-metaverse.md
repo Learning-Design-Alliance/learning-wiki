@@ -15,7 +15,7 @@ sources:
     title: "Tomasetig, B., Buttussi, F., Chittaro, L. (2026). Collaboration in an immersive VR Edu-Metaverse improves knowledge gain and retention of concise cultural heritage content. Virtual Reality. https://doi.org/10.1007/s10055-026-01436-w"
     author: Tomasetig, B., Buttussi, F., Chittaro, L.
     q: 3
-    i: "?"
+    i: 3
     kind: causal
     rigour: "?"
 ---
@@ -23,12 +23,12 @@ sources:
 # Social presence is higher in collaborative than individual exploration of the immersive VR Edu-Metaverse
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r?` · `q3`
+> **Evidence** · 1 study · causal `r?` · `q3` · `i3` large
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 > **Design limits** · Tomasetig 2026: groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-23)
 
 ## Subclaims
-`q3 i?` Social presence was expectedly higher in the collaborative condition than in the individual condition. [→ Tomasetig 2026](#tomasetig-2026)
+`q3 i3` Social presence was expectedly higher in the collaborative condition than in the individual condition. [→ Tomasetig 2026](#tomasetig-2026)
 
 ## Evidence
 
@@ -36,9 +36,9 @@ sources:
 
 Tomasetig, B., Buttussi, F., Chittaro, L. (2026). Collaboration in an immersive VR Edu-Metaverse improves knowledge gain and retention of concise cultural heritage content. Virtual Reality. https://doi.org/10.1007/s10055-026-01436-w
 
-`q3 · i?` · `causal · r?`
+`q3 · i3` · `causal · r?`
 
-Between-subjects comparison of social presence (Social Presence Survey) in the 52-participant study; the abstract reports social presence "was expectedly higher in the collaborative condition." No effect size printed.
+Between-subjects comparison of social presence (Social Presence Survey) in the 52-participant study; the abstract reports social presence "was expectedly higher in the collaborative condition." The difference was t(50) = 3.45, p = .001, d = 0.96 (large).
 
 > "social pres- ence, which was expectedly higher in the collaborative condition; and (iii) activations per session of objects providing educational content"
 

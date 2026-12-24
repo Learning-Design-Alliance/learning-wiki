@@ -43,7 +43,7 @@ Friedman tests of calculation-fluency change for the four math-SE profile groups
 
 
 ## Related Claims
-- [Integrating explicit self-efficacy support with calculation strategy training improved math self-efficacy among low-performing children with initially low math self-efficacy (large effect size)](integrated-se-intervention-boosts-math-se-low-se-children.md) — related
+- [Children with poor calculation fluency and initially low math self-efficacy reported higher math self-efficacy after strategy training integrated with explicit self-efficacy support (large within-group change), but not after strategy training alone](integrated-se-intervention-boosts-math-se-low-se-children.md) — related
 - [Group membership and pre-test score were the only substantial predictors of post-test achievement in simultaneous regression models](group-and-pretest-only-substantial-predictors.md) — related
 - [Arithmetic fluency improved during the intervention but progress did not differ from business-as-usual controls](arithmetic-fluency-improved-not-differential-from-controls.md) — related
 - [Class membership is statistically significantly related to external measures of math Fluency and Interest in Math](class-membership-external-validity-fluency-interest.md) — related

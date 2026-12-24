@@ -50,4 +50,3 @@ Solomon four-group analysis comparing pre-tested with non-pre-tested arms within
 - [No significant pretest effects were observed on pre-service teachers' concept images of curriculum elements in the Solomon four-group design](no-significant-pretest-effects-solomon-gamification.md) — related
 - [No significant interaction of treatment and pre-test on participants' achievement in the critical thinking module study](no-treatment-pretest-interaction-critical-thinking-module.md) — related
 - [Pretesting had no effect on post-instructional conceptual understanding scores in the Solomon four-group design](pretest-sensitization-no-effect-solomon-fractions.md) — related
-- [Precourse assessment introduced no pretest sensitization effects in the Solomon 4-group design](no-pretest-sensitization-solomon-design.md) — possibly the same claim (merge candidate)

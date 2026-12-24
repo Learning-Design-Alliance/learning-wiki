@@ -47,7 +47,8 @@ This strategy evaluates a flipped classroom implementation by comparing an exper
 - [Flipped classroom instruction produces higher post-test self-regulation scores than traditional lecturing among Saudi preparatory-year university students](../claims/flipped-classroom-raises-srl-saudi-preparatory-2019.md) [+W]
 
 ## Related Strategies
-- 
+
+- [Compare an activity intervention with traditional teaching using pretest-posttest gain scores in a quasi-experimental design](pretest-posttest-gain-score-comparison-strategy.md)
 
 ## Examples
 -

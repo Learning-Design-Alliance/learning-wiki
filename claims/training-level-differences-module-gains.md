@@ -54,3 +54,4 @@ Descriptive analysis of mean pre- and posttest scores by training level (Table 1
 - [Knowledge and confidence gains from the e-module are largest for medical students and smallest for residents](e-module-gains-largest-in-students.md) — related
 - [Knowledge improvement varies across course modules, with the largest gains where baseline knowledge was lowest and a ceiling effect for the counselling-role module](cmv-elearning-module-level-knowledge-variation.md) — related
 - [Third-year students and students who had only attended the Clinical Methodology course showed the greatest self-perceived gains](lower-baseline-students-greatest-self-perceived-gains.md) — related
+- [Gains differed by subject: Histo and Cyto Techniques rose 10.7 points while Urine Analysis and Other Body Fluids rose only 4.5 points](slle-gains-vary-by-subject-histo-highest-urine-lowest.md) — related

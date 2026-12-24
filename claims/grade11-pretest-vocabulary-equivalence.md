@@ -43,4 +43,3 @@ Pretest independent-samples t-test on the two intact Grade 11 classes before tra
 
 
 ## Related Claims
-- CAVI and TVI groups were equivalent in target vocabulary knowledge before the experiment — related

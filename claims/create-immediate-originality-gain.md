@@ -43,13 +43,13 @@ Repeated-measures ANOVA on the London Bridge Task total originality score: Time 
 > "Thus, at Time 2, students in the experimental group scored significantly higher on the total originality score than students in the control group (p < .001)."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: One printed statistic cannot be right: the MANOVA time effect F(3, 96) = 2.66 is given p < .001 and partial eta squared 0.16, but that F gives p of about .05 and 0.08. No claim uses it.
 
 ## Related Claims
 
 - [CREATE benefits transfer to a new task on all three creativity components: fluency, flexibility, and originality](create-transfer-effects-all-components.md)
 - [CREATE improves students' fluency immediately after the intervention relative to control](create-immediate-fluency-gain.md) — related
-- [CREATE meta-creative pedagogy produces a significant omnibus intervention effect on creative thinking components simultaneously in elementary students](create-omnibus-immediate-effect-creative-thinking.md) — a broader claim this one bears on
+- [CREATE meta-creative pedagogy raised sixth-graders' fluency and originality on the immediate post-test, but not their flexibility](create-omnibus-immediate-effect-creative-thinking.md) — a broader claim this one bears on
 - [CREATE does not produce a significant immediate interaction effect on flexibility, though the experimental group improved pre-to-post](create-immediate-flexibility-null-interaction.md) — related
 - [Students exposed to CREATE perceive their implementation of meta-creative processes to a greater extent than control students](create-higher-perceived-meta-creative-implementation.md) — related
 - [A 13-week creativity course produced significant pre-post CEDA gains in fluidity, flexibility and usefulness but not originality among engineering students](ind8108-ceda-significant-gains-fluidity-flexibility-usefulness-not-originality.md) — related

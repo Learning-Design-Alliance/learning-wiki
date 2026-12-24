@@ -62,11 +62,11 @@ Sample t-test on the experimental group's pre/post academic self-concept scores.
 > "Results as indicated in Table 6, show that the post-test mean is higher than the pre-test mean, and a higher academic self-concept for chemistry, t (42) = 27.524, p-value calculated was 0.000 at 0.05 level."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Printed statistics are inconsistent: a ten-question test has group means of 13.71 and 10.81; in Table 7 the F values for self-concept (23.072) and the interaction (4.805) do not follow from their mean squares and the error mean square (118.865/6.443 = 18.4; 24.390/6.443 = 3.8), and model plus error sums of squares exceed the corrected total; self-concept rises from 23.37 to 66.37 on a 20-80 scale with n = 43 in a group of 42.
 
 ## Learner Variables
 - [Academic Self-Concept](../learner-variables/academic-self-concept.md) — outcome: measured as an outcome of the instruction studied
 
 ## Related Claims
-- [Academic self-concept had a significant main effect on chemistry achievement across treatment conditions](academic-self-concept-influences-chemistry-performance.md) — related
+- [Chemistry achievement differed significantly between students with high and low academic self-concept, across teaching conditions](academic-self-concept-influences-chemistry-performance.md) — related
 - [Treatment and academic self-concept interacted significantly in influencing chemistry achievement when taught with and without cultural resources](treatment-self-concept-interaction-achievement.md) — related

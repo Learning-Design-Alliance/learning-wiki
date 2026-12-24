@@ -46,8 +46,7 @@ Study 6 usage-log analysis across both conditions (163 enrolled). The article re
 
 ## Related Claims
 - [In an exploratory randomised trial, the AIDA-supported group showed a higher learning gain than the control group, though the authors caution about the small volunteer sample](aida-experimental-group-higher-learning-gain.md) — related
-- A pilot AIDA-supported induction course reached 354 new students and supported early-stage orientation, yet further development and upscaling of AIDA subsequently stalled — related
 - [No AI participants spent roughly 1.5 times as long on the assessment as AI-Assisted participants, descriptively reported as a marker of offloading](no-ai-longer-time-on-task-descriptive.md) — related
 - [Elaborative interrogation increased perceived difficulty and time spent with the lesson](elaborative-interrogation-increases-difficulty-and-time-on-lesson.md) — related
 - [No significant difference in quiz completion time between versions](no-difference-quiz-completion-time.md) — related
-- [Task completion clicks were close to the criterion group while completion times were longer, supporting efficiency](efficiency-clicks-close-duration-longer.md) — related
+- [Socratic tutoring took nearly twice as long as the other feedback conditions, averaging 13.3 minutes versus 6.8–7.3 minutes](socratic-tutoring-doubles-practice-time.md) — related

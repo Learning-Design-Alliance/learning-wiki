@@ -40,7 +40,7 @@ Within-subject usability experiment with 29 acquired brain injury patients navig
 > "A Wilcoxon signed-rank test revealed that time in the mouse control condition (M = 85.29, SD = 44.19) was significantly shorter than time in the keyboard control condition (M = 132.42, SD = 58.63), z = −4.68, p < 0.01, r = −0.61"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Two printed statistics cannot be right: r = -1.12 for the instruction comparison, and F(1,12) = 0.13 with p = 0.27 and partial eta squared = 0.10 for feedback timing (that p and eta squared fit F of about 1.3).
 
 ## Related Claims
 - [Cumulative versus delayed feedback timing does not affect performance or motivation in a navigation training game for acquired brain injury patients](feedback-timing-no-effect-navigation-game.md) — related
@@ -50,3 +50,4 @@ Within-subject usability experiment with 29 acquired brain injury patients navig
 - [Brain injury type and location do not affect task performance or appreciation ratings of the serious game](no-brain-injury-type-location-effects-usability.md) — related
 - [Finger-motion sensor (Leap Motion Controller) operation of angiographic and radiological images was significantly faster than mouse-based operation in observational studies with radiologists and dental students](lmc-faster-than-mouse-image-manipulation.md) — related
 - [Objective performance correlates with subjective ratings of enjoyment, presence and self-efficacy items in the movement and feedback tasks](performance-subjective-rating-correlations-abi.md) — related
+- [Secondary students favour a wall-mounted chart operated by controller in VR and rate it more practical to use than walking on a floor chart or touching a wall chart by hand](students-favour-wall-chart-with-controller-in-vr-nuclide-task.md) — related

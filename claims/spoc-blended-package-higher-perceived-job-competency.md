@@ -42,17 +42,14 @@ Parallel-group randomized controlled educational intervention study of 60 medica
 > "the mean self-reportedjob competency score was 70.90 ± 2.01 in the experimental group and 49.63 ± 3.30 in the control group. The unadjusted mean difference was 21.27 points (95% confidence interval [CI], 19.85–22.68; P < .001)"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Printed baseline tests do not follow from the printed means and SDs (prior performance 82.5 ± 3.2 vs 81.9 ± 3.5, n = 30 each, gives t of about 0.69, not 0.325; digital literacy gives about 0.66, not 0.512); the outcome statistics are internally consistent.
 
 ## Related Claims
 - [Medical imaging interns receiving the SPOC-based blended package achieve higher department-specific end-of-rotation examination scores than controls, with a more modest absolute difference](spoc-blended-package-higher-end-of-rotation-exam.md) — related
 - [Medical imaging interns receiving the SPOC-based blended package report higher teaching satisfaction than controls, with a marked ceiling pattern in the experimental group](spoc-blended-package-higher-teaching-satisfaction.md) — related
 - [Medical imaging interns receiving the SPOC-based blended package report higher self-directed learning ability than controls, with the experimental mean near the scale ceiling](spoc-blended-package-higher-self-directed-learning.md) — related
-- [Intervention adherence in the experimental group is high, with a 96.7% mean micro-video completion rate, 100% online quiz participation, and 93.3% mean seminar attendance](spoc-blended-package-high-adherence.md) — related
 - [All 4 principal between-group comparisons remain statistically significant after exploratory Holm correction, and bootstrap confidence intervals are consistent with conventional estimates](spoc-blended-package-sensitivity-analyses-robust.md) — related
 - [Self-reported disaster nursing competency rose more in a BOPPPS-based blended disaster-nursing elective than with no disaster-nursing instruction, but not significantly more than in the same elective taught by lecture](boppps-blended-teaching-disaster-nursing-competency-gains.md) — related
-- Secondary students taught in an e-classroom with ICT resources significantly outperform students taught by conventional methods on post-test achievement — a broader claim this one bears on
-- E-learning strategy produced higher post-test achievement in English than conventional methods among low-scoring in-service B.Ed distance teachers — a broader claim this one bears on
 - [Students taught with a progressive blended case-based model scored significantly higher on the post-test than lecture-taught students in an integrated urology module](blended-cbl-higher-posttest-urology.md) — related
 - [First-year medical students who completed an integrated blended-learning course scored higher on a video-based shoulder examination than students in a lecture-and-self-study control group](integrated-blended-learning-improves-shoulder-exam-performance.md) — related
 - [Blended learning produces higher posttest medication dosage calculation scores than video-based e-learning alone among paramedic students](bl-beats-vbl-mdc-posttest-paramedic.md) — a narrower finding that bears on this claim

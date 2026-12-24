@@ -48,4 +48,4 @@ Pearson correlation analysis (Table 7) for each treatment group. The PBL group's
 - [PBL participants exhibited significantly higher active English learning attitudes than non-PBL participants overall and on motivation intensity, desire to learn English, and communication inside and outside the classroom](pbl-fosters-active-english-learning-attitudes.md) — related
 - [PBL instruction significantly improved EFL learners' English reading comprehension compared with traditional reading instruction](pbl-significantly-improves-efl-reading-comprehension-taiwan-university.md) — related
 - [PBL participants used the synthesizing-subject-matter and searching-for-supporting-details strategies significantly better than non-PBL participants](pbl-improves-subm-sdet-strategies.md) — related
-- [PBL participants spent significantly more weekly time reading English texts than non-PBL participants during the treatment](pbl-increases-out-of-class-reading-time.md) — related
+- [PBL participants reported spending significantly more weekly time reading English texts than non-PBL participants during the treatment](pbl-increases-out-of-class-reading-time.md) — related

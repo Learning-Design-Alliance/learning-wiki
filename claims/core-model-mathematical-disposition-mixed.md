@@ -64,4 +64,3 @@ In the discussion of the same quasi-experiment, the authors state no significant
 
 
 ## Related Claims
-- In CORE-model classes, mathematical communication, connection and disposition are significantly intercorrelated — related

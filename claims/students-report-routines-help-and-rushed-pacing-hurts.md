@@ -66,7 +66,6 @@ Same section: students greatly appreciate when teachers slow the pace for questi
 
 - [Letting learners pace instruction helped on complex material in one experiment, while learner control in general showed almost no effect across 18 studies](learner-paced-beats-system-paced-complex-material.md) — the general claim this finding bears on, with the studies behind it
 - [One policy report argues that rigid pacing guides push teachers toward teacher-centered lessons and away from cognitively demanding activities, especially in schools serving learners of color and those experiencing poverty](pacing-guides-force-teacher-centered-lessons.md) — related
-- Half of reported developmental barriers stem from academic-related challenges (50.39%) — related
 - [Students perceive prerequisites, core course requirements, and master schedule constraints as barriers to accessing courses that interest them](students-report-prerequisites-block-course-access.md) — related
 - [Federally-funded adult ESL programs and citizenship classes largely exclude older beginner immigrants because instruction is designed for workforce-bound younger adults](older-beginners-excluded-from-standard-adl-esl.md) — related
 - [Clear Structure Improves Learning](clear-structure-improves-learning.md) — related
@@ -78,3 +77,4 @@ Same section: students greatly appreciate when teachers slow the pace for questi
 - [Students reported problems in the contemplative teaching setting, including teacher-centeredness and difficulty thinking deeply](problems-in-contemplative-classroom.md) — related
 - [Students in the virtual fishbowl format reported feeling time pressure and being overloaded with information because too much content was shared within the limited time frame.](fishbowl-time-pressure-overload.md) — related
 - [Novice and advanced beginner nurses report cognitive overload in nutritional care and demand systematic procedural scaffolding](novice-cognitive-overload-procedural-scaffolding-nutritional-care.md) — related
+- [Students find several modules of a digital health curriculum in one day too intense, and the unfamiliar group and hybrid format hard at first](immune-patrol-students-find-compressed-pacing-too-intense.md) — related

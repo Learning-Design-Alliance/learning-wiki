@@ -42,11 +42,11 @@ Thematic analysis of a semi-structured group interview with five experimental-gr
 > "In this group interview, "advancing self-efficacy" and "supporting learner engagement" were two of the most commonly stated benefits of the FC approach by students in the experimental group."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Self-efficacy post-test means of 32.70 (SD 3.87) and 17.10 (SD 3.72) imply a gap of about four SDs, which does not fit F(1, 41) = 9.85 and partial eta squared 0.194; the achievement F prints 33 error df where 44 students and one covariate give 41.
 
 ## Related Claims
-- [The flipped classroom approach significantly enhanced senior high school students' learning achievement in textile weaving compared with traditional teacher-centred teaching](fc-enhances-weaving-achievement-shs.md) — related
+- [First-year senior high school students in a flipped-classroom weaving class scored higher on the textile weaving post-test than a class taught in the traditional teacher-centred way](fc-enhances-weaving-achievement-shs.md) — related
 - [SRL support modules (progress dashboard and reflection prompts) in a flipped unit produced higher SRL skills, engagement, and learning performance than control](yoon-2021-srl-modules-fc-benefits.md) — related
 - [Students exposed to the flipped classroom reported largely positive perceptions, with 84% finding pre-class materials helpful and 76% reporting improved understanding](student-perceptions-flipped-classroom-gondar.md) — related
-- [The flipped classroom approach significantly enhanced students' self-efficacy for weaving compared with traditional teacher-centred teaching](fc-enhances-weaving-self-efficacy.md) — related
+- [Students in a flipped-classroom weaving class rated their self-efficacy higher after the course than a class taught in the traditional teacher-centred way](fc-enhances-weaving-self-efficacy.md) — related
 - [A little-and-often assessment approach enhances learner engagement and achievement in flipped classrooms](little-and-often-assessment-enhances-engagement-achievement.md) — related

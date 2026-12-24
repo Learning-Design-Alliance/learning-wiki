@@ -55,3 +55,4 @@ The review reports its first intervention study (Dunlosky, Kubat-Silman, & Hertz
 - [Regulating GA proceeds via metacognitive monitoring of adequacy and accuracy plus control through outward- and inward-oriented strategies](ga-regulation-monitoring-control-strategies.md) — related
 - [Age did not interact with associative relatedness or effective encoding-strategy use in predicting JOLs, indicating no age differences in the use of these two sources of information when making judgments of learning](no-age-difference-jol-information-sources.md) — related
 - [Older adults who used memory strategies during testing performed significantly worse on classic memory tasks than those who did not](memory-strategy-use-worse-classic-memory.md) — related
+- [GIEB students rated their own metacognitive self-regulation significantly higher after instruction than the traditional-lecture group, adjusting for pretest](gieb-greater-msr-gains.md) — related

@@ -14,7 +14,7 @@ grain_size: lesson
 # Context-Based Learning
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 28 claims (12 for, 13 mixed, 3 against) · 26 studies (10 causal, 5 review, 4 qualitative, 3 theoretical, 2 design, 1 quant-synthesis), `q1`–`q3` · 6 of 26 report an effect size · 28 claims rest on one study
+> **Evidence** · 29 claims (13 for, 13 mixed, 3 against) · 27 studies (11 causal, 5 review, 4 qualitative, 3 theoretical, 2 design, 1 quant-synthesis), `q1`–`q3` · 7 of 27 report an effect size · 29 claims rest on one study
 
 ## Description and scope
 
@@ -96,6 +96,7 @@ This pattern is scoped to a concept taught through one familiar context, followe
 5. **Transfer** (transfer): [Transfer Tasks](../elements/transfer-tasks.md). Learners apply the concept to a new, different context to consolidate generalization.
 
 ## Further evidence, not yet read against this model
+
 Claims that bear on this pattern and that the model above does not yet use. Each marker's direction is the writer's reading and its strength is capped by the claim's recorded evidence.
 - [Worked-example preparation leads to more application of canonical criteria during future learning, which mediates higher transfer](../claims/canonical-criteria-application-mediates-transfer-advantage.md) [~M]
 - [In the underlying laboratory study, only expository instruction combined with probes produced CVS learning, with transfer limited by grade level](../claims/lab-expository-instruction-probes-effective.md) [~M]
@@ -103,6 +104,7 @@ Claims that bear on this pattern and that the model above does not yet use. Each
 - [The authors hypothesize that differences in curriculum design could explain the achievement results of the experimental study](../claims/design-differences-hypothesized-explain-achievement-results.md) [~W]
 - [The Indonesian national curriculum's Phase E/F structure creates room for project-based cultural-context learning in physics](../claims/indonesian-curriculum-phase-e-f-project-room.md) [+W]
 - [Learners construct theoretical understanding through varied approaches including deconstructing theory, distinguishing terminology, integrating with previous knowledge, openness to perspectives, personalizing, and application](../claims/sensemaking-approaches-varied.md) [~M]
+- [Secondary students taught physics and mathematics through soccer problems scored higher on a concept test, adjusting for pre-test, than students solving cooperative problems without a set context](../claims/soccer-context-stem-unit-higher-adjusted-physics-math-scores.md) [+M] — attached 2026-12-23 from Miguel Ángel Queiruga-Dios et al. (2025), which proposed "Single-context integrated STEM unit with cooperative problem solving"; tests this page's relationship.
 
 ## Related Patterns
 - [Anchored Instruction](../patterns/anchored-instruction.md): anchors learning in a designed, shared problem narrative; this pattern draws the context from learners' own cultural or daily-life knowledge and ends by leaving it.

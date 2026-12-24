@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Skill decay by 6 months occurred in the cluster without package access, with score losses on ANC, ECEB and BAB OSCEs
-description: Skill decay by 6 months occurred in the cluster without package access, with score losses on ANC, ECEB and BAB OSCEs
+title: "By 6 months, mean skill scores had fallen on the ANC, BAB and HBB OSCEs in the cluster without package access, and were flat on ECEB"
+description: "By 6 months, mean skill scores had fallen on the ANC, BAB and HBB OSCEs in the cluster without package access, and were flat on ECEB"
 id: skill-decay-without-package-access-6-months
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 1
 ---
 
-# Skill decay by 6 months occurred in the cluster without package access, with score losses on ANC, ECEB and BAB OSCEs
+# By 6 months, mean skill scores had fallen on the ANC, BAB and HBB OSCEs in the cluster without package access, and were flat on ECEB
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
@@ -28,7 +28,7 @@ sources:
 > **Design limits** · Matovelo D 2026: groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-23)
 
 ## Subclaims
-`q2 i?` Cluster B lost skill score points on the ANC, ECEB and BAB OSCEs between T2 and T3, while Cluster A gained or lost fewer points. [→ Matovelo D 2026](#matovelo-d-2026)
+`q2 i?` Between T2 and T3, Cluster B's mean scores fell on the ANC (67% to 49%), BAB (92% to 67%) and HBB (88% to 82%) OSCEs and were flat on ECEB (66% to 67%), while Cluster A gained on ANC and ECEB, held at 90% on HBB and lost 6 points on BAB. [→ Matovelo D 2026](#matovelo-d-2026)
 
 ## Evidence
 

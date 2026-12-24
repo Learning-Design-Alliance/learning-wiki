@@ -42,7 +42,7 @@ The review reports, from the literature it surveys, that chatbots "have been rec
 > "educational chatbots have been recognized as highly interactive systems through which students can engage in continuous interaction with instructional support systems and receive feedback tailored to their individual needs"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: abstract only
 
 ## Related Claims
 - [Reviewed studies indicate AI-enabled personalization benefits both academic performance and student motivation](ai-personalization-benefits-performance-motivation.md) — a broader claim this one bears on

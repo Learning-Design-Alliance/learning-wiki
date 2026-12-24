@@ -47,5 +47,3 @@ Latent growth curve analysis compared program participants with non-participatin
 
 ## Related Claims
 - [Student-rated positive school experiences remained stable among La classe enchantée participants but decreased among control classmates](la-classe-enchantee-positive-experiences-stability.md) — related
-- Teacher-rated behavioral engagement remained stable in both groups over two years, with a positive initial-level-to-growth association only among controls — related
-- Teacher-rated hyperactivity-inattention remained stable in both groups, though intervention children with initially higher levels tended to improve — related

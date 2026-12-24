@@ -52,4 +52,4 @@ Two separate user studies evaluated the novel toolkits against existing VR nugge
 - [VR Forge and IN Tiles showed no significant difference in ease of use but differed significantly in workflow, with VR Forge rated lower](vr-forge-vs-in-tiles-comparison.md) — related
 - [Ashtari et al. found domain experts could use VR authoring tools but did not feel confident creating VR from scratch and wanted existing examples as starting points](domain-experts-lack-confidence-vr-from-scratch.md) — related
 - [IN-Tiles and the non-immersive VR Forge toolkit received statistically indistinguishable AttrakDiff ratings](in-tiles-attrakdiff-similar-to-vr-forge.md) — related
-- [Domain experts rated the VR Forge authoring tool positively, with all aspect means above the neutral value and significant differences from neutral](vr-forge-study-positive-ratings.md) — related
+- [Seventeen participants without VR expertise rated the VR Forge authoring tool above neutral on ease of use, workflow and efficiency](vr-forge-study-positive-ratings.md) — related

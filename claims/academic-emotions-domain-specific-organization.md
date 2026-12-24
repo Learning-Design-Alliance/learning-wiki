@@ -69,3 +69,4 @@ Same SEM analysis of 542 students. The study reports coefficients below .35 in G
 - [Between-domain relations of academic emotions are weaker in Grade 11 than in Grade 8 students, showing increased domain differentiation with age](between-domain-emotions-weaker-with-grade-level.md) — related
 - Between-domain relation strength varies modestly by emotion type: enjoyment and anxiety show the weakest and pride the strongest between-domain relations at both grade levels — related
 - [Within-domain emotions are differentiated along valence and activation, but anger relates more strongly to boredom than to anxiety, with boredom–anger correlations of .81 to .90](within-domain-emotion-differentiation-anger-boredom.md) — related
+- [A student's enjoyment or anxiety in one school subject says little about the same emotion in another subject](achievement-emotions-domain-specific-across-school-subjects.md) — a narrower finding that bears on this claim

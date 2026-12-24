@@ -47,7 +47,6 @@ Psychometric analysis of the scanned, machine-readable DTI questionnaires from t
 
 ## Related Claims
 - [The BSEC demonstrates good reliability: subscale Cronbach's alphas of .79–.90, total alpha of .82, and test-retest ICC of .92](bsec-reliability-alpha-icc.md) — related
-- [The SKT-SRL shows acceptable-to-very good internal consistency across subscales](skt-srl-reliability.md) — related
 - [SEPCQ-27 internal consistencies are acceptable for both medical students and physicians](sepcq-27-acceptable-internal-consistencies.md) — related
 - [ComOn check subscales B, C, and E and the overall sum score show Cronbach's alpha greater than 0.77](comon-check-subscale-internal-consistency.md) — related
 - [Translated and adapted questionnaires showed good reliability for SRIS, PCS and CS but weak separation of SRQ-L-PJ regulation subscales](questionnaire-psychometrics-german-fyms.md) — related
@@ -55,4 +54,3 @@ Psychometric analysis of the scanned, machine-readable DTI questionnaires from t
 - [The BBKS and its three subscales show satisfactory internal consistency and two-week test-retest stability](bbks-reliability-alpha-icc.md) — related
 - [The MAKQ dimensions show acceptable internal consistency across both studies (alphas 0.77-0.93)](makq-reliability-alphas.md) — related
 - [Curricula with the greatest amount of PBL and practical clinical experience show the highest self-assessed clinical reasoning scores](pbl-and-clinical-experience-amounts-track-dti-scores.md) — related
-- [The CASQ shows acceptable overall reliability and sampling adequacy in this sample, but the Diversity dimension is psychometrically weak and factors overlap](casq-reliability-diversity-dimension-weak.md) — related

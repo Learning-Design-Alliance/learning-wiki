@@ -46,6 +46,4 @@ Human-supervised evaluation of the zero/few-shot text path on 50 Wikipedia parag
 
 
 ## Related Claims
-- Fine-tuned GPT3-DaVinci outperformed GPT3-Curie in keyword-based clue generation (60.1% vs 34.9% acceptable) — related
-- English prompts outperform Italian prompts when generating Italian crossword clues from Italian text — possibly the same claim (merge candidate)
 - [Zero-shot validation filters identified 56.76% (Italian prompts) and 69.72% (English prompts) of unacceptable clue-answer pairs](zero-shot-validator-detection-rates.md) — related

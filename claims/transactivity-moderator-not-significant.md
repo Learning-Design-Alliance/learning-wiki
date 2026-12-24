@@ -43,7 +43,7 @@ Meta-analytic moderator analysis comparing scripts prompting transactive activit
 > "With respect to effects on domain-specific knowledge, the difference between the two subgroups was not statistically significant, Q(df = 1) = 0.28, p = .60. Post hoc power analysis indicated a statistical power of 8.2 %."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The script-level test for collaboration skills is printed as Q(df = 2) = .78, p = .09, but that Q gives p of about .68; the conclusion (not significant) is unaffected.
 
 ## Related Claims
 - [The degree of additional content-related support does not significantly moderate CSCL script effects on either outcome](content-support-moderator-not-significant.md) — related
@@ -53,9 +53,8 @@ Meta-analytic moderator analysis comparing scripts prompting transactive activit
 - [The effectiveness of CSCL scripts for domain learning does not significantly depend on the number of different collaborative activities prompted](cscl-effectiveness-independent-of-number-of-activity-prompts.md) — related
 - [The editorial reports that CSCL scripts show positive effects on domain learning and collaboration process skills, and that scaffolding single versus combinations of collaborative activities affects script impact](cscl-scripts-positive-learning-collaboration-skills.md) — related
 - [The effect of CSCL scripts on collaboration skills is significantly greater than their effect on domain-specific knowledge](cscl-scripts-effect-larger-for-skills-than-knowledge.md) — related
-- [Measuring outcomes at the individual versus group level did not significantly moderate CSCL script effects](measurement-level-moderator-not-significant.md) — related
 - [Learning with collaboration scripts outdoors yields biology knowledge gains in both iterations, with joint regulation activities mediating script-component effects](outdoor-cscl-script-knowledge-gains-and-joint-regulation-mediator.md) — related
-- [Scripts scaffolding coordination alone or negotiation with information sharing show the largest domain-learning effects, while three-way combinations show smaller significant effects](specific-activity-combinations-domain-learning-moderator.md) — related
+- [The effect of collaboration scripts on domain learning did not differ significantly by which activities they scaffold, though coordination alone and negotiation with information sharing had the largest average effects](specific-activity-combinations-domain-learning-moderator.md) — related
 - [Two transactivity-supporting scripts each help dyads, but combining them appears to interfere](combined-transactivity-scripts-interfere.md) — related
 - [Discussion prompts targeting the exchange of information produced higher levels of collaborative transactive discourse than prompts asking teachers to reflect on their content understanding or classroom practice.](information-exchange-prompts-higher-transactivity.md) — related
 - [Face-to-face collaboration scripts focus on individual knowledge acquisition activities, while computer-mediated scripts focus on communicative-coordinative processes](f2f-vs-cscl-script-focus-difference.md) — related

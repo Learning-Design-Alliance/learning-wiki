@@ -64,8 +64,8 @@ The review's synthesis states that "Image‐based quizzes and formative feedback
 
 
 ## Related Claims
-- Research output on digital histology and pathology teaching increased steadily from 2013 to 2024, with first-year medical students the most frequently studied group — related
 - [Histology and pathology teaching methods in digital and blended environments have become more accessible, interactive, and student-centered than traditional instruction, with e-learning modules the most frequently used method](digital-histology-teaching-methods-more-student-centered.md) — related
 - [Static quiz-based posts dominate engagement on an educational histology Instagram account, indicating a preference for active recall formats](histo-embryo-static-quiz-posts-dominate-engagement.md) — related
 - [After the international histology project, significantly more histology image-based examination questions were rated 'average' and significantly fewer were rated 'difficult'.](fewer-difficult-more-average-histology-image-questions.md) — related
 - [Team-based Kahoot® quizzes yield significantly higher quiz scores than individual play in histology teaching sessions](team-based-kahoot-quiz-scores-higher-than-individual.md) — related
+- [Experts preferred multiple-choice testing with immediate per-question feedback and challenging realistic questions for assessing trauma-management learning](expert-assessment-preferences-mcq-feedback.md) — a narrower finding that bears on this claim

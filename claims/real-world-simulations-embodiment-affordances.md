@@ -49,7 +49,6 @@ The review reports, citing Dunleavy et al. (2009) and Klopfer and Squire (2008),
 
 - [Manipulatives Improve Math Learning](manipulatives-improve-math-learning.md) — the general claim this finding bears on, with the studies behind it
 - [Immersive technologies such as virtual reality should reinforce, not substitute, the original educational action](vr-reinforcement-not-substitute.md) — related
-- Interactive LRE methods engage students, who value LRE classes as relevant and interesting — related
 - [Embodied and cognitive hands-on rely on different feedback sources and are not educationally equivalent](hands-on-forms-different-feedback-sources.md) — related
 - [Adult learners expect AI to support transformative and experiential learning through assumption-challenging simulations, role play, and authentic virtual contexts](ai-supports-transformative-experiential-learning.md) — related
 - [Immersive technologies are rarely adopted in robotics GBL/gamification but studies using them report heightened engagement, improved spatial reasoning, and enhanced perceived realism](immersive-tech-underused-positive-outcomes-robotics.md) — related
@@ -70,6 +69,6 @@ The review reports, citing Dunleavy et al. (2009) and Klopfer and Squire (2008),
 - [Blending e-learning before and simulation-based hands-on training afterwards enhances engagement, performance, and skill acquisition](blended-elearning-simulation-enhances-engagement-performance.md) — related
 - [Referring to \"using\" simulated participants dehumanizes them and may place them in physical and psychological danger, so the simulation community should adopt \"working with\" language](sp-use-language-dehumanizes.md) — related
 - [Across all Experiential Learning Cycle stages, digital simulation should include supportive features — constructive feedback, flexible design and gamification — to support formative and adaptive learning and sustain motivation](ds-supportive-features-feedback-adaptive-gamification.md) — related
-- [Clunky, unnatural controls and displays in virtual worlds reduce students' opportunity to immerse themselves and focus on experiential learning](clunky-vw-controls-reduce-immersion.md) — related
 - [Virtual reality shows promising cognitive learning outcomes as a supplement to classroom training and some simulator procedure training, but is not expected to replace traditional flight simulators soon](vr-supplements-classroom-and-procedure-training-cognitive-outcomes.md) — related
 - [Online and face-to-face VR-based instruction show no significant differences in most learners' perceptions of learning-material quality, comprehension, skill development, interest, teacher-presence necessity, future use or recommendation](vr-modality-no-difference-most-perceptions.md) — related
+- [In a review of 24 studies, learning environments built on nature-based solutions were associated with cognitive, social-emotional and behavioral sustainability competencies](nbs-support-three-competency-domains.md) — related

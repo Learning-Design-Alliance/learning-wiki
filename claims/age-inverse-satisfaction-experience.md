@@ -42,7 +42,7 @@ Multivariate analysis of total scores, with a "significant inverse association w
 > "age, which showed a significant inverse association with the Satisfaction and Experience dimen- sion (older age, lower scores), regardless of group assign- ment (regression coefficient = −0.07; 95% CI: −0.11 to 0.02; p < 0.01)"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The Results text and Table 2 disagree on the hospital Usefulness and Performance totals (27.3 vs 25.7 in the text, 36.6 vs 34.6 in the table; only the table fits the item means), and the age coefficient's 95% CI (−0.11 to 0.02) includes zero while p < 0.01 is printed.
 
 ## Learner Variables
 - [Age and Developmental Stage](../learner-variables/age-and-developmental-stage.md) — predictor: learners who differ on it differ in outcomes

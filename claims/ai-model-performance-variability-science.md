@@ -55,3 +55,4 @@ The review reports, citing Nguyen et al. (2023), "performance disparities among 
 - [Microsoft Bing ranked first among the three chatbots in correct answers, followed by ChatGPT and Google Bard](bing-ranked-first-accuracy.md) — a narrower finding that bears on this claim
 - [Kruskal-Wallis tests revealed significant differences in completeness and accuracy among ChatGPT, Google Bard, and Microsoft Bing](kruskal-wallis-difference-among-chatbots.md) — a narrower finding that bears on this claim
 - [Pairwise Mann-Whitney tests found a significant accuracy difference only between Google Bard and Microsoft Bing, with a medium effect](bard-bing-accuracy-difference-medium-effect.md) — related
+- [A review of AI chatbots in higher education reports positive effects on learning outcomes that vary across contexts and subjects](chatbot-higher-education-learning-gains-review-inconsistent.md) — related

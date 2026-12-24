@@ -17,7 +17,7 @@ sources:
 # Multimedia based on multiple representations (macroscopic, microscopic, and symbolic) of Hess' Law
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 design), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · no claims cited
 
 ## Description
 A multimedia learning system for Hess' Law that presents the material through "multiple representations (macroscopic, microscopic, and symbolic)", combining "a variety of media (text, images, and videos)" with evaluation questions learners work through. It was developed within an ADDIE research-and-development project, with instruments reviewed by a panel of three users and three experts, and was trialled with small-group and field samples of pre-service science teachers.
@@ -38,7 +38,6 @@ A multimedia learning system for Hess' Law that presents the material through "m
 - science process skills
 
 ### Claims
-- [Hess Law Multimedia Quality Good Ratings](../claims/hess-law-multimedia-quality-good-ratings.md) [+M]
 
 ## Sequence
 <!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->

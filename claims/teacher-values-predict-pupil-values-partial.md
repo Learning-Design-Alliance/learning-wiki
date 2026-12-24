@@ -43,4 +43,3 @@ The review reports, citing Auer et al. (2023), a mixed-methods study of 422 prim
 
 
 ## Related Claims
-- Teachers' conservation values positively relate to their self-efficacy regardless of motivation type — related

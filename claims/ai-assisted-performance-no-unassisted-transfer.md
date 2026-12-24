@@ -38,7 +38,7 @@ Lovett, N. (2026). The tragedy of the cognitive commons: How AI could disrupt th
 
 `q3 · i?` · `theoretical · r3`
 
-The article cites Wiles et al.'s (2024) experimental evidence on AI assistance during a skill-building task. Assisted performance gains did not transfer to unassisted contexts; a companion citation reports no significant advantage on unassisted assessment after AI-assisted training. No effect size is printed.
+The article cites Wiles et al.'s (2024) experimental evidence on AI assistance during a skill-building task. Assisted performance gains did not transfer to unassisted contexts; the article later adds that the same study found no significant advantage on unassisted assessment after AI-assisted training. No effect size is printed.
 
 > "when AI assistance was provided during a skill-building task, participants performed significantly better during the access period, but this performance advantage did not transfer to subsequent unassisted performance"
 
@@ -55,3 +55,4 @@ The article cites Wiles et al.'s (2024) experimental evidence on AI assistance d
 - [Free ChatGPT use boosts originality on the assisted creative task but the advantage disappears when assistance is removed](chatgpt-free-use-originality-gains-vanish-unassisted.md) — a narrower finding that bears on this claim
 - [Access to an LLM assistant during practice did not significantly lower subsequent unaided test performance](llm-access-no-significant-lower-unaided-performance.md) — reports the opposite
 - [Pretesting before accessing ChatGPT significantly improves final test performance compared with immediate AI access in a structured statistics task](pretest-before-chatgpt-improves-final-test.md) — related
+- [Post-Withdrawal Sustained Performance: no decline in knowledge or artifact quality was detected in the task immediately after ChatGPT was removed](pwsp-no-decline-after-ai-withdrawal.md) — a narrower finding that bears on this claim

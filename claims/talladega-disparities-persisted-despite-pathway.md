@@ -46,14 +46,10 @@ Case-report statement of a district-acknowledged outcome: participation and achi
 
 
 ## Related Claims
-- Iowa City schools observed inequitable course enrollment in computational thinking, computer science, and advanced STEM electives by race/ethnicity, income, gender, and ELL status — related
-- Teacher and administrator perceptions of what impacts minoritized students' computing participation were not always aligned with what students themselves identified — related
 - [IPSD set an equity goal of increasing computing opportunities in five Title I elementary schools to reach all students district-wide](ipsd-title-i-computing-equity-goal.md) — related
 - [IPSD piloted its CT competency map in 2019-2020 in schools including a subset of its Title I equity-goal schools, paired with professional development](ipsd-competency-map-pilot-title-i-pd.md) — related
 - [San Diego regional data show STEM access and pay remain inequitable by race, socioeconomic status, and gender](san-diego-stem-access-inequities.md) — a broader claim this one bears on
-- A district equity study found a lack of clear and consistent focus on delivering high-quality instructional support to all students — related
 - [A district produced an inclusive computational thinking pathway document through a participatory, teacher-represented development process spanning multiple school years.](talladega-participatory-ct-pathway-development.md) — related
 - [Even districts with consistent curriculum use encountered persistent equity access gaps for multilingual learners and students with learning differences](consistent-hqim-use-does-not-guarantee-equitable-access.md) — related
 - [Large racial and socioeconomic achievement disparities persisted in an affluent high-performing district](ousd-persistent-race-class-disparities.md) — a broader claim this one bears on
 - [Novice K-12 students face multiple documented difficulties when learning STEM and CT simultaneously through learning-by-modeling, including translating domain knowledge into computational form and debugging model behaviors.](student-difficulties-learning-by-modeling-stem-ct.md) — related
-- FA recommendations align with NCTM equitable teaching practices despite limited explicit analysis — related

@@ -47,7 +47,7 @@ Theoretical argument attributed to the assessment literature (Black and Wiliam a
 ## Related Claims
 - [Real-time formative assessment of problem-solving via InkSurvey showed steady improvement over the semester in an upper-level engineering physics course](inksurvey-problem-solving-improvement.md) — a narrower finding that bears on this claim
 - [Instructors give feedback most often in learning groups during course sessions (71%) and almost never via learning platforms (89% never)](feedback-situations-learning-groups-dominant.md) — related
-- [Formative participants preferred post-session debriefing over in-session interruption, with timing treated as contingent on error severity](feedback-timing-post-session-debrief-preference.md) — related
+- [Several medical students preferred a debrief after an AI patient consultation over in-session interruption, except where an error is severe or safety-critical](feedback-timing-post-session-debrief-preference.md) — related
 - [Peer review helped students notice their own mistakes through reviewing others' work](peer-review-reveals-own-mistakes.md) — related
 - [Physics TAs state that grading serves as a learning opportunity for the student and feedback for the instructor, and these stated purposes are stable across a semester](ta-stated-grading-purposes-learning-feedback.md) — related
 - [Completed solutions and mistakes offer opportunities for reflection that improve future problem solving](post-solution-reflection-and-mistake-analysis.md) — a narrower finding that bears on this claim

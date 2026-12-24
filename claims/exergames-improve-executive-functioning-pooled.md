@@ -56,4 +56,4 @@ Pooled meta-analytic estimate for the executive functioning domain across 13 stu
 - [Executive functions in childhood benefit from moderate-to-vigorous intensity and aerobic physical activity interventions](mvpa-aerobic-pa-benefits-executive-functions.md) — related
 - [Mindfulness meditation training shows a small-to-medium pooled effect on executive control in adult RCTs (g = 0.34)](mindfulness-executive-control-pooled-effect.md) — related
 - [Longitudinal physical activity programs have a positive effect on executive functions in preadolescent children (g = 0.24)](longitudinal-physical-activity-improves-executive-functions.md) — related
-- [Meta-analytic evidence finds exergames do not outperform cognitively demanding control conditions or conventional exercise for cognition in older adults](exergames-no-advantage-over-conventional-training.md) — related
+- [Published reviews find no evidence that exergames outperform cognitively demanding control conditions or conventional exercise for cognition](exergames-no-advantage-over-conventional-training.md) — related

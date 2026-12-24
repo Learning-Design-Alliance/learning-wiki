@@ -71,3 +71,4 @@ Rubric-scored performance on the first learning activity: tell-and-practice stud
 - [Productive Failure Improves Conceptual Learning](productive-failure-improves-conceptual-learning.md) — a broader claim this one bears on
 - [Direct instruction may create a lock-in that constrains search for novel solutions](direct-instruction-lock-in-constrains-exploration.md) — related
 - [PF students outperformed direct-instruction students on conceptual understanding and transfer without compromising procedural fluency](pf-outperformed-di-variance-conceptual-transfer.md) — related
+- [In problem solving before instruction, a goal to find out and justify a method leads to better conceptual knowledge than a goal to find the answer](learning-goals-vs-problem-solving-goals-before-instruction-conceptual-knowledge.md) — related

@@ -47,3 +47,4 @@ Descriptive analysis of checklist item frequencies across both groups in the sim
 - [Participation in the simulation based Difficult Conversations Workshop increases neonatal NPs' use of communication skills in a simulated clinical encounter](dc-workshop-increases-communication-skills-nicu-nps.md) — related
 - [Among individual communication skills, only asking parents open-ended questions was significantly higher after the workshop](only-open-ended-questions-individually-significant.md) — related
 - [Participation in the simulation based Difficult Conversations Workshop increases neonatal NPs' empathy score in a simulated clinical encounter](dc-workshop-increases-empathy-score-nicu-nps.md) — related
+- [Anesthesia practitioners' checklist-scored difficult-conversation skills rose after a SPIKES/NURSE simulation curriculum in both immediate and delayed training groups](spikes-nurse-simulation-improves-checklist-skills.md) — related

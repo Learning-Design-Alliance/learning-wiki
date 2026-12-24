@@ -67,3 +67,4 @@ Observation-based analysis contrasting two students: Carlos rarely spoke but wor
 - [During member checks, multilingual 8th-grade students contested both LLM classifications of their talk and the coding scheme itself, especially the Off-task and Claim codes](students-contest-llm-talk-classifications-and-coding-scheme.md) — related
 - [Classroom implementation of the GoldList Method encountered pitfalls: forgotten notebooks, omitted dates, and unclear initial steps](goldlist-implementation-pitfalls-observed.md) — related
 - [Contemporary SRL models largely omit the broader social context and implicitly assume all learners are available to learn](srl-models-assume-availability-omit-context.md) — related
+- [Ethnographic observation documented strong emotional engagement, curiosity, and active participation in all classrooms during the digital science fiction reading](ethnographic-emotional-engagement-scifi-reading.md) — a narrower finding that bears on this claim

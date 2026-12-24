@@ -46,7 +46,6 @@ Reported advantages and disadvantages from the trainee and lecturer evaluation o
 
 ## Related Claims
 - [Students name travel savings and free choice of location as the main advantages, and chat-communication limits and lack of personal contact as the main drawbacks, of chat-based PbL](bpbl-interview-advantages-drawbacks.md) — related
-- Students perceived advantages of e-learning for quality of educational life, including flexibility, economic savings, time savings and improved didactic continuity through recorded content — related
 - [Online professional development offers potential advantages of reduced travel costs, increased convenience, and community building among participants](online-pd-reduces-travel-supports-community.md) — related
 - [Reported benefits of asynchronous e-learning include cost-effectiveness, self-paced learning, flexibility, and immediate feedback](asynchronous-elearning-benefits-nurses.md) — related
 - [VM users cited internet access and its cost as the main obstacles to using virtual microscopy](vm-users-internet-cost-obstacles.md) — related
@@ -54,6 +53,4 @@ Reported advantages and disadvantages from the trainee and lecturer evaluation o
 - [Students rated asynchronous and rigid online methodologies (uploaded documents, chat-only, homework) as sub-standard, citing limited learning and lack of feedback](asynchronous-methodologies-rated-substandard.md) — related
 - [Flexible time allocation and repeatability were the main reasons students chose the online format](flexibility-repeatability-drive-online-choice.md) — a narrower finding that bears on this claim
 - [Tutors and students identified advantages of the fully online format, including participation from across Africa, cost-effectiveness and learning at one's own time and pace](online-ebm-module-advantages-global-access-flexibility.md) — related
-- Digital education carries stated potential advantages and disadvantages for health professions education — a broader claim this one bears on
 - [Evidence that an innovation saves clinical time, is cost-effective and easy to use encourages community nurses to continue implementation](time-saving-ease-of-use-facilitator.md) — related
-- [Online learning offers flexible scheduling, access to educational content, and communication with instructors and other students via the Internet](online-learning-advantages-flexibility-access-communication.md) — related

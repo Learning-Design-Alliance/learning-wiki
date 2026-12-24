@@ -69,9 +69,6 @@ Same experiment, task-difficulty contrast on the CLM germane subscale: "no signi
 - [Goal setting improves performance](goal-setting-improves-performance.md) — related
 - [No significant interaction between prior knowledge and task difficulty was observed in a worked-example algebra study](no-prior-knowledge-by-task-difficulty-interaction-in-algebra-worked-examples.md) — related
 - [Prior knowledge, worked-example type (full vs completion) and task difficulty show a significant three-way interaction on an algebra posttest, but not on self-reported cognitive load](prior-knowledge-worked-example-task-difficulty-three-way-interaction-on-algebra-posttest.md) — related
-- There are two types of germane load: one that increases with an increase in intrinsic load and one that increases as intrinsic load decreases — related
-- Type 1 one-step equations (1 operational, 2 relational lines) are argued to be easier to learn than Type 2 (2 operational, 3 relational lines) due to lower cognitive load — related
-- Organization and task analysis were the most difficult problems in New York state writing competency testing — related
 - [Task difficulty increases hesitations, with significantly more hesitations on Medium and Hard tasks than Easy tasks](task-difficulty-increases-hesitations-scratch-videos.md) — related
 - [Germane cognitive load is reformulated as redistributing working memory resources from extraneous to intrinsic processing rather than adding to total load](germane-load-redistributive-function-reformulation.md) — related
 - [Self-reported intrinsic and germane cognitive load correlate positively among college students solving algebra problems](intrinsic-and-germane-cognitive-load-correlate-positively-in-algebra.md) — related
@@ -86,8 +83,8 @@ Same experiment, task-difficulty contrast on the CLM germane subscale: "no signi
 - [Recording angle alone does not affect self-reported cognitive load during video observation or task execution](recording-angle-no-cognitive-load-effect.md) — related
 - [Intrinsic cognitive load during the scenario negatively predicted problem-solving performance (ANCOVA, p = .01)](cognitive-load-negatively-predicts-problem-solving.md) — related
 - [PS-DI learners reported higher intrinsic in-scenario cognitive load during problem solving (d = .53)](ps-di-higher-intrinsic-in-scenario-cognitive-load.md) — a narrower finding that bears on this claim
-- Most students found probability difficult, mainly because of difficulty grasping its fundamental concepts — related
 - [Extraneous cognitive load does not correlate significantly with usability, and germane load does not correlate significantly with post-training knowledge](cognitive-load-usability-null-correlations.md) — related
 - [Higher task difficulty and task complexity are each associated with lower RAS performance, mainly through more errors](difficulty-complexity-correlate-fsrs-performance.md) — related
 - [OMR difficulty is compounded because its conceptual and mathematical prerequisites are strongly interrelated, making total task solution probability the product of the component probabilities](omr-interrelated-prerequisite-complexity.md) — related
 - [In cognitive walkthroughs, most SEP-CyLE tasks were easy for students, but tasks 4, 8, 11 and 12 (counting content pages, tutorials, tutorial videos and external links) were relatively difficult](cognitive-walkthrough-task-difficulty-pattern.md) — related
+- [Learning goals in problem solving before instruction bring higher rated extraneous cognitive load than problem-solving goals](learning-goals-before-instruction-raise-rated-extraneous-load.md) — related

@@ -65,7 +65,5 @@ Participant statement from a CHEW focus group in Sagamu (Ogijo-Axis): CHEWs said
 
 
 ## Related Claims
-- Antihypertensive prescribing varied by cadre, with CHEWs using amiloride and hydrochlorothiazide or nifedipine and nurses using methyldopa, paracetamol and hydralazine — related
 - [CHEWs claimed comfort managing pre-eclampsia and referring when necessary, while supervisors and SOGON representatives called for comprehensive clinical-skills training](chew-comfort-managing-and-training-demands.md) — reports the opposite
-- Community-based health care providers in Ogun State were capable of identifying pre-eclampsia symptoms, initiating care and referring women with the condition — related
 - [Knowledge and use of magnesium sulphate among community health workers was sub-optimal, with diazepam repeatedly stated as the treatment of choice](mgso4-knowledge-suboptimal-diazepam-default.md) — related

@@ -63,9 +63,9 @@ A lesson-learned synthesized from classroom trials, instructor and student feedb
 - [Strategy freedom leads students to skip unit and substance steps, reducing conceptual practice opportunities](strategy-freedom-skips-unit-substance-steps.md) — a narrower finding that bears on this claim
 - [The supplemental model risks students skipping online work and course overload](supplemental-model-challenges.md) — related
 - [Discussion boards improve knowledge acquisition, critical and reflective thinking in physiotherapy education](discussion-boards-improve-knowledge-critical-reflective-thinking.md) — related
-- Teachers perceived Quest as overly prescriptive, with too much material for a 50–60 minute lesson and insufficient writing opportunities, but valued its texts and co-operative learning — related
 - [Participants perceived training adequacy differently by group: written-instructions group wanted more, expert-led group found it too time-consuming](mul-training-perceived-adequacy-varies-by-group.md) — related
 - [The article reports, citing prior work, that asynchronous forums and discussion boards can cause too much interaction, student overload, dissatisfaction, and backwardness](asynchronous-forums-overload-dissatisfaction.md) — related
 - [Large computational projects served as a critical forum for developing computational problem-solving skills by forcing students to focus on the most important aspects of a problem and abstract away the rest](large-projects-build-problem-solving-abstraction.md) — related
 - [Students wanted a clear explanation of the portfolio's purpose plus written guidance and support](students-want-clear-portfolio-information-and-support.md) — related
 - [Students in the virtual fishbowl format reported feeling time pressure and being overloaded with information because too much content was shared within the limited time frame.](fishbowl-time-pressure-overload.md) — related
+- [Students and teachers valued assigned roles in reading discussions, mostly in the first lessons, but found teacher feedback on the group work too thin](students-teachers-evaluated-tele-positively.md) — related

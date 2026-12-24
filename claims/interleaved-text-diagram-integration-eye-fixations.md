@@ -11,16 +11,16 @@ evidence_strength: moderate
 newest_evidence: 1993
 sources:
   - id: hegarty-and-just-1993
-    resource: "https://scholar.google.com/scholar?q=Constructing+Mental+Models+of+Machines+from+Text+and+Diagrams"
-    title: "Mary Hegarty and Marcel Adam Just. (1993). Constructing Mental Models of Machines from Text and Diagrams. Journal of Memory and Language 32, 717-742. https://scholar.google.com/scholar?q=Constructing+Mental+Models+of+Machines+from+Text+and+Diagrams"
+    resource: "https://doi.org/10.1006/jmla.1993.1036"
+    title: "Mary Hegarty and Marcel Adam Just. (1993). Constructing Mental Models of Machines from Text and Diagrams. Journal of Memory and Language 32, 717-742. [doi:10.1006/jmla.1993.1036](https://doi.org/10.1006/jmla.1993.1036)"
     author: Mary Hegarty and Marcel Adam Just
     q: 3
     i: "?"
     kind: associational
     rigour: 1
   - id: hegarty-and-just-1993-2
-    resource: "https://scholar.google.com/scholar?q=Constructing+Mental+Models+of+Machines+from+Text+and+Diagrams"
-    title: "Mary Hegarty and Marcel Adam Just. (1993). Constructing Mental Models of Machines from Text and Diagrams. Journal of Memory and Language 32, 717-742. https://scholar.google.com/scholar?q=Constructing+Mental+Models+of+Machines+from+Text+and+Diagrams"
+    resource: "https://doi.org/10.1006/jmla.1993.1036"
+    title: "Mary Hegarty and Marcel Adam Just. (1993). Constructing Mental Models of Machines from Text and Diagrams. Journal of Memory and Language 32, 717-742. [doi:10.1006/jmla.1993.1036](https://doi.org/10.1006/jmla.1993.1036)"
     author: Mary Hegarty and Marcel Adam Just
     q: 3
     i: "?"
@@ -42,7 +42,7 @@ sources:
 
 ### Hegarty and Just 1993
 
-Mary Hegarty and Marcel Adam Just. (1993). Constructing Mental Models of Machines from Text and Diagrams. Journal of Memory and Language 32, 717-742. https://scholar.google.com/scholar?q=Constructing+Mental+Models+of+Machines+from+Text+and+Diagrams
+Mary Hegarty and Marcel Adam Just. (1993). Constructing Mental Models of Machines from Text and Diagrams. Journal of Memory and Language 32, 717-742. [doi:10.1006/jmla.1993.1036](https://doi.org/10.1006/jmla.1993.1036)
 
 `q3 · i?` · `associational · r1`
 
@@ -52,7 +52,7 @@ Eye-tracking study (Experiment 2; eye-fixation data from nine analyzed subjects,
 
 ### Hegarty and Just 1993 (2)
 
-Mary Hegarty and Marcel Adam Just. (1993). Constructing Mental Models of Machines from Text and Diagrams. Journal of Memory and Language 32, 717-742. https://scholar.google.com/scholar?q=Constructing+Mental+Models+of+Machines+from+Text+and+Diagrams
+Mary Hegarty and Marcel Adam Just. (1993). Constructing Mental Models of Machines from Text and Diagrams. Journal of Memory and Language 32, 717-742. [doi:10.1006/jmla.1993.1036](https://doi.org/10.1006/jmla.1993.1036)
 
 `q3 · i?` · `causal · r2`
 

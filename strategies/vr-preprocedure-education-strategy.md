@@ -48,6 +48,8 @@ The article's results support using VR delivery of pre-procedure education when 
 ## Related Strategies
 
 - [Match immersion level of emotional media to content valence and learning goals, weighing emotional impact against factual memory](match-immersion-to-content-valence-and-memory-goals.md)
+- [Deliver pre-CAG patient education as an immersive VR video rather than a 2D tablet video](immersive-vr-delivery-over-2d-tablet-video.md)
+- [Use immersive VR preparation with simulated scanner noise and procedural instructions before MRI to reduce patient anxiety](vr-pre-scan-preparation-strategy.md)
 
 ## Examples
 -

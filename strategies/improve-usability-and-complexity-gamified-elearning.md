@@ -41,8 +41,8 @@ To counter low time investment and dropouts, the article recommends increasing u
 ## Claims
 
 - [Students invested minimal weekly time in the competitive quiz game](../claims/mc-duell-minimal-time-investment.md) [+W]
-- [Most surveyed students in one elective evidence-based-medicine course rejected competition in the gamified e-learning programme (31 of 42)](../claims/students-rejected-competition-mc-duell.md) [+W]
-- [Expectations that MC-Duell would activate students to study EbM more frequently and enjoyment declined after training](../claims/mc-duell-motivation-expectations-declined.md) [~W]
+- [Before using a competitive quiz game, most surveyed students in one elective evidence-based-medicine course said they did not enjoy competing with fellow students (31 of 42)](../claims/students-rejected-competition-mc-duell.md) [+W]
+- [Smaller shares of students rated MC-Duell as activating or enjoyable after training than had expected it to be, but the authors attribute the changes to chance](../claims/mc-duell-motivation-expectations-declined.md) [~W]
 
 ## Related Strategies
 

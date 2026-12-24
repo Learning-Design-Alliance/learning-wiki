@@ -17,7 +17,7 @@ sources:
 # Use style-specific clinical teaching designs for the four Kolb learner types during internship
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 4 claims (4 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 4 claims rest on one study
+> **Evidence** · 3 claims (3 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 3 claims rest on one study
 
 ## Description
 The article prescribes four concrete teaching designs: accommodating interns get a clear plan linking objectives to practical problems; diverging interns get group tasks with time for discussion and exchange; converging interns get step-by-step questioning and increased practice of clinical education to enhance communication with patients; assimilating interns get abundant materials and background information before lectures so students can conclude the main points, plus examples guiding application in practice.
@@ -38,10 +38,9 @@ The article prescribes four concrete teaching designs: accommodating interns get
 
 ## Claims
 
-- [Average score, number of rotated departments, and learning style were the main factors influencing holistic clinical competence of nursing interns](../claims/factors-influencing-holistic-clinical-competence.md) [+W]
-- [All four HCAT dimensions improved significantly after the style-matched internship, with leadership and nursing management lowest before the intervention](../claims/hcat-dimensions-improved-after-internship.md) [+W]
-- [Learning-style-matched teaching strategies during a 4-week nursing graduation internship significantly improved holistic clinical competence (total score 114.35 ± 13.54 before vs 133.23 ± 20.54 after)](../claims/learning-style-matched-internship-strategies-improve-holistic-clinical-competence.md) [+W]
-- [Among the 78 nursing interns, assimilators were the majority (58.9%) and accommodators the minority (6.4%)](../claims/nursing-interns-majority-assimilators.md) [+W]
+- [Average score, number of rotated departments and learning style were associated with nursing interns' self-rated holistic clinical competence](../claims/factors-influencing-holistic-clinical-competence.md) [+W]
+- [Nursing interns rated themselves higher on all four clinical competence dimensions after a 4-week style-matched internship than before it, with leadership and nursing management lowest at the start](../claims/hcat-dimensions-improved-after-internship.md) [+W]
+- [Nursing interns' self-rated holistic clinical competence rose over a 4-week internship taught with learning-style-matched strategies (114.35 ± 13.54 before vs 133.23 ± 20.54 after; no comparison group)](../claims/learning-style-matched-internship-strategies-improve-holistic-clinical-competence.md) [+W]
 
 ## Related Strategies
 

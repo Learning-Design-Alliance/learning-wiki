@@ -1,7 +1,7 @@
 ---
 type: claim
-title: The intervention produced a statistically significant but small increase in overall disability awareness (r = .19)
-description: The intervention produced a statistically significant but small increase in overall disability awareness (r = .19)
+title: "Primary pupils' overall self-rated disability awareness was slightly but significantly higher after a 10-hour awareness programme than before it (r = .19; no control group)"
+description: "Primary pupils' overall self-rated disability awareness was slightly but significantly higher after a 10-hour awareness programme than before it (r = .19; no control group)"
 id: awareness-intervention-small-overall-gain
 status: review
 generated:
@@ -18,7 +18,7 @@ sources:
     rigour: 1
 ---
 
-# The intervention produced a statistically significant but small increase in overall disability awareness (r = .19)
+# Primary pupils' overall self-rated disability awareness was slightly but significantly higher after a 10-hour awareness programme than before it (r = .19; no control group)
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2` · `i1` small
@@ -43,5 +43,5 @@ Wilcoxon signed-rank comparison of the overall awareness score (mean of the 10 i
 
 
 ## Related Claims
-- [A 10-hour disability awareness intervention significantly improved primary pupils' cognitive dimension of attitudes (r = .31)](awareness-intervention-improved-cognitive-dimension.md) — related
+- [Primary pupils' self-rated cognitive attitudes toward people with disabilities were significantly higher after a 10-hour disability awareness programme than before it (r = .31; no control group)](awareness-intervention-improved-cognitive-dimension.md) — related
 - [Gains were maintained at the three-week follow-up, with the experimental group higher than the control group on all criteria, though some effect sizes decreased slightly](ds-followup-maintenance-partial-decline.md) — related

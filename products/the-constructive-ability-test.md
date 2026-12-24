@@ -27,4 +27,4 @@ A standardized block-building performance test developed by Kelley to assess chi
 -
 
 ## Key Sources
-- Kelley, Truman Lee. (1916). A constructive ability test. The Journal of Educational Psychology, Vol. VII, No. 1. https://www.google.com/search?q=Kelley+1916+A+Constructive+Ability+Test+Journal+of+Educational+Psychology
+- Kelley, Truman Lee. (1916). A constructive ability test. The Journal of Educational Psychology, Vol. VII, No. 1. [doi:10.1037/h0070426](https://doi.org/10.1037/h0070426)

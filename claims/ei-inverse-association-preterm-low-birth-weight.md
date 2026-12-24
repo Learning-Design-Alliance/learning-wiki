@@ -50,8 +50,8 @@ Subgroup analyses within the matched LSED cohort for preterm and low-birth-weigh
 - [EI receipt before age 3 is associated with greater incidence of meeting curricula-based test standards in both math and ELA in third grade](ei-greater-incidence-meeting-test-standards.md) — related
 - [EI receipt shows a generally null association with math z scores in the full population, with benefits concentrated in higher propensity score strata](ei-math-z-score-null-full-population.md) — a broader claim this one bears on
 - [Among children later determined to need special education, EI receipt is associated with substantially greater likelihood of meeting third-grade test standards](ei-benefit-special-education-subgroup.md) — related
-- Birth weights of 2.5–3.9 kg and ≥ 4.0 kg were associated with reduced odds of good academic performance compared with < 2.5 kg — related
 - [Preterm birth is associated with deficits in both higher-order reading comprehension and lower-order reading subskills of decoding and word identification, but not pseudoword decoding](preterm-reading-subskill-deficits.md) — related
 - [Preterm academic deficits persist across birth eras, with a substantial mathematics achievement gap in the most recent era (2001-2018)](preterm-deficits-birth-era-strata.md) — related
 - [Preterm children show deficits in all mathematics subskills, with the higher-order skill of applied problems most associated with preterm birth](preterm-mathematics-subskill-deficits.md) — related
 - [Adjusted scores from students with more observed test scores receive substantially larger weights in teacher effect estimation, with five-score students weighted about three times one-score students](incomplete-data-downweighted-in-teacher-effects.md) — related
+- The commentary argues the academic benefits of EI may be even greater today than in the 1990s cohort, given decades of improvement in identifying and supporting children with developmental disabilities — related

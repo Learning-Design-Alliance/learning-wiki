@@ -42,7 +42,7 @@ The article recommends TBL as the instructional format of choice for large precl
 
 ## Claims
 
-- [Team-based learning and group discussions produced equivalent Berlin Questionnaire scores for critical appraisal in preclinical medical students, with no significant difference between the two formats](../claims/tbl-equivalent-to-group-discussions-critical-appraisal.md) [+W]
+- [Preclinical medical students randomised to team-based learning or group discussions for critical appraisal did not differ significantly on the Berlin Questionnaire (80.4 vs 80.1); equivalence was not tested](../claims/tbl-equivalent-to-group-discussions-critical-appraisal.md) [+W]
 
 ## Related Patterns
 - [Team Based Learning](../patterns/team-based-learning.md): carries out the whole pattern

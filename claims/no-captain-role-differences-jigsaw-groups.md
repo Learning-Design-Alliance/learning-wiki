@@ -45,5 +45,5 @@ Within the same quasi-experimental study, comparisons across study variables by 
 
 
 ## Related Claims
-- [A jigsaw and digitally supported task program produced significant pre-to-post increases in all measured psychological and motivational variables](jigsaw-digital-program-prepost-psychological-gains.md) — related
+- [After a jigsaw and digitally supported task program, one group of university students rated task climate, psychological need satisfaction, intrinsic motivation and academic self-concept higher than before, but not ego climate](jigsaw-digital-program-prepost-psychological-gains.md) — related
 - [Group formation via the captain technique, soccer dominance in free play, content repetition and public anthropometric exposure generated fear, anger, sadness and disgust, especially among girls](gendered-exclusion-practices-pe.md) — related

@@ -47,7 +47,6 @@ Step 5 of the process: the AHP numerically combined the graduate questionnaire u
 ## Related Claims
 - [AHP weighting ranks Communication and Health Education Skills highest (0.235) among the seven competency dimensions](ahp-weights-communication-highest-tb-educator-competency.md) — related
 - [The Delphi consensus process converged on a competency model of 8 primary indicators and 60 secondary indicators with assigned weights for each indicator.](cv-competency-model-8-primary-60-secondary-indicators.md) — related
-- AHP weighting assigns the highest weight to professional theoretical knowledge (0.2168) and the lowest to professional development ability (0.1649), with consistency ratio 0.0013 — related
 - [AHP weighting placed skill highest (0.405) among first-level dimensions, with implicit competencies (self-concept, trait, motivation) jointly carrying 53% of total weight](ahp-weights-skill-highest-implicit-53-percent.md) — related
 - [Survey of 132 recent Scottish UKFP graduates (16.2% response) rated perceived usefulness of further training in the 18 competency areas](graduate-survey-usefulness-ratings.md) — related
 - [A six-step stakeholder prioritisation process narrowed 370 UKFP competencies to 12 competency areas for a national simulation curriculum](six-step-prioritisation-370-to-12-competencies.md) — a broader claim this one bears on

@@ -54,3 +54,4 @@ Workshop findings on the multimedia materials (video lectures, instruction video
 - [Video-player control puts the power to repeat in the hand of the individual student, suiting individual needs](mooc-repetition-power-shifts-to-student.md) — related
 - [Virtual auscultation via video chat improved heart murmur descriptions but showed no significant difference between groups in diagnostic accuracy](cl-004-virtual-auscultation-no-diagnostic-accuracy-difference.md) — related
 - [In one trial, mouse-triggered animated demonstrations ('click') produced better auscultation skill than passive pace-control ('watch') and tool-dragging ('drag') modes](click-mode-beats-watch-and-drag-for-abdominal-examination-skills.md) — related
+- [Self-paced delivery of a wellbeing programme suits a self-directed student but leads others to put it off](self-paced-wellbeing-programme-suits-some-delays-others.md) — related

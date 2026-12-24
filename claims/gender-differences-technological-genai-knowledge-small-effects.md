@@ -68,3 +68,4 @@ One-way ANOVAs by gender across the seven TPACK domains in the 127-faculty surve
 - [Gender disparity in emergency self-efficacy favors males, but the behavioral capability difference is not statistically significant](gender-gap-emergency-self-efficacy-not-capability.md) — related
 - [Gender differences in skill scores were not statistically significant overall, though female participants in one group scored lower at retention](gender-score-differences-null-with-one-retention-exception.md) — related
 - [Faculty tend to be rated more highly when male, of commonly White surname, scientifically younger, and of full professor rank](demographic-biases-in-set-ratings.md) — related
+- [Male faculty reported higher baseline self-efficacy for designing a study than female faculty, with no other significant self-efficacy differences by gender or URM status](male-faculty-higher-study-design-self-efficacy.md) — related

@@ -48,5 +48,4 @@ Two-way repeated measures ANOVA on learning motivation (Table 5). Motivation sco
 - [Two-way repeated measures ANOVA showed a significant method-by-time interaction for conceptual understanding favouring the VR group](anova-interaction-conceptual-understanding.md) — related
 - [Group×time interactions were significant for all four outcomes in two-way repeated measures ANOVA](snpcohs-group-time-interaction-significant.md) — related
 - [The group-by-measurement interaction in CCT-X scores significantly favoured the concept cartoon group](group-measurement-interaction-favours-cartoons.md) — related
-- [Corrective feedback treatment and time interact significantly in shaping wh-question learning gains across the three testing periods](time-treatment-interaction-corrective-feedback.md) — related
 - [No significant instruction-by-time interaction was found on the discourse completion test](dct-no-interaction-instruction-time.md) — reports the opposite

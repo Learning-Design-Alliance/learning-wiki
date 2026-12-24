@@ -60,6 +60,7 @@ The CSRP model paired 30 hours of behaviorally based teacher training (an adapte
 - [Support curriculum implementation with initial multi-day training plus ongoing onsite consultation during the school year](training-plus-onsite-consultation-support.md)
 - [Low-dose provider training with website resources and on-demand consultation to support school-based HOPS implementation](hops-provider-training-support-strategy.md)
 - [Support Head Start teachers with manualized enrichment curricula plus weekly mentoring to raise implementation fidelity of research-based practices](manualized-curriculum-with-weekly-mentoring-fidelity-strategy.md)
+- [Pair teacher workshops with ongoing in-school mentoring during implementation of the embodied–digital module](teacher-workshops-in-school-mentoring.md)
 
 ## Examples
 -

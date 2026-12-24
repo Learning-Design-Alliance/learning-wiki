@@ -63,3 +63,4 @@ Independent-samples t-test comparing post-survey CLASS beliefs of the Korean exp
 ## Related Claims
 - [Malaysian and Korean students taught with the integrated STEM-PjBL physics module showed statistically significant increases in beliefs about physics and learning physics from pre-survey to post-survey](stem-pjbl-beliefs-increase-pre-post.md) — related
 - [Control groups taught with traditional instruction showed no statistically significant change in beliefs about physics and learning physics in either country](stem-pjbl-control-no-belief-change.md) — related
+- [Students in classes taught with an integrated STEM-PjBL intervention scored higher on physics achievement, self-reported interest in physics, and research skills than conventionally taught students](integrated-intervention-higher-achievement-interest-research-skills.md) — related

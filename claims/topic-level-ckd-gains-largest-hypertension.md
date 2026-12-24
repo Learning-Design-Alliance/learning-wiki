@@ -52,3 +52,4 @@ Topic-level subset analysis of 2008–2009 data (Table 2), with paired compariso
 - [All eleven critical care topics showed statistically significant pre-to-post score gains, with pain and agitation, phenytoin, and EBM showing the greatest increases](topic-level-knowledge-gains-critical-care.md) — related
 - [Knowledge gains were largest in domains with low baseline knowledge: humidifier change frequency, suction systems, patient positioning and subglottic secretion drainage](item-level-vap-knowledge-gains-largest-low-baseline-domains.md) — related
 - [Mentors' knowledge gains showed interindividual variability, though all mentors attending every session increased global knowledge](interindividual-variability-mentor-knowledge-gains.md) — related
+- [Knowledge gains varied by domain, with the largest improvements in GTN management and CIN staging and only modest, non-significant gains in vulvar cancer](cpd-domain-dependent-gains.md) — related

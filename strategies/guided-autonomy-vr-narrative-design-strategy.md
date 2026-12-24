@@ -17,7 +17,7 @@ sources:
 # Adopt a Guided Autonomy framework: phased freedom with recommended routes plus cognitive scaffolding for dynamic difficulty
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 3 claims (1 for, 2 mixed) · 3 studies (1 causal, 1 review, 1 design), `q2` · 1 of 3 report an effect size · 3 claims rest on one study
+> **Evidence** · 2 claims (2 mixed) · 2 studies (1 review, 1 design), `q2` · 0 of 2 report an effect size · 2 claims rest on one study
 
 ## Description
 Based on the observed autonomy paradox — participants reported choice overload and directional fatigue — the authors propose that future VR narrative designs "adopt a 'Guided Autonomy' framework". Specific strategies include "implementing a phased freedom approach that sets recommended routes between key exhibits while preserving local choice", and "establishing cognitive scaffolding that gradually increases decision-making complexity through a dynamic difficulty adjustment mechanism". The stated goal is to regulate cognitive load while maintaining user autonomy.
@@ -39,7 +39,6 @@ Based on the observed autonomy paradox — participants reported choice overload
 
 ## Claims
 
-- [Manipulation check: dynamic path participants reported perceived autonomy significantly above scale midpoint (Cohen's d = 1.502)](../claims/perceived-autonomy-manipulation-check-dynamic-path.md) [+M]
 - [Scaffolding must be balanced: too little led to confusion and overload, while too much reduced opportunities for critical thinking](../claims/scaffolding-balance-confusion-versus-critical-thinking.md) [~M]
 - [More teacher support in AI-based instruction is not always better; a review found support worked well when balanced with students' autonomy and independent thinking](../claims/teacher-support-benefits-conditional-on-autonomy-balance.md) [~M]
 

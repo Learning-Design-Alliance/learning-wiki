@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Cultural and linguistic background influences measured learning and cognitive styles, and should be considered in style assessment
-description: Cultural and linguistic background influences measured learning and cognitive styles, and should be considered in style assessment
+title: "Measured cognitive styles differ between cultural groups, so cultural and linguistic background should be considered in style assessment"
+description: "Measured cognitive styles differ between cultural groups, so cultural and linguistic background should be considered in style assessment"
 id: cultural-background-influences-learning-style-measurement
 status: review
 generated:
@@ -29,7 +29,7 @@ sources:
     rigour: 2
 ---
 
-# Cultural and linguistic background influences measured learning and cognitive styles, and should be considered in style assessment
+# Measured cognitive styles differ between cultural groups, so cultural and linguistic background should be considered in style assessment
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · review `r2` · `q2`
@@ -68,8 +68,6 @@ The review reports Kaulback's review of studies using the Illinois Test of Psych
 ## Related Claims
 
 - [Teachers underrefer culturally and linguistically diverse students for gifted identification](teacher-underreferral-diverse-gifted.md) — related
-- Grade is related to sixth graders' thinking styles in the function, form, level and leaning dimensions — related
-- Gender is related to sixth graders' thinking styles in the function, form and scope dimensions — related
 - [Cross-cultural measurement problems may bias psychosocial instruments translated across cultures](cross-cultural-measurement-bias-in-translated-psychosocial-instruments.md) — related
 - [Review of 23 ILS studies since 2004 finds more dimensionality in learning patterns than previously considered](ils-learning-patterns-greater-dimensionality.md)
 - [An essay extending sociocultural theory to gifted education, citing Ford (2003), attributes the underrepresentation of culturally and linguistically diverse students in gifted education to identification measures biased toward another cultural background](culturally-diverse-underrepresentation-biased-measures.md) — related

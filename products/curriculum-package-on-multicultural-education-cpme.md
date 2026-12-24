@@ -30,4 +30,4 @@ A multicultural-education curriculum package developed by Ajitoni Sunday Olukayo
 
 ## Key Sources
 - Ajitoni Sunday Olukayode & Salako, Ekima Tina. (2014). Effect of Jigsaw Technique and Gender on Students' Attitude to Ethnic Integration and Sustainable Development in Nigeria. World Journal of Education, 4(3). http://dx.doi.org/10.5430/wje.v4n3p46
-- Shaheen Perveen. (2014). Study of the Effectiveness of Multi-cultural Education on the Attitude Towards National Integration of High School Students. li-manager's Journal of Psychology, Educational, Vol. 8 No. 2, August-October 2014. https://www.google.com/search?q=%22Study+of+the+Effectiveness+of+Multi-cultural+Education+on+the+Attitude+towards+National+Integration%22+Perveen
+- Shaheen Perveen. (2014). Study of the Effectiveness of Multi-cultural Education on the Attitude Towards National Integration of High School Students. li-manager's Journal of Psychology, Educational, Vol. 8 No. 2, August-October 2014. https://eric.ed.gov/?id=EJ1098619

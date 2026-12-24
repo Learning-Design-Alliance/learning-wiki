@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Seventh-graders' critical thinking skills scores rose significantly from pretest to posttest after advertising film-supported activities, in one uncontrolled pre-post study (η² = 0.84)"
-description: "Seventh-graders' critical thinking skills scores rose significantly from pretest to posttest after advertising film-supported activities, in one uncontrolled pre-post study (η² = 0.84)"
+title: "Seventh-graders' self-rated critical thinking rose from pretest to posttest over 12 weeks of advertising film-supported activities (within-group η² = 0.84)"
+description: "Seventh-graders' self-rated critical thinking rose from pretest to posttest over 12 weeks of advertising film-supported activities (within-group η² = 0.84)"
 id: advertising-film-activities-raise-ctss-posttest
 status: review
 generated:
@@ -18,7 +18,7 @@ sources:
     rigour: 2
 ---
 
-# Seventh-graders' critical thinking skills scores rose significantly from pretest to posttest after advertising film-supported activities, in one uncontrolled pre-post study (η² = 0.84)
+# Seventh-graders' self-rated critical thinking rose from pretest to posttest over 12 weeks of advertising film-supported activities (within-group η² = 0.84)
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3` · `i3` large
@@ -40,12 +40,9 @@ Paired Samples T-Test on the experimental group (n = 22) in a quasi-experimental
 > "it is determined that there is a statistically significant difference between the arithmetic mean of the pre-test scores and the arithmetic mean of the post-test scores of the experimental group students. The effect size value obtained is ƞ2 = 0.84."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The printed degrees of freedom (20 and 40) do not fit the stated 22 students per class (21 and 42).
 
 ## Related Claims
 - [Control-group students following the standard textbook curriculum showed no significant pretest-to-posttest change in self-rated critical thinking](control-group-no-ctss-gain.md) — related
-- [Experimental and control groups were statistically equivalent on critical thinking skills at pretest](ctss-pretest-equivalence-groups.md) — related
 - [In the experimental group, critical thinking scores did not significantly change from posttest to follow-up](ctss-gains-sustained-at-follow-up.md) — a narrower finding that bears on this claim
-- Student interviews reported increased interest, participation, confidence, and perceived critical thinking gains across subjects — related
-- A structured 12-week program using 12 selected advertising films was implemented in weekly 2-hour sessions — related
-- [Classroom observations indicated that advertising film activities promoted participation and skills such as analysis, synthesis, and evaluation](observations-show-engagement-and-critical-thinking.md) — related
+- [Classroom observers reported active participation and reasoning such as analysis and evaluation during advertising film activities](observations-show-engagement-and-critical-thinking.md) — related

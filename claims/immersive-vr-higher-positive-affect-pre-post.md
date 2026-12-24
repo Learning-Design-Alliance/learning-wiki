@@ -64,9 +64,9 @@ Between-group t-test on post-scenario PANAS positive affect in the randomized co
 
 
 ## Related Claims
-- [Desktop VR participants had significantly more previous experience with their device than immersive VR participants](desktop-group-higher-previous-device-experience.md) — related
 - [Positive affect decreases from before to after the conflict scenario in both VR conditions, with no condition-by-time interaction](positive-affect-reduced-after-vr-scenario.md) — related
 - [Negative affect increases after the scenario in the sample as a whole, with no significant difference between immersive and desktop VR groups](negative-affect-increased-no-group-difference.md) — related
 - [Viewing 360° scenarios through a head-mounted display generated high presence that elicited emotional awareness and engagement perceived as supporting learning](vr-hmd-presence-elicits-emotional-awareness-learning.md) — related
 - [Students experience a higher sense of presence in immersive VR than in desktop VR when playing an educational conflict scenario (large effect)](immersive-vr-higher-sense-of-presence-than-desktop.md) — related
 - [Seventh-grade students learning a STREAM religious-studies lesson through IVR show significantly higher emotional engagement than students using desktop VR](ivr-higher-emotional-engagement-stream.md) — related
+- [Firefighters' self-reported positive affect rose from before to after VR training scenarios while negative affect stayed unchanged, in one group with no comparison group](firefighters-positive-affect-rose-during-vr-training.md) — related

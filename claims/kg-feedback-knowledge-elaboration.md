@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Knowledge graph-based automated assessment and feedback promoted knowledge elaboration in online collaborative learning
-description: Knowledge graph-based automated assessment and feedback promoted knowledge elaboration in online collaborative learning
+title: "Groups given knowledge graph-based automated assessment and feedback showed greater knowledge elaboration in their online discussions than groups without it"
+description: "Groups given knowledge graph-based automated assessment and feedback showed greater knowledge elaboration in their online discussions than groups without it"
 id: kg-feedback-knowledge-elaboration
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 2
 ---
 
-# Knowledge graph-based automated assessment and feedback promoted knowledge elaboration in online collaborative learning
+# Groups given knowledge graph-based automated assessment and feedback showed greater knowledge elaboration in their online discussions than groups without it
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2` · `i3` large
@@ -45,6 +45,6 @@ ANCOVA on knowledge elaboration, measured by computer-assisted knowledge graph a
 
 
 ## Related Claims
-- [Knowledge graph-based automated assessment and feedback improved college students' group performance on posttests and group artefacts in online collaborative learning](kg-feedback-group-performance-posttest-artefacts.md) — related
+- [College student groups given knowledge graph-based automated assessment and feedback scored higher on posttests and group artefacts than groups without it in online collaborative learning](kg-feedback-group-performance-posttest-artefacts.md) — related
 - [Groups receiving knowledge graph-based feedback showed richer socially shared regulation behavioural transitions than control groups](kg-feedback-ssr-behavioural-transitions.md) — related
 - [Students perceived the knowledge graph-based assessment and feedback approach as improving group performance, promoting knowledge elaboration, and facilitating socially shared regulation](kg-feedback-student-perceptions.md) — related

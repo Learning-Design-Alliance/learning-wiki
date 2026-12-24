@@ -43,7 +43,7 @@ Quasi-experiment with 60 fifth-grade female students randomly assigned to contro
 > "Table 1 shows that the mean scores of the control group was (9.30) whereas the mean scores of the experimental group reached (12.95). The value of “t” was (8.34)."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The article reports 30 students per group, but its t-test has 38 degrees of freedom and t = 8.34, which fit 20 per group (30 per group would give 58 and about 10.3).
 
 ## Related Claims
 - [Undergraduates in a blended learning environment achieved significantly higher self-directed learning post-test scores than students in two traditionally taught control groups](blended-learning-higher-sdl-posttest-than-traditional.md) — related
@@ -54,4 +54,5 @@ Quasi-experiment with 60 fifth-grade female students randomly assigned to contro
 - [BOPPPS-flipped classroom reform is linked to significantly higher regular academic grades in pediatric dentistry than traditional instruction](boppps-flipped-higher-regular-grades-pediatric-dentistry.md) — related
 - [Elementary EFL learners taught through web-based instruction significantly outperform traditionally taught learners in reading comprehension](web-based-instruction-outperforms-traditional-reading.md) — related
 - [Vocational high school students taught with flipped teaching scored higher on the electronics post-test than traditionally taught controls (49.14 vs 29.67)](flipped-electronics-posttest-effectiveness.md) — related
-- [Google Translate-supported instruction improves Thai EFL Grade 10 students' English reading fluency more than traditional instruction](google-translate-improves-efl-reading-fluency.md) — related
+- [Thai EFL Grade 10 students taught with Google Translate support scored higher on post-test English reading fluency than traditionally taught students, in a non-randomised comparison](google-translate-improves-efl-reading-fluency.md) — related
+- [EFL learners in a game-based online class scored higher on end-of-term language achievement than a traditionally taught class in an 8-week quasi-experiment](gbl-improves-efl-language-achievement-quasi-experiment.md) — related

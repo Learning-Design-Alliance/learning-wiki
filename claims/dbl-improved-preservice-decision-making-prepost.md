@@ -64,4 +64,4 @@ Same one-group pre/post study; the authors calculated eta square for the signifi
 
 
 ## Related Claims
-- [Two case groups showed difficulties in the generating-alternatives step, producing fewer solution proposals in the last grand design challenge than in earlier ones](dbl-case-generating-alternatives-difficulties.md) — related
+- [Two case groups produced fewer solution proposals in the last grand design challenge than in earlier ones, which the authors read as difficulty for one group and left open for the other](dbl-case-generating-alternatives-difficulties.md) — related

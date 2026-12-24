@@ -67,4 +67,3 @@ ANOVA on square root-transformed Lisp Tutor error data showed a "significant int
 - [Strategy training produced significantly greater gains in elaborating the main ideas of the text](bielaczyc-1995-main-idea-elaboration-gains.md) — related
 - [Strategy training produced greater increases in evaluating example code on specific inputs](bielaczyc-1995-example-evaluation-strategy-increase.md) — related
 - [A 45-minute prompt-based programming lesson produced greater pre-to-post gains in Promptly problem solving than a code-tracing control, though not statistically significant](brief-prompting-lesson-modest-performance-gains.md) — related
-- [Strategy use increased overall from pre- to postinterventions lessons in both groups](bielaczyc-1995-phases-main-effect-strategy-use.md) — related

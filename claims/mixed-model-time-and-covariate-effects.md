@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Linear mixed models show a significant positive time effect on both dimensions, with women, older students, and Medicine students scoring higher
-description: Linear mixed models show a significant positive time effect on both dimensions, with women, older students, and Medicine students scoring higher
+title: "First-year students rated their interpersonal and intrapersonal competences slightly higher after a year-long accompaniment course than before it, with no comparison group; women and Medicine students rated themselves higher on both, older students only on the intrapersonal dimension"
+description: "First-year students rated their interpersonal and intrapersonal competences slightly higher after a year-long accompaniment course than before it, with no comparison group; women and Medicine students rated themselves higher on both, older students only on the intrapersonal dimension"
 id: mixed-model-time-and-covariate-effects
 status: review
 generated:
@@ -24,14 +24,14 @@ sources:
     rigour: 1
 ---
 
-# Linear mixed models show a significant positive time effect on both dimensions, with women, older students, and Medicine students scoring higher
+# First-year students rated their interpersonal and intrapersonal competences slightly higher after a year-long accompaniment course than before it, with no comparison group; women and Medicine students rated themselves higher on both, older students only on the intrapersonal dimension
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 2 studies · 2 causal `r1` · `q2`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i?` Controlling for age, gender and faculty, post-intervention scores are predicted 1.319 points higher (interpersonal) and 2.914 points higher (intrapersonal) than pre-intervention, p < 0.001. [→ Crespí P 2026](#crespi-p-2026)
+`q3 i?` Controlling for age, gender and faculty, post-intervention self-rating scores are predicted 1.319 points higher (interpersonal) and 2.914 points higher (intrapersonal) than pre-intervention, p < 0.001. [→ Crespí P 2026](#crespi-p-2026)
 `q3 i?` For the intrapersonal dimension, significant effects are predicted for being female (beta = 1.412; p = 0.005), age (beta = 0.452; p < 0.001), and belonging to Medicine (beta = 2.259; p = 0.010). [→ Crespí P 2026 (2)](#crespi-p-2026-2)
 
 ## Evidence
@@ -57,10 +57,9 @@ The intrapersonal-dimension mixed model's significant covariates as printed (bet
 > "For the intrapersonal dimension, a significant effect is predicted on the scores associated with being female (beta = 1.412; p = 0.005), with age (beta = 0.452; p < 0.001), and with belonging to the Faculty of Medicine (beta = 2.259; p = 0.010)."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Printed faculty scores cannot be right: Law, Business and Government pre-test means of 47.3 and 43.7 against post-test means of 89.8 and 91.3 with a printed progress of only 2.2 and 0.3; the power section prints d = 4.05 for Experimental Sciences.
 
 ## Related Claims
-- [Intrapersonal self-perception improves significantly in four faculties including Health Sciences, Experimental Sciences, Law/Business/Government and Medicine](faculty-intrapersonal-significant-gains.md) — a narrower finding that bears on this claim
-- Pre-test OSCE scores differed by age and gender, but post-test scores did not — related
+- [Students' self-rated intrapersonal competence was higher after a year-long accompaniment course than before it in four of seven faculties, with no comparison group](faculty-intrapersonal-significant-gains.md) — a narrower finding that bears on this claim
 - [Male and younger TMGs scored significantly higher on the knowledge test, and men scored higher on the physical exam, at follow-up](demographic-factors-knowledge-physical-exam-scores.md) — related
 - [Older ICU nurses score higher on PED knowledge, attitude, and total KAP](age-positively-associated-ped-kap.md) — related

@@ -49,7 +49,6 @@ The review reports a quasi-experimental study of 66 fourth-year nursing students
 - [High-fidelity simulation improves ECT procedural skills substantially but does not reliably improve theoretical knowledge or confidence](hfs-ect-procedural-skills.md) — related
 - [Simulation type–outcome alignment: high-fidelity formats favour judgment and decision-making, VR and games favour empathy and reflection](simulation-type-outcome-alignment.md) — related
 - [Immersive VR simulation increased self-efficacy and intrinsic motivation more than a conventional safety manual in laboratory safety training](immersive-vr-boosted-self-efficacy-intrinsic-motivation.md) — related
-- A narrative review identifies four main outcome areas of VR, gamification, and escape rooms in medical and nursing education from 25 reviewed studies — a broader claim this one bears on
 - [VR simulation as a teaching strategy improved nursing students' satisfaction, self-confidence, and performance](vr-simulation-nursing-satisfaction-self-confidence-performance.md) — reports the opposite
 - [Satisfaction gains concentrate in theoretical understanding, difficult airway management confidence and clinical decision-making](apnea-duration-satisfaction-domain-gains.md) — related
 - [The self-efficacy gain does not extend to shared decision-making confidence, where groups showed no significant difference](self-efficacy-shared-decision-making-null-item.md) — related
@@ -59,3 +58,4 @@ The review reports a quasi-experimental study of 66 fourth-year nursing students
 - [A single-session ECMO nursing VR simulation program produced no statistically significant group-by-time interaction effect on clinical reasoning capacity.](ecmo-vr-no-clinical-reasoning-interaction-effect.md) — possibly the same claim (merge candidate)
 - [A single-session ECMO nursing VR simulation program produced no statistically significant group-by-time interaction effect on confidence in ECMO nursing.](ecmo-vr-no-confidence-interaction-effect.md) — a narrower finding that bears on this claim
 - [A single-session ECMO nursing VR simulation program produced no statistically significant group-by-time interaction effect on knowledge of ECMO nursing in fourth-year nursing students.](ecmo-vr-no-knowledge-interaction-effect.md) — related
+- [Immersive VR simulation does not significantly change nursing students' learning satisfaction compared with traditional instruction](vr-simulation-no-satisfaction-difference-anatomy-nursing.md) — reports the opposite

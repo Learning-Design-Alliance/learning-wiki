@@ -48,8 +48,5 @@ Authors' observational interpretation from the discussion section, not a tested 
 ## Related Claims
 - [During classroom observation, think-talk-write students appeared more enthusiastic and confident in mathematics than expository-taught students](ttw-classroom-observation-enthusiasm-confidence.md) — related
 - [In a Thai university EFL course, students revising with Kahoot achieved higher adjusted post-test grammar and vocabulary scores than students revising with paper quizzes](kahoot-higher-posttest-performance-than-paper-quizzes.md) — related
-- Students taught with Kahoot reported significantly higher learning motivation than students taught with paper quizzes — related
-- Experimental-group students most frequently named Kahoot as what helped them prepare for the exam — related
 - [A course section that reviewed with Kahoot no-stakes quizzes differed significantly in high-stakes multiple-choice exam scores from a section that reviewed with a study guide and lecture, a difference the authors report as improvement without printing group means](kahoot-testing-effect-higher-exam-scores.md) — related
-- The authors report that multimedia use appeared to include more students in the learning process and increase interest, motivation and participation — related
 - [Students taught with cube-presented materials showed more enthusiasm and engagement than students given the same exploration materials on paper worksheets](cube-presentation-engagement-observation.md) — related

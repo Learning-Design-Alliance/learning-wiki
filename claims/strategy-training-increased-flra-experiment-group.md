@@ -67,5 +67,4 @@ Paired samples t-test on the 19-student control group following the prescribed c
 - [High school type was significantly related to post-training FLRA scores, with Anatolian high school graduates most anxious and vocational graduates least anxious](high-school-type-related-to-flra.md) — related
 - [Despite the statistical increase in FLRA, experiment-group interviewees reported positive perceptions of reading strategy instruction, while criticizing text difficulty and instructor style](interviews-positive-despite-flra-increase.md) — related
 - [Gender did not significantly affect post-training FLRA scores in the experiment group](gender-not-related-to-flra-increase.md) — related
-- Parents' educational level was not significantly related to post-training FLRA scores in the experiment group — related
 - [Age did not significantly influence post-training FLRA scores in the experiment group](age-not-related-to-flra-increase.md) — related

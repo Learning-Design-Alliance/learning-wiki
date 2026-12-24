@@ -47,10 +47,8 @@ Difference-in-differences analysis of the Philadelphia reform finds that "Postre
 
 ## Related Claims
 - [In schools that eliminated classroom disorder out-of-school suspensions, peer math achievement and attendance were unaffected](full-implementation-schools-peer-outcomes-unaffected.md) — a narrower finding that bears on this claim
-- Many Philadelphia schools did not comply with the policy change prohibiting out-of-school suspension for low-level offenses — a narrower finding that bears on this claim
 - [In schools that did not fully implement the district-level suspension reform, peer math achievement declined and attendance decreased](partial-implementation-schools-peer-outcomes-declined.md) — a narrower finding that bears on this claim
 - [A Philadelphia reform prohibiting out-of-school suspension for classroom disorder decreased classroom disorder suspensions among students suspended before the reform](philadelphia-classroom-disorder-oss-ban-reduced-suspensions.md) — related
-- Philadelphia schools varied significantly in how they implemented the discipline policy change — related
 - [Truancy rates increased in Philadelphia following the discipline policy reform](philadelphia-reform-truancy-increased.md) — related
 - [Total suspensions in Philadelphia remained unchanged following the discipline policy reform](philadelphia-reform-total-suspensions-unchanged.md) — related
 - [Philadelphia's 2012-2013 discipline reform produced a modest decline in suspensions for nonviolent infractions in the year of reform](philadelphia-reform-modest-decline-nonviolent-suspensions.md) — related

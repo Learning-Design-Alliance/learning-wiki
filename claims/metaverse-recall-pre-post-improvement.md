@@ -46,7 +46,7 @@ Wilcoxon signed-rank comparison of pre- and post-test recalling scores for the 1
 
 ## Related Claims
 - [Media students' understanding of cultural content rose significantly from pre-test to post-test after a metaverse-based learning experience, in one uncontrolled pre-post study](metaverse-understanding-pre-post-improvement.md) — related
-- [Gender had no effect on recalling cultural content, while post-test understanding favored female students](gender-favoring-females-understanding-metaverse.md) — related
+- [Male and female students did not differ significantly in recalling cultural content after a metaverse experience, while female students scored higher on understanding](gender-favoring-females-understanding-metaverse.md) — related
 - [The VR-headset group achieved higher post-test recalling of cultural content than the mobile-phone group](vr-headset-recall-beats-mobile-posttest.md) — related
 - [The VR-headset group achieved higher post-test understanding of cultural content than the mobile-phone group](vr-headset-understanding-beats-mobile-posttest.md) — related
 - [Gain scores in recalling, understanding and total achievement were significantly higher in the VR-headset group than the mobile-phone group](vr-headset-gain-scores-exceed-mobile.md) — related

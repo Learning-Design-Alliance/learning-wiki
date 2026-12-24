@@ -52,7 +52,6 @@ Temporal analysis plotting mean scores of the significant traits (Table 2) over 
 - [In StudyChat, conceptual-understanding behaviors correlate positively with exam outcomes while task-delegating behaviors correlate negatively](studychat-conceptual-positive-delegation-negative.md) — related
 - [In SWE-Chat, traits where developers give the agent a clear role correlate positively with session success while evidence-based oversight traits correlate negatively](swe-chat-clear-role-positive-evidence-oversight-negative.md) — related
 - [Across a geometry curriculum, overall percent correct stays fairly constant over time while percent correct on actions involving a single skill increases, as ACT-R's knowledge-component claim predicts](constant-error-rate-rising-skill-correct.md) — related
-- Correlations between baseline scores and practice performance follow task-specific qualitative trajectories (upward, downward, or constant) that do not cluster by cognitive ability domain — related
 - [Domain-specific question-asking fluency, originality, and complexity significantly increased over a semester of domain knowledge acquisition](domain-specific-question-asking-improves-with-knowledge.md) — related
 - [Students' interest in the lesson content declined as the semester progressed regardless of condition](lesson-interest-declines-over-time.md) — related
 - [Task progression graphs show difficult Narrative Manager events raise the distance-to-goal curve while assistive events such as hiding materials produce flat zones that cost user time](event-effects-on-task-progression.md)
@@ -60,3 +59,4 @@ Temporal analysis plotting mean scores of the significant traits (Table 2) over 
 - [Performance curves across 10 consecutive test applications were generally flat, with scores improving slightly then decaying and oscillating between sessions](flat-performance-curves-ten-applications.md) — related
 - [Percentage of on-topic ties over time revealed distinct group behaviors, with Group 2 declining toward off-topic and Group 3 staying on-topic](on-topic-percentage-group-differences.md) — related
 - [Presentation quality stays roughly constant with a slight decline across each semester, and correlates weakly negatively with number of peer evaluations completed](presentation-quality-declines-across-semester.md) — related
+- [Time predicted negative trends of course rating and social relatedness over the semester.](time-negative-trends-course-rating-social-relatedness.md) — related

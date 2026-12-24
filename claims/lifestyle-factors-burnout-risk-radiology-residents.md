@@ -47,7 +47,6 @@ Multivariate logistic regression in the nationwide survey identified smoking, sl
 
 ## Related Claims
 - [Moderate and low alcohol consumption are associated with lower perceived-competency, while smoking shows no significant association with competency](alcohol-smoking-competency-radiology-residents.md) — related
-- Lifestyle factors predict emotional exhaustion and depersonalization differently — related
 - [No significant association was found between high burnout risk and length of study, number of exams passed, housing, study financing or cigarette smoking](no-burnout-association-other-variables.md) — reports the opposite
 - [High burnout risk does not differ significantly between medical students with lower (≤8) and higher (>8) GPA](no-gpa-burnout-risk-difference-medical-students.md) — related
 - [Normal sleep is associated with higher perceived-competency and higher odds of high performance among radiology residents](normal-sleep-higher-competency-radiology-residents.md) — related

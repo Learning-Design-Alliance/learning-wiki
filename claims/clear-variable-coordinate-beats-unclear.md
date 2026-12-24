@@ -49,19 +49,19 @@ Dunn-Sidak multiple comparison tests in the Results section of the 2x3 factorial
 
 | Study | Design | Effect as recorded | Bears on this claim through |
 |---|---|---|---|
-| Snyder 1991 | q3 · causal · r2 | i?; i2 | this claim; [Each positive clarity move (keys, links, framing, focusing, examples) correlates positivel](positive-clarity-moves-correlate-achievement.md) (supports); [Under unclear presentation, a more complex concept structure lessens students' ability to ](unclear-presentation-complex-structure-penalty.md) (supports); [Clarity matters less as concept structure becomes simpler: no significant clear-vs-unclear](clarity-less-relevant-simpler-structures.md) (qualifies); [Students accurately perceive differences between clear and unclear lessons regardless of c](students-perceive-lesson-clarity.md) (qualifies) |
-| [clarity-1](https://doi.org/10.48550/arxiv.2605.17857) | q2 · qualitative · r? | i? | [Definitions, checkpoints, and staged pacing improved conceptual clarity for novice program](checkpoints-and-definitions-improved-clarity.md) (supports) |
+| Snyder 1991 | q3 · causal · r2 | i?; i2 | this claim; [The more positive clarity moves (keys, links, framing, focusing, examples) students perceived in a lesson, the higher their scores on nearly every concept achievement measure](positive-clarity-moves-correlate-achievement.md) (supports); [Under unclear presentation, a more complex concept structure lessens students' ability to ](unclear-presentation-complex-structure-penalty.md) (supports); [Clarity matters less as concept structure becomes simpler: no significant clear-vs-unclear](clarity-less-relevant-simpler-structures.md) (qualifies); [Students accurately perceive differences between clear and unclear lessons regardless of c](students-perceive-lesson-clarity.md) (qualifies) |
+| [clarity-1](https://doi.org/10.48550/arxiv.2605.17857) | q2 · qualitative · r? | i? | [Two novice programmers said an AI tutor became clearer once it added checkpoints and paused between ideas, and they asked for brief definitions of new terms](checkpoints-and-definitions-improved-clarity.md) (supports) |
 | [Suleiman 2026](https://doi.org/10.48550/arxiv.2607.11129) | q2 · qualitative · r1 | i? | [Students responded most positively to projects that felt authentic and were organized in a](student-engagement-authenticity-clear-sequence.md) (supports) |
 <!-- synthesis:end -->
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Printed shares of variance cannot be right: the application section's three effects sum to 140% (52%, 47%, 41%), and the printed F ratios imply much smaller shares (about 24-44% partial eta squared); the F tests themselves are usable.
 
 ## Related Claims
 - [Clarity matters less as concept structure becomes simpler: no significant clear-vs-unclear difference for constant successive lessons](clarity-less-relevant-simpler-structures.md) — related
-- [Instructional clarity is a significant main effect on concept achievement, accounting for roughly half of score variance across measures](instructional-clarity-main-effect-concept-achievement.md) — a broader claim this one bears on
+- [Instructional clarity has a significant main effect on concept achievement, reported by the authors to account for roughly half of score variance across measures](instructional-clarity-main-effect-concept-achievement.md) — a broader claim this one bears on
 - [Students accurately perceive differences between clear and unclear lessons regardless of concept structure](students-perceive-lesson-clarity.md) — related
 - [Under unclear presentation, a more complex concept structure lessens students' ability to identify concepts](unclear-presentation-complex-structure-penalty.md) — related
-- [Clarity and concept structure interact for defining and applying concepts, each accounting for about 40-44% of variance](clarity-concept-structure-interaction.md) — related
-- [Each positive clarity move (keys, links, framing, focusing, examples) correlates positively with every concept achievement measure](positive-clarity-moves-correlate-achievement.md) — related
-- [Definitions, checkpoints, and staged pacing improved conceptual clarity for novice programmers](checkpoints-and-definitions-improved-clarity.md) — related
+- [Clarity and concept structure interact for defining and applying concepts, with the interaction reported to account for 41-44% of score variance](clarity-concept-structure-interaction.md) — related
+- [The more positive clarity moves (keys, links, framing, focusing, examples) students perceived in a lesson, the higher their scores on nearly every concept achievement measure](positive-clarity-moves-correlate-achievement.md) — related
+- [Two novice programmers said an AI tutor became clearer once it added checkpoints and paused between ideas, and they asked for brief definitions of new terms](checkpoints-and-definitions-improved-clarity.md) — related

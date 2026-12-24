@@ -45,7 +45,6 @@ Focus group discussions with LHWs, reported in the Results section on maternal h
 
 
 ## Related Claims
-- Antihypertensive prescribing varied by cadre, with CHEWs using amiloride and hydrochlorothiazide or nifedipine and nurses using methyldopa, paracetamol and hydralazine — related
 - [CHEWs were confident measuring blood pressure but, where equipment was unavailable, relied on observed symptoms to identify pre-eclampsia](chew-blood-pressure-and-symptom-based-detection.md) — related
 - [LHW confidence and access to screening equipment for pre-eclampsia tasks are low: only 34% are confident in measuring blood pressure and only 9% have a BP apparatus](lhw-bp-confidence-equipment-gaps.md) — related
 - [Lady Health Workers currently perform antenatal identification, danger-sign screening, counselling and referral tasks that form the existing platform for community-level pre-eclampsia care in Pakistan](lhw-current-antenatal-responsibilities-platform.md) — a broader claim this one bears on

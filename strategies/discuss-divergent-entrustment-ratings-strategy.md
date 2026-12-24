@@ -48,7 +48,8 @@ Because the entrustment scale functions as a shared standard and self-assessment
 - [No significant correlation between demographic variables and the trainee-supervisor rating difference](../claims/no-demographic-correlation-with-rating-difference.md) [+W]
 
 ## Related Strategies
-- 
+
+- [Supervisors discuss what competence looks like and train for the feedback conversation](assessor-dialogue-on-competence-standards-and-feedback-training.md)
 
 ## Examples
 -

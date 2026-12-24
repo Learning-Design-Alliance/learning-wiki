@@ -77,6 +77,7 @@ Makerspaces enact constructionist claims that learning is deepest when learners 
 - [Wooden-dowel physical model for making the shower front plane tangible](wooden-dowel-shower-front-model-strategy.md)
 - [Split project work into hands-on and digital subgroups so participants follow their own interests](hands-on-digital-subgroup-split.md)
 - [Incorporate design thinking elements in makerspaces within classrooms for teacher education](dt-makerspace-teacher-education-strategy.md)
+- [Pair hands-on materials with replayable prompts and teacher guidance to make elementary science investigations accessible to students with moderate intellectual disabilities](pair-hands-on-replayable-prompts-teacher-guidance.md)
 
 ## Examples
 - **[Maker Ed](https://makered.org)** — supports school and library makerspace programs with guidance on facilitation and equitable implementation.

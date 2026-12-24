@@ -15,7 +15,7 @@ grain_size: course
 # Online Course Design (Community of Inquiry)
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 63 claims (32 for, 30 mixed, 1 against) · 47 studies (13 causal, 12 associational, 6 quant-synthesis, 6 qualitative, 5 design, 3 review, 2 theoretical), `q1`–`q4` · 10 of 47 report an effect size · 60 claims rest on one study
+> **Evidence** · 65 claims (34 for, 30 mixed, 1 against) · 48 studies (14 causal, 12 associational, 6 quant-synthesis, 6 qualitative, 5 design, 3 review, 2 theoretical), `q1`–`q4` · 12 of 48 report an effect size · 62 claims rest on one study
 
 ## Description and scope
 
@@ -125,7 +125,7 @@ Do not promise a gain from "using the CoI framework" or "designing for three int
 ## The evidence by question
 
 - *Do learners do as well, and stay as long, in a fully online course as in the same course face to face?* [For college students who can choose between online and in-person sections, taking a course online lowers grades both in that course and in future courses](../claims/online-course-lower-grades-current-and-future.md) [~M]
-- *Does building self-regulation support (planning, if-then plans, self-checks) into an online course improve learning and completion?* [Self-regulated learning interventions have a moderate effect (0.65) on learning outcomes in online and blended environments](../claims/srl-interventions-moderate-effect-online-blended.md) [+M]
+- *Does building self-regulation support (planning, if-then plans, self-checks) into an online course improve learning and completion?* [In a meta-analysis of 15 intervention and association studies, self-regulated learning had a moderate pooled effect size (0.65) on learning outcomes in online and blended environments](../claims/srl-interventions-moderate-effect-online-blended.md) [+M]
 - *Does structuring online group discussion (roles, group rewards, a student-led group task) raise achievement, or only participation and attitudes?* [Structuring positive interdependence (role, reward, or both) did not affect posttest achievement for undergraduate business majors in asynchronous online small group work](../claims/interdependence-type-no-achievement-effect-asynchronous.md) [-M]
 - *What should an online discussion prompt ask learners to do?* [Discussion prompts targeting the exchange of information produced higher levels of collaborative transactive discourse than prompts asking teachers to reflect on their content understanding or classroom practice](../claims/information-exchange-prompts-higher-transactivity.md) [+W]
 - *Do all three kinds of interaction (with content, teacher and peers) matter for achievement at a distance?* [A meta-analysis quantitatively verified the importance of three types of interaction in distance and online learning](../claims/three-interaction-types-verified-meta-analysis-distance-learning.md) [+W] (second-hand report)
@@ -141,6 +141,8 @@ Claims this page cites that do not change the model above, each read against it 
 - [CoI-based online instruction did not significantly change social presence perceptions compared with direct instruction](../claims/coi-instruction-no-social-presence-difference.md) [~M] — attached 2026-11-02 from Aktı-Aslan et al. (2021), which proposed "Presence-stratified teaching strategy set for CoI-based online courses"; tests this page's relationship.
 - [Two-thirds of students (65.5%) reported being unable to interact with colleagues and teachers during online sessions](../claims/online-sessions-lack-interaction-65-percent.md) [+W] — attached 2026-11-07 from Abbas Uzair et al. (2024), which proposed "Design online learning in low-resource settings around the barriers students actually face: connectivity, electricity, interaction and course structure".
 - [Perceived engagement with faculty and classmates positively predicted perceived effectiveness of online courses](../claims/engagement-predicts-online-effectiveness.md) [+W] — attached 2026-12-06 from Meixun Zheng et al. (2021), which proposed "Design online courses around active student-instructor and student-student interaction rather than one-way content delivery"; tests this page's relationship.
+- [A vocational secondary class taught English vocabulary through Community of Inquiry based blended learning scored higher on the post-test than a class taught face to face](../claims/coi-blended-learning-higher-vocabulary-scores-vocational-efl.md) [+W] — attached 2026-12-23 from Qiu Chuane (2025), which proposed "Community of Inquiry Blended Vocabulary Lesson Cycle"; tests this page's relationship.
+- [A vocational secondary class in Community of Inquiry based blended learning reported higher vocabulary learning motivation afterwards than a face-to-face class](../claims/coi-blended-learning-self-reported-vocabulary-motivation-vocational-efl.md) [+W] — attached 2026-12-23 from Qiu Chuane (2025), which proposed "Community of Inquiry Blended Vocabulary Lesson Cycle"; tests this page's relationship.
 
 ## Illustrative design instance and observation record
 
@@ -159,13 +161,13 @@ This pattern is scoped to the shape of a mostly online course across a term. How
 ## Claims
 
 - [Interactivity, information sharing, and collaborative environment are each positively associated with perceived social presence in agentic AI-supported online learning](../claims/affordances-positive-social-presence-agentic-ai.md) [~W]
-- [Learner-instructor and learner-content engagement strategies are negatively associated with digital distraction in online courses](../claims/instructor-content-engagement-associated-lower-distraction.md) [~W]
+- [In rule mining of an online-course survey, learner-content engagement strategies were weakly associated with lower digital distraction; the learner-instructor associations did not reach p < .05](../claims/instructor-content-engagement-associated-lower-distraction.md) [~W]
 - [In case-study courses that shifted to remote instruction, few instructors offered collaborative learning activities, and some dropped ones used before](../claims/remote-shift-reduced-collaborative-learning.md) [+W]
 - [Disclosing personal histories related to course topics tends to lead to longer and deeper discussion threads, especially when instructors encourage such identity presence](../claims/identity-presence-deeper-discussion-threads.md) [~W]
 - [The Web-based learning literature supports the assumption that interaction is important for a successful online course, while questions remain about its nature, extent, and effects on performance.](../claims/interaction-assumed-important-online-course-questions-remain.md) [+W]
 - [Students rated icebreaker/introduction discussions and collaborative work with online communication tools as the most beneficial learner-to-learner strategies](../claims/icebreaker-collaboration-top-learner-learner-strategies.md) [+W]
 - [Time zone differences affected international students' timely participation in asynchronous forums, and a balance of synchronous and asynchronous communication was regarded as beneficial](../claims/time-zone-differences-asynchronous-participation-balance.md) [~W]
-- [Baseline math performance interacted with teacher–student contact level, with low contact amplifying disadvantages for below-baseline students](../claims/baseline-performance-contact-interaction-math.md) [~W]
+- [Below-average starting math performance went with lower end-of-grade math achievement more strongly under low than under medium teacher–student contact during pandemic closures](../claims/baseline-performance-contact-interaction-math.md) [~W]
 - [In the coded dataset, exploration was the most frequent phase (727 units, 48%), followed by integration (444, 29%), resolution (235, 15%), and non-cognitive presence (115, 8%)](../claims/phase-distribution-skew.md) [~W]
 - [Teachers controlled instructional content in large virtual classes by creating interactive environments through questioning, student presentations and out-of-class discussions, and by using learner-centred methods such as breakout rooms, flipped classroom and case study techniques](../claims/large-virtual-class-instructional-content-control.md) [~W]
 - [Learner–content interaction was perceived as significantly more helpful for learning than learner–learner interaction despite equivalent measured performance](../claims/learner-content-interaction-perceived-more-helpful-for-learning.md) [~W]
@@ -240,8 +242,8 @@ Course-design literature converges on a recurring set of moves that build these 
 
 - [Community of Inquiry](../principles/community-of-inquiry.md) [+S] — the underlying principle this pattern operationalizes at course scale
 - Moore's transactional distance theory — names the problem (psychological distance) this pattern's interaction design is meant to solve
-- [Co-regulation shows stronger relationships with the three CoI presences than self-regulation in an online case-based course](../claims/co-regulation-stronger-presence-relationships-than-self-regulation.md) [+W]
-- [A program-wide standard online course template heightens teaching presence and supports learner intentions in accelerated online courses](../claims/course-template-supports-learner-presence.md) [+W]
+- [Co-regulation correlated more strongly than self-regulation with social and cognitive presence in an online case-based course; neither correlated significantly with teaching presence](../claims/co-regulation-stronger-presence-relationships-than-self-regulation.md) [+W]
+- [In one accelerated online MBA program, the authors credit a program-wide course template with high course-organization ratings and support for learner intentions, without a comparison course](../claims/course-template-supports-learner-presence.md) [+W]
 - [Students in an accelerated online MBA program experience their courses as a community of inquiry, with all three CoI presences rated above 4.0 on a 5-point scale](../claims/mba-students-experience-courses-as-coi.md) [+W]
 - [Creating community and interacting with students online required deliberate, planned effort unlike spontaneous face-to-face co-presence](../claims/online-community-requires-conscious-effort.md) [+W]
 - [CoI survey ratings reveal uneven presence profiles: course organization and exploration rated highest while most facilitation items and three cognitive-presence items (curiosity, reflection, testing and applying knowledge) rated below 4.0](../claims/coi-presence-uneven-profile-mba.md) [+W]

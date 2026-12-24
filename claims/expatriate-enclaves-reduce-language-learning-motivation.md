@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Residing mainly within expatriate communities reduces retirement migrants' motivation and opportunities to learn the local language"
-description: "Residing mainly within expatriate communities reduces retirement migrants' motivation and opportunities to learn the local language"
+title: "Retirement migrants in Spain who interact mainly within expatriate communities are described as having less urgency, motivation and opportunity to learn the local language"
+description: "Retirement migrants in Spain who interact mainly within expatriate communities are described as having less urgency, motivation and opportunity to learn the local language"
 id: expatriate-enclaves-reduce-language-learning-motivation
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 3
 ---
 
-# Residing mainly within expatriate communities reduces retirement migrants' motivation and opportunities to learn the local language
+# Retirement migrants in Spain who interact mainly within expatriate communities are described as having less urgency, motivation and opportunity to learn the local language
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · qualitative `r3` · `q2`

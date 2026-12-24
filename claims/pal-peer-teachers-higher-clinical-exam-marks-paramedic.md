@@ -45,5 +45,5 @@ Cross-sectional comparison of final clinical examination grades between 41 peer 
 
 
 ## Related Claims
-- [Qualitative feedback indicated peer teaching helped paramedic students consolidate their own clinical skills and knowledge and increased interest in future PAL sessions](qualitative-consolidation-of-own-skills-knowledge.md) — related
-- [Peer teachers reported mixed apprehension about the teaching requirement and discomfort assessing junior students, while feeling comfortable teaching them](mixed-apprehension-assessment-discomfort-peer-teachers.md) — related
+- [Paramedic students said peer teaching helped them consolidate their own clinical skills and knowledge, and wanted more PAL sessions](qualitative-consolidation-of-own-skills-knowledge.md) — related
+- [Peer teachers reported mixed initial apprehension about the teaching requirement and mixed comfort with assessing junior students, while feeling comfortable teaching them](mixed-apprehension-assessment-discomfort-peer-teachers.md) — related

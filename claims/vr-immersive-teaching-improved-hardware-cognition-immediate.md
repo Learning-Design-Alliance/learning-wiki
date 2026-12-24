@@ -46,11 +46,12 @@ Single-group teaching experiment with 12 students in a Level B computer hardware
 
 ## Related Claims
 - [Learning outcome improvements from the VR-based teaching remained significant 5 weeks after the experiment](vr-hardware-cognition-retained-five-weeks.md) — related
-- Students reported high learning satisfaction with the immersive VR experience across fondness, motivation, and resistance dimensions — related
 - [Immersion principle: people do not necessarily learn better in 3D immersive virtual reality than with a corresponding 2D desktop presentation (d = -0.10 across 9 tests)](immersion-principle-no-vr-benefit.md) — reports the opposite
 - [Immersive technologies such as virtual reality should reinforce, not substitute, the original educational action](vr-reinforcement-not-substitute.md) — related
 - [Scores rose after virtual lab simulations for blood typing, with reported motivation benefits and technical and language barriers](virtual-labs-improve-blood-typing-knowledge-motivation.md) — related
 - [Immediately after a single 90‐minute session, physiotherapy students learning neuroanatomy with immersive VR scored higher overall than students studying with atlases and textbooks](ivr-higher-neuroanatomy-posttest-overall.md) — related
-- [In one group measured before and after, learning satisfaction and self-evaluation ratings were significantly higher after VR-based training than after conventional training](vr-training-higher-satisfaction-self-evaluation.md) — related
+- [Students rated learning satisfaction and self-evaluation significantly higher after VR-based training than after conventional training, which all of them completed first](vr-training-higher-satisfaction-self-evaluation.md) — related
 - [Stereoscopic 3D lecture was statistically non-inferior to 2D lecture on knowledge and rated better on spatial understanding and enjoyment (Kockro et al.)](kockro-3d-lecture-noninferior-rated-better.md) — related
 - [In Phase 3 of the FireGuard program, contextual VR training achieved larger post-test learning gains than non-contextual VR training on the same hardware and facts](contextual-vr-larger-gains-noncontextual-fireguard.md) — a narrower finding that bears on this claim
+- [Distance students' test scores rose from pre-test to post-test after a session in immersive virtual reality and after a session on Zoom](distance-students-knowledge-rose-both-vr-and-zoom-sessions.md) — a narrower finding that bears on this claim
+- [Distance students taught one session on Gestalt design principles in immersive virtual reality scored higher on the post-test than students taught the same content over Zoom](immersive-vr-session-higher-post-test-zoom-indonesia-distance-students.md) — related

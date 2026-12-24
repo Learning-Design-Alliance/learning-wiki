@@ -39,7 +39,7 @@ The article states that the two main pedagogical approaches used in OSP are guid
 ### Claims
 
 - [After a guided-inquiry lesson with the collision-carts simulation, students' self-reported knowledge of the physics increased and most rated the lesson enjoyable and valuable](../claims/collision-carts-simulation-lesson-positive-student-feedback.md) [+M]
-- [Some students found the guided-inquiry worksheet activities insufficiently thought-provoking and the data exchange troublesome](../claims/students-criticize-inquiry-worksheets-low-thinking.md) [-W]
+- [In feedback on a guided-inquiry simulation lesson, one student comment called the worksheet insufficiently thought-provoking and another called the data exchange troublesome](../claims/students-criticize-inquiry-worksheets-low-thinking.md) [-W]
 
 ## Related Theories
 

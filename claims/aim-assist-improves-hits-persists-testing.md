@@ -46,5 +46,4 @@ Between-subjects repeated-measures ANOVA of a 2×2 (A×E) factorial experiment w
 
 ## Related Claims
 - [The effect of Aim Assist guidance is invariant of expertise: the A × E interaction is not significant for either performance measure](guidance-effect-invariant-of-expertise.md) — related
-- [Experts also show significantly smaller minimum pellet distance than beginners, though with low observed power](expertise-effect-minimum-pellet-distance.md) — related
 - [Shooting accuracy was inversely related to target distance and speed, with no effect of direction of movement](accuracy-inversely-distance-speed.md) — related

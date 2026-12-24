@@ -46,4 +46,3 @@ Feedback-questionnaire results (Figure 2, top-right panel) on the question ratin
 
 ## Related Claims
 - [A 1.5-hour day-one networking/ice-breaker session was rated highly by participants, with 91% scoring 4 or 5, and equal positivity among African-affiliated participants](day-one-icebreaker-highly-rated.md) — related
-- 94% of all participants and 100% of African-affiliated/origin participants said they would be interested in attending a similar conference in future — related

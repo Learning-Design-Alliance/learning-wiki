@@ -45,8 +45,6 @@ Prospective pre-test post-test evaluation with 15 nurses at three regional haemo
 
 
 ## Related Claims
-- Documented cannulation difficulties rose from under 2% to 5% of treatments after POCUS implementation, attributed mainly to increased reporting — related
-- Patients reported that POCUS-assisted cannulation supported nurse competency and increased their confidence in needle placement (n = 17) — related
 - [Confidence in physically assessing vascular access did not change significantly after POCUS training, attributed to pre-existing 'look, listen and feel' skills](physical-assessment-confidence-unchanged-after-pocus-training.md) — related
 - [Lack of training is the most significant perceived barrier to POCUS practice, and dedicated practice with an ultrasound machine is the most preferred proficiency intervention](lack-of-training-top-pocus-barrier.md) — related
 - [After training, all participating nurses used POCUS to identify new cannulation sites, shifting practice from area cannulation toward rope-ladder technique](pocus-training-shifts-practice-to-rope-ladder-cannulation.md) — related
@@ -57,3 +55,4 @@ Prospective pre-test post-test evaluation with 15 nurses at three regional haemo
 - [Pre/post survey comparisons show participant knowledge shifting toward confident knowledge in Uproot and Git modules after training, though post-training survey uptake is a challenge](hep-training-pre-post-survey-skill-gains-uproot-git.md) — a narrower finding that bears on this claim
 - [Students became more confident explaining science concepts to others after the course, with 9 students increasing in confidence](sciwri-increased-confidence-explaining-science.md) — related
 - [Outreach participants showed significant pre/post gains in data-analysis comfort and AI explanation confidence with large effect sizes (r = .80 and .84, n = 10 matched pairs)](self-efficacy-gains-outreach-workshop.md) — related
+- [Mirror training and orthotic assessment confidence did not demonstrate a significant change, though participants reported creative adaptations of these techniques](mirror-training-orthotic-assessment-no-significant-change.md) — related

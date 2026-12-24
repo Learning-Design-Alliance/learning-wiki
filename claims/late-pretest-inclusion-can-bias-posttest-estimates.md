@@ -71,13 +71,7 @@ Theoretical analysis in the paper's framing of the problem: pretests collected a
 
 - [The variance-bias trade-off for late pretests is addressed both theoretically and empirically for several commonly used impact estimators](late-pretest-analyzed-for-several-estimators.md) — related
 - [In RCTs of interventions to improve student test scores, estimators including late pretests will typically be preferred to estimators excluding them or using other baseline data](late-pretest-estimators-typically-preferred.md) — related
-- Deciding whether to collect and use late pretest data in RCTs involves a variance-bias trade-off — related
 - [The late-pretest estimator preference holds as long as test score impacts do not grow very quickly early in the school year](late-pretest-preference-conditional-on-slow-early-impact-growth.md) — related
 - [Empirical examples using real-world education RCT data demonstrate the design-based grouped-data theory](empirical-examples-education-rct-data-demonstrate-theory.md) — related
-- The RCT is considered the gold standard of research evidence because randomization ensures only the intervention could cause treatment-control outcome differences — related
-- Results for high school achievement are less clear because data limitations precluded a credible impact analysis — related
 - [Study designs that randomly assign students within schools involve trade-offs, illustrated by the Teach For America evaluation experience](within-school-randomization-trade-offs-tfa.md) — related
-- The SSS evaluation used a cluster-randomized design with 4,321 fifth grade students in 235 classrooms across 60 schools, with data collected at baseline, 6 weeks, and 30 weeks — related
-- The Building Blocks condition showed sizeable early treatment effects on pretest measures collected after the school year began — a narrower finding that bears on this claim
-- For BBSSR, early treatment effects were much smaller, so controlling for late pretests changes estimates little and yields a larger precision boost — related
 - [The learning benefit of teaching arises without coaching or extra educational resources, avoiding selection and performance bias via random cross-over design](teaching-benefit-without-added-coaching.md) — related

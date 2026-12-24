@@ -71,5 +71,4 @@ LISREL structural equation modeling of the full five-hypothesis model for depres
 - [Full-day preschool participation in the Midwest CPC expansion is associated with higher school readiness, higher attendance, and lower chronic absence than part-day participation](cpc-full-day-preschool-higher-readiness-attendance.md) — related
 - [Cumulative parenting risk is associated with poorer child functioning in fifth grade](parenting-risk-predicts-poorer-child-functioning.md) — related
 - [CPC families participated in far more school events than comparison families in year 1 of the Midwest expansion](cpc-parent-involvement-events-12-4-vs-2-7.md) — related
-- The PaRK trial hypothesises that a tailored online parenting program will improve parenting risk and protective factors at 3 months, which will in turn mediate changes in child depressive and anxiety symptoms at 12 and 24 months — related
 - [The full five-hypothesis model fits better than less comprehensive models and accounts for most of the direct effect of preschool on adult well-being](five-hypothesis-model-best-fit-adult-outcomes.md) — related

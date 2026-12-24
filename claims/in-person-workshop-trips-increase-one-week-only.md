@@ -69,3 +69,4 @@ The same regression found no statistically significant difference between the in
 - [The OutsidePlay-ECE intervention increased early childhood educators' tolerance of risk in play at 1 week after intervention compared with control](outsideplay-ece-increased-risk-tolerance-1-week.md) — related
 - [Intention-to-treat analyses replicated the intervention effect on tolerance of risk in play](outsideplay-ece-itt-replication-risk-tolerance.md) — related
 - [The increase in tolerance of risk in play was sustained at 3 months after intervention](outsideplay-ece-risk-tolerance-sustained-3-months.md) — related
+- [Children in a 14-week risky play program became quicker at detecting risk, compared with a control group](risky-play-intervention-improves-risk-detection-children.md) — related

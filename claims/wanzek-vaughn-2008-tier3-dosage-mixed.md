@@ -1,7 +1,7 @@
 ---
 type: claim
-title: In Wanzek and Vaughn (2008), doubling Tier 3 dosage to two daily 30-min sessions did not produce positive effects, while one daily session showed mixed effects for grade 1 inadequate responders versus at-risk controls
-description: In Wanzek and Vaughn (2008), doubling Tier 3 dosage to two daily 30-min sessions did not produce positive effects, while one daily session showed mixed effects for grade 1 inadequate responders versus at-risk controls
+title: "In Wanzek and Vaughn (2008), neither one nor two daily 30-min Tier 3 sessions improved word identification or oral reading fluency for grade 1 inadequate responders versus at-risk controls; one session raised word attack scores, two did not"
+description: "In Wanzek and Vaughn (2008), neither one nor two daily 30-min Tier 3 sessions improved word identification or oral reading fluency for grade 1 inadequate responders versus at-risk controls; one session raised word attack scores, two did not"
 id: wanzek-vaughn-2008-tier3-dosage-mixed
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 2
 ---
 
-# In Wanzek and Vaughn (2008), doubling Tier 3 dosage to two daily 30-min sessions did not produce positive effects, while one daily session showed mixed effects for grade 1 inadequate responders versus at-risk controls
+# In Wanzek and Vaughn (2008), neither one nor two daily 30-min Tier 3 sessions improved word identification or oral reading fluency for grade 1 inadequate responders versus at-risk controls; one session raised word attack scores, two did not
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · quant-synthesis `r2` · `q3`
 > **Currency** · newest study 2017 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i?` The two-session Tier 3 condition showed negative effects on all printed measures, while the one-session condition showed a positive effect on Word Attack (d = 0.81) but null or negative effects elsewhere. [→ Austin 2017](#austin-2017)
+`q3 i?` The two-session Tier 3 condition failed to produce positive effects (printed d from −0.05 to −0.66), while the one-session condition showed a significant gain on Word Attack (d = 0.81) but no significant effects on word identification or oral reading fluency. [→ Austin 2017](#austin-2017)
 
 ## Evidence
 
@@ -55,7 +55,6 @@ Study in Table 7 of the synthesis: grade 1 inadequate responders were assigned t
 - [When Tier 3 inadequate responders are compared with higher-responding peers, treatment groups show large negative effects, indicating they often fail to catch up](tier3-inadequate-responders-trail-responsive-peers.md) — related
 - [Tier 3 interventions produce significant positive effects for K–3 inadequate responders when compared with control groups of also-inadequate responders, in three of four studies with comparable controls](tier3-significant-growth-inadequate-responders.md) — a broader claim this one bears on
 - [Tier 2 dosage and scheduling findings are mixed: more frequent kindergarten sessions helped, but first-grade studies found no outcome differences across 16-hour and 32-hour schedules](tier2-dosage-scheduling-mixed-findings.md) — related
-- [Studies intensified Tier 3 interventions in varied ways: duration most often (66.7%), group size reduction (58.3%), session length (50%), frequency (33%), and instructor expertise or data-based decision making (25% each)](tier3-intensification-methods-variability.md) — related
 - [The short-term intervention did not produce significant gains on norm-referenced word reading measures, though effects were marginal with medium-to-large effect sizes](no-significant-norm-referenced-word-reading-gains.md) — related
 - [Reading interventions including foundational skills instruction produce a statistically significant positive mean effect (g = 0.33) on norm-referenced reading outcomes for Grade K-5 students with or at risk for dyslexia](dyslexia-intervention-main-effect-g-033.md) — related
 - [Intensive, explicit, systematic Tier 3 interventions produce significantly stronger outcomes than control conditions for students who did not respond to Tier 2 intervention](tier-3-intensive-intervention-nonresponders.md) — reports the opposite

@@ -47,4 +47,3 @@ Secondary analysis in the randomized trial comparing variance of outcomes betwee
 ## Related Claims
 - [Laser visual guidance shows no significant improvement over 2D vision in laparoscopic motor skill parameters among surgical novices](lvg-no-significant-motor-skill-improvement.md) — related
 - [LVG group shows a non-significant tendency toward higher TABLT performance scores than the 2D group](lvg-tablt-score-tendency.md) — related
-- No significant differences in rating-scale or TABLT task-performance scores were observed among the five STALS batches — related

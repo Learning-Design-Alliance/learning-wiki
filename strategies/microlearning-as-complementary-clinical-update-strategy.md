@@ -17,7 +17,7 @@ sources:
 # Consider microlearning as a complementary instructional approach for updating specialized clinical knowledge
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 3 claims (3 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 3 claims rest on one study
+> **Evidence** · 2 claims (2 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 2 claims rest on one study
 
 ## Description
 The article's conclusion recommends a specific adoption stance: rather than replacing existing teaching, microlearning should be treated as a complement for keeping specialized knowledge current. The authors write that "it may be valuable for health- related educational and organizational settings to consider microlearning as a complementary instructional approach for updating specialized knowledge and supporting ongoing clinical learning".
@@ -42,8 +42,7 @@ The article's conclusion recommends a specific adoption stance: rather than repl
 ## Claims
 
 - [Knowledge scores were higher at one-month follow-up than pretest after microlearning, with no significant difference from immediate posttest in one single-group pre-post study](../claims/microlearning-knowledge-retained-one-month.md) [+W]
-- [Nursing students reported moderate to high satisfaction with the psychiatric emergencies microlearning course](../claims/moderate-high-satisfaction-microlearning-nursing.md) [+W]
-- [Knowledge improvement from microlearning showed no significant association with demographic variables in this sample](../claims/no-demographic-association-knowledge-gain.md) [+W]
+- [Knowledge change after a microlearning course showed no significant association with gender, semester or grade point average in one 35-student sample](../claims/no-demographic-association-knowledge-gain.md) [+W]
 
 ## Related Strategies
 

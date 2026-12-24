@@ -66,7 +66,7 @@ Choice boards support learning primarily through motivation: perceived autonomy 
 
 ### Claims
 <!-- Claims bearing on this element, each a link to a claim page followed by its evidence tag, e.g. [+M] -->
-- [Meaningful choice about learning tasks increases interest, but only under boundary conditions](../claims/meaningful-choice-increases-interest-limited.md) [~W]
+- [Meaningful choice about learning tasks can increase interest, though the effect may be limited to students who already have good interest and enough prior knowledge about the choices](../claims/meaningful-choice-increases-interest-limited.md) [~W]
 
 ## Related Elements
 - [Accommodations](accommodations.md) — choice boards operationalize "multiple means of action and expression" for learners with processing or expression differences

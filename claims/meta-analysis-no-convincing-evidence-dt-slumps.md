@@ -53,4 +53,3 @@ The review reports that a large-scale meta-analysis "failed to find convincing e
 - [DT test and country of study significantly moderate the Grade 3–4 originality trend, with a drop for WKCT and for eastern-country samples](test-and-country-moderate-grade4-originality.md) — related
 - [Task content domain significantly moderates the Grade 3–4 DT difference, with a positive SMD for figural tasks and a negative SMD for verbal tasks](content-domain-moderates-grade4-dt.md) — related
 - [Intellectual giftedness significantly moderates the Grade 3–4 fluency trend: gifted subjects tend to increase while non-gifted subjects tend to decline](giftedness-moderates-grade4-fluency.md) — related
-- Publication bias was significant for the overall DT analysis but not for the fluency, flexibility, or originality indicator analyses — related

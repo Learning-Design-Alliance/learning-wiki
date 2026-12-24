@@ -51,7 +51,6 @@ Moderator analysis (Table 5) of instructional method: lecture-based N = 6, proje
 - [Instructional model shows a significant subgroup difference (traditional classroom g = 1.19 vs. AI teaching g = 0.69) that does not remain robust in multivariate meta-regression](instructional-model-subgroup-nonrobust.md) — related
 - [The pooled effect of self-regulated learning does not differ significantly by course type, though mathematics shows the largest descriptive effect](srl-effect-no-course-type-difference.md) — related
 - [Gen-AI has a moderate positive overall effect on students' higher-order thinking (g = 0.609) across 29 experimental and quasi-experimental studies](genai-moderate-positive-effect-hot.md) — related
-- ChatGPT's effect on higher-order thinking is moderated by course type and by ChatGPT's role, with the intelligent-tutor role showing the largest effect — related
 - [GenAI-assisted education produces significantly higher academic achievement than non-GenAI-assisted approaches (g = 0.40)](genai-higher-academic-achievement-g040.md) — related
 - [Self-regulated learning ability significantly moderates Gen-AI's effect on HOT: high-SRL students show ES = 0.863 versus ES = 0.284 for low-SRL students](genai-srl-moderator.md) — related
 - [Technology effects on TEFL outcomes trend upward across educational levels (primary g = 0.29, secondary g = 0.35, tertiary g = 0.44), though between-level differences are not statistically significant](tefl-tech-effects-increase-by-educational-level.md) — related
@@ -60,6 +59,5 @@ Moderator analysis (Table 5) of instructional method: lecture-based N = 6, proje
 - [PBL effect sizes on science achievement do not differ significantly across educational levels](pbl-effect-similar-across-educational-levels.md) — related
 - [Inquiry-driven teaching yields the largest creativity effect among teaching methods, followed by design-based and project-based teaching](robotics-creativity-teaching-method-moderator.md) — related
 - [Task-driven learning, role-playing, inquiry-based, and case-based teaching show effects above 0.8 in blended instruction, while Q&A teaching shows no significant effect](blended-instruction-teaching-methods-effect-differences.md) — related
-- Experiment-based learning is most effective when adopted as the dominant course strategy rather than an occasional technique — related
 - [ILS&T instruction with inquiry- or design-based pedagogy yields higher student learning achievement than non-integrated instruction (mean ES d = 0.43)](ilst-instruction-mean-effect-0-43.md) — related
 - [For HOTS, only duration of instruction is a significant moderator, with longer duration more effective; approach and orientation show no significant differences](stem-hots-only-duration-moderator-significant.md) — related

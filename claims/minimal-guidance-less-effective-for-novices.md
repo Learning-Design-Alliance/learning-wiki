@@ -49,7 +49,7 @@ For learners who lack relevant prior knowledge, discovery- or inquiry-style appr
 
 ## Subclaims
 
-`q4 i1` Across 580 comparisons, explicit instruction outperformed unassisted discovery (d = 0.38 in favour of explicit instruction), while discovery that was enhanced with feedback, worked examples, scaffolding or elicited explanations outperformed other forms of instruction. So within discovery learning the deficit belongs to its unassisted form; the meta-analysis did not compare active learning as a whole, and its abstract reports no breakdown by prior knowledge, so on its own it does not show that the deficit is specific to novices. [→ Alfieri et al. 2011](#alfieri-et-al-2011)
+`q4 i1` Across 580 comparisons, explicit instruction outperformed unassisted discovery (d = 0.38 in favour of explicit instruction), while enhanced discovery (generation, elicited explanations or guided discovery, taken together) outperformed other forms of instruction (d = 0.30), though its generation subtype did not (d = −0.15). So the overall deficit was found for unassisted discovery; the meta-analysis did not compare active learning as a whole, and its abstract reports no breakdown by prior knowledge, so on its own it does not show that the deficit is specific to novices. [→ Alfieri et al. 2011](#alfieri-et-al-2011)
 
 `q3 i?` With 112 third- and fourth-grade children learning how to design unconfounded experiments, many more learned the procedure from direct instruction than from discovery. Those who learned it by direct instruction did as well on a later authentic transfer task as the few who discovered it on their own. [→ Klahr & Nigam 2004](#klahr-nigam-2004)
 
@@ -65,7 +65,7 @@ Alfieri, L., Brooks, P. J., Aldrich, N. J., & Tenenbaum, H. R. (2011). Does disc
 
 `q4 · meta-analysis` · `i1 · small effect, d=0.38 favouring explicit instruction over unassisted discovery` · `n=164 studies` · `quant-synthesis · r?`
 
-Two random-effects meta-analyses drew on 164 studies. The first pooled 580 comparisons of unassisted discovery learning against explicit instruction, and outcomes favoured explicit instruction under most conditions (d = −0.38, negative meaning discovery did worse; 95% CI [–.44, –.31]). The second pooled 360 comparisons of enhanced or assisted discovery against other instruction, and found that enhanced discovery came out ahead (d = 0.30, 95% CI [.23, .36]). Together these support the claim for *unguided* discovery. They also qualify it: guided forms of discovery ([feedback](../elements/feedback.md), [worked examples](../elements/demonstration.md), scaffolding, elicited explanations) were beneficial. The abstract does not break results down by learners' prior knowledge.
+Two random-effects meta-analyses drew on 164 studies. The first pooled 580 comparisons of unassisted discovery learning against explicit instruction, and outcomes favoured explicit instruction under most conditions (d = −0.38, negative meaning discovery did worse; 95% CI [–.44, –.31]). The second pooled 360 comparisons of enhanced or assisted discovery against other instruction, and found that enhanced discovery came out ahead (d = 0.30, 95% CI [.23, .36]). Together these support the claim for *unguided* discovery. They also qualify it: enhanced discovery (generation, elicited explanations, guided discovery) was beneficial, and the authors recommend [feedback](../elements/feedback.md), [worked examples](../elements/demonstration.md), scaffolding and elicited explanations. The abstract does not break results down by learners' prior knowledge.
 
 <!-- merged 2026-10-15 from guided-discovery-outperforms-pure-discovery: that page's entry for this study, which differed from the one above, kept verbatim.
 ### Alfieri et al. 2011
@@ -74,7 +74,7 @@ Alfieri, L., Brooks, P. J., Aldrich, N. J., & Tenenbaum, H. R. (2011). Does disc
 
 `q4 · meta-analysis` · `i1 · small effect, d=0.38 favouring explicit instruction over unassisted discovery` · `n=164 studies` · `quant-synthesis · r2`
 
-Two random-effects meta-analyses drew on 164 studies. The first pooled 580 comparisons of unassisted discovery learning against explicit instruction, and outcomes favoured explicit instruction under most conditions (d = −0.38, negative meaning discovery did worse; 95% CI [–.44, –.31]). The second pooled 360 comparisons of enhanced or assisted discovery against other instruction, and found that enhanced discovery came out ahead (d = 0.30, 95% CI [.23, .36]). Together these support the claim for *unguided* discovery. They also qualify it: guided forms of discovery ([feedback](../elements/feedback.md), [worked examples](../elements/demonstration.md), scaffolding, elicited explanations) were beneficial. The abstract does not break results down by learners' prior knowledge.
+Two random-effects meta-analyses drew on 164 studies. The first pooled 580 comparisons of unassisted discovery learning against explicit instruction, and outcomes favoured explicit instruction under most conditions (d = −0.38, negative meaning discovery did worse; 95% CI [–.44, –.31]). The second pooled 360 comparisons of enhanced or assisted discovery against other instruction, and found that enhanced discovery came out ahead (d = 0.30, 95% CI [.23, .36]). Together these support the claim for *unguided* discovery. They also qualify it: enhanced discovery (generation, elicited explanations, guided discovery) was beneficial, and the authors recommend [feedback](../elements/feedback.md), [worked examples](../elements/demonstration.md), scaffolding and elicited explanations. The abstract does not break results down by learners' prior knowledge.
 
 <!- - merged 2026-10-05 from guided-inquiry-outperforms-pure-discovery: that page's entry for this study, which differed from the one above and was dropped when the pages were merged; restored verbatim.
 -->
@@ -121,7 +121,7 @@ This narrative review builds its case on human cognitive architecture, expert–
 ## Studies bearing on this claim
 
 <!-- synthesis:start -->
-*Should learners explore a new idea with guidance, rather than be told it or left to find it alone?* This table gathers the studies behind this claim and the 34 narrower claims that bear on it: **39 distinct studies** (15 causal, 9 review, 6 quant-synthesis, 4 theoretical, 4 qualitative, 1 design), `q1`–`q4`, 6 of 39 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+*Does explaining and modelling a new method beat leaving learners to discover it with little support?* This table gathers the studies behind this claim and the 34 narrower claims that bear on it: **39 distinct studies** (15 causal, 9 review, 6 quant-synthesis, 4 theoretical, 4 qualitative, 1 design), `q1`–`q4`, 6 of 39 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
 
 | Study | Design | Effect as recorded | Bears on this claim through |
 |---|---|---|---|
@@ -161,7 +161,7 @@ This narrative review builds its case on human cognitive architecture, expert–
 | [van Gog et al. 2011](https://doi.org/10.1016/j.cedpsych.2010.10.004) | q3 · causal · r? | i? | [Example-based sequences outperform problem-only practice for novices, and fading support i](worked-examples-with-practice-improve-transfer.md) (supports); [Example-first conditions outperformed problem-first conditions on an immediate circuit tes](worked-example-problem-sequences.md) (supports) |
 | [Renkl & Atkinson 2003](https://doi.org/10.1207/s15326985ep3801_3) | q3 · theoretical · r? | i? | [Example-based sequences outperform problem-only practice for novices, and fading support i](worked-examples-with-practice-improve-transfer.md) (supports); [Worked-example guidance becomes less effective as learner expertise increases.](worked-examples-less-effective-with-expertise.md) (qualifies) |
 | [Yu S 2026](https://doi.org/10.3389/fpsyg.2026.1937845) | q3 · causal · r3 | i2 | [Open-ended tasks produce higher AI literacy performance than structured tasks](oet-outperforms-stt-ai-literacy-performance.md) (qualifies) |
-| [Tanmay Sinha and Manu Kapur 2021](https://doi.org/10.3102/00346543211019105) | q4 · quant-synthesis · r2 | i? | [PS-I effects vary by grade level: negative for 2nd–5th graders and increasing with age](psi-effect-increases-with-grade-level.md) (qualifies) |
+| [Tanmay Sinha and Manu Kapur 2021](https://doi.org/10.3102/00346543211019105) | q4 · quant-synthesis · r2 | i? | [PS-I effects vary by grade level: slightly negative for 2nd–5th graders (g = −0.09) and po](psi-effect-increases-with-grade-level.md) (qualifies) |
 | [Reisslein et al. 2006](https://doi.org/10.1016/j.learninstruc.2006.02.008) | q3 · causal · r2 | i? | [Example-first conditions outperformed problem-first conditions on an immediate circuit tes](worked-example-problem-sequences.md) (supports) |
 | [Howard Ziyu Han 2026](https://doi.org/10.48550/arxiv.2608.04166) | q3 · causal · r2 | i3 | [Only the interactive antagonistic agent, not stepwise guidance, significantly shifted novi](agent-enacted-conflict-shifts-design-thinking.md) (counts against) |
 <!-- synthesis:end -->
@@ -256,16 +256,13 @@ This claim does not imply that pure discovery is useless or that direct telling 
 - [Advance organizers improve learning.](advance-organizers-improve-learning.md) — a form of upfront guidance that structures new material for novices
 - [Clear structure improves learning.](clear-structure-improves-learning.md) — explicit structure is a low-cost form of the guidance novices need
 - [Ambiguous tasks with a revision step help students recognize the role of assumptions in mathematical activity](ambiguous-tasks-with-revision-help-students-recognize-role-of-assumptions.md) — related
-- The HPM learning simulation's directed activation mechanism, developed to minimize working memory load, yields a new account of the Zeigarnik effect — related
 - [Teacher Guided Inquiry Outperforms Student Led](teacher-guided-inquiry-outperforms-student-led.md) — related
 - [Inquiry Based Teaching Improves Science Achievement](inquiry-based-teaching-improves-science-achievement.md) — related
 - [Guided Play Improves Academic Outcomes](play-based-learning-improves-outcomes.md) — related
 - [Kindergartners struggle to give verbal causal explanations, but model-based tasks let most of them express causal ideas](model-tasks-overcome-verbal-explanation-limits.md) — related
 - [Productive Failure Improves Conceptual Learning](productive-failure-improves-conceptual-learning.md) — related
-- Rapid prototyping methods can amplify novice designers' tendency to commit to a solution too early. — related
-- [Some students found the guided-inquiry worksheet activities insufficiently thought-provoking and the data exchange troublesome](students-criticize-inquiry-worksheets-low-thinking.md) — related
+- [In feedback on a guided-inquiry simulation lesson, one student comment called the worksheet insufficiently thought-provoking and another called the data exchange troublesome](students-criticize-inquiry-worksheets-low-thinking.md) — related
 - [Taiwan's constructivist mathematics reform, introduced in 1993, was stopped in 2003 after students taught under it underperformed traditionally educated peers in high school](taiwan-constructivist-math-reform-stopped-2003.md) — a narrower finding that bears on this claim
-- Verbal and pictorial tools-mediators fail to evoke contradiction discovery without mediation of meaning — related
 - [A 1966 conceptual paper reports, citing earlier programmed-instruction work, that a rule-example-incomplete-example sequence appeared efficient for introducing a new rule](rule-example-sequence-efficient-rule-introduction.md) — a narrower finding that bears on this claim
 - [Self-discovery through errorful exploration is basically incompatible with error minimization in instruction](self-discovery-incompatible-with-error-minimization.md) — reports the opposite
 - [Review synthesis: explicit teaching matters, but its advantage over other approaches varies by context and structure](explicit-instruction-context-dependent-synthesis.md) — related
@@ -289,7 +286,6 @@ This claim does not imply that pure discovery is useless or that direct telling 
 - [Worked examples confer a larger advantage over unassisted discovery than direct teaching does](worked-examples-largest-advantage-over-unassisted-discovery.md) — related
 - [Constructivism](../theories/constructivism.md) — the learning theory tradition from which discovery learning derives, and which this claim qualifies rather than rejects
 - [Scaffolding](../elements/scaffolding.md) — the most common structural form guidance takes inside discovery activities
-- Discovery method in motor skill learning was superior to teacher-directed approach in children's attitudes and social interaction — related
 - [Case-based learning improves exam performance](case-based-learning-improves-exam-performance.md) — a structured, guided case format as an example of scaffolded inquiry
 - [Collaborative learning improves outcomes](collaborative-learning-improves-outcomes.md) — collaboration is another form of support that can structure inquiry
 - [Conflict-based instruction improves science conceptual learning, though staged contradictions helped only learners who reported being confused, and no study isolates disequilibrium as the mechanism](cognitive-disequilibrium-motivates-conceptual-change.md) — the motivational rationale for inquiry, which guidance must balance against load
@@ -340,7 +336,6 @@ This claim does not imply that pure discovery is useless or that direct telling 
 - [Student-focused didactic architectures were used less frequently on average than teacher-focused architectures](student-focused-architectures-less-used.md) — related
 - [Students and teachers reported a need to balance student-directed inquiry with teacher-directed instruction when using the simulation](fgd-balance-student-inquiry-teacher-instruction.md) — related
 - [Solve-then-refine guidance (G4) may not have helped homework performance as much as other guidance forms in the classroom study](solve-then-refine-lower-homework-performance.md) — a narrower finding that bears on this claim
-- Approximately 30% of lab reports showed no 'above and beyond' work — a narrower finding that bears on this claim
 - [Unguided, open-ended GAI exploration of broad topics was viewed unfavorably by students relative to narrower, guided uses](unguided-gai-exploration-viewed-unfavorably.md) — a narrower finding that bears on this claim
 - [With minimal instruction, icebreaker participants discover signal-matching criteria such as amplitude, period and initial phase on their own](icebreaker-discovery-of-signal-features.md) — reports the opposite
 - [Demonstrations work best early in teaching and instructions best later, matching developmental psychology findings](demonstrations-first-instructions-later.md) — related
@@ -352,3 +347,6 @@ This claim does not imply that pure discovery is useless or that direct telling 
 - [Effects of active methodologies are design-dependent, with stronger gains under authentic tasks, explicit scaffolding, and aligned assessment, and a documented risk of cognitive overload](active-methodologies-design-dependent-effects.md) — related
 - [Instructional support that reduces extraneous load for novices can increase extraneous load for more proficient learners (expertise reversal effect), so support should fade gradually](expertise-reversal-support-should-fade.md) — related
 - [Methods for novice learners need to differ from methods for more advanced learners (guidance-fading effect)](guidance-fading-effect-expertise-reversal.md) — related
+- [The authors argue that leaving students without a checklist for village walks supported independent exploration but may have increased cognitive load](pratham-unstructured-observation-tradeoff.md) — a narrower finding that bears on this claim
+- [The dually identified student was highly engaged during independent work (77.5% active) that followed modeling and collaborative exploration](scaffolded-independent-work-engagement-gifted-eld.md) — a narrower finding that bears on this claim
+- [The article proposes cognitive load theory as an explanation for lower knowledge uptake among less-educated CHWs under standardized text-heavy curricula](cognitive-load-account-low-literacy-chw.md) — related

@@ -9,7 +9,7 @@ generated:
   at: 2026-11-03
 evidence_strength: weak
 newest_evidence: 2016
-source_checked: 2026-12-05
+source_checked: 2026-12-23
 sources:
   - id: ahmad-2016
     resource: "https://doi.org/10.5539/elt.v9n9p166"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q1`
-> **Currency** · newest study 2016 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2016 · checked against its sources 2026-12-23 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q1 i?` A flipped classroom teaching model has two components: (1) direct instruction using video lectures outside class and (2) active face-to-face learning inside class. [→ Ahmad 2016](#ahmad-2016)
@@ -46,7 +46,6 @@ This is a definitional claim from the literature review, citing Sharples et al. 
 
 
 ## Related Claims
-- [Class time in the flipped model was devoted to active learning activities rather than lecturing](flipped-class-time-active-learning-activities.md) — related
 - [Teachers controlled instructional content in large virtual classes by creating interactive environments through questioning, student presentations and out-of-class discussions, and by using learner-centred methods such as breakout rooms, flipped classroom and case study techniques](large-virtual-class-instructional-content-control.md) — related
 - [Students generally resisted learning topics on their own outside the classroom and preferred instructor-led learning in class](fc-student-resistance-self-learning.md) — related
 - [Flipped classroom design features — start-of-class quizzes, patient case discussion, and short pre-class videos — are each associated with advantages over traditional teaching](flipped-pharmacy-design-features-subgroups.md) — related
@@ -59,4 +58,3 @@ This is a definitional claim from the literature review, citing Sharples et al. 
 - [Flipped classroom techniques with video lectures were reported by one teacher to improve engagement and learning outcomes](flipped-classroom-video-lectures-report-improvement.md) — a narrower finding that bears on this claim
 - [A teaching process for cryogen-free superconducting magnets combining homemade videos, a flipped classroom and active learning was implemented in an electromagnetism class](superconducting-magnet-multidisciplinary-teaching-process.md) — a narrower finding that bears on this claim
 - [The module proved appropriate as a standalone resource when senior students self-taught chosen topics in a flipped classroom format](qc-module-standalone-flipped-classroom.md) — a narrower finding that bears on this claim
-- [Video-based pre-reading activities in Format B were interpreted by the authors as a powerful tool for activating students' schema and improving comprehension](video-prereading-schema-activation-interpretation.md) — related

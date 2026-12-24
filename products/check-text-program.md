@@ -31,5 +31,5 @@ A Visual Basic Script text-analysis tool developed by C.E. Holdich and colleague
 -
 
 ## Key Sources
-- C.E. Holdich, R.G. Holdich and P.W.H. Chung. (2002). Assessing aspects of children's written grammar: automating the process. Computers and Education, Vol 39, pp37-50. http://creativecommons.org/licenses/by-nc-nd/2.5/
-- C.E. Holdich, P.W.H. Chung and R.G. Holdich. (2004). Improving children's written grammar and style: revising and editing with HARRY. Computers & Education, Vol 42, pp1-23. https://creativecommons.org/licenses/by-nc-nd/2.5/
+- C.E. Holdich, R.G. Holdich and P.W.H. Chung. (2002). Assessing aspects of children's written grammar: automating the process. Computers and Education, Vol 39, pp37-50. [doi:10.1016/s0360-1315(02)00021-0](<https://doi.org/10.1016/s0360-1315(02)00021-0>)
+- C.E. Holdich, P.W.H. Chung and R.G. Holdich. (2004). Improving children's written grammar and style: revising and editing with HARRY. Computers & Education, Vol 42, pp1-23. [doi:10.1016/s0360-1315(03)00052-6](<https://doi.org/10.1016/s0360-1315(03)00052-6>)

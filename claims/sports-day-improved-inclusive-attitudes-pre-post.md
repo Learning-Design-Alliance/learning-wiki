@@ -1,7 +1,7 @@
 ---
 type: claim
-title: An inclusive Sports Day produced significant pre-to-post gains in both general and specific attitudes towards inclusion in PE
-description: An inclusive Sports Day produced significant pre-to-post gains in both general and specific attitudes towards inclusion in PE
+title: "Self-reported attitudes towards inclusion in PE rose from before to after a school Sports Day, across the intervention and control groups combined"
+description: "Self-reported attitudes towards inclusion in PE rose from before to after a school Sports Day, across the intervention and control groups combined"
 id: sports-day-improved-inclusive-attitudes-pre-post
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 1
 ---
 
-# An inclusive Sports Day produced significant pre-to-post gains in both general and specific attitudes towards inclusion in PE
+# Self-reported attitudes towards inclusion in PE rose from before to after a school Sports Day, across the intervention and control groups combined
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q3` · `i3` large
@@ -28,7 +28,7 @@ sources:
 > **Design limits** · Pablo Delgado-Sastre 2026: groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-23)
 
 ## Subclaims
-`q3 i3` Across all groups, attitudes towards inclusion improved significantly from pre-test to post-test in both the general (ηp² = 0.243) and specific (ηp² = 0.097) dimensions. [→ Pablo Delgado-Sastre 2026](#pablo-delgado-sastre-2026)
+`q3 i3` Across all three groups, including the control group, self-reported attitudes towards inclusion improved significantly from pre-test to post-test in both the general (ηp² = 0.243) and specific (ηp² = 0.097) dimensions. [→ Pablo Delgado-Sastre 2026](#pablo-delgado-sastre-2026)
 
 ## Evidence
 

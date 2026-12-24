@@ -48,3 +48,4 @@ Descriptive N-gain analysis by gender from the same field test (Table 3, Figure 
 - [CDA-based reading instruction does not differ significantly between male and female EFL students](cda-instruction-no-gender-difference.md) — reports the opposite
 - [Reading comprehension gains differed across course-gender groups, with flipped-course females outperforming all other groups](cl-rc-gender-course-interaction.md) — related
 - [Secondary students taught with culturally integrated TEE-model Pancasila and Civic Education materials reported higher cultural literacy than students taught with conventional materials](tee-cultural-materials-improve-cultural-literacy.md) — related
+- [No significant gender differences in either critical reading self-efficacy or reading culture among secondary students](no-gender-differences-crse-reading-culture.md) — related

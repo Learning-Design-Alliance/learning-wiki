@@ -49,3 +49,4 @@ Prespecified baseline-adjusted one-way ANCOVA with Bonferroni correction (α=0.0
 - [Embodied learning instruction produced large, baseline-adjusted improvements in nursing students' self-efficacy perceptions toward measurement and evaluation compared to traditional lectures.](el-self-efficacy-large-ancova-effect-nursing.md) — related
 - [Interactive learning students significantly outperformed traditional learning students on the post-test after adjusting for pre-test scores](interactive-posttest-outperforms-traditional.md) — related
 - [Attitude-component learning effectiveness differed significantly by instructional strategy after covariate adjustment, favoring competence-oriented instruction](ancova-attitude-component-competence-oriented-significant.md) — related
+- [ANCOVA adjusting for baseline imbalance shows a large group effect favoring PhET instruction, with partial η² = 0.546](ancova-group-effect-phet-functions.md) — related

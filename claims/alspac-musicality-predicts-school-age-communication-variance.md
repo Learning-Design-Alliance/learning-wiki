@@ -65,6 +65,3 @@ The same regression screen in ALSPAC showed the two infant nursery-rhyme measure
 
 ## Related Claims
 
-- Phenotypic and genetic associations with musicality are robust to genetic confounding via educational attainment — related
-- Latent musicality correlates moderately with speech-related communication (r = 0.50) and modestly with cognition (r = 0.33), but not with pragmatic or social-communication factors — related
-- Polygenic scores for adult rhythmicity validate ALSPAC preschool and school-age musicality measures, extending genetic associations with rhythmicity to an earlier developmental window — related

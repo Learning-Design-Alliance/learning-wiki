@@ -42,9 +42,10 @@ Expert-based usability evaluation of the low-fidelity APi prototype. The article
 > "The Cognitive Walkthrough method used in evaluating the APi prototype interface design which involved six participants."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Text and table disagree: the article says colour, fonts and button use were judged suitable, but its Table 5 prints 50% disagreement on colour and fonts and 67% on controller button use.
 
 ## Related Claims
-- [Expert evaluators judged APi's features suitable for preschool children in colour, fonts and buttons, but button position and background theme needed changes](api-features-suitable-button-position-changes.md) — related
+- [Six expert evaluators all rejected the controller button position in the APi fire safety game prototype for preschool children, and were split on its background colour and fonts](api-features-suitable-button-position-changes.md) — related
 - [High-fidelity prototype evaluation found the form-like structure frustrating; a guided progressive-disclosure design replaced it](form-like-structure-frustration-guided-progression.md) — related
 - [A preliminary study found interaction-style issues in the existing fire safety games Help Mikey Make It Out and Fire Safety Challenge when tested with preschool children](preliminary-study-existing-fire-games-interaction-issues.md) — related
+- [Developers of a VR tsunami-evacuation signage game report that questionnaire and walkthrough evaluations favoured it for understanding routes and making evacuation decisions](vr-signage-game-supports-evacuation-understanding-decisions.md) — related

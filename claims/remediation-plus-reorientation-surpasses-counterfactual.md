@@ -49,5 +49,4 @@ Final scenario of the calibrated PPF simulation: grade 4 remediation plus reorie
 - [Short-term remediation covering missed grade 3 material in grade 4 halves the long-term loss, but leaves the cohort 0.55 years behind the no-shock counterfactual](short-term-remediation-halves-long-term-loss.md) — related
 - [A larger shock halving grade 3 learning leaves the cohort 1.5 years behind by grade 10, with more than 80 percent of in-school children learning nothing](grade-3-half-shock-1-5-year-loss.md) — related
 - [Learning losses accumulate because children fall behind the curriculum and outside the range of the pedagogical production function, making no further gains: 72 percent of in-school children after the unmitigated shock](children-falling-outside-ppf-learn-zero.md) — related
-- The unmitigated shock reduces the share of the grade 3 cohort reaching SDG minimum proficiency in mathematics by grade 10 from 7 percent to 3 percent — related
 - [Grade retention and tracking students into remedial instruction undermine achievement, while formative assessment with acceleration strategies improves learning](retention-and-downtracking-undermine-achievement.md) — related

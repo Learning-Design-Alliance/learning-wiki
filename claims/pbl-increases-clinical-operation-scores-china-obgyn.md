@@ -42,7 +42,7 @@ Meta-analysis of 5 randomized controlled trials reporting clinical operation sco
 > "The meta-analysis results showed that the PBL teaching model increased clinical operation scores significantly compared with traditional teaching (SMD: 1.15, 95% CI: 0.93, 1.37, Fig. 7). Significant heterogeneity was found in the pooled effect (I2 = 98%, P < .01)"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The abstract prints an impossible interval for clinical practice (3.63 to 2.71; the results section has 1.63 to 2.71). The results give the same participant counts (239 and 256) for the eight satisfaction studies and the five clinical-operation studies, and the clinical-operation interval (0.93 to 1.37) is too narrow for a random-effects estimate at I2 = 98%, so that estimate is doubtful.
 
 ## Related Claims
 - [PBL significantly increases clinical practice scores compared with traditional teaching in Chinese gynecology and obstetrics education (SMD 2.17)](pbl-increases-clinical-practice-scores-china-obgyn.md) — related

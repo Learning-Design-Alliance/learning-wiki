@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Playing REMind significantly increased children's perceived self-efficacy for defending peers"
-description: "Playing REMind significantly increased children's perceived self-efficacy for defending peers"
+title: "Children's perceived self-efficacy for defending peers was higher after playing REMind than before, in one group of 18 without a comparison"
+description: "Children's perceived self-efficacy for defending peers was higher after playing REMind than before, in one group of 18 without a comparison"
 id: remind-increased-self-efficacy-for-defending
 status: review
 generated:
@@ -21,7 +21,7 @@ sources:
     rigour: 2
 ---
 
-# Playing REMind significantly increased children's perceived self-efficacy for defending peers
+# Children's perceived self-efficacy for defending peers was higher after playing REMind than before, in one group of 18 without a comparison
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r2` · `q2` · `i2` medium
@@ -48,7 +48,6 @@ Pre/post paired-samples t-test in the play-testing study with 18 children aged 9
 
 - [Proximal goals and ability attributional feedback for early learning raise self-efficacy more than distant goals and effort feedback, by a review's report of earlier studies](proximal-goals-feedback-peer-models-build-learning-efficacy.md) — the general claim this finding bears on, with the studies behind it
 - [REMind did not significantly change children's expectations that defending would help the victim feel better](remind-victim-outcome-expectations-not-significant.md) — related
-- [Children who chose to comfort the victim reported higher self-efficacy and victim-help expectations than those who chose to confront the bully (descriptive, imbalanced groups)](remind-strategy-choice-descriptive-differences.md) — related
 - [During REMind, nearly all children reported feeling sad for the victim and attributed bystander inaction mainly to low confidence or fear of retaliation](remind-qualitative-perspective-taking-themes.md) — related
 - [REMind did not significantly increase measured empathy, but baseline human-directed empathy correlated positively with robot-directed empathy](remind-empathy-null-and-robot-empathy-correlation.md) — related
 - [After REMind, children's expectations that confronting a bully would stop the bullying shifted toward a calibrated midpoint](remind-calibrated-bully-outcome-expectations.md) — related

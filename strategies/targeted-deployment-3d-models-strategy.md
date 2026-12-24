@@ -44,7 +44,7 @@ The article recommends that teachers "prioritize 3D physical models for topics w
 
 ## Claims
 
-- [Hands-on 3D model instruction significantly increased situational affective outcomes — lesson enjoyment, model construction interest, perceived mastery, perceived utility, and modeling skill need — relative to conventional instruction](../claims/affective-gains-3d-phage-model.md) [+W]
+- [Students in a class taught with a hands-on 3D phage model reported higher lesson enjoyment, model construction interest, perceived mastery, perceived utility, and modeling skill need than students in a conventionally taught class](../claims/affective-gains-3d-phage-model.md) [+W]
 - [3D model-based instruction produces no significant overall improvement in total conceptual understanding of the Hershey-Chase lesson content when controlling for pre-test knowledge](../claims/ancova-no-overall-cognitive-effect-phage-model.md) [-W]
 - [Model-group students were significantly more likely to correctly identify phage structural components (protein shell + DNA core) than non-model students](../claims/q3-structural-component-identification-model-advantage.md) [+W]
 

@@ -46,23 +46,13 @@ Narrative synthesis of the 22 included studies' use cases. The review identifies
 
 
 ## Related Claims
-- ChatGPT and conversational robots are the most used AI tools in science and chemistry education research, with ChatGPT used in 50% of reviewed studies — related
-- ChatGPT is the only LLM found in use in Arab university EL2 classrooms in the reviewed 2023–2025 studies, despite the review's aim to capture Gemini and DeepSeek — a narrower finding that bears on this claim
 - [Educators use AI tools mainly for personalized learning and language support and frequently use generative AI for lesson planning](educators-ai-use-personalization-lesson-planning.md) — related
-- Educators use AI more for generative and content-oriented tasks than for evaluative or automated tasks — reports the opposite
-- Czech secondary students' generative AI tool use is dominated by ChatGPT, with Gemini and Copilot holding only a secondary presence — related
-- AIED research has predominantly framed AI as automation or personalization, privileging individual outcomes over social processes — a broader claim this one bears on
-- ChatGPT is the most frequently used AI tool among Ghanaian pre-service science teachers, with 69% reporting frequent use — a narrower finding that bears on this claim
 - [Current AI deployments in higher education remain task-oriented rather than ecosystem-oriented despite advances in LLMs and multimodal AI](functional-fragmentation-persists-despite-llm-advances.md) — related
 - [Higher education students' interactions with an AI automated feedback tool can support the development of their feedback literacy capabilities](ai-feedback-tool-supports-feedback-literacy-development.md) — related
-- Only 11% of surveyed educators can recommend specialized AI services, with ChatGPT dominating recommendations at 44% — related
 - [ChatGPT-generated synthesis claims benefits for personalized tutoring, automated essay grading, language translation, interactive learning, and adaptive learning, citing supporting studies](chatgpt-education-benefits-taxonomy.md) — related
 - [AI applications in science and chemistry education most frequently affect learning-process outcomes, reported in 9 of 18 studies](ai-applications-mostly-affect-learning-process-outcomes.md) — related
 - [Most AI implementations in undergraduate higher education sit at the SAMR Substitution or Augmentation levels, with fewer Modification cases and one Redefinition](ai-integration-mostly-substitution-augmentation.md) — related
-- Teachers experiencing higher average demand across lesson planning, assessment/marking, and special-education adaptation report higher odds of AI adoption — related
-- ChatGPT is the most widely used AI tool among Ukrainian education managers (69.4% adoption) — related
 - [Ghanaian pre-service science teachers use AI mainly for research and content delivery rather than assessment or student engagement](ai-used-for-research-not-assessment-pre-service-teachers.md) — related
 - [In teacher-AI learning task design studies, GenAI tools are predominantly used for lesson planning, prompt generation, and creative ideation, while traditional AI tools are commonly used for designing analytics and feedback](genai-for-planning-ideation-traditional-ai-for-analytics-feedback.md) — related
-- ChatGPT was the most commonly used GenAI tool in reviewed programming education research — related
 - [College STEM students report high adoption of generative AI tools, predominantly free versions of frontier LLMs](high-student-genai-adoption-free-llms.md) — related
-- AI has been widely adopted in graduate and vocational medical physics education, especially radiation therapy planning and medical image analysis — related
+- [Which AI tool pre-service teachers used was related to how they adapted lesson objectives and competences, with no significant difference for context, content, methods or assessment](ai-tool-type-related-to-adaptation-of-objectives-not-context-assessment.md) — related

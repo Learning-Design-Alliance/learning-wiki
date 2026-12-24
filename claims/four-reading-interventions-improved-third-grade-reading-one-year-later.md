@@ -56,12 +56,10 @@ Randomized trial in which 50 schools were assigned to four interventions and stu
 - [The four reading interventions did not improve state assessment (PSSA) scores; for fifth graders they lowered reading and mathematics scores](interventions-did-not-improve-pssa-scores.md) — related
 - [The interventions narrowed some reading gaps, reducing the Word Attack gap by about two-thirds for third graders and one-half for fifth graders](interventions-narrowed-reading-gap-word-attack.md) — related
 - [Younger struggling readers benefited more: the interventions generally helped third-grade cohort students more than fifth-grade cohort students](younger-struggling-readers-benefited-more.md) — related
-- Reading Recovery targets first-graders in the lowest 20-30% of their cohort after one year of formal schooling — related
 - [Two years of multicomponent fluency intervention produced greater word-reading and fluency growth than one year or control, with no comprehension differences](two-year-fluency-intervention-greater-word-reading-growth.md) — related
 - [During COVID, a third-grade volume-of-reading strategy showed greater reading growth than a control group without the strategy](covid-volume-reading-growth-over-control.md) — related
 - [Grade retention and tracking students into remedial instruction undermine achievement, while formative assessment with acceleration strategies improves learning](retention-and-downtracking-undermine-achievement.md) — related
 - [The MSDS curriculum showed no statistically significant effects on word recognition, spelling, fluency, or comprehension outcomes](msds-no-effects-other-reading-measures.md) — related
-- No significant instructional-group effects were detected at the six-month follow-up assessment — related
 - [A 13-week multicomponent small-group reading intervention did not produce significantly better word reading, comprehension, or fluency outcomes than typical remedial instruction for middle school students with severe reading difficulties](multicomponent-reading-intervention-null-effect-middle-school-severe-readers.md) — related
 - [The Power4Kids evaluation covered four widely used reading programs for elementary students with reading problems: Corrective Reading, Failure Free Reading, Spell Read P.A.T., and Wilson Reading](power4kids-four-reading-interventions-compared.md) — related
 - [A struggling fifth-grade reader with ADHD gained one full grade level in reading over six weeks of iPad-mediated tutoring](ipad-tutoring-one-grade-level-growth-six-weeks-adhd-case.md) — related
@@ -70,7 +68,6 @@ Randomized trial in which 50 schools were assigned to four interventions and stu
 - [The Power4Kids first-year report presents impacts on reading achievement at the end of the intervention year, with nearly 800 children in the study](power4kids-first-year-reading-achievement-impacts.md) — related
 - [One year after the intervention ended, SpellRead™ effects were not statistically significant on the supplemental Torgesen et al. (2007) outcomes](spellread-one-year-followup-not-significant.md) — related
 - [Remedial reading programs show effects around 0.49 for struggling readers and 0.54 for more severe difficulties](remedial-reading-programs-effectful-struggling-readers.md) — a broader claim this one bears on
-- Re-measurement of final test scores after four months of remedial work indicated that classroom use of the Texas reading diagnosis procedures would prove profitable — related
 - [Phonemic awareness improvements from AVG training are maintained at a 6-month follow-up](avg-phonemic-awareness-gain-6month-maintenance.md) — related
 - [Poor cognitive skills of the lowest-performing first-grade school entrants can be remediated through a two-year training intervention](poor-cognitive-skills-remediated-primary-intervention.md) — related
 - [Anticipatory reading guides significantly improve reading comprehension scores for third-grade struggling readers compared to traditional instruction.](anticipatory-reading-guides-improve-third-grade-comprehension.md) — related
@@ -90,3 +87,5 @@ Randomized trial in which 50 schools were assigned to four interventions and stu
 - [A Tier-2 multicomponent fluency intervention improved word reading accuracy more than delayed intervention in Grade 3 at-risk readers](tier2-intervention-improves-word-reading-accuracy-grade3.md) — related
 - [The intervention showed no reliable effect on word-level reading after 9 weeks (d = 0.10) or 18 weeks (d = 0.04)](rali-no-reliable-word-reading-effect.md) — reports the opposite
 - [One year after instruction ended, intervention students still outperformed controls on all measures, but differences were statistically significant only for phonemic decoding, rapid naming, and spelling](followup-effects-less-robust.md) — related
+- [Phonics-based curricula targeting decoding and fluency may be necessary beyond grades K-2 for third graders with word-recognition difficulties](phonics-beyond-k2-for-third-grade-struggling-readers.md) — related
+- [At Grade-8 follow-up, intervention students scored higher on a different, non-equivalent reading-comprehension measure after baseline adjustment, an association limited by selective retention](golden-triangle-grade8-followup-association.md) — related

@@ -65,8 +65,5 @@ Power analysis based on effective sample sizes accounting for family clustering:
 
 ## Related Claims
 - Genetic Nurturing Design Transmitted Nontransmitted Alleles
-- For childhood outcomes (academic achievement, ADHD symptoms), genetic-nurturing designs found only direct genetic effects and no genetic nurturing — possibly the same claim (merge candidate)
 - [Non-transmitted parental polygenic scores predict offspring educational attainment, evidencing genetic nurturing effects in adults](genetic-nurturing-nontransmitted-pgs-adult-attainment.md) — a broader claim this one bears on
 - [The transmitted EA polygenic score is significantly associated with childhood academic achievement (β = 0.24), but the non-transmitted EA PGS is not, showing no genetic nurturing for achievement around the end of primary school](transmitted-ea-pgs-childhood-academic-achievement.md) — related
-- The transmitted ADHD polygenic score influences childhood ADHD symptoms at home (β = 0.17) and school (β = 0.13) but is not associated with academic achievement (β = − 0.08) — related
-- The transmitted EA polygenic score is associated with children's ADHD symptoms both at home (β = − 0.13) and at school (β = − 0.13), a cross-domain genetic transmission effect — related

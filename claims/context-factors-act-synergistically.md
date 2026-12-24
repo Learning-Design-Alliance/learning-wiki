@@ -49,4 +49,3 @@ Single-case observational illustration from the synergy section: a female patien
 - [A large proportion of graduating medical students in Jordan have never performed common intimate clinical examinations at all](students-never-performed-intimate-examinations.md) — related
 - [Gender divide in intimate examination exposure is pronounced, with males far more likely to have performed male genitalia and prostate examinations and females breast examinations](intimate-examination-gender-divide-jordan.md) — related
 - [IVR's animated, novel environment can act as a safe zone easing speaking up about mistakes, but recording and occluded vision can threaten psychological safety](ivr-psychological-safety-safe-zone-and-threats.md) — related
-- All previously identified context factors of GP consultations were observed again in the new sample, spanning doctor-, patient- and consultation-related categories — a broader claim this one bears on

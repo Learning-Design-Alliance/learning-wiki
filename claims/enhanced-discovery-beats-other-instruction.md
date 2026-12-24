@@ -9,6 +9,7 @@ generated:
   at: 2026-10-13
 evidence_strength: strong
 newest_evidence: 2011
+source_checked: 2026-12-23
 sources:
   - id: alfieri-2011
     resource: "https://doi.org/10.1037/a0021017"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · quant-synthesis `r2` · `q4` · `i1` small
-> **Currency** · newest study 2011 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2011 · checked against its sources 2026-12-23 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q4 i1` Across 360 comparisons, outcomes favored enhanced discovery (generation, elicited explanation, guided discovery) over other instruction, d = 0.30, 95% CI [.23, .36]. [→ Alfieri 2011](#alfieri-2011)
@@ -79,7 +80,6 @@ Random effects meta-analysis of 360 comparisons from 56 studies comparing enhanc
 - [Controlled studies comparing exploration-based investigation with explicit instruction overwhelmingly favor explicit instruction for science content learning](controlled-studies-favor-explicit-instruction-over-inquiry.md) — reports the opposite
 - [Desktop VR showed no significant declarative-knowledge advantage over traditional instruction after unguided exploration (d = 0.24), and a marginal, non-significant one after scaffolded guidance (d = 0.63, p = .06)](desktop-vr-scaffolded-guidance-declarative-knowledge-statics.md) — a narrower finding that bears on this claim
 - [A cited meta-analysis found discovery-method instruction positively affected achievement in 61% of 138 studies](discovery-method-meta-analysis-61-percent-138-studies.md) — related
-- Guided discovery most effectively facilitates transfer of knowledge in physics, followed by demonstration, with expository least effective — a narrower finding that bears on this claim
 - [Effectiveness of inquiry-based curricula in K–12 is higher when learners receive more guidance and when learners are older, but meta-analytic findings are mixed and underwhelming](inquiry-k12-effectiveness-higher-with-guidance-and-age.md) — related
 - [Students and teachers reported a need to balance student-directed inquiry with teacher-directed instruction when using the simulation](fgd-balance-student-inquiry-teacher-instruction.md) — related
 - [Guided discovery is the most frequently used classroom methodology in K-6 CT interventions (63 of 207 studies), with an overall emphasis on interactive, student-centered approaches](guided-discovery-most-common-methodology-k6-ct.md) — related

@@ -52,7 +52,6 @@ Freyberg studied 80 disadvantaged kindergarten children in New York City, dividi
 
 - [Example-based sequences outperform problem-only practice for novices, and fading support is argued to aid transfer](worked-examples-with-practice-improve-transfer.md) — the general claim this finding bears on, with the studies behind it
 - [Kindergartners struggle to give verbal causal explanations, but model-based tasks let most of them express causal ideas](model-tasks-overcome-verbal-explanation-limits.md) — related
-- Toy structure made little difference to imaginative play; fantasy predisposition may be already pretty well formed by age five — related
 - [Spatial Skills Improve Through Block Building](spatial-skills-improve-through-block-building.md) — related
 - [Number Board Games Improve Numerical Knowledge](number-board-games-improve-numerical-knowledge.md) — related
 - [Children from economically disadvantaged families are at greater risk for poor kindergarten transitions than their peers](economically-disadvantaged-greater-kindergarten-transition-risk.md) — related
@@ -60,3 +59,4 @@ Freyberg studied 80 disadvantaged kindergarten children in New York City, dividi
 - [Playful embodied robot sessions sustained young children's attention well beyond the planned session length, and children voluntarily invited peers into one-on-one play](robot-extended-attention-voluntary-collaboration.md) — related
 - [Switching from strategy building to puzzle solving overcame the implementation impasse](puzzle-solving-overcame-implementation-impasse.md) — related
 - [Imagination training improved the ability to use imagination in 63% of participants in both groups](magid-2014-imagination-training-improvement.md) — related
+- [Natural schoolyard elements are associated with more imaginative and cooperative play, whereas manufactured areas more often concentrate motor activity](natural-elements-imaginative-cooperative-play.md) — related

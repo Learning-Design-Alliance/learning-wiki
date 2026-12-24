@@ -56,3 +56,7 @@ One-month follow-up posttest in the same randomized trial (one resident missed t
 - [ViPS simulation-with-tutoring improved virtual-only learners from pretest to posttest, with no significant final-gain difference between virtual–physical sequences](vips-virtual-tutoring-prepost-gains.md) — related
 - [Knowledge retention after virtual versus traditional learning remained similar between the immediate and two-month post-tests](virtual-learning-knowledge-retention-two-months.md) — related
 - [Both VR and lecture groups improved clinical reasoning capacity pre-to-post, with no significant difference between groups](vr-covid19-clinical-reasoning-gains-no-group-difference.md) — related
+- [BSE skill scores converged between AIAS and SPS groups at one-month follow-up](aias-sps-skill-convergence-one-month.md) — related
+- [TST-trained residents showed better 2-month skill retention, with smaller score declines between post-training and follow-up assessments](tst-better-two-month-retention.md) — related
+- [At one-month follow-up, 82.4% of participants reported performing BSE with no significant difference between groups](82-percent-performed-bse-at-follow-up.md) — related
+- [BSE knowledge rose after both AI-assisted and standardized-patient training and stayed higher at one month](both-interventions-sustained-bse-knowledge-gains.md) — related

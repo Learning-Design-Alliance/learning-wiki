@@ -49,3 +49,4 @@ Pretest BRIEF-P comparison in a quasi-experimental sample of 224 Belgian prescho
 - [The program significantly reduced teacher-rated planning and organizing problems in low-SES preschoolers after controlling for pretest levels](ef-glasses-program-planning-organizing-low-ses.md) — related
 - [The program significantly improved teacher-rated shifting problems in low-SES preschoolers only](ef-glasses-program-shifting-low-ses.md) — related
 - [The program significantly improved teacher-rated working memory problems in low-SES preschoolers only](ef-glasses-program-working-memory-low-ses.md) — related
+- [Teachers delivering Papilio-6to9 rate pupils' planning and working memory problems lower at post-test, with only the planning difference still significant three months later](papilio-6to9-better-teacher-rated-executive-functions-mostly-short-term.md) — related

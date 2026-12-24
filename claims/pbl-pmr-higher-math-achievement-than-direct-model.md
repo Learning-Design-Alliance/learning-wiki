@@ -42,7 +42,7 @@ Two-way ANOVA in a quasi-experiment with 62 eighth-grade students (31 per learni
 > "the source of variance between A was obtained F -count= 42.1077 greater than F -table= 4 0069, with α = 0.05. This means that there were significant differences in mathematics achievement between students taught with the PBL model (A 1) and those taught with dir ect learning model (A2)."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: printed statistics do not agree with each other: the means and SDs give t of about 8.9 overall and 8.6 for spatial intelligence, against the printed 3.45 and 5.03, and the ANOVA error variance (65.3) exceeds every cell variance; the direction of the means is the same throughout
 
 ## Related Claims
 - [Students with mathematical logic intelligence taught with the PBL model achieved significantly higher mathematics achievement than those taught with the direct learning model](logic-intelligence-pbl-beats-direct.md) — a narrower finding that bears on this claim

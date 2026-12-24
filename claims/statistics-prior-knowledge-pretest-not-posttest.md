@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Prior knowledge in statistics relates to pretest argumentation competence but not to posttest competence after the intervention.
-description: Prior knowledge in statistics relates to pretest argumentation competence but not to posttest competence after the intervention.
+title: "In one of two studies, prior knowledge in statistics related to argumentation competence before the intervention but not after it"
+description: "In one of two studies, prior knowledge in statistics related to argumentation competence before the intervention but not after it"
 id: statistics-prior-knowledge-pretest-not-posttest
 status: review
 generated:
@@ -23,20 +23,20 @@ sources:
     title: "Klopp, E., and Stark, R. (2020). Learning to Argue From Others’ Erroneous Arguments – Fostering Argumentation Competence Through Learning From Advocatory Errors. Front. Educ. 5:126. https://doi.org/10.3389/feduc.2020.00126"
     author: Klopp, E., and Stark, R.
     q: 3
-    i: "?"
+    i: 0
     kind: causal
     rigour: "?"
 ---
 
-# Prior knowledge in statistics relates to pretest argumentation competence but not to posttest competence after the intervention.
+# In one of two studies, prior knowledge in statistics related to argumentation competence before the intervention but not after it
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study (2 entries) · causal `r1` · `q3` · `i3` large
+> **Evidence** · 1 study (2 entries) · causal `r1` · `q3` · `i0`–`i3`
 > **Currency** · newest study 2020 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
 `q3 i3` In Study 1, LM1 showed a significant effect of prior knowledge in statistics on pretest argumentation competence (η² = 0.16). [→ Klopp 2020](#klopp-2020)
-`q3 i?` In the posttest model LM2, there was no significant effect of prior knowledge in statistics. [→ Klopp 2020 (2)](#klopp-2020-2)
+`q3 i0` In the posttest model LM2 of Study 1, there was no significant effect of prior knowledge in statistics (η² = 0.02, p = 0.239); in Study 2 prior knowledge did have an effect at posttest. [→ Klopp 2020 (2)](#klopp-2020-2)
 
 ## Evidence
 
@@ -54,9 +54,9 @@ LM1 regressed pretest argumentation competence on condition and PKS in Study 1; 
 
 Klopp, E., and Stark, R. (2020). Learning to Argue From Others’ Erroneous Arguments – Fostering Argumentation Competence Through Learning From Advocatory Errors. Front. Educ. 5:126. https://doi.org/10.3389/feduc.2020.00126
 
-`q3 · i?` · `causal · r?`
+`q3 · i0` · `causal · r?`
 
-In the posttest model LM2 for Study 1, "there was no signiﬁcant eﬀect of PKS", in contrast to the pretest model; no effect size is printed for this null result.
+In the posttest model LM2 for Study 1, "there was no signiﬁcant eﬀect of PKS", in contrast to the pretest model; Table 3 prints η² = 0.02 (p = 0.239) for it. The article's Study 2 found the opposite: prior knowledge in statistics had effects in both the pre- and posttest.
 
 > "Concerning the eﬀects of the learning intervention, LM2 indicated a large, signiﬁcant eﬀect of the experimental condition and a signiﬁcant eﬀect of the argumentation competence in the pretest. In contrast to LM1, in LM2 there was no signiﬁcant eﬀect of PKS."
 
@@ -65,6 +65,6 @@ In the posttest model LM2 for Study 1, "there was no signiﬁcant eﬀect of PKS
 
 ## Related Claims
 - [Pretest argumentation competence significantly predicts posttest argumentation competence after the intervention (Matthew effect).](prior-argumentation-competence-predicts-posttest.md) — related
-- [Quality of prompt elaboration has a positive, large effect on argumentation competence after the intervention (Study 1, experimental condition).](prompt-elaboration-quality-large-effect-posttest.md) — related
+- [Students who elaborated on the prompts better had higher argumentation competence after the intervention (Study 1, experimental condition, η² = 0.24)](prompt-elaboration-quality-large-effect-posttest.md) — related
 - [Motivational pedagogical agents did not significantly improve posttest scores or error rates in an adaptive algebra system after controlling for pretest](motivational-pa-null-conceptual-gains.md) — related
 - [Learning from advocatory errors in a story-based design fosters psychology students’ argumentation competence (Study 1).](story-based-advocatory-errors-foster-argumentation-competence.md) — related

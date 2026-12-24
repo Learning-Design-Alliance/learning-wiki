@@ -52,6 +52,7 @@ Based on their finding that LLMs underperform students on physics exams yet rema
 - [Deploy AI-assisted classroom observation as a complementary first-pass screening and reflection tool, with raters retaining interpretive judgment](ai-assisted-observation-complementary-screening-strategy.md)
 - [Combine ChatGPT with human teachers in dialogic teaching rather than replacing human teachers](combine-chatgpt-with-human-teachers-strategy.md)
 - [Devote early course time to LLM capabilities, limitations, and best practices, then let students decide for themselves whether to use LLMs in their research](early-llm-onboarding-course-design-strategy.md)
+- [Deploy webcam-based sign language feedback systems as complementary tools between human-led sessions](sign-language-tool-between-human-sessions-strategy.md)
 
 ## Examples
 -

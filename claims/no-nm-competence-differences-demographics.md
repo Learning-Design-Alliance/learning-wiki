@@ -57,8 +57,6 @@ One-way ANOVA/t-test univariate analysis of the survey; the article reports "No 
 - [Significant differences in patient-centered medication management by age and experience, but not overall competence](age-experience-differences-patient-centered-medication-management.md) — related
 - [Previous experience with e-learning is the only demographic characteristic associated with nursing students' satisfaction with e-learning](previous-elearning-experience-associated-satisfaction.md) — related
 - [Nurses' age correlates positively with total clinical competence and its situation management, diagnostic functions, and work role dimensions](age-positive-correlation-clinical-competence-dimensions.md) — reports the opposite
-- No other background variables show statistically significant associations with KM competence dimensions — related
-- Competency and necessity perceptions did not differ significantly by department or daily internet use — related
 - [No significant univariate relationship existed between nurses' demographic characteristics and total QR-code acceptance score](no-univariate-demographic-acceptance-relationship.md) — related
 - [Nurses aged over 35, with at least 10 working years, senior titles, head-nurse-or-above posts, male gender, monthly income of at least 10,000 CNY, high NM familiarity, and narrative nursing training experience scored higher on narrative competence](senior-experienced-male-higher-narrative-competence-china.md) — reports the opposite
-- Nationality was significantly associated with The Science dimension and monthly income with The Art dimension, but not with overall competency — related
+- [Teaching experience is negatively associated with all five self-reported competence dimensions, while sex and professional title show no significant associations](teaching-experience-negative-association-digital-competence.md) — reports the opposite

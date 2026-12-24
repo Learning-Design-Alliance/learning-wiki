@@ -51,3 +51,4 @@ Longitudinal SEM of the ELS:2002 sample; the study reports parent aspiration eff
 - [Parental aspiration/expectation for children's educational achievement has the strongest relationship with academic achievement among involvement components](parental-aspiration-expectation-strongest-relationship.md) — reports the opposite
 - [Non-linear (Goldilocks) effects of expectations and aspirations on outcomes are small and largely non-significant](goldilocks-effect-not-supported-expectations.md) — related
 - [Parental aspirations show weak, mostly non-significant links to achievement emotions once expectations are controlled](parental-aspirations-weak-emotion-effects.md) — a narrower finding that bears on this claim
+- [Interventions on teachers’ expectations have a small positive average effect on student achievement, with mixed results across studies](teacher-expectation-interventions-student-achievement-synthesis.md) — related

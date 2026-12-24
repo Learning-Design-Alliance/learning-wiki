@@ -59,9 +59,6 @@ Observational finding from the six-year tracking of CPS graduates in the classes
 - [Attainment indices vary sharply by race/ethnicity and gender: Black young men face a projected PAI of 12.6 percent versus 62.0 percent for Asian/Pacific Islander young women](cps-2019-attainment-indices-race-gender-disparities.md) — related
 - [Latinx two-year college students' spring-to-fall return rates declined most among race/ethnicity and gender groups in 2020](cps-2020-latinx-two-year-return-declines.md) — related
 - [CPS high school graduation rates show large gaps by race/ethnicity and gender, with young men graduating at lower rates than young women within every race/ethnicity group](cps-graduation-gaps-race-gender.md) — related
-- Gender disparities favouring men in publication rates are documented across countries, disciplines and time periods — related
 - [Scholarship impacts on first-year credits were significant across all analyzed subgroups, with subgroup differences not significant except gender](pbs-impacts-consistent-across-subgroups.md) — related
-- Women outperform men in first-year GPA, with no heterogeneous personality-trait effects by gender — related
 - [Women had significantly higher university-wide GPAs than men, with the gap reversing for first-year students](women-higher-university-gpa-level-gender-interaction.md) — related
 - [Nine of ten ISS project participants enrolled in a STEM faculty, compared to a 25% OECD average](iss-participants-stem-enrollment.md) — related
-- Men attained more years of education and were more likely to be college graduates than women in this 1960 U.S. high-school cohort followed to ages 68-72 — reports the opposite

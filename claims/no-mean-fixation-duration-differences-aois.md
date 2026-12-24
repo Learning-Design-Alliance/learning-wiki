@@ -56,7 +56,6 @@ Descriptive analysis of mean fixation duration per AOI in phase 1: "The mean fix
 - [Experts fixate on abnormalities faster and make more fixations than less proficient observers, while total fixation duration shows no significant expert-level differences](experts-fixate-faster-on-abnormalities.md) — related
 - [Fixation time rate and fixation number vary widely across AOIs in a video lecture, with 'Delivery&Licensing' highest and brand areas lowest](fixation-time-rate-varies-across-aois.md) — related
 - [The Symptoms area of interest is the most fixated zone across all medical cases in terms of fixation duration](symptoms-aoi-most-fixated-medical-cases.md) — related
-- Time to first fixation relates to success in some cases, with a different predictive area of interest in each case — related
 - [Cumulative time to first fixation within the answer area also differs across the five cognitive aids, favoring the SPA aid](time-to-first-fixation-differs-across-aids.md) — related
 - [Longer fixation on the Symptoms area does not reliably predict correct diagnosis, except in the final case](symptoms-fixation-not-reliable-performance-predictor.md) — related
 - [Mean number of eye jumps differs significantly across interest areas, with title, link and font size areas exceeding layout and font areas](aoi-saccade-count-differences.md) — related
@@ -65,3 +64,6 @@ Descriptive analysis of mean fixation duration per AOI in phase 1: "The mean fix
 - [Average saccade duration is significantly shorter and average saccade distance significantly shorter for method syntax LINQ queries](linq-method-syntax-shorter-saccades.md) — reports the opposite
 - [Visual attention differs significantly across areas of interest within the graphical alcohol intervention, with the most fixation and visit time on upper quadrants](eye-tracking-aoi-attention-differences-graphical-intervention.md) — related
 - [Upper quadrants of the graphical intervention attracted significantly longer fixation than lower quadrants, with the bottom text block among the least-fixated areas](upper-quadrants-longer-fixation-than-lower.md) — related
+- [Expert female collegiate basketball players make fewer fixations, with a shorter total fixation duration, before a three-point shot than general and novice players](expert-basketball-fewer-fixations-shorter-durations.md) — related
+- [With gaze-triggered word translation, non-native readers spend more total time fixating on the text, while each fixation is shorter on average](gaze-triggered-word-translation-lengthens-total-fixation-but-shortens-average-fixation.md) — related
+- [Teenagers' fixations are longer on nature-themed forest boards than on a forest-management board, though the boards also differ in layout](nature-themed-forest-boards-hold-longer-fixations-than-a-forest-management-board.md) — related

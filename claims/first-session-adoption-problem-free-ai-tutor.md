@@ -55,3 +55,4 @@ Participation analysis in the five-week field period: weekly completion of the 2
 - [Only 14.2% of students offered the course GPT-4 interface chose to use it](low-gpt4-adoption-rate-14-percent.md) — related
 - [Only a minority of adult learners voluntarily adopt optional tutors, with 14.81% using them at least once](low-voluntary-tutor-adult-adoption-rate.md) — related
 - [Attrition was high between screening and group assignment but quite low once participants began the 8-week intervention](remote-intervention-attrition-pattern.md) — related
+- [When use of a course-specific chatbot was voluntary, every sport science student who opted in tried it, but 46% used it only once and the median was two sessions over six weeks](voluntary-course-chatbot-low-repeat-use.md) — related

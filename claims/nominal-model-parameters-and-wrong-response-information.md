@@ -44,7 +44,7 @@ Analytical methods contribution of the paper: its statistical methods provide "e
 > "Statistical methods based on the model provide 1) estimation of two item parameters for each response alternative of each multiple choice item and 2) recovery of information from “wrong” responses when estimating latent ability."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: abstract only
 
 ## Related Claims
 - [Multiple category scoring is substantially more precise than dichotomous scoring for subjects of less than median ability, and about equally precise above the median](multiple-scoring-more-precise-below-median-ability.md) — related

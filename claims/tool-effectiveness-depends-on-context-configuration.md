@@ -9,7 +9,7 @@ generated:
   at: 2026-09-25
 evidence_strength: weak
 newest_evidence: 1999
-source_checked: 2026-11-05
+source_checked: 2026-12-23
 sources:
   - id: gilbert-1999
     resource: "https://eric.ed.gov/?id=ED436153"
@@ -33,7 +33,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · theoretical `r2`–`r3` · `q2`
-> **Currency** · newest study 1999 · checked against its sources 2026-11-05 (automated, 2 of 2 entries) · not reviewed by a person
+> **Currency** · newest study 1999 · checked against its sources 2026-12-23 (automated, 2 of 2 entries) · not reviewed by a person
 > **Evidence quality** · No study behind this claim is a peer-reviewed article with a DOI: it rests on an ERIC document (a report, conference paper or thesis). It is kept because 6 design pages cite it; treat it as a lead to check, not an established finding.
 
 ## Subclaims
@@ -70,9 +70,6 @@ The paper cites prior Logo research (Jonassen & Reeves, 1996; Pea, Kurland, & Ha
 
 - [An innovation foreign to the rest of its system may be rejected; lasting change needs a coordinated bundle of innovations.](isolated-innovations-are-rejected-by-the-system-they-enter.md) — the general claim this finding bears on, with the studies behind it
 - [Salomon distinguishes effects with the computer (system performance) from effects of the computer (cognitive residue on the solo performer)](effects-with-versus-effects-of-computer.md) — related
-- Salomon and Perkins distinguish learning with a tool from learning of a tool, with tools triggering cognitive transformations — related
 - [Mead holds that the process of acquiring changes the thing acquired, making change of subject matter the rule](acquiring-changes-the-thing-acquired.md) — related
-- Computer-led exploration set the decision boundary for what counted as an interaction, shaping which events became detectable and how interpretation proceeded — a narrower finding that bears on this claim
 - [Predictive performance of sensor configurations does not change monotonically with the number of sensing streams; preferred configuration depends on target metric and sensing cost](sensor-stream-performance-non-monotonic.md) — related
 - [A medium feature's affordance does not guarantee its actual cognitive effects: LOGO instruction designed to enhance conditional reasoning may not do so](affordance-does-not-guarantee-cognitive-effect.md) — related
-- Numbers of computers per class differed between schools but not between school types — a narrower finding that bears on this claim

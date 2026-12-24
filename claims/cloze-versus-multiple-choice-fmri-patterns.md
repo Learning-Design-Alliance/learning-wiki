@@ -47,4 +47,3 @@ Second PLS pattern from the mental-search fMRI analysis (p < 0.003 threshold). T
 ## Related Claims
 - [Children's spelling test performance declines as the cognitive load of the assessment method increases, with accuracy greatest in multiple-choice, then cloze dictation, then proofreading](assessment-method-cognitive-load-performance-decline.md) — related
 - [During mental search, proofreading preferentially engages dorsal frontoparietal working-memory and attention regions, whereas cloze dictation and multiple choice engage semantic-processing and memory-recognition regions](proofreading-fmri-working-memory-activation.md) — related
-- During the overt spelling phase, all three assessment methods activated a common brain pattern — related

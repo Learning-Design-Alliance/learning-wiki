@@ -45,6 +45,5 @@ Conversation analysis of stage two group discussions among primary five students
 
 
 ## Related Claims
-- Math and science are well-structured domains whose formal tasks make them favorable application areas for AIED technology — a broader claim this one bears on
 - [Children develop and demonstrate task-specific strategies through peer interaction, including instructing others and explaining why strategies work](task-specific-strategies-scaffolded-peer-interaction.md) — related
 - [Students successfully transformed mathematical area formulas into computational representations using blockly components](students-transform-area-formulas-blockly.md) — related

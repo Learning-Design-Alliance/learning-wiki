@@ -44,7 +44,7 @@ Scoping review of 49 peer-reviewed studies on TBL in clinical disciplines; the r
 > "Most of the studies (n = 44, 90%) described the implementation of a modified version of TBL in which one or more TBL steps were missing, and one study had undefined protocol for the implementation."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The article contradicts itself on the 34 satisfaction studies: the results say 21 had a comparator and 13 had none, the discussion says more than half had no comparator.
 
 ## Related Claims
 - [Student perceptions of pre-clinical TBL are generally favourable, but peer feedback is sometimes met with hesitation](tbl-student-perceptions-favourable-peer-feedback-hesitation.md) — related

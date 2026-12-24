@@ -10,10 +10,10 @@ generated:
 evidence_strength: moderate
 newest_evidence: 2025
 sources:
-  - id: alicia-s-2025
+  - id: fang-et-al-2025
     resource: "https://doi.org/10.2196/78363"
-    title: "Alicia S, Tiffany L, Tehmina G, Cameron P, Yudong F, Ligang F, Xue L. (2025). Impact of Learner Autonomy on the Performance in Voluntary Online Cardiac Auscultation Courses: Prospective Self-Controlled Study. JMIR Medical Education. https://doi.org/10.2196/78363"
-    author: Alicia S, Tiffany L, Tehmina G, Cameron P, Yudong F, Ligang F, Xue L.
+    title: "Fang, Y., Fang, L., & Lin, X. (2025). Impact of Learner Autonomy on the Performance in Voluntary Online Cardiac Auscultation Courses: Prospective Self-Controlled Study. JMIR Medical Education. https://doi.org/10.2196/78363"
+    author: "Fang, Y., Fang, L., & Lin, X."
     q: 3
     i: "?"
     kind: associational
@@ -27,13 +27,13 @@ sources:
 > **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i?` Completion of all sessions was rare in the voluntary course. [→ Alicia S 2025](#alicia-s-2025)
+`q3 i?` Completion of all sessions was rare in the voluntary course. [→ Fang et al. 2025](#fang-et-al-2025)
 
 ## Evidence
 
-### Alicia S 2025
+### Fang et al. 2025
 
-Alicia S, Tiffany L, Tehmina G, Cameron P, Yudong F, Ligang F, Xue L. (2025). Impact of Learner Autonomy on the Performance in Voluntary Online Cardiac Auscultation Courses: Prospective Self-Controlled Study. JMIR Medical Education. https://doi.org/10.2196/78363
+Fang, Y., Fang, L., & Lin, X. (2025). Impact of Learner Autonomy on the Performance in Voluntary Online Cardiac Auscultation Courses: Prospective Self-Controlled Study. JMIR Medical Education. https://doi.org/10.2196/78363
 
 `q3 · i?` · `associational · r2`
 
@@ -55,9 +55,8 @@ Descriptive participation statistics from the results overview of 199 registrant
 - [Healthcare MOOCs reach massive, multinational audiences but suffer very high dropout rates, several exceeding 90%](mooc-healthcare-massive-audience-high-dropout.md) — related
 - [The G-SS program as scheduled was not feasible: student responsiveness reached 23% against an a priori 83% target](gss-responsiveness-below-target-not-feasible.md) — related
 - [Attendance at R@W group sessions was high for sessions 1 to 3 but lower for the final session](raw-group-session-attendance-pattern.md) — related
-- A six-day online astronomy class with quiz-based certification attracted 475 registrations during Covid times — reports the opposite
-- A six-day online astronomy course for school teachers and interested students drew 475 registrations, with certificates awarded to participants scoring above a threshold quiz mark — related
 - [Virtual training events reach more participants more equitably than in-person events, but attendance is typically only 50% of registrations](virtual-training-broader-reach-lower-attendance.md) — related
 - [MOOCs suffer notoriously low completion rates, while regional MOOC providers attract more diverse underrepresented groups through native-language, culturally familiar instruction](mooc-low-completion-regional-providers-diversity.md) — a broader claim this one bears on
 - [Students sustained video watching across the six weeks but sharply reduced online exercise completion after the second week](mbfl-participation-videos-vs-exercises.md) — a narrower finding that bears on this claim
 - [Only 51% of treated underperforming students completed at least four of the seven self-reflection assignments, with dropout increasing gradually over the intervention period](self-reflection-assignment-dropout-51-percent-compliance.md) — related
+- [Students in an optional online wellbeing programme report using videos and quizzes far more than experiential exercises or live sessions](wellbeing-programme-videos-quizzes-used-more-than-exercises-live-sessions.md) — related

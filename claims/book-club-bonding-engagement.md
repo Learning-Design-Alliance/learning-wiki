@@ -50,4 +50,3 @@ Descriptive Likert survey results from the same 12-responder cohort: "bonding wi
 - [Peer engagement and collaboration were near-universal in PBL-STH sessions, versus 35% active contributors in traditional sessions](pbl-sth-peer-engagement-collaboration.md) — related
 - [Structured observations showed students were frequently engaged in on-task behaviors during circle meetings](structured-observations-engagement-on-task.md) — related
 - [Most intern participants agreed the virtual book club showed the importance of professional development and prompted reflection on their own development](book-club-survey-pd-importance-reflection.md) — related
-- Two thirds of participants wanted additional book clubs during residency, but fewer than half planned to read another professional development book within 12 months — related

@@ -49,3 +49,4 @@ Independent samples t-test on a 15-item multiple-choice Academic Achievement Tes
 - [Immersive VR instruction produces significantly higher creative thinking disposition than non-VR instruction in 11th-grade chemistry students](vr-raises-creative-thinking-disposition-chemistry.md) — related
 - [High-immersion VR produced significantly higher enjoyment than video instruction, with a medium effect size](vr-higher-enjoyment-than-video.md) — related
 - [Short-term knowledge gains after VR-based emergency training with automated feedback were comparable to those after a video seminar](vr-shortterm-gains-comparable-video.md) — reports the opposite
+- [In a randomized trial of CNC milling instruction, immersive VR produced the highest multiple-choice scores, significantly higher than PowerPoint in all analyses and higher than live demonstration only in the main analysis](vr-highest-mc-scores-cnc-instruction.md) — related

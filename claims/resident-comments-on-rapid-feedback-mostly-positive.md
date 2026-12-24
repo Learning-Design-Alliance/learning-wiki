@@ -46,5 +46,4 @@ Tally of additional free-text resident comments, coded as positive or negative. 
 
 ## Related Claims
 - [Residents' proposed changes from rapid student feedback fall into two themes: session content and personal teaching style](proposed-teaching-changes-content-and-style-themes.md) — related
-- GPT4-coded sentiment of students' open-ended general feedback about the intervention was overwhelmingly positive — related
 - [PGY-2 residents receiving rapid student feedback rate the process highly, with 94% rating it very helpful](residents-rate-rapid-student-feedback-very-helpful.md) — related

@@ -44,4 +44,3 @@ Mann–Whitney U analyses of four prior-contact types (family, friend, classmate
 
 ## Related Claims
 - [Students with a connection to disability hold more positive attitudes than students without one, differing significantly in normalised life and professional environment](disability-connection-linked-more-positive-attitudes.md) — related
-- Only children scored higher than pupils with siblings in the behavioural dimension after the intervention, interpreted cautiously — related

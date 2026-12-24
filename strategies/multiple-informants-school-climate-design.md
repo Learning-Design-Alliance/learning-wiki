@@ -43,6 +43,7 @@ Because most school climate measures target student respondents and self-report 
 ## Related Strategies
 
 - [Use multi-informant or observational measures of teacher behavior in future rGE research](multi-informant-teacher-behavior-measures.md)
+- [Use multiple informants (teacher ratings and peer assessments) alongside self-report to triangulate social skills measurement and reduce self-report bias](multiple-informants-triangulate-social-skills-measurement.md)
 
 ## Examples
 -

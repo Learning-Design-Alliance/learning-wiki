@@ -47,7 +47,7 @@ Mixed effects modeling of composite scores in the 75-child intervention; the wor
 ## Related Claims
 - [Children's L2 translation and free recall scores were higher for concrete than abstract nouns across experiments](concrete-advantage-l2-vocabulary-children.md) — a broader claim this one bears on
 - [Gesture enrichment specifically aided translation of abstract words in Experiment 1, but this word-type specificity did not replicate in Experiment 2](gesture-benefit-abstract-word-specificity-mixed.md) — related
-- [Both gesture and picture enrichment enhanced children's test performance compared with non-enriched learning, with benefits persisting up to 6 months for concrete and abstract words](enrichment-benefits-persist-six-months.md) — related
+- [Gesture enrichment enhanced children's vocabulary test performance compared with non-enriched learning for up to 6 months, and picture enrichment did not differ from gesture enrichment](enrichment-benefits-persist-six-months.md) — related
 - [Picture and gesture enrichment benefit children's learning of both concrete and abstract L2 words](enrichment-benefits-abstract-and-concrete-words.md) — related
 - [Children's age did not moderate gesture enrichment benefits on vocabulary test performance in Experiment 1](age-does-not-moderate-gesture-enrichment.md) — related
 - [Eighth graders show significant vocabulary decline from 3 days to 2 months post-learning, which sixth graders do not](grade-by-time-decay-eighth-graders-only.md) — related

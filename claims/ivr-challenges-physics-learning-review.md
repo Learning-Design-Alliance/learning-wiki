@@ -27,7 +27,7 @@ sources:
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Across the 34 included studies, the review codes five recurrent disadvantage themes for IVR in physics learning: discomfort, unreliable interaction, orchestration issues, high costs, and significant extraneous cognitive load. [→ Vidak 2026](#vidak-2026)
+`q2 i?` From the 23 empirical articles among its 34 included studies, the review codes five recurrent disadvantage themes for IVR in physics learning: discomfort, unreliable interaction, orchestration issues, high costs, and significant extraneous cognitive load. [→ Vidak 2026](#vidak-2026)
 
 ## Evidence
 
@@ -49,4 +49,5 @@ The review's thematic analysis of findings sections, coding each sentence's vale
 - [Computer-based simulation and immersive VR platforms differ in their primary limitations: feedback timeliness versus physiological discomfort](vs-platform-specific-limitations.md) — a narrower finding that bears on this claim
 - [VR use in anatomy learning can cause adverse effects and disorientation for some learners](vr-anatomy-adverse-effects-cybersickness.md) — a narrower finding that bears on this claim
 - [Most participants found first VR engagement exciting and easy to use, though a minority reported discomfort and initial difficulty](vtracs-excitement-with-minority-adverse-experiences.md) — a narrower finding that bears on this claim
-- [IVR supports physics learning through complementary visualizations, optimized cognitive load, haptic learning, time savings, and collaborative inquiry](ivr-opportunities-physics-learning-review.md) — related
+- [IVR can support physics learning through complementary visualizations, optimized cognitive load, haptic learning, time savings, and collaborative inquiry, according to a thematic review](ivr-opportunities-physics-learning-review.md) — related
+- [A minority of pupils permanently discontinued headset use because of discomfort in IVR lessons](ivr-discomfort-discontinuation.md) — a narrower finding that bears on this claim

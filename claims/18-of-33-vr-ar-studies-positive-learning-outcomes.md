@@ -48,4 +48,4 @@ Systematic review synthesizing 33 articles identified via Scopus and Web of Scie
 - [VR and AR interventions in higher education science programs span the academic crossing, from introductory courses to advanced laboratory work](vr-ar-applied-across-academic-stages.md) — related
 - [Most reviewed immersive learning experiences used VR (57.1%), with AR next (33.3%) and MR rare (4.8%), concentrated in STEM fields](ile-review-vr-dominant-stem.md) — related
 - [Integrating virtual reality and gamification increased students' learning outcomes, motivation, engagement, and self-efficacy](gamified-vr-increased-learning-outcomes-motivation-engagement-self-efficacy.md) — related
-- [The study's results demonstrated a positive impact of using virtual laboratories in the study of biological disciplines](virtual-labs-positive-impact-biology-study.md) — a narrower finding that bears on this claim
+- [University biology students assigned to virtual laboratories were rated higher on three research skills, but not on teamwork, than students in traditional laboratories](virtual-labs-positive-impact-biology-study.md) — a narrower finding that bears on this claim

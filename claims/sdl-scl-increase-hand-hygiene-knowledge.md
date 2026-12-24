@@ -48,4 +48,4 @@ Quasi-experimental pre-post study of 285 fifth-year medical students (143 SDL, 1
 - [Both SDL and SCL significantly improve biomedical waste management knowledge, with no significant between-group difference](bmwm-improves-both-methods-no-group-difference.md) — related
 - [Poor hand hygiene knowledge levels decrease substantially after both active training methods](poor-hh-knowledge-levels-decrease-after-training.md) — related
 - [SDL produces significantly higher post-test hand hygiene scores than SCL among medical students](sdl-higher-post-test-hand-hygiene-scores.md) — related
-- [Hybrid simulation with role-playing improves hand hygiene compliance and PPE use in medication administration among nursing students](hybrid-simulation-improves-hand-hygiene-and-ppe-nursing.md) — related
+- [Among nursing students, hand hygiene compliance and PPE use in medication administration rose between the first and second hybrid simulation sessions with role-playing, in one uncontrolled pre-post study](hybrid-simulation-improves-hand-hygiene-and-ppe-nursing.md) — related

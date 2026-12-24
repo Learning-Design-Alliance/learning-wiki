@@ -67,5 +67,5 @@ First-session results from the same between-subjects experiment (54 participants
 ## Related Claims
 - [After both groups had viewed the video, the performance difference between groups was no longer statistically significant after multiple-testing correction](no-between-group-difference-after-both-view-video.md) — related
 - [VR and PC groups showed no significant differences in analogy, logical thinking, or creative thinking tests](vr-no-difference-analogy-logic-creative.md) — related
-- [Within this study's scope, VR without prior knowledge did not show automatic benefits for novice learners; baseline familiarity was equivalent across groups](vr-not-automatically-beneficial-novices.md) — a broader claim this one bears on
+- [Novices learning unfamiliar Mars content by VR video did no better than PC learners on any of four tests, and did worse on memory after a second viewing](vr-not-automatically-beneficial-novices.md) — a broader claim this one bears on
 - [PC-based passive viewing yielded higher word recall than embodied VR assembly training in school-aged children](pc-beats-vr-word-recall-children.md) — related

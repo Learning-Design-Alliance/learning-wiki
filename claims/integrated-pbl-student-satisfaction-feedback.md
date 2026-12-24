@@ -60,10 +60,7 @@ Self-report online Likert questionnaires (5-point, Cronbach alpha 0.856 and 0.85
 - [Students credited CST with improving information synthesis, logical thinking and independent problem-solving](cst-thinking-abilities-survey.md) — related
 - [Majority of SPOC&TBL students reported the model improved motivation, self-directed learning, teamwork, communication and clinical thinking](spoc-tbl-students-report-eight-ability-gains.md) — related
 - [Students in the PBL cohorts reported improved logical thinking, self-expression, independent problem-solving, enriched knowledge structure and enhanced teamwork in the teaching-evaluation questionnaire](pbl-questionnaire-ability-improvements-immunochemistry.md) — related
-- 71% of surveyed students expressed a favorable perception of the CBL model in terms of competency development and problem-solving ability — related
 - [Experimental-group students reported improved efficiency, reduced stress and stronger engagement with the integrated model](mcd-pbl-student-feedback-benefits.md) — related
 - [More flipped-classroom students self-reported improved communication skills and clinical thinking, but not knowledge acquisition, presentations, or scientific thinking](flipped-classroom-communication-clinical-thinking-selfreport.md) — related
-- Teachers express support for improved PBL, with over 83.3% reporting improved clinical teaching quality and student autonomous learning — related
-- Residents report generally positive perceptions of improved PBL, especially theoretical understanding and clinical skills — related
-- [Most inverted classroom students reported increased learning motivation, better content understanding, and improved self-learning and problem-solving abilities](inverted-classroom-improves-motivation-self-learning.md) — related
 - [BOPPPS-PBL students reported better course experience on problem-solving, analytic skills, teamwork and motivation](boppps-pbl-course-experience-gains.md) — related
+- Students in the experimental groups reported generally positive perceptions of the integrated model, with collaboration (83%) and motivation (80%) highest and research skills (70%) most variable. — related

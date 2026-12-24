@@ -17,7 +17,7 @@ sources:
 # Four-day teacher training course developing teachers' own abilities to design physically active math lessons
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 design), `q1` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · no claims cited
 
 ## Description
 A professional-development recipe for classroom movement integration: intervention teachers attended a 4-day mandatory course on integrating active math into the Danish mathematics curriculum, focused on 'developing the teacher's own abilities to design active math lessons and thus their own pedagogical skills and knowledge rather than handing out a complete manual'. The course presented the Activity-wheel, The Creative Platform and LifeKinetics, and prompted internet-based intra-school forums where teachers shared activities and experiences.
@@ -38,7 +38,6 @@ A professional-development recipe for classroom movement integration: interventi
 
 ## Claims
 
-- [Connecting abstract math content to concrete bodily experience is expected to optimize comprehension and memory, and breaking up cognitive load is expected to limit working memory overload](../claims/bodily-experience-math-comprehension-rationale.md) [+W]
 
 ## Related Strategies
 

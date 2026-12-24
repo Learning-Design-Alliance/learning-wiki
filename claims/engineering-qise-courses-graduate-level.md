@@ -46,6 +46,5 @@ Analysis of course levels (Fig. 1) found engineering quantum courses mostly at t
 
 
 ## Related Claims
-- Electrical and Computer Engineering offers the most quantum and QISE coursework among engineering subdisciplines — related
 - [Undergraduate and graduate introductory QISE courses differ significantly in coverage only for three closely related advanced topics (Shannon entropy, von Neumann entropy, density matrices/mixed states), with graduate courses covering them more](graduate-courses-more-entropy-density-matrices.md) — related
 - [Minority Serving Institutions show the same institutional-type pattern, with quantum and QISE courses concentrated at masters and PhD-granting MSIs](msi-quantum-course-availability-pattern.md) — related

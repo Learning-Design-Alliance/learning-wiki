@@ -69,5 +69,3 @@ Same interview study, androgyny conceptions: "Most students (17/26) defined andr
 - [Students’ gender appraisal discrepancies relate to belonging through feeling not personally known by physics peers and through pressure to alter gender expression to fit in](discrepancies-belonging-not-known-pressure-to-fit-in.md) — related
 - [Many physics students held nuanced gender conceptions: 17/26 articulated understandings beyond stereotypes, 20/26 saw masculinity and femininity as not mutually exclusive, and 15/26 expressed understanding of fluidity](nuanced-nonexclusive-gender-conceptions.md) — related
 - [Students' self-appraised femininity, masculinity, and androgyny vary substantially within gender identity groups and do not simply align with binary gender identity](self-appraisal-variation-within-gender-physics.md) — related
-- Positive androgyny discrepancies occur across all gender groups, strongest among students in smaller-sample gender identity groups — related
-- At baseline, teachers in the training groups showed lower agreement with masculine-norm and violence-tolerance statements than control teachers — related

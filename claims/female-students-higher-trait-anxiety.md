@@ -53,11 +53,12 @@ Mixed-effects regression on trait anxiety in the study sample; gender was the on
 - [Female participants significantly outperformed male participants in total scores, specimen preparation, and microscopic examination](sex-differences-competency-hainan.md) — related
 - [Female Ukrainian medical students reported significantly higher anxiety, stress, and PTSD symptoms than male students during the war](gender-disparity-war-mental-health-medical-students.md) — related
 - [Female students and students with high trait-anxiety report higher state-anxiety across simulation teaching sessions](female-and-high-trait-anxiety-higher-state-anxiety.md) — related
-- Women outperform men in first-year GPA, with no heterogeneous personality-trait effects by gender — related
-- No significant gender differences in self-efficacy, optimism, resilience, perceived stress or GPA among medical undergraduates — related
 - [The test anxiety interventions did not change end-of-course self-declared trait anxiety](test-anxiety-intervention-no-trait-anxiety-change.md) — related
 - [Women report higher trait test anxiety than men at the start of an introductory biology course](women-report-higher-trait-test-anxiety-than-men-intro-biology.md) — possibly the same claim (merge candidate)
 - [Male students reported higher self-efficacy than female students in both Studies 2 and 3, and self-efficacy mediated the gender effect on learning in Study 3](gender-self-efficacy-difference-mediation.md) — related
 - [Women reported lower self-efficacy and higher test anxiety than men in an active-learning introductory physics course](women-lower-self-efficacy-higher-test-anxiety.md) — related
 - [Female medical students report higher Year-1 stress perception than male students](female-students-higher-year1-stress.md) — related
 - [Satisfaction with the VR experience differed significantly by gender, with female students reporting higher satisfaction than male students](vr360-satisfaction-gender-difference.md) — related
+- [Trait test anxiety is negatively associated with final course grade and first exam performance in introductory biology and chemistry courses](trait-test-anxiety-negatively-predicts-stem-course-performance.md) — related
+- [Female students report higher AI anxiety, while higher income, following AI news and supporting AI courses are associated with lower AI anxiety](predictors-of-ai-anxiety-first-aid-students.md) — related
+- [Women report higher test anxiety than men among undergraduates taking part in a serious-game study, a group difference not tied to the game](undergraduate-women-report-higher-test-anxiety-serious-game-study.md) — related

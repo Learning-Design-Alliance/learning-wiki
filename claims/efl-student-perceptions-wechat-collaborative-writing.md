@@ -73,3 +73,4 @@ Same interview study, coded themes on learning experience: "Most students expres
 - [Interviews reveal ESL learners valued ASR for bypassing orthography and grammar concerns, pronunciation practice, self-efficacy, and user-friendly voice commands](interviews-asr-ease-and-speaking-benefits.md) — related
 - [EFL learners who used Padlet in group work held positive perceptions of it as a collaborative learning tool](efl-learners-positive-perceptions-padlet-collaboration.md) — related
 - [More than 60% of ChatGPT-feedback students reported positive social engagement in English academic writing](chatgpt-positive-social-engagement-efl-writing.md) — related
+- [A WeChat-supported flipped class scored higher on a post-test of oral idiom use than a lecture-based class of Chinese undergraduate EFL learners (d = 1.96), but it also started ahead (d = 0.54)](flipped-classroom-higher-idiom-posttest-china.md) — related

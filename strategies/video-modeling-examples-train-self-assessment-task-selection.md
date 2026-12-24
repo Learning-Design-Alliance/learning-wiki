@@ -40,7 +40,7 @@ Before independent task selection, students observe video models who perform a p
 
 ## Claims
 
-- [The design of video modeling examples strongly affects training success: screen-recording examples were ineffective while writing-out examples were effective](../claims/modeling-example-design-affects-training-success.md) [~W]
+- [Screen-recording video modeling examples were ineffective for training self-regulated learning skills, and redesigning them so the model writes out each step made them more effective](../claims/modeling-example-design-affects-training-success.md) [~W]
 - [Task-selection skills trained with video modeling examples in biology transfer to task selection in a different domain (math)](../claims/task-selection-skills-transfer-across-domains.md) [+W]
 - [Video modeling training of self-assessment and task-selection skills improves secondary students' problem-solving performance after a self-regulated learning phase](../claims/video-modeling-srl-training-improves-posttest-performance.md) [+W]
 - [Heuristic task-selection training is not more effective for transfer than algorithmic training](../claims/heuristic-not-superior-to-algorithmic-transfer.md) [~W]

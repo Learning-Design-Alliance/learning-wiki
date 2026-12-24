@@ -42,11 +42,11 @@ Phase-I procedure completion time in the same blinded randomized trial: the VR g
 > "In phase-I, participants in the VR group completed the procedure an average of 147 seconds faster than SG group, which was statistically significant (VR: 615 sec, SG: 762 sec, p = 0.002)."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Table 4 prints the mean checklist steps as VR 1.5 (63%) and SG 3.8 (25%); the two counts look swapped. The abstract calls the knowledge-of-instruments improvement significant (p,0.01) while Table 6 gives p = 0.03 and says it failed to reach significance.
 
 ## Related Claims
-- [VR trainees showed a larger knowledge-of-instruments improvement between phases, which the article reports inconsistently](knowledge-instruments-improvement-mixed-reporting.md) — related
-- [VR-trained novices again scored significantly higher than standard-guide trainees in phase-II evaluation two weeks after training](vr-advantage-persists-phase2.md) — related
+- [VR trainees' larger knowledge-of-instruments improvement between phases did not reach significance after Bonferroni correction](knowledge-instruments-improvement-mixed-reporting.md) — related
+- [VR-trained novices again scored significantly higher than standard-guide trainees in the phase-II evaluation two weeks later, after both groups repeated their training](vr-advantage-persists-phase2.md) — related
 - [A single VR training session before a tibial nailing synthetic-bone exercise significantly reduces completion time (about 5 minutes faster, P=.007)](vr-pretraining-faster-tibia-nailing.md) — related
 - [VR-trained novices scored significantly higher than standard-guide trainees in all Global Assessment categories for a simulated tibial IMN procedure](vr-higher-global-assessment-scores-phase1.md) — related
 - [VR-trained novices completed a significantly higher percentage of procedure-specific checklist steps correctly than standard-guide trainees](vr-more-checklist-steps-correct-phase1.md) — related

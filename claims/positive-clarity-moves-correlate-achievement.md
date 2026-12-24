@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Each positive clarity move (keys, links, framing, focusing, examples) correlates positively with every concept achievement measure
-description: Each positive clarity move (keys, links, framing, focusing, examples) correlates positively with every concept achievement measure
+title: "The more positive clarity moves (keys, links, framing, focusing, examples) students perceived in a lesson, the higher their scores on nearly every concept achievement measure"
+description: "The more positive clarity moves (keys, links, framing, focusing, examples) students perceived in a lesson, the higher their scores on nearly every concept achievement measure"
 id: positive-clarity-moves-correlate-achievement
 status: review
 generated:
@@ -28,7 +28,7 @@ sources:
     rigour: 2
 ---
 
-# Each positive clarity move (keys, links, framing, focusing, examples) correlates positively with every concept achievement measure
+# The more positive clarity moves (keys, links, framing, focusing, examples) students perceived in a lesson, the higher their scores on nearly every concept achievement measure
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r1`–`r2` · `q3`
@@ -36,7 +36,7 @@ sources:
 > **Evidence quality** · No study behind this claim is a peer-reviewed article with a DOI: it rests on an ERIC document (a report, conference paper or thesis). It is kept because 2 design pages cite it; treat it as a lead to check, not an established finding.
 
 ## Subclaims
-`q3 i?` Keys, links, frames, focusing moves, and examples each had positive significant correlations with application achievement (e.g., keys r(57)=.58). [→ Snyder 1991](#snyder-1991)
+`q3 i?` The numbers of keys, links, frames, focusing moves, and examples students perceived each had positive significant correlations with application achievement (e.g., keys r(57)=.58). [→ Snyder 1991](#snyder-1991)
 `q3 i?` The same moves correlated positively with definition achievement (e.g., keys r(57)=.53). [→ Snyder 1991 (2)](#snyder-1991-2)
 
 ## Evidence
@@ -62,12 +62,12 @@ Correlational analysis for the definition measure. The article reports positive 
 > "Student achievement on the definition section of the concept test had a positive significant relationship to the inclusion of keys (r(57)=.53,p.001), links (r(57)=.35,p.0l), frames (x(57)=.251p.05), focusing moves (K(57)=.33,pc.Ol), and examples (r(57)=.351p<.0l)"
 
 ## Discussion
+Problems in the article itself, found on checking this page against it: Printed shares of variance cannot be right: the application section's three effects sum to 140% (52%, 47%, 41%), and the printed F ratios imply much smaller shares (about 24-44% partial eta squared); the F tests themselves are usable.
 
 ## Related Claims
 
 - [A clear variable coordinate lesson produced higher achievement than an unclear lesson with the same concept structure on all five measures](clear-variable-coordinate-beats-unclear.md) — the general claim this finding bears on, with the studies behind it
-- [Clarity and concept structure interact for defining and applying concepts, each accounting for about 40-44% of variance](clarity-concept-structure-interaction.md) — related
-- [Instructional clarity is a significant main effect on concept achievement, accounting for roughly half of score variance across measures](instructional-clarity-main-effect-concept-achievement.md) — related
+- [Clarity and concept structure interact for defining and applying concepts, with the interaction reported to account for 41-44% of score variance](clarity-concept-structure-interaction.md) — related
+- [Instructional clarity has a significant main effect on concept achievement, reported by the authors to account for roughly half of score variance across measures](instructional-clarity-main-effect-concept-achievement.md) — related
 - [Students accurately perceive differences between clear and unclear lessons regardless of concept structure](students-perceive-lesson-clarity.md) — related
-- Clarity, task orientation, time on task, criterion-material learning, and structuring correlate positively with learning — a broader claim this one bears on
 - [University students most often named teaching practices focused on interaction and relationships and on clarity as the best they had experienced](students-prefer-clarity-and-interaction-practices.md) — related

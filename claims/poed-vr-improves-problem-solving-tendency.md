@@ -49,9 +49,10 @@ One-way ANCOVA on a 5-point Likert problem-solving tendency questionnaire adapte
 - [Problem Solving](../learner-variables/problem-solving.md) — outcome: instruction changes it
 
 ## Related Claims
-- [The POED-based VR approach improved eighth graders' chemistry learning achievement more than the POEE-based VR approach](poed-vr-better-chemistry-achievement-than-poee.md) — related
+- [Eighth graders in a class using POED-based VR scored higher on a chemistry achievement test than a class using POEE-based VR](poed-vr-better-chemistry-achievement-than-poee.md) — related
 - [The POED-based VR approach improved students' metacognition tendency more than the POEE-based VR approach](poed-vr-improves-metacognition-tendency.md) — related
-- [POED diagnostic feedback led students to read supplementary materials after incorrect answers and then answer correctly, while POEE students repeated errors](poed-diagnostic-feedback-drives-supplementary-material-use.md) — related
+- [Students given POED two-tier diagnostic feedback read supplementary materials after incorrect answers and then answered correctly, while POEE students tended to retry and repeat errors](poed-diagnostic-feedback-drives-supplementary-material-use.md) — related
 - [AI applications contributed to STEM students' higher-order thinking, including problem-solving, computational thinking, and self-regulated learning](ai-stem-higher-order-thinking-effects.md) — related
 - [Students using GCLA rated their higher-order thinking skills—critical thinking, problem-solving, and creativity—higher than students using traditional ChatGPT](gcla-improves-hots.md) — related
 - [Both robot-based groups showed stronger problem-solving tendency than the traditional instruction group](gaier-stronger-problem-solving-tendency.md) — related
+- [Nursing students using graphic organizers within VR case-based learning had higher learning achievement and problem-solving tendency than a class using the same VR model without them](graphic-organizers-vr-case-learning-nursing-achievement-problem-solving-tendency.md) — related

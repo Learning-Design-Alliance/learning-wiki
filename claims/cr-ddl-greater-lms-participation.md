@@ -44,7 +44,7 @@ LMS-derived behavioural indicators (logins per week, time on content pages, foru
 
 
 ## Related Claims
-- [CR-DDL courses showed a larger increase in total engagement than standard LMS-based courses over the semester](cr-ddl-larger-total-engagement-gain.md) — related
+- [Self-reported total engagement rose more in CR-DDL courses than in standard LMS-based courses over the semester, in a non-randomised comparison](cr-ddl-larger-total-engagement-gain.md) — related
 - [Corpus-based DDL shows large effects on L2 learning outcomes in meta-analytic evidence](ddl-meta-analysis-large-effects.md) — related
 - [CR-DDL participation was associated with a 3.41-point higher final course score after adjustment](cr-ddl-higher-final-course-score.md) — related
 - [Lower-SES students in CR-DDL courses showed larger descriptive engagement gains, but effect modification is unverified (exploratory)](cr-ddl-lower-ses-engagement-gains-exploratory.md) — related

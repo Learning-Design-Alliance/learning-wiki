@@ -64,7 +64,6 @@ Observation of the subsequent quadrilateral presentation to five children. The a
 
 
 ## Related Claims
-- After the IDEAS academy, both studied teachers' classrooms moved toward more student-centered methods, with inquiry and collaborative learning emerging — related
 - [Developing curricular design knowledge enables small-scale responsive adaptations within a structured curriculum](curricular-knowledge-enables-responsive-instructional-moves.md) — related
 - [In one qualitative single-case study, a teacher's awareness of why a learning object must be treated in accordance with variation theory and embodiment seemed to help her direct children's learning more constructively](variation-embodiment-awareness-promotes-constructive-teaching-montessori.md) — possibly the same claim (merge candidate)
 - [Within their jurisdiction, teachers describe a four-step escalation ladder: teach the whole class, watch and take note, talk one-on-one, and refer](teacher-intervention-escalation-ladder.md) — related

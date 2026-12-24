@@ -45,6 +45,5 @@ Nationwide online survey of senior surgeons (267 complete datasets, 12% response
 
 
 ## Related Claims
-- Most Swiss teaching hospitals provide self-training sites and in-house laparoscopy courses, with high-fidelity trainers in a minority — related
 - [Advanced VR and AR/MR simulators were concentrated almost exclusively at university hospitals and publicly owned clinics](vr-ar-simulators-concentrated-university-public.md) — related
 - [Structured laparoscopic training curricula and assessments are rare despite wide simulator availability, and self-training sites are used infrequently](simulation-access-utilization-gap-switzerland.md) — related

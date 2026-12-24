@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Project-based IBL with the INTe-L strategy produced significantly higher post-test scores than instructivist teaching in third graders
-description: Project-based IBL with the INTe-L strategy produced significantly higher post-test scores than instructivist teaching in third graders
+title: "Third graders taught with project-based IBL and the INTe-L strategy scored significantly higher on the post-test than a non-randomised group taught by instructivist methods"
+description: "Third graders taught with project-based IBL and the INTe-L strategy scored significantly higher on the post-test than a non-randomised group taught by instructivist methods"
 id: project-ibl-intel-posttest-significant-advantage
 status: review
 generated:
@@ -9,7 +9,6 @@ generated:
   at: 2026-12-10
 evidence_strength: moderate
 newest_evidence: 2021
-source_checked: 2026-12-10
 sources:
   - id: gerhátová-2021
     resource: "https://doi.org/10.3390/educsci11090506"
@@ -29,11 +28,11 @@ sources:
     rigour: 1
 ---
 
-# Project-based IBL with the INTe-L strategy produced significantly higher post-test scores than instructivist teaching in third graders
+# Third graders taught with project-based IBL and the INTe-L strategy scored significantly higher on the post-test than a non-randomised group taught by instructivist methods
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r1` · `q2`
-> **Currency** · newest study 2021 · checked against its sources 2026-12-10 (automated, 2 of 2 entries) · not reviewed by a person
+> **Currency** · newest study 2021 · not yet checked against its sources · not reviewed by a person
 > **Design limits** · Gerhátová 2021: the intervention came bundled with another change (read from the study by two models, 2026-12-10)
 
 ## Subclaims

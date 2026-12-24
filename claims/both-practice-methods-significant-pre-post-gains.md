@@ -47,7 +47,6 @@ Paired t-test on the experimental group (n=22) practicing via the Scholastics co
 ## Related Claims
 - [Computer game-based practice produces no statistically significant difference in basic mathematics achievement compared to classical homework practice](computer-games-no-significant-difference-basic-math-achievement.md) — related
 - [Students who used videos and 3D animations in class or as homework gave fewer incorrect answers about basic computer units after instruction (descriptive pre-post counts, no untreated control)](videos-3d-animations-remedy-misconceptions.md) — related
-- Prior studies reviewed in the article consistently report achievement advantages for computer-assisted mathematics teaching over traditional methods — related
 - [Among computer science students, knowledge scores rose from pre-test to post-test within both the face-to-face and online groups after teacher-authored educational video games, with statistically significant differences](teacher-authored-games-significant-gains-both-formats.md) — related
 - [Mathematics video games yield a small, marginally significant achievement advantage over traditional classroom instruction in PreK-12](gbl-math-small-positive-overall-effect.md) — related
-- [Both online and offline game-based instruction produced measurable math and geography gains in Grade 1 classes, with no statistically significant between-group difference](grade1-game-format-no-significant-difference.md) — related
+- [Grade 1 classes gained in math and geography with either online or offline games, and post-test scores did not differ significantly between the two formats](grade1-game-format-no-significant-difference.md) — related

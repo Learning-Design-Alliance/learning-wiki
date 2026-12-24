@@ -56,11 +56,10 @@ The review reports this randomized trial, "considered the gold-standard for prog
 - [Social-emotional learning benefits persist at follow-up](sel-benefits-persist-follow-up.md) — a broader claim this one bears on
 - [Universal school-based SEL programs improve students' behaviour, with a small and, in recent randomised trials, negligible effect on academic achievement](sel-programs-improve-behavior-and-achievement.md) — a broader claim this one bears on
 - [Hypothesized chain linking implementation supports to teacher fidelity to student responsiveness to child outcomes in the MindUP trial](implementation-outcomes-hypothesized-chain.md) — related
-- Participation in the Student Success Skills program reduced the growth of test anxiety over the school year in 5th graders — related
-- CALM produced a steeper cortisol awakening response than control — related
 - [SEE+ training improves 7- to 10-year-olds' performance on socio-emotional emotion recognition and theory of mind tasks relative to active and teaching-as-usual controls](see-plus-improves-socio-emotional-task-performance.md) — related
 - [No significant between-group differences emerged on trait mindfulness, social connectedness, or intimacy](no-differences-maas-scs-intimacy.md) — related
 - [MindUP children maintained a steeper (healthier) diurnal cortisol slope over the school day whereas BAU children's slopes flattened, d = .51](mindup-diurnal-cortisol-slope.md) — possibly the same claim (merge candidate)
 - [MindUP children improved in self-reported empathy, perspective-taking, optimism, emotional control, school self-concept, and mindfulness, and decreased depressive symptoms, while BAU children declined (omnibus F(7, 88) = 2.14, p = .04)](mindup-self-reported-wellbeing-gains.md) — possibly the same claim (merge candidate)
 - [The mindfulness-based SEL program showed no significant effect on preschoolers' positive self-management, positive relationships with teachers and peers, emotional processing, or executive functioning in the whole sample](mindfulness-sel-null-self-management-relationships-tasks.md) — related
 - [Attribution retraining and growth mind-set instruction improve perceived control, emotions, persistence, and academic performance](attribution-retraining-growth-mindset-benefits.md) — related
+- [A 12-session school-based social-emotional learning program reduces emotional dysregulation in female students with Specific Learning Disorders](sel-program-reduces-emotional-dysregulation-sld-female-students.md) — related

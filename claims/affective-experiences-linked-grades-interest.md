@@ -47,3 +47,4 @@ Survey-based regression analysis in a high school physics sample (manuscript thr
 ## Related Claims
 - [Gender, GPA, and prior online-learning experience jointly predict PNS and amotivation; intrinsic motivation is predicted by GPA and prior experience only](mlr-predictors-pns-motivation.md) — related
 - [A perspective piece argues that well-designed games can promote persistence in practice and high-quality engagement, and speculates that where basic needs are met, outsourcing cognitive effort to LLMs may become less tempting](well-designed-games-foster-practice-and-intrinsic-motivation.md) — related
+- [The association between children’s relatedness and their school grades is statistically accounted for by classroom engagement](engagement-mediates-relatedness-and-grades-elementary.md) — related

@@ -1,7 +1,7 @@
 ---
 type: claim
-title: The association between the humanism-centered approach and higher humanistic competence remains significant after adjustment for baseline characteristics
-description: The association between the humanism-centered approach and higher humanistic competence remains significant after adjustment for baseline characteristics
+title: "The association between the humanism-centered approach and higher questionnaire-rated humanistic competence remains significant after adjustment for baseline characteristics"
+description: "The association between the humanism-centered approach and higher questionnaire-rated humanistic competence remains significant after adjustment for baseline characteristics"
 id: adjusted-regression-humanism-hpas-hsp
 status: review
 generated:
@@ -28,7 +28,7 @@ sources:
     rigour: 1
 ---
 
-# The association between the humanism-centered approach and higher humanistic competence remains significant after adjustment for baseline characteristics
+# The association between the humanism-centered approach and higher questionnaire-rated humanistic competence remains significant after adjustment for baseline characteristics
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r1` · `q2`
@@ -57,7 +57,7 @@ Ren H, Cui S, Huang X. (2026). Effect of a medical humanism–centered education
 
 `q2 · i?` · `causal · r1`
 
-Sensitivity analysis repeating the regression with the pre-to-post change in HPAS-HSP total score as dependent variable; results "were unchanged" (β = 7.4, P < .001).
+Sensitivity analysis repeating the regression with the pre-to-post change in HPAS-HSP total score as dependent variable; the association remained significant with a smaller coefficient (β = 7.4 against 12.6, P < .001).
 
 > "The results were unchanged when the analysis was repeated using the pre-to-post change in HPAS-HSP total score as the outcome (β = 7.4, 95% CI: 5.2–9.6; P < .001)."
 
@@ -65,7 +65,8 @@ Sensitivity analysis repeating the regression with the pre-to-post change in HPA
 
 
 ## Related Claims
-- [Emergency medicine trainees receiving a medical humanism–centered curriculum show higher posttraining humanistic competence than conventionally trained peers](humanism-centered-curriculum-higher-hpas-hsp-em-trainees.md) — related
+- [Emergency medicine trainees who received a medical humanism–centered curriculum score higher on a humanistic-competence questionnaire after training than an earlier conventionally trained cohort](humanism-centered-curriculum-higher-hpas-hsp-em-trainees.md) — related
 - [Regression confirms robust intervention effect after covariate adjustment (B=3.924)](llm-vsp-regression-robust-effect.md) — related
 - [Humanism-centered training is associated with higher professionalism, physician–patient communication, and empathy scores than conventional training](humanism-curriculum-secondary-outcomes.md) — related
 - [The humanism-centered approach is associated with greater HPAS-HSP improvement across most trainee subgroups, with no significant difference in the very small doctoral subgroup](humanism-subgroup-analyses-hpas.md) — a narrower finding that bears on this claim
+- [The group effect on exam scores remained significant after adjusting for baseline diagnostic performance, which itself did not predict performance](h5p-group-effect-significant-adjusted-for-baseline.md) — a narrower finding that bears on this claim

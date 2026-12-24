@@ -53,7 +53,6 @@ Psychometric check of the adapted PVC-specific MIQ instrument in the trial sampl
 - [The finalized 72-item scale shows excellent internal consistency and factorability (Cronbach's α = 0.928, KMO = 0.884)](scale-excellent-internal-consistency-0928.md) — related
 - [The simulation model demonstrated high usability across all six UEQ domains, with attractiveness rated highest and excellent internal consistency (Cronbach's alpha = 0.91)](sbml-probing-simulator-ueq-usability.md) — related
 - [The post-interaction reflection instrument showed satisfactory internal consistency (Cronbach's α = .863)](ai-reflection-instrument-alpha-863.md) — related
-- [The SKT-SRL shows acceptable-to-very good internal consistency across subscales](skt-srl-reliability.md) — related
 - [Mental imagery produces a greater improvement in adapted Mental Imagery Questionnaire score than workshop participation alone](mental-imagery-miq-score-improvement.md) — related
 - [A pre-procedural guided mental imagery session increases uncomplicated first-puncture success in simulated peripheral venous catheter insertion among medical students](mental-imagery-first-puncture-success-pvc.md) — related
 - [The adapted eViP questionnaire showed high internal consistency (Cronbach alpha .88) in this nursing student sample](evip-questionnaire-alpha-088-nursing-sample.md) — related

@@ -98,6 +98,7 @@ Estimation works as a form of [activation](../principles/activation.md): committ
 - [Use Fermi problems grounded in local natural events to train pre-service physics teachers in estimation and logical reasoning](fermi-problems-local-events-teacher-training.md)
 - [Use everyday estimation problems, such as the rebounding tennis ball on a basketball, to test physical reasoning without exact calculation](everyday-estimation-rebound-problem-strategy.md)
 - [Forbid calculators during estimation work and have students practice putting in numbers by hand to rebuild their numerical sense](forbid-calculators-build-number-sense.md)
+- [Predict your recall, test it, then compare the estimate with the result](predict-recall-test-then-compare-estimate-with-performance-metamemory-activity.md)
 
 ## Examples
 - **Fermi problems in physics classrooms** — "How many atoms are in a human body?" Students decompose the question, estimate each part, then compare against the accepted value; widely used in University of Maryland's Physics Education Research Group materials ([Einstein Project Fermi problems](https://www.physics.umd.edu/perg/)).

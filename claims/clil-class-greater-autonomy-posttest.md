@@ -47,7 +47,6 @@ Qualitative-quantitative action research with intact groups of graduate students
 ## Related Claims
 - [CLIL instruction produced significantly more positive attitudes toward language learning than traditional instruction](clil-produced-more-positive-attitudes-toward-language-learning.md) — related
 - [CLIL and non-CLIL groups were homogeneous in language and content knowledge at pretest](clil-and-non-clil-groups-homogeneous-at-pretest.md) — related
-- [Experimental-group students received 610 more minutes of English exposure than control-group students through the CLIL applications](clil-extra-610-minutes-exposure.md) — related
 - [CLIL instruction significantly improved aviation English posttest performance compared to traditional instruction](clil-improved-aviation-english-posttest-performance.md) — related
 - [CLIL instruction produced significantly higher motivation to learn English than traditional instruction](clil-produced-higher-motivation-to-learn-english.md) — related
 - [Portfolio analysis showed 85% of experimental-group students completed all portfolio parts versus 57% of control-group students](portfolio-completion-85-versus-57.md) — related

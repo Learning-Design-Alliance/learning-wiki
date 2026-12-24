@@ -68,3 +68,6 @@ Average-score row of the skills assessment results table: the flipped classroom 
 - [Clinical interns taught with a flipped classroom score higher on the overall OSCE average than interns taught with a traditional classroom](fc-interns-higher-osce-average-score.md) — a broader claim this one bears on
 - [Flipped classroom interns score significantly higher than traditional classroom interns in heart, lung, and abdominal physical examination OSCE stations](fc-higher-heart-lung-abdominal-osce.md) — related
 - [No statistically significant difference between flipped classroom and traditional classroom groups in lumbar puncture scores](lumbar-puncture-fc-tc-no-significant-difference.md) — related
+- [Debriefing-based scenario simulation produces higher OSCE scores than traditional teaching in bone marrow aspiration training](debriefing-simulation-higher-osce.md) — related
+- [Debriefing-based scenario simulation produces higher practical skills scores in bone marrow aspiration training than traditional teaching](debriefing-simulation-higher-practical-skills.md) — related
+- [Debriefing-based scenario simulation produces higher posttest theoretical knowledge scores in bone marrow aspiration training than traditional teaching](debriefing-simulation-higher-theoretical-posttest.md) — related

@@ -46,3 +46,4 @@ Descriptive results from the 138-respondent perception survey (Table 4). The art
 
 ## Related Claims
 - [Improving one's own work based on peer opinions was the highest-scored item in the assessed role (4.42)](improving-own-work-highest-assessed-role.md) — related
+- Transferring knowledge to unfamiliar situations was the hardest aspect for students, with the highest proportion of neutral responses (30%) on the knowledge-application item. — related

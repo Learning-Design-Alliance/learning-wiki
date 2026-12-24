@@ -46,3 +46,4 @@ Secondary ANCOVA in the main study on post mathematics grades; the printed effec
 
 ## Related Claims
 - [MDETs use did not outperform conventional teaching on conceptual learning in a regular high-school mechanics course](mdets-no-outperformance-conceptual-learning.md) — related
+- [A marginally significant indication of a possible positive MDETs effect on the post mathematics grade (F(1, 102) = 2.9, p = 0.09, ht2 = 0.03)](mde-math-grade-marginal-positive-effect.md) — possibly the same claim (merge candidate)

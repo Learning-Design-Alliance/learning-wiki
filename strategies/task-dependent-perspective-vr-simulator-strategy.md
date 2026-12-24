@@ -40,9 +40,9 @@ The article recommends selecting the simulator perspective according to the lear
 ## Claims
 
 - [Third-person view improved undercarriage learning performance in the VR walking excavator simulator](../claims/tpv-better-undercarriage-task-vr-simulator.md) [+M]
-- [First-person view was superior for uppercarriage task learning in the exercise phase](../claims/fpv-better-uppercarriage-task-vr-simulator.md) [+M]
-- [Hybrid mixed perspective (FPV plus external display and miniature model) received the highest subjective control and planning ratings](../claims/mixed-perspective-highest-subjective-ratings.md) [+W]
-- [TPV did not reduce motion sickness and was less preferred than FPV despite higher global usefulness ratings for FPV](../claims/tpv-no-sickness-reduction-lower-preference.md) [~M]
+- [First-person view gave better uppercarriage performance than third-person view during VR practice, but not in the later test](../claims/fpv-better-uppercarriage-task-vr-simulator.md) [+M]
+- [Users rated a mixed perspective (first-person view plus external display and miniature model) higher for control than either single view, though it was always tried last](../claims/mixed-perspective-highest-subjective-ratings.md) [+W]
+- [Third-person view did not reduce motion sickness and was rated less useful overall than first-person view in a VR excavator simulator](../claims/tpv-no-sickness-reduction-lower-preference.md) [~M]
 
 ## Related Strategies
 - 

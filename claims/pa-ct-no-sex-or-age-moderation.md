@@ -40,7 +40,7 @@ Post-hoc moderation analysis of the randomized controlled trial using mixed GLMs
 > "To analyze the possible effects of biological sex and age groups (13–15 vs. 16–17), two additional mixed GLMs for repeated measures were conducted, including these two demographic variables as between-participants factors. All results were non-significant (see Supplementary material 1)."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Table 2 is internally inconsistent: numerical-facts control rises 49.86 to 63.66 (13.80) but its change is printed as 7.03, and the printed between-group change 14.07 needs the 7.03; the F and η2 values in the text differ from Table 2 for every outcome; Table 3 prints F = 0.000, p = 1.000 for baseline WMI although the means differ by about 3 points; mental calculation speed is defined in seconds yet a rise is read as improvement.
 
 ## Related Claims
 - [A combined prismatic-adaptation plus cognitive-training intervention significantly improves the working memory index in adolescents with dyscalculia relative to waitlist](pa-ct-improves-working-memory-index-adolescents-dd.md) — related

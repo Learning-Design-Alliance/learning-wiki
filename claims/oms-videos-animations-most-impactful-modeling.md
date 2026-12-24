@@ -9,6 +9,7 @@ generated:
   at: 2026-10-07
 evidence_strength: moderate
 newest_evidence: 2007
+source_checked: 2026-12-23
 sources:
   - id: michele-d-dickey-2007
     resource: "https://doi.org/10.1080/09687760701482218"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · qualitative `r2` · `q2`
-> **Currency** · newest study 2007 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2007 · checked against its sources 2026-12-23 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Observations of student performances and email interactions revealed that the OMS videos and animations had the most impact in modeling techniques and skills, and students referenced them when requesting assistance. [→ Michele D. Dickey 2007](#michele-d-dickey-2007)
@@ -48,11 +49,9 @@ Interpretive case study of 42 students in the I-TEP Web-based course during summ
 - [Example-based sequences outperform problem-only practice for novices, and fading support is argued to aid transfer](worked-examples-with-practice-improve-transfer.md) — the general claim this finding bears on, with the studies behind it
 - [Downloading large compressed video and animation files took students one to two hours, prompting growing requests for CD and DVD copies as the course progressed](oms-download-time-barrier.md) — related
 - [Integrating cognitive apprenticeship methods in a Web-based course required a significant and largely unbounded instructor time investment](web-based-ca-instructor-time-burden.md) — related
-- [Instructor access to students' individual Web folders enabled coaching on work-in-progress in the Web-based course](web-folders-enable-coaching.md) — related
 - [Students preferred taking tests with technology and showed favorability toward the technology-enhanced performance task, citing interactivity and animations that help visualize and work through problems](students-prefer-technology-enhanced-task-interactivity-animation.md) — related
 - [Teacher and researcher coaches both used a cognitive apprenticeship approach but differed in scaffolding style](bioworld-coaching-styles-cognitive-apprenticeship.md) — related
-- [The design of video modeling examples strongly affects training success: screen-recording examples were ineffective while writing-out examples were effective](modeling-example-design-affects-training-success.md) — related
-- [Use of worked examples in the Cognitive Tutor Algebra course was discouraged by collaborating instructors](worked-examples-discouraged-cognitive-tutor-algebra.md) — related
+- [Screen-recording video modeling examples were ineffective for training self-regulated learning skills, and redesigning them so the model writes out each step made them more effective](modeling-example-design-affects-training-success.md) — related
 - [Preservice teachers in web-enhanced CBA showed improved understanding of technology integration through sequenced authentic tasks](cba-sequenced-tasks-improve-preservice-tech-integration.md) — related
 - [Web-based advantages concentrate in skills practiced through the medium: the web group's interaction occurred mostly through reading and writing](web-medium-shapes-skill-gains-pattern.md) — related
 - [Students and instructors agreed that teacher-student interaction, practicing problem-solving ability, and teacher presence are the most valuable online EFL learning elements](three-shared-valuable-online-efl-elements.md) — related

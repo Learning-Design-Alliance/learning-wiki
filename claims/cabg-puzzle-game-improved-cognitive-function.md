@@ -46,7 +46,7 @@ Same single-group pretest–posttest study; the Wilcoxon comparison of cognitive
 
 
 ## Related Claims
-- [Playing the CABG surgery puzzle game significantly improved surgical technology students' knowledge of CABG surgery stages and instruments](cabg-puzzle-game-improved-knowledge.md) — related
+- [Surgical technology students' knowledge scores on CABG surgery stages and instruments rose from pre-test to post-test after playing the CABG surgery puzzle game, in one uncontrolled study](cabg-puzzle-game-improved-knowledge.md) — related
 - [Card-selection accuracy rose across three test sessions among surgical technologist students who played the 5CardsGame, in one single-group pre-post study with no comparison group](5cardsgame-score-increase-three-tests.md) — related
 - [Action, strategy-intelligence, role-playing and sport traditional game genres positively predict social problem-solving scores](traditional-game-genres-positive-spsic-predictors.md) — related
 - [In one single-group pre-post study, scrub nurses' confidence scores rose significantly and anxiety scores fell significantly from before to after the iVR curriculum while scrubbing for revision TKA procedures](ivr-confidence-anxiety-scrub-nurses.md) — related

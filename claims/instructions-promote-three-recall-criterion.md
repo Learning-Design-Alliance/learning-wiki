@@ -61,6 +61,7 @@ Experiment 1 analysis of the proportion of items reaching criteria of 0, 1, 2, o
 > "the minimal retrieval practice instructions used in our intervention decreased the number of items that were never recalled, t(58) = 2.07, p < .05, d = 0.52 [0.02, 1.05], or recalled only once, t(58) = 2.15, p < .05, d = 0.56 [0.04, 1.07], while increasing the number of items that were recalled 3 or more times during practice, t(58) = 3.49, p < .01, d = 0.91 [0.37, 1.43]"
 
 ## Discussion
+Problems in the article itself, found on checking this page against it: Experiment 2 cumulative recall contradicts itself: the text says the instructed group recalled more unique items during learning (significant in the transfer session, d = 0.61), but Table 2 prints lower final values for it than for control (.73 vs .81; .92 vs .94).
 
 ## Related Claims
 
@@ -75,3 +76,4 @@ Experiment 1 analysis of the proportion of items reaching criteria of 0, 1, 2, o
 - [Mental effort did not explain the testing effect: retrieval practice effort did not predict delayed test scores](mental-effort-does-not-explain-testing-effect.md) — related
 - [Mastery learning shifted the post-test score distribution upward: 69.08% of mastery students scored 80% and above versus 17.53% of control students](mastery-learning-score-distribution-shift-chemistry.md) — related
 - [In a transfer session without instructions, students who earlier received retrieval practice strategy instructions used testing as a study choice significantly more than control students](strategy-instructions-increase-testing-transfer-session.md) — related
+- [Dropping a word pair from practice after one correct recall following a delay leaves it often forgotten: such pairs were recalled 57% of the time at the final session](dropping-items-after-one-delayed-recall-57-percent-later-recall.md) — related

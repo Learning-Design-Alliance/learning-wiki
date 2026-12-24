@@ -48,6 +48,6 @@ Experiment 2, a randomized 2x2x2 between-subjects experiment with 124 Belgian un
 ## Related Claims
 - [Testing after studying four worked examples is not more effective for delayed test performance than restudying examples, with isomorphic or identical tasks (Experiment 3)](exp3-no-testing-effect-after-four-examples.md) — related
 - [Testing after worked example study invests more mental effort than restudying examples, so restudy is more instructionally efficient at equal delayed performance (Experiment 3)](testing-more-effortful-than-restudy-exp3.md) — related
-- [Across eight delayed-test comparisons, testing showed a small numerical advantage over restudy, but confidence intervals were wide and the combined effect imprecise](small-scale-meta-analysis-testing-restudy-imprecise.md) — a broader claim this one bears on
+- [Across eight delayed-test comparisons, testing after worked examples showed only a small, non-significant advantage over restudy (d = 0.19, p = .076)](small-scale-meta-analysis-testing-restudy-imprecise.md) — a broader claim this one bears on
 - [Testing after studying four worked examples does not enhance delayed test performance compared with restudy among vocational education students in probability calculation (Experiment 4)](exp4-no-testing-effect-vocational-probability.md) — related
 - [Test performance increases from criterion test to final test after restudy, without condition differences](restudy-increases-performance-criterion-to-final.md) — related

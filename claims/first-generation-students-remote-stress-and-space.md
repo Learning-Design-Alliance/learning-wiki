@@ -50,5 +50,4 @@ Demographic subgroup analysis of the 708-response questionnaire, separating stre
 - [Socioeconomic Status](../learner-variables/socioeconomic-status.md) — predictor: outcomes differ by group: a gap reflecting circumstances and treatment, not a cause
 
 ## Related Claims
-- Quality of education was the most common pandemic cause of stress for remote physics students (63%), exceeding stress about personal or family health (around 50% each) — related
 - [Technology access problems during the COVID shift were more prevalent among minoritized students and students from lower-income households](covid-stem-tech-access-inequity.md) — related

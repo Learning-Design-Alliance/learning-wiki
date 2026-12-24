@@ -66,6 +66,5 @@ Item-level descriptive analysis within the same coursework archive: the most con
 ## Related Claims
 - [Test items with negative discrimination values probed conceptual understanding, so conventional item analysis would eliminate conceptually probing questions](negative-di-items-probe-conceptual-understanding.md) — related
 - [GenAI-assisted items showed weaker corrected point-biserial discrimination and more negative discrimination than educator-crafted items](genai-mcq-weaker-discrimination.md) — related
-- [The AI-integrated essay subtotal (mean 0.486) was not trivially maximized relative to the MCQ subtotal (mean 0.767), and module components were descriptively summarized](genai-coursework-descriptive-attainment.md) — related
 - [The X1-X2-X3 structure made GenAI use visible and assessable as part of the assessed performance itself](x123-made-ai-use-visible-assessable.md) — related
 - [ChatGPT performs poorly on health database SQL programming tasks, with the best AI version scoring 56% against a top student score of 100%](chatgpt-sql-programming-weak.md) — related

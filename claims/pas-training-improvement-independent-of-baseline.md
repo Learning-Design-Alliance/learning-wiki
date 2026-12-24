@@ -66,7 +66,6 @@ Comparison of baseline characteristics between improvers and non-improvers in th
 ## Related Claims
 - [Recognition of the grayscale markers loss of clear zone, myometrial thinning, and bladder wall interruption rose significantly from pre-test to post-test after training, in one uncontrolled pre-post study](pas-grayscale-marker-recognition-improved.md) — a narrower finding that bears on this claim
 - [CUSUM analysis shows uniformly high apparent competency achievement (75% of trainees reaching binary detection competency within 48.5–61.6 examinations), contrasting with kappa-based variation of 12.5–62.5%](cusum-versus-kappa-competency-assessment-divergence.md) — related
-- Trainees self-reported improved understanding of PAS, higher confidence, and satisfaction with the training curriculum — related
 - [Recognition of the color Doppler markers uterovesical hypervascularity and placental lacunae feeder vessels rose from pre-test to post-test after training, in one single-group pre-post study](pas-color-doppler-marker-recognition-improved.md) — a narrower finding that bears on this claim
 - [Diagnostic specificity for PAS increased significantly from pre-training to post-training among trainees in a single-group pre-post study](pas-training-improves-specificity.md) — a narrower finding that bears on this claim
 - [Ultrasound simulation training improves cognitive and psychomotor skills, provides continuous immediate feedback, and enables standardized reproducible assessment](simulation-benefits-ultrasound-training.md) — a broader claim this one bears on

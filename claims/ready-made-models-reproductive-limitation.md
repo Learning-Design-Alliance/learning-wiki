@@ -46,7 +46,7 @@ The article reports, citing authors [4; 5], that most instructors and methodolog
 
 ## Related Claims
 - [Organization-simulation knowledge practices support interdisciplinary learning](organization-simulation-knowledge-practices-support-interdisciplinary-learning.md) — related
-- [Students reported that the virtual-lab lesson made learning fun, helped them figure out concepts themselves, and supported thinking like real scientists](students-report-simulation-lesson-fun-and-concept-figuring.md) — related
 - [The authors propose that MDT-CBL's primary pilot-phase value lies in process benefits — engagement and exposure to interdisciplinary dialogue — rather than measured knowledge gains](mdt-cbl-process-benefits-interpretation.md) — related
 - [Focus group interviews identify motivation (fun, attractiveness, clarity) and knowledge transfer (real life, speaking) as student themes about UbD](ubd-student-views-motivation-knowledge-transfer.md) — related
 - [Sun-based projects offer practical advantages: short class-time observations, rapid visible changes, interdisciplinary links, and low-cost participation via Radio Jove under 350 USD](sun-project-practical-advantages.md) — related
+- [Qualitative analysis of students' oral and written products indicated a shift from reproductive speech to constructive modelling of original, logically organized speech](qualitative-shift-reproductive-to-constructive-speech.md) — related

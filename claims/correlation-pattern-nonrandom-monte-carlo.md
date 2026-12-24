@@ -52,3 +52,4 @@ Monte Carlo analysis of the 250 Spearman correlations between ONA connection wei
 - [Trial-level spectral features robustly differentiate stimulus domains (faces vs. equations) but no familiarity-driven spectral shift survives FDR correction](domain-robust-familiarity-subtle-univariate-eeg.md) — related
 - [Self-rated LLM familiarity is a weaker secondary intake signal, surviving Holm correction for three of five outcomes with a bottom-anchored pattern](llm-familiarity-weaker-secondary-intake-signal.md) — related
 - [A two-level random model implemented by Monte Carlo agrees with the field FCI data, with maximum discrepancy of about 2% at seven correct answers](two-level-random-model-montecarlo-agreement.md) — related
+- [Image-generative AI during convergence yields higher final Aesthetic Quality at the unadjusted level but not after Holm correction](image-ai-convergence-aesthetic-quality-mixed.md) — related

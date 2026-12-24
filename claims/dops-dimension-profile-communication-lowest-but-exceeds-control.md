@@ -43,7 +43,7 @@ Nine individual DOPS dimensions were analysed at end of rotation in the randomis
 > "The “communication and informed consent” dimension showed the lowest score (4.0 ± 0.3). Nevertheless, this remained significantly higher than the corresponding communication and informed consent score in the control group (2.9 ± 0.5, P < 0.001)."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The control group's competency attainment (14/20, 70%) cannot be right: it required DOPS >= 4.0, practical >= 88 and theory >= 85, yet the control means are 3.2 (SD 0.4), 84.1 (SD 3.3) and 82.3 (SD 3.8). The article also reports control-group baseline-to-end changes in practical and DOPS scores while stating that these "could not be calculated".
 
 ## Related Claims
 - [Integrated online-PBL-CBL teaching improves six DOPS procedural dimensions but not overall DOPS performance](online-pbl-cbl-dops-six-dimensions-improved.md) — related

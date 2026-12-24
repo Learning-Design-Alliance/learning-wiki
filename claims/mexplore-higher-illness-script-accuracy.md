@@ -45,6 +45,5 @@ Controlled user study with 20 second-year medical students randomly assigned to 
 
 
 ## Related Claims
-- Domain experts rated MExplore positively and recommended it for medical expertise acquisition — related
 - [MExplore users completed illness script tasks significantly faster for two of three diseases, with lower variability](mexplore-faster-completion-time.md) — related
 - [The accuracy advantage of MExplore-supported learning persisted at a 2-week retention test](mexplore-retention-advantage-two-weeks.md) — related

@@ -47,5 +47,4 @@ Scenario-based heuristic walkthrough usability tests with 5 volunteer students a
 
 
 ## Related Claims
-- [Academic participants failed to complete 5 of 20 scenario tasks, with difficulties concentrated in creating a Web Macerası, adding tasks and steps, and writing feedback with scores.](instructors-failed-5-of-20-tasks.md) — a narrower finding that bears on this claim
-- [Task completion times averaged 33.3 minutes for academics across 20 tasks and 26.6 minutes for students across 19 tasks.](task-completion-times-both-groups.md) — related
+- [Some academics could not complete 5 of 20 scenario tasks: creating and updating a Web Macerası, adding tasks and steps, and writing feedback with scores](instructors-failed-5-of-20-tasks.md) — a narrower finding that bears on this claim

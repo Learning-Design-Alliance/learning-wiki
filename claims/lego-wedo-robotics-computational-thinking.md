@@ -47,3 +47,4 @@ Pretest-posttest control group study of 5th graders (N=36) in Elazığ; computat
 ## Related Claims
 - [Robotic-assisted science education with LEGO WeDo 2.0 produced significantly higher academic achievement than traditional direct instruction in 5th grade science](lego-wedo-robotics-science-achievement.md) — related
 - [Robotic-assisted science education with LEGO WeDo 2.0 produced significantly more positive attitudes toward science than traditional direct instruction](lego-wedo-robotics-science-attitude.md) — related
+- [IT undergraduates who built LEGO drawing robots scored higher on trochoid-curve exam tasks than classmates taught only with lectures and practicals](lego-drawing-robot-building-trochoid-exam-scores-vs-usual-teaching.md) — related

@@ -66,5 +66,4 @@ Same post-module survey item on technical confidence with sensor devices. Percen
 ## Related Claims
 - [Twelfth-grade students' self-assessed scientific abilities improved significantly after ISLE-iOLab modules, with Cohen's d from 0.59 to 1.24](isle-iolab-self-assessed-scientific-abilities-gains.md) — related
 - [Outcomes were slightly better in 12th-grade classes that had more instructional hours and whiteboard group activities](more-instructional-hours-better-isle-outcomes.md) — related
-- [Students reported that the virtual-lab lesson made learning fun, helped them figure out concepts themselves, and supported thinking like real scientists](students-report-simulation-lesson-fun-and-concept-figuring.md) — related
 - [Most students reached good proficiency levels in technical skills, conceptual knowledge and the ISLE process on final tests](final-test-proficiency-isle-iolab-modules.md) — related

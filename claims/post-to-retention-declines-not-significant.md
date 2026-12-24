@@ -47,7 +47,6 @@ McNemar tests comparing post-test and retention-test benchmark attainment in the
 ## Related Claims
 - [Standardized patient simulation and role-play show no statistically significant difference in nursing students' acquisition of patient-centered communication competence in older people care](no-difference-standardized-patient-simulation-role-play-pcc.md) — related
 - [Gains in patient-centered communication competence are retained at 6-week follow-up regardless of teaching method](pcc-gains-retained-six-week-follow-up.md) — a broader claim this one bears on
-- Non-verbal communication gains persisted at a two-month follow-up, with no statistically significant decline from post-test — related
 - [Neonatal resuscitation knowledge and skills deteriorate significantly in the months following NRP certification](nrp-knowledge-skills-decay-months-after-certification.md) — reports the opposite
 - [Knowledge and self-efficacy scores remained stable, while attitude scores slightly decreased from post-test to two-month follow-up among medical interns in one uncontrolled pre-post study](knowledge-self-efficacy-attitude-retention.md) — related
 - [CPR knowledge and technical skills remained at a sufficient level at 6-month and 1-year follow-ups, with refresher courses recommended](cpr-knowledge-skills-retention-follow-up.md) — related
@@ -64,3 +63,7 @@ McNemar tests comparing post-test and retention-test benchmark attainment in the
 - [Skills and knowledge acquired through either simulation fidelity were retained at 3 months with no significant between-group difference](three-month-retention-similar-both-groups.md) — related
 - [Practical examination performance declines significantly from posttest to two-week follow-up while written performance is retained](practical-skill-declines-two-week-follow-up.md) — related
 - [SP-rated sexual health communication competence improved substantially from baseline to six-month follow-up across both treatment and control groups](sexual-health-competence-improved-over-time-both-groups.md) — related
+- [BSE skill scores converged between AIAS and SPS groups at one-month follow-up](aias-sps-skill-convergence-one-month.md) — related
+- [At one-month follow-up, 82.4% of participants reported performing BSE with no significant difference between groups](82-percent-performed-bse-at-follow-up.md) — related
+- [BSE knowledge rose after both AI-assisted and standardized-patient training and stayed higher at one month](both-interventions-sustained-bse-knowledge-gains.md) — related
+- [The advantage of BL-BOPPPS training over traditional training in electric operating bed skill and self-efficacy was still present three months later, slightly smaller](bl-boppps-gains-retained-three-months.md) — related

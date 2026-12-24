@@ -52,4 +52,4 @@ The author proposes a concrete data-recording structure so policymakers can gene
 -
 
 ## Key Sources
-- Abdul Rahman, Sherzad. (2015). Using Descriptive Analytics for the Improvement of National University Entrance Exam: A case study in the Context of Kankor in Afghanistan. https://scholar.google.com/scholar?q=Using+Descriptive+Analytics+for+the+Improvement+of+National+University+Entrance+Exam+Kankor+Afghanistan
+- Abdul Rahman, Sherzad. (2015). Using Descriptive Analytics for the Improvement of National University Entrance Exam: A case study in the Context of Kankor in Afghanistan. [doi:10.48550/arXiv.1612.01378](https://doi.org/10.48550/arXiv.1612.01378)

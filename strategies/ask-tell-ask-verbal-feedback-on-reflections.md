@@ -17,7 +17,7 @@ sources:
 # Give individualized verbal feedback on written reflections using the Ask-Tell-Ask model the day after each reflective activity
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 3 claims (3 for) · 1 study (1 causal), `q3` · 0 of 1 report an effect size · 3 claims rest on one study
+> **Evidence** · 2 claims (2 for) · 1 study (1 causal), `q3` · 0 of 1 report an effect size · 2 claims rest on one study
 
 ## Description
 After each daily reflective activity, the same facilitator read students' reflections, listed positive points and areas of concern, and gave verbal feedback the following day in a small-group setting using the Ask-Tell-Ask model: questions to gauge understanding, targeted feedback based on the reflections, and follow-up questions on applying the feedback. Feedback sessions 'lasted five minutes per student, with approximately one hour allocated per group session' and were tailored to individual needs.
@@ -41,8 +41,7 @@ After each daily reflective activity, the same facilitator read students' reflec
 ## Claims
 
 - [Feedback-integrated reflection produced significantly higher higher-order MCQ post-test scores than reflection alone in final-year medical students](../claims/feedback-integrated-reflection-higher-posttest-mcq.md) [+W]
-- [Feedback-integrated reflection yielded higher percentage and normalized learning gains than reflection alone (78.77% vs 35.43%; NLG 69.07% vs 29.18%)](../claims/learning-gains-nlg-feedback-integrated-reflection.md) [+W]
-- [Scores in both the feedback-integrated reflection and reflection-alone groups were significantly higher at post-test than at pre-test](../claims/within-group-significant-improvement-both-groups.md) [+W]
+- [Feedback-integrated reflection yielded a larger percentage learning gain than reflection alone in final-year medical students (78.77% vs 35.43%)](../claims/learning-gains-nlg-feedback-integrated-reflection.md) [+W]
 
 ## Related Patterns
 - [Iterative Feedback and Revision Cycles](../patterns/iterative-feedback-and-revision-cycles.md): carries out Expert feedback

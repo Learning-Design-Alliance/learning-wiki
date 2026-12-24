@@ -55,5 +55,4 @@ A 2 × 2 MANOVA with age as a control variable compared selected (n = 973) and u
 - [Sex differences across personality and behavioural measures are small (ES = .01 to .09), with the largest for neuroticism, and no sex difference in examination performance](small-sex-differences-personality-achievement.md) — related
 - [The selected sample shows higher examination performance (ES = .23) than Year grade difference (ES = .06), indicating standardized examinations discriminate achievement better than teacher grades](examination-versus-year-grade-discrimination.md) — a narrower finding that bears on this claim
 - [MANOVA shows a significant school-type difference: humanities students rated the monologue and poems higher, scientific students rated STEM engagement higher](manova-school-type-difference-monologue-poems.md) — related
-- Sex had a significant main effect on all three assessment scores, with no sex-by-modality interaction — related
 - [School context explained the largest share of variance in intervention outcomes in both educational stages, while sex showed no significant effect](school-context-dominant-manova-effect.md) — related

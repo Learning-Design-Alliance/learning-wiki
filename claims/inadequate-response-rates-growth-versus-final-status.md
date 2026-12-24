@@ -45,4 +45,4 @@ Responsiveness classification against not-at-risk classmates' distributions usin
 
 
 ## Related Claims
-- [Different responsiveness-determination approaches (status vs. slope, criteria, domains, cut points) identify different students as adequate and inadequate responders, with little or no overlap](rti-responsiveness-criteria-disagree.md) — a broader claim this one bears on
+- [Different ways of determining response to intervention (status vs. slope, criteria, domains, cut points) are likely to identify different students as adequate and inadequate responders, and there may be little or no overlap](rti-responsiveness-criteria-disagree.md) — a broader claim this one bears on

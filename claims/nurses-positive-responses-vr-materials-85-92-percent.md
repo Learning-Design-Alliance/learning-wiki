@@ -56,8 +56,6 @@ Post-training satisfaction items (Table 1 questions 5–7) in the pilot study of
 - [Students reported that assigning certainty ratings to MCQ answers made them aware of what they know and do not know and assisted in identifying knowledge gaps](crmcq-student-survey-awareness-gaps.md) — related
 - [Students showed high satisfaction with and acceptance of the blended learning concept and NESTOR](high-student-acceptance-blended-learning-nestor.md) — related
 - [Students evaluated the Learning Assistant role positively, with 88% agreeing LAs were valuable team members and 92% understanding and appreciating the role](positive-student-evaluations-of-las.md) — related
-- Students reported strongly positive perceptions of the supplemental materials: over 88% reported positive exam impact and about 98% would recommend them — related
-- BFP students reported high satisfaction and retention: 94% perceived learning useful skills, 98% would recommend the program, and 98% of 196 students completed both quarters — related
 - [Patients' satisfaction with nursing students' health education rose from 16.22% to 71.62% after the program](patient-satisfaction-rose-16-to-72-percent.md) — related
 - [Most students perceived VR positively for medical education despite low prior familiarity and experience with it](vr360-positive-perceptions-low-familiarity.md) — related
 - [Students in the VR group strongly agree that VR helped them learn and understand 3D vectors, with agreement between 82 and 97% across learning-tool items](vr-learning-tool-perceptions.md) — related

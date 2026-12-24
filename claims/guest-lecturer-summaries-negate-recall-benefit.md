@@ -62,9 +62,9 @@ The same Scheffe test showed the guest-lecturer condition scored .960 points bel
 > "Also, the lecture with a summary and different professor group had a quiz mean .960 lower than the lecture with summary group."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Table 4 prints F = 3.633 with 2 and 132 df and p = .005, but that F gives p of about .03; its df imply 135 students where Table 3 has 118, and Table 3's means and SDs give F of about 5.5.
 
 ## Related Claims
 - [Abrupt scene changes in video lectures may distract students and negate the benefits of embedded summaries](abrupt-scene-changes-negate-summary-benefits.md) — related
-- [Lecturer-generated summaries spliced into online video lectures improve student recall of lecture content on quizzes](lecturer-generated-summaries-improve-video-recall.md) — reports the opposite
-- [Students perceive lecturer-generated summaries in video lectures as helpful for review, note-taking, and maintaining attention](student-perceptions-of-video-summaries-positive.md) — related
+- [Course sections whose video lectures included lecturer-generated summaries scored higher on recall quizzes than sections without summaries](lecturer-generated-summaries-improve-video-recall.md) — reports the opposite
+- [Some students found summaries in video lectures helpful for review, note-taking and attention, while others found them redundant in short or simple videos, or distracting](student-perceptions-of-video-summaries-positive.md) — related

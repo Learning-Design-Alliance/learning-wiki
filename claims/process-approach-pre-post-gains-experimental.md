@@ -49,13 +49,9 @@ Paired t-test comparison of pre-test and post-test scores for the 40 Experimenta
 - [The Experimental group significantly outperformed the Control group on each post-test variable, including Content, Organization, Expression and Mechanical Accuracy](process-approach-posttest-all-variables.md) — related
 - [The Control and Experimental groups were homogeneous in essay-writing performance at pre-test](process-approach-pretest-homogeneity.md) — related
 - [Process Approach instruction produced significantly better overall essay-writing performance than the Product Approach in Nigerian ESL senior secondary students](process-approach-better-essay-performance-esl.md) — a broader claim this one bears on
-- The control group showed no significant pre-test to post-test difference under conventional teaching — related
 - [EFL students trained to use a rubric as an instructional tool outperformed control students on compare-and-contrast essay writing](rubric-instruction-improves-efl-writing-performance.md) — related
-- Students in the Statecraft X intervention class outperformed control class students on all four essay criteria in a summative writing task — related
-- The experimental group's text production improved significantly from pre-test to post-test — related
 - [Writing performance improved significantly from pre-test to post-test across the writing-instruction groups](pretest-posttest-writing-gain-significant.md) — related
-- Online-based writing instruction produces equivalent overall essay performance gains compared to classroom-based instruction for ESL students — related
-- EFL students' writing skills rose significantly from pre-test to post-test in one uncontrolled pre-post study of teacher scaffolding within a writing process approach. — related
 - [Within the experimental group, organization, vocabulary, and language-use scores rose significantly from pre-test to post-test, while content and mechanics scores did not significantly change](blended-writing-components-improved-except-mechanics.md) — related
 - [ChatGPT-assisted students outperformed control students on content, organization, vocabulary, and mechanics, but the language use difference was insignificant](chatgpt-component-gains-ancova-content-organization-vocabulary-mechanics.md) — related
-- [Writing Instagram captions through a process approach has a positive effect on vocational high school students' English writing skill in recount text](instagram-caption-process-approach-writing-effect.md) — a narrower finding that bears on this claim
+- [Vocational high school students who wrote Instagram captions through a process approach scored higher in recount writing than a conventionally taught class](instagram-caption-process-approach-writing-effect.md) — a narrower finding that bears on this claim
+- [Experimental-group students showed large pre-to-post gains in clarity, accuracy, and appropriateness of expression and a moderate gain in disciplinary language, while controls showed no significant change](frequency-tracking-large-gains-clarity-accuracy-appropriateness.md) — related

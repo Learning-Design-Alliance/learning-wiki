@@ -17,7 +17,7 @@ sources:
 # Integrate animated video education into pre-procedural patient education
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 5 claims (4 for, 1 mixed) · 2 studies (1 associational, 1 design), `q1`–`q2` · 0 of 2 report an effect size · 5 claims rest on one study
+> **Evidence** · 4 claims (3 for, 1 mixed) · 1 study (1 associational), `q2` · 0 of 1 report an effect size · 4 claims rest on one study
 
 ## Description
 The article recommends that healthcare providers convert conventional pre-procedural verbal education into short simulated animated videos combining images, text, and audio-visual elements. It states providers "can consider integrating visual and interactive educational content into their patient education strategies to address uncertainty, alleviate anxiety, and improve sleep quality among individuals scheduled for medical procedures". The video is watched before the procedure alongside conventional information.
@@ -43,7 +43,6 @@ The article recommends that healthcare providers convert conventional pre-proced
 - [Simulated animated video education reduced anxiety more than conventional education in digestive endoscopy patients at post-education and one-month follow-up](../claims/animated-video-reduces-anxiety-endoscopy.md) [+W]
 - [Simulated animated video education reduced disease uncertainty more than conventional education in digestive endoscopy patients at post-education and one-month follow-up](../claims/animated-video-reduces-disease-uncertainty-endoscopy.md) [+W]
 - [Uncertainty, anxiety and sleep-problem scores fell over time in patients given conventional or animated video education, with no baseline differences, in a retrospective cohort that cannot show the education caused the decreases](../claims/both-education-forms-improve-patient-outcomes.md) [~W]
-- [The pipeline feasibly produces coherent, synchronized educational videos from textbook queries, integrating retrieval, image generation, animation, and speech](../claims/feasible-synchronized-video-generation-from-textbook-queries.md) [+W]
 
 ## Related Strategies
 

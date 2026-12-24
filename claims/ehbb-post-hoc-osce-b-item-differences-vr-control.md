@@ -51,3 +51,4 @@ Post hoc analysis of OSCE B item performance at the 6-month follow-up in the RCT
 - [The VR group performed better on the critical OSCE A step of positioning the head and clearing the airway](vr-group-better-airway-positioning-step.md) — related
 - [Mean OSCE performance scores did not differ significantly between the simulation video and control groups after the intervention](osce-simulation-video-no-performance-difference.md) — related
 - [The video group performed significantly better than both VR groups in skill demonstration on a manikin OSCE](video-outperforms-vr-osce-skill.md) — related
+- [Before adjustment, NGO-supported Group A outscored Groups B and C while B and C did not differ; after adjustment no group difference was significant](posthoc-group-a-higher-b-c-equal.md) — related

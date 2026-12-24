@@ -65,3 +65,4 @@ Effect size computed for the scaffolded group's knowledge gain in the same withi
 
 ## Related Claims
 - [A self-guided robotics intervention did not produce statistically significant gains in elementary preservice teachers' gear knowledge](self-guided-robotics-no-significant-knowledge-gain.md) — related
+- [Subject-verb agreement scores were significantly higher after five days of ChatGPT practice than before it, in one group with no comparison (Wilcoxon p < .001)](wilcoxon-significant-improvement-chatgpt-grammar.md) — related

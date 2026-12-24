@@ -54,6 +54,6 @@ In Experiment 2's test-on-terms group, participants who practiced definitions sh
 - [Overt student behavior is an unreliable proxy for covert cognitive engagement and instructional effectiveness](overt-behavior-unreliable-proxy-engagement.md) — related
 - [High representational fidelity of neural context reinstatement during covert retrieval predicted better verbal recall at both short and one-week delays](fmi-reinstatement-fidelity-predicts-recall.md) — related
 - [No significant difference in learning between overt (observable) and covert (mental) practice during film participation](overt-covert-practice-no-difference.md) — related
-- [The testing effect is driven by the covert act of retrieval rather than the outward production of a response](covert-retrieval-produces-testing-effect.md) — related
+- [Covert retrieval followed by feedback, with no overt response, is enough to produce a testing effect over restudy](covert-retrieval-produces-testing-effect.md) — related
 - [Covert retrieval produces a testing effect equivalent to overt retrieval when covert retrieval is enforced (Experiment 3)](covert-retrieval-equivalent-testing-effect.md) — related
 - [Covert retrieval via delayed JOL yielded a weaker testing effect than overt retrieval in Experiment 2 (boundary condition)](jol-covert-weaker-with-feedback.md) — related

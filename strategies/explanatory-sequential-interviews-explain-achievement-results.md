@@ -17,7 +17,7 @@ sources:
 # Follow a quantitative teaching comparison with semi-structured interviews in an explanatory sequential design
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 3 claims (3 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 3 claims rest on one study
+> **Evidence** · 3 claims (3 for) · 1 study (1 causal), `q1` · 1 of 1 report an effect size · 3 claims rest on one study
 
 ## Description
 This strategy implements a mixed-methods explanatory sequential design: first run the quantitative comparison of teaching approaches, then gather qualitative data through semi-structured interviews. The article states the qualitative data were "gathered through a semi-structured interview to gain deeper insight into the quantitative results", and thematic analysis of the interviews explained the achievement difference.
@@ -40,7 +40,7 @@ This strategy implements a mixed-methods explanatory sequential design: first ru
 
 - [In interviews, students said PBL gave them deeper and more meaningful learning, more specialty knowledge, and more enjoyable and active learning](../claims/pbl-deeper-meaningful-enjoyable-learning-interviews.md) [+W]
 - [Students in a problem-based learning class showed higher academic achievement in a postgraduate research methods course than students in a lecture-based learning class](../claims/pbl-higher-achievement-research-methods-quasiexperiment.md) [+W]
-- [Interview themes indicated PBL increased students' thesis-project skills, enhanced their autonomy and independence, and promoted their dignity and status](../claims/pbl-thesis-skills-autonomy-dignity-interviews.md) [+W]
+- [In interviews, students said PBL gave them skills for their thesis projects, more autonomy and independence, and more respect and status](../claims/pbl-thesis-skills-autonomy-dignity-interviews.md) [+W]
 
 ## Related Strategies
 

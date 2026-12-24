@@ -17,7 +17,7 @@ sources:
 # Prioritize multi-institutional, longitudinal, and mixed-methods designs and cultivate educational scholarship through protected time and dedicated funding
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 review), `q1` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · no claims cited
 
 ## Description
 The review sets a forward agenda for health systems with similar structures: fund "multi-site, mixed-methods research frameworks capable of generating robust, transferable insights" and build collaborative infrastructure such as data-sharing agreements and dedicated funding streams. For educators, it recommends "creating protected time, establishing dedicated funding, and developing academic career pathways" to cultivate educational scholarship. It also urges designs capable of demonstrating impacts on patient care and system-level outcomes, including longitudinal cohort and transition-focused research across the undergraduate-to-postgraduate continuum.
@@ -39,7 +39,6 @@ The review sets a forward agenda for health systems with similar structures: fun
 
 ## Claims
 
-- [The review proposes the testable hypothesis that mixed-financing, open-access health system structures inhibit multi-institutional and higher-level outcome research](../claims/mixed-financing-system-structure-research-feasibility-hypothesis.md) [+W]
 
 ## Related Strategies
 

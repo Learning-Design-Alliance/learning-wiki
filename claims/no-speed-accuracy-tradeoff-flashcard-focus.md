@@ -10,10 +10,10 @@ generated:
 evidence_strength: moderate
 newest_evidence: 2011
 sources:
-  - id: improving-word-reading-speed-individual-differences-interact-with-a-training-focus-on-successes-or-failures-2011
-    resource: "https://scholar.google.com/scholar?q=Improving+word+reading+speed+individual+differences+interact+with+a+training+focus+on+successes+or+failures"
-    title: "Improving word reading speed: individual differences interact with a training focus on successes or failures. (2011). https://scholar.google.com/scholar?q=Improving+word+reading+speed+individual+differences+interact+with+a+training+focus+on+successes+or+failures"
-    author: "Improving word reading speed: individual differences interact with a training focus on successes or failures"
+  - id: steenbeek-planting-et-al-2011
+    resource: "https://doi.org/10.1007/s11145-011-9342-7"
+    title: "Steenbeek-Planting, E. G., van Bon, W. H. J., & Schreuder, R. (2011). Improving word reading speed: individual differences interact with a training focus on successes or failures. *Reading and Writing, 25*(9), 2061-2089. [doi:10.1007/s11145-011-9342-7](https://doi.org/10.1007/s11145-011-9342-7)"
+    author: "Steenbeek-Planting, E. G., van Bon, W. H. J., & Schreuder, R."
     q: 3
     i: "?"
     kind: causal
@@ -27,13 +27,13 @@ sources:
 > **Currency** · newest study 2011 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i?` Training condition (successes vs. failures, informed vs. non-informed) produced no differential improvement in reading accuracy, and gains in speed did not cost accuracy. [→ Improving word reading speed: individual differences interact with a training focus on successes or failures 2011](#improving-word-reading-speed-individual-differences-interact-with-a-training-focus-on-successes-or-failures-2011)
+`q3 i?` Training condition (successes vs. failures, informed vs. non-informed) produced no differential improvement in reading accuracy, and gains in speed did not cost accuracy. [→ Steenbeek-Planting et al. 2011](#steenbeek-planting-et-al-2011)
 
 ## Evidence
 
-### Improving word reading speed: individual differences interact with a training focus on successes or failures 2011
+### Steenbeek-Planting et al. 2011
 
-Improving word reading speed: individual differences interact with a training focus on successes or failures. (2011). https://scholar.google.com/scholar?q=Improving+word+reading+speed+individual+differences+interact+with+a+training+focus+on+successes+or+failures
+Steenbeek-Planting, E. G., van Bon, W. H. J., & Schreuder, R. (2011). Improving word reading speed: individual differences interact with a training focus on successes or failures. *Reading and Writing, 25*(9), 2061-2089. [doi:10.1007/s11145-011-9342-7](https://doi.org/10.1007/s11145-011-9342-7)
 
 `q3 · i?` · `causal · r2`
 
@@ -57,3 +57,4 @@ Repeated-measures MANOVA of accuracy percentages on the seven reading tests foun
 - [The contrasting pattern of significant speed fluency growth without lexical accuracy improvement lends some support to Skehan's Trade-off Hypothesis in ASR-enhanced task-based language learning](asr-tradeoff-hypothesis-support.md) — related
 - [Accuracy gains from repeated reading generalize and maintain less well than rate and comprehension gains, and increasing rate may trade off against accuracy](rr-accuracy-generalization-tradeoff.md) — reports the opposite
 - [Receiving more accuracy-focused training was associated with lower training success and lower self-efficacy, but not with performance improvements](accuracy-focused-training-harder-lower-confidence.md) — related
+- [Visual-search training did not produce a between-group difference in Arabic reading speed, consistent with no speed–accuracy trade-off being observed](visual-search-training-reading-speed-no-difference.md) — related

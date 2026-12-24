@@ -49,9 +49,7 @@ Null findings from the demographic analysis in the cross-sectional survey (Table
 - [Gender](../learner-variables/gender.md) — predictor: outcomes differ by group: a gap reflecting circumstances and treatment, not a cause
 
 ## Related Claims
-- Baseline characteristics including age, sex, previous experience, and resident versus intern status did not significantly influence clinical intubation time — related
 - [The association between tachypnea detection and correct video answers varies by postgraduate year and age but not by sex](tachypnea-answer-interactions-pgy-age-sex.md) — related
-- Baseline characteristics (age, sex, pre-rotation theoretical scores) did not differ significantly between the PBL and lecture cohorts — related
 - [No statistically significant differences in PI staging accuracy were observed by sex, age, work experience or educational level](no-demographic-differences-pi-staging-accuracy.md) — related
 - [Practical and educational exposure to DBS is minimal among pediatric neurology residents](residents-minimal-dbs-practical-exposure.md) — related
 - [Saudi pediatric neurology residents show moderate awareness of adult DBS approval but only half know of its pediatric FDA approval](residents-pediatric-dbs-approval-awareness-gap.md) — related

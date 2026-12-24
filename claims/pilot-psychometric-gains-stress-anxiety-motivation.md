@@ -54,10 +54,8 @@ Pre-post psychometric assessment at T0, T1, T2 during the 8-week pilot (N=45) us
 - [Pre-to-post improvements over time were significant for all measures except the Stroop Test, and perceived stress decreased over time](active-breaks-time-effects-all-variables.md) — related
 - [Repeated-measures ANOVA shows significant group-by-time interactions for all key physiological, stress, cognitive, well-being, and academic outcomes](anova-group-time-interaction-all-outcomes.md) — related
 - [The treatment group showed a clinically meaningful GAD-7 decline of about 5.25 points, from moderate to mild anxiety](gad7-clinically-meaningful-treatment-decline.md) — related
-- Relaxation training produced a significant pre-to-post reduction in test anxiety among third-grade students in the experimental group — related
 - [MBSR training significantly reduces teacher strain, with large between-group effect sizes sustained at follow-up](mbsr-reduces-teacher-strain.md) — related
 - [The AI-personalized group was associated with larger stress reduction than standardized and control groups (PSS d = 1.42)](ai-personalized-stress-reduction-pss.md) — related
-- In a 14-day randomized pilot, the 'Reverie' intervention group showed significantly lower post-intervention perceived stress than the non-intervention group after controlling for baseline (ANCOVA p=.016) — related
 - [A 14-week teacher training program reduces primary school teachers' perceived stress relative to a no-training control group](teacher-training-reduces-teacher-perceived-stress.md) — related
 - [Both intervention and control groups showed significant within-group reductions in depression, anxiety, and stress over follow-ups, with larger effects in the intervention group](within-group-das-reductions-both-groups.md) — related
 - [Peer mentoring did not significantly reduce anxiety or depression in operating room students](peer-mentoring-no-anxiety-depression-reduction-or-students.md) — related
@@ -66,6 +64,10 @@ Pre-post psychometric assessment at T0, T1, T2 during the 8-week pilot (N=45) us
 - [Analysis and academic motivation gains did not remain statistically significant after Bonferroni correction](cm-analysis-motivation-gains-nonsignificant-adjusted.md) — related
 - [The six-session VR training reduced perceived stress after training relative to untreated baselines](vr-biofeedback-game-reduces-perceived-stress.md) — related
 - [Game-based education reduced anxiety more than lecture-based education, with a large effect size (partial η² = 0.14)](game-based-education-reduces-anxiety-insulin-initiation.md) — related
-- [IA reduces anxiety symptoms in middle school students (GAD-2) relative to controls](ia-reduces-middle-school-anxiety-gad2.md) — related
+- [Middle school athletes who received IA in team practice reported larger reductions in anxiety symptoms (GAD-2) than peers not selected for the team](ia-reduces-middle-school-anxiety-gad2.md) — related
 - [The intervention group showed a greater decrease in distress than the comparison group after Holm–Bonferroni correction within the pre-registered primary outcome domain](psychoeducational-program-greater-distress-decrease.md) — related
 - [The intervention group showed a greater increase in eustress than the comparison group after Holm–Bonferroni correction within the pre-registered primary outcome domain](psychoeducational-program-greater-eustress-increase.md) — related
+- [Students who practised writing with the WriteMate chatbot had lower writing anxiety after the eight-week study than before, measured within the experimental group from pre-test to post-test](writemate-writing-anxiety-decreased.md) — related
+- [AI self-study rooms raised primary-school students' self-reported motivation relative to traditional self-study rooms over 10 weeks](ai-self-study-rooms-raise-motivation.md) — related
+- [Among postgraduate students, self-reported perceived stress scores decreased from pre-test to post-test over one semester after a curriculum-integrated well-being course (d = 0.59), in one uncontrolled pre-post study](curriculum-integrated-course-reduced-perceived-stress-postgraduates.md) — related
+- [All three groups improved significantly from pre-test to post-test, with large within-group effects.](within-group-prepost-gains-all-groups.md) — related

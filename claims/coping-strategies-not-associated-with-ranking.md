@@ -51,5 +51,4 @@ Cross-sectional cohort analysis linking survey responses to objective national r
 ## Related Claims
 - [Trait anxiety is only weakly associated with final national ranking in a high-stakes medical examination.](trait-anxiety-weakly-associated-with-ranking.md) — related
 - [One-third of students consulted a psychologist or psychiatrist and 15% used benzodiazepines during the exam year.](psychological-support-benzodiazepine-use-prevalence.md) — related
-- Students with very low trait anxiety report more sport, less benzodiazepine use and less psychological follow-up than those with high/very high trait anxiety. — related
 - [Women report significantly higher stress impact, anxiety and psychological support use than men during high-stakes examination preparation.](gender-differences-stress-anxiety-medical-students.md) — related

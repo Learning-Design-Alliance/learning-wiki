@@ -48,7 +48,6 @@ Qualitative thematic analysis of 936 comments from 28 videos (nG1=56, nG2=306, n
 ## Related Claims
 - [Titles and thumbnails mirror transcript framing: learning-oriented language and imagery dominate G1/G2 while productivity and urgency language dominate G3](multimodal-titles-thumbnails-mirror-framing.md) — related
 - [Productivity-oriented ChatGPT videos achieved platform reach comparable to skill-oriented videos despite weaker learning-oriented framing](productivity-framing-comparable-reach.md) — related
-- Educational YouTube videos about ChatGPT fall into three structurally distinct discourse groups: learning-oriented scaffolding (G1), skill-building retrieval practice (G2), and output/productivity orientation (G3) — related
 - [Students' main AI challenges are content reliability and depth, and most expect AI to serve as tutor, creative partner, and critical thinking partner rather than mere content generator](student-critical-ai-role-expectations.md) — related
 - [Unstructured ChatGPT use in programming education is linked to overreliance, reduced persistence, unreliable outputs, and academic integrity risks](unstructured-chatgpt-use-risks-programming-education.md) — related
 - [Teachers report concerns about infrastructure, reliability, age appropriateness, teacher competence, and student over-reliance on AI](teacher-constraints-responsible-ai-integration.md) — related
@@ -57,3 +56,4 @@ Qualitative thematic analysis of 936 comments from 28 videos (nG1=56, nG2=306, n
 - [Unconstrained chat interfaces are recurrently associated with solution dumping, reduced productive struggle, integrity concerns, and over-reliance](unconstrained-chat-negative-patterns.md) — related
 - [YouTube is the most used online video platform overall, but reliance shifts toward specialized platforms as students enter clinical years](youtube-dominant-shift-to-specialized-platforms.md) — related
 - [Students' most important lessons concerned consolidation of counseling skills (59.8% of comments), reflective practice (28.3%), and insight into clinical placement (12%)](key-learning-consolidation-reflection-placement-preparation.md) — related
+- [Student-teacher groups reported that ChatGPT made work more efficient and technology-focused, while some described less peer-to-peer idea-building and less creativity](ai-collaboration-tensions.md) — related

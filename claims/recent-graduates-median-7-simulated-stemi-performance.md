@@ -48,5 +48,4 @@ Cross-sectional OSCE study of 771 applicants to the HC-FMRP-USP residency practi
 ## Related Claims
 - [Diagnosis recognition, transfer persistence and communication are the weakest checklist items in simulated STEMI care](stemi-checklist-diagnosis-transfer-communication-gaps.md) — related
 - [Higher-performing applicants differ from lower performers mainly on diagnosis, transfer management and communication, and are more often male-free and public-university graduates](high-vs-low-performer-stemi-checklist-differences.md) — related
-- Applicants from the authors' institution performed similarly overall to other applicants, with better results on some checklist items — related
 - [The article reports, citing DeWaay et al., that adding simulation in small groups to traditional learning significantly improved fourth-year students' STEMI management scores](simulation-plus-traditional-improves-stemi-student-scores.md) — related

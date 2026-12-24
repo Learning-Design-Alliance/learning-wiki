@@ -46,10 +46,10 @@ Independent Sample t-test on post-test grammatical errors: control (n=21, M=5.19
 
 ## Related Claims
 - [Corpus-tool instruction significantly improves EFL student teachers' production of verb-noun collocations in writing, with a medium-to-large effect](corpus-tools-improve-collocation-production-writing.md) — related
-- Direct unfocused WCF leads elementary EFL students to significantly outperform a no-feedback control group when revising previously written drafts — a narrower finding that bears on this claim
 - [Written corrective feedback reduces lexical errors in EFL post-test writing](wcf-reduces-lexical-errors-posttest.md) — related
 - [Grammatical accuracy gains from written corrective feedback are retained at delayed post-test, but lexical accuracy gains are not](wcf-retention-grammar-lexical-split.md) — related
 - [Writing gains from written corrective feedback decline between post-test and delayed post-test](wcf-gains-decline-delayed-posttest.md) — related
 - Error correction feedback significantly improves collocation competence of EFL learners at intermediate and advanced levels but not at the elementary level — related
 - [The S&I Corpus 2025 is the first public corpus to provide audio with grammatical error corrections for spoken GEC research](first-audio-gec-corpus-si-2025.md) — related
 - [Interviewees reported ChatGPT supported CSL academic writing through error correction and by inspiring ideas and refining expression](chatgpt-dual-feedback-error-correction-idea-inspiration.md) — related
+- [Recurring error patterns in past simple habitual expressions were consistently fewer in the experimental group than the control group](error-patterns-fewer-in-experimental-group.md) — a narrower finding that bears on this claim

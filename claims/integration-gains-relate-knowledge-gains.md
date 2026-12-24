@@ -45,6 +45,6 @@ In the mediation analysis on gain scores, "greater levels of learning concerning
 
 
 ## Related Claims
-- [Explicit instruction through video-modelling affected socio-scientific content learning indirectly, through learning of argument–counterargument integration processes](explicit-instruction-indirect-effect-via-integration.md) — related
+- [Explicit instruction through video-modelling without a guide, compared with no instructional aids, was linked to greater socio-scientific content learning only indirectly, through gains in argument–counterargument integration](explicit-instruction-indirect-effect-via-integration.md) — related
 - [Pre- to post-test gains in individual argumentation skills did not predict delayed content knowledge gains once initial content knowledge, proportional argumentation and group-work time were controlled](argumentation-skill-gains-no-delayed-effect.md) — related
 - [Secondary students progressed in socio-scientific content knowledge from pre-test to post-test for both topics under all four intervention programs](socio-scientific-content-knowledge-gains-pre-post.md) — related

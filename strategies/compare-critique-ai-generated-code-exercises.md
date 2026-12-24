@@ -52,6 +52,8 @@ A concrete integration recipe in which instructors design ChatGPT-supported acti
 - [Design physics tasks that have students critique, compare, and revise AI-generated explanations](critique-and-revise-ai-generated-explanations-strategy.md)
 - [Structured ChatGPT-integrated writing lessons with collaborative analysis of AI output](chatgpt-collaborative-lesson-strategy.md)
 - [Structure assignments in which students obtain an AI explanation and then critically dissect it in class](dissect-ai-explanations-strategy.md)
+- [Integrate ChatGPT or Gemini AI chatbot sessions into secondary mathematics lessons under teacher supervision to build independence and critical thinking](chatbot-integrated-math-lessons-supervision-strategy.md)
+- [Integrating AI-generated texts into coursework as objects that students analyze, critique, and rebuild](ai-texts-as-critique-materials.md)
 
 ## Examples
 -

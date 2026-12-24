@@ -71,4 +71,4 @@ Same case study's engagement outcome: "Engagement metrics, including task comple
 - [Intelligent tutoring systems improve achievement over non-individualised instruction](adaptive-learning-improves-outcomes.md) — a broader claim this one bears on
 - [EEG-driven adaptive video review sequences improve recall and learning gains](eeg-adaptive-video-review-improves-recall.md) — a narrower finding that bears on this claim
 - [Learning-style-based homogeneous grouping with tailored content raises academic success in an e-learning course (17.65 vs 12.60 out of 20)](learning-style-grouping-raises-academic-success.md) — related
-- [Online course dropout rates are 30% to 50% higher than in traditional formats](online-dropout-30-to-50-percent-higher.md) — related
+- [A review reports that adaptive, embodied AI in immersive learning often supports engagement and learning outcomes, while static AI tools mainly improve task efficiency](adaptive-embodied-ai-reported-to-support-learning-more-than-static-ai-in-immersive-environments.md) — related

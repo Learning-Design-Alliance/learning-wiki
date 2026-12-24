@@ -46,7 +46,5 @@ Pairwise moderated linear regressions tested whether path coefficients differed 
 
 ## Related Claims
 - [Attitude is the strongest predictor of behavioral intention for new users, while perceived usefulness is strongest for light, medium and heavy users](attitude-predicts-intention-new-users-usefulness-existing-users.md) — reports the opposite
-- Portal users can be classified into four types (new, light, medium, heavy) based on observed usage parameters — a broader claim this one bears on
-- Subjective norm showed no linear relationship with perceived ease of use or perceived usefulness, and its hypotheses were rejected — related
 - [Perceived ease of use and compatibility with learners' norms and values also explained some of the variability in acceptance of the Internet medium](ease-of-use-and-compatibility-explain-internet-medium-acceptance.md) — related
 - [Perceived behavioral control became a significant direct determinant of use over and above intention with increasing experience (at T3)](pbc-direct-determinant-use-increasing-experience.md) — related

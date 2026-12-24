@@ -31,8 +31,8 @@ sources:
 > **Currency** · newest study 2021 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Intrinsic orientation (β = 2.382) and extrinsic orientation (β = 2.537) both have significant positive effects on behavioral tendency. [→ Chou C-P 2021](#chou-c-p-2021)
-`q2 i?` The effect of motivation on behavioral tendency is greater than on the cognitive component (adjusted R2 0.342 vs 0.248) and affection component (0.314). [→ Chou C-P 2021](#chou-c-p-2021)
+`q2 i?` Intrinsic orientation (β = 2.382) and extrinsic orientation (β = 2.537) both significantly and positively predict self-reported behavioral tendency. [→ Chou C-P 2021](#chou-c-p-2021)
+`q2 i?` Motivation explains more variance in behavioral tendency than in the cognitive component (adjusted R2 0.342 vs 0.248) and affection component (0.314). [→ Chou C-P 2021](#chou-c-p-2021)
 
 ## Evidence
 
@@ -57,9 +57,8 @@ The authors' comparison of adjusted R2 values across the three regression models
 > "While comparing the “adjusted R2 values,” it is found that the eﬀects of intrinsic orientation and extrinsic orientation of learning motivation on behavioral tendency (0.342) are greater than that of the cognitive component (0.248) and aﬀection component (0.314)"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Regression statistics do not fit the stated sample: with 386 students and two predictors, R2 = 0.263 implies adjusted R2 of about 0.259 and F of about 68, not the printed 0.248 and 27.162; the other two models show the same mismatch.
 
 ## Related Claims
-- Learning motivation significantly and positively predicts the affection component of learning attitude — related
 - [Learning motivation significantly and positively predicts the cognition component of learning attitude](motivation-predicts-cognition-component.md) — related
 - [Autonomous or intrinsic motivation is positively associated with academic performance, while controlled or extrinsic motivation shows minimal or negative associations](autonomous-motivation-positive-controlled-motivation-not.md) — related

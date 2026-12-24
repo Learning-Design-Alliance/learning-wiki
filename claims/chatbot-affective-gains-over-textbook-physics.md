@@ -1,7 +1,7 @@
 ---
 type: claim
-title: The AI chatbot produced significant improvements over textual support across every post-test variable, with small-to-medium effects
-description: The AI chatbot produced significant improvements over textual support across every post-test variable, with small-to-medium effects
+title: "Ninth-graders using an AI chatbot reported lower cognitive load and more positive affect than those using textbook-style support on every post-test scale, with small-to-medium effects"
+description: "Ninth-graders using an AI chatbot reported lower cognitive load and more positive affect than those using textbook-style support on every post-test scale, with small-to-medium effects"
 id: chatbot-affective-gains-over-textbook-physics
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 2
 ---
 
-# The AI chatbot produced significant improvements over textual support across every post-test variable, with small-to-medium effects
+# Ninth-graders using an AI chatbot reported lower cognitive load and more positive affect than those using textbook-style support on every post-test scale, with small-to-medium effects
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2` · `i2` medium
 > **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i2` The chatbot group (G1) and textbook group (G3) differed significantly in every post-test variable, with Cohen's d ranging from 0.44 (situational interest, self-efficacy) to 0.72 (intrinsic cognitive load). [→ E. Becker 2025](#e-becker-2025)
+`q2 i2` The chatbot group (G1) and textbook group (G3) differed significantly in every post-test variable (all self-report questionnaire scales), with Cohen's d ranging from 0.44 (situational interest, self-efficacy) to 0.72 (intrinsic cognitive load). [→ E. Becker 2025](#e-becker-2025)
 
 ## Evidence
 
@@ -42,7 +42,7 @@ Tukey-Kramer post-hoc tests in the field study (N = 273) showed G1 and G3 "diffe
 > "The groups G1 (Chatbot) and G3 (Textbook) differed significantly in every single variable, with effect sizes ranging fromd = 0.44 (situational interest and self-efficacy) tod = 0.72 (intrinsic cognitive load)"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Small printing inconsistencies: condition sizes sum to 268 against N = 273, ANOVA within-df is 271 (too many for 273 students in three groups), and the self-efficacy effect is printed as both 0.004 and 0.04. The conclusions do not turn on these.
 
 ## Related Claims
 - [Tiered support did not produce statistically significant affective gains over textbook-style support in individual problem solving, though cognitive load was significantly lower](tiered-vs-textbook-affective-null-individual-problem-solving.md) — related

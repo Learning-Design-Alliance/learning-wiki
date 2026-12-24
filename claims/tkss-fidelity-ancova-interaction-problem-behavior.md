@@ -10,7 +10,7 @@ generated:
   at: 2026-09-26
 evidence_strength: moderate
 newest_evidence: 2008
-source_checked: 2026-11-05
+source_checked: 2026-12-23
 sources:
   - id: benner-2008
     resource: "https://eric.ed.gov/?q=Impact+of+Intensive+Positive+Behavioral+Supports"
@@ -26,7 +26,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r2` · `q2`
-> **Currency** · newest study 2008 · checked against its sources 2026-11-05 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2008 · checked against its sources 2026-12-23 (automated, 1 of 1 entry) · not reviewed by a person
 > **Evidence quality** · No study behind this claim is a peer-reviewed article with a DOI: it rests on a source with no registered publication record (a web page, book or unpublished report). It is kept because 3 design pages cite it; treat it as a lead to check, not an established finding.
 <!-- title before 2026-10-15: Teacher fidelity (TKSS total score) shows a statistically significant interaction effect on pre-to-post changes in student problem behavior (F = 10.43, p = .003) -->
 
@@ -61,6 +61,7 @@ Authors' discussion interpretation (type e) of the fidelity findings: low-fideli
 -->
 
 ## Discussion
+Problems in the article itself, found on checking this page against it: The chi-squares for change in clinically significant problems (15.9, 12.6, 14.5; N = 37) cannot be tests of change, since only 3 to 5 students net moved (20 to 17, 28 to 25, 28 to 23); they probably test association between pre and post status.
 
 ## Related Claims
 

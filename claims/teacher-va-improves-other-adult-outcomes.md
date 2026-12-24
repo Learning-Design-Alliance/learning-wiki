@@ -47,4 +47,3 @@ Cross-sectional estimates on the linked district-tax sample using the same VA re
 ## Related Claims
 - [A quasi-experimental teacher turnover design finds a 1 SD improvement in teacher VA raises college attendance at age 20 by 0.86 percentage points, statistically significant at p < 0.01](turnover-design-college-attendance-086pp.md) — related
 - [Sustained exposure to the most disadvantaged neighborhoods from age 2 to 17 substantially reduces the probability of high school graduation for both black and nonblack children](sustained-neighborhood-disadvantage-reduces-high-school-graduation.md) — related
-- A 1 SD increase in teacher VA in a single grade raises annual earnings at age 28 by 1.3% — related

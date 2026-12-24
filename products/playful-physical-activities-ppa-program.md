@@ -21,11 +21,12 @@ An instructor-delivered preschool physical-activity intervention that embeds exe
 ## Components
 <!-- A programme's own frameworks, tools, indicators and instruments, as its sources describe them -->
 - **Playful Physical Activities (PPA) program embedding executive-function challenges in movement tasks**: The PPA program is an 8-week structured intervention (three 60-minute sessions per week) of playful physical activities targeting gross and fine motor skills while engaging executive functions. Its defining feature, per the article, is "the deliberate embedding of cognitively demanding elements—namely sustained/selective attention, working memory, inhibitory control, and planning—within movement tasks (i.e., cognitively enriched physical activity)". Sessions were delivered by one certified instructor with a fixed warm-up/main/cool-down structure, difficulty progressed weekly, and tasks were run in small groups to promote cooperative problem-solving and turn-taking. (Ben Chikha et al. (2026))
+- **Embed cognitive demands within enjoyable movement tasks as a feasible, low-cost preschool pedagogical strategy**: The article recommends structured playful physical activities in which executive-function challenges are deliberately embedded within gross and fine motor tasks, because such activities leverage children's intrinsic motivation and sustained engagement. The authors state that "Embedding cognitive demands within enjoyable movement tasks may be especially valuable in early childhood education because it leverages intrinsic motivation and sustained engagement—two factors that can be difficult to achieve through purely didactic instruction." They position this as a feasible, low-cost strategy integrable into daily preschool routines, while cautioning that larger prospectively registered trials are needed before firm educational recommendations can be made. (Ben Chikha et al. (2026))
 
 ### Claims
 - [PPA program improved inhibitory control (Go/No-Go errors) more than regular physical education over 8 weeks](../claims/ppa-improved-gono-go-inhibition.md) [+M]
 - [PPA program improved RCFT copy score (visuospatial organization/planning) relative to control](../claims/ppa-improved-rcft-copy-planning.md) [+M]
-- [PPA program produced favorable pre-to-post changes in mathematical, linguistic, and social competence (school readiness)](../claims/ppa-school-readiness-domain-gains.md) [+M]
+- [PPA program produced larger pre-to-post gains than regular physical education in curriculum-based mathematical and linguistic scores and in teacher-rated social competence (school readiness)](../claims/ppa-school-readiness-domain-gains.md) [+M]
 
 ## Related Products and Programmes
 -

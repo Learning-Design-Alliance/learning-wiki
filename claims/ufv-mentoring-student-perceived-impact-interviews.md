@@ -65,6 +65,5 @@ Analysis of open-question responses in the questionnaire on the most developed i
 
 ## Related Claims
 - [First-year students' self-reported intrapersonal competences rose significantly from pre-test to post-test over a year of curricular individual mentoring](ufv-mentoring-improved-intrapersonal-competences-prepost.md) — related
-- Post-test competence differences between faculties were significant only for some competences and small in size, while every faculty improved — related
 - [Attendees strongly agreed the workshops positively impacted their learning within the self-directed PBL medical program](anatomy-club-positive-impact-pbl-learning.md) — related
 - [Mentors perceived a moderate impact of the training program across thematic areas and overall](mentors-perceived-moderate-training-impact.md) — related

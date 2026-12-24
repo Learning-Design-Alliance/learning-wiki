@@ -66,6 +66,7 @@ The report issues a set of dated recommendations directed at educators, administ
 - [Provide pre-service training and professional development in CAI for teachers](pre-service-and-pd-training-in-cai.md)
 - [Evaluate students' technology knowledge and provide training before implementing blog-based instruction](assess-tech-knowledge-train-before-blog-instruction.md)
 - [Provide professional IVR technology training to pre- and in-service teachers before classroom IVR deployment](ivr-teacher-professional-training-strategy.md)
+- [Five-stage plan for bringing virtual learning environments into a secondary school](five-stage-plan-virtual-learning-environments-secondary-school.md)
 
 ## Examples
 -

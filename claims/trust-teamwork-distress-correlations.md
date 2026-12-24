@@ -46,7 +46,6 @@ Spearman rank correlations among 242 post-course respondents. ITS–T-TPQ ρ = 0
 
 
 ## Related Claims
-- [Baseline teamwork perceptions and stress differed significantly across the three self-selected course groups, with marked sex imbalance between partnered dance and football](baseline-imbalance-selection-bias.md) — related
 - [Undergraduate nursing students' overall teamwork perceptions rose from pre-test to post-test after a 4-h TeamSTEPPS-based workshop, in a single-group pre-post study (Cohen's d_z = 0.66)](teamstepps-workshop-improved-t-tpq-total.md) — related
 - [The overall multivariate group-by-wave interaction did not reach significance, and interactions for depression, anxiety, stress, and teamwork perceptions were not statistically significant](null-interactions-distress-teamwork.md) — related
 - [Within the partnered Latin dance group, between-wave group-level means changed significantly on all five outcomes, whereas neither comparison group showed significant between-wave change](partnered-dance-within-group-wave-changes.md) — related

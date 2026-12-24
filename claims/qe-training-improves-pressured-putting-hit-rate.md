@@ -51,3 +51,4 @@ Repeated-measures ANOVA in a two-week gender-matched randomized training study o
 - [Quiet eye training prolonged total fixation time during pressured putting](qe-training-prolongs-total-fixation-time.md) — related
 - [Heart rate during pressured putting did not change significantly after quiet eye training](qe-training-no-heart-rate-change.md) — related
 - [Total number of fixation points during pressured putting did not change after quiet eye training](qe-training-no-fixation-point-change.md) — related
+- [Practising with strategic instructional self-talk improves novices' golf putting more than the same practice without self-talk](self-talk-improves-golf-putting-novices.md) — related

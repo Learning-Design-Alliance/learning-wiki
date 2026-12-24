@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Two randomized trials of dVSS or dV-Trainer training to proficiency found no significant differences between trained and control groups on operative performance
-description: Two randomized trials of dVSS or dV-Trainer training to proficiency found no significant differences between trained and control groups on operative performance
+title: "Two randomized trials found no significant difference in operative performance between surgeons or students trained on a robotic VR simulator and controls, who had no further training in one trial and trained on the real robot in the other"
+description: "Two randomized trials found no significant difference in operative performance between surgeons or students trained on a robotic VR simulator and controls, who had no further training in one trial and trained on the real robot in the other"
 id: rcts-no-significant-difference-vr-trained-versus-controls
 status: review
 generated:
@@ -9,7 +9,6 @@ generated:
   at: 2026-10-31
 evidence_strength: weak
 newest_evidence: 2021
-source_checked: 2026-12-22
 sources:
   - id: schmidt-mw-2021
     resource: "https://doi.org/10.1093/bjsopen/zraa066"
@@ -21,14 +20,14 @@ sources:
     rigour: 1
 ---
 
-# Two randomized trials of dVSS or dV-Trainer training to proficiency found no significant differences between trained and control groups on operative performance
+# Two randomized trials found no significant difference in operative performance between surgeons or students trained on a robotic VR simulator and controls, who had no further training in one trial and trained on the real robot in the other
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · quant-synthesis `r1` · `q2`
-> **Currency** · newest study 2021 · checked against its sources 2026-12-22 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2021 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` In the Vargas RCT (38 medical students) and the Whitehurst RCT (20 trainees), no significant differences were found between the VR-trained intervention and control groups on GEARS operative performance or operating time. [→ Schmidt MW 2021](#schmidt-mw-2021)
+`q2 i?` In the Vargas RCT (38 medical students) and the Whitehurst RCT (20 trainees), no significant differences were found between the VR-trained and control groups on GEARS operative performance or operating time; Vargas controls had no further training, while Whitehurst controls trained on the real robotic system, so the authors read that null as evidence of skill transfer. [→ Schmidt MW 2021](#schmidt-mw-2021)
 
 ## Evidence
 
@@ -46,7 +45,7 @@ Whitehurst RCT (Table 3) of 20 gynaecology and urology surgeons naive to robot-a
 
 
 ## Related Claims
-- [In a non-randomized trial, surgeons trained to proficiency on the da Vinci Skills Simulator outperformed controls in operative time and estimated blood loss, with no significant difference in GOALS scores](culligan-simulator-training-outperformed-controls-time-ebl.md) — related
+- [In a non-randomized trial, robot-naive surgeons trained on the da Vinci Skills Simulator and in a pig laboratory outperformed four robot-credentialed surgeons in operative time and estimated blood loss, with no significant difference in GOALS scores](culligan-simulator-training-outperformed-controls-time-ebl.md) — related
 - [Surgeons trained on the dVSS tubes task were significantly faster at creating vesicourethral anastomosis than untrained controls, with no other differences](wang-dvss-training-faster-anastomosis.md) — related
 - [Completion of a dVSS proficiency-based curriculum was associated with significant improvement in RO-SCORE across all domains and significant reduction in NASA-TLX workload](gerull-curriculum-improved-roscore-reduced-workload.md) — related
 - [Dry lab training on the da Vinci Surgical System was the most common training modality in robotic surgery training studies](da-vinci-dry-lab-most-common-training-modality.md) — related

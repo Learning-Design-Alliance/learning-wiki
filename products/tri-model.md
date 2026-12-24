@@ -30,4 +30,4 @@ A three-dimensional integrative framework for organising pedagogical and didacti
 -
 
 ## Key Sources
-- Sablić, M. and Jukić, R. (2026). Developing the three-dimensional integrative model of teacher competencies (TRI-model) through a systematic review of teacher competencies for twenty-first century education. https://scholar.google.com/scholar?q=TRI-model+teacher+competencies+systematic+review
+- Sablić, M. and Jukić, R. (2026). Developing the three-dimensional integrative model of teacher competencies (TRI-model) through a systematic review of teacher competencies for twenty-first century education. [doi:10.63384/spb61z910a](https://doi.org/10.63384/spb61z910a)

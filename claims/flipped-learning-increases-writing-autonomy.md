@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Flipped learning significantly increases Grade 9 students' writing autonomy in a low-technology secondary school context"
-description: "Flipped learning significantly increases Grade 9 students' writing autonomy in a low-technology secondary school context"
+title: "Grade 9 students taught with low-technology flipped learning rated their writing autonomy higher at post-test than a conventionally taught group (d = 1.27)"
+description: "Grade 9 students taught with low-technology flipped learning rated their writing autonomy higher at post-test than a conventionally taught group (d = 1.27)"
 id: flipped-learning-increases-writing-autonomy
 status: review
 generated:
@@ -28,7 +28,7 @@ sources:
     rigour: 2
 ---
 
-# Flipped learning significantly increases Grade 9 students' writing autonomy in a low-technology secondary school context
+# Grade 9 students taught with low-technology flipped learning rated their writing autonomy higher at post-test than a conventionally taught group (d = 1.27)
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r2` · `q3` · `i3` large
@@ -36,8 +36,8 @@ sources:
 > **Design limits** · Belay 2026: the intervention came bundled with another change; groups were assigned but students were analysed as independent · Belay 2026 (2): the intervention came bundled with another change (read from the study by two models, 2026-12-23)
 
 ## Subclaims
-`q3 i3` Students in the flipped learning group showed significantly higher writing autonomy at post-test than the conventional instruction group (d = 1.27). [→ Belay 2026](#belay-2026)
-`q3 i?` Within the experimental group, writing autonomy improved significantly from pre-test to post-test over 12 weeks. [→ Belay 2026 (2)](#belay-2026-2)
+`q3 i3` Students in the flipped learning group reported significantly higher writing autonomy at post-test than the conventional instruction group (d = 1.27). [→ Belay 2026](#belay-2026)
+`q3 i?` Self-rated writing autonomy rose significantly from pre-test to post-test over 12 weeks; the article credits this to the experimental group, but the test's degrees of freedom match the whole sample. [→ Belay 2026 (2)](#belay-2026-2)
 
 ## Evidence
 
@@ -47,7 +47,7 @@ Belay, S., Alemu, M., & Tesfa, A. (2026). The impact of Flipped learning on writ
 
 `q3 · i3` · `causal · r2`
 
-Post-test comparison in a quasi-experimental pre-test post-test study of 103 Grade 9 students; the experimental group outperformed the control group in writing autonomy with a large printed effect size, d = 1.27.
+Post-test comparison in a quasi-experimental pre-test post-test study of 103 Grade 9 students; the experimental group rated its writing autonomy higher than the control group on a Likert scale, with a large printed effect size, d = 1.27.
 
 > "The independent-samples t-tests showed that students in the experimental group outperformed those in the control group in writing autonomy [t(101) = -6.387, p < .001, d = 1.27] and in expository essay writing ability [t(101) = -7.842, p < .001, d = 1.53]"
 
@@ -57,12 +57,12 @@ Belay, S., Alemu, M., & Tesfa, A. (2026). The impact of Flipped learning on writ
 
 `q3 · i?` · `causal · r2`
 
-Paired-samples t-test within the experimental group (n = 51 assigned) showed a significant pre-post writing autonomy gain; only a test statistic and mean difference are printed, no effect size.
+Paired-samples t-test reported for the experimental group showed a significant pre-post gain in self-rated writing autonomy, although its df of 102 matches all 103 students rather than the 51 assigned to that group; only a test statistic and mean difference are printed, no effect size.
 
 > "writing autonomy also improving markedly [t(102) = -8.32, p < .001, mean difference = -0.95, SD = 1.10, 95% CI [-1.15, -0.75]]"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Printed statistics conflict: R2 = .612 for flipped learning on writing autonomy cannot come from a single predictor with standardised β = .533 (β2 = .28), which is what d = 1.27 implies; the within-group tests for the experimental group (n = 51) carry df = 102. The groups are called both 'intact' and randomly assigned.
 
 ## Related Claims
 -

@@ -57,6 +57,7 @@ Based on the finding that skills and experience, not traits, predict DT-aligned 
 
 - [Direct faculty development funding for a multiplier effect rather than standalone student workshops](faculty-development-multiplier-effect-strategy.md)
 - [Advance PMSC training through explicit competency definitions, structured workplace-based learning, competency-oriented assessment, national training modules, and faculty development.](strategy-advance-pmsc-cbme-framework.md)
+- [Embed prosocial behaviour in medical curricula and train faculty to model it, prioritising disadvantaged students](embed-prosocial-modelling-curricula-strategy.md)
 
 ## Examples
 -

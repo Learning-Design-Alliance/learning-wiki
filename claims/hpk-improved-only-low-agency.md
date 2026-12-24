@@ -42,7 +42,7 @@ Discussion of the 40-participant SQL-Tutor experiment results: HPK students impr
 > "On the contrary, HPK students in the Low-Agency condition had higher post-test scores than the counterparts in the High- Agency condition with a large effect size (d = .95). Therefore Hypothesis 2a was rejected."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The between-group test is printed as F(1,37) = 1968.506, p = .094, partial eta squared = .074, which cannot be right (that eta squared implies F of about 2.96); the claims do not use it.
 
 ## Related Claims
 - [Prior knowledge significantly predicted algebra posttest scores and learning gains, with high-prior-knowledge students scoring higher and low-prior-knowledge students gaining more](prior-knowledge-moderates-algebra-outcomes.md) — related

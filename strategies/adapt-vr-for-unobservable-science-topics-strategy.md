@@ -17,7 +17,7 @@ sources:
 # Adapt virtual reality content to science topics that are difficult or impossible to observe directly
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 2 claims (2 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · 2 claims (2 for) · 1 study (1 causal), `q1` · 0 of 1 report an effect size · 2 claims rest on one study
 
 ## Description
 The article recommends adapting virtual reality technology to science courses where the target content cannot be directly observed. It argues that "These virtual environments can provide the opportunity to observe environments which can be difficult or impossible to observe or dangerous in real life in three dimensions with a realistic detail." The authors implemented this by adapting VR applications for the cell topic, an abstract subject at 6th-grade level, and testing the result in a randomised experiment.
@@ -38,8 +38,8 @@ The article recommends adapting virtual reality technology to science courses wh
 
 ## Claims
 
-- [Using virtual reality in 6th-grade cell-topic teaching has a significant effect on students' academic achievement, per the authors' conclusion](../claims/vr-cell-topic-significant-achievement-effect.md) [+W]
-- [Using virtual reality in 6th-grade cell-topic teaching has a significant effect on students' attitudes towards the course, per the authors' conclusion](../claims/vr-cell-topic-significant-attitude-effect.md) [+W]
+- [Sixth graders whose cell-topic lessons added a VR video scored higher on the cell achievement test than peers in classes taught without it](../claims/vr-cell-topic-significant-achievement-effect.md) [+W]
+- [Sixth graders' self-reported attitudes towards science were more positive after VR-supported cell lessons than before, with no comparison group](../claims/vr-cell-topic-significant-attitude-effect.md) [+W]
 
 ## Related Strategies
 

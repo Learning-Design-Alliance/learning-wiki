@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Mistral-7B binary comment classifiers reach at least 0.75 accuracy and 0.71 F1-score per category
-description: Mistral-7B binary comment classifiers reach at least 0.75 accuracy and 0.71 F1-score per category
+title: "Mistral-7B classifiers of news-comment types reached at least 0.75 accuracy and 0.71 F1-score per category on the examples used to tune their prompts"
+description: "Mistral-7B classifiers of news-comment types reached at least 0.75 accuracy and 0.71 F1-score per category on the examples used to tune their prompts"
 id: conewsreader-binary-classifier-accuracy-f1
 status: review
 generated:
@@ -21,14 +21,14 @@ sources:
     rigour: 3
 ---
 
-# Mistral-7B binary comment classifiers reach at least 0.75 accuracy and 0.71 F1-score per category
+# Mistral-7B classifiers of news-comment types reached at least 0.75 accuracy and 0.71 F1-score per category on the examples used to tune their prompts
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r3` · `q2`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person · recheck by 2029: tool and model accuracy changes quickly
 
 ## Subclaims
-`q2 i?` After iterative prompt optimization on 240 coded comments from 16 news articles, each category's binary classifier reached at least 0.75 accuracy and 0.71 F1-score. [→ Kangyu Yuan 2026](#kangyu-yuan-2026)
+`q2 i?` After repeated prompt revision, each category's binary classifier reached at least 0.75 accuracy and 0.71 F1-score on 20 examples per label drawn from 240 coded comments; the same examples guided the revisions, and no held-out test is reported. [→ Kangyu Yuan 2026](#kangyu-yuan-2026)
 
 ## Evidence
 
@@ -38,7 +38,7 @@ Kangyu Yuan, Guanzheng Chen, Sizhe Liang, Hehai Lin, Qingyu Guo, Dingdong Liu, X
 
 `q2 · i?` · `design · r3`
 
-Technical evaluation of the LLM prompt-learning classifiers, one per comment category, trained via in-context learning on a dataset of 240 researcher-coded comments. The iterative prototyping loop stopped "with at least 0.75 in accuracy and 0.71 in F1-score for each category"; no statistical tests are reported.
+Technical evaluation of the LLM prompt-learning classifiers, one per comment category, prompted with a few in-context examples and checked on 20 examples per label selected from 240 researcher-coded comments. The iterative prototyping loop stopped "with at least 0.75 in accuracy and 0.71 in F1-score for each category"; no statistical tests are reported.
 
 > "We repeated this process until the prompt
 achieved a usable performance, with at least 0.75 in accuracy and 0.71 in F1-score for each category."

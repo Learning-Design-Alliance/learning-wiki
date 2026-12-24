@@ -51,6 +51,7 @@ The article recommends that teachers give assistance and hands-on support when s
 - [Deliver 360-video/VR orientation resources before first clinical exposure, timed to the pre-clinical years and in concise, accessible formats](timed-preclinical-360-video-delivery-strategy.md)
 - [Begin with lower-cost immersive formats such as 360-degree video before investing in fully immersive VR, especially in rural and under-resourced institutes](start-360-degree-video-before-full-vr-rural-institutes.md)
 - [Use smartphones with low-cost Cardboard VR headsets to bring culturally grounded immersive learning to under-resourced Indigenous communities](smartphone-cardboard-vr360-digital-inclusion-strategy.md)
+- [Offer both immersive VR and flattened 360° video delivery of educational content to improve implementation feasibility](flexible-vr-flattened-video-delivery-strategy.md)
 
 ## Examples
 -

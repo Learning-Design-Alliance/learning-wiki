@@ -60,4 +60,4 @@ Each main course topic after the background module received 2-2.5 weeks with 4-5
 -
 
 ## Key Sources
-- Amy Wagaman, Amherst College. (2012). Meeting Student Needs for Multivariate Data Analysis: A Case Study in Teaching a Multivariate Data Analysis Course with No Pre-requisites. https://scholar.google.com/scholar?q=Meeting+Student+Needs+for+Multivariate+Data+Analysis
+- Amy Wagaman, Amherst College. (2012). Meeting Student Needs for Multivariate Data Analysis: A Case Study in Teaching a Multivariate Data Analysis Course with No Pre-requisites. [doi:10.48550/arXiv.1310.7141](https://doi.org/10.48550/arXiv.1310.7141)

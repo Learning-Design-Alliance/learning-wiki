@@ -85,5 +85,4 @@ Simple slope analyses (Figure 1) comparing the two preschool conditions found a 
 ## Related Claims
 - [RULER access showed no statistically significant effect on preschoolers' Alphabet Knowledge or Comprehension growth](no-ruler-effect-alphabet-knowledge-comprehension.md) — related
 - [RULER-associated early literacy growth was mostly due to growth in Vocabulary/Oral Language and Phonological Awareness](ruler-growth-vocabulary-phonological-awareness.md) — a narrower finding that bears on this claim
-- Preschools whose children started with lower early literacy scores tended to grow more over the year (r = −0.71) — related
 - [Children assessed with the 4–5-year-old PELI book version scored significantly higher, by 41.26 points, than children administered the 3–4-year-old version](older-book-version-higher-peli-scores.md) — related

@@ -79,10 +79,11 @@ Gender-separated ANOVA; for boys the article reports "no significant differences
 > "Separated by gender, the ANOVA shows no significant differences for the boys F boys (2, 204) = 2.255, p = 0.107 η² = 0.022."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The gender effect size in the Reconstruction group (d = 0.170) does not match its own t(129) = 2.108 with 62 boys and 69 girls, which gives d of about 0.37.
 
 ## Related Claims
 - [Design Group Higher Intrinsic Motivation Than Reconstruction Biology](design-group-higher-intrinsic-motivation-than-reconstruction-biology.md)
-- [All three hands-on STEM interventions significantly increase intrinsic motivation relative to standard science/biology lessons](all-three-stem-interventions-raise-intrinsic-motivation.md) — related
-- [Within the reconstruction-based intervention boys show significantly higher intrinsic motivation than girls, with a very small effect; no gender differences appear in the other interventions](reconstruction-group-gender-gap-favoring-boys.md) — reports the opposite
+- [Pupils reported higher intrinsic motivation for each of three hands-on STEM units than for their standard science/biology lessons](all-three-stem-interventions-raise-intrinsic-motivation.md) — related
+- [Within the reconstruction-based intervention boys reported significantly higher intrinsic motivation than girls; no significant gender differences appeared in the other interventions](reconstruction-group-gender-gap-favoring-boys.md) — reports the opposite
 - [Boys showed higher mean intrinsic motivation and early-grade achievement than girls, with small effect sizes, and girls' motivation declined from grade 1 to 2](sex-differences-math-motivation-achievement-small-effects.md) — reports the opposite
+- [The pre–post increase in intrinsic motivation did not differ significantly between boys and girls (no significant time × gender interaction)](no-time-gender-interaction-intrinsic-motivation.md) — related

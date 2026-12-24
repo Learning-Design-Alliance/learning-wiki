@@ -46,5 +46,4 @@ Independent samples t-test of posttest scores in a six-week two-class quasi-expe
 
 ## Related Claims
 - [The task-based writing class improved significantly from pretest to posttest while the control class showed no significant change](tbl-writing-within-group-gains.md) — related
-- Tertiary EFL students taught advanced grammar via task-based instruction outperformed peers taught with explicit form-focused instruction on negotiated written-production scores — related
 - [The experimental and control groups did not differ significantly in writing scores at pre-test, supporting attribution of post-test differences to the instructional methods](groups-equivalent-at-pretest-writing.md) — related

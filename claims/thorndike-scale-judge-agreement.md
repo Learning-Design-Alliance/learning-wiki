@@ -47,6 +47,5 @@ The reviewer's assessment of Thorndike's monograph reports that agreement among 
 
 ## Related Claims
 - [An LLM-based AI Evaluator agrees with expert human raters on collaboration transcripts at a level similar to inter-expert agreement](llm-evaluator-agreement-matches-expert-raters.md) — related
-- Five judges classifying 63 test units reached average inter-judge correlation of 0.542 ± 0.019 on the two scales — related
 - [Comparison of seven school systems shows relatively little difference in handwriting quality at the same speed](seven-systems-quality-at-same-speed.md) — related
 - [Wilson's application of the Thorndike scale across a school system finds writing quality nearly the same in all grades while speed rises steeply](wilson-quality-constant-speed-rises.md) — related

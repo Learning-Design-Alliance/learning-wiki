@@ -73,5 +73,5 @@ Multilevel regression on Paas mental-effort ratings collected after each scenari
 - [Scaffolding improves learning](scaffolding-improves-learning.md) — a broader claim this one bears on
 - [Metacognitive prompts improve learning](metacognitive-prompts-improve-learning.md) — related
 - [Adaptive scaffolding did not significantly change accuracy, scenario completion time, systematicity, cognitive load, self-monitoring, or help-seeking during gameplay](adaptive-vs-nonadaptive-scaffolding-no-differences-gbl.md) — possibly the same claim (merge candidate)
-- [Tailored supportive and procedural information predicted faster scenario completion, with opposite effects on time to vital interventions (exploratory)](tailored-scaffolding-faster-scenario-completion.md) — related
+- [Tailored supportive information predicted faster scenario completion and faster vital interventions, while tailored procedural information had no clear effect on either (exploratory)](tailored-scaffolding-faster-scenario-completion.md) — related
 - [Tailored supportive information reduced self-monitoring and tailored procedural information reduced help-seeking, rather than increasing them (exploratory)](tailored-scaffolding-reduced-self-monitoring-help-seeking.md) — related

@@ -42,7 +42,7 @@ For multi-site intervention research, the article recommends deliberately constr
 ## Claims
 
 - [Social-belonging intervention gains in first-year full-time completion were greatest for groups whose college context afforded more opportunities to belong](../claims/belonging-gains-greatest-where-context-affords-belonging.md) [+W]
-- [Wise interventions show larger or lasting effects only when the context is also changed to support the proffered perspective](../claims/context-change-complements-wise-interventions.md) [+W]
+- [In two studies, a wise intervention had its main effect only when the context was also changed to support the proffered perspective](../claims/context-change-complements-wise-interventions.md) [+W]
 - [Growth-mindset intervention gains in 9th-grade GPA were greatest in schools where peers sought out academic challenges](../claims/growth-mindset-gains-greatest-in-challenge-seeking-schools.md) [+W]
 - [Indulgent vegetable labels increased selection and consumption most in dining halls with the tastiest vegetables](../claims/indulgent-labels-strongest-gains-tastiest-vegetables.md) [+W]
 - [Wise interventions are predicted to be most potent at the intersection of vulnerability to negative views and contexts affording adaptive views](../claims/vulnerability-opportunity-intersection-potency.md) [~W]

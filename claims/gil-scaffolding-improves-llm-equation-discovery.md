@@ -45,7 +45,6 @@ Comparison of GIL versus IL success ratios across seven models and 0/1/3-shot se
 
 
 ## Related Claims
-- Domain priors from meaningful variable names improve LLM mathematical model discovery compared with abstract variable names — related
 - [GIL reasoning guidance increases explicit cause–effect relationships in agent reasoning, with cause–effect ratios reaching 1.00 in all GIL conditions](gil-increases-explicit-cause-effect-reasoning.md) — related
 - [LLM agents rarely explore strategically without guidance; GIL scaffolding raises the proportion of strategic exploration steps](gil-raises-strategic-exploration-proportion.md) — related
 - [LLM-based agents show limited inherent inquiry capabilities, with low rates of correctly discovered equations that improve with in-context examples](llm-agents-limited-inherent-inquiry-capabilities.md) — related

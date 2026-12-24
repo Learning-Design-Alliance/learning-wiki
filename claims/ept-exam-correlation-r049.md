@@ -47,5 +47,4 @@ Correlational analysis (Figure 1) of EPT scores against average end-of-first-yea
 
 ## Related Claims
 - [The EPT score is the strongest of three correlates of first-year examination performance, ahead of the total entry tariff and the maths-only tariff](ept-strongest-correlator-vs-entry-tariffs.md) — related
-- An advanced second-year version of the EPT was implemented, but its sample is too small for meaningful statistical analysis — related
 - [The Logic and Sets test, all of which is outside the A-level syllabus, achieved the highest average mark amongst the EPT test topics](logic-sets-test-highest-average-mark.md) — related

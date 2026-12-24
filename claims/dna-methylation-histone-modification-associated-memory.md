@@ -45,5 +45,3 @@ Narrative review attributing this finding to Sweatt and colleagues, "who showed 
 
 
 ## Related Claims
-- DNMT inhibitors block memory formation and/or consolidation and disrupt well-consolidated memory, implicating DNA methylation in memory processes — related
-- Variations in maternal care causally alter DNA methylation at the glucocorticoid receptor promoter with lasting effects on stress reactivity, as the review reports from Meaney and colleagues — related

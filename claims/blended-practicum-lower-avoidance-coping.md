@@ -51,5 +51,3 @@ Subscale-level comparison in the same 396-student cohort. The blended group "sco
 - [Blended practicum students reported significantly higher self-reported clinical competence on the management, self-growth, and positiveness subscales](blended-practicum-higher-self-reported-competence.md) — related
 - [Blended practicum students reported significantly higher use of staying optimistic, problem-solving, and transference coping strategies than conventional practicum students](blended-practicum-higher-adaptive-coping.md) — related
 - [No statistically significant difference in overall perceived stress between conventional and blended nursing practicum groups](blended-practicum-no-overall-stress-difference.md) — related
-- Exploratory item-level competence comparisons: 17 CCS items reached significance, including seven general nursing items higher in the blended group, while no cooperation item differed — related
-- Conventional practicum students reported significantly higher stress on the item about meeting teachers' expectations (PSS_W5), the only significant Perceived Stress Scale item — related

@@ -17,7 +17,7 @@ sources:
 # Add synchronous sessions or discussion forums to microlearning implementations to compensate for limited interaction
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · no claims cited
 
 ## Description
 This strategy addresses the interaction weakness the study observed: participants rated interaction items lowest, and the authors recommend a concrete fix. They write that "future implementations should include synchronous sessions or discussion forums to promote exchange". The strategy complements asynchronous microlearning modules with live or discussion-based contact points.
@@ -40,7 +40,6 @@ This strategy addresses the interaction weakness the study observed: participant
 
 ## Claims
 
-- [Satisfaction with peer and instructor interaction was lowest among microlearning course satisfaction dimensions](../claims/interaction-dimension-lowest-satisfaction-microlearning.md) [+W]
 
 ## Related Strategies
 

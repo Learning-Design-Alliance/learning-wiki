@@ -51,7 +51,6 @@ Semi-structured interviews with 28 purposively sampled teachers selected via hie
 ## Related Claims
 - [Dietitians' barriers and enablers to pro-environmental action fall into three themes: personal, social and professional, and contextual and environmental factors](three-themes-barriers-enablers-pro-environmental-dietitians.md) — related
 - [Some SSWs hold deficit-based racial attitudes, conflating structural constraints with immigrant cultural values and misreading trauma responses](ssws-deficit-racial-attitudes.md) — reports the opposite
-- Barriers to situated learning fall into three categories: the traditional school system, the traditional educational approach, and teacher training and practice — related
 - [Teachers' post-workshop platform engagement fell into three behavioral profiles, with most teachers showing minimal creation and browsing](three-behavioral-engagement-profiles-ai-agent-creation.md) — related
 - [Student disengagement in adaptive learning platforms is linked to technical problems, boredom with long or irrelevant content, insufficient challenge and feedback, and declining engagement over time](disengagement-factors-adaptive-platforms.md) — related
 - [A systematic review identifies four overarching themes of factors affecting student engagement in adaptive learning platforms: system quality, information quality, learner characteristics and preferences, and affordances that mimic real-life social interactions](four-themes-engagement-adaptive-platforms.md) — related
@@ -60,11 +59,10 @@ Semi-structured interviews with 28 purposively sampled teachers selected via hie
 - [Competing priorities for instructional time (environmental context) was the most salient barrier to teachers' implementation of a supplemental language curriculum](competing-time-priorities-dominant-barrier-language-curriculum.md) — related
 - [Thematic analysis of teacher interviews identifies barriers to implementation and factors for success](mast-implementation-barriers-success-factors.md) — related
 - [Educators face challenges at the student level, teacher level, and institutional level](makerspace-three-level-challenges.md) — related
-- Problems encountered in the flipped classroom fell into three themes: motivation, content, and learning — related
-- Learner disengagement is widespread in developed countries' school systems — related
 - [Environmental barriers and supports across policy, practice, attitude, and knowledge/skill domains affect communicative competence](environmental-barriers-supports-aac-competence.md) — a broader claim this one bears on
 - [The authors identify disadvantages of organizing blended learning with Google Classroom, including predominance of external motivation, low readiness of some students, insufficient technical support, and the need for extra-curricular pedagogical support](google-classroom-blended-learning-disadvantages.md) — related
 - [Google Colab notebooks proved a challenging coding interface for teenage learners in the bootcamp](google-colab-challenging-coding-interface-teens.md) — related
 - [GEM augments UDL by adding sensory processing, social connection, and environmental factors](gem-augments-udl.md) — related
 - [Interviews with physics and astrophysics instructors identified time as the biggest challenge to implementing CUREs, with barriers overlapping those reported in biology](physics-instructor-cure-barriers.md) — related
 - [Implementation challenges of K-12 flipped classrooms fall into three themes: student-related, faculty, and operational challenges](k12-flipped-challenges-three-themes.md) — related
+- [Four qualitative themes characterize barriers to ADDIE implementation in NTT: infrastructure constraints, limited professional development access, linguistic and cultural complexity, and institutional/administrative barriers](four-barrier-themes-addie-implementation-ntt.md) — related

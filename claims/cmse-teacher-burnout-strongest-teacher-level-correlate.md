@@ -57,9 +57,7 @@ Random-effects meta-analysis of teacher-level factors across the 87 included stu
 - [Burnout and work engagement are the strongest correlates of teacher wellbeing](burnout-engagement-strongest-correlates.md) — related
 - [Emotional exhaustion and depersonalization show no significant bivariate correlation with patient safety competency](burnout-dimensions-null-bivariate-psc.md) — related
 - [Burnout affects up to 70% of residents and negatively affects clinical performance and decision-making](resident-burnout-up-to-70-percent-impairs-performance.md) — related
-- Physicians' teaching-related self-efficacy did not correlate significantly with emotional exhaustion — related
 - [After happiness training, depersonalization declined significantly and personal accomplishment rose significantly from pre-test to post-test among primary school teachers in one uncontrolled pre-post study; personal accomplishment remained high at follow-up](happiness-training-depersonalization-personal-accomplishment.md) — related
-- Lifestyle factors predict emotional exhaustion and depersonalization differently — related
 - [All three burnout dimensions show medium negative relationships with job satisfaction in teachers](burnout-dimensions-negative-job-satisfaction.md) — related
 - [High teacher self-efficacy is associated with quality teaching, positive emotions, and low burnout, while low self-efficacy precedes burnout, particularly among younger teachers](teacher-self-efficacy-wellbeing-burnout.md) — related
 - [High workload and classroom demands are associated with stress, burnout, and mental health problems, while reduced workload and job resources relate to better health and job satisfaction](teacher-workload-burnout-wellbeing.md) — related

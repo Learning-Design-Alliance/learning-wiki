@@ -66,10 +66,8 @@ Post-survey policy-restrictiveness item (Figure 9, N = 51); the article reports 
 ## Related Claims
 - [Institutional GenAI guidance is more pro-use than computing course syllabus policies, where 92% of syllabi set explicit permissions and half prohibit use outright](institutional-pro-use-course-guarded-genai-policies.md) — related
 - [A majority of faculty believe student evaluation methods require significant change, and preferences tilt toward disclosure-based permission regimes over bans](faculty-demand-assessment-transformation-permission-regimes.md) — related
-- Institutions diverge in default GenAI permission stances, ranging from unauthorized-unless-authorized to program-level carve-outs where instructors may not ban AI use — related
 - [Institutions have expanded student access to generative AI tools faster than they have developed policies, guidance, and shared learning goals for their use](ai-access-outpaced-guidance.md) — related
 - [Universities converge on disclosure and attribution expectations as the condition distinguishing legitimate AI assistance from misrepresentation](genai-disclosure-attribution-convergence.md) — related
-- Most surveyed college leaders report written GenAI responsible-use policies, but decision-making is largely left to educators — related
 - [Academic publishers permit declared GenAI use and AI-text detection tools show significant limitations, undermining prohibition-and-detection approaches](genai-publishers-permit-declared-use.md) — related
-- Expert panelists overwhelmingly favor a hybrid governance model combining formal policies and flexible guidelines for GenAI in higher education — related
 - [In two undergraduate engineering courses at Qatar University, group work combined with AI was the most preferred learning method overall (50%) over individual AI use (29%), with preferences differing by course](gci-group-work-ai-most-preferred.md) — related
+- [Mixed-mode assessment designs combining AI-permitted and AI-restricted components were associated with a reported 30% drop in academic integrity breaches in 2025 case studies](mixed-mode-assessment-integrity-breach-drop.md) — related

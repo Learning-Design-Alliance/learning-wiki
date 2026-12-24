@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "VR simulation training increases emergency nurses' psychological safety during handoff training more than a traditional drill, while control-group psychological safety declined"
-description: "VR simulation training increases emergency nurses' psychological safety during handoff training more than a traditional drill, while control-group psychological safety declined"
+title: "Emergency nurses trained with VR simulation reported higher psychological safety after handoff training than nurses trained with a traditional drill"
+description: "Emergency nurses trained with VR simulation reported higher psychological safety after handoff training than nurses trained with a traditional drill"
 id: vr-training-psychological-safety-handoff
 status: review
 generated:
@@ -9,7 +9,6 @@ generated:
   at: 2026-12-23
 evidence_strength: moderate
 newest_evidence: 2026
-source_checked: 2026-12-23
 sources:
   - id: chou-yu-shan-2026
     resource: "https://doi.org/10.1155/jonm/3797620"
@@ -37,16 +36,16 @@ sources:
     rigour: 2
 ---
 
-# VR simulation training increases emergency nurses' psychological safety during handoff training more than a traditional drill, while control-group psychological safety declined
+# Emergency nurses trained with VR simulation reported higher psychological safety after handoff training than nurses trained with a traditional drill
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (3 entries) · causal `r2` · `q2` · `i3` large
-> **Currency** · newest study 2026 · checked against its sources 2026-12-23 (automated, 3 of 3 entries) · not reviewed by a person
+> **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
 `q2 i3` The VR group's psychological safety score exceeded the control group's at posttest (Hedges' g = 1.41) and at 8-week follow-up (g = 0.63). [→ Chou Yu-Shan 2026](#chou-yu-shan-2026)
-`q2 i3` GEE Group × time interactions of 10.84 points (O2 vs O1) and 7.95 points (O3 vs O1) favor the experimental group, both p < 0.001. [→ Chou Yu-Shan 2026 (2)](#chou-yu-shan-2026-2)
-`q2 i?` The authors state psychological safety declined in the traditional simulation group while increasing and persisting in the VR group. [→ Chou Yu-Shan 2026 (3)](#chou-yu-shan-2026-3)
+`q2 i3` GEE Group × time interactions favor the experimental group at posttest and follow-up (printed coefficients 10.84 and 7.95, both p < 0.001), though these match that group's own gains in Table 3 rather than the difference between groups' gains. [→ Chou Yu-Shan 2026 (2)](#chou-yu-shan-2026-2)
+`q2 i?` The authors state psychological safety declined in the traditional simulation group while increasing and persisting in the VR group, but the control group's drop at posttest was not significant (β = −2.39, p = 0.239) and its score was above baseline at 8 weeks. [→ Chou Yu-Shan 2026 (3)](#chou-yu-shan-2026-3)
 
 ## Evidence
 
@@ -76,12 +75,12 @@ Chou Yu-Shan, Ma Hon-Ping, Huang Chu-Yu, Li Chia-Jung, Chou Li-Ying, Cheng Su-Fe
 
 `q2 · i?` · `causal · r2`
 
-Authors' interpretation in the Discussion of the two-group pattern, contrasting decline in the traditional drill group with increase and persistence in the VR group.
+Authors' interpretation in the Discussion of the two-group pattern, contrasting decline in the traditional drill group with increase and persistence in the VR group; the control group's change from baseline was not significant at either time point.
 
 > "This study also found that psychological safety declined among nurses in the traditional simulation group but significantly increased and persisted among those in the VR group (p < 0.001)."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Printed statistics conflict: the GEE group-by-time coefficients (18.69, 13.07, 10.84, 7.95) equal the VR group's own gains, not the difference in gains; the 8-week preparedness row (means 53.3 and 67.7, t = -2.235, CI -17.80 to -0.96, g = 0.81) is not internally consistent; Table 5 repeats the O2 'being unsupported' t and CI at O3.
 
 ## Learner Variables
 - [Safety](../learner-variables/safety.md) — outcome: measured as an outcome of the instruction studied

@@ -49,4 +49,3 @@ Quantitative group comparison in the results: group A (five students) played the
 - [Self-reported engagement, relevance, interest, and flow did not differ significantly across SP-, HFS-, and VR-based simulation modules](no-univariate-engagement-differences-sp-hfs-vr-ajou.md) — related
 - [Clinical reasoning confidence did not differ significantly across the SP, HFS, and VR simulation methods](no-confidence-difference-clinical-reasoning-across-modalities-ajou.md) — related
 - [Gaze similarity is significantly higher in the collaborative than the competitive game version, while scores do not differ](collaborative-versus-competitive-gaze-similarity.md) — related
-- [The two groups did not differ significantly in stroke performance at baseline, with a marginal (non-significant) serve difference checked by ANCOVA](self-talk-study-baseline-equivalence-serve-ancova.md) — related

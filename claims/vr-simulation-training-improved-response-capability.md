@@ -71,7 +71,7 @@ Quasiexperimental study using the Chinese version of the Disaster Preparedness E
 
 ## Related Claims
 
-- [Game-based training with precision teaching improved disaster knowledge and behavioral fluency more than case-based training, with no significant fluency decline at one month](game-based-precision-teaching-improved-fluency.md) — related
+- [In a quasi-experimental study reported in a review, nursing students given game-based training with precision teaching scored higher on disaster knowledge and behavioral fluency than students given case-based training, with no significant fluency decline at one month](game-based-precision-teaching-improved-fluency.md) — related
 - [An immersive cinematic escape room approach improved nurses' disaster preparedness over time compared with traditional teaching](immersive-cinematic-escape-room-improved-preparedness.md) — related
 - [Immersive virtual reality disaster training improved emergency nurses' preparedness and self-efficacy with short-term retention](immersive-vr-training-improved-preparedness-self-efficacy.md) — related
 - [A fully online interprofessional disaster simulation produced higher interprofessional collaborative skills than in-person cohorts](online-interprofessional-disaster-simulation-higher-collaborative-skills.md) — related
@@ -85,4 +85,4 @@ Quasiexperimental study using the Chinese version of the Disaster Preparedness E
 - [Virtual reality simulation training combined with skills training produces higher emergency care capability ratings than conventional training in reserve nurses](vr-simulation-higher-emergency-care-capability.md) — a narrower finding that bears on this claim
 - [Virtual reality simulation training combined with skills training produces higher theoretical assessment scores than conventional emergency-response training in reserve nurses](vr-simulation-higher-theoretical-assessment-reserve-nurses.md) — related
 - [Case-based small-group emergency education increased care workers' self-efficacy in coping with emergencies more than lecture-based education](cbl-program-increased-coping-self-efficacy.md) — related
-- VR-based immersive training produced higher post-test practical teaching skill scores than pre-test in higher vocational ECE students — related
+- [Meeting a milder version of an emergency before more intense versions lowers trainees' stress responses in virtual reality emergency training, a scoping review reports](vr-emergency-training-milder-stressor-first-lowers-stress.md) — related

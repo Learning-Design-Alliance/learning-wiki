@@ -61,9 +61,7 @@ Within both feedback groups, paired comparison of timepoints found "no differenc
 > "There was no difference between scores at retention and OSCE timepoints of both groups."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Two printed figures cannot be right: the repeated-measures F(2,144) does not fit 58 students, and Table 4's time-to-feedback row (6.0 ± 0.9 versus 5.1 ± 0.9, 29 per group) would give p below 0.001, not 0.554.
 
 ## Related Claims
-- [F2F-feedback group scored significantly higher than the VDO-feedback group at post-learning only, attributed to a higher pre-learning score](f2f-higher-post-learning-score-than-vdo.md) — related
-- [Both face-to-face and video-recorded feedback significantly improved suturing skill after in-class small-group learning](feedback-improves-suturing-skill-after-small-group-learning.md) — related
-- [Performance test scores differed significantly among the post-learning, OSCE and retention timepoints (repeated-measures ANOVA)](repeated-measures-anova-performance-timepoints.md) — related
+- [After small-group teaching, suturing scores rose further in both the face-to-face and the video-feedback groups during six weeks of practice](feedback-improves-suturing-skill-after-small-group-learning.md) — related

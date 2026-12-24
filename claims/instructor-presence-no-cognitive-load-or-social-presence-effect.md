@@ -48,3 +48,4 @@ Same online between-subjects experiment (95 analyzed; 73 responded to the percep
 - [Instructor presence did not raise self-reported social presence or perceived learning, contrary to a recent meta-analytic finding](instructor-presence-no-social-presence-effect.md) — related
 - [Instructor presence condition (temporary, permanent, or never) did not affect subjective extraneous or germane cognitive load in either experiment](instructor-presence-no-cognitive-load-differences.md) — related
 - [The social presence scale showed unacceptable internal reliability in the instructor-absent group (Cronbach's alpha 0.24)](social-presence-scale-unreliable-instructor-absent-group.md) — related
+- [Neither instructor emotion, idiom valence, nor their interaction significantly affected reported cognitive load](no-cognitive-load-effect-emotion-valence.md) — related

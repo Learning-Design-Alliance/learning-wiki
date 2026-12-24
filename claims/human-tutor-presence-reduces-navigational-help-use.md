@@ -43,7 +43,7 @@ ANOVA on navigational help activations in the four-condition experiment. Means w
 > "The analysis of variance (Table 15) conﬁrms that the values are signiﬁcantly lower where there is an HT tutor. This contradicts our original hypothesis."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: abstract only
 
 ## Related Claims
 - [Learners heed proactive promptings more systematically when a human tutor is accessible than when it is not](promptings-heeded-more-with-human-tutor.md) — related

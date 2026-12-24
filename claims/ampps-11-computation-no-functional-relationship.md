@@ -45,7 +45,7 @@ Multiple-baseline across-participants design with five third- through fifth-grad
 
 
 ## Related Claims
-- [AMPPS-1:1 improved word-problem-solving performance for four of five students, with a medium statistically significant collective NAP effect](ampps-11-word-problem-improvements.md) — related
+- [Four of five students improved in word-problem solving during AMPPS-1:1, with a medium, statistically significant pooled NAP effect but only one significant individual effect](ampps-11-word-problem-improvements.md) — related
 - [Exploratory pre–post analyses suggested all five AMPPS-1:1 participants exceeded national-norm math growth, and four exceeded school-based norms](ampps-11-prepost-norm-exceeded-growth.md) — related
 - [Collective NAP analysis showed a small but statistically significant increase in computation performance during intervention across all students](ampps-11-nap-computation-collective-increase.md) — reports the opposite
 - [AMPPS-1:1 participants showed minimal change in math self-concept from pre-baseline to post-intervention](ampps-11-math-self-concept-unchanged.md) — related

@@ -65,5 +65,4 @@ The article qualifies the finding's prevalence: "only 4 of the 167 participants 
 
 
 ## Related Claims
-- During the COVID-19 closure of educational institutions in Burkina Faso, the National Public Health School was unable to maintain teaching continuity using ICTs, suspending educational activities for approximately 2.5 months — related
 - [English university ITE academics report consistently poor workload across three survey years, with only a minority rating workload manageable in 2023/24](ite-workload-consistently-poor-three-years.md) — related

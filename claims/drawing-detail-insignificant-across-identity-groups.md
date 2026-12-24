@@ -49,4 +49,3 @@ In the same gender comparison of drawings, member-related element counts showed 
 - [Asian, Hispanic, and White students’ IPLS drawings differ in which elements they depict most and least centrally, with large effect sizes](racial-differences-drawing-centrality.md) — related
 - [Continuing-generation and first-generation students’ IPLS drawings differ in element centrality with large effect sizes](generation-differences-drawing-centrality.md) — related
 - [Students’ drawings of an IPLS studio community of practice are dominated by practice-related elements, with goals fewer and sparsely connected](ipls-drawings-practice-dominated-goals-sparse.md) — related
-- The Whiteboard element is the most central node in students’ drawn networks of the IPLS studio, with the largest frequency and betweenness — related

@@ -49,4 +49,3 @@ Regression in the analysed sample confirmed the preregistered hypothesis H2a: "F
 - [Flexible reactions to negative feedback do not differ by age group, though exploratory analyses show increases in early adolescence and adulthood](flexible-reactions-no-age-differences.md) — related
 - [Working memory capacity is positively associated with reversal learning performance and with flexible reactions, while need for cognition shows no association](working-memory-associated-reversal-learning.md) — related
 - [Reversal learning performance increases with age from 10 to 22 years, with the steepest improvement between 10 and 14 years](reversal-learning-increases-age-early-adolescence.md) — related
-- Pubertal development and female sex are each positively associated with reversal learning performance — related

@@ -45,4 +45,3 @@ Baseline comparison across the four chronological groups of 15. Myoma localizati
 
 
 ## Related Claims
-- Baseline surgeon characteristics differed by experience group, while prior simulator exposure did not, supporting group comparability on simulation familiarity — related

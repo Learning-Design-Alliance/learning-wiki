@@ -66,6 +66,6 @@ The same S&EI survey asked whether "The Universe began with a huge explosion"; o
 
 ## Related Claims
 - [Belief in astrology and pseudoscience among US adults and students rivals or exceeds knowledge of basic space science facts](astrology-pseudoscience-belief-exceeds-space-facts.md) — related
-- About half of US adults judge the benefits of space exploration to outweigh the costs, and the attentive public is markedly more supportive of science than the uninterested public — related
 - [National Science Foundation survey data show low science literacy among the U.S. population, which the authors cite as evidence that traditional physical science general education courses are failing.](nsf-survey-low-us-science-literacy.md) — possibly the same claim (merge candidate)
 - [Museum visitors widely accept that scientists can calculate the age of the Earth but far fewer accept that scientists can calculate the age of the Universe](age-earth-versus-age-universe-public-gap.md) — related
+- [Students taught the Big Bang with non-digital games scored higher on the topic than a non-randomised control group, with a large effect size (ηp2 = 0.17)](gbl-big-bang-topic-effect.md) — related

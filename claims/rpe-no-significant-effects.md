@@ -43,10 +43,11 @@ Repeated-measures ANOVA of leg RPE (CR-10 scale) in the four-condition pilot fou
 > "RPE demonstrated no significant main effects for time, group, or time×group interaction (p > 0.05 for all comparisons)."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The subgroup correlations do not fit the stated n of about 20: r = 0.505 with p = 0.048 implies n of about 16, and r = 0.570 with p = 0.006 implies about 22.
 
 ## Related Claims
 - [Perceived exertion showed a significant group-by-time interaction while motivation did not differ across groups](rpe-interaction-significant-motivation-not.md) — reports the opposite
 - [Internal load showed a dissociated pattern under constraints-led training: perceived fatigue fell significantly more while average heart rate and session-RPE did not differ](internal-load-dissociation-fatigue.md) — related
 - [The three PA break conditions were successfully differentiated on physical exertion and perceived cognitive engagement, with equal pleasure across groups](pa-break-manipulation-check-validated.md) — related
 - [The mindfulness group showed higher mean HRpeak and RPE across training sessions but markedly lower intra-subject and inter-session variability than controls](mindfulness-lower-internal-load-variability-swimmers.md) — related
+- [Affective valence, perceived recovery, and perceived exertion did not differ between the 3 vs. 3 and 6 vs. 6 formats](no-format-differences-valence-recovery-exertion.md) — related

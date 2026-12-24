@@ -64,7 +64,6 @@ Supplementary analysis (Fig. S4) estimating the cognitive-ability slope on attai
 
 
 ## Related Claims
-- Children in higher SES families have higher average polygenic scores for educational attainment — related
 - [Non-transmitted parental polygenic scores predict offspring educational attainment, evidencing genetic nurturing effects in adults](genetic-nurturing-nontransmitted-pgs-adult-attainment.md) — related
 - [Under phenotypic assortment NTFD models, parental education shows no environmental effect on offspring educational attainment once genetic influences are accounted for](parental-education-no-environmental-effect-pa-models.md) — related
 - [The correlation between cognitive ability and constant educational-earnings rank roughly halves, from over 0.60 to roughly 0.35, across one generation of cohorts](cognitive-ability-constant-earnings-rank-declines.md) — related

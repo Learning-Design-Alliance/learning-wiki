@@ -45,5 +45,4 @@ Subgroup analysis of post-test scores by self-reported e-learning time. The refe
 
 
 ## Related Claims
-- No significant correlation between hours of software use and posttest scores — related
 - [Longer simulation duration is associated with higher effects, but evidence for simulations over one month is inconclusive](longer-simulation-duration-higher-effects.md) — related

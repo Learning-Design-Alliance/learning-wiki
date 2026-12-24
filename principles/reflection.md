@@ -136,7 +136,7 @@ Re-read 2026-10-19: twelve of the fourteen claims listed here were read against 
 - [In Luddy VR, experiment-cohort users who completed a Reflective phase with data visualizations achieved significantly faster completion times in their second navigation trial than control users](../claims/luddy-vr-reflective-phase-faster-trial2-completion.md) [+W] — attached 2026-11-19 from Bueckle et al. (2021), which proposed "Reflective phase: inspecting visualizations of one's own task data between two task sets"; tests this page's relationship.
 - [Students reported transferring confidence-rating and explanation strategies from the practice tool to actual midterms and future courses](../claims/metacognitive-strategies-transferred-to-real-exams.md) [+W] — attached 2026-11-21 from How Adding Metacognitive Requirements in Support of AI Feedback in Practice Exams Transfor, which proposed "Embed structured reflection requirements (confidence ratings and explanations) into practice assessments, as these may matter more than feedback sophistication"; tests this page's relationship.
 - [The authors conclude that reflection by itself may not suffice for helping students learn a complex writing task](../claims/reflection-alone-insufficient-complex-writing.md) [~W] — attached 2026-12-02 from van der Loo J et al. (2019), which proposed "Prompt reflection in writing instruction because students consider it a useful learning activity, even when it does not raise performance"; tests this page's relationship.
-- [Integrating Borton's reflective model into routine morning reports is associated with a significant increase in overall reflective thinking among medical residents and interns](../claims/borton-morning-report-reflective-thinking-increase.md) [+M] — attached 2026-12-23 from Hoda Ahmari Tehran et al. (2026), which proposed "Make structured reflection an explicit component of routine clinical case discussions rather than relying exclusively on clinical exposure"; tests this page's relationship.
+- [Self-reported overall reflective thinking scores rose among medical residents and interns after Borton's reflective model was integrated into routine morning reports, in one single-group pre-post study](../claims/borton-morning-report-reflective-thinking-increase.md) [+M] — attached 2026-12-23 from Hoda Ahmari Tehran et al. (2026), which proposed "Make structured reflection an explicit component of routine clinical case discussions rather than relying exclusively on clinical exposure"; tests this page's relationship.
 
 ## Objective and learner-valued goal
 
@@ -154,7 +154,7 @@ Better reflections, higher course exams, changed practice, and delayed or transf
 
 - [The Synthesizer is expected to support uptake and action planning compared with unsynthesized feedback](../claims/synthesizer-expected-support-uptake-action-planning.md) [+W]
 - [Guided reflection was the most frequently applied individual support activity in the included interventions](../claims/guided-reflection-most-frequent-support-activity.md) [~W]
-- [Comparing their decisions with other teachers' reflections led a majority (70% to 80%) of pre-service teachers to modify or entirely re-invent their responses to classroom challenges](../claims/video-comparative-reflection-response-modification.md) [+W]
+- [After comparing their decisions with other teachers' reflections, a majority (70% to 80%) of pre-service teachers modified or entirely re-invented their responses to classroom challenges](../claims/video-comparative-reflection-response-modification.md) [+W]
 - [The monitoring and reflection intervention had no significant effect on post-intervention academic performance](../claims/no-academic-performance-effect.md) [-W]
 - [Reflection deepens over time as students move from describing observations to intuitive evaluation](../claims/reflection-deepens-over-time-schmidt-brown.md) [~W]
 
@@ -190,6 +190,7 @@ Better reflections, higher course exams, changed practice, and delayed or transf
 - [5P reflection model for the GenAI era](../designs/5p-reflection-model-genai-era.md) — a five-stage iterative reflection cycle for students working with GenAI tools
 - [Use AI coach prompts for structured reflection and premortems to build metacognition](../strategies/ai-coach-reflection-premortem-strategy.md)
 - [Design future interventions that nudge students toward exploratory, reflective practice behaviors (many sets/unsets with deliberate pacing) in open-ended tasks](../strategies/nudge-toward-reflective-exploration-behaviors.md)
+- [What, so what, now what guiding questions for clinical reflection](../strategies/what-so-what-now-what-guiding-questions-clinical-reflection.md)
 
 ## Key Sources
 - Schon, D. A. (1983). *The reflective practitioner*. Basic Books.

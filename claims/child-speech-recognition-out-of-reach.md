@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Interaction relying only on children's speech remains out of reach for current speech recognition engines under realistic interaction conditions"
-description: "Interaction relying only on children's speech remains out of reach for current speech recognition engines under realistic interaction conditions"
+title: "A 2017 evaluation concluded that interaction relying only on children's speech was out of reach for speech recognition engines under realistic interaction conditions"
+description: "A 2017 evaluation concluded that interaction relying only on children's speech was out of reach for speech recognition engines under realistic interaction conditions"
 id: child-speech-recognition-out-of-reach
 status: review
 generated:
@@ -21,14 +21,14 @@ sources:
     rigour: "?"
 ---
 
-# Interaction relying only on children's speech remains out of reach for current speech recognition engines under realistic interaction conditions
+# A 2017 evaluation concluded that interaction relying only on children's speech was out of reach for speech recognition engines under realistic interaction conditions
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r?` · `q2`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person · recheck by 2029: tool and model accuracy changes quickly
 
 ## Subclaims
-`q2 i?` An evaluation of speech recognition engines under conditions inspired by real interactions with children concluded that interaction relying only on children's speech remains out of reach, recommending design with that limitation in mind. [→ Cris Olmedo 2026](#cris-olmedo-2026)
+`q2 i?` A 2017 evaluation of speech recognition engines under conditions inspired by real interactions with children concluded that interaction relying only on children's speech remained out of reach, recommending design with that limitation in mind. [→ Cris Olmedo 2026](#cris-olmedo-2026)
 
 ## Evidence
 

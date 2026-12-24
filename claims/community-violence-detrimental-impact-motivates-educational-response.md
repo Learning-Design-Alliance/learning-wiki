@@ -43,6 +43,5 @@ The review's framing statement, offered as the motivation for an integrative rev
 
 ## Related Claims
 - [Externalizing and internalizing symptoms, but not posttraumatic stress symptoms, mediate the association between community violence exposure and later school engagement](internalizing-externalizing-symptoms-mediate-violence-engagement.md) — related
-- A recent reanalysis of Moving to Opportunity data found positive program impacts on girls' mental health and behavior were related to length of time spent exposed to low-poverty neighborhoods — related
 - [The relationship between residential mobility and fifth-grade executive function is moderated by baseline neighborhood poverty: moving out of low-poverty neighborhoods is detrimental while moving out of high-poverty neighborhoods shows a marginally significant benefit](baseline-neighborhood-poverty-moderates-move-executive-function.md) — related
 - [Prior research has linked moving during childhood with adverse educational and behavioral adjustment outcomes, with the disruptive nature of moving cited as the underlying factor](prior-mobility-research-adverse-child-outcomes.md) — related

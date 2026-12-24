@@ -43,7 +43,7 @@ As a forward-looking design move, the article proposes adapting the sequencing a
 
 - [The same blending routine produced a smaller adjusted oral-blending effect in Lusoga-medium classrooms (g = 0.31), with a language-by-condition contrast of 1.4 points.](../claims/blending-routine-lusoga-smaller-oral-blending-effect.md) [+W]
 - [Luganda showed descriptively larger intervention effects than Lusoga for segmentation, pseudoword decoding, and timed word reading.](../claims/luganda-descriptively-larger-secondary-effects.md) [+W]
-- [Print-structure-related reteaching occurred more often in Lusoga observations (58%) than Luganda observations (27%), with high inter-rater agreement (κ = 0.84).](../claims/print-structure-reteaching-more-frequent-lusoga.md) [+W]
+- [When the same blending routine was used in both languages, teachers had to stop and reteach items because of their print structure more often in Lusoga (58% of visits) than in Luganda (27%)](../claims/print-structure-reteaching-more-frequent-lusoga.md) [+W]
 
 ## Related Strategies
 

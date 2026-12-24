@@ -68,4 +68,3 @@ Sugary drink consumption comparison in the same diet subscale. The Results repor
 - [Parents of non-HPS students had a higher level of education than parents of HPS students](non-hps-parents-higher-education-level.md) — related
 - [Snacking on vegetables and fruits is associated with higher subjective academic achievement, though the association is weaker than other dietary factors](fruit-vegetable-snacks-higher-saas.md) — related
 - [Non-HPS students demonstrated higher self-efficacy than HPS students](non-hps-students-higher-self-efficacy.md) — related
-- More non-HPS students spent two hours or less in front of a screen on weekdays — related

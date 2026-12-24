@@ -1,7 +1,7 @@
 ---
 type: claim
-title: The combined Course + GPT condition produced the smallest self-efficacy gain among treatment groups, with post-test means below both single-modality groups
-description: The combined Course + GPT condition produced the smallest self-efficacy gain among treatment groups, with post-test means below both single-modality groups
+title: "In a randomized pilot, the combined Course + GPT group had the smallest self-efficacy gain of the three treatment groups, but differences among those groups were not statistically significant"
+description: "In a randomized pilot, the combined Course + GPT group had the smallest self-efficacy gain of the three treatment groups, but differences among those groups were not statistically significant"
 id: combined-condition-smallest-self-efficacy-gain
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 2
 ---
 
-# The combined Course + GPT condition produced the smallest self-efficacy gain among treatment groups, with post-test means below both single-modality groups
+# In a randomized pilot, the combined Course + GPT group had the smallest self-efficacy gain of the three treatment groups, but differences among those groups were not statistically significant
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`

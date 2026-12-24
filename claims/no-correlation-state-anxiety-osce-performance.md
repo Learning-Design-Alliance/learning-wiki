@@ -56,5 +56,4 @@ Spearman correlation across the full sample (Fig 3 reports n = 62) between STAI 
 - [Anxiety weakly positively correlated with semester achievement in all subjects, but at the state exam only for Latvian language](weak-positive-anxiety-semester-correlation.md) — related
 - [Participants' prior ICT skills did not significantly correlate with e-learning experience or with blended learning score increment](prior-ict-skills-not-correlated-with-bl-outcomes.md) — related
 - [No significant difference in summative assessment scores between groups in either year](cleims-summative-assessment-null.md) — related
-- [Gender was not associated with OSCE scores or baseline state anxiety in this cohort](osce-gender-no-association.md) — related
 - [No statistically significant correlation was found between STAI-State anxiety and OSCE2 performance in either group](stai-osce-no-correlation.md) — a narrower finding that bears on this claim

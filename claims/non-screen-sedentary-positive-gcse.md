@@ -45,7 +45,6 @@ Same prospective observational analysis of 845 ROOTS adolescents with multilevel
 
 
 ## Related Claims
-- Screen and non-screen sedentary behaviours have independent associations with GCSE performance when mutually adjusted — related
 - [TV viewing and internet use are each negatively associated with GCSE points, while homework and reading are each positively associated](individual-screen-behaviours-gcse-associations.md) — a narrower finding that bears on this claim
 - [The association between non-screen sedentary time and GCSE points is inverted U-shaped, peaking around 4 hours/day](inverted-u-nonscreen-sedentary-gcse.md) — related
 - [MVPA at 14.5y is not significantly associated with GCSE academic performance at 16y in British adolescents](mvpa-not-associated-gcse-performance.md) — related

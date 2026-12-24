@@ -46,11 +46,9 @@ Chi-square tests on digital technology acceptance and platform proficiency among
 
 
 ## Related Claims
-- Demographic characteristics of young new farmers show significant distribution differences across gender, age, and education level. — related
 - [Technological prerequisites such as internet access and device availability were identified only by the South African panel, with equity of education as a distal outcome](technological-prerequisites-south-african-panel-equity.md) — related
 - [Most young new farmers lack formal agricultural education backgrounds, with over half having no agricultural background at all.](young-new-farmers-non-agricultural-backgrounds.md) — related
 - [Policy response is the primary motivation for young people entering agriculture, followed by green production values.](young-new-farmers-entry-motivations.md) — related
 - [K-means clustering identifies three distinct ability profiles among young new farmers, with varying overlap across competency dimensions.](kmeans-clustering-ability-profiles.md) — related
 - [AI in adult education risks reinforcing existing inequalities via the digital divide, particularly for rural, low-income, and marginalized learners](ai-digital-divide-reinforces-inequality.md) — related
-- Young new farmers in Guangdong Province exhibit strong professional identity and positive career expectations. — related
 - [Most respondents lack understanding of blockchain technology and have never used it or digital wallets](low-blockchain-and-digital-wallet-knowledge.md) — related

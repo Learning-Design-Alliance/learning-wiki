@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Strategy-reflection questions asking why the expert acted produced better learning than case-reflection questions asking what the expert did, especially for low-knowledge students
-description: Strategy-reflection questions asking why the expert acted produced better learning than case-reflection questions asking what the expert did, especially for low-knowledge students
+title: "When students got feedback on their answers, strategy-reflection questions asking why the expert acted produced better learning than case-reflection questions asking what the expert did, especially for low-knowledge students"
+description: "When students got feedback on their answers, strategy-reflection questions asking why the expert acted produced better learning than case-reflection questions asking what the expert did, especially for low-knowledge students"
 id: why-questions-beat-what-questions
 status: review
 generated:
@@ -28,7 +28,7 @@ sources:
     rigour: 2
 ---
 
-# Strategy-reflection questions asking why the expert acted produced better learning than case-reflection questions asking what the expert did, especially for low-knowledge students
+# When students got feedback on their answers, strategy-reflection questions asking why the expert acted produced better learning than case-reflection questions asking what the expert did, especially for low-knowledge students
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r2` · `q3`

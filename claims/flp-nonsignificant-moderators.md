@@ -54,8 +54,6 @@ Moderator analyses on immediate posttests found no significant effects for immig
 - [Academic risk status does not significantly moderate the mind-set–achievement correlation](academic-risk-not-moderator-mindset-correlation.md) — related
 - [In an interim 2011 meta-regression, implementation quality, shorter program duration and community-based delivery were associated with larger dropout-program effects; the final review confirmed only implementation quality](implementation-duration-community-moderators.md) — related
 - [Participant background (local vs. immigrant) did not significantly moderate the attitude–proficiency association](participant-background-null-moderator.md) — related
-- No coded study characteristics moderated the emotion–political learning associations in Bayesian regularized meta-analysis — related
-- Associations with teacher wellbeing are moderated by sample type (in-service vs pre-service) and educational setting, while age and education show nonsignificant associations — related
 - [Most study characteristics (publication year, mean age, sampling, target language, L2 major, proficiency, measure, mode) do not significantly moderate the gender gap](non-significant-moderators-l2-gender-gap.md) — related
 - [Background variables (need for cognition, test anxiety, mindset, puzzle experience) showed no consistent moderating patterns across the three experiments](background-moderators-no-consistent-patterns.md) — related
 - [Neither URM status nor first-generation status moderates the intervention effects on retrieval practice outcomes](no-demographic-moderation-intervention-effects.md) — related
@@ -63,7 +61,6 @@ Moderator analyses on immediate posttests found no significant effects for immig
 - [The relationship between student characteristics and achievement does not differ significantly by academic area, cultural context, publication bias status, research quality, report type, or publication year](non-significant-moderators-characteristics-achievement.md) — related
 - [Knowledge gains from e‐learning are not significantly moderated by study design, student level, delivery synchronicity, intervention duration, or repeat testing](elearning-ent-knowledge-moderators-null.md) — related
 - [PFS effects did not differ by implementation site or cohort](pfs-effects-no-site-or-cohort-moderation.md) — related
-- Items measuring listening, respect, and answering questions showed no interaction effects in any setting — related
 - [Participant and training characteristics show virtually no moderator effects on far transfer](no-moderators-of-far-transfer.md) — related
 - [Randomization checks in the STAR experiment found no significant differences on measured student and teacher characteristics](star-randomization-checks-no-significant-differences.md) — related
 - [Several hypothesized moderators show no significant effects: gender, sample origin, ethnicity, publication status, measurement time, achievement indicator, specificity, domain, and domain matching](null-moderators-self-handicapping-correlation.md) — related
@@ -74,3 +71,4 @@ Moderator analyses on immediate posttests found no significant effects for immig
 - [No moderator effects of child care setting characteristics or most program characteristics on intervention effectiveness](null-moderators-child-care-program-characteristics.md) — related
 - [Only cognitive conflict and demonstrations were significantly related to student achievement among instruction characteristics](cognitive-conflict-demonstrations-significant-moderators.md) — related
 - [Null findings: no gender differences in training indicators, no correlations among personal characteristics, and no factor correlated with objective improvement](individual-difference-null-findings-vr-reflection.md) — related
+- [Socioeconomic status, multilingual background and immigrant background did not significantly predict fifth graders' mass-estimation scores in a strategy-instruction trial](equitable-gains-across-background-variables.md) — related

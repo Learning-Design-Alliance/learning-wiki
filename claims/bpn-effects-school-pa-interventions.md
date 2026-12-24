@@ -46,7 +46,7 @@ The review's outcome synthesis across 45 studies reports that "21/45 (46.6%) of 
 
 
 ## Related Claims
-- [A gamified ORDER anatomy program produced higher overall basic psychological needs satisfaction than a non-ORDER, non-gamified program among first-year sport sciences students](gamified-order-raises-bpns-sport-sciences.md) — a narrower finding that bears on this claim
+- [First-year sport sciences students in a gamified ORDER (drawing-based) anatomy program reported higher basic psychological needs satisfaction than students at another university taught conventionally](gamified-order-raises-bpns-sport-sciences.md) — a narrower finding that bears on this claim
 - [Perceived teacher autonomy support positively predicts students' basic psychological needs satisfaction in college classes](autonomy-support-predicts-bpn-satisfaction-college.md) — related
 - [Basic psychological need satisfaction is strongly associated with learning engagement among medical undergraduates](need-satisfaction-strongly-associated-learning-engagement.md) — related
 - [Trait mindfulness positively predicts need satisfaction and negatively predicts need frustration among PE students](mindfulness-predicts-need-satisfaction-frustration.md) — related
@@ -56,3 +56,4 @@ The review's outcome synthesis across 45 studies reports that "21/45 (46.6%) of 
 - [Engineering students perceive AI chatbot benefits as strongest for relief from competence frustration, moderate for autonomy, and weakest for relatedness](ai-chatbot-need-specific-benefits-engineering-students.md) — related
 - [School-based PA interventions grounded in SDT or AGT produced changes in motivation in all 45 reviewed studies, with autonomous-motivation changes in 31.1%](school-pa-motivational-interventions-change-motivation.md) — a broader claim this one bears on
 - [At one-month follow-up, nominally significant unadjusted within-group increases in relatedness and overall basic psychological need satisfaction in the intervention group](psychoeducational-program-followup-needs-increases.md) — a narrower finding that bears on this claim
+- [Sport Sciences students rated task- and ego-oriented motivational climate and their autonomy, competence and relatedness higher after a 12-week TBL course with digital tasks than before it, with no control group](tbl-digital-intervention-improves-motivational-climate-and-psychological-needs.md) — a narrower finding that bears on this claim

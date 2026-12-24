@@ -48,8 +48,6 @@ In the same interview study, most nurses reported willingness to use AI triage s
 ## Related Claims
 - [Human-machine collaboration raises the demand for emergency nurses' critical thinking in recognizing AI output information](critical-thinking-demand-for-ai-output-recognition.md) — related
 - [Emergency nurses need intelligent device operation, emergency handling, and data security and ethical risk awareness under HMC](device-operation-and-data-ethics-competency-demands.md) — related
-- Human-machine collaboration enhances the humanistic care role of emergency nurses — related
-- Emergency nurses report that human-machine collaboration reduces their work pressure and improves clinical work efficiency — related
 - [Under human-machine collaboration, emergency nurses transform from experience-based executors to AI collaborative decision-makers](nurse-role-shift-executor-to-ai-collaborative-decision-maker.md) — related
 - [Students remained cautious about relying on GenAI throughout the creative process, citing imperfect outputs and perceived loss of ownership](student-cautions-genai-ownership-and-output-quality.md) — related
 - [Student experiences with GenAI in design thinking fall into four themes: perceived benefits, ethical concerns, hesitance and acceptance, and critical validation](genai-design-thinking-four-themes.md) — related
@@ -57,3 +55,4 @@ In the same interview study, most nurses reported willingness to use AI triage s
 - [Working with imperfect AI outputs under mentor supervision was followed by students developing skepticism and independent debugging skills](ai-error-debugging-builds-student-skepticism.md) — related
 - [Students and teachers hold ambivalent attitudes toward AI in physics education, welcoming virtual mentoring while worrying about ethics and AI illusions](dual-attitudes-toward-ai-physics-education.md) — related
 - [Coaches resist AI replacing live coaching and diagnosis but welcome it as a behind-the-scenes administrative assistant, with chess a notable exception to skepticism](ai-boundaries-admin-assistant-not-live-coach.md) — related
+- [Dental educators recognized benefits of progress testing but remained skeptical, and many found it difficult to reconcile with their existing assessment beliefs](progress-testing-benefits-yet-skepticism.md) — related

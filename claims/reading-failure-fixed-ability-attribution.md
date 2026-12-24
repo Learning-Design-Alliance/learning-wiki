@@ -50,8 +50,6 @@ A conceptual conference paper, not a review, that presents and argues for an int
 - [Academic Self-Concept](../learner-variables/academic-self-concept.md) — outcome: instruction changes it
 
 ## Related Claims
-- Attributing repeated failure to lack of ability fosters learned helplessness, while external, unstable, specific attributions are adaptive — related
-- Outcome-consistent task performances are attributed to stable factors and outcome-conflicting performances to unstable factors — related
 - [Praise for intelligence, rather than for effort, after success undermines children's motivation and performance after a later failure](feedback-praise-reduces-learning.md) — related
 - [Learners' task-specific self-efficacy beliefs predict whether they initiate, persist through, and recover from difficulty on academic tasks.](self-efficacy-predicts-academic-persistence.md) — related
 - [Learners invest more effort in tasks they perceive as interesting, personally important, or useful to their future goals.](task-value-increases-motivation-and-engagement.md) — related

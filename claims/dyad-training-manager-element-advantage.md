@@ -45,6 +45,5 @@ RIME subgroup analysis of the same performance test, reported per element for dy
 
 
 ## Related Claims
-- [Rater agreement on the performance test was moderate (ICC 0.69) and the two raters differed significantly on Reporter and Manager elements](rater-agreement-and-rater-differences-rime-elements.md) — related
 - [The e-learning advantage concentrates in five NIHSS quiz elements: key concepts, consciousness-global, facial palsy, ataxia, and sensory items](nihss-item-level-advantages-interactive-e-learning.md) — related
 - [The OSCE score advantage of the vertically integrated program is concentrated in station 2 (management and communication) and in the safe management and communication/follow-up domains.](osce-advantage-station2-safe-management-communication.md) — related

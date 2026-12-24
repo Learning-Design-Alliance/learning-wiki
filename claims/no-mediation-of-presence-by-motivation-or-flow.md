@@ -47,3 +47,4 @@ Simple mediation analysis testing whether motivation mediates the presence–out
 ## Related Claims
 - [Sense of presence and motivation significantly predicted performance in SEM, but flow experience did not](sem-presence-motivation-significant-flow-not.md) — related
 - [Performance correlated negatively and weakly with sense of presence, positively and moderately with motivation, and not at all with flow experience](correlations-performance-presence-motivation-flow.md) — related
+- [Presence, gaming experience and task time show no significant correlation with vocabulary scores in a VR language task](presence-gaming-task-time-unrelated-to-vr-vocabulary.md) — related

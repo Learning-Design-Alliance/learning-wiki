@@ -45,12 +45,7 @@ Geographic coding of the 112 included items. The review reports that "most were 
 
 
 ## Related Claims
-- AI-motivation research is geographically and educationally concentrated: over half of reviewed studies were conducted in China and most in higher education — related
 - [Research on generative AI in secondary STEM education is concentrated in the Global North, with 73% of affiliations and the United States accounting for 30% of publications](global-north-concentration-generative-ai-stem-research.md) — related
 - [Evidence on clinical teaching models is concentrated in high-income settings: most included studies were conducted in the United States and none originated from Africa](clinical-teaching-models-us-concentration.md) — related
 - [Adoption of Wikipedia assignments shows a global digital divide, concentrated in English-speaking countries](wikipedia-assignments-global-digital-divide.md) — related
-- Educational outcome research for autistic students has predominantly focused on academic achievement, with few items investigating disciplinary or attendance outcomes — related
-- All eight included studies were cross-sectional, conducted in Asia, and most lacked a comparator — related
-- Most homeschooling research settings are concentrated in the United States — a narrower finding that bears on this claim
-- QURECA identified 40 universities worldwide offering quantum-focused master's degrees, concentrated in North America and Europe — related
 - [Access to quantum education remains uneven, concentrated in North America and Europe with limited access elsewhere](quantum-education-inequitable-global-access.md) — a narrower finding that bears on this claim

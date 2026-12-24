@@ -64,7 +64,7 @@ For the nuclear energy content question in the same mixed-model analysis, the ar
 
 
 ## Related Claims
-- [Explicit instruction through video-modelling affected socio-scientific content learning indirectly, through learning of argument–counterargument integration processes](explicit-instruction-indirect-effect-via-integration.md) — related
-- [All four programs improved argumentative synthesis integration equally over time, but the DD + EI program reached a higher final integration level than the other conditions](integration-learning-gains-dd-ei-highest.md) — related
+- [Explicit instruction through video-modelling without a guide, compared with no instructional aids, was linked to greater socio-scientific content learning only indirectly, through gains in argument–counterargument integration](explicit-instruction-indirect-effect-via-integration.md) — related
+- [Students in all four programs wrote more integrated argumentative syntheses after than before, with no difference in improvement, though the DD + EI group ended at a higher integration level than the others](integration-learning-gains-dd-ei-highest.md) — related
 - [No supplemental intervention was significantly better than another, and gains were not tied to program type](no-significant-intervention-differences.md) — possibly the same claim (merge candidate)
 - [Secondary students progressed in socio-scientific content knowledge from pre-test to post-test for both topics under all four intervention programs](socio-scientific-content-knowledge-gains-pre-post.md) — related

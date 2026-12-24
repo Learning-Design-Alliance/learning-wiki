@@ -55,6 +55,8 @@ The article distills trainee feedback into concrete platform upgrades. Students 
 - [Design VR sales simulations with supportive context, greater realism, minimized technical disruptions, and balanced cognitive load](cave-sales-simulation-lessons-learned.md)
 - [Iterate VR procedural simulators using participant-requested improvements: more realistic ultrasound, movable display, template grid overlay, interface refinements, and a start-of-session tutorial](vr-simulator-iteration-from-user-feedback-strategy.md)
 - [Add tactile/haptic feedback channels (vibration, force, thermal, vibrotactile pulsation cues) to simulation training, potentially integrated with existing AR/VR settings](haptic-feedback-simulation-strategy.md)
+- [Add a Newcomer Guidance Module and offline technical training to mitigate the digital divide in platform-based nurse training](necp-newcomer-guidance-module-strategy.md)
+- [Extend simulator-based safety-planning training with longer or repeated sessions, diverse vignettes, richer interaction formats, and voice or avatar interfaces](extend-genai-simulator-training-sessions-and-vignettes.md)
 
 ## Examples
 -

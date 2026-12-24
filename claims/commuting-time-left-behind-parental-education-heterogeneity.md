@@ -84,7 +84,6 @@ Disaggregating by household wealth (Table 6, columns 5-6), "no significant diffe
 
 ## Related Claims
 - [The negative effect of commuting time on rural students' outcomes is significant for girls and particularly pronounced among 5th graders.](commuting-time-girls-fifth-graders-heterogeneity.md) — related
-- Children with poorer parents suffer more, and children of high school educated parents experience the largest welfare losses — related
 - [Each additional hour of school commuting time is associated with lower academic performance and higher mental-health test scores among rural Chinese primary students.](commuting-time-lower-math-rural-china.md) — related
 - [Commuting time has a detrimental and statistically significant impact on students' engagement in after-school outdoor activities.](commuting-time-reduces-outdoor-activity.md) — related
 - [Academic emotions of urban primary school students differ by demographic factors: fifth graders report higher positive emotions than sixth graders, and left-behind students report lower positive arousal](academic-emotion-demographic-differences-urban-primary.md) — related

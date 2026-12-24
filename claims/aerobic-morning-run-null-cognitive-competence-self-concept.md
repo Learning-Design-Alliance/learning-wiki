@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "A purely aerobic running program does not improve preschoolers' perceived cognitive competence"
-description: "A purely aerobic running program does not improve preschoolers' perceived cognitive competence"
+title: "Preschoolers in a purely aerobic running program did not gain significantly more in perceived cognitive competence than children in a comparison kindergarten"
+description: "Preschoolers in a purely aerobic running program did not gain significantly more in perceived cognitive competence than children in a comparison kindergarten"
 id: aerobic-morning-run-null-cognitive-competence-self-concept
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 1
 ---
 
-# A purely aerobic running program does not improve preschoolers' perceived cognitive competence
+# Preschoolers in a purely aerobic running program did not gain significantly more in perceived cognitive competence than children in a comparison kindergarten
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
@@ -43,10 +43,10 @@ RM-ANOVA and post-test comparison on the cognitive competence subscale of the se
 > "experimental group cognitive competence scores were slightly—but not significantly—higher than those of the control group (d = 0.31, p = .186)"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The article says 60 children with no dropouts, but its F and partial eta squared values imply about 44 children in the fitness analyses and 40 in the self-concept analyses; several printed Cohen's d values do not follow from their means and SDs (20-m shuttle run gives about 1.2, not 0.91).
 
 ## Related Claims
-- [The aerobic program significantly increases preschoolers' perceived teacher acceptance beyond natural development (large effect)](aerobic-morning-run-increases-teacher-acceptance-preschoolers.md) — related
-- [The aerobic program promotes more positive global self-concept in preschoolers (medium effect)](aerobic-morning-run-raises-total-self-concept-preschoolers.md) — related
-- Cardiorespiratory endurance correlates most broadly with preschoolers' self-concept, while anthropometric indices correlate with none — related
+- [Preschoolers in a kindergarten with a teacher-led aerobic morning-run program gained more in self-reported teacher acceptance than children in a comparison kindergarten](aerobic-morning-run-increases-teacher-acceptance-preschoolers.md) — related
+- [Preschoolers in a kindergarten with an aerobic morning-run program gained more in self-reported global self-concept than children in a comparison kindergarten (medium difference)](aerobic-morning-run-raises-total-self-concept-preschoolers.md) — related
 - [Cardiorespiratory endurance and bilateral hopping significantly predict preschoolers' total self-concept (exploratory regression)](fitness-predictors-preschool-self-concept-regression.md) — related
+- [Story-based priming raises preschoolers' state self-esteem in targeted domains without changing mood](story-prime-raises-state-self-esteem-pilot.md) — related

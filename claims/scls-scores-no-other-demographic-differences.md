@@ -47,10 +47,7 @@ Null findings from the same T-test/ANOVA comparison of SCLS total scores against
 ## Related Claims
 - [No consistent significant differences in competency or caring scores across socio-demographic characteristics in univariate analyses](no-consistent-univariate-demographic-differences.md) — related
 - [Univariable differences across competency profiles concentrate in career-stage and psychological variables, while sex, education and specialist nurse status show no significant differences](profile-differences-career-stage-psychological-variables.md) — related
-- Demographic covariates (gender, age, birthplace, student cadre status, voluntary career choice) show no significant association with theoretical, practical, SRSSDL or CTDI-CV outcomes — a broader claim this one bears on
 - [No statistically significant associations between overall VHV competency classification and any demographic or occupational variable examined](vhv-competency-not-differentiated-by-demographics.md) — related
 - [Nurses' working experience is associated with AI competence; other demographics show no significant association](working-experience-associated-with-aic-nurses.md) — related
 - [Total SCLS scores differed significantly by teaching shift and academic year, with morning-shift and second-year students scoring higher](scls-scores-shift-and-academic-year-differences.md) — related
 - [Knowledge score differs significantly by number of night shifts, but practice score does not differ by gender or age](night-shifts-knowledge-score-significant.md) — related
-- Core competencies differ by place of birth, reason for choosing nursing, and employment intention, with effect sizes near moderate — related
-- No other background variables show statistically significant associations with KM competence dimensions — related

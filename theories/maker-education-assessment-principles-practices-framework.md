@@ -38,7 +38,7 @@ The paper's central contribution is an organizing framework answering its essent
 
 ### Claims
 
-- [Grading practices can diminish interest, encourage easier paths, and reduce quality of thinking in maker education](../claims/grading-harms-maker-education-outcomes.md) [+W]
+- [A paper on assessing maker education argues, citing Kohn, that grading can diminish interest, encourage easier paths and reduce quality of thinking](../claims/grading-harms-maker-education-outcomes.md) [+W]
 
 ## Related Theories
 - 

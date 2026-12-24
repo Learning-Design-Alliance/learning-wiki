@@ -47,5 +47,3 @@ Latent growth curve modeling of the student-rated positive school experiences me
 
 ## Related Claims
 - [Self-reported internalizing symptoms decreased over two years among children in La classe enchantée while remaining stable in control classmates](la-classe-enchantee-internalizing-decrease.md) — related
-- Teacher-rated behavioral engagement remained stable in both groups over two years, with a positive initial-level-to-growth association only among controls — related
-- Teacher-rated hyperactivity-inattention remained stable in both groups, though intervention children with initially higher levels tended to improve — related

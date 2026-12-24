@@ -55,4 +55,4 @@ The article recommends renewed effort to develop measures of each model variable
 -
 
 ## Key Sources
-- John B. Carroll. (1962). A Model Of School Learning. Harvard University. https://www.google.com/search?q=%22A+Model+Of+School+Learning%22+Carroll
+- Carroll, J. B. (1963). A Model of School Learning. *Teachers College Record: The Voice of Scholarship in Education, 64*(8), 1-9. [doi:10.1177/016146816306400801](https://doi.org/10.1177/016146816306400801)

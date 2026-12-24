@@ -43,6 +43,7 @@ The article recommends that researchers continue using eye tracking to obtain ob
 - [Combine eye tracking with other biosensors and pursue fatigue, engagement and adaptive-model research directions](gaze-plus-biosensor-future-directions.md)
 - [Triangulate physiological data with other CSCL data streams ( such as video or logfile traces ) to uncover otherwise unidentifiable psychophysiological reactions](triangulate-physiological-data-with-video-or-logs.md)
 - [Triangulate eye-tracking data with other methods (thinking aloud, recall interviews) rather than interpreting ET data alone](triangulate-et-with-recall-methods.md)
+- [Use multi-method triangulation combining eye-tracking, verbal data, and questionnaires to assess professional vision](multi-method-triangulation-professional-vision.md)
 
 ## Examples
 -

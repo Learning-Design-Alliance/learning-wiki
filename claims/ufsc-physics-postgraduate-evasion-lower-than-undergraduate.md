@@ -46,9 +46,3 @@ The abstract reports that "the evasion being lower in the postgraduate courses".
 
 
 ## Related Claims
-- In the bacharelado (bachelor in physics) course at UFSC, success rates are 13,4% for women and 16,8% for men (19,6% and 21,4% after correction). — related
-- In the licenciatura (physics teaching) course at UFSC, success rates are 17,7% for women and 19% for men (23% after excluding recent incomers). — related
-- Evasion is always slightly higher for women than for men across UFSC physics courses. — related
-- Undergraduate physics courses at UFSC show very high evasion, with less than 20% of incomers obtaining the degree on average. — related
-- In UFSC postgraduate physics, success rates are 71,4% (master's, women), 85% (master's, men), 43,8% (doctorate, women), and 55,3% (doctorate, men). — related
-- The proportion of women among UFSC physics students decreases as the career advances (scissor effect). — related

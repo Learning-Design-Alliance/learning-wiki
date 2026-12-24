@@ -11,8 +11,8 @@ evidence_strength: weak
 newest_evidence: 1921
 sources:
   - id: pintner-1921
-    resource: "https://www.google.com/search?q=%22New+Publications+in+Educational+Psychology+and+Related+Fields+of+Education%22"
-    title: "Pintner, R. (1921). New Publications in Educational Psychology and Related Fields of Education. The Journal of Educational Psychology. https://www.google.com/search?q=%22New+Publications+in+Educational+Psychology+and+Related+Fields+of+Education%22"
+    resource: "https://doi.org/10.1037/h0066094"
+    title: "Pintner, R. (1921). Three psychological studies of school children. *Journal of Educational Psychology, 12*(6), 355-356. [doi:10.1037/h0066094](https://doi.org/10.1037/h0066094)"
     author: Pintner, R.
     q: 1
     i: "?"
@@ -33,7 +33,7 @@ sources:
 
 ### Pintner 1921
 
-Pintner, R. (1921). New Publications in Educational Psychology and Related Fields of Education. The Journal of Educational Psychology. https://www.google.com/search?q=%22New+Publications+in+Educational+Psychology+and+Related+Fields+of+Education%22
+Pintner, R. (1921). Three psychological studies of school children. *Journal of Educational Psychology, 12*(6), 355-356. [doi:10.1037/h0066094](https://doi.org/10.1037/h0066094)
 
 `q1 · i?` · `review · r?`
 
@@ -45,8 +45,5 @@ Expert judgment stated in the review without supporting data: "It strengthens th
 
 
 ## Related Claims
-- In Root's study, superior children (IQ 135+ younger, 120+ older) excelled normal children on all administered tests — related
 - [Root argues that no current tests measure the real basis of superior intelligence, which he holds consists of ability to suspend judgment, freedom from suggestibility, and a critical attitude](tests-do-not-measure-real-basis-of-superior-intelligence.md) — related
-- Pupils designated accelerated by their teachers, or selected by age-grade criteria, score above grade standards on the alertness tests — related
-- Root's case histories characterize the superior child as having a good home and superior parents — related
 - [Application of the Stanford Revision to 1000 non-selected children found the intelligence quotient a valid expression of intelligence, practically no sex differences, and social status not a disturbing influence on mental-age estimates.](stanford-revision-1000-non-selected-children-iq-valid-no-sex-differences.md) — related

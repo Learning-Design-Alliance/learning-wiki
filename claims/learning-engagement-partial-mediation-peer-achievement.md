@@ -53,3 +53,4 @@ Bootstrap mediation analysis within the same SEM of 717 students. The engagement
 - [Learning motivation and learning engagement chain-mediate the peer relationship–achievement link, with the motivation pathway strongest](chain-mediation-motivation-engagement-strongest-pathway.md) — related
 - [Student engagement partially mediates the association between negative affective teacher–student relationships and achievement](engagement-partially-mediates-negative-tsr-achievement.md) — related
 - [Partial mediation by engagement is also found in a longitudinal subsample of studies](partial-mediation-longitudinal-subsample.md) — related
+- [Learning engagement mediated the association between AIT and project practice performance, but the indirect pathway to final composite performance included zero](engagement-mediation-project-practice.md) — related

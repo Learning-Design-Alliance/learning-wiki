@@ -50,4 +50,3 @@ The review reports Newton (2015) found the ERIC database yielded "about five tim
 - [Reviewed experimental studies provide no empirical support for the meshing hypothesis](learning-styles-matching-does-not-improve-learning.md) — related
 - [Some neuroscience knowledge does not protect against neuromyth endorsement](neuroscience-knowledge-not-protective.md) — related
 - [Learning style preference does not show the crossover interaction with listening versus reading aptitude predicted by the meshing hypothesis](no-crossover-style-aptitude-interaction.md) — related
-- [The study's design cannot support the learning-styles meshing hypothesis: the higher gain of students choosing manipulative activities is interpreted as a dose-response effect](meshing-hypothesis-not-tested-dose-response-interpretation.md) — related

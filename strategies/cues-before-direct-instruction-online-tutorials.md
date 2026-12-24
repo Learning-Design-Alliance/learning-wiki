@@ -51,6 +51,7 @@ Based on their findings, the authors suggest that in online tutorials, "the use 
 
 - [Hint Design](hint-design.md)
 - [Highlight and Explore Patterns, Critical Features, Big Ideas, and Relationships](highlight-and-explore-patterns-critical-features-big-ideas-and-relationships.md)
+- [Design demonstration videos with textual and visual cues and pair them with supplementary explanatory videos](cued-supplemented-demonstration-video-design.md)
 
 ## Examples
 -

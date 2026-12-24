@@ -67,4 +67,4 @@ Same sample and comparison, overall score: the article reports medians of 25.0 v
 - [Medical residents in clinical specialties scored higher on the PEACE-Q Br than residents in surgical or mixed specialties](clinical-specialty-residents-higher-peace-q-scores.md) — related
 - [Greater recent palliative care patient contact and confidence in prescribing morphine were associated with higher PEACE-Q Br performance in specific domains](palliative-care-exposure-associated-higher-knowledge.md) — related
 - [Medical residents scored below 70% on 10 of 33 PEACE-Q Br items, concentrated in the Oncologic Pain and Opioid Side Effects domains](residents-below-70-percent-pain-opioid-items.md) — related
-- [Participant seniority moderates the benefit of HF simulation: residents and third/fourth-year students benefit, first-year students do not](participant-seniority-moderates-hf-benefit.md) — related
+- [HF simulation's knowledge benefit was significant among residents and third/fourth-year students but not first-year students, and its skill benefit only among residents](participant-seniority-moderates-hf-benefit.md) — related

@@ -46,5 +46,4 @@ Authors' conclusion from a system-development project, not a controlled study. S
 
 ## Related Claims
 - [The authors report that simulated optical images can be compared against real experimental interferometric images to support learning](simulation-experiment-image-comparison-interferometry.md) — related
-- Two educational modalities were identified: face-to-face classes using PowerPoint presentations and online training accessible 24/7 via institutional websites. — related
 - [A remote, fully online pilot RCT design for e-learning evaluation is feasible, with 61.4% of randomised participants completing the trial](remote-pilot-rct-feasible-elearning.md) — related

@@ -42,7 +42,7 @@ The article recommends that researchers "comply with the four conditions stated 
 
 - [Technology enhanced conceptual change texts produced greater conceptual change about buoyant force than traditional instruction in a small quasi-experiment](../claims/tecct-greater-conceptual-change-than-traditional.md) [+W]
 - [All students in the study held buoyancy misconceptions at pretest, and misconceptions were reduced or eliminated after instruction in both groups](../claims/buoyancy-misconceptions-prevalent-reduced.md) [+W]
-- [Conceptual change strategies in cooperative groups reduced misconceptions in community college chemistry, but poor group leadership undermined discussion](../claims/cooperative-conceptual-change-chemistry-misconceptions.md) [+W]
+- [In one community college chemistry study, sections using conceptual change strategies in cooperative groups had fewer misconceptions at posttest than comparison sections, but poor group leadership undermined discussion](../claims/cooperative-conceptual-change-chemistry-misconceptions.md) [+W]
 - [Peer Discussion Improves Conceptual Understanding](../claims/peer-discussion-improves-conceptual-understanding.md) [+M]
 - [Some classroom discussion approaches improve text comprehension, but gains are not uniform across approaches and more student talk alone does not produce them](../claims/structured-discussion-methods-improve-comprehension.md) [~M]
 

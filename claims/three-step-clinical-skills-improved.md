@@ -1,7 +1,7 @@
 ---
 type: claim
-title: The three-step teaching cohort achieved higher clinical performance ratings across all five core pediatric dentistry procedures, with lower fail rates
-description: The three-step teaching cohort achieved higher clinical performance ratings across all five core pediatric dentistry procedures, with lower fail rates
+title: "The three-step teaching cohort had more excellent or good ratings and fewer fails than the previous year's cohort on five pediatric dentistry procedures, with no significance test reported"
+description: "The three-step teaching cohort had more excellent or good ratings and fewer fails than the previous year's cohort on five pediatric dentistry procedures, with no significance test reported"
 id: three-step-clinical-skills-improved
 status: review
 generated:
@@ -18,7 +18,7 @@ sources:
     rigour: 2
 ---
 
-# The three-step teaching cohort achieved higher clinical performance ratings across all five core pediatric dentistry procedures, with lower fail rates
+# The three-step teaching cohort had more excellent or good ratings and fewer fails than the previous year's cohort on five pediatric dentistry procedures, with no significance test reported
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
@@ -36,7 +36,7 @@ Sun X, Li Y, Li M, An Y, Xu J and Liu F (2026) Educational outcomes associated w
 
 `q3 · i?` · `causal · r2`
 
-Clinical skills assessment on standardized four-point rubrics across five core procedures (Figure 4); the article reports "higher proportions of excellent and good ratings" for the intervention cohort with the printed percentages. No effect size was printed for the rating shifts.
+Clinical skills assessment on standardized four-point rubrics across five core procedures (Figure 4); the article reports "higher proportions of excellent and good ratings" for the intervention cohort with the printed percentages. No significance test or effect size was printed for the rating shifts, and the assessors were not blinded to cohort.
 
 > "the experimental group achieved higher proportions of excellent and good ratings in metal preformed crown restoration (34% vs. 26% and 50% vs. 43%, respectively) and anterior transparent resin crown restoration (26% vs. 22% and 47% vs. 42%, respectively), together with lower fail rates."
 

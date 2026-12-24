@@ -64,8 +64,5 @@ Same Spearman correlational analysis; the Table 3 row prints the effect size "0.
 
 
 ## Related Claims
-- Physicians rated their psychosocial education and knowledge as moderate but their psychosocial skills and abilities as higher — related
-- Physicians' work experience associated with self-rated psychosocial competencies, with only the lowest and highest experience groups differing significantly — related
-- Physicians at a comprehensive cancer center report high value, commitment, and efficacy beliefs regarding psycho‐oncology — related
 - [Physicians estimated covering psycho‐oncological issues with 43% of patients and tended to favor a standardized screening measure](self-reported-integration-43-percent-and-screening-acceptability.md) — related
 - [A greater proportion of primary care physicians report confidence in managing psychosocial effects of cancer (24–47%) than physical effects (10–37%)](pcps-more-confident-psychosocial-than-physical-effects.md) — related

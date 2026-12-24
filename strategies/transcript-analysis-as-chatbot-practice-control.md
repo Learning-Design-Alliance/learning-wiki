@@ -17,7 +17,7 @@ sources:
 # Use analysis and discussion of printed chatbot dialogue transcripts in small groups as the control instrument of out-of-class practice
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 4 claims (3 for, 1 mixed) · 2 studies (2 causal), `q2` · 1 of 2 report an effect size · 4 claims rest on one study
+> **Evidence** · 4 claims (3 for, 1 mixed) · 2 studies (2 causal), `q2` · 0 of 2 report an effect size · 4 claims rest on one study
 
 ## Description
 The authors propose that the control instrument for out-of-class chatbot practice be the analysis and discussion of the learner's educational discourse with the chatbot (printed dialogues), checking which language and speech means the student used to solve communicative tasks. Such discussion "может проходить в малых группах в классе на занятии после практики с чат-ботом". Learners first analyse their own discourse independently, then discuss in small groups how they achieved the communicative tasks, before self-assessment and selective teacher assessment.
@@ -40,8 +40,8 @@ The authors propose that the control instrument for out-of-class chatbot practic
 ## Claims
 
 - [Student–chatbot dialogues followed distinct sequential patterns, while student–peer exchanges were more diverse and less predictable](../claims/chatbot-dialogue-sequential-patterns-distinct-vs-peer.md) [+W]
-- [A step-by-step chatbot-practice method outperformed traditional instruction on seven of ten foreign language speech skills](../claims/chatbot-practice-improves-seven-speech-skills.md) [+W]
-- [The largest gains from chatbot practice appeared in reformulation and drawing conclusions, skills rarely trained in traditional classrooms](../claims/chatbot-largest-gains-reformulation-conclusions.md) [+W]
+- [Students given weekly chatbot practice on top of regular classes scored higher than students in regular classes only on seven of ten foreign language speech skills](../claims/chatbot-practice-improves-seven-speech-skills.md) [+W]
+- [The largest differences between a class with added chatbot practice and a regular class were in reformulating ideas and drawing conclusions](../claims/chatbot-largest-gains-reformulation-conclusions.md) [+W]
 - [The chatbot method showed no advantage for skills students already possessed at a high level (initiating, greeting, closing a dialogue)](../claims/chatbot-no-gain-on-high-baseline-skills.md) [~W]
 
 ## Related Strategies

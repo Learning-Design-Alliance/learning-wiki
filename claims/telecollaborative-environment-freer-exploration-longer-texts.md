@@ -47,3 +47,5 @@ Authors' interpretation in the Conclusions section, offered as a plausible expla
 ## Related Claims
 - [Virtual and face-to-face collaborative writers differ in discourse: control groups use cohesive devices and paragraphing more, virtual groups add more new relevant ideas](discourse-differences-telecollaborative-vs-face-to-face-essays.md) — a narrower finding that bears on this claim
 - [Honours community members perceive a safe and supportive environment that facilitates exploring new ideas](honours-community-safe-supportive-learning-environment.md) — related
+- [Telecollaboration produced a large main effect on engineering students' writing gains (η2p = .386)](telecollaboration-main-effect-writing-gains.md) — related
+- [ChatGPT's benefit for engineering students' writing gains was larger with telecollaboration than without it (9.14 vs 4.98 points; interaction η2p = .119)](chatgpt-telecollaboration-synergistic-interaction-writing-gains.md) — related

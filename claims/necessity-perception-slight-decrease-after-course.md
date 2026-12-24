@@ -47,8 +47,8 @@ Dependent t-test on the PTCD necessity dimension in the same 170-participant pre
 ## Related Claims
 - [A 14-week Computer II course raised pre-service teachers' self-rated competency with practical content development tools from medium to high](computer-ii-course-raises-ptcd-competency.md) — related
 - [Female pre-service teachers rated the necessity of practical content development tools significantly higher than males at both pre- and post-test](female-higher-necessity-perceptions.md) — related
-- Competency and necessity perceptions did not differ significantly by department or daily internet use — related
 - [Presentation and assessment tools were perceived as the most necessary practical tools for future instruction](presentation-assessment-tools-most-necessary.md) — related
 - [Preservice teachers in inquiry-based courses slightly but significantly increased their perceptions of the relevance of science](hos-inquiry-increases-perceived-relevance.md) — related
 - [Perceived importance and usefulness of course contents decreased slightly after online PBL in 2019–2020](pbl-decreased-perceived-importance-course-contents.md) — related
 - [Online and face-to-face VR-based instruction show no significant differences in most learners' perceptions of learning-material quality, comprehension, skill development, interest, teacher-presence necessity, future use or recommendation](vr-modality-no-difference-most-perceptions.md) — related
+- [Self-control self-perception decreases significantly after PBL participation, with a moderate effect size, as an exploratory finding](self-control-significant-decrease-pbl.md) — related

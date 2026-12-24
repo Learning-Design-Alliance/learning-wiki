@@ -13,7 +13,7 @@ generated:
 # Performance-Based Assessment
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 38 claims (28 for, 10 mixed) · 30 studies (11 design, 10 causal, 7 associational, 2 review), `q1`–`q4` · 1 of 30 report an effect size · 38 claims rest on one study
+> **Evidence** · 40 claims (30 for, 10 mixed) · 31 studies (12 design, 10 causal, 7 associational, 2 review), `q1`–`q4` · 2 of 31 report an effect size · 40 claims rest on one study
 
 ## Description
 Performance-based assessment is the element in which learners demonstrate knowledge or skill by performing, producing, or solving something observable rather than only selecting answers. It is useful when the learning target involves application, integration, or authentic performance. Typically the teacher observes both the process (e.g., data collection during an experiment) and the product (e.g., the completed report), though for some tasks (a paper drafted partly outside class) only the product may actually be visible, and for others (group interaction skills) there may be no discrete product at all.
@@ -80,6 +80,8 @@ Performance assessments carry real, specific tradeoffs (Linn & Miller, 2005). Th
 - [PGY-5 residents committed fewer errors on average than PGY-3 residents at baseline, which the authors cite as construct validity for error-based assessment](../claims/pgy5-fewer-errors-than-pgy3-construct-validity.md) [+M] — attached 2026-11-10 from Mendez Adrian et al. (2014), which proposed "OCHRA error assessment with a 15-task task analysis of selective neck dissection".
 - [The 17-item pharmacopuncture OSCE checklist shows excellent inter-rater reliability within each rater pair (ICC = 0.972 and 0.986)](../claims/pharmacopuncture-osce-checklist-excellent-icc.md) [+W] — attached 2026-12-17 from Lee et al. (2026), which proposed "17-item OSCE checklist with Global Rating Scale for ultrasound-guided pharmacopuncture competency assessment".
 - [Most students passed the OSCE with a ceiling effect: mean checklist score 34.71 (SD 5.19), 89.9% meeting the 70% threshold, and 16 of 17 items classified as easy](../claims/pharmacopuncture-osce-ceiling-effect.md) [~W] — attached 2026-12-17 from Lee et al. (2026), which proposed "17-item OSCE checklist with Global Rating Scale for ultrasound-guided pharmacopuncture competency assessment".
+- [v-OSCE scores correlate positively and significantly with students' overall clinical practical skills scores in emergency medicine (criterion validity)](../claims/vosce-criterion-validity-clinical-scores.md) [+M] — attached 2026-12-23 from Mosalanejad Leili et al. (2026), which proposed "A 12-station virtual OSCE (v-OSCE) for emergency medicine delivered on Adobe Connect with four assessment formats".
+- [Split-half reliability of the 12-station v-OSCE is acceptable, with even and odd station scores correlating significantly](../claims/vosce-split-half-reliability.md) [+W] — attached 2026-12-23 from Mosalanejad Leili et al. (2026), which proposed "A 12-station virtual OSCE (v-OSCE) for emergency medicine delivered on Adobe Connect with four assessment formats".
 
 ## Related Elements
 

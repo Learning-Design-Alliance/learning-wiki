@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Verification behavior lagged rising AI use: minimal or conditional verification more than doubled (5 to 12) over the semester"
-description: "Verification behavior lagged rising AI use: minimal or conditional verification more than doubled (5 to 12) over the semester"
+title: "Students' reported checking of AI output did not rise uniformly with their reported use: descriptions of only minimal or conditional verification more than doubled (5 to 12) over the semester"
+description: "Students' reported checking of AI output did not rise uniformly with their reported use: descriptions of only minimal or conditional verification more than doubled (5 to 12) over the semester"
 id: verification-lagged-rising-ai-use
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 1
 ---
 
-# Verification behavior lagged rising AI use: minimal or conditional verification more than doubled (5 to 12) over the semester
+# Students' reported checking of AI output did not rise uniformly with their reported use: descriptions of only minimal or conditional verification more than doubled (5 to 12) over the semester
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · associational `r1` · `q2`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Re-solving to check AI outputs rose (25 to 30) and external cross-referencing grew, but responses describing only minimal or conditional verification more than doubled (5 to 12), so increased use did not uniformly increase checking. [→ Shuang Geng 2026](#shuang-geng-2026)
+`q2 i?` In unmatched pre and post survey responses, reports of re-solving to check AI outputs rose (25 to 30) and external cross-referencing grew, but responses describing only minimal or conditional verification more than doubled (5 to 12), so increased use did not uniformly increase checking. [→ Shuang Geng 2026](#shuang-geng-2026)
 
 ## Evidence
 
@@ -46,8 +46,7 @@ Coded free-text verification responses from the pre/post survey, machine-coded w
 
 ## Related Claims
 - [Students describe concrete verification behaviors for GenAI explanations, treating evaluation as an iterative filter rather than a single accept-or-reject judgment](iterative-verification-of-genai-explanations.md) — related
-- Students shifted AI usage toward debugging and concept explanation over the semester, with 31 of 89 reporting more debugging use — related
-- [Students' AI workflows shifted toward guided, step-by-step use and more sophisticated prompting and critical evaluation over the semester](ai-workflows-shifted-toward-guided-use.md) — related
+- [Students' written descriptions of their AI use mentioned guided step-by-step workflows, deliberate prompt constraints and skepticism about AI output more often at the end of the semester than at the start](ai-workflows-shifted-toward-guided-use.md) — related
 - [High-achieving students describe selective AI use for clarification, summarisation, and workflow support while verifying outputs and keeping them subordinate to their own judgment](qualitative-selective-verification-intensive-use.md) — related
 - [Learner agency in GenAI-mediated learning is enacted through prompting, questioning, verification, comparison, revision, and disciplinary judgment](learner-agency-genai-verification-revision.md) — a broader claim this one bears on
 - [GenAI use involves substantial hidden labor of prompting, verification, and correction that remains invisible in productivity evaluation](genai-hidden-verification-labor-invisible.md) — related

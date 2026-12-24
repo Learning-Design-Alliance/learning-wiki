@@ -45,12 +45,10 @@ Descriptive comparison in Table 2 (N = 45 per group): experimental means 53.26 (
 
 
 ## Related Claims
-- The experimental group's posttest mean (75.71) exceeded the control group's (63.72) after treatment — related
 - [Students taught with intensive practical activities gained far more from pre-test to post-test (mean gain 26.0) than conventionally taught students (mean gain 2.8)](practical-work-mean-gain-26-versus-2-8.md) — related
 - [Explicit morphology instruction raises EFL secondary students' reading comprehension more than regular EFL instruction alone](emi-raises-efl-reading-comprehension.md) — related
 - [ELBRCS intervention produced a significant group-by-interval interaction in Reading Comprehension Test scores favouring the experimental group over the control group](elbrcs-significant-interaction-rct-scores.md) — related
 - [Post-test reading comprehension means were 87.72 for the trained group versus 72.32 for the control group](speed-reading-posttest-means-87-72-vs-72-32.md) — related
-- Students using DynEd learned 53% more than control-group students taught by teachers alone — related
 - [Experimental group mean scientific literacy score of 21.3967 versus control group mean of 11.8943](experimental-mean-21-4-versus-control-11-9.md) — related
 - [Tertiary First Step improves academic engaged time within the intervention group](tertiary-first-step-improves-academic-engaged-time.md) — related
 - [In the same RCT, the experimental group showed greater score gains than the control group in both written examination (22.24 ± 5.20 vs. 10.64 ± 5.96) and practical operation (21.80 ± 4.71 vs. 12.12 ± 4.79) outcomes](pbl-virtual-simulation-greater-score-gains-trauma-orthopedics.md) — related
@@ -59,3 +57,5 @@ Descriptive comparison in Table 2 (N = 45 per group): experimental means 53.26 (
 - [Students in both the experimental and control groups successfully boosted their reading speed and comprehension](experimental-and-control-groups-boosted-reading-speed-and-comprehension.md) — related
 - [In the Brooks et al. RCT, the ICT intervention group scored lower than controls on reading at post-test with no delayed benefit](brooks-ict-reading-lower-posttest.md) — related
 - [The experimental group's average learning gain (M = 21.32, SD = 26.80) was descriptively larger than the control group's (M = 7.03, SD = 19.60)](descriptive-learning-gain-comparison.md) — related
+- [Nautical cadets' learning-outcome scores rose significantly from pre-test to post-test after contextualized PBL in spherical trigonometry, in a one-group pre-post study](pbl-spherical-trigonometry-outcome-increase.md) — related
+- [Unadjusted post-test scores were higher in the metaverse group (d = 0.59) while pre-test scores did not differ between the self-selected groups](unadjusted-posttest-difference-pretest-equivalence.md) — related

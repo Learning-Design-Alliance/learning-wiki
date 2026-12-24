@@ -58,10 +58,9 @@ Study 2 thematic analysis of twelve student interviews produced Global Theme 1 f
 - [Microblogging and mobile blogging promote target-language interaction, cultural understanding, and a sense of community among language learners](microblogging-promotes-interaction-community-language-learners.md) — related
 - [Virtual and in-person parent-to-parent forums deepened caregivers' sense of community and support](parent-to-parent-forums-community-support.md) — related
 - [Students at Oakland International High School report a strong sense of community, close relationships, and happiness at school](oakland-international-students-report-sense-of-community.md) — related
-- [Social engagement in gateway math courses builds confidence and deepens understanding, dependent on faculty fostering a supportive learning environment](social-engagement-builds-confidence-gateway-math.md) — related
+- [Gateway math faculty and students see social engagement as building confidence and deepening understanding, dependent on faculty fostering a supportive learning environment](social-engagement-builds-confidence-gateway-math.md) — related
 - [Students in a GAI-assisted DST class reported higher scores than a traditional-methods class on all five self-reported CPS sub-dimensions](gai-assisted-dst-improves-cps-subdimensions.md) — related
 - [Participants reported improved communication skills and faculty modeling of positive interpersonal interaction](prison-college-communication-skills-modeling.md) — related
-- Successful aging comprises six features and creative activity contributes to it — related
 - [ACTA study of global leaders identified expertise components including reading people closely, bridging cross-cultural communication, and perspective taking](acta-global-leadership-expertise-components.md) — related
 - [Children exhibited creative and communicative ways of thinking and working in collaborative tasks](preschoolers-creative-communicative-collaborative-tasks.md) — related
 - [Evaluations of parent education initiatives using experiential methods found positive results for parents](parent-education-experiential-evaluations-positive.md) — related
@@ -79,12 +78,9 @@ Study 2 thematic analysis of twelve student interviews produced Global Theme 1 f
 - [A peer support approach promoted undergraduate nursing students' communication skills in paediatric settings](peer-support-communication-skills.md) — related
 - [Systematic review of 17 studies identifies six themes on creative project-based learning in medical education: enhanced learning, collaborative learning, deep learning, student engagement, student disengagement, and faculty engagement](six-themes-creative-project-based-learning-medical-education.md) — related
 - [Empathy is highly correlated with practical examination scores when the rubric explicitly assesses interpersonal behaviors](empathy-correlates-practical-examination-scores.md) — related
-- Blog commenting promoted interaction among participants but did not achieve collaboration for social construction of knowledge or higher-order competencies such as coaching — related
 - [A social collaborative VR-based construction safety education system enhances experiential safety learning](social-collaborative-vr-enhances-safety-learning.md) — related
 - [Students valued experiential learning most about how they learned, citing community interviews and intercultural teamwork as powerful learning moments](experiential-learning-valued-most-sis.md) — related
-- Participants reported positive social relationships primarily with their assigned undergraduate exercise personal assistants rather than with other class participants — related
 - [Preservice teachers' interview views indicate drama supports expression, empathy, creativity, communication and group work](drama-preservice-teacher-views-positive.md) — related
-- Teachers rated the experiential training package positively, describing it as effective, accountable, and revealing of actual versus perceived performance — related
 - [Students value role-play for interpersonal engagement and virtual patients for reducing stress and supporting reflective learning](qualitative-mechanisms-roleplay-vs-virtual-patients.md) — related
 - [Qualitative interviews suggest narrative features acted as a catalyst for meaning-making and peer-assisted elements provided social scaffolding for skill development](nm-pal-qualitative-mechanisms-meaning-making-scaffolding.md) — related
 - [Most students report that the service learning programme enhanced empathy and sense of professional responsibility](service-learning-enhances-empathy-responsibility.md) — related
@@ -99,7 +95,6 @@ Study 2 thematic analysis of twelve student interviews produced Global Theme 1 f
 - [Physiotherapy students report that group-based work during a simulation-based placement enhanced teamwork skills that transferred to subsequent practice placements](sbl-group-work-teamwork-transfer.md) — related
 - [The authors attribute the training benefit to experiential role-taking that builds empathy and patient-perspective thinking](role-reversal-empathy-mechanism-claim.md) — a narrower finding that bears on this claim
 - [Clinicians across surgery, oncology, and nursing perceive empathising with patients as a core priority of clinical communication teaching](hk-clinicians-empathy-priority.md) — related
-- Content analysis of post-program interviews yielded six categories of dementia supporters' thoughts and learning, including changed images of people with dementia and possible community support — related
 - [Students reported the empathy project improved their understanding of empathy and empathic communication skills](pbl-empathy-student-reflections.md) — a narrower finding that bears on this claim
 - [Self-directed learners benefited most from the experiential training, and learners managed competing clinical and research priorities](self-directed-learning-and-competing-priorities.md) — related
 - [Home-based online group rehabilitation provides an environment for learning from professionals and peers and forms a supportive social group among participants](online-group-peer-learning-social-copd.md) — related
@@ -118,5 +113,8 @@ Study 2 thematic analysis of twelve student interviews produced Global Theme 1 f
 - [Interviewed students reported enhanced sociability through peer interaction alongside heterogeneous assertiveness experiences](larp-qualitative-sociability-assertiveness-themes.md) — related
 - [School happiness is promoted by a sense of belonging, interpersonal relationships, academic self-efficacy and teachers' personal and pedagogical skills](school-happiness-dimensions-synthesis.md) — related
 - [Cooperative Learning in physical education develops interpersonal skills, empathy, and leadership, occurring alongside academic gains](cl-pe-social-learning-outcomes.md) — related
-- [Reverse mentoring promoted perspective transformation through experiential dialogue rather than simple knowledge transfer](reverse-mentoring-perspective-transformation.md) — related
-- [Role rotation and cooperative play restructured interpersonal relationships, reducing static subgroups and increasing relational permeability](baskin-reduces-static-subgroups.md) — related
+- [Across four small studies of reverse mentoring, participants described broadened perspectives, which the review attributes to experiential dialogue rather than knowledge transfer](reverse-mentoring-perspective-transformation.md) — related
+- [Students and teachers described new relationships across the class and fewer static subgroups during a Baskin programme built on role rotation and cooperative play](baskin-reduces-static-subgroups.md) — related
+- [Reviewed studies linked sustained engagement with nature and community in NbS-based learning to social-emotional competencies such as stewardship and care](nbs-social-emotional-competencies.md) — related
+- [In a review of 24 studies, learning environments built on nature-based solutions were associated with cognitive, social-emotional and behavioral sustainability competencies](nbs-support-three-competency-domains.md) — related
+- [Students described collaborative teamwork and an initial-challenge-then-confidence growth trajectory in the redesigned course](teamwork-and-challenge-growth-themes-obe-course.md) — related

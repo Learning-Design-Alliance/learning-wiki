@@ -1,7 +1,7 @@
 ---
 type: claim
-title: The greatest differences among the three DC estimates occur when the cut score is set at the mode of a skewed score distribution
-description: The greatest differences among the three DC estimates occur when the cut score is set at the mode of a skewed score distribution
+title: "The greatest differences among the three DC estimates occur when the cut score is set at or near the mode of a skewed score distribution"
+description: "The greatest differences among the three DC estimates occur when the cut score is set at or near the mode of a skewed score distribution"
 id: dc-estimate-differences-largest-at-mode
 status: review
 generated:
@@ -29,7 +29,7 @@ sources:
     rigour: 2
 ---
 
-# The greatest differences among the three DC estimates occur when the cut score is set at the mode of a skewed score distribution
+# The greatest differences among the three DC estimates occur when the cut score is set at or near the mode of a skewed score distribution
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · design `r2` · `q2`
@@ -48,7 +48,7 @@ Wolkowitz, A. A., & Smith, R. (2024). A Practical Comparison of Decision Consist
 
 `q2 · i?` · `design · r2`
 
-Numerical comparison for the negatively skewed simulated dataset (Sim 2, 1,000 examinees, 31 items, reliability 0.841). The greatest difference of 0.101 occurred at the mode; all other estimates for the skewed datasets were within 0.029 of each other.
+Numerical comparison for the negatively skewed simulated dataset (Sim 2, 1,000 examinees, 31 items, reliability 0.841). The greatest difference of 0.101 occurred at the mode; the next largest was 0.069 at a cut score of 27, and all others were within 0.045 (Table 8).
 
 > "At this score of 30 out of 31, the LL -DC method estimated the DC index to be 0.825, while the PS-DC and W-DC methods estimated the index to be 0.844 and 0.743, respectively."
 

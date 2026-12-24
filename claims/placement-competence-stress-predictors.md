@@ -47,6 +47,5 @@ Linear regression analysis (SPSS) on the FKÜP scales of the 142-student sample;
 ## Related Claims
 - [Students with increased placement loads differ significantly in satisfaction and competence-acquisition characteristics from less-stressed students](high-load-students-differ-satisfaction-competence.md) — related
 - [The placement acted as a safe space fostering self-efficacy, intellectual humility, and uncertainty tolerance](anatomy-ems-safe-space-personal-development.md) — related
-- Resource values of veterinary students during curative work placements remain within the normal range — reports the opposite
 - [More than half of veterinary students report significantly increased work placement-related stress during curative work placements](veterinary-curative-placement-increased-stress.md) — related
 - [Nearly half of veterinary students report significantly increased psychosomatic complaints during curative work placements](veterinary-placement-psychosomatic-complaints.md) — related

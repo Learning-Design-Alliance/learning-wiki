@@ -45,7 +45,7 @@ Separate 2 (group) × 5 (session) × 2 (problem type) ANOVAs on the three most c
 
 
 ## Related Claims
-- [Asking children to explain both correct and incorrect answers promoted acquisition of the Correct Rule more than explaining only correct answers or explaining own answers](explain-correct-and-incorrect-answers-learning.md) — related
+- [Asking children to explain correct answers, alone or together with incorrect ones, promoted acquisition of the Correct Rule more than feedback alone; adding incorrect answers showed only a non-significant trend toward further gain](explain-correct-and-incorrect-answers-learning.md) — related
 - [Being asked to explain the experimenter's reasoning produced larger accuracy gains on length-inconsistent conservation problems than explaining one's own reasoning or feedback alone](explain-experimenter-reasoning-improves-conservation-learning.md) — related
 - [Other researchers have replicated the self-explanation effect across domains and age groups beyond Chi's original settings.](self-explanation-effect-generalizes-across-domains-and-ages.md) — a broader claim this one bears on
 - [Preschoolers answered addition and subtraction transformation problems correctly more often than null transformation problems, and the gap widened during training](addition-subtraction-easier-than-null-transformation.md) — related

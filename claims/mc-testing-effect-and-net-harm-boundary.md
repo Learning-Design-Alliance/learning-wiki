@@ -75,3 +75,4 @@ Descriptive comparison in the no-study–no-feedback condition: intrusions (M = 
 - [Practice with feedback—either correct-answer or explanatory—produces better memory than lecture, in both multiple-choice and open-ended formats](practice-feedback-memory-beats-lecture.md) — related
 - [Within the feedback condition, students rated test taking and receiving feedback as equally useful for monitoring their performance](test-taking-and-feedback-equally-useful-for-monitoring.md) — related
 - [Feedback improves confidence calibration, and prior lure exposure inflates confidence in intrusions](feedback-improves-confidence-calibration.md) — related
+- [Once corrective feedback is given, children who first chose among six options recall more corrections than children given standard feedback alone](multiple-choice-second-guess-then-feedback-children-errors.md) — related

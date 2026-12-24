@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Students role-playing with standardised patients report larger learning gains in the CanMEDS roles Scholar and Professional than students role-playing with peers
-description: Students role-playing with standardised patients report larger learning gains in the CanMEDS roles Scholar and Professional than students role-playing with peers
+title: "Students role-playing with standardised patients report larger gains in self-rated competency in the CanMEDS roles Scholar and Professional than students role-playing with peers"
+description: "Students role-playing with standardised patients report larger gains in self-rated competency in the CanMEDS roles Scholar and Professional than students role-playing with peers"
 id: sp-group-higher-scholar-professional-gains
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 2
 ---
 
-# Students role-playing with standardised patients report larger learning gains in the CanMEDS roles Scholar and Professional than students role-playing with peers
+# Students role-playing with standardised patients report larger gains in self-rated competency in the CanMEDS roles Scholar and Professional than students role-playing with peers
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3` · `i2` medium
 > **Currency** · newest study 2022 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i2` The SP group showed significantly higher learning gain than the peer group in the Scholar role (p=0.027, d=0.46) and the Professional role (p=0.043, d=0.28). [→ Schneider Achim 2022](#schneider-achim-2022)
+`q3 i2` The SP group reported a significantly higher gain in self-rated competency than the peer group in the Scholar role (p=0.027, d=0.46) and the Professional role (p=0.043, d=0.28). [→ Schneider Achim 2022](#schneider-achim-2022)
 
 ## Evidence
 

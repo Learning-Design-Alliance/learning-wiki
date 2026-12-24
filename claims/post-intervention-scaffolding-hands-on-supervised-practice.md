@@ -46,5 +46,5 @@ Qualitative theme from post-intervention student open-ended responses; students 
 
 ## Related Claims
 - [Physicians expressed a strong desire for immediate real-time procedural feedback with structured debriefing](physicians-desire-real-time-structured-cvc-feedback.md) — related
-- [Formative participants preferred post-session debriefing over in-session interruption, with timing treated as contingent on error severity](feedback-timing-post-session-debrief-preference.md) — related
+- [Several medical students preferred a debrief after an AI patient consultation over in-session interruption, except where an error is severe or safety-critical](feedback-timing-post-session-debrief-preference.md) — related
 - [Residents reported high satisfaction with supervision and perceived improvements in feedback quality and procedural guidance after refresher training, though not statistically significant](resident-satisfaction-and-perceived-improvements-after-refresher-training.md) — related

@@ -64,7 +64,6 @@ The same board-specification analysis finds AQA candidates taking any option oth
 
 
 ## Related Claims
-- AQA has consistently been the most popular A-Level Physics exam board, representing roughly half of all entries — related
 - [91% of UK undergraduate physics entrants have not previously seen advanced rotational motion concepts such as moment of inertia](91-percent-rotational-motion-gap.md) — related
 - [Further Mathematics is thinly subscribed and its optional structure leaves many incoming physics students without key physics-relevant mathematics](further-maths-gaps-physics-relevant-mathematics.md) — related
 - [Popular culture figures and media influenced participants' early astronomy interest and career aspirations](popular-culture-astronomy-interest.md) — related

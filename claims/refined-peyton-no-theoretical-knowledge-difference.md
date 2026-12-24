@@ -57,3 +57,4 @@ Cohort comparison on a 100-point theoretical knowledge exam administered within 
 - [Peyton's four-step approach yields significantly higher practical skill scores than conventional instruction for complex spinal manipulation](peyton-four-step-superior-ospe-spinal-manipulation.md) — related
 - [Peyton's four-step approach shows no advantage over conventional instruction on theoretical knowledge as measured by multiple-choice exam](peyton-no-mc-exam-advantage.md) — related
 - [Theoretical knowledge test scores did not differ significantly among the three training groups](theoretical-knowledge-no-group-differences.md) — related
+- [TST-trained residents achieved significantly higher spinal puncture competency scores than traditionally taught residents immediately after training](tst-higher-competency-scores-post-training.md) — related

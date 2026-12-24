@@ -47,6 +47,4 @@ Pre/post knowledge assessment of the 2024 QCaMP cohort (N=40 assessment responde
 
 ## Related Claims
 - [Correct answers increased across all lessons, with all but 3 lessons reaching over 80% correct post-camp](qcamp-knowledge-increase-all-lessons.md) — related
-- Student camp participants reported a positive experience, particularly greater understanding of quantum computing, recognition that mistakes are part of the scientific process, and increased likelihood of taking related classes — related
-- The 2024 QCaMP cohort comprised 41 students across three sites, most in grades 11–12, largely from public and Title I schools — related
 - [Students' perceived understanding of quantum science, computing, and physics improved significantly from pre to post camp](qcamp-understanding-gains-significant.md) — related

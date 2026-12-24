@@ -17,7 +17,7 @@ sources:
 # Identify curriculum contents whose translation into a conversational narrative has the greatest learning effect
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 3 claims (3 for) · 1 study (1 causal), `q3` · 1 of 1 report an effect size · 3 claims rest on one study
+> **Evidence** · 2 claims (2 for) · 1 study (1 causal), `q3` · 0 of 1 report an effect size · 2 claims rest on one study
 
 ## Description
 The article's key design recommendation: "One key aspect to integrate chatbots from a language learning perspective, consists of identifying in the curriculum the contents and competences that better support a chatbot narrative." The study applied this by focusing on punctuation, "a basic indicator of the communicative competence of a person in his/her own language", a content requiring continuous practice and feedback well suited to conversational delivery. Teachers can create their own narrative integrating content modules and establish the conversation flow, exercise types, and branching depending on student results.
@@ -38,9 +38,8 @@ The article's key design recommendation: "One key aspect to integrate chatbots f
 
 ## Claims
 
-- [Chatbot practice improved correctness mainly in comma, colon and period usage, with binomial effect sizes from d = 0.80 to d = 1.40](../claims/chatbot-gains-comma-colon-period-effect-sizes.md) [+W]
-- [Chatbot-based punctuation practice produced significantly higher posttest scores than traditional paper exercises in a quasi-experimental pretest-posttest study](../claims/chatbot-practice-improves-punctuation-posttest-scores.md) [+W]
-- [Students in the experimental group valued the chatbot positively across three dimensions: support, feedback, and ubiquitous ease of use](../claims/students-value-chatbot-support-feedback-mobility.md) [+W]
+- [After practice, the chatbot group used commas, colons and periods correctly more often than the paper-exercise group](../claims/chatbot-gains-comma-colon-period-effect-sizes.md) [+W]
+- [Students who practised punctuation with a chatbot scored 3.7 points higher than those using paper exercises, but the study's own confidence interval includes no difference](../claims/chatbot-practice-improves-punctuation-posttest-scores.md) [+W]
 
 ## Related Strategies
 
