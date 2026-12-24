@@ -47,6 +47,6 @@ Authors' interpretation in the Discussion of the case study, grounded in observa
 ## Related Claims
 - [Access to opportunities is critical to promote equity in computing, per the study's examination of marginalized girls' experience during the COVID pandemic](e5c-access-critical-for-equity.md) — related
 - [Minimal guidance is less effective for novices than explicit instruction](minimal-guidance-less-effective-for-novices.md) — related
-- [Human tutoring has a medium effect over no tutoring, and in one small study students learned as well when tutors only prompted them as when tutors also explained and gave feedback](tutoring-effectiveness-comes-from-scaffolding-and-feedback.md) — related
+- [Human tutoring has a medium effect over no tutoring, and one small study found no reliable difference in learning when tutors only prompted students instead of explaining and giving feedback](tutoring-effectiveness-comes-from-scaffolding-and-feedback.md) — related
 - [In one extreme case, two sixth-graders with a choice-rich, ungraded STEAM infrastructure extended a game-design challenge into a year-long self-directed project well beyond its designed scope](choice-rich-infrastructure-supports-productive-deviation-and-learning.md) — related
 - [Facilitators acted as self-directed learners who independently addressed perceived gaps in knowledge and skills](self-directed-learning-addressing-gaps.md) — related

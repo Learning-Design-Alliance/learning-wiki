@@ -1,6 +1,6 @@
 ---
 type: claim
-title: "Human tutoring has a medium effect over no tutoring, and in one small study students learned as well when tutors only prompted them as when tutors also explained and gave feedback"
+title: "Human tutoring has a medium effect over no tutoring, and one small study found no reliable difference in learning when tutors only prompted students instead of explaining and giving feedback"
 status: review
 generated:
   by: claude/unspecified
@@ -29,7 +29,7 @@ sources:
     rigour: "?"
 ---
 
-# Human tutoring has a medium effect over no tutoring, and in one small study students learned as well when tutors only prompted them as when tutors also explained and gave feedback
+# Human tutoring has a medium effect over no tutoring, and one small study found no reliable difference in learning when tutors only prompted students instead of explaining and giving feedback
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 2 studies · 1 causal `r1`, 1 quant-synthesis `r?` · `q2`–`q3` · `i2` medium
@@ -38,11 +38,11 @@ sources:
 
 <!-- deprecated (2026-10-05, overstated its evidence): The learning benefits of tutoring are attributed to the tutor's ability to scaffold tasks within the learner's zone of proximal development and to provide immediate, adaptive feedback — not merely to one-on-one attention. -->
 
-The two studies recorded here show that human tutoring outperforms no tutoring by a medium amount (VanLehn 2011), and that in one small study of 8th-graders students learned as well when tutors were told to withhold explanations and feedback and only prompt as when tutors explained and gave feedback (Chi et al. 2001). Neither study shows that tutor feedback is a source of tutoring's effect; the Chi et al. result points to scaffolded student construction instead.
+The two studies recorded here show that human tutoring outperforms no tutoring by a medium amount (VanLehn 2011), and one small study of 8th-graders found no reliable difference in learning when tutors were told to withhold explanations and feedback and only prompt (Chi et al. 2001). Neither study shows that tutor feedback is a source of tutoring's effect; the Chi et al. result points to scaffolded student construction instead.
 
 ## Subclaims
 
-`q2 i?` In naturalistic human tutoring of 8th-graders, tutor explanations and students' scaffolded responses each correlated with shallow learning gains beyond prior knowledge and reading ability, but suppressing tutor feedback and explanations in favor of pure scaffolding prompts did not reduce learning — students learned just as well from scaffolding-only tutoring. [→ Chi et al. 2001](#chi-et-al-2001)
+`q2 i?` In naturalistic human tutoring of 8th-graders, tutor explanations and students' scaffolded responses each correlated with shallow learning gains beyond prior knowledge and reading ability, but suppressing tutor feedback and explanations in favor of prompts made no reliable difference to posttest scores (11 different students in each style, not randomized). [→ Chi et al. 2001](#chi-et-al-2001)
 
 `q3 i2` Across the tutoring-research literature, human tutoring produces a medium-sized learning advantage over no-tutoring instruction (d = 0.79), a substantially smaller benchmark than the often-cited two-sigma (d = 2.0) figure, and close in magnitude to intelligent tutoring systems (d = 0.76). [→ VanLehn 2011](#vanlehn-2011)
 

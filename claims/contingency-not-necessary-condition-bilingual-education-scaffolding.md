@@ -47,6 +47,6 @@ The review's comparative synthesis finds that the necessary-condition status of 
 ## Related Claims
 - [Contingent scaffolding improves learning more than fixed or absent support.](contingent-scaffolding-improves-learning.md) — a broader claim this one bears on
 - [Serious games used in classrooms tend to give every learner the same scaffolding; a 2013 conceptual paper argues that this contradicts the notion of scaffolding and that support should fade to fit each learner](blanket-scaffolding-in-serious-games-contradicts-scaffolding-notion.md) — related
-- [Human tutoring has a medium effect over no tutoring, and in one small study students learned as well when tutors only prompted them as when tutors also explained and gave feedback](tutoring-effectiveness-comes-from-scaffolding-and-feedback.md) — related
+- [Human tutoring has a medium effect over no tutoring, and one small study found no reliable difference in learning when tutors only prompted students instead of explaining and giving feedback](tutoring-effectiveness-comes-from-scaffolding-and-feedback.md) — related
 - [Bilingual education research identifies six characteristics of scaffolding in descriptions of language scaffolding](six-characteristics-language-scaffolding-bilingual-education.md) — related
 - [The review identifies six means and four goals of language scaffolding in bilingual secondary education](six-means-four-goals-language-scaffolding.md) — related
