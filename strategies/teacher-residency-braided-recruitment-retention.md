@@ -40,7 +40,7 @@ For teacher preparation, residency, and shortages, the brief recommends residenc
 ## Claims
 
 - [The Teacher Residency Grant Program supported nearly 1,400 funded residents through 2023, with residency programs graduating nearly 5,000 residents between 2021 and 2024, many in shortage fields and most residents people of color](../claims/trgp-supported-residents-shortage-fields.md) [+W]
-- [Most grant-funded residency programs have not yet broadened funding sources or adopted cost-reduction strategies beyond the one-time grant](../claims/programs-not-broadening-funding-sources.md) [~W]
+- [In spring 2021, most programs funded by California's Teacher Residency Grant were not yet broadening their funding sources or cost-reduction strategies beyond the one-time grant](../claims/programs-not-broadening-funding-sources.md) [~W]
 
 ## Related Strategies
 

@@ -46,7 +46,7 @@ Secondary analysis of mean time in seconds to complete the HMD task: novice 90.4
 
 ## Related Claims
 - [Novices take significantly longer to complete simulated WFWB procedures than intermediate and expert providers](novices-longer-completion-times-wfwb-simulation.md) — related
-- [After 6 weeks of training on a simulator, ultrasound novices completed its fetal echocardiography standard-plane test faster than untrained Ob/Gyn physicians and were no longer significantly slower than experts](fesim2-students-faster-than-physicians-not-slower-than-experts-6-weeks.md) — related
+- [After 6 weeks of training on a simulator, ultrasound novices completed its fetal echocardiography standard-plane test faster than Ob/Gyn physicians who had not had that training and were no longer significantly slower than experts](fesim2-students-faster-than-physicians-not-slower-than-experts-6-weeks.md) — related
 - [Novices unexpectedly scored higher than experts on OSAUS for HMD measurement in a simulated setting](osaus-novice-higher-than-expert-scores.md) — related
 - [Flex requires significantly longer task times than laparoscopy and dVRK, and Masters complete tasks faster across platforms](flex-slower-masters-faster-duration.md) — related
 - [Task completion duration did not differ significantly between novice and expert firefighters, though participants appeared faster on their second trial regardless of scenario](vr-task-duration-no-group-difference.md) — related

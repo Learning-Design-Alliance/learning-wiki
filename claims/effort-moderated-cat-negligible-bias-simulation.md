@@ -9,6 +9,7 @@ generated:
   at: 2026-10-09
 evidence_strength: moderate
 newest_evidence: 2015
+recheck_by: 2018
 sources:
   - id: wise-2015
     resource: "https://www.nwea.org/research/publication/modeling-student-test-taking-motivation-in-the-context-of-an-adaptive-achievement-test-paper/"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · associational `r2` · `q2`
-> **Currency** · newest study 2015 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2015 · not yet checked against its sources · not reviewed by a person · **overdue for a recheck since 2018**: tool and model accuracy changes quickly
 
 ## Subclaims
 `q2 i?` For simulated test takers who rapid-guessed more than half the items, mean bias under traditional scoring of all responses (MLE-CAT) exceeded 16 RIT points while the two tests that excluded rapid guesses (EM-CAT and EG-CAT) showed negligible bias; traditional confidence intervals captured the true achievement level only 16% of the time versus 95% for the other two. Precision fell in exchange: mean standard errors were 5.37 (EM-CAT) and 4.90 (EG-CAT) RIT points against 3.11. [→ Wise 2015](#wise-2015)

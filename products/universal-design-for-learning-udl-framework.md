@@ -19,7 +19,7 @@ sources:
 # Universal Design for Learning (UDL) framework
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 9 claims (6 for, 2 mixed, 1 against) · 5 studies (4 causal, 1 qualitative), `q2`–`q3` · 1 of 5 report an effect size · 9 claims rest on one study
+> **Evidence** · 11 claims (8 for, 2 mixed, 1 against) · 6 studies (5 causal, 1 qualitative), `q2`–`q3` · 2 of 6 report an effect size · 11 claims rest on one study
 
 ## Description
 CAST's framework for designing flexible instruction around learner variability through multiple means of Engagement, Representation, and Action & Expression.
@@ -37,6 +37,7 @@ CAST's framework for designing flexible instruction around learner variability t
 - **Universal Design for Learning as theoretical foundation for evaluating AI applications in inclusive education**: The article positions UDL — with its emphasis on "multiple means of engagement, representation, and action and expression" — as the pedagogical basis for judging AI in inclusive higher education. Generative AI can help teachers prepare alternative explanations, speech technologies can present information in different formats, and adaptive systems can recommend practice according to progress. UDL frames evaluation around whether AI expands meaningful learning opportunities rather than merely adding technological features. (Dildora Nutfieva (2026))
 - **Universal Design for Learning principles applied to VR tools: multiple representation channels, diverse action and expression, and varied engagement**: The review presents three UDL principles that VR tools should follow under a universal access approach. Principle 1 "provides multiple ways of perceiving information" across sensory media; Principle 2 offers "several physical ways of action," communication fluidity, and alternatives for executive work with feedback and clear goals; Principle 3 provides ways to engage interest, maintain commitment, and support "self-regulation," which the article links to improved self-esteem and motivation. These principles structure how VR should be designed for inclusive use. (Murrugarra-Retamozo (2026))
 - **Universal Design for Learning: a three-principle framework for designing instruction that anticipates learner variability**: Universal Design for Learning (UDL) is a framework rooted in cognitive neuroscience for designing instruction that anticipates learner variability rather than responding reactively. It is structured around three principles corresponding to brain networks: Engagement (the why of learning), Representation (the what of learning), and Action & Expression (the how of learning). The article treats UDL as providing "flexibility in instructional and assessment options" and uses it as the pedagogical framework that the AI tools were trained to support in lesson planning. (Mokhlesse A et al. (2026))
+- **Universal Design for Learning framing of differential instructional effects across learner profiles**: The article aligns its findings with Universal Design for Learning (UDL) principles, which "emphasize the need for multiple means of representation, engagement and expression to accommodate diverse learners". Under this framework, an instructional innovation such as an escape room may inadvertently create barriers for some learner profiles while benefiting others, so instructional and assessment choices should be informed by the diversity of student profiles rather than a uniform approach. The authors use this account to explain why escape room instruction was differentially associated with performance across learner subgroups. (Weil‐Lotan et al. (2026))
 
 ### Claims
 - [Most Equatio-using teachers were not using the tool to support UDL-based practices, with only about 22% reporting use of a given UDL affordance on average](../claims/equatio-udl-practice-low-baseline-usage.md) [+M]
@@ -48,6 +49,8 @@ CAST's framework for designing flexible instruction around learner variability t
 - [Students learning with an extensive UDL environment did not outperform students learning in a multiple-representations environment on epistemic beliefs](../claims/udl-environment-no-outperformance-epistemic-beliefs.md) [~M]
 - [The UDL + AI group showed a very large within-group increase in total UDL lesson-plan scores from pretest to posttest (d = 2.33)](../claims/tg2-large-within-group-udl-score-gain.md) [+M]
 - [The UDL-only training group did not differ significantly from the control group in adjusted posttest lesson-plan scores](../claims/tg1-udl-only-no-adjusted-gain-over-control.md) [~M]
+- [Instructional condition interacted with learner status, with significant but modest interaction effects on MC, CR and total exam scores](../claims/er-learner-status-interaction-nursing.md) [+M]
+- [Students with language difficulties scored significantly lower on constructed-response and total scores under escape room instruction](../claims/er-language-difficulties-cr-total-disadvantage.md) [+M]
 
 ## Related Products and Programmes
 
@@ -68,6 +71,7 @@ CAST's framework for designing flexible instruction around learner variability t
 - Dildora Nutfieva. (2026). Advancing Inclusive Higher Education Through Artificial Intelligence: Opportunities for Accessibility, Personalization, And Student Support. European International Journal of Pedagogics. https://doi.org/10.55640/eijp-06-10-03
 - Murrugarra-Retamozo, Brenda-Isabel (2026). Impact of Virtual Reality Technologies on Inclusive and Participatory Education. ANDULI 29. https://doi.org//10.12795/anduli.2026.i29.08
 - Mokhlesse A and Hafdi Idrissi L (2026). The AI–UDL nexus in teacher education: designing inclusive learning for student variability. Front. Educ. 11:1923954. https://doi.org/10.3389/feduc.2026.1923954
+- Weil‐Lotan, D., Harari, R., Tannenbaum‐Baruchi, C., Theilla, M. (2026). One Size Does not Fit All: Gamified Escape Room Learning for Students With ADHD and Language Difficulties in a Quasi‐Experimental Cohort Study. Nursing Open. https://doi.org/10.1002/nop2.70882
 
 # Universal Design for Learning framework: three principles for supporting learner variability
 

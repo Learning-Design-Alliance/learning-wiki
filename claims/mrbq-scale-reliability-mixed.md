@@ -45,7 +45,6 @@ Internal consistency of the four scales formed after the component analysis, fro
 
 
 ## Related Claims
-- [The Mathematics-Related Beliefs Questionnaire separated students' beliefs into four factors (their teacher, their own competence, mathematics as social, mathematics as excelling) that explained 38.3% of the variance](mrbq-four-factor-model-partial-support.md) — a broader claim this one bears on
 - [IF-AT-scored physics midterm and final exams yield good test reliability (α = 0.71 and 0.82; α50 = 0.86 and 0.90)](if-at-exams-good-reliability.md) — related
 - [Self-efficacy measures show high reliability and domain-specific validity](self-efficacy-measures-reliable-domain-specific.md) — related
 - [Among 365 junior high students, seeing mathematics as a social activity and seeing it as a domain of excellence were weakly and positively correlated (r=.21), not opposites](socio-constructivist-absolutist-views-not-opposite-poles.md) — related

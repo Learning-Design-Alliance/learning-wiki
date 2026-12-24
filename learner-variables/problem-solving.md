@@ -13,7 +13,7 @@ generated:
 # Problem Solving
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 283 claims (213 show a difference, 29 mixed, 41 no difference) · 231 studies (133 causal, 30 review, 16 associational, 16 qualitative, 15 design, 13 quant-synthesis, 7 theoretical), `q1`–`q4` · 47 of 231 report an effect size · 275 claims rest on one study
+> **Evidence** · 284 claims (214 show a difference, 29 mixed, 41 no difference) · 232 studies (134 causal, 30 review, 16 associational, 16 qualitative, 15 design, 13 quant-synthesis, 7 theoretical), `q1`–`q4` · 48 of 232 report an effect size · 276 claims rest on one study
 
 ## Description
 Problem solving is the ability to work through a challenge that has no ready answer: defining the goal, drawing on relevant [prior knowledge](prior-knowledge.md), resources and skills, generating options and choosing among them. The LVN record (written for adult learners) treats it broadly, covering everyday, career and academic problems and conflicts, and includes both critical and creative thinking within it. It can be measured with scenario-based tasks in which learners analyse realistic problems from home, family and work life.
@@ -268,7 +268,7 @@ For adults, problem solving bears on navigating personal, workplace and educatio
 - [Montessori and control preschool children show no differences in social problem-solving or creativity across the study](../claims/montessori-null-social-problem-solving-creativity.md) [-S] — measured as an outcome of the instruction studied
 - [The earthcomm learning model significantly improves high school students' environmental problem-solving skills compared to conventional learning](../claims/earthcomm-improves-environmental-problem-solving-skills.md) [+M] — measured as an outcome of the instruction studied
 - [Inquiry learning combined with an advance organizer improves high-school students' physics problem-solving skills more than inquiry alone](../claims/inquiry-advance-organizer-improves-problem-solving.md) [+M] — measured as an outcome of the instruction studied
-- [Seventh graders taught social studies with Problem-Based Learning scored higher on a problem-solving test than those taught with Direct Instruction, but the groups already differed on the pretest](../claims/pbl-higher-problem-solving-than-direct-instruction-social-studies.md) [+M] — measured as an outcome of the instruction studied
+- [Junior high school students taught social studies with Problem-Based Learning scored higher on a problem-solving test than those taught with Direct Instruction, but the groups already differed on the pretest](../claims/pbl-higher-problem-solving-than-direct-instruction-social-studies.md) [+M] — measured as an outcome of the instruction studied
 - [Learning strategy shows a significant multivariate effect on problem-solving ability measures](../claims/learning-strategy-significant-multivariate-effect-problem-solving.md) [+M] — measured as an outcome of the instruction studied
 - [No interaction between learning strategy (PBL vs Direct Instruction) and cognitive style on problem-solving ability](../claims/no-interaction-learning-strategy-cognitive-style-problem-solving.md) [-M] — measured as an outcome of the instruction studied
 - [Posttest problem solving skills were significantly higher for the LWB-ELSII experimental group than the traditional-lecture control group](../claims/lwb-elsii-posttest-problem-solving-advantage.md) [+M] — measured as an outcome of the instruction studied
@@ -321,6 +321,7 @@ For adults, problem solving bears on navigating personal, workplace and educatio
 - [A review reports that middle school students with learning disabilities improve at both solving and posing word problems when they pose problems from a model equation](../claims/comps-problem-posing-improves-solving-and-posing-learning-disabilities.md) [+M] — measured as an outcome of the instruction studied
 - [An opinion article argues that teaching mathematics, physics and chemistry as procedural exercises leaves engineering students without transferable problem-solving skills](../claims/simplified-procedural-basic-science-teaching-weakens-engineering-problem-solving-argument.md) [+W] — measured as an outcome of the instruction studied
 - [Women STEM doctoral students given about five hours with an online interpersonal problem-solving resource described the problem-solving steps better than wait-list controls](../claims/careerwise-rct-treatment-steps-knowledge.md) [+W] — measured as an outcome of the instruction studied
+- [The numeracy intervention improves arithmetic word problem-solving in at-risk second graders more than teaching as usual (Hedges' g = .62), despite problem-solving being a less emphasized component](../claims/numeracy-intervention-improves-problem-solving-second-grade.md) [+M] — measured as an outcome of the instruction studied
 
 ## Measures
 - **Everyday Problem Solving Inventory** (Cornelius & Capsi, 1987): task-based assessment in which learners analyse 48 real-life scenarios about family, home, conflict and managing information.

@@ -5,6 +5,19 @@ a session changed across the wiki, why, and the numbers that justified it. `CLAU
 standing rules these entries produced; read the entry before changing one of them. New entries go
 at the top, under this paragraph.
 
+## 2026-12-24 (evening) · Recovered articles read, study tables unstuck, and the claims designs lean on re-judged
+
+- **The 232 open copies found by the "could not open" search are used up.** 88 were articles whose claims had already been checked against the full text this week; 136 new ones were
+  read as batch `j-rec2612` (four were already in the wiki under other records). Agents read each of the 626 claims against its article: about a third stood as written, 85 were removed and the rest corrected.
+  31 studies cited a working paper, a journal home page, a search page or a video; each now cites the published record, checked on title and first author, and says which earlier version was read.
+- **100 of the 455 study tables had stopped refreshing**, because one removed claim in a spec stopped the whole spec, and December's removals reached many. `synthesize_claim.py --tidy` takes removed claims out of
+  the specs and follows merges; it runs in every batch before the tables are rendered. 159 removed claims came out of 114 specs; 19 tables with nothing left to gather were dropped.
+- **Load-bearing claims:** 351 evidence entries on claims that three or more design pages use had open failures, most of them on pages rewritten in the last three days. Agents read each against its article: 233
+  corrected, 118 dismissed with the reason recorded; what the re-judging raised was settled the same way. No failure is open.
+- Rendering tables side by side overwrote 22 claim pages with nothing but their table; lint caught it before anything was committed, the pages were put back from the last commit with the day's edits, and `synthesize_claim.py --apply` now takes a lock.
+- Study-limits lines were written on 92 claims from the second readings of study validity, and three self-report titles reworded.
+- `syn-barbieri-2023` in the manifest was never that review: the text read was the NAEP 2019 report card. A correcting entry is appended. The review itself still has no readable open copy.
+
 ## 2026-12-24 (afternoon) · 1,029 claims back, 642 out, on how their reports' studies were done
 
 - **What was judged.** The report check read 2,761 reports with no DOI: the ones behind claims removed on 2026-10-15 and 2026-11-28 for having none, and the ones behind

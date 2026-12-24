@@ -48,7 +48,7 @@ Scatterplot displays (Figures 1 and 2) of mean IRAT and mean TRAT scores versus 
 
 | Study | Design | Effect as recorded | Bears on this claim through |
 |---|---|---|---|
-| [Bell 2022](https://doi.org/10.29333/iji.2022.15142a) | q2 · associational · r1 | i? | this claim; [IRAT scores correlate low-to-moderately and significantly with pharmacy calculations lectu](irat-low-moderate-correlation-lecture-assessments.md) (supports); [TRAT scores mostly correlate weakly with lecture assessment scores, with significant correlations for only two of the eight topics](trat-weak-correlation-lecture-assessments.md) (supports); [Neither IRAT nor TRAT distinguishes itself in correlation with module high scores, with is](rat-module-high-scores-no-distinction.md) (qualifies) |
+| [Bell 2022](https://doi.org/10.29333/iji.2022.15142a) | q2 · associational · r1 | i? | this claim; [IRAT scores correlate low-to-moderately and significantly with pharmacy calculations lectu](irat-low-moderate-correlation-lecture-assessments.md) (supports); [TRAT scores mostly correlate weakly with lecture assessment scores, with significant corre](trat-weak-correlation-lecture-assessments.md) (supports); [Neither IRAT nor TRAT distinguishes itself in correlation with module high scores, with is](rat-module-high-scores-no-distinction.md) (qualifies) |
 <!-- synthesis:end -->
 
 ## Discussion

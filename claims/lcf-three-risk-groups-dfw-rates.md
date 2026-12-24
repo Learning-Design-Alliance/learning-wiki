@@ -9,6 +9,7 @@ generated:
   at: 2026-10-08
 evidence_strength: moderate
 newest_evidence: 2019
+recheck_by: 2022
 sources:
   - id: pelaez-2019
     resource: "https://jedm.educationaldatamining.org/index.php/JEDM/article/view/283"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · associational `r1` · `q1`
-> **Currency** · newest study 2019 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2019 · not yet checked against its sources · not reviewed by a person · **overdue for a recheck since 2022**: tool and model accuracy changes quickly
 
 ## Subclaims
 `q1 i?` A latent class forest (LCF) applied to 2,188 students in one university course gave groups in which 28% (of 677), 12% (of 816) and 6% (of 695) earned a D or F or withdrew (DFW). On the same data the spread was 15%, 11% and 8% with k-means, and 16%, 15% and 14% and 18%, 13% and 11% with two mixture-model methods. [→ Pelaez 2019](#pelaez-2019)

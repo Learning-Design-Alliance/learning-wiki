@@ -102,7 +102,7 @@ Claims that bear on this pattern and that the model above does not yet use. Each
 ## Claims
 
 - [Grade 11 students taught with cooperative Teams-Games-Tournament for five weeks scored higher in mathematics understanding than a conventionally taught group, but not five weeks after it stopped](../claims/tgt-improves-mathematics-understanding.md) [+W]
-- [Grade 11 students taught with cooperative Teams-Games-Tournament for five weeks scored higher in written mathematics communication than a conventionally taught group, but not five weeks after it stopped](../claims/tgt-improves-mathematics-communication.md) [+W]
+- [Grade 11 students taught with cooperative Teams-Games-Tournament for five weeks scored higher in mathematics communication than a conventionally taught group, but the two groups' mean scores were almost equal five weeks after it stopped](../claims/tgt-improves-mathematics-communication.md) [+W]
 - [Five weeks after cooperative Teams-Games-Tournament lessons stopped, Grade 11 students' lead over a conventionally taught group in mathematics understanding and communication had gone](../claims/tgt-gains-not-sustained-after-withdrawal.md) [~W]
 
 ## Related Patterns

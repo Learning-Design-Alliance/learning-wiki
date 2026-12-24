@@ -26,7 +26,7 @@ A problem scenario places learners inside a structured, realistic situation — 
 
 ## Design Implications
 
-Problem scenarios support learning by giving knowledge a purpose and a context of use, which improves both engagement and transfer to real performance [Courses built around whole tasks with the 4C/ID model raised performance on average in one meta-analysis, but no study recorded here isolates whole-task practice as the cause of better transfer](../claims/whole-task-performance-improves-transfer.md) [+W]. Their power depends on structure: scenarios must be authentic enough to demand real reasoning but scaffolded enough that novices are not overwhelmed by unguided search. Requiring learners to articulate and justify their decisions deepens processing [Self-explanation improves conceptual understanding.](../claims/self-explanation-improves-conceptual-understanding.md) [+S].
+Problem scenarios support learning by giving knowledge a purpose and a context of use, which improves both engagement and transfer to real performance [Courses built around whole tasks with the 4C/ID model went with higher performance on average in one meta-analysis of mostly quasi-experiments, but no study recorded here isolates whole-task practice as the cause of better transfer](../claims/whole-task-performance-improves-transfer.md) [+W]. Their power depends on structure: scenarios must be authentic enough to demand real reasoning but scaffolded enough that novices are not overwhelmed by unguided search. Requiring learners to articulate and justify their decisions deepens processing [Self-explanation improves conceptual understanding.](../claims/self-explanation-improves-conceptual-understanding.md) [+S].
 
 ### Context
 #### Requirements
@@ -51,7 +51,7 @@ Problem scenarios support learning by giving knowledge a purpose and a context o
 
 ### Target Learning Goals
 - Critical thinking and diagnostic reasoning: defining and decomposing ill-structured problems
-- Transfer: applying concepts to novel, realistic situations [Courses built around whole tasks with the 4C/ID model raised performance on average in one meta-analysis, but no study recorded here isolates whole-task practice as the cause of better transfer](../claims/whole-task-performance-improves-transfer.md) [+W]
+- Transfer: applying concepts to novel, realistic situations [Courses built around whole tasks with the 4C/ID model went with higher performance on average in one meta-analysis of mostly quasi-experiments, but no study recorded here isolates whole-task practice as the cause of better transfer](../claims/whole-task-performance-improves-transfer.md) [+W]
 - Decision-making under uncertainty: weighing trade-offs and justifying commitments
 - Collaboration and communication when scenarios are tackled in teams
 - Support situated problem analysis and authentic application.

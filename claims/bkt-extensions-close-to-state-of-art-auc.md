@@ -9,6 +9,7 @@ generated:
   at: 2026-09-27
 evidence_strength: moderate
 newest_evidence: 2024
+recheck_by: 2027
 sources:
   - id: khajah-2024
     resource: "https://eric.ed.gov/?id=EJ1430505"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r2` · `q2`
-> **Currency** · newest study 2024 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2024 · not yet checked against its sources · not reviewed by a person · recheck by 2027: tool and model accuracy changes quickly
 
 ## Subclaims
 `q2 i?` On seven of eight real-world datasets, the best published model's advantage over extended Bayesian knowledge tracing (BKT) in predicting whether new students answer correctly was at most 0.04 AUC-ROC points; on the eighth (ASSISTments 2017) it was 0.07. The best-performing extension usually combined problem difficulty with student ability: that version drew level with the neural network model Deep Knowledge Tracing on ASSISTments 2009 and Bridge to Algebra 2006, while on ASSISTments 2015, with one problem per skill, problem information added nothing. [→ Khajah 2024](#khajah-2024)
@@ -51,3 +52,4 @@ Six BKT versions were compared on eight existing datasets (182 to 22,589 student
 - [Replacing the fixed learning rate in Bayesian Knowledge Tracing with recency weights did not improve prediction of held-out answers: classic BKT had the higher AUC on four of six datasets, by small margins](ms-bkt-performs-similarly-to-classic-bkt-on-holdout-data.md) — related
 - [Under one standardised evaluation, most deep knowledge-tracing models published after the original DKT do not beat it, and a common KC-level evaluation shortcut inflates reported accuracy](newer-deep-kt-models-rarely-beat-dkt-standard-protocol.md) — related
 - [A set-based transformer for knowledge tracing predicted students' next answers slightly better than 22 earlier models on seven of eight public datasets](ktst-state-of-the-art-auc-pykt-benchmark.md) — related
+- [Problem difficulty is the most influential feature for knowledge tracing prediction in an ablation of the IKT model, raising AUC by roughly 10% to 15% when added](problem-difficulty-most-influential-kt-feature.md) — related

@@ -9,6 +9,7 @@ generated:
   at: 2026-11-03
 evidence_strength: moderate
 newest_evidence: 2017
+source_checked: 2026-12-24
 sources:
   - id: olsen-2017
     resource: "https://eric.ed.gov/?id=ED577021"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2`
-> **Currency** · newest study 2017 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2017 · checked against its sources 2026-12-24 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Self-reported situational interest was higher with mixed collaborative and individual work than with individual work only (75% against 59% of the maximum score; p < .05, r = .22); no reliable difference from collaborative only was detected (74%; p = .26). [→ Olsen 2017](#olsen-2017)

@@ -9,6 +9,7 @@ generated:
   at: 2026-12-24
 evidence_strength: weak
 newest_evidence: 2026
+source_checked: 2026-12-24
 sources:
   - id: kazuki-kawamura-2026
     resource: "https://doi.org/10.48550/arxiv.2608.08990"
@@ -51,7 +52,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 4 studies · 4 associational `r1`–`r2` · `q2`
-> **Currency** · newest study 2026 · 1 of 4 entries checked against their sources (automated) · not reviewed by a person
+> **Currency** · newest study 2026 · checked against its sources 2026-12-24 (automated, 4 of 4 entries) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` A large-scale analysis of 6.9 million MOOC video-viewing sessions found that the fraction viewed decreased as videos became longer and that median engagement was less than half of the duration for videos longer than nine minutes. [→ Kazuki Kawamura 2026](#kazuki-kawamura-2026)
@@ -138,3 +139,4 @@ The MOOC studies point the same way, but only one large data set (Guo et al., 20
 - [Learner engagement with educational videos falls steeply with duration: about 100% for videos shorter than 6 minutes, about 50% at 9–12 minutes, about 20% at 12–40 minutes](video-engagement-declines-with-duration.md) — a broader claim this one bears on
 - [Evidence on optimal online lecture duration was lacking; the authors observed mini-lectures of about 20 minutes with intervening questions or exercises](mini-lectures-20-minutes-duration-evidence-lacking.md) — related
 - [Processing speed and the processing efficiency index increased with transcript segment length across the three largest word-count categories](pei-increases-with-segment-length.md) — related
+- [Shorter videos and segmenting longer videos into meaningful chunks improve learning from instructional video](shorter-segmented-videos-improve-learning.md) — related

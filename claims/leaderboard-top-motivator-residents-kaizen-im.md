@@ -9,6 +9,7 @@ generated:
   at: 2026-11-10
 evidence_strength: moderate
 newest_evidence: 2014
+source_checked: 2026-12-24
 sources:
   - id: nevin-christa-r-2014
     resource: "https://doi.org/10.1136/postgradmedj-2013-132486"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r2` · `q1`
-> **Currency** · newest study 2014 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2014 · checked against its sources 2026-12-24 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q1 i?` In focus groups, residents reported the leaderboard was the most important motivator of participation, although those who found themselves or their team near the bottom reported losing motivation as the competition went on. [→ Nevin Christa R 2014](#nevin-christa-r-2014)

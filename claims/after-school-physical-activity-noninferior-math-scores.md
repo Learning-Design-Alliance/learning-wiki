@@ -52,3 +52,4 @@ Intention-to-treat analysis of a cluster randomized clinical trial in Yudu, Chin
 - [Higher outdoor active play at age 8 years is favorably associated with executive function and academic achievement, whereas high indoor active play is unfavorably associated](outdoor-play-favorable-indoor-play-unfavorable.md) — related
 - [Reported benefits of physical activity programs on executive functions depend on program duration and the executive domain analyzed](pa-program-duration-dependent-ef-benefits.md) — related
 - [Children's psychological well-being (WHO-5 index) was similar between the physical activity and control groups at baseline and after 1 academic year](well-being-similar-physical-activity-trial.md) — related
+- [Adding physical activity to the school day did not lower academic performance in two cluster-randomised trials](pe-time-no-detriment-academic-performance.md) — related

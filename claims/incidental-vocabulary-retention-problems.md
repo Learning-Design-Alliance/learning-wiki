@@ -9,6 +9,7 @@ generated:
   at: 2026-09-27
 evidence_strength: weak
 newest_evidence: 2019
+source_checked: 2026-12-24
 sources:
   - id: zou-2019
     resource: "https://doi.org/10.5539/elt.v12n12p39"
@@ -32,7 +33,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · review `r1` · `q2`
-> **Currency** · newest study 2019 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2019 · checked against its sources 2026-12-24 (automated, 2 of 2 entries) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` One reviewed study found all groups lost some gains in the long run, while another found most words kept a month later without much attrition; a short study-test lag combined with delayed feedback leads to better word retention than immediate feedback. [→ Zou 2019](#zou-2019)
@@ -70,7 +71,7 @@ The review reports, citing Lee and Pulido (2017), that vocabulary growth from pa
 - [Combining intentional and incidental vocabulary learning produces greater gains and better retention than either mode alone](combined-intentional-incidental-greater-gains.md) — related
 - [Digital game-based learning supports long-term retention of second-language vocabulary](dgbl-long-term-vocabulary-retention.md) — reports the opposite
 - [Reading and listening yield similar proportions of incidental vocabulary learning, with reading ahead only on some immediate posttests](reading-versus-listening-incidental-vocabulary-gains.md) — related
-- [Intentional vocabulary learning yields higher, faster gains and better retention than incidental learning through reading](intentional-beats-incidental-vocabulary-gains.md) — related
+- [Intentional vocabulary learning can give higher early scores than incidental learning through reading, but findings on whether the words are better retained are mixed](intentional-beats-incidental-vocabulary-gains.md) — related
 - [Vocabulary knowledge gained from eight encounters persisted over two weeks, with no significant immediate-to-delayed test differences](vocabulary-gains-persist-two-weeks.md) — related
 - [Immediate Elaborated Feedback in a formative assessment game significantly improved students' programming knowledge, interest, and problem-solving versus systems without immediate feedback](immediate-elaborated-feedback-improves-programming-learning.md) — related
 - [The intentional group lost more of its immediate vocabulary gain over four weeks than the incidental group, so the two groups scored about the same at the delayed test](intentional-group-greater-loss-delayed-retention.md) — a narrower finding that bears on this claim

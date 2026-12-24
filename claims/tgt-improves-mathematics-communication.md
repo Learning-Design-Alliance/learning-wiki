@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Grade 11 students taught with cooperative Teams-Games-Tournament for five weeks scored higher in written mathematics communication than a conventionally taught group, but not five weeks after it stopped"
-description: "Grade 11 students taught with cooperative Teams-Games-Tournament for five weeks scored higher in written mathematics communication than a conventionally taught group, but not five weeks after it stopped"
+title: "Grade 11 students taught with cooperative Teams-Games-Tournament for five weeks scored higher in mathematics communication than a conventionally taught group, but the two groups' mean scores were almost equal five weeks after it stopped"
+description: "Grade 11 students taught with cooperative Teams-Games-Tournament for five weeks scored higher in mathematics communication than a conventionally taught group, but the two groups' mean scores were almost equal five weeks after it stopped"
 id: tgt-improves-mathematics-communication
 status: review
 generated:
@@ -9,6 +9,7 @@ generated:
   at: 2026-11-01
 evidence_strength: moderate
 newest_evidence: 2016
+source_checked: 2026-12-24
 sources:
   - id: veloo-2016
     resource: "https://eric.ed.gov/?id=EJ1134733"
@@ -36,14 +37,14 @@ sources:
     rigour: 2
 ---
 
-# Grade 11 students taught with cooperative Teams-Games-Tournament for five weeks scored higher in written mathematics communication than a conventionally taught group, but not five weeks after it stopped
+# Grade 11 students taught with cooperative Teams-Games-Tournament for five weeks scored higher in mathematics communication than a conventionally taught group, but the two groups' mean scores were almost equal five weeks after it stopped
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (3 entries) · causal `r2` · `q3`
-> **Currency** · newest study 2016 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2016 · checked against its sources 2026-12-24 (automated, 3 of 3 entries) · not reviewed by a person
 
 ## Subclaims
-`q3 i?` There was a significant interaction between group type and time period on mathematics communication, p = .03, partial eta squared = 0.11: the groups differed after the lessons but not five weeks later. [→ Veloo 2016](#veloo-2016)
+`q3 i?` There was a significant interaction between group type and time period on mathematics communication, p = .03, partial eta squared = 0.11: the group means were 32.22 and 26.69 after the lessons, and 25.03 and 25.00 five weeks after they stopped. [→ Veloo 2016](#veloo-2016)
 `q3 i?` The between-subject main effect of group on mathematics communication across the three tests was significant, F(1,62)=4.81, p=.03, partial eta squared = 0.07. [→ Veloo 2016 (2)](#veloo-2016-2)
 `q3 i?` At post-test 1 the experimental group's mathematics communication score (32.22) was higher than the control group's (26.69). [→ Veloo 2016 (3)](#veloo-2016-3)
 
@@ -55,7 +56,7 @@ Veloo, A., Md-Ali, R., & Chairany, S. (2016). Using Cooperative Teams-Game-Tourn
 
 `q3 · i?` · `causal · r2`
 
-Mixed between-within subjects ANOVA on mathematics communication scores across pre-test, post-test 1 and post-test 2 in the same 64-student randomized control group study. The article reports a significant interaction with Wilks Lambda = 0.89, F(2,61) = 3.87, p < .05, partial eta squared = 0.11.
+Mixed between-within subjects ANOVA on mathematics communication scores across pre-test, post-test 1 and post-test 2 in the same 64-student randomized control group study. The article reports a significant interaction with Wilks Lambda = 0.89, F(2,61) = 3.87, p < .05, partial eta squared = 0.11. No separate test of the group difference at each post-test is reported.
 
 > "There was significant interaction between group type and time periods, (Wilks Lambda = 0.89, F (2,61) = 3.87, p < .05, partial eta squared (λ)= 0.11)."
 
@@ -75,7 +76,7 @@ Veloo, A., Md-Ali, R., & Chairany, S. (2016). Using Cooperative Teams-Game-Tourn
 
 `q3 · i?` · `causal · r2`
 
-Descriptive means from Table 6 for post-test 1 mathematics communication: experimental group M = 32.22 (SD = 6.47) versus control group M = 26.69 (SD = 9.16), a printed difference of 5.53 (pretest 11.56 versus 11.31). The test was five open-ended items answered in drawings, expressions and written reasons. Assignment is described only as a randomized control group design in one school, and the report does not say who taught each group.
+Descriptive means from Table 6 for post-test 1 mathematics communication: experimental group M = 32.22 (SD = 6.47) versus control group M = 26.69 (SD = 9.16), a printed difference of 5.53 (pretest 11.56 versus 11.31). The communication score came from five of the ten items on an open-ended mathematics test (the other five measured mathematics understanding), answered in drawings, expressions and written reasons. Assignment is described only as a randomized control group design in one school, and the report does not say who taught each group.
 
 > "Figure 3 shows that the post 1 mathematics communication score for the experimental group (32.22) is higher than the control group (26.69)."
 

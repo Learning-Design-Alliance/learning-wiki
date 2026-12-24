@@ -9,6 +9,7 @@ generated:
   at: 2026-12-22
 evidence_strength: weak
 newest_evidence: 2018
+source_checked: 2026-12-24
 sources:
   - id: garzo-a-2018
     resource: "https://doi.org/10.1371/journal.pone.0207136"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r3` · `q2`
-> **Currency** · newest study 2018 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2018 · checked against its sources 2026-12-24 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` The second mobile application iteration achieved a SUS rating of 75, higher than the first iteration's 59, after menu simplification and flow redesign. [→ Garzo A 2018](#garzo-a-2018)

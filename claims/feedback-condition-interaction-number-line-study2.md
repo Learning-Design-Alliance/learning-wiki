@@ -59,3 +59,4 @@ Study 2 randomly assigned 51 fifth graders to the game intervention or to 30 tri
 - [Number-line estimation training with trial-by-trial feedback reduces preschoolers' percentage of absolute error more than regular preschool instruction alone](number-line-training-reduces-pae-preschoolers.md) — related
 - [Number-line training gains in estimation accuracy are specific to the experimental group, whose PAE fell about 32% while controls remained stable](pae-reduction-experimental-only.md) — possibly the same claim (merge candidate)
 - [Fifth graders randomly assigned to about 18 one-to-one online tutoring sessions plus a fractions game gained more on a developer-designed fractions test than classmates offered only the game](online-tutoring-plus-game-improves-fraction-learning.md) — related
+- [Fifth graders estimate whole numbers more accurately and more linearly than fractions on symbolic number line tasks](whole-number-fraction-estimation-accuracy-gap.md) — related

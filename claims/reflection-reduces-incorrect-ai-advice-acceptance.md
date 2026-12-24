@@ -1,7 +1,7 @@
 ---
 type: claim
-title: A brief metacognitive reflection prompt reduces acceptance of incorrect AI advice compared with open ChatGPT support alone
-description: A brief metacognitive reflection prompt reduces acceptance of incorrect AI advice compared with open ChatGPT support alone
+title: "In one experiment, a brief metacognitive reflection prompt reduced acceptance of incorrect AI advice compared with open ChatGPT support alone"
+description: "In one experiment, a brief metacognitive reflection prompt reduced acceptance of incorrect AI advice compared with open ChatGPT support alone"
 id: reflection-reduces-incorrect-ai-advice-acceptance
 status: review
 generated:
@@ -9,6 +9,7 @@ generated:
   at: 2026-12-24
 evidence_strength: moderate
 newest_evidence: 2026
+source_checked: 2026-12-24
 sources:
   - id: ren-s-2026
     title: Ren S 2026
@@ -45,17 +46,17 @@ sources:
     rigour: 2
 ---
 
-# A brief metacognitive reflection prompt reduces acceptance of incorrect AI advice compared with open ChatGPT support alone
+# In one experiment, a brief metacognitive reflection prompt reduced acceptance of incorrect AI advice compared with open ChatGPT support alone
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 4 studies · 4 causal `r2` · `q3` · `i1` small
-> **Currency** · newest study 2026 · 1 of 4 entries checked against their sources (automated) · not reviewed by a person
+> **Currency** · newest study 2026 · checked against its sources 2026-12-24 (automated, 4 of 4 entries) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` Acceptance of incorrect ChatGPT recommendations was 62.4% under open support versus 39.7% under reflection, with reflection substantially reducing the odds of accepting incorrect advice (OR = 0.40). [→ Ren S 2026](#ren-s-2026)
 `q3 i?` Requiring students to justify each decision in writing lowered acceptance of flawed AI writing suggestions without lowering acceptance of sound ones. [→ Tao et al. 2026](#tao-et-al-2026)
 `q3 i1` Making adults decide first, ask for or wait for AI advice reduced their following of wrong advice on one part of a decision, but not on the overall decision. [→ Buçinca et al. 2021](#bucinca-et-al-2021)
-`q3 i?` Delaying AI advice, asking for a first decision or showing advice only on request did not reduce adults' biased decisions under biased AI advice. [→ Vejandla et al. 2025](#vejandla-et-al-2025)
+`q3 i?` Delaying AI advice, asking for a first decision or showing advice only on request made no reliable difference to racial bias in adults' decisions under biased AI advice. [→ Vejandla et al. 2025](#vejandla-et-al-2025)
 
 ## Evidence
 
@@ -73,7 +74,7 @@ Trial-level logistic mixed-effects model with participant and task random interc
 
 Tao, Y., Meyer, J., & Kizilcec, R. F. (2026). Think Before You Accept: Can Written Justification Reduce Uncritical Uptake of AI Writing Suggestions? arXiv. [https://doi.org/10.48550/arxiv.2609.23936](https://doi.org/10.48550/arxiv.2609.23936)
 
-`q3 · randomised experiment (preprint)` · `i? · no effect size reported` · `n=129 students in a data science course` · `causal · r2`
+`q3 · randomised experiment (preprint)` · `i? · odds ratio 0.269 for accepting flawed suggestions, no standardised effect size reported` · `n=129 students in a data science course` · `causal · r2`
 
 Students in a US data science course received eight AI suggestions on a proposal they had written, half of them deliberately flawed. Those randomised to write a justification for each decision accepted 41% of the flawed suggestions, against 65% for those who only accepted or rejected each one. Acceptance of sound suggestions did not fall (86% and 81%). The intervention was a required written justification of each decision, and the outcome was uptake of writing suggestions, not answers to a decision task.
 
@@ -85,7 +86,7 @@ Buçinca, Z., Malaya, M. B., & Gajos, K. Z. (2021). To Trust or to Think: Cognit
 
 `q3 · randomised experiment` · `i1 · small effect, d = 0.36` · `n=199 online workers` · `causal · r2`
 
-Online workers chose healthier ingredient swaps with a simulated AI that was sometimes wrong. Three designs made them engage first: asking for the AI's suggestion, deciding before seeing it, or waiting 30 seconds. When the AI was wrong about the main carbohydrate source, people in these designs followed it 48% of the time, against 64% when the suggestion and an explanation were simply shown (d = .36, p = .003). For the overall decision, following the wrong AI did not differ (26% and 30%). These designs delay or gate the advice. None asks for reflection.
+Online workers replaced the ingredient highest in carbohydrates in pictured meals with a low-carbohydrate one of similar flavour, helped by a simulated AI that was sometimes wrong. Three designs held back the AI's suggestion: showing it only on request, after a first decision, or after a 30-second wait. When the AI was wrong about the main carbohydrate source, people in these designs followed it 48% of the time, against 64% when the suggestion and an explanation were simply shown (d = .36, p = .003). For the overall decision, following the wrong AI did not differ (26% and 30%). These designs delay or gate the advice. None asks for reflection.
 
 > "cognitive forcing significantly reduced overreliance compared to the simple explainable AI approaches"
 
@@ -93,9 +94,9 @@ Online workers chose healthier ingredient swaps with a simulated AI that was som
 
 Vejandla, S., Ray, A., Sikstrom, L., Ratto, M., Zaheer, J., & Maslej, M. M. (2025). Impacts of cognitive forcing and need for cognition on biased AI-assisted decision making about mental health emergencies. *Scientific Reports, 16*(1), 818. [https://doi.org/10.1038/s41598-025-30506-3](https://doi.org/10.1038/s41598-025-30506-3)
 
-`q3 · randomised experiment` · `i? · no effect size reported` · `n=373 online workers (Experiment 2)` · `causal · r2`
+`q3 · randomised experiment` · `i? · odds ratios 0.886 to 1.091, no standardised effect size reported` · `n=373 online workers (Experiment 2)` · `causal · r2`
 
-In the second experiment, online workers decided whether to send police or medical help in eight mental health emergencies, with AI advice that was biased against Black people. They saw the advice at once, after a 30-second delay, after making a first decision, or only on request. None of the three interventions reduced the racial bias in decisions; the condition by race odds ratios ran from 0.886 to 1.091, all non-significant. The interventions slowed or gated the advice, and the outcome was biased decisions, not acceptance of single wrong answers.
+In the second experiment, online workers decided whether to send police or medical help in eight mental health emergencies, with AI advice that was biased against Black people. They saw the advice at once, after a 30-second delay, after making a first decision, or only on request. No reliable difference in racial bias was detected for any of the three interventions; the condition by race odds ratios ran from 0.886 to 1.091, all non-significant. The interventions slowed or gated the advice, and the outcome was biased decisions, not acceptance of single wrong answers.
 
 > "However, none of the conditions by race interactions were statistically significant (see Table 5)."
 

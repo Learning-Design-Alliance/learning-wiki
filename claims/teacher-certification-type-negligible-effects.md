@@ -45,8 +45,8 @@ Metasynthesis of four certification meta-analyses comparing certification types 
 
 
 ## Related Claims
-- [Secondary math teachers from Teach For America and the Teaching Fellows programs are as effective as teachers receiving traditional certification](tfa-teaching-fellows-math-teachers-as-effective-as-traditional-certification.md) — a narrower finding that bears on this claim
-- [Students with alternatively certified teachers did no worse on achievement tests than students with traditionally certified teachers](alt-cert-teachers-no-worse-student-achievement.md) — a narrower finding that bears on this claim
+- [In a random assignment study, secondary math students of Teach For America teachers scored slightly higher than students of other teachers in the same schools, and no reliable difference was detected for Teaching Fellows](tfa-teaching-fellows-math-teachers-as-effective-as-traditional-certification.md) — a narrower finding that bears on this claim
+- [A random assignment study detected no reliable difference in achievement between students of alternatively certified and traditionally certified teachers](alt-cert-teachers-no-worse-student-achievement.md) — a narrower finding that bears on this claim
 - [In some cases, Teach For America and Teaching Fellows secondary math teachers are more effective than traditionally certified math teachers](tfa-teaching-fellows-math-teachers-sometimes-more-effective.md) — reports the opposite
 - [The findings contradict claims that alternative teacher preparation programs such as Teach For America harm students](tfa-findings-contradict-harm-claims.md) — related
 - [TFA teachers have positive effects on mathematics achievement for students in grades pre-K-12, based on six studies](tfa-positive-mathematics-achievement-effects.md) — reports the opposite

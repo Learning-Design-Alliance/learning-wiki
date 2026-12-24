@@ -9,7 +9,7 @@ generated:
   at: 2026-10-08
 evidence_strength: weak
 newest_evidence: 2020
-source_checked: 2026-10-08
+source_checked: 2026-12-24
 recheck_by: 2023
 sources:
   - id: julie-bruch-2020
@@ -26,7 +26,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · associational `r?` · `q2`
-> **Currency** · newest study 2020 · checked against its sources 2026-10-08 (automated, 1 of 1 entry) · not reviewed by a person · **overdue for a recheck since 2023**: tool and model accuracy changes quickly
+> **Currency** · newest study 2020 · checked against its sources 2026-12-24 (automated, 1 of 1 entry) · not reviewed by a person · **overdue for a recheck since 2023**: tool and model accuracy changes quickly
 
 ## Subclaims
 `q2 i?` The report assesses how well the predictive model identifies at-risk students using data from a large local education agency and a smaller charter school network. [→ Julie Bruch 2020](#julie-bruch-2020)
@@ -39,7 +39,7 @@ Julie Bruch, Jonathan Gellar, Lindsay Cattell, John Hotchkiss, Phil Killewald. (
 
 `q2 · i?` · `associational · r?`
 
-Report-level descriptive account of the model assessment, which used data from two local education agencies in Allegheny County, Pennsylvania. The text states the report "assesses how well the model identifies at-risk students" but prints no performance statistics in the provided text.
+Assessment of a predictive model on later school-year outcomes, which used data from two local education agencies in Allegheny County, Pennsylvania. The text states the report "assesses how well the model identifies at-risk students" and gives its accuracy as the area under the curve, where 1 is perfect prediction and .5 is a coin flip. By outcome and grade level this ran from 0.75 to 0.92 in Pittsburgh Public Schools, the large agency, and from 0.68 to 0.91 in Propel Schools, the charter network. The authors call .7 and higher strong prediction and link the weaker charter network results to its smaller number of observations.
 
 > "The report describes an approach for developing a predictive model and assesses how well the model identifies at-risk students using data from two local education agencies in Allegheny County, Pennsylvania: a large local education agency and a smaller charter school network."
 

@@ -29,4 +29,4 @@ The Vocabulary Size Test, developed by Nation and Beglar, is a multiple-choice a
 - [Vocabulary Knowledge Scale (VKS)](vocabulary-knowledge-scale-vks.md)
 
 ## Key Sources
-- McLean, S., Hogg, N., & Rush, T. W. (2013). Vocabulary learning through an online computerized flashcard site. The JALT CALL Journal, 9(1), 79-98. https://jaltcall.org
+- McLean, S., Hogg, N., & Rush, T. W. (2013). Vocabulary learning through an online computerized flashcard site. The JALT CALL Journal, 9(1), 79-98. https://jaltcall.org. [doi:10.29140/jaltcall.v9n1.j149](https://doi.org/10.29140/jaltcall.v9n1.j149)

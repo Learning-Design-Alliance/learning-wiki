@@ -48,3 +48,4 @@ Between-group heterogeneity test in the moderator analysis of 54 achievement eff
 - [The effect of drama on social studies achievement does not differ significantly by sample size, though effect sizes decrease slightly as sample size increases](drama-effect-no-sample-size-difference.md) — related
 - [Sampling size is not an effective moderator of AR effects, with large samples (50+) at 0.647 and small samples (1-49) at 0.262](ar-effect-sample-size-not-effective.md) — reports the opposite
 - [Publication type, course type, educational level, and experimental duration did not significantly moderate the effect of context-based learning on academic achievement](cbl-achievement-non-significant-moderators.md) — related
+- [The effect of simulation on academic achievement differs significantly by sample size, with large samples (n≥101) showing the greatest effect (QB = 8.252, p = 0.016)](simulation-effect-varies-by-sample-size.md) — related

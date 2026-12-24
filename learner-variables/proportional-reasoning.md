@@ -13,7 +13,7 @@ generated:
 # Proportional Reasoning
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 94 claims (65 show a difference, 22 mixed, 7 no difference) · 48 studies (28 causal, 9 associational, 4 design, 3 qualitative, 2 review, 1 quant-synthesis), `q1`–`q4` · 16 of 48 report an effect size · 92 claims rest on one study
+> **Evidence** · 99 claims (68 show a difference, 24 mixed, 7 no difference) · 51 studies (30 causal, 10 associational, 4 design, 3 qualitative, 2 review, 1 quant-synthesis), `q1`–`q4` · 17 of 51 report an effect size · 97 claims rest on one study
 
 ## Description
 Proportional reasoning is understanding ratio and how ratios relate to one another. The Learner Variability Navigator describes a ratio as a relationship between parts and wholes that can be written as a fraction, a percentage or a rate. It is assessed with tasks that ask learners to rank fractions shown in different forms (shaded shapes, numerals, decimals) by size, and with missing-value problems in which one quantity in a pair of equivalent ratios must be found.
@@ -130,6 +130,11 @@ LVN treats it as an essential part of arithmetic proficiency in primary school a
 - [Experimental group showed significantly more improvement than the control group in translating among fractions, decimals, and percents](../claims/moss-case-interchangeability-advantage.md) [+M] — measured as an outcome of the instruction studied
 - [After being taught ratio problem strategies, sixth graders used a valid strategy in 81% of their test answers, against 37% for students taught the regular curriculum, and made fewer additive errors](../claims/strategy-teaching-increases-strategy-use-reduces-errors.md) [+W] — measured as an outcome of the instruction studied
 - [Sixth graders taught several strategies for solving ratio problems scored higher on a proportional reasoning test than classmates taught the regular curriculum](../claims/strategy-teaching-improves-proportional-reasoning-posttest.md) [+W] — measured as an outcome of the instruction studied
+- [A number line-centered fraction intervention with cognitive learning strategies produces significantly greater gains in fraction concepts than business-as-usual control for struggling sixth graders (g = 1.09), sustained at 7-week delay](../claims/number-line-fraction-intervention-fraction-concepts-gains.md) [+M] — measured as an outcome of the instruction studied
+- [Symbolic whole number and fraction magnitude understandings are significantly correlated, supporting the integrated theory of numerical development](../claims/whole-number-fraction-magnitude-correlated.md) [+M] — learners who differ on it differ in outcomes
+- [Teacher candidates used number sense more on operation questions after the courses, though reliance on routine algorithms persisted](../claims/operation-questions-number-sense-increase-algorithms-persist.md) [~W] — measured as an outcome of the instruction studied
+- [Teacher candidates used number sense on more number size questions after two mathematics education courses, though many still compared fractions by common denominators](../claims/number-size-questions-algorithm-decrease-number-sense-increase.md) [~W] — measured as an outcome of the instruction studied
+- [The experimental intervention improves fraction magnitude comparison performance (g = .82) relative to control, with gains retained at 7-week delay](../claims/number-line-fraction-intervention-magnitude-comparison-gains.md) [+M] — measured as an outcome of the instruction studied
 
 ## Measures
 - **Ranking Proportions Task** (e.g., Mazzocco & Devlin, 2008): Magnitude comparison for fractions and rational numbers where students rank order different representations of fractions including shaded circles, numerical fractions, and decimals.

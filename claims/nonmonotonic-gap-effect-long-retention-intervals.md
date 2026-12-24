@@ -54,3 +54,4 @@ Internet-based experiment with 1354 subjects learning 32 obscure facts in two se
 - [Spaced Retrieval Improves Retention](spaced-retrieval-improves-retention.md) — related
 - [The lag effect is non-monotonic: beyond an optimal ISI, further increases in ISI reduce final-test accuracy for a given retention interval](non-monotonic-lag-effect-optimal-isi.md) — possibly the same claim (merge candidate)
 - [Large Internet-based study (Cepeda et al., 2008) showed nonmonotonic lag functions with the optimal study interval increasing with retention interval](nonmonotonic-lag-functions-cepeda-2008.md) — related
+- [With test delays of 10 days and six months, final recall rises sharply as the gap between study sessions grows to an optimum, then falls slightly, a fall that was not statistically significant](non-monotonic-gap-effect-long-delays.md) — a narrower finding that bears on this claim

@@ -49,6 +49,7 @@ The program's professional development model provides school staff with 10 days 
 - [Select tutoring providers that tailor professional development to tutor experience levels and invest in student-tutor relationship building](select-providers-tailoring-pd-and-relationship-building.md)
 - [Transportable tutoring protocol with structured tutor training and supervision](fact-retrieval-tutoring-training-transportability.md)
 - [Deliver childcare-centre health interventions as on-site educator training plus resources and ongoing support](hsds-educator-training-support-strategy.md)
+- [Longitudinal low-frequency, high-intensity direct observation and coaching of outpatient encounters](longitudinal-ambulatory-coaching-strategy.md)
 
 ## Examples
 -

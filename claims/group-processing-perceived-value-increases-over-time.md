@@ -9,6 +9,7 @@ generated:
   at: 2026-09-25
 evidence_strength: moderate
 newest_evidence: 2021
+source_checked: 2026-12-24
 sources:
   - id: lachowsky-2021
     resource: "https://doi.org/10.5278/ojs.jpblhe.v9i2.2883"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · associational `r1` · `q1`
-> **Currency** · newest study 2021 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2021 · checked against its sources 2026-12-24 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q1 i?` In one survey taken after the seminar, former students' recalled ratings of how important group processing was to their learning were significantly higher for after the seminar than before it (5.4 to 8.6, p<0.001), and slightly higher again for the present (8.9, p=0.03). [→ Lachowsky 2021](#lachowsky-2021)

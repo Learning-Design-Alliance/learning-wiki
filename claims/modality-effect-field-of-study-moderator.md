@@ -45,7 +45,7 @@ Holm-adjusted Bonferroni pairwise comparisons between broad fields of study in t
 
 ## Related Claims
 
-- [Presentation pacing moderates the modality effect: large under system-paced conditions and not significant under self-paced conditions, where it may disappear or reverse](modality-effect-moderated-by-pacing.md) — the general claim this finding bears on, with the studies behind it
+- [Pacing moderated the modality effect in one meta-analysis, large when the system set the pace and not significant when learners did, but a later learner-paced study still found better retention with narration](modality-effect-moderated-by-pacing.md) — the general claim this finding bears on, with the studies behind it
 
 - [Presenting words as spoken narration rather than on-screen text alongside graphics improves learning](modality-effect-narration-over-text.md) — the general claim this finding bears on, with the studies behind it
 - [Social science students report higher job finding anxiety and AI anxiety than natural and applied field students, with small effect sizes](social-science-students-higher-job-finding-anxiety.md) — related

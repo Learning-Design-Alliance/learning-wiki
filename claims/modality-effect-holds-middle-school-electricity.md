@@ -11,16 +11,16 @@ evidence_strength: moderate
 newest_evidence: 2020
 sources:
   - id: kutbay-2020
-    resource: "https://eric.ed.gov/?id=EJ1255527"
-    title: "Kutbay, E. & Akpınar, Y. (2020). Investigating modality, redundancy and signaling principles with abstract and concrete representation. International Journal of Education in Mathematics, Science and Technology (IJEMST), 8(2), 131-145. https://eric.ed.gov/?id=EJ1255527"
+    resource: "https://doi.org/10.46328/ijemst.v8i2.710"
+    title: "Kutbay, E. & Akpınar, Y. (2020). Investigating modality, redundancy and signaling principles with abstract and concrete representation. International Journal of Education in Mathematics, Science and Technology (IJEMST), 8(2), 131-145. https://eric.ed.gov/?id=EJ1255527. [doi:10.46328/ijemst.v8i2.710](https://doi.org/10.46328/ijemst.v8i2.710)"
     author: "Kutbay, E. & Akpınar, Y."
     q: 2
     i: 1
     kind: causal
     rigour: 2
   - id: kutbay-2020-2
-    resource: "https://eric.ed.gov/?id=EJ1255527"
-    title: "Kutbay, E. & Akpınar, Y. (2020). Investigating modality, redundancy and signaling principles with abstract and concrete representation. International Journal of Education in Mathematics, Science and Technology (IJEMST), 8(2), 131-145. https://eric.ed.gov/?id=EJ1255527"
+    resource: "https://doi.org/10.46328/ijemst.v8i2.710"
+    title: "Kutbay, E. & Akpınar, Y. (2020). Investigating modality, redundancy and signaling principles with abstract and concrete representation. International Journal of Education in Mathematics, Science and Technology (IJEMST), 8(2), 131-145. https://eric.ed.gov/?id=EJ1255527. [doi:10.46328/ijemst.v8i2.710](https://doi.org/10.46328/ijemst.v8i2.710)"
     author: "Kutbay, E. & Akpınar, Y."
     q: 2
     i: 1
@@ -44,7 +44,7 @@ sources:
 
 ### Kutbay 2020
 
-Kutbay, E. & Akpınar, Y. (2020). Investigating modality, redundancy and signaling principles with abstract and concrete representation. International Journal of Education in Mathematics, Science and Technology (IJEMST), 8(2), 131-145. https://eric.ed.gov/?id=EJ1255527
+Kutbay, E. & Akpınar, Y. (2020). Investigating modality, redundancy and signaling principles with abstract and concrete representation. International Journal of Education in Mathematics, Science and Technology (IJEMST), 8(2), 131-145. https://eric.ed.gov/?id=EJ1255527. [doi:10.46328/ijemst.v8i2.710](https://doi.org/10.46328/ijemst.v8i2.710)
 
 `q2 · i1` · `causal · r2`
 
@@ -54,7 +54,7 @@ Independent-sample t-test comparing Sp-A and W-A groups in the quasi-experimenta
 
 ### Kutbay 2020 (2)
 
-Kutbay, E. & Akpınar, Y. (2020). Investigating modality, redundancy and signaling principles with abstract and concrete representation. International Journal of Education in Mathematics, Science and Technology (IJEMST), 8(2), 131-145. https://eric.ed.gov/?id=EJ1255527
+Kutbay, E. & Akpınar, Y. (2020). Investigating modality, redundancy and signaling principles with abstract and concrete representation. International Journal of Education in Mathematics, Science and Technology (IJEMST), 8(2), 131-145. https://eric.ed.gov/?id=EJ1255527. [doi:10.46328/ijemst.v8i2.710](https://doi.org/10.46328/ijemst.v8i2.710)
 
 `q2 · i1` · `causal · r2`
 

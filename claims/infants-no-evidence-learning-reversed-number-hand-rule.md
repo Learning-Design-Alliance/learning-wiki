@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Infants shown larger numbers paired with narrower hand openings show no sign of having learned that reversed rule
-description: Infants shown larger numbers paired with narrower hand openings show no sign of having learned that reversed rule
+title: "Infants shown larger numbers paired with narrower hand openings then looked about equally long at matching and mismatching pairs"
+description: "Infants shown larger numbers paired with narrower hand openings then looked about equally long at matching and mismatching pairs"
 id: infants-no-evidence-learning-reversed-number-hand-rule
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 2
 ---
 
-# Infants shown larger numbers paired with narrower hand openings show no sign of having learned that reversed rule
+# Infants shown larger numbers paired with narrower hand openings then looked about equally long at matching and mismatching pairs
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3` · `i0` negligible

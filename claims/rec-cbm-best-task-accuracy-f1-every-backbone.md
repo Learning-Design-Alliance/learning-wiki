@@ -9,6 +9,7 @@ generated:
   at: 2026-10-11
 evidence_strength: moderate
 newest_evidence: 2026
+recheck_by: 2029
 sources:
   - id: chengshuai-zhao-2025
     resource: "https://doi.org/10.48550/arXiv.2605.27402"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r2` · `q2`
-> **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person · recheck by 2029: tool and model accuracy changes quickly
 
 ## Subclaims
 `q2 i?` Across three datasets and five underlying language models, REC-CBM had higher grade accuracy (0.602 to 0.746) and macro-F1 (0.466 to 0.615) than four other concept bottleneck models in all 15 comparisons. Its median macro-F1 gain over a standard concept bottleneck model was 6.3, 1.9 and 1.9 points on the three datasets. General language models prompted without training reached accuracies of only 0.070 to 0.561. [→ Chengshuai Zhao 2025](#chengshuai-zhao-2025)

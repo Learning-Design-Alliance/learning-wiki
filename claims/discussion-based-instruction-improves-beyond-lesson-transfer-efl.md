@@ -9,6 +9,7 @@ generated:
   at: 2026-11-03
 evidence_strength: moderate
 newest_evidence: 2013
+source_checked: 2026-12-24
 sources:
   - id: shen-2013
     resource: "https://doi.org/10.5539/elt.v6n12p58"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
-> **Currency** · newest study 2013 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2013 · checked against its sources 2026-12-24 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` The article's text reports that students in the three discussion-based approaches significantly outperformed basal control students on the beyond-lesson-text comprehension test, and its Table 8 differences (1.75 to 2.15 points of 26 in their favour) agree; its Table 7 basal mean (18.17 against 16.92–17.32) does not, and appears to be a misprint for 15.17, the value all three differences imply. [→ Shen 2013](#shen-2013)

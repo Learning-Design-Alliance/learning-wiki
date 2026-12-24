@@ -9,6 +9,7 @@ generated:
   at: 2026-10-09
 evidence_strength: moderate
 newest_evidence: 2025
+recheck_by: 2028
 sources:
   - id: conrad-borchers-2025
     resource: "https://jedm.educationaldatamining.org/index.php/JEDM/article/view/856"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r2` · `q2`
-> **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person · recheck by 2028: tool and model accuracy changes quickly
 
 ## Subclaims
 `q2 i?` Cross-language AUCs were 0.77 to 0.86 for processing information, planning and realizing errors but 0.66 to 0.71 for enacting, against 0.79 to 0.89 when trained and tested in the same language. [→ Conrad Borchers 2025](#conrad-borchers-2025)

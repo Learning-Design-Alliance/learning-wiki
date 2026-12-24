@@ -30,7 +30,7 @@ sources:
 # Cognitive Activation
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 45 claims (26 for, 17 mixed, 2 against) · 59 studies (33 causal, 6 qualitative, 5 review, 5 theoretical, 4 quant-synthesis, 4 associational, 2 design), `q1`–`q4` · 15 of 59 report an effect size · 33 claims rest on one study
+> **Evidence** · 45 claims (26 for, 17 mixed, 2 against) · 59 studies (33 causal, 6 qualitative, 5 review, 5 theoretical, 4 quant-synthesis, 4 associational, 2 design), `q1`–`q4` · 16 of 59 report an effect size · 33 claims rest on one study
 
 ## Conditional relationship
 
@@ -160,7 +160,7 @@ Immediate understanding, near transfer, delayed retention and use in the setting
 ## Claims
 
 - [Providing key features during case comparison improves student teachers' ability to explain teacher behavior with operant conditioning principles, but not lower levels of understanding](../claims/key-features-improve-explanation-in-case-comparison.md) [~W]
-- [Closed-book self-explanation prompts show no added value on delayed posttest performance, even with prior active processing of instructional explanations](../claims/closed-book-no-delayed-posttest-added-value.md) [-W]
+- [Closed-book self-explanation prompts showed no reliable advantage over open-book prompts on a delayed posttest, even after active processing of instructional explanations, whereas closed-book practice questions in university seminars did improve later test scores](../claims/closed-book-no-delayed-posttest-added-value.md) [-W]
 - [Student teachers struggled to self-explain expert features from faded double-content examples and to transfer them to their analyses](../claims/struggled-self-explain-faded-examples.md) [-W]
 - [In middle school science textbooks, 93% of process diagrams prompted students to make a comparison, against 20% of photos](../claims/comparison-frequency-varies-by-image-type.md) [~W]
 - [Assisting self-explanation prompts particularly foster conceptual knowledge, an effect mediated by self-explanations on the rationale of a principle](../claims/assisting-prompts-foster-conceptual-knowledge.md) [+W]

@@ -9,6 +9,7 @@ generated:
   at: 2026-12-24
 evidence_strength: weak
 newest_evidence: 2019
+source_checked: 2026-12-24
 sources:
   - id: hassan-and-ibrahim-2018
     resource: "https://eric.ed.gov/?id=EJ1165738"
@@ -42,7 +43,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 3 studies · 1 quant-synthesis `r3`, 1 review `r2`, 1 associational `r2` · `q2`–`q4` · `i2` medium
-> **Currency** · newest study 2019 · 1 of 3 entries checked against their sources (automated) · not reviewed by a person
+> **Currency** · newest study 2019 · checked against its sources 2026-12-24 (automated, 3 of 3 entries) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` In three separate studies, a problem-based learning group had higher mathematics scores and teamwork ratings than the control group, guided inquiry outperformed traditional teaching on the structure of matter, and cooperative learning improved mathematics achievement. [→ Hassan and Ibrahim 2018](#hassan-and-ibrahim-2018)
@@ -93,6 +94,6 @@ Problems in the article itself, found on checking this page against it: Titled a
 - [No significant differences were found between the modelling-centred PBL with rotational roles group and the traditional instruction group in inquiry-oriented thinking, although both groups improved over time](no-group-difference-inquiry-oriented-thinking.md) — reports the opposite
 - [In a quasi-experimental study of gifted eighth-grade students, the effectiveness of modelling-centred PBL with rotational roles on scientific creativity varied depending on students' baseline creativity levels (significant Group × Pre-test interaction)](modelling-pbl-rotational-roles-baseline-creativity-interaction.md) — a narrower finding that bears on this claim
 - [Inquiry Based Teaching Improves Science Achievement](inquiry-based-teaching-improves-science-achievement.md) — narrower: inquiry teaching in science
-- [The relation between frequency of inquiry activities and science achievement is curvilinear, with the highest gains where inquiry combines with direct teacher-based instruction](pisa-curvilinear-inquiry-achievement.md) — qualifies: more frequent inquiry is not always linked with higher scores
+- [A review of PISA 2015 analyses reports that science scores rise with inquiry activities only up to a point and most where inquiry goes with direct instruction, but in six English-speaking countries the overall relation was negative](pisa-curvilinear-inquiry-achievement.md) — qualifies: more frequent inquiry is not always linked with higher scores
 - [Teacher guidance more than doubles the effect of inquiry-based learning in science](teacher-guidance-moderates-inquiry-based-science-learning.md) — condition: teacher guidance increases the gain
 - [Across 82 studies and 201 outcomes, meta-analytic findings favor problem-based learning with a small pooled effect (d = 0.13)](pbl-meta-analysis-small-positive-effect-82-studies.md) — narrower: problem-based learning, small average gain

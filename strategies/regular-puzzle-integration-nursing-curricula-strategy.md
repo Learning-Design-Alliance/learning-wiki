@@ -55,6 +55,7 @@ The authors recommend that 'puzzle‐based teaching techniques be used regularly
 - [Adopt low-cost, non-digital board games as adjuncts for complex biomedical topics](board-games-as-adjunct-for-complex-topics.md)
 - [Use blended learning for hands-on fields such as sports, medicine, and nursing where fully distance education is not viable](blended-learning-hands-on-fields-strategy.md)
 - [Use game-based e-learning for self-instruction on topics where student motivation is a problem](gbel-self-instruction-motivation-problem-topics.md)
+- [Schedule game-based review activities at the start of the term and target them at learning new concepts](schedule-ehe-start-of-term-new-concepts.md)
 
 ## Examples
 -

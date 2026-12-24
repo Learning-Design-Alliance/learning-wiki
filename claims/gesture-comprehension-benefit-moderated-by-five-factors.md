@@ -71,3 +71,4 @@ Meta-analytic stratified tests across the 83 independent samples identified five
 - [Gesture production does not moderate the differential effects of observing typical versus atypical gestures on narrative comprehension](gesture-production-does-not-moderate-observation-effects.md) — related
 - [Cue type, tracking mode, and age produced a significant three-way interaction on preschoolers' recall performance](three-way-interaction-age-cue-tracking-recall.md) — related
 - [Observing typical gestures significantly benefits narrative comprehension compared with atypical or no gestures, which do not differ significantly](typical-gestures-benefit-narrative-comprehension.md) — related
+- [Narrative synthesis reveals moderation effects among observation types, dimensions, and student characteristics](narrative-synthesis-moderation-effects.md) — related

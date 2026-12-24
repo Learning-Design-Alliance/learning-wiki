@@ -49,3 +49,4 @@ The review reports that Jevons' 1871 self-experiment on estimating beans without
 - [Chunking reduces working memory load by grouping information into fewer, more meaningful units.](chunking-reduces-working-memory-load.md) — related
 - [A dissertation retells Ericsson's digit-recall experiment, in which deliberate practice let a subject recall far more than seven digits](deliberate-practice-expands-memory-capacity.md) — reports the opposite
 - [Adults typically retain only about 3 or 4 pre-existing chunks in working memory when chunking and covert verbal rehearsal cannot help](adult-working-memory-limit-three-to-four-chunks.md) — possibly the same claim (merge candidate)
+- [Adults retain about 3-4 chunks under articulation-curtailed conditions, while young children's estimates are about 2-2.5 items](adult-3-4-chunks-children-2-2-5-items.md) — possibly the same claim (merge candidate)

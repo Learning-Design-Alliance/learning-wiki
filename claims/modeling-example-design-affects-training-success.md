@@ -9,6 +9,7 @@ generated:
   at: 2026-10-18
 evidence_strength: weak
 newest_evidence: 2018
+source_checked: 2026-12-24
 sources:
   - id: raaijmakers-2018
     resource: "https://doi.org/10.1007/s11251-017-9434-0"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2`
-> **Currency** · newest study 2018 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2018 · checked against its sources 2026-12-24 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Screen-recording modeling examples proved ineffective, and redesigning them to show the model writing out steps made them more effective. [→ Raaijmakers 2018](#raaijmakers-2018)

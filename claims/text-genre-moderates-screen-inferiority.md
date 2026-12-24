@@ -51,3 +51,5 @@ The review's synthesis of prior meta-analyses (Delgado et al., 2018; Clinton, 20
 - [Combined strategy instruction under inclusion is effective for narrative texts but not for expository texts](narrative-effective-expository-not.md) — related
 - [The screen disadvantage in reading performance is limited to expository texts; no reliable difference for narrative texts](genre-moderates-screen-paper-performance.md) — possibly the same claim (merge candidate)
 - [No reliable difference in reading time between screens and paper (g = .08, p = .45)](no-reading-time-difference-medium.md) — related
+- [Medium preference does not significantly moderate the medium effect, but equivalence to zero is unconfirmed](medium-preference-no-moderation-equivalence-unconfirmed.md) — related
+- [Reading medium and text genre do not interact significantly in third graders' comprehension](no-medium-genre-interaction-third-graders.md) — related

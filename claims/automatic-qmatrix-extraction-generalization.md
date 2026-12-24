@@ -55,3 +55,4 @@ Q-matrix automatic extraction analysis in the experimental setup: ASSIST09 uses 
 - [Modern LLMs can, to a significant extent, infer prerequisite skill relationships from skill names and descriptions alone in a zero-shot setting](llms-infer-prerequisite-relationships-zero-shot.md) — related
 - [AFM models built on KCluster-generated Q-matrices predict student responses better than the best expert-designed KC models in both e-learning datasets](kcluster-qmatrix-outperforms-expert-kc-prediction.md) — related
 - [Lower-triangular sparse transition matrices let prerequisite relationships among concepts be extracted purely from learner response data](prerequisite-relationships-from-response-data.md) — related
+- [Removing the Q-matrix or the monotonicity assumption from NeuralCDM makes its diagnosis results much less interpretable, as measured by Degree of Agreement](qmatrix-and-monotonicity-needed-for-interpretability.md) — related

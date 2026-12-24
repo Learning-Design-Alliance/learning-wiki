@@ -66,7 +66,7 @@ Problems in the article itself, found on checking this page against it: Printed 
 ## Related Claims
 - [Correct execution of the donning steps was similar across the VR, face-to-face, and video training groups](donning-steps-similar-across-training-groups.md) — related
 - [Video training produced significantly lower accuracy than VR and face-to-face training on four doffing steps](video-group-inferior-doffing-accuracy.md) — related
-- [In one single-group pre-test/post-test study with no comparison group, medical students' PPE donning and doffing performance scores rose from pre-test to post-test after simulation-based mastery learning, reaching mastery in a simulated clinical environment.](sbml-improves-medical-student-ppe-donning-doffing.md) — related
+- [In one single-group pre-test/post-test study with no comparison group, medical students' PPE donning and doffing scores rose from pre-test to post-test after simulation-based mastery learning, with 151 of 153 reaching mastery in a simulated clinical environment](sbml-improves-medical-student-ppe-donning-doffing.md) — related
 - [Video training and instructor-led training produce no statistically significant difference in PPE doffing scores one month after training](video-vs-instructor-doffing-no-significant-difference.md) — related
 - [Video training and instructor-led training produce no statistically significant difference in PPE donning scores one month after training](video-vs-instructor-donning-no-significant-difference.md) — related
 - [Adding face-to-face Peyton's four-step teaching to a gamified e-learning module increased correct PPE doffing sequences in student paramedics](blended-peyton-higher-correct-doffing-paramedics.md) — related

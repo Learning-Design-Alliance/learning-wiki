@@ -46,7 +46,7 @@ The article's review of prior work, attributing this to Walkington's studies of 
 
 ## Related Claims
 - [Personalizing algebra story problems to student interests improved accuracy on easy knowledge components within the tutoring unit](personalization-improves-easy-kc-accuracy-algebra-its.md) — a narrower finding that bears on this claim
-- [Personalization to student interests improved accuracy on hard knowledge components involving algebraic expression-writing within the tutoring unit](personalization-improves-hard-kc-accuracy-algebra-its.md) — a narrower finding that bears on this claim
+- [In one randomised experiment in an algebra tutoring program, personalizing problems to students' interests improved accuracy on the unit's hard skill, writing algebraic expressions; in arithmetic studies personalizing helped only on two-step problems or made no reliable difference](personalization-improves-hard-kc-accuracy-algebra-its.md) — a narrower finding that bears on this claim
 - [In a small subgroup of struggling students (n = 25), interest personalization greatly improved expression-writing accuracy within the tutoring unit](personalization-struggling-students-moderation.md) — a narrower finding that bears on this claim
 - [Adjusting algebra problem contexts to students' out-of-school interests was beneficial](personalizing-algebra-context-to-interests-beneficial.md) — a broader claim this one bears on
 - [Personalization reduced time spent on hard expression-writing steps, and students who had received it were still faster at writing expressions in a later non-personalized unit](personalization-reduces-solution-time-efficiency.md) — a narrower finding that bears on this claim

@@ -82,6 +82,7 @@ For policymakers incorporating AI tools such as ChatGPT into the English languag
 - [Integrate chatbots as supplementary science instruction with teacher training and safeguards against overreliance](chatbot-supplementary-science-instruction-strategy.md)
 - [Three-part solution set for integrating social content into engineering curricula: instructor pedagogical training, co-teaching with social science educators, and integrated curriculum redesign](three-solutions-integrating-social-content-engineering.md)
 - [Teach prompt literacy and critical reflection for academic writing with chatbots](teach-prompt-literacy-and-critical-reflection-with-clear-ai-rules-for-academic-writing.md)
+- [Integrate voice chatbots into English language teacher training programs, particularly in under-resourced and remote settings](integrate-voice-chatbots-efl-teacher-training.md)
 
 ## Examples
 -

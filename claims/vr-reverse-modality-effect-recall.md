@@ -9,6 +9,7 @@ generated:
   at: 2026-12-24
 evidence_strength: moderate
 newest_evidence: 2026
+source_checked: 2026-12-24
 sources:
   - id: patrick-albus-2023
     resource: "https://doi.org/10.1007/s11251-022-09611-7"
@@ -33,7 +34,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 2 studies · 2 causal `r2` · `q3` · `i3` large · n=104 male vocational students in Switzerland
-> **Currency** · newest study 2026 · 1 of 2 entries checked against their sources (automated) · not reviewed by a person
+> **Currency** · newest study 2026 · checked against its sources 2026-12-24 (automated, 2 of 2 entries) · not reviewed by a person
 
 ## Subclaims
 `q3 i3` Participants learning in VR with visual-only text scored significantly higher on recall than those with audio-visual text. [→ Patrick Albus 2023](#patrick-albus-2023)
@@ -81,4 +82,4 @@ An independent experiment in augmented reality did not find printed text ahead o
 - [Text-graphic composite modality yields the highest knowledge acquisition efficiency despite moderate cognitive load](text-graphic-composite-optimal-learning-efficiency.md) — related
 - [A multimodal combination of L2 text, L2 audio, and image yields the highest recall and is preferred over text-only presentation during mobile multitasking](multimodal-text-audio-image-highest-recall.md) — related
 - [Number of learning modalities used in Learn Your Way was not significantly related to recall performance](modality-breadth-no-performance-effect.md) — related
-- [Presentation pacing moderates the modality effect: large under system-paced conditions and not significant under self-paced conditions, where it may disappear or reverse](modality-effect-moderated-by-pacing.md) — self-pacing is a possible reason for the reversal
+- [Pacing moderated the modality effect in one meta-analysis, large when the system set the pace and not significant when learners did, but a later learner-paced study still found better retention with narration](modality-effect-moderated-by-pacing.md) — self-pacing is a possible reason for the reversal

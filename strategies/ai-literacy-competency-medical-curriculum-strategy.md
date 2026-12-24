@@ -60,6 +60,7 @@ The review recommends a three-part practice response to its synthesis: treat LLM
 - [Academic institutions should develop LLM-use guidelines, subscribe to detection tools, provide training, and favor assessment for learning](institutional-guidelines-training-llm-use.md)
 - [Integrate teacher training, institutional rules, and process assessment for responsible GenAI use](integrated-training-governance-process-assessment.md)
 - [Replace recall-heavy tests in foundational sciences with tasks that reward reasoning](replace-recall-heavy-tests-with-reasoning-tasks-foundational-sciences.md)
+- [Develop learner AI literacy focused on critical appraisal skills and navigating uncertainty](ai-literacy-critical-appraisal-strategy.md)
 
 ## Examples
 -

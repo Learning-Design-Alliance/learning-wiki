@@ -51,3 +51,4 @@ Quasi-experimental, non-randomized, non-equivalent pre-test/post-test control gr
 - [Trainee teachers whose course included an emotional intelligence programme scored higher on the course content test than those without it (d = 1.30)](ei-integration-does-not-harm-academic-performance.md) — related
 - [The personalized-learning class scored significantly higher on the post-test mathematics achievement test than the control class (d = 0.76)](posttest-advantage-conflict-personalized.md) — related
 - [Experimental-group students significantly outperformed control-group students on post-test academic achievement](integrated-strategies-post-test-achievement-advantage.md) — related
+- [Students taught with simulation score higher on academic achievement than control groups (g = 0.759, random-effects model, 91 experimental and semi-experimental studies)](simulation-large-positive-effect-academic-achievement.md) — related

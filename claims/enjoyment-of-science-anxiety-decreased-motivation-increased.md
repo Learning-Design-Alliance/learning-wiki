@@ -49,3 +49,4 @@ Analysis of the enjoyment-of-science (ES) questionnaire items between pre- and p
 - [Preservice teachers in inquiry-based courses became significantly less anxious about science, the largest change observed](hos-inquiry-decreases-science-anxiety.md) — related
 - [Pre-service teachers' mean grade rose from 6.93 to 7.54 of 10 in a flipped STEM course using an online formative assessment interface, with no comparison-group result reported](formative-assessment-interface-increased-pst-performance.md) — related
 - [No post-test differences between the FCM and control groups in anxiety toward science, enjoyment of science, or science in society subscales](fcm-atsi-remaining-subscales-no-difference.md) — related
+- [After the flipped intervention, experimental-group PSTs shifted from ultraviolet to visible radiation as the type responsible for climate change](radiation-misconception-shift-flipped-group.md) — related

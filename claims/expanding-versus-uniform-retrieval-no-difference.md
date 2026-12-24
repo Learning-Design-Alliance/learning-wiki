@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Expanding and uniform spacing schedules of retrieval practice do not differ significantly in final retention (g = 0.034)
-description: Expanding and uniform spacing schedules of retrieval practice do not differ significantly in final retention (g = 0.034)
+title: "In a meta-analysis, expanding and uniform spacing schedules of retrieval practice did not differ significantly in final retention (g = 0.034)"
+description: "In a meta-analysis, expanding and uniform spacing schedules of retrieval practice did not differ significantly in final retention (g = 0.034)"
 id: expanding-versus-uniform-retrieval-no-difference
 status: review
 generated:
@@ -38,11 +38,11 @@ sources:
     rigour: 1
 ---
 
-# Expanding and uniform spacing schedules of retrieval practice do not differ significantly in final retention (g = 0.034)
+# In a meta-analysis, expanding and uniform spacing schedules of retrieval practice did not differ significantly in final retention (g = 0.034)
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 3 studies · 2 causal `r1`–`r2`, 1 quant-synthesis `r2` · `q2`–`q4` · `i0`–`i2`
-> **Currency** · newest study 2024 · 1 of 3 entries checked against their sources (automated) · not reviewed by a person
+> **Currency** · newest study 2024 · 2 of 3 entries checked against their sources (automated) · not reviewed by a person
 
 ## Subclaims
 `q4 i0` Across 54 effect sizes, there was no significant difference between expanding and uniform spacing schedules of retrieval practice, g = 0.034, a negligible printed effect size. [→ Latimier 2021](#latimier-2021)
@@ -77,7 +77,7 @@ Kanayama, K. (2020). Is Expanding Spacing More Effective than Equal Spacing for 
 
 `q2 · quasi-experiment, one class per schedule` · `i2 · partial eta squared = .068, not significant (p = .06)` · `n=52 Japanese high school students` · `causal · r1`
 
-Two classes of Japanese high school students learned 40 English words in four sessions of study and recall, one class on an expanding schedule (Days 1, 3, 10 and 22) and one on an equal schedule (Days 1, 8, 15 and 22); 52 of 74 students were analysed. On recall tests 7 and 35 days after the last session the expanding class scored higher (18.56 against 13.14, then 15.14 against 9.98, out of 40), but the difference was not significant, F = 3.701, p = .06. The author reads this as support for expanding schedules when many words are learned; the statistics do not establish that.
+Two classes of Japanese high school students learned 40 English words in four sessions of study and recall, one class on an expanding schedule (Days 1, 3, 10 and 22) and one on an equal schedule (Days 1, 8, 15 and 22); 52 of 74 students were analysed. On recall tests 7 and 35 days after the last session the expanding class scored higher (18.56 against 13.14, then 15.14 against 9.98, out of 40), but the difference across the two tests was not significant, F(1, 50) = 3.701, p = .06. The author reads this as support for expanding schedules when many words are learned; the statistics do not establish that.
 
 > "but no main effect of Group, but a marginally significant difference, F (1, 50) = 3.701, p = .06, ηp2 = .068."
 

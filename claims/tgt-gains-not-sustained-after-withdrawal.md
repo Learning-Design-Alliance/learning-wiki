@@ -9,6 +9,7 @@ generated:
   at: 2026-11-01
 evidence_strength: moderate
 newest_evidence: 2016
+source_checked: 2026-12-24
 sources:
   - id: veloo-2016
     resource: "https://eric.ed.gov/?id=EJ1134733"
@@ -32,7 +33,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r2` · `q3`
-> **Currency** · newest study 2016 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2016 · checked against its sources 2026-12-24 (automated, 2 of 2 entries) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` Five weeks after TGT was withdrawn, the experimental group's mathematics understanding score (11.13) equalled the control group's (11.13), after a lead of 14.53 to 11.09 when the lessons ended. [→ Veloo 2016](#veloo-2016)
@@ -68,5 +69,5 @@ Post-test 2 (without cooperative TGT) results from Table 6: experimental group M
 
 ## Related Claims
 - [Grade 11 students taught with cooperative Teams-Games-Tournament for five weeks scored higher in mathematics understanding than a conventionally taught group, but not five weeks after it stopped](tgt-improves-mathematics-understanding.md) — related
-- [Grade 11 students taught with cooperative Teams-Games-Tournament for five weeks scored higher in written mathematics communication than a conventionally taught group, but not five weeks after it stopped](tgt-improves-mathematics-communication.md) — related
+- [Grade 11 students taught with cooperative Teams-Games-Tournament for five weeks scored higher in mathematics communication than a conventionally taught group, but the two groups' mean scores were almost equal five weeks after it stopped](tgt-improves-mathematics-communication.md) — related
 - [After three weeks of Teams-Games-Tournaments, one class shifted significantly on two of sixteen mathematics-attitude statements, wanting more to develop its mathematics skills and less often preferring other subjects](tgt-attitude-shifts-two-statements.md) — related

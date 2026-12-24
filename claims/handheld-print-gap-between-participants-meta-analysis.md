@@ -71,3 +71,4 @@ A second multilevel random-effects meta-analysis of within-participants comparis
 - [Reading text from screens has a small, significant negative effect on reading performance compared to paper (g = .25)](screen-reading-performance-disadvantage.md) — related
 - [The paper advantage holds for informational or mixed-genre texts but not for narrative-only texts](text-genre-moderates-paper-advantage.md) — related
 - [Italian primary and lower secondary students scored similarly on comprehension tasks about short narrative texts on paper and on computer](short-narrative-comprehension-scores-paper-vs-computer-no-difference.md) — a narrower finding that bears on this claim
+- [Third graders show no significant difference in text comprehension between reading on screen and on paper](third-graders-no-medium-effect-comprehension.md) — related

@@ -9,6 +9,7 @@ generated:
   at: 2026-11-22
 evidence_strength: moderate
 newest_evidence: 2014
+source_checked: 2026-12-24
 sources:
   - id: mohtashami-fariba-md-2014
     resource: "https://doi.org/10.4293/JSLS.2014.00142"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
-> **Currency** · newest study 2014 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2014 · checked against its sources 2026-12-24 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Evaluators rated intoxicated performance competent for tasks 1 and 2 more often than rested and postcall combined (83% and 72% vs 59% and 50%), and correct prediction of incompetence was significant only for the difficult task (77%). [→ Mohtashami Fariba MD 2014](#mohtashami-fariba-md-2014)

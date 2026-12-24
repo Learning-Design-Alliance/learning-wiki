@@ -30,7 +30,7 @@ sources:
 # Guided Practice
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 18 claims (8 for, 8 mixed, 2 against) · 38 studies (18 causal, 10 review, 3 quant-synthesis, 3 qualitative, 3 theoretical, 1 associational), `q1`–`q4` · 6 of 38 report an effect size · 10 claims rest on one study
+> **Evidence** · 18 claims (8 for, 8 mixed, 2 against) · 38 studies (18 causal, 10 review, 3 quant-synthesis, 3 qualitative, 3 theoretical, 1 associational), `q1`–`q4` · 8 of 38 report an effect size · 10 claims rest on one study
 
 ## Conditional relationship
 

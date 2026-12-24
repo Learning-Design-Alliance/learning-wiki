@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "A 20-week academic vocabulary program helped sixth graders with low initial vocabulary most on taught words, breaking words into parts and writing, but not on comprehension of texts"
-description: "A 20-week academic vocabulary program helped sixth graders with low initial vocabulary most on taught words, breaking words into parts and writing, but not on comprehension of texts"
+title: "A 20-week academic vocabulary program helped sixth graders with low initial vocabulary most on taught words, breaking words into parts and writing, with no reliable difference by initial vocabulary in its small effect on comprehension of texts"
+description: "A 20-week academic vocabulary program helped sixth graders with low initial vocabulary most on taught words, breaking words into parts and writing, with no reliable difference by initial vocabulary in its small effect on comprehension of texts"
 id: alias-greater-response-for-low-initial-vocabulary
 status: review
 generated:
@@ -17,7 +17,7 @@ sources:
     rigour: 2
 ---
 
-# A 20-week academic vocabulary program helped sixth graders with low initial vocabulary most on taught words, breaking words into parts and writing, but not on comprehension of texts
+# A 20-week academic vocabulary program helped sixth graders with low initial vocabulary most on taught words, breaking words into parts and writing, with no reliable difference by initial vocabulary in its small effect on comprehension of texts
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3` · `i2` medium
@@ -34,7 +34,7 @@ Lesaux, N. K., Kieffer, M. J., Kelley, J., & Russ, J. (in press). Effects of Aca
 
 `q3 · i2` · `causal · r2`
 
-Cluster-randomised trial with 50 teachers and 2,082 sixth graders in 14 urban middle schools, comparing the ALIAS vocabulary program with usual English language arts instruction; writing was tested on a random subsample of 746. On comprehension of texts containing the taught words, no reliable interaction was detected (p = .1073), and the only significant effect was in the third quartile (d = 0.29), not the lowest (d = 0.09). For word mastery, the vocabulary interaction was no longer significant once language background was in the model.
+Cluster-randomised trial with 50 teachers and 2,082 sixth graders in 14 urban middle schools, comparing the ALIAS vocabulary program with usual English language arts instruction; writing was tested on a random subsample of 746. Across all students the program raised comprehension of texts containing the taught words slightly (d = 0.15, p = .0076). No reliable difference in that effect between vocabulary quartiles was detected (p = .1073); taken separately, only the third quartile gained reliably (d = 0.29), not the lowest (d = 0.09). For word mastery, the vocabulary interaction was no longer significant once language background was in the model.
 
 > "The effects were generally larger for students whose primary home language is not English and for those students who began the intervention with underdeveloped vocabulary knowledge"
 

@@ -50,3 +50,4 @@ Generalized linear mixed-effects models on the binary outcome of meeting 12,000 
 - [Four years of specialist-taught PE did not increase habitual daily physical activity averaged over seven days](specialist-pe-no-habitual-pa-effect-look.md) — related
 - [The specialist PE intervention reduced daily sedentary time in boys but not girls in the final two years](specialist-pe-reduced-sedentary-time-boys-look.md) — related
 - [Students engage in activity for only about 40% of PE lesson time, and few after-school program observations meet physical activity targets](low-activity-levels-pe-and-asp-sessions.md) — related
+- [VT did not produce lasting changes in school-day or weekend-day activity: sedentary time, school-day light activity and weekend MVPA showed no significant intervention effect in the multilevel analysis](vt-no-overall-activity-change.md) — related

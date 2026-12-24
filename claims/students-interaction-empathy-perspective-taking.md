@@ -9,6 +9,7 @@ generated:
   at: 2026-09-27
 evidence_strength: weak
 newest_evidence: 2020
+source_checked: 2026-12-24
 sources:
   - id: sherman-2020
     resource: "https://doi.org/10.22492/ije.8.3.05"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · qualitative `r2` · `q2`
-> **Currency** · newest study 2020 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2020 · checked against its sources 2026-12-24 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Students reported that collaboration, practicums, and study abroad enhanced perspective, fostered empathy, and encouraged a sense of community. [→ Sherman 2020](#sherman-2020)
@@ -117,3 +118,5 @@ Study 2 thematic analysis of twelve student interviews produced Global Theme 1 f
 - [Reviewed studies linked sustained engagement with nature and community in NbS-based learning to social-emotional competencies such as stewardship and care](nbs-social-emotional-competencies.md) — related
 - [In a review of 24 studies, learning environments built on nature-based solutions were associated with cognitive, social-emotional and behavioral sustainability competencies](nbs-support-three-competency-domains.md) — related
 - [Students described collaborative teamwork and an initial-challenge-then-confidence growth trajectory in the redesigned course](teamwork-and-challenge-growth-themes-obe-course.md) — related
+- [Social participation design is the most underdeveloped Pedagogical Usability dimension across all three platforms, with even Duolingo's leaderboard producing social comparison without peer assistance mechanisms](social-participation-design-most-underdeveloped.md) — related
+- [A narrative review of selected transfer theories concludes that transfer is multi-dimensional, can occur at any stage of learning, and can be enhanced through coaching, scaffolding, interacting, assessing and reflecting in situated learning environments](transfer-multidimensional-enhanced-situated.md) — a broader claim this one bears on

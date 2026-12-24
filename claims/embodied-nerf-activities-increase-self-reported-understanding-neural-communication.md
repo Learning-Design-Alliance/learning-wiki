@@ -9,6 +9,7 @@ generated:
   at: 2026-10-26
 evidence_strength: moderate
 newest_evidence: 2020
+source_checked: 2026-12-24
 sources:
   - id: b-d-m-hatin-2020
     resource: "https://doi.org/10.1038/s41539-020-00077-1"
@@ -32,7 +33,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · design `r2` · `q2`
-> **Currency** · newest study 2020 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2020 · checked against its sources 2026-12-24 (automated, 2 of 2 entries) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` After a lecture and a 1-h seminar with the activities, 39 students rated their understanding of the purpose of four key concepts and their ability to explain them to others significantly higher than before the seminar. [→ B. D. M. Hatin 2020](#b-d-m-hatin-2020)

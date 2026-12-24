@@ -49,7 +49,7 @@ Meta-analysis (k = 14) of comparative SCMC–FTF studies. The review reports "a 
 | Study | Design | Effect as recorded | Bears on this claim through |
 |---|---|---|---|
 | [Nicole Ziegler 2016](https://doi.org/10.1017/s027226311500025x) | q3 · quant-synthesis · r? | i? | this claim; [No significant differences between SCMC and FTF interaction on L2 development overall](no-significant-scmc-ftf-differences-l2-development.md) (qualifies); [Interaction in both SCMC and FTF contexts has a significant impact on L2 development (meta](scmc-ftf-interaction-significant-l2-development.md) (supports) |
-| [Sarré 2011](https://doi.org/10.14705/rpnet.2011.000012) | q2 · causal · r1 | i? | [Videoconferencing sessions contained a higher proportion of negotiated turns than text chat or discussion board interactions](videoconferencing-more-negotiated-turns-than-chat-and-board.md) (qualifies); [In one study, discussion board interactions produced no negative feedback, which the autho](discussion-board-no-negative-feedback-synchrony-required.md) (qualifies) |
+| [Sarré 2011](https://doi.org/10.14705/rpnet.2011.000012) | q2 · causal · r1 | i? | [Videoconferencing sessions contained a higher proportion of negotiated turns than text cha](videoconferencing-more-negotiated-turns-than-chat-and-board.md) (qualifies); [In one study, discussion board interactions produced no negative feedback, which the autho](discussion-board-no-negative-feedback-synchrony-required.md) (qualifies) |
 <!-- synthesis:end -->
 
 ## Discussion

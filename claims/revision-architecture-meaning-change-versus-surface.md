@@ -43,7 +43,7 @@ Revision coding across the three cycles in the two-class quasi-experiment, shown
 ## Studies bearing on this claim
 
 <!-- synthesis:start -->
-*What leads learners to make deep, meaning-level revisions rather than surface edits?* This table gathers the studies behind this claim and the 10 narrower claims that bear on it: **9 distinct studies** (6 causal, 3 associational), `q2`–`q3`, 1 of 9 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+*What leads learners to make deep, meaning-level revisions rather than surface edits?* This table gathers the studies behind this claim and the 10 narrower claims that bear on it: **9 distinct studies** (6 causal, 3 associational), `q2`–`q3`, 2 of 9 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
 
 | Study | Design | Effect as recorded | Bears on this claim through |
 |---|---|---|---|
@@ -53,7 +53,7 @@ Revision coding across the three cycles in the two-class quasi-experiment, shown
 | [Holliway 2004](https://doi.org/10.1007/978-94-007-1048-1_6) | q3 · causal · r? | i? | [Reading-as-the-reader perspective-taking improves young writers' revision and new drafting](reading-as-the-reader-improves-revision-and-drafting.md) (supports) |
 | [Howard Ziyu Han 2026](https://doi.org/10.48550/arxiv.2608.04166) | q3 · causal · r2 | i? | [Both constructive-conflict conditions produced substantially more idea editing between des](constructive-conflict-increases-idea-editing.md) (supports) |
 | [human-pilot](https://doi.org/10.1145/3832783.3834554) | q2 · causal · r1 | i? | [In an exploratory pilot, a soft barrier shifted participants from direct copying toward ed](soft-barrier-shifts-users-toward-editing.md) (supports) |
-| [Li 2026](https://doi.org/10.3389/fpsyg.2026.1871022) | q3 · associational · r2 | i? | [Perceived Competence, Intrinsic Motivation, and Psychological Safety each significantly po](psychological-mediators-predict-deep-revision.md) (qualifies); [A teacher's requirement to use AI shows no significant direct relationship with university EFL students' self-reported deep revision engagement](external-mandate-no-direct-effect-deep-revision.md) (qualifies) |
+| [Li 2026](https://doi.org/10.3389/fpsyg.2026.1871022) | q2 / q3 · associational · r2 | i?; i0 | [Perceived Competence, Intrinsic Motivation, and Psychological Safety each significantly po](psychological-mediators-predict-deep-revision.md) (qualifies); [A teacher's requirement to use AI shows no significant direct relationship with university](external-mandate-no-direct-effect-deep-revision.md) (qualifies) |
 | [rq2-mod](https://doi.org/10.48550/arxiv.2607.10674) | q2 · associational · r2 | i? | [Students rarely rewrite specification comments: within the first 10 attempts, Unchanged (4](low-comment-rewriting-across-attempts.md) (qualifies) |
 | [Zhao H and Ji J 2026](https://doi.org/10.3389/feduc.2026.1904852) | q3 · associational · r2 | i? | [Peer-feedback revisions shift toward a more contractive dialogic stance while AI-generated](peer-revisions-contractive-ai-balanced.md) (qualifies) |
 <!-- synthesis:end -->

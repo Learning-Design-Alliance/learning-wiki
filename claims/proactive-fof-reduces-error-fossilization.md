@@ -9,6 +9,7 @@ generated:
   at: 2026-09-28
 evidence_strength: weak
 newest_evidence: 2011
+source_checked: 2026-12-24
 sources:
   - id: naeimeh-bakshiri-2011
     resource: "https://doi.org/10.26634/jelt.1.2.1457"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q1`
-> **Currency** · newest study 2011 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2011 · checked against its sources 2026-12-24 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q1 i?` The authors suggest that pre-selecting grammar points kept learners from fossilizing their own and peers' erroneous forms, unlike delayed reactive correction; this rests on the teacher's impression, and error repetition was not measured. [→ Naeimeh Bakshiri 2011](#naeimeh-bakshiri-2011)

@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Structuring positive interdependence (role, reward, or both) did not affect posttest achievement for undergraduate business majors in asynchronous online small group work"
-description: "Structuring positive interdependence (role, reward, or both) did not affect posttest achievement for undergraduate business majors in asynchronous online small group work"
+title: "No reliable difference in posttest achievement was detected between role, reward, combined or no structured interdependence for undergraduate business majors in asynchronous online small group work"
+description: "No reliable difference in posttest achievement was detected between role, reward, combined or no structured interdependence for undergraduate business majors in asynchronous online small group work"
 id: interdependence-type-no-achievement-effect-asynchronous
 status: review
 generated:
@@ -9,6 +9,7 @@ generated:
   at: 2026-12-24
 evidence_strength: moderate
 newest_evidence: 2020
+source_checked: 2026-12-24
 sources:
   - id: brewer-2003
     resource: "https://eric.ed.gov/?id=ED484997"
@@ -20,8 +21,8 @@ sources:
     rigour: 2
   - id: premo-et-al-2018
     resource: "https://doi.org/10.1187/cbe.17-08-0176"
-    title: "Premo, J., Cavagnetto, A., Davis, W. B., & Brickman, P. (2018). Promoting Collaborative Classrooms: The Impacts of Interdependent Cooperative Learning on Undergraduate Interactions and Achievement. *CBE—Life Sciences Education, 17*(2), ar32. [https://doi.org/10.1187/cbe.17-08-0176](https://doi.org/10.1187/cbe.17-08-0176)"
-    author: "Premo, J., Cavagnetto, A., Davis, W. B., & Brickman, P."
+    title: "Premo, J., Cavagnetto, A., & Davis, W. B. (2018). Promoting Collaborative Classrooms: The Impacts of Interdependent Cooperative Learning on Undergraduate Interactions and Achievement. *CBE—Life Sciences Education, 17*(2), ar32. [https://doi.org/10.1187/cbe.17-08-0176](https://doi.org/10.1187/cbe.17-08-0176)"
+    author: "Premo, J., Cavagnetto, A., & Davis, W. B."
     q: 3
     i: "?"
     n: 483 undergraduates
@@ -38,18 +39,18 @@ sources:
     rigour: 2
 ---
 
-# Structuring positive interdependence (role, reward, or both) did not affect posttest achievement for undergraduate business majors in asynchronous online small group work
+# No reliable difference in posttest achievement was detected between role, reward, combined or no structured interdependence for undergraduate business majors in asynchronous online small group work
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 3 studies · 2 causal `r2`, 1 quant-synthesis `r2` · `q3` · `i1` small
-> **Currency** · newest study 2020 · 1 of 3 entries checked against their sources (automated) · not reviewed by a person
+> **Currency** · newest study 2020 · checked against its sources 2026-12-24 (automated, 3 of 3 entries) · not reviewed by a person
 > **Evidence quality** · The claim was first written from an ERIC document (a report, conference paper or thesis). Studies with a DOI have since been added beside it; read what each one tested before relying on the claim.
 <!-- deprecated title (2026-10-05, overstated its evidence): Structuring positive interdependence (role, reward, or both) does not affect achievement for adult reentry students in asynchronous online small group work -->
 
 ## Subclaims
 `q3 i?` In one experiment with 280 undergraduate business majors, students in role, reward, role-plus-reward, and no-interdependence groups performed similarly on the posttest, with no significant differences by type of interdependence or affiliation motive. [→ Brewer 2003](#brewer-2003)
-`q3 i?` In face-to-face biology laboratories, a structure that made students depend on each other did not change quiz scores compared with letting them work as they chose. [→ Premo et al. 2018](#premo-et-al-2018)
-`q3 i1` Across 53 experiments, structuring computer-supported group work with collaboration scripts gave a small gain in subject learning over unguided group work. [→ Radkowitsch et al. 2020](#radkowitsch-et-al-2020)
+`q3 i?` In face-to-face biology laboratories, no reliable difference in quiz scores was detected between a structure that made students depend on each other and letting them work as they chose. [→ Premo et al. 2018](#premo-et-al-2018)
+`q3 i1` Across 53 experimental or quasi-experimental studies, structuring computer-supported group work with collaboration scripts gave a small gain in subject learning over unguided group work. [→ Radkowitsch et al. 2020](#radkowitsch-et-al-2020)
 
 ## Evidence
 
@@ -65,11 +66,11 @@ Experiment with 280 undergraduate business majors blocked by high/low affiliatio
 
 ### Premo et al. 2018
 
-Premo, J., Cavagnetto, A., Davis, W. B., & Brickman, P. (2018). Promoting Collaborative Classrooms: The Impacts of Interdependent Cooperative Learning on Undergraduate Interactions and Achievement. *CBE—Life Sciences Education, 17*(2), ar32. [https://doi.org/10.1187/cbe.17-08-0176](https://doi.org/10.1187/cbe.17-08-0176)
+Premo, J., Cavagnetto, A., & Davis, W. B. (2018). Promoting Collaborative Classrooms: The Impacts of Interdependent Cooperative Learning on Undergraduate Interactions and Achievement. *CBE—Life Sciences Education, 17*(2), ar32. [https://doi.org/10.1187/cbe.17-08-0176](https://doi.org/10.1187/cbe.17-08-0176)
 
 `q3 · controlled comparison of 21 laboratory sections` · `i? · no effect size reported` · `n=483 undergraduates` · `causal · r2`
 
-In a biology course, 21 laboratory sections (483 students) worked on the same question sets either with a jigsaw-like structure that made students depend on each other or in any way they chose. After differences between classes were accounted for, the structured sections did not score differently on weekly quizzes. This was face-to-face laboratory work and students in the comparison sections could work alone, so it extends the finding to a neighbouring setting and does not repeat it.
+In a biology course, 21 laboratory sections (483 students) worked on the same question sets either with a jigsaw-like structure that made students depend on each other or in any way they chose. After differences between classes were accounted for, no reliable difference in weekly quiz scores was detected between the structured and comparison sections. This was face-to-face laboratory work and students in the comparison sections could work alone, so it extends the finding to a neighbouring setting and does not repeat it.
 
 > "With these controls in place, condition did not predict significant variance in quiz scores."
 
@@ -77,9 +78,9 @@ In a biology course, 21 laboratory sections (483 students) worked on the same qu
 
 Radkowitsch, A., Vogel, F., & Fischer, F. (2020). Good for learning, bad for motivation? A meta-analysis on the effects of computer-supported collaboration scripts. *International Journal of Computer-Supported Collaborative Learning, 15*(1), 5–47. [https://doi.org/10.1007/s11412-020-09316-4](https://doi.org/10.1007/s11412-020-09316-4)
 
-`q3 · meta-analysis of 53 experimental studies` · `i1 · small effect, Hedges' g = 0.24` · `n=5616 learners in 53 studies` · `quant-synthesis · r2`
+`q3 · meta-analysis of 53 experimental or quasi-experimental studies` · `i1 · small effect, Hedges' g = 0.24` · `n=5616 learners in 53 studies` · `quant-synthesis · r2`
 
-This meta-analysis pooled 53 experiments that compared online or computer-supported group work with a collaboration script (prompts, set sequences or assigned roles) against unguided group work. Scripts gave a small gain in subject learning (g = 0.24, 95% CI 0.16 to 0.33), on recall tests (g = 0.27) and application tests (g = 0.21). Scripts are a broader kind of structure than positive interdependence, the studies were not limited to asynchronous courses, and learners were aged 6 to 64. Brewer and Klein do not appear in the text or the reference list, so the page's study is not in the pool.
+This meta-analysis pooled 53 experimental or quasi-experimental studies that compared online or computer-supported group work with a collaboration script (prompts, set sequences or assigned roles) against unguided group work. Scripts gave a small gain in subject learning (g = 0.24, 95% CI 0.16 to 0.33), on recall tests (g = 0.27) and application tests (g = 0.21). Scripts are a broader kind of structure than positive interdependence, the studies were not limited to asynchronous courses, and learners were aged 6 to 64. Brewer and Klein do not appear in the text or the reference list, so the page's study is not in the pool.
 
 > "a small positive effect (Hedges’ g = 0.24) on domain learning"
 
@@ -90,11 +91,11 @@ This meta-analysis pooled 53 experiments that compared online or computer-suppor
 
 | Study | Design | Effect as recorded | Bears on this claim through |
 |---|---|---|---|
-| Brewer 2003 | q3 · causal · r2 | i? | this claim; [In one experiment with undergraduate business majors in asynchronous online small groups, ](reward-interdependence-benefit-attitudes.md) (qualifies); [Higher numbers of interactions are associated with higher posttest scores in asynchronous ](interaction-quantity-correlates-posttest-online-groups.md) (qualifies) |
+| Brewer 2003 | q3 · causal · r2 | i? | this claim; [In one experiment with undergraduate business majors in asynchronous online small groups, ](reward-interdependence-benefit-attitudes.md) (qualifies); [In asynchronous online courses, students who interacted more often had higher posttest sco](interaction-quantity-correlates-posttest-online-groups.md) (qualifies) |
 | [Premo et al. 2018](https://doi.org/10.1187/cbe.17-08-0176) | q3 · causal · r2 | i? | this claim |
 | [Radkowitsch et al. 2020](https://doi.org/10.1007/s11412-020-09316-4) | q3 · quant-synthesis · r2 | i1 · small effect, Hedges' g = 0.24 | this claim |
-| [Lowes et al. 2015](https://doi.org/10.18608/jla.2015.22.13) | q2 · associational · r2 | i2 · medium, r = .365 for posts written | [Higher numbers of interactions are associated with higher posttest scores in asynchronous ](interaction-quantity-correlates-posttest-online-groups.md) (qualifies) |
-| [Saqr et al. 2020](https://doi.org/10.1038/s41598-020-71483-z) | q2 · associational · r1 | i2 · medium, rs = 0.47 for replies received in the collaborative phase | [Higher numbers of interactions are associated with higher posttest scores in asynchronous ](interaction-quantity-correlates-posttest-online-groups.md) (qualifies) |
+| [Lowes et al. 2015](https://doi.org/10.18608/jla.2015.22.13) | q2 · associational · r2 | i2 · medium, r = .365 for posts written | [In asynchronous online courses, students who interacted more often had higher posttest sco](interaction-quantity-correlates-posttest-online-groups.md) (qualifies) |
+| [Saqr et al. 2020](https://doi.org/10.1038/s41598-020-71483-z) | q2 · associational · r1 | i2 · medium, rs = 0.47 for replies received in the collaborative phase | [In asynchronous online courses, students who interacted more often had higher posttest sco](interaction-quantity-correlates-posttest-online-groups.md) (qualifies) |
 | [Pittaway 2014](https://doi.org/10.14221/ajte.2014v39n7.10) | q2 · design · r2 | i? | [In one online unit, participation in an assessed student-led small-group discussion was ge](student-led-discussion-task-sustains-online-participation.md) (qualifies); [Teachers of one redesigned online unit judged that fortnightly web conferences with open-e](web-conferences-support-online-community.md) (qualifies) |
 <!-- synthesis:end -->
 
@@ -105,7 +106,7 @@ One experiment (Brewer & Klein 2003, 280 undergraduate business majors in triads
 Brewer and Klein found no reliable difference between interdependence types in asynchronous groups, and a biology study found no quiz gain from structured interdependence in face-to-face laboratories. A meta-analysis of 53 experiments did find a small gain when online group work was scripted, but scripts also prompt specific learning activities, which roles or rewards alone do not. None of the non-significant results shows that the conditions are equal. An online experiment by Nam and Zellner (2011) tested positive interdependence directly but could not be read.
 
 ## Related Claims
-- [Higher numbers of interactions are associated with higher posttest scores in asynchronous online small group work](interaction-quantity-correlates-posttest-online-groups.md) — related
+- [In asynchronous online courses, students who interacted more often had higher posttest scores or grades, though not in every case](interaction-quantity-correlates-posttest-online-groups.md) — related
 - [In one experiment with undergraduate business majors in asynchronous online small groups, reward interdependence raised agreement that group work was beneficial and generated better ideas](reward-interdependence-benefit-attitudes.md) — related
 - [In one online experiment, groups without structured interdependence had the most cognitive interactions, role groups the most group processing and reward groups the most off-task behavior](interdependence-type-shifts-interaction-nature.md) — related
 - [All three structured interdependence conditions produce higher agreement that team members' sense of obligation to contribute aided learning, compared with no structured interdependence](structured-interdependence-contribution-obligation-attitude.md) — related

@@ -74,3 +74,5 @@ Meta-analysis of 5 studies (431 participants) on mean compression depth retentio
 - [Real-time feedback systems generally improve CPR quality in simulation-based training, particularly compression rate and depth](real-time-feedback-improves-cpr-quality-simulation.md) — a broader claim this one bears on
 - [CPR performance improved further over time after feedback-equipped training, with gains at both 3 and 6 months relative to baseline](cpr-performance-retained-improved-3-6-months.md) — related
 - [In one uncontrolled pre-post study, overall chest-compression performance was above baseline but below immediate post-training levels at three months](compression-skills-partial-retention-three-months.md) — related
+- [Corrective feedback devices during CPR training improve immediate skills acquisition, with a pooled mean difference of 17.37% in chest compression score](cpr-feedback-devices-improve-skills-acquisition.md) — related
+- [Training with corrective feedback devices improves retention of chest compression depth at 3 months, with a pooled mean difference of 17.99% in depth score](cpr-feedback-devices-retention-3-months.md) — related

@@ -9,7 +9,7 @@ generated:
   at: 2026-10-08
 evidence_strength: weak
 newest_evidence: 2007
-source_checked: 2026-10-20
+source_checked: 2026-12-24
 sources:
   - id: gp-baxter-2007
     resource: "https://www.mathematica.org/publications/technical-report-of-the-naep-mathematics-assessment-in-puerto-rico-focus-on-statistical-issues"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · associational `r?` · `q2`
-> **Currency** · newest study 2007 · checked against its sources 2026-10-20 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2007 · checked against its sources 2026-12-24 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` On the basis of preliminary analyses of the 2003 data, changes were made in administration and translation procedures for 2005. [→ G.P. Baxter 2007](#gp-baxter-2007)
@@ -38,7 +38,7 @@ G.P. Baxter, S. Ahmed, E. Sikali, T. Waits, M. Sloan, S. Salvucci. (2007). Techn
 
 `q2 · i?` · `associational · r?`
 
-The abstract reports that "preliminary analyses of the 2003 data" prompted changes in both administration and translation procedures for the 2005 trial assessment. The available text does not print the specific changes or the analyses' statistics.
+The abstract reports that "preliminary analyses of the 2003 data" prompted changes in both administration and translation procedures for the 2005 trial assessment. In the 2003 data, Puerto Rico had more missing responses, more incorrect responses and more items that did not fit the scale than other jurisdictions. The changes for 2005 were a revised administration script, 10 more minutes for each of the two timed sections, and enhanced translation procedures.
 
 > "On the basis of preliminary analyses of the 2003 data, changes were made in administration and translation procedures for 2005."
 

@@ -9,6 +9,7 @@ generated:
   at: 2026-09-25
 evidence_strength: moderate
 newest_evidence: 1983
+source_checked: 2026-12-24
 sources:
   - id: bonczar-1983
     resource: "https://eric.ed.gov/?id=ED238505"
@@ -32,7 +33,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · associational `r1` · `q2`
-> **Currency** · newest study 1983 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 1983 · checked against its sources 2026-12-24 (automated, 2 of 2 entries) · not reviewed by a person
 > **Evidence quality** · No study behind this claim is a peer-reviewed article with a DOI: it rests on an ERIC document (a report, conference paper or thesis). It is kept because 2 design pages cite it; treat it as a lead to check, not an established finding.
 
 ## Subclaims
@@ -68,4 +69,4 @@ Observational comparison of earned credit rates grouped by number of mastery lea
 - [Mastery learning improves achievement on average, with larger effects on tests made for the course than on standardized tests](mastery-learning-improves-outcomes.md) — the general claim this finding bears on, with the studies behind it
 - [In one synthesis of group-based mastery learning, five observational studies found more time-on-task in mastery classes and one community-college evaluation found lower attrition in seven of eight disciplines](mastery-improves-engagement-attrition.md) — related
 - [In an AI-permitted course with research-shaped homework, most students remained engaged throughout, with 33 of 42 earning credit on at least eight of ten sheets](kt1-sustained-engagement-research-homework.md) — related
-- [Self-paced mastery programs (PSI) reduce college course completion, though not by enough to explain their examination advantage](self-paced-mastery-programs-reduce-college-course-completion.md) — reports the opposite
+- [Self-paced mastery programs (PSI) tend to have lower college course completion than conventional classes, a gap that did not explain their examination advantage in a meta-analysis](self-paced-mastery-programs-reduce-college-course-completion.md) — reports the opposite

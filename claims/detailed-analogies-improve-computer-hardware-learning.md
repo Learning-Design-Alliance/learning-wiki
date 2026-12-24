@@ -9,6 +9,7 @@ generated:
   at: 2026-11-01
 evidence_strength: moderate
 newest_evidence: 2011
+source_checked: 2026-12-24
 sources:
   - id: dincer-2011
     resource: "https://eric.ed.gov/?id=EJ932231"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
-> **Currency** · newest study 2011 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2011 · checked against its sources 2026-12-24 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` Students taught computer hardware via detailed analogies scored significantly higher on the post-test than students taught traditionally (84.18% vs 61.97%). [→ Dincer 2011](#dincer-2011)

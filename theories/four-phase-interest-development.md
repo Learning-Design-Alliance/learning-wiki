@@ -13,7 +13,7 @@ generated:
 # Four-Phase Model of Interest Development
 
 > **Theory** · [All theories](index.md)
-> **Evidence** · 34 claims (19 for, 14 mixed, 1 against) · 35 studies (22 causal, 5 associational, 4 theoretical, 2 quant-synthesis, 1 review, 1 design), `q1`–`q3` · 11 of 35 report an effect size · 31 claims rest on one study
+> **Evidence** · 36 claims (21 for, 14 mixed, 1 against) · 36 studies (23 causal, 5 associational, 4 theoretical, 2 quant-synthesis, 1 review, 1 design), `q1`–`q3` · 11 of 36 report an effect size · 33 claims rest on one study
 
 ## Description
 Interest, distinct from effort, is a source of intrinsic motivation: when students learn from interest rather than pure effort, they devote more attention to the topic and tend to use more thoughtful learning strategies ([Hidi & Renninger, 2006](https://doi.org/10.1207/s15326985ep4102_4); Hidi, 2001). The distinction between interest and effort is often artificial in practice — the two commonly blend, as when a student works hard at a skill they also genuinely enjoy — but the useful instructional target is to draw on interest as much as possible so that required effort stays within a reasonable, sustainable range.
@@ -55,7 +55,7 @@ The model is widely cited but only partially validated: it has received limited 
 ## Claims
 
 - [Seductive details can distract from learning](../claims/seductive-details-effect.md) [-M]
-- [Personalization to student interests improved accuracy on hard knowledge components involving algebraic expression-writing within the tutoring unit](../claims/personalization-improves-hard-kc-accuracy-algebra-its.md) [+W] — attached 2026-10-14 from Walkington (2013), which proposed "Interest-based framework for context personalization: individual, situational, and topic interest in adaptive learning".
+- [In one randomised experiment in an algebra tutoring program, personalizing problems to students' interests improved accuracy on the unit's hard skill, writing algebraic expressions; in arithmetic studies personalizing helped only on two-step problems or made no reliable difference](../claims/personalization-improves-hard-kc-accuracy-algebra-its.md) [+W] — attached 2026-10-14 from Walkington (2013), which proposed "Interest-based framework for context personalization: individual, situational, and topic interest in adaptive learning".
 - [In the treatment condition, both epistemic curiosity and situational interest increased after problem presentation and decreased after the explanatory text](../claims/treatment-condition-arousal-decrease.md) [+W] — attached 2026-10-17 from Henk G. Schmidt et al. (2021), which proposed "Knowledge-deprivation account: situational interest and epistemic curiosity share one knowledge-gap mechanism".
 - [In the control condition, no arousal or decrease of either measure occurred because prior knowledge eliminated the knowledge gap](../claims/control-condition-no-arousal.md) [~W] — attached 2026-10-17 from Henk G. Schmidt et al. (2021), which proposed "Knowledge-deprivation account: situational interest and epistemic curiosity share one knowledge-gap mechanism".
 - [Students' perceived authenticity of the learning activity correlated with their situational interest but not with their knowledge acquisition](../claims/perceived-authenticity-correlates-interest-not-knowledge.md) [+W]
@@ -88,6 +88,8 @@ The model is widely cited but only partially validated: it has received limited 
 - [Texts or passages that readers rate as more interesting are learned better](../claims/text-interestingness-text-learning-correlation-33.md) [+M] — attached 2026-12-23 from Schiefele (1999), which proposed "Personal interest as feeling and value beliefs about a topic".
 - [Fourth graders with high interest in social science scored higher on a social science test than classmates with medium or low interest, under both problem-based learning and direct instruction](../claims/high-interest-beats-medium-low-medium-equals-low.md) [~W]
 - [Students who worked with a partner for part of a fractions tutoring unit reported more interest in it than students who worked only alone, and no reliable difference from those always paired](../claims/mixed-condition-higher-situational-interest-than-individual-only.md) [~W]
+- [Students taught energy through an interest-development intervention reported higher situational interest than students taught from the standard textbook](../claims/interest-intervention-energy-situational-interest.md) [+W] — attached 2026-12-24 from Toli et al. (2021), which proposed "Two-phase model of situational interest development (triggering and maintaining) as a framework for designing science instruction".
+- [Junior high students taught energy through a two-phase interest-development intervention achieved significantly better learning outcomes than textbook-taught controls](../claims/interest-intervention-energy-learning-outcomes.md) [+W] — attached 2026-12-24 from Toli et al. (2021), which proposed "Two-phase model of situational interest development (triggering and maintaining) as a framework for designing science instruction".
 
 ## Related Theories
 - [ARCS Model of Motivational Design](arcs-model.md) — Keller's Attention category operationalizes the triggering and maintaining of situational interest as design tactics

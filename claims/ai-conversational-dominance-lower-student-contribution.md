@@ -56,3 +56,4 @@ Paired-samples t-tests on student-level means from the same within-subjects stud
 - [Peer facilitators show two distinct talk-turn patterns: behaving like students or like a classroom authority figure](peer-facilitator-two-talk-turn-patterns.md) — related
 - [Students contributed significantly less subjective expression, prior-knowledge and coordination talk when interacting with the GAI chatbot than with peers](students-less-subjective-expression-chatbot-interaction.md) — a narrower finding that bears on this claim
 - [AI Cosmos produces a turn-rich, more iterative interaction pattern at equal total input volume](ai-cosmos-turn-rich-interaction-structure.md) — related
+- [Intermediate-level conversation and discourse type moderate pair programming success, and human-Copilot interaction shows a comparable communication time share](communication-moderates-pair-programming.md) — related

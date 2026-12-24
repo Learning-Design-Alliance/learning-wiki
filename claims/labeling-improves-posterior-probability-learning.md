@@ -46,5 +46,5 @@ Randomized 2 (color coding) × 2 (labeling) between-subjects ANCOVA of posttest 
 
 ## Related Claims
 - [Color coding does not improve learning about posterior probability from a simple table, and adds no benefit when combined with labeling](color-coding-no-learning-benefit-simple-table.md) — related
-- [Repeating a diagram's frequency information in the lesson text made no statistically significant difference to posttest accuracy or difficulty ratings](redundant-text-no-effect-posterior-probability-lesson.md) — related
+- [In one experiment with a posterior probability lesson, repeating a diagram's frequency information in the text made no statistically significant difference to posttest accuracy or difficulty ratings](redundant-text-no-effect-posterior-probability-lesson.md) — related
 - [Eyetracking process measures do not predict posttest performance, so they do not explain the labeling benefit](process-measures-do-not-explain-labeling-benefit.md) — related

@@ -9,6 +9,7 @@ generated:
   at: 2026-12-24
 evidence_strength: moderate
 newest_evidence: 2024
+source_checked: 2026-12-24
 sources:
   - id: ojaleye-2018
     resource: "https://doi.org/10.21890/ijres.428286"
@@ -51,7 +52,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 4 studies · 4 causal `r1`–`r3` · `q2`–`q3` · `i0`–`i3`
-> **Currency** · newest study 2024 · 1 of 4 entries checked against their sources (automated) · not reviewed by a person
+> **Currency** · newest study 2024 · checked against its sources 2026-12-24 (automated, 4 of 4 entries) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` Bonferroni post-hoc comparisons showed BL and PBL each significantly outperformed TLM, but the BL-PBL difference was not statistically significant. [→ Ojaleye 2018](#ojaleye-2018)

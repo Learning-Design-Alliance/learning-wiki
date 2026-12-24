@@ -51,3 +51,4 @@ Content analysis of reflective student journals kept by experimental-group parti
 - [Teachers perceive significantly higher student motivation in gamified examinations than in traditional examinations](gamified-exams-higher-perceived-motivation.md) — related
 - [Qualitative analysis found students attributed increased motivation, interest and teaching self-confidence to the gamified course](qualitative-gamification-motivation-confidence.md) — related
 - [Focus group participants reported deep rather than rote learning and conceptual clarity after building the models](fgd-deep-learning-clarity-concepts.md) — related
+- [Pre-service teachers most often name motivation as the strength of classroom gamification, and the need for teacher training and distraction as its weaknesses](qualitative-strengths-weaknesses-gamification.md) — related

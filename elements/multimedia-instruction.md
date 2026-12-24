@@ -13,7 +13,7 @@ generated:
 # Multimedia Instruction
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 122 claims (71 for, 46 mixed, 5 against) · 119 studies (89 causal, 11 quant-synthesis, 11 review, 3 theoretical, 2 associational, 2 qualitative), `q1`–`q4` · 33 of 119 report an effect size · 110 claims rest on one study
+> **Evidence** · 122 claims (71 for, 46 mixed, 5 against) · 119 studies (90 causal, 11 quant-synthesis, 11 review, 3 theoretical, 2 associational, 2 qualitative), `q1`–`q4` · 33 of 119 report an effect size · 110 claims rest on one study
 
 ## Description
 Multimedia instruction is the element in which teaching combines spoken or written language with visuals, diagrams, animation, or other media in a coordinated instructional sequence. It is useful when multiple representations clarify explanation and support comprehension.
@@ -45,7 +45,7 @@ Multimedia instruction is the element in which teaching combines spoken or writt
 - [Audio narration with finger-tracking animation directs bilingual preschoolers' attention to the target-language print in dual-language e-books, including the nondominant language](../claims/enhancing-features-direct-attention-dual-language-e-books.md) [+W]
 - [Adding on-screen text that repeats the narration of a visualization can impair learning, though results are mixed, while written text added to narration alone helped in most studies](../claims/redundancy-principle.md) [+M]
 - [On-screen text that duplicates the narration of a diagram can hurt learning, but spoken–written redundancy is not harmful on average and helps over spoken-only presentation in some conditions](../claims/redundancy-hurts-learning.md) [+M]
-- [Voice-based multimedia settings (animation+voice and picture+voice) produce better learning performance than picture+text](../claims/voice-media-outperform-picture-text-overall.md) [+W]
+- [Voice-based multimedia settings (animation+voice and picture+voice) beat picture+text in one small experiment, but in later studies voice with pictures helped only on some measures or paces, or showed no reliable advantage](../claims/voice-media-outperform-picture-text-overall.md) [+W]
 - [Spoken–written advantages are larger for retention outcomes and multiple-choice test formats than for transfer or mixed formats](../claims/outcome-constructs-test-formats-moderate-redundancy.md) [~W]
 - [Verbal redundancy (spoken–written presentation) yields a small overall learning benefit with large between-study heterogeneity](../claims/verbal-redundancy-small-overall-effect.md) [~W]
 - [Animation produces a small overall learning advantage over static graphics in multimedia instruction](../claims/animation-small-overall-advantage-over-static-graphics.md) [~W]

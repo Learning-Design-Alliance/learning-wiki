@@ -9,6 +9,7 @@ generated:
   at: 2026-09-26
 evidence_strength: weak
 newest_evidence: 2003
+recheck_by: 2006
 sources:
   - id: norberg-2003
     resource: "https://eric.ed.gov/?id=EJ1186585"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · qualitative `r3` · `q1`
-> **Currency** · newest study 2003 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2003 · not yet checked against its sources · not reviewed by a person · **overdue for a recheck since 2006**: local conditions change quickly
 
 ## Subclaims
 `q1 i?` In two observed episodes in one Swedish school, teachers explained away boys' conduct when girls complained; the observer judged that the girls' experience of injustice was neglected and that they were expected to accept it. In five of the six groups, a few disruptive boys also took a disproportionate share of teachers' time. [→ Norberg 2003](#norberg-2003)

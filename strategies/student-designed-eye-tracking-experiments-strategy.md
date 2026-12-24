@@ -51,6 +51,7 @@ The article recommends that during classes and project tasks, students prepare d
 
 - [Guide students through hypothesis-testing discussions instead of providing experimental recipes](st-guided-discussion-hypothesis-testing-questions.md)
 - [Leave knowledge-generating activities such as making predictions in the hands of learners rather than demonstrating or deciding for them](leave-learning-activities-in-hands-of-learners.md)
+- [Plan teacher training in device handling and Educational Data Mining before deploying eye tracking in natural educational settings](teacher-training-edm-eye-tracking-deployment.md)
 
 ## Examples
 -

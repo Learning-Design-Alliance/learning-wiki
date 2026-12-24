@@ -59,6 +59,7 @@ A compact training sequence in which learners first view a 15-minute instruction
 - [Assign pre-session e-learning video viewing before hands-on procedural skills practice](pre-session-elearning-video-before-procedural-practice.md)
 - [Provide cognitive training (live demonstration plus reference DVD) before cadaver-based technical skills practice](cognitive-training-precedes-cadaver-technical-practice.md)
 - [Use a brief tutorial plus low-fidelity low-cost partial-task simulation to introduce EM residents to UGNB needle skills](low-cost-ugnb-simulation-introduction-strategy.md)
+- [Replace or supplement a short live skills demonstration with an identical video sequence for procedural skills introduction](video-replaces-short-live-skills-demonstration.md)
 
 ## Examples
 -

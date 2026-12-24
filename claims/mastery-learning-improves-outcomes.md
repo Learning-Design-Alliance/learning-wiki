@@ -51,7 +51,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 4 studies · 2 causal `r2`–`r3`, 2 quant-synthesis `r2` · `q2`–`q4` · `i0`–`i2`
-> **Currency** · newest study 2018 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2018 · 2 of 4 entries checked against their sources (automated) · not reviewed by a person
 
 When learners must demonstrate mastery of each unit before advancing, achievement improves relative to time-fixed, group-paced instruction. The mechanism is holding learning constant and varying time, rather than holding time constant and varying learning.
 
@@ -90,7 +90,7 @@ This review kept only controlled studies of group-based mastery learning in ordi
 
 Fleming, R., Pedrick, L. E., Stoiber, L., Kienzler, S., Fleming, R. R., & Reddy, D. M. (2018). Increasing undergraduate success: A randomized controlled trial of U-Pace instruction. *Online Learning, 22*(3). [https://doi.org/10.24059/olj.v22i3.1317](https://doi.org/10.24059/olj.v22i3.1317)
 
-`q4 · randomised experiment, students assigned to four conditions` · `i? · no effect size reported` · `n=914 undergraduates` · `causal · r3`
+`q4 · randomised experiment, students assigned to four conditions` · `i? · no standardised mean difference reported; η² = .101 for teaching condition on the cumulative exam` · `n=914 undergraduates` · `causal · r3`
 
 Undergraduates in introductory psychology were randomly assigned to online self-paced units with a 90% mastery requirement, the same with weekly tailored support from the instructor (U-Pace), the support without the mastery requirement, or face-to-face teaching. On a proctored cumulative exam that did not count toward grades, U-Pace students scored highest (mean 66.92). Students who had the mastery requirement alone (59.2) did not differ from face-to-face students (58.38). The mastery requirement helped on this exam only when joined with the instructor support.
 
@@ -109,13 +109,13 @@ Engineering and science undergraduates took first-semester mechanics either as a
 ## Studies bearing on this claim
 
 <!-- synthesis:start -->
-*Does making progress depend on reaching a unit criterion, with correction and a recheck, raise examination performance over conventional pacing?* This table gathers the studies behind this claim and the 7 narrower claims that bear on it: **15 distinct studies** (8 causal, 4 associational, 3 quant-synthesis), `q2`–`q4`, 6 of 15 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+*Does making progress depend on reaching a unit criterion, with correction and a recheck, raise examination performance over conventional pacing?* This table gathers the studies behind this claim and the 7 narrower claims that bear on it: **15 distinct studies** (8 causal, 4 associational, 3 quant-synthesis), `q2`–`q4`, 7 of 15 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
 
 | Study | Design | Effect as recorded | Bears on this claim through |
 |---|---|---|---|
 | [Kulik et al. 1990](https://doi.org/10.3102/00346543060002265) | q4 · quant-synthesis · r? | i2 · medium effect, mean ES = 0.52 SD (SE 0.033) across 103 studies of examination performance; i2 · medium effect, ES = 0.61 SD low-aptitude vs 0.40 SD high-aptitude | this claim; [Lower-aptitude students gained more than higher-aptitude students from mastery learning on](mastery-learning-effects-larger-for-lower-aptitude-students.md) (qualifies) |
 | [Slavin 1987](https://doi.org/10.3102/00346543057002175) | q3 · quant-synthesis · r2 | i0 · negligible on standardized tests, median ES = +.04 | this claim |
-| [Fleming et al. 2018](https://doi.org/10.24059/olj.v22i3.1317) | q4 · causal · r3 | i? | this claim; [Lower-aptitude students gained more than higher-aptitude students from mastery learning on](mastery-learning-effects-larger-for-lower-aptitude-students.md) (qualifies) |
+| [Fleming et al. 2018](https://doi.org/10.24059/olj.v22i3.1317) | q4 · causal · r3 | i?; i0 · negligible, eta squared = .001 for the condition by risk status interaction on exam scores | this claim; [Lower-aptitude students gained more than higher-aptitude students from mastery learning on](mastery-learning-effects-larger-for-lower-aptitude-students.md) (qualifies) |
 | [Masi et al. 2015](https://doi.org/10.18260/p.23719) | q2 · causal · r2 | i1 · small effect, 0.39 SD on the final exam | this claim |
 | Guskey 1985 | q3 · quant-synthesis · r2 | i? | [Group-based mastery learning programs yield positive achievement effects in every included](group-mastery-positive-achievement-all-studies.md) (supports) |
 | [Weatherholtz 2024](https://doi.org/10.1007/978-3-031-72315-5_32) | q2 · associational · r2 | i? | [Longitudinal within-student analysis of a mathematics mastery learning platform replicates](mastery-platform-longitudinal-positive-effects.md) (supports) |

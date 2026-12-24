@@ -22,7 +22,7 @@ sources:
 # Self-Assessment
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 79 claims (17 for, 43 mixed, 19 against) · 71 studies (37 causal, 15 associational, 8 review, 5 theoretical, 3 quant-synthesis, 2 design, 1 qualitative), `q1`–`q4` · 22 of 71 report an effect size · 74 claims rest on one study
+> **Evidence** · 79 claims (17 for, 43 mixed, 19 against) · 71 studies (37 causal, 15 associational, 8 review, 5 theoretical, 3 quant-synthesis, 2 design, 1 qualitative), `q1`–`q4` · 23 of 71 report an effect size · 74 claims rest on one study
 
 ## Description
 Self-assessment is the element in which learners judge their own work, understanding, or progress against explicit criteria. It is useful when the goal is not only better immediate performance, but stronger self-monitoring and more accurate judgments about what to improve next.
@@ -54,7 +54,7 @@ Self-assessment is the element in which learners judge their own work, understan
 - [Prior Knowledge Needed For Accurate Self Assessment](../claims/prior-knowledge-needed-for-accurate-self-assessment.md) [+W]
 - [Self Assessment Improves Self Regulated Learning](../claims/self-assessment-improves-self-regulated-learning.md) [+M]
 - [Students reported increased personal responsibility and described the reflective self-assessment process as confidence-building during their transition to university](../claims/reflection-builds-responsibility-and-confidence-transition.md) [+W] — attached 2026-10-11 from Pedlow et al. (2026), which proposed "GenAI-focused reflective self-assessment instrument for commencing university students".
-- [In one 2×2 experiment with 120 undergraduates, the group given only an Assessment-Performance Calibration Activity (APCA) had the lowest self-assessment error and overconfidence, but the group given APCA plus a feedback-literacy script did no better than ordinary AI use](../claims/apca-improves-self-assessment-accuracy-overconfidence.md) [+W] — attached 2026-10-11 from Dai (2026), which proposed "APCA Assessment-Performance Calibration Activity"; tests this page's relationship.
+- [In one 2×2 experiment with 120 undergraduates, the group given only an Assessment-Performance Calibration Activity (APCA) had the lowest average self-assessment error and overconfidence rate, while the raw figures for the group given APCA plus a feedback-literacy script were slightly higher than those for ordinary AI use, with no test of these differences printed](../claims/apca-improves-self-assessment-accuracy-overconfidence.md) [+W] — attached 2026-10-11 from Dai (2026), which proposed "APCA Assessment-Performance Calibration Activity"; tests this page's relationship.
 - [Guided reflection embedded in self-assessment supports commencing students to engage responsibly and confidently with GenAI while maintaining academic integrity](../claims/guided-reflection-self-assessment-responsible-genai-engagement.md) [+W]
 - [A theoretical article, citing two simulation studies, reports that novice clinical learners overestimated their performance and that their confidence exceeded their accuracy](../claims/novice-metacognitive-calibration-deficits.md) [-W]
 - [Workflow condition is associated with students' self-assessment confidence](../claims/workflow-condition-self-assessment-confidence-effect.md) [~W]

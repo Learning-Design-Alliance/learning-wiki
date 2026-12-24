@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Higher numbers of interactions are associated with higher posttest scores in asynchronous online small group work
-description: Higher numbers of interactions are associated with higher posttest scores in asynchronous online small group work
+title: "In asynchronous online courses, students who interacted more often had higher posttest scores or grades, though not in every case"
+description: "In asynchronous online courses, students who interacted more often had higher posttest scores or grades, though not in every case"
 id: interaction-quantity-correlates-posttest-online-groups
 status: review
 generated:
@@ -9,6 +9,7 @@ generated:
   at: 2026-12-24
 evidence_strength: moderate
 newest_evidence: 2020
+source_checked: 2026-12-24
 sources:
   - id: brewer-2003
     resource: "https://eric.ed.gov/?id=ED484997"
@@ -38,11 +39,11 @@ sources:
     rigour: 1
 ---
 
-# Higher numbers of interactions are associated with higher posttest scores in asynchronous online small group work
+# In asynchronous online courses, students who interacted more often had higher posttest scores or grades, though not in every case
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 3 studies · 3 associational `r1`–`r2` · `q2`–`q3` · `i2` medium
-> **Currency** · newest study 2020 · 1 of 3 entries checked against their sources (automated) · not reviewed by a person
+> **Currency** · newest study 2020 · checked against its sources 2026-12-24 (automated, 3 of 3 entries) · not reviewed by a person
 > **Evidence quality** · The claim was first written from an ERIC document (a report, conference paper or thesis). Studies with a DOI have since been added beside it; read what each one tested before relying on the claim.
 
 ## Subclaims
@@ -68,7 +69,7 @@ Lowes, S., Lin, P., & Kinghorn, B. (2015). Exploring the Link between Online Beh
 
 `q2 · observational study of platform logs` · `i2 · medium, r = .365 for posts written` · `n=689 high school students` · `associational · r2`
 
-Logs from 12 fully asynchronous two-year courses for high school students covered 689 students who completed the year. The number of posts written correlated with final grade (r = .365), and more strongly for males (.454) than for females (.287). Reading posts was related less strongly (.244), and days online more strongly (.565). Forum participation was part of the grade, which by itself would create some of the link. Discussions were in class sections, not small groups.
+Logs from 12 fully asynchronous two-year courses for high school students covered 689 students who completed the year. The number of posts written correlated with final grade (r = .365), and more strongly for males (.454) than for females (.287). Reading posts was related less strongly (.244), and days online more strongly (.565). Forum participation was part of the grade, which by itself would create some of the link. The courses used discussion forums and group projects, and the article does not say whether the forum discussions were held in small groups.
 
 > "These provide statistical evidence that all five behaviours are correlated with final grades (p < .001 for all), but that the interactivity behaviours are not as strongly correlated as the attendance behaviours."
 
@@ -91,10 +92,10 @@ All three studies are correlational, so more able or more motivated students may
 
 ## Related Claims
 
-- [Social presence shows the strongest association with metacognition in an online case-based course, while teaching presence shows no significant relationship](social-presence-strongest-metacognition-association-cbi.md) — the general claim this finding bears on, with the studies behind it
+- [In one online case-based course social presence had the strongest association with metacognition and teaching presence no reliable one, but two other surveys found teaching presence related to regulation](social-presence-strongest-metacognition-association-cbi.md) — the general claim this finding bears on, with the studies behind it
 
 - [In school studies, cooperative and peer-learning methods that reward groups on every member's individual learning raised achievement more than methods without such rewards](cooperative-learning-group-rewards-and-individual-accountability.md) — the general claim this finding bears on, with the studies behind it
-- [Structuring positive interdependence (role, reward, or both) did not affect posttest achievement for undergraduate business majors in asynchronous online small group work](interdependence-type-no-achievement-effect-asynchronous.md) — related
+- [No reliable difference in posttest achievement was detected between role, reward, combined or no structured interdependence for undergraduate business majors in asynchronous online small group work](interdependence-type-no-achievement-effect-asynchronous.md) — related
 - [In one online experiment, groups without structured interdependence had the most cognitive interactions, role groups the most group processing and reward groups the most off-task behavior](interdependence-type-shifts-interaction-nature.md) — related
 - [In one experiment with undergraduate business majors in asynchronous online small groups, reward interdependence raised agreement that group work was beneficial and generated better ideas](reward-interdependence-benefit-attitudes.md) — related
 - [In one online unit, participation in an assessed student-led small-group discussion was generally sustained across the semester, and its interaction maps were denser than that of a teacher-led whole-class board](student-led-discussion-task-sustains-online-participation.md) — related

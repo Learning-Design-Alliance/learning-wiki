@@ -13,7 +13,7 @@ generated:
 # Academic Anxiety
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 411 claims (270 show a difference, 72 mixed, 69 no difference) · 270 studies (101 causal, 90 associational, 34 review, 17 quant-synthesis, 10 design, 9 qualitative, 9 theoretical), `q1`–`q4` · 70 of 270 report an effect size · 396 claims rest on one study
+> **Evidence** · 411 claims (270 show a difference, 72 mixed, 69 no difference) · 270 studies (101 causal, 90 associational, 34 review, 17 quant-synthesis, 10 design, 9 qualitative, 9 theoretical), `q1`–`q4` · 72 of 270 report an effect size · 396 claims rest on one study
 
 ## Description
 Academic anxiety is fear or tension aroused by a subject or by being evaluated in it. The research mostly studies three forms: mathematics anxiety, test anxiety and foreign-language anxiety, each measured with self-report scales. Anxiety predicts lower performance, partly because worry takes up [working memory](working-memory.md); it moderates instructional effects (timed or high-stakes formats hurt anxious learners more); and it is an outcome that some designs reduce, such as low-stakes practice testing and expressive writing before an exam. It is a narrower case of [affect regulation](affect-regulation.md).
@@ -77,7 +77,7 @@ Academic anxiety is fear or tension aroused by a subject or by being evaluated i
 - [Perceived school support, AI learning self-efficacy, and AI perceived usefulness each show negative paths to AI learning anxiety](../claims/support-and-appraisals-negatively-predict-ai-learning-anxiety.md) [+M] — instruction changes it
 - [Poorly designed or misused assessment practices can harm students through increased anxiety, lost learning time, and deficit-based messages](../claims/poor-assessment-practices-harm-students-anxiety-lost-time.md) [+W] — instruction changes it
 - [Pre-actional metacognitive, motivational, and positive-emotional components are positively associated with regulatory behavior in the actional phase, while anger and anxiety are negatively associated](../claims/pre-actional-components-predict-actional-regulation.md) [+W] — learners who differ on it differ in outcomes
-- [Retrieval practice benefits learners regardless of trait anxiety level, but higher trait or induced anxiety is associated with smaller testing effects](../claims/higher-anxiety-is-associated-with-smaller-testing-effects.md) [~M] — an instructional effect differs with it
+- [A review reports that retrieval practice helps learners at any trait anxiety level but helps less when anxiety is high; two experiments did not find the smaller benefit](../claims/higher-anxiety-is-associated-with-smaller-testing-effects.md) [~M] — an instructional effect differs with it
 - [Self-efficacy does not significantly moderate the relationship between AI anxiety and career decisions](../claims/self-efficacy-moderation-insignificant-ai-anxiety.md) [-W] — learners who differ on it differ in outcomes
 - [Self-reported intrinsic cognitive load correlates positively with anxiety and challenge and negatively with probability of success in an algebra task](../claims/intrinsic-cognitive-load-correlates-with-anxiety-challenge-and-lower-probability-of-success.md) [+M] — learners who differ on it differ in outcomes
 - [Social science students report higher job finding anxiety and AI anxiety than natural and applied field students, with small effect sizes](../claims/social-science-students-higher-job-finding-anxiety.md) [+W] — instruction changes it

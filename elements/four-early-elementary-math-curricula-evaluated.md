@@ -48,7 +48,7 @@ The Evaluation of Mathematics Curricula project (time frame 2005-2013) examined 
 - [First-grade math achievement is significantly higher under Math Expressions and Saxon Math than under Investigations in Number, Data, and Space and Scott Foresman-Addison Wesley Mathematics](../claims/math-expressions-saxon-outperform-investigations-sfaw-first-grade.md) [+W]
 - [A large-scale, rigorous study compared four elementary math curricula's effects on achievement across two years, first through second grade](../claims/four-curricula-two-year-elementary-math-study-design.md) [+W]
 - [A large-scale experimental study compared the effects of the four mathematics curricula on student achievement](../claims/large-scale-experimental-study-curricula-achievement.md) [+W]
-- [The curriculum evaluation was the second report from a multi-year (2005-2013) IES-funded study of mathematics curricula](../claims/ies-math-curricula-evaluation-second-report.md) [+W]
+- [The 2010 curriculum evaluation report updated the first report of a large-scale IES-sponsored study of four early elementary mathematics curricula](../claims/ies-math-curricula-evaluation-second-report.md) [+W]
 - [The study examines whether some early elementary school math curricula are more effective than others at improving math achievement in schools serving a high percentage of disadvantaged students.](../claims/math-curricula-relative-effects-disadvantaged-first-second-graders.md) [+W]
 
 ## Related Elements

@@ -60,3 +60,4 @@ Regression analysis in 86 third graders; the Bayes factor of 13 376 272 for symb
 - [Understanding numerical order explains unique variance in children's arithmetic and becomes the best predictor of arithmetic performance by the end of primary school](numerical-order-predicts-arithmetic-development.md)
 - [Symbolic number ability correlated with arithmetic ability in grade 4 children, replicating the well-known association and validating both measures](symbolic-number-arithmetic-correlation-replicated.md) — related
 - [The comparison-competence correlation is significantly higher for symbolic (r = .302) than non-symbolic (r = .241) magnitude comparison](symbolic-stronger-than-nonsymbolic-comparison-competence.md) — related
+- [Symbolic numerical magnitude knowledge is much more strongly related to mathematics achievement than non-symbolic magnitude knowledge in fifth graders](symbolic-magnitude-stronger-achievement-relation.md) — related

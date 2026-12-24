@@ -52,6 +52,6 @@ In the attitude and self-efficacy assessment section, the review reports that an
 ## Related Claims
 - [One RCT found AI-assisted simulation inferior to standardized patient simulation for breast self-examination skills](ai-simulation-inferior-bse-skills.md) — related
 - [AI-powered simulations show short-term gains in communication confidence and structured knowledge in RCTs, with limited or inferior effects for tactile psychomotor skills](ai-simulation-short-term-gains-nursing.md) — related
-- [Retrieval practice benefits learners regardless of trait anxiety level, but higher trait or induced anxiety is associated with smaller testing effects](higher-anxiety-is-associated-with-smaller-testing-effects.md) — related
+- [A review reports that retrieval practice helps learners at any trait anxiety level but helps less when anxiety is high; two experiments did not find the smaller benefit](higher-anxiety-is-associated-with-smaller-testing-effects.md) — related
 - [Effects of SBAR-based simulation on communication ability, critical thinking, confidence, learning self-efficacy, and attitude toward patient safety are divergent across studies](sbar-simulation-divergent-other-outcomes.md) — related
 - [Simulation-assisted application does not significantly change nursing students' state or trait anxiety compared with clinical practice alone](simulation-no-anxiety-change-nursing-students.md) — related

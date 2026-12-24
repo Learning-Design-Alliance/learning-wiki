@@ -142,7 +142,7 @@ Immediate group performance, individual achievement at the end of a unit, delaye
 - [A 10-week structured intervention including cooperative learning produced no statistically significant main effects on non-counting computation competence of grade-2 persistent counters relative to a control group at posttest](../claims/structured-cooperative-intervention-no-main-effect-posttest.md) [-W]
 - [The cross-level interaction favoring cooperative learning for higher-pretest students was not found at follow-up, indicating no long-term impact](../claims/cl-interaction-not-persistent-follow-up.md) [~W]
 - [Grade 11 students taught with cooperative Teams-Games-Tournament for five weeks scored higher in mathematics understanding than a conventionally taught group, but not five weeks after it stopped](../claims/tgt-improves-mathematics-understanding.md) [+W]
-- [Grade 11 students taught with cooperative Teams-Games-Tournament for five weeks scored higher in written mathematics communication than a conventionally taught group, but not five weeks after it stopped](../claims/tgt-improves-mathematics-communication.md) [+W]
+- [Grade 11 students taught with cooperative Teams-Games-Tournament for five weeks scored higher in mathematics communication than a conventionally taught group, but the two groups' mean scores were almost equal five weeks after it stopped](../claims/tgt-improves-mathematics-communication.md) [+W]
 - [Five weeks after cooperative Teams-Games-Tournament lessons stopped, Grade 11 students' lead over a conventionally taught group in mathematics understanding and communication had gone](../claims/tgt-gains-not-sustained-after-withdrawal.md) [~W]
 
 ## Related Principles

@@ -55,3 +55,4 @@ Interviews with five of the 32 students in the same study, grouped into six them
 - [EFL students report that games reduce speaking stress and improve speaking skills](games-reduce-speaking-stress-improve-skills.md) — related
 - [For some students, AI-generated feedback reduces the perceived personal risk of exposing weaknesses, functioning as a psychologically safe space for feedback seeking](ai-feedback-reduces-perceived-personal-risk.md) — related
 - [First-year ESL students taught writing online said a discussion board made them more confident about expressing opinions than speaking up in class](discussion-board-lowers-l2-writing-anxiety.md) — related
+- [Future EFL teachers at B2 level who practised with the SmallTalk2Me voice chatbot for four weeks gained in rated speaking fluency, while a non-randomised comparison group taught conventionally did not gain significantly](smalltalk2me-significant-fluency-gain-testing-group.md) — related

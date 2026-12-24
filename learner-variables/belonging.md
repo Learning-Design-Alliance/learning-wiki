@@ -13,7 +13,7 @@ generated:
 # Belonging
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 254 claims (176 show a difference, 55 mixed, 23 no difference) · 174 studies (50 causal, 37 associational, 31 review, 24 qualitative, 14 design, 9 quant-synthesis, 9 theoretical), `q1`–`q4` · 24 of 174 report an effect size · 248 claims rest on one study
+> **Evidence** · 255 claims (177 show a difference, 55 mixed, 23 no difference) · 175 studies (51 causal, 37 associational, 31 review, 24 qualitative, 14 design, 9 quant-synthesis, 9 theoretical), `q1`–`q4` · 25 of 175 report an effect size · 249 claims rest on one study
 
 ## Description
 Whether a learner expects to be treated as a full participant here — and how much attention the question itself consumes. It is measured by self-report scales of social belonging, by stereotype-threat manipulations, and by behavioural proxies such as help-seeking and persistence after failure. Belonging is not a proxy for motivation: a learner can want the outcome badly and still spend working memory monitoring whether they are welcome, which is why brief interventions that change the *interpretation* of difficulty can move outcomes without changing the instruction at all [+M].
@@ -287,6 +287,7 @@ Whether a learner expects to be treated as a full participant here — and how m
 - [Students’ personal sense of belonging in a class is more strongly related to motivation than their rating of the general class climate](../claims/personal-belonging-predicts-motivation-more-than-class-climate.md) [+M] — learners who differ on it differ in outcomes
 - [The association between children’s relatedness and their school grades is statistically accounted for by classroom engagement](../claims/engagement-mediates-relatedness-and-grades-elementary.md) [+M] — learners who differ on it differ in outcomes
 - [The association between class belonging and expectancy for success is weaker in eighth grade than in sixth grade](../claims/belonging-expectancy-correlation-weaker-by-grade-8.md) [~M] — learners who differ on it differ in outcomes
+- [Avatars, meaningful stories, and teammates significantly increase social relatedness need satisfaction compared with control and with the badges/leaderboards condition](../claims/avatars-stories-teammates-social-relatedness.md) [+W] — measured as an outcome of the instruction studied
 
 ## The evidence by question
 - *Do brief interventions that address belonging uncertainty improve achievement and persistence, and for whom?* [Belonging Interventions Improve Outcomes](../claims/belonging-interventions-improve-outcomes.md) [+S]

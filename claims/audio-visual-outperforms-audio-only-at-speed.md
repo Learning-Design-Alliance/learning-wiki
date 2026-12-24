@@ -9,6 +9,7 @@ generated:
   at: 2026-10-22
 evidence_strength: moderate
 newest_evidence: 2024
+source_checked: 2026-12-24
 sources:
   - id: ashley-chen-2024
     resource: "https://doi.org/10.1007/s10648-024-09917-7"
@@ -32,7 +33,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r2`–`r3` · `q2`
-> **Currency** · newest study 2024 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2024 · checked against its sources 2026-12-24 (automated, 2 of 2 entries) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` In Experiment 2, format was a significant predictor of test performance, with the audio-visual group (M = 0.56) outperforming the audio-only group (M = 0.49). [→ Ashley Chen 2024](#ashley-chen-2024)
@@ -66,7 +67,7 @@ Tukey post-hoc comparisons in Experiment 2's discussion show the cross-format co
 ## Related Claims
 - [Comprehension of audio-only podcast-style clips is not significantly impaired at playback speeds up to 2.5x, though performance numerically declines with speed](audio-only-comprehension-preserved-up-to-2-5x.md) — related
 - [Textual slides yield a small comprehension advantage over pictorial slides in narrated lecture clips played at 1x or 2x speed, with no significant effect of speed](textual-beats-pictorial-slides-speeded-lectures.md) — related
-- [Voice-based multimedia settings (animation+voice and picture+voice) produce better learning performance than picture+text](voice-media-outperform-picture-text-overall.md) — related
+- [Voice-based multimedia settings (animation+voice and picture+voice) beat picture+text in one small experiment, but in later studies voice with pictures helped only on some measures or paces, or showed no reliable advantage](voice-media-outperform-picture-text-overall.md) — related
 - [Computer-based distractions (phone calls, texts, emails, notifications) do not significantly impair comprehension of lecture videos at 1x or 2x speed](on-screen-distractions-no-comprehension-cost.md) — related
 - [A week of access to an instructional video clip raised scores on a short macroeconomics test more than two extra chalk-and-talk lectures did](instructional-video-clips-improve-macroeconomics-test-scores.md) — related
 - [Students prefer weblectures with a visible lecturer over audio and slides only](student-preference-visible-lecturer-weblectures.md) — related

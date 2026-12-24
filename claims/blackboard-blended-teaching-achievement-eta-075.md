@@ -75,3 +75,4 @@ Effect-size estimation reported in the Results and Discussion section of the sam
 - [Integrating flipped learning with ICT tools produced significantly higher academic achievement than traditional instruction in a secondary ADT computing module](flipped-learning-ict-higher-adt-achievement.md) — related
 - [College students in a blended English course scored about 9.2% higher on overall English proficiency (CET6) than students taught traditionally, after controls for prior scores](blended-teaching-9-percent-overall-efl-gain.md) — related
 - [Effect sizes of mathematical software do not differ meaningfully by research class level, with all three levels showing very high effects](software-effect-by-class-level.md) — related
+- [Students taught with simulation score higher on academic achievement than control groups (g = 0.759, random-effects model, 91 experimental and semi-experimental studies)](simulation-large-positive-effect-academic-achievement.md) — related

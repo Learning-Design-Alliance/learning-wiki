@@ -9,6 +9,7 @@ generated:
   at: 2026-10-16
 evidence_strength: moderate
 newest_evidence: 2020
+source_checked: 2026-12-24
 sources:
   - id: lópez-gil-2020
     resource: "https://doi.org/10.3390/ijerph17165676"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · associational `r2` · `q2` · `i2` medium
-> **Currency** · newest study 2020 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2020 · checked against its sources 2026-12-24 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i2` After adjustment for age, sex, BMI z-score and sleep quality, children's self-reported physical activity positively correlated with their self-reported self-regulation (r = 0.265). [→ López-Gil 2020](#lopez-gil-2020)

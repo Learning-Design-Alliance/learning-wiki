@@ -51,3 +51,5 @@ Moderator analysis using Qbetween statistics across studies with genre-coded tex
 - [Reading text from screens has a small, significant negative effect on reading performance compared to paper (g = .25)](screen-reading-performance-disadvantage.md) — related
 - [The paper advantage holds for informational or mixed-genre texts but not for narrative-only texts](text-genre-moderates-paper-advantage.md) — possibly the same claim (merge candidate)
 - [The negative effect of screens on reading performance does not vary by reader age (child vs adult)](age-not-moderator-screen-paper-performance.md) — related
+- [Medium preference does not significantly moderate the medium effect, but equivalence to zero is unconfirmed](medium-preference-no-moderation-equivalence-unconfirmed.md) — related
+- [Reading medium and text genre do not interact significantly in third graders' comprehension](no-medium-genre-interaction-third-graders.md) — reports the opposite

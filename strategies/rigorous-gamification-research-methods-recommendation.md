@@ -44,6 +44,7 @@ Based on the shortcomings identified in the reviewed literature, the review reco
 - [Combine gamification with traditional methodology over the long term and select games according to students' feelings](gamification-future-two-methodology-combination.md)
 - [Build gamification platforms that support easy configuration of gamified learning prototypes for experimental validation](gamification-platforms-easy-configuration-strategy.md)
 - [Adopt rigorous designs and validated instruments in future gamification research](future-gamification-research-validated-instruments-strategy.md)
+- [Evaluate educational technology with methodologically rigorous experimental studies of adequate sample size, including cost data, focused on resource-constrained contexts](rigorous-experimental-evaluation-tele-education-strategy.md)
 
 ## Examples
 -

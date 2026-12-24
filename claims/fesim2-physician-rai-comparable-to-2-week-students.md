@@ -46,7 +46,7 @@ Between-group RAI comparison in the FESIM II study; Table 2 reports physicians a
 
 ## Related Claims
 - [Time to completion of individual fetal echocardiography standard planes differs significantly between students, physicians, and experts for 6 of the 11 planes](fesim2-individual-plane-time-differences-six-of-eleven.md) — related
-- [After 6 weeks of training on a simulator, ultrasound novices completed its fetal echocardiography standard-plane test faster than untrained Ob/Gyn physicians and were no longer significantly slower than experts](fesim2-students-faster-than-physicians-not-slower-than-experts-6-weeks.md) — related
+- [After 6 weeks of training on a simulator, ultrasound novices completed its fetal echocardiography standard-plane test faster than Ob/Gyn physicians who had not had that training and were no longer significantly slower than experts](fesim2-students-faster-than-physicians-not-slower-than-experts-6-weeks.md) — related
 - [Ultrasound novices correctly obtain more than 95% of fetal echocardiography standard planes after 2 weeks of structured simulation-based training and maintain this rate](fesim2-students-over-95-percent-standard-planes-after-2-weeks.md) — related
 - [After 12 hours of simulator training, novices obtained all 23 second-trimester standard planes faster than Ob/Gyn physicians on the same simulator](sim-ut-novices-faster-than-physicians-12-hours.md) — related
 - [Ultrasound novices reach physician-level accuracy (RAI) in second-trimester standard plane acquisition after 8 hours of simulator-based training](sim-ut-novices-reach-physician-accuracy-8-hours.md) — related

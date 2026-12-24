@@ -48,3 +48,4 @@ Cross-national TIMSS curriculum study of 37 countries combining intended content
 - [Top-achieving countries' mathematics curricula form a coherent upper-triangular topic-by-grade structure, unlike U.S. state standards](aplus-coherent-upper-triangular-math-curriculum.md) — a narrower finding that bears on this claim
 - [U.S. eighth-grade mathematics textbooks cover far more topics than Japanese textbooks](us-math-textbooks-more-topics-than-japan.md) — related
 - [Computation skills declined after state standards and textbooks de-emphasized memorization and practice in computational problem solving](k12-standards-deemphasizing-computation-preceded-skill-decline.md) — related
+- [Mathematics standards of highest-achieving TIMSS nations share rigor, focus, and coherence, and CCSSM overlaps about 90 percent with top nations' standards](ccssm-overlap-top-nations-standards.md) — related

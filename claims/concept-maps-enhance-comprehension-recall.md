@@ -46,5 +46,5 @@ The article's synthesis of educational research on concept mapping, cited in its
 
 ## Related Claims
 - [Summarization, highlighting, the keyword mnemonic, imagery for text, and rereading receive low utility assessments](five-techniques-low-utility.md) — related
-- [Retrieval practice beat concept mapping and imagery strategies in experiments one review reports, but a pre-registered repeat found no difference from concept mapping once concept mappers had equal time to memorise](retrieval-practice-produces-more-learning-than-concept-mapping-and-imagery-elaboration.md) — related
+- [Retrieval practice beat concept mapping and imagery strategies in experiments one review reports, but a pre-registered repeat found no reliable difference from concept mapping once concept mappers had equal time to memorise](retrieval-practice-produces-more-learning-than-concept-mapping-and-imagery-elaboration.md) — related
 - [Five of seven situation-model interventions significantly improved relative metacomprehension accuracy, concept mapping only marginally (p = .097), and self-explaining not significantly](individual-interventions-effective-except-self-explaining.md) — reports the opposite

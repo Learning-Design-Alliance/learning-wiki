@@ -77,3 +77,4 @@ From the same per-skill DOPS analysis (Table 1): scene safety showed a non-signi
 - [Fourth-year nursing students' CPR performance was moderate to weak before the intervention](nursing-students-cpr-performance-moderate-weak-baseline.md) — related
 - [Recommended-rate performance declined significantly by three months, while depth, recoil and adequate-depth changes were not statistically significant](rate-declined-three-months-other-parameters-stable.md) — related
 - [VR psychomotor advantages in emergency nursing training are task-specific: large gains for CPR hand positioning but no significant between-group differences for decontamination skills](vr-psychomotor-task-specific-emergency-nursing.md) — related
+- [Videoconference-delivered psychomotor skills retraining showed no significant differences among delivery methods, with both groups showing the same decline in knowledge and skill at 1 year](videoconference-psychomotor-skills-equivalent-decline.md) — related

@@ -9,6 +9,7 @@ generated:
   at: 2026-10-22
 evidence_strength: moderate
 newest_evidence: 2026
+source_checked: 2026-12-24
 sources:
   - id: hartikainen-2026
     resource: "https://doi.org/10.1016/j.learninstruc.2026.102474"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · associational `r2` · `q3`
-> **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2026 · checked against its sources 2026-12-24 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` Teaching implementation moderated within-event EDA dynamics: lecture-based events showed a clearer decline in EDA from beginning to end of the event than flipped events (segment × implementation interaction). [→ Hartikainen 2026](#hartikainen-2026)

@@ -56,3 +56,4 @@ Problems in the article itself, found on checking this page against it: The Expe
 - [The review draws on Mayer and colleagues' generative theory of textbook design using annotated illustrations to foster meaningful learning of science text](multimedia-learning-review-cites-generative-theory-textbook-design.md) — related
 - [College students who study integrated annotated illustrations alongside science text generate approximately 50% more creative solutions on transfer problems than students who view the same illustrations separately after reading](integrated-illustrations-increase-creative-transfer-solutions.md) — related
 - [In Experiment 2, labeled illustrations raised explanative recall above both control groups, and labels alone beat pictures alone](labeled-illustrations-versus-labels-or-pictures-recall-exp2.md) — related
+- [Integrating learning activities with video viewing improves learning outcomes](integrated-learning-activities-video-gains.md) — related

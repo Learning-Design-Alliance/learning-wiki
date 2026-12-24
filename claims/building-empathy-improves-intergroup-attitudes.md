@@ -42,7 +42,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 3 studies · 2 causal `r2`, 1 quant-synthesis `r?` · `q3`–`q4` · `i1` small
-> **Currency** · newest study 2023 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2023 · 1 of 3 entries checked against their sources (automated) · not reviewed by a person
 
 Empathy-building activities — such as perspective-taking exercises, empathic role-play, and narrative engagement with outgroup members' experiences — improve learners' attitudes toward members of other social groups.
 
@@ -83,18 +83,18 @@ The authors review 418 prejudice-reduction experiments published 2007–2019, es
 ## Studies bearing on this claim
 
 <!-- synthesis:start -->
-*Does structured perspective-taking or contact improve learners' attitudes towards another person or group, and does it reach behaviour?* This table gathers the studies behind this claim and the 5 narrower claims that bear on it: **8 distinct studies** (3 causal, 2 review, 2 qualitative, 1 quant-synthesis), `q1`–`q4`, 0 of 8 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+*Does structured perspective-taking or contact improve learners' attitudes towards another person or group, and does it reach behaviour?* This table gathers the studies behind this claim and the 5 narrower claims that bear on it: **8 distinct studies** (3 causal, 2 review, 2 qualitative, 1 quant-synthesis), `q1`–`q4`, 1 of 8 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
 
 | Study | Design | Effect as recorded | Bears on this claim through |
 |---|---|---|---|
 | [Batson et al. 1997](https://doi.org/10.1037/0022-3514.72.1.105) | q3 · causal · r? | i? | this claim |
-| [Weiss et al. 2023](https://doi.org/10.1073/pnas.2218621120) | q4 · causal · r2 | i? | this claim |
+| [Weiss et al. 2023](https://doi.org/10.1073/pnas.2218621120) | q4 · causal · r2 | i1 · about a third of a SD on positive affect toward outgroups | this claim |
 | [Paluck et al. 2021](https://doi.org/10.1146/annurev-psych-071620-030619) | q3 · quant-synthesis · r? | i? | this claim |
 | George 2021 | q2 · review · r1 | i? | [Intergroup contact in diverse schools reduces prejudice and increases positive cross-racia](diverse-schools-social-and-civic-benefits.md) (supports) |
 | Warren-Gordon 2019 | q1 · qualitative · r1 | i? | [Direct one-on-one interaction with community partners is reported to help students see com](csl-one-on-one-partner-contact-disrupts-stereotypes.md) (supports) |
 | [Sherman 2020](https://doi.org/10.22492/ije.8.3.05) | q2 · qualitative · r2 | i? | [Students perceive that interacting with others in experiential learning fosters empathy an](students-interaction-empathy-perspective-taking.md) (supports) |
 | [Adam Palmquist 2025](https://doi.org/10.1007/s40692-025-00354-1) | q2 · review · r2 | i? | [Review reports a game-based learning course increased adolescents' empathy and compassion ](game-based-learning-empathy-sec.md) (supports) |
-| [Litam 2019](https://doi.org/10.15241/sdal.9.4.396) | q3 · causal · r2 | i? | [Counselor race predicted overall self-reported empathy in the group shown 'prostitute' labels, while no overall prediction was found in the group shown 'sex trafficking' labels](label-condition-moderates-empathy-predictors.md) (qualifies) |
+| [Litam 2019](https://doi.org/10.15241/sdal.9.4.396) | q2 · causal · r2 | i? | [Counselor race predicted overall self-reported empathy in the group shown 'prostitute' lab](label-condition-moderates-empathy-predictors.md) (qualifies) |
 <!-- synthesis:end -->
 
 ## Discussion

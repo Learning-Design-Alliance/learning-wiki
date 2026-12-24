@@ -9,6 +9,7 @@ generated:
   at: 2026-09-25
 evidence_strength: moderate
 newest_evidence: 2020
+recheck_by: 2023
 sources:
   - id: liangbei-xu-and-mark-a-davenport-2020
     resource: "https://eric.ed.gov/?id=ED607819"
@@ -32,7 +33,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · design `r2` · `q2`
-> **Currency** · newest study 2020 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2020 · not yet checked against its sources · not reviewed by a person · **overdue for a recheck since 2023**: tool and model accuracy changes quickly
 
 ## Subclaims
 `q2 i?` On two ASSISTments and three Cognitive Tutor datasets, DynEmb with question and skill information had a higher AUC than the best baseline in nine of ten comparisons and equalled it in the tenth. Gains were 1.61% to 5.43% for new students and 0.00% to 3.72% for the most recent answers. [→ Liangbei Xu and Mark A. Davenport 2020](#liangbei-xu-and-mark-a-davenport-2020)

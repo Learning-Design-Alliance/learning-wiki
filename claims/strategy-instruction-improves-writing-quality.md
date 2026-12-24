@@ -42,7 +42,7 @@ sources:
     title: "Slavin, R. E., Lake, C., Inns, A., Baye, A., Dachet, D., & Haslam, J. (2019). *Writing approaches in Years 3 to 13: Evidence review*. Education Endowment Foundation. [https://eric.ed.gov/?id=ED612219](https://eric.ed.gov/?id=ED612219)"
     author: "Slavin, R. E., Lake, C., Inns, A., Baye, A., Dachet, D., & Haslam, J."
     q: 3
-    i: "?"
+    i: 1
     n: two randomised trials (23 and 84 primary schools)
     kind: quant-synthesis
     rigour: 1
@@ -51,8 +51,8 @@ sources:
 # Strategy Instruction Improves Writing Quality
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 4 studies · 3 quant-synthesis `r1`–`r3`, 1 causal `r3` · `q3` · `i3` large
-> **Currency** · newest study 2022 · not yet checked against its sources · not reviewed by a person
+> **Evidence** · 4 studies · 3 quant-synthesis `r1`–`r3`, 1 causal `r3` · `q3` · `i1`–`i3`
+> **Currency** · newest study 2022 · 2 of 4 entries checked against their sources (automated) · not reviewed by a person
 
 Explicit instruction in planning, revising, and editing strategies — including self-regulation of the writing process — improves the quality of students' written compositions.
 
@@ -61,7 +61,7 @@ Explicit instruction in planning, revising, and editing strategies — including
 `q3 i3` A meta-analysis of 20 experimental/quasi-experimental studies (Grades 4–10) finds explicit strategy instruction for planning, revising, and/or editing produces a large average weighted effect on writing quality, with the self-regulated strategy development (SRSD) variant outperforming other strategy-instruction approaches and struggling writers benefiting more than typically achieving peers. [→ Graham & Perin 2007](#graham-perin-2007)
 `q3 i3` In a randomised experiment with 207 community college students, strategy instruction with self-regulation improved essay quality (Glass's Δ = 1.18) and scores on a separate writing test (0.67). [→ MacArthur et al. 2022](#macarthur-et-al-2022)
 `q3 i3` In kindergarten to grade 3, self-regulated strategy development had a large average effect on writing quality (ES = 1.04, 42 effect sizes), mostly from small studies. [→ Kim et al. 2021](#kim-et-al-2021)
-`q3 i?` An English adaptation of self-regulated strategy development raised weaker writers' scores in one trial (+0.74) but had almost no average effect in a much larger one (+0.01). [→ Slavin et al. 2019](#slavin-et-al-2019)
+`q3 i1` An English adaptation of self-regulated strategy development raised weaker writers' scores in one trial (+0.74) but had almost no average effect in a much larger one (+0.01); the weighted mean of +0.22 was not statistically significant. [→ Slavin et al. 2019](#slavin-et-al-2019)
 
 ## Evidence
 
@@ -97,7 +97,7 @@ A meta-analysis of 24 studies of writing instruction in kindergarten to grade 3 
 
 Slavin, R. E., Lake, C., Inns, A., Baye, A., Dachet, D., & Haslam, J. (2019). *Writing approaches in Years 3 to 13: Evidence review*. Education Endowment Foundation. [https://eric.ed.gov/?id=ED612219](https://eric.ed.gov/?id=ED612219)
 
-`q3 · systematic review with pooled effects` · `i? · no effect size reported` · `n=two randomised trials (23 and 84 primary schools)` · `quant-synthesis · r1`
+`q3 · systematic review with pooled effects` · `i1 · small weighted mean effect across the trials, +0.22 (p = .06)` · `n=two randomised trials (23 and 84 primary schools)` · `quant-synthesis · r1`
 
 A review of writing programmes that accepted only longer studies with independent measures describes two randomised trials of an English adaptation of self-regulated strategy development. In the first, in 23 primary schools, pupils expected to be weaker writers gained strongly (+0.74). In a much larger second trial, in 84 schools with 2,682 students and trainers who were not experts in the method, the average effect was +0.01. The weighted mean across the trials was +0.22 (p = .06). In the second trial's two-year cohort, low achievers did somewhat better (+0.26, p<.10) than high achievers (+0.06). The two trials date from 2014 and 2018, after Graham and Perin 2007.
 

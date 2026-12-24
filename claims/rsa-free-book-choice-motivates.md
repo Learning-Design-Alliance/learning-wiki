@@ -52,3 +52,4 @@ Summary of open-ended questionnaire comments on the R (Read) stage from 24 grade
 - [All 24 students expressed positive attitudes towards specific aspects of RSA in completing extensive reading tasks](rsa-positive-student-perceptions.md) — related
 - [Short in-class SSR may not increase out-of-class reading for learners lacking intrinsic motivation](short-ssr-limited-out-of-class-reading.md) — related
 - [Students attributed their enjoyment of the reading programme chiefly to interesting storybooks and the freedom to choose books](storybook-enjoyment-interest-and-choice.md) — related
+- [Three students with learning disabilities and their parents liked tablet-based reading practice, but the students disliked listening to recordings of their own reading](positive-views-motivation-tablet-reading-intervention.md) — related

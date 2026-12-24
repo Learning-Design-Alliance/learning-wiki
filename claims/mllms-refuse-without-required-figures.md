@@ -9,6 +9,7 @@ generated:
   at: 2026-10-09
 evidence_strength: moderate
 newest_evidence: 2026
+recheck_by: 2029
 sources:
   - id: croteau-2026
     resource: "https://jedm.educationaldatamining.org/index.php/JEDM/article/view/1088"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2`
-> **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person · recheck by 2029: tool and model accuracy changes quickly
 
 ## Subclaims
 `q2 i?` When the figure was removed from problems that cannot be solved without it, all six models refused in 95.4%–98.9% of runs; wrong guesses (0.3%–3.0%) and correct answers (0.9%–2.7%) were rare. The prompt told models to refuse and list what was missing. [→ Croteau 2026](#croteau-2026)

@@ -49,3 +49,4 @@ Within-subjects comparison in which students did cloze and proof-reading tasks i
 - [Poor comprehenders did worse than average and good comprehenders on cloze and proof-reading tasks whether they worked on paper or on computer](poor-comprehenders-lower-scores-regardless-of-paper-or-computer.md) — related
 - [Reading comprehension is slightly worse on handheld devices than in print in between-participants studies (g = -.113)](handheld-print-gap-between-participants-meta-analysis.md) — a broader claim this one bears on
 - [Delivery mode and standardization of WM and reading tasks do not significantly moderate the WM–L2 reading correlation](task-mode-and-standardization-do-not-moderate-wm-l2-reading.md) — related
+- [Third graders show no significant difference in text comprehension between reading on screen and on paper](third-graders-no-medium-effect-comprehension.md) — related

@@ -45,6 +45,6 @@ Quasi-experimental single-group study of 116 nursing students; difficulty and di
 
 
 ## Related Claims
-- [Classroom pretesting improves high-stakes exam performance on pretested content by 8–9% over a multi-week course](classroom-pretesting-exam-gains.md) — a broader claim this one bears on
+- [In classroom studies, questions asked before teaching raised later scores on the same content: by 8–9% on the final exam of one course, and from 68.8% to 73.7% on graded tests across 30 classes](classroom-pretesting-exam-gains.md) — a broader claim this one bears on
 - [A course section that reviewed with Kahoot no-stakes quizzes differed significantly in high-stakes multiple-choice exam scores from a section that reviewed with a study guide and lecture, a difference the authors report as improvement without printing group means](kahoot-testing-effect-higher-exam-scores.md) — related
 - [Adding Kahoot and TikTok to traditional teaching raised final exam scores by 12.9% in a radiation oncology course for third-year medical students](kahoot-tiktok-raised-radiotherapy-exam-scores.md) — related

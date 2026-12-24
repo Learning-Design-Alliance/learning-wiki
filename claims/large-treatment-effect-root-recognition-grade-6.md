@@ -10,6 +10,7 @@ generated:
   at: 2026-11-02
 evidence_strength: moderate
 newest_evidence: 2018
+source_checked: 2026-12-24
 sources:
   - id: amy-c-crosson-margaret-g-mckeown-2016
     resource: "https://doi.org/10.1080/07370008.2016.1145121"
@@ -33,7 +34,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 2 studies · 2 causal `r1` · `q2` · `i3` large
-> **Currency** · newest study 2018 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2018 · checked against its sources 2026-12-24 (automated, 2 of 2 entries) · not reviewed by a person
 
 ## Subclaims
 
@@ -81,5 +82,5 @@ Dynamic assessment of morphological analysis administered individually to 29 stu
 - [Control students used the indirect route—inferring meaning via root-related words—more frequently than intervention students](indirect-route-control-students-more-frequent.md) — related
 - [A 6-week computerized Latin and Greek root-word program improved SAT verbal scores (Holmes & Keffer, 1995; effect size 0.49)](root-word-computer-program-improves-sat-verbal-holmes-keffer.md) — related
 - [Effect sizes are significantly larger for context-bound outcome measures than for semi-generalized and generalized measures](context-bound-measures-larger-effect-sizes.md) — a broader claim this one bears on
-- [A 20-week academic vocabulary program helped sixth graders with low initial vocabulary most on taught words, breaking words into parts and writing, but not on comprehension of texts](alias-greater-response-for-low-initial-vocabulary.md) — related
+- [A 20-week academic vocabulary program helped sixth graders with low initial vocabulary most on taught words, breaking words into parts and writing, with no reliable difference by initial vocabulary in its small effect on comprehension of texts](alias-greater-response-for-low-initial-vocabulary.md) — related
 - [A 20-week academic vocabulary program that included writing gave sixth graders small gains in standardised writing and larger gains in taught words, but no reliable gain in standardised reading comprehension](alias-vocabulary-improves-written-expression.md) — related

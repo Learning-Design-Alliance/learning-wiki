@@ -45,7 +45,7 @@ Moderation analysis within the meta-analysis of 56 investigations found that "le
 ## Studies bearing on this claim
 
 <!-- synthesis:start -->
-*For which learners does segmenting help more or less (prior knowledge, attention)?* This table gathers the studies behind this claim and the 4 narrower claims that bear on it: **13 distinct studies** (5 causal, 5 review, 2 quant-synthesis, 1 theoretical), `q1`–`q4`, 2 of 13 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+*For which learners does segmenting help more or less (prior knowledge, attention)?* This table gathers the studies behind this claim and the 4 narrower claims that bear on it: **14 distinct studies** (6 review, 5 causal, 2 quant-synthesis, 1 theoretical), `q1`–`q4`, 2 of 14 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
 
 | Study | Design | Effect as recorded | Bears on this claim through |
 |---|---|---|---|
@@ -62,6 +62,7 @@ Moderation analysis within the meta-analysis of 56 investigations found that "le
 | [Sweller 2019](https://doi.org/10.1007/s10648-019-09465-5) | q2 · review · r2 | i? | [Instructional guidance that helps novices can become redundant or counterproductive as exp](expertise-reversal-effect.md) (qualifies) |
 | [Tetzlaff et al. 2025](https://doi.org/10.1016/j.learninstruc.2025.102142) | q4 · quant-synthesis · r3 | i3 · large interaction effect, d = 0.971 | [Instructional guidance that helps novices can become redundant or counterproductive as exp](expertise-reversal-effect.md) (qualifies) |
 | [Bichler et al. 2022](https://doi.org/10.1007/s11251-022-09579-4) | q3 · causal · r2 | i? | [Instructional guidance that helps novices can become redundant or counterproductive as exp](expertise-reversal-effect.md) (qualifies) |
+| [Sweller 2010](https://doi.org/10.1007/s10648-010-9128-5) | q2 · review · r2 | i? | [Instructional guidance that helps novices can become redundant or counterproductive as exp](expertise-reversal-effect.md) (qualifies) |
 <!-- synthesis:end -->
 
 ## Discussion

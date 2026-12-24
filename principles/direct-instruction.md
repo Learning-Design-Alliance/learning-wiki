@@ -19,7 +19,7 @@ sources:
 # Direct Instruction
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 56 claims (29 for, 20 mixed, 7 against) · 79 studies (40 causal, 15 quant-synthesis, 13 review, 7 theoretical, 2 associational, 2 qualitative), `q1`–`q4` · 18 of 79 report an effect size · 40 claims rest on one study
+> **Evidence** · 56 claims (29 for, 20 mixed, 7 against) · 79 studies (40 causal, 15 quant-synthesis, 13 review, 7 theoretical, 2 associational, 2 qualitative), `q1`–`q4` · 19 of 79 report an effect size · 40 claims rest on one study
 
 ## Conditional relationship
 
@@ -132,7 +132,7 @@ Immediate procedural performance, conceptual understanding, transfer, delayed re
 - [Instructional approaches that include inquiry learning are more effective than direct instruction for acquiring conceptual knowledge, per the review's synthesis of meta-analyses](../claims/inquiry-more-effective-than-direct-conceptual-knowledge.md) [-W]
 - [Explicit teaching of the control-of-variables strategy shows no advantage over not explicitly teaching it, per the Schwichow et al. meta-analysis cited in the review](../claims/cvs-explicit-teaching-no-advantage.md) [-W]
 - [Studies of whether exploration or explicit instruction should come first give inconsistent results, and task complexity has been proposed as the explanation](../claims/exploration-first-versus-instruction-first-sequencing-mixed.md) [~W]
-- [Video modeling examples improve hypothesis and argumentation quality in an inquiry training task compared to unguided inquiry](../claims/video-modeling-improves-inquiry-products-training.md) [+W]
+- [In one randomised experiment, university students who saw video modeling examples wrote better hypotheses and arguments in an inquiry training task than students in unguided inquiry; a small study of primary pupils detected no reliable gain in forming hypotheses](../claims/video-modeling-improves-inquiry-products-training.md) [+W]
 - [A 1922 conference report says school children’s work improved after instruction in how to study, and advises tying that instruction to current classroom tasks](../claims/study-methods-instruction-improves-work.md) [+W]
 - [In young elementary students with a comparing-and-contrasting activity in instruction, problem solving prior to instruction (PF) showed no advantage over direct instruction (DI) for conceptual knowledge](../claims/pf-no-advantage-young-students-conceptual-knowledge.md) [+W]
 - [The degree and type of guidance determines the effectiveness of digital inquiry, moderated by learners' prior knowledge](../claims/guidance-moderates-digital-inquiry.md) [~W]

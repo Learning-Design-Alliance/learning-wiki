@@ -9,6 +9,7 @@ generated:
   at: 2026-11-08
 evidence_strength: moderate
 newest_evidence: 2021
+source_checked: 2026-12-24
 sources:
   - id: moll-khosrawi-parisa-2021
     resource: "https://doi.org/10.1186/s12909-021-02766-w"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3` · `i2` medium
-> **Currency** · newest study 2021 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2021 · checked against its sources 2026-12-24 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q3 i2` Third-year medical students in the flipped learning intervention group gained more than the lecture-based control group on AS-NTS dimensions two (teamwork and leadership) and three (team orientation), but not on dimension one (planning, prioritising and problem-solving), although their own scores rose from before to after on all three. [→ Moll-Khosrawi Parisa 2021](#moll-khosrawi-parisa-2021)

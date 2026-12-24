@@ -46,5 +46,5 @@ The article reports, citing a randomized controlled study at Universität Düsse
 
 ## Related Claims
 - [Over 70% of surgical trainees who communicated difficult diagnoses would have preferred to handle the conversation differently](trainees-prefer-different-communication-approach.md) — related
-- [In the RCT, PBL students obtained significantly better final exam grades than LBL students, but the meta-analysis found no significant final-exam difference](pbl-final-exam-rct-vs-meta-analysis-discrepancy.md) — related
+- [In one 2024 article on pharmacy students, the problem-based learning group scored higher on the final exam than the lecture group in its trial, but its meta-analysis found no significant final-exam difference](pbl-final-exam-rct-vs-meta-analysis-discrepancy.md) — related
 - [In an RCT, pharmacy students taught with PBL rated their own problem-solving and self-directed learning significantly higher on a questionnaire than LBL students did](pbl-rct-higher-problem-solving-self-directed-learning.md) — related

@@ -40,6 +40,7 @@ The review's limitations and conclusions motivate a research strategy: future st
 
 - [Broaden search terminology and bibliographic databases in future eWIL reviews](ewil-future-review-search-strategy.md)
 - [Future AI-SRL research should broaden search strategies, include educators and younger learners, address motivation, and apply longitudinal designs](ai-srl-future-research-recommendations.md)
+- [Broaden the methodology of future curriculum evaluation research](broaden-curriculum-evaluation-methodology-strategy.md)
 
 ## Examples
 -

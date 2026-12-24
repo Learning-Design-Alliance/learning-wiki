@@ -9,7 +9,7 @@ generated:
   at: 2026-11-02
 evidence_strength: weak
 newest_evidence: 2017
-source_checked: 2026-11-05
+source_checked: 2026-12-24
 sources:
   - id: rudd-2017
     resource: "https://eric.ed.gov/?id=ED581151"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q1`
-> **Currency** · newest study 2017 · checked against its sources 2026-11-05 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2017 · checked against its sources 2026-12-24 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q1 i?` Observations of maths lessons in four treatment schools found pupils shared home learning, engaged in problem-solving and differentiated challenge activities; the evaluators read this as good delivery but had no objective fidelity data. [→ Rudd 2017](#rudd-2017)

@@ -48,3 +48,4 @@ Moderator analysis across intervention-group sample sizes in the random-effects 
 - [Teaching period significantly moderates blended instruction effects, with one to three months producing the largest effect (SMD = 0.845)](teaching-period-moderates-blended-instruction-effects.md) — related
 - [The effect of embodied learning does not vary significantly across regions](embodied-learning-region-null-moderator.md) — related
 - [Stratified teaching improves performance across short, medium, and long experiment periods, with the largest single-period effect in short experiments (SMD = 0.82)](stratified-teaching-experiment-period-short-largest-effect.md) — related
+- [The effect of simulation on academic achievement differs significantly by sample size, with large samples (n≥101) showing the greatest effect (QB = 8.252, p = 0.016)](simulation-effect-varies-by-sample-size.md) — related

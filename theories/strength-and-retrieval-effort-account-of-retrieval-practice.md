@@ -18,7 +18,7 @@ sources:
 # Strength and Retrieval Effort Account (New Theory of Disuse and Bifurcation)
 
 > **Theory** · [All theories](index.md)
-> **Evidence** · 29 claims (20 for, 7 mixed, 2 against) · 29 studies (16 causal, 6 quant-synthesis, 5 review, 1 design, 1 theoretical), `q1`–`q4` · 9 of 29 report an effect size · 24 claims rest on one study
+> **Evidence** · 29 claims (20 for, 7 mixed, 2 against) · 29 studies (16 causal, 6 quant-synthesis, 5 review, 1 design, 1 theoretical), `q1`–`q4` · 11 of 29 report an effect size · 24 claims rest on one study
 
 ## Description
 This account holds that effortful retrieval strengthens knowledge and that "The degree to which knowledge is strengthened is assumed to be proportional to the amount of effort involved in retrieval". Bjork and Bjork's new theory of disuse distinguishes storage and retrieval strength; the bifurcation account of Kornell et al. (2011) adds that only retrieved items are strengthened, explaining delay-dependent effects.

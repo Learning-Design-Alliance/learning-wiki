@@ -51,3 +51,4 @@ Qualitative phase: semi-structured interviews with 10 students analysed thematic
 - [Students interviewed about dynamic visualization said its challenges (limited ICT skills, device access, technical problems) eased as they became familiar with the software](dynamic-visualization-challenges-transitional-with-practice.md) — related
 - [Students in the Galilean-enriched class described conceptual reconsideration, attention to structural relationships, and engagement](galilean-class-qualitative-themes-engagement.md) — related
 - [Stakeholder interviews identified six instructional needs for the framework: enjoyment, confidence, everyday relevance, learner agency, collaboration, and visualisation of abstract energy concepts.](six-stakeholder-identified-needs-edp-mcbl.md) — related
+- [Students reported MI-based worksheets made learning easier, mainly because they were interesting, visual, and collaborative](students-report-worksheets-ease-learning.md) — related

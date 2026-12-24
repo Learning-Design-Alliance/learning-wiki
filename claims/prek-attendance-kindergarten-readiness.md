@@ -49,9 +49,9 @@ The summary reports, citing the Phillips et al. (2017) consensus statement on pr
 | Study | Design | Effect as recorded | Bears on this claim through |
 |---|---|---|---|
 | High-Quality Early Child Education is Associated With 2023 | q2 · review · r? | i? | this claim |
-| Wechsler 2016 | q2 · qualitative · r2 | i? | [A 2016 report on state preschool systems cites earlier research finding substantial print-awareness gains after a year of West Virginia Pre-K, a program that meets all 10 NIEER quality standards](wv-prek-print-awareness-gains.md) (supports) |
-| Ehrlich 2014 | q3 · associational · r2 | i? | [Four-year-olds who miss more preschool score lower on kindergarten readiness measures of m](preschool-absence-lower-kindergarten-readiness-scores.md) (supports); [Good preschool attendance is more strongly related to math and letter recognition scores for students who enter with lower incoming skills than for those entering with higher skills](attendance-benefits-strongest-low-incoming-skills.md) (supports) |
-| [Erik Ruzek 2020](https://doi.org/10.1037/dev0001115) | q3 · associational · r? | i? | [Pre-K attenders' advantage over non-attenders at the start of kindergarten shrank by a little over half during the kindergarten year](pre-k-benefits-diminish-by-half-during-kindergarten.md) (qualifies) |
+| Wechsler 2016 | q2 · qualitative · r2 | i? | [A 2016 report on state preschool systems cites earlier research finding substantial print-](wv-prek-print-awareness-gains.md) (supports) |
+| Ehrlich 2014 | q2 / q3 · associational · r2 | i? | [Four-year-olds who miss more preschool score lower on kindergarten readiness measures of m](preschool-absence-lower-kindergarten-readiness-scores.md) (supports); [Good preschool attendance is more strongly related to math and letter recognition scores f](attendance-benefits-strongest-low-incoming-skills.md) (supports) |
+| [Erik Ruzek 2020](https://doi.org/10.1037/dev0001115) | q2 · associational · r? | i? | [Pre-K attenders' advantage over non-attenders at the start of kindergarten shrank by a lit](pre-k-benefits-diminish-by-half-during-kindergarten.md) (qualifies) |
 <!-- synthesis:end -->
 
 ## Discussion

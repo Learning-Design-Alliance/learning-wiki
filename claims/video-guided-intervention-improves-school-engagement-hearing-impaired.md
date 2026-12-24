@@ -9,6 +9,7 @@ generated:
   at: 2026-12-04
 evidence_strength: moderate
 newest_evidence: 2020
+source_checked: 2026-12-24
 sources:
   - id: asogwa-ud-2020
     resource: "https://doi.org/10.1097/MD.0000000000020643"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3` · `i3` large
-> **Currency** · newest study 2020 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2020 · checked against its sources 2026-12-24 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q3 i3` At post-test, intervention students scored significantly higher than care-as-usual controls on all three dimensions of a self-report school engagement scale and overall, with a large overall effect size (Δ = 2.605). [→ Asogwa UD 2020](#asogwa-ud-2020)

@@ -59,3 +59,4 @@ Two additional hierarchical regressions (N = 63) entered the comparison tasks in
 - [The comparison-competence correlation is significantly higher for symbolic (r = .302) than non-symbolic (r = .241) magnitude comparison](symbolic-stronger-than-nonsymbolic-comparison-competence.md) — related
 - [Only symbolic, not nonsymbolic, magnitude comparison accounts for unique variance in arithmetic achievement after controlling for age, working memory, reading and IQ](symbolic-unique-variance-arithmetic.md) — related
 - [Pre-test symbolic abilities predict post-test nonsymbolic performance in preschoolers, supporting the refinement account](symbolic-predicts-nonsymbolic-refinement.md) — related
+- [Symbolic numerical magnitude knowledge is much more strongly related to mathematics achievement than non-symbolic magnitude knowledge in fifth graders](symbolic-magnitude-stronger-achievement-relation.md) — related

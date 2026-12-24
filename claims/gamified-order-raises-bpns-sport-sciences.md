@@ -9,6 +9,7 @@ generated:
   at: 2026-12-11
 evidence_strength: moderate
 newest_evidence: 2023
+source_checked: 2026-12-24
 sources:
   - id: latre-navarro-2023
     resource: "https://doi.org/10.1002/ase.2358"
@@ -32,7 +33,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r1` · `q2` · `i1`–`i2`
-> **Currency** · newest study 2023 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2023 · checked against its sources 2026-12-24 (automated, 2 of 2 entries) · not reviewed by a person
 > **Design limits** · Latre-Navarro 2023: the intervention came bundled with another change; groups were assigned but students were analysed as independent · Latre-Navarro 2023 (2): the intervention came bundled with another change; groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-11)
 
 ## Subclaims

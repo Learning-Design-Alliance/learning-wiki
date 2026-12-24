@@ -63,5 +63,5 @@ Paired descriptive statistics for the four instructor pairs: nonpersonalized M =
 - [Students preferred AI-generated personalized videos over human-recorded non-personalized videos in direct comparison](ai-personalized-videos-preferred-over-human-non-personalized.md) — related
 - [Twenty online courses cluster into four quadrants of individual participation and interactivity derived from posting-activity indicators](courses-four-quadrants-participation-interactivity.md) — related
 - [Students learning with LLM-personalized content scored higher on a post-session knowledge assessment than students using standardized materials](page-personalized-content-knowledge-assessment-gain.md) — related
-- [Higher numbers of interactions are associated with higher posttest scores in asynchronous online small group work](interaction-quantity-correlates-posttest-online-groups.md) — related
+- [In asynchronous online courses, students who interacted more often had higher posttest scores or grades, though not in every case](interaction-quantity-correlates-posttest-online-groups.md) — related
 - [Online students taught discussion strategies and post labels wrote more Phase I and II posts than a non-randomised comparison section, with no significant difference in Phases III to V](intervention-raises-phases-i-ii-not-iii-v.md) — related

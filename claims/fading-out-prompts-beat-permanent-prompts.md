@@ -51,5 +51,5 @@ Narrative review attributing this to Nückles et al. (2010), who used a fading-o
 - [Fading support promotes the transfer of responsibility from instructor to learner.](fading-support-promotes-transfer-of-responsibility.md) — a broader claim this one bears on
 - [Scaffolding improves learning](scaffolding-improves-learning.md) — related
 - [Contingent scaffolding improves learning more than fixed or absent support.](contingent-scaffolding-improves-learning.md) — related
-- [Successively fading out worked solution steps is effective for facilitating the transition from learning from worked examples to problem solving, compared to example-problem pairs](fading-worked-steps-facilitates-example-to-problem-transition.md) — related
+- [Fading out worked solution steps is reported to ease the move from worked examples to problem solving better than example-problem pairs, but a later experiment detected no advantage on transfer](fading-worked-steps-facilitates-example-to-problem-transition.md) — related
 - [Metacognitive prompts improve learning](metacognitive-prompts-improve-learning.md) — related

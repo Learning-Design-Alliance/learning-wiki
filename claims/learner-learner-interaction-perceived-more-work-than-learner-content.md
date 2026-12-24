@@ -47,7 +47,7 @@ Randomized controlled trial with 66 community-college students randomly assigned
 ## Related Claims
 - [Interaction type did not significantly moderate the relationship between perception of workload and measured performance](interaction-type-no-moderator-workload-performance.md) — related
 - [In one experiment with undergraduate business majors in asynchronous online small groups, reward interdependence raised agreement that group work was beneficial and generated better ideas](reward-interdependence-benefit-attitudes.md) — related
-- [Structuring positive interdependence (role, reward, or both) did not affect posttest achievement for undergraduate business majors in asynchronous online small group work](interdependence-type-no-achievement-effect-asynchronous.md) — related
-- [Higher numbers of interactions are associated with higher posttest scores in asynchronous online small group work](interaction-quantity-correlates-posttest-online-groups.md) — related
+- [No reliable difference in posttest achievement was detected between role, reward, combined or no structured interdependence for undergraduate business majors in asynchronous online small group work](interdependence-type-no-achievement-effect-asynchronous.md) — related
+- [In asynchronous online courses, students who interacted more often had higher posttest scores or grades, though not in every case](interaction-quantity-correlates-posttest-online-groups.md) — related
 - [Substituting learner–content interaction for learner–learner interaction produced no significant difference in measured performance](substituting-learner-content-for-learner-learner-no-performance-difference.md) — related
 - [Students' science attitudes are negatively correlated with perceived course workload and with institution type, with community colleges faring better than Research I universities](astro-attitude-negatively-correlated-workload-institution.md) — related

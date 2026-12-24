@@ -9,6 +9,7 @@ generated:
   at: 2026-12-24
 evidence_strength: moderate
 newest_evidence: 2026
+source_checked: 2026-12-24
 sources:
   - id: carmouche-2018
     resource: "https://eric.ed.gov/?id=EJ1254603"
@@ -42,13 +43,13 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 3 studies · 2 causal `r2`–`r3`, 1 review `r2` · `q2`–`q4` · `i0`–`i1`
-> **Currency** · newest study 2026 · 1 of 3 entries checked against their sources (automated) · not reviewed by a person
+> **Currency** · newest study 2026 · checked against its sources 2026-12-24 (automated, 3 of 3 entries) · not reviewed by a person
 > **Evidence quality** · The claim was first written from a source with no registered publication record (a web page, book or unpublished report). Studies with a DOI have since been added beside it; read what each one tested before relying on the claim.
 
 ## Subclaims
 `q2 i?` Across 16 reviewed quasi-experimental and single-subject studies, six reported improved teacher results and four reported improved student behaviors, and only six of sixteen met all quality indicators. [→ Carmouche 2018](#carmouche-2018)
 `q3 i1` Video-based coaching gave small gains in student-rated classroom interaction in Norwegian upper secondary schools, with little or no change in student engagement. [→ Ertesvåg et al. 2026](#ertesvag-et-al-2026)
-`q4 i0` In a trial of video-based coaching, five cycles raised English language arts scores slightly while observed teaching did not improve, and eight cycles raised no scores and lowered the ratings of teaching. [→ Clark et al. 2022](#clark-et-al-2022)
+`q4 i0` In a trial of video-based coaching, five cycles raised English language arts scores slightly with no reliable improvement in observed teaching, and eight cycles made no reliable difference to scores and lowered the ratings of teaching. [→ Clark et al. 2022](#clark-et-al-2022)
 
 ## Evidence
 
@@ -78,7 +79,7 @@ Clark, M., Max, J., James-Burdumy, S., Robles, S., McCullough, M., Burkander, P.
 
 `q4 · pre-registered cluster randomised trial` · `i0 · below 0.2 on student tests, 0.08 for five cycles` · `n=107 schools in 14 districts` · `causal · r3`
 
-In 14 United States districts, 107 elementary schools were randomly assigned to five cycles of video-based coaching in a year, eight cycles, or no coaching from the study. Five cycles raised English language arts scores slightly (0.08 SD, p = 0.01). Eight cycles raised neither subject. Observers saw no matching improvement in teaching. Overall ratings on a 7-point scale did not change reliably with five cycles (−0.13, p = 0.12) and fell with eight (−0.18, p = 0.03). The coaches were professional outside coaches, and student behaviour was not an outcome.
+In 14 United States districts, 107 elementary schools were randomly assigned to five cycles of video-based coaching in a year, eight cycles, or no coaching from the study. Five cycles raised English language arts scores slightly (0.08 SD, p = 0.01). With eight cycles, no reliable difference was detected in either subject. Observers saw no matching improvement in teaching. Overall ratings on a 7-point scale did not change reliably with five cycles (−0.13, p = 0.12) and fell with eight (−0.18, p = 0.03). The coaches were professional outside coaches, and student behaviour was not an outcome.
 
 > "Students in the eight-cycle group had similar math and English language arts test scores as students whose teachers did not receive the coaching."
 

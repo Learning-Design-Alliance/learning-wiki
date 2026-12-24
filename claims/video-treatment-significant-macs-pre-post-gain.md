@@ -9,6 +9,7 @@ generated:
   at: 2026-09-27
 evidence_strength: moderate
 newest_evidence: 2016
+source_checked: 2026-12-24
 sources:
   - id: lin-2016
     resource: "https://doi.org/10.5539/elt.v9n10p1"
@@ -32,7 +33,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r2` · `q2` · `i3` large
-> **Currency** · newest study 2016 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2016 · checked against its sources 2026-12-24 (automated, 2 of 2 entries) · not reviewed by a person
 > **Design limits** · Lin 2016: groups were assigned but students were analysed as independent · Lin 2016 (2): groups were assigned but students were analysed as independent (read from the study by two models, 2026-11-04)
 
 ## Subclaims

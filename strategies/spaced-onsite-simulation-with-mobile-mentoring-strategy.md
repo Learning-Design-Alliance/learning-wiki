@@ -51,6 +51,7 @@ The article recommends a specific implementable recipe: deliver training in shor
 
 - [Deliver smartphone-based, scenario-based PFA review modules and peer case-sharing via WeChat to sustain skills after initial training](wechat-microlearning-pfa-booster-strategy.md)
 - [Treat post-course mentoring and institutional supports as a core implementation requirement when running innovation courses for novice nurses](post-course-mentoring-core-implementation-requirement.md)
+- [Longitudinal low-frequency, high-intensity direct observation and coaching of outpatient encounters](longitudinal-ambulatory-coaching-strategy.md)
 
 ## Examples
 -

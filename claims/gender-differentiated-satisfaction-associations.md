@@ -71,3 +71,4 @@ Discussion summary of the multigroup pattern; the authors suggest classroom-envi
 - [Academic satisfaction is associated with self-efficacy and autonomy-supportive climate in the overall model, but metacognitive strategies show no association](satisfaction-associated-self-efficacy-climate-overall.md) — a broader claim this one bears on
 - [Autonomy-supportive climate is positively associated with academic self-efficacy among STEM students in both the overall model and both gender groups](autonomy-climate-associated-self-efficacy-stem.md) — related
 - [Metacognitive strategies are positively associated with academic self-efficacy among STEM students of both genders](metacognitive-strategies-associated-self-efficacy-stem.md) — related
+- [No gender difference was found in how PSTs perceived the causes and effects of climate change](no-gender-difference-climate-awareness.md) — related

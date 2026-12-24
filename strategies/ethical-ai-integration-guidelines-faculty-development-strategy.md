@@ -51,6 +51,7 @@ The article recommends that educators adopting AI-supported feedback establish c
 - [Provide educator training and establish clear ethical guidelines for responsible AI use in science education](ai-teacher-training-ethical-guidelines-strategy.md)
 - [Establish communities of critical AI practice with ongoing institutional support for teachers](communities-of-critical-ai-practice.md)
 - [Institutional governance: clear academic integrity guidelines, transparent AI disclosure norms and responsible data governance](institutional-ai-governance-guidelines.md)
+- [Institutional support for ERT professional development: policies, technical support, resources, collaboration and rewards](ert-pd-support-considerations-strategy.md)
 
 ## Examples
 -

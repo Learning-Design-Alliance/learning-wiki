@@ -47,4 +47,4 @@ Behavioral alignment analysis using the mutually exclusive response categories u
 - [The misleading-advice advantage of the independent-first sequence appears in both final plan accuracy and final rationale accuracy](plan-and-rationale-both-improved-independent-first.md) — related
 - [Under misleading recommendations, the independent-first group showed smaller absolute confidence–accuracy error than the recommendation-first group](smaller-confidence-accuracy-error-independent-first.md) — related
 - [Against a no-AI benchmark, the recommendation-first misleading-advice condition performed below no AI, while the independent-first misleading condition did not differ significantly](no-ai-benchmark-recommendation-first-below.md) — related
-- [A brief metacognitive reflection prompt reduces acceptance of incorrect AI advice compared with open ChatGPT support alone](reflection-reduces-incorrect-ai-advice-acceptance.md) — related
+- [In one experiment, a brief metacognitive reflection prompt reduced acceptance of incorrect AI advice compared with open ChatGPT support alone](reflection-reduces-incorrect-ai-advice-acceptance.md) — related

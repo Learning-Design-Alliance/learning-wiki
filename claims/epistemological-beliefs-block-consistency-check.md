@@ -53,3 +53,4 @@ Post-interview discussion with Sarah, who wrote a non-zero expression despite qu
 - [Judy's epistemological view of a real/ideal gulf was context-dependent: present when discussing conceptual problems, absent during equation-based problem-solving](context-dependent-real-ideal-gulf-view.md) — related
 - [Students struggled to match correct physical intuition to equations in the springs-in-series problem despite extreme case reasoning](springs-series-intuition-equation-mismatch.md) — related
 - [Students described a photoelectric-effect simulation as supporting scientific, quantitative reasoning aligned with formal physics representations](simulation-supports-scientific-reasoning.md) — related
+- [Specific instruction about complex material is maximally beneficial when it is representationally coordinate with the learner's tacit knowledge](instruction-coordinate-with-tacit-knowledge.md) — related

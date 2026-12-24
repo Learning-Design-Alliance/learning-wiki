@@ -57,6 +57,7 @@ The article recommends leveraging the eye-mind link so that "simulation-based le
 - [Design adaptive online learning interventions that model and visualize peer attention to optimize student attentiveness](peer-attention-visualization-intervention-strategy.md)
 - [Use gaze-based network metrics for real-time self-assessment feedback and personalized learning interventions in visual tasks](gaze-network-metrics-self-assessment-feedback-strategy.md)
 - [Use eye-tracking gaze data to deliver targeted, on-the-spot feedback in clinical skills training](gaze-based-targeted-feedback-strategy.md)
+- [Design eye-tracking-informed didactic materials: adaptive textbooks, effective visual cues, and attention-tracking online environments](eye-tracking-informed-didactic-material-design.md)
 
 ## Examples
 -

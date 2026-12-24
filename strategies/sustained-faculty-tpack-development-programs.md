@@ -61,6 +61,7 @@ Based on the identified importance-performance gap in faculty competence, the ar
 - [Integrate innovative digital methodological strategies with institutional professional development and technological resources](institutional-support-digital-tools-science-teaching.md)
 - [Adopt BOPPPS-based blended teaching in foundational nursing courses with institutional technology and faculty-development support](adopt-boppps-blended-nursing-with-institutional-support.md)
 - [Phased adoption of immersive VR in distance courses](phased-adoption-immersive-vr-distance-courses.md)
+- [Integrate game-based learning and gamification training into initial teacher education curricula, following a TPACK-based intervention approach](integrate-gbl-into-initial-teacher-training.md)
 
 ## Examples
 -

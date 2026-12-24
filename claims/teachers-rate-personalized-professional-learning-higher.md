@@ -49,3 +49,4 @@ Survey analysis (N = 186) showed teachers (M = 3.15, SD = 1.24) rated librarians
 - [School librarians rated Robust Infrastructure significantly lower than both teachers and administrators](librarians-rate-robust-infrastructure-lower.md) — related
 - [Teachers rated Use of Space and Time significantly higher than school librarians (p < .001), with no significant administrator–teacher or administrator–librarian differences](teachers-rate-use-of-space-and-time-higher-than-librarians.md) — related
 - [No statistically significant stakeholder differences on Literacy, Curriculum, Instruction and Assessment, Community Partnerships, Collaborative Leadership, or Data and Privacy](no-significant-differences-on-five-frs-lf-constructs.md) — related
+- [School administrators rate their instructional leadership higher than teachers rate it in Turkish schools (d = .90)](task-type-effect-instructional-leadership-perception.md) — related

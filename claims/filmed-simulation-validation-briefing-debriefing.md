@@ -9,7 +9,7 @@ generated:
   at: 2026-11-05
 evidence_strength: moderate
 newest_evidence: 2025
-source_checked: 2026-12-17
+source_checked: 2026-12-24
 sources:
   - id: silva-aline-teixeira-leal-laura-andrian-ribeiro-maria-inês-lemos-coelho-hilário-jeniffer-stephanie-marques-da-silva-monise-martins-alves-mateus-goulart-januário-gabriela-da-cunha-henriques-sílvia-helena-2025
     resource: "https://doi.org/10.1590/0034-7167-2024-0600"
@@ -33,7 +33,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · design `r2` · `q1`
-> **Currency** · newest study 2025 · checked against its sources 2026-12-17 (automated, 2 of 2 entries) · not reviewed by a person
+> **Currency** · newest study 2025 · checked against its sources 2026-12-24 (automated, 2 of 2 entries) · not reviewed by a person
 
 ## Subclaims
 `q1 i?` Five experts watching footage judged briefing activities as corresponding to the checklist, marking actions positive. [→ Silva Aline Teixeira; Leal Laura Andrian; Ribeiro Maria Inês Lemos Coelho; Hilário Jeniffer Stephanie Marques; da Silva Monise Martins; Alves Mateus Goulart; Januário Gabriela da Cunha; Henriques Sílvia Helena 2025](#silva-aline-teixeira-leal-laura-andrian-ribeiro-maria-ines-lemos-coelho-hilario-jeniffer-stephanie-marques-da-silva-monise-martins-alves-mateus-goulart-januario-gabriela-da-cunha-henriques-silvia-helena-2025)

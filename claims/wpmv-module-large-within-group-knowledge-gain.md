@@ -9,6 +9,7 @@ generated:
   at: 2026-12-23
 evidence_strength: moderate
 newest_evidence: 2026
+source_checked: 2026-12-24
 sources:
   - id: awangharun-s-2026
     title: Awangharun S 2026
@@ -22,7 +23,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2` · `i3` large
-> **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2026 · checked against its sources 2026-12-24 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i3` Mean theoretical scores among 19 CICU nurses chosen for scoring below 70% at pre-test rose from 52.89% (±SD 10.18) to 90.53% (±SD 7.97) after the WPMV pedagogical module, a mean difference of 37.63, with no statistical comparison to other nurses (a comparison cohort of five was only described); Cohen's d = 3.28. [→ Awangharun S 2026](#awangharun-s-2026)

@@ -20,8 +20,8 @@ sources:
     kind: qualitative
     rigour: 2
   - id: frank-2009
-    resource: "https://eric.ed.gov"
-    title: "Frank, B. W. (2009). Multiple Conceptual Coherences in the Speed Tutorial: Micro-processes of Local Stability. https://eric.ed.gov"
+    resource: "https://doi.org/10.48550/arxiv.1008.3258"
+    title: "Frank, B. W. (2009). Multiple Conceptual Coherences in the Speed Tutorial: Micro-processes of Local Stability. https://eric.ed.gov. [doi:10.48550/arxiv.1008.3258](https://doi.org/10.48550/arxiv.1008.3258)"
     author: Frank, B. W.
     q: 2
     i: "?"
@@ -55,7 +55,7 @@ Video analysis of two vignettes from a group of four students in an introductory
 
 ### Frank 2009
 
-Frank, B. W. (2009). Multiple Conceptual Coherences in the Speed Tutorial: Micro-processes of Local Stability. https://eric.ed.gov
+Frank, B. W. (2009). Multiple Conceptual Coherences in the Speed Tutorial: Micro-processes of Local Stability. https://eric.ed.gov. [doi:10.48550/arxiv.1008.3258](https://doi.org/10.48550/arxiv.1008.3258)
 
 `q2 · i? · the article prints no effect size for this finding` · `qualitative · r2`
 

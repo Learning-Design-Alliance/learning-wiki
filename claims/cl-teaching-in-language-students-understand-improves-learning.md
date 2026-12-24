@@ -9,6 +9,7 @@ generated:
   at: 2026-09-25
 evidence_strength: moderate
 newest_evidence: 2023
+source_checked: 2026-12-24
 sources:
   - id: bullard-2023
     resource: "https://eric.ed.gov/?id=ED646979"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · review `r?` · `q2`
-> **Currency** · newest study 2023 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2023 · checked against its sources 2026-12-24 (automated, 1 of 1 entry) · not reviewed by a person
 > **Evidence quality** · No study behind this claim is a peer-reviewed article with a DOI: it rests on a source with no registered publication record (a web page, book or unpublished report). It is kept because a design page cites it; treat it as a lead to check, not an established finding.
 
 ## Subclaims
@@ -46,11 +47,11 @@ Narrative review of language-of-instruction evidence. The brief states the "evid
 ## Studies bearing on this claim
 
 <!-- synthesis:start -->
-*Does teaching through the learner's home language (dual language or mother-tongue instruction), rather than early transfer to the school language, improve school-language and subject learning?* This table gathers the studies behind this claim and the 14 narrower claims that bear on it: **12 distinct studies** (4 review, 2 causal, 2 theoretical, 2 associational, 1 qualitative, 1 quant-synthesis), `q1`–`q3`, 3 of 12 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+*Does teaching through the learner's home language (dual language or mother-tongue instruction), rather than early transfer to the school language, improve school-language and subject learning?* This table gathers the studies behind this claim and the 14 narrower claims that bear on it: **12 distinct studies** (4 review, 2 causal, 2 theoretical, 2 associational, 1 qualitative, 1 quant-synthesis), `q1`–`q3`, 4 of 12 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
 
 | Study | Design | Effect as recorded | Bears on this claim through |
 |---|---|---|---|
-| Foundational Learning 2023 | q2 · review · r? | i? | this claim |
+| Bullard 2023 | q2 · review · r? | i? | this claim |
 | [Taboada Barber 2026](https://doi.org/10.51388/20.500.12265/316) | q3 · review · r2 | i? | [Primary-language (Spanish) oral instructions yielded significantly higher English reading ](primary-language-support-higher-english-comprehension.md) (supports) |
 | Rolla 2024 | q2 · review · r2 | i? | [Spanish–English bilinguals performed better on kindergarten mathematics assessments when t](bilinguals-better-math-tested-in-spanish.md) (supports) |
 | Carrie Gillispie 2021 | q2 · qualitative · r2 | i? | [Dual language learners especially benefit from high-quality early care and dual language i](dual-language-learners-benefit-from-immersion-programs.md) (supports) |
@@ -60,7 +61,7 @@ Narrative review of language-of-instruction evidence. The brief states the "evid
 | Cummins 1999 | q1 · theoretical · r2 | i? | [Early-exit transitional bilingual programs that provide minimal early-grade English litera](early-exit-transitional-transition-unsupported-inappropriate.md) (supports) |
 | Doronila 1997 | q2 · review · r1 | i? | [Rizal Experiment showed literacy achieved more quickly in local and national languages but](rizal-experiment-local-language-faster-literacy.md) (supports) |
 | Angela Johnson 2020 | q2 · associational · r2 | i? | [Despite faster early math growth, dual language students did not learn more than their pee](dual-language-math-no-long-run-advantage-gap-not-closing.md) (qualifies) |
-| de la Torre 2021 | q2 · associational · r? | i? | [By third grade, ELs who received bilingual education services had slightly higher attendance, grades and test scores than similar ELs whose parents refused services](bilingual-services-higher-el-outcomes-than-refusal.md) (supports) |
+| de la Torre 2021 | q2 · associational · r? | i0 | [By third grade, ELs who received bilingual education services had slightly higher attendan](bilingual-services-higher-el-outcomes-than-refusal.md) (supports) |
 | Bilingual Cooperative Integrated Reading and Composition 2007 | q2 · causal · r2 | i2 | [BCIRC has potentially positive effects on reading achievement for Spanish-speaking English](bcirc-potentially-positive-reading-achievement.md) (supports) |
 <!-- synthesis:end -->
 

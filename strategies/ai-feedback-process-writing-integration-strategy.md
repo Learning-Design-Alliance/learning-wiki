@@ -61,6 +61,7 @@ The article's procedure: students receive explicit genre instruction, draft inde
 - [Guidance strategies for responsible, critical, and AI-literate student use of writing chatbots](responsible-ai-literacy-chatbot-strategies.md)
 - [Process-oriented evaluation requiring documented AI-work trails (prompts, outlines, drafts) to reduce shortcutting](process-oriented-ai-work-trail-strategy.md)
 - [Let AI comment on early drafts and instructors on later ones](ai-feedback-early-drafts-instructor-feedback-later-drafts-writing-course.md)
+- [Integrate chatbots into coursework with structured use followed by joint discussion comparing, verifying, and critically analyzing chatbot answers](chatbot-use-with-joint-critical-discussion.md)
 
 ## Examples
 -

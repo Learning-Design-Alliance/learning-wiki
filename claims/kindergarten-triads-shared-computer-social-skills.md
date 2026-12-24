@@ -9,7 +9,7 @@ generated:
   at: 2026-10-18
 evidence_strength: weak
 newest_evidence: 2013
-source_checked: 2026-10-20
+source_checked: 2026-12-24
 sources:
   - id: gerry-stahl-2013
     resource: "https://doi.org/10.1007/s11412-013-9171-6"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r?` · `q2`
-> **Currency** · newest study 2013 · checked against its sources 2026-10-20 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2013 · checked against its sources 2026-12-24 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Triads of kindergarten children working on a single computer with three mice and distinct screen areas, with different but interdependent roles, showed enhanced social skills as measured individually by standardized psychological tests. [→ Gerry Stahl 2013](#gerry-stahl-2013)
@@ -48,7 +48,7 @@ Editorial summary of Gómez, Nussbaum, Weitz, Lopez, Mena and Torres's experimen
 ## Related Claims
 - [An editorial reports significant collaborative-learning gains when a whole class shared one projected display with multiple mice and worked together silently](multiple-mice-shared-display-collaborative-gains.md) — related
 - [In one online experiment, groups without structured interdependence had the most cognitive interactions, role groups the most group processing and reward groups the most off-task behavior](interdependence-type-shifts-interaction-nature.md) — related
-- [Structuring positive interdependence (role, reward, or both) did not affect posttest achievement for undergraduate business majors in asynchronous online small group work](interdependence-type-no-achievement-effect-asynchronous.md) — related
+- [No reliable difference in posttest achievement was detected between role, reward, combined or no structured interdependence for undergraduate business majors in asynchronous online small group work](interdependence-type-no-achievement-effect-asynchronous.md) — related
 - [In one experiment with undergraduate business majors in asynchronous online small groups, reward interdependence raised agreement that group work was beneficial and generated better ideas](reward-interdependence-benefit-attitudes.md) — related
 - [Linear path design in EERs tends to foster collaboration, while open-path structures enable positive social interdependence](eer-path-design-collaboration.md) — related
 - [Within intervention classrooms, students were more collaboratively engaged during the interdependent phase 2 than phase 1](phase2-interdependence-raises-engagement.md) — related

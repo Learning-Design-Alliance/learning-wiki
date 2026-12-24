@@ -9,6 +9,7 @@ generated:
   at: 2026-10-08
 evidence_strength: moderate
 newest_evidence: 2026
+recheck_by: 2029
 sources:
   - id: hur-2026
     resource: "https://jedm.educationaldatamining.org/index.php/JEDM/article/view/1030"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r2` · `q1`
-> **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person · recheck by 2029: tool and model accuracy changes quickly
 
 ## Subclaims
 `q1 i?` Across three validation videos, the human coder identified 20 interactions and the detector found 11 (55%), and 7 of the 9 missed events involved a teacher standing outside the group's marked area, hidden from view, or crouching; the other 2 had no clear visual cause. [→ Hur 2026](#hur-2026)

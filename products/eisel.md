@@ -23,7 +23,7 @@ EISEL is an in-house LMS learning tool developed for the study that provides cha
 
 ### Claims
 
-- [Providing feedback after initial multiple-choice tests cut lure intrusions on final short-answer tests roughly in half, with immediate and delayed feedback equally effective](../claims/feedback-after-multiple-choice-tests-halves-lure-intrusions.md) [+W]
+- [A review reports that feedback after initial multiple-choice tests cut lure intrusions on final short-answer tests roughly in half, with immediate and delayed feedback equally effective](../claims/feedback-after-multiple-choice-tests-halves-lure-intrusions.md) [+W]
 
 ## Related Products and Programmes
 -

@@ -47,6 +47,6 @@ Discussion of the batch (n=62) versus selection-only (n=65) descriptive comparis
 ## Related Claims
 - [Non-selective acceptance of all eight AI suggestions was less frequent in the justification condition (15.6%) than in the selection-only (30.8%) and batch (32.3%) conditions](justification-reduces-wholesale-acceptance.md) — possibly the same claim (merge candidate)
 - [Students who accepted all suggestions wholesale spent significantly less decision time than other students in their condition](non-selective-adopters-spend-less-decision-time.md) — related
-- [A brief metacognitive reflection prompt reduces acceptance of incorrect AI advice compared with open ChatGPT support alone](reflection-reduces-incorrect-ai-advice-acceptance.md) — related
+- [In one experiment, a brief metacognitive reflection prompt reduced acceptance of incorrect AI advice compared with open ChatGPT support alone](reflection-reduces-incorrect-ai-advice-acceptance.md) — related
 - [Requiring written justification reduces acceptance of flawed AI writing suggestions (65% to 41%) without reducing acceptance of sound suggestions (81% vs. 86%)](written-justification-reduces-flawed-suggestion-acceptance.md) — related
 - [Justifications for accepting flawed suggestions were dominated by vague endorsement and heuristic reasoning, and most students who rejected the fabricated suggestion as contradicting their hypothesis did not notice the fabrication](justifications-reveal-superficial-evaluation-gaps.md) — related

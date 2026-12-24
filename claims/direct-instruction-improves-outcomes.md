@@ -46,12 +46,12 @@ Quantitative mixed models pooled literature from 1966–2016 on curricula built 
 ## Studies bearing on this claim
 
 <!-- synthesis:start -->
-*Does adopting a scripted Direct Instruction programme raise achievement in schools, and what does it depend on?* This table gathers the studies behind this claim and the 3 narrower claims that bear on it: **4 distinct studies** (1 quant-synthesis, 1 causal, 1 qualitative, 1 review), `q2`–`q4`, 0 of 4 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+*Does adopting a scripted Direct Instruction programme raise achievement in schools, and what does it depend on?* This table gathers the studies behind this claim and the 3 narrower claims that bear on it: **4 distinct studies** (1 quant-synthesis, 1 causal, 1 qualitative, 1 review), `q2`–`q4`, 1 of 4 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
 
 | Study | Design | Effect as recorded | Bears on this claim through |
 |---|---|---|---|
-| [Stockard et al. 2018](https://doi.org/10.3102/0034654317751919) | q4 · quant-synthesis · r? | i? | this claim |
-| Bruce Thompson 2006 | q2 · causal · r1 | i? | [Milwaukee schools with fully supported Direct Instruction programs (training and coaching) showed rising ratings, while other Direct Instruction schools showed no improvement](direct-instruction-gains-depend-on-implementation-support.md) (qualifies) |
+| [Stockard et al. 2018](https://doi.org/10.3102/0034654317751919) | q4 · quant-synthesis · r? | i2 · average effect 0.54, 95% CI 0.49 to 0.59; 0.60 after adjustment | this claim |
+| Bruce Thompson 2006 | q2 · causal · r1 | i? | [Milwaukee schools with fully supported Direct Instruction programs (training and coaching)](direct-instruction-gains-depend-on-implementation-support.md) (qualifies) |
 | [Zucker 2021](https://doi.org/10.1080/10409289.2020.1839288) | q2 · qualitative · r? | i? | [Teachers adhered less to scaffolding than to fully scripted curriculum components in two o](scaffolding-lower-adherence-than-scripted-components.md) (qualifies) |
 | Gall 1994 | q2 · review · r2 | i? | [Widely implemented staff development (Madeline Hunter's ITIP) lacks empirical evidence of ](itip-lacks-empirical-evidence-achievement.md) (qualifies) |
 <!-- synthesis:end -->

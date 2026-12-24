@@ -1,6 +1,6 @@
 ---
 type: claim
-title: "Courses built around whole tasks with the 4C/ID model raised performance on average in one meta-analysis, but no study recorded here isolates whole-task practice as the cause of better transfer"
+title: "Courses built around whole tasks with the 4C/ID model went with higher performance on average in one meta-analysis of mostly quasi-experiments, but no study recorded here isolates whole-task practice as the cause of better transfer"
 status: review
 generated:
   by: claude/unspecified
@@ -29,7 +29,7 @@ evidence_strength: strong
 newest_evidence: 2022
 ---
 
-# Courses built around whole tasks with the 4C/ID model raised performance on average in one meta-analysis, but no study recorded here isolates whole-task practice as the cause of better transfer
+# Courses built around whole tasks with the 4C/ID model went with higher performance on average in one meta-analysis of mostly quasi-experiments, but no study recorded here isolates whole-task practice as the cause of better transfer
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 2 studies · 1 quant-synthesis `r2`, 1 theoretical `r?` · `q2`–`q3` · `i2` medium
@@ -42,7 +42,7 @@ The one source recorded here, van Merriënboer, Kester & Paas (2006), is a train
 
 ## Subclaims
 `q2 i?` A design argument, not an experiment, holds that whole-task practice leads to better transfer for complex cognitive skills. [→ van Merriënboer et al. 2006](#van-merrienboer-et-al-2006)
-`q3 i2` Courses built with the whole-task 4C/ID model raised performance on average across 12 small, varied studies, without isolating whole-task practice or transfer. [→ Costa et al. 2022](#costa-et-al-2022)
+`q3 i2` Courses built with the whole-task 4C/ID model went with higher performance on average across 12 small, varied studies, none of them a randomised experiment by the authors' coding, without isolating whole-task practice or transfer. [→ Costa et al. 2022](#costa-et-al-2022)
 
 ## Evidence
 
@@ -62,9 +62,9 @@ Costa, J. M., Miranda, G. L., & Melo, M. (2022). Four-component instructional de
 
 `q3 · meta-analysis of 12 mostly quasi-experimental studies` · `i2 · medium effect, d = 0.79` · `n=12 studies` · `quant-synthesis · r2`
 
-This meta-analysis pooled 12 studies of courses built with the 4C/ID model, which organises teaching around whole tasks. On average the courses raised performance on knowledge and skill tests (d = 0.79, 95% interval 0.50 to 1.08), with large differences between studies (I2 = 78.6%). Individual results ran from d = 0.02 in Dutch primary schools to d = 1.48 in Portuguese physics classes. Most studies were quasi-experiments, and three had no separate control group by the authors' coding. The pooled result covers the whole model, including its support and practice components, and it is not a measure of transfer alone. The original is a design argument with no data, so it is not pooled. Two of the 12 pooled studies are by the meta-analysis authors (Melo and Miranda 2014, 2015).
+This meta-analysis pooled 12 studies of courses built with the 4C/ID model, which organises teaching around whole tasks. On average the courses went with higher performance on knowledge and skill tests (d = 0.79, 95% interval 0.50 to 1.08), with large differences between studies (I2 = 78.6%). Individual results ran from d = 0.02 in Dutch primary schools to d = 1.48 in Portuguese physics classes. Most studies were quasi-experiments, and three had no separate control group by the authors' coding. The pooled result covers the whole model, including its support and practice components, and it is not a measure of transfer alone. The original is a design argument with no data, so it is not pooled. Two of the 12 pooled studies are by the meta-analysis authors (Melo and Miranda 2014, 2015).
 
-> "These results suggest a high effect of the use of 4C/ID model on knowledge acquisition (d = 0.79 [0.50 ; 18 1.08]"
+> "These results suggest a high effect of the use of 4C/ID model on knowledge acquisition (d = 0.79 [0.50 ; 1.08]"
 
 ## Studies bearing on this claim
 

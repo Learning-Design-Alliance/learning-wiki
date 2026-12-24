@@ -65,6 +65,7 @@ Teaching is a highly generative activity: explaining requires retrieving knowled
 - [Self-Explanation](../elements/self-explanation.md) — teaching is self-explanation directed at an audience
 - [Jigsaw Classroom](jigsaw-classroom.md) — cooperative structure built entirely on learning-by-teaching roles
 - [Structured preparation and coaching of teaching assistants before delivering inquiry laboratories](teaching-assistant-preparation-for-inquiry-labs.md)
+- [Increase cognitive demand for tutees by allowing them to ask questions during paired reading](tutees-ask-questions-increase-cognitive-demand.md)
 
 ## Examples
 - **Peer-Assisted Learning Strategies (PALS)** — widely researched reciprocal tutoring program for reading and math in K–12 classrooms ([https://ies.ed.gov/ncee/edlabs/regions/southeast/plc/PALS.asp](https://ies.ed.gov/ncee/edlabs/regions/southeast/plc/PALS.asp)).

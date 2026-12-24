@@ -50,6 +50,7 @@ The article recommends timing more vigorous physical activity after, not before,
 - [Before or After-School Physical Activity Programs](before_or_after-school_physical_activity_programs.md)
 - [Physical Activity Breaks](physical-activity-breaks.md)
 - [Incorporate vigorous intensity activity when possible and schedule muscle- and bone-strengthening activities on at least 3 days of the week](vigorous-and-muscle-bone-strengthening-youth-strategy.md)
+- [Increase physical activity time at school rather than replacing physical education with academic classes](increase-school-physical-activity-time-strategy.md)
 
 ## Examples
 -

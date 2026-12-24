@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Classroom pretesting improves high-stakes exam performance on pretested content by 8–9% over a multi-week course"
-description: "Classroom pretesting improves high-stakes exam performance on pretested content by 8–9% over a multi-week course"
+title: "In classroom studies, questions asked before teaching raised later scores on the same content: by 8–9% on the final exam of one course, and from 68.8% to 73.7% on graded tests across 30 classes"
+description: "In classroom studies, questions asked before teaching raised later scores on the same content: by 8–9% on the final exam of one course, and from 68.8% to 73.7% on graded tests across 30 classes"
 id: classroom-pretesting-exam-gains
 status: review
 generated:
@@ -9,6 +9,7 @@ generated:
   at: 2026-12-24
 evidence_strength: moderate
 newest_evidence: 2026
+source_checked: 2026-12-24
 sources:
   - id: steven-c-pan-2023
     resource: "https://doi.org/10.1007/s10648-023-09814-5"
@@ -29,11 +30,11 @@ sources:
     rigour: 3
 ---
 
-# Classroom pretesting improves high-stakes exam performance on pretested content by 8–9% over a multi-week course
+# In classroom studies, questions asked before teaching raised later scores on the same content: by 8–9% on the final exam of one course, and from 68.8% to 73.7% on graded tests across 30 classes
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 2 studies · 1 causal `r3`, 1 review `r3` · `q3`–`q4` · n=1,571 students in 30 classes, grade 6 to senior college
-> **Currency** · newest study 2026 · 1 of 2 entries checked against their sources (automated) · not reviewed by a person
+> **Currency** · newest study 2026 · checked against its sources 2026-12-24 (automated, 2 of 2 entries) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` Students who took multiple-choice pretests at the start of lectures performed 8–9% better on final exam questions addressing pretested content (as reported by the review). [→ Steven C. Pan 2023](#steven-c-pan-2023)
@@ -55,7 +56,7 @@ Narrative review of Soderstrom and Bjork (2023), a 10-week undergraduate researc
 
 Motz, B. A., Chinni, A., de Leeuw, J. R., Jankowski, H. E., Aggarwal, A., Amato, M., Berlin, K., Britten, K., Brown, A., Cerchiaro, M. L., Evans, N. J., Findley, A., Gorman, R., Gregg, K. D., Hansen, K., Hollender, H., Hullinger, R. A., Larkin, P., Lion, M., . . . Fyfe, E. R. (2026). ManyClasses 2: The effects of prequestions on media interactions and learning. *Journal of Educational Psychology, 118*(2), 153–175. [https://doi.org/10.1037/edu0000978](https://doi.org/10.1037/edu0000978)
 
-`q4 · pre-registered randomised crossover experiment in 30 classes` · `i? · no effect size reported` · `n=1,571 students in 30 classes, grade 6 to senior college` · `causal · r3`
+`q4 · pre-registered randomised crossover experiment in 30 classes` · `i? · odds ratio 1.28 only; no standardised effect size reported` · `n=1,571 students in 30 classes, grade 6 to senior college` · `causal · r3`
 
 In 30 classes, from sixth grade to senior college year, 1,571 students watched two short lecture videos made by their teacher, one of them after ungraded multiple-choice questions without feedback; the order was randomised. The same questions later appeared on a graded class test, on average 11.7 days after the assignments. Students answered 73.7% of the items correctly for the video with questions first and 68.8% for the other video (odds ratio 1.28). Questions also made some students skip the video. This tests one video assignment and an ordinary class test, not pretests before lectures through a course and a final exam.
 

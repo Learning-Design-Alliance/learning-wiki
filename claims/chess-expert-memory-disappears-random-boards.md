@@ -75,3 +75,4 @@ The same memory paradigm repeated with a random board. The article concludes the
 - [EPAM simulation with about 1,000 patterns recalls chess positions about as well as the Class A player but significantly poorer than the Master](epam-simulation-matches-human-chunk-recall.md) — related
 - [Chess masters show a small recall advantage over novices even for random positions when studies are pooled](chess-random-positions-masters-slight-advantage.md) — reports the opposite
 - [Letter-diagram stimuli, but not response mode, sharply disrupt chess position recall initially, and the effect washes out with practice](letter-diagrams-disrupt-chess-perception-initially.md) — related
+- [Knowledge can outweigh age in working memory: child chess experts outremembered naive adults on chess boards while the usual adult superiority held for digits](chi-chess-knowledge-effect.md) — related

@@ -32,7 +32,7 @@ sources:
 # Problem-based Learning
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 145 claims (68 for, 67 mixed, 10 against) · 116 studies (39 causal, 37 quant-synthesis, 13 review, 11 associational, 8 qualitative, 6 theoretical, 2 design), `q1`–`q4` · 31 of 116 report an effect size · 124 claims rest on one study
+> **Evidence** · 145 claims (68 for, 67 mixed, 10 against) · 116 studies (39 causal, 37 quant-synthesis, 13 review, 11 associational, 8 qualitative, 6 theoretical, 2 design), `q1`–`q4` · 33 of 116 report an effect size · 124 claims rest on one study
 
 ## Conditional relationship
 
@@ -178,12 +178,12 @@ At the curriculum level, the expectation of a small and variable average should 
 - [3D + PBL improves passing rate of exams in orthopedic education](../claims/3d-pbl-improves-exam-passing-rate.md) [~W]
 - [A scoping review reports that PBL and active learning support self-directed learning while lectures and tests do not, though evidence is inconsistent](../claims/pbl-promotes-sdl-lectures-deter.md) [~W]
 - [AI-powered PBL/CBL shows favourable but heterogeneous effects on clinical reasoning capability that could not be statistically pooled](../claims/ai-pbl-cbl-clinical-reasoning.md) [~W]
-- [3D-PBL showed the greatest improvement in communication skills versus lecture-based learning, rated high-quality evidence](../claims/3d-pbl-greatest-communication-skills-gains.md) [+W]
+- [3D-supported problem-based learning improved communication skills more than lectures in two meta-analyses of orthopaedic teaching, with the evidence rated high quality in one and very low in the other](../claims/3d-pbl-greatest-communication-skills-gains.md) [+W]
 - [3D-PBL showed the greatest improvement in self-directed learning ability versus lecture-based learning, rated high-quality evidence](../claims/3d-pbl-greatest-self-directed-learning-gains.md) [+W]
 - [AI-powered PBL/CBL significantly improves students' knowledge acquisition compared with PBL/CBL without AI or traditional lectures](../claims/ai-pbl-cbl-improves-knowledge-acquisition.md) [~W]
 - [PBL-CBL improves physical examination and case analysis performance relative to LBL](../claims/pbl-cbl-physical-exam-case-analysis.md) [+W]
 - [Students report higher satisfaction with PBL-CBL teaching than with LBL in orthopedic education](../claims/pbl-cbl-higher-teaching-satisfaction.md) [+W]
-- [In the RCT, PBL students obtained significantly better final exam grades than LBL students, but the meta-analysis found no significant final-exam difference](../claims/pbl-final-exam-rct-vs-meta-analysis-discrepancy.md) [~W]
+- [In one 2024 article on pharmacy students, the problem-based learning group scored higher on the final exam than the lecture group in its trial, but its meta-analysis found no significant final-exam difference](../claims/pbl-final-exam-rct-vs-meta-analysis-discrepancy.md) [~W]
 - [Pooled PBL-CBL versus LBL estimates for theoretical and practical scores show high heterogeneity and publication bias but remain robust in sensitivity and trim-and-fill analyses](../claims/pbl-cbl-meta-heterogeneity-publication-bias.md) [~W]
 - [Compared to lecture-based learning, PACS-CBL produced the greatest improvement in practical skills exam scores, with 3D-PBL and PBL-CBL next at high evidence quality](../claims/pacs-cbl-greatest-skills-exam-gains.md) [+W]
 - [PBL students reported significantly higher satisfaction and interest in the course than LBL students](../claims/pbl-higher-satisfaction-interest.md) [+W]

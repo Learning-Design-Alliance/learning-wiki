@@ -45,5 +45,5 @@ Review synthesis of student-characteristic findings across eight studies; the re
 
 
 ## Related Claims
-- [Cognitive skills are the most probable student characteristic to modify picture effects: low math performers do better without representational pictures, low reading-comprehension students better with them](cognitive-skills-moderate-picture-effects.md) — related
+- [One review reports that low math performers did better without representational pictures and low reading-comprehension students better with them; another found that ability slightly more often did not change picture effects](cognitive-skills-moderate-picture-effects.md) — related
 - [Decorative pictures show consistently null effects on elementary schoolers' word problem-solving performance regardless of task characteristics](decorative-pictures-null-effects.md) — related

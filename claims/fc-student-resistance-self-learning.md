@@ -9,7 +9,7 @@ generated:
   at: 2026-11-01
 evidence_strength: weak
 newest_evidence: 2018
-source_checked: 2026-11-05
+source_checked: 2026-12-24
 sources:
   - id: cabi-2018
     resource: "https://eric.ed.gov/?id=EJ1185114"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q1`
-> **Currency** · newest study 2018 · checked against its sources 2026-11-05 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2018 · checked against its sources 2026-12-24 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q1 i?` Of 18 interviewed students, four said they would like to learn topics from the instructor instead of studying them outside the classroom, and three others also asked for the teaching to be done in class; 14 reported watching the suggested videos. [→ Cabi 2018](#cabi-2018)

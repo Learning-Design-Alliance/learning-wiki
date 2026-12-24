@@ -10,7 +10,7 @@ generated:
   at: 2026-10-08
 evidence_strength: moderate
 newest_evidence: 1995
-source_checked: 2026-10-19
+source_checked: 2026-12-24
 recheck_by: 2000
 sources:
   - id: sebring-1995
@@ -27,7 +27,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · associational `r2` · `q2`
-> **Currency** · newest study 1995 · checked against its sources 2026-10-19 (automated, 1 of 1 entry) · not reviewed by a person · **overdue for a recheck since 2000**: baselines and conditions change
+> **Currency** · newest study 1995 · checked against its sources 2026-12-24 (automated, 1 of 1 entry) · not reviewed by a person · **overdue for a recheck since 2000**: baselines and conditions change
 
 ## Subclaims
 

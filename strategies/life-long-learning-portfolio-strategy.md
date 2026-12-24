@@ -50,6 +50,7 @@ The paper proposes replacing disconnected, course-by-course learning portfolios 
 - [Separate competency assessment from courses, conducted by an independent unit using evidence-centered assessment design](independent-competency-assessment-separation.md)
 - [Include learning analytics in the design loop of self-paced online course design, with diagnosis, learner profiling, continuous assessment, and adaptivity](learning-analytics-in-course-design-loop.md)
 - [Learning analytics with rapid feedback loops at many levels to build lifelong-learning qualities](learning-analytics-rapid-feedback-loops.md)
+- [Use smart learning devices, social media collaboration, and e-portfolios to exercise learning strategies that support core competencies](smart-devices-social-media-eportfolio-strategies.md)
 
 ## Examples
 -

@@ -9,6 +9,7 @@ generated:
   at: 2026-11-02
 evidence_strength: moderate
 newest_evidence: 2013
+source_checked: 2026-12-24
 sources:
   - id: paré-blagoev-2013
     resource: "https://eric.ed.gov/?id=ED564068"
@@ -32,7 +33,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r2` · `q3`
-> **Currency** · newest study 2013 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2013 · checked against its sources 2026-12-24 (automated, 2 of 2 entries) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` Among 395 algebra students randomly assigned within 28 classrooms, no overall effect of example-based assignments was reported on procedural or conceptual posttests; the condition × classroom minority-percentage interaction on procedural scores was a trend only (β=.17, p=.08), as was the advantage in classrooms with 50% or more minority students (t=1.83, p=.07). [→ Paré-Blagoev 2013](#pare-blagoev-2013)
@@ -68,7 +69,7 @@ Follow-up tests of that non-significant interaction found that procedural scores
 - [In Experiment 1, the effect of worked-example assignments did not differ between low and high prior knowledge students](exp1-no-prior-knowledge-interaction.md) — related
 - [Prior knowledge significantly predicted algebra posttest scores and learning gains, with high-prior-knowledge students scoring higher and low-prior-knowledge students gaining more](prior-knowledge-moderates-algebra-outcomes.md) — related
 - [Both high- and low-prior-achieving students benefited from high-quality assignments, with math favoring low achievers and reading favoring high achievers](high-and-low-achievers-benefit-authentic-assignments.md) — related
-- [Giving Algebra I teachers supplemental worked-example pairs to compare produced no reliable difference in students' algebra scores after a year, when most used them less than once a week](comparison-curriculum-negligible-impact-algebra-i.md) — related
+- [Giving Algebra I teachers supplemental worked-example pairs to compare produced no reliable difference in students' algebra scores after a year in which teachers used them less than once a week on average](comparison-curriculum-negligible-impact-algebra-i.md) — related
 - [In Algebra I classes given worked-example pairs to compare, more total time with the materials was associated with higher conceptual and flexibility knowledge, but not reliably with procedural knowledge or a standardized test](dosage-improves-conceptual-flexibility-knowledge.md) — related
 - [On difficult algebra tasks, lower-prior-knowledge learners scored higher on a posttest after full-worked than completion-worked examples (p = .05), while higher-prior-knowledge learners' non-significant advantage ran the other way](lower-prior-knowledge-learners-score-higher-with-full-than-completion-worked-examples.md) — related
 - [For more knowledgeable learners, problem solving showed only a non-significant trend over worked examples (f = 0.36)](problem-solving-trend-experts-not-significant.md) — related

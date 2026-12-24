@@ -73,7 +73,7 @@ Thematic analysis of 11 interview transcripts under the ITEM immersion domain. P
 - [Stakeholders desire open-skills simulators with high fidelity, haptic feedback, realistic tissue behaviour and complex inbuilt scenarios](desired-open-skills-simulator-features-fidelity-haptics.md) — related
 - [Most participants express interest in interacting with other students within the virtual reality simulation](virtual-doc-multiplayer-interest.md) — related
 - [Participants engaging with interactive tools as learners let them experience each tool's advantages and disadvantages firsthand](experiencing-tools-as-learners-builds-tool-selection-insight.md) — related
-- [Surgeons rated a VR hip arthroscopy simulator as acceptably realistic in every respect assessed except the feel of soft tissue](vr-hip-arthroscopy-simulator-face-validity-realism.md) — related
+- [Most surgeons rated a VR hip arthroscopy simulator as acceptably realistic in every respect assessed except the feel of soft tissue](vr-hip-arthroscopy-simulator-face-validity-realism.md) — related
 - [Realism of the dramatization strategy contributes to perceived legitimacy and triggers psychological reactions resembling actual practice](realism-legitimacy-dramatization-simulation.md) — related
 - [Participants experienced the virtual patient as supporting learner-centered education, with emotional engagement (eustress) and divided reactions to game-like elements](vp-mooc-learner-centered-eustress-game.md) — related
 - [Students found the real-patient ward setting highly realistic, with filming itself only a minor behavioural confounder](ward-setting-realism-video-supervision.md) — related

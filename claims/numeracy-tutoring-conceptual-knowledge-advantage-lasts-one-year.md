@@ -49,3 +49,4 @@ One-year follow-up of a randomized trial, test of place value, number relations 
 
 ## Related Claims
 - [Numeracy Tutoring Calculation Problem Solving Advantage Fades One Year](numeracy-tutoring-calculation-problem-solving-advantage-fades-one-year.md)
+- [The numeracy intervention improves conceptual number knowledge in at-risk second graders more than teaching as usual (Hedges' g = .59)](numeracy-intervention-improves-conceptual-knowledge-second-grade.md) — related

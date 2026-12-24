@@ -9,6 +9,7 @@ generated:
   at: 2026-10-09
 evidence_strength: moderate
 newest_evidence: 2019
+recheck_by: 2022
 sources:
   - id: ying-cui-2019
     resource: "https://jedm.educationaldatamining.org/index.php/JEDM/article/view/397"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r2` · `q2`
-> **Currency** · newest study 2019 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2019 · not yet checked against its sources · not reviewed by a person · **overdue for a recheck since 2022**: tool and model accuracy changes quickly
 
 ## Subclaims
 `q2 i?` For the game Raging Skies, simulated classification accuracy ranged from .75 to 1.00 for Bayesian knowledge tracing (BKT) and from .74 to 1.00 for a dynamic Bayesian network (DBN), but consistency was low for wind direction (.58 BKT, .46 DBN), cloud type (.38, .40) and air movement (.50, .43), so a second administration might classify the same student differently. [→ Ying Cui 2019](#ying-cui-2019)

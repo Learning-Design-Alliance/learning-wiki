@@ -40,7 +40,7 @@ The article reports that current skill levels, in terms of self-explanation perf
 
 - [Adaptive fading of worked examples based on current skill level produced better learning outcomes than fixed fading or tutored problem solving](../claims/adaptive-fading-worked-examples-benefits.md) [+W]
 - [The relative effectiveness of instructional methods reverses as levels of learner knowledge in a domain change (the expertise reversal effect)](../claims/expertise-reversal-effect.md) [+W]
-- [Successively fading out worked solution steps is effective for facilitating the transition from learning from worked examples to problem solving, compared to example-problem pairs](../claims/fading-worked-steps-facilitates-example-to-problem-transition.md) [+W]
+- [Fading out worked solution steps is reported to ease the move from worked examples to problem solving better than example-problem pairs, but a later experiment detected no advantage on transfer](../claims/fading-worked-steps-facilitates-example-to-problem-transition.md) [+W]
 
 ## Related Strategies
 

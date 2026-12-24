@@ -9,6 +9,7 @@ generated:
   at: 2026-10-02
 evidence_strength: moderate
 newest_evidence: 2025
+source_checked: 2026-12-24
 sources:
   - id: üstündağ-algın-2025
     resource: "https://doi.org/10.61871/mj.v49n4-2"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
-> **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2025 · checked against its sources 2026-12-24 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` In a non-randomised study with no pre-test, after a 16-week intervention, experimental group students who received explicit instruction of questioning, visualization, making connections, and summarizing scored significantly higher on a reading comprehension post-test than control group students who followed the regular syllabus. [→ Üstündağ-Algın 2025](#ustundag-algn-2025)
@@ -37,7 +38,7 @@ sources:
 
 `q2 · i?` · `causal · r1`
 
-Quasi-experimental post-test control group study with 25 experimental and 25 control students (Turkish L1, CEFR A2+), 16 weekly class hours. Mann-Whitney U test showed "a significant difference in reading comprehension" favoring the experimental group, with mean ranks of 38.00 versus 13.00. No effect size was reported.
+Quasi-experimental post-test control group study with 25 experimental and 25 control students (Turkish L1, CEFR A2+), taught for one class hour a week over 16 weeks (16 hours in total). Mann-Whitney U test showed "a significant difference in reading comprehension" favoring the experimental group, with mean ranks of 38.00 versus 13.00. No effect size was reported.
 
 > "a significant difference in reading comprehension was found between the students who participated in the explicit instruction of reading comprehension strategies and those who did not at the end of a 16-week experimental study (U=625.00 p<.05)"
 

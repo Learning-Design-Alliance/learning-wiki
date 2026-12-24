@@ -66,3 +66,4 @@ Survey ANOVA results for RQ3 (n = 72 non-user subgroup): significant reasons inc
 - [Distrust in AI was negatively correlated with system usage, while comfort and perceived homework helpfulness were positively correlated with engagement](distrust-comfort-correlate-ai-usage.md) — related
 - [User experience is a major intervening condition: positive experiences increase GenAI usage while poor experiences decrease it](user-experience-intervening-condition-genai-usage.md) — related
 - [Chatbot assistance used in addition to the instructor is associated with moderate increases in student achievement, rather than replacing the instructor's methods](chatbot-assistance-additive-to-instructor.md) — related
+- [Trust in chatbot responses, perceived academic fairness, and perceived impact on cognitive processes showed no statistically significant pre-post change](no-significant-change-trust-fairness-cognitive.md) — related

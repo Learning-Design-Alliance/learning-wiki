@@ -9,6 +9,7 @@ generated:
   at: 2026-11-07
 evidence_strength: weak
 newest_evidence: 2025
+source_checked: 2026-12-24
 sources:
   - id: skrisovska-t-2025
     resource: "https://doi.org/10.1371/journal.pone.0317128"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · associational `r1` · `q1`
-> **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2025 · checked against its sources 2026-12-24 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q1 i?` Participants and tutors surveyed most frequently reported observing knowledge-based mistakes and lapses under Reason's taxonomy and communication breakdown and poor team performance under Round's taxonomy during simulation sessions. [→ Skrisovska T 2025](#skrisovska-t-2025)
@@ -37,7 +38,7 @@ Skrisovska T, Schwarz D, Kosinova M, Stourac P. (2025). Exploring medical error 
 
 `q1 · i?` · `associational · r1`
 
-Survey of 124 postgraduate simulation course participants and 13 tutors at Masaryk University's SIMU centre; relative frequencies of observed errors are shown in a stacked bar chart (Fig 5), where "knowledge-based mistakes and lapses were the most common errors observed". No effect size is printed.
+Survey of 124 postgraduate simulation course participants and 13 tutors at Masaryk University's SIMU centre; relative frequencies of observed errors are shown in a stacked bar chart (Fig 5), where "knowledge-based mistakes and lapses were the most common errors observed". No effect size is printed for these frequencies; the correlations the article prints (Kendall's tau) are between error types in the two taxonomies.
 
 > "Fig 5 shows that according to Reason's taxonomy, knowledge-based mistakes and lapses were the most common errors observed. Under Round's taxonomy, frequent instances of communication breakdown and poor team performance have been reported."
 

@@ -9,6 +9,7 @@ generated:
   at: 2026-12-12
 evidence_strength: mixed
 newest_evidence: 2003
+source_checked: 2026-12-24
 sources:
   - id: nokes-and-vanlehn-2003
     resource: "https://www.learnlab.org"
@@ -32,7 +33,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r1`–`r2` · `q3` · `i2`–`i3`
-> **Currency** · newest study 2003 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2003 · checked against its sources 2026-12-24 (automated, 2 of 2 entries) · not reviewed by a person
 > **Design limits** · Nokes and VanLehn 2003: the intervention came bundled with another change (read from the study by two models, 2026-12-12)
 
 ## Subclaims

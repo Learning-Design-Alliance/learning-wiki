@@ -49,4 +49,4 @@ Authors' interpretation of their quasi-experiment findings, presented in the Res
 - [Facilitating feedback did not significantly change the quantity of discussion postings](feedback-no-significant-difference-posting-quantity.md) — related
 - [Students communicate more frequently but with lower-quality content in the synchronous chat room than in the asynchronous discussion forum](synchronous-vs-asynchronous-communication-quality.md) — related
 - [In one online unit, participation in an assessed student-led small-group discussion was generally sustained across the semester, and its interaction maps were denser than that of a teacher-led whole-class board](student-led-discussion-task-sustains-online-participation.md) — related
-- [Higher numbers of interactions are associated with higher posttest scores in asynchronous online small group work](interaction-quantity-correlates-posttest-online-groups.md) — reports the opposite
+- [In asynchronous online courses, students who interacted more often had higher posttest scores or grades, though not in every case](interaction-quantity-correlates-posttest-online-groups.md) — reports the opposite

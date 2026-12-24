@@ -9,6 +9,7 @@ generated:
   at: 2026-10-31
 evidence_strength: moderate
 newest_evidence: 2022
+source_checked: 2026-12-24
 recheck_by: 2025
 sources:
   - id: chawla-shreya-2022
@@ -33,7 +34,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · review `r3` · `q2`–`q3`
-> **Currency** · newest study 2022 · not yet checked against its sources · not reviewed by a person · **overdue for a recheck since 2025**: tool and model accuracy changes quickly
+> **Currency** · newest study 2022 · checked against its sources 2026-12-24 (automated, 2 of 2 entries) · not reviewed by a person · **overdue for a recheck since 2025**: tool and model accuracy changes quickly
 
 ## Subclaims
 `q3 i?` The review concludes that participants in all six VR studies reported low haptic fidelity despite favourable visual realism ratings, although its own results table shows good haptic ratings for drilling bone in one phantom-based system. [→ Chawla Shreya 2022](#chawla-shreya-2022)
@@ -89,6 +90,6 @@ Problems in the article itself, found on checking this page against it: The revi
 - [Novices and experts rate the simulator's anatomical realism highly (means 4.4–5.39 on a 6-point scale), except the haptic realism of the pinna](vr-otoscopy-simulator-face-validity-ratings.md) — related
 - [Experts rated the low-cost BG-PDT simulator highly for fidelity and endorsed simulation-based training in ICU residency curricula](bg-pdt-simulator-high-expert-satisfaction-fidelity.md) — related
 - [Physicians rated the simulator helpful for anatomical understanding (75%) and epiduroscopy training (85%), but realism was acceptable to only 40%](epidurosim-survey-helpful-but-moderate-realism.md) — a narrower finding that bears on this claim
-- [Surgeons rated a VR hip arthroscopy simulator as acceptably realistic in every respect assessed except the feel of soft tissue](vr-hip-arthroscopy-simulator-face-validity-realism.md) — a narrower finding that bears on this claim
+- [Most surgeons rated a VR hip arthroscopy simulator as acceptably realistic in every respect assessed except the feel of soft tissue](vr-hip-arthroscopy-simulator-face-validity-realism.md) — a narrower finding that bears on this claim
 - [Experts identify lack of haptic feedback, limited pneumatic otoscopy, and few rare pathologies as the simulator's primary drawbacks](ototrain-qualitative-drawbacks.md) — related
 - [Virtual robotic-surgery simulators rate well for realism and usefulness as training tools, but varied training methodologies limit construct-validity assessment](simulator-face-content-validity-good-construct-limited.md) — related

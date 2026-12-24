@@ -43,7 +43,7 @@ Descriptive survey results comparing K-12 and higher education rankings of resea
 
 
 ## Related Claims
-- [Manual adaptation is judged slightly superior to automatic adaptation in training manual control because two of the three conditions with significant transfer were manual, but the two were not compared directly](manual-adaptation-slightly-superior-automatic-adaptive-training.md) — related
+- [Manual adaptation is judged slightly superior to automatic adaptation in training manual control because two of the three conditions with significant transfer were manual, but no significance test of one against the other was reported](manual-adaptation-slightly-superior-automatic-adaptive-training.md) — related
 - [Adapting difficulty by gain-effective time constant product gave significant transfer under both manual and automatic adjustment, while adapting forcing function amplitude did so only under manual adjustment](gain-time-constant-product-superior-forcing-function-amplitude.md) — related
 - [Parents who attended APTT, took the spring survey, or spoke multiple languages at home tended to agree more strongly that they felt a strong connection to their child's preschool](aptt-spring-multilingual-parents-felt-more-connected.md) — related
 - [District teams reported that meeting the same peers across many convenings built trust and made it easier to give and receive critiques of one another's plans](repeated-convenings-trust-enables-critique.md) — related

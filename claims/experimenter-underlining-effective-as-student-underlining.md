@@ -8,6 +8,7 @@ generated:
 id: experimenter-underlining-effective-as-student-underlining
 evidence_strength: moderate
 newest_evidence: 1985
+source_checked: 2026-12-24
 sources:
   - id: nist-1985
     resource: "https://eric.ed.gov/?id=ED265520"
@@ -33,7 +34,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 2 studies · 2 causal `r1` · `q2`–`q3`
-> **Currency** · newest study 1985 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 1985 · checked against its sources 2026-12-24 (automated, 2 of 2 entries) · not reviewed by a person
 > **Evidence quality** · No study behind this claim is a peer-reviewed article with a DOI: it rests on an ERIC document (a report, conference paper or thesis). It is kept because 13 design pages cite it; treat it as a lead to check, not an established finding.
 <!-- deprecated title (2026-10-05, overstated its evidence): Experimenter-generated underlining is as effective as student-generated underlining for test performance -->
 
@@ -72,7 +73,7 @@ Four high school reading classes (88 students in grades 10 to 12) read a 1043 wo
 
 **Generation is not the active ingredient.** A common intuition holds that [annotating](../principles/annotating.md) text oneself is a generative activity that deepens processing relative to passively reviewing someone else's marks. This finding is in tension with that intuition for underlining specifically, though a single non-significant difference in groups of 12 to 14 cannot show that generating the underlining adds nothing. This aligns with the broader literature on text marking, where underlining is among the weaker learning strategies and its value depends heavily on the quality of selection.
 
-**Selection quality is the moderator.** The study also manipulated the relevance of underlined content, and scores shifted toward whichever material the experimenter emphasized (see [Test scores follow whether relevant or irrelevant text is underlined, though in one of two experiments irrelevant underlining hurt only when students did it themselves](relevancy-of-emphasis-directs-attention.md)). If relevance matters in this way, poorly chosen marks — whether made by students or experimenters — can be useless or harmful, while well-chosen marks help regardless of who makes them. Novices often select poorly when marking on their own, which may explain why self-generated underlining frequently fails to beat provided marks.
+**Selection quality is the moderator.** The study also manipulated the relevance of underlined content, and scores shifted toward whichever material the experimenter emphasized (see [Test scores follow whether relevant or irrelevant text is underlined, though in one of the two studies recorded here irrelevant underlining hurt only when students did it themselves](relevancy-of-emphasis-directs-attention.md)). If relevance matters in this way, poorly chosen marks — whether made by students or experimenters — can be useless or harmful, while well-chosen marks help regardless of who makes them. Novices often select poorly when marking on their own, which may explain why self-generated underlining frequently fails to beat provided marks.
 
 **Scope limits.** The claim concerns underlining specifically and immediate test performance; it does not establish that all forms of [annotating](../principles/annotating.md) are equivalent to provided marks. Richer annotation (marginal notes, elaborative comments, self-questioning) involves different cognitive processes than drawing lines and may show genuine generation benefits. Single-study support in one text domain also warrants replication before strong design prescriptions are drawn.
 
@@ -80,7 +81,7 @@ The two studies agree in part. Nist and Hogrebe tested college students the next
 
 ## Related Claims
 
-- [Test scores follow whether relevant or irrelevant text is underlined, though in one of two experiments irrelevant underlining hurt only when students did it themselves](relevancy-of-emphasis-directs-attention.md) — the general claim this finding bears on, with the studies behind it
+- [Test scores follow whether relevant or irrelevant text is underlined, though in one of the two studies recorded here irrelevant underlining hurt only when students did it themselves](relevancy-of-emphasis-directs-attention.md) — the general claim this finding bears on, with the studies behind it
 
 - [Annotating improves learning outcomes.](annotating-improves-learning.md) — broader annotation evidence; underlining is the weakest form
 - [Coherence principle: irrelevant material hurts learning.](coherence-principle-irrelevant-material-hurts-learning.md) — poorly selected marks act as irrelevant material that diverts attention

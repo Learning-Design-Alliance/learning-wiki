@@ -51,6 +51,7 @@ The article recommends that universities give prospective teachers opportunities
 ## Related Strategies
 
 - [Map the progression of Intelligent-TPACK dimensions onto SQD-model pillars with curated AI tools, and embed self-efficacy sources in teacher training](map-itpack-onto-sqd-pillars.md)
+- [Instructor modeling of technology use plus real-classroom TPCK practice for prospective teachers](model-tpck-use-and-real-classroom-practice.md)
 
 ## Examples
 -

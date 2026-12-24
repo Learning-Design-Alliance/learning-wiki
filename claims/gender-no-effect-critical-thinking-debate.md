@@ -55,3 +55,4 @@ The two-way ANOVA on CCTST gain scores showed no significant main effect of gend
 - [No significant interaction between learning model and gender on critical thinking skills](no-model-gender-interaction-critical-thinking.md) — related
 - [Gender differences do not affect students' critical thinking abilities in controversial religious issues learning](gender-no-effect-critical-thinking-controversial-issues.md) — related
 - [No significant gender differences in either critical reading self-efficacy or reading culture among secondary students](no-gender-differences-crse-reading-culture.md) — related
+- [Changes in critical thinking scores over an integrated curriculum did not differ significantly between male and female medical students](ct-gains-no-gender-difference.md) — related

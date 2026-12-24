@@ -9,6 +9,7 @@ generated:
   at: 2026-11-10
 evidence_strength: moderate
 newest_evidence: 2011
+source_checked: 2026-12-24
 sources:
   - id: lai-nai-ming-2011
     resource: "https://doi.org/10.1186/1472-6920-11-25"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · associational `r1` · `q1`
-> **Currency** · newest study 2011 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2011 · checked against its sources 2026-12-24 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q1 i?` In the searching domain, the correlation between self-rated competence and adapted Fresno test performance was r = 0.13 (p = 0.4), not statistically significant. [→ Lai Nai Ming 2011](#lai-nai-ming-2011)

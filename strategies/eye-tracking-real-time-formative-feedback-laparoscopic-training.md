@@ -59,6 +59,7 @@ The authors recommend integrating CV-DL-extracted AOI-dependent and motion metri
 - [Use k-mer gaze patterns to assess a trainee's current stage of expertise during skill training](gaze-pattern-expertise-stage-assessment.md)
 - [Targeted visual training tailored to skill level to reduce redundant preparatory fixations and strengthen cue recognition](skill-level-targeted-visual-training-strategy.md)
 - [Use experienced nurses' gaze patterns to design training for novices](use-expert-gaze-patterns-to-train-novice-nurses.md)
+- [Design eye-tracking-informed didactic materials: adaptive textbooks, effective visual cues, and attention-tracking online environments](eye-tracking-informed-didactic-material-design.md)
 
 ## Examples
 -

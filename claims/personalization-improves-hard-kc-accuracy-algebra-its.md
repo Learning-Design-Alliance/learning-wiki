@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Personalization to student interests improved accuracy on hard knowledge components involving algebraic expression-writing within the tutoring unit
-description: Personalization to student interests improved accuracy on hard knowledge components involving algebraic expression-writing within the tutoring unit
+title: "In one randomised experiment in an algebra tutoring program, personalizing problems to students' interests improved accuracy on the unit's hard skill, writing algebraic expressions; in arithmetic studies personalizing helped only on two-step problems or made no reliable difference"
+description: "In one randomised experiment in an algebra tutoring program, personalizing problems to students' interests improved accuracy on the unit's hard skill, writing algebraic expressions; in arithmetic studies personalizing helped only on two-step problems or made no reliable difference"
 id: personalization-improves-hard-kc-accuracy-algebra-its
 status: review
 generated:
@@ -38,11 +38,11 @@ sources:
     rigour: 2
 ---
 
-# Personalization to student interests improved accuracy on hard knowledge components involving algebraic expression-writing within the tutoring unit
+# In one randomised experiment in an algebra tutoring program, personalizing problems to students' interests improved accuracy on the unit's hard skill, writing algebraic expressions; in arithmetic studies personalizing helped only on two-step problems or made no reliable difference
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 3 studies · 3 causal `r2` · `q3`
-> **Currency** · newest study 2013 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2013 · 2 of 3 entries checked against their sources (automated) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` Students receiving interest-personalized problems performed significantly better than controls on hard KCs involving writing symbolic expressions in Unit 6 (odds = 1.53, p < .001). [→ Walkington 2013](#walkington-2013)
@@ -67,7 +67,7 @@ Lopez, C. L. (1990). Personalizing math word problems. In *Proceedings of Select
 
 `q3 · randomised experiment (conference paper)` · `i? · no effect size reported` · `n=123 seventh-graders` · `causal · r2`
 
-123 Hispanic seventh-graders in Arizona were randomly assigned to word-problem lessons on division. The problems used each pupil's own interests, the most common interests of the group, or standard textbook contexts. On a test of ordinary, non-personalised problems, both personalised groups did better on the harder two-step problems (3.23 and 3.44 against 2.06, p < .021). There was no reliable difference on one-step problems.
+123 Hispanic seventh-graders in Arizona were randomly assigned to word-problem lessons on division. The problems used each pupil's own interests, the most common interests of the group, or standard textbook contexts. On a test of ordinary, non-personalised problems, both personalised groups did better on the harder two-step problems (3.23 and 3.44 against 2.06, each p < .05; difference among the three groups on two-step problems p < .021). There was no reliable difference on one-step problems. The lesson covered arithmetic word problems, not algebra.
 
 > "treatment effect occurred for two-stop problems, g(2, 117) = 4.01, g < .021, but not for .one-step problems."
 

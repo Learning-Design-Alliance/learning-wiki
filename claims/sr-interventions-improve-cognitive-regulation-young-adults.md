@@ -9,6 +9,7 @@ generated:
   at: 2026-12-24
 evidence_strength: moderate
 newest_evidence: 2024
+source_checked: 2026-12-24
 sources:
   - id: murray-2017
     resource: "https://www.acf.hhs.gov/opre/resource/self-regulation-and-toxic-stress-implications-for-programs-and-practice"
@@ -42,7 +43,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 3 studies · 2 quant-synthesis `r2`–`r3`, 1 review `r2` · `q2`–`q3` · `i1`–`i2`
-> **Currency** · newest study 2024 · 1 of 3 entries checked against their sources (automated) · not reviewed by a person
+> **Currency** · newest study 2024 · checked against its sources 2026-12-24 (automated, 3 of 3 entries) · not reviewed by a person
 > **Evidence quality** · The claim was first written from a source with no registered publication record (a web page, book or unpublished report). Studies with a DOI have since been added beside it; read what each one tested before relying on the claim.
 
 ## Subclaims
@@ -68,7 +69,7 @@ Pandey, A., Hale, D., Das, S., Goddings, A.-L., Blakemore, S.-J., & Viner, R. M.
 
 `q3 · systematic review and meta-analysis of randomised trials` · `i2 · medium effect on self-regulation tasks, d = 0.42` · `n=49 randomised trials, 23 098 participants` · `quant-synthesis · r3`
 
-This systematic review found 49 randomised trials of universal programmes to improve self-regulation in people aged 2 to 17 years. In the 19 studies that used performance tasks, programmes improved self-regulation (d = 0.42, 95% CI 0.32 to 0.53). Health and social outcomes were counted rather than pooled: three studies found fewer conduct problems and 4 of 5 found less substance use. The median age was 6.0 years, only 201 participants (0.87%) were in high school, and there were no young adults, so it says little about the age group in this claim. The original is a narrative summary of an earlier review; some trials are probably in both. The lists were not compared.
+This systematic review found 49 randomised trials of universal programmes to improve self-regulation in people aged 2 to 17 years. In the 19 studies that used performance tasks, programmes improved self-regulation (d = 0.42, 95% CI 0.32 to 0.53), a gain the authors describe as small. Health and social outcomes were counted rather than pooled: three studies found fewer conduct problems and 4 of 5 found less substance use. The median age was 6.0 years, only 201 participants (0.87%) were in high school, and there were no young adults, so it says little about the age group in this claim. It is a separate review from the practice brief by Murray and Rosanbalm, and the two may share some trials.
 
 > "We found that the overall effect was statistically significant and favored the intervention (pooled effect size d = 0.42; 95% CI, 0.32-0.53)."
 

@@ -45,13 +45,12 @@ Self-reported fixed mindset measured at the end of the second session in the nat
 ## Studies bearing on this claim
 
 <!-- synthesis:start -->
-*Can a brief intervention, a programme or a teacher change a learner's mindset?* This table gathers the studies behind this claim and the 3 narrower claims that bear on it: **4 distinct studies** (2 causal, 1 review, 1 associational), `q2`–`q4`, 1 of 4 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+*Can a brief intervention, a programme or a teacher change a learner's mindset?* This table gathers the studies behind this claim and the 2 narrower claims that bear on it: **3 distinct studies** (2 causal, 1 associational), `q2`–`q4`, 1 of 3 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
 
 | Study | Design | Effect as recorded | Bears on this claim through |
 |---|---|---|---|
 | [Yeager 2019](https://doi.org/10.1038/s41586-019-1466-y) | q4 · causal · r3 | i1 | this claim |
 | Gregory Chojnacki 2023 | q2 · causal · r? | i? | [Evidence of changes in growth mindset or math confidence after the summer programs was min](summer-math-programs-minimal-mindset-confidence-change.md) (counts against) |
-| Allensworth 2018 | q2 · review · r? | i? | The same student can hold different mindsets in different classrooms, and grades rise or f (supports) |
 | David Blazar 2015 | q3 · associational · r? | i? | [Teachers who are effective at improving academic behaviors and mindsets are often not the ](teacher-effectiveness-noncognitive-uncorrelated-test-scores.md) (qualifies) |
 <!-- synthesis:end -->
 
@@ -78,3 +77,5 @@ Self-reported fixed mindset measured at the end of the second session in the nat
 - [The growth mindset intervention reduced academic amotivation at 3 weeks post-test, but the reduction disappeared by the end of the semester](mindset-intervention-reduced-amotivation-short-term.md) — related
 - [A growth mindset reading–writing intervention significantly enhances growth mindset beliefs in primary school children aged 10–12.](growth-mindset-reading-writing-raises-mindset-beliefs-primary.md) — related
 - [The intervention changed students' self-reported mindsets on average (d = .37) but this manipulation-check effect was not moderated by teachers' mindsets](manipulation-check-not-moderated-by-teacher-mindset.md) — related
+- [Beliefs-only condition produced higher self-reported growth mindset and lower fixed mindset than all other conditions, and higher responsibility for motivation than the approaches-only and control conditions](beliefs-only-condition-improves-motivation-beliefs.md) — related
+- [A brief online intervention differentially shifts pre-service teachers' motivation beliefs across four experimental conditions](online-beliefs-intervention-omnibus-belief-effect.md) — related

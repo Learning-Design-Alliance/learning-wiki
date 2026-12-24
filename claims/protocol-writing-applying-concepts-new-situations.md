@@ -50,3 +50,4 @@ Likert survey of 188 students; the application item averaged 4.8±0.5 with 100.0
 - [Research protocol writing in small groups enhanced medical students' critical thinking skills, as perceived by most participants](protocol-writing-enhanced-critical-thinking-perceptions.md) — related
 - [Collaborative research protocol writing enhanced medical students' team working skills, as perceived by participants](protocol-writing-enhanced-teamwork-perceptions.md) — related
 - Transferring knowledge to unfamiliar situations was the hardest aspect for students, with the highest proportion of neutral responses (30%) on the knowledge-application item. — related
+- [Building cities in SimCity gave university urban geography students an opportunity to apply course theories, but the review citing the study reports no measure of transfer](simcity-urban-geography-transfer.md) — related

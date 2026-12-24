@@ -41,7 +41,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 2 studies (3 entries) · 2 associational `r2` · `q2` · n=71 university students, 1,290 prompts in 635 sessions
-> **Currency** · newest study 2026 · 2 of 3 entries checked against their sources (automated) · not reviewed by a person
+> **Currency** · newest study 2026 · 1 of 3 entries checked against their sources (automated) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Help-seeking shifted away from conceptual and procedural assistance toward answer- and verification-seeking as the interaction progressed (population slope = -.40, p < .001). [→ Abdelghani 2026](#abdelghani-2026)

@@ -19,23 +19,25 @@ sources:
 # Vocabulary Levels Test (Schmitt, Schmitt & Clapham, 2001)
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · no claims cited
+> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
 
 ## Description
 A frequency-level receptive vocabulary assessment developed by Norbert Schmitt, Diane Schmitt, and Clapham that measures knowledge of words from 2000-, 3000-, 5000-, and 10000-word frequency bands plus academic vocabulary.
 
 ## Components
 <!-- A programme's own frameworks, tools, indicators and instruments, as its sources describe them -->
+- **Laufer & Nation vocabulary levels test (0-2000 word range) as productive vocabulary measure**: The study's data collection instrument was built on the standardized vocabulary levels tests of Laufer & Nation (1999), which "measure the extent to which learners of English master (the most) frequently used English words". Randomly chosen words from the 0-2000 most frequent word families were tested, a range the article says pupils should master at lower-secondary level. Tests were administered individually at the beginning and end of the school year without dictionary support, and the two administrations correlated (r=.56). (Barbora Reynaert (2019))
 
 ### Claims
+- [CLIL pupils gained more productive English vocabulary over a year than non-CLIL pupils at another school, a difference found only for pupils already in their second CLIL year](../claims/clil-higher-productive-vocabulary-gain-than-control.md) [+M]
 
 ## Related Products and Programmes
 -
 
 ## Key Sources
 - Ataş, U. (2018). The Role of Receptive Vocabulary Knowledge in Advanced EFL Listening Comprehension. TESL-EJ, 21(4). https://eric.ed.gov/?id=EJ1172563
-
 <!-- merged 2026-10-10 from elements/vocabulary-levels-test-schmitt-2001 ("Vocabulary Levels Test (Schmitt, Schmitt & Clapham, 2001)"), misfiled as a element and a duplicate of this page: its body as it stood. Its bullets this page lacked were added above.
+- Barbora Reynaert. (2019). CLIL and Productive Vocabulary Acquisition in the Czech Context. Advances in Language and Literary Studies, 10(4). http://dx.doi.org/10.7575/aiac.alls.v.10n.4p.153
 
 # Vocabulary Levels Test (Schmitt, Schmitt & Clapham, 2001)
 

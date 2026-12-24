@@ -9,6 +9,7 @@ generated:
   at: 2026-11-02
 evidence_strength: moderate
 newest_evidence: 2016
+source_checked: 2026-12-24
 sources:
   - id: rewadee-chantoem-saowalak-rattanavich-2016
     resource: "http://dx.doi.org/10.5539/elt.v9n1p65"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
-> **Currency** · newest study 2016 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2016 · checked against its sources 2026-12-24 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Self-reported attitudes toward English learning differed significantly between the experimental and control groups (t2 = 2.45, p-value = .019). [→ Rewadee Chantoem & Saowalak Rattanavich 2016](#rewadee-chantoem-saowalak-rattanavich-2016)

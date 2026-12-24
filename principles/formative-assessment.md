@@ -44,7 +44,7 @@ sources:
 # Formative Assessment
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 91 claims (61 for, 30 mixed) · 99 studies (45 causal, 15 quant-synthesis, 15 review, 8 design, 7 associational, 7 theoretical, 2 qualitative), `q1`–`q4` · 28 of 99 report an effect size · 72 claims rest on one study
+> **Evidence** · 92 claims (62 for, 30 mixed) · 100 studies (46 causal, 15 quant-synthesis, 15 review, 8 design, 7 associational, 7 theoretical, 2 qualitative), `q1`–`q4` · 30 of 100 report an effect size · 73 claims rest on one study
 
 ## Description
 
@@ -177,6 +177,7 @@ Claims this page cited before it was rewritten as a conditional model. They are 
 - [An anonymous, unchanging one-minute paper shows a sizeable decline in completion over the first few consecutive lectures](../claims/anonymous-omp-response-rates-decline-with-overuse.md) [~W] — attached 2026-12-13 from David R. Stead (2005), which proposed "The one-minute paper should be kept anonymous and ungraded because anonymity encourages open responses and grading reduces learning value".
 - [A cluster randomized trial in Hong Kong found that after 6 hours of teacher training, a formative-assessment-based intervention improved children's locomotor skills and overall fundamental movement skill proficiency relative to controls](../claims/formative-assessment-teacher-training-improves-fms.md) [+W] — attached 2026-12-23 from Tu Y et al. (2026), which proposed "Complement physical fitness testing with formative motor competence assessment that identifies learning needs and records progress rather than ranking children"; tests this page's relationship.
 - [First-year dental students who mastered all the incentivized weekly formative quizzes (Responders) scored higher on raw summative examinations than those who did not, across all three evaluation periods](../claims/responders-higher-raw-summative-scores.md) [+W] — attached 2026-12-23 from Beyer-Soto A et al. (2026), which proposed "Scale coordinated formative assessment in large courses by leveraging existing institutional infrastructure rather than new tools"; tests this page's relationship.
+- [A fifth-grade class taught social studies with formative assessment for 28 weeks scored higher on the achievement post-test than a comparison class](../claims/formative-assessment-increased-achievement-fifth-grade-social-studies.md) [+M] — attached 2026-12-24 from Ozan et al. (2018), which proposed "Formative assessment lesson pattern: shared goals, structured dialogue, comment-based feedback, and self/peer assessment woven into existing lessons"; tests this page's relationship.
 
 ## Source verification and open tests
 

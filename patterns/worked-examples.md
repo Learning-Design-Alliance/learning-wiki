@@ -14,7 +14,7 @@ grain_size: lesson
 # Worked Examples
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 45 claims (19 for, 23 mixed, 3 against) · 45 studies (28 causal, 6 review, 4 design, 4 theoretical, 3 quant-synthesis), `q1`–`q3` · 9 of 45 report an effect size · 33 claims rest on one study
+> **Evidence** · 46 claims (20 for, 23 mixed, 3 against) · 46 studies (29 causal, 6 review, 4 design, 4 theoretical, 3 quant-synthesis), `q1`–`q3` · 11 of 46 report an effect size · 34 claims rest on one study
 
 ## Description and scope
 
@@ -77,7 +77,7 @@ Ask for three facts when the brief omits them: **what a learner does on a first 
 
 - *Do novices learn more from studying worked examples than from solving the same problems unaided?* [Example-based sequences outperform problem-only practice for novices, and fading support is argued to aid transfer](../claims/worked-examples-with-practice-improve-transfer.md) [+M]
 - *For whom: how does the benefit change with prior knowledge?* [Worked-example guidance becomes less effective as learner expertise increases.](../claims/worked-examples-less-effective-with-expertise.md) [~M]
-- *How should learners move from studying examples to solving problems alone?* [Successively fading out worked solution steps is effective for facilitating the transition from learning from worked examples to problem solving, compared to example-problem pairs](../claims/fading-worked-steps-facilitates-example-to-problem-transition.md) [+M]
+- *How should learners move from studying examples to solving problems alone?* [Fading out worked solution steps is reported to ease the move from worked examples to problem solving better than example-problem pairs, but a later experiment detected no advantage on transfer](../claims/fading-worked-steps-facilitates-example-to-problem-transition.md) [+M]
 
 ## Phases and elements
 <!-- One line per phase: the element it uses. learning-design-spec resolves an element to the packs and components that realise it. Written by sequence_designs.py --patterns where two models agreed on the element; each phase is quoted from this page's sequence. -->
@@ -105,6 +105,7 @@ Claims this page cited before it was rewritten as a conditional model. They are 
 - [Integrated worked examples elicited more correct inferences and more solution-linked rereads than split-source examples](../claims/integrated-examples-inference-making-rereads.md) [+W] — attached 2026-11-23 from Wangari Mwangi et al. (1998), which proposed "Integrate solution steps into the relevant sections of word-problem story text rather than presenting them as a separate source".
 - [On far transfer probability problems, learners who generate both solutions and explanations and learners who receive both outperform learners who generate one and receive the other](../claims/matched-source-solutions-explanations-better-far-transfer-probability.md) [+W] — attached 2026-12-23 from Lovett (1992), which proposed "Keep the source of solutions and explanations together in practice"; tests this page's relationship.
 - [Solving practice problems or studying worked examples, with explanations given or self-generated, makes no significant difference to near transfer in introductory probability](../claims/practice-format-no-difference-near-transfer-probability.md) [~W] — attached 2026-12-23 from Lovett (1992), which proposed "Keep the source of solutions and explanations together in practice"; tests this page's relationship.
+- [Novice engineering students learning with example-based learning achieved significantly higher gain scores than those learning with problem-based learning](../claims/ebl-outperformed-pbl-gain-score-novice-engineering.md) [+W] — attached 2026-12-24 from Lai Chee Sern et al. (2015), which proposed "Example-based learning conducted in three basic steps from domain knowledge to worked-out problems"; tests this page's relationship.
 
 ## Illustrative design instance and observation record
 

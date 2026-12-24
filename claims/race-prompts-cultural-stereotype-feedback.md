@@ -49,7 +49,7 @@ Qualitative and lexical analysis (Table 4, words with |z| > 1.96 shared across m
 
 - [AI systems are non-neutral socio-technical artifacts embedding cultural assumptions and power relations](ai-non-neutral-embeds-power-relations.md) — the general claim this finding bears on, with the studies behind it
 
-- [Teacher expectation bias predicted Dutch secondary students' performance up to five years later, after controls for prior achievement, IQ and motivation, in one large correlational cohort study](teacher-expectation-effects-on-achievement.md) — the general claim this finding bears on, with the studies behind it
+- [Teacher expectation bias predicted students' later performance in three correlational studies, for up to five years in a Dutch secondary cohort, though not in reading in a United States cohort](teacher-expectation-effects-on-achievement.md) — the general claim this finding bears on, with the studies behind it
 - [Feedback prompted with ELL status narrows to surface-level grammar and mechanics corrections, assuming limited language competency rather than addressing argument and reasoning](ell-feedback-language-inadequacy-pedagogy.md) — related
 - [LLM feedback for students identified as Black, Hispanic, Asian, female, unmotivated or learning-disabled carries more praise and less constructive criticism than feedback for their counterparts](marked-students-praise-withholding-bias.md) — related
 - [Names alone elicit weaker, less consistent identity-marked feedback language than explicit attribute prompts](names-alone-elicit-weaker-marked-language.md) — related

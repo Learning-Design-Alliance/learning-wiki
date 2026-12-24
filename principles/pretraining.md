@@ -38,7 +38,7 @@ sources:
 # Pre-training Principle
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 20 claims (9 for, 10 mixed, 1 against) · 46 studies (23 causal, 11 review, 9 quant-synthesis, 2 theoretical, 1 associational), `q1`–`q4` · 14 of 46 report an effect size · 7 claims rest on one study
+> **Evidence** · 20 claims (9 for, 10 mixed, 1 against) · 46 studies (23 causal, 11 review, 9 quant-synthesis, 2 theoretical, 1 associational), `q1`–`q4` · 16 of 46 report an effect size · 7 claims rest on one study
 
 ## Conditional relationship
 
@@ -71,7 +71,7 @@ Three facts change the decision most. Ask for them when the brief omits them: **
 
 | If the brief says… | Then change… | Basis |
 |---|---|---|
-| Learners are `novice` on a system with many unfamiliar parts or terms (equipment, anatomy, a mechanism, a geological process) | Give the primer: name, location and behaviour of each component, before the main lesson | [Pretraining principle: pre-lessons on names, locations, and characteristics of key components improve transfer](../claims/pretraining-principle-mayer-2008.md) [+M] (5 of 5 experiments, median d = 0.85) |
+| Learners are `novice` on a system with many unfamiliar parts or terms (equipment, anatomy, a mechanism, a geological process) | Give the primer: name, location and behaviour of each component, before the main lesson | [Pretraining principle: in a review of five experiments, pre-lessons on names, locations, and characteristics of key components improved transfer](../claims/pretraining-principle-mayer-2008.md) [+M] (5 of 5 experiments, median d = 0.85) |
 | Learners already know the parts (advanced learners, a refresher, practitioners) | Skip the primer, or replace it with a 1-minute naming check and teach only the parts they miss | [Isolated-elements benefit disappears for experienced learners](../claims/expertise-reversal-isolated-elements-and-imagination-review.md) [~M]; [Multimedia principles benefit novices more](../claims/expertise-reversal-effect.md) [~M]; qualified by [prior knowledge did not moderate the principles as a group](../claims/design-principle-effects-moderated-by-pacing-and-complexity.md) [~M] |
 | A mixed class: some know the parts, some do not | Make the primer short and skippable (a labelled picture learners can consult), rather than a fixed segment for all | untested proposal |
 | The main lesson is simple (few parts, little interaction between them) | The primer is unlikely to pay for its time; fold the few terms into the lesson | [Design principles mattered more for complex (g = 0.70) than simple (g = 0.20) media](../claims/design-principle-effects-moderated-by-pacing-and-complexity.md) [~M] (principles as a group, carried to pre-training) |
@@ -108,7 +108,7 @@ Record what the learner did, under stated conditions: whether they had a primer 
 
 ## Evidence and qualifications
 
-- [Pretraining principle: pre-lessons on names, locations, and characteristics of key components improve transfer](../claims/pretraining-principle-mayer-2008.md) [+M]: Mayer's (2008) review of his group's experiments; 5 of 5 experiments on brakes, pumps and geology, median d = 0.85 on transfer. All from one research programme with computer-based lessons; read the median as that programme's result, not as independent replications.
+- [Pretraining principle: in a review of five experiments, pre-lessons on names, locations, and characteristics of key components improved transfer](../claims/pretraining-principle-mayer-2008.md) [+M]: Mayer's (2008) review of his group's experiments; 5 of 5 experiments on brakes, pumps and geology, median d = 0.85 on transfer. All from one research programme with computer-based lessons; read the median as that programme's result, not as independent replications.
 - [Pretraining before the main lesson improved knowledge and real-world transfer in one VR experiment](../claims/pretraining-improves-transfer.md) [+M]: Delgado & Mayer (2024), n = 93, randomised, against no pretraining; no standardised effect size printed; errors inside VR did not differ. The same claim records Ceballos & Nutta's (2022) second-hand report of pretraining studies in dual-language instruction (r1). Neither compares the primer with the same content given during or after the lesson.
 - [Multimedia design principles improve learning by g = 0.38 on average across the 11 largest reviews, an effect the authors call moderate, with large differences between principles](../claims/multimedia-design-principles-improve-learning-overall.md) [+M]: the umbrella estimate across principles ([Noetel et al. 2022](https://doi.org/10.3102/00346543211052329)); the principle itself explained most of the variance, so the average does not forecast pre-training's own effect.
 - [Design principle effects are larger in system-paced and in complex media, and learner prior knowledge was not a significant moderator (p = 0.14)](../claims/design-principle-effects-moderated-by-pacing-and-complexity.md) [~M]: complex over simple, system-paced over learner-paced; prior knowledge not a significant moderator (p = 0.14), which does not establish that it makes no difference.

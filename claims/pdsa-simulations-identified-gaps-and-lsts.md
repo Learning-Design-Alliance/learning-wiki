@@ -1,7 +1,7 @@
 ---
 type: claim
-title: The PDSA ramp simulations identified knowledge gaps, performance deficiencies, and latent safety threats that were addressed in real time and through later cycles.
-description: The PDSA ramp simulations identified knowledge gaps, performance deficiencies, and latent safety threats that were addressed in real time and through later cycles.
+title: "The PDSA ramp simulations identified knowledge gaps, performance deficiencies and training needs, and the latent safety threats they identified were escalated to leadership for mitigation"
+description: "The PDSA ramp simulations identified knowledge gaps, performance deficiencies and training needs, and the latent safety threats they identified were escalated to leadership for mitigation"
 id: pdsa-simulations-identified-gaps-and-lsts
 status: review
 generated:
@@ -9,6 +9,7 @@ generated:
   at: 2026-11-07
 evidence_strength: weak
 newest_evidence: 2023
+source_checked: 2026-12-24
 sources:
   - id: meshel-alexander-md-2023
     resource: "https://doi.org/10.5811/westjem.2022.12.57735"
@@ -28,15 +29,15 @@ sources:
     rigour: 3
 ---
 
-# The PDSA ramp simulations identified knowledge gaps, performance deficiencies, and latent safety threats that were addressed in real time and through later cycles.
+# The PDSA ramp simulations identified knowledge gaps, performance deficiencies and training needs, and the latent safety threats they identified were escalated to leadership for mitigation
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · design `r3` · `q2`
-> **Currency** · newest study 2023 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2023 · checked against its sources 2026-12-24 (automated, 2 of 2 entries) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` The simulations identified knowledge gaps (such as protocols, role assignments, and escalation pathways), performance deficiencies, and areas of need for additional training. [→ Meshel Alexander MD 2023](#meshel-alexander-md-2023)
-`q2 i?` Identified latent safety threats were escalated to leadership for mitigation, and system stressors were addressed in real time and through future ramp cycles. [→ Meshel Alexander MD 2023 (2)](#meshel-alexander-md-2023-2)
+`q2 i?` Identified latent safety threats were escalated to leadership for mitigation, and the authors report that system stressors could be addressed in real time and through future ramp cycles. [→ Meshel Alexander MD 2023 (2)](#meshel-alexander-md-2023-2)
 
 ## Evidence
 

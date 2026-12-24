@@ -59,3 +59,4 @@ Trial that randomised 25 secondary schools in England (13 to Quest for a school 
 - [Struggling Year 7 readers given Butterfly Phonics scored higher on reading comprehension than controls (effect size 0.43), but the evaluators could not rule out chance](butterfly-phonics-reading-comprehension-effect-0-43.md) — related
 - [Paired Reading: no reliable difference in overall reading was detected for Year 7 tutees (-0.02) or Year 9 tutors (-0.06)](paired-reading-no-impact-overall-reading-ability.md) — related
 - [No reliable difference in reading comprehension was detected between Year 6 pupils given Tutoring with Alphie and pupils in normal classes, in a trial that lost over 70% of its pupils](tutoring-with-alphie-small-nonsignificant-reading-effect.md) — related
+- [Year 7 tutees showed no significant reading comprehension benefit and a small negative effect size (−0.07) relative to controls](tutees-no-significant-gain-negative-es.md) — related

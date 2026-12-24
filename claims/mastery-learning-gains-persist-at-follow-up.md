@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Mastery learning gains persist at follow-up examinations about eight weeks after instruction"
-description: "In the 11 studies with follow-up examinations, given on average about 8 weeks after instruction, the mean effect was 0.71 SD, against 0.60 at the end of instruction in the same studies; the increase is not significant."
+title: "In one meta-analysis, mastery learning gains persisted about eight weeks after instruction, while a review of group-based mastery teaching in schools found a median retention effect of essentially zero"
+description: "In one meta-analysis, mastery learning gains persisted about eight weeks after instruction, while a review of group-based mastery teaching in schools found a median retention effect of essentially zero"
 id: mastery-learning-gains-persist-at-follow-up
 status: review
 generated:
@@ -48,11 +48,11 @@ sources:
     rigour: 2
 ---
 
-# Mastery learning gains persist at follow-up examinations about eight weeks after instruction
+# In one meta-analysis, mastery learning gains persisted about eight weeks after instruction, while a review of group-based mastery teaching in schools found a median retention effect of essentially zero
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 4 studies · 2 causal `r2`, 2 quant-synthesis `r2` · `q3`–`q4` · `i2` medium
-> **Currency** · newest study 1996 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 1996 · 1 of 4 entries checked against their sources (automated) · not reviewed by a person
 
 Durability of the achievement effect of mastery learning programs (PSI and LFM), measured on follow-up examinations.
 

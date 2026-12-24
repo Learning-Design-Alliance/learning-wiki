@@ -9,6 +9,7 @@ generated:
   at: 2026-11-03
 evidence_strength: strong
 newest_evidence: 2017
+source_checked: 2026-12-24
 sources:
   - id: le-thi-2017
     resource: "http://dx.doi.org/10.18806/tesl.v34i3.1276"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2` · `i3` large
-> **Currency** · newest study 2017 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2017 · checked against its sources 2026-12-24 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i3` Students given explicit teaching of formulaic sequences as well as incidental coursebook exposure scored significantly higher than students given traditional coursebook instruction only, with large effect sizes on the posttests and on the delayed posttests 3 weeks later. [→ Le-Thi 2017](#le-thi-2017)

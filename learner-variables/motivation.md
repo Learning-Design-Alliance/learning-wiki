@@ -13,7 +13,7 @@ generated:
 # Motivation
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 550 claims (351 show a difference, 141 mixed, 58 no difference) · 408 studies (152 associational, 140 causal, 53 review, 18 quant-synthesis, 16 qualitative, 15 theoretical, 14 design), `q1`–`q4` · 110 of 408 report an effect size · 534 claims rest on one study
+> **Evidence** · 551 claims (352 show a difference, 141 mixed, 58 no difference) · 409 studies (152 associational, 141 causal, 53 review, 18 quant-synthesis, 16 qualitative, 15 theoretical, 14 design), `q1`–`q4` · 110 of 409 report an effect size · 535 claims rest on one study
 
 ## Description
 Whether a learner will spend effort here, and what makes it feel worth spending. It decides whether a page must earn attention before it can teach, and how much open-endedness is tolerable. The honest state of the evidence is that the mechanisms are well supported and the *interventions* are modest — growth-mindset programmes produce small average effects concentrated in specific subgroups [+W], which is a reason to design for motivation rather than to bolt an intervention on.
@@ -588,6 +588,7 @@ Whether a learner will spend effort here, and what makes it feel worth spending.
 - [Relatedness to parents, to teachers and to peers each uniquely predict children’s classroom engagement, especially emotional engagement](../claims/parent-teacher-peer-relatedness-unique-engagement.md) [+M] — learners who differ on it differ in outcomes
 - [Self-reported intrinsic motivation rises more in a university writing section using AI feedback than in a section with teacher feedback, after adjusting for a baseline gap](../claims/intrinsic-motivation-gains-larger-in-ai-feedback-section-than-teacher-feedback-section-writing.md) [+M] — measured as an outcome of the instruction studied
 - [Persistent students who asked for more than one answer-giving hint while leaving some problems without hints were more often stuck in unproductive persistence than persistent students overall](../claims/two-types-wheel-spinning-students-assistments.md) [~W] — learners who differ on it differ in outcomes
+- [Students taught energy through an interest-development intervention reported higher situational interest than students taught from the standard textbook](../claims/interest-intervention-energy-situational-interest.md) [+M] — measured as an outcome of the instruction studied
 
 ## The evidence by question
 - *Does autonomy-supportive teaching raise motivation and engagement compared with controlling teaching?* [Self-determination theory holds that autonomy support raises intrinsic motivation, and a meta-analysis finds expected tangible rewards undermine it](../claims/autonomy-supports-intrinsic-motivation.md) [+M]

@@ -74,7 +74,7 @@ This meta-analysis (open-access full text read) pooled 24 studies of second-lang
 | [Webb et al. 2023](https://doi.org/10.1017/s0261444822000507) | q3 · quant-synthesis · r3 | i3 · large effect, g = 1.14 on first posttests | this claim |
 | [de Vos 2018](https://doi.org/10.1111/lang.12296) | q3 · quant-synthesis · r3 | i3 | [Meaning-focused exposure to spoken L2 input yields large vocabulary gains (g = 1.05) in in](spoken-input-incidental-l2-word-learning-large-gains.md) (supports) |
 | [Adesope 2012](https://doi.org/10.1037/a0026147) | q3 · quant-synthesis · r3 | i1 | [Spoken–written presentations do not outperform written-only presentations but do outperfor](spoken-written-beats-spoken-only-not-written-only.md) (qualifies) |
-| Salarvand 2022 | q2 · review · r1 | i? | [In one seven-week study of 75 second graders, the Listening Only group gained more in oral reading fluency than the Reading Only and Reading While Listening groups](repeated-listening-improves-oral-reading-fluency.md) (qualifies) |
+| Salarvand 2022 | q2 · review · r1 | i? | [In one seven-week study of 75 second graders, the Listening Only group gained more in oral](repeated-listening-improves-oral-reading-fluency.md) (qualifies) |
 <!-- synthesis:end -->
 
 ## Discussion
@@ -87,7 +87,7 @@ This meta-analysis (open-access full text read) pooled 24 studies of second-lang
 ## Related Claims
 - [Findings on how well incidental vocabulary gains last are mixed, with delayed feedback and interesting topics linked to better retention](incidental-vocabulary-retention-problems.md) — related
 - [Higher L2 reading proficiency, motivation, and involvement load are associated with larger incidental vocabulary gains](proficiency-motivation-involvement-gains.md) — related
-- [Intentional vocabulary learning yields higher, faster gains and better retention than incidental learning through reading](intentional-beats-incidental-vocabulary-gains.md) — related
+- [Intentional vocabulary learning can give higher early scores than incidental learning through reading, but findings on whether the words are better retained are mixed](intentional-beats-incidental-vocabulary-gains.md) — related
 - [Incidental vocabulary exposure produces reliable learning, but learners pick up only a small share of the unknown words they meet](incidental-vocabulary-exposure-limited.md) — related
 - [L2 proficiency positively predicts L2 incidental vocabulary acquisition through reading](l2-proficiency-predicts-incidental-vocabulary-acquisition.md) — related
 - [ESL students who replayed audio vocabulary lessons once a month scored higher on an end-of-experiment vocabulary test than students who rarely met the words again](svas-spaced-listening-outperforms-comparison-end-of-experiment.md) — related
@@ -97,3 +97,6 @@ This meta-analysis (open-access full text read) pooled 24 studies of second-lang
 - [Second-semester French learners who received four weeks of daily audiovisual-media listening activities scored 14.18% higher than the control group on an immediate listening posttest, a medium-to-large effect (d = −0.68) that did not reach statistical significance](audiovisual-listening-instruction-immediate-posttest-advantage.md) — related
 - [Reported retention rates differ by learning mode, with seeing-and-hearing together (50%) exceeding reading (10%) and teaching others reaching 95%](retention-rates-by-learning-mode-percentages.md) — related
 - [Multimodal input showed no significant advantage over monomodal input on the immediate vocabulary meaning post-test](multimodal-no-advantage-immediate-vocabulary-posttest.md) — related
+- [Incidental vocabulary learning occurs in reading, reading-while-listening, and listening-only modes, but most words are not learned](incidental-vocabulary-gains-all-three-modes-most-not-learned.md) — related
+- [Vocabulary pickup from listening-only is significantly harder than from reading-only or reading-while-listening, which do not differ significantly](listening-only-harder-than-reading-modes.md) — related
+- [Vocabulary acquisition through listening-only is considerably slower than through reading, possibly needing far more than 20 meetings per word](listening-only-slower-acquisition-more-recurrences.md) — related

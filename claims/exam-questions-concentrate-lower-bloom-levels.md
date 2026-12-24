@@ -9,7 +9,7 @@ generated:
   at: 2026-09-26
 evidence_strength: moderate
 newest_evidence: 2017
-source_checked: 2026-11-06
+source_checked: 2026-12-24
 recheck_by: 2022
 sources:
   - id: anees-2017
@@ -26,7 +26,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · associational `r1` · `q2`
-> **Currency** · newest study 2017 · checked against its sources 2026-11-06 (automated, 1 of 1 entry) · not reviewed by a person · **overdue for a recheck since 2022**: baselines and conditions change
+> **Currency** · newest study 2017 · checked against its sources 2026-12-24 (automated, 1 of 1 entry) · not reviewed by a person · **overdue for a recheck since 2022**: baselines and conditions change
 
 ## Subclaims
 `q2 i?` In an analysis of 357 examination questions from 115 papers at the University of Agriculture Faisalabad, comprehension-level questions were most frequent (40.9%) followed by knowledge-level questions (33.1%), indicating assessment focused on lower levels of learning. [→ Anees 2017](#anees-2017)
@@ -51,7 +51,7 @@ Manual content analysis of 115 question papers from University of Agriculture Fa
 | Study | Design | Effect as recorded | Bears on this claim through |
 |---|---|---|---|
 | Anees 2017 | q2 · associational · r1 | i? | this claim |
-| [Zakani 2019](https://doi.org/10.5206/cjsotl-rcacea.2019.1.7994) | q2 · associational · r1 | i? | [Introductory physics exam questions collected from engineering and technology programs required no cognitive process above apply and no original analysis or high-level interdependence](exam-questions-capped-at-apply-and-standardized-analysis.md) (supports) |
+| [Zakani 2019](https://doi.org/10.5206/cjsotl-rcacea.2019.1.7994) | q2 · associational · r1 | i? | [Introductory physics exam questions collected from engineering and technology programs req](exam-questions-capped-at-apply-and-standardized-analysis.md) (supports) |
 | [Deborah K. Anderson 2023](https://doi.org/10.1128/jmbe.00151-22) | q3 · causal · r2 | i? | [Students perform better overall on LOCS exam questions than on HOCS exam questions](locs-exam-questions-outperform-hocs.md) (qualifies) |
 <!-- synthesis:end -->
 

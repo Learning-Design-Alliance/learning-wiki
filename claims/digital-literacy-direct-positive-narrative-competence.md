@@ -51,3 +51,4 @@ SEM path analysis in the same 1,025-student cross-sectional survey. The standard
 - [Nursing professional values mediate the relationship between digital literacy and narrative competence](professional-values-mediate-digital-literacy-narrative-competence.md) — related
 - [Narrative competence correlates positively with self-directed learning (r = 0.603), nursing professional values (r = 0.504), and digital literacy (r = 0.460)](narrative-competence-bivariate-correlations-sdl-npv-dl.md) — related
 - [Self-directed learning is the strongest positive predictor of narrative competence among Chinese nursing students (β = 0.428)](self-directed-learning-strongest-predictor-narrative-competence-nursing-students.md) — related
+- [South Korean college students who rate their digital literacy higher also rate their core competencies higher](digital-literacy-direct-effect-core-competencies.md) — related

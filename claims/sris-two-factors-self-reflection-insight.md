@@ -9,6 +9,7 @@ generated:
   at: 2026-09-27
 evidence_strength: moderate
 newest_evidence: 2001
+recheck_by: 2004
 sources:
   - id: grant-2001
     resource: "https://eric.ed.gov/?id=ED478147"
@@ -32,7 +33,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · associational `r?` · `q2`
-> **Currency** · newest study 2001 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2001 · not yet checked against its sources · not reviewed by a person · **overdue for a recheck since 2004**: tool and model accuracy changes quickly
 
 ## Subclaims
 `q2 i?` Two factor analyses (260 and 121 psychology undergraduates) found two factors, self-reflection (SRIS-SR, alpha .91) and insight (SRIS-IN, alpha .87); seven-week test-retest correlations were .77 and .78 in 28 students. SRIS-SR correlated positively with anxiety (r = .32) and stress (r = .21), while SRIS-IN correlated negatively with depression (r = -.21), anxiety (r = -.31), stress (r = -.35) and alexithymia (r = -.39) and positively with cognitive flexibility (r = .26) and self-regulation (r = .23). [→ Grant 2001](#grant-2001)

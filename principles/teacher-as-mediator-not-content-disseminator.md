@@ -274,7 +274,7 @@ Reported engagement, end-of-unit understanding, exam performance, delayed retent
 - Stecher, Judith S. (1976). A Description of Teacher Verbal Mediation and of Children's Verbal Coding in Selected Early Childhood Classrooms. https://eric.ed.gov/?id=ED126733
 - Pietarinen, T., Palonen, T., & Vauras, M. (2021). Guidance in computer-supported collaborative inquiry learning: Capturing aspects of affect and teacher support in science classrooms. International Journal of Computer-Supported Collaborative Learning, 16, 261–287. https://doi.org/10.1007/s11412-021-09347-5
 - de Laat, M., Lally, V., Lipponen, L., & Simons, R.-J. (2007). Online teaching in networked learning communities: A multi-method approach to studying the role of the teacher. Instructional Science, 35(3), 257–286. https://doi.org/10.1007/s11251-006-9007-0
-- Frank, B. W. (2009). Multiple Conceptual Coherences in the Speed Tutorial: Micro-processes of Local Stability. https://eric.ed.gov
+- Frank, B. W. (2009). Multiple Conceptual Coherences in the Speed Tutorial: Micro-processes of Local Stability. https://eric.ed.gov. [doi:10.48550/arxiv.1008.3258](https://doi.org/10.48550/arxiv.1008.3258)
 - Ellis, Rod. (1991). The Interaction Hypothesis: A Critical Evaluation. ERIC Document ED 338 037. https://eric.ed.gov/?id=ED338037
 - Kotapish, Carl E. (1993). The Place of Grammar in the ESL/EFL Classroom: An Annotated Bibliography. https://eric.ed.gov/?id=ED376699
 

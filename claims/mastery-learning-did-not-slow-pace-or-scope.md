@@ -51,7 +51,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 4 studies · 3 causal `r1`–`r2`, 1 quant-synthesis `r2` · `q2`–`q3` · `i0` negligible
-> **Currency** · newest study 2016 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2016 · 2 of 4 entries checked against their sources (automated) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Teachers reported covering the same amount of material after training as in prior years, and neither pace nor presentation time was adversely affected. [→ Fitzpatrick 1985](#fitzpatrick-1985)
@@ -113,7 +113,7 @@ Two trials randomly assigned English schools to Mathematics Mastery, a programme
 | [Slavin 1987](https://doi.org/10.3102/00346543057002175) | q3 · quant-synthesis · r2 | i? | this claim |
 | [Jerrim & Vignoles 2016](https://doi.org/10.1016/j.econedurev.2015.11.003) | q3 · causal · r2 | i0 · negligible effects, -0.003 SD on uncovered topics and 0.100 SD on covered ones | this claim |
 | [Price 2026](https://doi.org/10.54300/810.406) | q2 · qualitative · r? | i? | [Teachers viewed district pacing calendars and standardized assessments as impediments when](pacing-calendars-standardized-assessments-impediments.md) (qualifies) |
-| Gadgil 2016 | q2 · design · r2 | i? | [In eSpark quests requiring three post-quiz attempts, students reached the 80 percent maste](espark-post-quiz-mastery-failure-rate.md) (qualifies) |
+| Gadgil 2016 | q1 · design · r2 | i? | [In eSpark quests requiring three post-quiz attempts, students reached the 80 percent maste](espark-post-quiz-mastery-failure-rate.md) (qualifies) |
 | [Alexandre Clin Deffarges 2026](https://doi.org/10.48550/arxiv.2609.00584) | q2 · causal · r2 | i3 | [Socratic participants required nearly twice as many attempts to reach the 80% mastery thre](socratic-more-attempts-many-never-reach-mastery.md) (qualifies) |
 | [Nicole Shechtman 2019](https://doi.org/10.1177/2332858419850482) | q1 · causal · r2 | i? | [The authors interpret the null result as partly reflecting a tension between adaptive mast](adaptive-mastery-versus-coverage-tension-null-result.md) (counts against) |
 <!-- synthesis:end -->

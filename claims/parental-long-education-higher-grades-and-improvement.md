@@ -47,3 +47,4 @@ Finding from the adjusted multilevel models and margins predictions in the longi
 ## Related Claims
 - [Among adolescents with low grades (E or F) at age 13, higher fitness or lower screen time at age 13 increases the predicted probability of improving to A–D grades by age 16](higher-fitness-lower-screen-time-grade-improvement-probability.md) — related
 - [Adolescents whose parents have short education or were born abroad have lower fitness, and lower cognitive and academic performance](parental-education-birth-socioeconomic-gaps.md) — related
+- [Birthdate is not randomly assigned: season of birth correlates with parental socioeconomic status and with academic grades](birthdate-nonrandom-season-of-birth-correlates.md) — related

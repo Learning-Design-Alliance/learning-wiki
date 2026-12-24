@@ -43,6 +43,7 @@ The review recommends integrating eye-tracking into adaptive learning systems: "
 - [Integrate AOI-dependent eye-tracking and motion metrics into training sessions for real-time formative feedback and personalized training](eye-tracking-real-time-formative-feedback-laparoscopic-training.md)
 - [Design adaptive online learning interventions that model and visualize peer attention to optimize student attentiveness](peer-attention-visualization-intervention-strategy.md)
 - [Phase-specific adaptivity: strong AI guidance during critical procedural phases and lighter guidance during open-ended exploration](phase-specific-adaptivity-strategy.md)
+- [Design eye-tracking-informed didactic materials: adaptive textbooks, effective visual cues, and attention-tracking online environments](eye-tracking-informed-didactic-material-design.md)
 
 ## Examples
 -

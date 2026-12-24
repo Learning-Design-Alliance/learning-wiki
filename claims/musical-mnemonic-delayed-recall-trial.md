@@ -11,8 +11,8 @@ evidence_strength: weak
 newest_evidence: 2019
 sources:
   - id: bahrami-2019
-    resource: "https://eric.ed.gov/?id=EJ1201149"
-    title: "Bahrami, Z. N., Izadpanah, S., & Bijani, H. (2019). The Impact of Musical Mnemonic on Vocabulary Recalling of Iranian Young Learners. International Journal of Instruction, 12(1), 977-994. https://eric.ed.gov/?id=EJ1201149"
+    resource: "https://doi.org/10.29333/iji.2019.12163a"
+    title: "Bahrami, Z. N., Izadpanah, S., & Bijani, H. (2019). The Impact of Musical Mnemonic on Vocabulary Recalling of Iranian Young Learners. International Journal of Instruction, 12(1), 977-994. https://eric.ed.gov/?id=EJ1201149. [doi:10.29333/iji.2019.12163a](https://doi.org/10.29333/iji.2019.12163a)"
     author: "Bahrami, Z. N., Izadpanah, S., & Bijani, H."
     q: 3
     i: "?"
@@ -33,7 +33,7 @@ sources:
 
 ### Bahrami 2019
 
-Bahrami, Z. N., Izadpanah, S., & Bijani, H. (2019). The Impact of Musical Mnemonic on Vocabulary Recalling of Iranian Young Learners. International Journal of Instruction, 12(1), 977-994. https://eric.ed.gov/?id=EJ1201149
+Bahrami, Z. N., Izadpanah, S., & Bijani, H. (2019). The Impact of Musical Mnemonic on Vocabulary Recalling of Iranian Young Learners. International Journal of Instruction, 12(1), 977-994. https://eric.ed.gov/?id=EJ1201149. [doi:10.29333/iji.2019.12163a](https://doi.org/10.29333/iji.2019.12163a)
 
 `q3 · i?` · `causal · r2`
 
@@ -54,4 +54,4 @@ Experiment with 60 intermediate learners aged 14 to 19 at one language institute
 - [Participating in a relevant group discussion, whether explaining or listening, raises immediate recall relative to an irrelevant discussion, but this advantage does not persist one month later](relevant-discussion-immediate-recall-advantage-fades.md) — related
 - [Three-year-olds recall more novel words immediately after shared storybook reading when the same stories are read repeatedly than when different stories are read with matched exposure](same-stories-repeated-recall-advantage.md) — related
 - [Contextual repetition advantage replicates across a week: 60% final-day recall for same stories versus 44% for different stories](contextual-replication-60-vs-44.md) — related
-- [Intentional vocabulary learning yields higher, faster gains and better retention than incidental learning through reading](intentional-beats-incidental-vocabulary-gains.md) — related
+- [Intentional vocabulary learning can give higher early scores than incidental learning through reading, but findings on whether the words are better retained are mixed](intentional-beats-incidental-vocabulary-gains.md) — related

@@ -9,6 +9,7 @@ generated:
   at: 2026-12-24
 evidence_strength: moderate
 newest_evidence: 2019
+source_checked: 2026-12-24
 sources:
   - id: qin-yongjie-2016
     resource: "https://doi.org/10.1159/000449036"
@@ -42,7 +43,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 3 studies · 2 associational `r1`–`r2`, 1 quant-synthesis `r1` · `q2`–`q3` · `i2` medium
-> **Currency** · newest study 2019 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2019 · checked against its sources 2026-12-24 (automated, 3 of 3 entries) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` Pooled across six trials the review classes as RCTs (in three, researchers chose the groups), PBL groups scored significantly higher than LBL groups on overall DREEM scores (WMD 9.10, 95% CI 5.98–12.21, p < 0.00001). [→ Qin Yongjie 2016](#qin-yongjie-2016)

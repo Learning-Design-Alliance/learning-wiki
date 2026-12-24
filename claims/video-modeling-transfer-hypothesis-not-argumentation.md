@@ -68,4 +68,4 @@ Same transfer-task contrast analysis on argumentation quality: "The three groups
 - [Unguided inquiry students overestimate their hypothesis quality in the transfer task more than video modeling students](control-overestimates-hypothesis-quality-transfer.md) — related
 - [Adding metacognitive prompts to video modeling examples yields no added benefit for inquiry products](metacognitive-prompts-no-added-benefit-video-modeling.md) — related
 - [Video modeling and prompts do not improve scientific reasoning ability as measured by a multiple-choice posttest](no-effect-scientific-reasoning-ability-posttest.md) — related
-- [Video modeling examples improve hypothesis and argumentation quality in an inquiry training task compared to unguided inquiry](video-modeling-improves-inquiry-products-training.md) — related
+- [In one randomised experiment, university students who saw video modeling examples wrote better hypotheses and arguments in an inquiry training task than students in unguided inquiry; a small study of primary pupils detected no reliable gain in forming hypotheses](video-modeling-improves-inquiry-products-training.md) — related

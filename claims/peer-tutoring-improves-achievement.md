@@ -9,6 +9,7 @@ id: peer-tutoring-improves-achievement
 aliases: [tutoring-benefits-tutors-and-tutees]
 evidence_strength: insufficient
 newest_evidence: 2017
+source_checked: 2026-12-24
 sources:
   - id: cohen-et-al-1982
     resource: "https://doi.org/10.3102/00028312019002237"
@@ -34,7 +35,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 2 studies · 2 quant-synthesis `r?` · `q3`–`q4` · `i1` small
-> **Currency** · newest study 2017 · 1 of 2 entries checked against their sources (automated) · not reviewed by a person
+> **Currency** · newest study 2017 · checked against its sources 2026-12-24 (automated, 2 of 2 entries) · not reviewed by a person
 
 Learners who take part in school peer-tutoring programs, as tutees or as tutors, tend to show higher achievement than comparable learners without tutoring. One meta-analysis (65 evaluations) found gains for tutees and the same pattern of gains for tutors, without a pooled effect size in the abstract read; another (50 mathematics studies) found a small average effect for participants (g = 0.333). Neither recorded entry shows that tutors gain more than tutees.
 
@@ -141,3 +142,4 @@ A meta-analysis of 50 independent studies of peer-tutoring programs in mathemati
 - [Same-age reciprocal peer tutoring significantly improves middle school students' mathematics self-concepts, with a medium overall effect size (Hedges' g = 0.48) and an average increment of 13.4%](peer-tutoring-improves-math-self-concept.md) — a narrower finding that bears on this claim
 - [Peer contact and tutor role-model experiences constitute the dominant social learning benefits reported by international tutees](peer-exam-prep-social-learning-benefits.md) — related
 - [Structured peer-mediated interventions substantially enhance social participation of students with disabilities and improve typically developing peers' attitudes, whereas unstructured contact does not guarantee acceptance](peer-mediated-interventions-improve-social-participation.md) — related
+- [Year 7 tutees showed no significant reading comprehension benefit and a small negative effect size (−0.07) relative to controls](tutees-no-significant-gain-negative-es.md) — reports the opposite

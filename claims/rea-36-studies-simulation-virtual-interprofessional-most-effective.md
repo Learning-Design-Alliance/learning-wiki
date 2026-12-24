@@ -9,6 +9,7 @@ generated:
   at: 2026-11-04
 evidence_strength: moderate
 newest_evidence: 2026
+source_checked: 2026-12-24
 sources:
   - id: delbene-lara-2026
     resource: "https://doi.org/10.1111/inr.70193"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · review `r2` · `q3`
-> **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2026 · checked against its sources 2026-12-24 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` The authors' narrative synthesis of 36 studies judges programs with realistic simulations, virtual technologies, and interprofessional exercises most effective for technical skills, confidence, and crisis management, but also states that no single strategy was universally superior. [→ Delbene Lara 2026](#delbene-lara-2026)

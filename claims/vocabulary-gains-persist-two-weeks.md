@@ -9,6 +9,7 @@ generated:
   at: 2026-10-15
 evidence_strength: weak
 newest_evidence: 2016
+source_checked: 2026-12-24
 sources:
   - id: pellicer-sánchez-2016
     resource: "https://doi.org/10.1017/S0272263115000224"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q3`
-> **Currency** · newest study 2016 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2016 · checked against its sources 2026-12-24 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` Paired-samples t tests showed no significant differences between immediate and delayed posttest scores for form recognition, meaning recall, or meaning recognition. [→ Pellicer-Sánchez 2016](#pellicer-sanchez-2016)
@@ -83,3 +84,4 @@ Delayed posttest administered 2 weeks after the first session to 14 of the initi
 - [Anatomy knowledge acquired in C-IVAL is retained over two months, with no significant drop from immediate to delayed post-test](c-ival-two-month-retention.md) — related
 - [Omani EFL learners given extra punctuation practice through a WhatsApp chatbot still scored higher than the control group on a delayed posttest](chatbot-punctuation-gains-retained-delayed-posttest.md) — related
 - [Recall decayed significantly between immediate and one-month delayed testing](recall-decay-immediate-to-delayed.md) — reports the opposite
+- [Unprompted translation knowledge decays over three months while prompted multiple-choice recognition is relatively retained](translation-knowledge-decays-mc-retained.md) — related

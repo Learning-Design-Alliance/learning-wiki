@@ -107,7 +107,7 @@ None of the three later experiments repeats the pooled comparison, because all o
 
 ## Related Claims
 - [Verbal redundancy does not facilitate learning when materials include images or animation](images-animation-eliminate-redundancy-benefit.md) — a narrower finding that bears on this claim
-- [The spoken–written advantage over spoken-only presentation appears for system-paced but not learner-paced materials](system-paced-moderates-verbal-redundancy.md) — a narrower finding that bears on this claim
+- [In one meta-analysis, the spoken–written advantage over spoken-only presentation was reliable for system-paced but not learner-paced materials, while single studies are mixed](system-paced-moderates-verbal-redundancy.md) — a narrower finding that bears on this claim
 - [Nonsegmented spoken–written presentations show a larger advantage over spoken-only presentation than segmented ones](segmentation-moderates-verbal-redundancy.md) — a narrower finding that bears on this claim
 - [Spoken–written presentations do not outperform written-only presentations but do outperform spoken-only presentations](spoken-written-beats-spoken-only-not-written-only.md) — a narrower finding that bears on this claim
 - [Spoken–written advantages are larger for second-language and nonfluent first-language readers and for low prior knowledge learners](reader-fluency-prior-knowledge-moderate-redundancy.md) — a narrower finding that bears on this claim

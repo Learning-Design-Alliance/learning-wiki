@@ -9,6 +9,7 @@ id: math-anxiety-degrades-performance
 aliases: [math-anxiety-negative-correlation-math-performance]
 evidence_strength: moderate
 newest_evidence: 2022
+source_checked: 2026-12-24
 sources:
   - id: barroso-et-al-2021
     resource: "https://doi.org/10.1037/bul0000307"
@@ -51,7 +52,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 4 studies · 2 quant-synthesis `r2`–`r3`, 2 associational `r2`–`r3` · `q2`–`q4` · `i1`–`i2`
-> **Currency** · newest study 2022 · 1 of 4 entries checked against their sources (automated) · not reviewed by a person
+> **Currency** · newest study 2022 · checked against its sources 2026-12-24 (automated, 4 of 4 entries) · not reviewed by a person
 <!-- deprecated title (2026-10-05, overstated its evidence): Math Anxiety Degrades Performance -->
 
 Math anxiety — feelings of tension, apprehension, or dread when manipulating numbers or solving mathematical problems — goes with lower mathematical achievement. The one synthesis recorded here pools correlations, so it shows the association and its moderators, not that anxiety causes the lower scores: the relation may run both ways. The usual causal account, that anxiety consumes working memory needed for computation and reasoning and so impairs performance most under evaluative pressure or high working memory demand, is discussed below as a mechanism no entry here tests.
@@ -109,7 +110,7 @@ Random-effects meta-analysis of 169 independent samples from 121 studies on the 
 ## Studies bearing on this claim
 
 <!-- synthesis:start -->
-*Do learners with higher anxiety about a subject or a test achieve less in it?* This table gathers the studies behind this claim and the 13 narrower claims that bear on it: **16 distinct studies** (4 associational, 4 causal, 3 quant-synthesis, 3 review, 1 qualitative, 1 theoretical), `q1`–`q4`, 5 of 16 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+*Do learners with higher anxiety about a subject or a test achieve less in it?* This table gathers the studies behind this claim and the 13 narrower claims that bear on it: **16 distinct studies** (4 associational, 4 causal, 3 quant-synthesis, 3 review, 1 qualitative, 1 theoretical), `q1`–`q4`, 7 of 16 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
 
 | Study | Design | Effect as recorded | Bears on this claim through |
 |---|---|---|---|
@@ -120,14 +121,14 @@ Random-effects meta-analysis of 169 independent samples from 121 studies on the 
 | [Yasser Teimouri 2019](https://doi.org/10.1017/s0272263118000311) | q3 / q4 · quant-synthesis · r2 | i2; i? | [L2 anxiety is negatively correlated with L2 achievement, with a mean correlation of r = −.](l2-anxiety-negative-correlation-achievement-meta-analysis.md) (supports); [The anxiety–achievement correlation varies across educational levels, target languages, an](anxiety-achievement-moderators-levels-languages-anxiety-types.md) (qualifies); [The anxiety–achievement correlation varies across types of language achievement measures](anxiety-achievement-varies-by-achievement-measure-type.md) (qualifies) |
 | [Conijn 2022](https://doi.org/10.1111/jcal.12651) | q2 · associational · r2 | i? | [Test anxiety is negatively associated with exam performance, and no moderation by proctori](test-anxiety-negative-exam-performance.md) (supports) |
 | [Fan 2025](https://doi.org/10.1186/s40594-025-00537-3) | q3 · causal · r2 | i? | [At semester end, intrinsic motivation was positively correlated and programming anxiety ne](motivation-anxiety-correlate-with-programming-performance.md) (supports) |
-| Andrew Leichsenring 2010 | q1 · qualitative · r2 | i? | [In a case study of two Japanese learners of English, one linked worrying about speaking in class with poor oral grades](flca-linked-with-oral-performance-japanese-efl.md) (supports) |
+| Andrew Leichsenring 2010 | q1 · qualitative · r2 | i? | [In a case study of two Japanese learners of English, one linked worrying about speaking in](flca-linked-with-oral-performance-japanese-efl.md) (supports) |
 | [Zhao 2016](https://doi.org/10.64152/10125/66903) | q2 · associational · r2 | i2; i? | [Incidental vocabulary learning anxiety positively predicts L2 incidental vocabulary acquis](incidental-vocabulary-anxiety-positive-predictor.md) (counts against); [A four-predictor model of L2 proficiency, anxiety, strategy mastery and motivation explain](learner-factors-model-18-percent-variance.md) (qualifies) |
 | [Elaine K. Horwitz 2010](https://doi.org/10.1017/s026144480999036x) | q1 · theoretical · r? | i? | [Early studies of the relationship between anxiety and achievement produced mixed and confu](early-anxiety-achievement-studies-mixed-results.md) (qualifies) |
 | Maass 2016 | q2 · causal · r2 | i? | [No significant impact of frustration or boredom (or anxiousness, discouragement, distracte](frustration-boredom-no-significant-impact.md) (counts against) |
 | Learning Policy Institute & Turnaround for Children 2021 | q2 · review · r2 | i? | [Anxiety and toxic stress from stereotypes, bullying, and exclusionary practices impede lea](toxic-stress-impedes-learning.md) (supports) |
-| [Karpicke 2017](https://doi.org/10.1016/b978-0-12-809324-5.21055-9) | q2 · review · r3 | i? | [Retrieval practice benefits learners regardless of trait anxiety level, but higher trait o](higher-anxiety-is-associated-with-smaller-testing-effects.md) (qualifies) |
-| [Messineo et al. 2015](https://doi.org/10.1186/s12909-015-0464-5) | q3 · causal · r1 | i? | [Retrieval practice benefits learners regardless of trait anxiety level, but higher trait o](higher-anxiety-is-associated-with-smaller-testing-effects.md) (qualifies) |
-| [Tse et al. 2019](https://doi.org/10.3389/fpsyg.2019.00969) | q3 · causal · r2 | i? | [Retrieval practice benefits learners regardless of trait anxiety level, but higher trait o](higher-anxiety-is-associated-with-smaller-testing-effects.md) (qualifies) |
+| [Karpicke 2017](https://doi.org/10.1016/b978-0-12-809324-5.21055-9) | q2 · review · r3 | i? | [A review reports that retrieval practice helps learners at any trait anxiety level but hel](higher-anxiety-is-associated-with-smaller-testing-effects.md) (qualifies) |
+| [Messineo et al. 2015](https://doi.org/10.1186/s12909-015-0464-5) | q3 · causal · r1 | i1 · small interaction, β = 0.15, with 2% more variance explained | [A review reports that retrieval practice helps learners at any trait anxiety level but hel](higher-anxiety-is-associated-with-smaller-testing-effects.md) (qualifies) |
+| [Tse et al. 2019](https://doi.org/10.3389/fpsyg.2019.00969) | q3 · causal · r2 | i1 · small interaction, partial η2 = 0.04, not statistically significant | [A review reports that retrieval practice helps learners at any trait anxiety level but hel](higher-anxiety-is-associated-with-smaller-testing-effects.md) (qualifies) |
 | Murray 2017 | q2 · review · r? | i? | [Prolonged or overwhelming stress disrupts self-regulation development by physically changi](toxic-stress-disrupts-self-regulation-development.md) (supports) |
 <!-- synthesis:end -->
 

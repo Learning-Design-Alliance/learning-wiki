@@ -13,7 +13,7 @@ generated:
 # Time and Continuity
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 311 claims (195 show a difference, 76 mixed, 40 no difference) · 267 studies (120 causal, 65 associational, 25 review, 22 quant-synthesis, 16 design, 11 qualitative, 8 theoretical), `q1`–`q4` · 51 of 267 report an effect size · 305 claims rest on one study
+> **Evidence** · 311 claims (195 show a difference, 76 mixed, 40 no difference) · 267 studies (120 causal, 65 associational, 25 review, 22 quant-synthesis, 16 design, 11 qualitative, 8 theoretical), `q1`–`q4` · 52 of 267 report an effect size · 305 claims rest on one study
 
 ## Description
 How much uninterrupted time a learner actually gets, and whether progress survives the gap to the next session. It sets page length, whether a task finishes in one sitting, and whether a multi-week deliverable survives a bad month. The awkward part is that the schedule which produces the best retention is the one learners reliably judge worst: spacing feels harder and less effective while producing more durable learning [~S], so this dimension cannot be designed by learner preference.

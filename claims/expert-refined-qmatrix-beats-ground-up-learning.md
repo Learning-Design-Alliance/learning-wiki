@@ -9,6 +9,7 @@ generated:
   at: 2026-10-09
 evidence_strength: moderate
 newest_evidence: 2018
+recheck_by: 2021
 sources:
   - id: pardos-2018
     resource: "https://jedm.educationaldatamining.org/index.php/JEDM/article/view/314"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r2` · `q2`
-> **Currency** · newest study 2018 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2018 · not yet checked against its sources · not reviewed by a person · **overdue for a recheck since 2021**: tool and model accuracy changes quickly
 
 ## Subclaims
 `q2 i?` A question-to-skill map (Q-matrix) started from the expert's version and refined with student data had lower prediction error than one learned from a random start in nine of ten validation and test comparisons, and the two-stage fine-tuned version did in all ten. The expert's map left unrefined beat the learned one only in the two Cognitive Tutor Bridge datasets and did worse in the other three. [→ Pardos 2018](#pardos-2018)
@@ -47,3 +48,4 @@ Prediction error (RMSE) on held-out students in five ASSISTments and Cognitive T
 ## Related Claims
 - [Refining an expert's mapping of tutor questions to skills from student response data improved prediction of new students' answers in four of five maths tutoring datasets, by small margins](dafm-fine-tuned-improves-prediction-over-afm.md) — related
 - [LFA-discovered cognitive models outperformed both original in-use and best hand-generated models in all eleven DataShop datasets](lfa-discovered-models-beat-hand-generated-eleven-datasets.md) — related
+- [Refining the Q-matrix with exercise text improves prediction performance of NeuralCDM+ over NeuralCDM](qmatrix-text-refining-improves-prediction.md) — a narrower finding that bears on this claim

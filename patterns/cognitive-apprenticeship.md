@@ -38,7 +38,7 @@ grain_size: course, unit
 # Cognitive Apprenticeship
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 35 claims (16 for, 16 mixed, 3 against) · 37 studies (17 causal, 5 quant-synthesis, 4 review, 4 qualitative, 3 associational, 3 theoretical, 1 design), `q1`–`q4` · 6 of 37 report an effect size · 28 claims rest on one study
+> **Evidence** · 36 claims (17 for, 16 mixed, 3 against) · 38 studies (18 causal, 5 quant-synthesis, 4 review, 4 qualitative, 3 associational, 3 theoretical, 1 design), `q1`–`q4` · 6 of 38 report an effect size · 29 claims rest on one study
 
 ## Description and scope
 
@@ -127,6 +127,7 @@ Claims this page cited before it was rewritten as a conditional model. They are 
 - [Mentored inquiry with staged mechanistic sensemaking supports the transition from intuitive to formal equation reasoning](../claims/mentored-inquiry-supports-transition-from-intuitive-to-formal-equation-reasoning.md) [+W]
 - [In one group of four physics students, three overlapping intuitive ideas (less distance implies less time, bunched up means faster, faster implies less time) helped sustain a mistaken first interpretation of motion](../claims/network-of-intuitive-ideas-stabilizes-thinking.md) [~W]
 - [Experts' intuitive steps in derivations are cultural norms learned as one becomes a physicist](../claims/intuitive-recognitions-are-cultural-norms.md) [+W] — attached 2026-11-16 from Edward F. Redish (2010), which proposed "Teach the hidden curriculum explicitly by attending to students' intuition and its cognitive and socio-cultural development".
+- [Grade 10 students taught chemical equilibrium through cognitive apprenticeship understood it better and solved more challenging problems than a control group](../claims/cognitive-apprenticeship-transfer-evidence.md) [+W] — attached 2026-12-24 from Shiva Hajian (2019), which proposed "Situated pedagogical models — PBL, communities of practice, cognitive apprenticeship and game-based learning — integrate collaboration, coaching, practice, problem solving and reflection"; tests this page's relationship.
 
 ## Illustrative design instance and observation record
 

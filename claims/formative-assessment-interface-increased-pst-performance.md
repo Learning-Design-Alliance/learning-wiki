@@ -9,6 +9,7 @@ generated:
   at: 2026-12-02
 evidence_strength: moderate
 newest_evidence: 2020
+source_checked: 2026-12-24
 sources:
   - id: jin-su-jeong-david-gonzález-gómez-félix-yllana-prieto-2020
     resource: "https://doi.org/10.3390/educsci10100283"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q1`
-> **Currency** · newest study 2020 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2020 · checked against its sources 2026-12-24 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q1 i?` In a 2017/2018 flipped STEM course with online feedback and adaptive assignments, pre-service teachers' mean grade was 6.93 before and 7.54 after; no result for a comparison group is reported. [→ Jin Su Jeong; David González-Gómez; Félix Yllana Prieto 2020](#jin-su-jeong-david-gonzalez-gomez-felix-yllana-prieto-2020)

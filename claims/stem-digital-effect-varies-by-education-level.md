@@ -57,3 +57,4 @@ Moderator analysis of the 38 effect sizes by education level, reported in Table 
 - [The dynamic-over-static advantage declines with educational level: largest for elementary school, smallest for university students](educational-level-moderates-dynamic-static-effect.md) — related
 - [Computer-based and mobile digital games both significantly enhanced STEM learning, with no significant difference between the two platforms](gaming-platform-computer-mobile-no-difference.md) — related
 - [STEM practices raised achievement more in primary and middle school than in high school in a meta-analysis, with no reliable difference by lesson type](stem-achievement-moderators-publication-type-education-level.md) — reports the opposite
+- [The effect of computer-supported education on attitudes differs significantly by educational level, largest at middle school (ES = 0.625) and negligible at university (ES = -0.018)](cse-attitude-effect-educational-level.md) — related

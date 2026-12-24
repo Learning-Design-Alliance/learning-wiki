@@ -9,7 +9,7 @@ generated:
   at: 2026-10-16
 evidence_strength: weak
 newest_evidence: 2009
-source_checked: 2026-11-01
+source_checked: 2026-12-24
 sources:
   - id: means-2009
     resource: "https://eric.ed.gov/?id=ED505824"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · quant-synthesis `r2` · `q3`
-> **Currency** · newest study 2009 · checked against its sources 2026-11-01 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2009 · checked against its sources 2026-12-24 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` Analysts examined 13 online learning practices as potential moderators; only (a) blended rather than purely online approach and (b) expansion of time on task for online learners were statistically significant influences, while the other 11 practice variables did not affect student learning significantly. [→ Means 2009](#means-2009)

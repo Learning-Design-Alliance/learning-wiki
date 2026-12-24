@@ -88,3 +88,4 @@ The report explains the mechanism: direct questioning "contradicts a norm of all
 - [Sociocultural SLA literature portrays learners who resist mainstream social interaction negatively, as 'nonparticipating' or having 'negative attitude'](sociocultural-sla-demonizes-socially-resistant-learners.md) — related
 - [Sociocultural learning theory holds that knowledge develops through engagement in social interaction with others, so English learners benefit from meaningful interaction with peers](el-collaborative-discussion-sociocultural-benefit.md) — related
 - [Racial and ethnic minority students report more positive academic and social experiences in BASE classrooms](base-classrooms-minority-student-outcomes.md) — related
+- [Type III students tend to do well in classrooms whose norms match their family and peer worlds, and are often less successful where they do not](hazardous-crossing-classroom-congruence.md) — related

@@ -9,7 +9,7 @@ generated:
   at: 2026-11-02
 evidence_strength: moderate
 newest_evidence: 2015
-source_checked: 2026-11-05
+source_checked: 2026-12-24
 sources:
   - id: dağdelen-and-kosterelioglu-2015
     resource: "https://eric.ed.gov/?id=EJ1078838"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2` · `i3` large
-> **Currency** · newest study 2015 · checked against its sources 2026-11-05 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2015 · checked against its sources 2026-12-24 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i3` Post-test scores differed significantly between the experimental and control groups, in favor of the experimental group (η² = 24.5%). [→ Dağdelen and Kosterelioglu 2015](#dagdelen-and-kosterelioglu-2015)

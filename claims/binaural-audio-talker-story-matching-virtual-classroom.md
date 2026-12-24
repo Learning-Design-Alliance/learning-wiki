@@ -68,3 +68,4 @@ Bonferroni-corrected contrasts across the experiments: the condition "had a sign
 - [Diotic audio in a virtual classroom was rated more mentally demanding than binaural audio mainly when more than four people spoke at once](diotic-audio-mental-load-above-four-talkers.md) — related
 - [As more people spoke at once in a virtual classroom, listeners matched fewer stories to talkers, took longer and rated their mental load higher](more-simultaneous-talkers-lower-accuracy-higher-load.md) — related
 - [Matching talkers to stories in a virtual classroom was more accurate with lip-synced 360° video than with unsynced computer-generated avatars, without a detected difference in mental load](lip-sync-video-vs-cgi-avatars-virtual-classroom.md) — related
+- [Spatial audio configuration shows no statistically significant main effect on immediate recall in a WebXR virtual classroom learning task](no-main-effect-spatial-audio-immediate-recall-vrle.md) — related

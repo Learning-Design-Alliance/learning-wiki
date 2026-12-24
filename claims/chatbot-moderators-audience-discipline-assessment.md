@@ -47,3 +47,4 @@ Problems in the article itself, found on checking this page against it: The pool
 ## Related Claims
 - [Argumentation Improves Reasoning](argumentation-improves-reasoning.md) — reports the opposite
 - [Younger children in the BB condition showed larger learning gains, consistent with inquiry-based learning benefiting low-prior-knowledge learners](younger-children-larger-gains-bb.md) — reports the opposite
+- [Within university disciplines, ARS effects on exam scores are larger for Pure Soft and Applied Hard sciences, with no significant effect for Applied Soft sciences](ars-university-discipline-moderator-pure-soft-applied-hard.md) — related

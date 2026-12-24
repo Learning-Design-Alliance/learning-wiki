@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Flipped instruction produced higher grammar posttest scores than lecture-based instruction among low-achieving adult beginners in English"
-description: "Flipped instruction produced higher grammar posttest scores than lecture-based instruction among low-achieving adult beginners in English"
+title: "Flipped instruction produced higher grammar posttest scores than lecture-based instruction among low-achieving adult basic users of English"
+description: "Flipped instruction produced higher grammar posttest scores than lecture-based instruction among low-achieving adult basic users of English"
 id: flipped-vs-nonflipped-grammar-posttest
 status: review
 generated:
@@ -9,6 +9,7 @@ generated:
   at: 2026-12-04
 evidence_strength: moderate
 newest_evidence: 2020
+source_checked: 2026-12-24
 sources:
   - id: valizadeh-2020
     resource: "https://doi.org/10.29333/iji.2020.13351a"
@@ -20,11 +21,11 @@ sources:
     rigour: 2
 ---
 
-# Flipped instruction produced higher grammar posttest scores than lecture-based instruction among low-achieving adult beginners in English
+# Flipped instruction produced higher grammar posttest scores than lecture-based instruction among low-achieving adult basic users of English
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
-> **Currency** · newest study 2020 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2020 · checked against its sources 2026-12-24 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` After ten sessions, the flipped group scored significantly higher on the grammatical competence posttest than the non-flipped group (M = 94.07 vs 84.19, p < .001). [→ Valizadeh 2020](#valizadeh-2020)

@@ -54,7 +54,7 @@ Meléndez conducted an embedded, interventionist ethnography of Chicago's Ward 4
 | Study | Design | Effect as recorded | Bears on this claim through |
 |---|---|---|---|
 | [Meléndez 2021](https://doi.org/10.1080/10508406.2020.1807349) | q2 · qualitative · r2 | i? | this claim |
-| Duchesneau 2023 | q2 · qualitative · r3 | i? | [In two districts that kept school security personnel despite calls to end policing in schools, part of the reason was that leaders filtered student and community voices through their own beliefs](leaders-filter-community-voices-security-retained.md) (supports) |
+| Duchesneau 2023 | q1 · qualitative · r3 | i? | [In two districts that kept school security personnel despite calls to end policing in scho](leaders-filter-community-voices-security-retained.md) (supports) |
 | Ojetunde 2024 | q1 · qualitative · r2 | i? | [Youth advisors report students are inadequately involved in school decision-making and wan](youth-advisors-report-inadequate-involvement-in-decisions.md) (supports) |
 | [Babineau 2025](https://doi.org/10.51388/20.500.12265/254) | q2 · qualitative · r2 | i? | [Committee members hold that driving systems-level change requires actively and directly en](active-community-engagement-over-passive-feedback.md) (supports) |
 <!-- synthesis:end -->

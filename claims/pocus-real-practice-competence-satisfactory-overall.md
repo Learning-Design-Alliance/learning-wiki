@@ -9,6 +9,7 @@ generated:
   at: 2026-11-07
 evidence_strength: moderate
 newest_evidence: 2022
+source_checked: 2026-12-24
 sources:
   - id: ienghong-kamonwon-2022
     resource: "https://doi.org/10.3390/tomography8020085"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · associational `r1` · `q1`
-> **Currency** · newest study 2022 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2022 · checked against its sources 2026-12-24 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q1 i?` After a mandatory POCUS training course, emergency medicine residents' scans on shift scored about 3.3 out of 5 for image quality, reviewers agreed with about 61% of the interpretations they could assess, and the provisional diagnosis fitted the final one in 80.57% of patients; obstetric and gynecologic scans were rated poor. [→ Ienghong Kamonwon 2022](#ienghong-kamonwon-2022)

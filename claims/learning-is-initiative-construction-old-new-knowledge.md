@@ -9,6 +9,7 @@ generated:
   at: 2026-09-27
 evidence_strength: weak
 newest_evidence: 2010
+source_checked: 2026-12-24
 sources:
   - id: qiong-jia-2010
     resource: "https://doi.org/10.5539/ies.v3n2p197"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · theoretical `r2` · `q1`
-> **Currency** · newest study 2010 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2010 · checked against its sources 2026-12-24 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q1 i?` On the constructivist view the article sets out, learners code, process and construct their own understandings from previous experiences, so teachers should find out what students already know and build new knowledge from it. [→ Qiong Jia 2010](#qiong-jia-2010)

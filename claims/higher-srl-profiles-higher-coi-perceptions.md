@@ -46,7 +46,7 @@ MANOVA with SRL profile membership as independent variable and the three CoI pre
 
 ## Related Claims
 - [Latent profile analysis of 750 online undergraduates identifies five distinct SRL profiles, including a qualitatively distinct low-regulators-with-limited-social-skills profile](five-srl-profiles-online-math-course.md) — related
-- [Social presence shows the strongest association with metacognition in an online case-based course, while teaching presence shows no significant relationship](social-presence-strongest-metacognition-association-cbi.md) — related
+- [In one online case-based course social presence had the strongest association with metacognition and teaching presence no reliable one, but two other surveys found teaching presence related to regulation](social-presence-strongest-metacognition-association-cbi.md) — related
 - [Co-regulation correlated more strongly than self-regulation with social and cognitive presence in an online case-based course; neither correlated significantly with teaching presence](co-regulation-stronger-presence-relationships-than-self-regulation.md) — related
 - [In an online case-based course, students perceive cognitive presence as highest and least variable, and teaching presence as the most variable, among the CoI presences and metacognition dimensions](cognitive-presence-highest-least-variable-online-cbi.md) — related
 - [The low regulators with limited social skills profile showed significantly lower social presence than the low regulators profile, with no significant difference in teaching or cognitive presence](limited-social-skills-profile-lower-social-presence.md) — related

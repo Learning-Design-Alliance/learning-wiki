@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Social presence shows the strongest association with metacognition in an online case-based course, while teaching presence shows no significant relationship
-description: Social presence shows the strongest association with metacognition in an online case-based course, while teaching presence shows no significant relationship
+title: "In one online case-based course social presence had the strongest association with metacognition and teaching presence no reliable one, but two other surveys found teaching presence related to regulation"
+description: "In one online case-based course social presence had the strongest association with metacognition and teaching presence no reliable one, but two other surveys found teaching presence related to regulation"
 id: social-presence-strongest-metacognition-association-cbi
 status: review
 generated:
@@ -9,6 +9,7 @@ generated:
   at: 2026-12-24
 evidence_strength: moderate
 newest_evidence: 2025
+source_checked: 2026-12-24
 sources:
   - id: sadaf-2022
     resource: "https://doi.org/10.24059/olj.v26i4.3474"
@@ -38,11 +39,11 @@ sources:
     rigour: 2
 ---
 
-# Social presence shows the strongest association with metacognition in an online case-based course, while teaching presence shows no significant relationship
+# In one online case-based course social presence had the strongest association with metacognition and teaching presence no reliable one, but two other surveys found teaching presence related to regulation
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 3 studies · 3 associational `r1`–`r2` · `q2` · `i3` large
-> **Currency** · newest study 2025 · 1 of 3 entries checked against their sources (automated) · not reviewed by a person
+> **Currency** · newest study 2025 · checked against its sources 2026-12-24 (automated, 3 of 3 entries) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Social presence demonstrated the strongest association with both self-regulation and co-regulation, followed by cognitive presence. [→ Sadaf 2022](#sadaf-2022)
@@ -100,9 +101,9 @@ A survey of 110 students in a two-week online course for health and other profes
 | [Kühl et al. 2024](https://doi.org/10.1007/s11423-024-10435-0) | q3 · causal · r3 | i0 · negligible, partial η² < 0.003 in the larger experiment | [Human embodiment in video: perceived social presence benefits learning ratings, but instru](human-embodiment-video-presence-effects.md) (qualifies) |
 | [Heidig et al. 2024](https://doi.org/10.1007/s11423-024-10391-9) | q2 · causal · r1 | i1 · small and not reliable, partial η² = 0.04 for retention in Study 2 | [Human embodiment in video: perceived social presence benefits learning ratings, but instru](human-embodiment-video-presence-effects.md) (qualifies) |
 | [Gu et al. 2024](https://doi.org/10.1073/pnas.2309054121) | q3 · causal · r2 | i2 · medium to large, partial η² = 0.27 comprehension, 0.09 recall, 0.12 transfer | [Human embodiment in video: perceived social presence benefits learning ratings, but instru](human-embodiment-video-presence-effects.md) (qualifies) |
-| Brewer 2003 | q3 · associational · r2 | i? | [Higher numbers of interactions are associated with higher posttest scores in asynchronous ](interaction-quantity-correlates-posttest-online-groups.md) (qualifies) |
-| [Lowes et al. 2015](https://doi.org/10.18608/jla.2015.22.13) | q2 · associational · r2 | i2 · medium, r = .365 for posts written | [Higher numbers of interactions are associated with higher posttest scores in asynchronous ](interaction-quantity-correlates-posttest-online-groups.md) (qualifies) |
-| [Saqr et al. 2020](https://doi.org/10.1038/s41598-020-71483-z) | q2 · associational · r1 | i2 · medium, rs = 0.47 for replies received in the collaborative phase | [Higher numbers of interactions are associated with higher posttest scores in asynchronous ](interaction-quantity-correlates-posttest-online-groups.md) (qualifies) |
+| Brewer 2003 | q3 · associational · r2 | i? | [In asynchronous online courses, students who interacted more often had higher posttest sco](interaction-quantity-correlates-posttest-online-groups.md) (qualifies) |
+| [Lowes et al. 2015](https://doi.org/10.18608/jla.2015.22.13) | q2 · associational · r2 | i2 · medium, r = .365 for posts written | [In asynchronous online courses, students who interacted more often had higher posttest sco](interaction-quantity-correlates-posttest-online-groups.md) (qualifies) |
+| [Saqr et al. 2020](https://doi.org/10.1038/s41598-020-71483-z) | q2 · associational · r1 | i2 · medium, rs = 0.47 for replies received in the collaborative phase | [In asynchronous online courses, students who interacted more often had higher posttest sco](interaction-quantity-correlates-posttest-online-groups.md) (qualifies) |
 <!-- synthesis:end -->
 
 ## Discussion

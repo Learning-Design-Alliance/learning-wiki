@@ -13,7 +13,7 @@ generated:
 # Affect Regulation
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 446 claims (305 show a difference, 89 mixed, 52 no difference) · 305 studies (109 associational, 103 causal, 34 review, 21 qualitative, 18 quant-synthesis, 10 design, 10 theoretical), `q1`–`q4` · 78 of 305 report an effect size · 431 claims rest on one study
+> **Evidence** · 447 claims (305 show a difference, 89 mixed, 53 no difference) · 306 studies (109 associational, 104 causal, 34 review, 21 qualitative, 18 quant-synthesis, 10 design, 10 theoretical), `q1`–`q4` · 80 of 306 report an effect size · 432 claims rest on one study
 
 ## Description
 What a learner does with frustration, anxiety and failure while the work is still in front of them. It decides whether a hard check needs a recoverable framing and how failure is surfaced. Anxiety is not only unpleasant — it consumes the same working memory the task needs, so it degrades performance through a mechanism entirely separate from motivation [-M]. Naming an emotion measurably reduces its grip, which is why the strategies here look unexpectedly linguistic.
@@ -57,7 +57,7 @@ What a learner does with frustration, anxiety and failure while the work is stil
 - [No significant impact of frustration or boredom (or anxiousness, discouragement, distractedness) on practice performance was found](../claims/frustration-boredom-no-significant-impact.md) [-M] — learners who differ on it differ in outcomes
 - [Pre-K Mathematics shows uncertain effects on preschool self-regulation skills](../claims/pre-k-mathematics-uncertain-self-regulation-effects.md) [~W] — instruction changes it
 - [Pursuing unrealistic goals can lead to discouragement and frustration, so goals should balance rigor with realism](../claims/unrealistic-goals-lead-discouragement.md) [+W] — instruction changes it
-- [Retrieval practice benefits learners regardless of trait anxiety level, but higher trait or induced anxiety is associated with smaller testing effects](../claims/higher-anxiety-is-associated-with-smaller-testing-effects.md) [~M] — an instructional effect differs with it
+- [A review reports that retrieval practice helps learners at any trait anxiety level but helps less when anxiety is high; two experiments did not find the smaller benefit](../claims/higher-anxiety-is-associated-with-smaller-testing-effects.md) [~M] — an instructional effect differs with it
 - [One Japanese learner's account linked years in an English speaking club and a teacher's encouragement to less classroom anxiety and more confidence](../claims/speaking-practice-reduced-flca-increased-self-efficacy.md) [+W] — instruction changes it
 - [Students expected acceptance or rejection notifications from all schools they applied to, and the single-best-offer notification design produced confusion and frustration](../claims/notification-expectations-mismatch-gocps.md) [+W] — instruction changes it
 - [Students report that tests dominate assessment, carry too much weight, and create stress, while extended performance-based assessments offer better opportunities to learn and showcase learning](../claims/students-report-tests-dominate-and-overweight-grades.md) [+M] — instruction changes it
@@ -370,7 +370,7 @@ What a learner does with frustration, anxiety and failure while the work is stil
 - [Anxiety about specific active learning practices varies by class/instructor, with clicker anxiety differing among all three courses](../claims/practice-anxiety-varies-by-instructor.md) [+M] — measured as an outcome of the instruction studied
 - [In the progress testing cohort, perceived stress correlated positively with surface approach and negatively with deep approach](../claims/stress-approach-correlations-pt-cohort.md) [+M] — learners who differ on it differ in outcomes
 - [Intra-operative stress is higher among surgeons than anesthetists, highest in assisting surgeons, and higher stress causes increased errors](../claims/intraoperative-stress-higher-surgeons-increases-errors.md) [+M] — learners who differ on it differ in outcomes
-- [A brief task-focusing stress-coping instruction slightly lowers self-reported stress/overload averaged across a simulated CPR scenario, but not at the resuscitation itself](../claims/task-focusing-instruction-reduces-cpr-stress.md) [+M] — measured as an outcome of the instruction studied
+- [A brief task-focusing stress-coping instruction slightly lowered overall self-reported stress/overload in a simulated CPR trial, but no reliable difference was detected at any single time point](../claims/task-focusing-instruction-reduces-cpr-stress.md) [+M] — measured as an outcome of the instruction studied
 - [In exploratory analyses, a stress-coping instruction had no statistically significant effect on hands-on time in any subgroup, by sex or by stress level](../claims/subgroup-exploratory-benefit-stress-coping.md) [-M] — an instructional effect differs with it
 - [Higher perceived stress/overload is associated with less hands-on time during simulated CPR](../claims/stress-overload-negatively-correlated-hands-on-time.md) [+W] — learners who differ on it differ in outcomes
 - [Participants who under-used problem-solving or support-seeking showed increased problem-solving or support-seeking coping, and those who used escape-avoidance showed decreased escape-avoidance coping from pre-test to post-test within the reported groups](../claims/coping-improved-in-underutilizing-subgroups.md) [+W] — measured as an outcome of the instruction studied
@@ -479,6 +479,7 @@ What a learner does with frustration, anxiety and failure while the work is stil
 - [Test anxiety correlates negatively with classroom test performance at every school level, most strongly in the middle grades](../claims/test-anxiety-classroom-test-performance-peaks-middle-grades-meta.md) [+M] — learners who differ on it differ in outcomes
 - [Test anxiety correlates negatively with grade point average and, more strongly, with university entrance exam performance](../claims/test-anxiety-gpa-standardized-exams-negative-meta.md) [+M] — learners who differ on it differ in outcomes
 - [The cognitive (worry) component of test anxiety correlates more strongly with academic performance than the affective or physiological component](../claims/worry-component-test-anxiety-stronger-than-physiological-meta.md) [+M] — learners who differ on it differ in outcomes
+- [Formative assessment practices did not significantly affect fifth-graders' self-regulation skills relative to the control group](../claims/formative-assessment-no-significant-self-regulation-effect.md) [-M] — measured as an outcome of the instruction studied
 
 ## The evidence by question
 

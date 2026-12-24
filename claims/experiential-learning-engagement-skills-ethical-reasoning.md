@@ -9,7 +9,7 @@ generated:
   at: 2026-09-26
 evidence_strength: weak
 newest_evidence: 2020
-source_checked: 2026-11-05
+source_checked: 2026-12-24
 sources:
   - id: patil-2020
     resource: "https://eric.ed.gov/?id=EJ1267932"
@@ -33,7 +33,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · design `r1` · `q2`
-> **Currency** · newest study 2020 · checked against its sources 2026-11-05 (automated, 2 of 2 entries) · not reviewed by a person
+> **Currency** · newest study 2020 · checked against its sources 2026-12-24 (automated, 2 of 2 entries) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` The literature review reports, citing Clem, Mennicke and Beasley (2014), that experiential learning increases student engagement, practical skill development and ethical reasoning and judgement in human services education. [→ Patil 2020](#patil-2020)
@@ -69,7 +69,7 @@ Narrative review attribution: the article reports, citing Gates and Dauenhauer (
 | Study | Design | Effect as recorded | Bears on this claim through |
 |---|---|---|---|
 | Patil 2020 | q2 · design · r1 | i? | this claim |
-| [Pau Benazet i Montobbio 2026](https://doi.org/10.48550/arxiv.2607.20047) | q3 · causal · r2 | i2; i1; i? | [Students in a hands-on session reported larger immediate gains in AI engagement and metacognitive knowledge of cognition than students given a lecture](experiential-beats-instructional-immediate-aie-mkc.md) (supports); [The experiential group showed a delayed, continued within-group increase in regulation of ](experiential-delayed-mrc-increase.md) (supports); [Immediate advantages of a hands-on session in self-reported knowledge of cognition and AI engagement were no longer significant after five weeks](five-week-convergence-aie-mkc.md) (qualifies) |
+| [Pau Benazet i Montobbio 2026](https://doi.org/10.48550/arxiv.2607.20047) | q2 / q3 · causal · r2 | i2; i1; i? | [Students in a hands-on session reported larger immediate gains in AI engagement and metaco](experiential-beats-instructional-immediate-aie-mkc.md) (supports); [The experiential group showed a delayed, continued within-group increase in regulation of ](experiential-delayed-mrc-increase.md) (supports); [Immediate advantages of a hands-on session in self-reported knowledge of cognition and AI ](five-week-convergence-aie-mkc.md) (qualifies) |
 | [McGaghie et al. 2011](https://doi.org/10.1097/acm.0b013e318217e119) | q3 · quant-synthesis · r? | i3 · large effect, pooled effect size correlation r=0.71 | [Simulation Based Education With Deliberate Practice Improves Clinical Skill Acquisition](simulation-based-education-with-deliberate-practice-improves-clinical-outcomes.md) (supports) |
 | [De Mol et al. 2024](https://doi.org/10.1002/wjs.12439) | q3 · causal · r2 | i? | [Simulation Based Education With Deliberate Practice Improves Clinical Skill Acquisition](simulation-based-education-with-deliberate-practice-improves-clinical-outcomes.md) (supports) |
 | [Udani et al. 2014](https://doi.org/10.1155/2014/659160) | q3 · causal · r2 | i? | [Simulation Based Education With Deliberate Practice Improves Clinical Skill Acquisition](simulation-based-education-with-deliberate-practice-improves-clinical-outcomes.md) (supports) |
@@ -89,4 +89,4 @@ Narrative review attribution: the article reports, citing Gates and Dauenhauer (
 - [Evaluations of parent education initiatives using experiential methods found positive results for parents](parent-education-experiential-evaluations-positive.md) — related
 - [Immigrant graduates of a healthcare-aide training program described completing it as raising their confidence and self-esteem, which for some aided settlement and integration in Canada](program-completion-increased-confidence-autonomy-settlement.md) — related
 - [Instructors perceive that experiential learning cultivates enjoyment, satisfaction, and self-confidence through peer and community engagement (beauty)](instructors-enjoyment-peer-community-engagement.md) — related
-- [In two small uncontrolled studies, learners repeated a deaf-patient simulation after feedback, and better performance was noted on later attempts](second-go-feedback-iteration-simulation.md) — a narrower finding that bears on this claim
+- [In two small uncontrolled studies, learners repeated a deaf-patient simulation after feedback, and one of the two noted better communication on later attempts](second-go-feedback-iteration-simulation.md) — a narrower finding that bears on this claim

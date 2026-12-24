@@ -67,4 +67,4 @@ Same Experiment 2 analysis: accuracy 'actually decreased over the three learning
 - [Mediated learning improves final-test retention even when prior knowledge plays only a mediating role (Experiment 1)](mediated-learning-improves-final-test-retention-exp1.md) — related
 - [Prior knowledge moderates the buildup of interference across learning rounds when learning 144 similar facts (Experiment 1)](prior-knowledge-moderates-interference-across-learning-rounds.md) — related
 - [Mediating unfamiliar material with familiar individuals improves final-test performance even when the new information is conceptually unrelated to prior knowledge (Experiment 3)](unrelated-mediated-learning-aids-retention-exp3.md) — related
-- [Prior-knowledge activation instructions before study had little effect on retention in Experiment 2](prior-knowledge-activation-little-effect-on-retention.md) — related
+- [Activating prior knowledge before study does not reliably improve learning: it helped in some conditions and not in others](prior-knowledge-activation-little-effect-on-retention.md) — related

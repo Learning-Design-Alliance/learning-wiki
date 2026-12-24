@@ -47,7 +47,7 @@ Question 21 (single choice) asked which module was most helpful. Text story rank
 ## Related Claims
 - [Most students held a positive impression of and adapted well to the WeChat public account based mobile learning mode](wechat-mobile-learning-positive-impression.md) — related
 - [Multimedia design was a frequently reported facilitator, and one study found e-modules with more sophisticated visual and interactive features led to stronger learning outcomes](multimedia-design-facilitator-sophisticated-features.md) — related
-- [Voice-based multimedia settings (animation+voice and picture+voice) produce better learning performance than picture+text](voice-media-outperform-picture-text-overall.md) — reports the opposite
+- [Voice-based multimedia settings (animation+voice and picture+voice) beat picture+text in one small experiment, but in later studies voice with pictures helped only on some measures or paces, or showed no reliable advantage](voice-media-outperform-picture-text-overall.md) — reports the opposite
 - [Multimedia Principle Improves Learning](multimedia-principle-improves-learning.md) — reports the opposite
 - [Four of six activity groups are rated better in multimedia format, but quizzes and picture descriptions are rated equally across formats](activity-format-moderates-motivational-ratings.md) — related
 - [Media-rich videos combining text, pictures and voiceovers are rated more engaging than text-only videos](media-rich-videos-more-engaging-than-text-only.md) — reports the opposite

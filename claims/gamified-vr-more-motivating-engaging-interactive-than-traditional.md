@@ -9,6 +9,7 @@ generated:
   at: 2026-10-28
 evidence_strength: moderate
 newest_evidence: 2024
+source_checked: 2026-12-24
 sources:
   - id: lampropoulos-2024
     resource: "https://doi.org/10.1007/s11423-024-10351-3"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · review `r2` · `q3`
-> **Currency** · newest study 2024 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2024 · checked against its sources 2026-12-24 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` The review concludes that gamified virtual reality learning environments were more motivating, engaging, and interactive than traditional ones and offered more opportunities for personalized and collaborative learning; most of the measures behind this were subjective. [→ Lampropoulos 2024](#lampropoulos-2024)

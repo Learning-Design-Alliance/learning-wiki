@@ -166,7 +166,7 @@ This pattern is scoped to repeated loops of experience, prompted debrief, stated
 ## Claims
 
 - [Students said a post-visit lesson helped them reflect on what they collected at a museum, but one lesson was too short to work through all the items](../claims/post-visit-reflection-limited-by-item-volume.md) [~W]
-- [In two small uncontrolled studies, learners repeated a deaf-patient simulation after feedback, and better performance was noted on later attempts](../claims/second-go-feedback-iteration-simulation.md) [+W]
+- [In two small uncontrolled studies, learners repeated a deaf-patient simulation after feedback, and one of the two noted better communication on later attempts](../claims/second-go-feedback-iteration-simulation.md) [+W]
 - [Post-assessment debriefing supported positive effects on non-technical skills ability in four studies](../claims/debriefing-positive-effect-on-nts-ability.md) [~W]
 - [Students taught with the Experiential Learning Approach scored significantly higher on the Mathematical Creativity Test than students taught with Conventional Teaching Methods](../claims/ela-higher-mathematical-creativity-than-ctm.md) [+W]
 - [Lab findings on reflection may not transfer to authentic classroom environments](../claims/lab-class-transfer-caution-reflection-quizzing.md) [~W]

@@ -50,3 +50,4 @@ Quasi-experimental comparison using district-administered Renaissance Star Math 
 - [Student math confidence and sense of belonging in tutoring increased modestly during the school year, with site-level variation](blueprint-confidence-belonging-modest-increase.md) — related
 - [Tutoring programs conducted during school tend to have larger impacts than after-school programs](during-school-tutoring-larger-impacts.md) — related
 - [Targeted instruction matched to the child's learning level improves place value and fractions relative to control, though targeted and non-targeted instruction do not differ significantly](targeted-instruction-place-value-fractions-gains.md) — related
+- [The largest tutoring programs deliver the fewest total hours and larger programs use 1:1 tutoring less often; controlling for program and study characteristics weakens the negative size-effect relationship by roughly 30%](program-design-features-shift-at-scale.md) — related

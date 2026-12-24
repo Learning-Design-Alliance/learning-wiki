@@ -45,7 +45,7 @@ Between-subjects MANOVA test in the same quasi-experiment (n=120) comparing cogn
 
 
 ## Related Claims
-- [Seventh graders taught social studies with Problem-Based Learning scored higher on a problem-solving test than those taught with Direct Instruction, but the groups already differed on the pretest](pbl-higher-problem-solving-than-direct-instruction-social-studies.md) — related
+- [Junior high school students taught social studies with Problem-Based Learning scored higher on a problem-solving test than those taught with Direct Instruction, but the groups already differed on the pretest](pbl-higher-problem-solving-than-direct-instruction-social-studies.md) — related
 - [No interaction between learning strategy (PBL vs Direct Instruction) and cognitive style on problem-solving ability](no-interaction-learning-strategy-cognitive-style-problem-solving.md) — related
 - [Before intervention, mathematics performance differed by cognitive style, with field independent students scoring highest and field dependent students lowest](math-pretest-field-dependence-gradient.md) — related
 - [Field-dependent and field-independent pupils differed significantly in numeracy performance, with cognitive style accounting for 12% of variation](cognitive-style-field-dependence-numeracy-variation.md) — related

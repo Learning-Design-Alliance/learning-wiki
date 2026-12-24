@@ -66,6 +66,7 @@ The article recommends that teacher educators go beyond general AI tool operatio
 - [Formally integrate and sustain digital-age teaching modules in pre-service teacher education with monitoring, capacity building, and tool provision](formal-integration-digital-age-teacher-education-strategy.md)
 - [Integrate real school STEM cases, artifact-based pedagogical analysis, and pre-service teachers as co-mentors into master's curricula](school-stem-cases-in-masters-curricula.md)
 - [Three-part solution set for integrating social content into engineering curricula: instructor pedagogical training, co-teaching with social science educators, and integrated curriculum redesign](three-solutions-integrating-social-content-engineering.md)
+- [Integrate game-based learning and gamification training into initial teacher education curricula, following a TPACK-based intervention approach](integrate-gbl-into-initial-teacher-training.md)
 
 ## Examples
 -

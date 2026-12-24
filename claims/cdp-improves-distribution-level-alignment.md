@@ -9,6 +9,7 @@ generated:
   at: 2026-10-11
 evidence_strength: moderate
 newest_evidence: 2026
+recheck_by: 2029
 sources:
   - id: wenjie-zhou-2026
     resource: "https://doi.org/10.48550/arXiv.2607.26317"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2`
-> **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person · recheck by 2029: tool and model accuracy changes quickly
 
 ## Subclaims
 `q2 i?` Overlap between simulated and human ability distributions (1 = identical) was 0.32 to 0.53 with no profile, and rose for all eight LLM configurations when random skill profiles were added; drawing profiles by their prevalence in the human sample raised it further for seven of eight (0.52 to 0.83), but lowered it for DeepSeek V3.2 (Thinking), from 0.84 to 0.71. [→ Wenjie Zhou 2026](#wenjie-zhou-2026)

@@ -53,3 +53,4 @@ Within-group repeated assessment of the 10 intervention participants at baseline
 - [Knowledge gains persisted one month post-intervention despite a slight decline, remaining above pre-intervention levels](knowledge-gains-persisted-one-month-post-intervention.md) — related
 - [Gains in patient-centered communication competence are retained at 6-week follow-up regardless of teaching method](pcc-gains-retained-six-week-follow-up.md) — related
 - [One month after the game sessions, children's executive function scores had fallen from post-test but stayed above pre-test](ef-gains-partially-retained-one-month.md) — related
+- [Fluency gains partially maintained at seven- and 14-day follow-up, with performance decreasing from intervention levels](fluency-gains-partially-maintained-follow-up.md) — related

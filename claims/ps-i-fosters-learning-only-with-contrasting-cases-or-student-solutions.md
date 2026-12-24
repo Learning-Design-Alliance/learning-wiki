@@ -9,6 +9,7 @@ generated:
   at: 2026-12-24
 evidence_strength: moderate
 newest_evidence: 2025
+source_checked: 2026-12-24
 sources:
   - id: loibl-2017
     resource: "https://doi.org/10.1007/s10648-016-9379-x"
@@ -51,7 +52,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 4 studies · 2 causal `r2`, 1 quant-synthesis `r3`, 1 review `r?` · `q3`–`q4` · `i1`–`i2`
-> **Currency** · newest study 2025 · 1 of 4 entries checked against their sources (automated) · not reviewed by a person
+> **Currency** · newest study 2025 · checked against its sources 2026-12-24 (automated, 4 of 4 entries) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` Across reviewed PS-I implementations, positive learning outcomes occur only when contrasting cases or instruction built on student solutions are part of the design. [→ Loibl 2017](#loibl-2017)

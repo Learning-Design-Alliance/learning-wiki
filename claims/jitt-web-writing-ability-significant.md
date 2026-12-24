@@ -9,7 +9,7 @@ generated:
   at: 2026-11-02
 evidence_strength: moderate
 newest_evidence: 2016
-source_checked: 2026-12-17
+source_checked: 2026-12-24
 sources:
   - id: rewadee-chantoem-saowalak-rattanavich-2016
     resource: "http://dx.doi.org/10.5539/elt.v9n1p65"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
-> **Currency** · newest study 2016 · checked against its sources 2026-12-17 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2016 · checked against its sources 2026-12-24 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` After ten weeks the JiTT class averaged 14.9 on the writing test and the conventional class 12.7, from pretest means of 11.1 and 9.65, so the gains were 3.8 and about 3.1 points; the article reports a significant difference between the groups (t2 = 2.836, p = .007). [→ Rewadee Chantoem & Saowalak Rattanavich 2016](#rewadee-chantoem-saowalak-rattanavich-2016)

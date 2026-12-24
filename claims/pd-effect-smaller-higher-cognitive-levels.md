@@ -48,3 +48,4 @@ Problems in the article itself, found on checking this page against it: 621 stud
 ## Related Claims
 - [Students taught by teachers who received training outperformed those in the control condition, and adding the AIED-U system did not improve learning gains further beyond training alone](teacher-training-improves-numeracy-gains-aied-u-no-additional.md) — related
 - [Students taught by teachers who participated in the online video-based professional development program scored significantly higher on the biology posttest than control students (d = 0.26)](pd-program-higher-biology-posttest.md) — a broader claim this one bears on
+- [Students of middle school teachers randomly assigned to an interactive, AI-tutored online PD program on ratios scored 0.18 SD higher on a ratios and proportional relationships test than students of teachers given no PD](ai-opd-program-improves-student-math-performance-rct.md) — related

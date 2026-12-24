@@ -9,6 +9,7 @@ generated:
   at: 2026-12-01
 evidence_strength: weak
 newest_evidence: 2024
+source_checked: 2026-12-24
 sources:
   - id: faber-2024
     resource: "https://doi.org/10.1186/s12909-024-05698-3"
@@ -32,7 +33,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r3` · `q2`
-> **Currency** · newest study 2024 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2024 · checked against its sources 2026-12-24 (automated, 2 of 2 entries) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Tailored scaffolding significantly predicted self-monitoring (χ² = 8.39, df = 2, p = 0.015) and help-seeking (χ² = 6.99, df = 2, p = 0.030); tailored supportive information went with less self-monitoring and tailored procedural information with less help-seeking. Tailoring happened by coincidence within the nonadaptive group and was not randomly assigned. [→ Faber 2024](#faber-2024)

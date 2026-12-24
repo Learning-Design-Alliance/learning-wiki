@@ -9,6 +9,7 @@ generated:
   at: 2026-10-09
 evidence_strength: moderate
 newest_evidence: 2026
+recheck_by: 2029
 sources:
   - id: ye-2026
     resource: "https://jedm.educationaldatamining.org/index.php/JEDM/article/view/974"
@@ -32,7 +33,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · design `r2` · `q3`
-> **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person · recheck by 2029: tool and model accuracy changes quickly
 
 ## Subclaims
 `q3 i?` With instructions only, GPT-4 reached accuracy of 0.90, precision 0.89, recall 0.97 and F1 0.93, and agreed with human coders at a Cohen's kappa of about 0.78, below the 0.83 between two human coders. [→ Ye 2026](#ye-2026)

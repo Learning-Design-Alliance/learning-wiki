@@ -9,6 +9,7 @@ generated:
   at: 2026-09-26
 evidence_strength: weak
 newest_evidence: 2017
+source_checked: 2026-12-24
 sources:
   - id: rosell-aguilar-2017
     resource: "https://doi.org/10.1558/cj.27623"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r2` · `q1`
-> **Currency** · newest study 2017 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2017 · checked against its sources 2026-12-24 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q1 i?` In a workshop in Ireland (2014), 18 language teachers were positive about the criteria and suggested separating some categories; in a second in Cyprus (2015), some of 26 teachers found the Language Learning category too abstract, and it was rewritten. [→ Rosell-Aguilar 2017](#rosell-aguilar-2017)

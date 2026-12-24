@@ -86,6 +86,8 @@ The review recommends that future research adopt more rigorous methodologies, in
 - [Improve classroom digital-learning evaluations with longer interventions, delayed post-tests, blinded raters, language-specific outcomes, and cluster-adjusted analysis](cluster-adjusted-blinded-digital-study-design.md)
 - [Design the next evaluation as a cluster-randomised 2×2 factorial trial with linked individual records and a blinded transfer-task outcome](cluster-randomised-factorial-trial-design-strategy.md)
 - [Deploy virtual simulation with equal objectives, blinded scoring, and classroom-aware sensitivity analyses when comparing against conventional instruction](quasi-experimental-platform-deployment-strategy.md)
+- [Standardisation and validation protocols for remote WebXR learning experiments](remote-webxr-data-quality-protocols.md)
+- [Evaluate educational technology with methodologically rigorous experimental studies of adequate sample size, including cost data, focused on resource-constrained contexts](rigorous-experimental-evaluation-tele-education-strategy.md)
 
 ## Examples
 -

@@ -46,3 +46,4 @@ Pretest comparison between randomized groups on the TLC-2 Main Idea subtest, rep
 
 
 ## Related Claims
+- [In the parent RCT, students of DBI-TLC treatment teachers showed stronger writing performance than control students, with effect sizes of 0.23–0.40](dbi-tlc-rct-writing-effect-sizes-023-040.md) — related

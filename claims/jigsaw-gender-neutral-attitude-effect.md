@@ -64,3 +64,4 @@ ANCOVA treatment*gender analysis in the same quasi-experiment (Table 3) failed t
 - [The significant pre-to-post accuracy gain held for male, female, British and international students alike](accuracy-gain-across-gender-and-nationality-subgroups.md) — related
 - [Male secondary students showed higher critical thinking N-gain than female students in both experimental and control groups](gender-gap-critical-thinking-n-gain.md) — reports the opposite
 - Among students taught mathematics with ASIM, female students significantly outperform male students in posttest retention — related
+- [Changes in critical thinking scores over an integrated curriculum did not differ significantly between male and female medical students](ct-gains-no-gender-difference.md) — related

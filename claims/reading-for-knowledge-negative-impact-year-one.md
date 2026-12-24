@@ -46,7 +46,7 @@ Impact analysis from the first year of a large-scale randomized controlled trial
 
 
 ## Related Claims
-- [Four supplemental reading comprehension curricula had no positive impact on fifth-grade students' test scores, with negative impacts in some cases](reading-comprehension-curricula-no-positive-impact-fifth-grade.md) — a broader claim this one bears on
+- [Four supplemental reading comprehension curricula produced no reliable gain in fifth-grade students' test scores, with negative impacts in some cases](reading-comprehension-curricula-no-positive-impact-fifth-grade.md) — a broader claim this one bears on
 - [The four supplemental reading comprehension curricula had no statistically significant impacts on students one year after the end of their implementation (Cohort 1 follow-up in sixth grade).](reading-curricula-no-impacts-one-year-after-implementation.md) — related
 - [Project CRISS, ReadAbout, and Read for Real showed no significant impacts on reading comprehension in the study's first year](three-curricula-no-significant-impacts-year-one.md) — related
 - [After one school year of implementation (first cohort), the curricula produced no statistically significant positive impacts, and four statistically significant negative impacts were observed.](year-one-curricula-no-positive-impacts-four-negative.md) — a broader claim this one bears on

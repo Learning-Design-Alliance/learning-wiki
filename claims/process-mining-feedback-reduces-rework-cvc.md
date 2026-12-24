@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Residents who received process-oriented feedback during simulation training repeated fewer procedural steps in central venous catheter placement at the end of training than residents who trained without it"
-description: "Residents who received process-oriented feedback during simulation training repeated fewer procedural steps in central venous catheter placement at the end of training than residents who trained without it"
+title: "Residents given process-oriented teaching, self-labelling of their own video and process feedback during simulation training repeated fewer procedural steps in central venous catheter placement at the end of training than residents trained without them"
+description: "Residents given process-oriented teaching, self-labelling of their own video and process feedback during simulation training repeated fewer procedural steps in central venous catheter placement at the end of training than residents trained without them"
 id: process-mining-feedback-reduces-rework-cvc
 status: review
 generated:
@@ -9,6 +9,7 @@ generated:
   at: 2026-11-06
 evidence_strength: moderate
 newest_evidence: 2025
+source_checked: 2026-12-24
 sources:
   - id: de-la-fuente-rene-2025
     resource: "https://doi.org/10.1186/s12871-025-03341-2"
@@ -28,14 +29,14 @@ sources:
     rigour: 2
 ---
 
-# Residents who received process-oriented feedback during simulation training repeated fewer procedural steps in central venous catheter placement at the end of training than residents who trained without it
+# Residents given process-oriented teaching, self-labelling of their own video and process feedback during simulation training repeated fewer procedural steps in central venous catheter placement at the end of training than residents trained without them
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r2` · `q3`
-> **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2025 · checked against its sources 2026-12-24 (automated, 2 of 2 entries) · not reviewed by a person
 
 ## Subclaims
-`q3 i?` The process-oriented group had less rework than the control group after training (1.1 vs 1.2, P = 0.001); rework fell significantly within the process-oriented group but not within the control group. [→ de la Fuente Rene 2025](#de-la-fuente-rene-2025)
+`q3 i?` The group given process-oriented teaching, self-labelling and feedback had less rework than the control group after training (1.1 vs 1.2, P = 0.001); rework fell significantly within the process-oriented group but not within the control group. [→ de la Fuente Rene 2025](#de-la-fuente-rene-2025)
 
 ## Evidence
 
@@ -45,7 +46,7 @@ de la Fuente Rene, Galvez-Yanjari Victor, Delfino Alejandro, Lira Ricardo, Hurta
 
 `q3 · i?` · `causal · r2`
 
-Intergroup comparison in this randomized trial of 20 residents found "lower activity rework than did the CG" at posttest (1.1 vs 1.2, P = 0.001; WMW odds ratio 2.20). Rework went from 1.20 to 1.1 in the POG (P = 0.027) and from 1.60 to 1.2 in the CG (P = 0.240). Global rating, checklist scores and execution time did not differ between the groups after training.
+Intergroup comparison in this randomized trial of 20 residents found "lower activity rework than did the CG" at posttest (1.1 vs 1.2, P = 0.001; WMW odds ratio 2.20). Rework went from 1.20 to 1.1 in the POG (P = 0.027) and from 1.60 to 1.2 in the CG (P = 0.240). The process-oriented group received three additions together (teaching with a process model, labelling the steps in a video of their own attempt, and an individual feedback report), so the effect of feedback alone was not tested. No reliable difference between the groups was detected after training in global rating (P = 0.96), checklist scores (P = 0.43) or execution time (19 against 16 minutes, P = 0.32).
 
 > "However, the intergroup comparison (Table 1) revealed that the POG had greater similarity with the reference model (Fig. 2) and lower activity rework than did the CG at the end of the training program (Fig. 3)."
 

@@ -52,3 +52,4 @@ Random-effects meta-analysis of 15 RCTs (4185 participants) comparing CPR traini
 - [CPR feedback devices during training improve overall CPR quality immediately after training, with a larger effect in healthcare professionals](feedback-devices-improve-overall-cpr-quality-acquisition.md) — a broader claim this one bears on
 - [CPR feedback devices during training improve compression rate compliance immediately after training (SMD 0.45)](feedback-devices-improve-rate-compliance-acquisition.md) — related
 - [Chest compression technique scores improved significantly after simulation training and remained above baseline at 12 months](cl-chest-compression-skill-gain-retained-12-months.md) — related
+- [Corrective feedback devices during CPR training improve immediate skills acquisition, with a pooled mean difference of 17.37% in chest compression score](cpr-feedback-devices-improve-skills-acquisition.md) — related

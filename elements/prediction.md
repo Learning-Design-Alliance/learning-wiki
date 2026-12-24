@@ -54,14 +54,14 @@ Predictions leverage the pretesting effect: attempting to answer before instruct
 ### Claims
 <!-- Claims bearing on this element, each a link to a claim page followed by its evidence tag, e.g. [+M] -->
 - [Pre-instruction testing enhances memory for directly tested video content, with benefits shown for videos from 5 to 30 minutes](../claims/pretesting-enhances-memory-tested-video.md) [+W]
-- [Classroom pretesting improves high-stakes exam performance on pretested content by 8–9% over a multi-week course](../claims/classroom-pretesting-exam-gains.md) [+W]
+- [In classroom studies, questions asked before teaching raised later scores on the same content: by 8–9% on the final exam of one course, and from 68.8% to 73.7% on graded tests across 30 classes](../claims/classroom-pretesting-exam-gains.md) [+W]
 - [Positive information prediction errors are associated with better memory for low-curiosity answers, more strongly at older ages](../claims/positive-ipe-memory-low-curiosity-answers-increase-with-age.md) [~W]
 - [Partial resolution of curiosity through immediate feedback increases subsequent curiosity](../claims/immediate-feedback-partial-resolution-increases-curiosity.md) [+W]
 - [Both groups improved significantly on harder-to-guess questions, and the experimental group outperformed the control group on them at post-test](../claims/se-prompts-harder-to-guess-questions.md) [+W]
 
 ## The evidence by question
 - *Does attempting questions on material before studying it improve later memory of the questioned content, and under what conditions on the answer and the material?* [Pretesting enhances learning](../claims/pretesting-enhances-learning.md) [+S]
-- *What does failing first cost the learner: persistence, belief in the method, the effect of confusion?* [Pre-tests reduced adult learners' persistence in a MOOC, though they improved post-test scores among those who completed it](../claims/pretesting-can-harm-motivation.md) [~M]
+- *What does failing first cost the learner: persistence, belief in the method, the effect of confusion?* [Questions asked before instruction reduced adult learners' persistence in a MOOC and made students in regular classes less likely to start a video, though later test scores were higher among MOOC completers and in the classes](../claims/pretesting-can-harm-motivation.md) [~M]
 
 ## Related Elements
 - [Activation](activation.md) — prediction is a specific, commitment-forcing form of prior-knowledge activation

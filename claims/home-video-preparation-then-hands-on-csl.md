@@ -52,3 +52,4 @@ Structured, hidden observational study of 159 students actively using CSL learni
 - [Students recommended blended learning with supervised skills-lab practice, peer pairing for videoing, and earlier curricular inclusion of surgical skills](student-recommendations-blended-peer-pairing.md) — related
 - [The authors argue that instructional videos are a contribution to animal welfare by reducing the use of live animals in undergraduate veterinary education](instructional-videos-animal-welfare-contribution.md) — related
 - [In the first inverted Higher Mathematics session, most students had watched all videos beforehand and could reproduce key points from them](icm-pilot-most-students-watched-videos.md) — related
+- [Students regard a combination of conventional instruction and video instruction as the most suitable preparation for surgical hand disinfection](students-prefer-combined-video-and-conventional-instruction.md) — related

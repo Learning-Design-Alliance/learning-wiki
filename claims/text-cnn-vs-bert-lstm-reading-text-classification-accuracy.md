@@ -69,3 +69,4 @@ Same six-model comparison: "BERT follows closely, with an accuracy of 92.3%, rec
 - [TF-IDF encoded text with a random forest classifier outperformed several strong baselines including LSTM, HAN, CNN and RCNN](tfidf-random-forest-beats-strong-baselines.md) — related
 - [The naive Bayes model achieved the highest precision (0.75) for ethnic bias detection on the test set](naive-bayes-highest-precision-bias-detection.md) — related
 - [An SVM classifier using TF-IDF word unigram-and-bigram features identifies Arabic text complexity across four levels with 87.14% accuracy.](svm-tfidf-ngram-arabic-readability-87-14.md) — related
+- [An LSTM argumentation mining model trained on 200 student pitches classifies argumentative components with 54.12% accuracy, outperforming a benchmarked BERT model](lstm-argumentation-component-classification-accuracy.md) — related

@@ -10,6 +10,7 @@ generated:
   at: 2026-12-24
 evidence_strength: weak
 newest_evidence: 2026
+source_checked: 2026-12-24
 sources:
   - id: kononowicz-aa-2019
     resource: "https://doi.org/10.2196/14676"
@@ -43,7 +44,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 3 studies · 2 causal `r2`, 1 quant-synthesis `r3` · `q3` · `i2` medium
-> **Currency** · newest study 2026 · 1 of 3 entries checked against their sources (automated) · not reviewed by a person
+> **Currency** · newest study 2026 · checked against its sources 2026-12-24 (automated, 3 of 3 entries) · not reviewed by a person
 
 ## Subclaims
 
@@ -104,7 +105,7 @@ Third-year medical students in China could sign up to practise history taking wi
 
 Plackett, R., Kassianos, A. P., Kambouri, M., Kay, N., Mylan, S., Hopwood, J., Schartau, P., Gray, S., Timmis, J., Bennett, S., Valerio, C., Rodrigues, V., Player, E., Hamilton, W., Raine, R., Duffy, S., & Sheringham, J. (2020). Online patient simulation training to improve clinical reasoning: A feasibility randomised controlled trial. *BMC Medical Education, 20*(1), 245. [https://doi.org/10.1186/s12909-020-02168-4](https://doi.org/10.1186/s12909-020-02168-4)
 
-`q3 · randomised feasibility trial` · `i? · no effect size reported` · `n=264 medical students, 148 analysed on the skill test` · `causal · r2`
+`q3 · randomised feasibility trial` · `i? · odds ratio 1.40 for one of three skills; no standardised effect size reported` · `n=264 medical students, 148 analysed on the skill test` · `causal · r2`
 
 Final-year medical students at three UK schools were randomised to three online patient cases on top of usual teaching, or to usual teaching alone. A month after they joined, 148 of the 264 completed a test case on the same software. Students with the cases gathered more of the essential information (62% vs 53%, odds ratio 1.40, 95% CI 1.12 to 1.75). They did not differ reliably in how relevant their questions were or in how often they revised their diagnosis, nor in self-rated reasoning.
 

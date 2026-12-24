@@ -9,7 +9,7 @@ generated:
   at: 2026-10-08
 evidence_strength: moderate
 newest_evidence: 2001
-source_checked: 2026-10-08
+source_checked: 2026-12-24
 sources:
   - id: fred-m-newmann-2001
     resource: "https://consortium.uchicago.edu/publications/authentic-intellectual-work-and-standardized-tests-conflict-or-coexistence"
@@ -25,10 +25,10 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · associational `r2` · `q2` · `i2` medium
-> **Currency** · newest study 2001 · checked against its sources 2026-10-08 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2001 · checked against its sources 2026-12-24 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
-`q2 i2` Two otherwise similar students would differ by 32 points on IGAP reading, 48 points on IGAP math, and 2.3 points on the IGAP writing rubric depending on exposure to high- versus low-quality assignments, corresponding to effect sizes of 0.43, 0.64, and 0.52. [→ Fred M. Newmann 2001](#fred-m-newmann-2001)
+`q2 i2` In an observational analysis with statistical controls, a student in a class with high-quality assignments was predicted to score higher than a similar student in a class with low-quality ones: by 32 points on IGAP reading, 48 points on IGAP math, and 2.3 points on the IGAP writing rubric (effect sizes 0.43, 0.64, and 0.52). [→ Fred M. Newmann 2001](#fred-m-newmann-2001)
 
 ## Evidence
 
@@ -38,7 +38,7 @@ Fred M. Newmann, Anthony S. Bryk, Jenny K. Nagaoka. (2001). Authentic Intellectu
 
 `q2 · i2` · `associational · r2`
 
-Value-added analysis of IGAP reading, mathematics, and writing outcomes for classrooms differing in assignment quality, controlling for demographics and prior-year ITBS scores. The illustrative contrast between two comparable students yields printed effect sizes of "0.43, 0.64, and 0.52, respectively."
+Value-added analysis of IGAP reading, mathematics, and writing outcomes for classrooms differing in assignment quality, controlling for demographics and prior-year ITBS scores. Classes were not assigned to assignment quality, so the differences are associations. The illustrative contrast between two comparable students yields printed effect sizes of "0.43, 0.64, and 0.52, respectively."
 
 > "student A would, according to our analyses, outperform his or her schoolmate, student B, by 32 points on the IGAP reading test and by 48 points on the IGAP math test. He or she would also be predicted to score 2.3 points higher on the IGAP writing rubric. These differences translate into standard effect sizes of 0.43, 0.64, and 0.52, respectively."
 

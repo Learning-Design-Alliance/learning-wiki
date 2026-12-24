@@ -9,6 +9,7 @@ generated:
   at: 2026-10-09
 evidence_strength: weak
 newest_evidence: 2023
+recheck_by: 2026
 sources:
   - id: adam-c-sales-2023
     resource: "https://jedm.educationaldatamining.org/index.php/JEDM/article/view/646"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · associational `r2` · `q2`
-> **Currency** · newest study 2023 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2023 · not yet checked against its sources · not reviewed by a person · recheck by 2026: tool and model accuracy changes quickly
 
 ## Subclaims
 `q2 i?` In 5-fold cross-validation, neural networks predicted whether ASSISTments students would complete their next skill builder best from statistics on their previous assignments (AUC 0.755), almost as well from their overall prior statistics (0.743), and least well from daily action counts (0.658); combining all three gave a small further gain (0.770). [→ Adam C. Sales 2023](#adam-c-sales-2023)

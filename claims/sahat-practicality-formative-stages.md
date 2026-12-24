@@ -9,6 +9,7 @@ generated:
   at: 2026-12-01
 evidence_strength: moderate
 newest_evidence: 2026
+source_checked: 2026-12-24
 sources:
   - id: lumban-gaol-et-al-2026
     resource: "https://doi.org/10.32806/jf.v15i02.2295"
@@ -40,7 +41,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (3 entries) · design `r2`–`r3` · `q2`
-> **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2026 · checked against its sources 2026-12-24 (automated, 3 of 3 entries) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` In the one-to-one evaluation of Prototype 1, the three students gave a mean practicality rating of 80.67% (practical), with posttest scores of 100, 93, and 80 (mean = 91). [→ Lumban Gaol et al. 2026](#lumban-gaol-et-al-2026)

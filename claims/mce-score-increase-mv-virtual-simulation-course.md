@@ -49,3 +49,4 @@ Single-center cohort study of internal medicine residents; 81 completers were an
 - [Baseline multiple-choice examination score, not post-graduate year, is significantly associated with virtual simulation-based assessment score](baseline-mce-predicts-virtual-sba.md) — related
 - [Virtual simulation-based assessment performance correlates positively but weakly with final multiple-choice examination score (r = 0.31)](weak-correlation-virtual-sba-mce.md) — related
 - [Virtual simulation-based assessment scores do not differ significantly between post-graduate year 1 and year 2 residents (6.15 vs 6.48 on a 10-point scale)](virtual-sba-no-pgy-difference.md) — related
+- [A 15-day radiology course in a 3D virtual environment was associated with significantly higher immediate post-course knowledge test scores among Family Medicine residents](second-life-radiology-course-knowledge-gains.md) — a narrower finding that bears on this claim

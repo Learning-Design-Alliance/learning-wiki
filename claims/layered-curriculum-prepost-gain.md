@@ -9,6 +9,7 @@ generated:
   at: 2026-11-01
 evidence_strength: moderate
 newest_evidence: 2019
+source_checked: 2026-12-24
 sources:
   - id: koc-akran-2019
     resource: "https://doi.org/10.12973/ijem.5.1.147"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
-> **Currency** · newest study 2019 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2019 · checked against its sources 2026-12-24 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Experimental group students' problem solving skills scores rose significantly from pre-test to post-test over the Layered Curriculum unit (75.00 to 85.28), while the control group's did not (74.90 to 75.88). [→ Koc Akran 2019](#koc-akran-2019)

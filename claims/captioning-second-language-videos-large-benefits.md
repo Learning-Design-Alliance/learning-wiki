@@ -42,7 +42,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 3 studies · 2 quant-synthesis `r2`–`r3`, 1 causal `r2` · `q2`–`q3` · `i3` large
-> **Currency** · newest study 2024 · 1 of 3 entries checked against their sources (automated) · not reviewed by a person
+> **Currency** · newest study 2024 · 2 of 3 entries checked against their sources (automated) · not reviewed by a person
 
 ## Subclaims
 `q3 i3` Captioning videos improved second-language comprehension (g = 0.99) and vocabulary acquisition (g = 0.87). [→ Noetel 2022](#noetel-2022)
@@ -75,9 +75,9 @@ This meta-analysis pooled 20 studies that compared video with on-screen text aga
 
 Pujadas, G., & Muñoz, C. (2024). When to switch captions off? Exploring the effects of L2 proficiency and vocabulary knowledge on comprehension of captioned and uncaptioned TV. *Studies in Second Language Learning and Teaching, 14*(3), 545–570. [https://doi.org/10.14746/ssllt.38036](https://doi.org/10.14746/ssllt.38036)
 
-`q2 · quasi-experiment with intact classes` · `i? · no effect size reported` · `n=250 university students` · `causal · r2`
+`q2 · quasi-experiment with intact classes` · `i? · odds ratio 1.37 for captions; no usable standardised effect size printed` · `n=250 university students` · `causal · r2`
 
-In this quasi-experiment, 250 Catalan/Spanish university students in eight intact English classes watched nine episodes of a television series, four classes with English captions (159 students) and four without (91). After each episode they answered ten comprehension questions in their first language. The captioned group answered 87.4% correctly and the uncaptioned group 73.7%, a significant difference (p < .001). The advantage shrank as proficiency rose and was not significant at the highest level, C2 (p = .217), where the groups had only 8 and 6 students. Vocabulary learning was not reported.
+In this quasi-experiment, 250 Catalan/Spanish university students in eight intact English classes watched nine episodes of a television series, four classes with English captions (159 students) and four without (91). After each episode they answered ten comprehension questions in their first language. The captioned group answered 87.4% correctly and the uncaptioned group 73.7%, a significant difference (p < .001) that the authors call small. With other factors held constant, the odds of a correct answer were 1.37 times higher with captions. The advantage shrank as proficiency rose and was not significant at the highest level, C2 (p = .217), where the groups had only 8 and 6 students. Vocabulary learning was not reported.
 
 > "participants in the CG consistently outperformed participants in the UG up to the C2 level, at which point differences were no longer significant"
 

@@ -56,6 +56,7 @@ The article recommends adapting imported competency frameworks to local conditio
 - [Local adaptation of the framework across diverse contexts](pat-framework-local-adaptation.md)
 - [Conduct a training needs analysis and deliver contextualised, structured end-of-life training combining didactic lectures with small-group case-based discussions](needs-analysis-contextualised-eol-training-strategy.md)
 - [Localize dementia care competency indicators through culturally based development rather than adopting foreign frameworks directly](culturally-localized-dementia-competency-development.md)
+- [Deliver ERT professional development online, grounded in social and practice-based learning, contextualised and flexible](ert-pd-design-considerations-strategy.md)
 
 ## Examples
 -

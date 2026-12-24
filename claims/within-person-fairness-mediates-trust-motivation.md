@@ -54,3 +54,4 @@ Longitudinal mediation within the RI-CLPM's within-person stratum, tested with t
 - [Daily SR of students is positively associated with their perceived daily academic success at the within-person level](daily-sr-within-person-academic-success.md) — related
 - [Trust and intrinsic motivation means rose across the semester while extrinsic motivation stayed relatively stable, and longitudinal measurement invariance held across waves](trust-intrinsic-motivation-rose-across-waves-invariance-held.md) — related
 - [Self-reported metacognitive regulation at week 9 mediates the intervention effect on motivation and color-work achievement at week 18 in a four-wave trial](metacognitive-regulation-longitudinal-mediation-t3.md) — related
+- [Trust in chatbot responses, perceived academic fairness, and perceived impact on cognitive processes showed no statistically significant pre-post change](no-significant-change-trust-fairness-cognitive.md) — related

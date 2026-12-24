@@ -78,3 +78,5 @@ Accuracy difference lag analysis (Table 3): at 1-day retention interval, longer 
 - [Longer lags between feedback tests significantly improve recall on a delayed final test, given 1 day or 1 week later](longer-lags-improve-delayed-final-test-recall.md) — a narrower finding that bears on this claim
 - [In paired vocabulary drill, longer lags between feedback tests sharply reduce accuracy on the second same-day test](longer-lags-reduce-sameday-test2-accuracy.md) — related
 - [The delayed-test benefit of longer lags holds even for items the learner answered incorrectly on the first test](spacing-benefit-holds-after-test1-errors.md) — related
+- [In Experiment 2, a 28-day gap gave the best recall six months after the second session, 151% greater than with a 20-minute gap, though longer gaps were not reliably worse](exp2-28-day-gap-optimal-six-month-delay.md) — related
+- [With test delays of 10 days and six months, final recall rises sharply as the gap between study sessions grows to an optimum, then falls slightly, a fall that was not statistically significant](non-monotonic-gap-effect-long-delays.md) — a broader claim this one bears on

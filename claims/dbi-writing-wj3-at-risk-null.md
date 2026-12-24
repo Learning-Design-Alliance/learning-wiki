@@ -47,3 +47,4 @@ Follow-up independent t test for the at-risk subgroup (n = 17 analyzed) on the a
 ## Related Claims
 - [On the standardized WJ III measure, effects varied by special education status, with a significant Condition × Special Education Status interaction favoring treatment students with disabilities](dbi-writing-wj3-sped-interaction.md) — related
 - [Treatment effects did not differ by CBM-W scoring procedure or WJ III subtest, with students appearing to improve both basic and more complex writing skills](dbi-writing-no-scoring-type-differential.md) — related
+- [In the parent RCT, students of DBI-TLC treatment teachers showed stronger writing performance than control students, with effect sizes of 0.23–0.40](dbi-tlc-rct-writing-effect-sizes-023-040.md) — related

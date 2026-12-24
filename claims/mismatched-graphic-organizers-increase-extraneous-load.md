@@ -8,6 +8,7 @@ generated:
 id: mismatched-graphic-organizers-increase-extraneous-load
 evidence_strength: low
 newest_evidence: 2015
+source_checked: 2026-12-24
 sources:
   - id: schnotz-baadte-2015
     resource: "https://doi.org/10.3758/s13421-014-0490-2"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r?` · `q3` · `i1` small · n=157 (Experiment 1) and n≈134 (Experiment 2), German university students
-> **Currency** · newest study 2015 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2015 · checked against its sources 2026-12-24 (automated, 1 of 1 entry) · not reviewed by a person
 <!-- deprecated title (2026-10-05, overstated its evidence): Mismatched Graphic Organizers Increase Extraneous Load -->
 
 <!-- deprecated (2026-10-05, overstated its evidence): A graphic organizer helps learning only when its structure matches the structure of the content and the task; a mismatched organizer forces learners to reconcile two incompatible representations, consuming working-memory resources that do not contribute to schema construction. -->
@@ -82,3 +83,4 @@ Well-aligned organizers and advance organizers can support learning — see [Adv
 - [Cognitive load theory may help identify mismatches between representational schemes and the execution of (sub)tasks in CSCL](clt-identifies-representation-task-mismatches.md) — related
 - [Better diagrammatic reasoners sort external representations into fewer, more cohesive and more accurately named categories than poorer diagrammatic reasoners](card-sort-diagrammatic-reasoning-differences.md) — related
 - [Acting on graphs while observing racetrack behaviour improved students' graph interpretation more than racing cars while observing automatic graph construction](embodied-graph-interaction-asymmetry.md) — related
+- [Specific instruction about complex material is maximally beneficial when it is representationally coordinate with the learner's tacit knowledge](instruction-coordinate-with-tacit-knowledge.md) — a broader claim this one bears on

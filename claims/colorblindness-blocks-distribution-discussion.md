@@ -51,7 +51,7 @@ Theoretical/interpretive argument drawing on the author's observations of Chicag
 | Study | Design | Effect as recorded | Bears on this claim through |
 |---|---|---|---|
 | Payne 2005 | q1 · theoretical · r2 | i? | this claim; [Payne suspects that a school's inability to talk openly about race predicts its capacity f](racial-reticence-predicts-school-change-capacity.md) (supports) |
-| Koch 2025 | q2 · qualitative · r2 | i? | [Interviewed introductory statistics students often described the subject as neutral, many ](students-perceive-statistics-as-neutral-subject.md) (qualifies) |
+| [Koch 2025](https://doi.org/10.51388/20.500.12265/242) | q2 · qualitative · r2 | i? | [Interviewed introductory statistics students often described the subject as neutral, many ](students-perceive-statistics-as-neutral-subject.md) (qualifies) |
 <!-- synthesis:end -->
 
 ## Discussion

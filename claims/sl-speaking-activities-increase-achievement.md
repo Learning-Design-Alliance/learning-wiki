@@ -9,7 +9,7 @@ generated:
   at: 2026-11-03
 evidence_strength: moderate
 newest_evidence: 2016
-source_checked: 2026-11-05
+source_checked: 2026-12-24
 sources:
   - id: guzel-2016
     resource: "https://eric.ed.gov/?id=ED573975"
@@ -33,7 +33,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r1`–`r2` · `q3`
-> **Currency** · newest study 2016 · checked against its sources 2026-11-05 (automated, 2 of 2 entries) · not reviewed by a person
+> **Currency** · newest study 2016 · checked against its sources 2026-12-24 (automated, 2 of 2 entries) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` Experimental group learners showed a statistically significant increase in total speaking achievement scores from pre-test to post-test, but so did the control group taught in a classroom, and the article reports no significant difference between the groups at post-test. [→ Guzel 2016](#guzel-2016)

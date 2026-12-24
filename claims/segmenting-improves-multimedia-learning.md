@@ -9,6 +9,7 @@ id: segmenting-improves-multimedia-learning
 aliases: [segmenting-principle-improves-multimedia-learning, segmenting-effect-retention-transfer-meta-analysis]
 evidence_strength:
 newest_evidence: 2025
+source_checked: 2026-12-24
 sources:
   - id: rey-et-al-2019
     resource: "https://doi.org/10.1007/s10648-018-9456-4"
@@ -52,7 +53,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 4 studies · 3 causal `r2`, 1 quant-synthesis `r?` · `q3`–`q4` · `i1`–`i2`
-> **Currency** · newest study 2025 · 1 of 4 entries checked against their sources (automated) · not reviewed by a person
+> **Currency** · newest study 2025 · checked against its sources 2026-12-24 (automated, 4 of 4 entries) · not reviewed by a person
 
 Presenting continuous multimedia material (e.g., a narrated animation) in segments rather than as a continuous unit reduces cognitive load and improves retention and transfer. The segmenting effect is usually defined for learner-paced segments; the one meta-analysis recorded here reports that its effects on retention, transfer, cognitive load and learning time are confirmed for system-paced segmentation as well.
 <!-- deprecated (2026-10-14, misread "These four effects are confirmed for a system-paced segmentation" as "only"): The segmenting effect is usually defined for learner-paced segments, but in the one meta-analysis recorded here the effects on retention, transfer, cognitive load and learning time held specifically for system-paced segmentation. -->
@@ -208,7 +209,7 @@ Independent experiments do not all agree with the meta-analysis. Undergraduates 
 - [Questions interpolated between video lecture segments improve subsequent test performance and reduce mind wandering](interpolated-questions-improve-video-learning.md) — related
 - [Successful low-prior-knowledge inquiry learners managed cognitive load by exploring simple circuits first and pausing during learning](cognitive-load-management-in-inquiry-simulation-learning.md) — a narrower finding that bears on this claim
 - [All four original multimedia experiments showed a main effect favoring the dynamic visualization, especially for transfer tasks](four-experiments-dynamic-visualization-main-effect.md) — related
-- [Learner-controlled pacing of a video model was heavily used and associated with better understanding of underlying processes and less practice time, especially as task difficulty increased](pacing-control-video-model-understanding.md) — related
+- [Giving learners more control over instructional video went with better understanding or higher test scores in two studies, but with less practice time in one and more learning time in the other](pacing-control-video-model-understanding.md) — related
 - [The reviewed tracing studies consistently confirm learning benefits of tracing across retention, comprehension, and transfer measures, though cognitive-load hypotheses were not confirmed in all studies](tracing-review-consistent-benefits-mixed-load.md) — related
 - [TBRS-model-derived hypotheses about presentation-pace effects were supported in two experiments, provided prior knowledge is taken into account](tbrs-hypotheses-tested-two-experiments.md) — related
 - [Segmentation improves learning from dynamic visualizations, but because studies always used pauses, whether the pause's processing time or its segment-end signal drives the effect is unclear](segmentation-effect-cause-unclear.md) — related
@@ -226,3 +227,5 @@ Independent experiments do not all agree with the meta-analysis. Undergraduates 
 - [Participants showed more exploratory behavior in the Introduction segment than in the main content segments](more-exploration-introduction-segment.md) — related
 - [Continuous presentation produced significantly higher Objective Knowledge than segmented presentation, contradicting the segmenting principle](continuous-beats-segmented-objective-knowledge.md) — reports the opposite
 - [Participants in segmented conditions took significantly more time to complete the learning content than participants in continuous conditions](segmented-conditions-longer-completion-time.md) — related
+- [Coherence, segmenting and learner control are among the better supported principles for improving learning from instructional videos](coherence-segmenting-learner-control-robust-video.md) — a broader claim this one bears on
+- [Shorter videos and segmenting longer videos into meaningful chunks improve learning from instructional video](shorter-segmented-videos-improve-learning.md) — a narrower finding that bears on this claim

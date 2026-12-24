@@ -9,7 +9,7 @@ generated:
   at: 2026-09-25
 evidence_strength: moderate
 newest_evidence: 1973
-source_checked: 2026-11-05
+source_checked: 2026-12-24
 sources:
   - id: pikulski-1973
     resource: "https://doi.org/10.1080/19388077409557262"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · theoretical `r?` · `q1`
-> **Currency** · newest study 1973 · checked against its sources 2026-11-05 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 1973 · checked against its sources 2026-12-24 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q1 i?` Criterion-referenced measurement indicates mastery or absence of a defined skill rather than relative standing among test takers. [→ Pikulski 1973](#pikulski-1973)
@@ -51,7 +51,7 @@ The article's conceptual discussion of criterion-referenced measurement explains
 
 | Study | Design | Effect as recorded | Bears on this claim through |
 |---|---|---|---|
-| [Pikulski 1973](https://doi.org/10.1080/19388077409557262) | q1 · theoretical · r? | i? | this claim; [Criterion-referenced reading test items should represent skills essential to learning to read and follow either a skill hierarchy or the sequence of the teaching program](criterion-referenced-items-should-represent-essential-skills-in-a-teaching-hierarchy.md) (supports) |
+| [Pikulski 1973](https://doi.org/10.1080/19388077409557262) | q1 · theoretical · r? | i? | this claim; [Criterion-referenced reading test items should represent skills essential to learning to r](criterion-referenced-items-should-represent-essential-skills-in-a-teaching-hierarchy.md) (supports) |
 | Gentile 1971 | q1 · theoretical · r2 | i? | [Rank-ordering students is irrelevant to teaching because teaching is not claimed to have o](rank-ordering-irrelevant-to-teaching.md) (supports); [Competitive (norm-referenced) grading pits students against one another and discourages co](competitive-grading-pits-students-against-each-other.md) (supports); [Abandoning assessment entirely is not an acceptable alternative to competitive grading, pe](nonassessment-unacceptable-alternative.md) (qualifies) |
 | Hunt 1973 | q1 · theoretical · r2 | i? | [Norm-referenced mental-age and IQ metrics distract investigators from the structural and h](norm-referenced-metrics-hide-structural-development.md) (supports) |
 <!-- synthesis:end -->

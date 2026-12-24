@@ -48,6 +48,7 @@ From a literature review organized across seven topics (definition, importance, 
 
 - [Growth-mindset-informed math teaching practices: norms, no fixed labels, mixed-ability grouping, process praise, and formative assessment with retakes](growth-mindset-teaching-practices-list.md)
 - [Use a two-phase modified Delphi approach with a purposive voting panel to prioritize competencies](two-phase-modified-delphi-competency-prioritization.md)
+- [Synthesize expert literature on positive thinking into 51 classroom development approaches for teachers](51-positive-thinking-development-approaches.md)
 
 ## Examples
 -

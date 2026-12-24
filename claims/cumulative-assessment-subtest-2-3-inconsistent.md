@@ -9,6 +9,7 @@ generated:
   at: 2026-11-10
 evidence_strength: mixed
 newest_evidence: 2013
+source_checked: 2026-12-24
 sources:
   - id: kerdijk-wouter-2013
     resource: "https://doi.org/10.1186/1472-6920-13-172"
@@ -40,7 +41,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (3 entries) · design `r2` · `q2`
-> **Currency** · newest study 2013 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2013 · checked against its sources 2026-12-24 (automated, 3 of 3 entries) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` In module 3, initially low-scoring students' scores increased significantly more than those of high-scoring students between the combined subtests 1–2 and subtest 3. [→ Kerdijk Wouter 2013](#kerdijk-wouter-2013)

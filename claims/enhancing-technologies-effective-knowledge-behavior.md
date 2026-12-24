@@ -9,6 +9,7 @@ generated:
   at: 2026-10-31
 evidence_strength: weak
 newest_evidence: 2023
+source_checked: 2026-12-24
 sources:
   - id: kimura-rika-2023
     resource: "https://doi.org/10.1186/s12909-023-04477-w"
@@ -24,10 +25,10 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · review `r2` · `q2`
-> **Currency** · newest study 2023 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2023 · checked against its sources 2026-12-24 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
-`q2 i?` In a scoping review of 60 articles on asynchronous e-learning for nurses, the authors cite six articles to conclude that, among enhancing technologies used since 2017, computer simulation or virtual reality, scenario-based learning, and gamification were effective in improving knowledge acquisition and behavior-related outcomes such as skills, behavior, performance, and attitude. [→ Kimura Rika 2023](#kimura-rika-2023)
+`q2 i?` In a scoping review of 60 articles on asynchronous e-learning for nurses, midwives and health care teams that include nurses, the authors cite six articles to conclude that, among enhancing technologies used since 2017, computer simulation or virtual reality, scenario-based learning, and gamification were effective in improving knowledge acquisition and behavior-related outcomes such as skills, behavior, performance, and attitude. [→ Kimura Rika 2023](#kimura-rika-2023)
 
 ## Evidence
 
@@ -37,7 +38,7 @@ Kimura Rika, Matsunaga Mayumi, Barroga Edward, Hayashi Naoko. (2023). Asynchrono
 
 `q2 · i?` · `review · r2`
 
-A scoping review of 60 articles on asynchronous e-learning in nurses' continuing education; this conclusion about enhancing technologies used since 2017 cites six of them. It reports these technologies "were effective in improving knowledge acquisition and actual behavior-related outcomes", without pooled effect sizes; the review did not appraise study quality.
+A scoping review of 60 articles on asynchronous e-learning in nurses' continuing education: 37 covered only nurses, two only midwives, and 21 wider health personnel such as physicians and therapists. This conclusion about enhancing technologies used since 2017 cites six of them. It reports these technologies "were effective in improving knowledge acquisition and actual behavior-related outcomes", without pooled effect sizes; the review did not appraise study quality.
 
 > "among the enhancing technologies that have been used since 2017, those using computer simulation or virtual reality, scenario-based learning, and gamification were effective in improving knowledge acquisition and actual behavior-related outcomes such as skills, behavior, performance, and attitude"
 

@@ -41,7 +41,7 @@ The report's policy recommendations call for continuing the three flagship inves
 ## Claims
 
 - [Most survey respondents said the GSTG influenced their decision to pursue teaching, complete preparation, and teach in a priority school, with strongest perceived impacts among candidates of color](../claims/gstg-perceived-impact-career-decisions.md) [+W]
-- [Most grant-funded residency programs have not yet broadened funding sources or adopted cost-reduction strategies beyond the one-time grant](../claims/programs-not-broadening-funding-sources.md) [~W]
+- [In spring 2021, most programs funded by California's Teacher Residency Grant were not yet broadening their funding sources or cost-reduction strategies beyond the one-time grant](../claims/programs-not-broadening-funding-sources.md) [~W]
 - [GSTG recipients report teaching in high-need schools and shortage subjects, with most intending to stay after their service obligation](../claims/gstg-recipients-high-need-schools-subjects.md) [+W]
 - [TRGP-funded residents represent a small fraction of California's teacher supply: 428 residents enrolled in 2022-23 against 14,298 substandard credentials issued](../claims/trgp-small-fraction-of-statewide-teacher-supply.md) [~W]
 

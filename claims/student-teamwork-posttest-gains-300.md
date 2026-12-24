@@ -9,6 +9,7 @@ generated:
   at: 2026-12-11
 evidence_strength: moderate
 newest_evidence: 2024
+source_checked: 2026-12-24
 sources:
   - id: panida-kratumnok-2024
     resource: "https://doi.org/10.5430/wje.v14n2p1"
@@ -25,7 +26,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r2` · `q1` · n=300
-> **Currency** · newest study 2024 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2024 · checked against its sources 2026-12-24 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q1 i?` Three hundred students rated their teamwork skills significantly higher after the two-month project than before it, with no comparison group. [→ Panida Kratumnok 2024](#panida-kratumnok-2024)

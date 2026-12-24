@@ -47,5 +47,5 @@ Longitudinal analysis of NWEA's growth database tracked students at or above the
 
 ## Related Claims
 - [High-achieving students who fell below the 90th percentile typically stayed at the 70th percentile or higher](fallen-high-flyers-stay-70th-percentile-or-higher.md) — related
-- [Teacher expectation bias predicted Dutch secondary students' performance up to five years later, after controls for prior achievement, IQ and motivation, in one large correlational cohort study](teacher-expectation-effects-on-achievement.md) — related
+- [Teacher expectation bias predicted students' later performance in three correlational studies, for up to five years in a Dutch secondary cohort, though not in reading in a United States cohort](teacher-expectation-effects-on-achievement.md) — related
 - [The high-flyer cohort comprised 91,643 students from more than 800 schools in 28 states](high-flyer-cohort-91643-students-28-states.md) — related

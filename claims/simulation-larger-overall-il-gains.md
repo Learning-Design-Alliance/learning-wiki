@@ -51,5 +51,5 @@ Two-group randomized pretest–posttest trial with 54 seventh- and eighth-grade 
 
 - [Problem-based learning tends to help students apply and explain knowledge more than lectures do, while its effect on basic knowledge ranges from none or negative to positive across studies](pbl-null-basic-knowledge-positive-transfer.md) — the general claim this finding bears on, with the studies behind it
 - [In one study of seventh and eighth graders, a problem-based group gained significantly more content knowledge than a simulation group, which made no knowledge gains](problem-based-larger-knowledge-gains.md) — related
-- [The participatory simulation group achieved significantly larger application gains than the problem-based group](simulation-larger-application-gains.md) — related
+- [Learners taught by simulation outscored problem-based or case-discussion groups on application or simulated-performance tests in three studies, and on a knowledge test in a fourth](simulation-larger-application-gains.md) — related
 - [Worked examples did not improve application of CDR strategy knowledge relative to problem-solving](worked-examples-no-improvement-knowledge-application.md) — related

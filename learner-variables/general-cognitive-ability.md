@@ -13,7 +13,7 @@ generated:
 # General Cognitive Ability
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 290 claims (179 show a difference, 63 mixed, 48 no difference) · 202 studies (77 causal, 73 associational, 23 quant-synthesis, 20 review, 5 theoretical, 4 design), `q1`–`q4` · 45 of 202 report an effect size · 285 claims rest on one study
+> **Evidence** · 291 claims (179 show a difference, 63 mixed, 49 no difference) · 203 studies (78 causal, 73 associational, 23 quant-synthesis, 20 review, 5 theoretical, 4 design), `q1`–`q4` · 47 of 203 report an effect size · 286 claims rest on one study
 
 ## Description
 General cognitive ability is what intelligence and reasoning tests measure: fluid reasoning, crystallised knowledge and processing speed. It is a strong predictor of achievement, and research uses it as a covariate and as a moderator: some designs, such as highly structured instruction, help lower-ability learners more, while discovery-based designs can favour higher-ability learners (aptitude-treatment interactions). It overlaps with [prior knowledge](prior-knowledge.md) and [working memory](working-memory.md), and studies often cannot separate them.
@@ -326,6 +326,7 @@ General cognitive ability is what intelligence and reasoning tests measure: flui
 - [Under mastery learning, aptitude and intelligence scores predict the time and help students need in early units but not in later units](../claims/aptitude-tests-stop-predicting-time-needed-under-mastery-learning.md) [~M] — learners who differ on it differ in outcomes
 - [No reliable difference in mathematics attitude was detected between gifted fifth graders taught a differentiated fractions unit and matched classmates taught as usual, although attitudes rose only in the differentiated group](../claims/gifted-attitude-posttest-no-between-group-difference.md) [~W] — an instructional effect differs with it
 - [Primary 6 pupils with low verbal ability reported less interest in mathematics after a two-week multiplication unit than pupils with medium or high verbal ability](../claims/verbal-ability-main-effect-interest-mathematics.md) [+W] — learners who differ on it differ in outcomes
+- [Fluid intelligence test scores do not increase with additional days of schooling but increase modestly with age](../claims/fluid-intelligence-unchanged-by-schooling-age-effect.md) [-M] — measured as an outcome of the instruction studied
 
 ## The evidence by question
 - *Does a learner's general cognitive ability predict how well they achieve, and how much of achievement does it explain?* [Secondary academic performance is predicted by cognitive ability more strongly than by curiosity](../claims/cognitive-ability-predicts-secondary-gpa-more-than-curiosity.md) [+M]

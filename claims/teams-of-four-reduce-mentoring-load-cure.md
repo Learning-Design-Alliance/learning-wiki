@@ -9,6 +9,7 @@ generated:
   at: 2026-11-19
 evidence_strength: weak
 newest_evidence: 2023
+source_checked: 2026-12-24
 sources:
   - id: baxter-al-2023
     resource: "https://doi.org/10.48550/arXiv.2303.05384"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r2` · `q1`
-> **Currency** · newest study 2023 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2023 · checked against its sources 2026-12-24 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q1 i?` Research teams of four create accountability among students and reduce the mentoring load by a factor of four, according to the instructors of a CURE taught for eight semesters; no outcome data are reported. [→ Baxter AL 2023](#baxter-al-2023)

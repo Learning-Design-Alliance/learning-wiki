@@ -48,3 +48,4 @@ The author's first-person experiential report from OMS education during the pand
 - [Social and physical isolationism during COVID-19 is disadvantageous to educational engagement in OMS](social-distancing-harms-educational-engagement.md) — related
 - [Asynchronous video is reported to enhance social presence and to have helped keep isolated faculty and students connected during the COVID-19 shift online](asynchronous-video-enhances-social-presence-covid.md) — related
 - [During the COVID-19 pandemic, most universities providing web-based distance education used a combination of synchronous and asynchronous teaching](covid-universities-synchronous-asynchronous-web-learning.md) — related
+- [Structured adaptations raised the rated quality of student-teacher interaction in synchronous lessons: engagement, feedback, and questioning](structured-adaptations-improve-synchronous-interaction-quality.md) — related

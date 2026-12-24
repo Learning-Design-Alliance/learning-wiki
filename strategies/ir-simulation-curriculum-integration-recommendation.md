@@ -62,6 +62,7 @@ The review's forward-looking recommendation is that "Adequately powered, multice
 - [Future translational simulation initiatives should adopt standardised nomenclature, address routine perioperative care, and embed within quality and safety structures](ts-future-standardisation-routine-care.md)
 - [Prioritise standardised evaluation methods, cost-effectiveness analysis and resource-constrained contexts in future IVR education research](ivr-research-priorities-standardised-evaluation-lmic.md)
 - [Priority research and implementation directions for VR in emergency nursing education](vr-emergency-nursing-research-priorities-strategy.md)
+- [Evaluate educational technology with methodologically rigorous experimental studies of adequate sample size, including cost data, focused on resource-constrained contexts](rigorous-experimental-evaluation-tele-education-strategy.md)
 
 ## Examples
 -

@@ -9,6 +9,7 @@ generated:
   at: 2026-12-11
 evidence_strength: weak
 newest_evidence: 2024
+source_checked: 2026-12-24
 sources:
   - id: melgarejo-tfv-2024
     title: Melgarejo TFV 2024
@@ -22,7 +23,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
-> **Currency** · newest study 2024 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2024 · checked against its sources 2026-12-24 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` In a pre-experimental single-group study, application of the 5E instructional model was followed by a statistically significant improvement in scores on a six-item Likert instrument for meaningful learning of Science and Technology, with a Wilcoxon asymptotic significance of 0.008. [→ Melgarejo TFV 2024](#melgarejo-tfv-2024)

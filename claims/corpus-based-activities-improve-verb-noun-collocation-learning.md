@@ -9,7 +9,7 @@ generated:
   at: 2026-11-02
 evidence_strength: moderate
 newest_evidence: 2015
-source_checked: 2026-11-05
+source_checked: 2026-12-24
 sources:
   - id: uçar-2015
     resource: "https://eric.ed.gov/?id=EJ1057374"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
-> **Currency** · newest study 2015 · checked against its sources 2026-11-05 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2015 · checked against its sources 2026-12-24 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` EFL preparatory students taught verb-noun collocations through corpus-based concordancing activities scored significantly higher on a collocation recognition post-test than students taught through traditional dictionary-and-coursebook instruction (t(28)=-3.761, p<0.05). [→ Uçar 2015](#ucar-2015)
@@ -58,3 +58,6 @@ A two-group pre-test/post-test comparison of 30 pre-intermediate preparatory-cla
 - [An EFL class that learned the semantic prosody of English verbs from corpus lines (DDL) gained more in choosing appropriate verbs than a class that learned it from dictionaries](ddl-semantic-prosody-improves-vocabulary-choice.md) — related
 - [Chatbot-assisted self-regulated learning improves EFL learners' receptive knowledge of collocations more than traditional instruction](chatbot-srl-improves-collocation-knowledge.md) — related
 - [Business English students used content-word collocates of 'price' more often in essays after a semester of corpus-informed mediated instruction than before, in one group with no comparison group](business-english-disciplinary-collocates-more-frequent-after-corpus-course.md) — related
+- [Within-group gains on the collocation test were statistically significant only for the corpus-instruction group, not the control group](collocation-paired-gains-experimental-only.md) — related
+- [Upper-intermediate EFL learners who studied words in collocation sentences on Quizlet scored higher on a gap-fill test of those collocations than learners who studied the same words with synonyms](collocation-quizlet-sets-outperform-synonym-sets.md) — related
+- [Corpus-based collocation instruction produced significantly higher collocation post-test scores than traditional single-item vocabulary instruction in Iranian EFL learners](corpus-collocation-instruction-posttest-advantage.md) — related

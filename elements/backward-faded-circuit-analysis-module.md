@@ -17,7 +17,7 @@ sources:
 # Backward-faded worked-example computer module for series and parallel circuit analysis
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 8 claims (4 for, 4 mixed) · 6 studies (6 causal), `q2`–`q3` · 1 of 6 report an effect size · 6 claims rest on one study
+> **Evidence** · 8 claims (4 for, 4 mixed) · 6 studies (6 causal), `q2`–`q3` · 2 of 6 report an effect size · 6 claims rest on one study
 
 ## Description
 A Director MX multimedia module that taught resistance calculation for parallel and series circuits through eight problems (two sets of four), each with three labeled solution steps revealed one at a time. "The first problem in each of the sets of four problems was fully solved (worked), whereas in the subsequent problems the worked steps were backward faded", so learners anticipated the last step, then the last two, then all three. Incorrect anticipations triggered textual or pictorial prompts under self- or external regulation.
@@ -38,7 +38,7 @@ A Director MX multimedia module that taught resistance calculation for parallel 
 
 ## Claims
 
-- [Backward fading and principle prompts supported transfer in probability learning](../claims/fading-and-principle-prompts-improve-probability-transfer.md) [+W]
+- [In one study, backward fading and principle prompts each improved transfer in probability learning; in two later studies in other topics, backward fading was not reliably better than studying worked examples](../claims/fading-and-principle-prompts-improve-probability-transfer.md) [+W]
 - [Example-first conditions outperformed problem-first conditions on an immediate circuit test](../claims/worked-example-problem-sequences.md) [+W]
 - [Textual instructional prompts yield significantly higher near-transfer posttest performance than pictorial prompts for novice circuit-analysis learners](../claims/textual-prompts-better-near-transfer-than-pictorial.md) [+M]
 - [Textual prompts yield significantly stronger continuing motivation than pictorial prompts](../claims/textual-prompts-stronger-continuing-motivation.md) [+M]

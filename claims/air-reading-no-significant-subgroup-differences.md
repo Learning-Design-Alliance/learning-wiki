@@ -61,3 +61,4 @@ Subgroup analyses extended the main OLS model with treatment-by-characteristic i
 - [Academic and engagement gains were broadly similar across SES, IEP, and ELL subgroups in game-based Grade 1 instruction](game-based-gains-similar-across-demographics.md) — related
 - [Exploratory analyses suggested the intervention effect was broadly consistent across gender, race/ethnicity, parental education, lunch status, and living arrangement, with caution urged because of unequal subgroup sizes](intervention-effect-consistent-across-demographics.md) — related
 - [Main and moderating effects are robust across gender, major, and grade subgroups, though subgroup power for interaction tests is limited](subsample-robustness-dual-dimensional-effects.md) — related
+- [MMA improved some outcomes for some student subgroups but neither narrowed nor widened gaps by race/ethnicity, Pell status or gender](mma-subgroup-gaps-unchanged.md) — related

@@ -9,6 +9,7 @@ generated:
   at: 2026-09-28
 evidence_strength: moderate
 newest_evidence: 2001
+recheck_by: 2006
 sources:
   - id: yu-ling-you-shih-guey-joe-2001
     resource: "https://eric.ed.gov/?id=ED465281"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · qualitative `r2` · `q1`
-> **Currency** · newest study 2001 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2001 · not yet checked against its sources · not reviewed by a person · **overdue for a recheck since 2006**: baselines and conditions change
 
 ## Subclaims
 `q1 i?` In interviews, nine skilled EFL writers all reported planning before writing, and going back to planning strategies or setting the draft aside when they ran out of ideas; all said they would gather material from the library or Internet when a topic was unfamiliar. [→ Yu-Ling You; Shih-Guey Joe 2001](#yu-ling-you-shih-guey-joe-2001)

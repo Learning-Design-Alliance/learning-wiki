@@ -9,6 +9,7 @@ generated:
   at: 2026-10-10
 evidence_strength: weak
 newest_evidence: 2025
+source_checked: 2026-12-24
 sources:
   - id: yun-2025
     resource: "https://doi.org/10.54300/338.812"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · qualitative `r2` · `q1`
-> **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2025 · checked against its sources 2026-12-24 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q1 i?` Residents spend 5 weeks developing and iteratively revising a single lesson plan based on course instructor feedback before beginning clinical placements. [→ Yun 2025](#yun-2025)
@@ -52,3 +53,4 @@ Program-design description from the case study's lesson planning section, based 
 - [Lesson-plan quality grows steadily across three iterative design rounds, but no product reaches the excellent grade](iterative-design-steady-growth-no-excellent.md) — related
 - [Iterative revisions to the implementation plan produced no evidence of increased implementation outcomes across the three waves](no-uptake-increase-across-waves.md) — related
 - [The Astrobites lesson-plan materials were workshopped with 25 students and educators at the 229th AAS meeting, and many of the presented teaching strategies were suggested by those participants.](astrobites-lesson-plans-workshopped-aas-229.md) — related
+- [Most components of teachers' behavior support plans were rated higher after groups revised them using written feedback, though most groups stayed below satisfactory on four components](pbs-plan-quality-improved-feedback.md) — related

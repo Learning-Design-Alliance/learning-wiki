@@ -9,6 +9,7 @@ generated:
   at: 2026-12-05
 evidence_strength: weak
 newest_evidence: 2018
+source_checked: 2026-12-24
 sources:
   - id: fyfe-2018
     resource: "https://doi.org/10.1080/00131911.2018.1424116"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · theoretical `r3` · `q2`
-> **Currency** · newest study 2018 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2018 · checked against its sources 2026-12-24 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` A two-stage fading progression produced better transfer than using only perceptually rich or only generic representations in Goldstone and Son (2005); in Kaminski et al. (2008), learners given only generic representations transferred better than a two-stage fading group. [→ Fyfe 2018](#fyfe-2018)

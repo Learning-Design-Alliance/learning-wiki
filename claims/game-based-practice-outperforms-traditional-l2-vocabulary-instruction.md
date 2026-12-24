@@ -9,6 +9,7 @@ generated:
   at: 2026-09-03
 evidence_strength: weak
 newest_evidence: 2023
+source_checked: 2026-12-24
 sources:
   - id: frolli-et-al-2023
     resource: "https://doi.org/10.3390/pediatric15030046"
@@ -25,7 +26,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2` · `i3` large · n=48
-> **Currency** · newest study 2023 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2023 · checked against its sources 2026-12-24 (automated, 1 of 1 entry) · not reviewed by a person
 
 Rated weak deliberately: the result is clean and the population is unusual on every axis. The
 paper's note on articles is an implementation detail, not a finding: no article outcome was measured.
@@ -46,7 +47,7 @@ Frolli, A., Cerciello, F., Esposito, C., Russo, M., & Bisogni, F. (2023). Learni
 
 `q2 · two-group controlled classroom comparison over four weeks` · `i3 · large effect, partial η² = .891 (time × group) and .827 (group), as printed; 171.91 vs 139.29 words; time × group F(1,46) = 376.601, group F(1,46) = 219.215` · `n=48` · `causal · r1`
 
-48 Ukrainian children aged 6–7 (mean 6.5), about one month resident in Italy, were taught basic Italian vocabulary for four weeks in two conditions: game-based (Kahoot! and outdoor games) or traditional instruction. Vocabulary size was counted before and after with the MacArthur–Bates CDI, a word checklist rather than a direct test, and the paper says only that the sample "was divided into two groups", not that assignment was random. Both groups started near 40 words. The authors attribute the difference to motivation and attention, noting that incentive systems fuelled the students' motivation to win. They separately note that Russian was used only in cases of extreme necessity or for complex grammatical topics absent from Russian and Ukrainian, giving articles as their example; no article-specific outcome was measured.
+48 Ukrainian children aged 6–7 (mean 6.5), about one month resident in Italy, were taught basic Italian vocabulary for four weeks in two conditions: game-based (Kahoot! and outdoor games) or traditional instruction. Vocabulary size was counted before and after with the MacArthur–Bates CDI, a word checklist rather than a direct test, and the paper says only that the sample "was divided into two groups", not that assignment was random. Both groups started near 40 words. The authors suggest that greater motivation could explain the difference, and in their opinion, from watching the children, the rewards also led them to pay closer attention; the study did not measure motivation or attention. They separately note that Russian was used only in cases of extreme necessity or for complex grammatical topics absent from Russian and Ukrainian, giving articles as their example; no article-specific outcome was measured.
 
 ## Discussion
 Problems in the article itself, found on checking this page against it: The article's text and Table 2 give F(1,46) = 219.215 for the time by group interaction, but Table 3 gives 376.601 for it, and 219.215 is the between-group F in Table 4. The CDI versions described are for children of 8 to 30 months, used here with 6 to 7 year olds learning a second language.

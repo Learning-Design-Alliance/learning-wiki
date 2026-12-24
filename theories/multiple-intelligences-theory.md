@@ -13,7 +13,7 @@ generated:
 # Multiple Intelligences Theory
 
 > **Theory** · [All theories](index.md)
-> **Evidence** · 35 claims (24 for, 9 mixed, 2 against) · 15 studies (10 causal, 3 quant-synthesis, 1 review, 1 design), `q1`–`q3` · 3 of 15 report an effect size · 35 claims rest on one study
+> **Evidence** · 36 claims (25 for, 9 mixed, 2 against) · 16 studies (11 causal, 3 quant-synthesis, 1 review, 1 design), `q1`–`q3` · 3 of 16 report an effect size · 36 claims rest on one study
 
 ## Description
 Howard Gardner (1983) proposed that intelligence is not the single general factor ("g") that Charles Spearman and earlier theorists described, but a set of at least eight relatively independent intelligences — commonly listed as linguistic, logical-mathematical, spatial, musical, bodily-kinesthetic, interpersonal, intrapersonal, and naturalistic. Gardner (1999) later proposed a ninth, **existential** intelligence, which he himself notes "has yet to experience full acceptance by educators in the classroom." A person typically excels in some of these and not others, which is a direct challenge to instructional designs that treat "ability" as a single scale a learner sits somewhere on.
@@ -81,6 +81,7 @@ Gardner's inter- and intrapersonal intelligences are often combined by other res
 - [Polytechnic students' self-perceived intelligence strengths lie in Interpersonal, Visual-Spatial and Verbal-Linguistic intelligences](../claims/polytechnic-students-strengths-interpersonal-visual-verbal.md) [+W] — attached 2026-11-17 from Sazilah Salam et al. (2012), which proposed "Gardner's Multiple Intelligences theory as the framework for designing polytechnic teaching tools".
 - [The difference in social studies scores between reciprocal and direct instruction depended on students' interpersonal intelligence](../claims/instruction-model-interpersonal-intelligence-interaction.md) [+W] — attached 2026-12-02 from Abas et al. (2019), which proposed "Interpersonal intelligence with three dimensions: social sensitivity, social insight, social communication".
 - [Multiple-intelligences-based supplementary tasks significantly raised tenth-grade EFL learners' language achievement posttest scores compared with course-book-only instruction](../claims/mi-supplementary-tasks-raise-tenth-grade-achievement.md) [+W] — attached 2026-12-23 from Alishahi et al. (2025), which proposed "Multiple intelligences theory as a basis for designing differentiated language-learning tasks".
+- [Fourth graders taught fractions with Multiple Intelligences-based worksheets scored higher on the post-test than a traditionally taught class](../claims/mi-worksheets-higher-fractions-posttest.md) [+W] — attached 2026-12-24 from Cemil İnan (2017), which proposed "Gardner's Multiple Intelligences Theory as the design framework for the worksheets".
 
 ## Related Theories
 

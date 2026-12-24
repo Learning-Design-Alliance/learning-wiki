@@ -13,7 +13,7 @@ generated:
 # Learning Disabilities and Developmental Differences
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 238 claims (161 show a difference, 45 mixed, 32 no difference) · 136 studies (63 associational, 38 causal, 15 review, 10 quant-synthesis, 5 theoretical, 4 design, 1 qualitative), `q1`–`q4` · 32 of 136 report an effect size · 235 claims rest on one study
+> **Evidence** · 239 claims (161 show a difference, 45 mixed, 33 no difference) · 137 studies (63 associational, 38 causal, 15 review, 11 quant-synthesis, 5 theoretical, 4 design, 1 qualitative), `q1`–`q4` · 32 of 137 report an effect size · 236 claims rest on one study
 
 ## Description
 Identified differences in how a learner learns: specific learning disabilities such as dyslexia and dyscalculia, autism, intellectual disability, and the special educational needs (an IEP in the United States, an EHC plan in England) that formally record them. In the research it appears as a population a design targets, as a moderator (an approach that works differently for these learners), and as a predictor of outcomes. It is distinct from [access](access.md), which is about perceiving and operating the material (sensory and motor impairments, devices); a learner can need both. Attention-related differences such as ADHD sit on [attention](attention.md).
@@ -270,6 +270,7 @@ Identified differences in how a learner learns: specific learning disabilities s
 - [University students with dyslexia relied more on pictures than skilled readers when reading comics](../claims/university-dyslexia-greater-picture-reliance-comics.md) [+W] — learners who differ on it differ in outcomes
 - [In Chicago, only students with a ninth-grade GPA above 3.0 had more than a 1-in-4 chance of earning a college degree within ten years, whether or not they were English learners, and those with IEPs who were long-term English learners averaged below 15% at every GPA](../claims/gpa-3-point-0-college-credential-threshold.md) [+W] — learners who differ on it differ in outcomes
 - [No reliable differences in the benefits of a school social intervention for children with autism were detected by age, sex, IQ, language ability, autism symptoms, parent education or school poverty](../claims/schoolmax-no-moderation-demographics-iq-language-ses.md) [-W] — an instructional effect differs with it
+- [Estimated peer tutoring effects were lowest for students with intellectual disability and, on academic outcomes, highest for at-risk students, but no difference by disability status was statistically significant](../claims/peer-tutoring-disability-status-moderator.md) [-M] — an instructional effect differs with it
 
 ## The evidence by question
 - *Do learners with disabilities reach lower achievement, graduation and postsecondary outcomes than their peers, by how much, and does it differ by disability type?* [Students with disabilities attained postsecondary readiness and success outcomes at about one half to one third the rate of students without disabilities, the largest difference between any student group and its counterpart](../claims/disability-largest-postsecondary-outcome-gap.md) [+M]

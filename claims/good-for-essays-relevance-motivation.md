@@ -72,5 +72,5 @@ Student rating survey of the Good For assignments in N100. The article reports o
 - [Students in the style-informed EFL classes reported that the teaching procedure was useful and that their interests and motivation increased](students-report-increased-motivation-style-informed-elt.md) — related
 - [Tenth graders found embedded text aids easy to use and rated summaries, vocabulary help and notes highly, but gave low ratings to cloze-like deletions and research ideas](embedded-aids-are-acceptable-to-students-and-teachers.md) — related
 - [IL-enrolled biology students showed higher academic engagement than biology-only students in attendance, extra-credit submission, and exam-prep attendance](il-biology-engagement-higher.md) — related
-- [Students in a college electricity and magnetism course completed 83% of graded online warm-up assignments set before class](flip-jitt-83-percent-participation.md) — related
+- [Students in a college electricity and magnetism course took part in 83% of the graded online warm-up assignments set before class](flip-jitt-83-percent-participation.md) — related
 - [Approximately two-thirds of pilot students affirmed learning biology-relevant lab skills, with negative responses disappearing by spring](nexus-labs-biology-relevant-skills-perception.md) — related

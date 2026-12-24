@@ -17,7 +17,7 @@ sources:
 # Large-scale experimental evaluation of charter middle schools (Gleason et al., 2010)
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 4 claims (4 for) · 2 studies (2 causal), `q2`–`q3` · 0 of 2 report an effect size · 4 claims rest on one study
+> **Evidence** · 4 claims (4 for) · 2 studies (2 causal), `q2`–`q3` · 1 of 2 report an effect size · 4 claims rest on one study
 
 ## Description
 A federal evaluation described as "the largest charter school study of its kind to date to use an experimental design", conducted by Mathematica for the U.S. Department of Education's Institute of Education Sciences over a 2003-2010 time frame. It compares lottery-based charter middle schools with traditional public schools on achievement, behavior, and school progress outcomes.
@@ -43,7 +43,7 @@ A federal evaluation described as "the largest charter school study of its kind 
 - [On average, lottery-based charter middle schools are neither more nor less successful than traditional public schools in improving student achievement](../claims/charter-middle-schools-no-average-achievement-advantage.md) [+M]
 - [Lottery-based charter middle schools show no average difference from traditional public schools in student behavior and school progress](../claims/charter-middle-schools-no-average-behavior-progress-difference.md) [+M]
 - [Impacts of charter middle schools on student outcomes varied widely across schools](../claims/charter-school-impacts-varied-widely-across-schools.md) [+M]
-- [A national randomized study of the impacts of charter schools on student achievement was conducted (2003-2010), prepared for the U.S. Department of Education](../claims/first-national-randomized-study-charter-achievement.md) [+M]
+- [In the first national randomized study of charter schools, 36 oversubscribed charter middle schools were on average neither more nor less successful than traditional public schools in improving student achievement](../claims/first-national-randomized-study-charter-achievement.md) [+M]
 
 ## Related Elements
 

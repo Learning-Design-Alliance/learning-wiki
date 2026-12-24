@@ -9,7 +9,7 @@ generated:
   at: 2026-11-08
 evidence_strength: moderate
 newest_evidence: 2021
-source_checked: 2026-11-08
+source_checked: 2026-12-24
 sources:
   - id: andersen-nl-2021
     resource: "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8270624/"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
-> **Currency** · newest study 2021 · checked against its sources 2026-11-08 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2021 · checked against its sources 2026-12-24 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` The proportion of successful peripheral venous cannulations was significantly higher in the IVR group (73%) than the control group (22%) on a phantom assessment (P ≤ .001). [→ Andersen NL 2021](#andersen-nl-2021)

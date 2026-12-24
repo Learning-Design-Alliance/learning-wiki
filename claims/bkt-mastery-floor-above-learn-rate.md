@@ -9,6 +9,7 @@ generated:
   at: 2026-09-26
 evidence_strength: weak
 newest_evidence: 2023
+recheck_by: 2026
 sources:
   - id: badrinath-2023
     resource: "https://eric.ed.gov/?id=EJ1458433"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r2` · `q1`
-> **Currency** · newest study 2023 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2023 · not yet checked against its sources · not reviewed by a person · recheck by 2026: tool and model accuracy changes quickly
 
 ## Subclaims
 `q1 i?` By derivation, for a skill with fixed parameters, guess and slip rates below 0.5 and a forgetting rate below 1-P(T), the mastery estimate P(Lt) stays above the learn rate P(T) at every step, even when every response is incorrect. [→ Badrinath 2023](#badrinath-2023)

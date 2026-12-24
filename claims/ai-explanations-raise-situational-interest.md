@@ -54,3 +54,4 @@ In the randomized controlled study, situational interest was measured with four 
 - [Context-personalized AI-generated learning material increases primary students' intrinsic motivation and interest compared with standard material](gai-personalized-material-motivation-interest.md) — related
 - [Context-personalized GAI-generated math materials increased primary students' motivation, interest and performance](gai-context-personalized-math-materials-primary-school.md) — related
 - [More students taught with chatbots than students taught traditionally reported interest, enjoyment, less fear of mistakes and confidence in their knowledge](chatbot-motivation-confidence-ukrainian-students.md) — related
+- [Students taught energy through an interest-development intervention reported higher situational interest than students taught from the standard textbook](interest-intervention-energy-situational-interest.md) — related

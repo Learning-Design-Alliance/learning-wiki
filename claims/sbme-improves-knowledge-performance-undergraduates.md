@@ -9,6 +9,7 @@ generated:
   at: 2026-10-31
 evidence_strength: moderate
 newest_evidence: 2022
+source_checked: 2026-12-24
 sources:
   - id: mcinerney-niall-2022
     resource: "https://doi.org/10.3205/zma001572"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · review `r2` · `q3`
-> **Currency** · newest study 2022 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2022 · checked against its sources 2026-12-24 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` All 19 included studies reported a performance benefit after simulation training, across medical and surgical topics; in one randomised crossover study, scores for assessing critically ill patients were 22 percentage points higher after simulation than after lectures (95% CI 18 to 26). [→ McInerney Niall 2022](#mcinerney-niall-2022)

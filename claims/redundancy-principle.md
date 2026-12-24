@@ -52,7 +52,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 4 studies · 3 causal `r2`, 1 review `r?` · `q2`–`q3` · `i2` medium
-> **Currency** · newest study 2026 · 1 of 4 entries checked against their sources (automated) · not reviewed by a person
+> **Currency** · newest study 2026 · 2 of 4 entries checked against their sources (automated) · not reviewed by a person
 
 Adding on-screen text that duplicates narration to a narrated animation or diagram, or adding redundant text to an already comprehensible graphic, is thought to overload working memory. In the review below, most studies that added text to a graphic found harm, while studies that added text to a narrated visualization gave mixed results. Without a visualization, written text added to narration helped in five of seven studies.
 
@@ -60,7 +60,7 @@ Adding on-screen text that duplicates narration to a narrated animation or diagr
 
 `q3 i?` A literature review of 63 studies finds the results of adding written text which duplicates the narration of a narrated visualization highly heterogeneous: among the 33 such studies with redundancy only between narration and written text, some report negative effects (among them classic experiments such as Kalyuga et al. 1999 and Mayer et al. 2001), others positive effects and others no difference. Moderators shift the result: older adults benefited from identical written text where younger adults showed no difference, and abridged or non-identical text was often less harmful than identical text. Adding written text to narration with no visualization helped in five of the seven studies the review covers and harmed learning in the other two. [→ Trypke et al. 2023](#trypke-et-al-2023)
 
-`q3 i?` The review classifies the harm as working-memory-channel redundancy between visualizations and written text, and reports positive effects of content redundancy that depend on learners' prior knowledge. [→ Trypke et al. 2023](#trypke-et-al-2023)
+`q3 i?` The review ties negative effects mainly to visualizations shown with written text, where scanning between the two can overload the visual channel. When narration is present as well, learners may also have to compare the written text with the narration, and results are mixed. It reports positive effects of content redundancy that depend on learners' prior knowledge. [→ Trypke et al. 2023](#trypke-et-al-2023)
 `q3 i?` Identical text added to a narrated lesson with drawings did undergraduates no reliable harm or good. [→ Pastore et al. 2019](#pastore-et-al-2019)
 `q3 i?` On-screen text identical to the narration made no reliable difference to how accurately vocational students learned a folding procedure from animations in augmented reality. [→ Candido et al. 2026](#candido-et-al-2026)
 `q2 i2` For second-language learners, redundant on-screen text beside images helped rather than harmed immediate learning. [→ Ramsin 2022](#ramsin-2022)
@@ -131,10 +131,10 @@ Eleven classes of university second-language learners (214 students) were random
 | [Adesope 2012](https://doi.org/10.1037/a0026147) | q3 · quant-synthesis · r3 | i? | [Verbal redundancy does not facilitate learning when materials include images or animation](images-animation-eliminate-redundancy-benefit.md) (qualifies) |
 | [Knoop‐van Campen et al. 2018](https://doi.org/10.1002/dys.1585) | q3 · causal · r2 | i1 · small and not reliable, partial eta squared = .026 for retention | [In one middle-school quasi-experiment, adding written text to spoken narration makes no si](redundancy-effect-not-significant-middle-school.md) (qualifies) |
 | [Gambari et al. 2014](https://doi.org/10.46504/09201407ga) | q2 · causal · r1 | i? | [In one middle-school quasi-experiment, adding written text to spoken narration makes no si](redundancy-effect-not-significant-middle-school.md) (qualifies) |
-| [Clinton 2016](https://doi.org/10.1080/00220973.2015.1048847) | q3 · causal · r2 | i? | [Repeating a diagram's frequency information in the lesson text made no statistically signi](redundant-text-no-effect-posterior-probability-lesson.md) (qualifies) |
-| [Rop et al. 2018](https://doi.org/10.1002/acp.3445) | q3 · causal · r2 | i? | [Repeating a diagram's frequency information in the lesson text made no statistically signi](redundant-text-no-effect-posterior-probability-lesson.md) (qualifies) |
-| [Micallef et al. 2012](https://doi.org/10.1109/tvcg.2012.199) | q3 · causal · r2 | i? | [Repeating a diagram's frequency information in the lesson text made no statistically signi](redundant-text-no-effect-posterior-probability-lesson.md) (qualifies) |
-| [Ottley et al. 2016](https://doi.org/10.1109/tvcg.2015.2467758) | q3 · causal · r2 | i? | [Repeating a diagram's frequency information in the lesson text made no statistically signi](redundant-text-no-effect-posterior-probability-lesson.md) (qualifies) |
+| [Clinton 2016](https://doi.org/10.1080/00220973.2015.1048847) | q3 · causal · r2 | i? | [In one experiment with a posterior probability lesson, repeating a diagram's frequency inf](redundant-text-no-effect-posterior-probability-lesson.md) (qualifies) |
+| [Rop et al. 2018](https://doi.org/10.1002/acp.3445) | q3 · causal · r2 | i? | [In one experiment with a posterior probability lesson, repeating a diagram's frequency inf](redundant-text-no-effect-posterior-probability-lesson.md) (qualifies) |
+| [Micallef et al. 2012](https://doi.org/10.1109/tvcg.2012.199) | q3 · causal · r2 | i? | [In one experiment with a posterior probability lesson, repeating a diagram's frequency inf](redundant-text-no-effect-posterior-probability-lesson.md) (qualifies) |
+| [Ottley et al. 2016](https://doi.org/10.1109/tvcg.2015.2467758) | q3 · causal · r2 | i? | [In one experiment with a posterior probability lesson, repeating a diagram's frequency inf](redundant-text-no-effect-posterior-probability-lesson.md) (qualifies) |
 <!-- synthesis:end -->
 
 ## Discussion
@@ -223,7 +223,7 @@ Studies the review does not include found no harm from redundant text beside a v
 - [Dual coding theory.](../theories/dual-coding-theory.md) — explains why complementary (not redundant) visual–verbal pairing helps learning
 - [Laptop note-takers transcribed more verbatim and did worse on conceptual questions than longhand note-takers in one set of experiments, but a direct replication found no consistent difference in test performance](laptop-notes-verbatim-shallower.md) — related
 - [Multimedia Principle Improves Learning](multimedia-principle-improves-learning.md) — related
-- [Repeating a diagram's frequency information in the lesson text made no statistically significant difference to posttest accuracy or difficulty ratings](redundant-text-no-effect-posterior-probability-lesson.md) — related
+- [In one experiment with a posterior probability lesson, repeating a diagram's frequency information in the text made no statistically significant difference to posttest accuracy or difficulty ratings](redundant-text-no-effect-posterior-probability-lesson.md) — related
 - [Interesting but irrelevant details can impair comprehension and transfer, with effects that vary with the material and the learner](seductive-details-effect.md) — related
 - [Despite ignorance of CLT, surveyed teachers report using some of its principles when designing instructions](teachers-use-clt-principles-despite-ignorance.md) — related
 - [Avoiding double load on the visual channel improves visual knowledge (channel-overload effect)](voice-media-outperform-picture-text-overall.md) — related

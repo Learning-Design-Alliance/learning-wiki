@@ -45,6 +45,6 @@ Exploratory one-way ANOVA on monitoring accuracy (bias) for hypothesis quality i
 
 
 ## Related Claims
-- [Video modeling examples improve hypothesis and argumentation quality in an inquiry training task compared to unguided inquiry](video-modeling-improves-inquiry-products-training.md) — related
+- [In one randomised experiment, university students who saw video modeling examples wrote better hypotheses and arguments in an inquiry training task than students in unguided inquiry; a small study of primary pupils detected no reliable gain in forming hypotheses](video-modeling-improves-inquiry-products-training.md) — related
 - [Video modeling examples improve hypothesis quality but not argumentation quality in a transfer task](video-modeling-transfer-hypothesis-not-argumentation.md) — related
 - [Adding metacognitive prompts to video modeling examples yields no added benefit for inquiry products](metacognitive-prompts-no-added-benefit-video-modeling.md) — related

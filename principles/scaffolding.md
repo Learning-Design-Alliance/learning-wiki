@@ -27,7 +27,7 @@ sources:
 # Scaffolding
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 105 claims (35 for, 59 mixed, 11 against) · 88 studies (51 causal, 13 review, 7 quant-synthesis, 7 design, 5 theoretical, 3 associational, 2 qualitative), `q1`–`q4` · 23 of 88 report an effect size · 95 claims rest on one study
+> **Evidence** · 107 claims (37 for, 59 mixed, 11 against) · 89 studies (51 causal, 13 review, 7 quant-synthesis, 7 design, 6 theoretical, 3 associational, 2 qualitative), `q1`–`q4` · 24 of 89 report an effect size · 97 claims rest on one study
 
 ## Conditional relationship
 
@@ -150,6 +150,8 @@ Claims this page cited before it was rewritten as a conditional model. They are 
 - [Interviewed ODST students attributed improved comprehension and persistence to multimodal scaffolds and narrative features, while control students described audio-only tasks as fast, monotonous, and discouraging](../claims/odst-interview-perception-themes.md) [+W] — attached 2026-12-12 from Weiwei Wang et al. (2026), which proposed "Scaffold authenticity rather than avoid it for novice listeners".
 - [Books with oral reading and comprehension scaffolding raised ITBS Total Reading scores significantly above control in a randomized summer reading experiment](../claims/itbs-gain-oral-comprehension-scaffolding-vs-control.md) [+W] — attached 2026-12-13 from Kim et al. (2008), which proposed "Scaffold voluntary summer reading with matched books plus teacher and parent scaffolding, because book access alone is necessary but not sufficient"; tests this page's relationship.
 - [Scaffolding conditions combined produced higher ITBS Total Reading than no-scaffolding conditions combined, with a small effect](../claims/scaffolding-vs-no-scaffolding-itbs-es-09.md) [+W] — attached 2026-12-13 from Kim et al. (2008), which proposed "Scaffold voluntary summer reading with matched books plus teacher and parent scaffolding, because book access alone is necessary but not sufficient"; tests this page's relationship.
+- [Synergistic cognitive, peer and metacognitive scaffolds shift collaborative GBL behavior toward higher-order thinking more than cognitive scaffolding alone (Kuo and Hou, 2025)](../claims/kuo-hou-2025-lsa-synergistic-scaffolds-higher-order-behaviors.md) [+W] — attached 2026-12-24 from Hou H-T (2026), which proposed "Embed and synergize: contextualize scaffolds within game mechanisms rather than parallel hint systems".
+- [Combining metacognitive (reflection-promoting) scaffolding with procedural (demonstration) scaffolding enhances learning outcomes (reported by Chernikova et al., 2020)](../claims/chernikova-2020-metacognitive-procedural-scaffolding-synergy.md) [+W] — attached 2026-12-24 from Hou H-T (2026), which proposed "Embed and synergize: contextualize scaffolds within game mechanisms rather than parallel hint systems".
 
 ## Objective and learner-valued goal
 

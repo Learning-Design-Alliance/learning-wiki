@@ -9,6 +9,7 @@ generated:
   at: 2026-11-07
 evidence_strength: moderate
 newest_evidence: 2023
+source_checked: 2026-12-24
 sources:
   - id: freundt-paula-2023
     resource: "https://doi.org/10.1055/a-1984-8320"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
-> **Currency** · newest study 2023 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2023 · checked against its sources 2026-12-24 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` After six weeks of self-training, the trial group's total time to completion was significantly faster than the physician reference group's (620±189 vs. 1036±389 seconds, p<0.001). [→ Freundt Paula 2023](#freundt-paula-2023)
@@ -46,7 +47,7 @@ Problems in the article itself, found on checking this page against it: The abst
 
 ## Related Claims
 - [After six weeks of ultrasound simulator training, novices' speed on the simulator no longer differed significantly from experts' for 20 of 23 standard planes, though experts remained faster overall](sim-ut-novices-approach-expert-speed-20-of-23-planes.md) — related
-- [After 6 weeks of training on a simulator, ultrasound novices completed its fetal echocardiography standard-plane test faster than untrained Ob/Gyn physicians and were no longer significantly slower than experts](fesim2-students-faster-than-physicians-not-slower-than-experts-6-weeks.md) — related
+- [After 6 weeks of training on a simulator, ultrasound novices completed its fetal echocardiography standard-plane test faster than Ob/Gyn physicians who had not had that training and were no longer significantly slower than experts](fesim2-students-faster-than-physicians-not-slower-than-experts-6-weeks.md) — related
 - [Ultrasound novices correctly obtain more than 95% of fetal echocardiography standard planes after 2 weeks of structured simulation-based training and maintain this rate](fesim2-students-over-95-percent-standard-planes-after-2-weeks.md) — related
 - [Ultrasound novices reach physician-level accuracy (RAI) in second-trimester standard plane acquisition after 8 hours of simulator-based training](sim-ut-novices-reach-physician-accuracy-8-hours.md) — related
 - [German Ob/Gyn physicians meeting the national specialist scanning requirement performed fetal echocardiography standard planes at a rate comparable to students after 2 weeks of training](fesim2-physician-rai-comparable-to-2-week-students.md) — related

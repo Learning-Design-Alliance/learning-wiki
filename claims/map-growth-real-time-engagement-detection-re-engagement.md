@@ -9,7 +9,7 @@ generated:
   at: 2026-10-08
 evidence_strength: weak
 newest_evidence: 2026
-source_checked: 2026-10-09
+source_checked: 2026-12-24
 recheck_by: 2029
 sources:
   - id: map-growth-technical-report-for-20242025-2026
@@ -26,7 +26,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r2` · `q2`
-> **Currency** · newest study 2026 · checked against its sources 2026-10-09 (automated, 1 of 1 entry) · not reviewed by a person · recheck by 2029: tool and model accuracy changes quickly
+> **Currency** · newest study 2026 · checked against its sources 2026-12-24 (automated, 1 of 1 entry) · not reviewed by a person · recheck by 2029: tool and model accuracy changes quickly
 
 ## Subclaims
 `q2 i?` MAP Growth detects lack of test-taking engagement in real time and attempts to re-engage unmotivated students through messages and proctor intervention. [→ MAP Growth Technical Report for 2024–2025 2026](#map-growth-technical-report-for-20242025-2026)

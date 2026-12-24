@@ -9,6 +9,7 @@ generated:
   at: 2026-10-08
 evidence_strength: weak
 newest_evidence: 2025
+source_checked: 2026-12-24
 sources:
   - id: boal-2025
     resource: "https://eric.ed.gov/?id=ED665871"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · qualitative `r?` · `q1`
-> **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2025 · checked against its sources 2026-12-24 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q1 i?` Interviewees reported district and school leadership prioritization, school staff buy-in, community support, and investments in support staff, training, community and family partnerships, and funding as key facilitators of implementation. [→ Boal 2025](#boal-2025)
@@ -112,3 +113,4 @@ Qualitative analysis of fall 2023 interviews with 36 district leaders, school le
 - [Supportive administration and availability of hands-on materials are positively associated with teachers' attitudes toward learning through play in crisis-affected schools](school-supports-associated-ltp-attitudes.md) — related
 - [Policy-aligned practices, dedicated funding and school dental programs in community schools were associated with higher graduation rates](community-school-practices-funding-dental-programs-graduation.md) — related
 - [Student leaders of school cyberbullying prevention said recognition from the school, staff and parent support, confidence, a cohesive team and shared time helped them, and that lack of staff support, time and peer interest held them back](cyber-leadership-enablers-and-barriers.md) — related
+- [Reviews argue that university teachers learn most from professional development when institutions give resources and time, and that management support sustains programmes](institutional-support-maximises-teacher-learning.md) — related

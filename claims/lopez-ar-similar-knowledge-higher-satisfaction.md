@@ -101,3 +101,4 @@ A systematic review of nine studies; this entry gives its account of one include
 - [Skill-test results correlated positively with satisfaction and engagement, with more involved VR participants showing better learning outcomes](engagement-satisfaction-correlate-with-vr-skill-gains.md) — related
 - [Embodied interactive VR produced no significant difference in factual knowledge gain compared with lecture-style informational video, though all four conditions showed significant pre–post knowledge gains](vr-no-medium-knowledge-gain.md) — related
 - [Participants significantly preferred the VR condition over the traditional condition overall](vr-geoscience-significant-condition-preference.md) — related
+- [Case-based learning has not been shown to be more effective than traditional learning on examination performance, despite reported enjoyment and preference for guided inquiry](cbl-not-more-effective-than-traditional-on-exams.md) — related

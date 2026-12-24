@@ -1,0 +1,9 @@
+---
+type: revisions
+page: ../claims/simulation-effect-no-time-or-subject-difference.md
+---
+
+# Revision history: [claims/simulation-effect-no-time-or-subject-difference](../claims/simulation-effect-no-time-or-subject-difference.md)
+
+### 2026-12-24 · ingest · process:wiki-ingest
+Ingested from reg-talan-2021 (The Effect of Simulation Technique on Academic Achievement: A Meta-Analysis Study) via eval_harness.py + ingest_extractions.py

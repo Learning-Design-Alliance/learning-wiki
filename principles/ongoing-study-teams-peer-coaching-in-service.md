@@ -39,7 +39,7 @@ sources:
 # Teacher professional development should include ongoing activities like study teams and peer coaching rather than only occasional large-group sessions
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 74 claims (48 for, 20 mixed, 6 against) · 58 studies (17 causal, 11 review, 10 design, 9 qualitative, 6 associational, 4 quant-synthesis, 1 theoretical), `q1`–`q4` · 11 of 58 report an effect size · 66 claims rest on one study
+> **Evidence** · 74 claims (48 for, 20 mixed, 6 against) · 58 studies (17 causal, 11 review, 10 design, 9 qualitative, 6 associational, 4 quant-synthesis, 1 theoretical), `q1`–`q4` · 13 of 58 report an effect size · 66 claims rest on one study
 
 ## Conditional relationship
 

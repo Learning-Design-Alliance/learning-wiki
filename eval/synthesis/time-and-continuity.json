@@ -23,10 +23,6 @@
           "+"
         ],
         [
-          "spaced-retrieval-outperforms-restudy",
-          "+"
-        ],
-        [
           "spaced-retrieval-outperforms-massed-retrieval-despite-lower-initial-recall",
           "+"
         ],
@@ -93,80 +89,6 @@
       ]
     },
     {
-      "hub": "attendance-linked-academic-skills-grades-graduation",
-      "question": "Do learners who miss more school days learn less, earn lower grades and graduate less often?",
-      "members": [
-        [
-          "absence-achievement-link-persists-post-pandemic",
-          "+"
-        ],
-        [
-          "attendance-effort-drive-grades-graduation",
-          "+"
-        ],
-        [
-          "attendance-predictive-of-grades-remote-learning",
-          "+"
-        ],
-        [
-          "absences-quadruple-transition-explain-grade-drop",
-          "+"
-        ],
-        [
-          "freshman-attendance-predicts-graduation-independent-of-gpa",
-          "+"
-        ],
-        [
-          "prior-year-chronic-absence-lower-fall-math-achievement",
-          "+"
-        ],
-        [
-          "moderate-absence-significant-starting-deficit",
-          "+"
-        ],
-        [
-          "highly-absent-below-threshold-lower-starting-math",
-          "+"
-        ],
-        [
-          "single-absence-cumulative-fall-math-decline",
-          "+"
-        ],
-        [
-          "preschool-absence-predicts-later-chronic-absence-and-reading-risk",
-          "+"
-        ],
-        [
-          "attendance-benefits-strongest-low-incoming-skills",
-          "~"
-        ],
-        [
-          "abc-early-warning-indicators-predict-dropout",
-          "+"
-        ],
-        [
-          "absences-explain-course-performance-gaps-disabilities",
-          "+"
-        ],
-        [
-          "elementary-on-track-categories-predict-graduation",
-          "+"
-        ],
-        [
-          "condensed-eot-attendance-support-below-average-graduation",
-          "+"
-        ],
-        [
-          "academic-indicators-outperform-attendance-true-positive",
-          "~"
-        ],
-        [
-          "chronic-absenteeism-associated-slower-covid-recovery",
-          "+"
-        ]
-      ]
-    },
-    {
       "hub": "summer-slide-common-but-not-inevitable",
       "question": "Do learners lose ground over a long break such as the summer, and which learners lose most?",
       "members": [
@@ -177,10 +99,6 @@
         [
           "summer-loss-more-complex-than-gap-account",
           "~"
-        ],
-        [
-          "low-income-summer-test-score-drop",
-          "+"
         ],
         [
           "sawtooth-seasonal-achievement-pattern-map-growth",
@@ -228,10 +146,6 @@
       "hub": "expanded-learning-time-positive-outcomes",
       "question": "Does giving learners more learning time (longer days or years, more sessions, a higher dose) improve outcomes?",
       "members": [
-        [
-          "k3-plus-positive-impact-learning",
-          "+"
-        ],
         [
           "well-attended-summer-programs-positive-outcomes",
           "+"

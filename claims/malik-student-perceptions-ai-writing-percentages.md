@@ -67,3 +67,4 @@ Case study reported within the review: Malik et al. enlisted 245 undergraduate s
 - [AI use raises concerns of excessive dependence and decline in deep comprehension, critical thinking, and autonomous learning](ai-dependence-deep-comprehension-decline-concerns.md) — related
 - [Reviewed studies flag deskilling, plagiarism, and erosion of human agency as risks of AI in creative education](ai-creativity-deskilling-plagiarism-risks.md) — a broader claim this one bears on
 - [Thematic analysis of student reflections shows independence-in-learning growing sharply while new concerns about overreliance, foundational erosion, and superficial understanding emerged](a3-thematic-shift-independence-vs-overreliance.md) — related
+- [Reviewed articles raise academic integrity threats and inaccurate output as major concerns about generative AI in medical education](genai-integrity-accuracy-challenges.md) — related

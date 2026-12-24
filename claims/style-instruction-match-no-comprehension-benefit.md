@@ -57,3 +57,4 @@ A between-subjects 2 (learning style preference) × 2 (mode of instruction) ANOV
 - [Aligning instructional modality with learner-stated VARK preference does not significantly improve short-term learning gains](preference-alignment-no-significant-learning-gains.md) — related
 - [Preferred VARK learning style did not affect shoulder examination scores](vark-learning-style-no-effect-shoulder-examination.md) — a narrower finding that bears on this claim
 - [Individual differences in acoustic preference did not moderate the effect of auditory adjuncts in Experiment 1](acoustic-preference-no-moderation.md) — related
+- [Medium preference does not significantly moderate the medium effect, but equivalence to zero is unconfirmed](medium-preference-no-moderation-equivalence-unconfirmed.md) — related

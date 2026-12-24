@@ -54,6 +54,7 @@ The article's conclusion gives three actionable recommendations for implementing
 - [Use classroom action research and teacher–researcher collaboration to bridge the DDL research–practice gap](ddl-classroom-action-research-recommendation.md)
 - [Integrate corpus consultation into EFL teacher training and collocation teaching](integrate-corpus-consultation-efl-teacher-training.md)
 - [Three implementation recommendations for DCI: BYOD, corpus-literacy training, and bite-sized DDL tasks](dci-three-recommendations-byod-training-microtasks.md)
+- [Train language instructors in online vocabulary tools and raise learner awareness of collocations](instructor-training-and-collocation-awareness-strategy.md)
 
 ## Examples
 -

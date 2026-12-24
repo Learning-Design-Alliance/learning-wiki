@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Pretraining principle: pre-lessons on names, locations, and characteristics of key components improve transfer"
-description: "Pretraining principle: pre-lessons on names, locations, and characteristics of key components improve transfer"
+title: "Pretraining principle: in a review of five experiments, pre-lessons on names, locations, and characteristics of key components improved transfer"
+description: "Pretraining principle: in a review of five experiments, pre-lessons on names, locations, and characteristics of key components improved transfer"
 id: pretraining-principle-mayer-2008
 status: review
 generated:
@@ -39,11 +39,11 @@ sources:
     rigour: 1
 ---
 
-# Pretraining principle: pre-lessons on names, locations, and characteristics of key components improve transfer
+# Pretraining principle: in a review of five experiments, pre-lessons on names, locations, and characteristics of key components improved transfer
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 3 studies · 2 causal `r1`–`r2`, 1 review `r2` · `q2`–`q3` · `i2`–`i3`
-> **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2026 · 2 of 3 entries checked against their sources (automated) · not reviewed by a person
 
 ## Subclaims
 `q3 i3` In 5 of 5 experiments, pretrained learners outperformed nonpretrained learners on transfer tests, median d = 0.85. [→ Richard E. Mayer 2008](#richard-e-mayer-2008)
@@ -76,7 +76,7 @@ In three experiments, adults were randomly assigned to eight slides introducing 
 
 Jiang, D., Zhou, J., Ma, M., & Kalyuga, S. (2026). Exploring the pretraining effect in learning classical Chinese reading skills. *Frontiers in Psychology, 17*, 1692135. [https://doi.org/10.3389/fpsyg.2026.1692135](https://doi.org/10.3389/fpsyg.2026.1692135)
 
-`q2 · quasi-experiment with whole classes assigned` · `i? · no effect size reported` · `n=280 pupils: 129 in Year 6 and 151 in Year 8` · `causal · r1`
+`q2 · quasi-experiment with whole classes assigned` · `i? · effect size printed only across all three conditions, partial η² = 0.08 for inference questions` · `n=280 pupils: 129 in Year 6 and 151 in Year 8` · `causal · r1`
 
 Six whole classes in China were assigned to five minutes with 13 key terms and their meanings, five minutes with a comic strip of the plot, or no pretraining, before a lesson on a classical Chinese text. On the test straight after, pupils given the key terms did better than those without pretraining on inference questions (means 17.37 and 14.83). The inference benefit was reliable for the older, more proficient pupils but not for the younger ones (p = 0.18). This was reading comprehension, not transfer from a lesson on how a system works.
 

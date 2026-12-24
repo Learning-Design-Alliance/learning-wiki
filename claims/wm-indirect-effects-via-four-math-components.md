@@ -61,3 +61,4 @@ Parallel mediation analyses (PROCESS macro, bootstrapped CIs, n = 94) with numbe
 - [Basic linguistic skills and working memory are indirectly related to fifth-grade fraction skills via arithmetic skills](basic-linguistic-skills-indirect-fractions-via-arithmetic.md) — related
 - [Basic linguistic skills and working memory are indirectly related to fifth-grade geometric skills via arithmetic skills](basic-linguistic-skills-indirect-geometry-via-arithmetic.md) — related
 - [Academic vocabulary, verbal reasoning, nonverbal reasoning, and working memory directly predict sixth-grade geometric and fraction skills](advanced-linguistic-direct-effects-geometry-fractions.md) — related
+- [Specific mathematics tasks predict the most variance in spatial skill: place value, word problems, calculation, fraction concepts, and algebra](math-tasks-predicting-spatial-variance.md) — related

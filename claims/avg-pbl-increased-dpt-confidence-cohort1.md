@@ -9,6 +9,7 @@ generated:
   at: 2026-11-07
 evidence_strength: moderate
 newest_evidence: 2022
+source_checked: 2026-12-24
 sources:
   - id: wormley-michelle-elizabeth-2022
     resource: "https://doi.org/10.3352/jeehp.2022.19.7"
@@ -24,11 +25,11 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q1` · `i3` large
-> **Currency** · newest study 2022 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2022 · checked against its sources 2026-12-24 (automated, 1 of 1 entry) · not reviewed by a person
 > **Design limits** · Wormley Michelle Elizabeth 2022: the intervention came bundled with another change (read from the study by two models, 2026-11-08)
 
 ## Subclaims
-`q1 i3` After AVG laboratory experiences embedded in a PBL curriculum, cohort 1 students' self-rated confidence rose from pre-test to post-test in all domains (use, selection, plan of care, set-up, documentation, setting) and total score, in a single-group pre-post study, with large effect sizes. [→ Wormley Michelle Elizabeth 2022](#wormley-michelle-elizabeth-2022)
+`q1 i3` After AVG laboratory experiences embedded in a PBL curriculum, cohort 1 students' self-rated confidence rose from pre-test to post-test in all domains (use, selection, plan of care, set-up, documentation, setting) and total score, in a single-group pre-post study; the article reports large effect sizes for five domains (r = 0.52 to 0.62) and the total score. [→ Wormley Michelle Elizabeth 2022](#wormley-michelle-elizabeth-2022)
 
 ## Evidence
 

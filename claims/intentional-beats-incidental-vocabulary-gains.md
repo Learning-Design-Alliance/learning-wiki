@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Intentional vocabulary learning yields higher, faster gains and better retention than incidental learning through reading
-description: Intentional vocabulary learning yields higher, faster gains and better retention than incidental learning through reading
+title: "Intentional vocabulary learning can give higher early scores than incidental learning through reading, but findings on whether the words are better retained are mixed"
+description: "Intentional vocabulary learning can give higher early scores than incidental learning through reading, but findings on whether the words are better retained are mixed"
 id: intentional-beats-incidental-vocabulary-gains
 status: review
 generated:
@@ -9,6 +9,7 @@ generated:
   at: 2026-12-24
 evidence_strength: weak
 newest_evidence: 2020
+source_checked: 2026-12-24
 sources:
   - id: zou-2019
     resource: "https://doi.org/10.5539/elt.v12n12p39"
@@ -47,16 +48,16 @@ sources:
     rigour: 2
 ---
 
-# Intentional vocabulary learning yields higher, faster gains and better retention than incidental learning through reading
+# Intentional vocabulary learning can give higher early scores than incidental learning through reading, but findings on whether the words are better retained are mixed
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 4 studies · 3 causal `r2`, 1 review `r?` · `q2`–`q3` · `i2` medium
-> **Currency** · newest study 2020 · 1 of 4 entries checked against their sources (automated) · not reviewed by a person
+> **Currency** · newest study 2020 · checked against its sources 2026-12-24 (automated, 4 of 4 entries) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Direct comparisons reviewed in the article indicate incidental vocabulary acquisition is less effective than intentional vocabulary learning, producing less and slower gains and worse retention. [→ Zou 2019](#zou-2019)
 `q3 i2` Deliberate study of word combinations at the third meeting beat another incidental meeting, and the advantage lasted three weeks. [→ Snoder 2017](#snoder-2017)
-`q2 i?` Telling readers about a vocabulary test raised immediate scores but gave no advantage four weeks later. [→ Zandieh & Jafarigohar 2012](#zandieh-jafarigohar-2012)
+`q2 i?` Telling readers about a vocabulary test raised immediate scores, but no reliable difference was detected four weeks later. [→ Zandieh & Jafarigohar 2012](#zandieh-jafarigohar-2012)
 `q3 i?` Studying a word list and meeting words in a graded reader gave similar gains nine days later in a small study of adults. [→ Sok & Han 2020](#sok-han-2020)
 
 ## Evidence

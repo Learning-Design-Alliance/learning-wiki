@@ -9,6 +9,7 @@ generated:
   at: 2026-12-24
 evidence_strength: moderate
 newest_evidence: 2026
+source_checked: 2026-12-24
 sources:
   - id: oxman-2024
     resource: "https://doi.org/10.12688/f1000research.158087.1"
@@ -51,7 +52,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 4 studies · 2 causal `r2`, 2 quant-synthesis `r2`–`r3` · `q3` · `i0`–`i1`
-> **Currency** · newest study 2026 · 1 of 4 entries checked against their sources (automated) · not reviewed by a person
+> **Currency** · newest study 2026 · checked against its sources 2026-12-24 (automated, 4 of 4 entries) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` Signalling probably improves retention and transfer, integrated pictures and text are probably more effective for learning than spatially distant pictures and text, and pedagogical agents, agent gesturing, and embodying affect in agents probably improve learning outcomes. [→ Oxman 2024](#oxman-2024)

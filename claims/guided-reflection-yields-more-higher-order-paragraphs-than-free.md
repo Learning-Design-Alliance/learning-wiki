@@ -50,7 +50,7 @@ sources:
     title: "Petko, D., Egger, N., & Graber, M. (2014). Supporting learning with weblogs in science education: A comparison of blogging and hand-written reflective writing with and without prompts. *Themes in Science & Technology Education, 7*(1), 3–17. [https://eric.ed.gov/?id=EJ1131003](https://eric.ed.gov/?id=EJ1131003)"
     author: "Petko, D., Egger, N., & Graber, M."
     q: 2
-    i: "?"
+    i: 1
     n: 104 secondary students
     kind: causal
     rigour: 2
@@ -59,8 +59,8 @@ sources:
 # In small studies, reflection guided by specific questions tended to reach higher levels than free or loosely prompted reflection, though the results are not uniform
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 5 studies · 4 causal `r1`–`r2`, 1 associational `r1` · `q2`–`q3` · `i3` large
-> **Currency** · newest study 2025 · 1 of 5 entries checked against their sources (automated) · not reviewed by a person
+> **Evidence** · 5 studies · 4 causal `r1`–`r2`, 1 associational `r1` · `q2`–`q3` · `i1`–`i3`
+> **Currency** · newest study 2025 · 4 of 5 entries checked against their sources (automated) · not reviewed by a person
 > **Design limits** · Sturgill 2014: the intervention came bundled with another change (read from the study by two models, 2026-10-25)
 
 ## Subclaims
@@ -68,7 +68,7 @@ sources:
 `q3 i3` Pre-service teachers who practised reviewing lessons with specific questions later wrote reflections at a higher level than those who practised with general headings. [→ Yıldız & Tokel 2022](#yldz-tokel-2022)
 `q2 i?` Teachers and student teachers reached a higher level of spoken reflection with guiding questions than when reflecting freely, though the guided task always came second. [→ Vogelsang et al. 2025](#vogelsang-et-al-2025)
 `q2 i?` Journals written after seeing guiding questions were shorter and less narrative than unguided journals from the year before, with more evaluation but fewer statements giving reasons. [→ Matheson et al. 2018](#matheson-et-al-2018)
-`q2 i?` Secondary students given guiding questions wrote learning journals with more elaboration and self-monitoring than students given only a general instruction, and gained slightly more knowledge. [→ Petko et al. 2014](#petko-et-al-2014)
+`q2 i1` Secondary students given guiding questions wrote learning journals with more elaboration and self-monitoring than students given only a general instruction, and gained slightly more knowledge. [→ Petko et al. 2014](#petko-et-al-2014)
 
 ## Evidence
 
@@ -116,7 +116,7 @@ Comparison of 20 student journals from each of two years of a two-week summer pr
 
 Petko, D., Egger, N., & Graber, M. (2014). Supporting learning with weblogs in science education: A comparison of blogging and hand-written reflective writing with and without prompts. *Themes in Science & Technology Education, 7*(1), 3–17. [https://eric.ed.gov/?id=EJ1131003](https://eric.ed.gov/?id=EJ1131003)
 
-`q2 · quasi-experiment, classes randomised` · `i? · no effect size reported` · `n=104 secondary students` · `causal · r2`
+`q2 · quasi-experiment, classes randomised` · `i1 · small effect on knowledge gain, partial η² = .05; none reported for the journal ratings` · `n=104 secondary students` · `causal · r2`
 
 Field experiment in Swiss secondary schools with 104 students in a science unit on climate change, assigned by class. Four groups wrote two learning journals, on paper or in a blog, with or without seven guiding questions; a fifth wrote none. In both journals, the prompted groups showed more links to prior knowledge and more monitoring and regulation of their own understanding than the unprompted groups, but no difference in most ways of organising the content. They also gained more on a knowledge test, F(1, 99) = 5.19, p < .05, partial η2 = .05. The journals were about school content and were rated for learning strategies, not for analysis of experience.
 

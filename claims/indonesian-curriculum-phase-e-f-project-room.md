@@ -9,6 +9,7 @@ generated:
   at: 2026-11-21
 evidence_strength: weak
 newest_evidence: 2026
+source_checked: 2026-12-24
 sources:
   - id: bayu-setiaji-2026
     resource: "https://doi.org/10.48550/arXiv.2604.03326"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r1` · `q1`
-> **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2026 · checked against its sources 2026-12-24 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q1 i?` According to the authors, the Indonesian physics curriculum for Grades 11-12 (Phase F) deliberately streamlines content to essential core materials such as fluid dynamics, thermodynamics, and mechanics of materials, a "less is more" approach designed to free time for intensive project-based activities. [→ Bayu Setiaji 2026](#bayu-setiaji-2026)

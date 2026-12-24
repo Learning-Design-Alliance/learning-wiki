@@ -11,8 +11,8 @@ evidence_strength: moderate
 newest_evidence: 2021
 sources:
   - id: aydin-2021
-    resource: "https://eric.ed.gov/?id=EJ1283687"
-    title: "Aydin, M., Okmen, B., Sahin, S., & Kilic, A. (2021). The Meta-Analysis of the Studies About the Effects of Flipped Learning on Students' Achievement. Turkish Online Journal of Distance Education-TOJDE, 22(1), Article 3. https://eric.ed.gov/?id=EJ1283687"
+    resource: "https://doi.org/10.17718/tojde.849878"
+    title: "Aydin, M., Okmen, B., Sahin, S., & Kilic, A. (2021). The Meta-Analysis of the Studies About the Effects of Flipped Learning on Students' Achievement. Turkish Online Journal of Distance Education-TOJDE, 22(1), Article 3. https://eric.ed.gov/?id=EJ1283687. [doi:10.17718/tojde.849878](https://doi.org/10.17718/tojde.849878)"
     author: "Aydin, M., Okmen, B., Sahin, S., & Kilic, A."
     q: 3
     i: "?"
@@ -33,7 +33,7 @@ sources:
 
 ### Aydin 2021
 
-Aydin, M., Okmen, B., Sahin, S., & Kilic, A. (2021). The Meta-Analysis of the Studies About the Effects of Flipped Learning on Students' Achievement. Turkish Online Journal of Distance Education-TOJDE, 22(1), Article 3. https://eric.ed.gov/?id=EJ1283687
+Aydin, M., Okmen, B., Sahin, S., & Kilic, A. (2021). The Meta-Analysis of the Studies About the Effects of Flipped Learning on Students' Achievement. Turkish Online Journal of Distance Education-TOJDE, 22(1), Article 3. https://eric.ed.gov/?id=EJ1283687. [doi:10.17718/tojde.849878](https://doi.org/10.17718/tojde.849878)
 
 `q3 · i?` · `quant-synthesis · r2`
 

@@ -9,6 +9,7 @@ generated:
   at: 2026-10-07
 evidence_strength: moderate
 newest_evidence: 2013
+recheck_by: 2016
 sources:
   - id: patricia-h-manz-2013
     resource: "https://eric.ed.gov/?id=EJ1004335"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · associational `r1` · `q2`
-> **Currency** · newest study 2013 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2013 · not yet checked against its sources · not reviewed by a person · **overdue for a recheck since 2016**: local conditions change quickly
 
 ## Subclaims
 `q2 i?` Families with documented goals averaged 7.88 home visits in the program year and those without averaged 5.13 (p < .001), an unadjusted association among 73 families. [→ Patricia H. Manz 2013](#patricia-h-manz-2013)

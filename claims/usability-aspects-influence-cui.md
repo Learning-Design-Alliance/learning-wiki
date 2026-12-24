@@ -51,3 +51,4 @@ Problems in the article itself, found on checking this page against it: Table 3 
 - [In the TAM structural model, satisfaction mediated sustained use: usability strongly predicted usefulness (β = 0.93), usefulness predicted satisfaction (β = 0.76), but usefulness did not directly predict use intention (β = 0.02, p = .896)](satisfaction-mediates-agent-use.md) — related
 - [Sophisticated mobile proficiency mediates the effect of perceived usability and usefulness on intention to accept m-learning](mobile-proficiency-mediates-usability-usefulness-on-acceptance.md) — related
 - [Perceived usefulness partially mediates the effect of perceived ease of use on behavioral intention to use m-learning apps](pu-partially-mediates-peou-bi.md) — related
+- [Students' ratings of usefulness, ease of use, and ease of learning together predict their rated satisfaction with an adaptive e-learning system](use-attributes-simultaneously-influence-satisfaction.md) — related

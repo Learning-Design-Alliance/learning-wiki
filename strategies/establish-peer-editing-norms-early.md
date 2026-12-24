@@ -45,6 +45,7 @@ The article recommends that educators proactively address discomfort around over
 
 - [Build a collaborative online discourse community for peer review in learning cycles to develop integrated reading/writing skills](build-collaborative-online-discourse-community.md)
 - [Design remote research programs with structured communication, explicit norms, shipped equipment, and dedicated workspaces to expand access to research experiences](remote-reu-design-strategy.md)
+- [Use a wiki as the asynchronous tool for collaborative writing and editing group activities](wiki-for-collaborative-writing-editing-group-activities.md)
 
 ## Examples
 -

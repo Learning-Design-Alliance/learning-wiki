@@ -9,6 +9,7 @@ generated:
   at: 2026-10-31
 evidence_strength: moderate
 newest_evidence: 2017
+source_checked: 2026-12-24
 sources:
   - id: fulya-turk-2017
     resource: "https://doi.org/10.5539/ies.v11n1p25"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · quant-synthesis `r2` · `q3` · `i3` large
-> **Currency** · newest study 2017 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2017 · checked against its sources 2026-12-24 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q3 i3` Across 23 Turkish studies, the pooled random-effects Hedges' g comparing students in conflict resolution, peace education or peer mediation programs with control groups on conflict resolution scales is 1.256, classified as a quite large effect, with very high variation between studies (I² = 94.79). [→ Fulya Turk 2017](#fulya-turk-2017)

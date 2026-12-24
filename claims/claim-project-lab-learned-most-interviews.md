@@ -9,6 +9,7 @@ generated:
   at: 2026-11-18
 evidence_strength: weak
 newest_evidence: 2020
+source_checked: 2026-12-24
 sources:
   - id: saumya-shivam-and-kasey-wagoner-2020
     resource: "https://doi.org/10.48550/arXiv.2008.04499"
@@ -40,7 +41,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (3 entries) · qualitative `r2` · `q1`
-> **Currency** · newest study 2020 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2020 · checked against its sources 2026-12-24 (automated, 3 of 3 entries) · not reviewed by a person
 
 ## Subclaims
 `q1 i?` Seven of the eight interviewed students said they learned the most in the project lab, attributing this to understanding every detail and being involved in every step. [→ Saumya Shivam and Kasey Wagoner 2020](#saumya-shivam-and-kasey-wagoner-2020)
@@ -86,3 +87,4 @@ In the same interviews, "a majority of the students interviewed (75%)" indicated
 - [Among the three remote lab types, students found the project lab more instructive, the project and virtual labs equally interesting, and the recorded lab least often most instructive or interesting](claim-project-lab-most-instructive-remote-types.md) — related
 - [Student engagement and satisfaction were maintained in the remote kit-based labs: no tuning out was observed and a majority felt the remote labs were equal to in-person labs](remote-kit-labs-engagement-and-satisfaction-maintained.md) — related
 - [Students rated remote labs better for working at their own pace but the same or worse for procedure design and tool-choice agency](remote-labs-own-pace-agency.md) — related
+- [Most of six engineering students said a learning-factory project helped them develop teamwork and made lean principles easier to learn, but they found the eye tracker expensive and difficult to use](student-feedback-learning-factory-mixed-eye-tracker.md) — related

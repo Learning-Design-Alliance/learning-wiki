@@ -9,6 +9,7 @@ generated:
   at: 2026-10-08
 evidence_strength: moderate
 newest_evidence: 2020
+recheck_by: 2023
 sources:
   - id: xue-2020
     resource: "https://www.nwea.org/research/publication/semi-supervised-learning-method-for-adjusting-biased-item-difficulty-estimates-caused-by-nonignorable-missingness-under-2pl-irt-model-2/"
@@ -32,7 +33,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · design `r2` · `q1`
-> **Currency** · newest study 2020 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2020 · not yet checked against its sources · not reviewed by a person · **overdue for a recheck since 2023**: tool and model accuracy changes quickly
 
 ## Subclaims
 `q1 i?` In simulated data for 10 algebra domains, item equating adjustment (IEA) and bootstrapping adjustment (BA) both gave item difficulty estimates with lower error (RMSE) than direct 2PL-IRT fitting in every domain. [→ Xue 2020](#xue-2020)

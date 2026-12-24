@@ -9,6 +9,7 @@ generated:
   at: 2026-12-23
 evidence_strength: moderate
 newest_evidence: 2025
+source_checked: 2026-12-24
 sources:
   - id: aleandra-putra-2025
     resource: "https://doi.org/10.51903/32j40x26"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r2` · `q2`
-> **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2025 · checked against its sources 2026-12-24 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Users rated the UCD-based redesign as more usable: the old design averaged 48.71 on the SUS (Not Acceptable, Poor) and the new design 82.00 (Acceptable, Excellent). [→ Aleandra Putra 2025](#aleandra-putra-2025)

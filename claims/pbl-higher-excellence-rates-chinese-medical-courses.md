@@ -9,6 +9,7 @@ generated:
   at: 2026-12-24
 evidence_strength: moderate
 newest_evidence: 2023
+source_checked: 2026-12-24
 sources:
   - id: zhang-yanqi-2015
     resource: "https://doi.org/10.1371/journal.pone.0120884"
@@ -51,7 +52,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 4 studies · 3 causal `r1`–`r2`, 1 quant-synthesis `r3` · `q2`–`q3`
-> **Currency** · newest study 2023 · 1 of 4 entries checked against their sources (automated) · not reviewed by a person
+> **Currency** · newest study 2023 · checked against its sources 2026-12-24 (automated, 4 of 4 entries) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` Across pooled controlled studies, the PBL experimental group produced a significantly higher course examination excellence rate than the LBL control group (RR = 1.66, 95% CI 1.33–2.06). [→ Zhang Yanqi 2015](#zhang-yanqi-2015)

@@ -9,6 +9,7 @@ generated:
   at: 2026-11-02
 evidence_strength: moderate
 newest_evidence: 2011
+source_checked: 2026-12-24
 sources:
   - id: mettler-et-al-2011
     resource: "https://eric.ed.gov/?id=ED549436"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2` · `i2` medium
-> **Currency** · newest study 2011 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2011 · checked against its sources 2026-12-24 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i2` Third graders using ARTS gained more in accuracy (effect size .49) and in speed (1.29) on multiplication facts than matched students taking standard lessons, p < .01. [→ Mettler et al. 2011](#mettler-et-al-2011)
@@ -37,7 +38,7 @@ Mettler, E., Massey, C. M., & Kellman, P. J. (2011). Improving Adaptive Learning
 
 `q2 · i2` · `causal · r2`
 
-The online learning company's researchers compared treatment students (n=41) with control students (n=31) receiving standard math lessons, all in one online school in Pennsylvania and matched for prior performance on standardized tests; how students came to be in each group is not stated. Both groups took a pretest and posttest of 30 multiplication problems. The article reports effect sizes of .49 for accuracy and 1.29 for fluency, p < .01; the impact code is for accuracy. ARTS students practised until every fact met a speed and accuracy criterion, which took 123.5 minutes on average. Among the 28 who began at 80% accuracy or below, accuracy rose from 49% to 83%, a before-after change in one group. The authors hold a patent on the ARTS method.
+The online learning company's researchers compared treatment students (n=41) with control students (n=31) receiving standard math lessons, all in one online school in Pennsylvania and matched for prior performance on standardized tests; how students came to be in each group is not stated. Both groups took a pretest and posttest of 30 multiplication problems. The article reports effect sizes of .49 for accuracy and 1.29 for fluency, p < .01; the impact code is for accuracy. ARTS students practised until every fact met a speed and accuracy criterion, which took 123.5 minutes on average. Among the 28 who began at 80% accuracy or below, accuracy rose from 49% to 83%, a before-after change in one group. A footnote says that adaptive learning systems scheduling practice by accuracy and speed of response are covered by US Patent #7052277, without naming the holder.
 
 > "Gains of accuracy and speed for the ARTS group were highly reliable relative to the control group, p < .01. Effect sizes for treatment vs. control were .49 for accuracy and 1.29 for fluency."
 

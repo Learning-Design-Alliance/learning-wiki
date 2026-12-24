@@ -67,3 +67,5 @@ Crossvalidation of the difficulty-level-augmented stepwise model on the 95% held
 ## Related Claims
 - [A one-parameter IRT model outperforms global and per-pitch baselines on AUC, BCE and Brier score but not on threshold accuracy for held-out singing attempts](irt-outperforms-baselines-discrimination-not-accuracy.md) — related
 - [Cross-validated LKT-LASSO logistic models retaining approximately 100 features outperformed DKT, SAKT, and IKT on all three tested datasets](lkt-search-outperforms-dkt-sakt-ikt.md) — related
+- [Adding ability profile yields only a mild AUC improvement (smaller than 1.4%) over skill mastery alone](ability-profile-mild-auc-improvement.md) — related
+- [Problem difficulty is the most influential feature for knowledge tracing prediction in an ablation of the IKT model, raising AUC by roughly 10% to 15% when added](problem-difficulty-most-influential-kt-feature.md) — related

@@ -9,6 +9,7 @@ generated:
   at: 2026-09-25
 evidence_strength: moderate
 newest_evidence: 1989
+source_checked: 2026-12-24
 recheck_by: 1992
 sources:
   - id: sex-and-race-differences-on-standardized-tests-oversight-hearings-before-the-subcommittee-on-civil-and-constitutional-rights-of-the-committee-on-the-judiciary-1989
@@ -25,7 +26,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · theoretical `r1` · `q2`
-> **Currency** · newest study 1989 · not yet checked against its sources · not reviewed by a person · **overdue for a recheck since 1992**: tool and model accuracy changes quickly
+> **Currency** · newest study 1989 · checked against its sources 2026-12-24 (automated, 1 of 1 entry) · not reviewed by a person · **overdue for a recheck since 1992**: tool and model accuracy changes quickly
 > **Evidence quality** · No study behind this claim is a peer-reviewed article with a DOI: it rests on an ERIC document (a report, conference paper or thesis). It is kept because 3 design pages cite it; treat it as a lead to check, not an established finding.
 
 ## Subclaims
@@ -46,15 +47,15 @@ Testimony of Phyllis Rosser, a consultant on sex bias in testing, at the April 2
 ## Studies bearing on this claim
 
 <!-- synthesis:start -->
-*Does a standardized score predict later performance equally well for each group of learners it is used to select?* This table gathers the studies behind this claim and the 5 narrower claims that bear on it: **5 distinct studies** (4 associational, 1 theoretical), `q2`–`q3`, 0 of 5 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+*Does a standardized score predict later performance equally well for each group of learners it is used to select?* This table gathers the studies behind this claim and the 5 narrower claims that bear on it: **5 distinct studies** (4 associational, 1 theoretical), `q2`, 0 of 5 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
 
 | Study | Design | Effect as recorded | Bears on this claim through |
 |---|---|---|---|
-| Sex and Race Differences on Standardized Tests: Oversight Hearings before the Subcommittee on Civil and Constitutional Rights of the Committee on the Judiciary 1989 | q2 · theoretical · r1 | i? | this claim; [Testimony at a 1987 congressional hearing reported that women MIT admitted with lower SAT math scores did as well as men in freshman math classes](mit-lower-sat-math-scores-equal-performance.md) (supports) |
+| Sex and Race Differences on Standardized Tests: Oversight Hearings before the Subcommittee on Civil and Constitutional Rights of the Committee on the Judiciary 1989 | q2 · theoretical · r1 | i? | this claim; [Testimony at a 1987 congressional hearing reported that women MIT admitted with lower SAT ](mit-lower-sat-math-scores-equal-performance.md) (supports) |
 | Halpern 2007 | q2 · associational · r? | i? | [Girls score lower than boys on timed standardized math and science tests at the same cours](timed-test-gender-gap-underpredicts-college-performance.md) (supports) |
 | Elaine Allensworth 2008 | q2 · associational · r2 | i? | [Among students with the same high grades, ACT scores differ substantially by race/ethnicit](act-score-gaps-by-race-at-same-gpa.md) (supports) |
-| [Allensworth 2019](https://doi.org/10.3102/0013189x20902110) | q2 / q3 · associational · r3 | i? | [Students with the same HSGPA or the same ACT score graduate from college at different rate](high-school-effects-same-gpa-act-graduation-rates.md) (qualifies) |
-| Allensworth 2025 | q2 · associational · r2 | i? | [Ninth-grade GPA with test scores was the best two-indicator prediction of college degree attainment for all English Learner groups, but the test-score relationship weakens within the same high school](gpa-test-scores-best-college-degree-prediction-el.md) (qualifies) |
+| [Allensworth 2019](https://doi.org/10.3102/0013189x20902110) | q2 · associational · r3 | i? | [Students with the same HSGPA or the same ACT score graduate from college at different rate](high-school-effects-same-gpa-act-graduation-rates.md) (qualifies) |
+| [Allensworth 2025](https://doi.org/10.26300/yf35-e829) | q2 · associational · r2 | i? | [Ninth-grade GPA with test scores was the best two-indicator prediction of college degree a](gpa-test-scores-best-college-degree-prediction-el.md) (qualifies) |
 <!-- synthesis:end -->
 
 ## Discussion

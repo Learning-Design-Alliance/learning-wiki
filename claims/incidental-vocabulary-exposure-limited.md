@@ -51,7 +51,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 4 studies · 3 quant-synthesis `r2`, 1 review `r2` · `q2`–`q3` · `i2`–`i3`
-> **Currency** · newest study 2023 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2023 · 1 of 4 entries checked against their sources (automated) · not reviewed by a person
 
 <!-- title before 2026-10-15: Incidental Vocabulary Exposure Limited -->
 
@@ -162,7 +162,7 @@ The guide reports, citing the Swanborn and de Glopper meta-analysis, that "the p
 - [Participants incidentally acquired an average of 3.19 of 20 target words after reading two passages](incidental-acquisition-rate-3-of-20-words.md) — a narrower finding that bears on this claim
 - [L2 learners pick up vocabulary incidentally from meaning-focused input, with reading the most-studied mode and listening yielding similar proportions of words learned](incidental-vocabulary-learning-through-reading-for-meaning.md) — related
 - [Highly informative contexts produce higher retention of word meaning, with context affecting knowledge of meaning rather than form](informative-contexts-produce-higher-word-meaning-retention.md) — related
-- [Intentional vocabulary learning yields higher, faster gains and better retention than incidental learning through reading](intentional-beats-incidental-vocabulary-gains.md) — related
+- [Intentional vocabulary learning can give higher early scores than incidental learning through reading, but findings on whether the words are better retained are mixed](intentional-beats-incidental-vocabulary-gains.md) — related
 - [Reading with marginal glosses is the most beneficial task condition for incidental vocabulary acquisition gains](marginal-glosses-most-beneficial-task.md) — a narrower finding that bears on this claim
 - [Mere exposure to the target language does not automatically lead to native-like communicative competence in adult learners](mere-exposure-insufficient-advanced-l2-communicative-competence.md) — a broader claim this one bears on
 - [Higher L2 reading proficiency, motivation, and involvement load are associated with larger incidental vocabulary gains](proficiency-motivation-involvement-gains.md) — related
@@ -206,3 +206,4 @@ The guide reports, citing the Swanborn and de Glopper meta-analysis, that "the p
 - [Evidence for vocabulary instruction effects in the upper elementary grades is limited to a single study](vocabulary-instruction-limited-evidence-one-study.md) — related
 - [Reading either humourous or non-humourous texts increased vocabulary scores from pre-test to immediate post-test in all sessions](text-reading-increased-vocabulary-scores.md) — a narrower finding that bears on this claim
 - [Teaching story words together with families of similar words whose meanings students infer from context was associated with higher standardised reading scores than the same basal readers alone in grades 4 and 5, but control students scored higher in grade 3](inductive-vocabulary-transfer-reading-comprehension.md) — related
+- [Words met more frequently in the text are more likely to be learned, across both test types and reading modes](recurrence-frequency-aids-vocabulary-learning.md) — related

@@ -9,6 +9,7 @@ generated:
   at: 2026-12-22
 evidence_strength: moderate
 newest_evidence: 2020
+source_checked: 2026-12-24
 sources:
   - id: mauliya-avivi-fika-megawati-2020
     resource: "https://doi.org/10.30659/e.5.2.240-250"
@@ -25,7 +26,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2` · n=60
-> **Currency** · newest study 2020 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2020 · checked against its sources 2026-12-24 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Students taught to write Instagram captions through a process approach wrote better English recount texts than a comparison class (mean 75.73 vs 66.33). [→ Mauliya Avivi & Fika Megawati 2020](#mauliya-avivi-fika-megawati-2020)

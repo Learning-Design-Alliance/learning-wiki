@@ -59,7 +59,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 4 studies (5 entries) · 3 causal `r2`, 1 review `r2` · `q3` · `i1`–`i3`
-> **Currency** · newest study 2022 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2022 · 3 of 5 entries checked against their sources (automated) · not reviewed by a person
 
 ## Subclaims
 `q3 i3` In 5 of 5 tests, learners who received integrated presentations (words near corresponding graphics) performed better on transfer tests than students who received separated presentations, effect size 1.12. [→ Richard E. Mayer 2008](#richard-e-mayer-2008)
@@ -114,7 +114,7 @@ Undergraduates were randomly assigned to a narrated slideshow on mindfulness in 
 
 Khacharem, A., Trabelsi, K., Engel, F. A., Sperlich, B., & Kalyuga, S. (2020). The effects of temporal contiguity and expertise on acquisition of tactical movements. *Frontiers in Psychology, 11*, 413. [https://doi.org/10.3389/fpsyg.2020.00413](https://doi.org/10.3389/fpsyg.2020.00413)
 
-`q3 · counterbalanced within-subjects experiment` · `i? · no effect size reported` · `n=40 adults analysed: 20 basketball novices and 20 professional players` · `causal · r2`
+`q3 · counterbalanced within-subjects experiment` · `i? · effect sizes printed only for the overall tests (presentation by expertise, partial η² = 0.27), not for these comparisons` · `n=40 adults analysed: 20 basketball novices and 20 professional players` · `causal · r2`
 
 Basketball novices and professional players each learned five attack plays from video with spoken explanation, played together or one after the other, in whole clips or in short segments. Novices rebuilt the plays best when video and speech were played together (p < 0.001 against every other format). Professional players did better with short alternating segments than with both together (p < 0.001). The test was immediate recall of the play, not transfer.
 

@@ -51,7 +51,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 4 studies · 3 causal `r2`, 1 quant-synthesis `r?` · `q2`–`q4` · `i2` medium
-> **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2025 · 3 of 4 entries checked against their sources (automated) · not reviewed by a person
 <!-- deprecated title (2026-10-05, overstated its evidence): Reflective practice shows mixed evidence of effectiveness in professional education -->
 
 <!-- deprecated (2026-10-05, overstated its evidence): Structured reflection on one's own professional practice is widely embedded in professional education (teaching, nursing, medicine, social work), but the evidence that it improves learning or practice outcomes is mixed rather than consistently positive. [~W] -->
@@ -61,7 +61,7 @@ Structured reflection is widely embedded in professional education (teaching, nu
 ## Subclaims
 
 `q4 i2` A meta-analysis of 23 controlled studies (n=2,010) finds reflective interventions produce a significant medium-sized average effect on learning outcomes, but the effect size varies substantially by intervention duration, whether peer interaction is included, and the specific reflective activity used — showing that the average effect is positive but varies with how reflection is implemented. [→ Guo 2022](#guo-2022)
-`q3 i2` In one short online training session, adding written reflection prompts gave students a medium-sized advantage on an immediate knowledge quiz over the same training without reflection. [→ Hoang et al. 2025](#hoang-et-al-2025)
+`q3 i2` In one short online training session, adding a reflection package (spoken prompts in the lecture, written reflection and a short mindfulness exercise) gave students a medium-sized advantage on an immediate knowledge quiz over the training without it. [→ Hoang et al. 2025](#hoang-et-al-2025)
 `q2 i?` Reflecting during two writing sessions did not reliably improve the academic writing of first-year students compared with the same sessions without reflection. [→ van der Loo et al. 2019](#van-der-loo-et-al-2019)
 `q2 i?` In large lectures, brief reflection with peers led to multiple-choice scores no different from brief reflection alone, so the peer-interaction moderator did not show up in this setting. [→ Höbaus & Schmidmaier 2025](#hobaus-schmidmaier-2025)
 
@@ -81,7 +81,7 @@ Hoang, A., Hepburn, S.-J., Morawska, A., & Sanders, M. R. (2025). The effect of 
 
 `q3 · randomised controlled trial` · `i2 · medium effect, d = 0.59` · `n=88 health and social science students` · `causal · r2`
 
-Randomised trial with 88 health and social science students (44 per group) in one online session of about 70 minutes. Both groups watched the same recorded lecture on consultation skills; one group also answered reflection prompts and wrote reflections, while the other read and reviewed the materials. Straight after training the reflection group scored higher on the knowledge quiz, F(1,86) = 6.98, p <.05, d = 0.59, and on total interview skill, d = 0.46. Total procedural skill, self-efficacy and self-rated confidence did not differ reliably, and nothing was measured later.
+Randomised trial with 88 health and social science students (44 per group) in one online session of about 70 minutes. Both groups watched a recorded lecture on consultation skills. For one group the lecture included spoken reflection prompts and was followed by written reflection and a five-minute guided mindfulness exercise; the other group watched it without prompts, then read and reviewed the materials. The study cannot say which part of the package made the difference. Straight after training the reflection group scored higher on the knowledge quiz, F(1,86) = 6.98, p <.05, d = 0.59, and on total interview skill, d = 0.46. Total procedural skill, self-efficacy and self-rated confidence did not differ reliably, and nothing was measured later.
 
 > "significant differences were shown for the Theoretical Knowledge Quiz, with the experimental group performing better than the control group, F(1,86) = 6.98, p <.05, with a medium effect size Cohen’s d = 0.59."
 
@@ -120,8 +120,8 @@ Quasi-experimental crossover with a year group of 656 fourth-year medical studen
 | Kelly McNeil 2026 | q2 · review · r2 | i? | [The review reports that embedded analytics, timely feedback, and structured reflection str](analytics-feedback-reflection-strengthen-learning-gains.md) (supports) |
 | [Bangert-Drowns Hurley Wilkinson 2004](https://doi.org/10.3102/00346543074001029) | q4 · quant-synthesis · r? | i1 | [Writing To Learn Improves Understanding](writing-to-learn-improves-understanding.md) (supports); [Reflective Practice Improves Outcomes When Structured](reflective-practice-improves-outcomes-when-structured.md) (supports) |
 | [Kayaalp et al. 2022](https://doi.org/10.17275/per.22.18.9.1) | q2 · causal · r1 | i2 · medium effect, d=0.61 | [Writing To Learn Improves Understanding](writing-to-learn-improves-understanding.md) (supports) |
-| Ferraro 2000 | q2 · review · r2 | i? | [An ERIC digest states that reflective practice gives teachers a deeper understanding of their teaching style and makes them more effective, but gives no study results for this](reflective-practice-deeper-understanding-effectiveness.md) (supports) |
-| [Sven Scheu 2026](https://doi.org/10.1186/s41239-026-00589-7) | q3 · causal · r2 | i? | [Students who used a chatbot-based journaling app for three weeks reported more use of cognitive and metacognitive learning strategies 12 weeks later than before, with no comparison group that did not journal](journaling-system-improves-srl-all-groups.md) (supports) |
+| Ferraro 2000 | q1 · review · r2 | i? | [An ERIC digest states that reflective practice gives teachers a deeper understanding of th](reflective-practice-deeper-understanding-effectiveness.md) (supports) |
+| [Sven Scheu 2026](https://doi.org/10.1186/s41239-026-00589-7) | q1 · causal · r2 | i? | [Students who used a chatbot-based journaling app for three weeks reported more use of cogn](journaling-system-improves-srl-all-groups.md) (supports) |
 | [Bellhäuser 2022](https://doi.org/10.3389/fpsyg.2022.813381) | q3 · causal · r2 | i? | [Web-based SRL training combined with a learning diary (Group TD) produced statistically si](web-based-srl-training-with-diary-raises-srl-knowledge-and-self-efficacy-not-math.md) (qualifies); [A daily learning diary alone (Group D) did not produce statistically significant pre-post ](learning-diary-alone-no-significant-srl-gains-online-math-prep-course.md) (counts against) |
 | [Athavale et al. 2026](https://doi.org/10.1007/s11409-026-09500-1) | q2 · causal · r2 | i2 · medium effect on self-reported metacognitive awareness, d = 0.50; learning outcomes not significant | [Web-based SRL training combined with a learning diary (Group TD) produced statistically si](web-based-srl-training-with-diary-raises-srl-knowledge-and-self-efficacy-not-math.md) (qualifies) |
 | [Gentner et al. 2024](https://doi.org/10.1007/s11251-024-09671-x) | q3 · causal · r2 | i3 · rise in self-reported metacognitive strategy use over four weeks, ηp² = 0.30 (within one group) | [A daily learning diary alone (Group D) did not produce statistically significant pre-post ](learning-diary-alone-no-significant-srl-gains-online-math-prep-course.md) (counts against) |
@@ -201,3 +201,4 @@ Single trials outside the meta-analysis do not all reproduce its average. A shor
 - [Individual and group reflection produce similar MCQ scores at the 60-day voluntary follow-up](ir-gr-similar-long-term-retention-60-days.md) — peer against individual reflection in lectures
 - [Feedback-integrated reflection produced significantly higher higher-order MCQ post-test scores than reflection alone in final-year medical students](feedback-integrated-reflection-higher-posttest-mcq.md) — reflection with feedback against reflection alone
 - [LLM-guided self-reflection after an assignment did not significantly improve exam scores two weeks later compared to no reflection (Study 1)](llm-reflection-exam-no-significant-gain-study1.md) — a field trial of reflection against none with no reliable exam gain
+- [One teacher found formative assessment practices useful, but saw self and peer assessment pay off only after consistent use](teacher-views-positive-formative-assessment-practices.md) — a broader claim this one bears on

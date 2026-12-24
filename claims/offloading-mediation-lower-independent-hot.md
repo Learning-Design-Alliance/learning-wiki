@@ -30,7 +30,7 @@ sources:
     title: "Fan, M., & Chang, P. (2026). Telling Students to Evaluate Does Not Make It Happen: Task Stage, Offloading Tendency, and Error Detection in AI-Assisted Student Writing. *Behavioral Sciences, 16*(9), 1671. [https://doi.org/10.3390/bs16091671](https://doi.org/10.3390/bs16091671)"
     author: "Fan, M., & Chang, P."
     q: 3
-    i: "?"
+    i: 2
     n: 158 undergraduates in the arm where AI drafted and students evaluated
     kind: associational
     rigour: 2
@@ -39,14 +39,14 @@ sources:
 # Among AI-exposed students, open collaboration predicted higher aggregate offloading, which was associated with lower Week 8 higher-order thinking (indirect estimate −0.34)
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 3 studies · 2 associational `r2`, 1 causal `r2` · `q2`–`q3` · `i1` small
-> **Currency** · newest study 2026 · 1 of 3 entries checked against their sources (automated) · not reviewed by a person
+> **Evidence** · 3 studies · 2 associational `r2`, 1 causal `r2` · `q2`–`q3` · `i1`–`i2`
+> **Currency** · newest study 2026 · 2 of 3 entries checked against their sources (automated) · not reviewed by a person
 > **Design limits** · Chen X 2026: the intervention came bundled with another change; groups were assigned but students were analysed as independent (read from the study by two models, 2026-10-25)
 
 ## Subclaims
 `q2 i?` Open collaboration predicted higher aggregate offloading (a = 0.77), and higher offloading was associated with lower Week 8 higher-order thinking (b = −0.45), with a bootstrap indirect estimate of −0.34. [→ Chen X 2026](#chen-x-2026)
 `q2 i1` Among vocational students practising with an AI assistant, copying more of its output went with lower unaided scores three weeks later. [→ Li 2026](#li-2026)
-`q3 i?` Handing judgement back to the AI went with lower unaided writing, but it did not mediate the effect of students' dependence on AI. [→ Fan & Chang 2026](#fan-chang-2026)
+`q3 i2` Handing judgement back to the AI went with lower unaided writing, but it did not mediate the effect of students' dependence on AI. [→ Fan & Chang 2026](#fan-chang-2026)
 
 ## Evidence
 
@@ -74,7 +74,7 @@ Vocational students practised data analysis with an AI assistant for three weeks
 
 Fan, M., & Chang, P. (2026). Telling Students to Evaluate Does Not Make It Happen: Task Stage, Offloading Tendency, and Error Detection in AI-Assisted Student Writing. *Behavioral Sciences, 16*(9), 1671. [https://doi.org/10.3390/bs16091671](https://doi.org/10.3390/bs16091671)
 
-`q3 · randomised experiment` · `i? · no effect size reported` · `n=158 undergraduates in the arm where AI drafted and students evaluated` · `associational · r2`
+`q3 · randomised experiment` · `i2 · medium association, r = -0.31` · `n=158 undergraduates in the arm where AI drafted and students evaluated` · `associational · r2`
 
 In one arm of a randomised writing study, students were told to evaluate and revise AI drafts, and their prompts were logged. The share of prompts that handed the judgement back to the AI went with lower scores on a later report written without AI (r = -0.31, p < 0.001). That share did not carry the effect of students' tendency to depend on AI: the indirect effect was -0.03 (95% CI -0.40 to 0.36), and offloading no longer predicted scores once the tendency was in the model (p = 0.863). The predictor was a student trait, not open against bounded AI use, and the outcome was report quality.
 

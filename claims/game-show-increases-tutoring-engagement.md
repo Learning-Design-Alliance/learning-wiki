@@ -9,6 +9,7 @@ generated:
   at: 2026-10-28
 evidence_strength: moderate
 newest_evidence: 2013
+source_checked: 2026-12-24
 sources:
   - id: matsuda-2013
     resource: "https://doi.org/10.1007/s40593-013-0009-1"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
-> **Currency** · newest study 2013 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2013 · checked against its sources 2026-12-24 (automated, 1 of 1 entry) · not reviewed by a person
 > **Design limits** · Matsuda 2013: groups were assigned but students were analysed as independent (read from the study by two models, 2026-10-28)
 
 ## Subclaims
@@ -38,7 +39,7 @@ Matsuda, N., Yarzebinski, E., Keiser, V., Raizada, R., Stylianides, G. J., & Koe
 
 `q3 · i?` · `causal · r2`
 
-Process-data comparison between Game Show and Baseline conditions in the classroom RCT. Game Show students also entered more "deep" responses (MGS=.24 vs. MBL=.16, t(85)=−2.34, p<.05) but tutored fewer problems (11.1 vs. 18.6) in less total time (34.8 vs. 49.7 minutes). Post-test scores on procedural skill, adjusted for pre-test, did not differ reliably (p = .63), and conceptual scores did not differ. Six classes were randomised as whole classes and one within class.
+Process-data comparison between Game Show and Baseline conditions in the classroom RCT. Game Show students also entered more "deep" responses (MGS=.24 vs. MBL=.16, t(85)=−2.34, p<.05) but tutored fewer problems (11.1 vs. 18.6) and spent less time tutoring (34.8 vs. 49.7 minutes), because part of the same total study time went to the Game Show. Post-test scores on procedural skill, adjusted for pre-test, did not differ reliably (p = .63), and conceptual scores did not differ. Six classes were randomised as whole classes and one within class.
 
 > "the mean probability of responding to SimStudent’s questions was MGS=.93 (SD=0.12) vs. MBL=.83 (SD=0.25); t(63)=2.27, p<.05"
 

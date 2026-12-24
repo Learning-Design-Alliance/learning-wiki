@@ -60,6 +60,7 @@ The article recommends that educators using VR resources on sensitive topics pre
 - [Update teacher pedagogical training to include gamified processes in the science classroom](teacher-training-gamified-assessment-strategy.md)
 - [Equip schools with technology infrastructure and provide professional development before implementing flipped classroom instruction](flipped-classroom-technology-and-pd-recommendations.md)
 - [Staffing, equipment and software recommendations for implementing VR in BLS–AED training](vr-bls-implementation-recommendations.md)
+- [Plan teacher training in device handling and Educational Data Mining before deploying eye tracking in natural educational settings](teacher-training-edm-eye-tracking-deployment.md)
 
 ## Examples
 -

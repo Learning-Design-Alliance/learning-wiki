@@ -37,7 +37,7 @@ grain_size: unit
 # 4C/ID (Four-Component Instructional Design)
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 28 claims (15 for, 13 mixed) · 36 studies (17 causal, 5 review, 5 theoretical, 4 design, 2 quant-synthesis, 2 qualitative, 1 associational), `q1`–`q4` · 4 of 36 report an effect size · 21 claims rest on one study
+> **Evidence** · 28 claims (15 for, 13 mixed) · 36 studies (17 causal, 5 review, 5 theoretical, 4 design, 2 quant-synthesis, 2 qualitative, 1 associational), `q1`–`q4` · 5 of 36 report an effect size · 21 claims rest on one study
 
 ## Description and scope
 
@@ -99,7 +99,7 @@ Ask for four facts when the brief omits them: **the simplest whole task a learne
 
 ## The evidence by question
 
-- *Does organising training around whole tasks (4C/ID) produce better learning and transfer than lectures or part- and topic-centred instruction?* [Courses built around whole tasks with the 4C/ID model raised performance on average in one meta-analysis, but no study recorded here isolates whole-task practice as the cause of better transfer](../claims/whole-task-performance-improves-transfer.md) [+W]
+- *Does organising training around whole tasks (4C/ID) produce better learning and transfer than lectures or part- and topic-centred instruction?* [Courses built around whole tasks with the 4C/ID model went with higher performance on average in one meta-analysis of mostly quasi-experiments, but no study recorded here isolates whole-task practice as the cause of better transfer](../claims/whole-task-performance-improves-transfer.md) [+W]
 - *Should support be withdrawn, and in what order?* [Fading support promotes the transfer of responsibility from instructor to learner.](../claims/fading-support-promotes-transfer-of-responsibility.md) [+M]
 
 ## Phases and elements
@@ -408,7 +408,7 @@ Its practical strength is that it balances authenticity with structured support.
 
 ### Claims
 #### Supporting
-- [Courses built around whole tasks with the 4C/ID model raised performance on average in one meta-analysis, but no study recorded here isolates whole-task practice as the cause of better transfer](../claims/whole-task-performance-improves-transfer.md) [+M]
+- [Courses built around whole tasks with the 4C/ID model went with higher performance on average in one meta-analysis of mostly quasi-experiments, but no study recorded here isolates whole-task practice as the cause of better transfer](../claims/whole-task-performance-improves-transfer.md) [+M]
 - [Example–problem sequences reduce cognitive load and improve learning outcomes](../claims/worked-example-problem-sequences.md) [+M]
 - [Contingent scaffolding improves learning more than fixed or absent support.](../claims/contingent-scaffolding-improves-learning.md) [~M]
 #### Contradicting

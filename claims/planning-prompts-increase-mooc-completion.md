@@ -46,7 +46,7 @@ Natural field experiment in three HarvardX courses in which some students receiv
 - [The planning-prompt effect on MOOC completion is largest for students enrolled in traditional schools](planning-prompt-effect-larger-traditional-school-students.md) — related
 - [Planning prompts increase payment for certificates in MOOCs by 40%](planning-prompts-increase-certificate-payment.md) — related
 - [The content of MOOC students' plans forecasts completion, with time-focused plans predicting lower completion](time-focused-plans-forecast-lower-mooc-completion.md) — related
-- [Pre-tests reduced adult learners' persistence in a MOOC, though they improved post-test scores among those who completed it](pretesting-can-harm-motivation.md) — related
+- [Questions asked before instruction reduced adult learners' persistence in a MOOC and made students in regular classes less likely to start a video, though later test scores were higher among MOOC completers and in the classes](pretesting-can-harm-motivation.md) — related
 - [Forming implementation intentions (if-then plans) improves goal attainment](implementation-intentions-improve-goal-attainment.md) — a broader claim this one bears on
 - [Goal setting positively predicts attainment of personal course goals in MOOCs, and strategic planning does so when goal setting is left out of the model](goal-setting-strategic-planning-predict-mooc-goal-attainment.md) — related
 - [Korbit (full) had a higher course completion rate than the MOOC platform (40.9% vs 18.5%); its advantage over Korbit without feedback (29.4%) did not reach the .05 level](korbit-full-higher-completion-rates.md) — related

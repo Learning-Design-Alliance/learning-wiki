@@ -50,3 +50,4 @@ Problems in the article itself, found on checking this page against it: 34.22 of
 - [Students rated their teachers' coaching behavior significantly higher after teachers applied the program](coach-program-student-ratings-significantly-higher.md) — related
 - [Teachers completing online self-training modules scored significantly higher after than before, meeting the 90/90 criterion as a group](teacher-self-training-modules-posttest-gains.md) — related
 - [Students' self-assessed growth mindset scores rose significantly from pre-test to post-test after teachers applied the program](student-growth-mindset-scores-rose-post-experiment.md) — related
+- [Eight teachers scored higher on a test of positive-thinking knowledge after a one-month online self-training project than before it, in a study with no comparison group](teacher-learning-project-meets-90-90-criteria.md) — related

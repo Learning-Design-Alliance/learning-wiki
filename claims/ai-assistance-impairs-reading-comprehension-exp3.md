@@ -65,7 +65,7 @@ Same reading-comprehension RCT; answers given in under 5 seconds were also count
 
 ## Related Claims
 - [Experiment 2 replicates the unassisted-performance impairment with a pretest-based exclusion, but the aggregate skip-rate difference does not reach significance](ai-assistance-impairs-performance-replication-exp2.md) — related
-- [In a randomized experiment on fraction problems, participants who used an AI assistant solved fewer unassisted test problems and skipped more than control participants](ai-assistance-impairs-unassisted-fraction-performance-exp1.md) — a broader claim this one bears on
+- [Online participants who had practised fractions with an AI assistant solved fewer unaided test problems than a control group in two randomised experiments by one team, and skipped more in the first; another team's experiment detected no reliable difference in solving](ai-assistance-impairs-unassisted-fraction-performance-exp1.md) — a broader claim this one bears on
 - [AI assistance reduces persistence: persistence costs concentrate among learners who used AI for direct solutions, not hints](ai-assistance-persistence-costs-direct-solutions.md) — related
 - [Persistence and performance costs concentrate among participants who used the AI to obtain direct solutions, while hint-users resemble controls](persistence-costs-concentrated-among-direct-solution-users.md) — related
 - [AI access raises immediate unaided test scores by 7.2 percentage points (0.28 SD) after a timed learning phase](genai-access-raises-immediate-test-scores.md) — reports the opposite

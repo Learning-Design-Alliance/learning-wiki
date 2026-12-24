@@ -125,6 +125,7 @@ Claims that bear on this pattern and that the model above does not yet use. Each
 - [Three-part homework problems that elicit conceptual reasoning, calculation, and reconciliation of disagreements](../designs/three-part-reconciliation-problem-structure.md)
 - [Three pedagogical design considerations for physics simulations: consistent world view, multiple representations, and game for concept testing](../designs/three-pedagogical-simulation-design-considerations.md)
 - [Transparency-first design pattern: exploratory device-familiarization exercise with visualization before data collection](../designs/transparency-first-device-familiarization.md)
+- [Dynamic geometry software toolkit for research learning in geometry, including access for students with limited abilities](../designs/dynamic-geometry-software-research-learning-toolkit.md)
 
 ## Key Sources
 - Mike Stieff, Mary Hegarty, Ghislain Deslongchamps. (2011). Identifying Representational Competence with Multi-Representational Displays. Cognition and Instruction. https://doi.org/10.1080/07370008.2010.507318

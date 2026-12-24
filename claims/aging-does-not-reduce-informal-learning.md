@@ -9,6 +9,7 @@ generated:
   at: 2026-09-25
 evidence_strength: moderate
 newest_evidence: 2001
+recheck_by: 2006
 sources:
   - id: livingstone-2001
     resource: "https://eric.ed.gov/?id=ED452390"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · associational `r2` · `q2`
-> **Currency** · newest study 2001 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2001 · not yet checked against its sources · not reviewed by a person · **overdue for a recheck since 2006**: baselines and conditions change
 
 ## Subclaims
 `q2 i?` Course participation was 63% at ages 25-34 and 10% at 65 and over, while reported informal learning was 97% and 89%; preference for learning on one's own was 37% and 64%. [→ Livingstone 2001](#livingstone-2001)

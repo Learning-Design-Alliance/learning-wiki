@@ -59,3 +59,5 @@ Hierarchical regressions (Table 4, n = 93) with age, verbal WM, visuospatial WM,
 - [Visuo-spatial working memory and inhibition jointly predict mathematics performance in 9–10-year-old children](visuospatial-wm-inhibition-predict-maths.md) — a narrower finding that bears on this claim
 - [Task monitoring and working memory jointly predict 32.5% of general academic achievement and 25.5% and 27.1% of Language Arts and Mathematics achievement](task-monitoring-working-memory-predict-achievement.md) — related
 - [The visuospatial sketch pad uniquely predicted mathematics achievement while the phonological loop uniquely predicted word reading](visuospatial-predicts-math-phonological-reading.md) — related
+- [Specific mathematics tasks predict the most variance in spatial skill: place value, word problems, calculation, fraction concepts, and algebra](math-tasks-predicting-spatial-variance.md) — related
+- [Mental rotation best predicts kindergarten mathematics while visual-spatial working memory best predicts sixth-grade mathematics](mental-rotation-vs-vswm-best-predictors-by-grade.md) — related

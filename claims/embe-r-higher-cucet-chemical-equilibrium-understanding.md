@@ -67,3 +67,4 @@ The article's conclusion from the CUCET comparison in the quasi-experiment: "the
 - [The EMBE-R strategy is more effective than the verification strategy in eliminating rate-of-reaction misconceptions in senior high school chemistry students](embe-r-beats-verification-rr-misconception-elimination.md) — related
 - [Students with high scientific reasoning capability reach higher conceptual understanding of chemical equilibrium than students with low scientific reasoning capability](high-src-students-higher-chemical-equilibrium-understanding.md) — related
 - [A larger percentage of EMBE-R students than verification students reached the minimum completeness criteria in chemical equilibrium](embe-r-minimum-completeness-60-versus-31-4-percent.md) — related
+- [Grade 10 students taught chemical equilibrium through cognitive apprenticeship understood it better and solved more challenging problems than a control group](cognitive-apprenticeship-transfer-evidence.md) — related

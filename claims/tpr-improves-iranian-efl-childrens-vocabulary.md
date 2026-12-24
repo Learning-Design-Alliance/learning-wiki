@@ -9,6 +9,7 @@ generated:
   at: 2026-11-02
 evidence_strength: moderate
 newest_evidence: 2016
+source_checked: 2026-12-24
 sources:
   - id: nazgol-nekoui-naeini-2016
     resource: "https://doi.org/10.7575/aiac.alls.v.7n.1p.60"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
-> **Currency** · newest study 2016 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2016 · checked against its sources 2026-12-24 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` EFL learners' vocabulary scores in the TPR group increased significantly from pretest to posttest, and their adjusted posttest scores were higher than those of a direct-method group. [→ Nazgol Nekoui Naeini 2016](#nazgol-nekoui-naeini-2016)

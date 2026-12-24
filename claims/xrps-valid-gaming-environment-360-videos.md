@@ -51,3 +51,4 @@ Rasch (polytomous model, Winsteps) analysis of XRPS responses from 91 pre-servic
 - [Presence in the Minecraft.edu 360 video is strongly negatively correlated with field-of-view twitches, a proxy for visual attention](presence-negatively-correlated-twitches.md) — related
 - [ARPS is a valid and reliable instrument for measuring presence in AR environments per Rasch analysis](arps-valid-reliable-rasch.md) — related
 - [Immersive lessons show a small effect size advantage over less immersive technology, but increased presence does not necessarily lead to more learning](immersive-lessons-small-advantage-presence-not-sufficient.md) — related
+- [After a MinecraftEdu activity, pre-service teachers' self-reported agreement ratings for educational innovation and motivation to learn were higher than before, in a one-group uncontrolled pre-post study](minecraftedu-increases-innovation-motivation.md) — related

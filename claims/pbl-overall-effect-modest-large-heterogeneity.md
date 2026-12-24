@@ -42,7 +42,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 3 studies · 3 quant-synthesis `r1`–`r2` · `q2`–`q3` · `i1`–`i3`
-> **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2025 · 2 of 3 entries checked against their sources (automated) · not reviewed by a person
 
 ## Subclaims
 `q2 i1` Overall heterogeneity is significant (Q(352) = 1756.83, p = 0.01), Tau2 = 0.13 is large relative to the overall effect size g = 0.27, and I2 = 80.0% of observed variability is attributable to heterogeneity. [→ Walker 2023](#walker-2023)
@@ -94,7 +94,7 @@ This systematic review pooled the three controlled studies of PBL in postgraduat
 | [Peets et al. 2010](https://doi.org/10.1186/1472-6920-10-70) | q3 · causal · r2 | i? | [In a re-analysis of PBL tutor-background data, neither a meta-regression nor subgroup comp](tutor-background-meta-regression-not-predictive.md) (qualifies) |
 | [De Rijdt et al. 2011](https://doi.org/10.1007/s11251-011-9173-6) | q1 · causal · r2 | i? | [In a re-analysis of PBL tutor-background data, neither a meta-regression nor subgroup comp](tutor-background-meta-regression-not-predictive.md) (qualifies) |
 | [Chng et al. 2011](https://doi.org/10.1007/s10459-011-9282-7) | q2 · associational · r2 | i? | [In a re-analysis of PBL tutor-background data, neither a meta-regression nor subgroup comp](tutor-background-meta-regression-not-predictive.md) (qualifies) |
-| [Şenel Elaldı 2016](https://doi.org/10.11114/jets.v4i1.1097) | q3 · quant-synthesis · r2 | i2 | [Problem-based learning shows a large positive pooled effect on academic achievement (REM E](pbl-large-positive-effect-academic-achievement.md) (supports) |
+| [Şenel Elaldı 2016](https://doi.org/10.11114/jets.v4i1.1097) | q3 · quant-synthesis · r2 | i3 | [Problem-based learning shows a large positive pooled effect on academic achievement (REM E](pbl-large-positive-effect-academic-achievement.md) (supports) |
 | [Ayanwale 2026](https://doi.org/10.1016/j.chbah.2026.100263) | q2 · causal · r1 | i3; i? | [AI-supported PBL students obtain significantly higher posttest academic achievement scores](ai-pbl-higher-posttest-academic-achievement.md) (supports) |
 | [Michael Rowe 2026](https://doi.org/10.35542/osf.io/haet3_v1) | q1 · theoretical · r3 | i? | [PBL's empirical evidence base is equivocal, attributed by the essay to implementation fail](pbl-evidence-base-equivocal.md) (qualifies) |
 <!-- synthesis:end -->

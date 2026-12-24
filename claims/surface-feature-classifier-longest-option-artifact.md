@@ -66,3 +66,4 @@ Comparison of the classifier against a simple longest-option rule on the same 83
 ## Related Claims
 - [Frontier LLMs achieve near-ceiling accuracy on all four 2026 Spanish specialty-access examinations, with the strongest configuration at 94.8% pooled accuracy](frontier-llm-near-ceiling-accuracy-spanish-specialty-exams.md) — related
 - [The simulated-respondent approach recovers the guessing parameter c at correlation 0.48, far above regression baselines, suggesting it captures genuine response behavior](simulated-respondents-recover-guessing-parameter-048.md) — related
+- [In a simulation, simple heuristics that ignore how the system responds hit the control target on about a third of trials, so control success alone need not show knowledge of the system](simple-heuristics-simulation-control-success.md) — related

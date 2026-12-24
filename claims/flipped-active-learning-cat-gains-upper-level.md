@@ -50,3 +50,4 @@ Matched pretest/posttest CAT analysis of three Fall 2015 flipped courses (BI 125
 - [Student self-reported learning gains on the SALG survey do not accurately predict objective CAT gains in critical thinking](self-report-inaccurate-critical-thinking-gains.md) — related
 - [None of the three flipped courses produced significant gains in identifying additional information needed to evaluate a hypothesis or evaluating whether spurious information supports a hypothesis](no-gains-hypothesis-evaluation-cat-questions.md) — related
 - [Freshmen in a one-semester CREATE literature-analysis course made significant gains in critical thinking on the CAT, with a large effect size (0.97)](create-cornerstone-cat-gains.md) — related
+- [Upper-level courses benefit more from active instruction than introductory courses in humanities and social sciences](course-level-moderates-active-learning-hss.md) — related

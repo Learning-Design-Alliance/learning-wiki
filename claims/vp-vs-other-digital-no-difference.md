@@ -9,6 +9,7 @@ generated:
   at: 2026-10-17
 evidence_strength: weak
 newest_evidence: 2019
+source_checked: 2026-12-24
 sources:
   - id: kononowicz-a-a-2019
     resource: "https://doi.org/10.2196/14676"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · quant-synthesis `r3` · `q3`
-> **Currency** · newest study 2019 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2019 · checked against its sources 2026-12-24 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` Two comparisons of virtual patients with other digital education (a video-recorded lecture and a static Web course) showed no significant differences in knowledge outcomes; of three skills comparisons, those with an electronic module and with video recordings were also non-significant, and one favoured virtual patients. [→ Kononowicz A A 2019](#kononowicz-a-a-2019)

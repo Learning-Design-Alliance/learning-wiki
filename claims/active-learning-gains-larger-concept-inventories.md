@@ -51,3 +51,4 @@ Moderator analysis of the examination-score dataset by assessment type. Achievem
 - [Introductory physics students taught with Just-in-Time Teaching showed larger overall Force Concept Inventory gains (37.6%±2.0%) than students in traditional lecture courses (17.9%±2.5%)](jitt-larger-fci-gains-than-lecture.md) — related
 - [Students in the IBIS curriculum showed significant pre-to-post concept gains each year, with normalized learning gains of 19–75% for concepts and 30–50% for skills](ibis-normalized-learning-gains-19-75-concepts.md) — a narrower finding that bears on this claim
 - [Significant treatment × instructor interaction on exam writing, possibly an artifact of concept difficulty](treatment-instructor-interaction-exam-writing.md) — related
+- [Assessment type significantly moderates the effect of active instruction, with concept inventories showing the highest effect](assessment-type-moderates-active-learning-hss.md) — related

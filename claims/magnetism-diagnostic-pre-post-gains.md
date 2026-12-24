@@ -66,6 +66,6 @@ Psychometric analysis of the post-test administration: the article reports the r
 
 ## Related Claims
 - [No significant gender difference on the MCS pre-test in either algebra-based or regular calculus-based introductory physics courses](mcs-no-pretest-gender-difference.md) — related
-- [Scores rose from pre-test to post-test after research-based tutorials on Coulomb's law, superposition, symmetry and Gauss's law in calculus-based introductory physics courses (no untreated comparison)](electrostatics-tutorials-pre-post-gains.md) — related
+- [Scores rose from pre-test to post-test after research-based tutorials on Coulomb's law, superposition, symmetry and Gauss's law in calculus-based introductory physics courses (no comparison group for these gains)](electrostatics-tutorials-pre-post-gains.md) — related
 - [A significant post-test gender difference favoring males also appears in the honors calculus-based introductory physics course](mcs-posttest-gender-difference-honors.md) — related
 - [After traditional instruction, female students in regular calculus-based courses score significantly lower than male students on the MCS post-test](mcs-posttest-gender-difference-calculus-based.md) — related

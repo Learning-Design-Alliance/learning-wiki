@@ -67,3 +67,4 @@ A comparison of two hypothetical districts calculated from the model's parameter
 ## Related Claims
 - [District average third-grade test scores are nearly uncorrelated with district test score growth from grades three to eight](reardon-2019-grade-three-scores-growth-uncorrelated.md) — related
 - [Between-district growth-rate variation is 40 percent larger in math than reading, and eighth-grade math scores correlate more strongly with math growth](reardon-2019-math-growth-variation-exceeds-reading.md) — related
+- [Opportunity to learn mathematics content varies across schools, districts, and states, with the greatest variation in middle-income districts and between classrooms](curricular-inequality-opportunity-to-learn.md) — related

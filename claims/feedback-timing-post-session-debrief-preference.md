@@ -9,6 +9,7 @@ generated:
   at: 2026-10-11
 evidence_strength: moderate
 newest_evidence: 2026
+source_checked: 2026-12-24
 sources:
   - id: zhiqi-gao-2026
     resource: "https://doi.org/10.48550/arxiv.2606.17512"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · qualitative `r3` · `q2`
-> **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2026 · checked against its sources 2026-12-24 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Several of the 12 formative participants preferred a debrief after the consultation because interruption could disturb clinical flow; severe or safety-critical errors might justify an immediate warning. [→ Zhiqi Gao 2026](#zhiqi-gao-2026)
@@ -50,7 +51,7 @@ Formative interview finding on feedback timing: a participant stated "Do not int
 
 - [The review reports that embedded analytics, timely feedback, and structured reflection strengthen conceptual consolidation and learning gains](analytics-feedback-reflection-strengthen-learning-gains.md) — the general claim this finding bears on, with the studies behind it
 
-- [Learners who could decide after a trial whether to receive knowledge of results (Self-After, Self-Both) were more accurate on a 24-h motor retention test than learners who decided before the trial (Self-Before) and than their yoked counterparts.](self-controlled-kr-decided-after-trial-improves-motor-retention.md) — the general claim this finding bears on, with the studies behind it
+- [In one small experiment, learners who could decide after a trial whether to receive knowledge of results were more accurate a day later than learners who decided before it and than yoked partners; later comparisons with yoked partners gave mixed results](self-controlled-kr-decided-after-trial-improves-motor-retention.md) — the general claim this finding bears on, with the studies behind it
 - [Medical students in a formative study wanted AI standardized-patient practice to extend beyond dialogue, connect activities across the encounter and support post-session review](formative-study-four-design-themes-ai-sp.md) — related
 - [Two psychologists rated an AI virtual patient as realistic and said its immediate ACT feedback made them more aware of their intervention choices](expert-evaluation-realism-and-feedback-awareness.md) — related
 - [In an evaluative study, medical learners interpreted MedEasy as a connected consultation environment and used its components together to judge case coherence](learners-interpret-medeasy-connected-environment.md) — related

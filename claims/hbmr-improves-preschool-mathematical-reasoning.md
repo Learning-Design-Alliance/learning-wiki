@@ -9,6 +9,7 @@ generated:
   at: 2026-12-23
 evidence_strength: moderate
 newest_evidence: 2026
+source_checked: 2026-12-24
 sources:
   - id: bayram-deleş-and-neriman-aral-2026
     resource: "https://doi.org/10.3389/fpsyg.2026.1903843"
@@ -32,7 +33,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r1`–`r2` · `q2` · `i3` large
-> **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2026 · checked against its sources 2026-12-24 (automated, 2 of 2 entries) · not reviewed by a person
 
 ## Subclaims
 `q2 i3` Experimental-group children showed statistically significant pre-to-post increases in measurement (Z = −2.684, p = 0.007), data analysis (Z = −2.831, p = 0.005), and total mathematical reasoning (Z = −2.812, p = 0.005). [→ Bayram Deleş and Neriman Aral 2026](#bayram-deles-and-neriman-aral-2026)

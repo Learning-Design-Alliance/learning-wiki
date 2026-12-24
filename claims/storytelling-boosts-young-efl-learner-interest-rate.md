@@ -9,6 +9,7 @@ generated:
   at: 2026-11-02
 evidence_strength: weak
 newest_evidence: 2016
+source_checked: 2026-12-24
 sources:
   - id: farzaneh-kalantari-mahmood-hashemian-2016
     resource: "https://doi.org/10.5539/elt.v9n1p221"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q1`
-> **Currency** · newest study 2016 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2016 · checked against its sources 2026-12-24 (automated, 1 of 1 entry) · not reviewed by a person
 > **Design limits** · Farzaneh Kalantari & Mahmood Hashemian 2016: the intervention came bundled with another change (read from the study by two models, 2026-11-04)
 
 ## Subclaims

@@ -50,4 +50,4 @@ The authors recommend several concrete next steps for educational LLM benchmarki
 -
 
 ## Key Sources
-- Schroeder, N. L., Ambarwati, Y. E., Zhang, Y., & Zhai, C. (2026). A Benchmark for LLM's Understanding of Middle School and High School Science. https://github.com/InviteInstitute/MS-NGSS-Aligned-Benchmark
+- Schroeder, N. L., Ambarwati, Y. E., Zhang, Y., & Zhai, C. (2026). A Benchmark for LLM's Understanding of Middle School and High School Science. https://github.com/InviteInstitute/MS-NGSS-Aligned-Benchmark. [doi:10.48550/arxiv.2609.32020](https://doi.org/10.48550/arxiv.2609.32020)

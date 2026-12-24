@@ -51,7 +51,7 @@ Requiring an independent answer before discussion converts passive listening int
 
 ### Claims
 <!-- Claims bearing on this element, each a link to a claim page followed by its evidence tag, e.g. [+M] -->
-- [The regulated 'think first, ChatGPT later' group outperformed both other groups in independent originality on the unassisted task despite no assisted-task advantage](../claims/regulated-ai-outperforms-independent-originality.md) [+W]
+- [In one experiment, a regulated 'think first, ChatGPT later' group outperformed both a human-only and a general-AI group in independent originality on the unassisted task, despite no assisted-task advantage over the human-only group](../claims/regulated-ai-outperforms-independent-originality.md) [+W]
 
 ## The evidence by question
 

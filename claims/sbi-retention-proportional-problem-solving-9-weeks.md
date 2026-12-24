@@ -58,3 +58,4 @@ The abstract reports that "the SBI group scored on average significantly higher 
 - [For students with mathematics difficulties, SBI significantly improves proportional problem solving at immediate and 11-week delayed posttests but not general mathematical problem solving](sbi-md-pps-post-and-delayed.md) — related
 - [Delayed posttests 10 weeks after the interventions showed participants maintained their listening and vocabulary ability](delayed-posttests-retention-10-weeks.md) — related
 - [WEI4S significantly improves far transfer to a dissimilar algebra word problem relative to a problem-solving control group](wei4s-improves-far-transfer-algebra-performance.md) — related
+- [The Grade 3 treatment advantage in algebra performance was maintained through Grade 5, with no significant difference in growth rate during Grades 4–5](early-algebra-advantage-maintained-grades-4-5.md) — related

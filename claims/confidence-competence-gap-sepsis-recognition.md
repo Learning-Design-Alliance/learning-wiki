@@ -9,6 +9,7 @@ generated:
   at: 2026-11-04
 evidence_strength: moderate
 newest_evidence: 2026
+source_checked: 2026-12-24
 sources:
   - id: lewis-michael-steven-paul-2026
     resource: "https://doi.org/10.1186/s12873-026-01607-7"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · associational `r2` · `q1`
-> **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2026 · checked against its sources 2026-12-24 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q1 i?` While 81.9% of participants reported confidence in recognising sepsis, 33.5% correctly judged that the patient in the first scenario did not have sepsis and 79.2% recognised sepsis in the second, more overt scenario. [→ Lewis Michael Steven Paul 2026](#lewis-michael-steven-paul-2026)

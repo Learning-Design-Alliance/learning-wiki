@@ -49,6 +49,7 @@ The authors propose that the next VITAL-COMS iteration be driven by generative A
 - [Use dynamically generated AI assessments to enable future studies of expert tutors in natural contexts](ai-generated-assessments-expert-tutor-studies.md)
 - [Integrate LLM-driven avatars and multimodal feedback to enable dynamic, context-dependent sales dialogue practice](llm-avatars-future-vr-sales-training.md)
 - [Use AI-controlled agents to replace human-controlled avatars for scalable virtual reality team training](ai-agents-replace-human-avatars-scalability.md)
+- [Use an NLP-based virtual facilitator to provide personalized real-time feedback in asynchronous teacher PD](nlp-virtual-facilitator-personalized-feedback-strategy.md)
 
 ## Examples
 -

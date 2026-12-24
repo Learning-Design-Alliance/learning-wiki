@@ -143,7 +143,7 @@ In Experiment 1, 72 undergraduates (36 high and 36 low in working-memory capacit
 ## Studies bearing on this claim
 
 <!-- synthesis:start -->
-*Does making material more interesting with details that do not carry the target cost learning?* This table gathers the studies behind this claim and the 5 narrower claims that bear on it: **13 distinct studies** (6 causal, 2 quant-synthesis, 2 theoretical, 2 design, 1 review), `q1`–`q4`, 2 of 13 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+*Does making material more interesting with details that do not carry the target cost learning?* This table gathers the studies behind this claim and the 5 narrower claims that bear on it: **13 distinct studies** (6 causal, 2 quant-synthesis, 2 theoretical, 2 design, 1 review), `q1`–`q4`, 3 of 13 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
 
 | Study | Design | Effect as recorded | Bears on this claim through |
 |---|---|---|---|
@@ -152,7 +152,7 @@ In Experiment 1, 72 undergraduates (36 high and 36 low in working-memory capacit
 | [González et al. 2019](https://doi.org/10.14742/ajet.4577) | q3 · causal · r2 | i1 · small effect, η²=.04 (Study 1) | this claim |
 | Garner et al. 1992 | q2 · causal · r? | i? | this claim |
 | [Harp and Mayer 1998](https://doi.org/10.1037/0022-0663.90.3.414) | q3 · causal · r? | i? | this claim; [Coherence Principle Irrelevant Material Hurts Learning](coherence-principle-irrelevant-material-hurts-learning.md) (supports) |
-| [Sanchez and Wiley 2006](https://doi.org/10.3758/bf03193412) | q3 · causal · r? | i? | this claim |
+| [Sanchez and Wiley 2006](https://doi.org/10.3758/bf03193412) | q3 · causal · r? | i3 · large effect for low-capacity readers only, η²=.19 and .39 | this claim |
 | [Mayer et al. 2001](https://doi.org/10.1037/0022-0663.93.1.187) | q3 · causal · r? | i? | [Coherence Principle Irrelevant Material Hurts Learning](coherence-principle-irrelevant-material-hurts-learning.md) (supports) |
 | [Rey 2012](https://doi.org/10.1016/j.edurev.2012.05.003) | q4 · quant-synthesis · r? | i? | [Coherence Principle Irrelevant Material Hurts Learning](coherence-principle-irrelevant-material-hurts-learning.md) (supports) |
 | [Richard E. Mayer 2008](https://doi.org/10.1037/0003-066x.63.8.760) | q3 · theoretical · r3 | i3 | [Coherence Principle Irrelevant Material Hurts Learning](coherence-principle-irrelevant-material-hurts-learning.md) (supports) |
@@ -292,3 +292,4 @@ Problems in the article itself, found on checking this page against it: In Study
 - [Catchy situational interest triggers help students low in individual interest but backfire for students with more developed interest](interest-triggers-moderated-by-individual-interest.md) — a narrower finding that bears on this claim
 - [Personal interest is more strongly related to deep comprehension of a text than to learning its surface details, but not to building a model of the situation it describes](personal-interest-deep-more-than-surface-text-learning.md) — related
 - [College students report that surroundings they find personally interesting, such as nearby talk or familiar music, draw their attention away from reading](readers-say-personally-interesting-surroundings-draw-attention-from-reading.md) — a narrower finding that bears on this claim
+- [Coherence, segmenting and learner control are among the better supported principles for improving learning from instructional videos](coherence-segmenting-learner-control-robust-video.md) — a broader claim this one bears on

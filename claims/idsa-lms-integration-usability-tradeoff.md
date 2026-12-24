@@ -9,6 +9,7 @@ generated:
   at: 2026-10-29
 evidence_strength: moderate
 newest_evidence: 2023
+source_checked: 2026-12-24
 sources:
   - id: karrenbauer-2023
     resource: "https://doi.org/10.1007/s11423-023-10255-8"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r3` · `q1`
-> **Currency** · newest study 2023 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2023 · checked against its sources 2026-12-24 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q1 i?` In the developers' account, although LMS integration offered advantages (free access, awareness, no extra registration), the LMS partly predefined the frontend structure and navigation, limiting the usability and user-friendliness of the individual digital study assistant (IDSA). [→ Karrenbauer 2023](#karrenbauer-2023)

@@ -91,3 +91,4 @@ Qualitative interviews with experimental-group participants. Student C said "The
 - [Students were more enjoyable and performed better learning vocabulary with chatbots than with traditional learning methods](chatbots-vocabulary-learning-better-than-traditional-methods.md) — related
 - [Students taught with AIGC digital scenarios reported higher learning interest and satisfaction than traditionally taught peers](aigc-scenario-teaching-raises-interest-and-satisfaction.md) — related
 - [Students in history-integrated lessons report increased interest, enjoyment, engagement and confidence](history-lessons-motivational-dispositions.md) — related
+- [Experimental-group pre-service teachers report stronger intentions to use digital game based learning in their future careers](magdaire-future-dgbl-intentions.md) — related

@@ -9,6 +9,7 @@ generated:
   at: 2026-12-24
 evidence_strength: moderate
 newest_evidence: 2024
+source_checked: 2026-12-24
 sources:
   - id: olga-chernikova-2020
     resource: "https://doi.org/10.3102/0034654320933544"
@@ -23,7 +24,7 @@ sources:
     title: "Kim, J., Park, J.-H., & Shin, S. (2016). Effectiveness of simulation-based nursing education depending on fidelity: A meta-analysis. *BMC Medical Education, 16*(1), 152. [https://doi.org/10.1186/s12909-016-0672-7](https://doi.org/10.1186/s12909-016-0672-7)"
     author: "Kim, J., Park, J.-H., & Shin, S."
     q: 3
-    i: "?"
+    i: 3
     n: 40 controlled studies
     kind: quant-synthesis
     rigour: 3
@@ -50,12 +51,12 @@ sources:
 # Simulation effects vary by complex skill: highest for technical performance, lowest for communication skills
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 4 studies · 4 quant-synthesis `r2`–`r3` · `q3` · `i2` medium
-> **Currency** · newest study 2024 · 1 of 4 entries checked against their sources (automated) · not reviewed by a person
+> **Evidence** · 4 studies · 4 quant-synthesis `r2`–`r3` · `q3` · `i2`–`i3`
+> **Currency** · newest study 2024 · checked against its sources 2026-12-24 (automated, 4 of 4 entries) · not reviewed by a person
 
 ## Subclaims
 `q3 i2` Technical performance showed the highest effect (g = 1.06) while communication skills showed the lowest (g = 0.44). [→ Olga Chernikova 2020](#olga-chernikova-2020)
-`q3 i?` In nursing simulation studies, effects were larger for hands-on skill than for affective or cognitive outcomes; communication was not separated out. [→ Kim et al. 2016](#kim-et-al-2016)
+`q3 i3` In nursing simulation studies, effects were larger for hands-on skill than for affective or cognitive outcomes; communication was not separated out. [→ Kim et al. 2016](#kim-et-al-2016)
 `q3 i2` Virtual reality simulation had a moderate average effect on nursing students' communication skills, with most studies lacking a control group. [→ Cho & Kim 2024](#cho-kim-2024)
 `q3 i2` In engineering virtual laboratories, effects on practical skill were no larger than effects on thinking skills or knowledge. [→ Li & Liang 2024](#li-liang-2024)
 
@@ -75,9 +76,9 @@ Metaregression moderator analysis of complex skills type across the 145 studies.
 
 Kim, J., Park, J.-H., & Shin, S. (2016). Effectiveness of simulation-based nursing education depending on fidelity: A meta-analysis. *BMC Medical Education, 16*(1), 152. [https://doi.org/10.1186/s12909-016-0672-7](https://doi.org/10.1186/s12909-016-0672-7)
 
-`q3 · meta-analysis of controlled studies` · `i? · no effect size reported` · `n=40 controlled studies` · `quant-synthesis · r3`
+`q3 · meta-analysis of controlled studies` · `i3 · large effect on hands-on skill, 1.03 in high-fidelity simulation (0.70 over all outcomes)` · `n=40 controlled studies` · `quant-synthesis · r3`
 
-This meta-analysis pooled 40 controlled studies of simulation in nursing education and compared kinds of outcome. In high-fidelity simulation studies, effects were largest for hands-on (psychomotor) outcomes (1.03, 95% CI 0.77 to 1.30), then for affective outcomes (0.80), and smallest for cognitive ones (0.50). With standardized patients the order was the same (1.27, 0.73 and 0.32). Communication was not analysed as a separate outcome, so the study speaks to the high rank of technical skill and not to the low rank of communication. At least one study (Alinier et al. 2006) is in both syntheses, so the two are not fully separate evidence.
+This meta-analysis pooled 40 controlled studies of simulation in nursing education and compared kinds of outcome. In high-fidelity simulation studies, effects were largest for hands-on (psychomotor) outcomes (1.03, 95% CI 0.77 to 1.30), then for affective outcomes (0.80), and smallest for cognitive ones (0.50). With standardized patients the order was the same (1.27, 0.73 and 0.32). Communication was not analysed as a separate outcome, so the study speaks to the high rank of technical skill and not to the low rank of communication. Chernikova et al. may include some of the same studies, such as Alinier et al. (2006), so the two may not be fully separate evidence.
 
 > "the effect size was the largest for psychomotor outcome, followed by affective and cognitive outcomes."
 

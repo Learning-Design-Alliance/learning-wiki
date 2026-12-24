@@ -79,3 +79,4 @@ The review synthesizes the expertise-research profile across physics, mathematic
 - [Chess masters show a small recall advantage over novices even for random positions when studies are pooled](chess-random-positions-masters-slight-advantage.md) — related
 - [EPAM simulation with about 1,000 patterns recalls chess positions about as well as the Class A player but significantly poorer than the Master](epam-simulation-matches-human-chunk-recall.md) — a narrower finding that bears on this claim
 - [Chess players recall more pieces from coherent middle-game positions as skill increases, while recall of randomized positions is uniformly poor](chess-skill-recall-coherent-positions-gradient.md) — a narrower finding that bears on this claim
+- [Knowledge can outweigh age in working memory: child chess experts outremembered naive adults on chess boards while the usual adult superiority held for digits](chi-chess-knowledge-effect.md) — related

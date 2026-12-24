@@ -46,5 +46,5 @@ Authors' interpretation in the Discussion section, contrasting their result with
 
 ## Related Claims
 - [Classroom quizzing delivered by clickers, computer software, or paper improves student performance on classroom exams in middle school and college courses](classroom-quizzing-improves-exam-performance-across-grades-and-content.md) — a broader claim this one bears on
-- [Classroom pretesting improves high-stakes exam performance on pretested content by 8–9% over a multi-week course](classroom-pretesting-exam-gains.md) — a broader claim this one bears on
+- [In classroom studies, questions asked before teaching raised later scores on the same content: by 8–9% on the final exam of one course, and from 68.8% to 73.7% on graded tests across 30 classes](classroom-pretesting-exam-gains.md) — a broader claim this one bears on
 - [Incorporating the ACT into high-stakes accountability has not, by itself, produced instructional practices teaching more high-level skills](act-accountability-alone-insufficient-for-rigor.md) — related

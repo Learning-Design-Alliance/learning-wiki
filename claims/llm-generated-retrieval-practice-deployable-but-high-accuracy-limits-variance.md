@@ -9,6 +9,7 @@ generated:
   at: 2026-10-11
 evidence_strength: weak
 newest_evidence: 2026
+source_checked: 2026-12-24
 sources:
   - id: yuan-an-2026
     resource: "https://doi.org/10.48550/arxiv.2609.27063"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · associational `r1` · `q1`
-> **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2026 · checked against its sources 2026-12-24 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q1 i?` LLM-generated multiple-choice questions were used in lectures throughout a 10-week term, and approximately 70% of the items had a 100% correct response rate. [→ Yuan An 2026](#yuan-an-2026)

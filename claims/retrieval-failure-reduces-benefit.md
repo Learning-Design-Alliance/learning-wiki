@@ -51,7 +51,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 4 studies · 3 causal `r2`, 1 quant-synthesis `r?` · `q3`–`q4`
-> **Currency** · newest study 2020 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2020 · 3 of 4 entries checked against their sources (automated) · not reviewed by a person
 
 When learners attempt retrieval practice but fail to successfully retrieve the target information, the learning benefit of the retrieval attempt is reduced compared with successful retrieval. The claim concerns the *quality* of the retrieval attempt, not the presence of failure per se — see Discussion for boundary conditions.
 
@@ -76,7 +76,7 @@ This meta-analysis pooled 159 effect sizes from 61 published and unpublished stu
 
 Racsmány, M., Szőllősi, Á., & Marián, M. (2020). Reversing the testing effect by feedback is a matter of performance criterion at practice. *Memory & Cognition, 48*(7), 1161–1170. [https://doi.org/10.3758/s13421-020-01041-5](https://doi.org/10.3758/s13421-020-01041-5)
 
-`q3 · within-subject experiments` · `i? · no effect size reported` · `n=29, 30 and 24 undergraduates in three experiments` · `causal · r2`
+`q3 · within-subject experiments` · `i? · effect differs by experiment: d = 0.43, 1.33 and 1.71 for testing against restudy` · `n=29, 30 and 24 undergraduates in three experiments` · `causal · r2`
 
 Three laboratory experiments with Hungarian undergraduates (samples of 29, 30 and 24) learning 36 Swahili-Hungarian word pairs. Within each experiment some pairs were restudied and others were tested by cued recall for six rounds, with no feedback during practice. The experiments differed in how often the pairs were first studied (one, three or six times), so recall during practice was about 25 to 29%, 66 to 75% or 76 to 81%. On the first test a week later, tested pairs were recalled better than restudied pairs in all three, by d = 0.43, d = 1.33 and d = 1.71 in turn. The three levels of success come from separate experiments, so the rise across them was not itself tested, and a small benefit remained even when most practice attempts failed.
 
@@ -86,7 +86,7 @@ Three laboratory experiments with Hungarian undergraduates (samples of 29, 30 an
 
 Fiechter, J. L., & Benjamin, A. S. (2017). Diminishing-cues retrieval practice: A memory-enhancing technique that works when regular testing doesn’t. *Psychonomic Bulletin & Review, 25*(5), 1868–1876. [https://doi.org/10.3758/s13423-017-1366-9](https://doi.org/10.3758/s13423-017-1366-9)
 
-`q3 · within-subject experiments` · `i? · no effect size reported` · `n=about 60 to 184 online adults per experiment` · `causal · r2`
+`q3 · within-subject experiments` · `i? · effect differs by condition: d = 0.20 at 66% first-round recall, d = 0.78 with feedback, none printed at 25% recall without feedback` · `n=about 60 to 184 online adults per experiment` · `causal · r2`
 
 A series of online experiments with adults learning word pairs compared retrieval practice with restudy. Where first-round recall averaged 25% and no feedback was given, retrieval practice was no better than restudy on the later test (0.27 against 0.31, Bayes factor 0.02). Where first-round recall averaged 66%, it was slightly ahead (0.61 against 0.56, d = 0.20), but the evidence for that was weak. When the correct answer was shown after each attempt on the difficult pairs, retrieval practice was clearly better than restudy (0.39 against 0.26, d = 0.78). Materials and delays differed between the sets of experiments, so success was not the only thing that changed.
 
@@ -98,20 +98,20 @@ Greving, S., & Richter, T. (2018). Examining the Testing Effect in University Te
 
 `q3 · randomised field experiment` · `i? · no effect size reported` · `n=92 students in the short-answer analysis, 91 in the multiple-choice analysis` · `causal · r2`
 
-In seven sessions of a university psychology lecture, students reviewed key points at the end by answering short-answer questions, answering multiple-choice questions, or reading summary statements, assigned at random each time and without feedback. Unannounced tests followed 1, 12 and 23 weeks after the last session. Short-answer questions beat reading only for points that 46 to 81% of students had answered correctly in practice (one-tailed p = 0.032), not for points answered correctly by 25 to 45% or 5 to 24%. For multiple-choice questions there was no testing effect at any level. Items were grouped by their observed difficulty, so other differences between easy and hard items could play a part.
+In seven sessions of a university psychology lecture, students reviewed key points at the end by answering short-answer questions, answering multiple-choice questions, or reading summary statements, assigned at random each time and without feedback. Unannounced tests followed 1, 12 and 23 weeks after the last session. Short-answer questions beat reading only for points that 46 to 81% of students had answered correctly in practice (one-tailed p = 0.032), not for points answered correctly by 25 to 45% or 5 to 24%. For multiple-choice questions no reliable testing effect was detected (β = −0.42, p = 0.078), nor any reliable sign that it depended on how many students had answered correctly. Items were grouped by their observed difficulty, so other differences between easy and hard items could play a part.
 
 > "Planned contrasts revealed a testing effect only for items with high retrievability (z = 1.85, p = 0.032, one-tailed) but not for items with medium (z = −0.74, p = 0.771, one-tailed) or low retrievability (z = −0.66, p = 0.746, one-tailed)"
 
 ## Studies bearing on this claim
 
 <!-- synthesis:start -->
-*How much should retrieval succeed during practice, and how much support should it get?* This table gathers the studies behind this claim and the 7 narrower claims that bear on it: **10 distinct studies** (7 causal, 2 quant-synthesis, 1 review), `q2`–`q4`, 3 of 10 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+*How much should retrieval succeed during practice, and how much support should it get?* This table gathers the studies behind this claim and the 7 narrower claims that bear on it: **10 distinct studies** (7 causal, 2 quant-synthesis, 1 review), `q2`–`q4`, 4 of 10 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
 
 | Study | Design | Effect as recorded | Bears on this claim through |
 |---|---|---|---|
 | [Rowland 2014](https://doi.org/10.1037/a0037559) | q4 · quant-synthesis · r? | i? | this claim; [The meta-analysis supports retrieval effort as a contributor to the testing effect](retrieval-effort-support-testing-effect.md) (qualifies) |
-| [Racsmány et al. 2020](https://doi.org/10.3758/s13421-020-01041-5) | q3 · causal · r2 | i? | this claim; [A review reports that retrieval practice effects grow more robust as initial retrieval suc](retrieval-practice-effects-more-robust-when-initial-retrieval-success-exceeds-75-percent.md) (supports) |
-| [Fiechter & Benjamin 2017](https://doi.org/10.3758/s13423-017-1366-9) | q3 · causal · r2 | i?; i2 · medium effect, d = 0.51, favouring cues that fade over no cues | this claim; [A review reports that retrieval practice effects grow more robust as initial retrieval suc](retrieval-practice-effects-more-robust-when-initial-retrieval-success-exceeds-75-percent.md) (supports); [Initial retrieval conditions that provide less cue support, such as free recall rather tha](less-initial-retrieval-support-produces-better-retention.md) (qualifies) |
+| [Racsmány et al. 2020](https://doi.org/10.3758/s13421-020-01041-5) | q3 · causal · r2 | i?; i3 · large effects, d = 1.33 and 1.71, at higher recall success; medium, d = 0.43, at low success | this claim; [A review reports that retrieval practice effects grow more robust as initial retrieval suc](retrieval-practice-effects-more-robust-when-initial-retrieval-success-exceeds-75-percent.md) (supports) |
+| [Fiechter & Benjamin 2017](https://doi.org/10.3758/s13423-017-1366-9) | q3 · causal · r2 | i?; i2 · medium effect, d = 0.51, for letter cues over plain retrieval practice at 25% first recall; small, d = 0.28, at 66%; i2 · medium effect, d = 0.51, favouring cues that fade over no cues | this claim; [A review reports that retrieval practice effects grow more robust as initial retrieval suc](retrieval-practice-effects-more-robust-when-initial-retrieval-success-exceeds-75-percent.md) (supports); [Initial retrieval conditions that provide less cue support, such as free recall rather tha](less-initial-retrieval-support-produces-better-retention.md) (qualifies) |
 | [Greving & Richter 2018](https://doi.org/10.3389/fpsyg.2018.02412) | q3 · causal · r2 | i? | this claim; [Initial retrieval conditions that provide less cue support, such as free recall rather tha](less-initial-retrieval-support-produces-better-retention.md) (qualifies) |
 | [Karpicke 2017](https://doi.org/10.1016/b978-0-12-809324-5.21055-9) | q2 / q3 · review · r3 | i? | [A review reports that retrieval practice effects grow more robust as initial retrieval suc](retrieval-practice-effects-more-robust-when-initial-retrieval-success-exceeds-75-percent.md) (supports); [Initial retrieval conditions that provide less cue support, such as free recall rather tha](less-initial-retrieval-support-produces-better-retention.md) (qualifies); [Inducing learners to recollect the prior study episode during retrieval practice enhances ](recollecting-the-prior-study-episode-during-retrieval-enhances-retention.md) (qualifies) |
 | [van Wijk et al. 2024](https://doi.org/10.1186/s12909-024-06538-0) | q3 · causal · r2 | i1 · η2 = 0.02, not significant | [Initial retrieval conditions that provide less cue support, such as free recall rather tha](less-initial-retrieval-support-produces-better-retention.md) (qualifies) |

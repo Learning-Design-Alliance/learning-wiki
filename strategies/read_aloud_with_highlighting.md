@@ -66,6 +66,7 @@ Simultaneous audio and visual presentation of text supports learners whose decod
 - [Chunking](../principles/chunking.md) — segmenting text into readable units complements sentence-level highlighting
 - [Provide university accommodations and comprehension support for students with poor reading comprehension](university-reading-accommodations-strategy.md)
 - [Provide a sonified HUDF alternative for visually impaired students alongside the visualization](hudf-sonification-visually-impaired-accommodation.md)
+- [Investigate mobile reading applications with highlighted text, model readings and voice recognition](future-mobile-reading-apps-highlighted-text-voice-recognition.md)
 
 ## Examples
 - **Microsoft Edge Immersive Reader** — read aloud with word highlighting, syllable splitting, and picture dictionary; widely used in schools.

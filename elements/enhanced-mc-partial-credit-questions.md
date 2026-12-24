@@ -51,4 +51,4 @@ EMC questions are the article's proposed modification of the traditional multipl
 - [Grade keypad answers so every answer earns points, encouraging students to record their best choice](../strategies/nonzero-credit-keypad-grading-encourages-answering.md)
 
 ## Key Sources
-- Burnstein, R. A. and Lederman, L. M. (2007). Wireless Keypads −− A New Classroom Technology Using Enhanced Multiple-Choice Questions. Physics Education. https://iopscience.iop.org/journal/0031-9120
+- Burnstein, R. A. and Lederman, L. M. (2007). Wireless Keypads −− A New Classroom Technology Using Enhanced Multiple-Choice Questions. Physics Education. https://iopscience.iop.org/journal/0031-9120. [doi:10.48550/arxiv.0812.4492](https://doi.org/10.48550/arxiv.0812.4492)

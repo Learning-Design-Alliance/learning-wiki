@@ -48,7 +48,7 @@ Negative feedback counts per mode (Table 11) show 61 occurrences in text chat (2
 
 - [SCMC interaction shows a small advantage over FTF on overall L2 learning outcomes](scmc-small-advantage-overall-l2-outcomes.md) — the general claim this finding bears on, with the studies behind it
 
-- [Social presence shows the strongest association with metacognition in an online case-based course, while teaching presence shows no significant relationship](social-presence-strongest-metacognition-association-cbi.md) — the general claim this finding bears on, with the studies behind it
+- [In one online case-based course social presence had the strongest association with metacognition and teaching presence no reliable one, but two other surveys found teaching presence related to regulation](social-presence-strongest-metacognition-association-cbi.md) — the general claim this finding bears on, with the studies behind it
 - [In one CMC course, learners negotiated meaning and gave negative feedback more often during closed meaning-focused tasks than during open ones](closed-tasks-foster-more-negotiation-than-open-tasks.md) — related
 - [Learners completing meaning-focused tasks through CMC negotiated meaning in all three modes (discussion board, text chat, videoconferencing)](cmc-meaning-focused-tasks-foster-negotiated-interactions.md) — related, from the same study: negotiation of meaning occurs on discussion boards even though negative feedback does not
 - [Among 48 French biology master's students working online with each other, unprompted self-correction made up almost all negative feedback, interpreted as a face-saving preference](self-correction-dominates-negative-feedback-face-saving.md) — related, from the same study

@@ -24,7 +24,7 @@ MeduAI-SP is a web-based multi-agent LLM standardized-patient training platform 
 - **Cerebral cortex–inspired multiagent framework with 5 specialized subagents for SP simulation**: The article proposes a cerebral cortex–inspired multiagent system (MAS) framework designed to simulate standardized patient (SP) clinical training behaviors. It maps 5 specialized subagents to brain-region functions: a character mapping agent for role traits and motivational states, a memory management agent for contextual encoding and retrieval, an information processing agent for query interpretation, a language generation agent for coherent responses, and a rethinking agent for performance monitoring and error detection. The framework operates in 3 stages—patient construction, diagnostic reasoning, and response generation—and incorporates persistent memory mechanisms to ensure dialogue coherence across conversational turns. (Qu Yufei et al. (2026))
 
 ### Claims
-- [Multi-agent AI standardized patient training improved final OSCE-aligned examination scores compared with a structured non-LLM control condition](../claims/ma-scaffolding-improves-osce-exam-score.md) [+M]
+- [In one randomised trial, multi-agent AI standardized patient training gave higher final OSCE-aligned examination scores than a structured non-LLM control condition](../claims/ma-scaffolding-improves-osce-exam-score.md) [+M]
 - [The largest OSCE-domain improvement from multi-agent scaffolding was in communication performance](../claims/communication-largest-osce-gain.md) [+M]
 
 ## Related Products and Programmes

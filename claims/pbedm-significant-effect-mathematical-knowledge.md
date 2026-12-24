@@ -9,6 +9,7 @@ generated:
   at: 2026-12-12
 evidence_strength: mixed
 newest_evidence: 2025
+source_checked: 2026-12-24
 sources:
   - id: putra-zh-2025
     resource: "https://doi.org/10.3389/feduc.2025.1568366"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
-> **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2025 · checked against its sources 2026-12-24 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Pre-service teachers' mathematical knowledge differed significantly between pre- and post-test. [→ Putra ZH 2025](#putra-zh-2025)

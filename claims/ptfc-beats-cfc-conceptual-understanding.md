@@ -50,7 +50,7 @@ Nonequivalent-groups pretest-posttest experiment with two intact freshman calcul
 
 | Study | Design | Effect as recorded | Bears on this claim through |
 |---|---|---|---|
-| [Ramadoni 2022](https://doi.org/10.47750/pegegog.12.03.17) | q2 · causal · r2 | i? | this claim; [Peer-teaching flipped classroom students show higher calculus self-efficacy than conventio](ptfc-beats-cfc-self-efficacy.md) (supports); [Calculus conceptual understanding differed by prior achievement level, and the peer-teaching flipped class scored higher than the conventional flipped class with no interaction](prior-achievement-affects-conceptual-understanding.md) (supports) |
+| [Ramadoni 2022](https://doi.org/10.47750/pegegog.12.03.17) | q2 · causal · r2 | i? | this claim; [Peer-teaching flipped classroom students show higher calculus self-efficacy than conventio](ptfc-beats-cfc-self-efficacy.md) (supports); [Calculus conceptual understanding differed by prior achievement level, and the peer-teachi](prior-achievement-affects-conceptual-understanding.md) (supports) |
 | [Liu YJ 2026](https://doi.org/10.1186/s12909-026-09608-7) | q2 · causal · r1 | i? | [The AI-enhanced flipped classroom improves comprehensive assessment and pre-class preparat](ai-flipped-boundary-deep-mastery.md) (qualifies); [The AI-enhanced flipped classroom yields significantly higher in-class response rates than](ai-flipped-classroom-higher-response-rate.md) (supports) |
 | [Long DY 2026](https://doi.org/10.3389/feduc.2025.1648661) | q2 · review · r2 | i? | [In one reviewed study, flipped classrooms using AI tools raised cognitive and emotional en](ai-flipped-classroom-behavioral-engagement-null.md) (qualifies) |
 <!-- synthesis:end -->

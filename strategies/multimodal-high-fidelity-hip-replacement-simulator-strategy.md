@@ -40,7 +40,7 @@ The review recommends that future orthopaedic simulator development be multimoda
 
 - [The BoneDoc dynamic hip screw simulator improved key understanding of the surgical procedure among 31 fifth-year trainees](../claims/bonedoc-simulator-improved-understanding-31-trainees.md) [+W]
 - [Training on the CAOS computer-navigated simulator led to statistically significant improvement in time taken, fixation accuracy, and number of fluoroscopic exposures](../claims/caos-simulator-training-significant-improvement.md) [+W]
-- [Surgeons rated a VR hip arthroscopy simulator as acceptably realistic in every respect assessed except the feel of soft tissue](../claims/vr-hip-arthroscopy-simulator-face-validity-realism.md) [+W]
+- [Most surgeons rated a VR hip arthroscopy simulator as acceptably realistic in every respect assessed except the feel of soft tissue](../claims/vr-hip-arthroscopy-simulator-face-validity-realism.md) [+W]
 - [VR simulation training improves orthopaedic trainees' technical proficiency and shortens operative times](../claims/vr-simulation-improves-ortho-technical-proficiency.md) [+W]
 - [Users rate VR neurosurgical simulators favourably for visual realism but often low for haptic realism, with only 12% in one study agreeing the haptics matched real surgery](../claims/vr-neurosurgical-simulators-low-haptic-fidelity.md) [~W]
 - [Residents trained with virtual reality perform surgery substantially faster and are less likely to cause injury than residents with conventional training, as shown in a randomized blinded study of the MIST-VR laparoscopic simulator](../claims/vr-trained-residents-faster-fewer-injuries-mist-vr.md) [+W]

@@ -9,7 +9,7 @@ generated:
   at: 2026-10-10
 evidence_strength: moderate
 newest_evidence: 2019
-source_checked: 2026-11-05
+source_checked: 2026-12-24
 sources:
   - id: lotan-2019
     resource: "https://learningpolicyinstitute.org/product/instructional-leadership-corps-teachers-leading"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · qualitative `r?` · `q1`
-> **Currency** · newest study 2019 · checked against its sources 2026-11-05 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2019 · checked against its sources 2026-12-24 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q1 i?` Lasting changes in pedagogy are more likely when teachers have opportunities to try out new strategies, receive feedback, address implementation challenges, and iteratively improve over multiple workshops with advisors and coaches at hand. [→ Lotan 2019](#lotan-2019)

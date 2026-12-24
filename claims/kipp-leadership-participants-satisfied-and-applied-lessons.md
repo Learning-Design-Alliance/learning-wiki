@@ -9,7 +9,7 @@ generated:
   at: 2026-10-08
 evidence_strength: moderate
 newest_evidence: 2022
-source_checked: 2026-10-08
+source_checked: 2026-12-24
 sources:
   - id: elias-walsh-2022
     resource: "https://www.mathematica.org/publications/findings-from-an-evaluation-of-kipp-school-leadership-programs"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · associational `r1` · `q2`
-> **Currency** · newest study 2022 · checked against its sources 2026-10-08 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2022 · checked against its sources 2026-12-24 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Based on survey responses, former program participants expressed satisfaction with the programs and generally reported applying the lessons in their own settings. [→ Elias Walsh 2022](#elias-walsh-2022)
@@ -38,9 +38,9 @@ Elias Walsh, Alicia Demers, Jeffrey Terziev, Erin Boyle, Elisa Steele, Ijun Lai.
 
 `q2 · i?` · `associational · r1`
 
-Descriptive analysis of surveys designed and administered by the evaluators to former program participants. Respondents "expressed satisfaction with the programs" and reported applying program lessons in their own settings; no effect sizes are reported.
+Descriptive analysis of surveys designed and administered by the evaluators to former program participants. Respondents "expressed satisfaction with the programs" and reported applying program lessons in their own settings; no effect sizes are reported for these survey findings.
 
-> "Based on their survey responses, former KIPP school leadership program participants expressed satisfaction with the programs and generally reported that they were able to apply the lessons of the programs in their own settings."
+> "Based on the surveys of KIPP program participants, Successor Prep and KLDF participants expressed satisfaction with the programs and generally reported that they were able to apply the lessons of the program in their own settings."
 
 ## Discussion
 

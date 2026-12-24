@@ -15,7 +15,7 @@ grain_size: lesson
 # Programmed Instruction
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 28 claims (7 for, 18 mixed, 3 against) · 36 studies (18 causal, 9 quant-synthesis, 4 associational, 2 review, 2 theoretical, 1 qualitative), `q1`–`q4` · 12 of 36 report an effect size · 18 claims rest on one study
+> **Evidence** · 28 claims (7 for, 18 mixed, 3 against) · 36 studies (18 causal, 9 quant-synthesis, 4 associational, 2 review, 2 theoretical, 1 qualitative), `q1`–`q4` · 13 of 36 report an effect size · 18 claims rest on one study
 
 ## Description and scope
 

@@ -9,6 +9,7 @@ generated:
   at: 2026-10-09
 evidence_strength: moderate
 newest_evidence: 2022
+recheck_by: 2025
 sources:
   - id: qinjin-jia-2022
     resource: "https://jedm.educationaldatamining.org/index.php/JEDM/article/view/612"
@@ -32,7 +33,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · design `r2` · `q2`
-> **Currency** · newest study 2022 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2022 · not yet checked against its sources · not reviewed by a person · **overdue for a recheck since 2025**: tool and model accuracy changes quickly
 
 ## Subclaims
 `q2 i?` On 50 test reports, 96% of generated feedback named at least one problem, against 90% of instructor feedback, and positive tone was similar (95 against 93 out of 100). Instructor feedback scored higher on readability (100 against 94), on giving at least one valid suggestion (82 against 66) and on factual accuracy (100 against 84.8). No significance tests of these gaps are reported. [→ Qinjin Jia 2022](#qinjin-jia-2022)

@@ -18,7 +18,7 @@ sources:
 # Professional development should guide teachers on integrating digital content and tools, not just offer technical know-how
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 22 claims (18 for, 4 mixed) · 25 studies (5 quant-synthesis, 5 associational, 5 qualitative, 4 review, 3 causal, 2 theoretical, 1 design), `q1`–`q3` · 3 of 25 report an effect size · 19 claims rest on one study
+> **Evidence** · 22 claims (18 for, 4 mixed) · 25 studies (5 quant-synthesis, 5 associational, 5 qualitative, 4 review, 3 causal, 2 theoretical, 1 design), `q1`–`q3` · 5 of 25 report an effect size · 19 claims rest on one study
 
 ## Conditional relationship
 

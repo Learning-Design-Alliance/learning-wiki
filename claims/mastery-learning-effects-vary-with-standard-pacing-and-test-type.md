@@ -52,7 +52,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 4 studies · 2 causal `r2`, 2 quant-synthesis `r2` · `q3`–`q4`
-> **Currency** · newest study 1990 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 1990 · 2 of 4 entries checked against their sources (automated) · not reviewed by a person
 
 Which features of a mastery learning program, and of the evaluation, go with larger achievement effects.
 
@@ -112,13 +112,13 @@ In a 15-unit mastery course in child development, 148 undergraduates were random
 
 | Study | Design | Effect as recorded | Bears on this claim through |
 |---|---|---|---|
-| [Kulik et al. 1990](https://doi.org/10.3102/00346543060002265) | q4 · quant-synthesis · r? | i? | this claim; [Self-paced mastery programs (PSI) reduce college course completion, though not by enough t](self-paced-mastery-programs-reduce-college-course-completion.md) (supports) |
+| [Kulik et al. 1990](https://doi.org/10.3102/00346543060002265) | q4 · quant-synthesis · r? | i? | this claim; [Self-paced mastery programs (PSI) tend to have lower college course completion than conven](self-paced-mastery-programs-reduce-college-course-completion.md) (supports) |
 | [Slavin 1987](https://doi.org/10.3102/00346543057002175) | q3 · quant-synthesis · r2 | i? | this claim |
 | Contreras 1975 | q3 · causal · r2 | i? | this claim |
 | Surber et al. 1976 | q3 · causal · r2 | i? | this claim |
-| Schaumburg 1973 | q2 · causal · r1 | i? | [Self-paced mastery programs (PSI) reduce college course completion, though not by enough t](self-paced-mastery-programs-reduce-college-course-completion.md) (supports) |
-| Abadir et al. 1993 | q2 · causal · r1 | i? | [Self-paced mastery programs (PSI) reduce college course completion, though not by enough t](self-paced-mastery-programs-reduce-college-course-completion.md) (supports) |
-| [Fleming et al. 2018](https://doi.org/10.24059/olj.v22i3.1317) | q4 · causal · r3 | i? | [Self-paced mastery programs (PSI) reduce college course completion, though not by enough t](self-paced-mastery-programs-reduce-college-course-completion.md) (supports) |
+| Schaumburg 1973 | q2 · causal · r1 | i? | [Self-paced mastery programs (PSI) tend to have lower college course completion than conven](self-paced-mastery-programs-reduce-college-course-completion.md) (supports) |
+| Abadir et al. 1993 | q2 · causal · r1 | i? | [Self-paced mastery programs (PSI) tend to have lower college course completion than conven](self-paced-mastery-programs-reduce-college-course-completion.md) (supports) |
+| [Fleming et al. 2018](https://doi.org/10.24059/olj.v22i3.1317) | q4 · causal · r3 | i? | [Self-paced mastery programs (PSI) tend to have lower college course completion than conven](self-paced-mastery-programs-reduce-college-course-completion.md) (supports) |
 | [Hasler et al. 2007](https://doi.org/10.1002/acp.1345) | q3 · causal · r? | i? | [Letting learners pace instruction helped on complex material in one experiment, while lear](learner-paced-beats-system-paced-complex-material.md) (qualifies) |
 | [Karich et al. 2014](https://doi.org/10.3102/0034654314526064) | q3 · quant-synthesis · r? | i0 · negligible overall effect, g=0.05 | [Letting learners pace instruction helped on complex material in one experiment, while lear](learner-paced-beats-system-paced-complex-material.md) (qualifies) |
 | Guskey 1985 | q2 / q3 · quant-synthesis · r2 | i2; i3 · average effect size −.85 (lower attrition) | [In one synthesis of group-based mastery learning, five observational studies found more ti](mastery-improves-engagement-attrition.md) (supports) |
@@ -137,6 +137,6 @@ The pattern for test type is supported by a second review, though it shares some
 - [Mastery learning improves achievement on average, with larger effects on tests made for the course than on standardized tests](mastery-learning-improves-outcomes.md) — the same synthesis, overall effect
 - [Group-based mastery learning improves retention of learned material, with an average effect size of .62 across four studies](mastery-improves-retention.md) — related
 - [ITS evaluation results depend strongly on test type: effects are large on locally developed tests (ES = 0.73) and small on standardized tests (ES = 0.13)](test-type-moderates-its-effects.md) — related
-- [Self-paced mastery programs (PSI) reduce college course completion, though not by enough to explain their examination advantage](self-paced-mastery-programs-reduce-college-course-completion.md) — related
+- [Self-paced mastery programs (PSI) tend to have lower college course completion than conventional classes, a gap that did not explain their examination advantage in a meta-analysis](self-paced-mastery-programs-reduce-college-course-completion.md) — related
 - [Letting learners pace instruction helped on complex material in one experiment, while learner control in general showed almost no effect across 18 studies](learner-paced-beats-system-paced-complex-material.md) — related
 - [Active learning benefits college humanities and social science students, with larger effects in smaller classes (≤20 students) and upper-level courses](active-learning-humanities-kozamitis-moderators.md) — related

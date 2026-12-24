@@ -45,6 +45,6 @@ Mayer summarizes the literature on the modality principle, noting the effect "te
 
 
 ## Related Claims
-- [Presentation pacing moderates the modality effect: large under system-paced conditions and not significant under self-paced conditions, where it may disappear or reverse](modality-effect-moderated-by-pacing.md) — possibly the same claim (merge candidate)
+- [Pacing moderated the modality effect in one meta-analysis, large when the system set the pace and not significant when learners did, but a later learner-paced study still found better retention with narration](modality-effect-moderated-by-pacing.md) — possibly the same claim (merge candidate)
 - [Letting learners pace instruction helped on complex material in one experiment, while learner control in general showed almost no effect across 18 studies](learner-paced-beats-system-paced-complex-material.md) — related
-- [The spoken–written advantage over spoken-only presentation appears for system-paced but not learner-paced materials](system-paced-moderates-verbal-redundancy.md) — related
+- [In one meta-analysis, the spoken–written advantage over spoken-only presentation was reliable for system-paced but not learner-paced materials, while single studies are mixed](system-paced-moderates-verbal-redundancy.md) — related

@@ -88,8 +88,8 @@ The review attributes this within-study pattern to Koedinger et al. (1997), who 
 | Study | Design | Effect as recorded | Bears on this claim through |
 |---|---|---|---|
 | [Kulik 2016](https://doi.org/10.3102/0034654315581420) | q2 / q4 · quant-synthesis · r3 | i? | this claim |
-| Sarah Herrera 2021 | q3 · quant-synthesis · r2 | i2; i?; i1 | [Language interventions showed larger effects on researcher-developed than on standardized measures, and early writing interventions a significant effect only on researcher-developed ones, while phonological awareness, print knowledge and decoding effects were comparable](researcher-developed-measures-larger-language-effects.md) (qualifies) |
-| [Dawit T. Tiruneh 2014](https://doi.org/10.5539/hes.v4n1p1) | q2 · review · r3 | i? | [Studies of critical thinking instruction reported significant gains more often when they used researcher-made tests than when they used standardized tests](ct-measure-type-influences-effectiveness-evaluation.md) (supports) |
+| Sarah Herrera 2021 | q3 · quant-synthesis · r2 | i2; i?; i1 | [Language interventions showed larger effects on researcher-developed than on standardized ](researcher-developed-measures-larger-language-effects.md) (qualifies) |
+| [Dawit T. Tiruneh 2014](https://doi.org/10.5539/hes.v4n1p1) | q2 · review · r3 | i? | [Studies of critical thinking instruction reported significant gains more often when they u](ct-measure-type-influences-effectiveness-evaluation.md) (supports) |
 | What Works Clearinghouse 2006 | q2 · review · r? | i? | [Training effects were larger on outcome measures aligned with the trained skill (blending,](alignment-trained-skill-larger-effects-phonological-awareness.md) (supports) |
 | [Victoria F. Sisk 2018](https://doi.org/10.1177/0956797617739704) | q3 · quant-synthesis · r3 | i? | [Type of achievement measure moderates the correlation only when laboratory measures are ex](achievement-measure-moderator-lab-exclusion.md) (supports) |
 <!-- synthesis:end -->

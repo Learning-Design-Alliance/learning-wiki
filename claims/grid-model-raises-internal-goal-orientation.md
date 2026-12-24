@@ -9,6 +9,7 @@ generated:
   at: 2026-11-01
 evidence_strength: moderate
 newest_evidence: 2018
+source_checked: 2026-12-24
 sources:
   - id: neşe-kutlu-abu-2018
     resource: "https://doi.org/10.13189/ujer.2018.060312"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2`
-> **Currency** · newest study 2018 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2018 · checked against its sources 2026-12-24 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Self-reported internal goal orientation after teaching differed significantly between groups, and the authors report both Grid Model classes ahead of their comparison classes; only the public-school Grid Model class rose significantly from its own pre-test. [→ Neşe Kutlu Abu 2018](#nese-kutlu-abu-2018)
@@ -37,7 +38,7 @@ Neşe Kutlu Abu, Murat Gökdere. (2018). The Effect of Differentiated Science Cu
 
 `q2 · i?` · `causal · r2`
 
-ANOVA on post-test scores from a self-report motivation questionnaire (MSLQ) for 74 4th graders in four intact classes, each in a different school, two experimental and two control (Table 6: F = 7,485, p = ,000). Groups did not differ significantly on this scale before teaching. The public-school experimental class rose from 5.29 to 6.32 (p = .008); the private-school one rose from 5.66 to 6.16, which was not significant (p = .098). The posthoc test showed "a significant difference between experimental group I and control group I, and between experimental group II and control group II", although Table 6 lists the second contrast as experimental II against control I.
+ANOVA on post-test scores from a self-report motivation questionnaire (MSLQ) for 74 4th graders in four intact classes, each in a different school, two experimental and two control (Table 6: F = 7,485, p = ,000). Before teaching, no reliable difference between groups was detected on internal goal orientation (p = .450), though they did differ on test anxiety (p = .021). The public-school experimental class rose from 5.29 to 6.32 (p = .008); the private-school one rose from 5.66 to 6.16, which was not significant (p = .098). The article's text says the posthoc test found "a significant difference between experimental group I and control group I, and between experimental group II and control group II", although Table 6 lists the second contrast as experimental II against control I.
 
 > "there is a significant difference between experimental group I and control group I, and between experimental group II and control group II in terms of internal goal orientation post test scores."
 

@@ -9,6 +9,7 @@ generated:
   at: 2026-12-24
 evidence_strength: moderate
 newest_evidence: 2011
+source_checked: 2026-12-24
 sources:
   - id: alfieri-2011
     resource: "https://doi.org/10.1037/a0021017"
@@ -33,7 +34,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 2 studies · 1 quant-synthesis `r2`, 1 review `r2` · `q2`–`q3` · `i3` large · n=experiments from 1908 to the early 1970s, seven of them in language or geography
-> **Currency** · newest study 2011 · 1 of 2 entries checked against their sources (automated) · not reviewed by a person
+> **Currency** · newest study 2011 · checked against its sources 2026-12-24 (automated, 2 of 2 entries) · not reviewed by a person
 
 ## Subclaims
 `q3 i3` Domain moderated the unassisted-discovery deficit, Q(5) = 91.75, p < .001; the verbal/social skills effect (d = -0.95) exceeded those in math, computer skills, science, problem solving, and physical/motor skills. [→ Alfieri 2011](#alfieri-2011)

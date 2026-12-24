@@ -52,7 +52,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 4 studies · 2 causal `r2`, 2 quant-synthesis `r2`–`r3` · `q3`–`q4` · `i1`–`i3`
-> **Currency** · newest study 2024 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2024 · 3 of 4 entries checked against their sources (automated) · not reviewed by a person
 
 ## Subclaims
 
@@ -60,7 +60,7 @@ sources:
 
 `q2 i2` The review reports, citing D'Angelo et al. (2014), that supplementing a simulation with learner guidance had a modest effect on learning outcomes (d = 0.49) and inquiry skills (d = 0.41), independent of guidance type. [→ Lazonder 2016](#lazonder-2016)
 `q4 i2` Computer-based scaffolding for ill-structured STEM problems improved cognitive outcomes compared with teaching without it, g = 0.46, across 144 studies. [→ Belland et al. 2016](#belland-et-al-2016)
-`q3 i3` In guided-inquiry biochemistry lessons, adding stepwise, fading support improved near-transfer problem solving (d = 1.08) but not basic knowledge. [→ Halmo et al. 2020](#halmo-et-al-2020)
+`q3 i3` In guided-inquiry biochemistry lessons, students given stepwise, fading support did better on near-transfer problems than students given guidance without it (d = 1.08), with no reliable difference in basic knowledge; the two lessons ran in different semesters, so students were not randomised between them. [→ Halmo et al. 2020](#halmo-et-al-2020)
 `q3 i1` In simulation-based inquiry, prompts for inquiry steps improved rule learning (partial eta squared = 0.07), while guidance to self-explain with principles did not. [→ Fukuda et al. 2024](#fukuda-et-al-2024)
 
 ## Evidence
@@ -103,7 +103,7 @@ Halmo, S. M., Sensibaugh, C. A., Reinhart, P., Stogniy, O., Fiorella, L., & Lemo
 
 `q3 · randomised experiment (conditions spread over two semesters)` · `i3 · large effect on near transfer, d = 1.08; no difference in basic knowledge` · `n=189 undergraduates (42 unscaffolded, 28 scaffolded guided inquiry)` · `causal · r2`
 
-Undergraduates (189 in all) were randomly assigned within a semester to one of four 35- to 45-minute biochemistry lessons. Two were guided inquiry: in one, instructors only answered questions while students worked on four problems (n = 42); in the other the same problems were also broken into steps with support that faded (n = 28). Tested straight after, the scaffolded group did better on problems like those practised (d = 1.08, p = 0.008), but the four groups did not differ in basic knowledge, F(3, 183) = 0.48, p = 0.69. The two inquiry versions ran in different semesters, so students were not randomised between them.
+Undergraduates (189 in all) took one of four 35- to 45-minute biochemistry lessons, randomly assigned among the three offered in spring 2018 or the two offered in spring 2019. Two were guided inquiry: in one, the instructor and learning assistants answered questions and gave prompts, or explanations where prior knowledge was missing, while students worked on four problems (n = 42); in the other the same problems were also broken into steps with support that faded (n = 28). Tested straight after, the scaffolded group did better on problems like those practised (d = 1.08, p = 0.008), but the four groups did not differ in basic knowledge, F(3, 183) = 0.48, p = 0.69. The two inquiry versions ran in different semesters, with different instructors and with two learning assistants against four, so students were not randomised between them and the support materials were not the only difference.
 
 > "Post hoc comparisons using the least-squares means Tukey adjusted test indicate that the mean near-transfer problem-solving performance for the unscaffolded guidance condition was significantly lower than the worked examples plus practice condition (d = 0.72), the productive failure condition (d = 0.65), and the scaffolded guidance condition (d = 1.08; Table 3)"
 
@@ -120,7 +120,7 @@ Eighty university students outside science explored electric circuits in a simul
 ## Studies bearing on this claim
 
 <!-- synthesis:start -->
-*How much guidance should learners get while they explore a simulation, and does the answer change with what they already know?* This table gathers the studies behind this claim and the 5 narrower claims that bear on it: **20 distinct studies** (6 quant-synthesis, 6 causal, 5 review, 2 qualitative, 1 theoretical), `q1`–`q4`, 7 of 20 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+*How much guidance should learners get while they explore a simulation, and does the answer change with what they already know?* This table gathers the studies behind this claim and the 5 narrower claims that bear on it: **21 distinct studies** (6 quant-synthesis, 6 causal, 6 review, 2 qualitative, 1 theoretical), `q1`–`q4`, 7 of 21 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
 
 | Study | Design | Effect as recorded | Bears on this claim through |
 |---|---|---|---|
@@ -142,6 +142,7 @@ Eighty university students outside science explored electric circuits in a simul
 | [Sweller 2019](https://doi.org/10.1007/s10648-019-09465-5) | q2 · review · r2 | i? | [Instructional guidance that helps novices can become redundant or counterproductive as exp](expertise-reversal-effect.md) (qualifies) |
 | [Tetzlaff et al. 2025](https://doi.org/10.1016/j.learninstruc.2025.102142) | q4 · quant-synthesis · r3 | i3 · large interaction effect, d = 0.971 | [Instructional guidance that helps novices can become redundant or counterproductive as exp](expertise-reversal-effect.md) (qualifies) |
 | [Bichler et al. 2022](https://doi.org/10.1007/s11251-022-09579-4) | q3 · causal · r2 | i? | [Instructional guidance that helps novices can become redundant or counterproductive as exp](expertise-reversal-effect.md) (qualifies) |
+| [Sweller 2010](https://doi.org/10.1007/s10648-010-9128-5) | q2 · review · r2 | i? | [Instructional guidance that helps novices can become redundant or counterproductive as exp](expertise-reversal-effect.md) (qualifies) |
 | [Podolefsky 2013](https://doi.org/10.48550/arxiv.1306.6544) | q2 · qualitative · r2 | i? | [A student began interacting with the sim within 10 seconds and verbalized sense-making wit](implicit-scaffolding-supports-immediate-exploration.md) (qualifies) |
 | Tao 1997 | q2 · qualitative · r2 | i? | [In a case study of seven dyads in one class, collaborative learning with simulation progra](cscl-simulation-conceptual-change-cognitive-engagement.md) (qualifies) |
 <!-- synthesis:end -->

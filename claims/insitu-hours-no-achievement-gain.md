@@ -9,6 +9,7 @@ generated:
   at: 2026-11-02
 evidence_strength: moderate
 newest_evidence: 2019
+source_checked: 2026-12-24
 sources:
   - id: lancaster-2019
     resource: "https://doi.org/10.14221/ajte.2018v44n2.4"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
-> **Currency** · newest study 2019 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2019 · checked against its sources 2026-12-24 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` The applied experience condition, which included 11 additional in-situ hours, recorded lower posttest and quiz achievement than the embedded design condition. [→ Lancaster 2019](#lancaster-2019)
@@ -37,7 +38,7 @@ Lancaster, J., & Bain, A. (2019). Designing University Courses to Improve Pre-Se
 
 `q2 · i?` · `causal · r1`
 
-Comparison of the two conditions in the quasi-experiment: the applied experience cohort received the same 39 contact hours plus 11 hours of weekly one-to-one work with students identified as having learning difficulties, yet scored lower on the posttest and quizzes. Its tutorials followed a more traditional format, so the two courses differed in more than the added hours.
+Comparison of the two conditions in the quasi-experiment: the applied experience cohort received the same 39 contact hours plus 11 in-situ hours, working for an hour a week and mostly one-to-one with students identified as having learning difficulties, yet scored lower on the posttest and quizzes. Its tutorials followed a more traditional format, so the two courses differed in more than the added hours.
 
 > "The additional eleven hours of in-situ applied experience did not result in increased achievement levels over those recorded in the embedded design condition."
 

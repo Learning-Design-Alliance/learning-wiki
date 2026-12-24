@@ -42,7 +42,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 3 studies · 2 causal `r2`, 1 quant-synthesis `r3` · `q3` · `i1`–`i2`
-> **Currency** · newest study 2018 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2018 · 2 of 3 entries checked against their sources (automated) · not reviewed by a person
 
 ## Subclaims
 `q3 i2` The retention-only outcome showed a significantly larger effect (g = 0.53) than the transfer-only outcome (g = 0.01) and the mixed retention-and-transfer outcome (g = 0.11). [→ Adesope 2012](#adesope-2012)

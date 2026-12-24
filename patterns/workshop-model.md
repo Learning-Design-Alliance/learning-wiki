@@ -16,7 +16,7 @@ grain_size: lesson, unit
 # Workshop Model
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 18 claims (12 for, 6 mixed) · 43 studies (13 causal, 13 quant-synthesis, 9 review, 3 theoretical, 2 qualitative, 2 design, 1 associational), `q1`–`q4` · 14 of 43 report an effect size · 8 claims rest on one study
+> **Evidence** · 19 claims (13 for, 6 mixed) · 44 studies (14 causal, 13 quant-synthesis, 9 review, 3 theoretical, 2 qualitative, 2 design, 1 associational), `q1`–`q4` · 14 of 44 report an effect size · 9 claims rest on one study
 
 ## Description and scope
 
@@ -130,6 +130,7 @@ Claims this page cited before the 2026-10-15 rewrite that are not used as core e
 - [Students trust and respect teachers who support them as learners through clear lessons, monitoring, feedback, and individualized support, not teachers who act as buddies](../claims/students-want-teachers-supporting-as-learners.md) [+W] — one research brief's summary of student surveys and interviews in Chicago schools; associational. It bears on how learners read conferring and clear mini-lessons (as care), not on what they learn from them.
 - [Overall basic writing skills test scores rose significantly from pre-test to post-test after a writing workshop-based program, in one uncontrolled pre-post study of prospective English teachers](../claims/writing-workshop-improves-basic-writing-skills-prospective-teachers.md) [+W] — attached 2026-11-03 from Ashraf Atta M. S. Salem (2013), which proposed "Introduce the writing workshop approach in faculties of education for teaching writing"; tests this page's relationship.
 - [Presenters of a network-science workshop for teenagers found one presenter for each half of a 38- or 50-student visit manageable, but judged that more staff would have worked better](../claims/more-presenters-per-group-better.md) [~W] — attached 2026-11-17 from Angel Sánchez et al. (2014), which proposed "Talk-plus-interactive-workshop format for outreach to teenagers".
+- [Writers' workshop instruction was followed by statistically significant pre-to-post improvement in all five L2 English writing components and total scores among upper-primary students](../claims/writers-workshop-improves-l2-writing-components.md) [+W] — attached 2026-12-24 from Anies Al-Hroub et al. (2019), which proposed "Writers' workshop session structure: mini-lesson, extended independent/group writing, conferring, and author's chair sharing".
 
 ## Illustrative design instance and observation record
 
@@ -176,6 +177,7 @@ This pattern is scoped to building skill in a practice learners can carry out at
 - [Workshop session structure: local data, small-group testing, collective discussion](../designs/local-data-small-group-collective-discussion-sessions.md)
 - [Writing workshop as a student-centered, process-based approach to teaching writing](../designs/writing-workshop-approach-framework.md)
 - [Synectics-based one-day experiential workshop for team creative skills](../designs/synectics-experiential-workshop-pattern.md)
+- [Writers' workshop model of process-oriented writing instruction](../designs/writers-workshop-model-theory.md)
 
 ## Key Sources
 - Atwell, N. (1998). *In the middle: New understandings about writing, reading, and learning* (2nd ed.). Boynton/Cook.

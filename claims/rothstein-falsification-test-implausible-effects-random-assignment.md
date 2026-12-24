@@ -54,3 +54,4 @@ The authors' summary of their re-analysis of the Rothstein falsification test, r
 - [The Rothstein falsification test can reject value-added models even when estimated teacher effects are unbiased](rothstein-test-rejects-vams-without-bias.md) — a broader claim this one bears on
 - [Bias from non-random classroom assignments is large relative to estimated teacher effects in VAM1 and somewhat smaller in VAM2](vam-bias-nonrandom-assignment-magnitude.md) — related
 - [Falsification tests based on future teachers' inability to influence past achievement can be used to evaluate value-added model specifications](falsification-tests-future-teachers-vam.md) — related
+- [Under selection on observables, VAMs with full test score history controls are nearly unbiased while simpler models are substantially biased](vam-bias-selection-on-observables.md) — related

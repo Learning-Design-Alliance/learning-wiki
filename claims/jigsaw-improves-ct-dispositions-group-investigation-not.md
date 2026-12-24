@@ -9,6 +9,7 @@ generated:
   at: 2026-12-11
 evidence_strength: moderate
 newest_evidence: 2023
+source_checked: 2026-12-24
 sources:
   - id: silva-2023
     resource: "https://doi.org/10.29333/iji.2023.16315a"
@@ -48,7 +49,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (4 entries) · causal `r1`–`r2` · `q2` · `i0`–`i3`
-> **Currency** · newest study 2023 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2023 · checked against its sources 2026-12-24 (automated, 4 of 4 entries) · not reviewed by a person
 > **Design limits** · Silva 2023: the intervention came bundled with another change; groups were assigned but students were analysed as independent · Silva 2023 (2): groups were assigned but students were analysed as independent · Silva 2023 (3): the intervention came bundled with another change; groups were assigned but students were analysed as independent · Silva 2023 (4): the intervention came bundled with another change; groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-23)
 
 ## Subclaims

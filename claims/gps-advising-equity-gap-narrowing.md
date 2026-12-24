@@ -50,3 +50,4 @@ The paper's review of the GPS Advising deployment, which tracks more than 40,000
 - [Gains in sophomore performance were unequal: about one in five Latino and Black young men were off-track at the end of sophomore year](sophomore-gains-unequal-by-race-gender.md) — related
 - [College completion among immediate enrollees in the CPS class of 2015 shows large race/ethnicity and gender gaps, with fewer than a third of Black and Latino young men completing a bachelor's degree](cps-college-completion-race-gender-gaps.md) — related
 - [The MAAPS algorithm-assisted advising program produced statistically significant gains in GPA, credit accumulation, and graduation rate at Georgia State University](maaps-advising-significant-gains-gpa-credits-graduation.md) — related
+- [MMA improved some outcomes for some student subgroups but neither narrowed nor widened gaps by race/ethnicity, Pell status or gender](mma-subgroup-gaps-unchanged.md) — related

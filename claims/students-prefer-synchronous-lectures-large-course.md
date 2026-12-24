@@ -94,3 +94,4 @@ Anonymous learning-management-system survey on preferred lecture format for spri
 - [Students who met via videoconference were more likely to prefer online meetings than students who met in person](mcf-online-meeters-prefer-online-meetings.md) — related
 - [About half of students preferred a combination of synchronous and asynchronous delivery for fully online courses](half-preferred-blended-synchronous-asynchronous-delivery.md) — reports the opposite
 - [Most participants reported, before the experiment, that they focus better attending classes in person than online](participants-prefer-inperson-focus-over-online.md) — related
+- [In one small study, videoconference teaching with interaction deliberately planned through an engagement model improved learning outcomes, while distant participants rate their ability to participate in discussions lower than those at presenting sites](planned-interaction-improves-videoconference-outcomes.md) — related

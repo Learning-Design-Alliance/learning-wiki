@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Repeating a diagram's frequency information in the lesson text made no statistically significant difference to posttest accuracy or difficulty ratings"
-description: "Repeating a diagram's frequency information in the lesson text made no statistically significant difference to posttest accuracy or difficulty ratings"
+title: "In one experiment with a posterior probability lesson, repeating a diagram's frequency information in the text made no statistically significant difference to posttest accuracy or difficulty ratings"
+description: "In one experiment with a posterior probability lesson, repeating a diagram's frequency information in the text made no statistically significant difference to posttest accuracy or difficulty ratings"
 id: redundant-text-no-effect-posterior-probability-lesson
 status: review
 generated:
@@ -9,6 +9,7 @@ generated:
   at: 2026-12-24
 evidence_strength: moderate
 newest_evidence: 2018
+source_checked: 2026-12-24
 sources:
   - id: clinton-2016
     resource: "https://doi.org/10.1080/00220973.2015.1048847"
@@ -47,15 +48,15 @@ sources:
     rigour: 2
 ---
 
-# Repeating a diagram's frequency information in the lesson text made no statistically significant difference to posttest accuracy or difficulty ratings
+# In one experiment with a posterior probability lesson, repeating a diagram's frequency information in the text made no statistically significant difference to posttest accuracy or difficulty ratings
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 4 studies · 4 causal `r2` · `q3`
-> **Currency** · newest study 2018 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2018 · checked against its sources 2026-12-24 (automated, 4 of 4 entries) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` Performance did not differ significantly (no main effect, p = .44; no interaction with questioning, p = .52) by whether the frequency information in the diagram was also presented redundantly in the text. [→ Clinton 2016](#clinton-2016)
-`q3 i?` Text that repeated a heart diagram made no reliable difference when placed beside it, but did worse inside it than beside it when time was limited. [→ Rop et al. 2018](#rop-et-al-2018)
+`q3 i?` Unnecessary text explaining what could be worked out from a heart diagram made no reliable difference when placed beside it; text inside the diagram did worse than text beside it in one of two experiments. [→ Rop et al. 2018](#rop-et-al-2018)
 `q3 i?` Online workers estimated a posterior probability more closely when the text beside the diagram left out the numbers. [→ Micallef et al. 2012](#micallef-et-al-2012)
 `q3 i?` A picture alone and the same picture with matching text did not differ reliably in how many people solved a posterior probability problem. [→ Ottley et al. 2016](#ottley-et-al-2016)
 
@@ -75,9 +76,9 @@ Mixed-effects model comparing diagram-with-redundant-text and diagram-without-re
 
 Rop, G., Schüler, A., Verkoeijen, P. P. J. L., Scheiter, K., & Van Gog, T. (2018). The effect of layout and pacing on learning from diagrams with unnecessary text. *Applied Cognitive Psychology, 32*(5), 610-621. [https://doi.org/10.1002/acp.3445](https://doi.org/10.1002/acp.3445)
 
-`q3 · two randomised experiments` · `i? · no effect size reported` · `n=225 online adults and 122 university students` · `causal · r2`
+`q3 · two randomised experiments` · `i? · no effect size reported for test scores` · `n=225 online adults and 122 university students` · `causal · r2`
 
-Learners studied a diagram of the heart and blood flow, either alone or with text that repeated what the diagram showed, and were tested straight after. In an online experiment (225 adults), scores did not differ significantly between the diagram alone and three versions with text, at the learner’s own pace (p = .926, .302 and .702 on the three tests) or with a time limit. In a timed laboratory experiment (122 students), text placed beside the diagram did not differ significantly from the diagram alone. Text placed inside the diagram led to lower scores than text beside it (p = .012 and p = .024). The topic was biology, not probability.
+Learners studied a diagram of the heart and blood flow, either alone or with unnecessary text describing processes that could also be inferred from the diagram, and were tested straight after. In an online experiment (225 adults), an overall test found no significant difference in scores among four layouts, the diagram alone and three versions with text, at the learner’s own pace (p = .926, .302 and .702 on the three tests) or with a time limit. In a timed laboratory experiment (122 students), text placed beside the diagram did not differ significantly from the diagram alone. Text placed inside the diagram led to lower scores than text beside it (p = .012 and p = .024). The topic was biology, not probability.
 
 > "Again, however, Kruskal–Wallis tests indicated no performance differences between layout conditions when the presentation was either self‐paced, χ 2 (3) = 1.42, p = .702, or system‐paced, χ 2 (3) = 2.27, p = .519."
 

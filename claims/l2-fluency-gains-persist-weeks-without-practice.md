@@ -9,6 +9,7 @@ generated:
   at: 2026-09-03
 evidence_strength: moderate
 newest_evidence: 2026
+source_checked: 2026-12-24
 sources:
   - id: zingaretti-et-al-2026
     resource: "https://doi.org/10.22599/jesla.152"
@@ -25,7 +26,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q1` · n=18
-> **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2026 · checked against its sources 2026-12-24 (automated, 1 of 1 entry) · not reviewed by a person
 
 A pilot study, and three weeks is not months — but the gain held almost exactly, which is a
 different result from decaying slowly.
@@ -113,3 +114,4 @@ Nothing here says where retention falls off.
 - [Both groups maintain proficiency at a retention session 7–14 days after training without refresher instruction](retention-maintained-seven-to-fourteen-days-endoscopy.md) — related
 - [Three months after an AI-literacy course, its students still scored above the comparison classes, and the share at the high level had slipped from 34.9% to 30.1%](delayed-post-test-86-percent-retention.md) — related
 - [A1 EFL adults' mean length of run in speech rose from 1.38 to 2.19 words over a course with spaced retrieval practice (eight learners, no control group)](srp-increased-mlr-a1-efl-adults.md) — related
+- [Fluency gains partially maintained at seven- and 14-day follow-up, with performance decreasing from intervention levels](fluency-gains-partially-maintained-follow-up.md) — related

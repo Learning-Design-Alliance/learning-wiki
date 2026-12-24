@@ -51,7 +51,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 4 studies · 3 causal `r2`, 1 quant-synthesis `r?` · `q2`–`q3` · `i1`–`i3`
-> **Currency** · newest study 2023 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2023 · 3 of 4 entries checked against their sources (automated) · not reviewed by a person
 
 Reciprocal teaching is a structured dialogue routine in which learners take turns leading discussions of a text using four strategies — predicting, questioning, clarifying, and summarizing — with the teacher modeling and gradually handing over responsibility.
 
@@ -59,7 +59,7 @@ Reciprocal teaching is a structured dialogue routine in which learners take turn
 
 `q3 i1` A review of sixteen quantitative studies finds reciprocal teaching improves reading comprehension, with a median effect size of .32 on standardized comprehension tests and .88 on experimenter-developed tests. [→ Rosenshine and Meister 1994](#rosenshine-and-meister-1994)
 `q2 i1` Reciprocal teaching in Grade 3 classes had a small positive effect on a standardised comprehension test three months later, larger for pupils with learning difficulties. [→ Juhkam et al. 2023](#juhkam-et-al-2023)
-`q2 i?` A 12-lesson reciprocal teaching unit improved strategy use but not standardised reading comprehension in German fourth grades. [→ Decristan et al. 2022](#decristan-et-al-2022)
+`q2 i?` German fourth graders given a 12-lesson reciprocal teaching unit gained more in strategy use than pupils with usual lessons, but no reliable difference in gains on a standardised reading comprehension test was detected. [→ Decristan et al. 2022](#decristan-et-al-2022)
 `q3 i3` Reciprocal teaching combined with teacher reflection and text revision had a large effect on a textbook-based comprehension test for learners of English. [→ Oo et al. 2021](#oo-et-al-2021)
 
 ## Evidence
@@ -86,7 +86,7 @@ In this Estonian quasi-experiment, 186 Grade 3 pupils had 18 reciprocal teaching
 
 Decristan, J., Bertram, V., Reitenbach, V., Schneider, K. M., Köhler, C., & Rauch, D. P. (2022). Linguistically responsive reciprocal teaching in primary school: effectiveness of an intervention study on students’ Reading competence. *Journal of Multilingual and Multicultural Development, 45*(10), 4102–4120. [https://doi.org/10.1080/01434632.2022.2141757](https://doi.org/10.1080/01434632.2022.2141757)
 
-`q2 · quasi-experiment with 37 classes` · `i? · no effect size reported` · `n=667 fourth graders` · `causal · r2`
+`q2 · quasi-experiment with 37 classes` · `i? · no effect size printed for the difference in gains` · `n=667 fourth graders` · `causal · r2`
 
 In this German study, 409 fourth graders in 22 classes had a 12-lesson unit of reciprocal teaching adapted for multilingual classes, and 258 pupils in 15 classes had their usual German lessons. The unit taught only two of the four strategies, questioning and summarising. Both groups improved on a standardised reading comprehension test, by 1.84 and 1.72 points, and the gains did not differ reliably (p = .367). The reciprocal teaching pupils did improve more in using the two strategies. Classes were assigned by federal state, not at random, and only four lessons were spent on small-group practice.
 
@@ -98,14 +98,14 @@ Oo, T. Z., Magyar, A., & Habók, A. (2021). Effectiveness of the reflection-base
 
 `q3 · randomised experiment with intact classes in five schools` · `i3 · large effect, d = 0.881, on a test based on the taught textbook` · `n=458 grade 9 students` · `causal · r2`
 
-In five upper secondary schools in Myanmar, intact grade 9 English classes were randomly assigned to reciprocal teaching (228 students) or traditional teaching (230 students) for 25 lessons over five weeks. The groups were equal before teaching. Afterwards the reciprocal teaching group scored higher on a comprehension test written from the grade 9 textbook (30.58 against 26.45 out of 45, d = 0.881). The same group also had texts revised after student questionnaires and lessons observed by colleagues, so the gain cannot be credited to reciprocal teaching alone.
+In five upper secondary schools in Myanmar, intact grade 9 English classes were randomly assigned to reciprocal teaching (228 students) or traditional teaching (230 students) for 25 lessons over five weeks. The groups were equal before teaching. Afterwards the reciprocal teaching group scored higher on a comprehension test written from the grade 9 textbook (30.58 against 26.45 out of 45, d = 0.881). The teachers of that group also revised the texts with added questions and exercises, used student questionnaires after each revision to reflect on their teaching, and had lessons observed by colleagues, so the gain cannot be credited to reciprocal teaching alone.
 
 > "The effect size (Cohen’s d = 0.881) is also high."
 
 ## Studies bearing on this claim
 
 <!-- synthesis:start -->
-*Does modelling strategies and handing the lead to learners improve reading comprehension, and on which measures?* This table gathers the studies behind this claim and the 4 narrower claims that bear on it: **10 distinct studies** (4 causal, 3 quant-synthesis, 3 review), `q2`–`q4`, 5 of 10 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+*Does modelling strategies and handing the lead to learners improve reading comprehension, and on which measures?* This table gathers the studies behind this claim and the 4 narrower claims that bear on it: **10 distinct studies** (4 causal, 3 quant-synthesis, 3 review), `q1`–`q4`, 5 of 10 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
 
 | Study | Design | Effect as recorded | Bears on this claim through |
 |---|---|---|---|
@@ -116,9 +116,9 @@ In five upper secondary schools in Myanmar, intact grade 9 English classes were 
 | Emmanuel Imiere 2019 | q2 · review · r1 | i? | [The review reports reciprocal teaching of reading, an approach exemplifying cognitive appr](reciprocal-teaching-raises-reading-comprehension-poor-readers.md) (supports) |
 | [Rosenshine et al 1996](https://doi.org/10.3102/00346543066002181) | q3 · quant-synthesis · r? | i1 · small–medium effect, median d=0.36 (standardized tests) | [Self-questioning improves comprehension](self-questioning-improves-comprehension.md) (supports) |
 | [Joseph et al. 2016](https://doi.org/10.1080/10573569.2014.891449) | q3 · review · r? | i? | [Self-questioning improves comprehension](self-questioning-improves-comprehension.md) (supports) |
-| Kamil 2008 | q2 · review · r2 | i? | [Multiple-strategy comprehension training appears to produce better comprehension than sing](multiple-strategy-training-better-comprehension-than-single-strategy.md) (supports) |
+| Kamil 2008 | q2 · review · r2 | i? | [A practice-guide panel concluded that teaching several comprehension strategies appears to](multiple-strategy-training-better-comprehension-than-single-strategy.md) (supports) |
 | [Murphy et al. 2009](https://doi.org/10.1037/a0015576) | q4 · quant-synthesis · r? | i? | [Some classroom discussion approaches improve text comprehension, but gains are not uniform](structured-discussion-methods-improve-comprehension.md) (qualifies) |
-| [Murphy et al. 2018](https://doi.org/10.3102/0002831218771303) | q2 · causal · r1 | i3 · large effect on basic comprehension, d=1.25; small-to-medium on high-level comprehension, d=0.35 | [Some classroom discussion approaches improve text comprehension, but gains are not uniform](structured-discussion-methods-improve-comprehension.md) (qualifies) |
+| [Murphy et al. 2018](https://doi.org/10.3102/0002831218771303) | q1 · causal · r1 | i3 · large effect on basic comprehension, d=1.25; small-to-medium on high-level comprehension, d=0.35 | [Some classroom discussion approaches improve text comprehension, but gains are not uniform](structured-discussion-methods-improve-comprehension.md) (qualifies) |
 <!-- synthesis:end -->
 
 ## Discussion

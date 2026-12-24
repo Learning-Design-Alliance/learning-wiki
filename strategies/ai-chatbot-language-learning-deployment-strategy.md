@@ -54,6 +54,7 @@ Based on its findings, the article supports integrating AI chatbots into the edu
 - [Deploy the chatbot as a support tool alongside human teaching, with teachers using conversation logs to diagnose student weaknesses](chatbot-as-support-tool-teacher-logs.md)
 - [Deploy an LLM-based chatbot trained on course materials to support course orientation and onboarding, particularly for ESL students](llm-chatbot-course-orientation-strategy.md)
 - [Recommendations for integrating chatbots into Ukrainian language teaching](chatbot-integration-recommendations-ukrainian.md)
+- [Integrate voice chatbots into English language teacher training programs, particularly in under-resourced and remote settings](integrate-voice-chatbots-efl-teacher-training.md)
 
 ## Examples
 -

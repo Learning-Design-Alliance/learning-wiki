@@ -49,3 +49,4 @@ Cross-sectional mixed-effects analysis of associations between CANTAB and word-r
 - [Visuospatial memory did not predict word reading achievement in any grade, providing a discriminative contrast with mathematics](visuospatial-memory-not-predict-word-reading.md) — reports the opposite
 - [In a cross-sectional model, attention problems relate to both non-verbal and verbal math performance only indirectly, through working memory (and, for MR, reading)](attention-problems-mediated-by-working-memory-math.md) — related
 - [Fine motor skill, gross motor skill and exercise capacity are each associated with better mathematics and reading comprehension performance](motor-skills-exercise-capacity-predict-academic-achievement.md) — related
+- [Attention, working memory, and reading comprehension skills each positively correlate with third graders' text comprehension](cognitive-correlates-third-grade-comprehension.md) — a narrower finding that bears on this claim

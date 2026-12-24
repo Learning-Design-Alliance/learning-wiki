@@ -38,7 +38,7 @@ The authors implemented numerous in-session activities to make pharmacology enga
 
 ## Claims
 
-- [After a move to an integrated, flipped, case-based curriculum, medical students answered a larger share of pharmacology exam items correctly than under the earlier lecture curriculum (0.84 vs 0.77), with item discrimination unchanged](../claims/integrated-curriculum-higher-item-difficulty.md) [+W]
+- [Pharmacology exam items written for an integrated, flipped, case-based medical curriculum were answered correctly by a larger share of students than the different items written for the earlier lecture curriculum (0.84 vs 0.77), with similar item discrimination](../claims/integrated-curriculum-higher-item-difficulty.md) [+W]
 
 ## Related Strategies
 

@@ -53,3 +53,4 @@ Spearman rank correlations among step II respondents (n=93) linking self-reporte
 - [Greater follow-through with planned study strategies correlates with larger quiz grade gains (R² = 0.17)](follow-through-correlates-with-grade-gains.md) — related
 - [A higher number of completed simulations correlated with better quiz performance, but the author explicitly warns this correlation does not establish causation](simulation-count-correlates-with-quiz-performance.md) — related
 - [General science knowledge and project-specific science knowledge are broadly positively correlated among volunteers](general-project-knowledge-correlation.md) — related
+- [Among treatment learners, a higher rate of attempting qCards was associated with higher scores on regular course assessments (Spearman's r = 0.42)](qcard-attempt-rate-correlates-with-assessment-scores.md) — related

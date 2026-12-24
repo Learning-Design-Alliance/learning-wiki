@@ -8,6 +8,7 @@ generated:
 id: pairing-contextual-encounters-with-explicit-instruction-produces-stronger-vocabulary-outcomes-than-either-alone
 evidence_strength: weak
 newest_evidence: 2021
+source_checked: 2026-12-24
 sources:
   - id: stahl-fairbanks-1986
     resource: "https://doi.org/10.3102/00346543056001072"
@@ -51,7 +52,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 4 studies · 3 causal `r2`, 1 quant-synthesis `r?` · `q2`–`q3` · `i3` large
-> **Currency** · newest study 2021 · 1 of 4 entries checked against their sources (automated) · not reviewed by a person
+> **Currency** · newest study 2021 · checked against its sources 2026-12-24 (automated, 4 of 4 entries) · not reviewed by a person
 
 Vocabulary learning is strongest when learners meet words in meaningful contexts (reading, listening, use) *and* receive deliberate instruction on word meanings — neither incidental exposure nor isolated instruction alone matches the combination.
 
@@ -78,7 +79,7 @@ Sok, S., & Han, Z. (2020). A study of L2 vocabulary acquisition under incidental
 
 `q3 · within-subject experiment` · `i? · no effect size reported` · `n=30 adult learners of English` · `causal · r2`
 
-Thirty adult learners of English in New York each learned 30 words, ten in each of three ways: studying a word list, meeting the words while reading a graded reader, or studying the list and then reading. Nine days after learning, on a test of word knowledge, the gain was 25.3% for list plus reading, 10.7% for the list alone and 11.3% for reading alone. The combination beat each single mode (p = 0.006 for both), but it also gave learners more time and more meetings with each word. There was no later test.
+Thirty adult learners of English in New York each met 30 target words, ten in each of three ways: studying a word list, meeting the words while reading a graded reader, or studying the list and then reading. Nine days after learning, on a test of word knowledge, the gain was 25.3% for list plus reading, 10.7% for the list alone and 11.3% for reading alone. The combination beat each single mode (p = 0.006 for both), but it also gave learners more time and more meetings with each word. There was no later test.
 
 > "In other words, the IT-IC condition led to significantly greater vocabulary gains than either the IT condition or the IC condition."
 
@@ -88,7 +89,7 @@ Le-Thi, D., Rodgers, M. P. H., & Pellicer-Sánchez, A. (2017). Teaching Formulai
 
 `q3 · classroom experiment, quasi-random assignment` · `i3 · large effects of adding explicit teaching to the coursebook, partial eta squared = .443 to .679` · `n=60 Vietnamese university students` · `causal · r2`
 
-In a six-week English course, 60 Vietnamese university students with low proficiency met 56 set phrases in their coursebook. Two groups also had 160 minutes of explicit teaching of the phrases, one with example sentences and one without. Both groups did much better than the coursebook-only group on recognition tests at the end and three weeks later (partial eta squared .443 to .679). Teaching with example sentences did no better than teaching without them. No group had explicit teaching alone, so the study cannot show that the combination beats teaching by itself.
+In a six-week English course, 60 Vietnamese university students with low proficiency met 69 set phrases in their coursebook. Two groups also had 160 minutes of explicit teaching of 56 of them, one with example sentences and one without. Both groups did much better than the coursebook-only group on recognition tests at the end and three weeks later (partial eta squared .443 to .679). Teaching with example sentences did no better than teaching without them. No group had explicit teaching alone, so the study cannot show that the combination beats teaching by itself.
 
 > "Importantly, there was no significant difference between the two experimental conditions, that is, sentence-context and no-context groups."
 
@@ -110,17 +111,17 @@ In a single-case experiment, four deaf or hard-of-hearing children in kindergart
 | Study | Design | Effect as recorded | Bears on this claim through |
 |---|---|---|---|
 | [Stahl Fairbanks 1986](https://doi.org/10.3102/00346543056001072) | q3 · quant-synthesis · r? | i? | this claim |
-| [Sok & Han 2020](https://doi.org/10.35869/vial.v0i17.1467) | q3 · causal · r2 | i? | this claim; [Combining intentional and incidental vocabulary learning produces greater gains and better](combined-intentional-incidental-greater-gains.md) (supports); [Intentional vocabulary learning yields higher, faster gains and better retention than inci](intentional-beats-incidental-vocabulary-gains.md) (qualifies) |
+| [Sok & Han 2020](https://doi.org/10.35869/vial.v0i17.1467) | q3 · causal · r2 | i? | this claim; [Combining intentional and incidental vocabulary learning produces greater gains and better](combined-intentional-incidental-greater-gains.md) (supports); [Intentional vocabulary learning can give higher early scores than incidental learning thro](intentional-beats-incidental-vocabulary-gains.md) (qualifies) |
 | [Le-Thi et al. 2017](https://doi.org/10.18806/tesl.v34i3.1276) | q3 · causal · r2 | i3 · large effects of adding explicit teaching to the coursebook, partial eta squared = .443 to .679 | this claim; [Combining intentional and incidental vocabulary learning produces greater gains and better](combined-intentional-incidental-greater-gains.md) (supports) |
 | [Antia et al. 2021](https://doi.org/10.1093/deafed/enab002) | q2 · causal · r2 | i? | this claim |
-| [Zou 2019](https://doi.org/10.5539/elt.v12n12p39) | q2 · review · r2 | i? | [Combining intentional and incidental vocabulary learning produces greater gains and better](combined-intentional-incidental-greater-gains.md) (supports); [Intentional vocabulary learning yields higher, faster gains and better retention than inci](intentional-beats-incidental-vocabulary-gains.md) (qualifies) |
-| [Snoder 2017](https://doi.org/10.18806/tesl.v34i3.1277) | q3 · causal · r2 | i2 · moderate effect at three weeks, 0.7 | [Combining intentional and incidental vocabulary learning produces greater gains and better](combined-intentional-incidental-greater-gains.md) (supports); [Intentional vocabulary learning yields higher, faster gains and better retention than inci](intentional-beats-incidental-vocabulary-gains.md) (qualifies) |
-| [Zandieh & Jafarigohar 2012](https://doi.org/10.5539/elt.v5n6p60) | q2 · causal · r2 | i? | [Intentional vocabulary learning yields higher, faster gains and better retention than inci](intentional-beats-incidental-vocabulary-gains.md) (qualifies) |
+| [Zou 2019](https://doi.org/10.5539/elt.v12n12p39) | q2 · review · r2 | i? | [Combining intentional and incidental vocabulary learning produces greater gains and better](combined-intentional-incidental-greater-gains.md) (supports); [Intentional vocabulary learning can give higher early scores than incidental learning thro](intentional-beats-incidental-vocabulary-gains.md) (qualifies) |
+| [Snoder 2017](https://doi.org/10.18806/tesl.v34i3.1277) | q3 · causal · r2 | i2 · moderate effect at three weeks, 0.7 | [Combining intentional and incidental vocabulary learning produces greater gains and better](combined-intentional-incidental-greater-gains.md) (supports); [Intentional vocabulary learning can give higher early scores than incidental learning thro](intentional-beats-incidental-vocabulary-gains.md) (qualifies) |
+| [Zandieh & Jafarigohar 2012](https://doi.org/10.5539/elt.v5n6p60) | q2 · causal · r2 | i? | [Intentional vocabulary learning can give higher early scores than incidental learning thro](intentional-beats-incidental-vocabulary-gains.md) (qualifies) |
 | [Swanborn & de Glopper 1999](https://doi.org/10.3102/00346543069003261) | q3 · quant-synthesis · r? | i? | [Incidental vocabulary exposure produces reliable learning, but learners pick up only a sma](incidental-vocabulary-exposure-limited.md) (supports) |
 | [Uchihara et al. 2019](https://doi.org/10.1111/lang.12343) | q3 · quant-synthesis · r? | i2 · medium effect, r=.34 | [Incidental vocabulary exposure produces reliable learning, but learners pick up only a sma](incidental-vocabulary-exposure-limited.md) (supports) |
 | [Webb et al. 2023](https://doi.org/10.1017/s0261444822000507) | q3 · quant-synthesis · r2 | i3 · large effect, g = 1.14 on first posttests | [Incidental vocabulary exposure produces reliable learning, but learners pick up only a sma](incidental-vocabulary-exposure-limited.md) (supports) |
 | Kamil 2008 | q2 · review · r2 | i? | [Incidental vocabulary exposure produces reliable learning, but learners pick up only a sma](incidental-vocabulary-exposure-limited.md) (supports) |
-| [Ponniah 2011](https://doi.org/10.26634/jelt.1.2.1452) | q2 · review · r1 | i? | [One narrative review argues that vocabulary picked up from comprehensible input is learned more efficiently and lasts better than words studied intentionally, although studies it cites found larger gains from intentional study](incidental-vocabulary-acquisition-more-powerful-than-intentional.md) (counts against); [Adult ESL students who read a short story gained in using its words in sentences, while students who studied dictionary meanings of the words did not gain significantly](incidental-reading-enables-productive-word-use.md) (qualifies) |
+| [Ponniah 2011](https://doi.org/10.26634/jelt.1.2.1452) | q2 · review · r1 | i? | [One narrative review argues that vocabulary picked up from comprehensible input is learned](incidental-vocabulary-acquisition-more-powerful-than-intentional.md) (counts against); [Adult ESL students who read a short story gained in using its words in sentences, while st](incidental-reading-enables-productive-word-use.md) (qualifies) |
 | [Tetiana Zubenko 2019](https://doi.org/10.20535/2410-8286.165717) | q2 · causal · r1 | i? | [Listening to vocabulary lessons while physically active improves End-of-Unit exam performa](lwpa-outperforms-traditional-vocabulary-learning.md) (supports) |
 <!-- synthesis:end -->
 
@@ -168,7 +169,7 @@ One small experiment with adults learning English compared context alone, explic
 - [Classroom experiments test whether instructional procedures that increase the salience and cognitive processing of targeted words in reading texts can support L2 vocabulary acquisition](vocabulary-enhancement-activities-support-reading-acquisition.md) — related
 - [Explicit instruction in individual English word meanings, rich in-depth vocabulary instruction, visuals, L1 use, and word-learning strategies improved MLs' English vocabulary](vocabulary-instruction-practices-improve-ml-english-vocabulary.md) — related
 - [Highly informative contexts produce higher retention of word meaning, with context affecting knowledge of meaning rather than form](informative-contexts-produce-higher-word-meaning-retention.md) — related
-- [Intentional vocabulary learning yields higher, faster gains and better retention than incidental learning through reading](intentional-beats-incidental-vocabulary-gains.md) — related
+- [Intentional vocabulary learning can give higher early scores than incidental learning through reading, but findings on whether the words are better retained are mixed](intentional-beats-incidental-vocabulary-gains.md) — related
 - [Adult ESL students who read a short story gained in using its words in sentences, while students who studied dictionary meanings of the words did not gain significantly](incidental-reading-enables-productive-word-use.md) — related
 - [One narrative review argues that vocabulary picked up from comprehensible input is learned more efficiently and lasts better than words studied intentionally, although studies it cites found larger gains from intentional study](incidental-vocabulary-acquisition-more-powerful-than-intentional.md) — related
 - [ESL students who replayed audio vocabulary lessons once a month scored higher on an end-of-experiment vocabulary test than students who rarely met the words again](svas-spaced-listening-outperforms-comparison-end-of-experiment.md) — related

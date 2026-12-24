@@ -63,3 +63,4 @@ Hierarchical regression analyses in the cross-sectional study of 187 Belgian, Ch
 - [The correlation is higher for fraction estimation than for whole-number estimation](fraction-estimation-correlates-more-strongly-than-whole-number.md) — related
 - [Absolute number line error was the best single number line measure of first graders' linear number line knowledge](absolute-number-line-error-best-measure.md) — related
 - [Number line estimation accuracy in first grade predicts later mathematics achievement growth, with benefits emerging in later grades](number-line-accuracy-predicts-later-math.md) — related
+- [Fifth graders estimate whole numbers more accurately and more linearly than fractions on symbolic number line tasks](whole-number-fraction-estimation-accuracy-gap.md) — related

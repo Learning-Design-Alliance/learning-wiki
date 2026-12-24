@@ -46,7 +46,7 @@ Pre/post survey items across the CCS iterations on student independence in probl
 
 ## Related Claims
 - [Invention Tasks Prepare Future Learning](invention-tasks-prepare-future-learning.md) — related
-- [The regulated 'think first, ChatGPT later' group outperformed both other groups in independent originality on the unassisted task despite no assisted-task advantage](regulated-ai-outperforms-independent-originality.md) — related
+- [In one experiment, a regulated 'think first, ChatGPT later' group outperformed both a human-only and a general-AI group in independent originality on the unassisted task, despite no assisted-task advantage over the human-only group](regulated-ai-outperforms-independent-originality.md) — related
 - [Basketball players solved average and percentage problems better when framed by basketball practices than as school math worksheets, using different strategies across contexts](basketball-players-better-on-basketball-framed-math-problems.md) — related
 - [Educational designs bridging school and professional communities were developed based on skill development rather than research processes, content, or results](ccs-professional-bridge-skill-development.md) — related
 - [Success in developing the canonical solution is not a necessary condition for learning from generation, but failure is not claimed to be indispensable either](canonical-success-not-necessary-for-learning.md) — related

@@ -9,6 +9,7 @@ generated:
   at: 2026-12-06
 evidence_strength: moderate
 newest_evidence: 2021
+source_checked: 2026-12-24
 sources:
   - id: vázquez-cano-2021
     resource: "https://doi.org/10.1186/s41239-021-00269-8"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q3`
-> **Currency** · newest study 2021 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2021 · checked against its sources 2026-12-24 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` After the intervention, the experimental group scored 3.66 points higher than the control group on the punctuation posttest; the article calls this significant, but its table gives t(101) = 1.960 and a 95% confidence interval of -0.04 to 7.37. There was no significant pretest difference between groups. [→ Vázquez-Cano 2021](#vazquez-cano-2021)

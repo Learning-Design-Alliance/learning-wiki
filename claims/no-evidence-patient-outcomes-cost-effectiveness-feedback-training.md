@@ -53,3 +53,4 @@ Systematic review of 9756 citations screened to 20 RCTs found no study addressin
 - [CPR feedback devices during training improve overall CPR quality immediately after training, with a larger effect in healthcare professionals](feedback-devices-improve-overall-cpr-quality-acquisition.md) — related
 - [No longitudinal studies or RCTs demonstrate that AI-acquired skills transfer to the operating room](no-longitudinal-evidence-ai-skill-transfer-or.md) — related
 - [Some accelerometer-based and AED-integrated audiovisual feedback devices improved certain CPR parameters but reduced compression depth](some-feedback-devices-reduce-compression-depth.md) — related
+- [Included CPR feedback-device trials show substantial risk of bias, with randomization process the primary concern, and the review warns effects may be overestimated](cpr-feedback-trials-risk-of-bias.md) — related

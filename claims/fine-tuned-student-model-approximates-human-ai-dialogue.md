@@ -50,3 +50,4 @@ Quantitative validation (Fig. 5) comparing conversational statistics across huma
 - [State-of-the-art conversational agents (Blender and GPT-3) replied adequately to students but were well behind human performance in helping the student (reported from a dialogue study)](conversational-agents-behind-human-helping-students.md) — related
 - [On the HoCMaze-18 reference task, fine-tuned GPT-3.5 shows no significant difference from human tutors in student attempt synthesis](gpt35-ft-ss-approaches-tutorss-hocmaze18.md) — related
 - [Fine-tuning an LLM on expert (task, solution) data significantly improves its student synthesis performance, including capturing the student's behavior](finetuning-improves-llm-ss-student-synthesis.md) — related
+- [Intermediate-level conversation and discourse type moderate pair programming success, and human-Copilot interaction shows a comparable communication time share](communication-moderates-pair-programming.md) — related

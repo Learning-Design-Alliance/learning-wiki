@@ -9,7 +9,7 @@ generated:
   at: 2026-10-07
 evidence_strength: moderate
 newest_evidence: 2010
-source_checked: 2026-10-08
+source_checked: 2026-12-24
 sources:
   - id: project-criss-creating-independence-through-student-owned-strategies-2010
     resource: "https://ies.ed.gov/ncee/wwc/InterventionReport/388"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3` · `i0` negligible
-> **Currency** · newest study 2010 · checked against its sources 2026-10-08 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2010 · checked against its sources 2026-12-24 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q3 i0` In a randomized controlled trial across ten low-income districts, Project CRISS® showed no statistically significant effects on the GRADE passage comprehension subtest or on ETS science or social studies comprehension assessments in grade 5. [→ Project CRISS® (CReating Independence through Student-owned Strategies) 2010](#project-criss-creating-independence-through-student-owned-strategies-2010)
@@ -49,7 +49,7 @@ Randomized controlled trial assigning 89 schools in ten geographically diverse l
 - [Project CRISS® produced statistically significant greater free-recall gains than regular instruction in grades 4 and 6 (Horsfall & Santa, 1994)](project-criss-significant-free-recall-gains-grades-4-6.md) — related
 - [Project CRISS, ReadAbout, and Read for Real showed no significant impacts on reading comprehension in the study's first year](three-curricula-no-significant-impacts-year-one.md) — related
 - [Strategic instruction in four learning strategies produced no significantly different reading comprehension gains than typical adult education instruction](learning-strategies-instruction-no-comprehension-gains-ae.md) — related
-- [Four supplemental reading comprehension curricula had no positive impact on fifth-grade students' test scores, with negative impacts in some cases](reading-comprehension-curricula-no-positive-impact-fifth-grade.md) — a broader claim this one bears on
+- [Four supplemental reading comprehension curricula produced no reliable gain in fifth-grade students' test scores, with negative impacts in some cases](reading-comprehension-curricula-no-positive-impact-fifth-grade.md) — a broader claim this one bears on
 - [After one school year of implementation (first cohort), the curricula produced no statistically significant positive impacts, and four statistically significant negative impacts were observed.](year-one-curricula-no-positive-impacts-four-negative.md) — a broader claim this one bears on
 - [Reading for Knowledge had a statistically significant negative impact on students' reading comprehension scores in the study's first year](reading-for-knowledge-negative-impact-year-one.md) — related
 - [Integrated instruction significantly improves content knowledge of taught science and social studies material (g = 0.89), but not on standardized knowledge measures](integrated-instruction-content-knowledge-g-089.md) — related

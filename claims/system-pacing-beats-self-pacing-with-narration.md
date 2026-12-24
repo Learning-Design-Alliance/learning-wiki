@@ -46,7 +46,7 @@ Randomized 2×2 experiment with 235 biology students learning about photosynthes
 
 ## Related Claims
 - [Cognitive load shows a triple interaction with visual cognitive style, pacing, and visualization, driven by the static pictures condition](cognitive-load-triple-interaction-visual-style.md) — related
-- [The spoken–written advantage over spoken-only presentation appears for system-paced but not learner-paced materials](system-paced-moderates-verbal-redundancy.md) — related
+- [In one meta-analysis, the spoken–written advantage over spoken-only presentation was reliable for system-paced but not learner-paced materials, while single studies are mixed](system-paced-moderates-verbal-redundancy.md) — related
 - [Presenting words as spoken narration rather than on-screen text alongside graphics improves learning](modality-effect-narration-over-text.md) — related
 - [Visual cognitive style, pacing, and visualization interact: highly developed visualizers learn poorer with self-paced static pictures than with system-paced static pictures](triple-interaction-visual-style-pacing-visualization.md) — related
 - [No significant effects of verbal cognitive style on learning outcome in the pacing and visualization experiment](verbal-cognitive-style-null-learning-outcome.md) — related

@@ -61,3 +61,4 @@ Exploratory moderation analyses reported in Results: for each hypothesis, mixed 
 - [Neither age (within 7-13) nor prior knowledge played a significant role in achieving high post-test outcomes](age-and-prior-knowledge-not-significant.md) — a narrower finding that bears on this claim
 - [Neither student role (Writer vs Helper) nor pre-test writing ability moderated the intervention effects](role-and-ability-do-not-moderate-writing-intervention.md) — related
 - [Writing quality and motivation showed no statistically significant gender- or race-related differences in pre-test-to-post-test changes in one group with no comparison group](no-gender-race-moderation-writing-outcomes.md) — related
+- [MMA improved some outcomes for some student subgroups but neither narrowed nor widened gaps by race/ethnicity, Pell status or gender](mma-subgroup-gaps-unchanged.md) — related

@@ -9,6 +9,7 @@ generated:
   at: 2026-09-26
 evidence_strength: moderate
 newest_evidence: 2020
+source_checked: 2026-12-24
 sources:
   - id: harkins-2020
     resource: "https://doi.org/10.3998/mjcsloa.3239521.0026.202"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · associational `r2` · `q2` · `i2` medium
-> **Currency** · newest study 2020 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2020 · checked against its sources 2026-12-24 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i2` Guidance, satisfaction, nurturance, reassurance of competence and power in the professor relationship correlated with civic action (r = .28 to .46); all of these except nurturance correlated with political awareness (r = .24 to .37), and guidance alone with diversity attitudes (r = .35), while conflict and antagonism negatively correlated with social justice and diversity attitudes. [→ Harkins 2020](#harkins-2020)

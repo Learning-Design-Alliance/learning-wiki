@@ -9,6 +9,7 @@ generated:
   at: 2026-09-25
 evidence_strength: moderate
 newest_evidence: 2008
+recheck_by: 2013
 sources:
   - id: c-a-ogilvie-2006
     resource: "https://doi.org/10.48550/arXiv.0809.1081"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · qualitative `r3` · `q1`
-> **Currency** · newest study 2008 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2008 · not yet checked against its sources · not reviewed by a person · **overdue for a recheck since 2013**: baselines and conditions change
 
 ## Subclaims
 `q1 i?` In the first week of a calculus-based physics course, over 50% of students' written reflections mention solving problems by searching for equations that have the same variables as the knowns and unknowns. [→ C. A. Ogilvie 2006](#c-a-ogilvie-2006)

@@ -54,3 +54,4 @@ Expert inspection study in which the researchers, as design experts, tested four
 - [Heuristic evaluation of PEMT by three usability experts identified 127 violations with a mean severity of 3 on a 0-4 scale](pemt-heuristic-evaluation-127-violations.md) — related
 - [Heuristic evaluation of the draft eTRIO modules identified 37 usability issues, each rated for severity](etrio-heuristic-evaluation-37-issues.md) — related
 - [Trained student evaluators rate a campus-developed German learning app as less usable than Duolingo and Babbel](campus-built-german-app-rated-less-usable-than-duolingo-and-babbel-by-trained-students.md) — related
+- [Onboarding failures were identified: Babbel defaulted to Spanish course content regardless of device locale (Severity 3), and ELSA Speak's introductory content presupposed substantial prior English knowledge (Severity 3)](onboarding-failures-babbel-spanish-default-elsa-beginner-mismatch.md) — related

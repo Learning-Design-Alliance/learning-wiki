@@ -9,6 +9,7 @@ generated:
   at: 2026-10-11
 evidence_strength: weak
 newest_evidence: 2026
+recheck_by: 2031
 sources:
   - id: amrita-ganguly-2026
     resource: "https://doi.org/10.48550/arXiv.2607.11692"
@@ -32,7 +33,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · qualitative `r2` · `q1`
-> **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person · recheck by 2031: baselines and conditions change
 
 ## Subclaims
 `q1 i?` Of 64 concept maps by undergraduates in one required technology ethics course, all showed declarative knowledge (what), 25 procedural knowledge (how), 17 conditional knowledge (when and why), and 9 all three. [→ Amrita Ganguly 2026](#amrita-ganguly-2026)

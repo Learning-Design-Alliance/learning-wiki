@@ -94,3 +94,4 @@ Between-group comparison of permanence-test means (experimental 74.74, control 6
 - [Video-prepared students showed no statistically significant performance decline one week later](instructional-video-skills-retained-one-week.md) — related
 - [Omani EFL learners given extra punctuation practice through a WhatsApp chatbot still scored higher than the control group on a delayed posttest](chatbot-punctuation-gains-retained-delayed-posttest.md) — related
 - [Intervention students showed significantly larger improvements in academic performance, learning engagement, and persistence than controls at post-intervention](secondary-academic-engagement-persistence-gains.md) — related
+- [In a within-group pre-test/post-test comparison, learner qCard performance was lower later in the course, when more course material had been introduced, with passing learners' correct response rate falling from 67% to 49% between Weeks 2 and 6](qcard-performance-declines-over-time.md) — related

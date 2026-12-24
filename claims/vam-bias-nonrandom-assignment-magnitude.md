@@ -46,11 +46,10 @@ Comparison of VAM1 and VAM2 with a saturated model conditioning on the complete 
 
 
 ## Related Claims
-- [Vam1 Future Teacher Assignment Predicts Past Gains](vam1-future-teacher-assignment-predicts-past-gains.md)
+- [Vam1 Future Teacher Assignment Predicts Past Gains](spurious-fifth-grade-teacher-effects-on-fourth-grade-gains.md)
 - [Vam2 Exclusion Restriction Violated North Carolina](vam2-exclusion-restriction-violated-north-carolina.md)
 - [Vam3 Strict Exogeneity Rejected North Carolina](vam3-strict-exogeneity-rejected-north-carolina.md)
 - [VAM1 residuals are strongly negatively serially correlated across grades, so the model gives unearned credit to teachers assigned students with low prior-year gains](vam1-residual-negative-serial-correlation.md) — related
 - [Detecting that students are tracked to teachers does not necessarily imply bias in teacher effectiveness estimates](tracking-detection-does-not-imply-vam-bias.md) — related
 - [The Rothstein falsification test generates large and implausible future teacher effects even when students are randomly assigned to classrooms](rothstein-falsification-test-implausible-effects-random-assignment.md) — related
-- [VAM specifications indicate large spurious \"effects\" of 5th grade teachers on 4th grade test score gains](spurious-fifth-grade-teacher-effects-on-fourth-grade-gains.md) — related
 - [In North Carolina data, the exclusion restrictions of each tested VAM specification are dramatically violated](vam-exclusion-restrictions-violated-north-carolina.md) — related

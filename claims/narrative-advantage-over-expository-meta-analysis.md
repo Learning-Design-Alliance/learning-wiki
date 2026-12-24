@@ -48,3 +48,4 @@ Three-level random-effects meta-analysis of 150 effect-sizes from 37 articles, 7
 - [The narrative advantage is larger for memory than for comprehension, though this moderator difference was not statistically significant](narrative-advantage-larger-for-memory-than-comprehension.md) — a narrower finding that bears on this claim
 - [Participants comprehended expository texts better than narrative texts, and comprehension performance did not correlate with print exposure](expository-comprehension-better-than-narrative.md) — reports the opposite
 - [Higher print exposure is associated with more idiosyncratic neural patterns during expository reading, primarily in frontoparietal control network regions](print-exposure-idiosyncratic-expository-reading.md) — related
+- [Third graders comprehend narrative texts better than expository texts](third-graders-narrative-advantage.md) — a narrower finding that bears on this claim

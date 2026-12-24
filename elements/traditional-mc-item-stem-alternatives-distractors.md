@@ -54,4 +54,4 @@ The article defines the traditional multiple-choice test item as consisting 'of 
 - [Optional age-calibrated multiple-choice quizzes with explanations at the end of each game level](../strategies/optional-age-calibrated-quiz-strategy.md)
 
 ## Key Sources
-- Burnstein, R. A. and Lederman, L. M. (2007). Wireless Keypads −− A New Classroom Technology Using Enhanced Multiple-Choice Questions. Physics Education. https://iopscience.iop.org/journal/0031-9120
+- Burnstein, R. A. and Lederman, L. M. (2007). Wireless Keypads −− A New Classroom Technology Using Enhanced Multiple-Choice Questions. Physics Education. https://iopscience.iop.org/journal/0031-9120. [doi:10.48550/arxiv.0812.4492](https://doi.org/10.48550/arxiv.0812.4492)

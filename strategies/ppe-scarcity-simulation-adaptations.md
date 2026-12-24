@@ -39,7 +39,7 @@ Because PPE and certain medical equipment are in actual or anticipated short sup
 ## Claims
 
 - [Simulation-based training improved PPE donning/doffing performance and reduced cognitive load from pre-test to post-test](../claims/simulation-ppe-donning-doffing-pre-post-gains.md) [+M]
-- [In one single-group pre-test/post-test study with no comparison group, medical students' PPE donning and doffing performance scores rose from pre-test to post-test after simulation-based mastery learning, reaching mastery in a simulated clinical environment.](../claims/sbml-improves-medical-student-ppe-donning-doffing.md) [+W]
+- [In one single-group pre-test/post-test study with no comparison group, medical students' PPE donning and doffing scores rose from pre-test to post-test after simulation-based mastery learning, with 151 of 153 reaching mastery in a simulated clinical environment](../claims/sbml-improves-medical-student-ppe-donning-doffing.md) [+W]
 - [Medical students almost universally fail a proficiency standard for PPE donning and doffing after standard hospital training, including mandatory CDC video viewing.](../claims/standard-ppe-training-insufficient-procedural-proficiency.md) [+W]
 
 ## Related Patterns

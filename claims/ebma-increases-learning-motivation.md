@@ -9,6 +9,7 @@ generated:
   at: 2026-12-04
 evidence_strength: moderate
 newest_evidence: 2020
+source_checked: 2026-12-24
 sources:
   - id: sofiana-2020
     resource: "https://doi.org/10.29333/iji.2020.13317a"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
-> **Currency** · newest study 2020 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2020 · checked against its sources 2026-12-24 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Questionnaire scores for motivation rose from 58.52 to 71.17 with the app (EBMA) and from 55.05 to 61.34 without it; the difference between groups afterwards was significant (F = 222.510). [→ Sofiana 2020](#sofiana-2020)

@@ -47,3 +47,4 @@ Partial and multiple correlation analysis (Table VII) of teacher-rated school at
 ## Related Claims
 - [Combining Stanford Mental Age with group tests raises the achievement correlation to 0.605, above either alone (0.54 and 0.52)](mental-age-plus-group-tests-raise-multiple-correlation.md) — related
 - [Adding a verbal group test to Stanford mental age raises the multiple correlation with achievement from 0.54 to 0.605 in grades IV to VI](group-test-adds-to-stanford-ma-prediction.md) — related
+- [Prior test scores strongly predict students' later scores and gains, giving principals substantial information for class assignment, while demographic and behavioural variables add almost nothing beyond them](prior-achievement-predicts-future-gains.md) — related

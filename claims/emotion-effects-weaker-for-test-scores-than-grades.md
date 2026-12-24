@@ -50,3 +50,4 @@ Cross-lagged SEM replication using PALMA standardized test scores instead of gra
 ## Related Claims
 - [Adolescents' negative math emotions (anger, anxiety, shame, boredom, hopelessness) negatively predict subsequent math grades](negative-math-emotions-predict-subsequent-grades.md) — related
 - [Achievement measure type moderates comparison effects: grades yield stronger achievement-to-self-concept paths, standardized tests higher achievement correlations](grades-versus-tests-moderate-comparison-effects.md) — related
+- [The observation–achievement relation weakens with increasing grade level](observation-achievement-relation-weaker-upper-grades.md) — related

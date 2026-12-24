@@ -9,6 +9,7 @@ generated:
   at: 2026-11-01
 evidence_strength: moderate
 newest_evidence: 2013
+source_checked: 2026-12-24
 sources:
   - id: marina-milovanoviü-2013
     resource: "https://eric.ed.gov/?id=EJ1008863"
@@ -32,7 +33,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r2` · `q3`
-> **Currency** · newest study 2013 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2013 · checked against its sources 2026-12-24 (automated, 2 of 2 entries) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` On the regular polyhedra test, multimedia groups scored higher at both faculties on cutting a cube with a plane (out of 20: Architecture 16.6 vs 12.8, p = 0.002; Civil Construction Management 17 vs 12.2, p < 0.001) and on finding a tetrahedron's volume (15.08 vs 11.04, p = 0.004; 16.2 vs 12.6, p = 0.009). [→ Marina Milovanoviü 2013](#marina-milovanoviu-2013)
@@ -56,7 +57,7 @@ Milovanović, M., Obradović, J., & Milajić, A. (2013). Application of Interact
 
 `q3 · i?` · `causal · r2`
 
-Table 1 shows several non-significant task-level comparisons, e.g., Test 1 task 1 Architecture (t = –1.047, p = 0.3) and Test 2 task 1 Architecture (t = –0.84, p = 0.405), while two did differ: Test 1 task 2 at Civil Construction Management (19 vs 16.9, p = 0.02) and Test 2 task 2, a proof, at Architecture (17 vs 14.4, p = 0.01). The study did not test whether the advantage was larger on spatial tasks than on the others.
+Tables 1 and 2 show 10 non-significant comparisons on tasks 1 to 3, e.g., Test 1 task 1 Architecture (t = –1.047, p = 0.3) and Test 2 task 1 Architecture (t = –0.84, p = 0.405), while two on these tasks did differ: Test 1 task 2 at Civil Construction Management (19 vs 16.9, p = 0.02) and Test 2 task 2, a proof, at Architecture (17 vs 14.4, p = 0.01). Tasks 4 and 5 differed on both tests at both faculties. The study did not test whether the advantage was larger on spatial tasks than on the others.
 
 > "Task 1 
 Architecture 

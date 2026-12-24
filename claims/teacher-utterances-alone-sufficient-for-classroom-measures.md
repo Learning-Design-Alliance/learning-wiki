@@ -9,6 +9,7 @@ generated:
   at: 2026-10-08
 evidence_strength: moderate
 newest_evidence: 2024
+recheck_by: 2027
 sources:
   - id: paiheng-xu-2024
     resource: "https://aclanthology.org/2024.naacl-long.246/"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r2` · `q2`
-> **Currency** · newest study 2024 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2024 · not yet checked against its sources · not reviewed by a person · recheck by 2027: tool and model accuracy changes quickly
 
 ## Subclaims
 `q2 i?` On the NCTE MQI variables, models given only teacher utterances agreed with human ratings about as well as models also given student utterances (Spearman 0.12 to 0.46 against 0.13 to 0.41 across 11 variables). For students' explanations (STEXPL) the figures were 0.35 and 0.37. [→ Paiheng Xu 2024](#paiheng-xu-2024)

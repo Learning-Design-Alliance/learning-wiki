@@ -9,6 +9,7 @@ generated:
   at: 2026-10-31
 evidence_strength: moderate
 newest_evidence: 2024
+source_checked: 2026-12-24
 sources:
   - id: mcgee-rg-2024
     resource: "https://doi.org/10.1186/s12909-024-06471-2"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · quant-synthesis `r3` · `q3`
-> **Currency** · newest study 2024 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2024 · checked against its sources 2026-12-24 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` Live virtual classroom training in suturing and knot-tying gave the same proficiency as face-to-face training, while computer-based learning gave poorer results than both for suturing and less understanding of procedures than face-to-face training for CPR. [→ McGee RG 2024](#mcgee-rg-2024)

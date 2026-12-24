@@ -50,3 +50,4 @@ Single-factor repeated-measures ANOVA for the 33 control-group students taught w
 - [Metacognitive strategies embedded in a science methods course increased prospective teachers’ teacher self efficacy belief](metacognitive-strategies-increased-teacher-self-efficacy-belief.md) — related
 - [Metacognitive strategies did not significantly change prospective teachers’ science teaching self efficacy belief](metacognitive-strategies-no-significant-science-teaching-self-efficacy-gain.md) — related
 - [Engineering technology teachers showed no significant self-efficacy differences across pretest, posttest, and delayed posttest](trails-ete-teacher-self-efficacy-no-significant-change.md) — related
+- [A class of prospective science teachers whose weekly astronomy lesson ended with 15 minutes of technology-based (TPCK) activities scored higher on the posttest than a class following the curriculum alone](tpck-training-raises-astronomy-success-teacher-candidates.md) — related

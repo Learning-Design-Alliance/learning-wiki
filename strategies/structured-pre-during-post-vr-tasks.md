@@ -43,7 +43,7 @@ The article recommends wrapping VR experiences in supporting instructional struc
 ## Claims
 
 - [Pretraining learners on a system's key parts and terms before the main lesson improved knowledge and real-world transfer in one VR experiment, and is reported second-hand to improve learning in multimedia studies](../claims/pretraining-improves-transfer.md) [+M]
-- [Pretraining principle: pre-lessons on names, locations, and characteristics of key components improve transfer](../claims/pretraining-principle-mayer-2008.md) [+M]
+- [Pretraining principle: in a review of five experiments, pre-lessons on names, locations, and characteristics of key components improved transfer](../claims/pretraining-principle-mayer-2008.md) [+M]
 - [High-immersion VR produced a significantly higher sense of presence than video instruction, with a large effect size](../claims/vr-higher-presence-than-video.md) [+W]
 - [VR and video instruction groups reported comparable cognitive load in the anatomy lesson](../claims/vr-video-comparable-cognitive-load.md) [~W]
 

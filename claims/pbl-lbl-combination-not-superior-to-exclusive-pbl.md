@@ -9,6 +9,7 @@ generated:
   at: 2026-12-24
 evidence_strength: weak
 newest_evidence: 2023
+source_checked: 2026-12-24
 sources:
   - id: zhang-yanqi-2015
     resource: "https://doi.org/10.1371/journal.pone.0120884"
@@ -42,7 +43,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 3 studies · 2 causal `r2`, 1 quant-synthesis `r3` · `q2`–`q3`
-> **Currency** · newest study 2023 · 1 of 3 entries checked against their sources (automated) · not reviewed by a person
+> **Currency** · newest study 2023 · checked against its sources 2026-12-24 (automated, 3 of 3 entries) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` While applying PBL and LBL in combination can increase excellence rates and examination scores relative to LBL alone, there is no evidence that the combined approach is more effective than exclusive PBL application. [→ Zhang Yanqi 2015](#zhang-yanqi-2015)
@@ -65,7 +66,7 @@ The authors' comparative interpretation across subgroup analyses. All 17 courses
 
 Salari, M., Roozbehi, A., Zarifi, A., & Tarmizi, R. A. (2018). Pure PBL, Hybrid PBL and Lecturing: which one is more effective in developing cognitive skills of undergraduate students in pediatric nursing course? *BMC Medical Education, 18*(1), 195. [https://doi.org/10.1186/s12909-018-1305-0](https://doi.org/10.1186/s12909-018-1305-0)
 
-`q3 · quasi-experiment, three intact classes` · `i? · no effect size reported` · `n=95 third-year nursing students (30 pure PBL, 30 hybrid PBL, 35 lecture)` · `causal · r2`
+`q3 · quasi-experiment, three intact classes` · `i? · no effect size printed for pure against hybrid PBL, only for the three groups compared together` · `n=95 third-year nursing students (30 pure PBL, 30 hybrid PBL, 35 lecture)` · `causal · r2`
 
 Three intact classes of junior nursing students in Iran were assigned at random to pure PBL (30 students), hybrid PBL that added 10-minute mini-lectures and lecturer feedback (30) or lectures (35) for eight weeks of a pediatric nursing course. They took the same knowledge test at the end and again 8 weeks later. Averaged over both tests, pure and hybrid PBL did not differ on overall performance (mean difference 1.427 points in favor of the hybrid, p = .521), and both scored above the lecture class. With one class per condition, the study could not rule out a modest difference in either direction.
 

@@ -50,7 +50,7 @@ Quasi-experimental study of 112 kindergarteners pre- and post-tested on language
 - [Reading and Language](../learner-variables/reading-and-language.md) — outcome: measured as an outcome of the instruction studied
 
 ## Related Claims
-- [Adapted dialogic reading in one setting (home only or whole class only) went with higher expressive language scores, while reading in both settings went with higher print awareness but not higher phonological awareness](adr-treatment-intensity-moderates-language-literacy-outcomes.md) — a narrower finding that bears on this claim
+- [Adapted dialogic reading in one setting (home only or whole class only) went with higher expressive language scores, while reading in both settings went with higher print awareness than home-only reading and mixed phonological awareness results](adr-treatment-intensity-moderates-language-literacy-outcomes.md) — a narrower finding that bears on this claim
 - [Parent Involvement Improves Early Reading](parent-involvement-improves-early-reading.md) — a broader claim this one bears on
 - [Joint Book Reading Predicts Literacy Success](joint-book-reading-predicts-literacy-success.md) — a broader claim this one bears on
 - [Dialogic Reading Improves Language Outcomes](dialogic-reading-improves-language-outcomes.md) — related

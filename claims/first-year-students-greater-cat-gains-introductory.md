@@ -47,3 +47,4 @@ Subgroup analysis of matched CAT pre/post scores within BI 125 by class standing
 ## Related Claims
 - [Critical thinking CAT scores rose significantly from pre-test to post-test in flipped intermediate and upper-level life science courses using active learning, in one uncontrolled pre-post study](flipped-active-learning-cat-gains-upper-level.md) — related
 - [Student self-reported learning gains on the SALG survey do not accurately predict objective CAT gains in critical thinking](self-report-inaccurate-critical-thinking-gains.md) — related
+- [Upper-level courses benefit more from active instruction than introductory courses in humanities and social sciences](course-level-moderates-active-learning-hss.md) — reports the opposite

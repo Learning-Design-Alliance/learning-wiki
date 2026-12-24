@@ -9,7 +9,7 @@ generated:
   at: 2026-10-08
 evidence_strength: weak
 newest_evidence: 2021
-source_checked: 2026-10-09
+source_checked: 2026-12-24
 recheck_by: 2026
 sources:
   - id: max-gross-2021
@@ -26,7 +26,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · associational `r?` · `q2`
-> **Currency** · newest study 2021 · checked against its sources 2026-10-09 (automated, 1 of 1 entry) · not reviewed by a person · recheck by 2026: baselines and conditions change
+> **Currency** · newest study 2021 · checked against its sources 2026-12-24 (automated, 1 of 1 entry) · not reviewed by a person · recheck by 2026: baselines and conditions change
 
 ## Subclaims
 `q2 i?` High schools with high promotion power for high school graduation were also more likely to have high promotion power for college enrollment. [→ Max Gross 2021](#max-gross-2021)
@@ -39,7 +39,7 @@ Max Gross, Menbere Shiferaw, Jonah Deutsch, Brian Gill. (2021). Using Promotion 
 
 `q2 · i?` · `associational · r?`
 
-Observational analysis relating promotion power estimates across outcomes for DC public high schools. The study reports that schools high on graduation promotion power were "more likely to have high promotion power for college enrollment"; no correlation coefficient is printed.
+Observational analysis relating promotion power estimates across outcomes for DC public high schools. The study reports that schools high on graduation promotion power were "more likely to have high promotion power for college enrollment"; the correlation between the two scores was .66 across 36 schools (p < .05). The authors call this strong but not close to 1, so some schools were better at promoting one outcome than the other.
 
 > "Schools with high promotion power for high school graduation were also more likely to have high promotion power for college enrollment."
 

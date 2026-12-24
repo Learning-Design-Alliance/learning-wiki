@@ -54,6 +54,7 @@ A design recommendation from the study’s implications: treat AI tools not as i
 - [Embed structured planning and targeted-generation supports in AI writing tools so students engage with cognition-preserving scaffolds](cognition-preserving-scaffolds-ai-writing-strategy.md)
 - [Embed reflective journals, guided self-assessment, peer review, group debates, literary circles, and collaborative annotations in literature curricula](reflective-collaborative-curriculum-strategies.md)
 - [Teach prompt literacy and critical reflection for academic writing with chatbots](teach-prompt-literacy-and-critical-reflection-with-clear-ai-rules-for-academic-writing.md)
+- [Embed adaptive NLP-based writing feedback with social comparison nudging in common writing environments to train metacognitive skills at scale](embed-nlp-writing-feedback-nudge-common-environments.md)
 
 ## Examples
 -

@@ -46,3 +46,4 @@ Table 2 sample-size panel of the meta-analysis. The authors report effect sizes 
 
 ## Related Claims
 - [Smaller, underpowered studies report larger flipped classroom effect sizes, indicating small-study and publication bias](small-study-bias-inflates-flipped-classroom-effects.md) — related
+- [Pooled tutoring effects are smaller in larger programs, from 0.55 SD for programs under 100 students to 0.25 SD at 400-999 and a non-significant 0.14 SD at 1,000 or more](tutoring-effects-decline-with-program-scale.md) — related

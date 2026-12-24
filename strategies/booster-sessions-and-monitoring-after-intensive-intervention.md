@@ -48,6 +48,7 @@ After an intensive programme ends, schools keep checking pupils' progress and br
 
 - 36 Lesson One To One Phonics Or Numeracy Supplement Grade 2
 - [Response To Intervention](response-to-intervention.md)
+- [Deliver supplemental numeracy support as explicit, intensive one-to-one instruction integrating conceptual and procedural knowledge](explicit-one-to-one-integrated-numeracy-instruction-strategy.md)
 
 ## Examples
 -

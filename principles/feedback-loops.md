@@ -20,8 +20,8 @@ sources:
     author: Clark, I
   - id: pollard-2025
     resource: "https://doi.org/10.24059/olj.v29i3.4555"
-    title: "Pollard, V., & Armatas, C. (2025). Feedback is integral: Using a revised ICAP Framework to achieve active learning in an asynchronous online course. Online Learning, 29(3), 236–254. https://doi.org/10.24059/olj.v29i3.4555"
-    author: "Pollard, V., & Armatas, C."
+    title: "Pollard, V., Armatas, C., & Pepe, A. (2025). Feedback is integral: Using a revised ICAP Framework to achieve active learning in an asynchronous online course. Online Learning, 29(3), 236–254. https://doi.org/10.24059/olj.v29i3.4555"
+    author: "Pollard, V., Armatas, C., & Pepe, A."
   - id: baker-a-weisgrau-j
     resource: "https://doi.org/10.51388/20.500.12265/155"
     title: "Baker, A., Weisgrau, J., & Bristal Philyaw, K. (2022, May). Feedback loops: Mapping transformative interactions in education innovation. Digital Promise. https://doi.org/10.51388/20.500.12265/155"
@@ -183,7 +183,7 @@ Following the information on the corrected item, unaided performance on a new it
 - [Students across five schools reported that rubric-based AI feedback helped them see where to improve their writing, and some saw higher rubric scores after revising](../claims/students-recognize-writing-improvement-ai-feedback.md) [+W]
 - [Dl2F Dynamic Language Learning Framework](../theories/dl2f-dynamic-language-learning-framework.md) [+M]
 - [In water-jug problems, presenting information about available moves and their consequences did not enhance planning, though looping moves reliably decreased](../claims/move-availability-information-did-not-enhance-water-jug-planning.md) [~W]
-- [Descriptively, monitoring interventions with teacher feedback on entries and direct revision opportunities showed higher effects](../claims/teacher-feedback-and-revision-descriptive-advantage.md) [~W]
+- [In a meta-analysis (descriptively) and two small randomised studies of journals, feedback on learners' self-monitoring entries went with higher outcomes than monitoring without feedback](../claims/teacher-feedback-and-revision-descriptive-advantage.md) [~W]
 - [Developers of a digital formative assessment argue that dashboards showing only correctness seldom help teachers improve learning, and should support setting learning goals and monitoring understanding](../claims/dashboards-need-actionable-information-beyond-correctness.md) [+W]
 - [A review reports that Thai learners of English got better at forming questions when they could modify their output after negative feedback](../claims/feedback-plus-modified-output-question-development.md) [+W]
 - [Experts supported needs-based instruction informed by ongoing observation and assessment](../claims/experts-support-needs-based-instruction-ongoing-assessment.md) [~W]

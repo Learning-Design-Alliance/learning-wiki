@@ -42,7 +42,7 @@ sources:
     title: "Park, J., Varma, K., & Varma, S. (2023). The role of executive function abilities in interleaved vs. blocked learning of science concepts. *Frontiers in Psychology, 14*, 1199682. [https://doi.org/10.3389/fpsyg.2023.1199682](https://doi.org/10.3389/fpsyg.2023.1199682)"
     author: "Park, J., Varma, K., & Varma, S."
     q: 2
-    i: "?"
+    i: 1
     n: 94 eighth-grade students
     kind: causal
     rigour: 1
@@ -51,8 +51,8 @@ sources:
 # Interleaving category examples improves inductive category learning for visual and mathematical materials, but not for expository texts or word categories
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 4 studies · 3 causal `r1`–`r3`, 1 quant-synthesis `r?` · `q2`–`q4` · `i2`–`i3`
-> **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Evidence** · 4 studies · 3 causal `r1`–`r3`, 1 quant-synthesis `r?` · `q2`–`q4` · `i1`–`i3`
+> **Currency** · newest study 2026 · 2 of 4 entries checked against their sources (automated) · not reviewed by a person
 <!-- deprecated title (2026-10-05, overstated its evidence; the precise title came from interleaved-practice-improves-retention, folded in): Interleaving Improves Inductive Learning -->
 
 Interleaving — mixing different problem or category types within a practice sequence rather than blocking them by type — improves learners' ability to induce the distinguishing features of categories and classify new examples, for visual and mathematical materials; the one meta-analysis recorded here found no benefit for expository texts and a reversal for word categories, and it did not measure strategy selection or retention of practised problems. <!-- deprecated (2026-10-05, overstated: strategy selection is not tested by the recorded entry): improves learners' ability to induce the distinguishing features of concepts and select appropriate strategies. -->
@@ -62,7 +62,7 @@ Interleaving — mixing different problem or category types within a practice se
 `q4 i2` A multilevel meta-analysis of 59 studies (238 effect sizes) finds a moderate overall benefit of interleaved over blocked inductive-learning presentation (Hedges' g = 0.42), but the effect is strongly moderated by material type — strongest for visual/perceptual category learning (paintings, photographs), smaller for mathematical tasks, and reversed (favoring blocking) for word-based category learning. [→ Brunmair & Richter 2019](#brunmair-richter-2019)
 `q4 i2` In two pre-registered experiments with 288 and 276 adults, interleaving paintings by artist improved recognition of the artists' new paintings over blocking (dz = 0.48 and 0.43). [→ Donenfeld et al. 2026](#donenfeld-et-al-2026)
 `q4 i3` In a pre-registered trial in 54 seventh-grade classes, mostly interleaved practice gave higher mathematics problem-solving scores a month later than mostly blocked practice (61% against 38%, d = 0.83); classifying examples was not tested on its own. [→ Rohrer et al. 2020](#rohrer-et-al-2020)
-`q2 i?` Among 94 eighth graders reading passages about rock types, interleaved and blocked order did not differ reliably in recall of facts or in transfer after two weeks, though the interleaved group forgot less on true-false questions. [→ Park et al. 2023](#park-et-al-2023)
+`q2 i1` Among 94 eighth graders reading passages about rock types, interleaved and blocked order did not differ reliably after two weeks in recall of facts (d = 0.06) or in transfer (d = 0.39 in favour of blocked order, not significant), though the interleaved group forgot less on true-false questions. [→ Park et al. 2023](#park-et-al-2023)
 
 ## Evidence
 
@@ -110,7 +110,7 @@ Rohrer, D., Dedrick, R. F., Hartwig, M. K., & Cheung, C.-N. (2020). A randomized
 
 Park, J., Varma, K., & Varma, S. (2023). The role of executive function abilities in interleaved vs. blocked learning of science concepts. *Frontiers in Psychology, 14*, 1199682. [https://doi.org/10.3389/fpsyg.2023.1199682](https://doi.org/10.3389/fpsyg.2023.1199682)
 
-`q2 · classroom quasi-experiment` · `i? · no effect size reported` · `n=94 eighth-grade students` · `causal · r1`
+`q2 · classroom quasi-experiment` · `i1 · small and not significant for transfer, d = 0.39 in favour of blocked order; d = 0.06 for recall` · `n=94 eighth-grade students` · `causal · r1`
 
 94 eighth graders in one school read short textbook passages with pictures about three kinds of rock, ordered either by rock type (blocked) or by attribute across rock types (interleaved). Whole classes were assigned to an order. Two weeks later the groups did not differ in filling in missing facts (p = 0.76), and the blocked group's lead on a three-item transfer test was not reliable (p = 0.058, d = 0.39). On true-false questions the interleaved group kept its score over the two weeks while the blocked group's fell. The tests measured facts and transfer from text, not sorting of new examples.
 
@@ -119,19 +119,19 @@ Park, J., Varma, K., & Varma, S. (2023). The role of executive function abilitie
 ## Studies bearing on this claim
 
 <!-- synthesis:start -->
-*Should examples or problems of confusable categories be met in blocks or interleaved, and for which materials?* This table gathers the studies behind this claim and the 11 narrower claims that bear on it: **10 distinct studies** (7 causal, 2 quant-synthesis, 1 review), `q2`–`q4`, 7 of 10 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+*Should examples or problems of confusable categories be met in blocks or interleaved, and for which materials?* This table gathers the studies behind this claim and the 11 narrower claims that bear on it: **10 distinct studies** (7 causal, 2 quant-synthesis, 1 review), `q2`–`q4`, 8 of 10 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
 
 | Study | Design | Effect as recorded | Bears on this claim through |
 |---|---|---|---|
 | [Brunmair & Richter 2019](https://doi.org/10.1037/bul0000209) | q4 · quant-synthesis · r? | i2 · medium effect, Hedges' g=0.42, 95% CI [0.34, 0.50]; i?; i2; i1 | this claim; [Interleaving Improves Discrimination](interleaving-improves-discrimination.md) (supports); [The interleaving effect generalizes to visual materials, with the largest effects for pain](interleaving-strongest-for-paintings-visual-materials.md) (supports); [Interleaving benefits are small for mathematical tasks and absent or reversed for exposito](interleaving-limited-for-math-texts-and-words.md) (qualifies); [Several candidate moderators show no reliable effects: retention interval, test type, pres](interleaving-null-moderators-retention-test-presentation.md) (qualifies); [Interleaving effects are larger in pure university student samples than in nonstudent samp](interleaving-larger-in-university-student-samples.md) (qualifies) |
 | [Donenfeld et al. 2026](https://doi.org/10.3758/s13423-026-02944-1) | q4 · causal · r3 | i2 · medium effect, dz = 0.48 | this claim |
 | [Rohrer et al. 2020](https://doi.org/10.1037/edu0000367) | q4 · causal · r3 | i3 · large effect, d = 0.83 | this claim |
-| [Park et al. 2023](https://doi.org/10.3389/fpsyg.2023.1199682) | q2 · causal · r1 | i? | this claim |
+| [Park et al. 2023](https://doi.org/10.3389/fpsyg.2023.1199682) | q2 · causal · r1 | i1 · small and not significant for transfer, d = 0.39 in favour of blocked order; d = 0.06 for recall | this claim |
 | [Kornell & Bjork 2008](https://doi.org/10.1111/j.1467-9280.2008.02127.x) | q3 · causal · r? | i? | [Interleaving Improves Discrimination](interleaving-improves-discrimination.md) (supports) |
 | [Rohrer & Taylor 2007](https://doi.org/10.1007/s11251-007-9015-8) | q3 · causal · r1 | i3 · large effect, d = 1.34 on the one-week test | [Interleaving Improves Discrimination](interleaving-improves-discrimination.md) (supports) |
 | [Taylor & Rohrer 2010](https://doi.org/10.1002/acp.1598) | q3 · causal · r1 | i3 · large effect, d = 1.21 on the next-day test | [Interleaving Improves Discrimination](interleaving-improves-discrimination.md) (supports) |
 | [Jonathan Firth 2021](https://doi.org/10.1002/rev3.3266) | q2 / q3 · quant-synthesis · r? | i2; i? | [Interleaving benefits transfer to novel items from a learned category, with effect sizes o](interleaving-transfer-benefit-meta-analysis.md) (supports); [Interleaving is most useful when differences between items are subtle; blocking can be pre](interleaving-similarity-boundary-condition.md) (qualifies); [Interleaving is especially useful for inductive, subtle pattern learning without a clear v](interleaving-rule-based-learning-boundary.md) (qualifies) |
-| [Rohrer 2015](https://doi.org/10.1037/edu0000001) | q3 · causal · r2 | i?; i2 | [Interleaved practice produces higher mathematics test scores than blocked practice in a cl](interleaved-practice-higher-math-test-scores.md) (supports); [Interleaved practice still gave higher mathematics test scores than blocked practice 30 days after a review (d = 0.79), with no significant change in the benefit from 1 day to 30 days](interleaving-benefit-persists-thirty-days.md) (supports) |
+| [Rohrer 2015](https://doi.org/10.1037/edu0000001) | q3 · causal · r2 | i?; i2 | [Interleaved practice produces higher mathematics test scores than blocked practice in a cl](interleaved-practice-higher-math-test-scores.md) (supports); [Interleaved practice still gave higher mathematics test scores than blocked practice 30 da](interleaving-benefit-persists-thirty-days.md) (supports) |
 | Roschelle 2020 | q2 · review · r? | i? | [Spaced and interleaved homework practice improves learning and retention](spaced-interleaved-homework-practice.md) (supports) |
 <!-- synthesis:end -->
 

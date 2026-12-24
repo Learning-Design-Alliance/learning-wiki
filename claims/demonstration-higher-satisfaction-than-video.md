@@ -52,3 +52,4 @@ Gürpınar satisfaction questionnaire (Cronbach alpha 0.81 in this sample) admin
 - [Learning satisfaction was significantly higher in the traditional class group than in the online video-assisted teaching group](satisfaction-higher-traditional-class-fractional-curettage.md) — related
 - [Students taught through traditional lecture-based instruction reported significantly higher satisfaction than students taught with AI assistants](traditional-lecture-students-report-higher-satisfaction.md) — related
 - [Video-based teaching interventions significantly improved surgical knowledge or skills in 14 of 22 included studies](video-based-surgical-education-improves-skills-14-of-22.md) — related
+- [Video-based instruction produces significantly better practical performance than conventional instruction in learning surgical hand disinfection (d=0.943)](video-instruction-better-practical-performance-hand-disinfection.md) — related

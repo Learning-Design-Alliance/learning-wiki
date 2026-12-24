@@ -9,6 +9,7 @@ generated:
   at: 2026-11-17
 evidence_strength: weak
 newest_evidence: 2013
+source_checked: 2026-12-24
 sources:
   - id: edward-f-redish-and-todd-j-cooke-2013
     resource: "https://doi.org/10.1187/cbe.12-09-0147"
@@ -32,7 +33,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · qualitative `r1`–`r2` · `q1`
-> **Currency** · newest study 2013 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2013 · checked against its sources 2026-12-24 (automated, 2 of 2 entries) · not reviewed by a person
 
 ## Subclaims
 `q1 i?` From their own case, the authors conclude that tacit disciplinary perceptions are brought to light only through frequent conversations between disciplines. [→ Edward F. Redish and Todd J. Cooke 2013](#edward-f-redish-and-todd-j-cooke-2013)
@@ -68,3 +69,4 @@ The abstract reports that the multi-year conversation between the physicist and 
 - [Epistemic games reveal unacknowledged disciplinary differences in interdisciplinary teams](epistemic-games-reveal-unacknowledged-disciplinary-differences-in-teams.md) — related
 - [Epistemological expectation mismatches between students and instructors surfaced around independence, math, and social norms](epistemological-expectation-mismatches-astronomy.md) — related
 - [Astronomy can act as a gateway to other STEM disciplines, with recent K-12 multinational evidence supporting the gateway role](astronomy-gateway-to-stem-disciplines.md) — related
+- [Specific instruction about complex material is maximally beneficial when it is representationally coordinate with the learner's tacit knowledge](instruction-coordinate-with-tacit-knowledge.md) — related

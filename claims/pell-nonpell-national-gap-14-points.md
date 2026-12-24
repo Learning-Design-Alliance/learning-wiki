@@ -9,6 +9,7 @@ generated:
   at: 2026-10-10
 evidence_strength: moderate
 newest_evidence: 2015
+recheck_by: 2020
 sources:
   - id: andrew-howard-nichols-2015
     resource: "https://eric.ed.gov/?id=ED566658"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · associational `r2` · `q2`
-> **Currency** · newest study 2015 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2015 · not yet checked against its sources · not reviewed by a person · **overdue for a recheck since 2020**: baselines and conditions change
 
 ## Subclaims
 `q2 i?` Among first-time, full-time students who entered 1,149 US four-year public and private nonprofit colleges in fall 2007, 50.7% of Pell Grant recipients and 64.9% of other students earned a bachelor's degree at the same college within six years, a gap of 14 percentage points. The average gap between the two groups within a single college was 5.7 points (median 6.8; 1,104 colleges). [→ Andrew Howard Nichols 2015](#andrew-howard-nichols-2015)

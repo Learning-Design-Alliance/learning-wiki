@@ -9,6 +9,7 @@ generated:
   at: 2026-12-24
 evidence_strength: weak
 newest_evidence: 2024
+source_checked: 2026-12-24
 recheck_by: 2029
 sources:
   - id: carpenter-2022
@@ -42,7 +43,7 @@ sources:
     title: "Feenstra, J. S., Nwaelugo, C., Nibbelink, J., & De Noble, A. (2024). Awareness and use of spaced studying and self-testing: a replication-extension. *Discover Education, 3*(1), 203. [https://doi.org/10.1007/s44217-024-00312-6](https://doi.org/10.1007/s44217-024-00312-6)"
     author: "Feenstra, J. S., Nwaelugo, C., Nibbelink, J., & De Noble, A."
     q: 1
-    i: "?"
+    i: 3
     n: 95 undergraduates
     kind: associational
     rigour: 1
@@ -51,14 +52,14 @@ sources:
 # Learners underuse effective learning strategies such as spacing and retrieval practice
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 4 studies · 3 associational `r1`, 1 review `r2` · `q1`–`q2`
-> **Currency** · newest study 2024 · 1 of 4 entries checked against their sources (automated) · not reviewed by a person · recheck by 2029: baselines and conditions change
+> **Evidence** · 4 studies · 3 associational `r1`, 1 review `r2` · `q1`–`q2` · `i3` large
+> **Currency** · newest study 2024 · checked against its sources 2026-12-24 (automated, 4 of 4 entries) · not reviewed by a person · recheck by 2029: baselines and conditions change
 
 ## Subclaims
 `q2 i?` Effective learning strategies identified by research on the psychology of learning are underused by learners. [→ Carpenter 2022](#carpenter-2022)
 `q2 i?` In a survey at one US university most students reported testing themselves, but over half did most of their studying in one session before a test. [→ Hartwig & Dunlosky 2012](#hartwig-dunlosky-2012)
 `q1 i?` In one UK pharmacy programme self-testing was the most reported strategy and at least half of each year group reported spacing, alongside rereading and cramming. [→ Fergus 2022](#fergus-2022)
-`q1 i?` At one small US college students reported self-testing often, but said they space their study less than they think ideal. [→ Feenstra et al. 2024](#feenstra-et-al-2024)
+`q1 i3` At one small US college students reported self-testing often, but said they space their study less than they think ideal. [→ Feenstra et al. 2024](#feenstra-et-al-2024)
 
 ## Evidence
 
@@ -76,7 +77,7 @@ Narrative review assertion. The review states that research "has highlighted str
 
 Hartwig, M. K., & Dunlosky, J. (2012). Study strategies of college students: Are self-testing and scheduling related to achievement? *Psychonomic Bulletin & Review, 19*(1), 126-134. [https://doi.org/10.3758/s13423-011-0181-y](https://doi.org/10.3758/s13423-011-0181-y)
 
-`q2 · survey of one university's psychology participant pool` · `i? · no effect size reported` · `n=324 undergraduates` · `associational · r1`
+`q2 · survey of one university's psychology participant pool` · `i? · percentages only; the effect sizes printed are for links with grades` · `n=324 undergraduates` · `associational · r1`
 
 Undergraduates, mostly first-year students, filled in a study habits survey. As regular strategies, 71% ticked testing themselves with questions or practice problems, 66% rereading and 66% cramming the night before. Asked for their usual pattern, 47% said they spread study over days or weeks and 53% said they studied in one session before the test. Most who quizzed themselves did so to check what they knew (54%); 27% did it because they learn more that way.
 
@@ -96,23 +97,23 @@ Pharmacy students in years 1, 2 and 3 of one UK degree filled in a paper survey.
 
 Feenstra, J. S., Nwaelugo, C., Nibbelink, J., & De Noble, A. (2024). Awareness and use of spaced studying and self-testing: a replication-extension. *Discover Education, 3*(1), 203. [https://doi.org/10.1007/s44217-024-00312-6](https://doi.org/10.1007/s44217-024-00312-6)
 
-`q1 · online survey at one small college` · `i? · no effect size reported` · `n=95 undergraduates` · `associational · r1`
+`q1 · online survey at one small college` · `i3 · large gap between ideal and realistic days of study, d = 1.29 (self-report)` · `n=95 undergraduates` · `associational · r1`
 
-Students at a small US college rated how often they used ten strategies from 1 (never) to 5 (always). Self-testing had the highest mean (4.39), just above rereading notes (4.08). Spreading study over several sessions (3.63) was rated above studying in one session (2.49). Still, students said they would realistically study on 2.99 of the five days before a test, against 4.26 days in ideal conditions.
+Students at a small US college rated how often they used ten strategies from 1 (never) to 5 (always). Self-testing had the highest mean (4.39), just above rereading notes (4.08). Spreading study over several sessions (3.63) was rated above studying in one session (2.49), d = 1.11. Still, students said they would realistically study on 2.99 of the five days before a test, against 4.26 days in ideal conditions.
 
 > "The average number of days for studying in idealistic conditions was 4.26 (SD = 0.86), in contrast with studying in realistic conditions, with a mean of 2.99 (SD = 1.09)."
 
 ## Studies bearing on this claim
 
 <!-- synthesis:start -->
-*Will learners choose to test themselves on their own, and can they be taught to?* This table gathers the studies behind this claim and the 12 narrower claims that bear on it: **14 distinct studies** (5 review, 4 associational, 4 causal, 1 theoretical), `q1`–`q3`, 1 of 14 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+*Will learners choose to test themselves on their own, and can they be taught to?* This table gathers the studies behind this claim and the 12 narrower claims that bear on it: **14 distinct studies** (5 review, 4 associational, 4 causal, 1 theoretical), `q1`–`q3`, 2 of 14 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
 
 | Study | Design | Effect as recorded | Bears on this claim through |
 |---|---|---|---|
 | [Carpenter 2022](https://doi.org/10.1038/s44159-022-00089-1) | q1 / q2 · review · r2 | i? | this claim; [Underuse of effective strategies may stem from false beliefs, lack of awareness, and the c](underuse-stems-from-false-beliefs-and-counterintuition.md) (supports) |
 | [Hartwig & Dunlosky 2012](https://doi.org/10.3758/s13423-011-0181-y) | q2 · associational · r1 | i? | this claim |
 | [Fergus 2022](https://doi.org/10.53761/1.19.2.8) | q1 · associational · r1 | i? | this claim |
-| [Feenstra et al. 2024](https://doi.org/10.1007/s44217-024-00312-6) | q1 · associational · r1 | i? | this claim |
+| [Feenstra et al. 2024](https://doi.org/10.1007/s44217-024-00312-6) | q1 · associational · r1 | i3 · large gap between ideal and realistic days of study, d = 1.29 (self-report) | this claim |
 | [Karpicke Butler Roediger 2009](https://doi.org/10.1080/09658210802647009) | q2 · associational · r1 | i? | [Learners misjudge which learning strategies are effective](learners-misjudge-effective-learning-strategies.md) (supports) |
 | [Bjork Dunlosky Kornell 2013](https://doi.org/10.1146/annurev-psych-113011-143823) | q2 · review · r? | i? | [Learners misjudge which learning strategies are effective](learners-misjudge-effective-learning-strategies.md) (supports) |
 | [Ariel 2018](https://doi.org/10.1037/xap0000133) | q3 · causal · r2 | i3; i2; i? | [Instructions increased self-testing and cumulative learning but not study choices or feedb](instructions-increase-self-testing-cumulative-learning.md) (qualifies); [Retrieval practice instructions led students to recall items to a criterion of about three](instructions-promote-three-recall-criterion.md) (qualifies); [Retrieval practice instructions improved final recall of translations in Experiment 1](retrieval-instructions-improve-final-recall-exp1.md) (qualifies); [Students given retrieval practice instructions spontaneously used a repeated retrieval str](spontaneous-strategy-transfer-one-week-delay.md) (qualifies); [Effects of instructions on some measures were inconsistent across experiments, and instruc](mixed-effects-across-experiments-criterion-failures.md) (qualifies); [Instructed students allocated more total time to learning, and time was correlated with su](instructions-increase-learning-time-allocation.md) (qualifies) |

@@ -51,6 +51,7 @@ The article recommends designing AI-supported instruction that balances external
 - [Balance AI assistance with human tutoring to optimize learning outcomes](balance-ai-assistance-human-tutoring.md)
 - [Design AI companions as co-learners that cannot provide immediate solutions to preserve learner cognitive activity](ai-co-learner-design-avoid-offloading.md)
 - [Balance guidance and self-generation demands in inquiry learning at a mid-level of assistance](mid-level-assistance-inquiry-balance.md)
+- [Design student-AI pair programming by adapting AI partner expertise, supporting communication and collaboration, and avoiding over-help](student-ai-pair-programming-design-strategy.md)
 
 ## Examples
 -

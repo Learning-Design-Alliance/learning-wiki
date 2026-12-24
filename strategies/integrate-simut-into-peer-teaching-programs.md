@@ -40,7 +40,7 @@ The authors recommend combining simulator-based and peer-assisted ultrasound tra
 
 ## Claims
 
-- [After 6 weeks of training on a simulator, ultrasound novices completed its fetal echocardiography standard-plane test faster than untrained Ob/Gyn physicians and were no longer significantly slower than experts](../claims/fesim2-students-faster-than-physicians-not-slower-than-experts-6-weeks.md) [+W]
+- [After 6 weeks of training on a simulator, ultrasound novices completed its fetal echocardiography standard-plane test faster than Ob/Gyn physicians who had not had that training and were no longer significantly slower than experts](../claims/fesim2-students-faster-than-physicians-not-slower-than-experts-6-weeks.md) [+W]
 - [Ultrasound novices correctly obtain more than 95% of fetal echocardiography standard planes after 2 weeks of structured simulation-based training and maintain this rate](../claims/fesim2-students-over-95-percent-standard-planes-after-2-weeks.md) [+W]
 - [German Ob/Gyn physicians meeting the national specialist scanning requirement performed fetal echocardiography standard planes at a rate comparable to students after 2 weeks of training](../claims/fesim2-physician-rai-comparable-to-2-week-students.md) [+W]
 

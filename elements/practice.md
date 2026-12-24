@@ -13,7 +13,7 @@ generated:
 # Practice
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 57 claims (34 for, 19 mixed, 4 against) · 93 studies (51 causal, 16 quant-synthesis, 15 review, 5 theoretical, 3 associational, 2 design, 1 qualitative), `q1`–`q4` · 22 of 93 report an effect size · 34 claims rest on one study
+> **Evidence** · 57 claims (34 for, 19 mixed, 4 against) · 93 studies (51 causal, 16 quant-synthesis, 15 review, 5 theoretical, 3 associational, 2 design, 1 qualitative), `q1`–`q4` · 25 of 93 report an effect size · 34 claims rest on one study
 
 ## Description
 Practice asks learners to actively apply new knowledge or skills through structured activities rather than passively receiving information. It converts exposure into fluency and retention by requiring learners to generate responses, solve problems, or perform procedures under conditions that gradually approximate the target performance.
@@ -73,7 +73,7 @@ Practice is one of the most consistently supported instructional elements: activ
 - [Expertise Reversal Guidance Hurts Experts](../claims/expertise-reversal-effect.md) [~M]
 - [Fading support promotes the transfer of responsibility from instructor to learner.](../claims/fading-support-promotes-transfer-of-responsibility.md) [+M]
 - [Part-task practice reduces cognitive load for absolute novices during initial skill acquisition.](../claims/part-task-practice-reduces-load-for-novices.md) [+M]
-- [Courses built around whole tasks with the 4C/ID model raised performance on average in one meta-analysis, but no study recorded here isolates whole-task practice as the cause of better transfer](../claims/whole-task-performance-improves-transfer.md) [~W]
+- [Courses built around whole tasks with the 4C/ID model went with higher performance on average in one meta-analysis of mostly quasi-experiments, but no study recorded here isolates whole-task practice as the cause of better transfer](../claims/whole-task-performance-improves-transfer.md) [~W]
 - [Simulation Based Education With Deliberate Practice Improves Clinical Skill Acquisition](../claims/simulation-based-education-with-deliberate-practice-improves-clinical-outcomes.md) [+M]
 - [Mastery learning improves achievement on average, with larger effects on tests made for the course than on standardized tests](../claims/mastery-learning-improves-outcomes.md) [+M]
 - [Accumulated deliberate practice is associated with performance, explaining a domain-dependent share of its variance: about a quarter in games, 4% in education and under 1% in professions](../claims/deliberate-practice-improves-performance.md) [~M]
@@ -155,7 +155,7 @@ Practice is one of the most consistently supported instructional elements: activ
 
 ### Part-task or whole-task practice?
 - **Default:** for absolute novices on a task with many interacting elements, practise isolated parts before the whole — [Part-task practice reduces cognitive load for absolute novices during initial skill acquisition.](../claims/part-task-practice-reduces-load-for-novices.md) [+M]
-- **Changes when:** transfer to professional practice is the goal → move to whole, varied tasks with less guidance; this is a design argument, not an experiment — [Courses built around whole tasks with the 4C/ID model raised performance on average in one meta-analysis, but no study recorded here isolates whole-task practice as the cause of better transfer](../claims/whole-task-performance-improves-transfer.md) [~W]
+- **Changes when:** transfer to professional practice is the goal → move to whole, varied tasks with less guidance; this is a design argument, not an experiment — [Courses built around whole tasks with the 4C/ID model went with higher performance on average in one meta-analysis of mostly quasi-experiments, but no study recorded here isolates whole-task practice as the cause of better transfer](../claims/whole-task-performance-improves-transfer.md) [~W]
 - **Tested with:** one experiment on complex, high-element-interactivity material ([Pollock et al. 2002](https://doi.org/10.1016/s0959-4752(01)00016-0)); the whole-task side has no empirical entry.
 - **Not settled:** when to switch from parts to whole tasks.
 

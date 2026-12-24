@@ -50,6 +50,7 @@ The article demonstrates a methodology combining eye-tracking data collection in
 ## Related Strategies
 
 - [Provide an accessible, affordable webcam-based alternative to expensive commercial eye-tracking devices for inclusive education](low-cost-webcam-alternative-commercial-eye-trackers.md)
+- [Design eye-tracking-informed didactic materials: adaptive textbooks, effective visual cues, and attention-tracking online environments](eye-tracking-informed-didactic-material-design.md)
 
 ## Examples
 -

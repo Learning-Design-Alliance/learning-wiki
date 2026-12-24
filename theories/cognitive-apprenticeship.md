@@ -13,7 +13,7 @@ generated:
 # Cognitive Apprenticeship
 
 > **Theory** · [All theories](index.md)
-> **Evidence** · 19 claims (11 for, 6 mixed, 2 against) · 14 studies (8 causal, 3 qualitative, 2 theoretical, 1 associational), `q1`–`q3` · 1 of 14 report an effect size · 19 claims rest on one study
+> **Evidence** · 21 claims (13 for, 6 mixed, 2 against) · 15 studies (9 causal, 3 qualitative, 2 theoretical, 1 associational), `q1`–`q3` · 1 of 15 report an effect size · 21 claims rest on one study
 
 ## Description
 Cognitive apprenticeship is the theory that complex thinking is learned through modeled expert performance, coached participation, scaffolding, articulation, reflection, and gradual fading in authentic tasks.
@@ -39,6 +39,8 @@ Cognitive apprenticeship is the theory that complex thinking is learned through 
 - [Extended coaching outperformed extended modelling in interpreting dynamic sonographic imagery, a small-to-medium effect](../claims/extended-coaching-beats-modelling-dynamic-image-interpretation.md) [+W] — attached 2026-12-23 from Darici D et al. (2025), which proposed "Cognitive apprenticeship framework as the organising theory of the modelling–coaching trade-off".
 - [Under lecture teaching, community college students' standardized mathematics scores differed widely between two teachers, while under cognitive apprenticeship the same two teachers' classes scored about the same](../claims/teacher-method-interaction-significant-mpe-posttest.md) [~W]
 - [Community college technical mathematics classes taught by cognitive apprenticeship scored higher than lecture classes on hourly trigonometry tests, with no reliable difference detected on the end-of-course exams](../claims/hourly-exam-differences-trigonometry-not-algebra.md) [~W]
+- [Coached interns completed more checklist behaviors on videotaped encounters than uncoached interns (median 19/23 vs 16/23)](../claims/coached-interns-more-checklist-behaviors.md) [+W] — attached 2026-12-24 from Graddy R et al. (2020), which proposed "Coaching paradigm for graduate medical education"; tests this page's relationship.
+- [Coached interns received higher overall consultation grades than controls (median B+ vs B−/C+)](../claims/coached-interns-higher-consultation-grades.md) [+W] — attached 2026-12-24 from Graddy R et al. (2020), which proposed "Coaching paradigm for graduate medical education"; tests this page's relationship.
 
 ## Related Theories
 

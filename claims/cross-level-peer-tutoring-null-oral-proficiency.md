@@ -42,7 +42,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 3 studies · 2 causal `r1`, 1 quant-synthesis `r2` · `q2`–`q3` · `i0`–`i3`
-> **Currency** · newest study 2018 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2018 · 1 of 3 entries checked against their sources (automated) · not reviewed by a person
 
 ## Subclaims
 `q3 i0` Neither bilingual tutoring (effect size -0.16) nor English-only tutoring (effect size 0.05) produced a statistically significant effect on the IDEA Oral Language Proficiency Test. [→ What Works Clearinghouse 2007](#what-works-clearinghouse-2007)

@@ -9,7 +9,7 @@ generated:
   at: 2026-10-09
 evidence_strength: weak
 newest_evidence: 2007
-source_checked: 2026-10-18
+source_checked: 2026-12-24
 sources:
   - id: halpern-2007
     resource: "https://ies.ed.gov/ncee/wwc/PracticeGuide/5"
@@ -33,7 +33,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · associational `r?` · `q2`
-> **Currency** · newest study 2007 · checked against its sources 2026-10-18 (automated, 2 of 2 entries) · not reviewed by a person
+> **Currency** · newest study 2007 · checked against its sources 2026-12-24 (automated, 2 of 2 entries) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` On the 2005 NAEP math and science assessments, girls scored lower than boys when controlling for highest course completed at all levels except the lowest. [→ Halpern 2007](#halpern-2007)

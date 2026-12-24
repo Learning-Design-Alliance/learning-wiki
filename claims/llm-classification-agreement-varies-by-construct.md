@@ -9,6 +9,7 @@ generated:
   at: 2026-10-08
 evidence_strength: moderate
 newest_evidence: 2026
+recheck_by: 2029
 sources:
   - id: hur-2026
     resource: "https://jedm.educationaldatamining.org/index.php/JEDM/article/view/1030"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r2` · `q2`
-> **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person · recheck by 2029: tool and model accuracy changes quickly
 
 ## Subclaims
 `q2 i?` Human–LLM agreement on 200 randomly coded instances was high for the more objective constructs (explicit question κ = .778; discussing math κ = .722) and more moderate for need help (κ = .562) and might be confused (κ = .531). [→ Hur 2026](#hur-2026)

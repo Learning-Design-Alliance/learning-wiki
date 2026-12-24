@@ -17,7 +17,7 @@ sources:
 # Use hypertext gloss software with clear task goals and salient, carefully consulted annotations
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 3 claims (2 for, 1 mixed) · 6 studies (3 causal, 2 quant-synthesis, 1 associational), `q2`–`q3` · 2 of 6 report an effect size · 2 claims rest on one study
+> **Evidence** · 3 claims (2 for, 1 mixed) · 6 studies (3 causal, 2 quant-synthesis, 1 associational), `q2`–`q3` · 3 of 6 report an effect size · 2 claims rest on one study
 
 ## Description
 For CALL reading tasks, the article recommends a preliminary and clear statement of the task goal, specification of the steps underlying the task, and instructions that push students into careful consulting of annotations. It states that "The layers in the process of achieving the task must be specified and made easily perceptible to the learner. They must be perceptually salient." This is presented as supporting immediate retention and longer-term retention.

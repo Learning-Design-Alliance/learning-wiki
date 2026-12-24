@@ -40,7 +40,7 @@ Tell students up front that good questions they author may be used to set part o
 
 ## Claims
 
-- [Students who authored MCQs scored higher on an exam MCQ test drawn from their own question bank than the previous year's traditionally taught class scored on an instructor-written test](../claims/mcq-authoring-higher-exam-mcq-score.md) [+W]
+- [A class in which 10 of 11 students wrote MCQs scored higher on an exam MCQ test drawn from their own question bank than the previous year's traditionally taught class scored on an instructor-written test](../claims/mcq-authoring-higher-exam-mcq-score.md) [+W]
 - [Authoring MCQs was not detrimental to problem-solving performance: problem-solving and global scores were higher but not significantly different](../claims/mcq-authoring-problem-solving-not-significant.md) [+W]
 - [Instructor review of student-authored MCQs retained most of them in a repository whose questions spanned diverse taxonomic levels of knowledge](../claims/student-mcq-repository-quality.md) [+W]
 

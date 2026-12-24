@@ -65,6 +65,6 @@ Content-based pre-/post-tests given to introductory physics students during reci
 - [All semesters using research-based Tutorials in recitation produced higher learning gains than any semester with traditional recitations](tutorials-beat-traditional-recitations.md) — related
 - [A semester using the textbook's workbook materials with similar group-work practices produced gains comparable to Tutorials](workbook-gains-comparable-to-tutorials.md) — related
 - [Students who scored 0-33% before research-based electrostatics tutorials scored far higher on the post-test (no untreated comparison)](tutorials-help-low-pretest-scorers.md) — related
-- [Scores rose from pre-test to post-test after research-based tutorials on Coulomb's law, superposition, symmetry and Gauss's law in calculus-based introductory physics courses (no untreated comparison)](electrostatics-tutorials-pre-post-gains.md) — related
+- [Scores rose from pre-test to post-test after research-based tutorials on Coulomb's law, superposition, symmetry and Gauss's law in calculus-based introductory physics courses (no comparison group for these gains)](electrostatics-tutorials-pre-post-gains.md) — related
 - [Weekly pre/post questionnaire gains after tutoring sessions were low on the Hake scale despite an improvement](low-hake-gain-weekly-questionnaires.md) — reports the opposite
 - [Score-based pre-post gain analysis blends distinct learning issues and limits instructional diagnosis](score-based-gain-limits-diagnosis.md) — related

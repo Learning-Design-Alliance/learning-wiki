@@ -64,6 +64,7 @@ Gestures exploit the same multimodal processing advantage as [Dual Coding Theory
 - [Use four embodied strategies — gestures, manipulation, body metaphors, and reconstructive eye movements — to ground animation movements in learners' bodies](four-embodied-strategies-dynamic-visualizations.md)
 - [Instructors should attend to student gestures and inquire about early gesture occurrences rather than interrupt with content prompts](attend-to-student-gestures-inquiry-strategy.md)
 - [Instructor-provided physical artifacts plus gesture prompts to help students translate between representations](instructor-physical-artifact-gesture-translation-strategy.md)
+- [Embed validated cognitive science learning principles (explicit instruction, gestures, dual coding, spaced and interleaved practice, systematic feedback) throughout mathematics intervention lessons](cognitive-learning-principles-embedded-in-fraction-lessons.md)
 
 ## Related Elements
 - [Demonstration](../elements/demonstration.md) — gesture enriches demonstrations by making spatial and procedural structure observable

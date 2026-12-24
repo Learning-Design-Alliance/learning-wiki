@@ -9,6 +9,7 @@ generated:
   at: 2026-10-09
 evidence_strength: weak
 newest_evidence: 2020
+recheck_by: 2023
 sources:
   - id: kuhfeld-2020
     resource: "https://www.nwea.org/research/publication/estimating-student-growth-on-psychological-and-social-emotional-constructs-a-comparison-of-multiple-scoring-approaches/"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r2` · `q2`
-> **Currency** · newest study 2020 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2020 · not yet checked against its sources · not reviewed by a person · **overdue for a recheck since 2023**: tool and model accuracy changes quickly
 
 ## Subclaims
 `q2 i?` In simulated Likert surveys, correlations between estimated and true scores fell over time mainly when items were easy to endorse, most of all with fast growth (.5 a year) and only four items: from .84 to about .71 for sum scores and from about .88 to .78 for multidimensional IRT scores. With items of mixed difficulty the same correlations fell only from .88 to .85 and from .90 to .88. [→ Kuhfeld 2020](#kuhfeld-2020)

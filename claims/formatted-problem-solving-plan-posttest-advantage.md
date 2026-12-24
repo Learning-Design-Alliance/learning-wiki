@@ -9,7 +9,7 @@ generated:
   at: 2026-09-26
 evidence_strength: moderate
 newest_evidence: 1994
-source_checked: 2026-11-05
+source_checked: 2026-12-24
 sources:
   - id: zambo-1994
     resource: "https://eric.ed.gov/?id=ED375005"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
-> **Currency** · newest study 1994 · checked against its sources 2026-11-05 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 1994 · checked against its sources 2026-12-24 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Students in the three classes that took the formatted test second scored significantly higher on it than students in the three classes that took the unformatted test second (p = .023); only the girls in the first group made a significant gain from first to second test. [→ Zambo 1994](#zambo-1994)

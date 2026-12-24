@@ -71,28 +71,6 @@
       ]
     },
     {
-      "hub": "multiple-choice-state-tests-limits-high-low-performers",
-      "question": "Can selected-response items measure higher-order skills and specific domains, or mainly overall recognition-level knowledge?",
-      "members": [
-        [
-          "nclb-tests-low-higher-order-content",
-          "+"
-        ],
-        [
-          "cmi-ela-test-strong-overall-weak-domain-measurement",
-          "+"
-        ],
-        [
-          "cmi-gpa-and-multiple-choice-similarly-predict-ela-passing",
-          "~"
-        ],
-        [
-          "tutor-gain-concentrated-in-written-reasoning-depth",
-          "+"
-        ]
-      ]
-    },
-    {
       "hub": "genai-assessment-items-draft-generator-quality-assurance",
       "question": "Can a language model write usable multiple-choice items and distractors, or do its drafts need human review?",
       "members": [

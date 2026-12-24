@@ -27,10 +27,6 @@
           "+"
         ],
         [
-          "freshman-ontrack-predictive-and-causal-indicator",
-          "+"
-        ],
-        [
           "early-warning-systems-norms-routines-support-recovery",
           "~"
         ],
@@ -56,52 +52,6 @@
         ],
         [
           "modest-in-semester-engagement-genai-feedback-tool",
-          "~"
-        ]
-      ]
-    },
-    {
-      "hub": "abc-early-warning-indicators-predict-dropout",
-      "question": "Can models built from attendance, grades and interaction data tell which learners are at risk, early enough to act, and do they hold up in a new term or institution?",
-      "members": [
-        [
-          "cross-semester-at-risk-prediction-high-accuracy",
-          "+"
-        ],
-        [
-          "cross-semester-auc-decline-without-retraining",
-          "~"
-        ],
-        [
-          "cross-institutional-generalizability-coursekata-models",
-          "+"
-        ],
-        [
-          "behavioral-only-early-prediction-flipped-statistics",
-          "+"
-        ],
-        [
-          "attendance-predictive-of-grades-remote-learning",
-          "+"
-        ],
-        [
-          "prior-performance-ews-similarly-accurate-same-percentage-cutoffs",
-          "+"
-        ],
-        [
-          "stage1-optimal-early-at-risk-identification",
-          "+"
-        ],
-        [
-          "large-prediction-window-real-time-intervention",
-          "+"
-        ],
-        [
-          "interaction-patterns-three-student-groups-heatmaps",
-          "~"
-        ],
-        [
-          "secondary-outcomes-varied-predictability",
           "~"
         ]
       ]

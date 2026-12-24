@@ -9,6 +9,7 @@ generated:
   at: 2026-09-26
 evidence_strength: weak
 newest_evidence: 2013
+source_checked: 2026-12-24
 sources:
   - id: stokamer-2013
     resource: "https://eric.ed.gov/?id=EJ1005302"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · associational `r2` · `q1`
-> **Currency** · newest study 2013 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2013 · checked against its sources 2026-12-24 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q1 i?` In course evaluations from 10,974 students, the teaching practices most strongly correlated with self-reported civic competence were a syllabus that clearly connects service work to course content (r = .569) and exploration of diversity (r = .552). [→ Stokamer 2013](#stokamer-2013)

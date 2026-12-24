@@ -84,7 +84,7 @@ Across 30 pooled effects, learner prior knowledge did not significantly moderate
 ## Studies bearing on this claim
 
 <!-- synthesis:start -->
-*When does presentation design matter most: pacing and complexity?* This table gathers the studies behind this claim and the 6 narrower claims that bear on it: **8 distinct studies** (4 causal, 2 quant-synthesis, 1 associational, 1 review), `q2`–`q4`, 4 of 8 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+*When does presentation design matter most: pacing and complexity?* This table gathers the studies behind this claim and the 6 narrower claims that bear on it: **8 distinct studies** (4 causal, 2 quant-synthesis, 1 associational, 1 review), `q2`–`q4`, 5 of 8 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
 
 | Study | Design | Effect as recorded | Bears on this claim through |
 |---|---|---|---|
@@ -93,7 +93,7 @@ Across 30 pooled effects, learner prior knowledge did not significantly moderate
 | [Guzmán & Zambrano 2024](https://doi.org/10.3390/educsci14091035) | q3 · causal · r2 | i1 · small effect of integration with low interactivity tasks at the delayed test, partial eta squared = 0.05 | [The learning benefit of increasing integration is substantially larger for high element in](element-interactivity-moderates-contiguity-effect.md) (supports) |
 | [Kala 2023](https://doi.org/10.36681/tused.2023.027) | q2 · causal · r2 | i? | [In one thermodynamics study, retention and transfer scores tended to be lower on topics of](retention-transfer-scores-decrease-with-element-interactivity.md) (supports); [In the software group of one thermodynamics study, mental effort and study time per screen](mental-effort-study-time-indicate-element-interactivity.md) (qualifies) |
 | [Schmidt et al. 2025](https://doi.org/10.3389/fpsyg.2025.1718397) | q4 · causal · r3 | i0 · negligible, partial eta squared = 0.008 | [Multimedia design principles improve learning by g = 0.38 on average across the 11 largest](multimedia-design-principles-improve-learning-overall.md) (supports) |
-| [Tarr & Alicea-Muñoz 2024](https://doi.org/10.1119/perc.2024.pr.tarr) | q2 · associational · r1 | i? | [Multimedia design principles improve learning by g = 0.38 on average across the 11 largest](multimedia-design-principles-improve-learning-overall.md) (supports) |
+| [Tarr & Alicea-Muñoz 2024](https://doi.org/10.1119/perc.2024.pr.tarr) | q2 · associational · r1 | i0 · d from -0.25 to 0.53 across seven principles, four of them below 0.2 in size | [Multimedia design principles improve learning by g = 0.38 on average across the 11 largest](multimedia-design-principles-improve-learning-overall.md) (supports) |
 | [Sweller 1988](https://doi.org/10.1207/s15516709cog1202_4) | q3 · causal · r? | i? | [Cognitive Overload Degrades Learning](cognitive-overload-degrades-learning.md) (supports) |
 | [Scheiter 2007](https://doi.org/10.1007/s10648-007-9046-3) | q2 · review · r? | i? | [Usability problems — disorientation, distraction, and cognitive overload — hinder demonstr](hypermedia-usability-problems-hinder-effectiveness.md) (qualifies) |
 <!-- synthesis:end -->

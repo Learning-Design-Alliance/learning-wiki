@@ -48,7 +48,7 @@ In this RCT's intergroup comparison, "there were no significant differences betw
 ## Related Claims
 - [Simulation-based training with deliberate practice improves residents' ultrasound-guided central venous catheter placement performance regardless of process-oriented supplementation](deliberate-practice-improves-cvc-performance-both-groups.md) — related
 - [After an awake fiberoptic intubation course, global ratings rose but checklist scores did not, although the two measures were positively correlated](checklist-grs-correlation-afio.md) — related
-- [Residents who received process-oriented feedback during simulation training repeated fewer procedural steps in central venous catheter placement at the end of training than residents who trained without it](process-mining-feedback-reduces-rework-cvc.md) — related
+- [Residents given process-oriented teaching, self-labelling of their own video and process feedback during simulation training repeated fewer procedural steps in central venous catheter placement at the end of training than residents trained without them](process-mining-feedback-reduces-rework-cvc.md) — related
 - [Procedural checklist competence after simulation training does not differ significantly between residents and practicing clinicians](pudendal-block-checklist-no-difference-residents-clinicians.md) — related
 - [Both trained groups (remote and face-to-face) significantly outperformed the untrained control group on procedural performance](trained-groups-outperform-control-chest-tube.md) — related
 - [Self-guided simulation practice produced checklist and GRS performance equal to coached simulation practice, cautioning against excessive external feedback](self-guided-practice-equals-coached-practice.md) — related

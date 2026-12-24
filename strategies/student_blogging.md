@@ -30,7 +30,7 @@ Blogging works because it combines generative writing, spaced practice, and auth
 
 #### Constraints
 - Gains are genre-specific: blogging shows no reliable benefit for grammar accuracy or exam performance, and weak or negative effects on reading comprehension and vocabulary when it displaces reading-intensive instruction ([Sun, 2010](https://doi.org/10.1080/14703297.2010.498184)) [-W]
-- Long-term retention of content is not improved by blogging alone [Yang, 2023] [-W] — reflection without retrieval practice does not consolidate memory
+- Long-term retention of content is not improved by blogging alone ([Yang, 2023](https://doi.org/10.2196/43763)) [-W] — reflection without retrieval practice does not consolidate memory
 - Public writing raises stakes for anxious or marginalized students; forced publicity can suppress authentic reflection [~M]
 - Without instructor modeling of exemplary posts and comments, peer interaction stays shallow and collaboration benefits fail to materialize [~W]
 

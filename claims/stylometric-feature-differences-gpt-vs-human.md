@@ -56,3 +56,4 @@ Paired t-tests and point-biserial correlations on document-level median feature 
 - [Dialogue quality, indexed by Type-Token Ratio, increases with the number of AI interaction rounds](ttr-increases-with-interaction-rounds.md) — related
 - [GenAI support showed no significant differences from search-engine support in lexical diversity, sentence complexity, or sentence length](genai-lexical-diversity-complexity-no-difference.md) — related
 - [Prompting GPT-4 through four writing phases yields essays with greater lexical diversity than a single holistic prompt](phase-guided-prompting-gives-lexically-more-diverse-gpt-4-essays.md) — related
+- [Spoken word count and coherence grew more in the chatbot group (23% and 28%) than in a non-randomised control group (9% and 11%) over four weeks, but lexical richness is reported as growing more in the control group](fluency-dimensions-speech-rate-coherence-gains.md) — related

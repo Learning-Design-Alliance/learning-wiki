@@ -83,17 +83,6 @@ Two randomized experiments in online courses assigned learners to a mental contr
 
 > "Learners in individualist cultures were 32% (first experiment) and 15% (second experiment) more likely to complete the course following the MCII intervention than a control activity. In contrast, learners in collectivist cultures were unaffected by MCII."
 
-## Studies bearing on this claim
-
-<!-- synthesis:start -->
-*Does an if-then plan for the expected obstacle add to the goal alone?* This table gathers the studies behind this claim and the 0 narrower claims that bear on it: **2 distinct studies** (1 quant-synthesis, 1 causal), `q3`, 1 of 2 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
-
-| Study | Design | Effect as recorded | Bears on this claim through |
-|---|---|---|---|
-| [Gollwitzer & Sheeran 2006](<https://doi.org/10.1016/s0065-2601(06)38002-1>) | q3 · quant-synthesis · r? | i2 · medium-to-large effect, d = .65, 95% CI .60 to .70 | this claim |
-| [Kizilcec & Cohen 2017](https://doi.org/10.1073/pnas.1611898114) | q3 · causal · r? | i? | this claim |
-<!-- synthesis:end -->
-
 ## Discussion
 
 **The field evidence qualifies the pooled effect.** The meta-analysis pools mostly laboratory tasks

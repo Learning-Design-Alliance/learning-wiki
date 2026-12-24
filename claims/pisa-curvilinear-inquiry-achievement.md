@@ -1,7 +1,7 @@
 ---
 type: claim
-title: The relation between frequency of inquiry activities and science achievement is curvilinear, with the highest gains where inquiry combines with direct teacher-based instruction
-description: The relation between frequency of inquiry activities and science achievement is curvilinear, with the highest gains where inquiry combines with direct teacher-based instruction
+title: "A review of PISA 2015 analyses reports that science scores rise with inquiry activities only up to a point and most where inquiry goes with direct instruction, but in six English-speaking countries the overall relation was negative"
+description: "A review of PISA 2015 analyses reports that science scores rise with inquiry activities only up to a point and most where inquiry goes with direct instruction, but in six English-speaking countries the overall relation was negative"
 id: pisa-curvilinear-inquiry-achievement
 status: review
 generated:
@@ -9,6 +9,7 @@ generated:
   at: 2026-12-24
 evidence_strength: weak
 newest_evidence: 2023
+source_checked: 2026-12-24
 sources:
   - id: de-jong-2023
     resource: "https://doi.org/10.1016/j.edurev.2023.100536"
@@ -37,11 +38,11 @@ sources:
     rigour: 2
 ---
 
-# The relation between frequency of inquiry activities and science achievement is curvilinear, with the highest gains where inquiry combines with direct teacher-based instruction
+# A review of PISA 2015 analyses reports that science scores rise with inquiry activities only up to a point and most where inquiry goes with direct instruction, but in six English-speaking countries the overall relation was negative
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 2 studies (3 entries) · 1 review `r2`–`r3`, 1 associational `r2` · `q2` · n=4,520 to 20,058 students in each of six countries
-> **Currency** · newest study 2023 · 2 of 3 entries checked against their sources (automated) · not reviewed by a person
+> **Currency** · newest study 2023 · checked against its sources 2026-12-24 (automated, 3 of 3 entries) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` PISA 2015 data show a curvilinear relation between inquiry activity frequency and science achievement, positive up to a certain level. [→ de Jong 2023](#de-jong-2023)
@@ -76,7 +77,7 @@ Oliver, M., McConney, A., & Woods-McConney, A. (2019). The Efficacy of Inquiry-B
 
 `q2 · secondary analysis of survey data with statistical controls` · `i? · no effect size reported` · `n=4,520 to 20,058 students in each of six countries` · `associational · r2`
 
-This study analysed PISA 2015 data from Australia, Canada, Ireland, New Zealand, the UK and the USA. Taken as a whole, more frequent inquiry went with lower science scores in all six countries, by 13.44 to 25.68 points for each unit of the inquiry index, after allowing for socioeconomic status, teacher-directed teaching and adaptive teaching. More teacher-directed teaching went with higher scores. A curved pattern appeared for two of the nine inquiry items, doing practical experiments and drawing conclusions from them, where scores were highest when these happened in some or most lessons. Other items, such as class debates, showed a steady decline. The curves were described from graphs, and no test of curvature was reported. The review on this page already cites this study, so it is not a separate confirmation.
+This study analysed PISA 2015 data from Australia, Canada, Ireland, New Zealand, the UK and the USA. Taken as a whole, more frequent inquiry went with lower science scores in all six countries, by 13.44 to 25.68 points for each unit of the inquiry index, after allowing for socioeconomic status, teacher-directed teaching and adaptive teaching. More teacher-directed teaching went with higher scores. A curved pattern appeared for some of the nine inquiry items, such as doing practical experiments and drawing conclusions from them, where scores were highest when these happened in some or most lessons. The study did not test whether combining inquiry with teacher-directed teaching went with higher scores. Other items, such as class debates, showed a steady decline. The curves were described from graphs, and no test of curvature was reported. The review on this page already cites this study, so it is not a separate confirmation.
 
 > "In the first case (Fig. 4, top right), for each country, the highest level of students’ scientific literacy is associated with spending time doing practical experiments in some lessons, rather than in most or all lessons."
 

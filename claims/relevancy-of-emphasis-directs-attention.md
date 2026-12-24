@@ -1,12 +1,13 @@
 ---
 type: claim
-title: "Test scores follow whether relevant or irrelevant text is underlined, though in one of two experiments irrelevant underlining hurt only when students did it themselves"
+title: "Test scores follow whether relevant or irrelevant text is underlined, though in one of the two studies recorded here irrelevant underlining hurt only when students did it themselves"
 status: review
 generated:
   by: claude/unspecified
   at: 2026-12-24
 evidence_strength: moderate
 newest_evidence: 1985
+source_checked: 2026-12-24
 sources:
   - id: nist-1985
     resource: "https://eric.ed.gov/?id=ED265520"
@@ -30,18 +31,18 @@ sources:
     resource: "https://eric.ed.gov/?id=ED102502"
     title: "Smart & Bruning 1973"
     q: 3
-    i: 2
+    i: 3
     n: 150 undergraduate women, 30 a group
     kind: causal
     rigour: 2
 id: relevancy-of-emphasis-directs-attention
 ---
 
-# Test scores follow whether relevant or irrelevant text is underlined, though in one of two experiments irrelevant underlining hurt only when students did it themselves
+# Test scores follow whether relevant or irrelevant text is underlined, though in one of the two studies recorded here irrelevant underlining hurt only when students did it themselves
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 2 studies (3 entries) · 2 causal `r2` · `q3` · `i2`–`i3`
-> **Currency** · newest study 1985 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 1985 · checked against its sources 2026-12-24 (automated, 3 of 3 entries) · not reviewed by a person
 
 Emphasis cues such as underlining do not simply boost learning overall — they shift attention toward whatever is emphasized, so test performance follows the *relevancy* of the marked material rather than the mere presence of marking.
 
@@ -50,7 +51,7 @@ Emphasis cues such as underlining do not simply boost learning overall — they 
 `q3 i3` Students given text with high-relevant material emphasized scored higher on questions about that material than students given text with low-relevant material emphasized. [→ Nist 1985](#nist-1985)
 
 `q3 i2` Students given text with low-relevant material emphasized scored higher on questions about that material than students given text with high-relevant material emphasized; neither differed significantly from a control group that did its own marking. [→ Nist 1985 (2)](#nist-1985-2)
-`q3 i2` Underlining relevant words led to higher scores than underlining irrelevant words, but mainly when readers did the underlining; experimenter underlining of irrelevant words did not reliably lower scores. [→ Smart & Bruning 1973](#smart-bruning-1973)
+`q3 i3` Underlining relevant words led to higher scores than underlining irrelevant words, but mainly when readers did the underlining; experimenter underlining of irrelevant words did not reliably lower scores. [→ Smart & Bruning 1973](#smart-bruning-1973)
 
 ## Evidence
 
@@ -76,7 +77,7 @@ In the same study, the main effect for relevancy was also significant for the lo
 
 Smart, K. L., & Bruning, J. L. (1973, August). *An examination of the practical import of the von Restorff effect* [Paper presentation]. Annual Meeting of the American Psychological Association, Montreal, Quebec, Canada. [https://eric.ed.gov/?id=ED102502](https://eric.ed.gov/?id=ED102502)
 
-`q3 · 2 x 2 experiment, conference paper` · `i2 · medium effect, eta = .462 for relevance (a correlation-type measure)` · `n=150 undergraduate women, 30 a group` · `causal · r2`
+`q3 · 2 x 2 experiment, conference paper` · `i3 · large effect, eta = .462 for relevance (.21 when squared)` · `n=150 undergraduate women, 30 a group` · `causal · r2`
 
 At Ohio University, 150 women undergraduates read a 700-word passage in one of five conditions: relevant or irrelevant words underlined, either by the experimenter or by the reader, or no underlining. Relevant words were the answers to the test questions. On a thirty-item multiple-choice test given at once and again after rereading, relevant underlining led to higher scores overall, F = 31.32, p < .001. That came mainly from readers who underlined irrelevant words themselves; when the experimenter had done the underlining, the relevant and irrelevant groups did not differ reliably. Attention was not measured.
 
@@ -85,12 +86,12 @@ At Ohio University, 150 women undergraduates read a 700-word passage in one of f
 ## Studies bearing on this claim
 
 <!-- synthesis:start -->
-*Does it matter what is marked, and who marks it (learner or instructor)?* This table gathers the studies behind this claim and the 10 narrower claims that bear on it: **12 distinct studies** (9 causal, 2 review, 1 quant-synthesis), `q2`–`q4`, 6 of 12 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+*Does it matter what is marked, and who marks it (learner or instructor)?* This table gathers the studies behind this claim and the 10 narrower claims that bear on it: **12 distinct studies** (9 causal, 2 review, 1 quant-synthesis), `q2`–`q4`, 7 of 12 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
 
 | Study | Design | Effect as recorded | Bears on this claim through |
 |---|---|---|---|
 | Nist 1985 | q3 · causal · r? | i3 · large effect, η² = .21; i2 · medium effect, η² = .12; i? | this claim; [Evidence on whether underlining a text yourself beats reading a pre-underlined one is mixe](experimenter-underlining-effective-as-student-underlining.md) (qualifies) |
-| Smart & Bruning 1973 | q3 · causal · r2 | i2 · medium effect, eta = .462 for relevance (a correlation-type measure) | this claim |
+| Smart & Bruning 1973 | q3 · causal · r2 | i3 · large effect, eta = .462 for relevance (.21 when squared) | this claim |
 | Mutlu-Bayraktar 2018 | q2 · causal · r1 | i? | [The change on the object being verbally described was the most detected change, seen by 10](signalled-and-cued-object-change-most-detected.md) (supports); [Among two objects with the same signalling, participants focused more on the arrow-cued ob](cueing-outcompetes-signalling-alone-for-attention.md) (supports); [Change in the most-focused central object was detected at a low rate (41.66%) unless it wa](central-object-change-detection-low-without-cueing.md) (supports); [In a multimedia animation, participants focused more on signalled objects and detected few](signalling-focuses-attention-reduces-change-detection-elsewhere.md) (qualifies) |
 | [Yow 2019](https://doi.org/10.1177/2332858419878126) | q3 · causal · r1 | i3; i2 | [Audio narration with finger-tracking animation directs bilingual preschoolers' attention t](enhancing-features-direct-attention-dual-language-e-books.md) (supports); [The attention-guiding effect of narration-plus-animation is phase-dependent: children look](animation-phase-dependent-attention-to-print.md) (qualifies) |
 | Schnell & Rocchio 1974 | q2 · causal · r1 | i? | [Evidence on whether underlining a text yourself beats reading a pre-underlined one is mixe](experimenter-underlining-effective-as-student-underlining.md) (qualifies) |
@@ -99,7 +100,7 @@ At Ohio University, 150 women undergraduates read a 700-word passage in one of f
 | [Richard E. Mayer 2008](https://doi.org/10.1037/0003-066x.63.8.760) | q3 · review · r2 | i2 | [Signaling principle: highlighting essential words improves transfer from multimedia lesson](signaling-principle-mayer-2008.md) (supports) |
 | [Beege et al. 2021](https://doi.org/10.1007/s10339-020-01002-5) | q3 · causal · r2 | i1 · small effect on transfer, partial η2 = .05 | [Signaling principle: highlighting essential words improves transfer from multimedia lesson](signaling-principle-mayer-2008.md) (supports) |
 | [Xie et al. 2017](https://doi.org/10.1371/journal.pone.0183884) | q4 · quant-synthesis · r3 | i1 · small effect on transfer, d = 0.34 | [Signaling principle: highlighting essential words improves transfer from multimedia lesson](signaling-principle-mayer-2008.md) (supports) |
-| [Désiron et al. 2021](https://doi.org/10.3389/fpsyg.2020.592509) | q3 · causal · r2 | i? | [Signaling principle: highlighting essential words improves transfer from multimedia lesson](signaling-principle-mayer-2008.md) (supports) |
+| [Désiron et al. 2021](https://doi.org/10.3389/fpsyg.2020.592509) | q3 · causal · r2 | i2 · medium effect on global inference questions in Experiment 1, partial η2 = 0.065 | [Signaling principle: highlighting essential words improves transfer from multimedia lesson](signaling-principle-mayer-2008.md) (supports) |
 | [Rickards 1979](https://doi.org/10.1007/bf00054983) | q3 · causal · r? | i? | [Ten-year-old readers predominantly underline subordinate passage details rather than super](children-underline-subordinate-details-not-superordinate-material.md) (qualifies) |
 <!-- synthesis:end -->
 

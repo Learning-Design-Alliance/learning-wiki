@@ -155,3 +155,4 @@ One-group pre-test/post-test study of 106 preregistration pharmacist trainees us
 - [Clinicians' knowledge scores on liver cyst management rose after a guideline-based e-learning module and stayed above baseline at three months](elearning-knowledge-gains-liver-cyst.md) — related
 - [A three-day UDL professional development program was associated with a statistically significant decrease in educators' concerns about inclusive education from pre-measurement to six-month follow-up](udl-pdp-significant-decrease-concerns-follow-up.md) — related
 - [One week after virtual reality dance practice ended, average performance stayed close to its end-of-training level without further practice](vr-pop-dance-performance-one-week-retention.md) — related
+- [Fluency gains partially maintained at seven- and 14-day follow-up, with performance decreasing from intervention levels](fluency-gains-partially-maintained-follow-up.md) — related

@@ -9,7 +9,7 @@ generated:
   at: 2026-11-01
 evidence_strength: moderate
 newest_evidence: 2014
-source_checked: 2026-11-05
+source_checked: 2026-12-24
 sources:
   - id: diperna-2014
     resource: "https://eric.ed.gov/?id=ED562704"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3` · `i1` small
-> **Currency** · newest study 2014 · checked against its sources 2026-11-05 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2014 · checked against its sources 2026-12-24 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q3 i1` In a cluster randomized trial, SSIS-CIP classrooms had higher posttest teacher-rated social skills than business-as-usual classrooms on most scales, with adjusted effect sizes up to .38 (social engagement); the differences for assertion (.26) and self-control (.22) were not significant. [→ DiPerna 2014](#diperna-2014)

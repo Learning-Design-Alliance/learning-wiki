@@ -9,6 +9,7 @@ generated:
   at: 2026-12-24
 evidence_strength: mixed
 newest_evidence: 2023
+source_checked: 2026-12-24
 sources:
   - id: steven-c-pan-2023
     resource: "https://doi.org/10.1007/s10648-023-09814-5"
@@ -42,7 +43,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 3 studies · 1 causal `r2`, 1 quant-synthesis `r3`, 1 review `r3` · `q2`–`q4` · `i0`–`i1`
-> **Currency** · newest study 2023 · 1 of 3 entries checked against their sources (automated) · not reviewed by a person
+> **Currency** · newest study 2023 · checked against its sources 2026-12-24 (automated, 3 of 3 entries) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Transfer benefits to untested presented materials appeared in only one of five similarly designed experiments in one study, while benefits for directly tested materials appeared in all experiments. [→ Steven C. Pan 2023](#steven-c-pan-2023)
@@ -67,7 +68,7 @@ St. Hilaire, K. J., Chan, J. C. K., & Ahn, D. (2023). Guessing as a learning int
 
 `q4 · pre-registered meta-analysis` · `i0 · negligible average effect, g = 0.04` · `n=91 effect sizes` · `quant-synthesis · r3`
 
-This pre-registered meta-analysis pooled studies that gave learners questions before texts or lectures and compared them with learners who studied without questions. For material that was presented but not asked about, the average effect was close to zero (g = 0.04, 95% confidence interval −0.04 to 0.11, 91 effects), with 54% of the effects positive and 46% zero or negative, and substantial variation between them (I² = 60%). For the questioned material itself the average effect was g = 0.54. The effect on unquestioned material was a little larger when it was related to the questions (g = 0.17) than when it was not (g = 0.01). The meta-analysis includes Richland et al. (2009), the study this page describes, so it is not wholly separate evidence; most of its 91 effects come from other studies.
+This pre-registered meta-analysis pooled studies that gave learners questions before texts or lectures and compared them with learners who studied without questions. For material that was presented but not asked about, the average effect was close to zero (g = 0.04, 95% confidence interval −0.04 to 0.11, 91 effects), with 54% of studies showing a positive effect and 46% showing no effect or a negative one, and substantial variation between effects (I² = 60%). For the questioned material itself the average effect was g = 0.54. The effect on unquestioned material was a little larger when it was related to the questions (g = 0.17) than when it was not (g = 0.01). The meta-analysis includes Richland et al. (2009), the study this page describes, so it is not wholly separate evidence; most of its 91 effects come from other studies.
 
 > "In stark contrast to the specific effect, there was virtually no evidence for the general effect, g = 0.04 [−0.04, 0.11], as 54% of studies showed positive effects and 46% of studies showed either no effect or a negative effect (k = 91; see Fig. 5), p = .349."
 

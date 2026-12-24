@@ -43,6 +43,7 @@ The article suggests that material developers and curriculum designers should "d
 ## Related Strategies
 
 - [Corpus-based group discovery of word collocations using KWIC concordance lines](corpus-kwic-group-discovery-lexical-learning.md)
+- [Train language instructors in online vocabulary tools and raise learner awareness of collocations](instructor-training-and-collocation-awareness-strategy.md)
 
 ## Examples
 -

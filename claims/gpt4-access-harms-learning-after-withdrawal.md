@@ -10,6 +10,7 @@ generated:
   at: 2026-10-11
 evidence_strength: weak
 newest_evidence: 2026
+source_checked: 2026-12-24
 sources:
   - id: mutlu-cukurova-2026
     resource: "https://orcid.org/0000-0001-5843-4854"
@@ -49,7 +50,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 4 studies · 2 theoretical `r3`, 1 review `r2`, 1 qualitative `r1` · `q1`–`q2`
-> **Currency** · newest study 2026 · 2 of 4 entries checked against their sources (automated) · not reviewed by a person
+> **Currency** · newest study 2026 · checked against its sources 2026-12-24 (automated, 4 of 4 entries) · not reviewed by a person
 
 ## Subclaims
 
@@ -180,7 +181,7 @@ The paper reports, citing a large randomised experiment in high school mathemati
 ## Studies bearing on this claim
 
 <!-- synthesis:start -->
-*Does performing with an aid at hand leave learners able to do the task once the aid is removed?* This table gathers the studies behind this claim and the 8 narrower claims that bear on it: **11 distinct studies** (5 causal, 2 theoretical, 2 review, 1 qualitative, 1 design), `q1`–`q4`, 1 of 11 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+*Does performing with an aid at hand leave learners able to do the task once the aid is removed?* This table gathers the studies behind this claim and the 8 narrower claims that bear on it: **11 distinct studies** (5 causal, 2 theoretical, 2 review, 1 qualitative, 1 design), `q1`–`q4`, 2 of 11 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
 
 | Study | Design | Effect as recorded | Bears on this claim through |
 |---|---|---|---|
@@ -191,9 +192,9 @@ The paper reports, citing a large randomised experiment in high school mathemati
 | [Wei J and Shang Y 2026](https://doi.org/10.3389/fpsyg.2026.1965371) | q1 · review · r2 | i? | [Immediate task success does not establish learning that persists without AI support](immediate-performance-not-evidence-of-independent-learning.md) (supports) |
 | [Sebastian Maier 2026](https://doi.org/10.48550/arxiv.2609.20143) | q2 / q3 · causal · r3 | i? | [Greater answer offloading during learning is associated with lower subsequent unaided perf](answer-offloading-associated-lower-unaided-performance-exploratory.md) (supports); [Access to an LLM assistant during practice did not significantly lower subsequent unaided ](llm-access-no-significant-lower-unaided-performance.md) (counts against) |
 | [Rohit Mehra 2026](https://doi.org/10.48550/arxiv.2607.06101) | q2 · design · r1 | i? | [Developers who used AI assistance scored 17% lower on a subsequent comprehension assessmen](ai-assistance-lower-comprehension-17-percent.md) (supports) |
-| Rouse 1980 | q2 · causal · r1 | i? | [First-semester maintenance trainees showed no transfer from computer-aided to unaided simple fault diagnosis, unlike fourth-semester trainees in a separate experiment, but aided practice later sped their work on a more complex task](trainee-experience-moderates-aiding-transfer.md) (qualifies) |
+| Rouse 1980 | q2 · causal · r1 | i? | [First-semester maintenance trainees showed no transfer from computer-aided to unaided simp](trainee-experience-moderates-aiding-transfer.md) (qualifies) |
 | [Guillermo Cruces 2026](https://doi.org/10.2139/ssrn.6246347) | q3 · causal · r3 | i? | [AI-induced gains are not purely delegation: treated participants do not perform worse once](ai-gains-carry-over-followup-not-pure-delegation.md) (counts against) |
-| [Zara Contractor and Germán Reyes 2026](https://doi.org/10.48550/arxiv.2607.08849) | q4 · causal · r3 | i? | [AI access raises immediate unaided test scores by 7.2 percentage points (0.28 SD) after a ](genai-access-raises-immediate-test-scores.md) (counts against) |
+| [Zara Contractor and Germán Reyes 2026](https://doi.org/10.48550/arxiv.2607.08849) | q4 · causal · r3 | i1 | [AI access raises immediate unaided test scores by 7.2 percentage points (0.28 SD) after a ](genai-access-raises-immediate-test-scores.md) (counts against) |
 | [Benjamin Lira 2025](https://doi.org/10.48550/arxiv.2502.02880) | q4 · causal · r3 | i1; i2 | [Practicing cover letter writing with an AI tool improved unassisted writing skill more tha](ai-practice-improved-writing-skill-persisted-one-day.md) (counts against) |
 <!-- synthesis:end -->
 
@@ -208,7 +209,7 @@ The trial itself (Bastani et al. 2025, PNAS) tested students in the closing, clo
 - [Review reports a randomized trial in which unrestricted ChatGPT study produced lower delayed retention than traditional methods](chatgpt-unrestricted-lower-delayed-retention-rct.md) — related
 - [AI-induced gains are not purely delegation: treated participants do not perform worse once AI is removed, and lower-education participants retain part of their gain, though a 0.200 SD gap re-emerges](ai-gains-carry-over-followup-not-pure-delegation.md) — reports the opposite
 - [AI access raises immediate unaided test scores by 7.2 percentage points (0.28 SD) after a timed learning phase](genai-access-raises-immediate-test-scores.md) — related
-- [In a randomized experiment on fraction problems, participants who used an AI assistant solved fewer unassisted test problems and skipped more than control participants](ai-assistance-impairs-unassisted-fraction-performance-exp1.md) — related
+- [Online participants who had practised fractions with an AI assistant solved fewer unaided test problems than a control group in two randomised experiments by one team, and skipped more in the first; another team's experiment detected no reliable difference in solving](ai-assistance-impairs-unassisted-fraction-performance-exp1.md) — related
 - [Among GPT-assisted students, proactive and critical engagement patterns are associated with higher exam scores while limited engagement shows little benefit relative to control](proactive-critical-ai-engagement-higher-exam-scores.md) — related
 - [High-school students given GPT-4 access solved more problems in the moment but performed worse than controls once the tool was removed (review attribution)](gpt4-access-worse-after-removal-math.md) — possibly the same claim (merge candidate)
 - [Access to a standard GPT-4 chat tutor during practice substantially improves practice performance in high school mathematics](gpt-base-improves-assisted-practice-performance.md) — related
@@ -228,7 +229,7 @@ The trial itself (Bastani et al. 2025, PNAS) tested students in the closing, clo
 - [AI assistance that substitutes for learning activities may improve immediate performance while impeding long-term skill development](ai-substitution-impedes-long-term-skill-development.md) — a broader claim this one bears on
 - [AI assistance reduces persistence: persistence costs concentrate among learners who used AI for direct solutions, not hints](ai-assistance-persistence-costs-direct-solutions.md) — related
 - [In one RCT, a content-rich prompt-engineered generative AI chat tutor improved performance and engagement in a Harvard physics course](genai-chat-tutor-rct-physics-improved-performance.md) — related
-- [One week later, the AI-access group's lead on unaided assessments shrinks to 3.9 pp (0.21 SD), short of statistical significance (p = 0.068)](genai-learning-gain-persists-one-week.md) — reports the opposite
+- [In one randomised experiment, the lead of students allowed to use AI shrank to 3.9 pp (0.21 SD) on an unaided test one week later, short of statistical significance (p = 0.068)](genai-learning-gain-persists-one-week.md) — reports the opposite
 - [Small language models varied widely in giving hints without giving away the solution, scoring from 6% to 81% across 11 models](hint-not-solution-most-challenging-dimension.md) — related
 - [For exam-oriented learners, trust in AI tutors hinges on curriculum fit: students abandon mathematically correct solutions that use out-of-syllabus methods](curriculum-fit-determines-trust-investment.md) — related
 - [Prompt-literacy guidance was associated with higher transcript-coded rule-following compliance than unrestricted LLM access, mainly in process-over-answer and stepwise-hint behaviors](guided-llm-training-raises-rule-following-compliance.md) — related
@@ -291,7 +292,7 @@ The trial itself (Bastani et al. 2025, PNAS) tested students in the closing, clo
 - [Feedback source (human tutor vs GPT-4) had no significant effect on ENL students' posttest writing scores](feedback-source-no-posttest-effect-enl.md) — related
 - [Unfettered GPT-4 access during practice harms subsequent unassisted exam performance in high school mathematics](gpt-base-harms-unassisted-exam-performance.md) — possibly the same claim (merge candidate)
 - [In one small programming course, instructor feedback improved lab scores more than AI feedback; trials in other subjects find a teacher advantage on some outcomes and equivalence on others](instructor-feedback-greater-lab-score-improvements-than-ai-feedback.md) — related
-- [The regulated 'think first, ChatGPT later' group outperformed both other groups in independent originality on the unassisted task despite no assisted-task advantage](regulated-ai-outperforms-independent-originality.md) — related
+- [In one experiment, a regulated 'think first, ChatGPT later' group outperformed both a human-only and a general-AI group in independent originality on the unassisted task, despite no assisted-task advantage over the human-only group](regulated-ai-outperforms-independent-originality.md) — related
 - [The tutor-access learning gain was concentrated in conceptual depth of written answers rather than multiple-choice scores](tutor-gain-concentrated-in-written-reasoning-depth.md) — related
 - [First-semester maintenance trainees showed no transfer from computer-aided to unaided simple fault diagnosis, unlike fourth-semester trainees in a separate experiment, but aided practice later sped their work on a more complex task](trainee-experience-moderates-aiding-transfer.md) — related
 - [AI-generated (GPT-4) feedback produced no greater linguistic progress than human tutor feedback among ENL students over six weeks](gpt4-feedback-no-superior-linguistic-progress-enl.md) — related

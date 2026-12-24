@@ -46,4 +46,4 @@ Pretest-posttest control-group experiment with 33 third-year EFL students at FOE
 
 
 ## Related Claims
-- [Digital-poster production raised EFL college students' self-reported engagement more than regular instruction over 12 weeks](digital-posters-improve-efl-engagement.md) — related
+- [A 12-week digital-poster programme with team reading, online discussion and peer feedback raised EFL college students' self-reported engagement more than regular instruction](digital-posters-improve-efl-engagement.md) — related

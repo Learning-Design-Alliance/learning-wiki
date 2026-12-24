@@ -57,3 +57,4 @@ Analysis of CCSR 2007 teacher survey ratings comparing elementary LAUNCH schools
 - [Facilitative, inclusive principal leadership and effective principal supervision are associated with more positive trust relations](principal-leadership-associated-with-trust-relations.md) — related
 - [Principals' instructional leadership practices are linked to improved student outcomes, largely through their support for teachers](instructional-leadership-linked-student-outcomes.md) — related
 - [Principals in HIL experimental schools reported statistically significantly greater improvement in principal leadership than control principals, with a nearly large effect size of 0.73](hil-principal-reported-leadership-gain.md) — related
+- [Some teachers link principals' cooperation with teachers in decision-making to student success, and one links autocratic decision-making to students not improving](teacher-perceived-cooperation-input-student-success.md) — related

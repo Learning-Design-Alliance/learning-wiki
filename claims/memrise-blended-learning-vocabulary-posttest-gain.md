@@ -9,6 +9,7 @@ generated:
   at: 2026-11-01
 evidence_strength: moderate
 newest_evidence: 2018
+source_checked: 2026-12-24
 sources:
   - id: ebadi-and-ghuchi-2018
     resource: "https://eric.ed.gov/?id=EJ1185411"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
-> **Currency** · newest study 2018 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2018 · checked against its sources 2026-12-24 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` After 4 weeks, learners randomly assigned to add Memrise practice outside class averaged 28.85 on the vocabulary post-test against 25.85 for learners with face-to-face teaching alone (difference 3.00 points, 95% CI 0.29 to 5.71, p = .031). [→ Ebadi and Ghuchi 2018](#ebadi-and-ghuchi-2018)

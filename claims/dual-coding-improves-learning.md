@@ -97,7 +97,7 @@ The experiments tested whether pictures are remembered better than words because
 ## Studies bearing on this claim
 
 <!-- synthesis:start -->
-*Does pairing the words with a relevant visual of the same idea improve learning over the words alone, and for whom?* This table gathers the studies behind this claim and the 7 narrower claims that bear on it: **19 distinct studies** (11 causal, 4 quant-synthesis, 4 review), `q2`–`q4`, 7 of 19 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+*Does pairing the words with a relevant visual of the same idea improve learning over the words alone, and for whom?* This table gathers the studies behind this claim and the 7 narrower claims that bear on it: **19 distinct studies** (11 causal, 4 quant-synthesis, 4 review), `q2`–`q4`, 8 of 19 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
 
 | Study | Design | Effect as recorded | Bears on this claim through |
 |---|---|---|---|
@@ -111,7 +111,7 @@ The experiments tested whether pictures are remembered better than words because
 | [González et al. 2019](https://doi.org/10.14742/ajet.4577) | q3 · causal · r2 | i1 · small effect, η²=.04 (Study 1) | [Interesting but irrelevant details can impair comprehension and transfer, with effects tha](seductive-details-effect.md) (qualifies) |
 | Garner et al. 1992 | q2 · causal · r? | i? | [Interesting but irrelevant details can impair comprehension and transfer, with effects tha](seductive-details-effect.md) (qualifies) |
 | [Harp and Mayer 1998](https://doi.org/10.1037/0022-0663.90.3.414) | q3 · causal · r? | i? | [Interesting but irrelevant details can impair comprehension and transfer, with effects tha](seductive-details-effect.md) (qualifies) |
-| [Sanchez and Wiley 2006](https://doi.org/10.3758/bf03193412) | q3 · causal · r? | i? | [Interesting but irrelevant details can impair comprehension and transfer, with effects tha](seductive-details-effect.md) (qualifies) |
+| [Sanchez and Wiley 2006](https://doi.org/10.3758/bf03193412) | q3 · causal · r? | i3 · large effect for low-capacity readers only, η²=.19 and .39 | [Interesting but irrelevant details can impair comprehension and transfer, with effects tha](seductive-details-effect.md) (qualifies) |
 | [Slava Kalyuga 2010](https://doi.org/10.1007/s11251-009-9102-0) | q3 · review · r2 | i? | [Iconic visual scaffolds in chemistry visualizations helped low-prior-knowledge high-school](expertise-reversal-iconic-scaffolds-development.md) (qualifies) |
 | Alty 2002 | q3 · causal · r? | i? | [Learners score higher when words come with pictures than with words alone, as Dual Coding ](media-combinations-affect-recall-and-retention.md) (supports) |
 | [Pastore et al. 2019](https://doi.org/10.6025/jmpt/2019/10/2/49-59) | q3 · causal · r2 | i3 · large effect across the six groups, eta squared = .18 for recall and .19 for transfer | [Learners score higher when words come with pictures than with words alone, as Dual Coding ](media-combinations-affect-recall-and-retention.md) (supports) |

@@ -65,10 +65,9 @@ Optimal minimum distance test of the restricted VAM3 model for math gains: the e
 
 
 ## Related Claims
-- [In North Carolina elementary data, 5th grade classroom assignments significantly predict students' 4th grade test score gains, violating the VAM1 exclusion restriction](vam1-future-teacher-assignment-predicts-past-gains.md) — related
+- [In North Carolina elementary data, 5th grade classroom assignments significantly predict students' 4th grade test score gains, violating the VAM1 exclusion restriction](spurious-fifth-grade-teacher-effects-on-fourth-grade-gains.md) — related
 - [VAM1 residuals are strongly negatively serially correlated across grades, so the model gives unearned credit to teachers assigned students with low prior-year gains](vam1-residual-negative-serial-correlation.md) — related
 - [VAM2's exclusion restriction is violated in North Carolina data: residuals are correlated across grades and 5th grade teachers predict 4th grade gains controlling for 4th grade scores](vam2-exclusion-restriction-violated-north-carolina.md) — related
 - [Bias from non-random classroom assignments is large relative to estimated teacher effects in VAM1 and somewhat smaller in VAM2](vam-bias-nonrandom-assignment-magnitude.md) — a broader claim this one bears on
-- [VAM specifications indicate large spurious \"effects\" of 5th grade teachers on 4th grade test score gains](spurious-fifth-grade-teacher-effects-on-fourth-grade-gains.md) — a broader claim this one bears on
 - [In North Carolina data, the exclusion restrictions of each tested VAM specification are dramatically violated](vam-exclusion-restrictions-violated-north-carolina.md) — a broader claim this one bears on
 - [Under a levels-and-differences system GMM estimator assuming inputs are constantly correlated with the omitted effect, the private school coefficient is large (0.32 to 0.38) and statistically significant.](system-gmm-private-school-coefficient.md) — related

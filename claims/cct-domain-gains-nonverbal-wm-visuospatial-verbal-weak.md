@@ -48,7 +48,7 @@ Domain-specific meta-analyses: nonverbal memory g = 0.24 (13 studies), WM g = 0.
 | Study | Design | Effect as recorded | Bears on this claim through |
 |---|---|---|---|
 | [Lampit A 2014](https://doi.org/10.1371/journal.pmed.1001756) | q4 · quant-synthesis · r3 | i1; i? | this claim; [Working-memory-only training shows no positive evidence of efficacy in healthy older adult](wm-only-training-ineffective-older-adults.md) (qualifies) |
-| Do 2024 | q1 · causal · r1 | i? | [A dissertation retells Ericsson's digit-recall experiment, in which deliberate practice let a subject recall far more than seven digits](deliberate-practice-expands-memory-capacity.md) (supports) |
+| Do 2024 | q1 · causal · r1 | i? | [A dissertation retells Ericsson's digit-recall experiment, in which deliberate practice le](deliberate-practice-expands-memory-capacity.md) (supports) |
 <!-- synthesis:end -->
 
 ## Discussion

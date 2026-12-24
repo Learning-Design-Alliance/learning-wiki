@@ -41,7 +41,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 2 studies (3 entries) · 1 causal `r2`, 1 quant-synthesis `r?` · `q3`–`q4` · `i2` medium · n=123 eighth graders for designing experiments and 95 for testing hypotheses, of 299 taking part
-> **Currency** · newest study 2016 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2016 · 1 of 3 entries checked against their sources (automated) · not reviewed by a person
 
 ## Subclaims
 `q4 i2` Across 20 studies, guided inquiry led to more proficient use of inquiry skills than unguided inquiry, d = 0.66. [→ Lazonder 2016](#lazonder-2016)

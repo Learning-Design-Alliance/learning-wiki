@@ -9,6 +9,7 @@ generated:
   at: 2026-11-01
 evidence_strength: moderate
 newest_evidence: 2016
+source_checked: 2026-12-24
 sources:
   - id: okpube-nnaemeka-michael-2016
     resource: "https://eric.ed.gov/?id=EJ1108533"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2`
-> **Currency** · newest study 2016 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2016 · checked against its sources 2026-12-24 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` After six weeks, students taught with games averaged 72.51 on a 50-item algebra test and students taught by lecture 54.08, a significant difference with pre-test scores controlled (F = 304.956, p < 0.05); the groups were intact classes in different schools. [→ Okpube Nnaemeka Michael 2016](#okpube-nnaemeka-michael-2016)
@@ -72,3 +73,4 @@ Quasi-experimental pre-test, post-test, non-randomized control group study of 24
 - [Students reinforced with an educational card game showed significantly higher mean gain scores than students reinforced with traditional exercises](card-game-higher-gain-than-traditional.md) — related
 - [Both blended learning and problem-based learning produced significantly higher algebra achievement than traditional lecture method, while BL and PBL did not differ significantly](bl-pbl-outperform-tlm-algebra.md) — related
 - [Eighth graders whose two weeks of extra mathematics lessons were targeted by reports of the thinking levels they had not mastered scored higher on an algebra test than matched students given the usual extra lessons](wbes-supportive-education-higher-academic-success.md) — related
+- [A ninth-grade class that reviewed a biology unit with educational games scored higher on the posttest than a class that reviewed by question and answer](educational-games-raise-biology-posttest-achievement.md) — related

@@ -47,6 +47,6 @@ Descriptive comparison of pre-test scores between the intervention and first com
 ## Related Claims
 - [Teachers report very high self-perceived competence and efficacy that are virtually unrelated to their schools' prior achievement levels](teacher-competency-efficacy-unrelated-achievement.md) — related
 - [Educator involvement in choosing a pilot tool is associated with higher engagement and implementation fidelity, while lack of autonomy contributed to low usage and negative feelings](educator-buy-in-engagement-fidelity-edtech-pilots.md) — related
-- [Pre-tests reduced adult learners' persistence in a MOOC, though they improved post-test scores among those who completed it](pretesting-can-harm-motivation.md) — related
+- [Questions asked before instruction reduced adult learners' persistence in a MOOC and made students in regular classes less likely to start a video, though later test scores were higher among MOOC completers and in the classes](pretesting-can-harm-motivation.md) — related
 - [Perceived competence in promoting LQ goals increased significantly in the intervention group across all measured areas](lq-workshop-increased-perceived-competence.md) — related
 - [Perceived task value of LQ-type training increased significantly in the intervention group (d = 0.55) with a large gain-score difference between groups (d = 1.24)](lq-workshop-increased-task-value.md) — related

@@ -9,7 +9,7 @@ generated:
   at: 2026-10-09
 evidence_strength: weak
 newest_evidence: 2024
-source_checked: 2026-10-18
+source_checked: 2026-12-24
 sources:
   - id: map-reading-fluency-with-coach-evidence-base-2024
     resource: "https://www.nwea.org/research/publication/map-reading-fluency-with-coach-evidence-base/"
@@ -41,7 +41,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (3 entries) · review `r1` · `q2`
-> **Currency** · newest study 2024 · checked against its sources 2026-10-18 (automated, 3 of 3 entries) · not reviewed by a person
+> **Currency** · newest study 2024 · checked against its sources 2026-12-24 (automated, 3 of 3 entries) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` The paper says speech recognition software listens to students' miscues and gives immediate feedback on words they get stuck on or misread, which it describes as support for word identification. [→ MAP Reading Fluency with Coach Evidence Base 2024](#map-reading-fluency-with-coach-evidence-base-2024)

@@ -63,6 +63,7 @@ The authors' forward-looking recommendation from the discussion: combine online 
 - [Implement blended BOPPPS teaching by combining online platform phases with the six BOPPPS steps](blended-boppps-implementation-strategy.md)
 - [Promote combined online, offline, intracurricular and extracurricular teaching modes rather than fully replacing offline education](promote-combined-online-offline-teaching-modes.md)
 - [Add a Newcomer Guidance Module and offline technical training to mitigate the digital divide in platform-based nurse training](necp-newcomer-guidance-module-strategy.md)
+- [Use hybrid learning (online theory plus offline practice) as an alternative delivery method for clinical skills lectures](hybrid-online-theory-offline-practice-clinical-skills.md)
 
 ## Examples
 -

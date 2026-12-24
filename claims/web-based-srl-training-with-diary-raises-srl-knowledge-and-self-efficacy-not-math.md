@@ -9,6 +9,7 @@ generated:
   at: 2026-12-24
 evidence_strength: moderate
 newest_evidence: 2026
+source_checked: 2026-12-24
 sources:
   - id: bellhäuser-2022
     resource: "https://doi.org/10.3389/fpsyg.2022.813381"
@@ -41,7 +42,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 2 studies (3 entries) · 2 causal `r2` · `q2`–`q3` · `i2` medium · n=69 students in grades seven and eight
-> **Currency** · newest study 2026 · 2 of 3 entries checked against their sources (automated) · not reviewed by a person
+> **Currency** · newest study 2026 · checked against its sources 2026-12-24 (automated, 3 of 3 entries) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` Group TD showed statistically significant increases in SRL knowledge (β = 3.95; p < 0.001), the SRL overall score (β = 0.31; p < 0.001) and self-efficacy (β = 0.20; p = 0.04) but not in mathematics scores. [→ Bellhäuser 2022](#bellhauser-2022)

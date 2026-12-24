@@ -9,6 +9,7 @@ generated:
   at: 2026-11-03
 evidence_strength: moderate
 newest_evidence: 2018
+source_checked: 2026-12-24
 sources:
   - id: mckeown-2018
     resource: "https://doi.org/10.3102/0002831217744181"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2`
-> **Currency** · newest study 2018 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2018 · checked against its sources 2026-12-24 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Sixth-grade RAVE students significantly outperformed controls on the Evaluation of Academic Vocabulary posttest controlling for pretest. [→ McKeown 2018](#mckeown-2018)
@@ -55,4 +56,4 @@ Year 1 quasi-experiment with 105 sixth graders in five classes taught by two tea
 - [Sixth graders in the RAVE vocabulary intervention recognised taught bound roots far better than control students](large-treatment-effect-root-recognition-grade-6.md) — related
 - [In seventh grade, recognition of taught bound roots differed significantly among the Honors RAVE, RAVE, and control groups](grade-7-recognition-group-difference.md) — related
 - [The direct route—explicitly applying bound-root meanings—was the most common morphological problem-solving strategy for all groups, and RAVE and Honors RAVE students used it more frequently than control students](direct-route-bound-roots-intervention-higher-rate.md) — related
-- [A 20-week academic vocabulary program helped sixth graders with low initial vocabulary most on taught words, breaking words into parts and writing, but not on comprehension of texts](alias-greater-response-for-low-initial-vocabulary.md) — related
+- [A 20-week academic vocabulary program helped sixth graders with low initial vocabulary most on taught words, breaking words into parts and writing, with no reliable difference by initial vocabulary in its small effect on comprehension of texts](alias-greater-response-for-low-initial-vocabulary.md) — related

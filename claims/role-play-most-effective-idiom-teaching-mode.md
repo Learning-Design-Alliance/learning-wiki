@@ -71,3 +71,4 @@ Post-hoc Tukey comparisons found the Sentence-use Group mean (M = 11.46, SD = 3.
 - [A WeChat-supported flipped class scored higher on a post-test of oral idiom use than a lecture-based class of Chinese undergraduate EFL learners (d = 1.96), but it also started ahead (d = 0.54)](flipped-classroom-higher-idiom-posttest-china.md) — related
 - [Experimental and control groups were homogeneous in idiom knowledge before treatment](idiom-drawing-groups-homogeneous-pretest.md) — related
 - [Students in a flipped class gained more on an oral idiom test than students in a lecture-based class (gain-score d = 0.63), in two non-randomised classes](flipped-classroom-idiom-gain-scores.md) — related
+- [EFL students taught English idioms through multimodal activities scored higher on an idiom comprehension test than students told to study a list](multimodal-idiom-teaching-higher-comprehension.md) — a narrower finding that bears on this claim

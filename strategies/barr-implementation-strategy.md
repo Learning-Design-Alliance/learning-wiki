@@ -45,6 +45,7 @@ The page specifies implementation requirements: a school selects a BARR coordina
 - [Community Connect meetings to coordinate out-of-school resources for students](barr-community-connect-meetings.md)
 - [Designate a Spalding coordinator and provide 45-70 hours of formal teacher training with ongoing mentoring to support implementation fidelity](spalding-coordinator-and-intensive-pd-strategy.md)
 - [Build coordinator capacity through a structured weekly professional learning community with personalized coaching and targeted assets-and-needs-assessment training](weekly-plc-coaching-for-community-school-coordinators.md)
+- [Structured one-on-one biweekly coaching sessions to support teacher implementation of DBI](biweekly-one-on-one-dbi-coaching-sessions.md)
 
 ## Examples
 -

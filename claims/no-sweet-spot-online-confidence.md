@@ -50,7 +50,7 @@ Authors' interpretation of their regression analyses of application success and 
 ## Related Claims
 - [Guessing biases calibration measures toward underconfidence, strongest for the lowest performers](guessing-biases-calibration-toward-underconfidence.md) — related
 - [Non-interactive teaching produces stronger under-confidence (metacognitive bias) than restudy immediately after learning](non-interactive-teaching-under-confidence-bias.md) — related
-- [The relation between frequency of inquiry activities and science achievement is curvilinear, with the highest gains where inquiry combines with direct teacher-based instruction](pisa-curvilinear-inquiry-achievement.md) — related
+- [A review of PISA 2015 analyses reports that science scores rise with inquiry activities only up to a point and most where inquiry goes with direct instruction, but in six English-speaking countries the overall relation was negative](pisa-curvilinear-inquiry-achievement.md) — related
 - [Delayed JOL bias: multiple text readers are underconfident, rereaders overconfident at one day, and single readers overconfident at one week](mtr-underconfident-rr-overconfident-bias.md) — related
 - [Grade 4 children can metacognitively monitor their working memory performance, tending to be over-confident as task difficulty increases](grade4-children-monitor-working-memory-overconfident.md) — related
 - [Calibration may be most useful near critical decision thresholds where examiners have difficulty discriminating performance](calibration-most-useful-near-decision-thresholds.md) — related

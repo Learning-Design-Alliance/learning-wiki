@@ -9,6 +9,7 @@ generated:
   at: 2026-10-08
 evidence_strength: moderate
 newest_evidence: 2019
+source_checked: 2026-12-24
 sources:
   - id: rogde-k-2019
     resource: "https://doi.org/10.1002/cl2.1059"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · quant-synthesis `r2` · `q3` · `i0` negligible
-> **Currency** · newest study 2019 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2019 · checked against its sources 2026-12-24 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q3 i0` Across 43 studies, linguistic comprehension programs had a small effect on general vocabulary tests at posttest (g = 0.13), which the authors judge probably insufficient to close the vocabulary gap among children. [→ Rogde K 2019](#rogde-k-2019)

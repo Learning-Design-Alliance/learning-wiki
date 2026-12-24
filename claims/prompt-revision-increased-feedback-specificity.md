@@ -9,6 +9,7 @@ generated:
   at: 2026-10-11
 evidence_strength: moderate
 newest_evidence: 2026
+source_checked: 2026-12-24
 sources:
   - id: andres-karjus-2026
     resource: "https://doi.org/10.48550/arxiv.2607.16115"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · associational `r2` · `q2`
-> **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2026 · checked against its sources 2026-12-24 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` A revised prompt predicted lower odds of low-specificity feedback (OR = 0.04, p = .003) and higher odds of score-5 specificity (OR = 2.97, p < .001) as rated by a language model; this is an observational association across prompt versions, not a tested causal effect. [→ Andres Karjus 2026](#andres-karjus-2026)

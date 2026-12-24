@@ -9,6 +9,7 @@ generated:
   at: 2026-11-02
 evidence_strength: moderate
 newest_evidence: 2018
+source_checked: 2026-12-24
 sources:
   - id: chumdari-2018
     resource: "https://doi.org/10.7575/aiac.ijels.v.6n.2p.69"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
-> **Currency** · newest study 2018 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2018 · checked against its sources 2026-12-24 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Primary students taught with the inquiry-based integrated thematic model scored significantly higher on a character-values questionnaire than students taught with the thematic instruction model (mean rank 176.07 vs 95.92). [→ Chumdari 2018](#chumdari-2018)
@@ -37,7 +38,7 @@ Chumdari, Sri Anitah, Budiyono, & Nunuk Suryani. (2018). Inquiry-based Integrate
 
 `q2 · i?` · `causal · r1`
 
-Quasi-experiment using a Randomized Static Group Comparison Design with 129 experimental and 139 control students in Surakarta elementary schools, four whole classes in each group. The article names a randomized design but does not say how the eight classes were allocated, and the two groups studied different themes. The outcome was a questionnaire on a four-point scale. The Mann-Whitney U Test showed the experimental group "Mdn = 3.513" versus control "Mdn = 3.299", significant at .000<.05; no standardized effect size is printed.
+Quasi-experiment using a Randomized Static Group Comparison Design with 129 experimental and 139 control students in Surakarta elementary schools, four whole classes in each group. The article names a randomized design but does not say how the eight classes were allocated, and the two groups studied different themes. The outcome was a questionnaire on a four-point scale. The Mann-Whitney U Test showed the experimental group "Mdn = 3.513" versus control "Mdn = 3.299", significant at .000<.05. The article also prints "r =.000", which repeats the p value and does not fit the gap in mean ranks, so no usable standardized effect size is printed.
 
 > "Data processing using SPSS 17 with Mann-Whitney U Test obtained the result of the experimental group ( Mdn = 3.513) and control group ( Mdn = 3.299), U = 3603.000, r =.000 (Asymp. Sig. (2-tailed).000<.05)."
 

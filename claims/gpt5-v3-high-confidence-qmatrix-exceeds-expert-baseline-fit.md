@@ -50,3 +50,5 @@ NeuralCDM model-fit comparison of candidate Q-matrices against the expert-define
 - [Locally deployed Qwen3-8B (V3, High-Only) surpassed the expert baseline AUC (0.752 vs 0.717) despite far fewer parameters](qwen3-8b-v3-high-only-surpasses-expert-baseline-auc.md) — related
 - [Iterative prompt refinement from V1 to V3 improved NeuralCDM model fit across both cloud and local model classes](prompt-refinement-v1-v3-improves-neuralcdm-fit.md) — related
 - [Cloud-hosted GPT-5 reproduced expert misconception mappings with higher recall and F1 than local Llama-3.1-8B](cloud-gpt5-higher-expert-alignment-than-local-llama.md) — related
+- [Removing the Q-matrix or the monotonicity assumption from NeuralCDM makes its diagnosis results much less interpretable, as measured by Degree of Agreement](qmatrix-and-monotonicity-needed-for-interpretability.md) — related
+- [Refining the Q-matrix with exercise text improves prediction performance of NeuralCDM+ over NeuralCDM](qmatrix-text-refining-improves-prediction.md) — related

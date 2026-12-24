@@ -9,6 +9,7 @@ generated:
   at: 2026-11-01
 evidence_strength: moderate
 newest_evidence: 2016
+source_checked: 2026-12-24
 sources:
   - id: esin-özdemir-2016
     resource: "http://dx.doi.org/10.11114/jets.v4i5.1453"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
-> **Currency** · newest study 2016 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2016 · checked against its sources 2026-12-24 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` University EFL students taught a grammar unit with self-regulated jigsaw IV achieved significantly higher achievement gain scores than students taught with traditional methods. [→ Esin Özdemir 2016](#esin-ozdemir-2016)

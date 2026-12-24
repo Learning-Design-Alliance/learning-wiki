@@ -50,6 +50,7 @@ The authors' design recommendation from the pilot: future trials should restruct
 - [Refine movement-competence pedagogies with specific MVPA-promoting practices (small-sided activity, verbal PA promotion, less management and knowledge time)](refine-pedagogies-for-mvpa-strategies.md)
 - [Embed short vigorous activity bursts into existing PE lessons to raise adolescent activity without disrupting curriculum delivery](embed-vpa-bursts-within-pe-lessons-strategy.md)
 - [Trials of school-based physical activity should combine objective activity assessment with qualitative fidelity assessment and a pilot phase](objective-assessment-plus-fidelity-assessment-strategy.md)
+- [Increase physical activity time at school rather than replacing physical education with academic classes](increase-school-physical-activity-time-strategy.md)
 
 ## Examples
 -

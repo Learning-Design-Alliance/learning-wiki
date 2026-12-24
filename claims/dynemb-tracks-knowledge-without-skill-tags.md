@@ -9,6 +9,7 @@ generated:
   at: 2026-09-25
 evidence_strength: moderate
 newest_evidence: 2020
+recheck_by: 2023
 sources:
   - id: liangbei-xu-and-mark-a-davenport-2020
     resource: "https://eric.ed.gov/?id=ED607819"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r2` · `q2`
-> **Currency** · newest study 2020 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2020 · not yet checked against its sources · not reviewed by a person · **overdue for a recheck since 2023**: tool and model accuracy changes quickly
 
 ## Subclaims
 `q2 i?` Using question embeddings only, DynEmb had a higher AUC than Deep Knowledge Tracing (DKT), which relies on skill tags, in seven of ten comparisons on five tutoring datasets, and a lower one in three. Adding skill tags raised DynEmb's AUC in nine of the ten. [→ Liangbei Xu and Mark A. Davenport 2020](#liangbei-xu-and-mark-a-davenport-2020)

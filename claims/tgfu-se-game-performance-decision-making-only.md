@@ -9,6 +9,7 @@ generated:
   at: 2026-12-11
 evidence_strength: mixed
 newest_evidence: 2023
+source_checked: 2026-12-24
 sources:
   - id: pan-y-h-2023
     title: Pan Y-H 2023
@@ -28,7 +29,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 2 studies · 2 causal `r2` · `q2` · `i2` medium
-> **Currency** · newest study 2023 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2023 · checked against its sources 2026-12-24 (automated, 2 of 2 entries) · not reviewed by a person
 > **Design limits** · Pan Y-H 2023: groups were assigned but students were analysed as independent · Pan Y-H 2023 (2): groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-11)
 
 ## Subclaims
@@ -70,3 +71,4 @@ Problems in the article itself, found on checking this page against it: The arti
 - [Junior high classes taught with hybrid TGfU-SE reported higher sport enjoyment than classes taught with TGfU alone on all four enjoyment components](tgfu-se-better-sport-enjoyment-tgfu.md) — related
 - [Two studies comparing hybridizations of several MsBP showed a weighted effect size of d = 0.344](msbp-hybridization-pooled-effect-size.md) — a broader claim this one bears on
 - [After a TGfU football unit that also taught gender equality, students reported higher intrinsic motivation and equal treatment and scored higher on decision-making, support and game performance than classes in the regular football unit](tgfu-posttest-outperforms-control-psychosocial-game-performance.md) — related
+- [Reviewed studies of the Sport Education Model report gains in game performance, tactical-technical knowledge, social skills and enthusiasm, but are inconclusive on whether gains differ by skill level or gender](sem-positive-impacts-regardless-skill-gender.md) — related

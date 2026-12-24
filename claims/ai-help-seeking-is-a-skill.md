@@ -9,6 +9,7 @@ generated:
   at: 2026-10-11
 evidence_strength: moderate
 newest_evidence: 2026
+source_checked: 2026-12-24
 recheck_by: 2031
 sources:
   - id: qusay-h-mahmoud-2026
@@ -33,7 +34,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · associational `r1` · `q2`
-> **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person · recheck by 2031: baselines and conditions change
+> **Currency** · newest study 2026 · checked against its sources 2026-12-24 (automated, 2 of 2 entries) · not reviewed by a person · recheck by 2031: baselines and conditions change
 
 ## Subclaims
 `q2 i?` In an ACE 2024 survey of 47 computing students with eight interviews, GenAI had not displaced traditional help resources; preferences varied with task, quality, latency, and trustworthiness. [→ Qusay H. Mahmoud 2026](#qusay-h-mahmoud-2026)
@@ -64,12 +65,12 @@ The review reports Sheese et al.'s 12-week deployment with 52 students and more 
 ## Studies bearing on this claim
 
 <!-- synthesis:start -->
-*Do learners ask for on-demand help when they need it, and can that be taught?* This table gathers the studies behind this claim and the 4 narrower claims that bear on it: **5 distinct studies** (2 associational, 2 causal, 1 review), `q2`–`q3`, 1 of 5 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+*Do learners ask for on-demand help when they need it, and can that be taught?* This table gathers the studies behind this claim and the 4 narrower claims that bear on it: **5 distinct studies** (2 associational, 2 causal, 1 review), `q1`–`q3`, 1 of 5 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
 
 | Study | Design | Effect as recorded | Bears on this claim through |
 |---|---|---|---|
 | [Qusay H. Mahmoud 2026](https://doi.org/10.48550/arxiv.2609.29473) | q2 · review · r2 | i? | this claim |
-| [Andy Gray 2026](https://doi.org/10.48550/arxiv.2609.21600) | q2 · associational · r1 | i? | [In a survey of 15 undergraduate computing students, most said they sometimes avoid asking for help even when they need it, and most reported anxiety when they do not understand a topic](students-avoid-help-seeking-despite-need.md) (supports) |
+| [Andy Gray 2026](https://doi.org/10.48550/arxiv.2609.21600) | q1 · associational · r1 | i? | [In a survey of 15 undergraduate computing students, most said they sometimes avoid asking ](students-avoid-help-seeking-despite-need.md) (supports) |
 | [Kai 2018](https://doi.org/10.5281/zenodo.3344810) | q2 · associational · r2 | i? | [Not requesting any hints in at least one problem is related to greater wheel-spinning, con](hint-avoidance-related-greater-wheel-spinning.md) (supports) |
 | [Azimi 2026](https://doi.org/10.48550/arxiv.2609.16784) | q2 · causal · r1 | i? | [The Coach's hint budget was managed poorly: students split into early-spenders and savers,](hint-budget-mismanaged-two-patterns.md) (supports) |
 | [Hyoungwook Jin 2026](https://doi.org/10.48550/arxiv.2609.28918) | q3 · causal · r2 | i3 | [HelpCoach led to greater knowledge retention one week later than pre-task help-seeking tra](helpcoach-greater-knowledge-retention-one-week.md) (qualifies) |

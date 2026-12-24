@@ -9,6 +9,7 @@ generated:
   at: 2026-10-13
 evidence_strength: moderate
 newest_evidence: 2021
+source_checked: 2026-12-24
 sources:
   - id: tanmay-sinha-and-manu-kapur-2021
     resource: "https://doi.org/10.3102/00346543211019105"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · quant-synthesis `r3` · `q4`
-> **Currency** · newest study 2021 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2021 · checked against its sources 2026-12-24 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q4 i?` The overall PF fidelity score (percentage of seven criteria implemented) was a significant positive predictor of effect size in meta-regression. [→ Tanmay Sinha and Manu Kapur 2021](#tanmay-sinha-and-manu-kapur-2021)
@@ -53,8 +54,9 @@ Meta-regression within the three-level meta-analytic model on 166 comparisons, u
 | [Salehi et al. 2015](https://doi.org/10.1119/perc.2015.pr.068) | q3 · causal · r2 | i2 · contrasting cases versus simulation, d = 0.79 | [Problem solving before instruction tends to help more when it uses contrasting cases or wh](ps-i-fosters-learning-only-with-contrasting-cases-or-student-solutions.md) (supports) |
 | [He et al. 2025](https://doi.org/10.1007/s10648-025-09993-3) | q3 · causal · r2 | i1 · partial eta squared = .019 favouring problem solving first, then .033 favouring instruction first | [Problem solving before instruction tends to help more when it uses contrasting cases or wh](ps-i-fosters-learning-only-with-contrasting-cases-or-student-solutions.md) (supports) |
 | [Manu Kapur 2016](https://doi.org/10.1080/00461520.2016.1155457) | q3 · theoretical · r3 | i? | [Guidance during initial problem solving does not translate into better learning from subse](initial-guidance-does-not-improve-learning-from-instruction.md) (qualifies) |
-| [Sinha 2022](https://doi.org/10.1080/10508406.2021.1964506) | q3 · causal · r? | i1 | [How students' displayed emotions during problem-solving correlate with posttest scores depends on the scaffolding design](emotion-dynamics-during-problem-solving-predict-learning-outcomes-context-dependently.md) (qualifies) |
-| [Sinha 2021](https://doi.org/10.1037/edu0000483) | q3 · causal · r? | i? | [Failure-driven and success-driven scaffolding before instruction produce similar posttest ](failure-and-success-scaffolding-similar-posttest-conceptual-understanding.md) (qualifies); [Students exposed to failure-driven scaffolding demonstrated higher quality of constructive](failure-driven-scaffolding-higher-quality-constructive-reasoning.md) (qualifies) |
+| [Glogger-Frey et al. 2022](https://doi.org/10.1007/s11251-022-09577-6) | q3 · causal · r2 | i3 · large effect favouring the worked example, d = 1.24 | [Guidance during initial problem solving does not translate into better learning from subse](initial-guidance-does-not-improve-learning-from-instruction.md) (qualifies) |
+| [Lim et al. 2023](https://doi.org/10.1007/s11251-023-09616-w) | q3 · causal · r2 | i1 · partial eta squared = .030 for far transfer, favouring inventing first | [Guidance during initial problem solving does not translate into better learning from subse](initial-guidance-does-not-improve-learning-from-instruction.md) (qualifies) |
+| [Sinha 2022](https://doi.org/10.1080/10508406.2021.1964506) | q3 · causal · r? | i1 | [How students' displayed emotions during problem-solving correlate with posttest scores dep](emotion-dynamics-during-problem-solving-predict-learning-outcomes-context-dependently.md) (qualifies) |
 <!-- synthesis:end -->
 
 ## Discussion

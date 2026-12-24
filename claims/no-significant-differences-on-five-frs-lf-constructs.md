@@ -50,3 +50,4 @@ In the survey of 186 Tennessee K-12 stakeholders, five FRS-LF constructs showed 
 - [Teachers rated Personalized Professional Learning significantly higher than school librarians (p = .031)](teachers-rate-personalized-professional-learning-higher.md) — related
 - [Teachers rated Use of Space and Time significantly higher than school librarians (p < .001), with no significant administrator–teacher or administrator–librarian differences](teachers-rate-use-of-space-and-time-higher-than-librarians.md) — related
 - [Core Teams identified communication challenges, school and district leadership turnover, and teacher burnout as barriers that influenced solution success](inclusive-innovation-implementation-barriers.md) — related
+- [School administrators rate their instructional leadership higher than teachers rate it in Turkish schools (d = .90)](task-type-effect-instructional-leadership-perception.md) — related

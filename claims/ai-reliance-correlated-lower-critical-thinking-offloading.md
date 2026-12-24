@@ -73,7 +73,7 @@ The review reports, citing Gerlich (2025a), a mixed-methods study of 666 partici
 |---|---|---|---|
 | [Favero 2025](https://doi.org/10.48550/arxiv.2507.06878) | q2 · theoretical · r3 | i? | this claim |
 | [Mahbub Ul Alam 2026](https://doi.org/10.48550/arxiv.2609.13155) | q2 · design · r1 | i? | this claim |
-| Shan Li 2026 | q2 · theoretical · r3 | i? | [Cognitive offloading to generative AI is associated with reduced learner engagement, lower](cognitive-offloading-reduces-engagement-critical-thinking.md) (supports) |
+| [Shan Li 2026](https://doi.org/10.48550/arxiv.2606.12441) | q2 · theoretical · r3 | i? | [Cognitive offloading to generative AI is associated with reduced learner engagement, lower](cognitive-offloading-reduces-engagement-critical-thinking.md) (supports) |
 | [Davor I 2026](https://doi.org/10.3389/feduc.2026.1855869) | q2 · associational · r2 | i? | [Cognitive offloading tendency is negatively associated with critical thinking, technical p](cognitive-offloading-negative-higher-order-outcomes.md) (supports) |
 | [Lucile Favero 2026](https://doi.org/10.48550/arxiv.2608.17451) | q2 · qualitative · r2 | i? | [80% of IB student essays explicitly link reliance on AI to reduced thinking](essays-link-ai-reliance-to-reduced-thinking.md) (supports) |
 | [Minju Park 2026](https://doi.org/10.48550/arxiv.2605.04534) | q2 · associational · r1 | i? | [Among LLM users, Low-Reliance students (use in under half of submissions) consistently out](low-reliance-outperformed-high-reliance-midterms.md) (supports) |

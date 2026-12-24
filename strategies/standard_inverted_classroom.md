@@ -75,6 +75,7 @@ The model works only when both halves are redesigned: pre-class materials must b
 - [Deploy the module in full, partial, or flipped modes with a minute-by-minute 50-minute timing plan](superposition-module-deployment-modes.md)
 - [Implement flipped language classrooms with sufficient face-to-face time, learner pre-training, pre-class quizzes and practices, and first-language scaffolding for lower achievers](flipped-language-classroom-implementation-strategy.md)
 - [Student-proposed refinements for inverted classroom implementation: coordinate timing, extend discussion, and use social media groups](inverted-classroom-student-suggested-refinements.md)
+- [Flipped climate change class design: pre-class videos and materials plus in-class student-centered problem-solving activities](flipped-climate-change-class-design-strategy.md)
 
 ## Examples
 - **Bergmann & Sams' chemistry flip (Woodland Park High School, CO)** — the original K-12 implementation; recorded lessons for absent students became the default, with class time devoted to labs and problem solving ([flippedclassroom.org](https://flippedclassroom.org))

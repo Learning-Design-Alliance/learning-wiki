@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Secondary math teachers from Teach For America and the Teaching Fellows programs are as effective as teachers receiving traditional certification
-description: Secondary math teachers from Teach For America and the Teaching Fellows programs are as effective as teachers receiving traditional certification
+title: "In a random assignment study, secondary math students of Teach For America teachers scored slightly higher than students of other teachers in the same schools, and no reliable difference was detected for Teaching Fellows"
+description: "In a random assignment study, secondary math students of Teach For America teachers scored slightly higher than students of other teachers in the same schools, and no reliable difference was detected for Teaching Fellows"
 id: tfa-teaching-fellows-math-teachers-as-effective-as-traditional-certification
 status: review
 generated:
@@ -9,26 +9,26 @@ generated:
   at: 2026-10-08
 evidence_strength: moderate
 newest_evidence: 2013
-source_checked: 2026-10-08
+source_checked: 2026-12-24
 sources:
   - id: melissa-a-clark-2013
     resource: "https://www.mathematica.org/publications/the-effectiveness-of-secondary-math-teachers-from-teach-for-america-and-the-teaching-fellows-programs"
     title: "Melissa A. Clark, Hanley S. Chiang, Tim Silva, Sheena McConnell, Kathy Sonnenfeld, Anastasia Erbe, Michael Puma. (2013). The Effectiveness of Secondary Math Teachers from Teach For America and the Teaching Fellows Programs. Washington, DC: U.S. Department of Education, Institute of Education Sciences, National Center for Education Evaluation and Regional Assistance. https://www.mathematica.org/publications/the-effectiveness-of-secondary-math-teachers-from-teach-for-america-and-the-teaching-fellows-programs"
     author: Melissa A. Clark, Hanley S. Chiang, Tim Silva, Sheena McConnell, Kathy Sonnenfeld, Anastasia Erbe, Michael Puma
     q: 3
-    i: "?"
+    i: 0
     kind: causal
     rigour: "?"
 ---
 
-# Secondary math teachers from Teach For America and the Teaching Fellows programs are as effective as teachers receiving traditional certification
+# In a random assignment study, secondary math students of Teach For America teachers scored slightly higher than students of other teachers in the same schools, and no reliable difference was detected for Teaching Fellows
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r?` · `q3`
-> **Currency** · newest study 2013 · checked against its sources 2026-10-08 (automated, 1 of 1 entry) · not reviewed by a person
+> **Evidence** · 1 study · causal `r?` · `q3` · `i0` negligible
+> **Currency** · newest study 2013 · checked against its sources 2026-12-24 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
-`q3 i?` In a large-scale random assignment study, secondary math teachers from Teach For America and the Teaching Fellows programs were as effective as traditionally certified math teachers. [→ Melissa A. Clark 2013](#melissa-a-clark-2013)
+`q3 i0` Students randomly assigned to Teach For America math teachers scored 0.07 SD higher than students of other teachers in the same schools, and students of Teaching Fellows did not score reliably differently. [→ Melissa A. Clark 2013](#melissa-a-clark-2013)
 
 ## Evidence
 
@@ -36,11 +36,11 @@ sources:
 
 Melissa A. Clark, Hanley S. Chiang, Tim Silva, Sheena McConnell, Kathy Sonnenfeld, Anastasia Erbe, Michael Puma. (2013). The Effectiveness of Secondary Math Teachers from Teach For America and the Teaching Fellows Programs. Washington, DC: U.S. Department of Education, Institute of Education Sciences, National Center for Education Evaluation and Regional Assistance. https://www.mathematica.org/publications/the-effectiveness-of-secondary-math-teachers-from-teach-for-america-and-the-teaching-fellows-programs
 
-`q3 · i?` · `causal · r?`
+`q3 · i0` · `causal · r?`
 
-A large-scale random assignment study of secondary school math teachers compared Teach For America and Teaching Fellows teachers with traditionally certified teachers and found they were "as effective as, and in some cases more effective than" the comparison teachers.
+Students in the same schools were randomly assigned to a math class taught by a teacher from one of the two programs or by a comparison teacher, who had entered teaching through either a traditional or a less selective alternative route. Students of Teach For America teachers scored 0.07 SD higher on end-of-year math tests than students of comparison teachers, and 0.06 SD higher when only traditional-route teachers were compared. Students of Teaching Fellows had similar scores to students of comparison teachers overall and did not differ significantly from students of traditional-route teachers. They scored 0.13 SD higher than students of teachers from less selective alternative routes.
 
-> "The first large-scale, random assignment study of the effects of secondary school math teachers from Teach For America and the Teaching Fellows programs found they were as effective as, and in some cases more effective than, teachers receiving traditional certification."
+> "Teachers in the study who entered teaching through either TFA or the Teaching Fellows programs were at least as effective at teaching secondary math as those who entered via traditional or less selective alternative routes to certification, and in some cases they were more effective."
 
 ## Discussion
 
@@ -51,7 +51,7 @@ A large-scale random assignment study of secondary school math teachers compared
 - [A randomized controlled trial found TFA secondary math teachers outperformed non-TFA comparison teachers in mathematics achievement](clark-2013-tfa-secondary-math-rct-positive.md) — reports the opposite
 - [An elementary-school RCT found no statistically significant difference between TFA and non-TFA teachers in mathematics or reading achievement](clark-2015-elementary-tfa-indeterminate.md) — related
 - [TFA teachers have positive effects on mathematics achievement for students in grades pre-K-12, based on six studies](tfa-positive-mathematics-achievement-effects.md) — related
-- [Students with alternatively certified teachers did no worse on achievement tests than students with traditionally certified teachers](alt-cert-teachers-no-worse-student-achievement.md) — a broader claim this one bears on
+- [A random assignment study detected no reliable difference in achievement between students of alternatively certified and traditionally certified teachers](alt-cert-teachers-no-worse-student-achievement.md) — a broader claim this one bears on
 - [Teaching by first- or second-year TFA corps members shows no significant effect on elementary-grade students' reading compared with non-TFA novice teachers](tfa-corps-no-significant-reading-effect-elementary.md) — related
 - [The findings contradict claims that alternative teacher preparation programs such as Teach For America harm students](tfa-findings-contradict-harm-claims.md) — a broader claim this one bears on
 - [Teach For America teachers had no impact on student reading achievement](tfa-no-reading-achievement-impact.md) — related

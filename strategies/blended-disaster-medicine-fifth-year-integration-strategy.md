@@ -58,6 +58,7 @@ The article recommends delivering disaster medicine education as a blended curri
 - [Adopt a hybrid model and enhance interactive online elements to bridge the gap between online and face-to-face clinical teaching](hybrid-model-enhanced-interactivity-clinical-online.md)
 - [Introduce global health through e-learning in conjunction with face-to-face small group teaching](e-learning-combined-with-face-to-face-global-health-teaching.md)
 - [Combine virtual and traditional teaching methods to facilitate knowledge transfer in competency-based nursing skills courses](combine-virtual-traditional-nursing-skills-teaching.md)
+- [Use hybrid learning (online theory plus offline practice) as an alternative delivery method for clinical skills lectures](hybrid-online-theory-offline-practice-clinical-skills.md)
 
 ## Examples
 -

@@ -1,7 +1,7 @@
 ---
 type: claim
-title: The spoken–written advantage over spoken-only presentation appears for system-paced but not learner-paced materials
-description: The spoken–written advantage over spoken-only presentation appears for system-paced but not learner-paced materials
+title: "In one meta-analysis, the spoken–written advantage over spoken-only presentation was reliable for system-paced but not learner-paced materials, while single studies are mixed"
+description: "In one meta-analysis, the spoken–written advantage over spoken-only presentation was reliable for system-paced but not learner-paced materials, while single studies are mixed"
 id: system-paced-moderates-verbal-redundancy
 status: review
 generated:
@@ -56,11 +56,11 @@ sources:
     rigour: 2
 ---
 
-# The spoken–written advantage over spoken-only presentation appears for system-paced but not learner-paced materials
+# In one meta-analysis, the spoken–written advantage over spoken-only presentation was reliable for system-paced but not learner-paced materials, while single studies are mixed
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 5 studies · 4 causal `r1`–`r3`, 1 quant-synthesis `r3` · `q2`–`q4` · `i0`–`i3`
-> **Currency** · newest study 2018 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2018 · 3 of 5 entries checked against their sources (automated) · not reviewed by a person
 
 ## Subclaims
 `q3 i1` System-paced studies showed a statistically detectable advantage of spoken–written over spoken-only presentations (g = 0.34), while learner-paced studies did not (g = 0.12). [→ Adesope 2012](#adesope-2012)

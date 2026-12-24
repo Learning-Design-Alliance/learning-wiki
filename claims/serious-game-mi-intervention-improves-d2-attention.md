@@ -9,6 +9,7 @@ generated:
   at: 2026-12-02
 evidence_strength: moderate
 newest_evidence: 2019
+source_checked: 2026-12-24
 sources:
   - id: patricia-garcía-redondo-2019
     resource: "https://doi.org/10.3390/ijerph16142480"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3` · `i3` large
-> **Currency** · newest study 2019 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2019 · checked against its sources 2026-12-24 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q3 i3` After the intervention, the experimental group significantly outperformed the control group on all D2 attention performance measures, with large effect sizes and the highest in correct responses (η² = 0.210); family ratings of attention and hyperactivity symptoms did not differ between groups. [→ Patricia García-Redondo 2019](#patricia-garcia-redondo-2019)

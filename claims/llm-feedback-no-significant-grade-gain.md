@@ -9,7 +9,7 @@ generated:
   at: 2026-10-28
 evidence_strength: moderate
 newest_evidence: 2025
-source_checked: 2026-10-28
+source_checked: 2026-12-24
 sources:
   - id: letteri-2025
     resource: "https://doi.org/10.1007/s40593-025-00492-8"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
-> **Currency** · newest study 2025 · checked against its sources 2026-10-28 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2025 · checked against its sources 2026-12-24 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Average final grades were 27.6/30 in the cohort with schematic feedback (AY 2022/23, n = 116) and 28.2/30 in the next cohort, with combined feedback (AY 2023/24, n = 110), but the difference was not statistically significant. [→ Letteri 2025](#letteri-2025)

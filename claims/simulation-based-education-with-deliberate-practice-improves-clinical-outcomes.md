@@ -8,6 +8,7 @@ generated:
 id: simulation-based-education-with-deliberate-practice-improves-clinical-outcomes
 evidence_strength: moderate
 newest_evidence: 2024
+source_checked: 2026-12-24
 sources:
   - id: mcgaghie-et-al-2011
     resource: "https://doi.org/10.1097/acm.0b013e318217e119"
@@ -42,7 +43,7 @@ sources:
     author: "Peltan, I. D., Shiga, T., Gordon, J. A., & Currier, P. F."
     q: 3
     i: "?"
-    n: 52 interns, 87 catheter placements
+    n: 51 interns (52 in the abstract), 87 catheter placements
     kind: causal
     rigour: 2
 ---
@@ -51,7 +52,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 4 studies · 3 causal `r2`, 1 quant-synthesis `r?` · `q3` · `i3` large
-> **Currency** · newest study 2024 · 1 of 4 entries checked against their sources (automated) · not reviewed by a person
+> **Currency** · newest study 2024 · checked against its sources 2026-12-24 (automated, 4 of 4 entries) · not reviewed by a person
 <!-- title before 2026-11-05 (the meta-analysis measured trainees' clinical skill acquisition, not patient-level clinical outcomes): Simulation Based Education With Deliberate Practice Improves Clinical Outcomes -->
 
 Simulation-based education that incorporates deliberate practice — repeated, goal-directed rehearsal with immediate feedback and increasing difficulty — improves trainees' clinical skill acquisition, mostly procedural and psychomotor skills. The meta-analysis recorded here did not pool patient-level outcomes; the authors discuss such studies only as related evidence outside it.
@@ -97,7 +98,7 @@ Twenty-one anesthesia residents took a base course on spinal block (reading and 
 
 Peltan, I. D., Shiga, T., Gordon, J. A., & Currier, P. F. (2015). Simulation improves procedural protocol adherence during central venous catheter placement: A randomized controlled trial. *Simulation in Healthcare, 10*(5), 270–276. [https://doi.org/10.1097/sih.0000000000000096](https://doi.org/10.1097/sih.0000000000000096)
 
-`q3 · randomised experiment` · `i? · no effect size reported` · `n=52 interns, 87 catheter placements` · `causal · r2`
+`q3 · randomised experiment` · `i? · 11 percentage points more key steps done correctly (95% CI 1 to 20); no standardized effect size` · `n=51 interns (52 in the abstract), 87 catheter placements` · `causal · r2`
 
 Medical interns were randomised to standard training for central venous catheter placement, or to the same training plus supervised deliberate practice on a simulator until they passed a mastery test. Blinded supervisors and nurses rated 87 placements on real intensive care patients. Interns with the added practice did more of the key steps correctly (93% vs 82%, p=0.024). The primary outcome, success at the first needle attempt, did not differ, and neither did overall success, global ratings or complications. The authors say the study may have been too small to detect such differences.
 
@@ -160,7 +161,7 @@ Three later trials by other teams agree that deliberate practice on a simulator 
 - [The review reports that participants in simulation-game conditions had significantly higher skill-based knowledge outcomes than those in non-game conditions](simulation-games-higher-skill-based-knowledge.md) — related
 - [CLT-aligned e-learning modules improved cognitive load profiles and OSCE performance in simulation-based medical training (review-attributed to Gutierrez et al., 2023)](clt-aligned-e-learning-modules-improve-osce-performance.md) — related
 - [Two psychologists rated an AI virtual patient as realistic and said its immediate ACT feedback made them more aware of their intervention choices](expert-evaluation-realism-and-feedback-awareness.md) — related
-- [Multi-agent AI standardized patient training improved final OSCE-aligned examination scores compared with a structured non-LLM control condition](ma-scaffolding-improves-osce-exam-score.md) — a narrower finding that bears on this claim
+- [In one randomised trial, multi-agent AI standardized patient training gave higher final OSCE-aligned examination scores than a structured non-LLM control condition](ma-scaffolding-improves-osce-exam-score.md) — a narrower finding that bears on this claim
 - [The framework's broader relevance rests on a shared learning structure of embodied skill, expert feedback, and self-monitoring, not direct equivalence across domains](shared-learning-structure-performance-domains.md) — related
 - [Teachers in AI-guided professional development said that responding to simulated student errors moved them from solving the task to reasoning about the logic behind a student's mistake](simulated-student-reasoning-pck-rehearsal.md) — related
 - [Whether EF gains are seen depends on the amount of time children spend doggedly practicing and pushing themselves to improve](repeated-practice-key-ef-gains.md) — related

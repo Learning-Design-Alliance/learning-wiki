@@ -72,3 +72,4 @@ Group comparisons of cognitive task scores and grades by parental education and 
 - [Cognitive performance mediates about 40% of the association between fitness and math and language grades](cognition-mediates-fitness-grades.md) — related
 - [Cardiovascular fitness is positively associated with math and language grades in Swedish adolescents, though the association is weak](fitness-associated-math-language-grades.md) — related
 - [Adolescents with parents with long education had higher grades and a greater predicted probability of grade improvement from age 13 to age 16](parental-long-education-higher-grades-and-improvement.md) — related
+- [Birthdate is not randomly assigned: season of birth correlates with parental socioeconomic status and with academic grades](birthdate-nonrandom-season-of-birth-correlates.md) — related

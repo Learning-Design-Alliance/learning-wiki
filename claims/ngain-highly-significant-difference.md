@@ -49,3 +49,4 @@ Normalized gain score analysis of the author-designed universal learning activit
 - [Meta Subject Tasks Post Test Advantage](meta-subject-tasks-post-test-advantage.md)
 - [Variation in non-traditional writing tasks produced a large difference in critical-thinking-skill gains favoring the experimental class](writing-task-variation-critical-thinking-gains.md) — related
 - [Normalized gain in mathematical critical thinking was 0.83 in the e-book class versus 0.76 in the conventional-textbook class](n-gain-083-ebook-vs-076-control.md) — related
+- [The thinking-aloud group's reading comprehension gain scores significantly exceed the control group's](thinking-aloud-gain-scores-exceed-control.md) — a narrower finding that bears on this claim

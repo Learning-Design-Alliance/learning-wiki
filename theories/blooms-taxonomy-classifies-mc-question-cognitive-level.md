@@ -57,4 +57,4 @@ The article uses Bloom's Taxonomy as the classification scheme for the cognitive
 - [Author-developed 31-question achievement test covering four cognitive levels](../products/author-developed-31-question-achievement-test-covering-four-cognitive-levels.md)
 
 ## Key Sources
-- Burnstein, R. A. and Lederman, L. M. (2007). Wireless Keypads −− A New Classroom Technology Using Enhanced Multiple-Choice Questions. Physics Education. https://iopscience.iop.org/journal/0031-9120
+- Burnstein, R. A. and Lederman, L. M. (2007). Wireless Keypads −− A New Classroom Technology Using Enhanced Multiple-Choice Questions. Physics Education. https://iopscience.iop.org/journal/0031-9120. [doi:10.48550/arxiv.0812.4492](https://doi.org/10.48550/arxiv.0812.4492)

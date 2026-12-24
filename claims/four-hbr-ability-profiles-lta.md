@@ -75,3 +75,4 @@ Description of the extracted profiles: the relevant profile (38% pretest, 19% po
 - [Global competence profiles of the physics instructors concentrate at the Intermediate level, depicting a teaching community in transition](intermediate-profile-concentration-physics-instructors.md) — related
 - [CVS understanding predicts pretest-to-posttest profile transitions, with patterns differing by starting profile](cvs-predicts-knowledge-profile-transitions.md) — related
 - [Dual-factor profiles shifted dramatically for the intervention group at posttest, while waitlist control profiles changed far less](dual-factor-profile-shifts-intervention-group.md) — related
+- [A latent moderator variable analysis of Experiment 1 separates a class of intermediate learners showing the predicted pattern from a class of very low and very high performers whose control performance and questionnaire scores correlate positively](latent-class-intermediate-learners-pattern.md) — related

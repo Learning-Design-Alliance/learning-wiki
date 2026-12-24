@@ -50,7 +50,7 @@ Systematic review of 22 studies of AI in undergraduate higher education, coded w
 | Study | Design | Effect as recorded | Bears on this claim through |
 |---|---|---|---|
 | [AlSheikh MH 2026](https://doi.org/10.3389/feduc.2026.1871468) | q3 · review · r2 | i? | this claim |
-| [Ogunsakin IB 2026](https://doi.org/10.3389/feduc.2026.1943906) | q2 · review · r2 | i? | [Many ITS applications augment existing mathematics teaching practices and fewer transform instruction, suggesting technological sophistication does not independently determine pedagogical value](its-applications-augment-not-transform.md) (supports) |
+| [Ogunsakin IB 2026](https://doi.org/10.3389/feduc.2026.1943906) | q2 · review · r2 | i? | [Many ITS applications augment existing mathematics teaching practices and fewer transform ](its-applications-augment-not-transform.md) (supports) |
 | [Albardía MS 2025](https://doi.org/10.3389/fhumd.2025.1608911) | q1 · qualitative · r2 | i? | [Experts report that critical media literacy remains insufficiently integrated into curricu](experts-superficial-technology-integration.md) (supports) |
 <!-- synthesis:end -->
 

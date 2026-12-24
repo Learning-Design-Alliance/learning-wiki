@@ -53,3 +53,4 @@ Moderator analysis across elementary, middle, higher and undergraduate levels re
 - [The effect of games on mathematics achievement differs significantly by educational level, with maximum effect at higher school and minimum at middle school](game-math-effect-varies-by-educational-level.md) — related
 - [The effect of the flipped learning approach on academic achievement does not differ significantly according to educational level](flipped-learning-effect-not-significant-by-educational-level.md) — related
 - [The overall effect of cooperative learning on Nigerian students' mathematics achievement is statistically significant at the 0.05 level](cooperative-learning-math-nigeria-overall-significant.md) — related
+- [The effect of simulation on academic achievement does not differ significantly by teaching level (QB = 3.334, p = 0.343)](simulation-effect-no-teaching-level-difference.md) — related

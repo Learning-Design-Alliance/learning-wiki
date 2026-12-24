@@ -13,7 +13,7 @@ generated:
 # Gamification
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 150 claims (113 for, 30 mixed, 7 against) · 96 studies (72 causal, 8 review, 7 quant-synthesis, 5 design, 2 associational, 1 qualitative, 1 theoretical), `q1`–`q4` · 33 of 96 report an effect size · 149 claims rest on one study
+> **Evidence** · 152 claims (114 for, 31 mixed, 7 against) · 97 studies (73 causal, 8 review, 7 quant-synthesis, 5 design, 2 associational, 1 qualitative, 1 theoretical), `q1`–`q4` · 33 of 97 report an effect size · 151 claims rest on one study
 
 ## Description
 Gamification is the element in which points, progress indicators, challenges, or other game-like structures are used to shape participation and persistence.
@@ -174,6 +174,8 @@ Gamification is the element in which points, progress indicators, challenges, or
 - [Children playing a lunchtime nutrition game wasted less food and were rated less picky at lunch than children in a class with no game](../claims/lunchtime-alternate-reality-game-less-food-waste-picky-eating.md) [+M] — attached 2026-12-23 from Ruobing Wang et al. (2025), which proposed "Happy Farm, Happy Meal alternate reality game"; tests this page's relationship.
 - [Meal duration at school lunch shortened more in a class playing a nutrition game than in a class with no game, although both shortened](../claims/lunchtime-alternate-reality-game-shorter-meal-duration.md) [+M] — attached 2026-12-23 from Ruobing Wang et al. (2025), which proposed "Happy Farm, Happy Meal alternate reality game"; tests this page's relationship.
 - [A gamified watch-summarize-question activity did not significantly change self-reported learning motivation compared with watching the same videos](../claims/gamified-watch-summarize-question-no-motivation-difference-vs-video.md) [~W] — attached 2026-12-23 from Chang et al. (2025), which proposed "Points, progress bars and skill unlocks tied to watching, summarizing and questioning".
+- [Students in an Educational Hall Escape rated the session higher on emotion-related questionnaire items than students who did the same exercises on paper](../claims/ehe-increases-emotion.md) [+W] — attached 2026-12-24 from Macías-Guillén et al. (2021), which proposed "Educational Hall Escape (EHE): a multi-team competitive variant of the educational escape room".
+- [Participating in an Educational Hall Escape does not significantly change final academic evaluation results compared with a control group receiving the same exercises in plain-text format](../claims/ehe-no-significant-academic-difference.md) [~W] — attached 2026-12-24 from Macías-Guillén et al. (2021), which proposed "Educational Hall Escape (EHE): a multi-team competitive variant of the educational escape room".
 
 ## Examples
 

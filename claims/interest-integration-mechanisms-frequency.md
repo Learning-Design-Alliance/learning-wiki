@@ -9,6 +9,7 @@ generated:
   at: 2026-11-21
 evidence_strength: moderate
 newest_evidence: 2026
+source_checked: 2026-12-24
 sources:
   - id: abhishek-kulkarni-and-sharon-lynn-chu-2026
     resource: "https://doi.org/10.1109/icalt68022.2026.00015"
@@ -40,7 +41,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (3 entries) · qualitative `r3` · `q1`
-> **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2026 · checked against its sources 2026-12-24 (automated, 3 of 3 entries) · not reviewed by a person
 
 ## Subclaims
 `q1 i?` Analogy-based integration was the most frequently used mechanism (38 of 71 instances), enabling connection even when there was no obvious organic overlap between topic and interest. [→ Abhishek Kulkarni and Sharon Lynn Chu 2026](#abhishek-kulkarni-and-sharon-lynn-chu-2026)

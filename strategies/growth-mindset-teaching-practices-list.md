@@ -50,6 +50,7 @@ The report synthesizes the growth mindset literature into math teaching practice
 - [Use surveys of student familiarity to form mixed-ability groups and tailor topic emphasis](qc-module-survey-based-grouping.md)
 - [Communicate growth mindset norms and use open-ended, challenging mathematics tasks](growth-mindset-classroom-norms-open-ended-tasks.md)
 - [Use a synthesized set of 30 developmental approaches as resources for teachers to nurture a growth mindset in themselves and their students](thirty-developmental-approaches-growth-mindset.md)
+- [Synthesize expert literature on positive thinking into 51 classroom development approaches for teachers](51-positive-thinking-development-approaches.md)
 
 ## Examples
 -

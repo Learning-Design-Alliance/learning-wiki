@@ -24,7 +24,7 @@ Real-world math is the element in which mathematical reasoning is embedded in pr
 
 ### Claims
 <!-- Claims bearing on this element, each a link to a claim page followed by its evidence tag, e.g. [+M] -->
-- [When a real-life quilt problem was turned into a contextualized mathematics task, its context dropped out during solving and both designers judged it too school-like](../claims/contextualized-real-life-task-reverted-to-pure-mathematics-and-felt-too-school.md) [-W]
+- [When a real-life quilt problem was turned into a contextualized mathematics task, its context dropped out during solving, and neither designer was very satisfied with it](../claims/contextualized-real-life-task-reverted-to-pure-mathematics-and-felt-too-school.md) [-W]
 - [Among the five lessons rated highly for both mathematical sense-making and student questioning and reasoning, contextualized story problems featured prominently](../claims/contextualized-story-problems-sense-making.md) [+W]
 - [Contrary to the hidden-talents hypothesis, low-SES students scored 18% lower on mathematics items of real-world importance](../claims/real-world-math-items-lower-low-ses-scores.md) [~W]
 

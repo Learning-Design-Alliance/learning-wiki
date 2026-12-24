@@ -9,6 +9,7 @@ generated:
   at: 2026-10-10
 evidence_strength: moderate
 newest_evidence: 2023
+recheck_by: 2028
 sources:
   - id: tanji-reed-marshall-2023
     resource: "https://eric.ed.gov/?id=ED641895"
@@ -32,7 +33,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · design `r2` · `q1`
-> **Currency** · newest study 2023 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2023 · not yet checked against its sources · not reviewed by a person · recheck by 2028: baselines and conditions change
 
 ## Subclaims
 `q1 i?` Of 124 people of color, real or fictional, central to 300 sampled books, reviewers using the authors' tool rated 53% as complex (multidimensional, with agency, positively described), 3% as partial and 44% as limited. [→ Tanji Reed Marshall 2023](#tanji-reed-marshall-2023)

@@ -46,5 +46,5 @@ Pre/post level assignment in an algebra-based introductory physics course (73 st
 
 ## Related Claims
 - [Most chemistry groups progressed from level 1 to level 3 of the cognitive framework after the Heat Capacity activity](chemistry-groups-progress-level-1-to-level-3-heat-capacity.md) — related
-- [Scores rose from pre-test to post-test after research-based tutorials on Coulomb's law, superposition, symmetry and Gauss's law in calculus-based introductory physics courses (no untreated comparison)](electrostatics-tutorials-pre-post-gains.md) — related
+- [Scores rose from pre-test to post-test after research-based tutorials on Coulomb's law, superposition, symmetry and Gauss's law in calculus-based introductory physics courses (no comparison group for these gains)](electrostatics-tutorials-pre-post-gains.md) — related
 - [Most students from historically marginalized STEM backgrounds progressed from the lowest to the highest MSS level after completing one directed self-guided activity](dsgl-activity-mss-level-progression.md) — related

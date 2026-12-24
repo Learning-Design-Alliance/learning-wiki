@@ -73,5 +73,5 @@ Experiment 2 response-quality analysis: adequate responses 46.40%, inadequate 43
 - [Elaborative Interrogation Improves Learning](elaborative-interrogation-improves-learning.md) — a broader claim this one bears on
 - [Elaborative interrogation improved true/false test performance in an introductory biology course context](elaborative-interrogation-biology-course-context.md) — related
 - [Elaborative-interrogation students are less confident in their incorrect recognition selections than reading controls, who express great confidence in erroneous answers](elaborative-interrogation-reduces-confidence-in-errors.md) — related
-- [Prior-knowledge activation instructions before study had little effect on retention in Experiment 2](prior-knowledge-activation-little-effect-on-retention.md) — related
+- [Activating prior knowledge before study does not reliably improve learning: it helped in some conditions and not in others](prior-knowledge-activation-little-effect-on-retention.md) — related
 - [Undergraduates answered only about half of embedded questions correctly and gave mostly inadequate or wrong answers to how and why questions while reading a probability lesson](poor-question-answer-quality-elaborative-interrogation-correlation.md) — reports the opposite

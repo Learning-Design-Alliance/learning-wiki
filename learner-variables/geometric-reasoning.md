@@ -13,7 +13,7 @@ generated:
 # Geometric Reasoning
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 95 claims (71 show a difference, 13 mixed, 11 no difference) · 57 studies (39 causal, 6 qualitative, 4 associational, 3 design, 2 quant-synthesis, 2 theoretical, 1 review), `q1`–`q3` · 16 of 57 report an effect size · 95 claims rest on one study
+> **Evidence** · 96 claims (72 show a difference, 13 mixed, 11 no difference) · 58 studies (39 causal, 6 qualitative, 5 associational, 3 design, 2 quant-synthesis, 2 theoretical, 1 review), `q1`–`q3` · 16 of 58 report an effect size · 96 claims rest on one study
 
 ## Description
 Geometric reasoning is the abstract thinking used to define shapes, analyse their properties and relationships, and argue about them; in the secondary grades it extends to formalising those arguments as written proofs. The Learner Variability Navigator notes that geometric knowledge gives concrete representations and models for abstract mathematical ideas, which can serve as an entry point to higher-order mathematical thinking. It is assessed with short geometry tasks that ask learners to explain their reasoning in writing or diagrams, which also reveal misconceptions, and with the geometry subtests of diagnostic batteries.
@@ -132,6 +132,7 @@ LVN follows it from grade 3 to grade 10. It is distinct from, but draws on, [spa
 - [Nine-year-olds taught angles with Geometer's Sketchpad and those taught by chalk and talk both improved in geometric thinking, with no reliable difference detected between the groups](../claims/no-posttest-difference-gsp-versus-traditional.md) [+W] — measured as an outcome of the instruction studied
 - [Students taught geometry with interactive animations beat traditionally taught peers mainly on spatial tasks, with few reliable differences on definition and counting tasks](../claims/multimedia-advantage-concentrated-visual-spatial-tasks.md) [~W] — measured as an outcome of the instruction studied
 - [Students whose teachers were trained to teach geometry with dynamic geometry software scored higher on a geometry test than students of teachers given equal training without technology, with a larger effect in regular-level classes](../claims/dg-approach-raises-student-geometry-achievement.md) [+W] — measured as an outcome of the instruction studied
+- [Specific mathematics tasks predict the most variance in spatial skill: place value, word problems, calculation, fraction concepts, and algebra](../claims/math-tasks-predicting-spatial-variance.md) [+M] — learners who differ on it differ in outcomes
 
 ## Measures
 - **Geometry Tasks with Explanation** (e.g., Carroll, 1998): Short geometry tasks that elicit reasoning and argumentation through writing, diagrams, and other representations can be used to assess students' understanding and misconceptions of basic geometric properties while giving insight into students' thinking.

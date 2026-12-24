@@ -49,3 +49,4 @@ Meta-analysis of 15 SCI/SSCI-indexed studies (2005–2015) with a combined sampl
 - SCI/SSCI-indexed publications on AR in education increased in recent years, concentrated in Computers & Education (21 of 171 studies) — related
 - [Individual study effect sizes range from -0.07 to 3.35, with most classified as moderate to amazing effects](effect-size-distribution-range-indonesian-studies.md) — related
 - [AR applications have a medium positive pooled effect (ES = 0.517) on students' academic achievement compared with traditional learning methods](ar-medium-positive-effect-academic-achievement.md) — related
+- [Computer-supported education has a moderate, positive, significant effect on student attitude scores (ES = 0.449, random effects model)](cse-moderate-positive-attitude-effect.md) — related

@@ -51,7 +51,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 4 studies · 3 causal `r2`–`r3`, 1 quant-synthesis `r3` · `q2`–`q4` · `i2`–`i3`
-> **Currency** · newest study 2022 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2022 · 1 of 4 entries checked against their sources (automated) · not reviewed by a person
 
 ## Subclaims
 `q3 i3` Moderate and large effect sizes were found for L2 (g = 0.58) and nonfluent L1 (g = 0.82) learners, but only a small effect for fluent L1 learners (g = 0.24). [→ Adesope 2012](#adesope-2012)
@@ -76,9 +76,9 @@ Meta-analytic moderator analysis of participant characteristics (Table 4): readi
 
 Knoop-van Campen, C. A. N., Segers, E., & Verhoeven, L. (2018). The modality and redundancy effects in multimedia learning in children with dyslexia. *Dyslexia, 24*(2), 140-155. [https://doi.org/10.1002/dys.1585](https://doi.org/10.1002/dys.1585)
 
-`q3 · within-subjects experiment` · `i? · no effect size reported` · `n=26 children with dyslexia and 38 typical readers` · `causal · r2`
+`q3 · within-subjects experiment` · `i? · no standardised mean difference; partial η2 = .026 for retention and .006 for transfer, neither reliable` · `n=26 children with dyslexia and 38 typical readers` · `causal · r2`
 
-Children with dyslexia (26, about 11 years old) and typical readers (38) each studied three user-paced illustrated lessons, with written text, audio, or both. Adding text to audio did not reliably improve retention (F(1, 60) = 1.62, p = .208) or transfer (F(1, 60) = 0.35, p = .556), straight away or one week later. For transfer the groups differed (F(1, 60) = 7.83, p = .007), but the means ran against the claim: children with dyslexia did slightly worse with text added and typical readers slightly better. Follow-up comparisons were not reliable.
+Children with dyslexia (26, about 11 years old) and typical readers (38) each studied three user-paced illustrated lessons, with written text, audio, or both. Adding text to audio did not reliably improve retention (F(1, 60) = 1.62, p = .208) or transfer (F(1, 60) = 0.35, p = .556), straight away or one week later. For transfer, the difference between audio alone and audio with text depended on the group (interaction F(1, 60) = 7.83, p = .007, partial η2 = .115), but the means ran against the claim: children with dyslexia did slightly worse with text added and typical readers slightly better. Follow-up comparisons were not reliable.
 
 > "children with dyslexia performed similar in the audio and the combined text‐and‐audio condition, F(1, 23) = 2.42, p = .133"
 

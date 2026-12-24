@@ -46,5 +46,5 @@ ANCOVA of Zhang and Li's autonomy questionnaire in the quasi-experimental study.
 ## Related Claims
 - [Flipped teaching significantly increases academic resilience of eleventh-grade female EFL students relative to traditional instruction](flipped-teaching-increases-efl-academic-resilience.md) — related
 - [Flipped teaching significantly increases self-directed learning of female high school EFL students](flipped-teaching-increases-efl-self-directed-learning.md) — related
-- [Flipped instruction produced higher grammar posttest scores than lecture-based instruction among low-achieving adult beginners in English](flipped-vs-nonflipped-grammar-posttest.md) — related
+- [Flipped instruction produced higher grammar posttest scores than lecture-based instruction among low-achieving adult basic users of English](flipped-vs-nonflipped-grammar-posttest.md) — related
 - [Flipped model of instruction has a significant positive effect on Iranian EFL learners' reading comprehension](flipped-instruction-improves-efl-reading-comprehension.md) — related

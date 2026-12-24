@@ -9,6 +9,7 @@ generated:
   at: 2026-11-03
 evidence_strength: moderate
 newest_evidence: 2016
+source_checked: 2026-12-24
 sources:
   - id: gambari-2016
     resource: "https://doi.org/10.30935/cedtech/6181"
@@ -32,7 +33,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r2` · `q2`
-> **Currency** · newest study 2016 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2016 · checked against its sources 2026-12-24 (automated, 2 of 2 entries) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Students taught physics with computer-assisted Jigsaw II scored significantly higher on the post-test than students taught with ICI, after controlling for pre-test scores. [→ Gambari 2016](#gambari-2016)
@@ -46,7 +47,7 @@ Gambari, I. A. & Yusuf, M. O. (2016). Effects of Computer-Assisted Jigsaw II Coo
 
 `q2 · i?` · `causal · r2`
 
-ANCOVA on post-test scores of the quasi-experimental study (n = 80, experimental n = 42, control n = 38) with pre-test as covariate. The article reports "an F (1, 77) = 19.072, p = 0.000" for the treatment main effect, a statistically significant difference favoring Jigsaw II. Intact classes, not individual students, were assigned to the conditions.
+ANCOVA on post-test scores of the quasi-experimental study (n = 80, experimental n = 42, control n = 38) with pre-test as covariate. The article reports "an F (1, 77) = 19.072, p = 0.000" for the treatment main effect, a statistically significant difference favoring Jigsaw II. The students came from four intact classes in four schools, and schools, not individual students, were randomly assigned to the conditions.
 
 > "Table 1 shows the main effect of treatment group ( computer-assisted Jigsaw II ) on students performance produced an F (1, 77) = 19.072, p = 0.000) for the main effect (treatment) was significant"
 

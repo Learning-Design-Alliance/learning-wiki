@@ -66,7 +66,7 @@ sources:
 # Modality Principle
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 45 claims (16 for, 23 mixed, 6 against) · 56 studies (32 causal, 10 review, 7 theoretical, 6 quant-synthesis, 1 associational), `q1`–`q4` · 21 of 56 report an effect size · 27 claims rest on one study
+> **Evidence** · 45 claims (16 for, 23 mixed, 6 against) · 56 studies (32 causal, 10 review, 7 theoretical, 6 quant-synthesis, 1 associational), `q1`–`q4` · 22 of 56 report an effect size · 27 claims rest on one study
 
 ## Conditional relationship
 
@@ -233,7 +233,7 @@ The expectation should weaken if new system-paced comparisons, with comparable l
 - Sweller, J., van Merriënboer, J. J. G., & Paas, F. (2019). Cognitive Architecture and Instructional Design: 20 Years Later. *Educational Psychology Review, 31*, 261–292. [doi:10.1007/s10648-019-09465-5](https://doi.org/10.1007/s10648-019-09465-5)
 - Kalyuga, S., Ayres, P., Chandler, P., & Sweller, J. (2003). The Expertise Reversal Effect. *Educational Psychologist, 38*(1), 23–31. [doi:10.1207/S15326985EP3801_4](https://doi.org/10.1207/S15326985EP3801_4)
 - Adesope, O. O., & Nesbit, J. C. (2012). Verbal redundancy in multimedia learning environments: A meta-analysis. *Journal of Educational Psychology, 104*(1), 250–263. [doi:10.1037/a0026147](https://doi.org/10.1037/a0026147)
-- Kutbay, E., & Akpınar, Y. (2020). Investigating modality, redundancy and signaling principles with abstract and concrete representation. *International Journal of Education in Mathematics, Science and Technology, 8*(2), 131–145. [ERIC EJ1255527](https://eric.ed.gov/?id=EJ1255527)
+- Kutbay, E., & Akpınar, Y. (2020). Investigating modality, redundancy and signaling principles with abstract and concrete representation. *International Journal of Education in Mathematics, Science and Technology, 8*(2), 131–145. [ERIC EJ1255527](https://eric.ed.gov/?id=EJ1255527). [doi:10.46328/ijemst.v8i2.710](https://doi.org/10.46328/ijemst.v8i2.710)
 - Guttormsen Schär, S., & Zimmermann, P. G. (2007). Investigating Means to Reduce Cognitive Load from Animations: Applying Differentiated Measures of Knowledge Representation. *Journal of Research on Technology in Education, 40*(1), 64–78. [ERIC EJ826063](https://eric.ed.gov/?id=EJ826063)
 - Albus, P., & Seufert, T. (2023). The modality effect reverses in a virtual reality learning environment and influences cognitive load. *Instructional Science*. [doi:10.1007/s11251-022-09611-7](https://doi.org/10.1007/s11251-022-09611-7)
 - Mayer, R. E. (2010). Seeking a science of instruction. *Instructional Science, 38*, 143–145. [doi:10.1007/s11251-009-9113-x](https://doi.org/10.1007/s11251-009-9113-x)

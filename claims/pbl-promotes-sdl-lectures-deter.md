@@ -9,6 +9,7 @@ generated:
   at: 2026-12-24
 evidence_strength: mixed
 newest_evidence: 2026
+source_checked: 2026-12-24
 sources:
   - id: ashleigh-finn-2025
     resource: "https://doi.org/10.1007/s10459-024-10383-7"
@@ -51,7 +52,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 4 studies · 2 quant-synthesis `r2`–`r3`, 1 causal `r1`, 1 review `r2` · `q2`–`q3` · `i2` medium
-> **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2026 · checked against its sources 2026-12-24 (automated, 4 of 4 entries) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` The review reports that activities such as problem-based learning have a high influence on independent learning while lectures and tests deter self-directed learning (SDL); one included study found the opposite, with higher SDL readiness under a traditional lecture-based curriculum. [→ Ashleigh Finn 2025](#ashleigh-finn-2025)
@@ -97,7 +98,7 @@ Manuaba, I. B. A. P., -No, Y., & Wu, C.-C. (2022). The effectiveness of problem 
 
 `q3 · meta-analysis` · `i? · no effect size reported` · `n=3 studies of self-directed learning` · `quant-synthesis · r2`
 
-This meta-analysis pooled three studies that compared PBL with conventional teaching on self-directed learning in first-year students. The difference was not significant (p = 0.34), the studies agreed with each other (I2 of 0%), and the estimate leaned towards conventional teaching. The authors describe the students as medical, but one of the three studies is of nursing students. A published correction changes only an author affiliation. It pools a trial of Korean nursing students (Choi et al. 2014) that the existing review also cites and Zou et al. (2026) cover, so these syntheses are not fully separate evidence.
+This meta-analysis pooled three studies that compared PBL with conventional teaching on self-directed learning in first-year students. The difference was not significant (p = 0.34), the studies agreed with each other (I2 of 0%), and the estimate leaned towards conventional teaching. The authors describe the students as medical, but one of the three studies is of nursing students. A published correction changes only an author affiliation. It pools a study of Korean nursing students (Choi et al. 2014) that the existing review also cites and Zou et al. (2026) cover, so these syntheses are not fully separate evidence.
 
 > "the overall effect was more inclined toward the conventional method for enhancing self-directed learning. However, there was no statistical difference (p = 0.34) (Fig 5)."
 

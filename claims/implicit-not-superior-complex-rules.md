@@ -52,3 +52,4 @@ In the randomized experiment, the null contrast between implicit learners and ot
 - [Review synthesis: explicit teaching matters, but its advantage over other approaches varies by context and structure](explicit-instruction-context-dependent-synthesis.md) — related
 - [No differential effect of explicit instruction depending on the variable complexity](no-differential-explicit-instruction-effect-complexity.md) — related
 - [The hypothesis that combined explicit and implicit instruction (DCEF) would be most effective was not supported](dcef-combined-instruction-hypothesis-not-supported.md) — related
+- [Explicit instructions to search for rules impair complex implicit learning, but the effect depends on salience of structure and is not universally replicated](explicit-rule-search-instructions-impair-implicit-learning.md) — related

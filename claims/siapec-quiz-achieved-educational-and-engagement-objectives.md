@@ -9,6 +9,7 @@ generated:
   at: 2026-11-04
 evidence_strength: weak
 newest_evidence: 2026
+source_checked: 2026-12-24
 sources:
   - id: caputo-alessandro-2026
     resource: "https://doi.org/10.32074/1591-951X-N980"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r2` · `q1`
-> **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2026 · checked against its sources 2026-12-24 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q1 i?` The organisers judged that the session had educational value and engaged participants, some of whom told them they felt more confident in diagnosis and many of whom named at least one new concept learned; learning was not tested before and after. [→ Caputo Alessandro 2026](#caputo-alessandro-2026)

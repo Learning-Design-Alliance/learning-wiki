@@ -9,6 +9,7 @@ generated:
   at: 2026-10-09
 evidence_strength: moderate
 newest_evidence: 2026
+recheck_by: 2029
 sources:
   - id: croteau-2026
     resource: "https://jedm.educationaldatamining.org/index.php/JEDM/article/view/1088"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2`
-> **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person · recheck by 2029: tool and model accuracy changes quickly
 
 ## Subclaims
 `q2 i?` Pairwise Cohen's kappa on whether a model solved an item in at least two of three runs averaged 0.54: 0.64 among the three non-reasoning models, 0.56 among the three reasoning models and 0.50 across the two families. All six models solved 76 of the 376 items. [→ Croteau 2026](#croteau-2026)

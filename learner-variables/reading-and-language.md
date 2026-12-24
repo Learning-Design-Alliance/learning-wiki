@@ -13,7 +13,7 @@ generated:
 # Reading and Language
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 396 claims (248 show a difference, 73 mixed, 75 no difference) · 297 studies (130 causal, 66 associational, 44 quant-synthesis, 38 review, 8 theoretical, 6 qualitative, 5 design), `q1`–`q4` · 71 of 297 report an effect size · 379 claims rest on one study
+> **Evidence** · 399 claims (249 show a difference, 74 mixed, 76 no difference) · 299 studies (132 causal, 66 associational, 44 quant-synthesis, 38 review, 8 theoretical, 6 qualitative, 5 design), `q1`–`q4` · 73 of 299 report an effect size · 382 claims rest on one study
 
 ## Description
 What a learner can read without effort, and whether the language of instruction is the one they think in. LVN's largest factor family — decoding, vocabulary, fluency, composition, disciplinary literacy and language of instruction all sit here. The load-bearing fact is that decoding which is not automatic spends the same budget comprehension needs, so a reading problem presents as a thinking problem [+S].
@@ -78,7 +78,7 @@ What a learner can read without effort, and whether the language of instruction 
 - [Fluency effects of Fluency Formula™ differ by initial ability: positive for low-ability students (effect size 0.66) and negative for high-ability students (effect size –0.21), both non-significant](../claims/fluency-formula-fluency-effects-differ-by-initial-ability.md) [-W] — an instructional effect differs with it
 - [Fluency Formula™ shows a positive but statistically non-significant effect on second-grade oral reading fluency (effect size 0.26, improvement index +10)](../claims/fluency-formula-positive-nonsignificant-fluency-effect.md) [-M] — instruction changes it
 - [Former English Learners graduated from CPS high school at a higher rate than never-English Learners, while active English Learners graduated at a slightly lower rate](../claims/cps-graduation-english-learner-status.md) [~M] — learners who differ on it differ in outcomes
-- [Writing original sentences with new L2 words neither harmed nor significantly helped recall compared with ordinary exercises, three and 15 weeks later](../claims/generation-no-detriment-l2-recall.md) [-M] — instruction changes it
+- [Writing original sentences with new L2 words made no reliable difference to recall at three or 15 weeks compared with ordinary exercises](../claims/generation-no-detriment-l2-recall.md) [-M] — instruction changes it
 - [Generation tasks show no significant overall treatment effect on L2 vocabulary Knowledge scores compared with baseline non-generative tasks](../claims/generation-no-overall-knowledge-effect-l2-vocabulary.md) [-M] — instruction changes it
 - [Highly informative contexts produce higher retention of word meaning, with context affecting knowledge of meaning rather than form](../claims/informative-contexts-produce-higher-word-meaning-retention.md) [+M] — instruction changes it
 - [In the Bramlett quasi-experiment, no comprehension subtest or ability-level subgroup showed a statistically significant CIRC effect after WWC adjustments](../claims/circ-qed-subgroups-null.md) [-M] — an instructional effect differs with it
@@ -433,6 +433,9 @@ What a learner can read without effort, and whether the language of instruction 
 - [Fewer than half of California kindergarten English learners who started with low English scores were proficient by the end of 5th grade, against nine in ten who started with high scores](../claims/proficiency-gains-by-initial-level.md) [+W] — learners who differ on it differ in outcomes
 - [Research comparing bilingual and monolingual people gives mixed evidence of a general cognitive advantage but more consistent evidence of greater metalinguistic awareness](../claims/bilingual-cognitive-advantage-mixed-evidence.md) [~W] — learners who differ on it differ in outcomes
 - [Seventh graders learning Turkish as a second language who were randomly assigned to eight weeks of drama lessons were rated higher on speaking skills than classmates given regular curriculum activities](../claims/drama-instruction-beats-conventional-turkish-verbal-skills.md) [+W] — measured as an outcome of the instruction studied
+- [Attention, working memory, and reading comprehension skills each positively correlate with third graders' text comprehension](../claims/cognitive-correlates-third-grade-comprehension.md) [+M] — learners who differ on it differ in outcomes
+- [English learners in LMR classrooms began behind English proficient students in comparison classrooms on integers and fractions, scored higher at posttest, and did not differ from them at the final test](../claims/lmr-gap-reversed-integers-fractions.md) [~M] — an instructional effect differs with it
+- [On the state mathematics test, the gap between English learners in LMR classrooms and English proficient students in comparison classrooms was smaller at year end (0.24 SD, not significant) than the year before (0.39 SD)](../claims/lmr-gap-narrowed-standardized.md) [-M] — an instructional effect differs with it
 
 ## The evidence by question
 - *Does a learner's oral language and vocabulary predict how well they come to read and understand texts?* [A 1997 conference paper reports, citing Sticht, a positive correlation between preschool oral language skills and later reading achievement](../claims/oral-language-predicts-reading-achievement.md) [+W]

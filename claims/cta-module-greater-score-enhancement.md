@@ -90,3 +90,4 @@ Table 8 comparison of average scores shows the control group began higher (43.91
 - [Knowledge scores rose more in FAI-D than in FAI-MP from pre-test to post-test, with FAI-MP scoring higher pre-test and FAI-D higher post-test, in one group with no comparison group](fai-d-gains-exceed-fai-mp-in-gamified-clinical-case-game.md) — related
 - [Percentage-score gains did not differ significantly between the digital-practice group and the control group, with a descriptively larger but unreliable digital gain](digital-vs-control-gain-difference-nonsignificant.md) — related
 - [Unadjusted post-test scores were higher in the metaverse group (d = 0.59) while pre-test scores did not differ between the self-selected groups](unadjusted-posttest-difference-pretest-equivalence.md) — related
+- [Both groups improved significantly from pre-test to post-test, with larger gains in the experimental group](both-groups-prepost-gains-fractions.md) — related

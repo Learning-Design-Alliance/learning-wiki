@@ -70,3 +70,4 @@ Table 3 entry for Ali et al's neurosurgery board self-assessment exam, where Cha
 - [Exam questions that GPT-4 answered inconsistently or incorrectly were harder for human examinees, who scored about 63–68% on them versus about 75% on the rest](gpt4-inconsistent-questions-harder-for-students.md) — related
 - [GPT-3.5 performed worst on open one-point exam questions, while GPT-4 improved mainly on multiple-choice items](gpt35-weak-open-one-point-questions.md) — related
 - [ChatGPT-3.5's exam performance was directly proportional to question difficulty, though one study found no difficulty effect](chatgpt-performance-proportional-question-difficulty.md) — related
+- [Generative AI models show impressive performance on standardized medical knowledge tests, though some failures occurred](genai-impressive-standardized-test-performance.md) — related

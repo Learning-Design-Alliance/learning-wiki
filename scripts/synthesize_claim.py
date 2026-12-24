@@ -25,6 +25,11 @@ The grouping lives in a spec, so it can be reviewed and re-run; the table sits b
 
     python3 scripts/synthesize_claim.py eval/synthesis/retrieval-practice.json --check
     python3 scripts/synthesize_claim.py eval/synthesis/retrieval-practice.json --apply
+    python3 scripts/synthesize_claim.py --tidy          # every spec: drop claims removed since it was written
+
+`--tidy` (2026-12-24, run in every batch before the tables are re-rendered): a claim removed from the wiki leaves its
+spec too, and one merged into another is replaced by it. Until then one removed member stopped its whole spec's tables
+from refreshing: 100 of 455 specs were stuck after December's removals.
 """
 import argparse
 import collections
@@ -214,13 +219,69 @@ def link_up(member: str, hub: str) -> bool:
     return True
 
 
+def tidy(path: Path) -> tuple:
+    """Take removed claims out of a spec. Returns (members dropped, findings dropped)."""
+    def now(slug):
+        if (WIKI_ROOT / "claims" / f"{slug}.md").exists():
+            return slug
+        hits = [p.stem for p in (WIKI_ROOT / "claims").glob(f"{slug}*.md")]
+        if len(hits) == 1:
+            return hits[0]
+        new = _claim_aliases().get(slug)
+        return new if new and (WIKI_ROOT / "claims" / f"{new}.md").exists() else None
+
+    spec, lost, gone, keep = json.loads(path.read_text(encoding="utf-8")), 0, 0, []
+    before = json.dumps(spec)
+    for f in spec["findings"]:
+        hub, members, seen = now(f["hub"]), [], set()
+        for m in f["members"]:
+            slug = now(m[0])
+            if slug and slug != hub and slug not in seen:
+                members.append([slug, *m[1:]])
+                seen.add(slug)
+            else:
+                lost += 1
+        if hub and members:
+            keep.append({**f, "hub": hub, "members": members})
+            continue
+        gone += 1
+        if hub:                                    # a table of one claim's own studies says nothing its evidence does not
+            page = WIKI_ROOT / "claims" / f"{hub}.md"
+            text = page.read_text(encoding="utf-8")
+            new = re.sub(rf"(?s){re.escape(SECTION)}\n+{re.escape(START)}.*?{re.escape(END)}\n*", "", text)
+            if new != text:
+                page.write_text(new, encoding="utf-8")
+    spec["findings"] = keep
+    if json.dumps(spec) != before:
+        if keep:
+            path.write_text(json.dumps(spec, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+        else:
+            path.unlink()
+    return lost, gone
+
+
 def main() -> None:
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    ap.add_argument("spec")
+    ap.add_argument("spec", nargs="?")
     g = ap.add_mutually_exclusive_group(required=True)
     g.add_argument("--check", action="store_true")
     g.add_argument("--apply", action="store_true")
+    g.add_argument("--tidy", action="store_true")
     args = ap.parse_args()
+    if args.tidy:
+        n = [tidy(p) for p in ([Path(args.spec)] if args.spec else sorted((WIKI_ROOT / "eval" / "synthesis").glob("*.json")))]
+        print(f"{sum(a for a, _ in n)} removed claim(s) taken out of {sum(bool(a) for a, _ in n)} spec(s); "
+              f"{sum(b for _, b in n)} table(s) left with nothing to gather and dropped")
+        return
+    if not args.spec:
+        ap.error("name a spec")
+    if args.apply:
+        # Specs share hubs and members. Run side by side, two of them wrote one page at once and left 22 claims with
+        # their table and nothing else (2026-12-24), so only one may write at a time; the others wait.
+        import fcntl
+        import tempfile
+        lock = open(Path(tempfile.gettempdir()) / "learning-wiki-synthesis.lock", "w")  # noqa: SIM115 - held until exit
+        fcntl.flock(lock, fcntl.LOCK_EX)
     spec = json.loads(Path(args.spec).read_text(encoding="utf-8"))
     linked = 0
     for f in spec["findings"]:

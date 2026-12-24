@@ -55,3 +55,4 @@ Paired-samples t-tests on a 25-item pre/post achievement test in a one-semester 
 - [The PBL–CBL group's quiz-score improvement from pre- to post-class was significantly larger than the traditional group's in a thyroid nodule course](pbl-cbl-larger-quiz-improvement-than-lecture.md) — a narrower finding that bears on this claim
 - [VR-based simulation of sustainable manufacturing scenarios yields a larger post-test improvement (25%) than traditional instruction (10%) in undergraduate engineering education](vr-treatment-25-percent-posttest-improvement-vs-control.md) — related
 - [PBL produced higher student feedback ratings than traditional teaching on 10 of 11 course-evaluation items among Chinese master's students](pbl-higher-student-feedback-graduate-course-china.md) — related
+- [Both groups improved significantly from pre-test to post-test, with larger gains in the experimental group](both-groups-prepost-gains-fractions.md) — related

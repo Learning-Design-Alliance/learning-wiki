@@ -506,6 +506,7 @@ def run(args) -> None:
         _run_chained_step([sys.executable, "-u", "scripts/link_inline_citations.py", "--apply"],
                           SCRAPE_CONSOLE_LOG_PATH)
         print(f"\n=== re-rendering study tables ===", flush=True)
+        _run_chained_step([sys.executable, "-u", "scripts/synthesize_claim.py", "--tidy"], SCRAPE_CONSOLE_LOG_PATH)
         for spec in sorted((WIKI_ROOT / "eval" / "synthesis").glob("*.json")):
             if _run_chained_step([sys.executable, "-u", "scripts/synthesize_claim.py", "--apply", str(spec)],
                                  SCRAPE_CONSOLE_LOG_PATH):

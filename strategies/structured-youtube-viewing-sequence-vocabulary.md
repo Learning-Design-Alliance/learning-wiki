@@ -55,6 +55,7 @@ The article's administration procedure, following Berk (2009), gives an implemen
 - [Combine video viewing with post-viewing activities to test comprehension and encourage productive use of technical vocabulary](video-plus-post-viewing-activities-esp.md)
 - [Structure role-play lessons as sequenced generalization, formulation, correction and appreciation stages with intergroup corrective feedback](gfca-staged-role-play-strategy.md)
 - [Three-activity somatic pedagogy: watch, identify, and bodily replicate a digitized performance](three-activity-somatic-video-pedagogy.md)
+- [Teach English idioms through a sequenced set of multimodal activities: YouTube movie-clip videos, comic-strip interpretation, paired artistic collage interpretation, and group digital video role-play](multimodal-idiom-activity-sequence.md)
 
 ## Examples
 -

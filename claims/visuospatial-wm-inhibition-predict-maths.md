@@ -69,3 +69,4 @@ Simultaneous multiple regression on the 24-child sample using averaged visuo-spa
 - [Changes in visuo-spatial short-term memory accounted for approximately 35% of the intervention effect on mathematical performance](visuospatial-stm-accounts-35-percent.md) — related
 - [A two-factor working memory and inhibition model does not improve fit over the unitary model in 3-year-olds, with a high factor correlation](wm-inhibition-two-factor-no-improvement-age-3.md) — related
 - [Phonological and central executive working memory predicted elementary students' control-of-variables performance after pre-test scores were controlled; visuospatial working memory did not significantly predict it](working-memory-components-predict-cvs-performance.md) — related
+- [Mental rotation best predicts kindergarten mathematics while visual-spatial working memory best predicts sixth-grade mathematics](mental-rotation-vs-vswm-best-predictors-by-grade.md) — related

@@ -59,3 +59,4 @@ Narrative synthesis of 84 experimental and quasi-experimental studies (in 79 art
 - [Blended-learning trainees report higher interest, interaction, satisfaction, and goal achievement than pure e-learning trainees](blended-higher-satisfaction-interest-interaction.md) — related
 - [Combining PBL with lectures has not been shown to work better than PBL alone for medical and nursing students](pbl-lbl-combination-not-superior-to-exclusive-pbl.md) — related
 - [Across controlled studies, online learning's advantage over face-to-face instruction was larger where online learners spent more time on task (+0.46) than where they did not (+0.19)](time-on-task-moderates-online-advantage.md) — related
+- [In a review of university teachers' professional development, most studies favoured online delivery, though face-to-face and blended modes were also valued](online-delivery-most-supported-pd-mode.md) — related

@@ -52,4 +52,4 @@ The article's relational co-agency recommendation: assignment prompts, not indiv
 -
 
 ## Key Sources
-- Poudyal, B. (2026). Reclaiming Epistemic Agency: A Critical Framework for Human-Generative AI Co-Agency in Education. https://orcid.org/0000-0002-7210-5480
+- Poudyal, B. (2026). Reclaiming Epistemic Agency: A Critical Framework for Human-Generative AI Co-Agency in Education. https://orcid.org/0000-0002-7210-5480. [doi:10.48550/arxiv.2608.26937](https://doi.org/10.48550/arxiv.2608.26937)

@@ -9,7 +9,7 @@ generated:
   at: 2026-10-09
 evidence_strength: weak
 newest_evidence: 2023
-source_checked: 2026-11-05
+source_checked: 2026-12-24
 sources:
   - id: feng-2023
     resource: "https://eric.ed.gov/?id=ED630781"
@@ -33,7 +33,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r3` · `q3` · `i0`–`i1`
-> **Currency** · newest study 2023 · checked against its sources 2026-11-05 (automated, 2 of 2 entries) · not reviewed by a person
+> **Currency** · newest study 2023 · checked against its sources 2026-12-24 (automated, 2 of 2 entries) · not reviewed by a person
 > **Design limits** · Feng 2023 (2): the intervention came bundled with another change (read from the study by two models, 2026-10-25)
 
 ## Subclaims
@@ -65,7 +65,7 @@ Companion school-level moderator analysis using average percentage of White stud
 ## Studies bearing on this claim
 
 <!-- synthesis:start -->
-*Do instructional programmes help learners from low-income families as much as, or more than, their better-off peers?* This table gathers the studies behind this claim and the 20 narrower claims that bear on it: **20 distinct studies** (11 causal, 4 associational, 3 review, 2 quant-synthesis), `q2`–`q3`, 3 of 20 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+*Do instructional programmes help learners from low-income families as much as, or more than, their better-off peers?* This table gathers the studies behind this claim and the 18 narrower claims that bear on it: **18 distinct studies** (10 causal, 4 associational, 2 review, 2 quant-synthesis), `q2`–`q3`, 3 of 18 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
 
 | Study | Design | Effect as recorded | Bears on this claim through |
 |---|---|---|---|
@@ -74,7 +74,6 @@ Companion school-level moderator analysis using average percentage of White stud
 | [Lorenzo, Crouch, and Mazur 2006](https://doi.org/10.1119/1.2162549) | q3 · causal · r? | i? | [Active learning narrows achievement gaps for disadvantaged and underrepresented students](active-learning-narrows-achievement-gaps.md) (supports) |
 | [Emilyn Ruble Whitesell 2016](https://doi.org/10.1002/tea.21322) | q3 · causal · r2 | i? | [Field trip effects on science achievement are largest for Hispanic students and students q](field-trip-effects-largest-hispanic-frpl-students.md) (supports) |
 | [Swain 2025](https://doi.org/10.54300/541.498) | q3 · causal · r2 | i? | [Benefits of CCSPP community schools were largest for Black students, English learners, and](ccspp-largest-benefits-underserved-students.md) (supports) |
-| Oakes 2020 | q3 · review · r2 | i? | New Mexico's K–3 Plus evaluation found faithful implementation raised proficiency, with th (supports) |
 | High-Quality Early Child Education is Associated With 2023 | q2 · review · r? | i? | [Early childhood education programs often yield larger benefits for children most in need, ](ece-larger-benefits-children-most-in-need.md) (supports) |
 | [Takacs 2015](https://doi.org/10.3102/0034654314566989) | q3 · quant-synthesis · r2 | i1 | [Technology-enhanced stories (any digital addition, not multimedia alone) significantly imp](multimedia-expressive-vocabulary-environmentally-disadvantaged.md) (supports) |
 | [Peters 2022](https://doi.org/10.51388/20.500.12265/162) | q2 · associational · r2 | i? | [Adaptive courseware in a corequisite statistics course was associated with improved course](wileyplus-adaptive-courseware-statistics-outcomes.md) (supports) |
@@ -86,7 +85,6 @@ Companion school-level moderator analysis using average percentage of White stud
 | [Wayne Harrison 2026](https://doi.org/10.48550/arxiv.2609.14789) | q3 · causal · r2 | i? | [No clear evidence that Medly's effect differed by Pupil Premium disadvantage status](medly-no-differential-impact-pupil-premium.md) (qualifies) |
 | Roschelle 2018 | q2 / q3 · causal · r2 | i? | [SimCalc treatment effects were not sensitive to school socioeconomic status or percentage ](simcalc-effects-insensitive-demographics.md) (qualifies); [An adapted SimCalc linear-function unit in England produced significant posttest gains ver](simcalc-uk-extension-gains.md) (qualifies) |
 | [Cooper 2010](https://doi.org/10.1080/10790195.2010.10850328) | q2 · associational · r2 | i? | [The GPA advantage of high-use tutoring visitors held across math SAT score, high school GP](tutoring-gpa-advantage-no-interaction-background.md) (qualifies) |
-| Agodini 2009 | q3 · causal · r? | i? | The better-performing early math curricula raised achievement for several student subgroup (qualifies) |
 | [Matthew P. Steinberg and Lauren Sartain 2015](https://doi.org/10.1162/edfp_a_00173) | q3 · causal · r2 | i1 | [Low-poverty schools benefited more from the evaluation pilot than high-poverty schools, in](eitp-heterogeneity-poverty.md) (counts against) |
 | What Works Clearinghouse 2007 | q3 · causal · r2 | i? | [Word attack gains from the Wilson Reading System were concentrated among students with hig](wilson-reading-system-subgroup-effects-initial-skill-ses.md) (counts against) |
 <!-- synthesis:end -->
@@ -127,3 +125,4 @@ Companion school-level moderator analysis using average percentage of White stud
 - [Socioeconomically advantaged German students consistently outperformed disadvantaged students across all domains and grade levels, with gaps smaller in upper secondary (.13–.18) than elementary (.29–.40) education](german-ses-gaps-smaller-upper-secondary.md) — related
 - [Hispanic children scored significantly lower than non-Hispanic children on post-intervention 12-skills, while boys and girls were not differentially impacted](all4kids-ethnicity-gap-no-sex-difference.md) — related
 - [PROMEHS was effective for both disadvantaged and non-disadvantaged students, with only a marginal indication of larger benefit for disadvantaged students and no compensatory levelling of post-test gaps](promehs-disadvantaged-benefit-no-compensation.md) — related
+- [Smaller tutoring programs serve larger percentages of historically marginalized students, consistent with heterogeneous effects attenuating impacts as programs scale](smaller-programs-serve-more-marginalized-students.md) — related

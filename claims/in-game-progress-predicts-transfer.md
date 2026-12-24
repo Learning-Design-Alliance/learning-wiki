@@ -52,3 +52,4 @@ Hierarchical regression models for the Phonics+GL group (n = 89) estimated uniqu
 - [The Phonics+GL group improved more than the Phonics only group on paper-based letter sound knowledge and on all in-game measures](gl-rime-added-value-letter-sound-knowledge.md) — related
 - [In-game progress mediated the effects of attendance at teacher-led phonics instruction and pre-test emergent literacy and word reading skills on post-intervention outcomes](in-game-progress-mediation-learning-transfer.md) — related
 - [Phonics only and Phonics+GL groups improved more than a business-as-usual control group on phonological awareness and reading measures over five months](phonics-intervention-groups-outgain-control-grade1-esl.md) — related
+- [Within the GL group, game progress (highest stream reached) correlated positively with in-game assessment gains and pseudoword reading gains](gl-game-progress-correlates-with-gains.md) — related

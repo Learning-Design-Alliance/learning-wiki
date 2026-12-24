@@ -39,20 +39,6 @@
           "~"
         ]
       ]
-    },
-    {
-      "hub": "automatic-word-recognition-frees-resources-for-comprehension",
-      "question": "Does fast, automatic word recognition, rather than accuracy alone, predict reading comprehension?",
-      "members": [
-        [
-          "spanish-decoding-rate-better-predictor-than-accuracy",
-          "+"
-        ],
-        [
-          "word-recognition-fluency-predicts-comprehension-grades-1-3",
-          "~"
-        ]
-      ]
     }
   ]
 }

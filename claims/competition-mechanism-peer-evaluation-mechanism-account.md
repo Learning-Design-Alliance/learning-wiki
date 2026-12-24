@@ -52,3 +52,4 @@ This is the authors' Discussion interpretation, not a separately tested result: 
 - [During classroom observation, think-talk-write students appeared more enthusiastic and confident in mathematics than expository-taught students](ttw-classroom-observation-enthusiasm-confidence.md) — related
 - [Group competition raised student interest and the authors attribute motivation gains to interest-based instruction](group-competition-raises-interest-motivation.md) — possibly the same claim (merge candidate)
 - [The authors attribute the CBL advantage partly to repetition, feedback, and higher student motivation](cbl-advantage-attributed-to-repetition-feedback-motivation.md) — related
+- [The authors attribute the peer-assessment advantage to competitive in-depth study and the self-assessment group's lower performance to lack of seriousness and feedback](authors-explanations-peer-advantage-self-limits.md) — related

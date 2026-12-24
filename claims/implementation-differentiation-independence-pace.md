@@ -9,6 +9,7 @@ generated:
   at: 2026-10-18
 evidence_strength: weak
 newest_evidence: 2022
+source_checked: 2026-12-24
 sources:
   - id: carla-haelermans-2022
     resource: "https://doi.org/10.1007/s11251-021-09575-0"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2`
-> **Currency** · newest study 2022 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2022 · checked against its sources 2026-12-24 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Classroom observations showed differentiation was implemented mostly through student independence and working pace, while lesson goals and tasks were the same for all groups in three of four observed classrooms; the lower group received extended instruction in all four. [→ Carla Haelermans 2022](#carla-haelermans-2022)

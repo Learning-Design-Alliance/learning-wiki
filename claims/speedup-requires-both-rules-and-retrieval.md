@@ -82,3 +82,4 @@ Authors' interpretation in the Experiment 1 discussion: participants got faster 
 - [Practicing bidirectional rules in one direction produces a directional asymmetry that grows with practice, favoring the practiced direction](directional-asymmetry-practiced-rule-direction.md) — related
 - [Repeated test examples were answered faster and more accurately than unique examples, with effects depending on the repetition conditions](repeated-example-retrieval-advantage.md) — related
 - [The repetition effect is specific to individual stimuli: repeated items speed up relative to new-item controls](repetition-effect-item-specific.md) — related
+- [In Experiment 2, questions about extreme inputs made up a larger share of the correct answers of learners whose target kept changing, which the authors attribute to a simple induced rule](boundary-condition-rule-knowledge-variable-group.md) — related

@@ -22,7 +22,7 @@ sources:
 # Self-Regulated Learning
 
 > **Theory** · [All theories](index.md)
-> **Evidence** · 361 claims (184 for, 162 mixed, 15 against) · 272 studies (89 causal, 79 associational, 34 review, 24 quant-synthesis, 18 qualitative, 15 theoretical, 13 design), `q1`–`q4` · 68 of 272 report an effect size · 337 claims rest on one study
+> **Evidence** · 362 claims (185 for, 162 mixed, 15 against) · 273 studies (90 causal, 79 associational, 34 review, 24 quant-synthesis, 18 qualitative, 15 theoretical, 13 design), `q1`–`q4` · 68 of 273 report an effect size · 338 claims rest on one study
 
 ## Description
 Self-Regulated Learning (SRL) explains learning as a cyclical process in which learners set goals, choose strategies, monitor progress, and reflect on outcomes in order to improve later performance. Rather than treating learning as passive reception, SRL emphasizes that effective learners actively manage attention, effort, strategy use, and feedback across time.
@@ -408,6 +408,7 @@ A second, complementary formulation comes from clinical and addiction-behavior r
 - [Middle school students with disabilities and problem behavior who were taught to set and adjust their own goals, with family support, gained more in academic engagement than students not given the program](../claims/family-involved-sdlmi-improves-academic-engagement.md) [+W]
 - [Iranian student teachers of English in classes given a fifteen-session metacognitive strategy course repaired their speech less in a picture story than untrained classes, but their gain from pre-test to post-test was not reliably larger](../claims/metacognitive-awareness-improves-repair-fluency.md) [~W]
 - [When about half of class time in a first-year business course was replaced by online self-study, students' most frequent complaints were trouble regulating their own learning, missing contact with others, and judging how long the work would take](../claims/flex-negative-perceptions-self-regulation-interaction.md) [~W]
+- [Quality and quantity of goal-attainment plans (GAP) is positively related to academic performance](../claims/goal-attainment-plan-quality-related-to-performance.md) [+W] — attached 2026-12-24 from Schippers et al. (2020), which proposed "Modified goal-setting theory: writing about superordinate life goals with specific attainment strategies can produce domain-general performance benefits".
 
 ## The evidence by question
 

@@ -64,3 +64,4 @@ Fully adjusted GEE regression models from the same national cohort. The quote re
 - [Being small for gestational age or preterm nearly doubled the risk of not qualifying for upper secondary school among children with CHD without major noncardiac anomalies.](sga-preterm-double-nonqualification-risk-chd.md) — related
 - [The association between parental separation and lower school performance is independent of socioeconomic background in preterm children](separation-effect-independent-of-socioeconomic-background.md) — related
 - [Free school meal status strongly affects performance but not improvement or response to intervention](ses-affects-performance-not-improvement.md) — related
+- [Birthdate is not randomly assigned: season of birth correlates with parental socioeconomic status and with academic grades](birthdate-nonrandom-season-of-birth-correlates.md) — related

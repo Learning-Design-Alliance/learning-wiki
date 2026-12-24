@@ -27,11 +27,6 @@
           "~"
         ]
       ]
-    },
-    {
-      "hub": "high-confidence-errors-improve-retention",
-      "question": "Which errors to correct first: are errors made with high confidence corrected more durably than low-confidence ones?",
-      "members": []
     }
   ]
 }

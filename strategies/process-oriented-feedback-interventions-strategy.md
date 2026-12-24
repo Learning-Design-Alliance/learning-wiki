@@ -41,7 +41,7 @@ This strategy supplements a deliberate-practice simulation program with three co
 ## Claims
 
 - [Process-oriented feedback based on process mining increases residents' similarity to the reference process model for ultrasound-guided central venous catheter placement in simulation](../claims/process-mining-feedback-increases-similarity-reference-model-cvc.md) [+W]
-- [Residents who received process-oriented feedback during simulation training repeated fewer procedural steps in central venous catheter placement at the end of training than residents who trained without it](../claims/process-mining-feedback-reduces-rework-cvc.md) [+W]
+- [Residents given process-oriented teaching, self-labelling of their own video and process feedback during simulation training repeated fewer procedural steps in central venous catheter placement at the end of training than residents trained without them](../claims/process-mining-feedback-reduces-rework-cvc.md) [+W]
 - [Classic procedural assessment indicators (global rating scale, checklist, execution time) show no intergroup difference despite process-level gains from process-oriented feedback](../claims/classic-indicators-miss-process-level-gains.md) [-W]
 - [Simulation-based training with deliberate practice improves residents' ultrasound-guided central venous catheter placement performance regardless of process-oriented supplementation](../claims/deliberate-practice-improves-cvc-performance-both-groups.md) [+W]
 

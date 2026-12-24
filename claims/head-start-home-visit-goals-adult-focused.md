@@ -9,6 +9,7 @@ generated:
   at: 2026-10-07
 evidence_strength: moderate
 newest_evidence: 2013
+recheck_by: 2016
 sources:
   - id: patricia-h-manz-2013
     resource: "https://eric.ed.gov/?id=EJ1004335"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · associational `r1` · `q1`
-> **Currency** · newest study 2013 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2013 · not yet checked against its sources · not reviewed by a person · **overdue for a recheck since 2016**: local conditions change quickly
 
 ## Subclaims
 `q1 i?` In the records of 73 families in one program, 42 (57%) had documented a goal; 40 of those had an adult centered goal and 16 a child development goal. [→ Patricia H. Manz 2013](#patricia-h-manz-2013)

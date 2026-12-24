@@ -51,3 +51,4 @@ Experiment 2 replicated Experiment 1 with 25 participants who were informed at t
 - [Learners overwhelmingly believe blocking helps pronunciation learning more than interleaving](metacognitive-belief-blocking-better-pronunciation.md) — related
 - [The blocking advantage persists with 15 words per rule, a between-subjects design, and a 5-minute retention interval](blocking-advantage-persists-extended-exposure.md) — related
 - [Design studies indicated metalinguistic information about how English spelling and pronunciation work helped adult learners remember and apply what they learned](metalinguistic-information-aids-adult-decoding-learning.md) — related
+- [Telling probability-learning subjects the exact event frequencies has virtually no effect on their prediction behavior](explicit-frequency-information-no-effect-pl.md) — related

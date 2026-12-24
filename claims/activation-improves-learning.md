@@ -9,6 +9,7 @@ id: activation-improves-learning
 aliases: [activation]
 evidence_strength:
 newest_evidence: 2025
+source_checked: 2026-12-24
 sources:
   - id: luiten-et-al-1980
     resource: "https://doi.org/10.3102/00028312017002211"
@@ -43,7 +44,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 3 studies · 2 causal `r2`, 1 quant-synthesis `r?` · `q3` · `i0` negligible
-> **Currency** · newest study 2025 · 2 of 3 entries checked against their sources (automated) · not reviewed by a person
+> **Currency** · newest study 2025 · checked against its sources 2026-12-24 (automated, 3 of 3 entries) · not reviewed by a person
 <!-- deprecated title (2026-10-05, overstated its evidence): Activation Improves Learning -->
 
 <!-- deprecated (2026-10-05, overstated its evidence): Activating learners' relevant prior knowledge before or during instruction improves comprehension and retention of new material. The claim covers deliberate pre-instructional activities — pre-questions, brainstorming, analogies, advance organizers — that surface what learners already know so new material can be connected to it. -->
@@ -87,16 +88,16 @@ Secondary-school students were randomly assigned to conditions and, before expli
 ## Studies bearing on this claim
 
 <!-- synthesis:start -->
-*Does an activity that surfaces prior knowledge before instruction improve learning compared with starting directly?* This table gathers the studies behind this claim and the 2 narrower claims that bear on it: **7 distinct studies** (5 causal, 1 quant-synthesis, 1 qualitative), `q2`–`q3`, 1 of 7 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+*Does an activity that surfaces prior knowledge before instruction improve learning compared with starting directly?* This table gathers the studies behind this claim and the 2 narrower claims that bear on it: **7 distinct studies** (5 causal, 1 quant-synthesis, 1 qualitative), `q2`–`q3`, 2 of 7 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
 
 | Study | Design | Effect as recorded | Bears on this claim through |
 |---|---|---|---|
 | [Luiten et al. 1980](https://doi.org/10.3102/00028312017002211) | q3 · quant-synthesis · r? | i? | this claim |
 | [Kostons and van der Werf 2015](https://doi.org/10.1111/bjep.12069) | q3 · causal · r? | i? | this claim |
 | [Brand et al. 2025](https://doi.org/10.1007/s11251-025-09727-6) | q3 · causal · r2 | i0 · no significant difference, ηp²=0.014 (cleaned sample), 0.004 (full sample) | this claim |
-| Woloshyn 1992 | q3 · causal · r2 | i? | [Prior-knowledge activation instructions before study had little effect on retention in Exp](prior-knowledge-activation-little-effect-on-retention.md) (counts against) |
-| [Storck et al. 2026](https://doi.org/10.1016/j.jsurg.2026.103915) | q3 · causal · r2 | i? | [Prior-knowledge activation instructions before study had little effect on retention in Exp](prior-knowledge-activation-little-effect-on-retention.md) (counts against) |
-| Schmidt & Patel 1987 | q3 · causal · r2 | i? | [Prior-knowledge activation instructions before study had little effect on retention in Exp](prior-knowledge-activation-little-effect-on-retention.md) (counts against) |
+| Woloshyn 1992 | q3 · causal · r2 | i? | [Activating prior knowledge before study does not reliably improve learning: it helped in s](prior-knowledge-activation-little-effect-on-retention.md) (counts against) |
+| [Storck et al. 2026](https://doi.org/10.1016/j.jsurg.2026.103915) | q3 · causal · r2 | i1 · small, partial eta squared .04 for the interaction of review and spoken explanation | [Activating prior knowledge before study does not reliably improve learning: it helped in s](prior-knowledge-activation-little-effect-on-retention.md) (counts against) |
+| Schmidt & Patel 1987 | q3 · causal · r2 | i? | [Activating prior knowledge before study does not reliably improve learning: it helped in s](prior-knowledge-activation-little-effect-on-retention.md) (counts against) |
 | [Jinhee Kim 2026](https://doi.org/10.1007/s11423-026-10655-6) | q2 · qualitative · r? | i? | [Adult learners perceive AI-generated warm-up activities as activating prior knowledge for ](ai-warmups-activate-prior-knowledge-solution-generation.md) (qualifies) |
 <!-- synthesis:end -->
 
@@ -127,7 +128,7 @@ Open questions include how much guidance activation prompts need (open recall vs
 - [Learners who know more beforehand tend to know more afterwards, but on average prior knowledge barely predicts how much they gain, and this varies widely](prior-knowledge-determines-new-learning.md) — the schema-theoretic foundation for why activation matters.
 - [Chunking reduces working memory load](chunking-reduces-working-memory-load.md) — activated schemas free working-memory capacity for new learning
 - [A teacher educator reports from experience that asking about students' existing ideas on language first stimulates interest, sharpens reading, and helps organize course work](inquiry-first-stimulates-interest-and-organizes-course.md) — related
-- [Prior-knowledge activation instructions before study had little effect on retention in Experiment 2](prior-knowledge-activation-little-effect-on-retention.md) — related
+- [Activating prior knowledge before study does not reliably improve learning: it helped in some conditions and not in others](prior-knowledge-activation-little-effect-on-retention.md) — related
 - [The prior knowledge of the intended audience determines a text's information density, rate of new information, and accompanying background](audience-prior-knowledge-determines-information-density.md) — related
 - [Helping students make connections between prior knowledge and the texts they read is among the practices most consistently related to student growth](prior-knowledge-text-connections-related-to-growth.md) — related
 - [Two novice programmers said an AI tutor became clearer once it added checkpoints and paused between ideas, and they asked for brief definitions of new terms](checkpoints-and-definitions-improved-clarity.md) — related

@@ -9,6 +9,7 @@ generated:
   at: 2026-10-09
 evidence_strength: moderate
 newest_evidence: 2026
+recheck_by: 2029
 sources:
   - id: keith-2026
     resource: "https://jedm.educationaldatamining.org/index.php/JEDM/article/view/1034"
@@ -32,7 +33,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r1` · `q2`
-> **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person · recheck by 2029: tool and model accuracy changes quickly
 
 ## Subclaims
 `q2 i?` Correlation with human codes differed across four models (partial η² = .19, p < .001), though Claude Sonnet 4 and GPT 4.1 Full did not reliably differ. [→ Keith 2026](#keith-2026)

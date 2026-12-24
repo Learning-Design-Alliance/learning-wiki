@@ -50,7 +50,7 @@ Quasi-experimental study of 234 undergraduates in intact class sections randomly
 
 ## Related Claims
 - [GenAI-assisted education produces significantly higher learning motivation than non-GenAI approaches (g = 0.81)](genai-learning-motivation-g081.md) — a broader claim this one bears on
-- [Students in human–human pairs reported more collaboration and social presence than students working with an AI partner or alone](human-pairing-highest-collaboration-social-presence.md) — related
+- [Students working with a human partner reported more collaboration and social presence than students working with only an AI partner or alone](human-pairing-highest-collaboration-social-presence.md) — related
 - [AI-assisted pair programming groups outperformed both individual and human–human pair groups on programming performance](ai-assisted-pair-programming-outperforms-on-performance.md) — related
 - [AI-assisted pair programming significantly reduced programming anxiety compared to individual programming](ai-assisted-pair-programming-reduces-programming-anxiety.md) — related
 - [At semester end, intrinsic motivation was positively correlated and programming anxiety negatively correlated with programming performance](motivation-anxiety-correlate-with-programming-performance.md) — related

@@ -47,7 +47,7 @@ Baseline assessment of 155 medical students, of whom 73 (62.9%) reported additio
 
 ## Related Claims
 - [Pre-clinical and clinical medical students show no significant difference in baseline PPE donning and doffing performance.](no-baseline-ppe-difference-preclinical-clinical.md) — related
-- [In one single-group pre-test/post-test study with no comparison group, medical students' PPE donning and doffing performance scores rose from pre-test to post-test after simulation-based mastery learning, reaching mastery in a simulated clinical environment.](sbml-improves-medical-student-ppe-donning-doffing.md) — related
+- [In one single-group pre-test/post-test study with no comparison group, medical students' PPE donning and doffing scores rose from pre-test to post-test after simulation-based mastery learning, with 151 of 153 reaching mastery in a simulated clinical environment](sbml-improves-medical-student-ppe-donning-doffing.md) — related
 - [Simulation-based training improved PPE donning/doffing performance and reduced cognitive load from pre-test to post-test](simulation-ppe-donning-doffing-pre-post-gains.md) — related
 - [Sudanese clinical medical students show specific knowledge gaps in hand hygiene duration, PPE donning and doffing sequences, and surgical mask purpose](infection-control-knowledge-gaps-hygiene-ppe.md) — related
 - [Nursing students report that clinical simulation strengthens their understanding of biosafety practices, particularly PPE use and risk perception](simulation-strengthens-biosafety-ppe-understanding.md) — related

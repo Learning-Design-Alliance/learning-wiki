@@ -54,3 +54,4 @@ Model 1 of the multiple regression analysis in the cross-sectional study of 1520
 - [The PA–academic performance relationship in Model 2 was significant for girls but not for boys](pa-academic-relationship-gender-subgroup.md) — related
 - [Physical activity is positively associated with academic performance, but the article could not demonstrate an association for team sports specifically](physical-activity-associated-academic-performance-team-sports-not.md) — related
 - [Participation in organised leisure sports is associated with better reading comprehension and semantic memory but not mathematics](organised-leisure-sports-reading-semantic-memory.md) — related
+- [In three of four cross-sectional studies, students with more physical education or school sport had higher academic performance](cross-sectional-pe-academic-positive-modest.md) — related

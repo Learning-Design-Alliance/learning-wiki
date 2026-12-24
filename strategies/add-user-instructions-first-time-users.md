@@ -48,6 +48,7 @@ Based on teacher and student user experience, the study recommends that systems 
 - [Deploy an LLM-based chatbot trained on course materials to support course orientation and onboarding, particularly for ESL students](llm-chatbot-course-orientation-strategy.md)
 - [Design a blockchain-based trusted achievement record with a friendly user interface to hide blockchain complexity](friendly-ui-blockchain-achievement-record-strategy.md)
 - [Plan for teacher assistance, training, interface design and the digital divide when deploying classroom digital technologies](address-teacher-training-digital-divide-classroom-tech.md)
+- [Seven evidence-based design recommendations for MALL platforms addressing navigation, feedback, disclosure, onboarding, AI reliability, monetization, and social participation](seven-mall-design-recommendations.md)
 
 ## Examples
 -

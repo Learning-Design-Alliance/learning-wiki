@@ -70,3 +70,4 @@ Inductive content analysis of interviews with 15 teacher-directed group particip
 - [Tablet-PC-supported peer-assisted learning reduced EFL learners' anxiety and promoted motivation and confidence in collaborative reading](tablet-pc-peer-assisted-learning-reduces-anxiety.md) — related
 - [Teacher-directed pronunciation instruction outperforms technology-assisted instruction on listening posttest on the Google Meet CMC platform](teacher-directed-outperforms-technology-assisted-pronunciation-cmc.md) — related
 - [EFL learners' listening scores rose after ten sessions of teacher-directed pronunciation instruction on Google Meet](teacher-directed-pronunciation-cmc-listening-improvement.md) — related
+- [Three students with learning disabilities and their parents liked tablet-based reading practice, but the students disliked listening to recordings of their own reading](positive-views-motivation-tablet-reading-intervention.md) — related

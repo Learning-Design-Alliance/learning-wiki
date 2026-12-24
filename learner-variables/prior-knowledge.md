@@ -13,7 +13,7 @@ generated:
 # Prior Knowledge
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 366 claims (218 show a difference, 96 mixed, 52 no difference) · 300 studies (113 causal, 60 associational, 43 review, 29 design, 27 theoretical, 15 qualitative, 13 quant-synthesis), `q1`–`q4` · 51 of 300 report an effect size · 342 claims rest on one study
+> **Evidence** · 367 claims (219 show a difference, 96 mixed, 52 no difference) · 301 studies (114 causal, 60 associational, 43 review, 29 design, 27 theoretical, 15 qualitative, 13 quant-synthesis), `q1`–`q4` · 52 of 301 report an effect size · 343 claims rest on one study
 
 ## Description
 A learner's existing domain knowledge in the subject area before instruction begins — the organized network of concepts, procedures, and experiences that new learning must connect to. It is typically operationalized as a pretest score, a standardized prior-achievement measure, or instructor-rated expertise level, and functions as the single strongest predictor of learning gains in most instructional research [~S]. Prior knowledge is the learner-side variable that drives the [Expertise Reversal Effect](../theories/expertise-reversal-effect.md): the same technique that helps novices can hinder more knowledgeable learners.
@@ -406,6 +406,7 @@ The Learner Variability Navigator's Core Academic Literacies factor belongs here
 - [Occupational therapy students with more prior knowledge scored lower on the knowledge test after an online course, and prior knowledge was the only significant predictor in the final model](../claims/prior-knowledge-negatively-predicts-post-course-knowledge-ot-online.md) [+M] — learners who differ on it differ in outcomes
 - [The gain in self-reported feeling of learning from a large-group interactive session does not differ detectably by prior achievement](../claims/feeling-of-learning-gain-interactive-session-not-moderated-prior-achievement.md) [-M] — an instructional effect differs with it
 - [The test-score benefit of a large-group interactive session over lecture is larger for medical students in the lower half of prior achievement](../claims/large-group-interactive-benefit-larger-lower-prior-achievement-medical.md) [+M] — an instructional effect differs with it
+- [Structured adaptations to a Tier 1 content literacy intervention slightly improved third graders' science reading comprehension and science background knowledge relative to the core treatment](../claims/structured-adaptations-improve-science-comprehension-background-knowledge.md) [+M] — measured as an outcome of the instruction studied
 
 ## The evidence by question
 - *Does knowing more beforehand mean learning more from the instruction?* [Learners who know more beforehand tend to know more afterwards, but on average prior knowledge barely predicts how much they gain, and this varies widely](../claims/prior-knowledge-determines-new-learning.md) [+M]

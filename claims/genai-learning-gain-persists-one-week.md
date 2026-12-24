@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "One week later, the AI-access group's lead on unaided assessments shrinks to 3.9 pp (0.21 SD), short of statistical significance (p = 0.068)"
-description: A smaller AI-access learning gain persists one week later on unaided assessments (3.9 pp, 0.21 SD)
+title: "In one randomised experiment, the lead of students allowed to use AI shrank to 3.9 pp (0.21 SD) on an unaided test one week later, short of statistical significance (p = 0.068)"
+description: "In one randomised experiment, the lead of students allowed to use AI shrank to 3.9 pp (0.21 SD) on an unaided test one week later, short of statistical significance (p = 0.068)"
 id: genai-learning-gain-persists-one-week
 status: review
 generated:
@@ -9,6 +9,7 @@ generated:
   at: 2026-12-24
 evidence_strength: moderate
 newest_evidence: 2026
+source_checked: 2026-12-24
 sources:
   - id: zara-contractor-and-germán-reyes-2026
     resource: "https://doi.org/10.48550/arxiv.2607.08849"
@@ -23,7 +24,7 @@ sources:
     title: "Kalam, K. A., Masoud, F. D., Muntaser, A., Ranga, R., Geng, X., & Goyal, M. (2025). ChatGPT as a Learning Tool for Medical Students: Results From a Randomized Controlled Trial. *Cureus*. [https://doi.org/10.7759/cureus.85767](https://doi.org/10.7759/cureus.85767)"
     author: "Kalam, K. A., Masoud, F. D., Muntaser, A., Ranga, R., Geng, X., & Goyal, M."
     q: 3
-    i: "?"
+    i: 2
     n: 33 first-year medical students
     kind: causal
     rigour: 2
@@ -47,16 +48,16 @@ sources:
     rigour: 2
 ---
 
-# One week later, the AI-access group's lead on unaided assessments shrinks to 3.9 pp (0.21 SD), short of statistical significance (p = 0.068)
+# In one randomised experiment, the lead of students allowed to use AI shrank to 3.9 pp (0.21 SD) on an unaided test one week later, short of statistical significance (p = 0.068)
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 4 studies · 4 causal `r1`–`r3` · `q2`–`q4` · `i1`–`i3`
-> **Currency** · newest study 2026 · 1 of 4 entries checked against their sources (automated) · not reviewed by a person
+> **Currency** · newest study 2026 · checked against its sources 2026-12-24 (automated, 4 of 4 entries) · not reviewed by a person
 <!-- title before 2026-10-14: A smaller AI-access learning gain persists one week later on unaided assessments (3.9 pp, 0.21 SD) -->
 
 ## Subclaims
 `q4 i1` One week after the learning phase, with all students working without AI, the AI-allowed group still scores 3.9 pp (0.21 SD) higher on the knowledge test, about 54 percent of the Session One effect. [→ Zara Contractor and Germán Reyes 2026](#zara-contractor-and-german-reyes-2026)
-`q3 i?` In a small randomised trial, medical students who had used ChatGPT did not score reliably higher than other students on an unaided quiz one week later. [→ Kalam et al. 2025](#kalam-et-al-2025)
+`q3 i2` In a small randomised trial, medical students who had used ChatGPT did not score reliably higher than other students on an unaided quiz one week later. [→ Kalam et al. 2025](#kalam-et-al-2025)
 `q2 i3` In a non-randomised comparison, medical students scored much higher one week after studying a topic with AI tools than after studying a different topic from textbooks. [→ Padmavathi et al. 2026](#padmavathi-et-al-2026)
 `q3 i2` In a laboratory experiment, programming students who had used ChatGPT recalled less about their work 48 hours later than students who had used web search. [→ Bergh et al. 2026](#bergh-et-al-2026)
 
@@ -76,7 +77,7 @@ Session Two of the same randomized experiment, approximately one week later (ave
 
 Kalam, K. A., Masoud, F. D., Muntaser, A., Ranga, R., Geng, X., & Goyal, M. (2025). ChatGPT as a Learning Tool for Medical Students: Results From a Randomized Controlled Trial. *Cureus*. [https://doi.org/10.7759/cureus.85767](https://doi.org/10.7759/cureus.85767)
 
-`q3 · randomised controlled trial` · `i? · no effect size reported` · `n=33 first-year medical students` · `causal · r2`
+`q3 · randomised controlled trial` · `i2 · medium across the three groups, not significant, f = 0.37` · `n=33 first-year medical students` · `causal · r2`
 
 33 first-year medical students at one US school were randomised to answer a 10-item quiz with ChatGPT, with other online resources, or with course materials. One week later they retook the same quiz with no resources. The ChatGPT group had the highest mean (6.20, against 5.58 and 4.36), but the three groups did not differ reliably (p = 0.118). The authors put the power of this comparison at 43%. Students used ChatGPT to answer the quiz itself, not to study beforehand.
 

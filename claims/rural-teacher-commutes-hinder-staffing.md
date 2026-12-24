@@ -9,7 +9,7 @@ generated:
   at: 2026-10-08
 evidence_strength: moderate
 newest_evidence: 2014
-source_checked: 2026-10-20
+source_checked: 2026-12-24
 sources:
   - id: a-focused-look-at-rural-schools-receiving-school-improvement-grants-2014
     resource: "https://ies.ed.gov/ncee/pubs/20144013/"
@@ -33,7 +33,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · qualitative `r2` · `q2`
-> **Currency** · newest study 2014 · checked against its sources 2026-10-20 (automated, 2 of 2 entries) · not reviewed by a person
+> **Currency** · newest study 2014 · checked against its sources 2026-12-24 (automated, 2 of 2 entries) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Principals and district administrators from eight rural schools reported at least one rural-setting factor hampering staffing, most commonly teacher commutes (six schools), followed by isolated communities (four schools). [→ A Focused Look at Rural Schools Receiving School Improvement Grants 2014](#a-focused-look-at-rural-schools-receiving-school-improvement-grants-2014)
@@ -57,7 +57,7 @@ A Focused Look at Rural Schools Receiving School Improvement Grants. (2014). NCE
 
 `q2 · i?` · `qualitative · r?`
 
-Site visit data on SIG-funded incentives across the rural schools. Administrators reported performance-based pay in five schools, compensation for extra hours in four, and signing bonuses in three; two schools also offered direct commute support such as gas stipends or a district-sponsored van.
+Site visit data on incentives across the rural schools. Administrators reported SIG-funded performance-based pay in five schools, compensation for extra hours in four, and signing bonuses in three; two schools also offered direct commute support, one through gas stipends under an existing policy not funded by SIG and the other through a van sponsored by the district.
 
 > "To counteract the perceived undesirability of these rural schools, school and district administrators reported offering at least one type of monetary incentive to attract and retain teachers. These incentives, funded by SIG, most often included (1) performance-based pay (five schools), (2) compensation for teachers' additional hours worked under SIG (four schools), and (3) signing bonuses (three schools)."
 

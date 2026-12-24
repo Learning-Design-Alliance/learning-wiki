@@ -69,3 +69,4 @@ Descriptive count from the full dataset: "72 of 212 sleep TMR effect sizes" sign
 - [Publication-bias adjustment via limit meta-analysis lowers the overall STEM benchmarks to 0.14, 0.32, and 0.59](stem-benchmarks-publication-bias-adjusted.md) — related
 - [Publication bias inflates the blended learning effect estimate: trim-and-fill adjusted SMD is 0.41](publication-bias-trim-fill-adjustment.md) — related
 - [Flipped classroom shows a significant positive effect on higher education students' learning outcomes (g = 0.45; 0.37 after trim-and-fill adjustment)](flipped-classroom-positive-effect-second-order-meta-analysis.md) — related
+- [Evidence that selective reporting explains the smaller tutoring effects found at scale is mixed](mixed-evidence-selective-reporting-scale-decline.md) — related

@@ -50,3 +50,4 @@ Subgroup analysis of the 16 measurements divided by primary, secondary, and univ
 - [The effect of digital technology-assisted STEM education on academic achievement differs significantly by education level, largest at high school and smallest at primary school](stem-digital-effect-varies-by-education-level.md) — related
 - [RME effects at university level are significantly smaller than at primary and secondary levels](rme-effect-smaller-at-university-level.md) — related
 - [Effectiveness of educational materials does not differ significantly across educational levels (primary, secondary, university)](material-effect-no-difference-education-level.md) — related
+- [The effect of simulation on academic achievement does not differ significantly by teaching level (QB = 3.334, p = 0.343)](simulation-effect-no-teaching-level-difference.md) — related

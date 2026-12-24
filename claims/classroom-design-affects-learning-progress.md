@@ -97,7 +97,7 @@ A review synthesising the classroom-environment literature into two channels. **
 | [Cheryan et al. 2014](https://doi.org/10.1177/2372732214548677) | q2 · review · r? | i? | this claim |
 | [Imms and Byers 2016](https://doi.org/10.1007/s10984-016-9210-0) | q2 · causal · r? | i2 · medium-to-very-large positive effects for two classes, small negative effects for a third (d range -0.46 to +1.98) | [Learning Space Redesign Alone Insufficient](learning-space-redesign-alone-insufficient.md) (qualifies) |
 | Digital Promise and the Institute for Applied Neuroscience 2019 | q2 · review · r2 | i? | [Physical environment elements — sunlight, nature views, temperature, and lighting — affect](physical-environment-affects-learning.md) (supports) |
-| Perez 2024 | q2 · review · r1 | i? | [Research reviewed in a WestEd brief links natural light to better mood, concentration and sleep, and window views of green space to better test performance and faster recovery from stress](daylight-green-views-benefit-students.md) (supports) |
+| Perez 2024 | q2 · review · r1 | i? | [Research reviewed in a WestEd brief links natural light to better mood, concentration and ](daylight-green-views-benefit-students.md) (supports) |
 <!-- synthesis:end -->
 
 ## Discussion

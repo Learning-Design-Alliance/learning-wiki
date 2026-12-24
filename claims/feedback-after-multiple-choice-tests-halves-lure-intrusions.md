@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Providing feedback after initial multiple-choice tests cut lure intrusions on final short-answer tests roughly in half, with immediate and delayed feedback equally effective
-description: Providing feedback after initial multiple-choice tests cut lure intrusions on final short-answer tests roughly in half, with immediate and delayed feedback equally effective
+title: "A review reports that feedback after initial multiple-choice tests cut lure intrusions on final short-answer tests roughly in half, with immediate and delayed feedback equally effective"
+description: "A review reports that feedback after initial multiple-choice tests cut lure intrusions on final short-answer tests roughly in half, with immediate and delayed feedback equally effective"
 id: feedback-after-multiple-choice-tests-halves-lure-intrusions
 status: review
 generated:
@@ -9,6 +9,7 @@ generated:
   at: 2026-12-24
 evidence_strength: weak
 newest_evidence: 2025
+source_checked: 2026-12-24
 sources:
   - id: karpicke-2017
     resource: "https://doi.org/10.1016/B978-0-12-809324-5.21055-9"
@@ -38,16 +39,16 @@ sources:
     rigour: 2
 ---
 
-# Providing feedback after initial multiple-choice tests cut lure intrusions on final short-answer tests roughly in half, with immediate and delayed feedback equally effective
+# A review reports that feedback after initial multiple-choice tests cut lure intrusions on final short-answer tests roughly in half, with immediate and delayed feedback equally effective
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 3 studies · 2 causal `r2`, 1 review `r3` · `q2`–`q3` · `i3` large
-> **Currency** · newest study 2025 · 1 of 3 entries checked against their sources (automated) · not reviewed by a person
+> **Currency** · newest study 2025 · checked against its sources 2026-12-24 (automated, 3 of 3 entries) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` The chapter reports, citing Butler and Roediger (2008) and Butler et al. (2007), that feedback cut lure intrusions from 20% to roughly 10%, and immediate and delayed feedback were equally effective. [→ Karpicke 2017](#karpicke-2017)
 `q3 i3` With second graders, hearing the correct answer right after each multiple-choice question brought lure answers a few minutes later down to about the level of untested questions. [→ Marsh et al. 2012](#marsh-et-al-2012)
-`q3 i?` After true/false tests, false details came back far less often when feedback gave the correct fact, but only a little less when it just said true or false. [→ James & Storm 2025](#james-storm-2025)
+`q3 i?` Across three separate experiments with true/false tests, false details came back on 19% of answers with no feedback, 15% when feedback just said true or false, and 4% when it gave the correct fact. [→ James & Storm 2025](#james-storm-2025)
 
 ## Evidence
 
@@ -75,7 +76,7 @@ Second graders answered a multiple-choice general knowledge test aloud. Fourteen
 
 James, K. K., & Storm, B. C. (2025). Sorry, Am I Intruding? Comparing Performance and Intrusion Rates for Pretested and Posttested Information. *Behavioral Sciences, 15*(8), 1060. [https://doi.org/10.3390/bs15081060](https://doi.org/10.3390/bs15081060)
 
-`q3 · three within-student experiments; type of feedback varied between experiments` · `i? · no effect size reported` · `n=408 undergraduates across three experiments` · `causal · r2`
+`q3 · three within-student experiments; type of feedback varied between experiments` · `i? · no effect size printed for the comparison of feedback types` · `n=408 undergraduates across three experiments` · `causal · r2`
 
 Undergraduates read two passages and took a true/false test before or after each one, then a cued-recall test. For false statements seen on the test after reading, the false detail came back on 19% of answers with no feedback (Experiment 1), 15% when students were told only "true" or "false" (Experiment 2) and 4% when they were also told the correct fact (Experiment 3). Even then the rate stayed slightly above untested items (2%, p = 0.027). The tests were true/false, not multiple-choice, and feedback was compared across separate experiments.
 

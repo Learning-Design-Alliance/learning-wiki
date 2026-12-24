@@ -13,7 +13,7 @@ generated:
 # Expertise Reversal Effect
 
 > **Theory** · [All theories](index.md)
-> **Evidence** · 24 claims (19 for, 4 mixed, 1 against) · 28 studies (13 causal, 9 review, 4 theoretical, 2 quant-synthesis), `q1`–`q4` · 4 of 28 report an effect size · 20 claims rest on one study
+> **Evidence** · 26 claims (21 for, 4 mixed, 1 against) · 29 studies (14 causal, 9 review, 4 theoretical, 2 quant-synthesis), `q1`–`q4` · 5 of 29 report an effect size · 22 claims rest on one study
 
 ## Description
 The expertise reversal effect is the idea that instructional guidance that helps novices can become redundant or counterproductive as learner expertise increases.
@@ -44,6 +44,8 @@ The expertise reversal effect is the idea that instructional guidance that helps
 - [Transfer scores in Experiment 1 showed a significant disordinal Year by Instruction interaction, with format effects reversing between Year 5 novices and Year 6 students with prior knowledge](../claims/exp1-year-instruction-transfer-interaction.md) [+W] — attached 2026-12-05 from Leslie et al. (2012), which proposed "Expertise reversal effect: the relative effectiveness of instructional techniques reverses as learner expertise increases"; tests this page's relationship.
 - [Experiment 2 replicated the expertise reversal pattern with the Light topic: Year 6 students were disadvantaged by the dual-mode presentation on transfer questions](../claims/exp2-light-year6-auditory-advantage-replication.md) [+W] — attached 2026-12-05 from Leslie et al. (2012), which proposed "Expertise reversal effect: the relative effectiveness of instructional techniques reverses as learner expertise increases"; tests this page's relationship.
 - [In one circuit-analysis lesson, learners with low prior knowledge did better on same-structure problems with slow fading of worked steps, and learners with high prior knowledge did better with fast fading or none](../claims/fading-pace-effect-depends-on-prior-knowledge.md) [+M]
+- [Score change after worked example instruction in algebra depended on students' prior ability, with low scorers gaining more; the authors read this as expertise reversal, without a comparison condition](../claims/expertise-reversal-interaction-worked-example-algebra.md) [+W] — attached 2026-12-24 from Adeniji et al. (2023), which proposed "Expertise reversal effect: instructional guidance that helps novices becomes less effective and eventually counterproductive as learners gain expertise".
+- [In one pre-post study with no comparison group, the gap between students with low and high pre-test scores narrowed from pre-test to post-test, and the two groups no longer differed at a three-week delay test](../claims/worked-example-larger-effect-low-ability-students.md) [+W] — attached 2026-12-24 from Adeniji et al. (2023), which proposed "Expertise reversal effect: instructional guidance that helps novices becomes less effective and eventually counterproductive as learners gain expertise".
 
 ## The evidence by question
 - *For whom: does support that helps novices stop helping as task-specific expertise grows?* [Instructional guidance that helps novices can become redundant or counterproductive as expertise grows.](../claims/expertise-reversal-effect.md) [+S]

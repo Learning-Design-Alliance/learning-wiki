@@ -9,6 +9,7 @@ generated:
   at: 2026-10-08
 evidence_strength: moderate
 newest_evidence: 2024
+recheck_by: 2027
 sources:
   - id: tommy-wells-amy-auletto-2024
     resource: "https://e4.northwestern.edu/2024/08/21/understanding-the-impact-of-educators-social-emotional-learning-sel-skills-on-student-academic-growth/"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · associational `r2` · `q2`
-> **Currency** · newest study 2024 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2024 · not yet checked against its sources · not reviewed by a person · recheck by 2027: local conditions change quickly
 
 ## Subclaims
 `q2 i?` No reliable association was detected between teachers' emotion regulation skills, relationship management skills, well-being or perceptions of school climate and the share of their students who met math or reading growth goals; the report's text prints no coefficients. [→ Tommy Wells & Amy Auletto 2024](#tommy-wells-amy-auletto-2024)

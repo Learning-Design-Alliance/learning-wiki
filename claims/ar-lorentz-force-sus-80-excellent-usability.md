@@ -9,6 +9,7 @@ generated:
   at: 2026-11-21
 evidence_strength: moderate
 newest_evidence: 2026
+source_checked: 2026-12-24
 sources:
   - id: warkentin-2026
     resource: "https://doi.org/10.1088/1361-6404/ae55de"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r2` · `q1`
-> **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2026 · checked against its sources 2026-12-24 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q1 i?` Secondary school students gave the AR smartglasses learning environment a mean System Usability Scale score of 80.18, which the authors class as excellent. [→ Warkentin 2026](#warkentin-2026)
@@ -39,7 +40,7 @@ Warkentin, M., Altmeyer, K., Liang, Y., Steinmacher, B., Gränz, B., Lichtenberg
 
 Questionnaire evaluation of the AR learning environment with 188 high school students using the System Usability Scale, right after an AR-supported session of up to one hour, with no comparison condition. The average score was "80.18 (SD: 12.06)", which the authors associate with an "excellent" rating. No learning outcome measures were collected in this evaluation.
 
-> "We evaluated the usability of the AR learning environment by handing out questionnaires to 188 high school students, using the system usability scale from [30]. The scale led to an average score of 80.18 (SD: 12.06) which can be associated with an assessment of "excellent" according to [31]."
+> "We evaluated the usability of the AR learning environment by handing out questionnaires to 188 high school students, immediately after an AR-supported intervention that lasted up to 1 h. We used the system usability scale from [32] that led to an average score of 80.18 (SD: 12.06). This can be associated with an assessment of ‘excellent’ according to [33]."
 
 ## Discussion
 

@@ -31,7 +31,7 @@ sources:
 # Worked Examples
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 46 claims (22 for, 21 mixed, 3 against) · 46 studies (34 causal, 5 theoretical, 4 review, 3 quant-synthesis), `q1`–`q4` · 12 of 46 report an effect size · 33 claims rest on one study
+> **Evidence** · 47 claims (23 for, 21 mixed, 3 against) · 47 studies (35 causal, 5 theoretical, 4 review, 3 quant-synthesis), `q1`–`q4` · 14 of 47 report an effect size · 34 claims rest on one study
 
 ## Conditional relationship
 
@@ -93,7 +93,7 @@ Each question below links a general claim that gathers the studies behind it int
 - Do novices learn more from studying worked examples than from solving the same problems unaided? [Example-based sequences outperform problem-only practice for novices, and fading support is argued to aid transfer](../claims/worked-examples-with-practice-improve-transfer.md) [+S]: 7 distinct studies.
 - Should the example come before or after the practice problem? [Example-first conditions outperformed problem-first conditions on an immediate circuit test](../claims/worked-example-problem-sequences.md) [~M]: 3 distinct studies.
 - For whom: how does the benefit change with prior knowledge? [Worked-example guidance becomes less effective as learner expertise increases.](../claims/worked-examples-less-effective-with-expertise.md) [~S]: 3 distinct studies.
-- How should learners move from studying examples to solving problems alone? [Successively fading out worked solution steps is effective for facilitating the transition from learning from worked examples to problem solving, compared to example-problem pairs](../claims/fading-worked-steps-facilitates-example-to-problem-transition.md) [~M]: 2 distinct studies.
+- How should learners move from studying examples to solving problems alone? [Fading out worked solution steps is reported to ease the move from worked examples to problem solving better than example-problem pairs, but a later experiment detected no advantage on transfer](../claims/fading-worked-steps-facilitates-example-to-problem-transition.md) [~M]: 2 distinct studies.
 - What should learners do while studying an example, and which examples should they see? [Students who self-explain worked examples learn more effectively than those who do not, and the quality of self-explanations relates to explaining deep structure](../claims/self-explanation-effect-worked-examples.md) [~M]: 3 distinct studies.
 - How should a worked example be presented? [Split-attention worked examples lose their advantage over conventional practice, while integrated formats restore it](../claims/split-attention-effect-in-worked-examples.md) [~M]: 2 distinct studies.
 
@@ -107,6 +107,7 @@ Every claim previously listed here has been read against the model above and mov
 - [Training with worked-out and completion problems yields higher transfer-test scores in statistics than training with conventional problems](../claims/conventional-lowest-transfer-scores-statistics.md) [+W] — attached 2026-12-12 from Paas (1992), which proposed "In domains where time and cognitive capacity are limiting factors, allocate instructional time for transfer training in favor of worked-out problems"; tests this page's relationship.
 - [Across exponent and geometry tasks, example-learning groups scored as well as or better than controls and learned in less time](../claims/example-learning-exponent-geometry-less-time-equal-or-better.md) [+W] — attached 2026-12-12 from Xinming Zhu et al. (1987), which proposed "Sequencing worked examples and problems so that each step motivates the next production"; tests this page's relationship.
 - [Benefits of reflection questions and elaborated examples depended on students' initial chemistry knowledge and math ability](../claims/prior-knowledge-math-moderate-example-reflection-benefits.md) [~W] — attached 2026-12-12 from Lee et al. (1998), which proposed "Supplement worked examples with additional explanations within the examples and reflection questions at the end of the examples"; tests this page's relationship.
+- [Novice engineering students rated their mental effort significantly higher with problem-based learning than with example-based learning](../claims/pbl-higher-cognitive-load-than-ebl.md) [+W] — attached 2026-12-24 from Lai Chee Sern et al. (2015), which proposed "Provide guidance such as worked examples during the initial learning phase for novice learners"; tests this page's relationship.
 
 ## Objective and learner-valued goal
 
@@ -175,7 +176,7 @@ The authors recommend assigning worked-example type by prior knowledge: "by appl
 - [Worked-example effects in a 3D role-playing game for chemical formulas: significant on knowledge comprehension, marginal on knowledge application](../claims/worked-example-effect-3d-game-chemical-formulas.md) [~W]
 - [Preceding worked-example demonstrations increase instructional efficiency in technology-enhanced learning of sectional anatomy](../claims/worked-example-demonstrations-increase-instructional-efficiency.md) [+W]
 - [Algebra assignments pairing worked examples with practice problems showed no reliable overall gain over problem-only assignments, with a non-significant trend toward better procedural scores in high-minority classrooms](../claims/example-based-assignments-high-minority-classrooms-procedural-gains.md) [~W]
-- [Giving Algebra I teachers supplemental worked-example pairs to compare produced no reliable difference in students' algebra scores after a year, when most used them less than once a week](../claims/comparison-curriculum-negligible-impact-algebra-i.md) [~W]
+- [Giving Algebra I teachers supplemental worked-example pairs to compare produced no reliable difference in students' algebra scores after a year in which teachers used them less than once a week on average](../claims/comparison-curriculum-negligible-impact-algebra-i.md) [~W]
 
 ## Examples
 

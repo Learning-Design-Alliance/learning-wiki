@@ -70,8 +70,8 @@ Undergraduates studying heat and temperature were assigned to physical manipulat
 |---|---|---|---|
 | [Kontra et al. 2015](https://doi.org/10.1177/0956797615569355) | q3 · causal · r? | i? | this claim |
 | [Zacharia & Olympiou 2011](https://doi.org/10.1016/j.learninstruc.2010.03.001) | q2 · causal · r? | i? | this claim |
-| [Malikova Z 2026](https://doi.org/10.3389/feduc.2026.1964629) | q2 · review · r3 | i? | [Students in AI-generated and prebuilt simulation labs scored higher on immediate conceptual questions than students in a physical lab, but the difference did not persist in later examinations](simulation-advantage-immediate-not-sustained.md) (qualifies) |
-| [Yossi Ben-Zion 2026](https://doi.org/10.1103/s8dy-kqy5) | q2 · causal · r1 | i? | [Students in AI-generated and prebuilt simulation labs scored higher on immediate conceptual questions than students in a physical lab, but the difference did not persist in later examinations](simulation-advantage-immediate-not-sustained.md) (qualifies) |
+| [Malikova Z 2026](https://doi.org/10.3389/feduc.2026.1964629) | q2 · review · r3 | i? | [Students in AI-generated and prebuilt simulation labs scored higher on immediate conceptua](simulation-advantage-immediate-not-sustained.md) (qualifies) |
+| [Yossi Ben-Zion 2026](https://doi.org/10.1103/s8dy-kqy5) | q2 · causal · r1 | i? | [Students in AI-generated and prebuilt simulation labs scored higher on immediate conceptua](simulation-advantage-immediate-not-sustained.md) (qualifies) |
 | [Jiang Hongzhan 2026](https://doi.org/10.2196/95167) | q3 · review · r3 | i? | [One RCT found AI-assisted simulation inferior to standardized patient simulation for breas](ai-simulation-inferior-bse-skills.md) (supports) |
 | [Kelly McNeil 2026](https://doi.org/10.51388/20.500.12265/284) | q2 · review · r2 | i? | [The review reports that real-world experiential simulations offer affordances beyond virtu](real-world-simulations-embodiment-affordances.md) (supports) |
 | Vargas 2024 | q2 · review · r2 | i? | [Immersive technologies such as virtual reality should reinforce, not substitute, the origi](vr-reinforcement-not-substitute.md) (supports) |

@@ -84,7 +84,7 @@ Stefanou and colleagues propose that classroom autonomy support takes at least t
 ## Studies bearing on this claim
 
 <!-- synthesis:start -->
-*Does autonomy-supportive teaching raise motivation and engagement compared with controlling teaching?* This table gathers the studies behind this claim and the 10 narrower claims that bear on it: **11 distinct studies** (4 review, 2 quant-synthesis, 2 theoretical, 1 causal, 1 design, 1 associational), `q1`–`q4`, 2 of 11 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+*Does autonomy-supportive teaching raise motivation and engagement compared with controlling teaching?* This table gathers the studies behind this claim and the 10 narrower claims that bear on it: **11 distinct studies** (4 review, 2 quant-synthesis, 2 theoretical, 1 causal, 1 design, 1 associational), `q1`–`q4`, 3 of 11 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
 
 | Study | Design | Effect as recorded | Bears on this claim through |
 |---|---|---|---|
@@ -98,7 +98,7 @@ Stefanou and colleagues propose that classroom autonomy support takes at least t
 | Luke 2016 | q2 · design · r2 | i? | [Educator involvement in choosing a pilot tool is associated with higher engagement and imp](educator-buy-in-engagement-fidelity-edtech-pilots.md) (supports) |
 | [Fusco 2025](https://doi.org/10.51388/20.500.12265/252) | q2 · review · r2 | i? | [Formative assessment is theorized to foster motivation by supporting autonomy, competence,](formative-assessment-fosters-motivation-autonomy-competence-relatedness.md) (supports) |
 | Jennifer D. Moss 2017 | q1 · theoretical · r2 | i? | [Autonomy-supportive teaching contrasts with controlling teaching, and controlled students ](autonomy-support-versus-controlling-teaching.md) (supports) |
-| [Li 2026](https://doi.org/10.3389/fpsyg.2026.1871022) | q3 · associational · r2 | i? | [A teacher's requirement to use AI shows no significant direct relationship with university EFL students' self-reported deep revision engagement](external-mandate-no-direct-effect-deep-revision.md) (qualifies) |
+| [Li 2026](https://doi.org/10.3389/fpsyg.2026.1871022) | q2 · associational · r2 | i0 | [A teacher's requirement to use AI shows no significant direct relationship with university](external-mandate-no-direct-effect-deep-revision.md) (qualifies) |
 <!-- synthesis:end -->
 
 ## Discussion
@@ -112,7 +112,7 @@ There is also a cultural dimension: in high-power-distance educational contexts,
 - [Learners' task-specific self-efficacy beliefs predict whether they initiate, persist through, and recover from difficulty on academic tasks.](self-efficacy-predicts-academic-persistence.md) — competence (one of SDT's three needs) links autonomy to efficacy: learners need to believe they can succeed before autonomy feels enabling rather than threatening
 - [Self-regulated learning models treat self-monitoring as a core process through which learners notice gaps and adjust strategy](self-monitoring-improves-self-regulation.md) — self-monitoring is a key mechanism through which autonomous learners regulate their own progress
 - [Expected tangible rewards reduce later free-choice engagement with a rewarded task, while verbal praise does not](rewards-undermine-intrinsic-motivation.md) — related
-- [Pre-tests reduced adult learners' persistence in a MOOC, though they improved post-test scores among those who completed it](pretesting-can-harm-motivation.md) — related
+- [Questions asked before instruction reduced adult learners' persistence in a MOOC and made students in regular classes less likely to start a video, though later test scores were higher among MOOC completers and in the classes](pretesting-can-harm-motivation.md) — related
 - [Self-determination skills instruction for students with disabilities increases self-determination on some measures but not others](self-determination-instruction-improves-outcomes.md) — related
 - [Learner-centered teacher–student relationships are associated with better student outcomes](teacher-student-relationships-improve-engagement.md) — related
 - [Not all students in connectivist courses could autonomously direct their own learning, and some felt disconnected and demotivated](connectivist-courses-student-agency-problems.md) — related

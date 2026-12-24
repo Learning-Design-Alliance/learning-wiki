@@ -9,6 +9,7 @@ generated:
   at: 2026-12-24
 evidence_strength: moderate
 newest_evidence: 2025
+source_checked: 2026-12-24
 sources:
   - id: kirschner-2006
     resource: "https://doi.org/10.1207/s15326985ep4102_1"
@@ -42,7 +43,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 3 studies · 1 causal `r2`, 1 quant-synthesis `r3`, 1 review `r?` · `q2`–`q4` · `i1`–`i3`
-> **Currency** · newest study 2025 · 1 of 3 entries checked against their sources (automated) · not reviewed by a person
+> **Currency** · newest study 2025 · checked against its sources 2026-12-24 (automated, 3 of 3 entries) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` The advantage of guided instruction over minimal guidance recedes only when learners have sufficiently high prior knowledge to provide internal guidance. [→ Kirschner 2006](#kirschner-2006)
@@ -67,7 +68,7 @@ Tetzlaff, L., Simonsmeier, B., Peters, T., & Brod, G. (2025). A cornerstone of a
 
 `q4 · meta-analysis of 60 randomised studies` · `i3 · large interaction, d = 0.971` · `n=60 studies, 5924 participants` · `quant-synthesis · r3`
 
-This meta-analysis pooled 60 studies (5924 participants) that randomly assigned learners to more or less instructional assistance and measured their prior knowledge. Learners with low prior knowledge learned more with high assistance (d = 0.505). Learners with high prior knowledge learned less with high assistance (d = -0.428). The gap between the two was large (d = 0.971, 95% interval 0.631 to 1.312), and results varied widely between studies. Assistance here covers many kinds of support, not only full explicit instruction against minimal guidance. The review already on this page is narrative and is not pooled here, but the meta-analysis does include experiments by the same research group, so it is not fully independent.
+This meta-analysis pooled 60 studies (5924 participants) that randomly assigned learners to more or less instructional assistance and compared learners with lower and higher prior knowledge. Prior knowledge was measured in some studies, produced by a short intervention in others, and in others assumed from grade level, field of study or profession. Learners with low prior knowledge learned more with high assistance (d = 0.505). Learners with high prior knowledge learned less with high assistance (d = -0.428). The gap between the two was large (d = 0.971, 95% interval 0.631 to 1.312), and results varied widely between studies. Assistance here covers many kinds of support, not only full explicit instruction against minimal guidance. The review already on this page is narrative and is not pooled here, but the meta-analysis does include experiments by the same research group, so it is not fully independent.
 
 > "Low Prior knowledge learners show better learning outcomes under high assistance instruction than under low assistance instruction (d =0.505), whereas high prior knowledge learners show better learning gains under low vs. high assistance instruction (d = -0.428)."
 

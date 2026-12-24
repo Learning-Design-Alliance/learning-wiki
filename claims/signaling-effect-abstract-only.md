@@ -9,18 +9,19 @@ generated:
   at: 2026-12-24
 evidence_strength: mixed
 newest_evidence: 2024
+source_checked: 2026-12-24
 sources:
   - id: kutbay-2020
-    resource: "https://eric.ed.gov/?id=EJ1255527"
-    title: "Kutbay, E. & Akpınar, Y. (2020). Investigating modality, redundancy and signaling principles with abstract and concrete representation. International Journal of Education in Mathematics, Science and Technology (IJEMST), 8(2), 131-145. https://eric.ed.gov/?id=EJ1255527"
+    resource: "https://doi.org/10.46328/ijemst.v8i2.710"
+    title: "Kutbay, E. & Akpınar, Y. (2020). Investigating modality, redundancy and signaling principles with abstract and concrete representation. International Journal of Education in Mathematics, Science and Technology (IJEMST), 8(2), 131-145. https://eric.ed.gov/?id=EJ1255527. [doi:10.46328/ijemst.v8i2.710](https://doi.org/10.46328/ijemst.v8i2.710)"
     author: "Kutbay, E. & Akpınar, Y."
     q: 2
     i: 1
     kind: causal
     rigour: 2
   - id: kutbay-2020-2
-    resource: "https://eric.ed.gov/?id=EJ1255527"
-    title: "Kutbay, E. & Akpınar, Y. (2020). Investigating modality, redundancy and signaling principles with abstract and concrete representation. International Journal of Education in Mathematics, Science and Technology (IJEMST), 8(2), 131-145. https://eric.ed.gov/?id=EJ1255527"
+    resource: "https://doi.org/10.46328/ijemst.v8i2.710"
+    title: "Kutbay, E. & Akpınar, Y. (2020). Investigating modality, redundancy and signaling principles with abstract and concrete representation. International Journal of Education in Mathematics, Science and Technology (IJEMST), 8(2), 131-145. https://eric.ed.gov/?id=EJ1255527. [doi:10.46328/ijemst.v8i2.710](https://doi.org/10.46328/ijemst.v8i2.710)"
     author: "Kutbay, E. & Akpınar, Y."
     q: 2
     i: "?"
@@ -41,7 +42,7 @@ sources:
     author: "Xie, H., Wang, F., Hao, Y., Chen, J., An, J., Wang, Y., & Liu, H."
     q: 4
     i: 1
-    n: 32 articles; 2,910 participants for retention and 3,204 for transfer
+    n: 32 articles; 25 for retention (2,910 participants) and 29 for transfer (3,204)
     kind: quant-synthesis
     rigour: 3
 ---
@@ -50,20 +51,20 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 3 studies (4 entries) · 2 causal `r2`, 1 quant-synthesis `r3` · `q2`–`q4` · `i1` small
-> **Currency** · newest study 2024 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2024 · checked against its sources 2026-12-24 (automated, 4 of 4 entries) · not reviewed by a person
 > **Evidence quality** · The claim was first written from a source with no registered publication record (a web page, book or unpublished report). Studies with a DOI have since been added beside it; read what each one tested before relying on the claim.
 
 ## Subclaims
 `q2 i1` The signaled written text group with abstract animation (Sg-A) significantly outperformed the non-signaled written text group (W-A), d = .35. [→ Kutbay 2020](#kutbay-2020)
 `q2 i?` The signaled written text group with concrete animation (Sg-C) did not significantly outperform the non-signaled group (W-C). [→ Kutbay 2020 (2)](#kutbay-2020-2)
 `q3 i?` Color cues on the key content of a short video lecture made no reliable difference to university students' retention or transfer. [→ She et al. 2024](#she-et-al-2024)
-`q4 i1` Across studies that also measured cognitive load, cues in multimedia lessons had a small average benefit for retention and transfer, whatever the kind of visual. [→ Xie et al. 2017](#xie-et-al-2017)
+`q4 i1` Across studies that also measured cognitive load, cues in multimedia lessons had a small average benefit for retention and transfer; abstract and concrete visuals were not compared. [→ Xie et al. 2017](#xie-et-al-2017)
 
 ## Evidence
 
 ### Kutbay 2020
 
-Kutbay, E. & Akpınar, Y. (2020). Investigating modality, redundancy and signaling principles with abstract and concrete representation. International Journal of Education in Mathematics, Science and Technology (IJEMST), 8(2), 131-145. https://eric.ed.gov/?id=EJ1255527
+Kutbay, E. & Akpınar, Y. (2020). Investigating modality, redundancy and signaling principles with abstract and concrete representation. International Journal of Education in Mathematics, Science and Technology (IJEMST), 8(2), 131-145. https://eric.ed.gov/?id=EJ1255527. [doi:10.46328/ijemst.v8i2.710](https://doi.org/10.46328/ijemst.v8i2.710)
 
 `q2 · i1` · `causal · r2`
 
@@ -73,7 +74,7 @@ Independent-sample t-test in the quasi-experiment comparing signaled versus non-
 
 ### Kutbay 2020 (2)
 
-Kutbay, E. & Akpınar, Y. (2020). Investigating modality, redundancy and signaling principles with abstract and concrete representation. International Journal of Education in Mathematics, Science and Technology (IJEMST), 8(2), 131-145. https://eric.ed.gov/?id=EJ1255527
+Kutbay, E. & Akpınar, Y. (2020). Investigating modality, redundancy and signaling principles with abstract and concrete representation. International Journal of Education in Mathematics, Science and Technology (IJEMST), 8(2), 131-145. https://eric.ed.gov/?id=EJ1255527. [doi:10.46328/ijemst.v8i2.710](https://doi.org/10.46328/ijemst.v8i2.710)
 
 `q2 · i?` · `causal · r2`
 
@@ -95,9 +96,9 @@ In China, 78 university students were randomly assigned to a 5-minute video lect
 
 Xie, H., Wang, F., Hao, Y., Chen, J., An, J., Wang, Y., & Liu, H. (2017). The more total cognitive load is reduced by cues, the better retention and transfer of multimedia learning: A meta-analysis and two meta-regression analyses. *PLOS ONE, 12*(8), e0183884. [https://doi.org/10.1371/journal.pone.0183884](https://doi.org/10.1371/journal.pone.0183884)
 
-`q4 · meta-analysis of 32 articles` · `i1 · small effect, d = 0.27 for retention and d = 0.34 for transfer` · `n=32 articles; 2,910 participants for retention and 3,204 for transfer` · `quant-synthesis · r3`
+`q4 · meta-analysis of 32 articles` · `i1 · small effect, d = 0.27 for retention and d = 0.34 for transfer` · `n=32 articles; 25 for retention (2,910 participants) and 29 for transfer (3,204)` · `quant-synthesis · r3`
 
-This meta-analysis pooled 32 articles that compared multimedia lessons with and without cues and also measured cognitive load. Cues had a small positive effect on retention, d = 0.27, 95% CI = [0.08, 0.46], and on transfer, d = 0.34, 95% CI = [0.12, 0.56], with large differences between studies. The cues included color, arrows, flashing and spotlights, on pictures as well as on text. It did not compare abstract with concrete visuals.
+This meta-analysis pooled 32 articles that compared multimedia lessons with and without cues and also measured cognitive load; 25 of them tested retention and 29 tested transfer. Cues had a small positive effect on retention, d = 0.27, 95% CI = [0.08, 0.46], and on transfer, d = 0.34, 95% CI = [0.12, 0.56], with large differences between studies. The cues included color, arrows, flashing and spotlights, on pictures as well as on text. It did not compare abstract with concrete visuals.
 
 > "Concerning learning outcomes, there were small-to-medium cueing effects for both retention (d = 0.27, 95% CI = [0.08, 0.46], p < 0.01) and transfer (d = 0.34, 95% CI = [0.12, 0.56], p < 0.01)."
 

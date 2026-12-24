@@ -83,18 +83,6 @@ The report describes a randomized experiment in which middle school math teacher
 
 > "In the classrooms of teachers who were randomly assigned to the empathic mindset condition, suspension rates were significantly lower than those in the control group classrooms, especially for students of color, disrupting patterns of exclusion that reinforce academic, social, and emotional difficulties."
 
-## Studies bearing on this claim
-
-<!-- synthesis:start -->
-*When the learners are adults who act on others (teachers), does an empathy exercise change their conduct?* This table gathers the studies behind this claim and the 0 narrower claims that bear on it: **3 distinct studies** (2 causal, 1 review), `q3`–`q4`, 0 of 3 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
-
-| Study | Design | Effect as recorded | Bears on this claim through |
-|---|---|---|---|
-| [Okonofua et al. 2016](https://doi.org/10.1073/pnas.1523698113) | q3 · causal · r? | i? | this claim |
-| [Okonofua et al. 2022](https://doi.org/10.1126/sciadv.abj0691) | q4 · causal · r3 | i? | this claim |
-| [Hernández 2022](https://doi.org/10.54300/165.102) | q3 · review · r2 | i? | this claim |
-<!-- synthesis:end -->
-
 ## Discussion
 
 **Mechanism.** The proposed pathway is a shift in teachers' "mindsets" about conflict: when misbehavior is framed as a developmental moment to be met with empathic dialogue rather than a violation to be punished, teachers report fewer punitive responses, and students perceive their teachers as more respectful [+W]. Because the intervention is brief and self-administered, its appeal is scalability — a few minutes of online reading and writing exercises, rather than extended professional development. This places it in the same family as [belonging interventions](belonging-interventions-improve-outcomes.md): brief, theory-of-change-driven social-psychological exercises that target a specific, context-bound belief rather than a general disposition. It also connects to broader work on [building empathy](../principles/building-empathy.md) as a lever for changing interpersonal dynamics in classrooms.

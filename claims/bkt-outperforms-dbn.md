@@ -9,6 +9,7 @@ generated:
   at: 2026-10-09
 evidence_strength: mixed
 newest_evidence: 2019
+recheck_by: 2022
 sources:
   - id: ying-cui-2019
     resource: "https://jedm.educationaldatamining.org/index.php/JEDM/article/view/397"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r2` · `q2`
-> **Currency** · newest study 2019 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2019 · not yet checked against its sources · not reviewed by a person · **overdue for a recheck since 2022**: tool and model accuracy changes quickly
 
 ## Subclaims
 `q2 i?` With models fitted to 460 Grade 5 students' logs from the game Raging Skies, Bayesian knowledge tracing (BKT) had higher simulated classification accuracy and consistency than a dynamic Bayesian network (DBN) for the overall skill (accuracy .84 against .80, consistency .72 against .63) and for four of the six weather skills; wind speed was tied and cloud type slightly favoured the DBN. [→ Ying Cui 2019](#ying-cui-2019)

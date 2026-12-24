@@ -64,14 +64,14 @@ Section 8 calibration analysis with reliability diagrams binned by predicted and
 ## Studies bearing on this claim
 
 <!-- synthesis:start -->
-*Can the system's diagnosis of the learner be trusted?* This table gathers the studies behind this claim and the 5 narrower claims that bear on it: **6 distinct studies** (4 design, 1 review, 1 causal), `q2`–`q3`, 1 of 6 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+*Can the system's diagnosis of the learner be trusted?* This table gathers the studies behind this claim and the 5 narrower claims that bear on it: **6 distinct studies** (4 design, 1 review, 1 causal), `q2`–`q3`, 0 of 6 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
 
 | Study | Design | Effect as recorded | Bears on this claim through |
 |---|---|---|---|
 | [Theophile Gervet 2020](https://doi.org/10.5281/zenodo.4143614) | q2 · design · r2 | i? | this claim |
 | [Kirk Vanacore 2026](https://doi.org/10.48550/arxiv.2602.19303) | q2 · review · r2 | i? | [Emerging evidence indicates generative AI tutors currently struggle to accurately infer st](genai-tutors-struggle-infer-student-knowledge.md) (supports) |
-| [Jaewook Kim 2026](https://doi.org/10.48550/arxiv.2605.04727) | q2 · causal · r2 | i? | [Failing to sort student attempts by ServerTimestamp lets a programming knowledge tracing model see future attempts, though correcting the order changed measured performance inconsistently](pkt-temporal-causality-violation-inflates-performance.md) (supports) |
-| [Lu 2024](https://doi.org/10.31219/osf.io/3k7z2) | q3 · design · r2 | i2 | [An ensemble of four Transformer-based knowledge tracing models took first place in the EDM Cup 2023 with an AUC of 78.969% on the private evaluation dataset, and the best single model did as well without ensembling](transformer-kt-first-place-edm-cup-2023.md) (qualifies) |
+| [Jaewook Kim 2026](https://doi.org/10.48550/arxiv.2605.04727) | q2 · causal · r2 | i? | [Failing to sort student attempts by ServerTimestamp lets a programming knowledge tracing m](pkt-temporal-causality-violation-inflates-performance.md) (supports) |
+| [Lu 2024](https://doi.org/10.31219/osf.io/3k7z2) | q3 · design · r2 | i? | [An ensemble of four Transformer-based knowledge tracing models took first place in the EDM](transformer-kt-first-place-edm-cup-2023.md) (qualifies) |
 | [Hooshyar 2026](https://doi.org/10.48550/arxiv.2604.08263) | q2 · design · r2 | i? | [Symbolic knowledge injection improves temporal reliability of predictions, yielding lower ](responsible-dkt-temporal-reliability.md) (qualifies) |
 | [Peilin Zhan 2026](https://doi.org/10.48550/arxiv.2605.05958) | q2 · design · r2 | i? | [TSDR consistently improves calibration (ACC and RMSE) even on datasets where AUC gains pla](tsdr-improves-calibration-acc-rmse.md) (qualifies) |
 <!-- synthesis:end -->

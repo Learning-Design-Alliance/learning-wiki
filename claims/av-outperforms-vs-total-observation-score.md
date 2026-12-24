@@ -9,6 +9,7 @@ generated:
   at: 2026-09-26
 evidence_strength: moderate
 newest_evidence: 2026
+source_checked: 2026-12-24
 sources:
   - id: zhang-beibei-et-al-2026
     resource: "https://doi.org/10.1371/journal.pone.0358951"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r2` · `q2` · `i3` large
-> **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2026 · checked against its sources 2026-12-24 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i3` Group observation assignment total scores were significantly higher after the AV workshop than after the VS workshop (large effect). [→ Zhang Beibei et al 2026](#zhang-beibei-et-al-2026)
@@ -48,7 +49,7 @@ Paired comparison of the 8 groups' observation assignments after Workshop 1 (VS)
 
 | Study | Design | Effect as recorded | Bears on this claim through |
 |---|---|---|---|
-| [Zhang Beibei et al 2026](https://doi.org/10.1371/journal.pone.0358951) | q2 · design · r2 | i2; i0 · Cohen's d = 0.182, negligible; i2 · d = −0.658 (lower under VS), 95% CI −1.411 to 0.131, not significant; i2 · medium effect, Cohen's d = 0.507; i1 | this claim; [The same student groups scored higher on the analysis and support dimensions after an authentic-video workshop than after the virtual-simulation workshop that preceded it, a difference confounded with order, topic and an added teacher session](av-advantage-analysis-support-dimensions.md) (supports); [Across sequential authentic-video workshops, eight student groups' analysis scores rose from Workshop 2 to Workshop 3 and then levelled off, with no control group](analysis-leap-plateau-trajectory.md) (supports); [Supportive competence increased significantly from Workshop 2 to Workshop 4, while basic o](support-growth-observation-stable-longitudinal.md) (supports); [No significant difference between virtual simulation and authentic video on the basic obse](vs-av-no-difference-observation-dimension.md) (qualifies); [Students rated their own purposefulness (active reflection) higher after a virtual-simulation workshop than after the authentic-video workshop that followed it](vs-higher-purposefulness-reflection.md) (qualifies); [Students rated their own acuity for detail higher after an authentic-video workshop than after the virtual-simulation workshop before it, though the non-parametric check was not significant](av-higher-acuity-detail-sensitivity.md) (qualifies) |
+| [Zhang Beibei et al 2026](https://doi.org/10.1371/journal.pone.0358951) | q2 · design · r2 | i3; i0 · Cohen's d = 0.182, negligible; i2 · d = −0.658 (lower under VS), 95% CI −1.411 to 0.131, not significant; i2 · medium effect, Cohen's d = 0.507; i1 | this claim; [The same student groups scored higher on the analysis and support dimensions after an auth](av-advantage-analysis-support-dimensions.md) (supports); [Across sequential authentic-video workshops, eight student groups' analysis scores rose fr](analysis-leap-plateau-trajectory.md) (supports); [Supportive competence increased significantly from Workshop 2 to Workshop 4, while basic o](support-growth-observation-stable-longitudinal.md) (supports); [No significant difference between virtual simulation and authentic video on the basic obse](vs-av-no-difference-observation-dimension.md) (qualifies); [Students rated their own purposefulness (active reflection) higher after a virtual-simulat](vs-higher-purposefulness-reflection.md) (qualifies); [Students rated their own acuity for detail higher after an authentic-video workshop than a](av-higher-acuity-detail-sensitivity.md) (qualifies) |
 | Berliner 1988 | q2 · theoretical · r3 | i? | [Expert teachers interpret complex classroom phenomena more accurately and fluidly than nov](expert-teachers-interpret-classroom-phenomena-better.md) (qualifies) |
 <!-- synthesis:end -->
 
@@ -60,7 +61,7 @@ Paired comparison of the 8 groups' observation assignments after Workshop 1 (VS)
 - [No significant difference between virtual simulation and authentic video on the basic observation dimension of assignments](vs-av-no-difference-observation-dimension.md) — related
 - [Students rated their own purposefulness (active reflection) higher after a virtual-simulation workshop than after the authentic-video workshop that followed it](vs-higher-purposefulness-reflection.md) — related
 - [Video is more effective for teaching skills than for transmitting knowledge](video-more-effective-for-skills-than-knowledge.md) — related
-- [Simulation-based learning has a large positive overall effect on complex skills in higher education (g = 0.85)](simulation-based-learning-large-positive-effect-complex-skills.md) — related
+- [In one meta-analysis of 145 studies, simulation-based learning had a large positive overall effect on complex skills in higher education (g = 0.85)](simulation-based-learning-large-positive-effect-complex-skills.md) — related
 - [Across sequential authentic-video workshops, eight student groups' analysis scores rose from Workshop 2 to Workshop 3 and then levelled off, with no control group](analysis-leap-plateau-trajectory.md) — related
 - [Supportive competence increased significantly from Workshop 2 to Workshop 4, while basic observation ability showed no significant change between those workshops](support-growth-observation-stable-longitudinal.md) — related
 - [Students rated their own acuity for detail higher after an authentic-video workshop than after the virtual-simulation workshop before it, though the non-parametric check was not significant](av-higher-acuity-detail-sensitivity.md) — related

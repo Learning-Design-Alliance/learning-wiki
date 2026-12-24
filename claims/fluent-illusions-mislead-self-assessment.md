@@ -34,7 +34,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 2 studies · 2 causal `r?` · `q3` · `i3` large
-> **Currency** · newest study 2013 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2013 · 1 of 2 entries checked against their sources (automated) · not reviewed by a person
 
 The subjective ease of processing information (fluency) is often mistaken by learners for evidence of learning, producing overconfident self-assessments. The two experiments recorded here show fluency raising judgments of learning without raising recall; neither shows the misjudgment changing how learners go on to study (Carpenter et al. 2013 found no difference in study time).
 <!-- deprecated wording (2026-10-05, overstated its evidence): The subjective ease of processing information (fluency) is often mistaken by learners for evidence of learning, producing overconfident self-assessments that misdirect further study. -->
@@ -66,11 +66,11 @@ Participants studied words printed in different font sizes for a free-recall tes
 ## Studies bearing on this claim
 
 <!-- synthesis:start -->
-*Is a learner's sense of having learned something a safe guide to whether it will last?* This table gathers the studies behind this claim and the 1 narrower claims that bear on it: **4 distinct studies** (4 causal), `q3`, 0 of 4 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+*Is a learner's sense of having learned something a safe guide to whether it will last?* This table gathers the studies behind this claim and the 1 narrower claims that bear on it: **4 distinct studies** (4 causal), `q3`, 1 of 4 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
 
 | Study | Design | Effect as recorded | Bears on this claim through |
 |---|---|---|---|
-| [Carpenter et al. 2013](https://doi.org/10.3758/s13423-013-0442-z) | q3 · causal · r? | i? | this claim |
+| [Carpenter et al. 2013](https://doi.org/10.3758/s13423-013-0442-z) | q3 · causal · r? | i3 · large effect on predicted recall, d = 1.03; no significant effect on actual recall | this claim |
 | [Rhodes & Castel 2008](https://doi.org/10.1037/a0013684) | q3 · causal · r? | i? | this claim |
 | [Kornell & Bjork 2008](https://doi.org/10.1111/j.1467-9280.2008.02127.x) | q3 · causal · r? | i? | [Learners Misjudge Spacing Benefits](learners-misjudge-spacing-benefits.md) (supports) |
 | [Kornell 2009](https://doi.org/10.1002/acp.1537) | q3 · causal · r? | i? | [Learners Misjudge Spacing Benefits](learners-misjudge-spacing-benefits.md) (supports) |

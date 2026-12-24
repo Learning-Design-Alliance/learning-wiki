@@ -9,6 +9,7 @@ generated:
   at: 2026-11-02
 evidence_strength: mixed
 newest_evidence: 2017
+source_checked: 2026-12-24
 sources:
   - id: smets-2017
     resource: "https://doi.org/10.13189/ujer.2017.051124"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r2` · `q2`
-> **Currency** · newest study 2017 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2017 · checked against its sources 2026-12-24 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Hattie and Muijs and Reynolds, as cited in the article, argue against homogeneous grouping, and the article judges that homogeneous grouping based on readiness levels may be problematic through decreased self-efficacy and expectations, particularly if practiced often. [→ Smets 2017](#smets-2017)

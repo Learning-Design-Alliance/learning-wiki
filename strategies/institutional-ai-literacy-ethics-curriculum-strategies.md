@@ -43,7 +43,7 @@ The study proposes institutional responses to generative AI in higher education:
 
 - [Undergraduates using ChatGPT worried about lost human connection and unclear academic-integrity rules, and a few said checking its output made them more critical](../claims/ai-ethics-dilemmas-metacognitive-fact-checking.md) [+W]
 - [ChatGPT use showed negligible effects on undergraduate higher-order critical thinking (analyzing, evaluating, creating)](../claims/chatgpt-negligible-higher-order-effects.md) [+W]
-- [Undergraduates using ChatGPT reported unreliable output, difficulty understanding the tool and one-sided answers, which the authors read as risks of over-reliance and superficial engagement](../claims/gai-risks-over-reliance-superficial-engagement.md) [+W]
+- [Undergraduates using ChatGPT reported unreliable output, difficulty understanding the tool and one-sided answers, and the authors warn that overreliance may impede deeper analytical thinking](../claims/gai-risks-over-reliance-superficial-engagement.md) [+W]
 
 ## Related Strategies
 
@@ -54,6 +54,7 @@ The study proposes institutional responses to generative AI in higher education:
 - [Develop student AI literacy and institutional GenAI policies, guidelines and safeguards for responsible integration](genai-literacy-and-institutional-policy-strategy.md)
 - [Higher education institutions should improve curricula to leverage AI benefits, build AI literacy, and foster responsible ChatGPT use](hei-curriculum-ai-literacy-chatgpt.md)
 - [Establish institutional AI governance guidelines and redesign assessments to prioritize critical thinking and oral presentations over the final report](ai-governance-assessment-redesign-strategy.md)
+- [Reconceptualize assessment methodology in response to generative AI capabilities](rethink-assessment-generative-ai-strategy.md)
 
 ## Examples
 -

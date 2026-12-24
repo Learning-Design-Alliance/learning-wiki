@@ -47,7 +47,7 @@ The review reports that in studies allowing material reinspection, "the closed-b
 ## Related Claims
 - [Learning-outcome effects of open- versus closed-book generative tasks are mixed](open-closed-book-outcome-effects-mixed.md) — a broader claim this one bears on
 - [The same quizzing or concept-mapping activity produces more learning when done without viewing the material, as retrieval, than while viewing it](closed-book-versions-of-quizzes-and-concept-maps-outperform-open-book-versions.md) — related
-- [Closed-book self-explanation prompts show no added value on delayed posttest performance, even with prior active processing of instructional explanations](closed-book-no-delayed-posttest-added-value.md) — related
+- [Closed-book self-explanation prompts showed no reliable advantage over open-book prompts on a delayed posttest, even after active processing of instructional explanations, whereas closed-book practice questions in university seminars did improve later test scores](closed-book-no-delayed-posttest-added-value.md) — related
 - [Retrieval practice improves long-term retention](retrieval-practice-improves-retention.md) — a broader claim this one bears on
 - [Closed-book self-explanation prompts reduce the number of generated self-explanations when learners are not prompted to actively process the instructional explanations beforehand](closed-book-prompts-reduce-self-explanations-without-active-processing.md) — related
 - [Chronic exposure to open-note testing produces a significant open/closed difference on Bloom's 1–2 questions and shifts student beliefs about which format is advantageous](chronic-open-note-exposure-alters-performance-and-beliefs.md) — related

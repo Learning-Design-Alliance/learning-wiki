@@ -6,11 +6,11 @@ What the wiki's evidence adds up to. Every number counts **distinct studies**, k
 
 ## In short
 
-The wiki holds **25,862 distinct studies** behind 106,541 claims. What they add up to (the sections below have the detail):
+The wiki holds **25,983 distinct studies** behind 107,064 claims. What they add up to (the sections below have the detail):
 
 - **Few studies can show a cause.** 33% are experiments or systematic reviews (`q3` or `q4`); only 1% are pre-registered trials or well-powered meta-analyses (`q4`). 57% are quasi-experiments, observational studies or narrative reviews, and 10% are case studies, opinion or theory.
-- **Few print an effect size.** 7,343 of 25,862 studies (28%) report one for the finding the wiki cites; the rest report a significance test, a description, or nothing that says how large an effect was.
-- **Strong work is not only trials.** 2,760 studies are rated `r3`, done well for their kind; 1,810 of them are qualitative, design, theoretical or review work, which the design tier alone would rank low.
+- **Few print an effect size.** 7,420 of 25,983 studies (29%) report one for the finding the wiki cites; the rest report a significance test, a description, or nothing that says how large an effect was.
+- **Strong work is not only trials.** 2,775 studies are rated `r3`, done well for their kind; 1,817 of them are qualitative, design, theoretical or review work, which the design tier alone would rank low.
 - **Most findings stand alone.** 98% of claims rest on one study; a finding reported once, in one setting, has not been shown to hold elsewhere.
 - **Not all research reaches design.** 78% of studies, and 53% of claims, are cited by a principle, pattern, element, strategy or design; the rest are recorded but not connected to a design decision, either because none has been written or because the finding does not bear on one.
 - **Principles and patterns.** Of 306 pages written in the conditional format, 188 have research testing their central relationship, at least in part, and 118 carry a labelled default design because nothing in the wiki tests it. Their citations of claims are 2% strong, 31% moderate and 67% weak, and 54% supporting, 41% conditional and 5% against.
@@ -21,33 +21,33 @@ These figures describe two things at once: what education research has produced,
 
 | | |
 |---|---|
-| Claims | 106,541 |
-| Evidence entries | 129,810 |
-| Distinct studies | 25,862 |
-| Claims resting on one study | 104,567 (98%) |
+| Claims | 107,064 |
+| Evidence entries | 130,437 |
+| Distinct studies | 25,983 |
+| Claims resting on one study | 105,088 (98%) |
 | Claims with no coded evidence | 0 |
-| Studies reporting an effect size | 7,343 of 25,862 (28%) |
+| Studies reporting an effect size | 7,420 of 25,983 (29%) |
 
 **Studies by kind and rigour** (rigour is judged against the standard of the study's own kind, so an `r3` interview study and an `r3` trial are each strong for what they are; `r?` means the text available could not show it):
 
 | kind | r3 | r2 | r1 | r? | all |
 |---|---|---|---|---|---|
-| causal | 272 | 5,836 | 3,943 | 540 | 10,591 |
-| quant-synthesis | 350 | 652 | 113 | 157 | 1,272 |
-| review | 510 | 1,443 | 193 | 178 | 2,324 |
-| associational | 328 | 2,977 | 1,640 | 315 | 5,260 |
-| qualitative | 639 | 750 | 109 | 128 | 1,626 |
-| design | 306 | 2,611 | 548 | 82 | 3,547 |
-| theoretical | 355 | 693 | 100 | 92 | 1,240 |
-| not yet coded | | | | | 2 |
+| causal | 274 | 5,882 | 3,969 | 540 | 10,665 |
+| quant-synthesis | 355 | 661 | 113 | 157 | 1,286 |
+| review | 515 | 1,448 | 194 | 178 | 2,335 |
+| associational | 329 | 2,983 | 1,643 | 315 | 5,270 |
+| qualitative | 639 | 752 | 109 | 128 | 1,628 |
+| design | 307 | 2,618 | 548 | 82 | 3,555 |
+| theoretical | 356 | 695 | 100 | 92 | 1,243 |
+| not yet coded | | | | | 1 |
 
 **Studies by design tier `q`** (the causal-design ladder; where one study is coded differently on two claims, the tier most of its entries give):
 
 | q1 case / opinion / theory | q2 quasi-experiment, observational, narrative review | q3 experiment or systematic review | q4 pre-registered RCT or well-powered meta-analysis |
 |---|---|---|---|
-| 2,594 (10%) | 14,642 (57%) | 8,267 (32%) | 359 (1%) |
+| 2,618 (10%) | 14,692 (57%) | 8,305 (32%) | 368 (1%) |
 
-**Studies per claim:** 0: 0, 1: 104,567, 2: 1,615, 3: 247, 4 or more: 112.
+**Studies per claim:** 0: 0, 1: 105,088, 2: 1,617, 3: 247, 4 or more: 112.
 
 Most claims rest on one study because of how the wiki grows: an extraction turns one article into claims, so every new claim starts with exactly one source, and gains a second only when a later article is merged into it. The single-study share measures how much merging remains, as much as it measures the literature.
 
@@ -116,7 +116,7 @@ Of the 42 claims cited from 50 or more pages, **0 rest on one study or none**.
 
 Claims cited as support on some pages and as counter-evidence on others (`[+]` and `[-]` markers on the same claim). The disagreement is in how pages use the claim, which is often the point: a boundary condition cited against a strategy it limits. It is still where a reader should look twice.
 
-1197 claims are cited both ways.
+1201 claims are cited both ways.
 
 | Claim | For | Mixed | Against | Studies |
 |---|---|---|---|---|
@@ -150,18 +150,18 @@ Each page that cites claims carries its own profile under its title. Summarised 
 | [principles](principles/index.md) | 175 | 175 | 43 | 0 |
 | [elements](elements/index.md) | 1,086 | 815 | 2 | 0 |
 | [patterns](patterns/index.md) | 131 | 131 | 25 | 0 |
-| [strategies](strategies/index.md) | 21,106 | 15,522 | 1 | 0 |
+| [strategies](strategies/index.md) | 21,189 | 15,593 | 1 | 0 |
 | [processes](processes/index.md) | 18 | 17 | 13 | 0 |
 | [methods](methods/index.md) | 37 | 21 | 3 | 0 |
 | [theories](theories/index.md) | 1,368 | 914 | 1 | 0 |
-| [learner-variables](learner-variables/index.md) | 75 | 75 | 136 | 0 |
-| [designs](designs/index.md) | 7,778 | 4,971 | 1 | 0 |
-| [products](products/index.md) | 7,347 | 4,740 | 1 | 0 |
-| [research-methods](research-methods/index.md) | 1,925 | 1,386 | 1 | 0 |
+| [learner-variables](learner-variables/index.md) | 75 | 75 | 137 | 0 |
+| [designs](designs/index.md) | 7,825 | 5,005 | 1 | 0 |
+| [products](products/index.md) | 7,383 | 4,769 | 1 | 0 |
+| [research-methods](research-methods/index.md) | 1,932 | 1,391 | 1 | 0 |
 
 ## Published pooled estimates
 
-[Published Pooled Estimates](pooled-estimates.md) sets **964 pooled effects from 447 meta-analyses** side by side, by teaching approach, as each review prints them. 555 carry a confidence interval.
+[Published Pooled Estimates](pooled-estimates.md) sets **1,020 pooled effects from 478 meta-analyses** side by side, by teaching approach, as each review prints them. 584 carry a confidence interval.
 
 The wiki does not pool effects itself. A pool needs studies chosen by a systematic search, and the wiki holds the ones it happens to have read; published reviews also overlap, so averaging them would count the same studies twice. The `i` codes are not a substitute either: they are bins, and averaging them would state a precision nobody measured.
 

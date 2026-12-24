@@ -50,3 +50,4 @@ Phenomenological focus-group study with 37 students across four clinical sites, 
 - [Tutor implementation variability was the most common barrier to the blended learning approach, and didactic teaching was perceived as promoting only superficial learning](tutor-implementation-barrier-bl-ebm.md) — related
 - [Tutors regarded keeping EBM relevant and applicable to students' clinical practice as key to successful learning](tutors-relevance-to-clinical-practice-key.md) — related
 - [Qualitative data identified the facilitator as a key learning resource across delivery modes, with face-to-face and videoconference participants describing the facilitator's value most explicitly](facilitator-key-resource-all-training-modes.md) — related
+- [In a review of university teachers' professional development, most studies favoured online delivery, though face-to-face and blended modes were also valued](online-delivery-most-supported-pd-mode.md) — related

@@ -46,3 +46,4 @@ Four intact Grade 6 classes in two schools in Cyprus (77 pupils aged 11). In eac
 
 ## Related Claims
 - [Sixth-graders taught science in English learned the content, with no reliable difference detected from classes taught in their first language](content-knowledge-gains-both-groups.md) — related
+- [CLIL pupils gained more productive English vocabulary over a year than non-CLIL pupils at another school, a difference found only for pupils already in their second CLIL year](clil-higher-productive-vocabulary-gain-than-control.md) — related

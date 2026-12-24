@@ -9,6 +9,7 @@ generated:
   at: 2026-12-24
 evidence_strength: weak
 newest_evidence: 2024
+source_checked: 2026-12-24
 sources:
   - id: zhang-shuai-long-2024
     resource: "https://doi.org/10.1186/s12909-024-06291-4"
@@ -42,7 +43,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 3 studies · 2 causal `r1`–`r2`, 1 quant-synthesis `r3` · `q3` · `i3` large
-> **Currency** · newest study 2024 · 1 of 3 entries checked against their sources (automated) · not reviewed by a person
+> **Currency** · newest study 2024 · checked against its sources 2026-12-24 (automated, 3 of 3 entries) · not reviewed by a person
 
 ## Subclaims
 `q3 i3` In the network meta-analysis of 13 satisfaction studies (849 students), SBL ranked highest (SUCRA 96.2%), significantly outperforming PBL (SMD = 1.62), TBL (2.77), and LBL (2.64). [→ Zhang Shuai-Long 2024](#zhang-shuai-long-2024)
@@ -77,7 +78,7 @@ Couto, T. B., Farhat, S. C. L., Geis, G. L., Olsen, O., & Schvartsman, C. (2015)
 
 `q3 · non-randomised crossover` · `i? · no effect size reported` · `n=163 medical students, 124 rated satisfaction` · `causal · r1`
 
-Non-randomised crossover with 163 final-year medical students in Brazil, each of whom took part in one simulation and one case-based discussion on paediatric emergencies led by the same person. In the survey, which 124 completed, simulation was rated higher (p<0.001) as more realistic, more positive and more useful, while the ratings of the learning environment did not differ. Knowledge scores after teaching and 4–6 months later did not differ between methods. The comparison was case-based discussion, not problem-based or team-based learning.
+Non-randomised crossover in Brazil, designed so that each final-year medical student took part in one simulation and one case-based discussion on paediatric emergencies led by the same person. Of the 163 students who agreed to take part, 108 completed every step, including both activities and all the tests. In the survey, which 124 completed, simulation was rated higher (p<0.001) as more realistic, more positive and more useful, while the ratings of the learning environment did not differ. Knowledge scores after teaching and 4–6 months later did not differ between methods. The comparison was case-based discussion, not problem-based or team-based learning.
 
 > "As a single intervention, simulation is not significantly different from case-based discussion in terms of acquisition and retention of knowledge but is superior in terms of student satisfaction."
 

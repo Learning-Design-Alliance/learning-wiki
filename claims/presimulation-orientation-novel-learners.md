@@ -9,6 +9,7 @@ generated:
   at: 2026-11-08
 evidence_strength: weak
 newest_evidence: 2020
+source_checked: 2026-12-24
 sources:
   - id: wang-a-2020
     resource: "https://doi.org/10.15766/mep_2374-8265.10924"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r2` · `q1`
-> **Currency** · newest study 2020 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2020 · checked against its sources 2026-12-24 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q1 i?` After the difficult first airway case, the authors added a presimulation orientation covering roles, verbalizing orders, and closed-end communication, after which learners ran cases more independently. [→ Wang A 2020](#wang-a-2020)

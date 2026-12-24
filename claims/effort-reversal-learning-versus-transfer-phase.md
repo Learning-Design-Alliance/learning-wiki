@@ -54,3 +54,4 @@ Analysis of variance on self-rated mental effort (9-point scale) with 126 primar
 - [No differences were found on mental effort during instruction or on transfer across illusion-of-control and instruction-method conditions](no-mental-effort-differences.md) — related
 - [In Experiment 2, mental effort over time interacted with condition: the feedback + contrast condition increased effort from learning to test phase while other conditions decreased](exp2-mental-effort-condition-interaction.md)
 - [Students who solved practice problems reported less mental effort than students who studied contrasting or erroneous examples, contrary to the worked-example effect](practice-problems-lower-mental-effort.md) — related
+- [Novice engineering students rated their mental effort significantly higher with problem-based learning than with example-based learning](pbl-higher-cognitive-load-than-ebl.md) — related

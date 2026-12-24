@@ -54,3 +54,4 @@ Paired t-tests within each of the two 50-student groups in the quasi-experiment.
 - [Medical students' clinical-vignette test scores rose significantly from pre-test to post-test under both the flipped classroom and the traditional lecture](both-models-significant-within-group-gains.md) — related
 - [Knowledge score improved significantly only in the flipped classroom group (p = 0.034, Cohen's d = 1)](knowledge-gain-only-flipped-classroom.md) — related
 - [The flipped classroom group showed significant within-group increases in ECG competency across all time points from pre-intervention to one month](flipped-group-within-group-gains-all-timepoints.md) — related
+- [Both groups improved significantly from pre-test to post-test, with larger gains in the experimental group](both-groups-prepost-gains-fractions.md) — related

@@ -9,6 +9,7 @@ generated:
   at: 2026-11-04
 evidence_strength: moderate
 newest_evidence: 2025
+source_checked: 2026-12-24
 sources:
   - id: liu-min-2025
     resource: "https://doi.org/10.1007/s13187-025-02686-z"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
-> **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2025 · checked against its sources 2026-12-24 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Trainees in the 2024 cohort, taught with CBE-MDT, reported significantly higher satisfaction than the 2023 cohort on a 25-item Likert-scale survey (95.92 ± 2.80 vs. 87.73 ± 3.35, p < 0.001). [→ Liu Min 2025](#liu-min-2025)

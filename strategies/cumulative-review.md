@@ -90,6 +90,7 @@ Cumulative review works because each retrieval strengthens memory and slows forg
 - [Reserve a large enough block of problem-solving practice (about four weeks rather than two) at the end of a concepts-first course](four-week-problem-solving-block-strategy.md)
 - [Position computational activities as ungraded, end-of-unit reinforcement of already-learned concepts](end-of-unit-ungraded-computational-reinforcement.md)
 - [Mix new and previously solved questions in short mobile quizzes using weighted selection favoring less-recent, previously incorrect, and marked items](weighted-quiz-mixing-new-and-revisit-items.md)
+- [Embed validated cognitive science learning principles (explicit instruction, gestures, dual coding, spaced and interleaved practice, systematic feedback) throughout mathematics intervention lessons](cognitive-learning-principles-embedded-in-fraction-lessons.md)
 
 ## Examples
 - A middle-school mathematics teacher opens each class with two problems drawn from material taught in prior weeks, then moves to new content; unit tests include 30% cumulative items.

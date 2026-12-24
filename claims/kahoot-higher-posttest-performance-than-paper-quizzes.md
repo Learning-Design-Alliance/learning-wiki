@@ -9,7 +9,7 @@ generated:
   at: 2026-11-01
 evidence_strength: moderate
 newest_evidence: 2017
-source_checked: 2026-11-05
+source_checked: 2026-12-24
 sources:
   - id: saovapa-wichadee-and-fasawang-pattanapichet-2017
     resource: "https://eric.ed.gov/?id=EJ1170635"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2`
-> **Currency** · newest study 2017 · checked against its sources 2026-11-05 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2017 · checked against its sources 2026-12-24 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` After ANCOVA adjustment for unequal pre-test scores, the Kahoot experimental group outperformed the control group on the post-test of grammar and vocabulary knowledge. [→ Saovapa Wichadee and Fasawang Pattanapichet 2017](#saovapa-wichadee-and-fasawang-pattanapichet-2017)
@@ -59,3 +59,4 @@ Quasi-experimental study of two intact sections (38 experimental, 39 control) of
 - [Children with learning disabilities using an AI-based adaptive grammar tool achieved significantly higher post-test grammar accuracy than a paper-based control group, with a large effect size](ai-grammar-tool-posttest-accuracy-ld.md) — related
 - [Vocational students using an AI-enhanced gamified platform achieved significantly higher programming post-test scores than students using the same gamified platform without AI support](ai-game-higher-programming-achievement-vocational.md) — related
 - [Beginner EFL students aged 12-14 whose teachers used comic strips made with Pixton scored higher on a grammar and vocabulary post-test than classes taught with posters, flashcards and slides](pixton-comic-strips-improve-efl-grammar-vocabulary-posttest.md) — related
+- [Four EFL university classes using different assessment types differed in course achievement after adjusting for pretest scores, with the peer-assessment class scoring highest (ANCOVA F(3, 77)=23.15, partial eta squared=.47)](assessment-type-effect-efl-course-achievement-ancova.md) — related

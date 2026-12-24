@@ -59,3 +59,4 @@ The same 3 (time) × 4 (mode) ANOVA of self-rated measures on 10-point scales fo
 - [Postprogram changes were maintained at 3-month follow-up, with participants reporting ongoing benefits](three-month-followup-maintained-benefits-cand.md) — related
 - [Digital tools literacy improved significantly over the three test stages (η2p = 0.59), with a significant Time × Year interaction](digital-tools-literacy-gain.md) — related
 - [No sustained difference between intervention and control groups at three-month follow-up](proper-no-sustained-difference-versus-control.md) — related
+- [Videoconference-delivered psychomotor skills retraining showed no significant differences among delivery methods, with both groups showing the same decline in knowledge and skill at 1 year](videoconference-psychomotor-skills-equivalent-decline.md) — related

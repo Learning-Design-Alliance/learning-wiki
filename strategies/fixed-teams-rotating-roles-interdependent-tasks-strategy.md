@@ -49,6 +49,7 @@ The article recommends that preclinical educational design move beyond simply or
 - [Role Assignment](role-assignment.md)
 - [Team-Building Through Problem-Based Learning](team-building_through_problem-based_learning.md)
 - [Community Building](community-building.md)
+- [Pair work with rotating roles in virtual geometry constructors so students independently discover solution algorithms](pair-work-rotating-roles-virtual-geometry-constructors.md)
 
 ## Examples
 -

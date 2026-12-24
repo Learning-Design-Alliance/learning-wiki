@@ -27,7 +27,7 @@ sources:
 # Standardized Test Fairness and Bias
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 87 claims (31 for, 51 mixed, 5 against) · 63 studies (23 associational, 19 causal, 9 review, 5 design, 4 theoretical, 2 quant-synthesis, 1 qualitative), `q1`–`q4` · 7 of 63 report an effect size · 84 claims rest on one study
+> **Evidence** · 87 claims (31 for, 51 mixed, 5 against) · 63 studies (23 associational, 19 causal, 9 review, 5 design, 4 theoretical, 2 quant-synthesis, 1 qualitative), `q1`–`q4` · 9 of 63 report an effect size · 84 claims rest on one study
 
 ## Conditional relationship
 

@@ -9,7 +9,7 @@ generated:
   at: 2026-10-08
 evidence_strength: weak
 newest_evidence: 2026
-source_checked: 2026-10-09
+source_checked: 2026-12-24
 sources:
   - id: johnson-2026
     resource: "https://consortium.uchicago.edu/publications/co-designing-new-approaches-to-school-safety"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · qualitative `r3` · `q1`
-> **Currency** · newest study 2026 · checked against its sources 2026-10-09 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2026 · checked against its sources 2026-12-24 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q1 i?` The authors' interpretive summary contends that sustaining authentic partnership through leadership turnover and shifting priorities is the defining challenge for WSS, and that replicability requires deep organizational commitment and cultural change beyond the model itself. [→ Johnson 2026](#johnson-2026)
@@ -73,3 +73,4 @@ Authors' interpretation in the Interpretive Summary section, not a tested result
 - [Sustained PAL implementation depends on whole-school buy-in, senior leadership support and is shaped by external policy and parent factors](whole-school-leadership-external-factors-pal.md) — related
 - [Project-based funding for OER risks the resource becoming obsolete when the funding duration runs out](oer-project-funding-obsolescence.md) — related
 - [Low staff turnover and a supportive, open school culture support sustainability of educational innovations](staff-turnover-school-culture-sustainability.md) — related
+- [Reviews argue that university teachers learn most from professional development when institutions give resources and time, and that management support sustains programmes](institutional-support-maximises-teacher-learning.md) — related

@@ -9,6 +9,7 @@ generated:
   at: 2026-11-17
 evidence_strength: moderate
 newest_evidence: 2016
+source_checked: 2026-12-24
 sources:
   - id: arachchilage-2016
     resource: "https://doi.org/10.48550/arXiv.1610.09511"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r?` · `q2`
-> **Currency** · newest study 2016 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2016 · checked against its sources 2026-12-24 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Twenty participants who played the game for 15 minutes went from 55% to 84% correct at telling phishing from legitimate websites; 20 who read an anti-phishing education website went from 60% to 62.5%, which was not a significant change. [→ Arachchilage 2016](#arachchilage-2016)

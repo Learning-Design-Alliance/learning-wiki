@@ -9,7 +9,7 @@ generated:
   at: 2026-10-08
 evidence_strength: weak
 newest_evidence: 2024
-source_checked: 2026-10-19
+source_checked: 2026-12-24
 sources:
   - id: hashim-2024
     resource: "https://eric.ed.gov/?id=ED645334"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · review `r?` · `q2`
-> **Currency** · newest study 2024 · checked against its sources 2026-10-19 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2024 · checked against its sources 2026-12-24 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` High dosage tutoring has produced large test-score gains in experimental settings and can help at-risk students when its design principles are followed closely, but evidence on its effects at district scale is limited and mixed. [→ Hashim 2024](#hashim-2024)

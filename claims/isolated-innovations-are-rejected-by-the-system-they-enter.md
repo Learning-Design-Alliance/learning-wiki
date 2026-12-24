@@ -10,7 +10,7 @@ generated:
   at: 2026-09-24
 evidence_strength: weak
 newest_evidence: 2000
-source_checked: 2026-11-05
+source_checked: 2026-12-24
 sources:
   - id: ellsworth-2000
     resource: "https://eric.ed.gov/?id=ED444597"
@@ -26,7 +26,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · review `r2` · `q2`
-> **Currency** · newest study 2000 · checked against its sources 2026-11-05 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2000 · checked against its sources 2026-12-24 (automated, 1 of 1 entry) · not reviewed by a person
 <!-- title before 2026-11-05 (the source says "may be rejected", a possibility, not a tendency): An innovation foreign to the rest of its system tends to be rejected; lasting change needs a coordinated bundle of innovations. -->
 
 "Innovation" here covers new technologies, teaching approaches and designs being introduced into a school, programme or organisation. The claim is about adoption and persistence, not about whether the innovation works where it is used.
@@ -73,12 +73,12 @@ A public-domain ERIC digest from 2000, drawn from Ellsworth's book *Surviving Ch
 | [Haiyang Xin 2026](https://doi.org/10.48550/arxiv.2605.12934) | q2 · design · r3 | i?; i3 | [CHAT analysis identified three Type 2 secondary contradictions whose operation through psy](type2-contradictions-thwart-sdt-needs.md) (supports); [After an SDT-driven redesign of a two-day teacher workshop (one cohort of 26, no control g](sdt-driven-redesign-capacity-willingness-gains.md) (supports) |
 | Moira McCullough 2016 | q2 · qualitative · r? | i? | [Compact collaboration activities did not yield systemic change within the grant period but](compact-activities-small-scale-improvements-not-systemic-change.md) (supports) |
 | [Murphy 2009](https://doi.org/10.19173/irrodl.v10i3.579) | q2 · qualitative · r2 | i? | [The change in tools caused the most disruption in e-teachers' activity system, replacing b](tool-change-most-disruption-online-teaching.md) (qualifies) |
-| [Al-Rahmi 2026](https://doi.org/10.53761/fskfah39) | q2 · associational · r2 | i? | [In a survey of Saudi university staff, more favourable perceptions of AI's innovation attributes went with stronger intention to use AI-enabled systems and, much more weakly, with reported adoption](innovation-attributes-drive-intention-and-adoption.md) (supports); [Compatibility and relative advantage strongly enhance perceived innovation attributes of A](compatibility-relative-advantage-enhance-innovation-attributes.md) (supports) |
+| [Al-Rahmi 2026](https://doi.org/10.53761/fskfah39) | q2 · associational · r2 | i? | [In a survey of Saudi university staff, more favourable perceptions of AI's innovation attr](innovation-attributes-drive-intention-and-adoption.md) (supports); [Compatibility and relative advantage strongly enhance perceived innovation attributes of A](compatibility-relative-advantage-enhance-innovation-attributes.md) (supports) |
 | Viki M. Young 2024 | q2 · qualitative · r2 | i? | [Interviews after the Inclusive Innovation pilots identified multi-level buy-in, implementa](inclusive-innovation-sustainability-factors.md) (supports) |
-| Wiles 1986 | q1 · theoretical · r2 | i? | [Wiles and Bondi argue that a standing committee structure can sustain middle school change despite personnel turnover](committee-structure-sustains-change-despite-turnover.md) (supports) |
+| Wiles 1986 | q1 · theoretical · r2 | i? | [Wiles and Bondi argue that a standing committee structure can sustain middle school change](committee-structure-sustains-change-despite-turnover.md) (supports) |
 | [barrier-themes](https://doi.org/10.51388/20.500.12265/214) | q2 · qualitative · r2 | i? | [Core Teams identified communication challenges, school and district leadership turnover, a](inclusive-innovation-implementation-barriers.md) (qualifies) |
 | Hall 1978 | q2 · theoretical · r2 | i? | [Follow-up or post-implementation contact by change agents relates most strongly to adoptio](follow-up-contact-strongest-adoption-success-factor.md) (qualifies) |
-| Trout 2021 | q1 · theoretical · r2 | i? | [Technical restorative practices implementation falls short when the adaptive components of](adaptive-shift-precedes-technical-restorative-success.md) (supports); [A practitioner guide argues that relational elements (trust, voice and agency, and equity) need to be in place for restorative practices to work well](relational-elements-precede-technical-restorative-results.md) (supports) |
+| Trout 2021 | q1 · theoretical · r2 | i? | [Technical restorative practices implementation falls short when the adaptive components of](adaptive-shift-precedes-technical-restorative-success.md) (supports); [A practitioner guide argues that relational elements (trust, voice and agency, and equity)](relational-elements-precede-technical-restorative-results.md) (supports) |
 | [Roschelle 2021](https://doi.org/10.4324/9781315685779-7) | q1 · review · r3 | i? | [Inquiry environments are hard to scale because they are ambitious learning activity system](inquiry-environments-ambitious-systems-hard-to-scale.md) (supports) |
 | [Stoll 2006](https://doi.org/10.1007/s10833-006-0001-8) | q2 · review · r? | i? | [Educational reform's progress depends on teachers' individual and collective capacity and ](reform-progress-depends-on-teacher-and-school-capacity.md) (supports) |
 | How the Organization of Schools and Local Communities Shape Educational Improvement 2017 | q1 · review · r? | i? | [Teachers' ability to deliver strong instruction depends substantially on the school contex](instruction-delivery-depends-on-school-context.md) (supports) |

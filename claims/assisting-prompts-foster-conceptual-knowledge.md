@@ -32,7 +32,7 @@ sources:
     title: "Rexhäuser, D., Radkowitsch, A., Richters, C., Glogger-Frey, I., Vogel-Blaschka, D., Meier, J., & Abele, S. (2026). Effects of specificity of self-explanation prompts for worked examples on computer-supported learning of collaborative diagnostic reasoning. *International Journal of Computer-Supported Collaborative Learning, 21*(3), 369-415. [https://doi.org/10.1007/s11412-026-09468-9](https://doi.org/10.1007/s11412-026-09468-9)"
     author: "Rexhäuser, D., Radkowitsch, A., Richters, C., Glogger-Frey, I., Vogel-Blaschka, D., Meier, J., & Abele, S."
     q: 3
-    i: "?"
+    i: 0
     n: 102 trainees in the two prompt groups (51 pairs)
     kind: causal
     rigour: 2
@@ -41,13 +41,13 @@ sources:
 # Assisting self-explanation prompts particularly foster conceptual knowledge, an effect mediated by self-explanations on the rationale of a principle
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 3 studies · 3 causal `r2` · `q2`–`q3` · `i1` small
+> **Evidence** · 3 studies · 3 causal `r2` · `q2`–`q3` · `i0`–`i1`
 > **Currency** · newest study 2026 · 1 of 3 entries checked against their sources (automated) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Conceptual knowledge was particularly fostered by assisting self-explanation prompts, mediated by self-explanations on the rationale of a principle. [→ Berthold 2009](#berthold-2009)
 `q3 i1` Fill-in-the-blank prompts followed by an open question beat open questions alone on conceptual knowledge straight after learning, but not overall a week later. [→ Joo et al. 2020](#joo-et-al-2020)
-`q3 i?` Specific prompts brought no reliable learning advantage over general prompts when trainee car mechanics studied worked examples in pairs. [→ Rexhäuser et al. 2026](#rexhauser-et-al-2026)
+`q3 i0` Specific prompts brought no reliable learning advantage over general prompts when trainee car mechanics studied worked examples in pairs. [→ Rexhäuser et al. 2026](#rexhauser-et-al-2026)
 
 ## Evidence
 
@@ -75,9 +75,9 @@ In a South Korean high school, 199 students studied worked examples on exchange 
 
 Rexhäuser, D., Radkowitsch, A., Richters, C., Glogger-Frey, I., Vogel-Blaschka, D., Meier, J., & Abele, S. (2026). Effects of specificity of self-explanation prompts for worked examples on computer-supported learning of collaborative diagnostic reasoning. *International Journal of Computer-Supported Collaborative Learning, 21*(3), 369-415. [https://doi.org/10.1007/s11412-026-09468-9](https://doi.org/10.1007/s11412-026-09468-9)
 
-`q3 · randomised experiment` · `i? · no effect size reported` · `n=102 trainees in the two prompt groups (51 pairs)` · `causal · r2`
+`q3 · randomised experiment` · `i0 · negligible for most learning outcomes, partial eta squared from below .001 to .030, none significant` · `n=102 trainees in the two prompt groups (51 pairs)` · `causal · r2`
 
-In nine vocational school classes in Germany, trainee car mechanics worked in pairs on diagnosing faults. Pairs were randomly assigned to worked examples with specific prompts, which pointed them to concrete parts of the example (27 dyads), worked examples with general prompts (24 dyads), or problem solving. Specific and general prompts did not differ significantly on knowledge of strategies, use of the strategies, the quality of the diagnostic process or its outcome. Learners given specific prompts did write better explanations. The prompts varied in how specific they were and not in blanks to fill in, and one author is also affiliated with Freiburg, the university of the original study.
+In nine vocational school classes in Germany, trainee car mechanics worked in pairs on diagnosing faults. Pairs were randomly assigned to worked examples with specific prompts, which pointed them to concrete parts of the example (27 dyads), worked examples with general prompts (24 dyads), or problem solving. Specific and general prompts did not differ significantly on knowledge of strategies, use of the strategies, the quality of the diagnostic process or its outcome. In an exploratory analysis, learners given specific prompts did write better responses to the prompts (1.70 against 1.36, p < .001). The prompts varied in how specific they were and not in blanks to fill in.
 
 > "The specificity of the prompts demonstrated no significant effects."
 

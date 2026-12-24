@@ -51,3 +51,4 @@ Prospective intervention study of 56 nursing professionals at a single Brazilian
 - [CPR skills deteriorate within three to six months without frequent practice or retraining](cpr-skills-decay-3-6-months.md) — a broader claim this one bears on
 - [Short theoretical-practical CPR training significantly increased nursing professionals' knowledge and skills immediately after both trainings](cpr-training-immediate-knowledge-skill-gains.md) — related
 - [No statistically significant difference between post-test and 2 months post-training scores for theoretical knowledge or practical skills](no-difference-post-test-2-month-pocus-scores.md) — related
+- [Videoconference-delivered psychomotor skills retraining showed no significant differences among delivery methods, with both groups showing the same decline in knowledge and skill at 1 year](videoconference-psychomotor-skills-equivalent-decline.md) — related

@@ -63,9 +63,11 @@ Think-alouds work because they externalize expert strategy use at the moment it 
 - [Self-Regulated Strategy Development (SRSD)](../patterns/self-regulated-strategy-development.md): carries out Model it
 
 ## Related Strategies
+
 - Reciprocal Teaching — the natural extension: students take turns leading strategy application after expert modeling fades
 - Internet Reciprocal Teaching — a directly researched adaptation of reciprocal teaching to online reading comprehension
 - Annotating — externalizes reader thinking in written form, complementing verbal think-alouds
+- [Promote the thinking-aloud strategy through appropriate texts and embed it in student workbooks](promote-thinking-aloud-through-appropriate-texts.md)
 
 ## Examples
 - **Coiro's ORCA-aligned instruction** — Julie Coiro's research and professional development materials model online evaluation and synthesis strategies with think-alouds in middle-grade classrooms; see the Online Reading Comprehension Assessments project materials.

@@ -9,6 +9,7 @@ generated:
   at: 2026-12-22
 evidence_strength: moderate
 newest_evidence: 2014
+source_checked: 2026-12-24
 sources:
   - id: cristancho-lacroix-v-2014
     resource: "https://doi.org/10.2196/resprot.3607"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r3` · `q2`
-> **Currency** · newest study 2014 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2014 · checked against its sources 2026-12-24 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` The group testing the improved v1.2 had a mean task completion time of 1042.40 seconds and 5 requests for help, against 1866.14 seconds and 36 requests in the different group that tested v1.1, while total errors remained similar. [→ Cristancho-Lacroix V 2014](#cristancho-lacroix-v-2014)

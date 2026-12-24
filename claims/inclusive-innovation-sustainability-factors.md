@@ -49,9 +49,9 @@ Thematic analysis of semi-structured interviews and focus groups conducted in sp
 
 | Study | Design | Effect as recorded | Bears on this claim through |
 |---|---|---|---|
-| Viki M. Young 2024 | q2 · qualitative · r2 | i? | this claim; [After co-designing solutions with students, some educators reported building student input and co-leadership into their ongoing roles](student-voice-tenet-sustained-educator-practice.md) (supports); [Participants identified staff turnover as a critical factor threatening sustainability of ](turnover-threatens-sustainability-inclusive-innovation.md) (qualifies) |
+| Viki M. Young 2024 | q2 · qualitative · r2 | i? | this claim; [After co-designing solutions with students, some educators reported building student input](student-voice-tenet-sustained-educator-practice.md) (supports); [Participants identified staff turnover as a critical factor threatening sustainability of ](turnover-threatens-sustainability-inclusive-innovation.md) (qualifies) |
 | [Latia P. White 2026](https://doi.org/10.51388/20.500.12265/315) | q2 · qualitative · r2 | i? | [Deeper co-leadership emerges when staff support lets partners progressively take on respon](calibrated-support-co-leadership.md) (supports) |
-| Wiles 1986 | q1 · theoretical · r2 | i? | [Wiles and Bondi argue that a standing committee structure can sustain middle school change despite personnel turnover](committee-structure-sustains-change-despite-turnover.md) (supports) |
+| Wiles 1986 | q1 · theoretical · r2 | i? | [Wiles and Bondi argue that a standing committee structure can sustain middle school change](committee-structure-sustains-change-despite-turnover.md) (supports) |
 | Johnson 2026 | q1 · qualitative · r3 | i? | [The article argues the durability of the WSS co-design approach depends on institutionaliz](wss-sustainability-requires-institutionalization.md) (supports) |
 | [barrier-themes](https://doi.org/10.51388/20.500.12265/214) | q2 · qualitative · r2 | i? | [Core Teams identified communication challenges, school and district leadership turnover, a](inclusive-innovation-implementation-barriers.md) (qualifies) |
 <!-- synthesis:end -->

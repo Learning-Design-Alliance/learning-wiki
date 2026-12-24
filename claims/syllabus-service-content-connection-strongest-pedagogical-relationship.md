@@ -9,7 +9,7 @@ generated:
   at: 2026-09-26
 evidence_strength: moderate
 newest_evidence: 2013
-source_checked: 2026-11-05
+source_checked: 2026-12-24
 sources:
   - id: stokamer-2013
     resource: "https://eric.ed.gov/?id=EJ1005302"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · associational `r1` · `q2` · `i3` large
-> **Currency** · newest study 2013 · checked against its sources 2026-11-05 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2013 · checked against its sources 2026-12-24 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i3` A syllabus clearly connecting service work to course content correlated with students' self-reported civic competence at r = .569, the strongest pedagogical relationship found in this correlational survey analysis. [→ Stokamer 2013](#stokamer-2013)
@@ -45,12 +45,16 @@ Pearson correlation analysis of pedagogical items with civic competence outcome 
 ## Studies bearing on this claim
 
 <!-- synthesis:start -->
-*Which course features go with better outcomes: an explicit link to course concepts, diversity, structured reflection?* This table gathers the studies behind this claim and the 3 narrower claims that bear on it: **7 distinct studies** (4 causal, 2 associational, 1 qualitative), `q1`–`q3`, 2 of 7 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+*Which course features go with better outcomes: an explicit link to course concepts, diversity, structured reflection?* This table gathers the studies behind this claim and the 3 narrower claims that bear on it: **7 distinct studies** (4 causal, 2 associational, 1 qualitative), `q1`–`q3`, 3 of 7 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
 
 | Study | Design | Effect as recorded | Bears on this claim through |
 |---|---|---|---|
-| Stokamer 2013 | q2 · associational · r1 | i3 · r = .569 (i3 under r bins); i2 | this claim; [Students who reported exploring diversity in community-based learning courses also rated their civic competence higher on every outcome](diversity-enhances-all-civic-competence-outcomes.md) (supports) |
-| [Sturgill 2014](https://doi.org/10.20343/teachlearninqu.2.1.81) | q2 · causal · r1 | i? | [In small studies, reflection guided by specific questions tended to reach higher levels than free or loosely prompted reflection, though the results are not uniform](guided-reflection-yields-more-higher-order-paragraphs-than-free.md) (supports) |
+| Stokamer 2013 | q2 · associational · r1 | i3 · r = .569 (i3 under r bins); i3 | this claim; [Students who reported exploring diversity in community-based learning courses also rated t](diversity-enhances-all-civic-competence-outcomes.md) (supports) |
+| [Sturgill 2014](https://doi.org/10.20343/teachlearninqu.2.1.81) | q2 · causal · r1 | i? | [In small studies, reflection guided by specific questions tended to reach higher levels th](guided-reflection-yields-more-higher-order-paragraphs-than-free.md) (supports) |
+| [Yıldız & Tokel 2022](https://doi.org/10.24106/kefdergi.894866) | q3 · causal · r2 | i3 · large effect, partial η² = 0.21 | [In small studies, reflection guided by specific questions tended to reach higher levels th](guided-reflection-yields-more-higher-order-paragraphs-than-free.md) (supports) |
+| [Vogelsang et al. 2025](https://doi.org/10.3390/educsci15070820) | q2 · causal · r1 | i? | [In small studies, reflection guided by specific questions tended to reach higher levels th](guided-reflection-yields-more-higher-order-paragraphs-than-free.md) (supports) |
+| [Matheson et al. 2018](https://doi.org/10.1119/perc.2017.pr.061) | q2 · associational · r1 | i? | [In small studies, reflection guided by specific questions tended to reach higher levels th](guided-reflection-yields-more-higher-order-paragraphs-than-free.md) (supports) |
+| Petko et al. 2014 | q2 · causal · r2 | i1 · small effect on knowledge gain, partial η² = .05; none reported for the journal ratings | [In small studies, reflection guided by specific questions tended to reach higher levels th](guided-reflection-yields-more-higher-order-paragraphs-than-free.md) (supports) |
 | [Engeström & Käyhkö 2021](https://doi.org/10.1080/10508406.2021.1908296) | q1 · qualitative · r2 | i? | [Community projects need conceptual framing to avoid narrowing the learning object](community-projects-need-conceptual-framing-to-avoid-narrowing-the-learning-object.md) (supports) |
 <!-- synthesis:end -->
 

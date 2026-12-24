@@ -9,6 +9,7 @@ generated:
   at: 2026-10-07
 evidence_strength: weak
 newest_evidence: 2021
+source_checked: 2026-12-24
 sources:
   - id: marks-2021
     resource: "https://doi.org/10.29333/iejme/11198"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · theoretical `r?` · `q1`
-> **Currency** · newest study 2021 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2021 · checked against its sources 2026-12-24 (automated, 1 of 1 entry) · not reviewed by a person
 
 <!-- title before 2026-10-15: Attainment (ability) grouping is generally reported to impact negatively on student learning outcomes -->
 
@@ -52,7 +53,7 @@ A conceptual article that develops a differentiated-instruction practice framewo
 |---|---|---|---|
 | [Marks 2021](https://doi.org/10.29333/iejme/11198) | q1 · theoretical · r? | i? | this claim |
 | Elaine Allensworth and Takako Nomi 2014 | q2 · causal · r? | i? | [Sorting by ability affects grades and pass rates differently from test scores: high-skille](sorting-opposite-effects-grades-vs-test-scores.md) (qualifies) |
-| Takako Nomi 2010 | q3 · causal · r2 | i? | [In one Chicago study, above-norm students' post-policy algebra test gains were partly expl](above-norm-score-gains-peer-ability-spillover.md) (qualifies) |
+| Takako Nomi 2010 | q2 · causal · r2 | i? | [In one Chicago study, above-norm students' post-policy algebra test gains were partly expl](above-norm-score-gains-peer-ability-spillover.md) (qualifies) |
 | [Takako Nomi and Elaine M. Allensworth 2013](https://doi.org/10.3102/0002831212469997) | q3 · causal · r2 | i? | [In one Chicago study, above-norm students' post-policy algebra test gains were partly expl](above-norm-score-gains-peer-ability-spillover.md) (qualifies); [Below-norm students' algebra test scores improved despite having lower-skill peers post-po](below-norm-scores-improved-despite-lower-peers.md) (qualifies) |
 | Kluge 1999 | q1 · review · r1 | i? | [A review reports more benefits for heterogeneously than for homogeneously formed teams, bu](heterogeneous-teams-more-benefits-than-homogeneous.md) (supports) |
 | [Donovan et al. 2018](https://doi.org/10.1187/cbe.17-12-0283) | q3 · causal · r2 | i? | [A review reports more benefits for heterogeneously than for homogeneously formed teams, bu](heterogeneous-teams-more-benefits-than-homogeneous.md) (supports) |

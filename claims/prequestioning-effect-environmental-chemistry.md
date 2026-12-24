@@ -66,7 +66,7 @@ Violin and box plots of postquestion performance (Figure 3) show the tested-vers
 - [Students' performance rose substantially from prequestions to tested postquestions on the same concepts in one uncontrolled pre-post study (overall d = 2.11)](prequestion-to-postquestion-improvement.md) — related
 - [The prequestioning effect was statistically significant in five of ten lecture sessions (d = 0.57 to 1.62) and favored tested concepts in nine of ten](prequestioning-effect-by-session.md) — a narrower finding that bears on this claim
 - [Prequestioning showed no significant benefit for the Climate Change topic](prequestioning-null-climate-change-topic.md) — related
-- [Classroom pretesting improves high-stakes exam performance on pretested content by 8–9% over a multi-week course](classroom-pretesting-exam-gains.md) — a broader claim this one bears on
+- [In classroom studies, questions asked before teaching raised later scores on the same content: by 8–9% on the final exam of one course, and from 68.8% to 73.7% on graded tests across 30 classes](classroom-pretesting-exam-gains.md) — a broader claim this one bears on
 - [Pre-instruction testing enhances memory for directly tested video content, with benefits shown for videos from 5 to 30 minutes](pretesting-enhances-memory-tested-video.md) — a broader claim this one bears on
 - [Effects of pre-instruction testing on untested but studied materials are highly inconsistent across experiments and materials](pretesting-untested-materials-inconsistent.md) — related
 - [Students reported low confidence and knowledge when answering prequestions, and rated prequestioning less comfortable than retrieval practice (p = .00042)](prequestioning-metacognitive-ratings.md) — related

@@ -9,6 +9,7 @@ generated:
   at: 2026-12-24
 evidence_strength: moderate
 newest_evidence: 2025
+source_checked: 2026-12-24
 sources:
   - id: alizadeh-maryam-2025
     resource: "https://doi.org/10.1186/s12910-025-01329-8"
@@ -33,7 +34,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 2 studies · 1 causal `r1`, 1 review `r2` · `q2`–`q3` · n=145 final-year medical students in two year groups (79 and 66)
-> **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2025 · checked against its sources 2026-12-24 (automated, 2 of 2 entries) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` In one study, TBL groups outperformed lecture groups on medical ethics exams at 1 and 2 years, but not significantly on the end-of-clerkship exam. [→ Alizadeh Maryam 2025](#alizadeh-maryam-2025)

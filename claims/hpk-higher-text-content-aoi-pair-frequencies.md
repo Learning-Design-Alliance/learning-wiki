@@ -48,3 +48,4 @@ Eight chi-square analyses (α = .00625) on the eye-tracking subset (n = 30) test
 - [No significant differences in proportions of fixations on single areas of interest by prior knowledge group during learning with MetaTutor](no-single-aoi-fixation-differences-by-prior-knowledge.md) — related
 - [Differential sequence mining shows significant differences in frequencies of SRL process sequences by prior knowledge group while controlling for condition](differential-sequence-mining-srl-frequencies-by-prior-knowledge.md) — related
 - [Eye-tracking AOI ratios reveal substantial individual differences in engagement with GenAI materials](aoi-ratio-individual-differences-genai.md) — related
+- [Prior knowledge shows no significant difference in eye-tracking cognitive-effort indicators (FC, FD, SC, PD, VC) during a self-regulated video task, with only a trend in SC_AOI_R2](prior-knowledge-no-cognitive-effort-difference.md) — related

@@ -33,7 +33,7 @@ A University of Maine curriculum under development for second-year mechanics cou
 -
 
 ## Key Sources
-- Black, K.E. and Wittmann, M.C. (2009). Understanding the use of two integration methods on separable first order differential equations. https://perlnet.umaine.edu/imt/
+- Black, K.E. and Wittmann, M.C. (2009). Understanding the use of two integration methods on separable first order differential equations. https://perlnet.umaine.edu/imt/. [doi:10.48550/arxiv.0902.0748](https://doi.org/10.48550/arxiv.0902.0748)
 
 <!-- merged 2026-10-10 from elements/intermediate-mechanics-tutorials-imt ("Intermediate Mechanics Tutorials"), misfiled as a element and a duplicate of this page: its body as it stood. Its bullets this page lacked were added above.
 
@@ -70,5 +70,5 @@ The Intermediate Mechanics Tutorials are a curriculum under ongoing development 
 -
 
 ## Key Sources
-- Black, K.E. and Wittmann, M.C. (2009). Understanding the use of two integration methods on separable first order differential equations. https://perlnet.umaine.edu/imt/
+- Black, K.E. and Wittmann, M.C. (2009). Understanding the use of two integration methods on separable first order differential equations. https://perlnet.umaine.edu/imt/. [doi:10.48550/arxiv.0902.0748](https://doi.org/10.48550/arxiv.0902.0748)
 -->

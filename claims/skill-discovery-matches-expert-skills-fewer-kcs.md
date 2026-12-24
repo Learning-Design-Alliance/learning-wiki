@@ -9,6 +9,7 @@ generated:
   at: 2026-09-27
 evidence_strength: moderate
 newest_evidence: 2024
+recheck_by: 2027
 sources:
   - id: khajah-2024
     resource: "https://eric.ed.gov/?id=EJ1430505"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r2` · `q2`
-> **Currency** · newest study 2024 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2024 · not yet checked against its sources · not reviewed by a person · recheck by 2027: tool and model accuracy changes quickly
 
 ## Subclaims
 `q2 i?` In data from 22 students solving equations, a Bayesian knowledge tracing (BKT) model that grouped problems into skills from their text predicted answers about as well as BKT with expert-assigned skills, and used 15 skills where the experts had listed 114. [→ Khajah 2024](#khajah-2024)

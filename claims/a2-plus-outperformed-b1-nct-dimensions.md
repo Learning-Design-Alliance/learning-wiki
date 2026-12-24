@@ -49,3 +49,4 @@ Analysis of recorded and transcribed Narrative Competence Task narratives collec
 - [No statistically significant treatment–contrast differences emerged when students were compared within similar initial CEFR ability sub-groups](no-subgroup-differences-cefr-levels.md) — related
 - [Students' CEFR level distribution shifted upward between pre-test and post-test, with fewer students at Pre-A1 to A2 and more at B1 to C1](youtube-efl-cefr-level-shifts-16-weeks.md) — related
 - [A 2010 narrative review reports that even very advanced L2 learners read more slowly than native speakers and miss subtle anaphoric interpretation distinctions](l2-skill-never-fully-native-like.md) — related
+- [Narrative synthesis reveals moderation effects among observation types, dimensions, and student characteristics](narrative-synthesis-moderation-effects.md) — related

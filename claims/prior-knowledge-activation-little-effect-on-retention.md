@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Prior-knowledge activation instructions before study had little effect on retention in Experiment 2
-description: Prior-knowledge activation instructions before study had little effect on retention in Experiment 2
+title: "Activating prior knowledge before study does not reliably improve learning: it helped in some conditions and not in others"
+description: "Activating prior knowledge before study does not reliably improve learning: it helped in some conditions and not in others"
 id: prior-knowledge-activation-little-effect-on-retention
 status: review
 generated:
@@ -9,6 +9,7 @@ generated:
   at: 2026-12-24
 evidence_strength: weak
 newest_evidence: 2026
+source_checked: 2026-12-24
 sources:
   - id: woloshyn-1992
     resource: "https://eric.ed.gov/?id=ED356949"
@@ -23,7 +24,7 @@ sources:
     title: "Storck, A., Schönefeld, E., Bellstedt, M., Barbian, B., Janssen, M., Seifert, K. E., & Darici, D. (2026). Instructional Design Unlocks the Effects of Prior Knowledge Activation in Surgical Education. *Journal of Surgical Education, 83*(5), 103915. [https://doi.org/10.1016/j.jsurg.2026.103915](https://doi.org/10.1016/j.jsurg.2026.103915)"
     author: "Storck, A., Schönefeld, E., Bellstedt, M., Barbian, B., Janssen, M., Seifert, K. E., & Darici, D."
     q: 3
-    i: "?"
+    i: 1
     n: 151 fourth-year medical students
     kind: causal
     rigour: 2
@@ -38,17 +39,17 @@ sources:
     rigour: 2
 ---
 
-# Prior-knowledge activation instructions before study had little effect on retention in Experiment 2
+# Activating prior knowledge before study does not reliably improve learning: it helped in some conditions and not in others
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 3 studies · 3 causal `r2` · `q3`
-> **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Evidence** · 3 studies · 3 causal `r2` · `q3` · `i1` small
+> **Currency** · newest study 2026 · checked against its sources 2026-12-24 (automated, 3 of 3 entries) · not reviewed by a person
 > **Evidence quality** · The claim was first written from an ERIC document (a report, conference paper or thesis). Studies with a DOI have since been added beside it; read what each one tested before relying on the claim.
 
 ## Subclaims
 `q3 i?` Activation of topic-relevant versus unrelated knowledge produced only one significant effect, a free-recall activation-by-fact interaction the authors urge caution about. [→ Woloshyn 1992](#woloshyn-1992)
-`q3 i?` Reviewing relevant anatomy before a surgery video made no reliable difference to immediate test scores on average; it helped only when the video included spoken explanation. [→ Storck et al. 2026](#storck-et-al-2026)
-`q3 i?` Discussing a relevant problem before reading raised ninth graders' recall of a science text, but not reliably that of tenth graders who had studied the topic. [→ Schmidt & Patel 1987](#schmidt-patel-1987)
+`q3 i1` Reviewing relevant anatomy before a surgery video made no reliable difference to immediate test scores on average; it helped only when the video included spoken explanation. [→ Storck et al. 2026](#storck-et-al-2026)
+`q3 i?` Discussing a relevant problem before reading raised ninth graders' immediate recall of a science text, but not reliably that of tenth graders who had studied the topic. [→ Schmidt & Patel 1987](#schmidt-patel-1987)
 
 ## Evidence
 
@@ -66,7 +67,7 @@ Experiment 2 activation analysis: students talked 1.5 minutes about topic-releva
 
 Storck, A., Schönefeld, E., Bellstedt, M., Barbian, B., Janssen, M., Seifert, K. E., & Darici, D. (2026). Instructional Design Unlocks the Effects of Prior Knowledge Activation in Surgical Education. *Journal of Surgical Education, 83*(5), 103915. [https://doi.org/10.1016/j.jsurg.2026.103915](https://doi.org/10.1016/j.jsurg.2026.103915)
 
-`q3 · randomised factorial experiment` · `i? · no effect size reported` · `n=151 fourth-year medical students` · `causal · r2`
+`q3 · randomised factorial experiment` · `i1 · small, partial eta squared .04 for the interaction of review and spoken explanation` · `n=151 fourth-year medical students` · `causal · r2`
 
 Medical students were randomly assigned to review a labelled picture of pelvic anatomy and recall what they knew, or not, before a 5:37-minute surgery video. The video came with or without visual cues and with or without the surgeon's spoken explanation. On a 14-item test of identifying structures straight afterwards, the review made no reliable difference overall (57% against 53%, p = .084). It helped only when the video had spoken explanation (interaction p = .012). The test measured immediate learning from a video, not later recall of facts. The text read was the authors' preprint.
 

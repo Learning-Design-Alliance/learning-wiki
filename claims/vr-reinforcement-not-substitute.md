@@ -9,7 +9,7 @@ generated:
   at: 2026-09-27
 evidence_strength: weak
 newest_evidence: 2024
-source_checked: 2026-11-05
+source_checked: 2026-12-24
 sources:
   - id: vargas-2024
     resource: "https://eric.ed.gov/?id=EJ1445872"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · review `r2` · `q2`
-> **Currency** · newest study 2024 · checked against its sources 2026-11-05 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2024 · checked against its sources 2026-12-24 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Technologies like virtual reality should be seen as a reinforcement, not a substitute, for the original educational action, strengthening the situated dimension. [→ Vargas 2024](#vargas-2024)
@@ -53,8 +53,8 @@ Discussion-level interpretation (attributed by the review to Hamilton et al., 20
 | [Kakimoto Akihiro 2026](https://doi.org/10.2196/104397) | q2 · causal · r1 | i3; i? | [VR-based training with radiation field visualization received significantly higher ratings](vr-radiation-visualization-higher-understanding-ratings.md) (supports); [Conventional training received significantly higher ratings for perceived realism and imme](conventional-training-higher-realism-immersion.md) (supports); [In open-ended responses, all 20 students said radiation became perceptible in VR, and all ](qualitative-themes-visualization-versus-operability.md) (supports); [Students' self-ratings of operational understanding, technical skills and system usability](no-difference-operational-skills-usability.md) (qualifies) |
 | Early Science with Nico and Nor® 2022 | q1 · qualitative · r? | i? | [Digital tools complemented hands-on investigations by providing opportunities not possible](nico-nor-digital-tools-complement-hands-on.md) (supports) |
 | [Kelly McNeil 2026](https://doi.org/10.51388/20.500.12265/284) | q2 · review · r2 | i? | [The review reports that real-world experiential simulations offer affordances beyond virtu](real-world-simulations-embodiment-affordances.md) (supports) |
-| [Malikova Z 2026](https://doi.org/10.3389/feduc.2026.1964629) | q2 · review · r3 | i? | [Students in AI-generated and prebuilt simulation labs scored higher on immediate conceptual questions than students in a physical lab, but the difference did not persist in later examinations](simulation-advantage-immediate-not-sustained.md) (qualifies) |
-| [Yossi Ben-Zion 2026](https://doi.org/10.1103/s8dy-kqy5) | q2 · causal · r1 | i? | [Students in AI-generated and prebuilt simulation labs scored higher on immediate conceptual questions than students in a physical lab, but the difference did not persist in later examinations](simulation-advantage-immediate-not-sustained.md) (qualifies) |
+| [Malikova Z 2026](https://doi.org/10.3389/feduc.2026.1964629) | q2 · review · r3 | i? | [Students in AI-generated and prebuilt simulation labs scored higher on immediate conceptua](simulation-advantage-immediate-not-sustained.md) (qualifies) |
+| [Yossi Ben-Zion 2026](https://doi.org/10.1103/s8dy-kqy5) | q2 · causal · r1 | i? | [Students in AI-generated and prebuilt simulation labs scored higher on immediate conceptua](simulation-advantage-immediate-not-sustained.md) (qualifies) |
 | [Kontra et al. 2015](https://doi.org/10.1177/0956797615569355) | q3 · causal · r? | i? | [Physical Experience Enhances Science Learning](physical-experience-enhances-science-learning.md) (qualifies) |
 | [Zacharia & Olympiou 2011](https://doi.org/10.1016/j.learninstruc.2010.03.001) | q2 · causal · r? | i? | [Physical Experience Enhances Science Learning](physical-experience-enhances-science-learning.md) (qualifies) |
 <!-- synthesis:end -->

@@ -158,9 +158,9 @@ This pattern is scoped to explanations of structures, processes and relations pr
 
 ## Claims
 
-- [Cognitive skills are the most probable student characteristic to modify picture effects: low math performers do better without representational pictures, low reading-comprehension students better with them](../claims/cognitive-skills-moderate-picture-effects.md) [~W]
+- [One review reports that low math performers did better without representational pictures and low reading-comprehension students better with them; another found that ability slightly more often did not change picture effects](../claims/cognitive-skills-moderate-picture-effects.md) [~W]
 - [Affective variables and gender do not relate to picture effects on elementary schoolers' word problem-solving performance](../claims/affective-gender-no-moderation.md) [~W]
-- [Learner-controlled pacing of a video model was heavily used and associated with better understanding of underlying processes and less practice time, especially as task difficulty increased](../claims/pacing-control-video-model-understanding.md) [+W]
+- [Giving learners more control over instructional video went with better understanding or higher test scores in two studies, but with less practice time in one and more learning time in the other](../claims/pacing-control-video-model-understanding.md) [+W]
 - [The mental integration task showed no general advantage of the dynamic over the static visual design in overall accuracy](../claims/no-general-dynamic-advantage-mental-integration.md) [~W]
 - [A tracing strategy combining segmentation and prediction produced more efficient learning than a non-interactive instructional condition](../claims/tracing-strategy-segmentation-prediction-efficiency.md) [~W]
 - [Textual slides yield a small comprehension advantage over pictorial slides in narrated lecture clips played at 1x or 2x speed, with no significant effect of speed](../claims/textual-beats-pictorial-slides-speeded-lectures.md) [~W]
@@ -232,7 +232,7 @@ This pattern is scoped to explanations of structures, processes and relations pr
 
 ## Key Sources
 - Mayer, R. E. (2009). *Multimedia learning* (2nd ed.). Cambridge University Press. [doi:10.1017/cbo9780511811678](https://doi.org/10.1017/cbo9780511811678)
-- Kutbay, E. & Akpınar, Y. (2020). Investigating modality, redundancy and signaling principles with abstract and concrete representation. International Journal of Education in Mathematics, Science and Technology (IJEMST), 8(2), 131-145. https://eric.ed.gov/?id=EJ1255527
+- Kutbay, E. & Akpınar, Y. (2020). Investigating modality, redundancy and signaling principles with abstract and concrete representation. International Journal of Education in Mathematics, Science and Technology (IJEMST), 8(2), 131-145. https://eric.ed.gov/?id=EJ1255527. [doi:10.46328/ijemst.v8i2.710](https://doi.org/10.46328/ijemst.v8i2.710)
 - Marjorie Ceballos, Joyce W. Nutta. (2022). Emergent Bilinguals and Multimedia Instructional Design: Applying the Science of Learning Principles to Dual Language Instruction. Education Leadership Review, 23(1). https://eric.ed.gov/?id=EJ1380081
 - Mayer, R. E., Steinhoff, K., Bower, G., & Mars, R. (1995). A generative theory of textbook design: Using annotated illustrations to foster meaningful learning of science text. *ETR&D, 43*, 31–41. [doi:10.1007/BF02300480](https://doi.org/10.1007/BF02300480)
 - Rebetez, C., Betrancourt, M., Sangin, M., & Dillenbourg, P. (2010). Learning from animation enabled by collaboration. *Instructional Science, 38*(5), 471–485. [doi:10.1007/s11251-009-9117-6](https://doi.org/10.1007/s11251-009-9117-6)
@@ -324,7 +324,7 @@ The article's practical recommendation is that multimedia designers and teachers
 - [Modality](../strategies/modality.md)
 
 ## Key Sources
-- Kutbay, E. & Akpınar, Y. (2020). Investigating modality, redundancy and signaling principles with abstract and concrete representation. International Journal of Education in Mathematics, Science and Technology (IJEMST), 8(2), 131-145. https://eric.ed.gov/?id=EJ1255527
+- Kutbay, E. & Akpınar, Y. (2020). Investigating modality, redundancy and signaling principles with abstract and concrete representation. International Journal of Education in Mathematics, Science and Technology (IJEMST), 8(2), 131-145. https://eric.ed.gov/?id=EJ1255527. [doi:10.46328/ijemst.v8i2.710](https://doi.org/10.46328/ijemst.v8i2.710)
 -->
 
 <!-- merged 2026-10-15 from principles/leader-criteria-sol-alignment-digital-materials ("Educational leaders should set criteria ensuring digital multimedia materials for EBs align to SOL principles"), a fragment of this page: a non-canonical page folded into its canonical parent, chosen by two models agreeing or a third settling (2026-10-15): its body as it stood. Its bullets this page lacked were added above.

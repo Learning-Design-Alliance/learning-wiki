@@ -9,6 +9,7 @@ generated:
   at: 2026-10-08
 evidence_strength: moderate
 newest_evidence: 2021
+recheck_by: 2024
 sources:
   - id: savi-2021
     resource: "https://jedm.educationaldatamining.org/index.php/JEDM/article/view/382"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r2` · `q2`
-> **Currency** · newest study 2021 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2021 · not yet checked against its sources · not reviewed by a person · **overdue for a recheck since 2024**: tool and model accuracy changes quickly
 
 ## Subclaims
 `q2 i?` The Systematic Error Tracing (SET) model ranked the possible causes of a learner's next multiplication error more precisely the more preceding errors it was given: among windows of 1, 3, 7, 15 and 30 errors, 30 gave the highest mean average precision (MAP) and the best-calibrated probabilities. [→ Savi 2021](#savi-2021)

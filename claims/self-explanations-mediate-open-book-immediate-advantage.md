@@ -45,7 +45,7 @@ Exploratory mediation analysis with Hayes' PROCESS macro (10,000 bootstrap sampl
 
 
 ## Related Claims
-- [Closed-book self-explanation prompts show no added value on delayed posttest performance, even with prior active processing of instructional explanations](closed-book-no-delayed-posttest-added-value.md) — related
+- [Closed-book self-explanation prompts showed no reliable advantage over open-book prompts on a delayed posttest, even after active processing of instructional explanations, whereas closed-book practice questions in university seminars did improve later test scores](closed-book-no-delayed-posttest-added-value.md) — related
 - [Closed-book self-explanation prompts reduce the number of generated self-explanations when learners are not prompted to actively process the instructional explanations beforehand](closed-book-prompts-reduce-self-explanations-without-active-processing.md) — related
 - [Closed-book prompts reduce immediate posttest performance only when learners were not prompted to actively process the instructional explanations](closed-book-prompts-lower-immediate-posttest-without-active-processing.md) — related
 - [Both open and assisting self-explanation prompts foster procedural knowledge when learning with multiple representations, an effect mediated by self-explanations directed to domain principles](self-explanation-prompts-foster-procedural-knowledge.md) — related

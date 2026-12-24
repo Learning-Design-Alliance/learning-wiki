@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Knowledge of musculoskeletal health rose from before to after a one-hour student-led school workshop among pupils and teachers in one group with no comparison group
-description: Knowledge of musculoskeletal health rose from before to after a one-hour student-led school workshop among pupils and teachers in one group with no comparison group
+title: "Pupils and teachers rated their own knowledge of musculoskeletal health higher after a one-hour student-led school workshop than before it, in one group with no comparison group"
+description: "Pupils and teachers rated their own knowledge of musculoskeletal health higher after a one-hour student-led school workshop than before it, in one group with no comparison group"
 id: self-rated-musculoskeletal-knowledge-rose-after-student-led-workshop
 status: review
 generated:
@@ -28,7 +28,7 @@ sources:
     rigour: 1
 ---
 
-# Knowledge of musculoskeletal health rose from before to after a one-hour student-led school workshop among pupils and teachers in one group with no comparison group
+# Pupils and teachers rated their own knowledge of musculoskeletal health higher after a one-hour student-led school workshop than before it, in one group with no comparison group
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r1` · `q2`

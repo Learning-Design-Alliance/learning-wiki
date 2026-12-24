@@ -9,6 +9,7 @@ generated:
   at: 2026-09-26
 evidence_strength: moderate
 newest_evidence: 2003
+source_checked: 2026-12-24
 sources:
   - id: martin-2003
     resource: "https://eric.ed.gov/?id=ED484984"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
-> **Currency** · newest study 2003 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2003 · checked against its sources 2026-12-24 (automated, 1 of 1 entry) · not reviewed by a person
 <!-- deprecated title (2026-10-05, overstated its evidence): Including practice with feedback in computer-based instruction significantly raises posttest achievement -->
 
 ## Subclaims
@@ -46,7 +47,7 @@ Experiment with 256 undergraduate computer literacy students in 18 class section
 ## Studies bearing on this claim
 
 <!-- synthesis:start -->
-*After a model, does practice with support and feedback produce better unaided performance than no practice or unguided practice?* This table gathers the studies behind this claim and the 22 narrower claims that bear on it: **43 distinct studies** (21 causal, 9 review, 7 theoretical, 3 quant-synthesis, 3 qualitative), `q1`–`q4`, 6 of 43 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+*After a model, does practice with support and feedback produce better unaided performance than no practice or unguided practice?* This table gathers the studies behind this claim and the 22 narrower claims that bear on it: **44 distinct studies** (21 causal, 10 review, 7 theoretical, 3 quant-synthesis, 3 qualitative), `q1`–`q4`, 6 of 44 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
 
 | Study | Design | Effect as recorded | Bears on this claim through |
 |---|---|---|---|
@@ -74,7 +75,7 @@ Experiment with 256 undergraduate computer literacy students in 18 class section
 | [Sass 2016](https://doi.org/10.17077/etd.bilmdkma) | q2 · causal · r2 | i? | [Part-task practice reduces cognitive load for absolute novices during initial skill acquis](part-task-practice-reduces-load-for-novices.md) (supports) |
 | [Huang 2018](https://doi.org/10.29333/ejmste/90264) | q3 · causal · r2 | i? | [Part-task practice reduces cognitive load for absolute novices during initial skill acquis](part-task-practice-reduces-load-for-novices.md) (supports) |
 | [Renkl et al. 2002](https://doi.org/10.1080/00220970209599510) | q3 · causal · r? | i? | [Fading support promotes the transfer of responsibility from instructor to learner.](fading-support-promotes-transfer-of-responsibility.md) (supports) |
-| [Barbieri & Booth 2016](https://doi.org/10.1016/j.lindif.2016.04.001) | q2 · causal · r? | i? | [Studying worked examples improves novices' algebra performance on problems with the same s](worked-examples-improve-math-performance.md) (qualifies) |
+| [Barbieri & Booth 2016](https://doi.org/10.1016/j.lindif.2016.04.001) | q3 · causal · r? | i? | [Studying worked examples improves novices' algebra performance on problems with the same s](worked-examples-improve-math-performance.md) (qualifies) |
 | [Kalyuga et al. 2003](https://doi.org/10.1207/s15326985ep3801_4) | q2 / q3 · review · r? | i? | [Worked-example guidance becomes less effective as learner expertise increases.](worked-examples-less-effective-with-expertise.md) (qualifies); [Instructional guidance that helps novices can become redundant or counterproductive as exp](expertise-reversal-effect.md) (qualifies) |
 | [Renkl & Atkinson 2003](https://doi.org/10.1207/s15326985ep3801_3) | q3 · theoretical · r? | i? | [Worked-example guidance becomes less effective as learner expertise increases.](worked-examples-less-effective-with-expertise.md) (qualifies) |
 | [Kalyuga et al. 1998](https://doi.org/10.1518/001872098779480587) | q3 · causal · r? | i? | [Instructional guidance that helps novices can become redundant or counterproductive as exp](expertise-reversal-effect.md) (qualifies) |
@@ -85,8 +86,9 @@ Experiment with 256 undergraduate computer literacy students in 18 class section
 | [Sweller 2019](https://doi.org/10.1007/s10648-019-09465-5) | q2 · review · r2 | i? | [Instructional guidance that helps novices can become redundant or counterproductive as exp](expertise-reversal-effect.md) (qualifies) |
 | [Tetzlaff et al. 2025](https://doi.org/10.1016/j.learninstruc.2025.102142) | q4 · quant-synthesis · r3 | i3 · large interaction effect, d = 0.971 | [Instructional guidance that helps novices can become redundant or counterproductive as exp](expertise-reversal-effect.md) (qualifies) |
 | [Bichler et al. 2022](https://doi.org/10.1007/s11251-022-09579-4) | q3 · causal · r2 | i? | [Instructional guidance that helps novices can become redundant or counterproductive as exp](expertise-reversal-effect.md) (qualifies) |
-| [van Merriënboer et al. 2006](https://doi.org/10.1002/acp.1250) | q2 · theoretical · r? | i? | [Courses built around whole tasks with the 4C/ID model raised performance on average in one](whole-task-performance-improves-transfer.md) (qualifies) |
-| [Costa et al. 2022](https://doi.org/10.1007/s10984-021-09373-y) | q3 · quant-synthesis · r2 | i2 · medium effect, d = 0.79 | [Courses built around whole tasks with the 4C/ID model raised performance on average in one](whole-task-performance-improves-transfer.md) (qualifies) |
+| [Sweller 2010](https://doi.org/10.1007/s10648-010-9128-5) | q2 · review · r2 | i? | [Instructional guidance that helps novices can become redundant or counterproductive as exp](expertise-reversal-effect.md) (qualifies) |
+| [van Merriënboer et al. 2006](https://doi.org/10.1002/acp.1250) | q2 · theoretical · r? | i? | [Courses built around whole tasks with the 4C/ID model went with higher performance on aver](whole-task-performance-improves-transfer.md) (qualifies) |
+| [Costa et al. 2022](https://doi.org/10.1007/s10984-021-09373-y) | q3 · quant-synthesis · r2 | i2 · medium effect, d = 0.79 | [Courses built around whole tasks with the 4C/ID model went with higher performance on aver](whole-task-performance-improves-transfer.md) (qualifies) |
 | [Aydinbek C 2022](https://doi.org/10.5897/err2022.4230) | q2 · review · r2 | i? | [Practice of grammar rules improves only the practiced skill, showing skill specificity of ](skill-specificity-l2-grammar-practice.md) (qualifies); [Automatization of L2 skills requires extensive practice in a consistent environment, not r](automatization-requires-practice-consistent-environment.md) (qualifies) |
 | [Robert M. DeKeyser 1997](https://doi.org/10.1017/s0272263197002040) | q3 · causal · r? | i? | [Practice of grammar rules improves only the practiced skill, showing skill specificity of ](skill-specificity-l2-grammar-practice.md) (qualifies) |
 | [Yingli Wang 2008](https://doi.org/10.5539/elt.v1n1p83) | q2 · review · r2 | i? | [Task rehearsal improves fluency and complexity on the repeated task but does not transfer ](task-repetition-fluency-complexity-same-task-only.md) (qualifies) |

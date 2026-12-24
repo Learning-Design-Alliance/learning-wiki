@@ -39,7 +39,7 @@ The article recommends that "integrating a formal curriculum on self-evaluation 
 ## Claims
 
 - [Resident self-assessments converged with supervisor assessments after a mean of about 1.3 procedures](../claims/self-assessment-converges-supervisor-feedback.md) [+W]
-- [In one 2×2 experiment with 120 undergraduates, the group given only an Assessment-Performance Calibration Activity (APCA) had the lowest self-assessment error and overconfidence, but the group given APCA plus a feedback-literacy script did no better than ordinary AI use](../claims/apca-improves-self-assessment-accuracy-overconfidence.md) [+M]
+- [In one 2×2 experiment with 120 undergraduates, the group given only an Assessment-Performance Calibration Activity (APCA) had the lowest average self-assessment error and overconfidence rate, while the raw figures for the group given APCA plus a feedback-literacy script were slightly higher than those for ordinary AI use, with no test of these differences printed](../claims/apca-improves-self-assessment-accuracy-overconfidence.md) [+M]
 - [Prior Knowledge Needed For Accurate Self Assessment](../claims/prior-knowledge-needed-for-accurate-self-assessment.md) [+W]
 
 ## Related Strategies

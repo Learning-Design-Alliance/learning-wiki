@@ -49,3 +49,4 @@ Descriptive analysis of the nine-pair gain matrix (Table 4b) for the 74 IGI-trea
 ## Related Claims
 - [Individual normalized gains did not differ significantly depending on whether a student was paired with a high- or low-scoring partner.](pairing-ability-level-no-significant-gain-difference.md) — reports the opposite
 - [In individual dialogue patterns, the dominant speaker learns more than the listening partner, potentially explaining null collaboration findings](individual-dialogue-dominant-speaker-learns-more.md) — related
+- [Student programming pairs are reported to perform best when partners have similar skill, while a large knowledge gap can lower satisfaction and leave the novice disengaged](expertise-compatibility-moderates-pair-programming.md) — related

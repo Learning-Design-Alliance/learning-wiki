@@ -52,3 +52,4 @@ Systematic review synthesis of cognitive outcome studies. The review reports tha
 - [Instructor presence did not raise self-reported social presence or perceived learning, contrary to a recent meta-analytic finding](instructor-presence-no-social-presence-effect.md) — related
 - [Instructor visibility in video is mixed: a visible talking head may add distraction and lower retention, though brief on-camera introductions may increase engagement](talking-head-mixed-evidence.md) — related
 - [Frontal addressing in an instructional video enhances parasocial interaction and retention performance](frontal-addressing-enhances-psi-and-retention.md) — reports the opposite
+- [Whether to include a presenter's face in instructional video shows no reliable pattern of effect](presenters-face-no-reliable-pattern.md) — possibly the same claim (merge candidate)

@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "In one single-group pre-test/post-test study with no comparison group, medical students' PPE donning and doffing performance scores rose from pre-test to post-test after simulation-based mastery learning, reaching mastery in a simulated clinical environment."
-description: "In one single-group pre-test/post-test study with no comparison group, medical students' PPE donning and doffing performance scores rose from pre-test to post-test after simulation-based mastery learning, reaching mastery in a simulated clinical environment."
+title: "In one single-group pre-test/post-test study with no comparison group, medical students' PPE donning and doffing scores rose from pre-test to post-test after simulation-based mastery learning, with 151 of 153 reaching mastery in a simulated clinical environment"
+description: "In one single-group pre-test/post-test study with no comparison group, medical students' PPE donning and doffing scores rose from pre-test to post-test after simulation-based mastery learning, with 151 of 153 reaching mastery in a simulated clinical environment"
 id: sbml-improves-medical-student-ppe-donning-doffing
 status: review
 generated:
@@ -9,6 +9,7 @@ generated:
   at: 2026-11-07
 evidence_strength: moderate
 newest_evidence: 2022
+source_checked: 2026-12-24
 sources:
   - id: miller-danielle-t-md-2022
     resource: "https://doi.org/10.5811/westjem.2022.2.54748"
@@ -20,11 +21,11 @@ sources:
     rigour: 1
 ---
 
-# In one single-group pre-test/post-test study with no comparison group, medical students' PPE donning and doffing performance scores rose from pre-test to post-test after simulation-based mastery learning, reaching mastery in a simulated clinical environment.
+# In one single-group pre-test/post-test study with no comparison group, medical students' PPE donning and doffing scores rose from pre-test to post-test after simulation-based mastery learning, with 151 of 153 reaching mastery in a simulated clinical environment
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q1`
-> **Currency** · newest study 2022 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2022 · checked against its sources 2026-12-24 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q1 i?` After an SBML intervention, 151 of 153 medical students (98.7%) reached the 21/21 mastery standard for PPE donning and doffing, and mean scores improved significantly from baseline. [→ Miller Danielle T. MD 2022](#miller-danielle-t-md-2022)
@@ -37,7 +38,7 @@ Miller Danielle T. MD, MEd; Pokrajac Nicholas MD; Ngo Jessica MD; Gallegos Moise
 
 `q1 · i?` · `causal · r1`
 
-Prospective pre-test/post-test study of 155 medical students at a university teaching hospital; after baseline testing only 153 entered SBML and 151 reached mastery ("98.7% of students (151/153) achieved mastery"). Paired t-test showed improvement from "a mean baseline testing score of 12.55/21" to 21/21 among those who reached mastery. Students who fell short practised again and were retested until they met the 21/21 standard, so the final score follows partly from the design.
+Prospective pre-test/post-test study of 155 medical students at a university teaching hospital; after baseline testing only 153 entered SBML and 151 reached mastery ("98.7% of students (151/153) achieved mastery"). Paired t-test showed improvement from "a mean baseline testing score of 12.55/21" to 21/21 among those who reached mastery. Students who fell short practised again and were retested, and all but two met the 21/21 standard; those two ran out of time. The final score of 21/21 is for the 151 who reached mastery, so it follows partly from the design.
 
 > "Performance improved from a mean baseline testing score of 12.55/21 (standard deviation [SD] = 2.86), to a post-test mean score of 21/21(SD = 0), t(150) = 36.3, P <0.001)"
 

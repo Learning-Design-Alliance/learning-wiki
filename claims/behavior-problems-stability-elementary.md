@@ -51,3 +51,4 @@ In the CLPM stability results (N = 461, SDQ teacher ratings), "Conduct problems 
 - [The rank ordering of math and reading skills is highly stable over time, while four SEL domains are more strongly influenced by contextual factors](sel-domains-less-stable-than-achievement.md) — related
 - [Cross-lagged effects between behavioral problems and achievement are sporadic and domain-dependent, not consistently reciprocal, across elementary school](sporadic-domain-dependent-cross-lagged-effects-behavior-achievement.md) — related
 - [Writing difficulties at the end of grade 1 predicted higher emotional problems, conduct problems, hyperactivity, and peer problems at the end of grade 2](writing-difficulties-predict-behavior-problems-grade2.md) — related
+- [Students' boundary-crossing patterns are not stable: 17 of 54 students exhibited different patterns within a year and a half](boundary-patterns-not-stable-over-time.md) — reports the opposite

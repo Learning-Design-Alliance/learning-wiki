@@ -48,6 +48,7 @@ The review's future-directions section recommends concrete ways to enhance feedb
 - [Use repeated observational competence assessments to target top-up training and give immediate structured feedback](enact-based-targeted-topup-training-and-feedback.md)
 - [Use AI in BSGs as simulated competitors, targeted failure-feedback providers, and game-experience improvers](ai-intervention-ways-in-bsgs.md)
 - [Enhance distance-learning procedural instruction with step-by-step voiced instructions and peer-observed performance critique](voiced-step-instructions-peer-critique-dl.md)
+- [Video-based coaching with faculty reviewing recordings together as a future direction for EM residency feedback](video-based-coaching-future-direction-em.md)
 
 ## Examples
 -

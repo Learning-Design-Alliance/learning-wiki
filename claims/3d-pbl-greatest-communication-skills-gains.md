@@ -1,7 +1,7 @@
 ---
 type: claim
-title: 3D-PBL showed the greatest improvement in communication skills versus lecture-based learning, rated high-quality evidence
-description: 3D-PBL showed the greatest improvement in communication skills versus lecture-based learning, rated high-quality evidence
+title: "3D-supported problem-based learning improved communication skills more than lectures in two meta-analyses of orthopaedic teaching, with the evidence rated high quality in one and very low in the other"
+description: "3D-supported problem-based learning improved communication skills more than lectures in two meta-analyses of orthopaedic teaching, with the evidence rated high quality in one and very low in the other"
 id: 3d-pbl-greatest-communication-skills-gains
 status: review
 generated:
@@ -9,6 +9,7 @@ generated:
   at: 2026-12-24
 evidence_strength: moderate
 newest_evidence: 2026
+source_checked: 2026-12-24
 sources:
   - id: gu-peng-2026
     resource: "https://doi.org/10.1186/s12909-026-08582-4"
@@ -29,15 +30,15 @@ sources:
     rigour: 2
 ---
 
-# 3D-PBL showed the greatest improvement in communication skills versus lecture-based learning, rated high-quality evidence
+# 3D-supported problem-based learning improved communication skills more than lectures in two meta-analyses of orthopaedic teaching, with the evidence rated high quality in one and very low in the other
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 2 studies · 2 quant-synthesis `r2`–`r3` · `q2`–`q3` · `i3` large · n=340 participants in 6 trials
-> **Currency** · newest study 2026 · 1 of 2 entries checked against their sources (automated) · not reviewed by a person
+> **Currency** · newest study 2026 · checked against its sources 2026-12-24 (automated, 2 of 2 entries) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` Versus LBL, 3D-PBL improved communication skills most (MD 3.61, 95% CI 2.43 to 4.78), followed by 3D-CBL (MD 1.63). [→ Gu Peng 2026](#gu-peng-2026)
-`q2 i3` Orthopaedic trainees taught with 3D-supported problem-based learning scored higher on communication than those taught by lecture, on evidence rated very low in certainty. [→ Li et al. 2025](#li-et-al-2025)
+`q2 i3` Trainees and resident doctors taught orthopaedics with 3D-supported problem-based learning scored higher on communication than those taught by lecture, on evidence rated very low in certainty. [→ Li et al. 2025](#li-et-al-2025)
 
 ## Evidence
 

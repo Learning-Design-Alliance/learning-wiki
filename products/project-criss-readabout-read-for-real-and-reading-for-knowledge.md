@@ -13,7 +13,7 @@ generated:
 # Project CRISS®, ReadAbout, Read for Real, and Reading for Knowledge
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 7 claims (1 for, 6 against) · 4 studies (4 causal), `q3` · 2 of 4 report an effect size · 7 claims rest on one study
+> **Evidence** · 7 claims (1 for, 6 against) · 4 studies (4 causal), `q3` · 3 of 4 report an effect size · 7 claims rest on one study
 
 ## Description
 A set of four named supplemental fifth-grade reading-comprehension curricula designed for use alongside schools' existing core instruction, evaluated by James-Burdumy et al. (2010).
@@ -30,7 +30,7 @@ A set of four named supplemental fifth-grade reading-comprehension curricula des
 - [After one school year of implementation (first cohort), the curricula produced no statistically significant positive impacts, and four statistically significant negative impacts were observed.](../claims/year-one-curricula-no-positive-impacts-four-negative.md) [-W]
 - [The four supplemental reading comprehension curricula had no statistically significant impacts on students one year after the end of their implementation (Cohort 1 follow-up in sixth grade).](../claims/reading-curricula-no-impacts-one-year-after-implementation.md) [-W]
 - [ReadAbout showed a positive, statistically significant impact (effect size 0.22) on social studies reading comprehension for second-cohort students taught by teachers with one prior year of experience with the curriculum.](../claims/readabout-teacher-experience-positive-impact-es-022.md) [+W]
-- [Four supplemental reading comprehension curricula had no positive impact on fifth-grade students' test scores, with negative impacts in some cases](../claims/reading-comprehension-curricula-no-positive-impact-fifth-grade.md) [-W]
+- [Four supplemental reading comprehension curricula produced no reliable gain in fifth-grade students' test scores, with negative impacts in some cases](../claims/reading-comprehension-curricula-no-positive-impact-fifth-grade.md) [-W]
 
 ## Related Products and Programmes
 -

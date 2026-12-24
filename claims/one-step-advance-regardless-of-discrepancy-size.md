@@ -64,11 +64,11 @@ Among the 63 subjects, "All subjects advancingin.Modal Level after treatmentdid 
 ## Studies bearing on this claim
 
 <!-- synthesis:start -->
-*How far beyond the learner's current level should the discrepancy be?* This table gathers the studies behind this claim and the 2 narrower claims that bear on it: **1 distinct studies** (1 causal), `q3`, 0 of 1 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+*How far beyond the learner's current level should the discrepancy be?* This table gathers the studies behind this claim and the 2 narrower claims that bear on it: **1 distinct studies** (1 causal), `q2`–`q3`, 0 of 1 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
 
 | Study | Design | Effect as recorded | Bears on this claim through |
 |---|---|---|---|
-| Snyder 1975 | q3 · causal · r2 | i? | this claim; [In one spatial-reasoning experiment, discrepant external conditions were followed by trend](external-disequilibrium-shapes-internal-mixture-changes.md) (qualifies); [Learners who mixed developmental levels more (higher internal disequilibrium) moved up a level more often but also made more backward changes](high-mixture-increases-regressive-changes.md) (qualifies) |
+| Snyder 1975 | q2 / q3 · causal · r2 | i? | this claim; [In one spatial-reasoning experiment, discrepant external conditions were followed by trend](external-disequilibrium-shapes-internal-mixture-changes.md) (qualifies); [Learners who mixed developmental levels more (higher internal disequilibrium) moved up a l](high-mixture-increases-regressive-changes.md) (qualifies) |
 <!-- synthesis:end -->
 
 ## Discussion

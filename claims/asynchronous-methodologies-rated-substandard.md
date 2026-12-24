@@ -51,3 +51,4 @@ From the teaching-methodologies theme: "Except for the recorded lessons, the res
 - [Learners perceived face-to-face speaking tasks as more useful than asynchronous online tasks, citing lack of interaction and naturalness](learners-prefer-face-to-face-over-asynchronous-vt-tasks.md) — related
 - [Nursing students during COVID-19 confinement clearly preferred face-to-face teaching over e-learning, while evaluating synchronous videoconferences as the best online methodology](nursing-students-prefer-face-to-face-videoconference-best.md) — related
 - [Chatting with an English chatbot as homework gives no detectable advantage on a standardized reading test](chatbot-homework-no-detectable-toeic-reading-advantage.md) — related
+- [The authors attribute the asynchronous (wiki) group's advantage to reflection time, organization, and documented history of interactions](wiki-reflection-organization-explain-advantage.md) — reports the opposite

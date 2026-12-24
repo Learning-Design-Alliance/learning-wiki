@@ -9,6 +9,7 @@ generated:
   at: 2026-09-26
 evidence_strength: weak
 newest_evidence: 2013
+source_checked: 2026-12-24
 sources:
   - id: irving-2013
     resource: "https://doi.org/10.48550/arxiv.1312.1953"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · qualitative `r3` · `q2`
-> **Currency** · newest study 2013 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2013 · checked against its sources 2026-12-24 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` In week 1, inter-group exchanges about experiments were tentative, brief, and superficial; by week 8, students engaged in long detailed discussions and shared experiment-specific expertise. [→ Irving 2013](#irving-2013)
@@ -39,7 +40,7 @@ Irving, P. W., & Sayre, E. C. (2013). Conditions for building a community of pra
 
 Micro-ethnographic episode analysis comparing a first-week "brief me on the experiment" exchange with a week-8 repeat of the same interaction type, in which Larry gave detailed theory advice. The authors interpret this as "evidence of the evolving nature of the community of practice".
 
-> "The briefness of this exchange is also typical of the ﬁrst week of the semester. The AdLab community of practice had not fully negotiated the norm associated with the amount of time these enquires about experiments could last."
+> "The briefness of this exchange is also typical of the first week of the semester. The AdLab community of practice had not fully negotiated the norm associated with the amount of time these inquiries about experiments could last."
 
 ## Discussion
 

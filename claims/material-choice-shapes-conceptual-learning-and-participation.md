@@ -48,14 +48,14 @@ Youth were assigned across five circuitry toolkit conditions (including e-textil
 ## Studies bearing on this claim
 
 <!-- synthesis:start -->
-*Does the choice of physical materials for a hands-on task change what learners come to understand and who takes part?* This table gathers the studies behind this claim and the 4 narrower claims that bear on it: **5 distinct studies** (4 qualitative, 1 causal), `q2`–`q3`, 1 of 5 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+*Does the choice of physical materials for a hands-on task change what learners come to understand and who takes part?* This table gathers the studies behind this claim and the 4 narrower claims that bear on it: **5 distinct studies** (4 qualitative, 1 causal), `q1`–`q3`, 1 of 5 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
 
 | Study | Design | Effect as recorded | Bears on this claim through |
 |---|---|---|---|
 | [Peppler & Thompson 2024](https://doi.org/10.1080/10508406.2024.2380694) | q3 · causal · r2 | i2 · e-textiles kit produced an 18.7 percentage-point overall gain versus 9.0 for the traditional kit, with a positive correlation between perceived femininity and learning gain | this claim |
 | [Peppler et al. 2025](https://doi.org/10.1080/07370008.2025.2485070) | q2 · qualitative · r? | i? | [Fiber crafting can engage proportional reasoning through nested, personally-defined units](fiber-crafting-develops-proportional-reasoning-through-unitizing.md) (supports) |
 | [Frank 2012](https://doi.org/10.1103/physrevstper.8.020101) | q2 · qualitative · r2 | i? | [The physical stability of material artifacts such as stacked tickertape strips and workshe](material-artifact-stability-stabilizes-thinking.md) (supports) |
-| Frank 2009 | q2 · qualitative · r2 | i? | [In one group of four physics students, keeping paper strips ordered at the table center helped sustain their first way of reasoning, and separating the strips later opened new ways of working together](material-arrangement-affords-stability.md) (supports) |
+| [Frank 2009](https://doi.org/10.48550/arxiv.1008.3258) | q1 · qualitative · r2 | i? | [In one group of four physics students, keeping paper strips ordered at the table center he](material-arrangement-affords-stability.md) (supports) |
 | [Tofel-Grehl et al. 2024](https://doi.org/10.1080/10508406.2024.2409101) | q2 · qualitative · r2 | i? | [Identity-centered making supports simultaneous STEM engagement and identity affirmation fo](identity-centered-making-supports-stem-engagement-and-identity-affirmation.md) (supports) |
 <!-- synthesis:end -->
 

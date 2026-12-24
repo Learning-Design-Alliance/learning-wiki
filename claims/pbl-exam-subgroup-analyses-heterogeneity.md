@@ -59,3 +59,4 @@ Subgroup analysis of examination scores across 3 variables (student major, publi
 - [Chinese radiology students taught with PBL score higher on film-reading skill tests than traditionally taught students (pooled SMD = 2.10, non-randomised studies)](pbl-higher-skill-scores-chinese-radiology.md) — related
 - [Heterogeneity among pooled PBL trials in Chinese pharmacy education is high (I2 = 93%)](pbl-pharmacy-meta-analysis-high-heterogeneity.md) — related
 - [Knowledge of virtual simulation differs by major and grade: Radiology and Anesthesiology students score higher and fifth-year students lower than Clinical Medicine and junior students](knowledge-varies-major-grade-virtual-simulation.md) — related
+- [Students taught with audience response systems (ARS) score slightly higher on examinations than control groups (pooled g = 0.29)](ars-positive-moderate-small-pooled-effect-exam-scores.md) — related

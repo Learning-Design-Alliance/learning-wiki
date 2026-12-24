@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Retrieval practice beat concept mapping and imagery strategies in experiments one review reports, but a pre-registered repeat found no difference from concept mapping once concept mappers had equal time to memorise"
-description: "Retrieval practice beat concept mapping and imagery strategies in experiments one review reports, but a pre-registered repeat found no difference from concept mapping once concept mappers had equal time to memorise"
+title: "Retrieval practice beat concept mapping and imagery strategies in experiments one review reports, but a pre-registered repeat found no reliable difference from concept mapping once concept mappers had equal time to memorise"
+description: "Retrieval practice beat concept mapping and imagery strategies in experiments one review reports, but a pre-registered repeat found no reliable difference from concept mapping once concept mappers had equal time to memorise"
 id: retrieval-practice-produces-more-learning-than-concept-mapping-and-imagery-elaboration
 status: review
 generated:
@@ -9,6 +9,7 @@ generated:
   at: 2026-12-24
 evidence_strength: weak
 newest_evidence: 2024
+source_checked: 2026-12-24
 sources:
   - id: karpicke-2017
     resource: "https://doi.org/10.1016/B978-0-12-809324-5.21055-9"
@@ -46,17 +47,17 @@ sources:
     rigour: 2
 ---
 
-# Retrieval practice beat concept mapping and imagery strategies in experiments one review reports, but a pre-registered repeat found no difference from concept mapping once concept mappers had equal time to memorise
+# Retrieval practice beat concept mapping and imagery strategies in experiments one review reports, but a pre-registered repeat found no reliable difference from concept mapping once concept mappers had equal time to memorise
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 3 studies (4 entries) · 2 causal `r2`, 1 review `r2`–`r3` · `q2`–`q3` · `i3` large
-> **Currency** · newest study 2024 · 2 of 4 entries checked against their sources (automated) · not reviewed by a person
+> **Currency** · newest study 2024 · checked against its sources 2026-12-24 (automated, 4 of 4 entries) · not reviewed by a person
 <!-- deprecated title (2026-10-05, overstated its evidence): Retrieval practice produces more learning than elaborative study techniques, including concept mapping and imagery-based strategies such as the keyword mnemonic -->
 
 ## Subclaims
 `q2 i?` The chapter reports, citing Karpicke and Blunt (2011), that retrieval practice consistently produced more learning than concept mapping on a short-answer test 1 week later with verbatim and inference questions. [→ Karpicke 2017](#karpicke-2017)
 `q2 i?` The chapter reports, citing Karpicke and Smith (2012), advantages of repeated retrieval practice over the keyword mnemonic and a mediator-generation strategy in vocabulary learning. [→ Karpicke 2017 (2)](#karpicke-2017-2)
-`q3 i?` In a pre-registered repeat with 230 participants, retrieval practice beat concept mapping on fact questions a week later only when concept mappers had no extra time to memorise; with that time added, the scores did not differ. [→ Mayrhofer et al. 2023](#mayrhofer-et-al-2023)
+`q3 i?` In a pre-registered repeat with 230 participants, retrieval practice beat concept mapping on fact questions a week later only when concept mappers had no extra time to memorise; with that time added, no reliable difference was detected. [→ Mayrhofer et al. 2023](#mayrhofer-et-al-2023)
 `q3 i3` In two experiments with pairs of known words, imagining the pair in one scene matched a single round of retrieval without feedback for recognition after 24 hours and beat it for remembering the pairing (d = 0.89 and 0.47). [→ Jaeger et al. 2024](#jaeger-et-al-2024)
 
 ## Evidence
@@ -85,9 +86,9 @@ The chapter reports, second-hand, a series of vocabulary-learning experiments by
 
 Mayrhofer, R., Kuhbandner, C., & Frischholz, K. (2023). Re-examining the testing effect as a learning strategy: the advantage of retrieval practice over concept mapping as a methodological artifact. *Frontiers in Psychology, 14*, 1258359. [https://doi.org/10.3389/fpsyg.2023.1258359](https://doi.org/10.3389/fpsyg.2023.1258359)
 
-`q3 · pre-registered experiment` · `i? · no effect size reported` · `n=230 participants, mostly young adults` · `causal · r2`
+`q3 · pre-registered experiment` · `i? · no effect size reported for the paired comparisons on fact questions` · `n=230 participants, mostly young adults` · `causal · r2`
 
-A pre-registered experiment with 230 participants repeated the Karpicke and Blunt (2011) comparison and added two concept-mapping conditions. All studied a 277-word science text for 30 minutes in total and were tested one week later. On 14 questions about stated facts, retrieval practice that included a second period of memorising beat concept mapping without one (0.73 against 0.59, p < 0.001). When the concept mappers also had 5 minutes to memorise their maps, the scores did not differ (0.73 against 0.70, p = 0.854). On the two inference questions the retrieval group scored lower than the three mapping groups taken together (0.71 against 0.78, d = 0.36), a result the authors treat as tentative because there were so few questions.
+A pre-registered experiment with 230 participants repeated the Karpicke and Blunt (2011) comparison and added two concept-mapping conditions. All studied a 277-word science text for 30 minutes in total and were tested one week later. On 14 questions about stated facts, retrieval practice that included a second period of memorising beat concept mapping without one (0.73 against 0.59, p < 0.001). When the concept mappers also had 5 minutes to memorise their maps, and were told to include as much of the text as possible, no reliable difference was detected (0.73 against 0.70, p = 0.854). That instruction without the extra time made no reliable difference to concept mapping (0.62 against 0.59, p = 0.842). On the two inference questions the retrieval group scored lower than the three mapping groups taken together (0.71 against 0.78, d = 0.36), a result the authors treat as tentative because there were so few questions.
 
 > "However, performance did not differ (p = 0.854) between the RP + AM + AI condition and the CM + AM + AI condition (MCM + AM + AI = 0.70, SD = 0.16)"
 

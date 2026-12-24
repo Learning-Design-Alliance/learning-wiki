@@ -39,7 +39,7 @@ The article describes a concrete activity sequence: standardized patients "authe
 ## Claims
 
 - [Students trained with role-play activity score higher than control students on a practical history-taking test with a teacher standardized patient](../claims/role-play-higher-sp-history-taking-test-score.md) [+M]
-- [Multi-agent AI standardized patient training improved final OSCE-aligned examination scores compared with a structured non-LLM control condition](../claims/ma-scaffolding-improves-osce-exam-score.md) [+M]
+- [In one randomised trial, multi-agent AI standardized patient training gave higher final OSCE-aligned examination scores than a structured non-LLM control condition](../claims/ma-scaffolding-improves-osce-exam-score.md) [+M]
 - [Structured clinical assessments such as Mini-CEX and OSCE improve diagnostic accuracy, patient communication, and procedural skills in orthodontic postgraduate education](../claims/structured-assessments-mini-cex-osce-improve-orthodontic-competencies.md) [+W]
 - [Clearest LLM-teaching signals appear in settings with clearly defined tasks, immediate feedback, and repeated practice, such as simulated patients and structured feedback](../claims/llm-teaching-benefits-task-defined-feedback-settings.md) [~M]
 - [Controlled GenAI virtual-patient and communication studies reported short-term skill gains, but positive findings were not universal](../claims/genai-virtual-patient-short-term-gains-mixed.md) [~W]

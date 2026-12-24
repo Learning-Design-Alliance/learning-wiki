@@ -23,7 +23,7 @@ MECG is a released implementation of a minimum-entropy grouping algorithm that h
 - **MECG group-formation tool with released code and anonymized dataset**: The MECG tool is a released implementation of the minimum-entropy grouping algorithm, published with code and an anonymized dataset. Teachers "only must select the attributes they want to take into account for a heterogeneous grouping"; the study used CHAEA or LML questionnaires plus gender, and "our approach is flexible enough to permit other questionnaires". Code and dataset are released online. (Vallès-Català T (2023))
 
 ### Claims
-- [Master's students rated teams formed by a learning-patterns (LML) grouping algorithm higher than randomly formed teams on 4 of 6 scales of how the team worked](../claims/lml-mecg-groups-outperform-random-four-scales.md) [+M]
+- [Master's students rated teams formed by a learning-patterns (LML) grouping algorithm better than randomly formed teams on 4 of 6 scales of how the team worked](../claims/lml-mecg-groups-outperform-random-four-scales.md) [+M]
 
 ## Related Products and Programmes
 -

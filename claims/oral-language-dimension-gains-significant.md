@@ -9,6 +9,7 @@ generated:
   at: 2026-12-23
 evidence_strength: weak
 newest_evidence: 2026
+source_checked: 2026-12-24
 sources:
   - id: acosta-ortiz-np-2026
     title: Acosta-Ortiz NP 2026
@@ -28,7 +29,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 2 studies · 2 causal `r1` · `q2`
-> **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2026 · checked against its sources 2026-12-24 (automated, 2 of 2 entries) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Each of the six dimensions showed a statistically significant paired increase, with verbal fluency rising from 6.26 to 7.21 (t(340) = −6.259) and phonological development from 6.69 to 7.62 (t(340) = −7.008). [→ Acosta-Ortiz NP 2026](#acosta-ortiz-np-2026)

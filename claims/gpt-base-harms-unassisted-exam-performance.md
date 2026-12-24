@@ -51,7 +51,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 4 studies · 2 causal `r2`–`r3`, 2 associational `r2` · `q2`–`q3`
-> **Currency** · newest study 2026 · 1 of 4 entries checked against their sources (automated) · not reviewed by a person
+> **Currency** · newest study 2026 · 2 of 4 entries checked against their sources (automated) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` Students in the GPT Base arm scored 0.054 lower (out of 1) on the unassisted exam than control students, a 17% reduction. [→ Bastani Hamsa 2025](#bastani-hamsa-2025)
@@ -95,9 +95,9 @@ This study asked whether US high school test scores fell more in areas where Cha
 
 Rismanchian, S., Uzun, H., Matayoshi, J., Cosyn, E., & Kurd-Misto, E. (2026). Faster Completion, Less Learning: Generative AI Reduced Study Time on Math Problems and the Knowledge They Build. arXiv. [https://doi.org/10.48550/arxiv.2605.21629](https://doi.org/10.48550/arxiv.2605.21629)
 
-`q2 · observational before-and-after comparison of question types, preprint` · `i? · no effect size reported` · `n=6,698 supervised answers from a college mathematics placement test` · `associational · r2`
+`q2 · quasi-experimental before-and-after comparison of question types in observational records, preprint` · `i? · odds ratio 0.75, no standardised effect size printed` · `n=6,698 supervised answers from a college mathematics placement test` · `associational · r2`
 
-This study used records from an online mathematics platform before and after ChatGPT's release. It compared word problems, which are easy to paste into a chatbot, with interactive graph problems, which are not. On randomly chosen retention questions in a supervised placement test, the odds of a correct answer on word problems fell by a cumulative 25.0% relative to graph problems over eleven quarters (p = 0.037). The direction agrees with the school trial, but the test takers were entering college mathematics, nobody's AI use was observed, and other changes affecting word problems cannot be fully excluded.
+This study used records from an online mathematics platform before and after ChatGPT's release. It compared word problems, which are easy to paste into a chatbot, with interactive graph problems, which are not. On randomly chosen retention questions in a supervised placement test, the odds of a correct answer on word problems fell by a cumulative 25.0% relative to graph problems over eleven quarters (odds ratio 0.75, CI 0.56 to 0.98, p = 0.037). The direction agrees with the school trial, but the test takers were entering college mathematics, nobody's AI use was observed, and other changes affecting word problems cannot be fully excluded.
 
 > "accumulating to a 25.0% cumulative reduction in the odds of correct response over eleven post-ChatGPT quarters"
 
@@ -119,5 +119,5 @@ The harm from unrestricted GPT-4 access still rests on one large trial. No indep
 - [Chatbot access during mathematics practice improved practice performance but lowered subsequent unaided exam performance, and a hint-giving interface eliminated the penalty](chatbot-crutch-unaided-exam-penalty.md) — a broader claim this one bears on
 - [In high-school mathematics, standard and guarded GPT access raised assisted practice scores by 13.7 and 36.1 percentage points over control, but neither arm showed an adjusted unaided exam advantage](gpt-practice-gains-not-unaided-exam-advantage.md) — a broader claim this one bears on
 - [Access to an LLM assistant during practice did not significantly lower subsequent unaided test performance](llm-access-no-significant-lower-unaided-performance.md) — an online experiment with adults and no reliable drop
-- [In a randomized experiment on fraction problems, participants who used an AI assistant solved fewer unassisted test problems and skipped more than control participants](ai-assistance-impairs-unassisted-fraction-performance-exp1.md) — a similar drop in adults practising fractions online
+- [Online participants who had practised fractions with an AI assistant solved fewer unaided test problems than a control group in two randomised experiments by one team, and skipped more in the first; another team's experiment detected no reliable difference in solving](ai-assistance-impairs-unassisted-fraction-performance-exp1.md) — a similar drop in adults practising fractions online
 - [On randomly assigned proctored retention items, odds of correct response on AI-susceptible items decline 25.0% cumulatively after ChatGPT's release](proctored-retention-odds-decline-25-percent.md) — weaker retention of chatbot-solvable problems in college placement data

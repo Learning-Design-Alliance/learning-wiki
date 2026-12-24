@@ -9,6 +9,7 @@ generated:
   at: 2026-09-27
 evidence_strength: weak
 newest_evidence: 2016
+source_checked: 2026-12-24
 sources:
   - id: sumayyah-qaed-alsulami-2016
     resource: "https://doi.org/10.5539/elt.v9n2p136"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · qualitative `r2` · `q1`
-> **Currency** · newest study 2016 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2016 · checked against its sources 2026-12-24 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q1 i?` The author concludes that notetaking as a feedback tool only facilitates resolution of lexical problems and recommends that future researchers consider reformulation instead; the learner did correct some grammar when rewriting. [→ Sumayyah Qaed Alsulami 2016](#sumayyah-qaed-alsulami-2016)

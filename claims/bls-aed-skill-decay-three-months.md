@@ -56,3 +56,4 @@ Prospective follow-up of the same randomised layperson cohorts (n=65 two-stage, 
 - [Complex spinal manipulation skills decline significantly within at least 6 months regardless of instructional method](spinal-manipulation-skills-decline-six-months.md) — related
 - [Overall basic life support technique scores improved significantly after simulation training and were maintained at 12 months](cl-bls-overall-technique-gain-retained-12-months.md) — related
 - [Residents reported significantly greater self-confidence in performing the surgical technique at both initial training and six-month follow-up, with confidence declining for both techniques](greater-confidence-surgical-technique.md) — related
+- [Videoconference-delivered psychomotor skills retraining showed no significant differences among delivery methods, with both groups showing the same decline in knowledge and skill at 1 year](videoconference-psychomotor-skills-equivalent-decline.md) — related

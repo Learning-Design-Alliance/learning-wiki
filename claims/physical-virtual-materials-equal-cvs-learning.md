@@ -41,7 +41,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 2 studies (3 entries) · 1 causal `r2`, 1 quant-synthesis `r2` · `q3` · `i0` negligible · n=21 studies, 3,931 students; 4 studies on designing controlled experiments
-> **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2026 · 1 of 3 entries checked against their sources (automated) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` Children taught CVS with virtual materials designed unconfounded experiments at the same rate as children taught with physical materials, with both improving from pretest to posttest. [→ Triona 2003](#triona-2003)

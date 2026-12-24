@@ -54,3 +54,4 @@ Findings from the three-week debate study of 19 students; the article states the
 - [Asynchronous use of the tutoring platform far exceeded synchronous attendance, with about 9000 registered Moodle users versus 385 average weekly session attendees](asynchronous-engagement-exceeded-synchronous.md) — related
 - [84% of students preferred scheduling their collaborative exam asynchronously at their own convenience over fixed instructor-scheduled evening times](students-prefer-async-scheduling.md) — related
 - [Synchronous tools are more effective than asynchronous tools for developing collaborative learning skills in online group activities](synchronous-tools-collaborative-skills-online-groups.md) — reports the opposite
+- [Students using a wiki for online group activities rated their collaborative learning higher than students using Skype](asynchronous-wiki-beats-synchronous-skype-collaborative-skills.md) — related

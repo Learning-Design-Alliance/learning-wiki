@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Digital-poster production raised EFL college students' self-reported engagement more than regular instruction over 12 weeks"
-description: "Digital-poster production raised EFL college students' self-reported engagement more than regular instruction over 12 weeks"
+title: "A 12-week digital-poster programme with team reading, online discussion and peer feedback raised EFL college students' self-reported engagement more than regular instruction"
+description: "A 12-week digital-poster programme with team reading, online discussion and peer feedback raised EFL college students' self-reported engagement more than regular instruction"
 id: digital-posters-improve-efl-engagement
 status: review
 generated:
@@ -9,6 +9,7 @@ generated:
   at: 2026-12-02
 evidence_strength: moderate
 newest_evidence: 2019
+source_checked: 2026-12-24
 sources:
   - id: samah-zakareya-ahmad-2019
     resource: "https://doi.org/10.5539/jel.v8n4p169"
@@ -20,14 +21,14 @@ sources:
     rigour: 2
 ---
 
-# Digital-poster production raised EFL college students' self-reported engagement more than regular instruction over 12 weeks
+# A 12-week digital-poster programme with team reading, online discussion and peer feedback raised EFL college students' self-reported engagement more than regular instruction
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
-> **Currency** · newest study 2019 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2019 · checked against its sources 2026-12-24 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
-`q3 i?` Third-year EFL students who created digital posters scored significantly higher on a self-report engagement questionnaire at posttest than controls (U = 57.00, p < 0.05). [→ Samah Zakareya Ahmad 2019](#samah-zakareya-ahmad-2019)
+`q3 i?` Third-year EFL students in a programme built around making digital posters in teams scored significantly higher on a self-report engagement questionnaire at posttest than controls (U = 57.00, p < 0.05). [→ Samah Zakareya Ahmad 2019](#samah-zakareya-ahmad-2019)
 
 ## Evidence
 
@@ -37,7 +38,7 @@ Samah Zakareya Ahmad. (2019). Digital Posters to Engage EFL Students and Develop
 
 `q3 · i?` · `causal · r2`
 
-Pretest-posttest control-group experiment in which participants were randomly divided into a control and an experimental group; engagement measured with a 29-item questionnaire adapted from the NSSE (four-point Likert). Mann-Whitney U showed "a significant difference between them in the posttest (U = 57.00; p < 0.05)"; Table 4 reports p = .004. No effect size printed.
+Pretest-posttest control-group experiment in which participants were randomly divided into a control and an experimental group; engagement measured with a 29-item questionnaire adapted from the NSSE (four-point Likert). Mann-Whitney U showed "a significant difference between them in the posttest (U = 57.00; p < 0.05)"; Table 4 reports p = .004. No effect size printed. For 12 weeks the experimental group (16 of the 33 students) read online sources in teams, made digital posters, commented on each other's posters in an online group, revised them after feedback and wrote reflections, while the control group had its usual instruction. The study did not test making posters separately from these other activities.
 
 > "Whereas it did not indicate a significant difference between the two groups in the pretest (U = 102.00; p > 0.05), it indicated a significant difference between them in the posttest (U = 57.00; p < 0.05)."
 

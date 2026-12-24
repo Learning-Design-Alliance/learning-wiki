@@ -9,6 +9,7 @@ generated:
   at: 2026-11-01
 evidence_strength: moderate
 newest_evidence: 2020
+source_checked: 2026-12-24
 sources:
   - id: calis-2020
     resource: "https://doi.org/10.29329/epasr.2020.236.2"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2` · `i3` large
-> **Currency** · newest study 2020 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2020 · checked against its sources 2026-12-24 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i3` Eighth-grade students receiving POESPBEE scored higher than the control group on a self-report attitude scale (ASTE) at post-test (means 102.59 and 87.29, η2=0.22, a large effect) and at follow-up (101.03 and 86.36). [→ Calis 2020](#calis-2020)

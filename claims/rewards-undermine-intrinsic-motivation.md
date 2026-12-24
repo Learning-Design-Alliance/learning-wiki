@@ -133,7 +133,7 @@ Responding directly to Cameron and Pierce's (1994) conclusion that the undermini
 ## Studies bearing on this claim
 
 <!-- synthesis:start -->
-*Do rewards and praise undermine voluntary engagement?* This table gathers the studies behind this claim and the 12 narrower claims that bear on it: **18 distinct studies** (6 review, 4 causal, 3 quant-synthesis, 3 theoretical, 1 associational, 1 design), `q1`–`q4`, 3 of 18 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+*Do rewards and praise undermine voluntary engagement?* This table gathers the studies behind this claim and the 11 narrower claims that bear on it: **18 distinct studies** (6 review, 4 causal, 3 quant-synthesis, 3 theoretical, 1 associational, 1 design), `q1`–`q4`, 3 of 18 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
 
 | Study | Design | Effect as recorded | Bears on this claim through |
 |---|---|---|---|
@@ -145,7 +145,7 @@ Responding directly to Cameron and Pierce's (1994) conclusion that the undermini
 | Jim Reynolds 2006 | q1 · theoretical · r2 | i? | [The article argues extrinsic rewards such as grades can reduce intrinsic motivation and sh](extrinsic-rewards-undermine-intrinsic-motivation-argument.md) (supports) |
 | Lundberg & Rasmussen 2018 | q1 · theoretical · r2 | i? | [A paper on assessing maker education argues, citing Kohn, that grading can diminish intere](grading-harms-maker-education-outcomes.md) (supports) |
 | [Roland G. Fryer 2010](https://doi.org/10.3386/w15898) | q3 · causal · r2 | i? | [Financial incentives do not decrease intrinsic motivation, though point estimates are too ](incentives-no-intrinsic-motivation-harm.md) (counts against) |
-| Ward 1970 | q2 / q3 · causal · r2 | i? | [Concrete reward increases children's mean ideational fluency on creativity tasks relative ](concrete-reward-increases-mean-ideational-fluency.md) (qualifies); [Reward effects hold across individual creativity tasks, with immediate reward significant ](reward-effects-hold-across-individual-tasks.md) (qualifies); Rewarding only 'good' ideas in a final task produced no incentive effect, but this conditi (qualifies) |
+| Ward 1970 | q3 · causal · r2 | i? | [Concrete reward increases children's mean ideational fluency on creativity tasks relative ](concrete-reward-increases-mean-ideational-fluency.md) (qualifies); [Reward effects hold across individual creativity tasks, with immediate reward significant ](reward-effects-hold-across-individual-tasks.md) (qualifies) |
 | [Mueller & Dweck 1998](https://doi.org/10.1037/0022-3514.75.1.33) | q3 · causal · r? | i? | [Praise for intelligence, rather than for effort, after success undermines children's motiv](feedback-praise-reduces-learning.md) (qualifies) |
 | [Henderlong & Lepper 2002](https://doi.org/10.1037/0033-2909.128.5.774) | q3 · review · r? | i? | [Praise for intelligence, rather than for effort, after success undermines children's motiv](feedback-praise-reduces-learning.md) (qualifies) |
 | Halpern 2007 | q3 · review · r2 | i? | [Praise for intelligence, rather than for effort, after success undermines children's motiv](feedback-praise-reduces-learning.md) (qualifies) |

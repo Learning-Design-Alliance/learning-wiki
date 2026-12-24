@@ -66,3 +66,4 @@ Post hoc tests on the same ratings showed that effort invested in the convention
 - [Training with worked-out and completion problems yields higher transfer-test scores in statistics than training with conventional problems](conventional-lowest-transfer-scores-statistics.md) — related
 - [Perceived mental effort during specific instruction did not differ across the conventional, worked, and completion conditions](equal-mental-effort-during-instruction.md) — related
 - [Studying worked examples is more effective and more efficient than problem solving for novice learners (the worked example effect)](worked-example-effect-novices-review.md) — a broader claim this one bears on
+- [Novice engineering students rated their mental effort significantly higher with problem-based learning than with example-based learning](pbl-higher-cognitive-load-than-ebl.md) — related

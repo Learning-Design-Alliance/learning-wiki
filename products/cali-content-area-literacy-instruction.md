@@ -25,7 +25,7 @@ CALI is an individualized K–4 content-area literacy curriculum developed by Do
 
 ### Claims
 - [CALI significantly improves social studies knowledge (g = 2.27) and science knowledge (g = 2.10) in K-4 students compared to business-as-usual control.](../claims/cali-improves-content-knowledge-k4.md) [+M]
-- [CALI cost students no reading gains in any grade, and raised oral (d = .47) and passage comprehension (d = .22) in fourth grade only](../claims/cali-comprehension-gains-no-opportunity-cost.md) [+M]
+- [No reading cost of CALI was detected in any grade, and it raised oral (d = .47) and passage comprehension (d = .22) in fourth grade only](../claims/cali-comprehension-gains-no-opportunity-cost.md) [+M]
 
 ## Related Products and Programmes
 -
@@ -49,7 +49,7 @@ CALI is a classroom literacy intervention run through integrated science and soc
 
 ### Claims
 - [CALI significantly improves social studies knowledge (g = 2.27) and science knowledge (g = 2.10) in K-4 students compared to business-as-usual control.](../claims/cali-improves-content-knowledge-k4.md) [+M]
-- [CALI cost students no reading gains in any grade, and raised oral (d = .47) and passage comprehension (d = .22) in fourth grade only](../claims/cali-comprehension-gains-no-opportunity-cost.md) [+M]
+- [No reading cost of CALI was detected in any grade, and it raised oral (d = .47) and passage comprehension (d = .22) in fourth grade only](../claims/cali-comprehension-gains-no-opportunity-cost.md) [+M]
 
 ## Related Products and Programmes
 -

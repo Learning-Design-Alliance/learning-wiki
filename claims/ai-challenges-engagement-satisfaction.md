@@ -80,3 +80,4 @@ The review reports, citing Bagunaid et al. (2022), that AI prediction and recomm
 - [Teachers and students identify usability, learning analytics, emotion detection, trustworthiness, and privacy as required technological aspects for PAs](pa-technological-requirements-usability-analytics-trust.md) — related
 - [Over-reliance on AI leading to superficial learning is the most frequently raised learning concern, in 65.52% of reviewed studies](overreliance-superficial-learning-risk.md) — related
 - [AI topics should be addressed in all domains and for all roles of nurses, supported by workshop consensus](tiger-2026-ai-across-all-roles.md) — related
+- [Free-riding can lower satisfaction and learning in human pair programming; over-reliance on AI partners is a concern educators raise that, as of this 2023 review, no study had formally evaluated](free-rider-over-reliance-pair-programming.md) — related

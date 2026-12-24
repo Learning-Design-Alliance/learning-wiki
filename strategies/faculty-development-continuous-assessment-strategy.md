@@ -51,6 +51,7 @@ The study concludes that institutions in resource-constrained medical education 
 - [Sustain technology integration through ongoing professional development, technical support, and sharing of best practices](sustained-institutional-support-digital-pedagogy.md)
 - [Healthcare institutions should prioritize SDL-friendly environments including protected learning time, access to digital tools, and mentorship programs](sdl-friendly-environments-strategy.md)
 - [Institutional expert support and one-on-one matching to help faculty adopt digital education tools](faculty-one-on-one-matching-digital-adoption-strategy.md)
+- [Allocate time, resources, and sustained professional development for teachers to integrate CCSSM practices and content, with regular formative assessment of CCSSM programs](ccssm-implementation-professional-development-strategy.md)
 
 ## Examples
 -
